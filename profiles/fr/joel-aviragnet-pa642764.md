@@ -15,9 +15,16 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: SRC (4 July 2014 to 17 July 2015); NI (21 June 2017 to 26 June 2017); NG (27 June 2017 to 18 December 2017); NI (19 March 2018 to 19 March 2018); NG (20 March 2018 to 11 September 2018); SOC (12 September 2018 to 21 June 2022); NI (22 June 2022 to 28 June 2022); SOC (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); SOC (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 20 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 21 October 2026).
 
 ## Votes on our ground (161)
 
@@ -78,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 83 of 211 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-10-20.
+- **Commission des affaires sociales**: attended 84 of 212 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 7 sitting(s), 2026-05-20 to 2026-06-03.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 6 sitting(s), 2024-09-25 to 2026-02-05.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 2 of 3 sitting(s), 2026-09-23 to 2026-10-01.

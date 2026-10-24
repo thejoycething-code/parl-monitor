@@ -35,13 +35,13 @@ Freedom
 
 What: Protéger les mineurs contre les dangers des réseaux sociaux. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assemblée nationale. Where it stands: Renvoi en commission au fond (last recorded event: 2026-07-23). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 88 with us, 322 against, 164 undecided or with no record (Assemblée nationale). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 127 with us, 356 against, 91 undecided or with no record (Assemblée nationale). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Protéger les mineurs contre les dangers des réseaux sociaux (DLR5L17N54708)
 - Who: [CAMPAIGNER: who brought it]; Assemblée nationale
 - Stage: Renvoi en commission au fond (2026-07-23)
 - Next date: none published
-- 5CA summary: 88 with us, 322 against, 164 undecided or with no record (Assemblée nationale).
+- 5CA summary: 127 with us, 356 against, 91 undecided or with no record (Assemblée nationale).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 166; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 88 with us, 322 against, 164 undecided or with no record (Assemblée nationale).
+1. **Vote arithmetic:** 127 with us, 356 against, 91 undecided or with no record (Assemblée nationale).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Assemblée nationale): ++ x86  + x2  0 x164  - x0  -- x322. Targets (Y): 166. The sheet is beside this file: fr-proteger-les-mineurs-contre-les-dangers-des-rese-dlr5l17n54708-5ca.csv.
+Five Column Analysis (Assemblée nationale): ++ x86  + x41  0 x91  - x34  -- x322. Targets (Y): 166. The sheet is beside this file: fr-proteger-les-mineurs-contre-les-dangers-des-rese-dlr5l17n54708-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -167,7 +167,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `DLR5L17N54708`. Add a `bill_directions` line (direction with/against, why) to config/fr_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc fr --confirm-direction DLR5L17N54708 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
-- 5CA: an free speech and civil liberties, from CONFIRMED readings only. Readings for area 7: 12 signed, 28 unsigned. Only signed readings place anyone; unsigned divisions appear in Comments as evidence.
+- 5CA: an free speech and civil liberties, from CONFIRMED readings only. Readings for area 7: 12 signed, 34 unsigned; 3 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in French (France).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Possible Survival: a free-speech or religious-freedom measure can reach CitizenGO itself; check before typing it Opportunity.
@@ -178,3 +178,4 @@ Changelog:
 - 2026-10-10 tools/country_briefs.py drafted every cell
 - 2026-10-17 tools/country_briefs.py refreshed by the builder
 - 2026-10-19 tools/country_briefs.py refreshed by the builder
+- 2026-10-24 tools/country_briefs.py refreshed by the builder

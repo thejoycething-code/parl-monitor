@@ -15,6 +15,12 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: LC (27 June 2017 to 28 November 2017); UDI-AGIR (29 November 2017 to 10 June 2019); UDI-I (11 June 2019 to 27 September 2019); UDI-AGIR (28 September 2019 to 25 May 2020); UDI-I (26 May 2020 to 26 May 2020); Agir ens (27 May 2020 to 21 June 2022); NI (22 June 2022 to 28 June 2022); RE (29 June 2022 to 4 August 2022); NI (12 February 2024 to 12 February 2024); RE (13 February 2024 to 9 June 2024); NI (8 July 2024 to 18 July 2024); EPR (19 July 2024 to now); 1 earlier.
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: EPR (first 9 October 2024, last 19 October 2026).
@@ -89,7 +95,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 50 of 132 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-15.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 50 of 133 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 5 sitting(s), 2024-11-06 to 2026-04-08.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 4 sitting(s), 2024-10-16 to 2026-05-27.
 - **Commission des affaires européennes**: attended 0 of 2 sitting(s), 2026-04-08 to 2026-04-15.

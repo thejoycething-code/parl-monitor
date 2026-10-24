@@ -15,6 +15,14 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LC (27 June 2017 to 28 November 2017); UDI-AGIR (29 November 2017 to 10 June 2019); UDI-I (11 June 2019 to 27 September 2019); UDI-AGIR (28 September 2019 to 25 May 2020); UDI-I (26 May 2020 to 21 June 2022); NI (8 July 2024 to 18 July 2024); LIOT (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-02-25; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: LIOT (first 6 November 2024, last 13 October 2026).
@@ -81,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 23 of 201 sitting(s) (172 excused or with a reason given), 2024-07-20 to 2026-10-20.
+- **Commission des affaires culturelles et de l'éducation**: attended 23 of 206 sitting(s) (177 excused or with a reason given), 2024-07-20 to 2026-10-22.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 3 of 54 sitting(s) (7 excused or with a reason given), 2025-06-18 to 2025-11-27.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 4 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 5 of 33 sitting(s), 2025-01-14 to 2025-06-10.

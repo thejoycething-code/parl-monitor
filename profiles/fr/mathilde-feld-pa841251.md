@@ -14,9 +14,17 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LFI-NFP (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 20 October 2026).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 23 October 2026).
 
 ## Votes on our ground (484)
 
@@ -54,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (9)
 
-- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 4 July 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 16 June 2026).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 24 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 4 July 2026)** (on our ground: a special committee on sexual violence or child protection).
 - **Cross-party groups:** Vigne, vin et œnologie (Membre, since 27 January 2025); Vigne, vin et œnologie (Vice-Président, since 19 February 2025).
 - **Delegations:** Délégation aux collectivités territoriales et à la décentralisation (Membre, since 20 September 2024); Délégation aux collectivités territoriales et à la décentralisation (Secrétaire, since 3 October 2024).
 - **Other bodies:** Mission d'information relative au coût, à la légitimité et à l'efficacité des dispositifs d'aides publiques aux entreprises (Co-rapporteur, since 4 June 2025); Mission d'information relative au coût, à la légitimité et à l'efficacité des dispositifs d'aides publiques aux entreprises (Membre, since 4 June 2025).
@@ -76,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 158 of 281 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-10-19.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 164 of 287 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-10-23.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 25 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 6 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 8 of 32 sitting(s), 2024-10-03 to 2026-10-13.

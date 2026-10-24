@@ -33,15 +33,15 @@ Political Impact: a named deciding body and a key date in the record.
 
 ### 🔒 Background / Context
 
-What: Examen du texte. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assemblée nationale. Where it stands: Eventuel (last recorded event: 2026-10-28). What's next: on the agenda of the Assemblée nationale on 2026-10-28. Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Examen du texte. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assemblée nationale. Where it stands: Confirmé (last recorded event: 2026-10-28). What's next: on the agenda of the Assemblée nationale on 2026-10-28. Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 88 with us, 322 against, 164 undecided or with no record (Assemblée nationale). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 127 with us, 356 against, 91 undecided or with no record (Assemblée nationale). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Examen du texte (RUANR5L17S2027IDC461417PT37880)
 - Who: [CAMPAIGNER: who brought it]; Assemblée nationale
-- Stage: Eventuel (2026-10-28)
+- Stage: Confirmé (2026-10-28)
 - Next date: 2026-10-28
-- 5CA summary: 88 with us, 322 against, 164 undecided or with no record (Assemblée nationale).
+- 5CA summary: 127 with us, 356 against, 91 undecided or with no record (Assemblée nationale).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -91,13 +91,13 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 166; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 88 with us, 322 against, 164 undecided or with no record (Assemblée nationale).
+1. **Vote arithmetic:** 127 with us, 356 against, 91 undecided or with no record (Assemblée nationale).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
 ### 🔒 What is happening that we are responding to?
 
-2026-10-28: Examen du texte, stage 'Eventuel'.
+2026-10-28: Examen du texte, stage 'Confirmé'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -112,7 +112,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 166; al
 
 ### ✏️ Why is it urgent that we take action now?
 
-1. **Launch (Eventuel).** The Assemblée nationale takes it up in 7 days.
+1. **Launch (Confirmé).** The Assemblée nationale takes it up in 7 days.
 2. **Mid-campaign.** 3 days left before the Assemblée nationale decides.
 3. **Final week.** One week before the Assemblée nationale decides.
 4. **Final 48 hours.** Two days before the vote.
@@ -155,7 +155,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Assemblée nationale): ++ x86  + x2  0 x164  - x0  -- x322. Targets (Y): 166. The sheet is beside this file: fr-examen-du-texte-ruanr5l17s2027idc461417pt37880-5ca.csv.
+Five Column Analysis (Assemblée nationale): ++ x86  + x41  0 x91  - x34  -- x322. Targets (Y): 166. The sheet is beside this file: fr-examen-du-texte-ruanr5l17s2027idc461417pt37880-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -171,7 +171,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-10-21, latest 2026-10-12; delivery 2026-10-26. Working days skip weekends only; the country's public holidays are not checked. URGENT: the key date is too close for a normal run.
 - SIGN-OFF: no bill direction on file for `RUANR5L17S2027IDC461417PT37880`. Add a `bill_directions` line (direction with/against, why) to config/fr_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc fr --confirm-direction RUANR5L17S2027IDC461417PT37880 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
-- 5CA: an free speech and civil liberties, from CONFIRMED readings only. Readings for area 7: 12 signed, 28 unsigned. Only signed readings place anyone; unsigned divisions appear in Comments as evidence.
+- 5CA: an free speech and civil liberties, from CONFIRMED readings only. Readings for area 7: 12 signed, 34 unsigned; 3 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in French (France).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Possible Survival: a free-speech or religious-freedom measure can reach CitizenGO itself; check before typing it Opportunity.
@@ -181,3 +181,4 @@ Changelog:
 
 - 2026-10-17 tools/country_briefs.py drafted every cell
 - 2026-10-19 tools/country_briefs.py refreshed by the builder
+- 2026-10-24 tools/country_briefs.py refreshed by the builder

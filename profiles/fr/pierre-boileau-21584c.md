@@ -11,6 +11,13 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 - Not in the service source read (fr-amo30, 17 October 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
 
+## 5CA placement
+
+- assisted dying (Sénat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Sénat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: NI (first 13 April 2026, last 15 April 2026); Les Républicains (first 28 April 2026, last 21 July 2026).

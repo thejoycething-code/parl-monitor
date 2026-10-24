@@ -14,9 +14,14 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: RN (8 October 2026 to now).
 
+## 5CA placement
+
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: RN (first 8 October 2026, last 20 October 2026).
+- Recorded at votes in the store: RN (first 8 October 2026, last 21 October 2026).
 
 ## Votes on our ground (1)
 
@@ -40,7 +45,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 4 of 9 sitting(s), 2026-10-08 to 2026-10-15.
+- **Commission de la défense nationale et des forces armées**: attended 6 of 12 sitting(s), 2026-10-08 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -15,9 +15,18 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo - NUPES (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); EcoS (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (511)
 
@@ -55,7 +64,7 @@ The latest 20:
 
 ## Committees and groups (7)
 
-- **Committees:** **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission du développement durable et de l'aménagement du territoire (Membre, since 21 October 2026).
+- **Committees:** **Commission des affaires sociales (Membre, since 22 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection).
 - **Cross-party groups:** Cinéma et production audiovisuelle (Membre, since 15 May 2025).
 - **Delegations:** Délégation chargée du patrimoine artistique et culturel (Membre, since 10 December 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
@@ -83,9 +92,9 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 7 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 8 sitting(s), 2025-02-19 to 2026-05-06.
 - **Commission des affaires économiques**: attended 3 of 6 sitting(s), 2025-02-12 to 2026-06-09.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 4 sitting(s) (1 excused or with a reason given), 2024-10-09 to 2026-10-21.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 3 sitting(s) (1 excused or with a reason given), 2025-01-22 to 2025-10-02.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 3 sitting(s) (2 excused or with a reason given), 2025-10-28 to 2025-11-26.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 3 sitting(s) (1 excused or with a reason given), 2024-10-09 to 2026-10-06.
 - **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2025-05-28 to 2025-05-28.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2024-11-04 to 2024-11-05.
 

@@ -15,9 +15,16 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 October 2024 to 22 October 2024); EPR (23 October 2024 to 23 January 2025); NI (28 April 2026 to 28 April 2026); EPR (29 April 2026 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: EPR (first 22 October 2024, last 14 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 22 October 2024, last 21 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (257)
 
@@ -62,7 +69,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 34 of 48 sitting(s) (3 excused or with a reason given), 2024-10-22 to 2026-10-15.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 35 of 49 sitting(s) (3 excused or with a reason given), 2024-10-22 to 2026-10-21.
 - **Commission des affaires culturelles et de l'éducation**: attended 4 of 4 sitting(s), 2024-12-04 to 2026-07-15.
 - **Commission des affaires sociales**: attended 3 of 4 sitting(s), 2026-06-09 to 2026-10-13.
 - **Commission des affaires économiques**: attended 3 of 4 sitting(s), 2026-09-21 to 2026-09-22.

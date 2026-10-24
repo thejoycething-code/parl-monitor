@@ -15,9 +15,15 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); SOC (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 20 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 22 October 2026).
 
 ## Votes on our ground (37)
 
@@ -81,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 76 of 269 sitting(s) (181 excused or with a reason given), 2024-07-20 to 2026-10-19.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 81 of 278 sitting(s) (186 excused or with a reason given), 2024-07-20 to 2026-10-23.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 44 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Délégation aux outre-mer**: attended 11 of 22 sitting(s), 2024-10-02 to 2026-10-01.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 1 of 11 sitting(s) (10 excused or with a reason given), 2026-09-07 to 2026-09-18.

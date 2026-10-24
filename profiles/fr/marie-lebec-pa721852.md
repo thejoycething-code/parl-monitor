@@ -15,9 +15,16 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM (27 June 2017 to 21 June 2022); NI (22 June 2022 to 28 June 2022); RE (29 June 2022 to 11 February 2024); NI (8 July 2024 to 18 July 2024); EPR (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 9 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (83)
 
@@ -55,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (9)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 21 October 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 22 October 2026).
 - **Cross-party groups:** Attractivité économique et export (Membre, since 13 January 2025); Économie, sécurité et souveraineté numériques (Membre, since 13 January 2025); Simplification administrative (Membre, since 13 January 2025).
 - **Other bodies:** Comité de surveillance des investissements d'avenir (Membre titulaire, since 6 November 2024); Commission de surveillance de la Caisse des dépôts et consignations (Membre titulaire, since 6 November 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Mission d'information sur le maillage scolaire à l'épreuve du défi démographique (Membre, since 26 May 2026); Mission d'information sur le maillage scolaire à l'épreuve du défi démographique (Secrétaire, since 9 June 2026).
 
@@ -77,12 +84,12 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires économiques**: attended 81 of 219 sitting(s), 2024-10-02 to 2026-10-20.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 1 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 6 of 52 sitting(s), 2025-06-24 to 2026-02-11.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 33 of 45 sitting(s), 2025-10-20 to 2026-10-09.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 34 of 48 sitting(s), 2025-10-20 to 2026-10-21.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 14 of 18 sitting(s), 2024-07-20 to 2026-07-21.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 7 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 3 of 10 sitting(s), 2026-06-09 to 2026-10-07.
 - **Commission des affaires sociales**: attended 3 of 5 sitting(s), 2025-05-07 to 2026-04-15.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 2 sitting(s), 2025-01-22 to 2026-04-08.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 3 sitting(s), 2025-01-22 to 2026-10-21.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 1 sitting(s), 2024-10-03 to 2024-10-03.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 0 of 1 sitting(s), 2025-01-14 to 2025-01-14.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 1 of 1 sitting(s), 2025-03-05 to 2025-03-05.

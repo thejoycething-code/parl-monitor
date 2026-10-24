@@ -15,6 +15,13 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: SRC (12 March 2016 to 24 May 2016); SER (25 May 2016 to 17 June 2017); NI (14 July 2020 to 14 July 2020); SOC (15 July 2020 to 21 June 2022); NI (22 June 2022 to 28 June 2022); SOC (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); SOC (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: SOC (first 8 October 2024, last 20 October 2026).
@@ -55,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (4)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 21 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Committees:** Commission des affaires économiques (Membre, since 22 October 2026).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
@@ -82,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 7 sitting(s), 2025-06-11 to 2026-05-20.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 4 sitting(s) (2 excused or with a reason given), 2024-10-09 to 2025-04-09.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 4 sitting(s), 2024-11-04 to 2025-05-28.
-- **Commission des affaires sociales**: attended 1 of 2 sitting(s), 2025-05-07 to 2025-05-07.
+- **Commission des affaires sociales**: attended 1 of 3 sitting(s) (1 excused or with a reason given), 2025-05-07 to 2026-10-21.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de programmation pour la refondation de Mayotte**: attended 1 of 1 sitting(s), 2025-07-08 to 2025-07-08.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi d’urgence pour Mayotte**: attended 1 of 1 sitting(s), 2025-02-10 to 2025-02-10.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi organique relatif au Département-Région de Mayotte**: attended 1 of 1 sitting(s), 2025-07-08 to 2025-07-08.

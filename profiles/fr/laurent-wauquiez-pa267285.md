@@ -15,6 +15,13 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: UMP (5 July 2004 to 19 June 2007); NI (20 June 2007 to 26 June 2007); UMP (27 June 2007 to 19 July 2007); UMP (26 June 2012 to 27 November 2012); Rassemblement-UMP (27 November 2012 to 15 January 2013); UMP (16 January 2013 to 1 June 2015); Les Républicains (2 June 2015 to 20 June 2017); NI (8 July 2024 to 18 July 2024); DR (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: DR (first 22 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
@@ -111,7 +118,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires étrangères**: attended 0 of 138 sitting(s) (138 excused or with a reason given), 2024-09-11 to 2026-04-15.
-- **Commission de la défense nationale et des forces armées**: attended 2 of 32 sitting(s) (30 excused or with a reason given), 2025-10-02 to 2026-10-15.
+- **Commission de la défense nationale et des forces armées**: attended 2 of 35 sitting(s) (33 excused or with a reason given), 2025-10-02 to 2026-10-21.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 1 sitting(s) (1 excused or with a reason given), 2026-01-14 to 2026-01-14.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2024-07-20 to 2024-07-20.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 1 sitting(s) (1 excused or with a reason given), 2024-10-09 to 2024-10-09.

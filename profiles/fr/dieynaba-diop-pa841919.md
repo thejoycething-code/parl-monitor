@@ -14,9 +14,17 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 20 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 22 October 2026).
 
 ## Votes on our ground (441)
 
@@ -77,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 83 of 172 sitting(s), 2024-07-20 to 2026-10-14.
+- **Commission des affaires étrangères**: attended 85 of 174 sitting(s), 2024-07-20 to 2026-10-21.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 13 of 16 sitting(s), 2024-10-31 to 2026-05-26.
 - **Commission des affaires sociales**: attended 5 of 7 sitting(s), 2024-10-24 to 2026-06-10.
 - **Commission des affaires européennes**: attended 4 of 4 sitting(s), 2025-07-02 to 2026-06-17.

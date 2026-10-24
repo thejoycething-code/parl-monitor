@@ -15,9 +15,16 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM (27 June 2017 to 21 June 2022); NI (22 June 2022 to 28 June 2022); RE (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); EPR (19 July 2024 to 9 September 2024); HOR (10 September 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: HOR (first 14 October 2024, last 20 October 2026).
+- Recorded at votes in the store: HOR (first 14 October 2024, last 21 October 2026).
 
 ## Votes on our ground (32)
 
@@ -78,9 +85,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 96 of 137 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-10-15.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 97 of 138 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 6 of 13 sitting(s) (1 excused or with a reason given), 2026-07-21 to 2026-10-21.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 9 of 10 sitting(s), 2024-11-07 to 2025-04-08.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 4 of 9 sitting(s) (1 excused or with a reason given), 2026-07-21 to 2026-10-13.
 - **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2026-05-19 to 2026-09-22.
 - **Commission des affaires étrangères**: attended 1 of 2 sitting(s), 2026-03-31 to 2026-04-01.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2026-06-24 to 2026-06-24.

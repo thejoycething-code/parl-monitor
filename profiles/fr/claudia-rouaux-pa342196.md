@@ -15,6 +15,14 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (12 February 2020 to 19 February 2020); SOC (20 February 2020 to 21 June 2022); NI (22 June 2022 to 28 June 2022); SOC (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); SOC (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: SOC (first 8 October 2024, last 13 October 2026).
@@ -55,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (10)
 
-- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 21 October 2026).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 22 October 2026).
 - **Cross-party groups:** Cancer (Membre, since 15 January 2025); Groupe d'études à vocation internationale sur les Iles du Pacifique (Membre, since 1 April 2026); Groupe d'études à vocation internationale Taïwan (Membre, since 7 February 2025); Groupe d'études à vocation internationale Taïwan (Secrétaire, since 19 February 2025); Îles anglo-normandes (Membre, since 7 February 2025); Maladie de Lyme (Membre, since 30 January 2025); Vigne, vin et œnologie (Membre, since 30 January 2025).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Instance nationale du supportérisme (Membre titulaire, since 6 November 2024).
 
@@ -77,10 +85,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 67 of 197 sitting(s) (60 excused or with a reason given), 2024-07-20 to 2026-10-20.
+- **Commission des affaires culturelles et de l'éducation**: attended 67 of 199 sitting(s) (62 excused or with a reason given), 2024-07-20 to 2026-10-22.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 10 sitting(s), 2024-11-06 to 2026-10-12.
 - **Commission des affaires économiques**: attended 3 of 8 sitting(s), 2025-03-05 to 2025-04-03.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
+- **Commission de la défense nationale et des forces armées**: attended 0 of 2 sitting(s), 2026-10-21 to 2026-10-21.
 - **Commission des affaires sociales**: attended 2 of 2 sitting(s), 2025-11-26 to 2026-02-05.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 2 sitting(s), 2024-11-27 to 2024-11-27.
 

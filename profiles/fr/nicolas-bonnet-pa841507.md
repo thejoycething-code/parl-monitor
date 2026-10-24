@@ -14,9 +14,18 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 19 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (353)
 
@@ -85,13 +94,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 96 of 128 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-10-15.
-- **Commission des affaires européennes**: attended 10 of 62 sitting(s) (2 excused or with a reason given), 2024-10-30 to 2026-10-14.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 97 of 129 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires européennes**: attended 10 of 63 sitting(s) (2 excused or with a reason given), 2024-10-30 to 2026-10-21.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 21 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission des affaires économiques**: attended 20 of 25 sitting(s), 2024-12-04 to 2026-09-22.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 3 of 12 sitting(s), 2026-09-22 to 2026-10-21.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 11 of 12 sitting(s), 2024-11-04 to 2026-10-22.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 4 of 11 sitting(s), 2024-11-07 to 2025-04-08.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 9 of 10 sitting(s), 2024-11-04 to 2025-11-13.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 1 of 8 sitting(s), 2026-09-22 to 2026-10-13.
 - **Commission des affaires sociales**: attended 2 of 3 sitting(s), 2024-10-09 to 2026-10-06.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à la raison impérative d'intérêt public majeur de la liaison autoroutière entre Castres et Toulouse**: attended 1 of 1 sitting(s), 2025-06-25 to 2025-06-25.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à interdire les dispositifs électroniques de vapotage à usage unique**: attended 1 of 1 sitting(s), 2025-01-23 to 2025-01-23.

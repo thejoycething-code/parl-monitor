@@ -15,6 +15,12 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); RN (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: RN (first 15 October 2024, last 13 October 2026); PO0 (first 7 April 2025, last 7 April 2025).
@@ -78,10 +84,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 87 of 192 sitting(s) (11 excused or with a reason given), 2024-07-20 to 2026-10-20.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 87 of 195 sitting(s) (11 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 8 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 7 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des affaires étrangères**: attended 0 of 3 sitting(s), 2025-07-08 to 2025-07-09.
+- **Commission des affaires sociales**: attended 1 of 1 sitting(s), 2026-10-21 to 2026-10-21.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi portant reconnaissance par la Nation et réparation des préjudices subis par les personnes condamnées pour homosexualité entre 1942 et 1982**: attended 1 of 1 sitting(s), 2026-01-15 to 2026-01-15.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à garantir le droit de visite des parlementaires et des bâtonniers dans les lieux de privation de liberté**: attended 0 of 1 sitting(s), 2026-04-14 to 2026-04-14.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à modifier la définition pénale du viol et des agressions sexuelles**: attended 1 of 1 sitting(s), 2025-10-21 to 2025-10-21.

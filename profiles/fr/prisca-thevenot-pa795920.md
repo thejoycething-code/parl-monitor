@@ -15,9 +15,17 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (29 June 2022 to 20 August 2023); NI (8 July 2024 to 18 July 2024); EPR (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 9 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (365)
 
@@ -87,9 +95,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 68 of 180 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-10-20.
+- **Commission des affaires culturelles et de l'éducation**: attended 70 of 185 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-10-22.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 0 of 52 sitting(s), 2025-06-24 to 2026-02-11.
-- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 10 of 42 sitting(s), 2024-10-02 to 2026-10-20.
+- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 11 of 43 sitting(s), 2024-10-02 to 2026-10-21.
 - **Commission des affaires sociales**: attended 21 of 34 sitting(s), 2024-10-21 to 2025-11-26.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 3 of 20 sitting(s), 2025-07-02 to 2025-12-10.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 0 of 12 sitting(s), 2025-01-30 to 2025-04-02.

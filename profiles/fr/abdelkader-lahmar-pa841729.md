@@ -14,6 +14,12 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LFI-NFP (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
@@ -54,7 +60,7 @@ The latest 20:
 
 ## Committees and groups (6)
 
-- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 2 May 2026).
+- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 24 October 2026).
 - **Cross-party groups:** **Racisme et discriminations raciales ou religieuses (Membre, since 16 January 2025)** (on our ground: the study group on racial and religious discrimination); Déserts médicaux et accès aux soins (Membre, since 16 January 2025); Insertion professionnelle des jeunes (Membre, since 16 January 2025); Logement et écoconstruction (Membre, since 16 January 2025); Villes et banlieues (Membre, since 16 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -73,10 +79,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 84 of 182 sitting(s) (35 excused or with a reason given), 2024-07-20 to 2026-10-15.
+- **Commission de la défense nationale et des forces armées**: attended 85 of 185 sitting(s) (35 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 7 of 33 sitting(s), 2025-01-14 to 2025-06-10.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 8 sitting(s), 2024-09-25 to 2025-11-08.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 5 sitting(s), 2026-04-27 to 2026-04-29.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 9 sitting(s), 2024-09-25 to 2026-10-23.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 6 sitting(s), 2026-04-27 to 2026-10-21.
 - **Commission des affaires culturelles et de l'éducation**: attended 3 of 3 sitting(s), 2025-05-14 to 2025-11-04.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 3 of 3 sitting(s), 2024-11-20 to 2026-10-14.
 - **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2025-02-18 to 2026-10-20.

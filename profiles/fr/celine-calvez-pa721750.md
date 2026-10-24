@@ -15,9 +15,17 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM (27 June 2017 to 21 June 2022); NI (22 June 2022 to 28 June 2022); RE (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); EPR (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 9 October 2024, last 21 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (420)
 
@@ -74,8 +82,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 131 of 205 sitting(s) (34 excused or with a reason given), 2024-07-20 to 2026-10-20.
-- **Commission des affaires européennes**: attended 31 of 65 sitting(s), 2024-10-02 to 2026-10-14.
+- **Commission des affaires culturelles et de l'éducation**: attended 136 of 210 sitting(s) (34 excused or with a reason given), 2024-07-20 to 2026-10-22.
+- **Commission des affaires européennes**: attended 31 of 66 sitting(s), 2024-10-02 to 2026-10-21.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 53 of 64 sitting(s), 2025-11-12 to 2026-04-27.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 17 sitting(s), 2024-10-03 to 2026-10-13.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 9 of 10 sitting(s), 2024-10-16 to 2026-01-08.

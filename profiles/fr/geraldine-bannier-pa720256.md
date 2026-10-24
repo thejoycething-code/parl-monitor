@@ -15,9 +15,16 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM (27 June 2017 to 23 September 2020); Dem (24 September 2020 to 21 June 2022); NI (22 June 2022 to 28 June 2022); Dem (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); Dem (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: DEM (first 23 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DEM (first 23 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (218)
 
@@ -83,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 114 of 199 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-10-20.
+- **Commission des affaires culturelles et de l'éducation**: attended 116 of 204 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-10-22.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 9 of 29 sitting(s), 2025-03-05 to 2025-07-02.
 - **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 3 of 10 sitting(s), 2026-06-09 to 2026-10-07.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 8 sitting(s), 2024-10-29 to 2025-10-21.

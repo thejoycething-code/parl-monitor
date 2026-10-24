@@ -15,6 +15,12 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: UMP (25 June 2002 to 19 June 2007); NI (20 June 2007 to 26 June 2007); UMP (27 June 2007 to 19 June 2012); UMP (26 June 2012 to 1 June 2015); Les Républicains (2 June 2015 to 20 June 2017); NI (21 June 2017 to 26 June 2017); LR (27 June 2017 to 21 June 2022); NI (22 June 2022 to 28 June 2022); LR (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); DR (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: DR (first 15 October 2024, last 13 October 2026).
@@ -80,8 +86,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 93 of 179 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-10-14.
-- **Commission des affaires européennes**: attended 7 of 70 sitting(s), 2024-10-02 to 2026-10-14.
+- **Commission des affaires étrangères**: attended 94 of 181 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires européennes**: attended 7 of 71 sitting(s), 2024-10-02 to 2026-10-21.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 0 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 2 sitting(s), 2024-11-13 to 2026-09-30.

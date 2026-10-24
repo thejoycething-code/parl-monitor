@@ -15,6 +15,14 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); GDR - NUPES (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); GDR (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: GDR (first 8 October 2024, last 20 October 2026).
@@ -75,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 103 of 201 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-10-20.
+- **Commission des affaires culturelles et de l'éducation**: attended 108 of 206 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-10-22.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 3 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 2 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 0 of 45 sitting(s), 2026-02-11 to 2026-07-01.
@@ -83,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 7 of 13 sitting(s), 2026-09-07 to 2026-09-23.
 - **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 0 of 10 sitting(s), 2026-06-09 to 2026-10-07.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 7 of 9 sitting(s), 2026-06-30 to 2026-07-15.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 7 sitting(s), 2024-10-29 to 2025-11-09.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 8 sitting(s), 2024-10-29 to 2026-10-20.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 4 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 5 sitting(s), 2026-01-21 to 2026-10-07.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 3 sitting(s), 2026-04-07 to 2026-06-10.

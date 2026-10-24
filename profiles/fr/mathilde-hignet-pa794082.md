@@ -15,9 +15,18 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI - NUPES (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); LFI-NFP (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (457)
 
@@ -55,7 +64,7 @@ The latest 20:
 
 ## Committees and groups (4)
 
-- **Committees:** Commission des affaires économiques (Membre, since 8 October 2026); Commission des affaires européennes (Membre, since 25 June 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 23 October 2026); Commission des affaires européennes (Membre, since 25 June 2026).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); mission d’information sur l’avenir, la gestion et la gouvernance du foncier agricole (Membre, since 22 September 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -80,15 +89,15 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 94 of 219 sitting(s) (16 excused or with a reason given), 2024-07-20 to 2026-10-20.
-- **Commission des affaires européennes**: attended 15 of 66 sitting(s), 2024-10-02 to 2026-10-14.
+- **Commission des affaires économiques**: attended 95 of 220 sitting(s) (16 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires européennes**: attended 16 of 67 sitting(s), 2024-10-02 to 2026-10-21.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 9 of 27 sitting(s) (3 excused or with a reason given), 2024-09-18 to 2026-04-29.
 - **Commission des affaires sociales**: attended 8 of 13 sitting(s), 2024-11-20 to 2026-10-07.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 6 of 6 sitting(s), 2025-06-11 to 2026-07-21.
 - **Commission des affaires culturelles et de l'éducation**: attended 4 of 4 sitting(s), 2024-12-04 to 2026-02-04.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 4 sitting(s), 2024-10-28 to 2026-10-22.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 2 sitting(s), 2025-10-02 to 2026-09-30.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-09-30 to 2026-09-30.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2024-10-28 to 2024-10-28.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer la stabilité économique et la compétitivité du secteur agroalimentaire**: attended 1 of 1 sitting(s), 2025-04-08 to 2025-04-08.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

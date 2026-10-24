@@ -15,9 +15,17 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo - NUPES (29 June 2022 to 9 June 2024); NI (1 July 2024 to 18 July 2024); EcoS (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (181)
 
@@ -84,15 +92,15 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 65 of 188 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-20.
-- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 18 of 42 sitting(s), 2024-10-02 to 2026-10-20.
+- **Commission des affaires sociales**: attended 66 of 189 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 19 of 43 sitting(s), 2024-10-02 to 2026-10-21.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 0 of 33 sitting(s), 2026-01-06 to 2026-06-02.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 14 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 9 of 13 sitting(s), 2024-11-20 to 2026-10-19.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 7 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des affaires économiques**: attended 2 of 9 sitting(s), 2025-04-09 to 2026-02-04.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 4 sitting(s), 2025-01-29 to 2025-12-10.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 3 sitting(s), 2025-11-06 to 2025-11-06.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 4 sitting(s), 2025-11-06 to 2026-10-21.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 2 sitting(s), 2025-02-12 to 2025-05-27.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2025-12-17 to 2025-12-17.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à modifier la définition pénale du viol et des agressions sexuelles**: attended 1 of 1 sitting(s), 2025-10-21 to 2025-10-21.

@@ -14,6 +14,13 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); AD (19 July 2024 to 11 September 2024); UDR (12 September 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: UDR (first 22 October 2024, last 9 July 2025); UDDPLR (first 8 September 2025, last 15 October 2026).
@@ -54,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (12)
 
-- **Committees:** Commission des affaires économiques (Membre, since 9 October 2026).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 22 October 2026).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 4 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Chrétiens d'Orient (Secrétaire, since 12 March 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Enseignement privé (Membre, since 4 February 2025)** (on our ground: the study group on independent schools); **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 4 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Vice-Président, since 13 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); Déserts médicaux et accès aux soins (Membre, since 4 February 2025); Ruralité (Membre, since 4 February 2025); Ruralité (Vice-Président, since 26 March 2025); Simplification administrative (Membre, since 4 February 2025).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
@@ -78,9 +85,9 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires étrangères**: attended 37 of 121 sitting(s) (5 excused or with a reason given), 2024-10-30 to 2026-05-20.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 16 of 114 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-08.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 17 of 118 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-23.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 1 of 45 sitting(s), 2026-02-11 to 2026-07-01.
-- **Commission des affaires économiques**: attended 0 of 8 sitting(s), 2026-10-13 to 2026-10-20.
+- **Commission des affaires économiques**: attended 0 of 9 sitting(s), 2026-10-13 to 2026-10-21.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 8 sitting(s), 2026-06-03 to 2026-06-30.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 6 sitting(s), 2026-04-08 to 2026-10-07.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.

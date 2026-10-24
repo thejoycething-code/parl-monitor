@@ -15,9 +15,16 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); Dem (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: DEM (first 14 October 2024, last 19 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DEM (first 14 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (113)
 
@@ -115,7 +122,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 175 of 302 sitting(s), 2024-07-20 to 2026-10-19.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 178 of 311 sitting(s), 2024-07-20 to 2026-10-23.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 43 of 47 sitting(s) (4 excused or with a reason given), 2026-01-22 to 2026-06-09.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 10 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 12 of 32 sitting(s) (4 excused or with a reason given), 2024-10-03 to 2026-10-13.

@@ -14,9 +14,17 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (13 October 2025 to 13 October 2025); EPR (14 October 2025 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: EPR (first 15 October 2025, last 20 October 2026).
+- Recorded at votes in the store: EPR (first 15 October 2025, last 23 October 2026).
 
 ## Votes on our ground (190)
 
@@ -74,13 +82,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 47 of 72 sitting(s) (3 excused or with a reason given), 2025-10-15 to 2026-10-15.
-- **Commission des affaires européennes**: attended 12 of 25 sitting(s) (2 excused or with a reason given), 2025-11-18 to 2026-10-14.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 48 of 73 sitting(s) (3 excused or with a reason given), 2025-10-15 to 2026-10-21.
+- **Commission des affaires européennes**: attended 12 of 26 sitting(s) (2 excused or with a reason given), 2025-11-18 to 2026-10-21.
 - **Commission des affaires étrangères**: attended 3 of 5 sitting(s), 2025-11-19 to 2026-04-08.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 4 sitting(s), 2026-06-24 to 2026-09-30.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 4 sitting(s), 2025-11-12 to 2026-05-26.
 - **Commission des affaires économiques**: attended 3 of 4 sitting(s), 2025-10-21 to 2026-05-19.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 3 sitting(s), 2026-04-10 to 2026-05-06.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-10-22 to 2026-10-22.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 1 of 1 sitting(s), 2025-11-12 to 2025-11-12.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

@@ -15,9 +15,15 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM (27 June 2017 to 15 September 2020); MODEM (16 September 2020 to 23 September 2020); Dem (24 September 2020 to 21 June 2022); NI (22 June 2022 to 28 June 2022); Dem (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); Dem (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: DEM (first 9 October 2024, last 20 October 2026).
+- Recorded at votes in the store: DEM (first 9 October 2024, last 21 October 2026).
 
 ## Votes on our ground (277)
 
@@ -91,7 +97,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 66 of 171 sitting(s) (50 excused or with a reason given), 2024-09-18 to 2026-10-15.
+- **Commission de la défense nationale et des forces armées**: attended 69 of 174 sitting(s) (50 excused or with a reason given), 2024-09-18 to 2026-10-21.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 0 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 17 sitting(s), 2024-10-03 to 2026-10-13.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 9 of 10 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2025-10-22.

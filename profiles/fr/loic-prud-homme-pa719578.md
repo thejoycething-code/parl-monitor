@@ -15,6 +15,11 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (27 June 2017 to 21 June 2022); NI (22 June 2022 to 28 June 2022); LFI - NUPES (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); LFI-NFP (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 13 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
@@ -75,7 +80,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 53 of 117 sitting(s) (20 excused or with a reason given), 2024-07-20 to 2026-10-15.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 54 of 118 sitting(s) (20 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Commission des affaires économiques**: attended 14 of 27 sitting(s) (1 excused or with a reason given), 2024-11-27 to 2025-11-26.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 8 sitting(s) (1 excused or with a reason given), 2024-11-27 to 2025-12-03.
 - **Commission des affaires sociales**: attended 1 of 1 sitting(s), 2026-02-03 to 2026-02-03.

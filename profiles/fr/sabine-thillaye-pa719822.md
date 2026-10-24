@@ -15,9 +15,16 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM (27 June 2017 to 29 January 2020); NI (30 January 2020 to 19 May 2020); EDS (20 May 2020 to 15 September 2020); MODEM (16 September 2020 to 23 September 2020); Dem (24 September 2020 to 21 June 2022); NI (22 June 2022 to 28 June 2022); Dem (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); Dem (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: DEM (first 9 October 2024, last 20 October 2026).
+- Recorded at votes in the store: DEM (first 9 October 2024, last 22 October 2026).
 
 ## Votes on our ground (191)
 
@@ -85,8 +92,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 99 of 175 sitting(s) (21 excused or with a reason given), 2024-07-20 to 2026-10-15.
-- **Commission des affaires européennes**: attended 20 of 72 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-14.
+- **Commission de la défense nationale et des forces armées**: attended 99 of 178 sitting(s) (23 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires européennes**: attended 20 of 73 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-21.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 12 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 6 sitting(s), 2025-04-02 to 2026-05-20.
 - **Commission des affaires étrangères**: attended 4 of 4 sitting(s), 2025-02-18 to 2026-09-30.

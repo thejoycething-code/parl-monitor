@@ -15,9 +15,15 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM (27 June 2017 to 21 June 2022); NI (22 June 2022 to 28 June 2022); RE (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); EPR (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: EPR (first 15 October 2024, last 20 October 2026).
+- Recorded at votes in the store: EPR (first 15 October 2024, last 21 October 2026).
 
 ## Votes on our ground (453)
 
@@ -75,14 +81,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 118 of 214 sitting(s) (22 excused or with a reason given), 2024-07-20 to 2026-10-20.
+- **Commission des affaires sociales**: attended 119 of 215 sitting(s) (22 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 0 of 54 sitting(s), 2025-06-18 to 2025-11-27.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 0 of 42 sitting(s), 2025-03-26 to 2025-07-09.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 32 of 33 sitting(s) (1 excused or with a reason given), 2025-01-14 to 2025-06-10.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 13 of 31 sitting(s) (14 excused or with a reason given), 2024-11-06 to 2026-10-13.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 13 sitting(s), 2025-05-28 to 2026-04-29.
 - **Commission des affaires économiques**: attended 6 of 9 sitting(s), 2025-05-14 to 2026-07-15.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 8 of 8 sitting(s), 2024-11-05 to 2026-10-08.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 9 of 9 sitting(s), 2024-11-05 to 2026-10-21.
 - **Commission de la défense nationale et des forces armées**: attended 5 of 7 sitting(s), 2024-12-11 to 2026-02-25.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 2 sitting(s), 2025-11-26 to 2026-04-15.
 - **Commission des affaires européennes**: attended 2 of 2 sitting(s), 2024-11-27 to 2025-10-15.

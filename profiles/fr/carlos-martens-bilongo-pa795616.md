@@ -15,9 +15,15 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI - NUPES (29 June 2022 to 9 June 2024); NI (1 July 2024 to 18 July 2024); LFI-NFP (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 16 October 2026).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 23 October 2026).
 
 ## Votes on our ground (66)
 
@@ -85,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 115 of 276 sitting(s) (4 excused or with a reason given), 2024-10-16 to 2026-10-19.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 119 of 283 sitting(s) (4 excused or with a reason given), 2024-10-16 to 2026-10-23.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 17 sitting(s), 2024-10-03 to 2026-10-13.
 - **Commission des affaires étrangères**: attended 4 of 12 sitting(s), 2024-07-20 to 2026-05-27.
 - **Commission des affaires culturelles et de l'éducation**: attended 6 of 8 sitting(s), 2024-10-09 to 2026-06-10.

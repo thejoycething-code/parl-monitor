@@ -14,6 +14,12 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (26 April 2026 to 26 April 2026); RN (27 April 2026 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: RN (first 5 May 2026, last 13 October 2026).
@@ -61,7 +67,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 14 of 43 sitting(s), 2026-04-27 to 2026-10-20.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 14 of 46 sitting(s), 2026-04-27 to 2026-10-21.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 7 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2026-06-03 to 2026-10-13.
 - **Commission des affaires étrangères**: attended 0 of 2 sitting(s), 2026-06-10 to 2026-06-10.

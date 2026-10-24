@@ -15,9 +15,18 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI - NUPES (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); LFI-NFP (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 20 October 2026).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 23 October 2026).
 
 ## Votes on our ground (232)
 
@@ -55,7 +64,7 @@ The latest 20:
 
 ## Committees and groups (3)
 
-- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 21 October 2026).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 24 October 2026).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Conseil d'administration de l'Agence nationale de sécurité du médicament et des produits de santé (Membre titulaire, since 6 November 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -79,9 +88,10 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 66 of 243 sitting(s) (43 excused or with a reason given), 2024-07-20 to 2026-10-19.
 - **Commission des affaires sociales**: attended 50 of 58 sitting(s), 2024-10-16 to 2026-10-16.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 3 of 29 sitting(s), 2025-03-05 to 2025-07-02.
+- **Commission de la défense nationale et des forces armées**: attended 0 of 5 sitting(s) (2 excused or with a reason given), 2024-10-29 to 2026-10-21.
 - **Commission des affaires économiques**: attended 3 of 5 sitting(s), 2024-10-24 to 2025-11-12.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 4 sitting(s), 2024-10-22 to 2026-06-03.
-- **Commission de la défense nationale et des forces armées**: attended 0 of 3 sitting(s) (1 excused or with a reason given), 2024-10-29 to 2026-10-01.
+- **Commission des affaires étrangères**: attended 0 of 1 sitting(s), 2026-10-20 to 2026-10-20.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 1 sitting(s), 2024-10-30 to 2024-10-30.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

@@ -14,9 +14,18 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (588)
 
@@ -54,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (19)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 21 October 2026).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 22 October 2026).
 - **Cross-party groups:** **Racisme et discriminations raciales ou religieuses (Membre, since 3 February 2025)** (on our ground: the study group on racial and religious discrimination); Cinéma et production audiovisuelle (Membre, since 3 February 2025); Condition et bien-être des animaux (Membre, since 3 February 2025); Eau et biodiversité (Membre, since 3 February 2025); Handicap et inclusion (Membre, since 3 February 2025); Impact des changements climatiques (Membre, since 3 February 2025); Insertion professionnelle des jeunes (Membre, since 3 February 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 3 February 2025); Prisons et conditions carcérales (Membre, since 3 February 2025); Santé mentale (Membre, since 3 February 2025); Villes et banlieues (Membre, since 3 February 2025).
 - **Delegations:** Délégation aux outre-mer (Membre, since 20 September 2024); Délégation aux outre-mer (Vice-Président, since 2 October 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
 - **Other bodies:** Conseil national de l'enseignement supérieur et de la recherche artistiques et culturels (Membre suppléant, since 6 November 2024); Mission d'information sur la situation de l'audiovisuel dans les outre-mer (Co-rapporteur, since 2 April 2026); Mission d'information sur la situation de l'audiovisuel dans les outre-mer (Membre, since 2 April 2026); Mission flash sur l’impact des taxes et redevances qui s’appliquent au transport aérien desservant les outre-mer (Membre, since 12 February 2026).
@@ -82,11 +91,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 53 of 195 sitting(s) (21 excused or with a reason given), 2024-07-20 to 2026-10-20.
+- **Commission des affaires culturelles et de l'éducation**: attended 56 of 198 sitting(s) (21 excused or with a reason given), 2024-07-20 to 2026-10-22.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 0 of 54 sitting(s), 2025-06-18 to 2025-11-27.
 - **Délégation aux outre-mer**: attended 6 of 22 sitting(s), 2024-10-02 to 2026-10-01.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 16 of 18 sitting(s), 2024-10-29 to 2026-10-08.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 6 of 7 sitting(s), 2025-02-19 to 2026-05-20.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 17 of 21 sitting(s), 2024-10-29 to 2026-10-21.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 9 sitting(s), 2025-02-19 to 2026-10-21.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 5 sitting(s) (1 excused or with a reason given), 2026-02-04 to 2026-10-14.
 - **Commission des affaires sociales**: attended 3 of 3 sitting(s), 2026-05-27 to 2026-06-03.
 - **Commission des affaires économiques**: attended 3 of 3 sitting(s), 2024-12-04 to 2025-12-03.

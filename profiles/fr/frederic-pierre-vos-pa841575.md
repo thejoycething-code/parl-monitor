@@ -14,9 +14,15 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: RN (first 22 October 2024, last 16 October 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 22 October 2024, last 22 October 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (167)
 
@@ -77,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 46 of 155 sitting(s) (4 excused or with a reason given), 2024-10-23 to 2026-10-20.
+- **Commission des affaires économiques**: attended 47 of 156 sitting(s) (4 excused or with a reason given), 2024-10-23 to 2026-10-21.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 30 of 54 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2025-09-24.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 0 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 2 of 32 sitting(s) (2 excused or with a reason given), 2024-10-03 to 2026-10-13.

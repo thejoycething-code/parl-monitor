@@ -15,9 +15,16 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: LC (27 June 2017 to 28 November 2017); UDI-AGIR (29 November 2017 to 10 June 2019); UDI-I (11 June 2019 to 27 September 2019); UDI-AGIR (28 September 2019 to 25 May 2020); UDI-I (26 May 2020 to 26 May 2020); Agir ens (27 May 2020 to 21 June 2022); NI (22 June 2022 to 28 June 2022); HOR (29 June 2022 to 4 August 2022); NI (12 February 2024 to 12 February 2024); HOR (13 February 2024 to 9 June 2024); NI (8 July 2024 to 18 July 2024); HOR (19 July 2024 to now); 1 earlier.
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: HOR (first 9 October 2024, last 20 October 2026).
+- Recorded at votes in the store: HOR (first 9 October 2024, last 21 October 2026).
 
 ## Votes on our ground (763)
 
@@ -113,10 +120,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 93 of 171 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-10-20.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 96 of 174 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 0 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 0 of 43 sitting(s) (1 excused or with a reason given), 2024-12-19 to 2025-05-28.
-- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 11 of 42 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-10-20.
+- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 11 of 43 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-10-21.
 - **Commission des affaires sociales**: attended 23 of 37 sitting(s), 2025-03-12 to 2026-06-10.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 3 of 32 sitting(s) (4 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Délégation aux outre-mer**: attended 5 of 22 sitting(s), 2024-10-02 to 2026-10-01.

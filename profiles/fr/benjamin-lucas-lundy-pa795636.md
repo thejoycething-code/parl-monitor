@@ -15,9 +15,14 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo - NUPES (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); EcoS (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 20 October 2026).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 22 October 2026).
 
 ## Votes on our ground (113)
 
@@ -84,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 0 of 46 sitting(s), 2026-01-22 to 2026-05-21.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 43 of 43 sitting(s), 2025-03-20 to 2025-07-09.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 17 of 33 sitting(s), 2024-10-29 to 2026-10-08.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 7 of 9 sitting(s), 2026-04-15 to 2026-10-20.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 10 of 12 sitting(s), 2026-04-15 to 2026-10-21.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 5 sitting(s), 2024-11-27 to 2025-03-26.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 2 of 2 sitting(s), 2025-05-06 to 2025-05-14.

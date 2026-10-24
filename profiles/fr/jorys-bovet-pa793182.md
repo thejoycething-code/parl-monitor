@@ -15,6 +15,14 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); RN (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: RN (first 9 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
@@ -77,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 70 of 180 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-10-14.
+- **Commission des affaires étrangères**: attended 72 of 182 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 2 of 29 sitting(s), 2025-03-05 to 2025-07-02.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 0 of 16 sitting(s) (1 excused or with a reason given), 2024-10-03 to 2025-05-13.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.

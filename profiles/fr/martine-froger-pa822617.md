@@ -15,9 +15,15 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (3 April 2023 to 8 May 2023); LIOT (9 May 2023 to 9 June 2024); NI (1 July 2024 to 18 July 2024); LIOT (19 July 2024 to 7 October 2025); SOC (8 October 2025 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 8 October 2024, last 8 September 2025); PO0 (first 2 December 2024, last 2 December 2024); SOC (first 23 October 2025, last 20 October 2026).
+- Recorded at votes in the store: LIOT (first 8 October 2024, last 8 September 2025); PO0 (first 2 December 2024, last 2 December 2024); SOC (first 23 October 2025, last 23 October 2026).
 
 ## Votes on our ground (242)
 
@@ -81,14 +87,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 67 of 120 sitting(s) (1 excused or with a reason given), 2024-12-04 to 2026-10-20.
+- **Commission des affaires sociales**: attended 67 of 121 sitting(s) (1 excused or with a reason given), 2024-12-04 to 2026-10-21.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 38 of 85 sitting(s), 2024-07-20 to 2025-09-24.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 0 of 43 sitting(s), 2024-12-19 to 2025-05-28.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 0 of 43 sitting(s) (1 excused or with a reason given), 2025-03-20 to 2025-07-09.
-- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 5 of 42 sitting(s), 2024-10-02 to 2026-10-20.
+- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 5 of 43 sitting(s), 2024-10-02 to 2026-10-21.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 1 of 13 sitting(s) (1 excused or with a reason given), 2026-07-21 to 2026-10-21.
 - **Commission des affaires culturelles et de l'éducation**: attended 3 of 11 sitting(s), 2025-05-06 to 2025-11-26.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 1 of 9 sitting(s) (1 excused or with a reason given), 2026-07-21 to 2026-10-13.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 6 sitting(s), 2024-12-03 to 2026-05-20.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 8 sitting(s), 2024-12-03 to 2026-10-20.
 - **Commission des affaires économiques**: attended 0 of 5 sitting(s), 2025-04-09 to 2025-04-09.
 - **Commission des affaires étrangères**: attended 0 of 3 sitting(s), 2025-06-11 to 2026-06-10.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à aménager le code de la justice pénale des mineurs et certains dispositifs relatifs à la responsabilité parentale**: attended 0 of 1 sitting(s), 2025-05-06 to 2025-05-06.

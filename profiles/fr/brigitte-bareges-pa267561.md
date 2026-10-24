@@ -14,6 +14,11 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: UMP (25 June 2002 to 19 June 2007); NI (20 June 2007 to 26 June 2007); UMP (27 June 2007 to 19 June 2012); NI (8 July 2024 to 18 July 2024); AD (19 July 2024 to 11 September 2024); UDR (12 September 2024 to 11 July 2025).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: UDR (first 15 October 2024, last 9 July 2025); PO0 (first 2 December 2024, last 2 December 2024).

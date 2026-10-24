@@ -14,9 +14,15 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 20 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 21 October 2026).
 
 ## Votes on our ground (225)
 
@@ -54,7 +60,7 @@ The latest 20:
 
 ## Committees and groups (9)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 21 October 2026).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 24 October 2026).
 - **Cross-party groups:** **Prostitution (Membre, since 14 January 2025)** (on our ground: the study group on prostitution); **Prostitution (Vice-Président, since 19 February 2025)** (on our ground: the study group on prostitution); Cinéma et production audiovisuelle (Membre, since 14 January 2025); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 14 January 2025); Logement et écoconstruction (Membre, since 14 January 2025); Réseaux sociaux (Membre, since 14 January 2025); Santé mentale (Membre, since 14 January 2025).
 - **Delegations:** **Délégation aux droits des enfants (Membre, since 20 September 2024)** (on our ground: the children's rights delegation).
 
@@ -91,15 +97,15 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 83 of 182 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-10-20.
+- **Commission des affaires culturelles et de l'éducation**: attended 85 of 184 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-10-22.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 1 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Délégation aux droits des enfants**: attended 6 of 36 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-14.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 1 of 17 sitting(s), 2025-10-07 to 2025-12-02.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 9 of 17 sitting(s), 2025-02-05 to 2026-04-07.
 - **Commission des affaires sociales**: attended 8 of 12 sitting(s), 2024-09-25 to 2026-05-20.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 8 sitting(s), 2025-05-20 to 2026-10-23.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 4 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission des affaires économiques**: attended 0 of 4 sitting(s), 2026-09-21 to 2026-09-22.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 4 sitting(s), 2025-05-20 to 2025-11-12.
 - **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2025-06-04 to 2025-06-04.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 1 of 1 sitting(s), 2026-02-11 to 2026-02-11.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à modifier la définition pénale du viol et des agressions sexuelles**: attended 1 of 1 sitting(s), 2025-10-21 to 2025-10-21.

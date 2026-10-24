@@ -15,6 +15,14 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); SOC (19 July 2024 to 16 September 2026); NI (17 September 2026 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: SOC (first 8 October 2024, last 21 July 2026); NI (first 8 October 2026, last 19 October 2026).
@@ -83,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 122 of 288 sitting(s), 2024-07-20 to 2026-10-19.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 123 of 297 sitting(s), 2024-07-20 to 2026-10-23.
 - **Commission des affaires économiques**: attended 5 of 8 sitting(s), 2024-11-19 to 2025-07-02.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 3 sitting(s), 2026-09-30 to 2026-09-30.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-07-02 to 2025-07-02.

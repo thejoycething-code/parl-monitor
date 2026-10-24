@@ -15,6 +15,10 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LR (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); DR (19 July 2024 to now).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: DR (first 28 October 2024, last 13 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
@@ -88,7 +92,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 38 of 183 sitting(s) (78 excused or with a reason given), 2024-07-20 to 2026-10-15.
+- **Commission de la défense nationale et des forces armées**: attended 38 of 186 sitting(s) (81 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 2 of 45 sitting(s) (1 excused or with a reason given), 2026-02-11 to 2026-07-01.
 - **Délégation aux droits des enfants**: attended 6 of 36 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-14.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 5 of 27 sitting(s) (1 excused or with a reason given), 2024-10-31 to 2025-04-01.

@@ -15,9 +15,17 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (27 June 2017 to 21 June 2022); NI (22 June 2022 to 28 June 2022); LFI - NUPES (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); LFI-NFP (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (141)
 
@@ -55,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (12)
 
-- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Comité d'évaluation et de contrôle des politiques publiques (Vice-Président, since 3 October 2024); Commission des affaires culturelles et de l'éducation (Membre, since 21 October 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 22 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Comité d'évaluation et de contrôle des politiques publiques (Vice-Président, since 3 October 2024); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** Filière brassicole (Membre, since 14 January 2025); Filière brassicole (Vice-Président, since 18 February 2025); Jeu vidéo (Membre, since 14 January 2025); Jeu vidéo (Vice-Président, since 12 February 2025); Prisons et conditions carcérales (Membre, since 14 January 2025); Prisons et conditions carcérales (Vice-Président, since 11 February 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
 
@@ -78,8 +86,8 @@ The register's own words; nothing here is a judgement of the interest.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 4 of 17 sitting(s), 2024-10-03 to 2026-10-13.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 0 of 10 sitting(s), 2025-03-11 to 2025-04-08.
 - **Commission des affaires sociales**: attended 3 of 9 sitting(s), 2024-10-16 to 2026-07-15.
+- **Commission des affaires culturelles et de l'éducation**: attended 1 of 6 sitting(s), 2026-01-21 to 2026-10-21.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 4 sitting(s), 2025-03-12 to 2025-06-03.
-- **Commission des affaires culturelles et de l'éducation**: attended 0 of 3 sitting(s), 2026-01-21 to 2026-10-07.
 - **Commission des affaires étrangères**: attended 0 of 3 sitting(s), 2026-03-24 to 2026-03-25.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 3 sitting(s), 2024-07-20 to 2025-06-03.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 2 of 2 sitting(s), 2025-02-05 to 2025-02-05.

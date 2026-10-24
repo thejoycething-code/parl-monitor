@@ -15,6 +15,11 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (29 June 2022 to 9 June 2024); NI (1 July 2024 to 18 July 2024); RN (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: RN (first 22 October 2024, last 13 October 2026); PO0 (first 7 April 2025, last 7 April 2025).
@@ -78,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 52 of 220 sitting(s), 2024-07-20 to 2026-05-06.
-- **Commission des affaires étrangères**: attended 4 of 31 sitting(s), 2025-01-15 to 2026-10-14.
+- **Commission des affaires étrangères**: attended 5 of 33 sitting(s), 2025-01-15 to 2026-10-21.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 7 sitting(s), 2025-03-11 to 2025-07-02.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - **Commission des affaires sociales**: attended 0 of 2 sitting(s), 2024-10-21 to 2024-10-21.

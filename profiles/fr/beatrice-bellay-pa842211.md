@@ -14,9 +14,16 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 20 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 22 October 2026).
 
 ## Votes on our ground (52)
 
@@ -54,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (20)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 21 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 24 October 2026).
 - **Cross-party groups:** **Racisme et discriminations raciales ou religieuses (Membre, since 4 November 2025)** (on our ground: the study group on racial and religious discrimination); Attractivité économique et export (Membre, since 4 November 2025); Eau et biodiversité (Membre, since 4 November 2025); Grande distribution et grande consommation (Membre, since 4 November 2025); Impact des changements climatiques (Membre, since 4 November 2025); Industries du luxe (Membre, since 4 November 2025); Langues et cultures régionales (Membre, since 4 November 2025).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024); Délégation aux outre-mer (Secrétaire, since 2 October 2024).
 - **Other bodies:** Comité national de l'initiative française pour les récifs coralliens (Membre titulaire, since 6 November 2024); Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Mission d'information sur la situation de l'audiovisuel dans les outre-mer (Co-rapporteur, since 2 April 2026); Mission d'information sur la situation de l'audiovisuel dans les outre-mer (Membre, since 2 April 2026); Mission d'information sur la stratégie de développement économique des outre-mer (Co-rapporteur, since 2 April 2026); Mission d'information sur la stratégie de développement économique des outre-mer (Membre, since 2 April 2026); Mission flash sur l’impact des taxes et redevances qui s’appliquent au transport aérien desservant les outre-mer (Co-rapporteur, since 12 February 2026); Mission flash sur l’impact des taxes et redevances qui s’appliquent au transport aérien desservant les outre-mer (Membre, since 12 February 2026).
@@ -80,9 +87,9 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires étrangères**: attended 2 of 11 sitting(s) (5 excused or with a reason given), 2025-12-17 to 2026-03-25.
 - **Commission des affaires économiques**: attended 5 of 10 sitting(s) (3 excused or with a reason given), 2024-11-19 to 2026-02-18.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 8 of 9 sitting(s), 2024-11-04 to 2025-11-12.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 9 sitting(s) (1 excused or with a reason given), 2024-09-25 to 2026-10-21.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 8 sitting(s) (8 excused or with a reason given), 2026-04-01 to 2026-04-13.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 2 of 7 sitting(s) (5 excused or with a reason given), 2024-11-05 to 2024-11-19.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 6 sitting(s) (1 excused or with a reason given), 2024-09-25 to 2026-05-20.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 5 sitting(s), 2025-03-05 to 2026-06-10.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 4 sitting(s) (3 excused or with a reason given), 2025-06-18 to 2026-05-13.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 2 of 2 sitting(s), 2025-11-12 to 2025-11-12.

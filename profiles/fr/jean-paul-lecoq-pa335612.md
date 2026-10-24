@@ -15,9 +15,18 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); GDR (27 June 2007 to 19 June 2012); NI (21 June 2017 to 26 June 2017); GDR (27 June 2017 to 21 June 2022); NI (22 June 2022 to 28 June 2022); GDR - NUPES (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); GDR (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: GDR (first 8 October 2024, last 20 October 2026).
+- Recorded at votes in the store: GDR (first 8 October 2024, last 22 October 2026).
 
 ## Votes on our ground (165)
 
@@ -76,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 129 of 179 sitting(s) (26 excused or with a reason given), 2024-07-20 to 2026-10-14.
+- **Commission des affaires étrangères**: attended 131 of 181 sitting(s) (26 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 23 of 33 sitting(s) (3 excused or with a reason given), 2025-01-14 to 2025-06-10.
 - **Commission de la défense nationale et des forces armées**: attended 4 of 4 sitting(s), 2024-11-13 to 2026-09-30.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 4 sitting(s), 2026-05-20 to 2026-05-20.

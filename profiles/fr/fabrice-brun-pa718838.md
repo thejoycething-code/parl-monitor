@@ -15,6 +15,11 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (27 June 2017 to 21 June 2022); NI (22 June 2022 to 28 June 2022); LR (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); DR (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: DR (first 15 October 2024, last 13 October 2026).
@@ -83,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires culturelles et de l'éducation**: attended 36 of 112 sitting(s), 2024-07-20 to 2026-04-28.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 23 of 67 sitting(s) (6 excused or with a reason given), 2024-10-02 to 2026-10-15.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 24 of 68 sitting(s) (6 excused or with a reason given), 2024-10-02 to 2026-10-21.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 7 sitting(s), 2024-10-28 to 2025-11-12.
 - **Commission des affaires économiques**: attended 3 of 4 sitting(s), 2025-03-12 to 2026-01-14.
 - **Commission des affaires étrangères**: attended 1 of 4 sitting(s), 2025-04-02 to 2026-04-28.

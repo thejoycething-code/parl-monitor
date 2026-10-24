@@ -15,9 +15,15 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NC (7 July 2008 to 19 June 2012); UDI (26 June 2012 to 20 June 2017); NI (21 June 2017 to 26 June 2017); LC (27 June 2017 to 28 November 2017); UDI-AGIR (29 November 2017 to 10 June 2019); UDI-I (11 June 2019 to 27 September 2019); UDI-AGIR (28 September 2019 to 25 May 2020); UDI-I (26 May 2020 to 21 June 2022); NI (22 June 2022 to 28 June 2022); HOR (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); HOR (19 July 2024 to now); 1 earlier.
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: HOR (first 9 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: HOR (first 9 October 2024, last 21 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (215)
 
@@ -89,7 +95,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 126 of 276 sitting(s), 2024-07-20 to 2026-10-20.
+- **Commission des affaires économiques**: attended 126 of 277 sitting(s), 2024-07-20 to 2026-10-21.
 - **Commission des affaires étrangères**: attended 0 of 2 sitting(s), 2025-04-30 to 2025-04-30.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-01-22 to 2025-01-22.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2026-10-07 to 2026-10-07.

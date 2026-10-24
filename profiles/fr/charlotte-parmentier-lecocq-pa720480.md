@@ -15,9 +15,15 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM (27 June 2017 to 21 June 2022); NI (22 June 2022 to 28 June 2022); RE (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); EPR (19 July 2024 to 9 September 2024); HOR (10 September 2024 to 27 October 2024); NI (27 March 2026 to 27 March 2026); HOR (28 March 2026 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: HOR (first 8 October 2024, last 20 October 2026).
+- Recorded at votes in the store: HOR (first 8 October 2024, last 22 October 2026).
 
 ## Votes on our ground (45)
 
@@ -82,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 31 of 44 sitting(s), 2024-10-23 to 2026-10-14.
+- **Commission des affaires étrangères**: attended 33 of 46 sitting(s), 2024-10-23 to 2026-10-21.
 - **Commission des affaires sociales**: attended 2 of 11 sitting(s), 2024-07-20 to 2024-10-22.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 6 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2026-09-30 to 2026-09-30.

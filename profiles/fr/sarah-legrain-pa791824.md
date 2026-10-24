@@ -15,6 +15,16 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI - NUPES (29 June 2022 to 9 June 2024); NI (1 July 2024 to 18 July 2024); LFI-NFP (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 19 October 2026).
@@ -78,15 +88,15 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 54 of 171 sitting(s) (54 excused or with a reason given), 2024-07-20 to 2026-10-20.
+- **Commission des affaires culturelles et de l'éducation**: attended 59 of 176 sitting(s) (54 excused or with a reason given), 2024-07-20 to 2026-10-22.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 6 of 52 sitting(s), 2025-06-24 to 2026-02-11.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 21 of 49 sitting(s), 2024-10-22 to 2025-04-02.
-- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 15 of 42 sitting(s), 2024-10-02 to 2026-10-20.
+- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 15 of 43 sitting(s), 2024-10-02 to 2026-10-21.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 17 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 9 sitting(s), 2024-10-02 to 2025-07-01.
 - **Commission des affaires sociales**: attended 6 of 8 sitting(s), 2025-01-29 to 2026-06-03.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 0 of 7 sitting(s), 2024-11-05 to 2024-11-19.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 5 sitting(s), 2024-10-29 to 2025-10-08.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 6 sitting(s), 2024-10-29 to 2026-10-21.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 4 sitting(s) (1 excused or with a reason given), 2025-03-05 to 2026-02-04.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 0 of 3 sitting(s), 2026-05-06 to 2026-05-07.
 - **Commission des affaires étrangères**: attended 0 of 3 sitting(s) (3 excused or with a reason given), 2026-04-08 to 2026-04-08.

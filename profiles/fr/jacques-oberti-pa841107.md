@@ -14,9 +14,19 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (834)
 
@@ -54,7 +64,7 @@ The latest 20:
 
 ## Committees and groups (9)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 20 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 22 October 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** Économie, sécurité et souveraineté numériques (Membre, since 18 February 2025); Économie, sécurité et souveraineté numériques (Vice-Président, since 18 February 2025); Illettrisme et illectronisme (Membre, since 21 December 2024); Illettrisme et illectronisme (Vice-Président, since 19 February 2025); Réseaux sociaux (Membre, since 21 December 2024).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission supérieure du numérique et des postes (Membre titulaire, since 27 November 2024).
 
@@ -96,12 +106,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 176 of 283 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-19.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 178 of 288 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-23.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 1 of 38 sitting(s) (1 excused or with a reason given), 2026-02-25 to 2026-06-17.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 6 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 4 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 6 of 9 sitting(s), 2025-06-30 to 2026-07-15.
-- **Commission des affaires sociales**: attended 0 of 4 sitting(s), 2025-11-06 to 2026-10-20.
+- **Commission des affaires sociales**: attended 1 of 5 sitting(s), 2025-11-06 to 2026-10-21.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-10-08 to 2025-10-08.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2026-04-08 to 2026-04-08.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à moderniser la gestion du patrimoine immobilier de l’État**: attended 1 of 1 sitting(s), 2026-07-01 to 2026-07-01.

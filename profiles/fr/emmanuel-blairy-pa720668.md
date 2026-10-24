@@ -15,6 +15,12 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (11 January 2022 to 28 June 2022); RN (29 June 2022 to 9 June 2024); NI (1 July 2024 to 18 July 2024); RN (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: RN (first 9 October 2024, last 19 October 2026).
@@ -75,7 +81,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 58 of 138 sitting(s) (22 excused or with a reason given), 2024-07-20 to 2026-10-15.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 59 of 139 sitting(s) (22 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Commission des affaires étrangères**: attended 0 of 5 sitting(s), 2026-09-29 to 2026-09-30.
 - **Groupe d'études à vocation internationale France-Syrie**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-10-07.
 - **Groupe d'études à vocation internationale sur la Biélorussie**: attended 0 of 3 sitting(s), 2025-02-11 to 2025-06-03.

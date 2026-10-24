@@ -14,9 +14,16 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LFI-NFP (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 20 October 2026).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 22 October 2026).
 
 ## Votes on our ground (465)
 
@@ -54,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (8)
 
-- **Committees:** Commission des affaires étrangères (Membre, since 21 October 2026).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 22 October 2026).
 - **Cross-party groups:** **Racisme et discriminations raciales ou religieuses (Membre, since 19 December 2024)** (on our ground: the study group on racial and religious discrimination); **Racisme et discriminations raciales ou religieuses (Vice-Président, since 10 February 2025)** (on our ground: the study group on racial and religious discrimination); Spectacle vivant (Membre, since 12 June 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Mission d’information sur les mesures et dispositifs mis en œuvre par l’État pour renforcer la protection des personnels éducatifs à la suite de l’assassinat de Samuel Paty (Membre, since 26 July 2026).
 
@@ -74,12 +81,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 76 of 200 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-10-20.
+- **Commission des affaires culturelles et de l'éducation**: attended 77 of 203 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-10-22.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 2 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 5 sitting(s), 2024-11-06 to 2025-11-07.
 - **Commission des affaires sociales**: attended 3 of 4 sitting(s), 2025-10-22 to 2026-01-21.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 3 sitting(s), 2026-01-14 to 2026-09-30.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 2 of 2 sitting(s), 2025-07-02 to 2025-10-07.
+- **Commission des affaires étrangères**: attended 0 of 1 sitting(s), 2026-10-21 to 2026-10-21.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 1 sitting(s), 2026-02-04 to 2026-02-04.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

@@ -15,9 +15,15 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LR (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); DR (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: DR (first 22 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DR (first 22 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (846)
 
@@ -85,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 130 of 226 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-10-20.
+- **Commission des affaires sociales**: attended 131 of 227 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Commission des affaires culturelles et de l'éducation**: attended 13 of 16 sitting(s), 2024-10-29 to 2026-10-14.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 11 of 13 sitting(s), 2024-11-05 to 2026-10-14.
 - **Commission des affaires économiques**: attended 9 of 9 sitting(s), 2024-11-12 to 2026-06-09.

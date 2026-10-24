@@ -15,6 +15,13 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: RE (5 August 2022 to 9 June 2024); NI (13 November 2025 to 13 November 2025); EPR (14 November 2025 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: EPR (first 13 November 2025, last 13 October 2026).
@@ -55,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (5)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 21 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Président, since 7 September 2026)** (on our ground: a special committee on sexual violence or child protection).
+- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Président, since 7 September 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires étrangères (Membre, since 22 October 2026).
 - **Other bodies:** Mission d'information sur l'attractivité scientifique et universitaire de la France dans un contexte de compétition mondiale (Co-rapporteur, since 23 September 2026); Mission d'information sur l'attractivité scientifique et universitaire de la France dans un contexte de compétition mondiale (Membre, since 23 September 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -80,11 +87,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 12 of 74 sitting(s) (62 excused or with a reason given), 2025-11-19 to 2026-10-14.
+- **Commission des affaires étrangères**: attended 12 of 75 sitting(s) (63 excused or with a reason given), 2025-11-19 to 2026-10-20.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 20 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 1 of 5 sitting(s), 2025-12-18 to 2026-04-27.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 2 sitting(s), 2026-06-17 to 2026-06-17.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2026-06-16 to 2026-06-16.
+- **Commission des affaires sociales**: attended 1 of 1 sitting(s), 2026-10-21 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

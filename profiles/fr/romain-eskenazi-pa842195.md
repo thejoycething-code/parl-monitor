@@ -14,9 +14,17 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 16 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 23 October 2026).
 
 ## Votes on our ground (239)
 
@@ -54,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (5)
 
-- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 4 June 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à la raison impérative d'intérêt public majeur de la liaison autoroutière entre Castres et Toulouse (Membre titulaire, since 19 June 2025).
+- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 24 October 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à la raison impérative d'intérêt public majeur de la liaison autoroutière entre Castres et Toulouse (Membre titulaire, since 19 June 2025).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 11 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Racisme et discriminations raciales ou religieuses (Membre, since 13 February 2025)** (on our ground: the study group on racial and religious discrimination); **Racisme et discriminations raciales ou religieuses (Secrétaire, since 13 February 2025)** (on our ground: the study group on racial and religious discrimination).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -81,14 +89,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 77 of 134 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-10-15.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 78 of 135 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 6 of 29 sitting(s), 2025-03-05 to 2025-07-02.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 9 of 12 sitting(s), 2024-10-30 to 2026-10-09.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 12 of 17 sitting(s), 2024-10-30 to 2026-10-23.
 - **Commission des affaires économiques**: attended 2 of 6 sitting(s), 2026-04-14 to 2026-06-03.
 - **Commission des affaires européennes**: attended 3 of 4 sitting(s), 2025-03-18 to 2026-04-08.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 2 sitting(s), 2025-05-28 to 2025-05-28.
+- **Commission des affaires culturelles et de l'éducation**: attended 2 of 2 sitting(s), 2026-10-14 to 2026-10-21.
 - **Commission des affaires sociales**: attended 1 of 2 sitting(s), 2025-05-02 to 2025-05-02.
-- **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2026-10-14 to 2026-10-14.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 1 sitting(s), 2025-10-29 to 2025-10-29.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à la raison impérative d'intérêt public majeur de la liaison autoroutière entre Castres et Toulouse**: attended 1 of 1 sitting(s), 2025-06-25 to 2025-06-25.
 

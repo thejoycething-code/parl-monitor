@@ -15,6 +15,13 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); RN (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: RN (first 15 October 2024, last 19 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
@@ -79,10 +86,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **Commission des affaires sociales**: attended 69 of 186 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-10-07.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 2 of 49 sitting(s), 2024-10-22 to 2025-04-02.
-- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 7 of 42 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-10-20.
+- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 7 of 43 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-10-21.
 - **Commission des affaires culturelles et de l'éducation**: attended 3 of 23 sitting(s), 2025-04-03 to 2025-11-26.
+- **Commission de la défense nationale et des forces armées**: attended 3 of 22 sitting(s) (2 excused or with a reason given), 2025-10-15 to 2026-10-21.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 1 of 20 sitting(s), 2026-09-07 to 2026-10-01.
-- **Commission de la défense nationale et des forces armées**: attended 3 of 19 sitting(s), 2025-10-15 to 2026-10-15.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 4 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-02-11 to 2026-02-11.

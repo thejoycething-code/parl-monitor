@@ -15,9 +15,16 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (27 June 2017 to 21 June 2022); NI (22 June 2022 to 28 June 2022); LFI - NUPES (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); LFI-NFP (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 20 October 2026).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 23 October 2026).
 
 ## Votes on our ground (312)
 
@@ -55,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (6)
 
-- **Committees:** Commission des affaires étrangères (Membre, since 21 October 2026).
+- **Committees:** **Commission des affaires sociales (Membre, since 22 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024); Délégation aux outre-mer (Vice-Président, since 2 October 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
 - **Inquiries:** Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul (Membre, since 20 July 2026).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024).
@@ -79,12 +86,13 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires sociales**: attended 39 of 178 sitting(s) (136 excused or with a reason given), 2024-07-20 to 2026-10-20.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 1 of 54 sitting(s), 2025-06-18 to 2025-11-27.
 - **Délégation aux outre-mer**: attended 5 of 22 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-01.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 13 sitting(s), 2026-07-21 to 2026-10-21.
 - **Commission des affaires économiques**: attended 3 of 12 sitting(s) (2 excused or with a reason given), 2024-12-04 to 2026-10-19.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 11 sitting(s) (1 excused or with a reason given), 2024-11-04 to 2026-10-13.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 9 sitting(s), 2026-07-21 to 2026-10-13.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 6 sitting(s) (3 excused or with a reason given), 2024-11-27 to 2025-02-12.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 2 sitting(s), 2025-02-19 to 2025-02-19.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 1 sitting(s), 2025-06-04 to 2025-06-04.
+- **Commission des affaires étrangères**: attended 0 of 1 sitting(s) (1 excused or with a reason given), 2026-10-21 to 2026-10-21.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 1 sitting(s) (1 excused or with a reason given), 2026-05-20 to 2026-05-20.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

@@ -14,24 +14,26 @@
  "fr-examen-du-texte-ruanr5l17s2027idc461417pt37880": {
   "changelog": [
    "2026-10-17 tools/country_briefs.py drafted every cell",
-   "2026-10-19 tools/country_briefs.py refreshed by the builder"
+   "2026-10-19 tools/country_briefs.py refreshed by the builder",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "f063bde9486ccfce73b56d9a294d9eb3931efc1b53dec3a3f4bcf1441247b644",
+  "content": "cdcf9da462fec3fc7e5fefc6fba8fb2212fd34bf8e1cc1bd62e18cb63692c84c",
   "generated": "2026-10-17",
   "key": "RUANR5L17S2027IDC461417PT37880",
   "ready": false,
-  "sha": "18c4326ca99fd47995ac0e3e904e28e682924225e170cdd9cd249bc4c9710df3",
+  "sha": "4146d73c89dc94f58d56ee13b12e683aa59e0f36c3cf36a3cf4ad305e4e8207b",
   "title": "Examen du texte"
  },
  "fr-la-necessite-pour-l-union-europeenne-de-se-doter-dlr5l17n55124": {
   "changelog": [
-   "2026-10-21 tools/country_briefs.py drafted every cell"
+   "2026-10-21 tools/country_briefs.py drafted every cell",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "65902ab94112a4e924a3d85744391ccb8533e5b399b5c6e16fd59c3a3ad88bcc",
+  "content": "5a41dc0d377542ac7eb09251e5010ac2f37d786847f1906129cc04379f766ca2",
   "generated": "2026-10-21",
   "key": "DLR5L17N55124",
   "ready": false,
-  "sha": "f1485c4744103748bd3456d4cd714a7c505cba73725fd29531592d819d745fcc",
+  "sha": "e57132ee226dca63d76be5be515aea207ea540243686297ef19355ee32805e1f",
   "title": "La nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des Frères musulmans"
  },
  "fr-nomination-de-rapporteur-ruanr5l17s2027idc461260pt37876": {
@@ -48,26 +50,28 @@
  "fr-proposition-de-loi-visant-a-faciliter-l-acces-a-dlr5l17n55063": {
   "changelog": [
    "2026-10-17 tools/country_briefs.py drafted every cell",
-   "2026-10-19 tools/country_briefs.py refreshed by the builder"
+   "2026-10-19 tools/country_briefs.py refreshed by the builder",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "42dddb2eda271d17d39b3d9aee2846b525e93bcc32231fddcc8ba0e29026d245",
+  "content": "2dc306a244a04580ad191decc938a69c1c45d1328191cd2a1e8748652195212d",
   "generated": "2026-10-17",
   "key": "DLR5L17N55063",
   "ready": false,
-  "sha": "44c7f0233e1b846e45c93c2ba4f4583cfdd0c5f9d83673e402368f345b0b9218",
+  "sha": "6a2631d0230784794c1d5dd5324e97f5de816f65e0baf521950b41eddd7be2bb",
   "title": "Proposition de loi visant à faciliter l'accès à l'interruption volontaire de grossesse"
  },
  "fr-proteger-les-mineurs-contre-les-dangers-des-rese-dlr5l17n54708": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell",
    "2026-10-17 tools/country_briefs.py refreshed by the builder",
-   "2026-10-19 tools/country_briefs.py refreshed by the builder"
+   "2026-10-19 tools/country_briefs.py refreshed by the builder",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "483e8e3192b8e7f12c5418a05ae259c50757e14909ae7896a66c0d3beab75c9e",
+  "content": "0fcde7ab829717bbe12611b0a3b9ab6fb0b80ac6d847e978b0a2cec2c5a21faa",
   "generated": "2026-10-10",
   "key": "DLR5L17N54708",
   "ready": false,
-  "sha": "caa18317c8d874cb86a9226f6e26435e915d4f26e7612538809ae3846f96a720",
+  "sha": "c919b0b765355c7c4ea972e69a659c38a6db656c4152a09b6a45bf4c4976d926",
   "title": "Protéger les mineurs contre les dangers des réseaux sociaux"
  },
  "fr-rapport-d-information-depose-en-application-de-l-dlr5l17n55019": {
@@ -86,13 +90,14 @@
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell",
    "2026-10-17 tools/country_briefs.py refreshed by the builder",
-   "2026-10-19 tools/country_briefs.py refreshed by the builder"
+   "2026-10-19 tools/country_briefs.py refreshed by the builder",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "d8dc4453475e639035176b9c0dca2310a4521c9a8922895c22f490e98c605517",
+  "content": "89e94b4d466c5ceb90ddd602f639fb2d45bb648448b3f6347964f78b5764df5a",
   "generated": "2026-10-10",
   "key": "DLR5L17N54992",
   "ready": false,
-  "sha": "f88138f420a127899ce249aaccdfff91cc83d29398f96e44863a34b6877a0c5c",
+  "sha": "26a50d6389ffeb3cf51cf82519d7e80026f962b57a1d8d84892e5796b27f378c",
   "title": "Supprimer la clause de conscience spécifique en matière d’interruption volontaire de grossesse"
  }
 }

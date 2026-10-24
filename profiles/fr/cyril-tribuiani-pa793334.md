@@ -14,9 +14,15 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (2 April 2026 to 2 April 2026); RN (3 April 2026 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: RN (first 7 April 2026, last 20 October 2026).
+- Recorded at votes in the store: RN (first 7 April 2026, last 23 October 2026).
 
 ## Votes on our ground (5)
 
@@ -45,7 +51,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 27 of 48 sitting(s), 2026-04-07 to 2026-10-20.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 29 of 51 sitting(s), 2026-04-07 to 2026-10-21.
 - **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 10 sitting(s), 2026-06-09 to 2026-10-07.
 - **Commission des affaires sociales**: attended 1 of 1 sitting(s), 2026-10-06 to 2026-10-06.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer la sécurité, la rétention administrative et la prévention des risques d'attentat**: attended 1 of 1 sitting(s), 2026-06-04 to 2026-06-04.

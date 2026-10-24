@@ -15,9 +15,18 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (25 May 2016 to 20 June 2017); NI (8 July 2024 to 18 July 2024); SOC (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 20 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 21 October 2026).
 
 ## Votes on our ground (573)
 
@@ -80,12 +89,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 97 of 185 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-10-20.
-- **Commission des affaires européennes**: attended 17 of 62 sitting(s) (3 excused or with a reason given), 2024-10-02 to 2026-10-14.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 100 of 188 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires européennes**: attended 17 of 63 sitting(s) (3 excused or with a reason given), 2024-10-02 to 2026-10-21.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 0 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 2 of 43 sitting(s) (1 excused or with a reason given), 2024-12-19 to 2025-05-28.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 15 of 19 sitting(s), 2026-09-16 to 2026-10-01.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 15 sitting(s), 2024-10-31 to 2026-05-13.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 17 sitting(s), 2024-10-31 to 2026-10-22.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 5 of 7 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 2 sitting(s), 2025-06-18 to 2025-11-12.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-05-14 to 2025-05-14.

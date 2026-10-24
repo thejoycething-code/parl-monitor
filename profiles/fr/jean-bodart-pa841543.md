@@ -14,6 +14,12 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: LIOT (20 April 2026 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: LIOT (first 5 May 2026, last 20 October 2026).
@@ -35,16 +41,17 @@ Every vote:
 
 ## Committees and groups (4)
 
-- **Committees:** Commission chargée de l'application de l'article 26 de la Constitution (Membre suppléant, since 9 October 2026); Commission du développement durable et de l'aménagement du territoire (Membre, since 21 October 2026).
+- **Committees:** Commission chargée de l'application de l'article 26 de la Constitution (Membre suppléant, since 9 October 2026); Commission des affaires culturelles et de l'éducation (Membre, since 22 October 2026).
 - **Cross-party groups:** Amiante (Membre, since 28 April 2026); Déserts médicaux et accès aux soins (Membre, since 28 April 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 23 of 36 sitting(s), 2026-04-28 to 2026-10-20.
+- **Commission des affaires culturelles et de l'éducation**: attended 23 of 38 sitting(s), 2026-04-28 to 2026-10-22.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 4 of 4 sitting(s), 2026-04-27 to 2026-04-27.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2026-10-01 to 2026-10-01.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 1 sitting(s), 2026-10-21 to 2026-10-21.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à l'organisation, à la gestion et au financement du sport professionnel**: attended 1 of 1 sitting(s), 2026-07-08 to 2026-07-08.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

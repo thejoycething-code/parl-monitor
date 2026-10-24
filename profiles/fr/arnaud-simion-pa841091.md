@@ -14,9 +14,18 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 20 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 22 October 2026).
 
 ## Votes on our ground (730)
 
@@ -54,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (14)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 21 October 2026).
+- **Committees:** **Commission des affaires sociales (Membre, since 22 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Cross-party groups:** **Discriminations et LGBTQI-phobies (Membre, since 11 March 2025)** (on our ground: the study group on LGBTQI discrimination); **Discriminations et LGBTQI-phobies (Vice-Président, since 11 March 2025)** (on our ground: the study group on LGBTQI discrimination); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 20 December 2024); Déserts médicaux et accès aux soins (Membre, since 20 December 2024); Handicap et inclusion (Membre, since 20 December 2024); Illettrisme et illectronisme (Membre, since 20 December 2024); Longévité et adaptation de la société au vieillissement (Membre, since 20 December 2024); Santé mentale (Membre, since 20 December 2024); Santé mentale (Vice-Président, since 18 February 2025).
 - **Inquiries:** Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul (Membre, since 20 July 2026).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Conseil de surveillance du Fonds de réserve pour les retraites (Membre titulaire, since 27 November 2024); Conseil national de l'adoption (Membre titulaire, since 6 November 2024).
@@ -82,8 +91,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **Commission des affaires sociales**: attended 145 of 219 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-20.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 1 of 47 sitting(s), 2026-01-22 to 2026-06-09.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 11 of 14 sitting(s), 2024-10-31 to 2026-05-20.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 2 of 9 sitting(s), 2026-07-21 to 2026-10-13.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 12 of 17 sitting(s), 2024-10-31 to 2026-10-21.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 2 of 13 sitting(s), 2026-07-21 to 2026-10-21.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 6 of 6 sitting(s), 2026-09-21 to 2026-09-22.
 - **Commission des affaires économiques**: attended 0 of 3 sitting(s), 2025-01-22 to 2025-01-22.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 2 sitting(s), 2025-05-14 to 2025-11-26.

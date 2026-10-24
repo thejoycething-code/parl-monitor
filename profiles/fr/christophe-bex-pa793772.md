@@ -15,6 +15,13 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI - NUPES (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); LFI-NFP (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 15 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
@@ -80,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 56 of 172 sitting(s) (46 excused or with a reason given), 2024-07-20 to 2026-10-15.
+- **Commission de la défense nationale et des forces armées**: attended 57 of 175 sitting(s) (48 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 8 sitting(s), 2025-11-05 to 2026-10-05.
 - **Commission des affaires sociales**: attended 1 of 6 sitting(s), 2024-10-02 to 2025-04-11.
 - **Commission des affaires économiques**: attended 3 of 4 sitting(s), 2025-02-19 to 2026-06-03.

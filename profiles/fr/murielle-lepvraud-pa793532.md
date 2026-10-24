@@ -15,9 +15,18 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI - NUPES (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); LFI-NFP (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (453)
 
@@ -55,7 +64,7 @@ The latest 20:
 
 ## Committees and groups (23)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 21 October 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer le parcours inclusif des enfants à besoins éducatifs particuliers (Membre titulaire, since 26 June 2025).
+- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 22 October 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer le parcours inclusif des enfants à besoins éducatifs particuliers (Membre titulaire, since 26 June 2025).
 - **Cross-party groups:** Déserts médicaux et accès aux soins (Membre, since 4 February 2025); Eau et biodiversité (Membre, since 4 February 2025); Handicap et inclusion (Membre, since 4 February 2025); Handicap et inclusion (Vice-Président, since 5 March 2025); Impact des changements climatiques (Membre, since 6 January 2025); Impact des changements climatiques (Président, since 28 January 2025); Kurdes (Membre, since 4 February 2025); Langues et cultures régionales (Membre, since 5 January 2025); Langues et cultures régionales (Vice-Président, since 12 February 2025); Littoral (Membre, since 4 February 2025); Logement et écoconstruction (Membre, since 4 February 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 4 February 2025); Ruralité (Membre, since 4 February 2025); Santé mentale (Membre, since 4 February 2025).
 - **Delegations:** Délégation française à l'Assemblée parlementaire de l'OTAN (Membre suppléant, since 15 October 2024).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Conseil d'administration du Conservatoire de l'espace littoral et des rivages lacustres (Membre suppléant, since 6 November 2024); Conseil supérieur des prestations sociales agricoles (Membre titulaire, since 6 November 2024); Mission d'information sur le maillage scolaire à l'épreuve du défi démographique (Membre, since 26 May 2026).
@@ -79,8 +88,8 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 46 of 82 sitting(s) (3 excused or with a reason given), 2025-01-29 to 2026-10-15.
 - **Commission de la défense nationale et des forces armées**: attended 33 of 68 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-06-10.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 16 of 29 sitting(s), 2025-03-05 to 2025-07-02.
+- **Commission des affaires culturelles et de l'éducation**: attended 9 of 12 sitting(s), 2025-04-30 to 2026-10-21.
 - **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 10 sitting(s), 2026-06-09 to 2026-10-07.
-- **Commission des affaires culturelles et de l'éducation**: attended 6 of 9 sitting(s), 2025-04-30 to 2026-10-07.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 7 sitting(s), 2024-09-25 to 2025-11-07.
 - **Commission des affaires économiques**: attended 6 of 6 sitting(s), 2024-12-11 to 2026-04-01.
 - **Commission des affaires sociales**: attended 2 of 5 sitting(s) (1 excused or with a reason given), 2025-03-26 to 2026-05-06.

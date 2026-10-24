@@ -15,9 +15,17 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); HOR (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); HOR (19 July 2024 to 21 October 2024); NI (24 January 2025 to 24 January 2025); HOR (25 January 2025 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: HOR (first 8 October 2024, last 20 October 2026).
+- Recorded at votes in the store: HOR (first 8 October 2024, last 23 October 2026).
 
 ## Votes on our ground (264)
 
@@ -53,10 +61,10 @@ The latest 20:
 
 244 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (14)
+## Committees and groups (20)
 
 - **Committees:** Commission des affaires économiques (Membre, since 5 May 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 23 September 2026).
-- **Cross-party groups:** Antisémitisme (Membre, since 28 January 2025); Chasse et pêche (Membre, since 28 January 2025); Commerce, artisanat et métiers d'art (Membre, since 5 March 2025); Déserts médicaux et accès aux soins (Membre, since 28 January 2025); Économie fluviale et maritime et filière halieutique (Membre, since 28 January 2025); Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 28 January 2025); Énergies durables et hydrogène (Membre, since 28 January 2025); Forêt et filière bois (Membre, since 28 January 2025); Ruralité (Membre, since 28 January 2025); Tourisme et patrimoine (Membre, since 28 January 2025).
+- **Cross-party groups:** Antisémitisme (Membre, since 28 January 2025); Attractivité économique et export (Membre, since 23 October 2026); Chasse et pêche (Membre, since 28 January 2025); Commerce, artisanat et métiers d'art (Membre, since 5 March 2025); Déserts médicaux et accès aux soins (Membre, since 28 January 2025); Eau et biodiversité (Membre, since 23 October 2026); Économie fluviale et maritime et filière halieutique (Membre, since 28 January 2025); Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 28 January 2025); Économie, sécurité et souveraineté numériques (Membre, since 23 October 2026); Énergies durables et hydrogène (Membre, since 28 January 2025); Forêt et filière bois (Membre, since 28 January 2025); Impact des changements climatiques (Membre, since 23 October 2026); Littoral (Membre, since 23 October 2026); Ruralité (Membre, since 28 January 2025); Tourisme et patrimoine (Membre, since 28 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 23 October 2026).
 - **Delegations:** Délégation chargée des groupes d’études (Membre, since 10 December 2025); Délégation chargée des groupes d’études (Président, since 10 December 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -114,7 +122,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 53 of 217 sitting(s) (34 excused or with a reason given), 2025-01-28 to 2026-10-20.
+- **Commission des affaires économiques**: attended 53 of 218 sitting(s) (34 excused or with a reason given), 2025-01-28 to 2026-10-21.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 1 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 1 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 2 of 43 sitting(s) (1 excused or with a reason given), 2025-03-20 to 2025-07-09.

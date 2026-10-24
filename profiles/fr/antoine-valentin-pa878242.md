@@ -14,9 +14,15 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: UDR (2 February 2026 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: UDDPLR (first 3 February 2026, last 19 October 2026).
+- Recorded at votes in the store: UDDPLR (first 3 February 2026, last 22 October 2026).
 
 ## Votes on our ground (82)
 
@@ -61,7 +67,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 14 of 63 sitting(s), 2026-02-04 to 2026-10-15.
+- **Commission de la défense nationale et des forces armées**: attended 14 of 66 sitting(s), 2026-02-04 to 2026-10-21.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 3 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 2 sitting(s), 2026-06-16 to 2026-07-07.
 

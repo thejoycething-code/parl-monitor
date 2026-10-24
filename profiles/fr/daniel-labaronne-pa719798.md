@@ -15,6 +15,13 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM (27 June 2017 to 21 June 2022); NI (22 June 2022 to 28 June 2022); RE (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); EPR (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: EPR (first 14 October 2024, last 20 October 2026).
@@ -55,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (7)
 
-- **Committees:** Commission des affaires économiques (Membre, since 21 October 2026).
+- **Committees:** Commission des affaires étrangères (Membre, since 24 October 2026).
 - **Cross-party groups:** Chasse et pêche (Co-Président, since 28 January 2025); Chasse et pêche (Membre, since 28 January 2025); Handicap et inclusion (Membre, since 7 January 2025); Ruralité (Membre, since 7 January 2025); Vigne, vin et œnologie (Membre, since 7 January 2025).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
@@ -77,9 +84,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 139 of 283 sitting(s), 2024-07-20 to 2026-10-19.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 141 of 285 sitting(s), 2024-07-20 to 2026-10-20.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 1 of 44 sitting(s) (4 excused or with a reason given), 2025-07-09 to 2025-12-10.
-- **Commission des affaires économiques**: attended 4 of 5 sitting(s), 2024-11-27 to 2026-04-08.
+- **Commission des affaires économiques**: attended 4 of 6 sitting(s), 2024-11-27 to 2026-10-21.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 3 of 5 sitting(s), 2024-09-25 to 2025-03-05.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 3 sitting(s), 2025-02-19 to 2025-10-08.
 - **Commission des affaires européennes**: attended 1 of 3 sitting(s), 2025-03-18 to 2025-07-09.

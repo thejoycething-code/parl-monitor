@@ -15,6 +15,12 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: SOC (25 June 2002 to 19 June 2007); NI (20 June 2007 to 26 June 2007); S.R.C. (27 June 2007 to 14 May 2012); NI (8 July 2024 to 18 July 2024); SOC (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: SOC (first 8 October 2024, last 13 October 2026).
@@ -78,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 63 of 179 sitting(s) (11 excused or with a reason given), 2024-07-20 to 2026-10-14.
+- **Commission des affaires étrangères**: attended 64 of 181 sitting(s) (11 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 1 sitting(s), 2025-10-02 to 2025-10-02.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

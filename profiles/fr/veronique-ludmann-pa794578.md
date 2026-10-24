@@ -14,6 +14,12 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (2 March 2026 to 22 March 2026); HOR (23 March 2026 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: HOR (first 1 April 2026, last 20 October 2026).
@@ -62,7 +68,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 32 of 47 sitting(s), 2026-03-24 to 2026-10-20.
+- **Commission des affaires culturelles et de l'éducation**: attended 35 of 52 sitting(s), 2026-03-24 to 2026-10-22.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 8 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 3 of 10 sitting(s), 2026-06-09 to 2026-10-07.
 

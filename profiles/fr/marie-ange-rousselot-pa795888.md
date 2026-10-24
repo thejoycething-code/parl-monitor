@@ -14,6 +14,10 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 October 2024 to 22 October 2024); EPR (23 October 2024 to 5 November 2025).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: EPR (first 23 October 2024, last 5 November 2025); PO0 (first 2 December 2024, last 2 December 2024).

@@ -14,9 +14,19 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 20 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 21 October 2026).
 
 ## Votes on our ground (577)
 
@@ -85,8 +95,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 143 of 178 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-10-14.
-- **Commission des affaires européennes**: attended 23 of 62 sitting(s), 2024-10-02 to 2026-10-14.
+- **Commission des affaires étrangères**: attended 145 of 180 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires européennes**: attended 24 of 63 sitting(s), 2024-10-02 to 2026-10-21.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 5 of 56 sitting(s) (7 excused or with a reason given), 2025-03-05 to 2025-07-10.
 - **Commission des affaires économiques**: attended 7 of 7 sitting(s), 2025-02-18 to 2026-09-22.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 4 sitting(s), 2025-10-15 to 2025-11-07.

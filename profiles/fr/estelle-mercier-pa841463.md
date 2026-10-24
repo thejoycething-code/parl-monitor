@@ -14,6 +14,14 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: SOC (first 8 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
@@ -54,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (14)
 
-- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 9 September 2026)** (on our ground: a special committee on sexual violence or child protection); Commission du développement durable et de l'aménagement du territoire (Membre, since 21 October 2026); Commission spéciale chargée de vérifier et d'apurer les comptes (Membre, since 9 October 2026).
+- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 9 September 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires culturelles et de l'éducation (Membre, since 24 October 2026); Commission spéciale chargée de vérifier et d'apurer les comptes (Membre, since 9 October 2026).
 - **Cross-party groups:** Grande distribution et grande consommation (Membre, since 8 January 2025); Grande distribution et grande consommation (Vice-Président, since 4 March 2025); Insertion professionnelle des jeunes (Membre, since 8 January 2025); Insertion professionnelle des jeunes (Vice-Président, since 19 February 2025); Prisons et conditions carcérales (Membre, since 8 January 2025); Prisons et conditions carcérales (Vice-Président, since 11 February 2025); Villes et banlieues (Membre, since 8 January 2025); Villes et banlieues (Vice-Président, since 11 March 2025).
 - **Other bodies:** Commission de surveillance de la Caisse des dépôts et consignations (Membre titulaire, since 6 November 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
 
@@ -81,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 139 of 279 sitting(s), 2024-07-20 to 2026-10-19.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 140 of 280 sitting(s), 2024-07-20 to 2026-10-20.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 18 of 43 sitting(s), 2025-03-20 to 2025-07-09.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 21 of 38 sitting(s) (3 excused or with a reason given), 2026-02-25 to 2026-06-17.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 8 of 19 sitting(s), 2026-09-16 to 2026-10-01.
@@ -89,6 +97,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 5 sitting(s), 2025-03-05 to 2025-03-06.
 - **Commission des affaires sociales**: attended 4 of 4 sitting(s), 2024-10-23 to 2025-04-11.
 - **Commission des affaires économiques**: attended 0 of 1 sitting(s), 2026-10-20 to 2026-10-20.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 1 sitting(s), 2026-10-21 to 2026-10-21.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances pour 2026**: attended 1 of 1 sitting(s), 2025-12-19 to 2025-12-19.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

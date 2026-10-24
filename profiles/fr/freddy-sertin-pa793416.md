@@ -14,6 +14,10 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: RE (23 July 2022 to 9 February 2024); NI (24 January 2025 to 24 January 2025); EPR (25 January 2025 to 12 November 2025).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: EPR (first 27 January 2025, last 12 November 2025).

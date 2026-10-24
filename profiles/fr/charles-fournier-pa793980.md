@@ -15,9 +15,15 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo - NUPES (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); EcoS (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (217)
 
@@ -55,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (22)
 
-- **Committees:** Commission des affaires économiques (Membre, since 30 September 2026); Commission des affaires économiques (Secrétaire, since 1 October 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 24 October 2026); Commission des affaires économiques (Secrétaire, since 24 October 2026).
 - **Cross-party groups:** Condition et bien-être des animaux (Membre, since 29 January 2025); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 29 January 2025); Conditions d’accueil des migrants et mineurs non accompagnés (Secrétaire, since 18 February 2025); Économie sociale et solidaire et responsabilité sociétale des entreprises (Co-Président, since 28 January 2025); Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 28 January 2025); Gens du voyage (Membre, since 29 January 2025); Gestion des déchets, économie circulaire et économie verte (Membre, since 29 January 2025); Gestion des déchets, économie circulaire et économie verte (Vice-Président, since 19 February 2025); Groupe d'études à vocation internationale France-Syrie (Membre, since 29 January 2025); Groupe d'études à vocation internationale sur les Iles du Pacifique (Membre, since 29 January 2025); Handicap et inclusion (Membre, since 29 January 2025); Prisons et conditions carcérales (Membre, since 11 February 2025); Prisons et conditions carcérales (Vice-Président, since 11 February 2025); Vie associative, éducation populaire et bénévolat (Membre, since 29 January 2025); Vie associative, éducation populaire et bénévolat (Vice-Président, since 13 February 2025); Villes et banlieues (Membre, since 29 January 2025).
 - **Delegations:** Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024); Groupe français de l'Union interparlementaire (U.I.P.) (Secrétaire, since 15 October 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
@@ -90,12 +96,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 90 of 253 sitting(s) (50 excused or with a reason given), 2024-07-20 to 2026-10-20.
+- **Commission des affaires économiques**: attended 91 of 254 sitting(s) (50 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 1 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 2 of 55 sitting(s) (43 excused or with a reason given), 2026-01-27 to 2026-07-01.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 0 of 44 sitting(s) (9 excused or with a reason given), 2025-07-09 to 2025-12-10.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 2 of 43 sitting(s) (1 excused or with a reason given), 2025-03-20 to 2025-07-09.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 15 of 16 sitting(s), 2024-10-19 to 2025-11-19.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 16 of 17 sitting(s), 2024-10-19 to 2026-10-23.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 7 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 4 of 7 sitting(s) (2 excused or with a reason given), 2024-12-11 to 2026-06-03.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 5 sitting(s) (3 excused or with a reason given), 2025-01-15 to 2025-12-03.

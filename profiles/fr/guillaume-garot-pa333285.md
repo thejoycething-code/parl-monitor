@@ -15,9 +15,17 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: S.R.C. (27 June 2007 to 19 June 2012); SRC (26 June 2012 to 21 July 2012); NI (3 May 2014 to 4 May 2014); SRC (5 May 2014 to 24 May 2016); SER (25 May 2016 to 20 June 2017); NI (21 June 2017 to 26 June 2017); NG (27 June 2017 to 11 September 2018); SOC (12 September 2018 to 21 June 2022); NI (22 June 2022 to 28 June 2022); SOC (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); SOC (19 July 2024 to now); 1 earlier.
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 20 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 21 October 2026).
 
 ## Votes on our ground (480)
 
@@ -77,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 49 of 166 sitting(s) (24 excused or with a reason given), 2024-07-20 to 2026-10-15.
+- **Commission de la défense nationale et des forces armées**: attended 50 of 169 sitting(s) (24 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 3 of 29 sitting(s), 2025-03-05 to 2025-07-02.
 - **Commission des affaires sociales**: attended 16 of 26 sitting(s) (1 excused or with a reason given), 2024-09-25 to 2026-09-30.
 - **Commission des affaires étrangères**: attended 6 of 9 sitting(s), 2024-10-30 to 2025-05-28.

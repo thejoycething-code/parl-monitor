@@ -14,6 +14,11 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (10 April 2026 to 10 April 2026); SOC (11 April 2026 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: SOC (first 13 April 2026, last 20 October 2026).
@@ -61,7 +66,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 21 of 38 sitting(s) (2 excused or with a reason given), 2026-04-13 to 2026-10-20.
+- **Commission des affaires culturelles et de l'éducation**: attended 24 of 43 sitting(s) (2 excused or with a reason given), 2026-04-13 to 2026-10-22.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 3 sitting(s), 2026-07-21 to 2026-07-21.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2026-05-19 to 2026-10-07.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 1 of 1 sitting(s), 2026-04-27 to 2026-04-27.

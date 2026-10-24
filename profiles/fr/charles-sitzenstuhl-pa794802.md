@@ -15,9 +15,19 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); EPR (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 20 October 2026).
+- Recorded at votes in the store: EPR (first 9 October 2024, last 22 October 2026).
 
 ## Votes on our ground (890)
 
@@ -100,8 +110,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 133 of 286 sitting(s) (127 excused or with a reason given), 2024-07-20 to 2026-10-19.
-- **Commission des affaires européennes**: attended 23 of 70 sitting(s) (39 excused or with a reason given), 2024-10-02 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 136 of 295 sitting(s) (131 excused or with a reason given), 2024-07-20 to 2026-10-23.
+- **Commission des affaires européennes**: attended 23 of 71 sitting(s) (40 excused or with a reason given), 2024-10-02 to 2026-10-21.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 6 sitting(s), 2025-05-21 to 2026-05-20.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 6 sitting(s), 2026-02-25 to 2026-04-10.
 - **Commission des affaires étrangères**: attended 1 of 4 sitting(s) (3 excused or with a reason given), 2025-02-12 to 2026-04-14.

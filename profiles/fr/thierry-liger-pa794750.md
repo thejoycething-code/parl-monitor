@@ -15,9 +15,15 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (24 January 2025 to 24 January 2025); DR (25 January 2025 to 5 November 2025); DR (22 April 2026 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: DR (first 6 February 2025, last 20 October 2026).
+- Recorded at votes in the store: DR (first 6 February 2025, last 23 October 2026).
 
 ## Votes on our ground (49)
 
@@ -62,8 +68,8 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 61 of 168 sitting(s) (14 excused or with a reason given), 2025-01-28 to 2026-10-19.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 6 of 9 sitting(s), 2026-07-21 to 2026-10-13.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 64 of 177 sitting(s) (14 excused or with a reason given), 2025-01-28 to 2026-10-23.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 6 of 13 sitting(s), 2026-07-21 to 2026-10-21.
 - **Commission des affaires sociales**: attended 1 of 1 sitting(s), 2026-07-07 to 2026-07-07.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 1 sitting(s), 2026-05-20 to 2026-05-20.
 

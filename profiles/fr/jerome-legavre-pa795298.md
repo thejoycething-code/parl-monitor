@@ -15,6 +15,14 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI - NUPES (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); LFI-NFP (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 20 October 2026).
@@ -55,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (1)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 17 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 22 October 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -72,8 +80,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 93 of 220 sitting(s), 2024-09-09 to 2026-05-06.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 26 of 39 sitting(s), 2024-10-16 to 2026-10-20.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 93 of 224 sitting(s), 2024-09-09 to 2026-10-23.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 29 of 42 sitting(s), 2024-10-16 to 2026-10-21.
 - **Commission des affaires sociales**: attended 5 of 7 sitting(s), 2024-07-20 to 2026-10-16.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 5 sitting(s), 2025-11-05 to 2026-04-09.
 - **Commission des affaires étrangères**: attended 2 of 3 sitting(s), 2026-04-14 to 2026-05-27.

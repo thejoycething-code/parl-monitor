@@ -15,9 +15,15 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: UDF (25 June 2002 to 19 June 2007); NI (20 June 2007 to 26 June 2007); NC (27 June 2007 to 19 June 2012); UDI (26 June 2012 to 20 June 2017); NI (21 June 2017 to 26 June 2017); LC (27 June 2017 to 28 November 2017); UDI-AGIR (29 November 2017 to 17 October 2018); LT (18 October 2018 to 21 June 2022); NI (22 June 2022 to 28 June 2022); LIOT (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); LIOT (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 14 October 2024, last 20 October 2026).
+- Recorded at votes in the store: LIOT (first 14 October 2024, last 21 October 2026).
 
 ## Votes on our ground (88)
 
@@ -88,7 +94,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 202 of 298 sitting(s) (27 excused or with a reason given), 2024-07-20 to 2026-10-19.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 205 of 307 sitting(s) (27 excused or with a reason given), 2024-07-20 to 2026-10-23.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 38 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission des affaires économiques**: attended 7 of 9 sitting(s), 2025-04-30 to 2026-09-22.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 2 of 7 sitting(s), 2024-11-05 to 2024-11-19.

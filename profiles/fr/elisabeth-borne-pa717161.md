@@ -15,9 +15,16 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (29 June 2022 to 22 July 2022); RE (10 February 2024 to 9 June 2024); NI (8 July 2024 to 18 July 2024); EPR (19 July 2024 to 23 January 2025); NI (13 November 2025 to 13 November 2025); EPR (14 November 2025 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: EPR (first 14 October 2024, last 20 October 2026).
+- Recorded at votes in the store: EPR (first 14 October 2024, last 21 October 2026).
 
 ## Votes on our ground (141)
 
@@ -76,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 68 of 108 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-10-14.
+- **Commission des affaires étrangères**: attended 70 of 110 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2026-02-24 to 2026-02-24.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

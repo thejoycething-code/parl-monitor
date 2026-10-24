@@ -15,9 +15,15 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (28 September 2020 to 28 September 2020); LR (29 September 2020 to 21 June 2022); NI (22 June 2022 to 28 June 2022); LR (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); DR (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: DR (first 22 October 2024, last 20 October 2026).
+- Recorded at votes in the store: DR (first 22 October 2024, last 23 October 2026).
 
 ## Votes on our ground (367)
 
@@ -55,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (29)
 
-- **Committees:** **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 4 July 2026)** (on our ground: a special committee on sexual violence or child protection); Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026); Commission de la défense nationale et des forces armées (Membre, since 8 May 2026).
+- **Committees:** **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 4 July 2026)** (on our ground: a special committee on sexual violence or child protection); Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026); Commission de la défense nationale et des forces armées (Membre, since 24 October 2026).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 7 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Enseignement privé (Membre, since 7 January 2025)** (on our ground: the study group on independent schools); **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 23 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); Attractivité économique et export (Membre, since 7 January 2025); Chasse et pêche (Membre, since 7 January 2025); Cheval (Membre, since 7 January 2025); Commerce, artisanat et métiers d'art (Membre, since 7 January 2025); Commerce, artisanat et métiers d'art (Président, since 28 January 2025); Condition et bien-être des animaux (Membre, since 7 January 2025); Condition et bien-être des animaux (Vice-Président, since 4 March 2025); Déserts médicaux et accès aux soins (Membre, since 7 January 2025); Eau et biodiversité (Membre, since 7 January 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 7 January 2025); Grande distribution et grande consommation (Membre, since 7 January 2025); Industries de défense (Membre, since 7 January 2025); Polices municipales (Membre, since 7 January 2025); Prisons et conditions carcérales (Membre, since 7 January 2025); Prisons et conditions carcérales (Vice-Président, since 11 February 2025); Ruralité (Membre, since 7 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 7 January 2025); Simplification administrative (Membre, since 7 January 2025); Tourisme et patrimoine (Membre, since 7 January 2025); Vigne, vin et œnologie (Membre, since 7 January 2025).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Conseil national d'évaluation des normes (Membre titulaire, since 6 November 2024); Conseil supérieur des programmes (Membre titulaire, since 2 October 2024).
 
@@ -75,14 +81,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 40 of 176 sitting(s) (88 excused or with a reason given), 2024-07-20 to 2026-10-15.
+- **Commission de la défense nationale et des forces armées**: attended 41 of 179 sitting(s) (89 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 4 of 27 sitting(s) (7 excused or with a reason given), 2024-10-31 to 2025-04-01.
 - **Commission des affaires économiques**: attended 15 of 20 sitting(s) (1 excused or with a reason given), 2024-11-06 to 2026-05-06.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 8 of 10 sitting(s), 2025-03-11 to 2025-04-08.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 7 sitting(s), 2025-11-12 to 2026-10-23.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 1 of 5 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des affaires sociales**: attended 1 of 3 sitting(s), 2026-01-13 to 2026-01-14.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2025-11-12 to 2026-02-25.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

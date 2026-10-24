@@ -14,9 +14,15 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); DR (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: DR (first 22 October 2024, last 13 October 2026).
+- Recorded at votes in the store: DR (first 22 October 2024, last 22 October 2026).
 
 ## Votes on our ground (81)
 
@@ -91,7 +97,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 57 of 133 sitting(s) (13 excused or with a reason given), 2024-09-18 to 2026-10-15.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 57 of 134 sitting(s) (13 excused or with a reason given), 2024-09-18 to 2026-10-21.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 15 of 64 sitting(s), 2025-11-12 to 2026-04-27.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 0 of 54 sitting(s), 2025-06-18 to 2025-11-27.
 - **Commission des affaires européennes**: attended 1 of 46 sitting(s), 2024-10-02 to 2025-11-05.

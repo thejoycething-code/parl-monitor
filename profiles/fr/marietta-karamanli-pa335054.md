@@ -15,9 +15,17 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); S.R.C. (27 June 2007 to 19 June 2012); SRC (26 June 2012 to 24 May 2016); SER (25 May 2016 to 20 June 2017); NI (21 June 2017 to 26 June 2017); NG (27 June 2017 to 11 September 2018); SOC (12 September 2018 to 21 June 2022); NI (22 June 2022 to 28 June 2022); SOC (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); SOC (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 20 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 21 October 2026).
 
 ## Votes on our ground (402)
 
@@ -57,7 +65,7 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 28 Oct 2026 | [Faire de l’Union européenne le cadre d’une interdiction effective des mécanismes addictifs conçus et promus par les réseaux sociaux et plat…](https://www.assemblee-nationale.fr/dyn/17/dossiers/faire_UE_cadre_interdiction_mecanismes_addictifs_reseaux_sociaux_plateformes_) | DLR5L17N55023 | first author (initiator of the dossier) | parental rights and education, free speech and civil liberties |
+| 25 Nov 2026 | [Faire de l’Union européenne le cadre d’une interdiction effective des mécanismes addictifs conçus et promus par les réseaux sociaux et plat…](https://www.assemblee-nationale.fr/dyn/17/dossiers/faire_UE_cadre_interdiction_mecanismes_addictifs_reseaux_sociaux_plateformes_) | DLR5L17N55023 | first author (initiator of the dossier) | parental rights and education, free speech and civil liberties |
 | 24 Feb 2025 | [Proposition de résolution européenne visant à étendre la compétence du parquet européen à la lutte contre la traite des êtres humains](https://www.assemblee-nationale.fr/dyn/17/dossiers/competence_parquet_europeen_traite_etres_humains) | DLR5L17N51575 | first author (initiator of the dossier) | prostitution and trafficking |
 
 ## Committees and groups (47)
@@ -89,13 +97,13 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 66 of 158 sitting(s) (34 excused or with a reason given), 2024-07-20 to 2026-09-30.
-- **Commission des affaires européennes**: attended 34 of 70 sitting(s) (16 excused or with a reason given), 2024-10-02 to 2026-10-14.
+- **Commission des affaires européennes**: attended 35 of 71 sitting(s) (16 excused or with a reason given), 2024-10-02 to 2026-10-21.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 8 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 23 sitting(s) (8 excused or with a reason given), 2025-04-08 to 2026-10-14.
 - **Commission des affaires sociales**: attended 4 of 12 sitting(s) (4 excused or with a reason given), 2025-04-02 to 2026-05-20.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 3 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des affaires culturelles et de l'éducation**: attended 4 of 10 sitting(s) (4 excused or with a reason given), 2024-11-20 to 2026-06-29.
-- **Commission des affaires étrangères**: attended 4 of 6 sitting(s), 2025-06-03 to 2026-10-14.
+- **Commission des affaires étrangères**: attended 6 of 8 sitting(s), 2025-06-03 to 2026-10-21.
 - **Commission des affaires économiques**: attended 2 of 4 sitting(s), 2025-03-12 to 2026-10-07.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 3 sitting(s) (1 excused or with a reason given), 2024-11-06 to 2026-05-19.
 - **Groupe d'études à vocation internationale sur la Biélorussie**: attended 0 of 3 sitting(s), 2025-02-11 to 2025-06-03.

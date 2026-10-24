@@ -15,6 +15,13 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI - NUPES (29 June 2022 to 9 June 2024); NI (1 July 2024 to 18 July 2024); LFI-NFP (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 14 October 2026).
@@ -55,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (2)
 
-- **Committees:** Commission des affaires étrangères (Membre, since 21 October 2026).
+- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 22 October 2026).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -89,6 +96,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires sociales**: attended 3 of 4 sitting(s), 2024-09-18 to 2025-03-05.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 2 sitting(s) (1 excused or with a reason given), 2024-09-25 to 2024-09-25.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 1 sitting(s), 2024-10-29 to 2024-10-29.
+- **Commission des affaires étrangères**: attended 0 of 1 sitting(s), 2026-10-21 to 2026-10-21.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 1 of 1 sitting(s), 2025-06-10 to 2025-06-10.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

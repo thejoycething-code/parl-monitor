@@ -14,9 +14,13 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: DR (29 September 2025 to now).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: DR (first 22 October 2025, last 20 October 2026).
+- Recorded at votes in the store: DR (first 22 October 2025, last 22 October 2026).
 
 ## Votes on our ground (29)
 
@@ -82,8 +86,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 46 of 91 sitting(s), 2025-10-02 to 2026-10-14.
-- **Commission des affaires européennes**: attended 5 of 23 sitting(s), 2025-11-18 to 2026-10-14.
+- **Commission des affaires étrangères**: attended 48 of 93 sitting(s), 2025-10-02 to 2026-10-21.
+- **Commission des affaires européennes**: attended 5 of 24 sitting(s), 2025-11-18 to 2026-10-21.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2026-10-07 to 2026-10-07.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-09-29 to 2026-09-29.
 

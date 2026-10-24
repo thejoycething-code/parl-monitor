@@ -14,9 +14,16 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LFI-NFP (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (301)
 
@@ -78,11 +85,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 92 of 195 sitting(s) (21 excused or with a reason given), 2024-07-20 to 2026-10-14.
+- **Commission des affaires culturelles et de l'éducation**: attended 95 of 200 sitting(s) (21 excused or with a reason given), 2024-07-20 to 2026-10-22.
 - **Délégation aux droits des enfants**: attended 3 of 36 sitting(s), 2024-10-02 to 2026-10-14.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 21 of 27 sitting(s), 2024-10-31 to 2025-04-01.
 - **Commission des affaires sociales**: attended 4 of 9 sitting(s) (1 excused or with a reason given), 2025-01-29 to 2026-10-19.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 5 sitting(s), 2024-10-29 to 2026-05-19.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 7 sitting(s), 2024-10-29 to 2026-10-20.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 3 sitting(s), 2025-06-12 to 2026-02-04.
 - **Commission des affaires étrangères**: attended 1 of 2 sitting(s), 2024-10-09 to 2024-10-09.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 1 sitting(s), 2025-10-02 to 2025-10-02.

@@ -15,6 +15,10 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (21 August 2023 to 21 August 2023); RE (22 August 2023 to 9 June 2024); NI (27 April 2026 to 27 April 2026); EPR (28 April 2026 to now).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: EPR (first 5 May 2026, last 13 October 2026).
@@ -52,7 +56,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 ## Attendance
 
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 1 of 41 sitting(s) (1 excused or with a reason given), 2026-06-17 to 2026-10-14.
-- **Commission des affaires culturelles et de l'éducation**: attended 8 of 36 sitting(s), 2026-04-28 to 2026-10-20.
+- **Commission des affaires culturelles et de l'éducation**: attended 9 of 41 sitting(s), 2026-04-28 to 2026-10-22.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 16 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 1 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 2 sitting(s), 2026-09-16 to 2026-09-16.

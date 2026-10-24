@@ -15,9 +15,15 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: GDR (26 June 2012 to 20 June 2017); NI (21 June 2017 to 26 June 2017); GDR (27 June 2017 to 21 June 2022); NI (22 June 2022 to 28 June 2022); LFI - NUPES (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); LFI-NFP (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 19 October 2026).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 22 October 2026).
 
 ## Votes on our ground (47)
 
@@ -55,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (6)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 21 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** **Commission des affaires sociales (Membre, since 22 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Mission d'information sur la stratégie de développement économique des outre-mer (Co-rapporteur, since 2 April 2026); Mission d'information sur la stratégie de développement économique des outre-mer (Membre, since 2 April 2026).
 
@@ -79,9 +85,9 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires sociales**: attended 37 of 172 sitting(s) (126 excused or with a reason given), 2024-07-20 to 2026-10-20.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 5 of 45 sitting(s), 2025-07-09 to 2025-11-27.
 - **Délégation aux outre-mer**: attended 10 of 22 sitting(s), 2024-10-02 to 2026-10-01.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 7 of 10 sitting(s) (3 excused or with a reason given), 2025-02-19 to 2026-10-21.
 - **Commission des affaires étrangères**: attended 0 of 7 sitting(s) (6 excused or with a reason given), 2025-10-22 to 2026-02-04.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 0 of 7 sitting(s), 2024-10-21 to 2025-10-27.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 7 sitting(s) (3 excused or with a reason given), 2025-02-19 to 2026-10-07.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 6 sitting(s) (2 excused or with a reason given), 2024-10-09 to 2025-03-26.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 5 sitting(s) (4 excused or with a reason given), 2025-01-29 to 2025-11-26.
 - **Commission des affaires économiques**: attended 0 of 3 sitting(s), 2026-06-09 to 2026-07-15.

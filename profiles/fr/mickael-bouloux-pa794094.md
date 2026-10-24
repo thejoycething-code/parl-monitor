@@ -15,6 +15,14 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (29 June 2022 to 9 June 2024); NI (1 July 2024 to 18 July 2024); SOC (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: SOC (first 8 October 2024, last 20 October 2026).
@@ -55,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (18)
 
-- **Committees:** Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 4 June 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Rapporteur thématique, since 8 April 2025); Commission spéciale chargée de vérifier et d'apurer les comptes (Membre, since 9 October 2026).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 24 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Rapporteur thématique, since 8 April 2025); Commission spéciale chargée de vérifier et d'apurer les comptes (Membre, since 9 October 2026).
 - **Cross-party groups:** Aéronautique et espace (Membre, since 31 January 2025); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 31 January 2025); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Secrétaire, since 2 April 2025); Filière brassicole (Membre, since 31 January 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 31 January 2025); Groupe d'études à vocation internationale sur les Iles du Pacifique (Membre, since 31 January 2025); Groupe d'études à vocation internationale Taïwan (Membre, since 31 January 2025); Groupe d'études à vocation internationale Taïwan (Secrétaire, since 19 February 2025); Impact des changements climatiques (Membre, since 31 January 2025); Jeu vidéo (Membre, since 31 January 2025); Jeu vidéo (Vice-Président, since 12 February 2025); Littoral (Membre, since 31 January 2025).
 - **Delegations:** Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024).
 
@@ -90,7 +98,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 116 of 264 sitting(s) (25 excused or with a reason given), 2024-07-20 to 2026-10-19.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 118 of 270 sitting(s) (25 excused or with a reason given), 2024-07-20 to 2026-10-23.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 3 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 15 of 23 sitting(s) (1 excused or with a reason given), 2025-04-08 to 2026-10-14.
 - **Commission des affaires étrangères**: attended 7 of 10 sitting(s), 2025-04-09 to 2026-06-03.

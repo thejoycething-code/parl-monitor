@@ -11,6 +11,10 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 - Not in the service source read (fr-amo30, 17 October 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: Les Indépendants (first 10 October 2023, last 11 July 2025).

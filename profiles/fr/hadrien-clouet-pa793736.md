@@ -15,9 +15,16 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI - NUPES (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); LFI-NFP (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 20 October 2026).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 23 October 2026).
 
 ## Votes on our ground (845)
 
@@ -89,11 +96,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 159 of 219 sitting(s), 2024-07-20 to 2026-10-20.
+- **Commission des affaires sociales**: attended 160 of 220 sitting(s), 2024-07-20 to 2026-10-21.
 - **PO847238**: attended 4 of 33 sitting(s), 2024-10-09 to 2026-07-08.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 2 of 30 sitting(s), 2025-03-20 to 2025-05-07.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 1 of 18 sitting(s), 2025-07-02 to 2025-12-10.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 1 of 9 sitting(s), 2026-07-21 to 2026-10-13.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 1 of 13 sitting(s), 2026-07-21 to 2026-10-21.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 7 sitting(s), 2024-11-05 to 2026-01-08.
 - **Commission des affaires étrangères**: attended 5 of 5 sitting(s), 2025-04-30 to 2026-05-06.
 - **Commission des affaires économiques**: attended 2 of 3 sitting(s), 2024-11-13 to 2025-09-17.

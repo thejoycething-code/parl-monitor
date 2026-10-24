@@ -14,9 +14,16 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (27 March 2026 to 27 March 2026); EPR (28 March 2026 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: EPR (first 31 March 2026, last 20 October 2026).
+- Recorded at votes in the store: EPR (first 31 March 2026, last 22 October 2026).
 
 ## Votes on our ground (105)
 
@@ -60,9 +67,10 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 30 of 58 sitting(s), 2026-04-01 to 2026-10-20.
+- **Commission des affaires sociales**: attended 30 of 59 sitting(s), 2026-04-01 to 2026-10-21.
 - **Commission des affaires économiques**: attended 0 of 2 sitting(s), 2026-04-15 to 2026-04-15.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2026-05-20 to 2026-05-20.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-10-21 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -14,9 +14,15 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (14 April 2026 to 14 April 2026); RN (15 April 2026 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: RN (first 28 April 2026, last 20 October 2026).
+- Recorded at votes in the store: RN (first 28 April 2026, last 23 October 2026).
 
 ## Votes on our ground (123)
 
@@ -61,7 +67,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 56 of 72 sitting(s), 2026-05-12 to 2026-10-19.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 63 of 81 sitting(s), 2026-05-12 to 2026-10-23.
 - **Commission des affaires sociales**: attended 3 of 6 sitting(s), 2026-04-15 to 2026-05-06.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 2 sitting(s), 2026-06-16 to 2026-07-07.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-09-29 to 2026-09-29.

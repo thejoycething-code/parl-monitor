@@ -15,9 +15,16 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM (27 June 2017 to 21 June 2022); NI (22 June 2022 to 28 June 2022); RE (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); EPR (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 9 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (421)
 
@@ -53,11 +60,11 @@ The latest 20:
 
 401 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (12)
+## Committees and groups (13)
 
 - **Committees:** Commission des affaires économiques (Membre, since 22 January 2026).
 - **Cross-party groups:** Aéronautique et espace (Membre, since 14 January 2025); Élevage et pastoralisme (Membre, since 14 January 2025); Énergies durables et hydrogène (Membre, since 14 January 2025); Énergies durables et hydrogène (Vice-Président, since 5 March 2025); Impact des changements climatiques (Membre, since 14 January 2025); Ruralité (Membre, since 14 January 2025); Vigne, vin et œnologie (Membre, since 14 January 2025).
-- **Delegations:** Office parlementaire d'évaluation des choix scientifiques et technologiques (Membre, since 20 September 2024).
+- **Delegations:** Office parlementaire d'évaluation des choix scientifiques et technologiques (Membre, since 20 September 2024); Office parlementaire d'évaluation des choix scientifiques et technologiques (Vice-Président, since 21 October 2026).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Conseil national de l'air (Membre titulaire, since 6 November 2024); Conseil supérieur de l'énergie (Membre titulaire, since 6 November 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -78,9 +85,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 154 of 272 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-10-20.
-- **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 11 of 34 sitting(s) (1 excused or with a reason given), 2024-10-03 to 2026-07-02.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 12 of 12 sitting(s), 2024-10-28 to 2026-10-09.
+- **Commission des affaires économiques**: attended 155 of 273 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 12 of 36 sitting(s) (2 excused or with a reason given), 2024-10-03 to 2026-10-22.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 15 of 15 sitting(s), 2024-10-28 to 2026-10-22.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 2 sitting(s), 2025-03-12 to 2025-03-25.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-11-12 to 2025-11-12.
 - **Commission des affaires européennes**: attended 0 of 1 sitting(s), 2024-11-05 to 2024-11-05.

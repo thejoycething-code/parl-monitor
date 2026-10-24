@@ -15,6 +15,14 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: S.R.C. (27 June 2007 to 16 June 2012); SRC (26 June 2012 to 21 July 2012); SRC (3 August 2013 to 24 May 2016); SER (25 May 2016 to 20 June 2017); NI (21 June 2017 to 26 June 2017); NG (27 June 2017 to 2 May 2018); NI (3 May 2018 to 19 May 2020); EDS (20 May 2020 to 16 October 2020); NI (17 October 2020 to 28 June 2022); Ecolo - NUPES (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); EcoS (19 July 2024 to now); 1 earlier.
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: ECOS (first 8 October 2024, last 13 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
@@ -55,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (4)
 
-- **Committees:** Commission des affaires économiques (Membre, since 21 October 2026).
+- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 22 October 2026).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -73,8 +81,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 66 of 149 sitting(s) (32 excused or with a reason given), 2024-10-02 to 2026-10-15.
-- **Commission des affaires économiques**: attended 22 of 56 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-06-24.
+- **Commission de la défense nationale et des forces armées**: attended 66 of 150 sitting(s) (32 excused or with a reason given), 2024-10-02 to 2026-10-15.
+- **Commission des affaires économiques**: attended 23 of 57 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 10 sitting(s), 2025-04-08 to 2025-06-10.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 5 of 5 sitting(s), 2025-03-25 to 2025-05-21.
 - **Commission des affaires sociales**: attended 1 of 3 sitting(s), 2025-03-26 to 2025-03-26.

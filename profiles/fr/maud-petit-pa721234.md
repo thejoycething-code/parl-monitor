@@ -15,9 +15,17 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM (27 June 2017 to 23 September 2020); Dem (24 September 2020 to 21 June 2022); NI (22 June 2022 to 28 June 2022); Dem (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); Dem (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: DEM (first 9 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DEM (first 9 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (353)
 
@@ -55,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (22)
 
-- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Secrétaire, since 7 September 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission du développement durable et de l'aménagement du territoire (Membre, since 21 October 2026).
+- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Secrétaire, since 7 September 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires étrangères (Membre, since 22 October 2026).
 - **Cross-party groups:** **Prostitution (Membre, since 30 January 2025)** (on our ground: the study group on prostitution); Cheval (Membre, since 26 February 2025); Cinéma et production audiovisuelle (Membre, since 30 January 2025); Condition et bien-être des animaux (Membre, since 30 January 2025); Handicap et inclusion (Membre, since 30 January 2025); Jeu vidéo (Membre, since 30 January 2025); Maladie de Lyme (Membre, since 30 January 2025); Maladie de Lyme (Vice-Président, since 4 March 2025); Maladies rares (Membre, since 30 January 2025); Maladies rares (Vice-Président, since 19 March 2025); Polices municipales (Membre, since 30 January 2025); Santé mentale (Membre, since 30 January 2025); Thermalisme (Membre, since 30 January 2025).
 - **Delegations:** Délégation aux outre-mer (Membre, since 20 September 2024); Délégation aux outre-mer (Vice-Président, since 2 October 2024); Délégation française à l'Assemblée parlementaire du Conseil de l'Europe (Membre suppléant, since 15 October 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 4 June 2026).
 - **Other bodies:** Conseil d'administration de l'Agence nationale du sport (Membre titulaire, since 6 November 2024).
@@ -77,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 103 of 173 sitting(s) (13 excused or with a reason given), 2024-07-20 to 2026-10-14.
+- **Commission des affaires étrangères**: attended 103 of 174 sitting(s) (13 excused or with a reason given), 2024-07-20 to 2026-10-20.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 0 of 54 sitting(s), 2025-06-18 to 2025-11-27.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 45 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Délégation aux outre-mer**: attended 7 of 22 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-10-01.
@@ -88,7 +96,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 3 sitting(s), 2025-06-04 to 2025-10-15.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 2 sitting(s), 2024-11-13 to 2025-06-18.
 - **Commission des affaires sociales**: attended 1 of 2 sitting(s), 2026-06-02 to 2026-06-03.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 1 sitting(s), 2026-01-28 to 2026-01-28.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 2 sitting(s), 2026-01-28 to 2026-10-21.
 - 1 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

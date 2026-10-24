@@ -15,9 +15,14 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); GDR - NUPES (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); GDR (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: GDR (first 8 October 2024, last 15 October 2026).
+- Recorded at votes in the store: GDR (first 8 October 2024, last 22 October 2026).
 
 ## Votes on our ground (18)
 
@@ -51,7 +56,7 @@ Every vote:
 
 ## Committees and groups (7)
 
-- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 4 July 2026).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 24 October 2026).
 - **Cross-party groups:** Forêt et filière bois (Membre, since 17 February 2025); Forêt et filière bois (Vice-Président, since 18 February 2025).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024); Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024).
 - **Other bodies:** Mission d'information sur la stratégie de développement économique des outre-mer (Co-rapporteur, since 2 April 2026); Mission d'information sur la stratégie de développement économique des outre-mer (Membre, since 2 April 2026).
@@ -74,10 +79,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 16 of 125 sitting(s) (102 excused or with a reason given), 2024-07-20 to 2026-10-15.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 16 of 126 sitting(s) (103 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 4 of 43 sitting(s), 2024-12-19 to 2025-05-28.
 - **Délégation aux outre-mer**: attended 12 of 22 sitting(s), 2024-10-02 to 2026-10-01.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 9 sitting(s) (1 excused or with a reason given), 2024-10-30 to 2026-06-02.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 10 of 11 sitting(s) (1 excused or with a reason given), 2024-10-30 to 2026-10-21.
 - **Commission des affaires culturelles et de l'éducation**: attended 3 of 7 sitting(s) (3 excused or with a reason given), 2026-04-07 to 2026-06-16.
 - **Commission des affaires économiques**: attended 2 of 6 sitting(s), 2025-03-12 to 2026-06-10.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 5 sitting(s) (2 excused or with a reason given), 2024-11-27 to 2026-07-01.

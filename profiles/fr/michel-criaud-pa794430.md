@@ -14,9 +14,16 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (13 November 2025 to 13 November 2025); HOR (14 November 2025 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: HOR (first 13 November 2025, last 20 October 2026).
+- Recorded at votes in the store: HOR (first 13 November 2025, last 22 October 2026).
 
 ## Votes on our ground (54)
 
@@ -63,7 +70,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 50 of 77 sitting(s) (13 excused or with a reason given), 2025-11-19 to 2026-10-15.
+- **Commission de la défense nationale et des forces armées**: attended 52 of 80 sitting(s) (13 excused or with a reason given), 2025-11-19 to 2026-10-21.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 9 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2026-02-24 to 2026-09-30.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 2 sitting(s), 2026-07-15 to 2026-07-16.

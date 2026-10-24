@@ -14,9 +14,17 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (13 November 2025 to 13 November 2025); DR (14 November 2025 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: DR (first 13 November 2025, last 20 October 2026).
+- Recorded at votes in the store: DR (first 13 November 2025, last 22 October 2026).
 
 ## Votes on our ground (364)
 
@@ -62,8 +70,8 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 49 of 86 sitting(s) (2 excused or with a reason given), 2025-11-19 to 2026-10-20.
-- **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 3 of 8 sitting(s) (2 excused or with a reason given), 2026-04-02 to 2026-07-02.
+- **Commission des affaires culturelles et de l'éducation**: attended 51 of 91 sitting(s) (2 excused or with a reason given), 2025-11-19 to 2026-10-22.
+- **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 5 of 10 sitting(s) (2 excused or with a reason given), 2026-04-02 to 2026-10-22.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 7 sitting(s), 2026-01-08 to 2026-01-10.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 6 sitting(s), 2026-04-08 to 2026-04-22.
 - **Commission des affaires économiques**: attended 4 of 4 sitting(s), 2026-09-21 to 2026-09-22.

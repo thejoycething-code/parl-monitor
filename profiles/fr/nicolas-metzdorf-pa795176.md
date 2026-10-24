@@ -15,6 +15,13 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); EPR (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: EPR (first 23 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
@@ -55,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (24)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 21 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission spéciale chargée de vérifier et d'apurer les comptes (Membre, since 9 October 2026).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 22 October 2026); Commission spéciale chargée de vérifier et d'apurer les comptes (Membre, since 9 October 2026).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 21 December 2024)** (on our ground: a study group on Christians in the East or the Holy See); **Enseignement privé (Membre, since 21 December 2024)** (on our ground: the study group on independent schools); Antisémitisme (Membre, since 27 January 2025); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 21 December 2024); Attractivité économique et export (Membre, since 21 December 2024); Chasse et pêche (Membre, since 21 December 2024); Chasse et pêche (Secrétaire, since 3 March 2025); Cheval (Membre, since 21 December 2024); Économie fluviale et maritime et filière halieutique (Membre, since 21 December 2024); Enjeux frontaliers et transfrontaliers (Membre, since 21 December 2024); Francophonie (Membre, since 21 December 2024); Groupe d'études à vocation internationale sur les Iles du Pacifique (Membre, since 23 January 2025); Groupe d'études à vocation internationale sur les Iles du Pacifique (Vice-Président, since 6 February 2025); Groupe d'études à vocation internationale Taïwan (Membre, since 23 January 2025); Impact des changements climatiques (Membre, since 21 December 2024); Littoral (Membre, since 21 December 2024); Ruralité (Membre, since 21 December 2024); Simplification administrative (Membre, since 21 December 2024); Tourisme et patrimoine (Membre, since 21 December 2024).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024).
 - **Other bodies:** Mission d'information sur la situation de la Nouvelle Calédonie (Co-rapporteur, since 16 December 2024); Mission d'information sur la situation de la Nouvelle Calédonie (Membre, since 16 December 2024).
@@ -79,11 +86,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 31 of 219 sitting(s) (173 excused or with a reason given), 2024-07-20 to 2026-10-19.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 38 of 227 sitting(s) (174 excused or with a reason given), 2024-07-20 to 2026-10-23.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 0 of 54 sitting(s), 2025-06-18 to 2025-11-27.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 0 of 33 sitting(s), 2025-01-14 to 2025-06-10.
 - **Délégation aux outre-mer**: attended 7 of 22 sitting(s), 2024-10-02 to 2026-10-01.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 17 sitting(s) (4 excused or with a reason given), 2024-10-30 to 2026-10-07.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 10 of 20 sitting(s) (5 excused or with a reason given), 2024-10-30 to 2026-10-21.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 9 sitting(s) (2 excused or with a reason given), 2024-10-16 to 2026-01-08.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 8 sitting(s) (2 excused or with a reason given), 2025-02-19 to 2025-12-10.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.

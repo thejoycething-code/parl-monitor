@@ -15,9 +15,16 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); SOC (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 21 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (139)
 
@@ -55,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (12)
 
-- **Committees:** Commission des affaires économiques (Membre, since 24 September 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** Commission des affaires économiques (Membre, since 23 October 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** Filière brassicole (Membre, since 14 February 2025); Grande distribution et grande consommation (Membre, since 10 March 2025); Langues et cultures régionales (Membre, since 18 February 2025); Littoral (Membre, since 18 February 2025); Ruralité (Membre, since 14 February 2025).
 - **Delegations:** Office parlementaire d'évaluation des choix scientifiques et technologiques (Membre, since 4 October 2024).
 - **Inquiries:** Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Membre, since 26 May 2026).
@@ -80,13 +87,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 114 of 265 sitting(s) (23 excused or with a reason given), 2024-07-20 to 2026-10-20.
+- **Commission des affaires économiques**: attended 115 of 266 sitting(s) (23 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 0 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 0 of 41 sitting(s), 2026-06-17 to 2026-10-14.
+- **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 1 of 35 sitting(s) (1 excused or with a reason given), 2024-10-17 to 2026-10-22.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 0 of 33 sitting(s) (1 excused or with a reason given), 2025-01-14 to 2025-06-10.
-- **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 1 of 33 sitting(s) (1 excused or with a reason given), 2024-10-17 to 2026-07-02.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 0 of 23 sitting(s), 2025-04-08 to 2026-10-14.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 10 of 15 sitting(s), 2024-09-09 to 2026-10-07.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 11 of 19 sitting(s), 2024-09-09 to 2026-10-22.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 10 of 12 sitting(s), 2024-09-18 to 2026-04-29.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 6 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 5 sitting(s) (2 excused or with a reason given), 2025-02-18 to 2026-01-21.

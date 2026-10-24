@@ -15,9 +15,15 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); RN (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 20 October 2026).
+- Recorded at votes in the store: RN (first 9 October 2024, last 22 October 2026).
 
 ## Votes on our ground (97)
 
@@ -84,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires étrangères**: attended 49 of 136 sitting(s) (33 excused or with a reason given), 2024-07-20 to 2026-04-01.
-- **Commission des affaires économiques**: attended 20 of 72 sitting(s) (11 excused or with a reason given), 2025-05-21 to 2026-10-20.
+- **Commission des affaires économiques**: attended 21 of 73 sitting(s) (11 excused or with a reason given), 2025-05-21 to 2026-10-21.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 4 of 6 sitting(s) (2 excused or with a reason given), 2025-03-25 to 2026-05-06.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-12-09 to 2025-12-09.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi pour une montagne vivante et souveraine**: attended 1 of 1 sitting(s), 2026-07-16 to 2026-07-16.

@@ -15,9 +15,16 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (10 June 2023 to 10 June 2023); GDR - NUPES (11 June 2023 to 9 June 2024); NI (8 July 2024 to 18 July 2024); GDR (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: GDR (first 8 October 2024, last 13 October 2026).
+- Recorded at votes in the store: GDR (first 8 October 2024, last 23 October 2026).
 
 ## Votes on our ground (13)
 
@@ -46,7 +53,7 @@ Every vote:
 
 ## Committees and groups (13)
 
-- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 12 June 2026).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 24 October 2026).
 - **Cross-party groups:** Groupe d'études à vocation internationale sur les Iles du Pacifique (Membre, since 10 February 2025); Groupe d'études à vocation internationale sur les Iles du Pacifique (Vice-Président, since 10 February 2025).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024); Délégation chargée de l’application du statut du député, de la transparence et des représentants d’intérêts (Membre, since 6 January 2026); Délégation chargée de la recevabilité financière des propositions de loi (Membre, since 6 January 2026); Délégation chargée des groupes d’amitié et des groupes d’études à vocation internationale (Membre, since 6 January 2026); Délégation chargée du patrimoine artistique et culturel (Membre, since 6 January 2026); Office parlementaire d'évaluation des choix scientifiques et technologiques (Membre, since 20 September 2024).
 - **Other bodies:** Commission consultative de suivi des conséquences des essais nucléaires (Membre titulaire, since 6 November 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Mission d'information sur la stratégie de développement économique des outre-mer (Co-rapporteur, since 2 April 2026); Mission d'information sur la stratégie de développement économique des outre-mer (Membre, since 2 April 2026).
@@ -76,8 +83,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 15 of 177 sitting(s) (155 excused or with a reason given), 2024-07-20 to 2026-10-15.
-- **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 7 of 34 sitting(s) (3 excused or with a reason given), 2024-10-03 to 2026-07-02.
+- **Commission de la défense nationale et des forces armées**: attended 15 of 180 sitting(s) (158 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 8 of 36 sitting(s) (3 excused or with a reason given), 2024-10-03 to 2026-10-22.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 32 of 33 sitting(s), 2025-01-14 to 2025-06-10.
 - **Délégation aux outre-mer**: attended 9 of 22 sitting(s), 2024-10-02 to 2026-10-01.
 - **Commission des affaires sociales**: attended 5 of 11 sitting(s) (1 excused or with a reason given), 2025-01-27 to 2026-06-10.

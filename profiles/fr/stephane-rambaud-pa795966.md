@@ -15,9 +15,15 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); RN (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: RN (first 15 October 2024, last 20 October 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 15 October 2024, last 23 October 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (260)
 
@@ -79,9 +85,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **Commission des affaires étrangères**: attended 84 of 149 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-05-11.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 9 of 47 sitting(s), 2026-02-18 to 2026-07-08.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 19 of 44 sitting(s) (1 excused or with a reason given), 2024-12-02 to 2026-10-21.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 9 of 43 sitting(s), 2024-12-19 to 2025-05-28.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 16 of 41 sitting(s) (1 excused or with a reason given), 2024-12-02 to 2026-10-20.
-- **Commission des affaires européennes**: attended 14 of 34 sitting(s), 2025-07-02 to 2026-10-14.
+- **Commission des affaires européennes**: attended 15 of 35 sitting(s), 2025-07-02 to 2026-10-21.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 4 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Délégation aux outre-mer**: attended 6 of 21 sitting(s), 2024-10-31 to 2026-10-01.
 - **Groupe d'études à vocation internationale France-Syrie**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-10-07.

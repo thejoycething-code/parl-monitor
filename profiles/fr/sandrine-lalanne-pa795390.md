@@ -14,6 +14,15 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (13 November 2025 to 13 November 2025); EPR (14 November 2025 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: EPR (first 13 November 2025, last 20 October 2026).
@@ -54,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (4)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 21 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 22 October 2026).
 - **Cross-party groups:** **Enseignement privé (Membre, since 28 January 2026)** (on our ground: the study group on independent schools); Cinéma et production audiovisuelle (Membre, since 28 January 2026); Polices municipales (Membre, since 28 January 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -74,8 +83,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 24 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 21 of 32 sitting(s), 2025-11-19 to 2026-05-13.
-- **Commission des affaires culturelles et de l'éducation**: attended 12 of 22 sitting(s), 2026-05-19 to 2026-10-20.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 10 of 12 sitting(s), 2026-04-01 to 2026-06-24.
+- **Commission des affaires culturelles et de l'éducation**: attended 15 of 25 sitting(s), 2026-05-19 to 2026-10-22.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 13 of 15 sitting(s), 2026-04-01 to 2026-10-21.
 - **Commission des affaires sociales**: attended 3 of 4 sitting(s), 2026-02-04 to 2026-02-05.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 4 sitting(s), 2026-01-09 to 2026-07-22.
 - **Commission des affaires européennes**: attended 2 of 2 sitting(s), 2026-01-28 to 2026-10-14.

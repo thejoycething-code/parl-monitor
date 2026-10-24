@@ -14,9 +14,19 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LFI-NFP (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (405)
 
@@ -61,7 +71,7 @@ The latest 20:
 
 ## Committees and groups (18)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 21 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 24 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection).
 - **Cross-party groups:** **Discriminations et LGBTQI-phobies (Membre, since 23 January 2025)** (on our ground: the study group on LGBTQI discrimination); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 23 January 2025); Condition et bien-être des animaux (Membre, since 23 January 2025); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 23 January 2025); Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 23 January 2025); Forêt et filière bois (Membre, since 23 January 2025); Prisons et conditions carcérales (Membre, since 23 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 23 January 2025); Thermalisme (Membre, since 16 April 2025).
 - **Delegations:** **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes (Membre, since 15 October 2024)** (on our ground: the women's rights delegation); Délégation française à l'Assemblée parlementaire du Conseil de l'Europe (Membre suppléant, since 15 October 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
 - **Other bodies:** Conseil d'orientation des retraites (Membre titulaire, since 6 November 2024); Mission d’information commune sur les suites à donner à l’affaire Le Scouarnec (Membre, since 8 April 2026); Mission d’information commune sur les suites à donner à l’affaire Le Scouarnec (Rapporteur, since 8 April 2026).
@@ -86,11 +96,11 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 10 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 4 of 52 sitting(s), 2025-06-24 to 2026-02-11.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 15 of 45 sitting(s), 2026-02-11 to 2026-07-01.
-- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 16 of 41 sitting(s), 2024-10-23 to 2026-10-20.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 18 of 24 sitting(s), 2024-10-17 to 2026-04-15.
+- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 16 of 42 sitting(s), 2024-10-23 to 2026-10-21.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 18 of 25 sitting(s), 2024-10-17 to 2026-10-23.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 16 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 6 of 10 sitting(s), 2026-06-23 to 2026-07-15.
-- **Commission des affaires sociales**: attended 4 of 8 sitting(s), 2024-10-23 to 2026-10-07.
+- **Commission des affaires sociales**: attended 5 of 9 sitting(s), 2024-10-23 to 2026-10-21.
 - **Commission des affaires étrangères**: attended 3 of 6 sitting(s), 2025-04-02 to 2025-11-05.
 - **Commission des affaires économiques**: attended 3 of 4 sitting(s), 2025-04-09 to 2026-06-03.
 - **Délégation aux droits des enfants**: attended 3 of 3 sitting(s), 2025-05-07 to 2026-06-23.

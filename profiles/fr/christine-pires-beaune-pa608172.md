@@ -15,9 +15,17 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (25 May 2016 to 20 June 2017); NI (21 June 2017 to 26 June 2017); NG (27 June 2017 to 11 September 2018); SOC (12 September 2018 to 21 June 2022); NI (22 June 2022 to 28 June 2022); SOC (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); SOC (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 20 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 23 October 2026).
 
 ## Votes on our ground (670)
 
@@ -55,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (15)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 13 October 2026).
+- **Committees:** **Commission des affaires sociales (Membre, since 24 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Cross-party groups:** Amiante (Membre, since 4 July 2025); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 19 December 2024); Cancer (Membre, since 19 December 2024); Déserts médicaux et accès aux soins (Membre, since 19 December 2024); Groupe d'études à vocation internationale Taïwan (Membre, since 4 February 2025); Longévité et adaptation de la société au vieillissement (Membre, since 19 December 2024); Maladie de Lyme (Membre, since 19 December 2024); Ruralité (Membre, since 19 December 2024); Thermalisme (Membre, since 19 December 2024).
 - **Delegations:** Délégation chargée de l’application du statut du député, de la transparence et des représentants d’intérêts (Membre, since 10 December 2025); Délégation chargée de la communication et de la presse (Membre, since 11 December 2025); Délégation chargée du patrimoine artistique et culturel (Membre, since 6 January 2026).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
@@ -79,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 119 of 272 sitting(s) (146 excused or with a reason given), 2024-07-20 to 2026-10-19.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 123 of 281 sitting(s) (151 excused or with a reason given), 2024-07-20 to 2026-10-23.
 - **Commission des affaires sociales**: attended 6 of 19 sitting(s) (13 excused or with a reason given), 2025-04-09 to 2026-02-05.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
 - **PO853879**: attended 4 of 5 sitting(s), 2024-12-17 to 2025-06-24.

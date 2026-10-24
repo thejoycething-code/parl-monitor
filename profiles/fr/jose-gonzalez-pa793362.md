@@ -15,6 +15,14 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); RN (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: RN (first 14 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 16 April 2026).
@@ -73,7 +81,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 77 of 96 sitting(s) (1 excused or with a reason given), 2025-09-30 to 2026-10-15.
+- **Commission de la défense nationale et des forces armées**: attended 80 of 99 sitting(s) (1 excused or with a reason given), 2025-09-30 to 2026-10-21.
 - **Commission des affaires culturelles et de l'éducation**: attended 34 of 78 sitting(s), 2024-12-18 to 2025-09-24.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 23 of 59 sitting(s), 2024-07-20 to 2024-12-12.
 - **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2025-03-12 to 2026-09-30.

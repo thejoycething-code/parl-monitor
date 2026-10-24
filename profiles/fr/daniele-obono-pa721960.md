@@ -15,9 +15,16 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (27 June 2017 to 21 June 2022); NI (22 June 2022 to 28 June 2022); LFI - NUPES (29 June 2022 to 9 June 2024); NI (1 July 2024 to 18 July 2024); LFI-NFP (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 20 October 2026).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 21 October 2026).
 
 ## Votes on our ground (167)
 
@@ -78,8 +85,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 81 of 180 sitting(s) (3 excused or with a reason given), 2024-09-04 to 2026-10-20.
-- **Commission des affaires européennes**: attended 18 of 71 sitting(s), 2024-10-02 to 2026-10-14.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 84 of 183 sitting(s) (3 excused or with a reason given), 2024-09-04 to 2026-10-21.
+- **Commission des affaires européennes**: attended 18 of 72 sitting(s), 2024-10-02 to 2026-10-21.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 2 of 19 sitting(s), 2025-07-02 to 2025-12-10.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 5 of 18 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 3 sitting(s), 2025-05-28 to 2026-01-14.

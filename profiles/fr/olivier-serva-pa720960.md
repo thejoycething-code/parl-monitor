@@ -15,6 +15,13 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM (27 June 2017 to 1 June 2022); NI (2 June 2022 to 28 June 2022); LIOT (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); LIOT (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: LIOT (first 8 October 2024, last 13 October 2026).
@@ -43,7 +50,7 @@ Every vote:
 
 ## Committees and groups (6)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 21 October 2026).
+- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 22 October 2026).
 - **Delegations:** **Délégation aux droits des enfants (Membre, since 20 September 2024)** (on our ground: the children's rights delegation); Délégation aux outre-mer (Membre de droit, since 20 September 2024).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Haut Conseil de la famille, de l'enfance et de l'âge - Âge (Membre titulaire, since 6 November 2024).
 
@@ -79,6 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Délégation aux outre-mer**: attended 5 of 22 sitting(s), 2024-10-02 to 2026-10-01.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 7 sitting(s), 2025-02-19 to 2026-05-20.
 - **Commission des affaires économiques**: attended 3 of 4 sitting(s), 2025-10-02 to 2026-06-03.
+- **Commission des affaires culturelles et de l'éducation**: attended 0 of 3 sitting(s), 2026-10-21 to 2026-10-21.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 1 sitting(s), 2025-10-23 to 2025-10-23.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2025-10-29 to 2025-10-29.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 1 of 1 sitting(s), 2024-10-03 to 2024-10-03.

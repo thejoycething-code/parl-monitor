@@ -14,6 +14,11 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); GDR (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: GDR (first 22 October 2024, last 13 October 2026).
@@ -54,7 +59,7 @@ The latest 20:
 
 ## Committees and groups (5)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 4 June 2026).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 24 October 2026).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024); Délégation aux outre-mer (Vice-Président, since 2 October 2024).
 - **Other bodies:** Mission d'information sur la situation de la Nouvelle Calédonie (Co-rapporteur, since 16 December 2024); Mission d'information sur la situation de la Nouvelle Calédonie (Membre, since 16 December 2024).
 
@@ -76,9 +81,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 17 of 270 sitting(s) (238 excused or with a reason given), 2024-07-20 to 2026-10-19.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 19 of 278 sitting(s) (245 excused or with a reason given), 2024-07-20 to 2026-10-22.
 - **Délégation aux outre-mer**: attended 7 of 22 sitting(s), 2024-10-02 to 2026-10-01.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 7 of 9 sitting(s), 2024-10-30 to 2026-05-19.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 9 of 11 sitting(s), 2024-10-30 to 2026-10-21.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 3 sitting(s) (3 excused or with a reason given), 2025-05-14 to 2025-05-28.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 3 sitting(s) (2 excused or with a reason given), 2024-11-06 to 2026-06-10.
 - **Commission des affaires sociales**: attended 1 of 1 sitting(s), 2025-09-30 to 2025-09-30.

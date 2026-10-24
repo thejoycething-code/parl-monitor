@@ -15,9 +15,16 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (27 June 2017 to 21 June 2022); NI (22 June 2022 to 28 June 2022); LR (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); DR (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: DR (first 9 October 2024, last 20 October 2026).
+- Recorded at votes in the store: DR (first 9 October 2024, last 21 October 2026).
 
 ## Votes on our ground (108)
 
@@ -81,16 +88,16 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 70 of 169 sitting(s) (14 excused or with a reason given), 2024-07-20 to 2026-10-14.
+- **Commission des affaires étrangères**: attended 71 of 171 sitting(s) (14 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 12 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 12 of 32 sitting(s) (5 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 15 of 15 sitting(s), 2024-09-18 to 2026-10-14.
 - **Commission des affaires sociales**: attended 10 of 14 sitting(s), 2024-07-24 to 2026-05-13.
 - **Commission des affaires économiques**: attended 10 of 10 sitting(s), 2024-09-24 to 2026-09-22.
 - **Commission de la défense nationale et des forces armées**: attended 5 of 5 sitting(s), 2024-11-13 to 2026-04-15.
+- **Commission des affaires culturelles et de l'éducation**: attended 4 of 4 sitting(s), 2024-10-23 to 2026-10-21.
 - **Commission des affaires européennes**: attended 3 of 4 sitting(s), 2024-10-02 to 2026-06-03.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 4 sitting(s), 2025-01-29 to 2026-01-14.
-- **Commission des affaires culturelles et de l'éducation**: attended 3 of 3 sitting(s), 2024-10-23 to 2026-07-01.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

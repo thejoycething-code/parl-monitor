@@ -15,9 +15,18 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); SOC (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 16 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (151)
 
@@ -55,7 +64,7 @@ The latest 20:
 
 ## Committees and groups (12)
 
-- **Committees:** Commission des affaires économiques (Membre, since 21 October 2026).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 24 October 2026).
 - **Cross-party groups:** Sécurité routière (Membre, since 12 February 2025).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024); Délégation aux outre-mer (Vice-Président, since 2 October 2024).
 - **Inquiries:** Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Membre, since 26 May 2026); Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Vice-Président, since 17 June 2026).
@@ -86,10 +95,10 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 6 of 41 sitting(s), 2026-06-17 to 2026-10-14.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 3 of 33 sitting(s), 2025-01-14 to 2025-06-10.
 - **Délégation aux outre-mer**: attended 15 of 22 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-10-01.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 10 sitting(s), 2024-11-04 to 2025-11-12.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 11 sitting(s), 2024-11-04 to 2026-10-21.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 9 sitting(s) (7 excused or with a reason given), 2025-01-22 to 2025-12-03.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 9 sitting(s) (9 excused or with a reason given), 2025-04-30 to 2026-07-15.
-- **Commission des affaires économiques**: attended 4 of 5 sitting(s), 2024-10-30 to 2025-12-16.
+- **Commission des affaires économiques**: attended 5 of 6 sitting(s), 2024-10-30 to 2026-10-21.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 3 sitting(s), 2024-09-25 to 2025-05-14.
 - **Commission des affaires étrangères**: attended 0 of 3 sitting(s) (3 excused or with a reason given), 2026-01-21 to 2026-01-21.
 - 5 more body(ies) in the store.

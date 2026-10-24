@@ -14,6 +14,10 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19 July 2024 to 7 March 2025).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: RN (first 9 October 2024, last 6 March 2025); PO0 (first 2 December 2024, last 2 December 2024).

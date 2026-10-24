@@ -15,6 +15,10 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LIOT (19 July 2024 to 21 October 2024); NI (6 November 2025 to 7 November 2025); LIOT (8 November 2025 to now).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: LIOT (first 8 October 2024, last 20 October 2026).
@@ -104,7 +108,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 45 of 130 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-10-20.
+- **Commission des affaires économiques**: attended 46 of 131 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 5 sitting(s), 2024-10-02 to 2024-10-16.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-07-07 to 2026-07-07.
 

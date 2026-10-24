@@ -15,6 +15,12 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (29 June 2022 to 9 June 2024); NI (1 July 2024 to 18 July 2024); RN (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: RN (first 15 October 2024, last 14 October 2026).
@@ -53,9 +59,9 @@ The latest 20:
 
 460 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (15)
+## Committees and groups (16)
 
-- **Committees:** Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026); Commission de la défense nationale et des forces armées (Membre, since 21 October 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026); Commission des affaires économiques (Membre, since 22 October 2026); Commission des affaires économiques (Vice-président, since 22 October 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 8 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Chrétiens d'Orient (Vice-Président, since 12 March 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 23 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Vice-Président, since 11 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); Groupe d'études à vocation internationale France-Syrie (Membre, since 10 December 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 8 January 2025); Vigne, vin et œnologie (Co-Président, since 28 January 2025); Vigne, vin et œnologie (Membre, since 8 January 2025).
 - **Delegations:** Délégation française à l'Assemblée parlementaire de l'OTAN (Membre suppléant, since 15 October 2024).
 - **Other bodies:** Commission d'examen des pratiques commerciales (Membre titulaire, since 24 September 2024); Commission nationale du patrimoine et de l'architecture (Membre suppléant, since 6 November 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
@@ -88,9 +94,9 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 5 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des affaires sociales**: attended 8 of 10 sitting(s), 2025-04-28 to 2026-10-14.
+- **Commission de la défense nationale et des forces armées**: attended 2 of 4 sitting(s), 2025-02-18 to 2026-10-21.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 0 of 3 sitting(s), 2025-06-04 to 2025-06-10.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
-- **Commission de la défense nationale et des forces armées**: attended 2 of 2 sitting(s), 2025-02-18 to 2025-05-07.
 - **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2025-02-18 to 2026-04-08.
 - **Groupe d'études à vocation internationale France-Syrie**: attended 0 of 2 sitting(s), 2026-06-17 to 2026-10-07.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 1 sitting(s), 2025-05-22 to 2025-05-22.

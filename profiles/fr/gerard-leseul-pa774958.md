@@ -15,9 +15,16 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (28 September 2020 to 28 September 2020); SOC (29 September 2020 to 21 June 2022); NI (22 June 2022 to 28 June 2022); SOC (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); SOC (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (686)
 
@@ -53,11 +60,11 @@ The latest 20:
 
 666 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (8)
+## Committees and groups (9)
 
 - **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 14 May 2026); Commission du développement durable et de l'aménagement du territoire (Vice-président, since 1 October 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à la raison impérative d'intérêt public majeur de la liaison autoroutière entre Castres et Toulouse (Membre suppléant, since 19 June 2025).
 - **Cross-party groups:** Économie sociale et solidaire et responsabilité sociétale des entreprises (Co-Président, since 28 January 2025); Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 15 January 2025).
-- **Delegations:** Office parlementaire d'évaluation des choix scientifiques et technologiques (Membre, since 20 September 2024).
+- **Delegations:** Office parlementaire d'évaluation des choix scientifiques et technologiques (Membre, since 20 September 2024); Office parlementaire d'évaluation des choix scientifiques et technologiques (Vice-Président, since 21 October 2026).
 - **Inquiries:** Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Membre, since 26 May 2026); Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Rapporteur, since 17 June 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -81,10 +88,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 90 of 135 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-10-15.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 91 of 136 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 6 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 41 of 41 sitting(s), 2026-06-17 to 2026-10-14.
-- **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 19 of 34 sitting(s) (5 excused or with a reason given), 2024-10-03 to 2026-07-02.
+- **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 21 of 36 sitting(s) (5 excused or with a reason given), 2024-10-03 to 2026-10-22.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 10 of 12 sitting(s), 2024-10-16 to 2026-04-29.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 10 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des affaires sociales**: attended 4 of 5 sitting(s), 2025-03-05 to 2026-10-19.

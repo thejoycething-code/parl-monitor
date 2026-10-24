@@ -14,6 +14,12 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (1 July 2024 to 18 July 2024); EPR (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-02-25; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: EPR (first 22 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
@@ -36,7 +42,7 @@ Every vote:
 
 ## Committees and groups (11)
 
-- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 2 June 2026); Commission spéciale chargée de vérifier et d'apurer les comptes (Membre, since 9 October 2026).
+- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 24 October 2026); Commission spéciale chargée de vérifier et d'apurer les comptes (Membre, since 9 October 2026).
 - **Cross-party groups:** Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 19 February 2025); Énergies durables et hydrogène (Membre, since 21 February 2025); Groupe d'études à vocation internationale sur les Iles du Pacifique (Membre, since 21 February 2025); Impact des changements climatiques (Membre, since 21 February 2025); Littoral (Membre, since 21 February 2025).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024); Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024).
 - **Other bodies:** Commission consultative de suivi des conséquences des essais nucléaires (Membre titulaire, since 6 November 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
@@ -59,12 +65,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 12 of 104 sitting(s) (87 excused or with a reason given), 2025-03-25 to 2026-10-15.
+- **Commission de la défense nationale et des forces armées**: attended 13 of 107 sitting(s) (89 excused or with a reason given), 2025-03-25 to 2026-10-21.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 28 of 69 sitting(s) (34 excused or with a reason given), 2024-07-20 to 2025-11-19.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 0 of 54 sitting(s), 2025-06-18 to 2025-11-27.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 4 of 33 sitting(s), 2025-01-14 to 2025-06-10.
 - **Délégation aux outre-mer**: attended 2 of 22 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-01.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 11 sitting(s) (4 excused or with a reason given), 2024-10-16 to 2026-10-08.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 13 of 19 sitting(s) (4 excused or with a reason given), 2024-10-16 to 2026-10-23.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 8 sitting(s) (2 excused or with a reason given), 2025-03-26 to 2025-05-14.
 - **Commission des affaires économiques**: attended 1 of 3 sitting(s) (1 excused or with a reason given), 2025-06-02 to 2025-06-02.
 - **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2025-02-19 to 2025-02-19.

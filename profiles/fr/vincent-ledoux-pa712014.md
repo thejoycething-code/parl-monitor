@@ -15,9 +15,16 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: Les Républicains (21 March 2016 to 20 June 2017); NI (21 June 2017 to 26 June 2017); LC (27 June 2017 to 28 November 2017); UDI-AGIR (29 November 2017 to 10 June 2019); UDI-I (11 June 2019 to 27 September 2019); UDI-AGIR (28 September 2019 to 25 May 2020); UDI-I (26 May 2020 to 26 May 2020); Agir ens (27 May 2020 to 21 June 2022); RE (23 July 2022 to 9 June 2024); NI (24 January 2025 to 24 January 2025); EPR (25 January 2025 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: EPR (first 6 February 2025, last 20 October 2026).
+- Recorded at votes in the store: EPR (first 6 February 2025, last 23 October 2026).
 
 ## Votes on our ground (53)
 
@@ -64,7 +71,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 57 of 136 sitting(s) (1 excused or with a reason given), 2025-01-29 to 2026-10-14.
+- **Commission des affaires étrangères**: attended 57 of 138 sitting(s) (1 excused or with a reason given), 2025-01-29 to 2026-10-21.
 - **Commission des affaires sociales**: attended 8 of 9 sitting(s), 2025-04-09 to 2025-04-11.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 3 sitting(s), 2025-02-19 to 2025-02-19.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.

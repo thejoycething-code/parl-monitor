@@ -14,9 +14,13 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (19 July 2024 to now).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (363)
 
@@ -54,7 +58,7 @@ The latest 20:
 
 ## Committees and groups (11)
 
-- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 21 October 2026).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 22 October 2026).
 - **Cross-party groups:** Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 27 January 2025); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Vice-Président, since 2 April 2025); Chasse et pêche (Membre, since 27 January 2025); Chasse et pêche (Vice-Président, since 3 March 2025); Forêt et filière bois (Membre, since 27 January 2025); Prisons et conditions carcérales (Membre, since 27 January 2025).
 - **Delegations:** Office parlementaire d'évaluation des choix scientifiques et technologiques (Membre, since 20 September 2024).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Haut comité pour la transparence et l'information sur la sécurité nucléaire (Membre titulaire, since 6 November 2024).
@@ -76,16 +80,16 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires étrangères**: attended 97 of 159 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-10-14.
-- **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 21 of 34 sitting(s) (9 excused or with a reason given), 2024-10-03 to 2026-07-02.
+- **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 23 of 36 sitting(s) (9 excused or with a reason given), 2024-10-03 to 2026-10-22.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 26 of 33 sitting(s) (1 excused or with a reason given), 2025-01-14 to 2025-06-10.
 - **Commission des affaires économiques**: attended 16 of 19 sitting(s), 2025-01-13 to 2026-05-06.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 7 of 10 sitting(s), 2024-09-24 to 2026-04-29.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 7 of 7 sitting(s), 2025-01-29 to 2026-03-23.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 8 of 11 sitting(s), 2024-09-24 to 2026-10-21.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 8 sitting(s), 2025-01-29 to 2026-10-21.
 - **Commission de la défense nationale et des forces armées**: attended 4 of 5 sitting(s), 2024-11-13 to 2026-02-11.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 5 sitting(s), 2025-11-07 to 2026-10-20.
 - **Commission des affaires européennes**: attended 3 of 4 sitting(s), 2024-10-02 to 2026-05-06.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 4 sitting(s), 2025-11-07 to 2026-03-25.
+- **Commission des affaires culturelles et de l'éducation**: attended 1 of 3 sitting(s), 2026-10-20 to 2026-10-22.
 - **Commission des affaires sociales**: attended 1 of 2 sitting(s), 2025-05-07 to 2025-05-07.
-- **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2026-10-20 to 2026-10-20.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer les conditions d’accès à la nationalité française à Mayotte**: attended 1 of 1 sitting(s), 2025-04-01 to 2025-04-01.
 - 1 more body(ies) in the store.
 

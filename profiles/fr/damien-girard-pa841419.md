@@ -14,9 +14,15 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (116)
 
@@ -82,13 +88,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 76 of 168 sitting(s) (37 excused or with a reason given), 2024-07-20 to 2026-10-15.
+- **Commission de la défense nationale et des forces armées**: attended 77 of 171 sitting(s) (37 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 17 sitting(s) (4 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Commission des affaires étrangères**: attended 5 of 12 sitting(s) (3 excused or with a reason given), 2025-02-18 to 2026-02-04.
 - **Commission des affaires économiques**: attended 9 of 11 sitting(s), 2024-11-12 to 2026-07-15.
 - **Commission des affaires sociales**: attended 6 of 10 sitting(s), 2025-02-12 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 7 sitting(s), 2025-11-05 to 2026-10-22.
 - **Commission des affaires européennes**: attended 4 of 4 sitting(s), 2024-11-20 to 2026-02-25.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 3 sitting(s), 2025-11-05 to 2025-11-12.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 2 sitting(s), 2024-12-11 to 2026-04-01.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 1 sitting(s), 2025-07-01 to 2025-07-01.
 

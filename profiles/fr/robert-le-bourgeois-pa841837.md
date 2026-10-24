@@ -14,9 +14,15 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 16 April 2026).
+- Recorded at votes in the store: RN (first 9 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 16 April 2026).
 
 ## Votes on our ground (516)
 
@@ -74,11 +80,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 143 of 277 sitting(s) (21 excused or with a reason given), 2024-07-20 to 2026-10-20.
+- **Commission des affaires économiques**: attended 144 of 278 sitting(s) (21 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 16 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 0 of 17 sitting(s) (1 excused or with a reason given), 2024-10-03 to 2026-10-13.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 8 of 11 sitting(s), 2024-10-28 to 2026-10-22.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 9 of 11 sitting(s), 2024-11-07 to 2025-04-08.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 10 sitting(s), 2024-10-28 to 2026-05-20.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2025-06-25 to 2025-06-25.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 1 sitting(s), 2025-02-12 to 2025-02-12.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi de simplification du droit de l’urbanisme et du logement**: attended 0 of 1 sitting(s), 2025-07-03 to 2025-07-03.

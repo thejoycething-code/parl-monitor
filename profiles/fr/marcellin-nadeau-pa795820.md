@@ -15,6 +15,13 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); GDR - NUPES (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); GDR (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: GDR (first 8 October 2024, last 20 October 2026).
@@ -79,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 26 of 128 sitting(s) (93 excused or with a reason given), 2024-07-20 to 2026-10-15.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 26 of 129 sitting(s) (94 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Délégation aux outre-mer**: attended 1 of 22 sitting(s), 2024-10-02 to 2026-10-01.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 7 sitting(s), 2025-02-05 to 2026-07-02.
 - **PO853879**: attended 1 of 5 sitting(s), 2024-12-17 to 2025-06-24.

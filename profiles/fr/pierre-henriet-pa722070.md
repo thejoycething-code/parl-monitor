@@ -15,9 +15,15 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM (27 June 2017 to 21 June 2022); NI (22 June 2022 to 28 June 2022); RE (29 June 2022 to 15 February 2024); HOR (16 February 2024 to 9 June 2024); NI (8 July 2024 to 18 July 2024); HOR (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: HOR (first 23 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: HOR (first 23 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (237)
 
@@ -53,11 +59,11 @@ The latest 20:
 
 217 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (10)
 
 - **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 10 April 2026).
 - **Cross-party groups:** Antisémitisme (Membre, since 28 October 2025); Chasse et pêche (Membre, since 1 April 2025).
-- **Delegations:** Délégation chargée de l’application du statut du député, de la transparence et des représentants d’intérêts (Membre, since 17 December 2025); Délégation chargée de la recevabilité financière des propositions de loi (Membre, since 17 December 2025); Délégation chargée du patrimoine artistique et culturel (Membre, since 17 December 2025); Office parlementaire d'évaluation des choix scientifiques et technologiques (Membre, since 20 September 2024).
+- **Delegations:** Délégation chargée de l’application du statut du député, de la transparence et des représentants d’intérêts (Membre, since 17 December 2025); Délégation chargée de la recevabilité financière des propositions de loi (Membre, since 17 December 2025); Délégation chargée du patrimoine artistique et culturel (Membre, since 17 December 2025); Office parlementaire d'évaluation des choix scientifiques et technologiques (Membre, since 20 September 2024); Office parlementaire d'évaluation des choix scientifiques et technologiques (Président, since 21 October 2026).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -76,9 +82,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 89 of 297 sitting(s) (96 excused or with a reason given), 2024-07-20 to 2026-10-19.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 93 of 306 sitting(s) (102 excused or with a reason given), 2024-07-20 to 2026-10-23.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 2 of 47 sitting(s) (1 excused or with a reason given), 2026-01-22 to 2026-06-09.
-- **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 28 of 34 sitting(s) (4 excused or with a reason given), 2024-10-03 to 2026-07-02.
+- **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 30 of 36 sitting(s) (4 excused or with a reason given), 2024-10-03 to 2026-10-22.
 - **Commission des affaires culturelles et de l'éducation**: attended 7 of 20 sitting(s) (2 excused or with a reason given), 2024-10-23 to 2026-04-08.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 2 of 3 sitting(s), 2025-03-26 to 2025-03-27.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à la lutte contre l'antisémitisme, le racisme, les discriminations, les violences et la haine dans l'enseignement supérieur**: attended 1 of 1 sitting(s), 2025-05-27 to 2025-05-27.

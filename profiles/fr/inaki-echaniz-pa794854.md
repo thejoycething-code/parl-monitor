@@ -15,9 +15,19 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); SOC (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 20 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 21 October 2026).
 
 ## Votes on our ground (262)
 
@@ -55,7 +65,7 @@ The latest 20:
 
 ## Committees and groups (10)
 
-- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 21 October 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 22 October 2026).
 - **Cross-party groups:** Élevage et pastoralisme (Membre, since 30 January 2025); Élevage et pastoralisme (Vice-Président, since 4 March 2025); Langues et cultures régionales (Membre, since 30 January 2025); Logement et écoconstruction (Co-Président, since 28 January 2025); Logement et écoconstruction (Membre, since 28 January 2025); Montagne (Membre, since 30 January 2025); Ruralité (Membre, since 30 January 2025).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Conseil national de la montagne (Membre titulaire, since 6 November 2024).
 
@@ -80,6 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 29 of 31 sitting(s), 2024-10-16 to 2026-10-09.
 - **Commission des affaires culturelles et de l'éducation**: attended 4 of 11 sitting(s) (4 excused or with a reason given), 2024-09-18 to 2025-06-17.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 3 of 4 sitting(s) (1 excused or with a reason given), 2024-09-24 to 2026-06-03.
+- **Commission de la défense nationale et des forces armées**: attended 0 of 2 sitting(s) (1 excused or with a reason given), 2026-10-21 to 2026-10-21.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à faciliter la transformation des bâtiments de destination autre qu’habitation en habitations**: attended 1 of 1 sitting(s), 2025-05-20 to 2025-05-20.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer les outils de régulation des meublés de tourisme à l’échelle locale**: attended 1 of 1 sitting(s), 2024-10-28 to 2024-10-28.
 

@@ -15,9 +15,17 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI - NUPES (29 June 2022 to 9 June 2024); NI (1 July 2024 to 18 July 2024); LFI-NFP (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 16 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (84)
 
@@ -55,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (1)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 21 October 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 24 October 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -78,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **Commission des affaires économiques**: attended 170 of 266 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-10-20.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 46 of 47 sitting(s), 2026-01-22 to 2026-06-09.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 10 of 16 sitting(s) (1 excused or with a reason given), 2025-11-12 to 2026-10-13.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 12 of 20 sitting(s) (1 excused or with a reason given), 2025-11-12 to 2026-10-23.
 - **Commission des affaires étrangères**: attended 3 of 5 sitting(s), 2025-02-18 to 2026-10-07.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 2 sitting(s), 2025-02-18 to 2026-09-30.
 - **Commission des affaires sociales**: attended 0 of 2 sitting(s), 2026-10-16 to 2026-10-16.

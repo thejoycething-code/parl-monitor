@@ -15,9 +15,18 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo - NUPES (29 June 2022 to 20 January 2023); NI (17 April 2023 to 24 April 2023); Ecolo - NUPES (25 April 2023 to 9 June 2024); NI (8 July 2024 to 18 July 2024); EcoS (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (384)
 
@@ -55,7 +64,7 @@ The latest 20:
 
 ## Committees and groups (6)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 21 October 2026).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 22 October 2026).
 - **Cross-party groups:** Groupe d'études à vocation internationale sur les Iles du Pacifique (Membre, since 20 March 2025).
 - **Delegations:** Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 7 November 2024).
 - **Other bodies:** Conseil d'administration de l'Agence pour l'enseignement français à l'étranger (Membre titulaire, since 2 October 2024); Mission d'information commune sur les moyens consacrés au volet diplomatique de notre réorientation stratégique (Membre, since 4 June 2025); Mission d'information commune sur les moyens consacrés au volet diplomatique de notre réorientation stratégique (Rapporteur, since 4 June 2025).
@@ -75,10 +84,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 91 of 271 sitting(s) (167 excused or with a reason given), 2024-07-20 to 2026-10-19.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 96 of 277 sitting(s) (168 excused or with a reason given), 2024-07-20 to 2026-10-23.
 - **Commission des affaires étrangères**: attended 5 of 8 sitting(s) (2 excused or with a reason given), 2024-11-20 to 2026-09-29.
 - **Commission des affaires sociales**: attended 5 of 7 sitting(s) (1 excused or with a reason given), 2024-11-20 to 2026-02-04.
-- **Commission des affaires culturelles et de l'éducation**: attended 0 of 3 sitting(s) (3 excused or with a reason given), 2024-10-29 to 2026-06-03.
+- **Commission des affaires culturelles et de l'éducation**: attended 1 of 6 sitting(s) (3 excused or with a reason given), 2024-10-29 to 2026-10-21.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 3 sitting(s), 2025-05-21 to 2025-12-03.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 2 sitting(s) (2 excused or with a reason given), 2024-10-30 to 2025-11-12.
 

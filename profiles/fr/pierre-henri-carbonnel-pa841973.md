@@ -14,9 +14,15 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (13 October 2025 to 13 October 2025); UDR (14 October 2025 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: UDDPLR (first 16 October 2025, last 20 October 2026).
+- Recorded at votes in the store: UDDPLR (first 16 October 2025, last 22 October 2026).
 
 ## Votes on our ground (242)
 
@@ -80,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 32 of 75 sitting(s) (1 excused or with a reason given), 2025-10-15 to 2026-10-15.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 33 of 76 sitting(s) (1 excused or with a reason given), 2025-10-15 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

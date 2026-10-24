@@ -15,6 +15,13 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: Écolo (26 June 2012 to 19 May 2016); SRC (20 May 2016 to 24 May 2016); SER (25 May 2016 to 20 June 2017); NI (21 June 2017 to 26 June 2017); LaREM (27 June 2017 to 17 October 2018); LT (18 October 2018 to 21 June 2022); NI (22 June 2022 to 28 June 2022); LIOT (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); LIOT (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: LIOT (first 15 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
@@ -53,9 +60,9 @@ The latest 20:
 
 87 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (16)
+## Committees and groups (17)
 
-- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 8 September 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires économiques (Membre, since 21 October 2026).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 22 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Secrétaire, since 22 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 8 September 2026)** (on our ground: a special committee on sexual violence or child protection).
 - **Cross-party groups:** Élevage et pastoralisme (Membre, since 21 January 2025); Élevage et pastoralisme (Vice-Président, since 4 March 2025); Kurdes (Membre, since 21 January 2025); Kurdes (Vice-Président, since 5 March 2025); Langues et cultures régionales (Co-Président, since 28 January 2025); Langues et cultures régionales (Membre, since 15 January 2025); Maladie de Lyme (Membre, since 21 January 2025); Maladie de Lyme (Vice-Président, since 4 March 2025); Ruralité (Membre, since 21 January 2025); Ruralité (Vice-Président, since 26 March 2025); Vigne, vin et œnologie (Membre, since 21 January 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Mission d'information sur l’évaluation de la mise en œuvre de la loi n° 2025-532 du 13 juin 2025 visant à sortir la France du piège du narcotrafic (Membre, since 8 January 2026).
 
@@ -86,9 +93,9 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires culturelles et de l'éducation**: attended 5 of 9 sitting(s), 2024-10-22 to 2026-07-01.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 9 sitting(s), 2025-10-21 to 2026-06-03.
 - **Commission des affaires sociales**: attended 5 of 8 sitting(s), 2025-01-22 to 2026-05-19.
+- **Commission des affaires économiques**: attended 3 of 6 sitting(s), 2024-12-04 to 2026-10-21.
 - **Commission des affaires étrangères**: attended 0 of 6 sitting(s), 2025-05-21 to 2026-07-08.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 4 of 6 sitting(s), 2025-01-15 to 2026-04-08.
-- **Commission des affaires économiques**: attended 3 of 5 sitting(s), 2024-12-04 to 2025-11-18.
 - **Commission des affaires européennes**: attended 2 of 2 sitting(s), 2025-12-17 to 2026-09-30.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi organique fixant le statut du procureur de la République anti-criminalité organisée**: attended 0 of 1 sitting(s), 2025-04-10 to 2025-04-10.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi organique visant à reporter le renouvellement général des membres du congrès et des assemblées de province de la Nouvelle-Calédonie afin de permettre la poursuite de la discussion sur l'accord du 12 juillet 2025 et sa mise en œuvre**: attended 0 of 1 sitting(s), 2025-10-27 to 2025-10-27.

@@ -14,9 +14,17 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); AD (19 July 2024 to 11 September 2024); UDR (12 September 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: UDR (first 22 October 2024, last 9 July 2025); PO0 (first 2 December 2024, last 2 December 2024); UDDPLR (first 8 September 2025, last 20 October 2026).
+- Recorded at votes in the store: UDR (first 22 October 2024, last 9 July 2025); PO0 (first 2 December 2024, last 2 December 2024); UDDPLR (first 8 September 2025, last 22 October 2026).
 
 ## Votes on our ground (481)
 
@@ -60,7 +68,7 @@ The latest 20:
 
 ## Committees and groups (25)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 9 October 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 22 October 2026).
 - **Cross-party groups:** **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 5 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Racisme et discriminations raciales ou religieuses (Membre, since 5 February 2025)** (on our ground: the study group on racial and religious discrimination); Alzheimer et maladies neurodégénératives (Membre, since 5 February 2025); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 5 February 2025); Cancer (Membre, since 5 February 2025); Chasse et pêche (Membre, since 5 February 2025); Chasse et pêche (Vice-Président, since 3 March 2025); Condition et bien-être des animaux (Membre, since 5 February 2025); Économie, sécurité et souveraineté numériques (Membre, since 5 February 2025); Francophonie (Membre, since 5 February 2025); Longévité et adaptation de la société au vieillissement (Membre, since 5 February 2025); Montagne (Membre, since 5 February 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 5 February 2025); Ruralité (Membre, since 5 February 2025); Santé mentale (Membre, since 5 February 2025); Santé mentale (Vice-Président, since 4 June 2025); Vigne, vin et œnologie (Membre, since 5 February 2025).
 - **Delegations:** Office parlementaire d'évaluation des choix scientifiques et technologiques (Membre, since 20 September 2024).
 - **Inquiries:** Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul (Membre, since 20 July 2026).
@@ -104,11 +112,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 53 of 248 sitting(s) (46 excused or with a reason given), 2024-07-20 to 2026-10-07.
+- **Commission des affaires économiques**: attended 54 of 249 sitting(s) (46 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 2 of 38 sitting(s), 2026-02-25 to 2026-06-17.
-- **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 3 of 34 sitting(s) (2 excused or with a reason given), 2024-10-03 to 2026-07-02.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 30 sitting(s) (8 excused or with a reason given), 2025-03-05 to 2026-10-19.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 9 sitting(s), 2026-07-21 to 2026-10-13.
+- **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 3 of 36 sitting(s) (2 excused or with a reason given), 2024-10-03 to 2026-10-22.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 35 sitting(s) (8 excused or with a reason given), 2025-03-05 to 2026-10-21.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 13 sitting(s), 2026-07-21 to 2026-10-21.
 - **Commission des affaires étrangères**: attended 2 of 3 sitting(s), 2025-06-18 to 2025-06-18.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2026-10-07 to 2026-10-07.

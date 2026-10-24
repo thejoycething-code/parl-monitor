@@ -14,9 +14,18 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); AD (19 July 2024 to 11 September 2024); UDR (12 September 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: UDR (first 15 October 2024, last 10 July 2025); PO0 (first 2 December 2024, last 2 December 2024); UDDPLR (first 8 September 2025, last 20 October 2026).
+- Recorded at votes in the store: UDR (first 15 October 2024, last 10 July 2025); PO0 (first 2 December 2024, last 2 December 2024); UDDPLR (first 8 September 2025, last 23 October 2026).
 
 ## Votes on our ground (522)
 
@@ -52,9 +61,10 @@ The latest 20:
 
 502 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (5)
+## Committees and groups (6)
 
 - **Committees:** **Commission des affaires sociales (Membre, since 1 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission des affaires sociales (Secrétaire, since 1 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026).
+- **Cross-party groups:** Chasse et pêche (Membre, since 21 October 2026).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Conseil d'administration du Conservatoire de l'espace littoral et des rivages lacustres (Membre suppléant, since 6 November 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -112,7 +122,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 80 of 206 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-10-20.
+- **Commission des affaires sociales**: attended 81 of 207 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 9 of 27 sitting(s), 2024-10-31 to 2025-04-01.
 - **Commission des affaires économiques**: attended 8 of 16 sitting(s), 2026-04-01 to 2026-06-30.
 - **Commission des affaires culturelles et de l'éducation**: attended 4 of 7 sitting(s), 2025-06-04 to 2025-11-26.

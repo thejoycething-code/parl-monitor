@@ -15,6 +15,12 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (1 February 2020 to 28 June 2022); RN (29 June 2022 to 9 June 2024); NI (1 July 2024 to 18 July 2024); RN (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: RN (first 9 October 2024, last 13 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
@@ -80,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires sociales**: attended 0 of 20 sitting(s) (3 excused or with a reason given), 2026-05-12 to 2026-06-17.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 12 sitting(s) (5 excused or with a reason given), 2025-02-18 to 2026-10-07.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 0 of 11 sitting(s), 2024-11-07 to 2025-04-08.
-- **Commission des affaires étrangères**: attended 1 of 7 sitting(s) (3 excused or with a reason given), 2025-02-18 to 2026-10-14.
+- **Commission des affaires étrangères**: attended 1 of 9 sitting(s) (4 excused or with a reason given), 2025-02-18 to 2026-10-21.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 3 sitting(s), 2026-04-10 to 2026-04-15.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à relancer les investissements dans le secteur de l’hydroélectricité pour contribuer à la transition énergétique**: attended 0 of 1 sitting(s), 2026-06-02 to 2026-06-02.
 

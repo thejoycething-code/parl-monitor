@@ -15,6 +15,14 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI - NUPES (29 June 2022 to 9 June 2024); NI (1 July 2024 to 18 July 2024); LFI-NFP (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
@@ -91,7 +99,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 6 of 94 sitting(s) (85 excused or with a reason given), 2024-11-27 to 2026-10-14.
+- **Commission des affaires étrangères**: attended 6 of 96 sitting(s) (87 excused or with a reason given), 2024-11-27 to 2026-10-21.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 11 of 46 sitting(s) (24 excused or with a reason given), 2024-07-20 to 2025-06-11.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 19 sitting(s) (17 excused or with a reason given), 2024-10-23 to 2025-09-30.
 - **Commission des affaires économiques**: attended 4 of 11 sitting(s) (1 excused or with a reason given), 2025-02-11 to 2025-10-02.

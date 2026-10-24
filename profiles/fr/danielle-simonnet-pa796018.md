@@ -15,9 +15,18 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI - NUPES (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); EcoS (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 20 October 2026).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 23 October 2026).
 
 ## Votes on our ground (820)
 
@@ -55,7 +64,7 @@ The latest 20:
 
 ## Committees and groups (10)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 14 May 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Committees:** **Commission des affaires sociales (Membre, since 24 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Cross-party groups:** Kurdes (Membre, since 4 February 2025); Kurdes (Vice-Président, since 5 March 2025); Logement et écoconstruction (Membre, since 5 February 2026); Vie associative, éducation populaire et bénévolat (Co-Président, since 28 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 9 January 2025).
 - **Other bodies:** Comité national d'orientation de la société anonyme Bpifrance (Membre titulaire, since 28 November 2024); Commission nationale du débat public (Membre titulaire, since 6 November 2024); Mission d’information sur le potentiel d’économies que représente l’intelligence artificielle dans le secteur public (Membre, since 4 June 2025); Mission d’information sur le potentiel d’économies que représente l’intelligence artificielle dans le secteur public (Rapporteur, since 4 June 2025).
 
@@ -75,8 +84,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 44 of 132 sitting(s), 2024-07-20 to 2026-04-01.
-- **Commission des affaires sociales**: attended 75 of 126 sitting(s), 2025-04-09 to 2026-10-20.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 45 of 133 sitting(s), 2024-07-20 to 2026-10-23.
+- **Commission des affaires sociales**: attended 76 of 127 sitting(s), 2025-04-09 to 2026-10-21.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 8 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission des affaires économiques**: attended 7 of 15 sitting(s), 2024-10-22 to 2026-02-11.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 9 sitting(s), 2024-10-29 to 2026-05-13.

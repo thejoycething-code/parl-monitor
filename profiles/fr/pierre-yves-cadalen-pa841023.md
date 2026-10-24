@@ -14,9 +14,17 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LFI-NFP (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 21 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (389)
 
@@ -54,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (10)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 21 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024).
+- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des affaires étrangères (Membre, since 22 October 2026).
 - **Cross-party groups:** Amiante (Membre, since 19 September 2025); Amiante (Secrétaire, since 4 November 2025); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 2 April 2025); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Vice-Président, since 2 April 2025).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Conseil national de la transition écologique (Membre titulaire, since 6 November 2024); Mission d'information sur la géopolitique de l’eau douce au XXIe siècle (Co-rapporteur, since 29 January 2025); Mission d'information sur la géopolitique de l’eau douce au XXIe siècle (Membre, since 29 January 2025).
 
@@ -84,11 +92,11 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 20 of 43 sitting(s), 2024-12-19 to 2025-05-28.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 0 of 18 sitting(s), 2025-10-07 to 2025-12-10.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 17 sitting(s), 2024-10-03 to 2026-10-13.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 13 of 16 sitting(s), 2024-10-31 to 2026-10-20.
 - **Commission des affaires sociales**: attended 13 of 14 sitting(s), 2024-11-20 to 2026-06-24.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 11 of 14 sitting(s), 2024-10-31 to 2026-05-27.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 7 of 8 sitting(s), 2025-02-12 to 2026-10-21.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 3 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission des affaires européennes**: attended 4 of 5 sitting(s), 2025-04-08 to 2026-05-20.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 5 sitting(s), 2025-02-12 to 2026-06-09.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 4 sitting(s), 2024-11-13 to 2025-06-11.
 - **Commission des affaires économiques**: attended 3 of 3 sitting(s), 2024-11-27 to 2026-06-16.
 - 3 more body(ies) in the store.

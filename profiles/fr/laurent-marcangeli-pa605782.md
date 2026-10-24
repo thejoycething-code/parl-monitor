@@ -15,9 +15,15 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: UMP (26 June 2012 to 1 June 2015); Les Républicains (2 June 2015 to 20 June 2017); NI (22 June 2022 to 28 June 2022); HOR (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); HOR (19 July 2024 to 23 January 2025); HOR (6 November 2025 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: HOR (first 14 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: HOR (first 14 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (39)
 
@@ -86,8 +92,8 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 25 of 80 sitting(s) (28 excused or with a reason given), 2024-10-02 to 2026-10-07.
+- **Commission de la défense nationale et des forces armées**: attended 1 of 20 sitting(s) (14 excused or with a reason given), 2026-04-08 to 2026-10-21.
 - **Commission des affaires étrangères**: attended 0 of 18 sitting(s) (18 excused or with a reason given), 2024-09-11 to 2024-12-18.
-- **Commission de la défense nationale et des forces armées**: attended 1 of 17 sitting(s) (11 excused or with a reason given), 2026-04-08 to 2026-10-15.
 - **Commission des affaires économiques**: attended 0 of 7 sitting(s), 2025-01-14 to 2025-01-22.
 - **Commission des affaires sociales**: attended 4 of 6 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-01-28.
 - **Commission des affaires culturelles et de l'éducation**: attended 3 of 4 sitting(s), 2025-12-17 to 2026-02-03.

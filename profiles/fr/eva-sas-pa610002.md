@@ -15,9 +15,17 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: Écolo (26 June 2012 to 19 May 2016); NI (20 May 2016 to 20 June 2017); NI (22 June 2022 to 28 June 2022); Ecolo - NUPES (29 June 2022 to 9 June 2024); NI (1 July 2024 to 18 July 2024); EcoS (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 19 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (193)
 
@@ -55,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (8)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 21 October 2026).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 24 October 2026).
 - **Cross-party groups:** **Discriminations et LGBTQI-phobies (Membre, since 4 February 2025)** (on our ground: the study group on LGBTQI discrimination); **Discriminations et LGBTQI-phobies (Vice-Président, since 11 March 2025)** (on our ground: the study group on LGBTQI discrimination); **Prostitution (Membre, since 4 February 2025)** (on our ground: the study group on prostitution); **Prostitution (Vice-Président, since 18 February 2025)** (on our ground: the study group on prostitution); Antisémitisme (Membre, since 22 January 2025); Antisémitisme (Vice-Président, since 11 February 2025).
 - **Other bodies:** Conseil de surveillance du Fonds de réserve pour les retraites (Membre titulaire, since 27 November 2024).
 
@@ -75,12 +83,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 132 of 282 sitting(s) (70 excused or with a reason given), 2024-07-20 to 2026-10-19.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 135 of 288 sitting(s) (70 excused or with a reason given), 2024-07-20 to 2026-10-22.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 14 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission des affaires sociales**: attended 6 of 6 sitting(s), 2025-04-11 to 2026-02-04.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 3 sitting(s) (2 excused or with a reason given), 2024-10-29 to 2025-04-30.
 - **Commission des affaires économiques**: attended 2 of 3 sitting(s), 2026-04-08 to 2026-06-03.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 2 sitting(s), 2025-11-05 to 2025-11-05.
+- **Commission des affaires étrangères**: attended 0 of 1 sitting(s), 2026-10-20 to 2026-10-20.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 1 sitting(s), 2025-12-03 to 2025-12-03.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances de fin de gestion pour 2025**: attended 1 of 1 sitting(s), 2025-11-27 to 2025-11-27.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances pour 2025**: attended 1 of 1 sitting(s), 2025-01-30 to 2025-01-30.

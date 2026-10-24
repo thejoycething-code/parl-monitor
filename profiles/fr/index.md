@@ -1,1083 +1,1083 @@
 # France: member profiles
 
-Store read 21 October 2026. 1073 member(s) listed (sitting, or with a record), 1006 with a record on our ground (a profile each); 1323 vote(s) on our ground in the store.
+Store read 24 October 2026. 1073 member(s) listed (sitting, or with a record), 1006 with a record on our ground (a profile each); 1323 vote(s) on our ground in the store.
 36 author or questioner line(s) on our ground name no listed member (the government, a committee, the other chamber, or a name not matched to exactly one member); they are not attributed.
 
-| Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions |
-|---|---|---|---|---|---|---|---|
-| [Abdelkader Lahmar](abdelkader-lahmar-pa841729.md) | LFI-NFP | Assemblée nationale | Rhône, circonscription 7 | serving since 8 July 2024 | 121 |  |  |
-| [Adel Ziane](adel-ziane-21077m.md) | SER | senat | Seine-Saint-Denis |  | 73 |  |  |
-| [Agnès Canayer](agnes-canayer-14053l.md) | Les Républicains | senat | Seine-Maritime |  | 73 |  |  |
-| [Agnès Evren](agnes-evren-21091k.md) | Les Républicains | senat | Paris |  | 73 |  |  |
-| [Agnès Firmin Le Bodo](agnes-firmin-le-bodo-pa267780.md) | HOR | Assemblée nationale | Seine-Maritime, circonscription 7 | serving since 8 July 2024; 2 earlier period(s) from 21 June 2017 | 763 |  |  |
-| [Agnès Pannier-Runacher](agnes-pannier-runacher-pa759832.md) | EPR | Assemblée nationale | Pas-de-Calais, circonscription 2 | serving since 13 November 2025; 1 earlier period(s) from 8 July 2024 | 369 |  |  |
-| [Ahmed Laouedj](ahmed-laouedj-21078n.md) | RDSE | senat | Seine-Saint-Denis |  | 73 |  |  |
-| [Akli Mellouli](akli-mellouli-21073h.md) | GEST | senat | Val-de-Marne |  | 73 |  |  |
-| [Alain Cadec](alain-cadec-20104s.md) | Les Républicains | senat | Côtes-d'Armor |  | 73 |  |  |
-| [Alain Cazabonne](alain-cazabonne-19721w.md) | UCI | senat | Gironde |  | 73 |  |  |
-| [Alain Chatillon](alain-chatillon-08028w.md) | Les Républicains | senat | Haute-Garonne |  | 73 |  |  |
-| [Alain David](alain-david-pa1008.md) | SOC | Assemblée nationale | Gironde, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 57 |  |  |
-| [Alain Duffourg](alain-duffourg-20040t.md) | UCI | senat | Gers |  | 73 |  |  |
-| [Alain Houpert](alain-houpert-08069g.md) | Les Républicains | senat | Côte-d'Or |  | 73 |  |  |
-| [Alain Joyandet](alain-joyandet-95041e.md) | Les Républicains | senat | Haute-Saône |  | 73 |  |  |
-| [Alain Marc](alain-marc-14111d.md) | UCI | senat | Aveyron |  | 73 |  |  |
-| [Alain Milon](alain-milon-04092n.md) | Les Républicains | senat | Vaucluse |  | 73 |  |  |
-| [Albéric de Montgolfier](alberic-de-montgolfier-08011m.md) | Les Républicains | senat | Eure-et-Loir |  | 73 |  |  |
-| [Alexandra Borchio Fontimp](alexandra-borchio-fontimp-20138d.md) | Les Républicains | senat | Alpes-Maritimes |  | 73 |  |  |
-| [Alexandra Martin (Alpes-Maritimes)](alexandra-martin-alpes-maritimes-pa793342.md) | DR | Assemblée nationale | Alpes-Maritimes, circonscription 8 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 58 | 3 |  |
-| [Alexandra Martin (Gironde)](alexandra-martin-gironde-pa793944.md) | EPR | Assemblée nationale | Gironde, circonscription 1 | serving since 27 April 2026; 1 earlier period(s) from 21 August 2023 | 9 |  |  |
-| [Alexandra Masson](alexandra-masson-pa793314.md) |  | Assemblée nationale |  | last period ended 21 April 2026 | 8 |  |  |
-| [Alexandre Allegret-Pilot](alexandre-allegret-pilot-pa841067.md) | UDDPLR | Assemblée nationale | Gard, circonscription 5 | serving since 8 July 2024 | 481 | 1 |  |
-| [Alexandre Basquin](alexandre-basquin-21460q.md) | CRCE-K | senat | Nord |  | 64 |  |  |
-| [Alexandre Dufosset](alexandre-dufosset-pa840135.md) | RN | Assemblée nationale | Nord, circonscription 18 | serving since 1 July 2024 | 277 |  |  |
-| [Alexandre Loubet](alexandre-loubet-pa794590.md) | RN | Assemblée nationale | Moselle, circonscription 7 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 61 |  |  |
-| [Alexandre Ouizille](alexandre-ouizille-21060c.md) | SER | senat | Oise |  | 73 |  |  |
-| [Alexandre Portier](alexandre-portier-pa794994.md) | DR | Assemblée nationale | Rhône, circonscription 9 | serving since 24 January 2025; 2 earlier period(s) from 22 June 2022 | 142 |  |  |
-| [Alexandre Sabatou](alexandre-sabatou-pa794570.md) | RN | Assemblée nationale | Oise, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 114 |  |  |
-| [Alexis Corbière](alexis-corbiere-pa721210.md) | ECOS | Assemblée nationale | Seine-Saint-Denis, circonscription 7 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 111 |  |  |
-| [Alexis Jolly](alexis-jolly-pa794030.md) | RN | Assemblée nationale | Isère, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 97 |  |  |
-| Alexis Robin | Les Républicains | senat | Eure-et-Loir |  |  |  |  |
-| [Alim Latrèche](alim-latreche-pa857021.md) | EPR | Assemblée nationale | Isère, circonscription 1 | serving since 27 March 2026 | 105 |  |  |
-| [Alix Fruchon](alix-fruchon-pa841151.md) | DR | Assemblée nationale | Indre, circonscription 2 | serving since 13 November 2025 | 126 |  |  |
-| [Alma Dufour](alma-dufour-pa795200.md) | LFI-NFP | Assemblée nationale | Seine-Maritime, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 182 |  |  |
-| [Aly Diouara](aly-diouara-pa842155.md) | LFI-NFP | Assemblée nationale | Seine-Saint-Denis, circonscription 5 | serving since 8 July 2024 | 45 |  |  |
-| [Amel Gacquerre](amel-gacquerre-20286q.md) | UCI | senat | Pas-de-Calais |  | 73 |  |  |
-| [Amélia Lakrafi](amelia-lakrafi-pa721004.md) | EPR | Assemblée nationale | Français établis hors de France, circonscription 10 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 49 |  |  |
-| [Anaïs Belouassa-Cherifi](anais-belouassa-cherifi-pa841657.md) | LFI-NFP | Assemblée nationale | Rhône, circonscription 1 | serving since 8 July 2024 | 255 |  |  |
-| [Anaïs Sabatini](anais-sabatini-pa794894.md) | RN | Assemblée nationale | Pyrénées-Orientales, circonscription 2 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 713 |  |  |
-| [Anchya Bamana](anchya-bamana-pa842279.md) | RN | Assemblée nationale | Mayotte, circonscription 2 | serving since 8 July 2024 | 378 |  |  |
-| [André Guiol](andre-guiol-20072c.md) | RDSE | senat | Var |  | 73 |  |  |
-| [André Reichardt](andre-reichardt-10015m.md) | Les Républicains | senat | Bas-Rhin |  | 21 |  |  |
-| [Andrée Taurinya](andree-taurinya-pa794106.md) | LFI-NFP | Assemblée nationale | Loire, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 459 |  |  |
-| [Andy Kerbrat](andy-kerbrat-pa794130.md) | LFI-NFP | Assemblée nationale | Loire-Atlantique, circonscription 2 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 201 |  |  |
-| [Angélique Ranc](angelique-ranc-pa793230.md) | RN | Assemblée nationale | Aube, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 545 |  |  |
-| [Anna Pic](anna-pic-pa794270.md) | SOC | Assemblée nationale | Manche, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 279 |  |  |
-| [Annaïg Le Meur](annaig-le-meur-pa719388.md) | EPR | Assemblée nationale | Finistère, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 128 |  |  |
-| [Anne Bergantz](anne-bergantz-pa805166.md) | DEM | Assemblée nationale | Yvelines, circonscription 2 | serving since 22 October 2024; 1 earlier period(s) from 10 November 2022 | 639 | 1 |  |
-| [Anne Chain-Larché](anne-chain-larche-14329v.md) | Les Républicains | senat | Seine-et-Marne |  | 73 |  |  |
-| [Anne Genetet](anne-genetet-pa721024.md) | EPR | Assemblée nationale | Français établis hors de France, circonscription 11 | serving since 24 January 2025; 2 earlier period(s) from 21 June 2017 | 93 |  |  |
-| [Anne Le Hénanff](anne-le-henanff-pa794426.md) |  | Assemblée nationale |  | last period ended 12 November 2025 | 26 |  |  |
-| [Anne Sicard](anne-sicard-pa842255.md) | RN | Assemblée nationale | Val-d'Oise, circonscription 1 | serving since 8 July 2024 | 785 | 1 |  |
-| [Anne Souyris](anne-souyris-21094n.md) | GEST | senat | Paris |  | 73 |  |  |
-| [Anne Stambach-Terrenoir](anne-stambach-terrenoir-pa793744.md) | LFI-NFP | Assemblée nationale | Haute-Garonne, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 583 |  |  |
-| [Anne Ventalon](anne-ventalon-20026v.md) | Les Républicains | senat | Ardèche |  | 73 |  |  |
-| [Anne-Catherine Loisier](anne-catherine-loisier-14205j.md) | UCI | senat | Côte-d'Or |  | 73 |  |  |
-| [Anne-Cécile Violland](anne-cecile-violland-pa795026.md) | HOR | Assemblée nationale | Haute-Savoie, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 152 |  |  |
-| [Anne-Laure Blin](anne-laure-blin-pa774954.md) | DR | Assemblée nationale | Maine-et-Loire, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 28 September 2020 | 367 |  |  |
-| [Anne-Marie Nédélec](anne-marie-nedelec-21039f.md) | Les Républicains | senat | Haute-Marne |  | 73 |  |  |
-| [Anne-Sophie Patru](anne-sophie-patru-21421h.md) | UCI | senat | Ille-et-Vilaine |  | 64 |  |  |
-| [Anne-Sophie Romagny](anne-sophie-romagny-21064g.md) | UCI | senat | Marne |  | 73 |  |  |
-| [Anne-Sophie Ronceret](anne-sophie-ronceret-pa841927.md) | EPR | Assemblée nationale | Yvelines, circonscription 10 | serving since 24 January 2025 | 115 |  |  |
-| [Annick Billon](annick-billon-14030q.md) | UCI | senat | Vendée |  | 73 |  |  |
-| [Annick Girardin](annick-girardin-21032x.md) | RDSE | senat | Saint-Pierre-et-Miquelon |  | 61 |  |  |
-| [Annick Jacquemet](annick-jacquemet-20066e.md) | UCI | senat | Doubs |  | 73 |  |  |
-| Annick Merle | Les Républicains | senat | Isère |  |  |  |  |
-| [Annick Petrus](annick-petrus-20148f.md) | Les Républicains | senat | Saint-Martin |  | 73 |  |  |
-| [Annie Genevard](annie-genevard-pa605991.md) |  | Assemblée nationale |  | last period ended 21 October 2024 |  | 1 |  |
-| [Annie Le Houerou](annie-le-houerou-18193q.md) | SER | senat | Côtes-d'Armor |  | 73 |  |  |
-| [Annie Vidal](annie-vidal-pa722102.md) | EPR | Assemblée nationale | Seine-Maritime, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 937 | 1 |  |
-| [Anthony Boulogne](anthony-boulogne-pa841487.md) | RN | Assemblée nationale | Meurthe-et-Moselle, circonscription 6 | serving since 8 July 2024 | 260 |  |  |
-| [Anthony Brosse](anthony-brosse-pa794330.md) | EPR | Assemblée nationale | Loiret, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 1003 |  |  |
-| [Antoine Armand](antoine-armand-pa795144.md) |  | Assemblée nationale |  | last period ended 27 April 2026 | 30 |  |  |
-| [Antoine Golliot](antoine-golliot-pa841605.md) | RN | Assemblée nationale | Pas-de-Calais, circonscription 5 | serving since 8 July 2024 | 237 |  |  |
-| [Antoine Léaument](antoine-leaument-pa795746.md) | LFI-NFP | Assemblée nationale | Essonne, circonscription 10 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 192 |  |  |
-| [Antoine Lefèvre](antoine-lefevre-08010l.md) | Les Républicains | senat | Aisne |  | 73 |  |  |
-| [Antoine Valentin](antoine-valentin-pa878242.md) | UDDPLR | Assemblée nationale | Haute-Savoie, circonscription 3 | serving since 2 February 2026 | 82 |  |  |
-| [Antoine Vermorel](antoine-vermorel-pa794118.md) | DR | Assemblée nationale | Loire, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 68 | 1 |  |
-| [Antoine Villedieu](antoine-villedieu-pa794946.md) | RN | Assemblée nationale | Haute-Saône, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 310 |  |  |
-| [Antoinette Guhl](antoinette-guhl-21092l.md) | GEST | senat | Paris |  | 73 |  |  |
-| [Arnaud Bazin](arnaud-bazin-19667j.md) | Les Républicains | senat | Val-d'Oise |  | 73 |  |  |
-| [Arnaud Bonnet](arnaud-bonnet-pa841885.md) | ECOS | Assemblée nationale | Seine-et-Marne, circonscription 8 | serving since 8 July 2024 | 370 |  |  |
-| [Arnaud Le Gall](arnaud-le-gall-pa795672.md) | LFI-NFP | Assemblée nationale | Val-d'Oise, circonscription 9 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 315 |  |  |
-| Arnaud Marthey | SER | senat | Doubs |  |  |  |  |
-| [Arnaud Saint-Martin](arnaud-saint-martin-pa841845.md) | LFI-NFP | Assemblée nationale | Seine-et-Marne, circonscription 1 | serving since 8 July 2024 | 487 |  |  |
-| [Arnaud Sanvert](arnaud-sanvert-pa841777.md) |  | Assemblée nationale |  | last period ended 7 March 2025 | 3 |  |  |
-| [Arnaud Simion](arnaud-simion-pa841091.md) | SOC | Assemblée nationale | Haute-Garonne, circonscription 6 | serving since 8 July 2024 | 730 |  |  |
-| [Arthur Delaporte](arthur-delaporte-pa793394.md) | SOC | Assemblée nationale | Calvados, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 603 | 1 |  |
-| [Astrid Panosyan-Bouvet](astrid-panosyan-bouvet-pa795050.md) |  | Assemblée nationale |  | last period ended 4 August 2026 | 308 |  |  |
-| [Audrey Abadie-Amiel](audrey-abadie-amiel-pa793214.md) | LIOT | Assemblée nationale | Ariège, circonscription 2 | serving since 13 November 2025 | 630 |  |  |
-| [Audrey Bélim](audrey-belim-21035b.md) | SER | senat | La Réunion |  | 73 |  |  |
-| [Audrey Linkenheld](audrey-linkenheld-18207d.md) | SER | senat | Nord |  | 73 |  |  |
-| [Auguste Evrard](auguste-evrard-pa841621.md) | RN | Assemblée nationale | Pas-de-Calais, circonscription 8 | serving since 8 July 2024 | 99 |  |  |
-| [Aurélie Trouvé](aurelie-trouve-pa795164.md) | LFI-NFP | Assemblée nationale | Seine-Saint-Denis, circonscription 9 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 84 |  |  |
-| [Aurélien Dutremble](aurelien-dutremble-pa841761.md) | RN | Assemblée nationale | Saône-et-Loire, circonscription 3 | serving since 8 July 2024 | 111 |  |  |
-| [Aurélien Le Coq](aurelien-le-coq-pa841515.md) | LFI-NFP | Assemblée nationale | Nord, circonscription 1 | serving since 8 July 2024 | 170 |  |  |
-| [Aurélien Lopez-Liguori](aurelien-lopez-liguori-pa793904.md) |  | Assemblée nationale |  | last period ended 25 April 2026 | 474 |  |  |
-| [Aurélien Pradié](aurelien-pradie-pa720100.md) | NI | Assemblée nationale | Lot, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 38 |  |  |
-| [Aurélien Rousseau](aurelien-rousseau-pa826635.md) | SOC | Assemblée nationale | Yvelines, circonscription 7 | serving since 8 July 2024 | 480 |  |  |
-| [Aurélien Saintoul](aurelien-saintoul-pa795982.md) | LFI-NFP | Assemblée nationale | Hauts-de-Seine, circonscription 11 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 490 |  |  |
-| [Aurélien Taché](aurelien-tache-pa720952.md) | LFI-NFP | Assemblée nationale | Val-d'Oise, circonscription 10 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 21 |  |  |
-| [Aurore Bergé](aurore-berge-pa722046.md) |  | Assemblée nationale |  | last period ended 23 January 2025 |  | 2 |  |
-| [Ayda Hadizadeh](ayda-hadizadeh-pa842263.md) | SOC | Assemblée nationale | Val-d'Oise, circonscription 2 | serving since 8 July 2024 | 650 |  |  |
-| [Aymeric Caron](aymeric-caron-pa796090.md) | LFI-NFP | Assemblée nationale | Paris, circonscription 18 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 216 | 1 |  |
-| [Aymeric Durox](aymeric-durox-21074j.md) | UNT | senat | Seine-et-Marne |  | 73 |  |  |
-| [Bartolomé Lenoir](bartolome-lenoir-pa840983.md) | UDDPLR | Assemblée nationale | Creuse, circonscription 1 | serving since 8 July 2024 | 323 |  |  |
-| Bastien Coriton | SER | senat | Seine-Maritime |  |  |  |  |
-| [Bastien Lachaud](bastien-lachaud-pa720846.md) | LFI-NFP | Assemblée nationale | Seine-Saint-Denis, circonscription 6 | serving since 1 July 2024; 1 earlier period(s) from 21 June 2017 | 520 |  |  |
-| [Bastien Marchive](bastien-marchive-pa795730.md) | EPR | Assemblée nationale | Deux-Sèvres, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 578 |  |  |
-| [Béatrice Bellamy](beatrice-bellamy-pa795278.md) |  | Assemblée nationale |  | last period ended 24 May 2026 | 90 |  |  |
-| [Béatrice Bellay](beatrice-bellay-pa842211.md) | SOC | Assemblée nationale | Martinique, circonscription 3 | serving since 8 July 2024 | 52 |  |  |
-| [Béatrice Gosselin](beatrice-gosselin-20180f.md) | Les Républicains | senat | Manche |  | 73 |  |  |
-| [Béatrice Piron](beatrice-piron-pa721844.md) | HOR | Assemblée nationale | Yvelines, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 436 |  |  |
-| [Béatrice Roullaud](beatrice-roullaud-pa795410.md) | RN | Assemblée nationale | Seine-et-Marne, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 299 | 1 |  |
-| [Belkhir Belhaddad](belkhir-belhaddad-pa720362.md) | SOC | Assemblée nationale | Moselle, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 141 |  |  |
-| [Bénédicte Auzanot](benedicte-auzanot-pa796118.md) | RN | Assemblée nationale | Vaucluse, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 224 |  |  |
-| [Benjamin Dirx](benjamin-dirx-pa722382.md) | EPR | Assemblée nationale | Saône-et-Loire, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 32 |  |  |
-| Benjamin Huin | RDPI | senat | Haut-Rhin |  |  |  |  |
-| [Benjamin Lucas-Lundy](benjamin-lucas-lundy-pa795636.md) | ECOS | Assemblée nationale | Yvelines, circonscription 8 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 113 |  |  |
-| [Benoît Biteau](benoit-biteau-pa840997.md) | ECOS | Assemblée nationale | Charente-Maritime, circonscription 2 | serving since 8 July 2024 | 119 |  |  |
-| [Benoît Blanchard](benoit-blanchard-pa842183.md) | HOR | Assemblée nationale | Val-d'Oise, circonscription 4 | serving since 13 November 2025 | 357 |  |  |
-| [Benoit Gilhet](benoit-gilhet-pa841135.md) | RN | Assemblée nationale | Hérault, circonscription 4 | serving since 8 October 2026 | 1 |  |  |
-| [Benoît Larrouquis](benoit-larrouquis-pa795334.md) | EPR | Assemblée nationale | Français établis hors de France, circonscription 2 | serving since 13 November 2025 | 52 |  |  |
-| [Bérenger Cernon](berenger-cernon-pa842037.md) | LFI-NFP | Assemblée nationale | Essonne, circonscription 8 | serving since 8 July 2024 | 306 |  |  |
-| [Bernard Buis](bernard-buis-19782l.md) | RDPI | senat | Drôme |  | 73 |  |  |
-| [Bernard Chaix](bernard-chaix-pa840701.md) | UDDPLR | Assemblée nationale | Alpes-Maritimes, circonscription 3 | serving since 8 July 2024 | 372 |  |  |
-| [Bernard Chaumeil](bernard-chaumeil-pa840107.md) | RN | Assemblée nationale | Hérault, circonscription 7 | serving since 26 April 2026 | 60 |  |  |
-| [Bernard Delcros](bernard-delcros-14327t.md) | UCI | senat | Cantal |  | 73 |  |  |
-| [Bernard Fialaire](bernard-fialaire-20132w.md) | RDSE | senat | Rhône |  | 73 |  |  |
-| [Bernard Jomier](bernard-jomier-19683j.md) | GEST | senat | Paris |  | 73 |  |  |
-| [Bernard Pillefer](bernard-pillefer-21053d.md) | UCI | senat | Loir-et-Cher |  | 73 |  |  |
-| [Bertrand Bouyx](bertrand-bouyx-pa719032.md) | HOR | Assemblée nationale | Calvados, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 416 |  |  |
-| Bertrand Dupont | Les Républicains | senat | Français établis hors de France |  |  |  |  |
-| Bertrand Labar | Les Républicains | senat | Creuse |  |  |  |  |
-| [Bertrand Sorre](bertrand-sorre-pa720190.md) | EPR | Assemblée nationale | Manche, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 222 |  |  |
-| [Blandine Brocard](blandine-brocard-pa721336.md) | DEM | Assemblée nationale | Rhône, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 334 |  |  |
-| [Boris Tavernier](boris-tavernier-pa841713.md) | ECOS | Assemblée nationale | Rhône, circonscription 2 | serving since 8 July 2024 | 204 |  |  |
-| [Boris Vallaud](boris-vallaud-pa719930.md) | SOC | Assemblée nationale | Landes, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 239 |  |  |
-| [Brigitte Barèges](brigitte-bareges-pa267561.md) |  | Assemblée nationale |  | last period ended 11 July 2025 | 89 |  |  |
-| [Brigitte Bourguignon](brigitte-bourguignon-18045d.md) | UCI | senat | Pas-de-Calais |  | 52 |  |  |
-| [Brigitte Devésa](brigitte-devesa-20248j.md) | UCI | senat | Bouches-du-Rhône |  | 73 |  |  |
-| [Brigitte Hybert](brigitte-hybert-21424l.md) | Les Républicains | senat | Vendée |  | 12 |  |  |
-| [Brigitte Klinkert](brigitte-klinkert-pa643184.md) | EPR | Assemblée nationale | Haut-Rhin, circonscription 1 | serving since 8 July 2024; 2 earlier period(s) from 29 July 2020 | 208 |  |  |
-| [Brigitte Liso](brigitte-liso-pa720446.md) | EPR | Assemblée nationale | Nord, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 1028 |  |  |
-| [Brigitte Micouleau](brigitte-micouleau-14223l.md) | Les Républicains | senat | Haute-Garonne |  | 73 |  |  |
-| [Bruno Belin](bruno-belin-20024t.md) | Les Républicains | senat | Vienne |  | 73 |  |  |
-| [Bruno Bilde](bruno-bilde-pa720822.md) | RN | Assemblée nationale | Pas-de-Calais, circonscription 12 | serving since 1 July 2024; 1 earlier period(s) from 21 June 2017 | 161 |  |  |
-| [Bruno Clavet](bruno-clavet-pa840159.md) | RN | Assemblée nationale | Pas-de-Calais, circonscription 3 | serving since 1 July 2024 | 43 |  |  |
-| [Bruno Fuchs](bruno-fuchs-pa722284.md) | DEM | Assemblée nationale | Haut-Rhin, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 59 |  |  |
-| [Bruno Retailleau](bruno-retailleau-04033b.md) | Les Républicains | senat | Vendée |  | 61 |  |  |
-| [Bruno Rojouan](bruno-rojouan-20020p.md) | Les Républicains | senat | Allier |  | 73 |  |  |
-| [Bruno Sido](bruno-sido-01058x.md) | Les Républicains | senat | Haute-Marne |  | 73 |  |  |
-| [Bryan Masson](bryan-masson-pa793330.md) |  | Assemblée nationale |  | last period ended 1 April 2026 | 52 |  |  |
-| [Camille Galliard-Minier](camille-galliard-minier-pa719736.md) |  | Assemblée nationale |  | last period ended 26 March 2026 | 426 |  |  |
-| Carine Leroy | UNT | senat | Var |  |  |  |  |
-| [Carlos Martens Bilongo](carlos-martens-bilongo-pa795616.md) | LFI-NFP | Assemblée nationale | Val-d'Oise, circonscription 8 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 66 |  |  |
-| [Carole Guillerm](carole-guillerm-pa721612.md) | DEM | Assemblée nationale | Hauts-de-Seine, circonscription 12 | serving since 27 March 2026 | 15 |  |  |
-| Carole Rolando | SER | senat | Gers |  |  |  |  |
-| [Caroline Colombier](caroline-colombier-pa793548.md) | RN | Assemblée nationale | Charente, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 774 |  |  |
-| [Caroline Parmentier](caroline-parmentier-pa794670.md) | RN | Assemblée nationale | Pas-de-Calais, circonscription 9 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 176 |  |  |
-| [Caroline Yadan](caroline-yadan-pa795046.md) | EPR | Assemblée nationale | Français établis hors de France, circonscription 8 | serving since 8 July 2024; 1 earlier period(s) from 23 July 2022 | 97 |  |  |
-| [Catherine Belrhiti](catherine-belrhiti-19954n.md) | Les Républicains | senat | Moselle |  | 73 |  |  |
-| [Catherine Conconne](catherine-conconne-19295a.md) | SER | senat | Martinique |  | 73 |  |  |
-| [Catherine Dellong Meng](catherine-dellong-meng-pa841059.md) | RN | Assemblée nationale | Gard, circonscription 3 | serving since 14 April 2026 | 123 |  |  |
-| [Catherine Di Folco](catherine-di-folco-14215l.md) | Les Républicains | senat | Rhône |  | 73 |  |  |
-| [Catherine Dumas](catherine-dumas-07033p.md) | Les Républicains | senat | Paris |  | 73 |  |  |
-| [Catherine Hervieu](catherine-hervieu-pa840947.md) | ECOS | Assemblée nationale | Côte-d'Or, circonscription 2 | serving since 8 July 2024 | 238 |  |  |
-| [Catherine Ibled](catherine-ibled-pa795954.md) | EPR | Assemblée nationale | Paris, circonscription 13 | serving since 13 November 2025 | 64 |  |  |
-| [Catherine Morin-Desailly](catherine-morin-desailly-04070g.md) | UCI | senat | Seine-Maritime |  | 73 |  |  |
-| [Catherine Rimbert](catherine-rimbert-pa841981.md) | RN | Assemblée nationale | Vaucluse, circonscription 5 | serving since 8 July 2024 | 549 |  |  |
-| [Cathy Apourceau-Poly](cathy-apourceau-poly-19760e.md) | CRCE-K | senat | Pas-de-Calais |  | 73 |  |  |
-| [Cécile Cukierman](cecile-cukierman-11056n.md) | CRCE-K | senat | Loire |  | 73 |  |  |
-| [Cédric Chevalier](cedric-chevalier-21065h.md) | Les Indépendants | senat | Marne |  | 73 |  |  |
-| [Cédric Perrin](cedric-perrin-14193x.md) | Les Républicains | senat | Territoire de Belfort |  | 73 |  |  |
-| [Cédric Vial](cedric-vial-20058e.md) | Les Républicains | senat | Savoie |  | 73 |  |  |
-| [Céline Brulin](celine-brulin-19758l.md) | CRCE-K | senat | Seine-Maritime |  | 73 |  |  |
-| [Céline Calvez](celine-calvez-pa721750.md) | EPR | Assemblée nationale | Hauts-de-Seine, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 420 |  |  |
-| [Céline Hervieu](celine-hervieu-pa841853.md) | SOC | Assemblée nationale | Paris, circonscription 11 | serving since 8 July 2024 | 225 |  |  |
-| [Céline Thiébault-Martinez](celine-thiebault-martinez-pa841893.md) | SOC | Assemblée nationale | Seine-et-Marne, circonscription 9 | serving since 8 July 2024 | 283 |  |  |
-| [Cendrine Chazé](cendrine-chaze-pa841595.md) | DR | Assemblée nationale | Orne, circonscription 3 | serving since 15 April 2026 | 39 |  |  |
-| [Chantal Bouloux](chantal-bouloux-pa793528.md) | EPR | Assemblée nationale | Côtes-d'Armor, circonscription 2 | serving since 5 August 2026; 1 earlier period(s) from 5 August 2022 |  |  |  |
-| [Chantal Deseyne](chantal-deseyne-14217n.md) | Les Républicains | senat | Eure-et-Loir |  | 73 |  |  |
-| [Chantal Jourdan](chantal-jourdan-pa643192.md) | SOC | Assemblée nationale | Orne, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 3 August 2020 | 522 |  |  |
-| [Charles Alloncle](charles-alloncle-pa841207.md) | UDDPLR | Assemblée nationale | Hérault, circonscription 9 | serving since 8 July 2024 | 69 |  |  |
-| [Charles de Courson](charles-de-courson-pa942.md) | LIOT | Assemblée nationale | Marne, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 19 June 2002 | 88 |  |  |
-| [Charles Fournier](charles-fournier-pa793980.md) | ECOS | Assemblée nationale | Indre-et-Loire, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 217 |  |  |
-| [Charles Rodwell](charles-rodwell-pa795528.md) | EPR | Assemblée nationale | Yvelines, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 218 |  |  |
-| [Charles Sitzenstuhl](charles-sitzenstuhl-pa794802.md) | EPR | Assemblée nationale | Bas-Rhin, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 890 |  |  |
-| [Charlotte Parmentier-Lecocq](charlotte-parmentier-lecocq-pa720480.md) | HOR | Assemblée nationale | Nord, circonscription 6 | serving since 27 March 2026; 2 earlier period(s) from 21 June 2017 | 45 |  |  |
-| [Christelle D'Intorni](christelle-d-intorni-pa793322.md) | UDDPLR | Assemblée nationale | Alpes-Maritimes, circonscription 5 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 269 | 1 |  |
-| [Christelle Minard](christelle-minard-pa643104.md) | DR | Assemblée nationale | Eure-et-Loir, circonscription 2 | serving since 8 July 2025 | 396 |  |  |
-| [Christelle Petex](christelle-petex-pa721442.md) |  | Assemblée nationale |  | last period ended 6 November 2025 | 32 |  |  |
-| [Christian Baptiste](christian-baptiste-pa643143.md) | SOC | Assemblée nationale | Guadeloupe, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 37 |  |  |
-| [Christian Bilhac](christian-bilhac-20116w.md) | RDSE | senat | Hérault |  | 73 |  |  |
-| [Christian Bruyen](christian-bruyen-21063f.md) | Les Républicains | senat | Marne |  | 73 |  |  |
-| [Christian Cambon](christian-cambon-04042c.md) | Les Républicains | senat | Val-de-Marne |  | 73 |  |  |
-| [Christian Girard](christian-girard-pa793102.md) | RN | Assemblée nationale | Alpes-de-Haute-Provence, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 574 |  |  |
-| [Christian Klinger](christian-klinger-20126y.md) | Les Républicains | senat | Haut-Rhin |  | 73 |  |  |
-| [Christian Redon-Sarrazy](christian-redon-sarrazy-20082e.md) | SER | senat | Haute-Vienne |  | 73 |  |  |
-| Christian Simon | Les Républicains | senat | Var |  |  |  |  |
-| [Christine Arrighi](christine-arrighi-pa793780.md) | ECOS | Assemblée nationale | Haute-Garonne, circonscription 9 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 144 |  |  |
-| [Christine Bonfanti-Dossat](christine-bonfanti-dossat-19367y.md) | Les Républicains | senat | Lot-et-Garonne |  | 73 |  |  |
-| Christine Bost | SER | senat | Gironde |  |  |  |  |
-| [Christine Engrand](christine-engrand-pa794718.md) | NI | Assemblée nationale | Pas-de-Calais, circonscription 6 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 81 |  |  |
-| [Christine Herzog](christine-herzog-19685l.md) | UCI | senat | Moselle |  | 73 |  |  |
-| [Christine Lavarde](christine-lavarde-19711u.md) | Les Républicains | senat | Hauts-de-Seine |  | 73 |  |  |
-| [Christine Le Nabour](christine-le-nabour-pa719756.md) | HOR | Assemblée nationale | Ille-et-Vilaine, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 430 |  |  |
-| [Christine Loir](christine-loir-pa793672.md) | RN | Assemblée nationale | Eure, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 1017 |  |  |
-| [Christine Pirès Beaune](christine-pires-beaune-pa608172.md) | SOC | Assemblée nationale | Puy-de-Dôme, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2012 | 670 |  |  |
-| [Christophe Barthès](christophe-barthes-pa793238.md) |  | Assemblée nationale |  | last period ended 20 April 2026 | 222 |  |  |
-| [Christophe Bentz](christophe-bentz-pa794434.md) | RN | Assemblée nationale | Haute-Marne, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 1137 |  |  |
-| [Christophe Bex](christophe-bex-pa793772.md) | LFI-NFP | Assemblée nationale | Haute-Garonne, circonscription 7 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 413 | 1 |  |
-| [Christophe Blanchet](christophe-blanchet-pa719024.md) | DEM | Assemblée nationale | Calvados, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 277 |  |  |
-| [Christophe Chaillou](christophe-chaillou-21057h.md) | SER | senat | Loiret |  | 73 |  |  |
-| Christophe Guilloteau | Les Républicains | senat | Rhône |  |  |  |  |
-| [Christophe Marion](christophe-marion-pa794206.md) | EPR | Assemblée nationale | Loir-et-Cher, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 780 |  |  |
-| [Christophe Mongardien](christophe-mongardien-pa842147.md) | EPR | Assemblée nationale | Hauts-de-Seine, circonscription 13 | serving since 13 November 2025; 1 earlier period(s) from 22 October 2024 | 409 |  |  |
-| [Christophe Naegelen](christophe-naegelen-pa721486.md) | LIOT | Assemblée nationale | Vosges, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 51 | 2 |  |
-| Christophe Plassard | Les Indépendants | senat | Charente-Maritime |  |  |  |  |
-| [Christophe Plassard](christophe-plassard-pa793572.md) |  | Assemblée nationale |  | last period ended 30 September 2026 | 197 |  |  |
-| [Christophe Proença](christophe-proenca-pa841367.md) | SOC | Assemblée nationale | Lot, circonscription 2 | serving since 8 July 2024 | 366 |  |  |
-| [Christophe-André Frassa](christophe-andre-frassa-08018u.md) | Les Républicains | senat | Français établis hors de France |  | 73 |  |  |
-| [Christopher Szczurek](christopher-szczurek-21069m.md) | UNT | senat | Pas-de-Calais |  | 73 |  |  |
-| [Christopher Weissberg](christopher-weissberg-pa795326.md) | EPR | Assemblée nationale | Français établis hors de France, circonscription 1 | serving since 13 November 2025; 1 earlier period(s) from 5 August 2022 | 152 |  |  |
-| [Claire Lejeune](claire-lejeune-pa842029.md) | LFI-NFP | Assemblée nationale | Essonne, circonscription 7 | serving since 8 July 2024 | 481 |  |  |
-| [Claire Marais-Beuil](claire-marais-beuil-pa841563.md) | RN | Assemblée nationale | Oise, circonscription 1 | serving since 8 July 2024 | 1052 |  |  |
-| [Claude Kern](claude-kern-14073q.md) | UCI | senat | Bas-Rhin |  | 73 |  |  |
-| [Claude Malhuret](claude-malhuret-14251q.md) | Les Indépendants | senat | Allier |  | 73 |  |  |
-| [Claude Nougein](claude-nougein-14253s.md) | Les Républicains | senat | Corrèze |  | 73 |  |  |
-| [Claude Raynal](claude-raynal-14225n.md) | SER | senat | Haute-Garonne |  | 73 |  |  |
-| [Claudia Rouaux](claudia-rouaux-pa342196.md) | SOC | Assemblée nationale | Ille-et-Vilaine, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 12 February 2020 | 826 |  |  |
-| Claudie Faucon Mejean | SER | senat | Aude |  |  |  |  |
-| [Clémence Guetté](clemence-guette-pa795310.md) | LFI-NFP | Assemblée nationale | Val-de-Marne, circonscription 2 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 244 | 1 |  |
-| [Clément Pernot](clement-pernot-21047f.md) | Les Républicains | senat | Jura |  | 73 |  |  |
-| [Clémentine Autain](clementine-autain-pa588884.md) | ECOS | Assemblée nationale | Seine-Saint-Denis, circonscription 11 | serving since 1 July 2024; 1 earlier period(s) from 21 June 2017 | 46 |  |  |
-| [Colette Capdevielle](colette-capdevielle-pa608264.md) | SOC | Assemblée nationale | Pyrénées-Atlantiques, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2012 | 573 |  |  |
-| [Colombe Brossel](colombe-brossel-21089r.md) | SER | senat | Paris |  | 73 |  |  |
-| [Constance de Pélichy](constance-de-pelichy-pa841359.md) | LIOT | Assemblée nationale | Loiret, circonscription 3 | serving since 8 July 2024 | 196 | 1 |  |
-| [Constance Le Grip](constance-le-grip-pa345722.md) | EPR | Assemblée nationale | Hauts-de-Seine, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 78 | 3 |  |
-| [Corentin Le Fur](corentin-le-fur-pa840979.md) | DR | Assemblée nationale | Côtes-d'Armor, circonscription 3 | serving since 8 July 2024 | 261 |  |  |
-| [Corinne Bourcier](corinne-bourcier-21046e.md) | Les Indépendants | senat | Maine-et-Loire |  | 73 |  |  |
-| [Corinne Féret](corinne-feret-14281w.md) | SER | senat | Calvados |  | 73 |  |  |
-| [Corinne Imbert](corinne-imbert-14213j.md) | Les Républicains | senat | Charente-Maritime |  | 73 |  |  |
-| [Corinne Narassiguin](corinne-narassiguin-18231d.md) | SER | senat | Seine-Saint-Denis |  | 73 |  |  |
-| [Corinne Vignon](corinne-vignon-pa719512.md) | EPR | Assemblée nationale | Haute-Garonne, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 500 |  |  |
-| [Cyrielle Chatelain](cyrielle-chatelain-pa794008.md) | ECOS | Assemblée nationale | Isère, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 386 |  |  |
-| [Cyril Pellevat](cyril-pellevat-14237s.md) | UCI | senat | Haute-Savoie |  | 73 |  |  |
-| [Cyril Tribuiani](cyril-tribuiani-pa793334.md) | RN | Assemblée nationale | Alpes-Maritimes, circonscription 6 | serving since 2 April 2026 | 5 |  |  |
-| [Cyrille Isaac-Sibille](cyrille-isaac-sibille-pa722374.md) | DEM | Assemblée nationale | Rhône, circonscription 12 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 332 |  |  |
-| [Damien Girard](damien-girard-pa841419.md) | ECOS | Assemblée nationale | Morbihan, circonscription 5 | serving since 8 July 2024 | 116 |  |  |
-| [Damien Maudet](damien-maudet-pa795422.md) | LFI-NFP | Assemblée nationale | Haute-Vienne, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 232 |  |  |
-| [Damien Michallet](damien-michallet-21080g.md) | Les Républicains | senat | Isère |  | 73 |  |  |
-| [Daniel Chasseing](daniel-chasseing-14195a.md) | Les Indépendants | senat | Corrèze |  | 73 |  |  |
-| [Daniel Fargeot](daniel-fargeot-21086n.md) | UCI | senat | Val-d'Oise |  | 73 |  |  |
-| Daniel Gibbs | Les Républicains | senat | Saint-Martin |  |  |  |  |
-| [Daniel Gremillet](daniel-gremillet-14033t.md) | Les Républicains | senat | Vosges |  | 73 |  |  |
-| [Daniel Grenon](daniel-grenon-pa795540.md) | NI | Assemblée nationale | Yonne, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 88 |  |  |
-| [Daniel Gueret](daniel-gueret-20068g.md) | Les Républicains | senat | Eure-et-Loir |  | 73 |  |  |
-| [Daniel Labaronne](daniel-labaronne-pa719798.md) | EPR | Assemblée nationale | Indre-et-Loire, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 88 |  |  |
-| [Daniel Laurent](daniel-laurent-08015r.md) | Les Républicains | senat | Charente-Maritime |  | 73 |  |  |
-| [Daniel Salmon](daniel-salmon-20092g.md) | GEST | senat | Ille-et-Vilaine |  | 73 |  |  |
-| [Danièle Carteron](daniele-carteron-pa841801.md) | EPR | Assemblée nationale | Haute-Savoie, circonscription 2 | serving since 28 April 2026; 1 earlier period(s) from 22 October 2024 | 257 |  |  |
-| [Danièle Obono](daniele-obono-pa721960.md) | LFI-NFP | Assemblée nationale | Paris, circonscription 17 | serving since 1 July 2024; 1 earlier period(s) from 21 June 2017 | 167 | 1 |  |
-| [Danielle Brulebois](danielle-brulebois-pa719890.md) | EPR | Assemblée nationale | Jura, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 134 |  |  |
-| [Danielle Simonnet](danielle-simonnet-pa796018.md) | ECOS | Assemblée nationale | Paris, circonscription 15 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 820 |  |  |
-| [Dany Wattebled](dany-wattebled-19585h.md) | RDSE | senat | Nord |  | 73 |  |  |
-| [David Amiel](david-amiel-pa795950.md) |  | Assemblée nationale |  | last period ended 12 November 2025 | 15 |  |  |
-| [David Guiraud](david-guiraud-pa794478.md) |  | Assemblée nationale |  | last period ended 7 April 2026 | 35 |  |  |
-| [David Habib](david-habib-pa1592.md) | LIOT | Assemblée nationale | Pyrénées-Atlantiques, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 19 June 2002 | 8 |  |  |
-| [David Magnier](david-magnier-pa841587.md) | RN | Assemblée nationale | Oise, circonscription 7 | serving since 8 July 2024 | 640 |  |  |
-| [David Margueritte](david-margueritte-21486b.md) | Les Républicains | senat | Manche |  | 57 |  |  |
-| [David Ros](david-ros-21059k.md) | SER | senat | Essonne |  | 73 |  |  |
-| [David Taupiac](david-taupiac-pa793796.md) | LIOT | Assemblée nationale | Gers, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 33 |  |  |
-| [Davy Rimane](davy-rimane-pa795876.md) | GDR | Assemblée nationale | Guyane, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 12 |  |  |
-| [Delphine Batho](delphine-batho-pa335999.md) | ECOS | Assemblée nationale | Deux-Sèvres, circonscription 2 | serving since 8 July 2024; 3 earlier period(s) from 20 June 2007 | 28 |  |  |
-| [Delphine Lingemann](delphine-lingemann-pa794702.md) | DEM | Assemblée nationale | Puy-de-Dôme, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 334 | 1 |  |
-| [Denis Bouad](denis-bouad-20088l.md) | SER | senat | Gard |  | 73 |  |  |
-| [Denis Fégné](denis-fegne-pa841665.md) | SOC | Assemblée nationale | Hautes-Pyrénées, circonscription 2 | serving since 8 July 2024 | 594 |  |  |
-| [Denis Masséglia](denis-masseglia-pa720146.md) | EPR | Assemblée nationale | Maine-et-Loire, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 61 |  |  |
-| [Denise Saint-Pé](denise-saint-pe-19619a.md) | UCI | senat | Pyrénées-Atlantiques |  | 73 |  |  |
-| [Didier Le Gac](didier-le-gac-pa719404.md) | EPR | Assemblée nationale | Finistère, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 453 |  |  |
-| [Didier Lemaire](didier-lemaire-pa794838.md) | HOR | Assemblée nationale | Haut-Rhin, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 118 |  |  |
-| [Didier Mandelli](didier-mandelli-14031r.md) | Les Républicains | senat | Vendée |  | 73 |  |  |
-| [Didier Marie](didier-marie-14001x.md) | SER | senat | Seine-Maritime |  | 73 |  |  |
-| [Didier Padey](didier-padey-pa795124.md) | DEM | Assemblée nationale | Savoie, circonscription 1 | serving since 13 November 2025; 2 earlier period(s) from 9 March 2024 | 120 |  |  |
-| [Didier Rambaud](didier-rambaud-19349w.md) | RDPI | senat | Isère |  | 73 |  |  |
-| [Dieynaba Diop](dieynaba-diop-pa841919.md) | SOC | Assemblée nationale | Yvelines, circonscription 9 | serving since 8 July 2024 | 441 |  |  |
-| Dimitri Doussot | Les Républicains | senat | Haute-Saône |  |  |  |  |
-| [Dominique de Legge](dominique-de-legge-08034u.md) | Les Républicains | senat | Ille-et-Vilaine |  | 73 |  |  |
-| [Dominique Estrosi Sassone](dominique-estrosi-sassone-14187a.md) | Les Républicains | senat | Alpes-Maritimes |  | 73 |  |  |
-| Dominique Le Mèner | Les Républicains | senat | Sarthe |  |  |  |  |
-| [Dominique Paillat](dominique-paillat-pa841993.md) | HOR | Assemblée nationale | Vendée, circonscription 2 | serving since 25 May 2026 | 4 |  |  |
-| [Dominique Potier](dominique-potier-pa607553.md) | SOC | Assemblée nationale | Meurthe-et-Moselle, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2012 | 572 |  |  |
-| Dominique Santoni | Les Républicains | senat | Vaucluse |  |  |  |  |
-| [Dominique Théophile](dominique-theophile-19301e.md) | RDSE | senat | Guadeloupe |  | 73 |  |  |
-| [Dominique Vérien](dominique-verien-19749k.md) | UCI | senat | Yonne |  | 73 |  |  |
-| [Dominique Voynet](dominique-voynet-pa2940.md) | ECOS | Assemblée nationale | Doubs, circonscription 2 | serving since 8 July 2024 | 363 |  |  |
-| [Dorine Bregman](dorine-bregman-pa840175.md) | SOC | Assemblée nationale | Paris, circonscription 7 | serving since 10 April 2026 | 196 |  |  |
-| [Eddy Casterman](eddy-casterman-pa840075.md) | RN | Assemblée nationale | Aisne, circonscription 3 | serving since 1 July 2024 | 340 |  |  |
-| [Édouard Bénard](edouard-benard-pa796106.md) | GDR | Assemblée nationale | Seine-Maritime, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 11 January 2024 | 160 | 1 |  |
-| [Édouard Courtial](edouard-courtial-11115u.md) | UCI | senat | Oise |  | 73 |  |  |
-| Édouard Fritch | Les Républicains | senat | Polynésie française |  |  |  |  |
-| [Édouard Jordan](edouard-jordan-pa840745.md) | RN | Assemblée nationale | Aude, circonscription 1 | serving since 21 April 2026 | 115 |  |  |
-| Edwige Diaz | UNT | senat | Gironde |  |  |  |  |
-| [Edwige Diaz](edwige-diaz-pa793928.md) |  | Assemblée nationale |  | last period ended 30 September 2026 | 494 |  |  |
-| [Eléonore Caroit](eleonore-caroit-pa795330.md) |  | Assemblée nationale |  | last period ended 12 November 2025 | 283 |  |  |
-| [Elie Califer](elie-califer-pa795762.md) | SOC | Assemblée nationale | Guadeloupe, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 151 |  |  |
-| [Élisa Martin](elisa-martin-pa342384.md) | LFI-NFP | Assemblée nationale | Isère, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 263 |  |  |
-| [Élisabeth Borne](elisabeth-borne-pa717161.md) | EPR | Assemblée nationale | Calvados, circonscription 6 | serving since 13 November 2025; 3 earlier period(s) from 22 June 2022 | 141 |  |  |
-| [Élisabeth de Maistre](elisabeth-de-maistre-pa842141.md) | DR | Assemblée nationale | Hauts-de-Seine, circonscription 9 | serving since 10 February 2025 | 586 |  |  |
-| [Élisabeth Doineau](elisabeth-doineau-14042u.md) | UCI | senat | Mayenne |  | 73 |  |  |
-| [Élise Leboucher](elise-leboucher-pa795108.md) | LFI-NFP | Assemblée nationale | Sarthe, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 1062 | 1 |  |
-| [Elsa Faucillon](elsa-faucillon-pa721896.md) | GDR | Assemblée nationale | Hauts-de-Seine, circonscription 1 | serving since 1 July 2024; 1 earlier period(s) from 21 June 2017 | 102 |  |  |
-| [Elsa Schalck](elsa-schalck-20098n.md) | Les Républicains | senat | Bas-Rhin |  | 73 |  |  |
-| [Else Joseph](else-joseph-20056c.md) | Les Républicains | senat | Ardennes |  | 73 |  |  |
-| [Émeline K/Bidi](emeline-k-bidi-pa795998.md) | GDR | Assemblée nationale | Réunion, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 128 |  |  |
-| [Emeline Rey-Rinchet](emeline-rey-rinchet-pa841377.md) | DR | Assemblée nationale | Lot-et-Garonne, circonscription 3 | serving since 21 April 2026 | 58 |  |  |
-| [Emeric Salmon](emeric-salmon-pa794954.md) | RN | Assemblée nationale | Haute-Saône, circonscription 2 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 668 |  |  |
-| [Émilie Bonnivard](emilie-bonnivard-pa721410.md) | DR | Assemblée nationale | Savoie, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 406 |  |  |
-| [Émilienne Poumirol](emilienne-poumirol-17965h.md) | SER | senat | Haute-Garonne |  | 73 |  |  |
-| [Emmanuel Blairy](emmanuel-blairy-pa720668.md) | RN | Assemblée nationale | Pas-de-Calais, circonscription 1 | serving since 1 July 2024; 1 earlier period(s) from 7 January 2022 | 135 |  |  |
-| [Emmanuel Capus](emmanuel-capus-19545y.md) | Les Indépendants | senat | Maine-et-Loire |  | 73 |  |  |
-| [Emmanuel Duplessy](emmanuel-duplessy-pa841351.md) | ECOS | Assemblée nationale | Loiret, circonscription 2 | serving since 8 July 2024 | 203 |  |  |
-| [Emmanuel Fernandes](emmanuel-fernandes-pa794786.md) | LFI-NFP | Assemblée nationale | Bas-Rhin, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 824 |  |  |
-| [Emmanuel Fouquart](emmanuel-fouquart-pa840801.md) | RN | Assemblée nationale | Bouches-du-Rhône, circonscription 13 | serving since 8 July 2024 | 162 |  |  |
-| [Emmanuel Grégoire](emmanuel-gregoire-pa840171.md) |  | Assemblée nationale |  | last period ended 9 April 2026 | 262 | 1 |  |
-| [Emmanuel Mandon](emmanuel-mandon-pa794114.md) | DEM | Assemblée nationale | Loire, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 113 |  |  |
-| [Emmanuel Maurel](emmanuel-maurel-pa842271.md) | GDR | Assemblée nationale | Val-d'Oise, circonscription 3 | serving since 8 July 2024 | 16 |  |  |
-| [Emmanuel Riotte](emmanuel-riotte-pa840849.md) | HOR | Assemblée nationale | Cher, circonscription 3 | serving since 8 October 2026 | 1 |  |  |
-| [Emmanuel Taché](emmanuel-tache-pa793382.md) | RN | Assemblée nationale | Bouches-du-Rhône, circonscription 16 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 263 |  |  |
-| [Emmanuel Tjibaou](emmanuel-tjibaou-pa842299.md) | GDR | Assemblée nationale | Nouvelle-Calédonie, circonscription 2 | serving since 8 July 2024 | 36 |  |  |
-| [Emmanuelle Hoffman](emmanuelle-hoffman-pa841709.md) | EPR | Assemblée nationale | Paris, circonscription 4 | serving since 5 August 2026; 1 earlier period(s) from 22 October 2024 | 96 |  |  |
-| [Éric Bocquet](eric-bocquet-11040e.md) | CRCE-K | senat | Nord |  | 9 |  |  |
-| [Éric Bothorel](eric-bothorel-pa642695.md) | EPR | Assemblée nationale | Côtes-d'Armor, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 6 May 2017 | 390 |  |  |
-| [Éric Ciotti](eric-ciotti-pa330240.md) | UDDPLR | Assemblée nationale | Alpes-Maritimes, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2007 | 43 |  |  |
-| [Éric Coquerel](eric-coquerel-pa721202.md) | LFI-NFP | Assemblée nationale | Seine-Saint-Denis, circonscription 1 | serving since 1 July 2024; 1 earlier period(s) from 21 June 2017 | 50 |  |  |
-| [Éric Dumoulin](eric-dumoulin-21423k.md) | Les Républicains | senat | Yvelines |  | 12 |  |  |
-| Éric Gérard | LIOT | Assemblée nationale | Eure-et-Loir, circonscription 3 | serving since 26 July 2026 |  |  |  |
-| [Éric Gold](eric-gold-19387d.md) | RDSE | senat | Puy-de-Dôme |  | 73 |  |  |
-| [Éric Jeansannetas](eric-jeansannetas-14121f.md) | SER | senat | Creuse |  | 73 |  |  |
-| [Éric Kerrouche](eric-kerrouche-19489j.md) | SER | senat | Landes |  | 73 |  |  |
-| [Eric Liégeon](eric-liegeon-pa642725.md) | DR | Assemblée nationale | Doubs, circonscription 5 | serving since 22 October 2024 | 143 |  |  |
-| [Éric Martineau](eric-martineau-pa795100.md) | DEM | Assemblée nationale | Sarthe, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 433 |  |  |
-| [Éric Michoux](eric-michoux-pa841769.md) | UDDPLR | Assemblée nationale | Saône-et-Loire, circonscription 4 | serving since 8 July 2024 | 233 | 2 |  |
-| [Éric Pauget](eric-pauget-pa718784.md) | DR | Assemblée nationale | Alpes-Maritimes, circonscription 7 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 53 | 1 |  |
-| [Éric Woerth](eric-woerth-pa2960.md) |  | Assemblée nationale |  | last period ended 1 March 2026 | 88 |  |  |
-| [Ersilia Soudais](ersilia-soudais-pa795466.md) | LFI-NFP | Assemblée nationale | Seine-et-Marne, circonscription 7 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 341 |  |  |
-| [Erwan Balanant](erwan-balanant-pa719558.md) | DEM | Assemblée nationale | Finistère, circonscription 8 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 107 |  |  |
-| [Estelle Mercier](estelle-mercier-pa841463.md) | SOC | Assemblée nationale | Meurthe-et-Moselle, circonscription 1 | serving since 8 July 2024 | 507 |  |  |
-| [Estelle Youssouffa](estelle-youssouffa-pa796078.md) | LIOT | Assemblée nationale | Mayotte, circonscription 1 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 8 |  |  |
-| [Étienne Blanc](etienne-blanc-17367q.md) | Les Républicains | senat | Rhône |  | 73 |  |  |
-| [Eva Sas](eva-sas-pa610002.md) | ECOS | Assemblée nationale | Paris, circonscription 8 | serving since 1 July 2024; 2 earlier period(s) from 20 June 2012 | 193 |  |  |
-| [Evelyne Corbière Naminzo](evelyne-corbiere-naminzo-21034a.md) | CRCE-K | senat | La Réunion |  | 73 |  |  |
-| [Évelyne Perrot](evelyne-perrot-19745f.md) | UCI | senat | Aube |  | 73 |  |  |
-| [Évelyne Renaud-Garabedian](evelyne-renaud-garabedian-19705w.md) | Les Républicains | senat | Français établis hors de France |  | 73 |  |  |
-| Fabien Bravi | UNT | senat | Bouches-du-Rhône |  |  |  |  |
-| [Fabien Di Filippo](fabien-di-filippo-pa720386.md) |  | Assemblée nationale |  | last period ended 20 April 2026 | 107 | 3 |  |
-| [Fabien Gay](fabien-gay-19695n.md) | CRCE-K | senat | Seine-Saint-Denis |  | 73 |  |  |
-| [Fabien Genet](fabien-genet-20120s.md) | Les Républicains | senat | Saône-et-Loire |  | 73 |  |  |
-| [Fabrice Barusseau](fabrice-barusseau-pa840829.md) | SOC | Assemblée nationale | Charente-Maritime, circonscription 3 | serving since 8 July 2024 | 479 |  |  |
-| [Fabrice Brun](fabrice-brun-pa718838.md) | DR | Assemblée nationale | Ardèche, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 38 |  |  |
-| [Fabrice Roussel](fabrice-roussel-pa841327.md) | SOC | Assemblée nationale | Loire-Atlantique, circonscription 5 | serving since 8 July 2024 | 345 |  |  |
-| [Fanny Dombre Coste](fanny-dombre-coste-pa606573.md) | SOC | Assemblée nationale | Hérault, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2012 | 534 |  |  |
-| [Farida Amrani](farida-amrani-pa795588.md) | LFI-NFP | Assemblée nationale | Essonne, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 96 |  |  |
-| [Fatiha Keloua Hachi](fatiha-keloua-hachi-pa795156.md) | SOC | Assemblée nationale | Seine-Saint-Denis, circonscription 8 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 199 |  |  |
-| [Félicie Gérard](felicie-gerard-pa794470.md) | HOR | Assemblée nationale | Nord, circonscription 7 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 23 |  |  |
-| [Florence Blatrix Contat](florence-blatrix-contat-20094j.md) | SER | senat | Ain |  | 73 |  |  |
-| [Florence Goulet](florence-goulet-pa794418.md) | RN | Assemblée nationale | Meuse, circonscription 2 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 319 |  |  |
-| [Florence Herouin-Léautey](florence-herouin-leautey-pa841813.md) | SOC | Assemblée nationale | Seine-Maritime, circonscription 1 | serving since 8 July 2024 | 361 | 1 |  |
-| [Florence Joubert](florence-joubert-pa840869.md) | RN | Assemblée nationale | Dordogne, circonscription 3 | serving since 8 July 2024 | 478 |  |  |
-| [Florence Lassarade](florence-lassarade-19723y.md) | Les Républicains | senat | Gironde |  | 73 |  |  |
-| [Florent Boudié](florent-boudie-pa606507.md) |  | Assemblée nationale |  | last period ended 19 July 2026 | 182 |  |  |
-| Florent Brunet | Les Républicains | senat | Drôme |  |  |  |  |
-| Forough Dadkhah | SER | senat | Finistère |  |  |  |  |
-| [Francis Szpiner](francis-szpiner-21095p.md) | Les Républicains | senat | Paris |  | 73 |  |  |
-| [Franck Allisio](franck-allisio-pa793432.md) | RN | Assemblée nationale | Bouches-du-Rhône, circonscription 12 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 25 |  |  |
-| [Franck Dhersin](franck-dhersin-15197g.md) | UCI | senat | Nord |  | 73 |  |  |
-| [Franck Menonville](franck-menonville-19563b.md) | UCI | senat | Meuse |  | 73 |  |  |
-| [Franck Montaugé](franck-montauge-14257w.md) | SER | senat | Gers |  | 73 |  |  |
-| [Franck Riester](franck-riester-pa335758.md) |  | Assemblée nationale |  | last period ended 16 April 2026 | 64 |  |  |
-| François Aubey | RDSE | senat | Calvados |  |  |  |  |
-| [François Bonhomme](francois-bonhomme-14069u.md) | Les Républicains | senat | Tarn-et-Garonne |  | 73 |  |  |
-| [François Bonneau](francois-bonneau-20042v.md) | UCI | senat | Charente |  | 73 |  |  |
-| [François Cormier-Bouligeon](francois-cormier-bouligeon-pa719118.md) | EPR | Assemblée nationale | Cher, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 582 |  |  |
-| [François Gernigon](francois-gernigon-pa794234.md) | HOR | Assemblée nationale | Maine-et-Loire, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 379 |  |  |
-| [François Hollande](francois-hollande-pa1654.md) | SOC | Assemblée nationale | Corrèze, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 19 June 2002 | 70 |  |  |
-| [François Jolivet](francois-jolivet-pa719778.md) | HOR | Assemblée nationale | Indre, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 56 | 1 |  |
-| [François Patriat](francois-patriat-08061x.md) | RDPI | senat | Côte-d'Or |  | 73 |  |  |
-| [François Piquemal](francois-piquemal-pa793756.md) | LFI-NFP | Assemblée nationale | Haute-Garonne, circonscription 4 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 132 |  |  |
-| François Rebsamen | SER | senat | Côte-d'Or |  |  |  |  |
-| [François Ruffin](francois-ruffin-pa722142.md) | ECOS | Assemblée nationale | Somme, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 54 | 2 |  |
-| [François-Noël Buffet](francois-noel-buffet-04047h.md) | Les Républicains | senat | Rhône |  | 61 |  |  |
-| [François-Xavier Ceccoli](francois-xavier-ceccoli-pa841047.md) | DR | Assemblée nationale | Haute-Corse, circonscription 2 | serving since 8 July 2024 | 81 |  |  |
-| [Françoise Buffet](francoise-buffet-pa794798.md) | EPR | Assemblée nationale | Bas-Rhin, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 217 |  |  |
-| [Françoise Dumont](francoise-dumont-20074e.md) | Les Républicains | senat | Var |  | 73 |  |  |
-| [Françoise Gatel](francoise-gatel-14231l.md) | UCI | senat | Ille-et-Vilaine |  | 9 |  |  |
-| Frank Giletti | UNT | senat | Var |  |  |  |  |
-| [Frank Giletti](frank-giletti-pa796034.md) |  | Assemblée nationale |  | last period ended 30 September 2026 | 437 |  |  |
-| [Frantz Gumbs](frantz-gumbs-pa795258.md) | DEM | Assemblée nationale | Saint-Barthélemy et Saint-Martin, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 35 |  |  |
-| [Freddy Sertin](freddy-sertin-pa793416.md) |  | Assemblée nationale |  | last period ended 12 November 2025 | 7 |  |  |
-| [Frédéric Boccaletti](frederic-boccaletti-pa796042.md) | RN | Assemblée nationale | Var, circonscription 7 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 292 |  |  |
-| [Frédéric Buval](frederic-buval-21096q.md) | RDPI | senat | Martinique |  | 73 |  |  |
-| Frédéric Duché | Les Indépendants | senat | Eure |  |  |  |  |
-| [Frédéric Falcon](frederic-falcon-pa793246.md) | RN | Assemblée nationale | Aude, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 134 |  |  |
-| [Frédéric Maillot](frederic-maillot-pa796010.md) | GDR | Assemblée nationale | Réunion, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 82 |  |  |
-| [Frédéric Petit](frederic-petit-pa721182.md) | DEM | Assemblée nationale | Français établis hors de France, circonscription 7 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 316 |  |  |
-| [Frédéric Valletoux](frederic-valletoux-pa795350.md) | HOR | Assemblée nationale | Seine-et-Marne, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 1005 |  |  |
-| [Frédéric Weber](frederic-weber-pa841479.md) | RN | Assemblée nationale | Meurthe-et-Moselle, circonscription 3 | serving since 8 July 2024 | 285 |  |  |
-| [Frédéric-Pierre Vos](frederic-pierre-vos-pa841575.md) | RN | Assemblée nationale | Oise, circonscription 5 | serving since 8 July 2024 | 167 |  |  |
-| [Frédérique Espagnac](frederique-espagnac-11110b.md) | SER | senat | Pyrénées-Atlantiques |  | 73 |  |  |
-| [Frédérique Gerbaud](frederique-gerbaud-14355x.md) | Les Républicains | senat | Indre |  | 73 |  |  |
-| [Frédérique Meunier](frederique-meunier-pa719272.md) | DR | Assemblée nationale | Corrèze, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 238 |  |  |
-| [Frédérique Puissat](frederique-puissat-19679n.md) | Les Républicains | senat | Isère |  | 73 |  |  |
-| Gabriel Amard | NI | senat | Rhône |  |  |  |  |
-| [Gabriel Amard](gabriel-amard-pa794906.md) |  | Assemblée nationale |  | last period ended 30 September 2026 | 570 | 1 |  |
-| [Gabriel Attal](gabriel-attal-pa722190.md) | EPR | Assemblée nationale | Hauts-de-Seine, circonscription 10 | serving since 8 July 2024; 2 earlier period(s) from 21 June 2017 | 188 |  |  |
-| [Gabriel Tomatis](gabriel-tomatis-pa840067.md) | RN | Assemblée nationale | Alpes-Maritimes, circonscription 4 | serving since 22 April 2026 | 100 |  |  |
-| [Gabrielle Cathala](gabrielle-cathala-pa842187.md) | LFI-NFP | Assemblée nationale | Val-d'Oise, circonscription 6 | serving since 8 July 2024 | 405 | 2 |  |
-| Gaëlle Frontoni | UNT | senat | Alpes-Maritimes |  |  |  |  |
-| [Gaëtan Dussausaye](gaetan-dussausaye-pa842073.md) | RN | Assemblée nationale | Vosges, circonscription 2 | serving since 8 July 2024 | 634 |  |  |
-| [Geneviève Darrieussecq](genevieve-darrieussecq-pa719914.md) | DEM | Assemblée nationale | Landes, circonscription 1 | serving since 24 January 2025; 4 earlier period(s) from 21 June 2017 | 490 |  |  |
-| [Georges Naturel](georges-naturel-21029d.md) | UCI | senat | Nouvelle-Calédonie |  | 73 |  |  |
-| [Georges Patient](georges-patient-08073c.md) | RDPI | senat | Guyane |  | 73 |  |  |
-| Géraldine Amouroux | Les Républicains | senat | Gironde |  |  |  |  |
-| [Géraldine Bannier](geraldine-bannier-pa720256.md) | DEM | Assemblée nationale | Mayenne, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 218 | 1 |  |
-| [Géraldine Grangier](geraldine-grangier-pa793592.md) | RN | Assemblée nationale | Doubs, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 196 |  |  |
-| [Gérard Lahellec](gerard-lahellec-20102q.md) | CRCE-K | senat | Côtes-d'Armor |  | 73 |  |  |
-| [Gérard Larcher](gerard-larcher-86034e.md) | Les Républicains | senat | Yvelines |  | 73 |  |  |
-| [Gérard Leseul](gerard-leseul-pa774958.md) | SOC | Assemblée nationale | Seine-Maritime, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 28 September 2020 | 686 |  |  |
-| [Gérault Verny](gerault-verny-pa840809.md) | UDDPLR | Assemblée nationale | Bouches-du-Rhône, circonscription 14 | serving since 8 July 2024 | 330 |  |  |
-| [Ghislaine Senée](ghislaine-senee-21079p.md) | GEST | senat | Yvelines |  | 73 |  |  |
-| [Gilbert Bouchet](gilbert-bouchet-14105f.md) | Les Républicains | senat | Drôme |  | 21 |  |  |
-| [Gilbert Favreau](gilbert-favreau-20038a.md) | Les Républicains | senat | Deux-Sèvres |  | 73 |  |  |
-| [Gilbert-Luc Devinaz](gilbert-luc-devinaz-19251m.md) | RDSE | senat | Rhône |  | 73 |  |  |
-| [Gisèle Jourda](gisele-jourda-14097y.md) | SER | senat | Aude |  | 73 |  |  |
-| [Gisèle Lelouis](gisele-lelouis-pa793290.md) | RN | Assemblée nationale | Bouches-du-Rhône, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 387 |  |  |
-| [Graziella Melchior](graziella-melchior-pa719338.md) | EPR | Assemblée nationale | Finistère, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 545 |  |  |
-| [Grégory Blanc](gregory-blanc-21048g.md) | GEST | senat | Maine-et-Loire |  | 73 |  |  |
-| [Guillaume Bigot](guillaume-bigot-pa842001.md) | RN | Assemblée nationale | Territoire de Belfort, circonscription 2 | serving since 8 July 2024 | 97 | 2 |  |
-| [Guillaume Chevrollier](guillaume-chevrollier-18083k.md) | Les Républicains | senat | Mayenne |  | 73 |  |  |
-| [Guillaume Florquin](guillaume-florquin-pa840143.md) | RN | Assemblée nationale | Nord, circonscription 20 | serving since 1 July 2024 | 242 |  |  |
-| [Guillaume Garot](guillaume-garot-pa333285.md) | SOC | Assemblée nationale | Mayenne, circonscription 1 | serving since 8 July 2024; 2 earlier period(s) from 20 June 2007 | 480 |  |  |
-| [Guillaume Gontard](guillaume-gontard-19347u.md) | GEST | senat | Isère |  | 73 |  |  |
-| [Guillaume Gouffier Valente](guillaume-gouffier-valente-pa721296.md) | EPR | Assemblée nationale | Val-de-Marne, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 352 | 1 |  |
-| [Guillaume Kasbarian](guillaume-kasbarian-pa719372.md) | EPR | Assemblée nationale | Eure-et-Loir, circonscription 1 | serving since 24 January 2025; 2 earlier period(s) from 21 June 2017 | 125 |  |  |
-| [Guillaume Lepers](guillaume-lepers-pa695512.md) |  | Assemblée nationale |  | last period ended 20 April 2026 | 91 |  |  |
-| [Guislain Cambier](guislain-cambier-21083k.md) | UCI | senat | Nord |  | 73 |  |  |
-| [Guy Benarroche](guy-benarroche-20110q.md) | GEST | senat | Bouches-du-Rhône |  | 73 |  |  |
-| [Guylène Pantel](guylene-pantel-19866p.md) | RDSE | senat | Lozère |  | 73 |  |  |
-| [Hadrien Clouet](hadrien-clouet-pa793736.md) | LFI-NFP | Assemblée nationale | Haute-Garonne, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 845 | 1 |  |
-| [Hanane Mansouri](hanane-mansouri-pa841183.md) | UDDPLR | Assemblée nationale | Isère, circonscription 8 | serving since 8 July 2024 | 620 | 1 |  |
-| [Harold Huwart](harold-huwart-pa841017.md) |  | Assemblée nationale |  | last period ended 25 July 2026 | 32 |  |  |
-| [Hélène Conway-Mouret](helene-conway-mouret-11027h.md) | SER | senat | Français établis hors de France |  | 73 |  |  |
-| [Hélène Laporte](helene-laporte-pa794354.md) | RN | Assemblée nationale | Lot-et-Garonne, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 378 |  |  |
-| [Hendrik Davi](hendrik-davi-pa793452.md) | ECOS | Assemblée nationale | Bouches-du-Rhône, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 265 |  |  |
-| [Henri Alfandari](henri-alfandari-pa793992.md) | HOR | Assemblée nationale | Indre-et-Loire, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 7 |  |  |
-| [Henri Cabanel](henri-cabanel-14207l.md) | RDSE | senat | Hérault |  | 73 |  |  |
-| [Henri Leroy](henri-leroy-19729f.md) | Les Républicains | senat | Alpes-Maritimes |  | 73 |  |  |
-| [Hervé Berville](herve-berville-pa719218.md) |  | Assemblée nationale |  | last period ended 4 August 2026 | 23 |  |  |
-| [Hervé de Lépinau](herve-de-lepinau-pa642988.md) | RN | Assemblée nationale | Vaucluse, circonscription 3 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 480 |  |  |
-| [Hervé Gillé](herve-gille-19820y.md) | SER | senat | Gironde |  | 73 |  |  |
-| [Hervé Marseille](herve-marseille-11085t.md) | UCI | senat | Hauts-de-Seine |  | 73 |  |  |
-| [Hervé Maurey](herve-maurey-08009t.md) | UCI | senat | Eure |  | 73 |  |  |
-| [Hervé Reynaud](herve-reynaud-21068l.md) | Les Républicains | senat | Loire |  | 73 |  |  |
-| [Hervé Saulignac](herve-saulignac-pa340343.md) | SOC | Assemblée nationale | Ardèche, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 240 | 1 |  |
-| [Hubert Brigand](hubert-brigand-pa793508.md) | DR | Assemblée nationale | Côte-d'Or, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 152 |  |  |
-| [Hubert Ott](hubert-ott-pa794830.md) | DEM | Assemblée nationale | Haut-Rhin, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 117 |  |  |
-| [Hugues Saury](hugues-saury-19421m.md) | Les Républicains | senat | Loiret |  | 73 |  |  |
-| [Hussein Bourgi](hussein-bourgi-20114u.md) | SER | senat | Hérault |  | 73 |  |  |
-| [Ian Boucard](ian-boucard-pa721816.md) | DR | Assemblée nationale | Territoire de Belfort, circonscription 1 | serving since 8 July 2024; 2 earlier period(s) from 21 June 2017 | 35 |  |  |
-| [Ian Brossat](ian-brossat-21088q.md) | CRCE-K | senat | Paris |  | 73 |  |  |
-| [Idir Boumertit](idir-boumertit-pa794938.md) | LFI-NFP | Assemblée nationale | Rhône, circonscription 14 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 172 | 1 |  |
-| [Iñaki Echaniz](inaki-echaniz-pa794854.md) | SOC | Assemblée nationale | Pyrénées-Atlantiques, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 262 |  |  |
-| [Isabelle Briquet](isabelle-briquet-20080c.md) | SER | senat | Haute-Vienne |  | 73 |  |  |
-| Isabelle Dollinger | UCI | senat | Bas-Rhin |  |  |  |  |
-| [Isabelle Florennes](isabelle-florennes-19111a.md) | UCI | senat | Hauts-de-Seine |  | 73 |  |  |
-| [Isabelle Rauch](isabelle-rauch-pa720552.md) | HOR | Assemblée nationale | Moselle, circonscription 9 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 84 |  |  |
-| [Isabelle Santiago](isabelle-santiago-pa774960.md) | SOC | Assemblée nationale | Val-de-Marne, circonscription 9 | serving since 1 July 2024; 1 earlier period(s) from 28 September 2020 | 585 | 1 |  |
-| [Jacqueline Eustache-Brinio](jacqueline-eustache-brinio-19673g.md) | Les Républicains | senat | Val-d'Oise |  | 73 |  |  |
-| Jacques Breillat | Les Indépendants | senat | Gironde |  |  |  |  |
-| [Jacques Fernique](jacques-fernique-20100n.md) | GEST | senat | Bas-Rhin |  | 73 |  |  |
-| [Jacques Grosperrin](jacques-grosperrin-14123h.md) | Les Républicains | senat | Doubs |  | 73 |  |  |
-| [Jacques Oberti](jacques-oberti-pa841107.md) | SOC | Assemblée nationale | Haute-Garonne, circonscription 10 | serving since 8 July 2024 | 834 |  |  |
-| [Jean Bacci](jean-bacci-20076g.md) | Les Républicains | senat | Var |  | 73 |  |  |
-| [Jean Bodart](jean-bodart-pa841543.md) | LIOT | Assemblée nationale | Nord, circonscription 13 | serving since 20 April 2026 | 3 |  |  |
-| [Jean Hingray](jean-hingray-20048c.md) | UCI | senat | Vosges |  | 73 |  |  |
-| [Jean Laussucq](jean-laussucq-pa841693.md) |  | Assemblée nationale |  | last period ended 11 July 2025 | 10 |  |  |
-| [Jean Moulliere](jean-moulliere-pa794466.md) |  | Assemblée nationale |  | last period ended 26 March 2026 | 421 |  |  |
-| [Jean Pierre Vogel](jean-pierre-vogel-14173t.md) | Les Républicains | senat | Sarthe |  | 73 |  |  |
-| [Jean Sol](jean-sol-19703u.md) | Les Républicains | senat | Pyrénées-Orientales |  | 73 |  |  |
-| [Jean Terlier](jean-terlier-pa721584.md) | EPR | Assemblée nationale | Tarn, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 97 |  |  |
-| [Jean-Baptiste Blanc](jean-baptiste-blanc-20086j.md) | Les Républicains | senat | Vaucluse |  | 73 |  |  |
-| [Jean-Baptiste Lemoyne](jean-baptiste-lemoyne-14037x.md) | RDPI | senat | Yonne |  | 73 |  |  |
-| [Jean-Carles Grelier](jean-carles-grelier-pa267318.md) | DEM | Assemblée nationale | Sarthe, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 17 |  |  |
-| [Jean-Claude Anglars](jean-claude-anglars-20032t.md) | Les Républicains | senat | Aveyron |  | 73 |  |  |
-| [Jean-Claude Raux](jean-claude-raux-pa794154.md) | ECOS | Assemblée nationale | Loire-Atlantique, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 305 |  |  |
-| [Jean-Claude Tissot](jean-claude-tissot-19413m.md) | SER | senat | Loire |  | 73 |  |  |
-| [Jean-Didier Berger](jean-didier-berger-pa408578.md) |  | Assemblée nationale |  | last period ended 26 March 2026 | 98 | 1 |  |
-| [Jean-François Coulomme](jean-francois-coulomme-pa795136.md) | LFI-NFP | Assemblée nationale | Savoie, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 440 | 2 |  |
-| [Jean-François Husson](jean-francois-husson-11048n.md) | Les Républicains | senat | Meurthe-et-Moselle |  | 73 |  |  |
-| [Jean-François Longeot](jean-francois-longeot-14219q.md) | UCI | senat | Doubs |  | 73 |  |  |
-| [Jean-François Portarrieu](jean-francois-portarrieu-pa719528.md) | HOR | Assemblée nationale | Haute-Garonne, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 50 |  |  |
-| [Jean-François Rapin](jean-francois-rapin-14331p.md) | Les Républicains | senat | Pas-de-Calais |  | 73 |  |  |
-| [Jean-François Rousset](jean-francois-rousset-pa793270.md) | EPR | Assemblée nationale | Aveyron, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 898 |  |  |
-| [Jean-Gérard Paumier](jean-gerard-paumier-21055f.md) | Les Républicains | senat | Indre-et-Loire |  | 73 |  |  |
-| [Jean-Hugues Ratenon](jean-hugues-ratenon-pa721062.md) | LFI-NFP | Assemblée nationale | Réunion, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 312 |  |  |
-| [Jean-Jacques Lozach](jean-jacques-lozach-08012n.md) | SER | senat | Creuse |  | 73 |  |  |
-| [Jean-Jacques Michau](jean-jacques-michau-20018v.md) | RDSE | senat | Ariège |  | 73 |  |  |
-| [Jean-Jacques Panunzi](jean-jacques-panunzi-14191v.md) | Les Républicains | senat | Corse-du-Sud |  | 73 |  |  |
-| [Jean-Louis Roumégas](jean-louis-roumegas-pa606545.md) | ECOS | Assemblée nationale | Hérault, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2012 | 15 |  |  |
-| [Jean-Louis Thiériot](jean-louis-thieriot-pa643089.md) | DR | Assemblée nationale | Seine-et-Marne, circonscription 3 | serving since 24 January 2025; 2 earlier period(s) from 16 July 2018 | 127 |  |  |
-| [Jean-Luc Bourgeaux](jean-luc-bourgeaux-pa342240.md) | DR | Assemblée nationale | Ille-et-Vilaine, circonscription 7 | serving since 8 July 2024; 1 earlier period(s) from 1 August 2020 | 66 |  |  |
-| [Jean-Luc Brault](jean-luc-brault-21052c.md) | UCI | senat | Loir-et-Cher |  | 73 |  |  |
-| [Jean-Luc Fichet](jean-luc-fichet-08045x.md) | SER | senat | Finistère |  | 73 |  |  |
-| [Jean-Luc Fugit](jean-luc-fugit-pa722366.md) | EPR | Assemblée nationale | Rhône, circonscription 11 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 421 |  |  |
-| [Jean-Luc Ruelle](jean-luc-ruelle-21036c.md) | Les Républicains | senat | Français établis hors de France |  | 73 |  |  |
-| [Jean-Luc Warsmann](jean-luc-warsmann-pa2952.md) | LIOT | Assemblée nationale | Ardennes, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 19 June 2002 | 9 |  |  |
-| [Jean-Marc Boyer](jean-marc-boyer-19383y.md) | Les Républicains | senat | Puy-de-Dôme |  | 73 |  |  |
-| [Jean-Marc Delia](jean-marc-delia-21470s.md) | Les Républicains | senat | Alpes-Maritimes |  | 40 |  |  |
-| [Jean-Marc Ruel](jean-marc-ruel-21461r.md) | RDSE | senat | Saint-Pierre-et-Miquelon |  | 12 |  |  |
-| [Jean-Marc Vayssouze-Faure](jean-marc-vayssouze-faure-21031w.md) | SER | senat | Lot |  | 73 |  |  |
-| [Jean-Marie Fiévet](jean-marie-fievet-pa722134.md) | EPR | Assemblée nationale | Deux-Sèvres, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 217 |  |  |
-| [Jean-Marie Mizzon](jean-marie-mizzon-19335q.md) | UCI | senat | Moselle |  | 73 |  |  |
-| [Jean-Marie Vanlerenberghe](jean-marie-vanlerenberghe-01034p.md) | UCI | senat | Pas-de-Calais |  | 21 |  |  |
-| [Jean-Michel Arnaud](jean-michel-arnaud-14189c.md) | UCI | senat | Hautes-Alpes |  | 73 |  |  |
-| [Jean-Michel Brard](jean-michel-brard-pa841339.md) | HOR | Assemblée nationale | Loire-Atlantique, circonscription 9 | serving since 8 July 2024 | 216 |  |  |
-| [Jean-Michel Jacques](jean-michel-jacques-pa720354.md) | EPR | Assemblée nationale | Morbihan, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 21 |  |  |
-| [Jean-Noël Guérini](jean-noel-guerini-98022p.md) | RDSE | senat | Bouches-du-Rhône |  | 5 |  |  |
-| [Jean-Paul Lecoq](jean-paul-lecoq-pa335612.md) | GDR | Assemblée nationale | Seine-Maritime, circonscription 8 | serving since 8 July 2024; 2 earlier period(s) from 20 June 2007 | 165 |  |  |
-| [Jean-Paul Mattei](jean-paul-mattei-pa720728.md) | DEM | Assemblée nationale | Pyrénées-Atlantiques, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 266 |  |  |
-| [Jean-Philippe Nilor](jean-philippe-nilor-pa610654.md) | LFI-NFP | Assemblée nationale | Martinique, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2012 | 47 |  |  |
-| [Jean-Philippe Tanguy](jean-philippe-tanguy-pa795778.md) | RN | Assemblée nationale | Somme, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 93 |  |  |
-| [Jean-Pierre Bansard](jean-pierre-bansard-19707y.md) | Les Républicains | senat | Français établis hors de France |  | 9 |  |  |
-| [Jean-Pierre Bataille](jean-pierre-bataille-pa267763.md) | LIOT | Assemblée nationale | Nord, circonscription 15 | serving since 8 July 2024 | 46 |  |  |
-| [Jean-Pierre Corbisez](jean-pierre-corbisez-19681g.md) | CRCE-K | senat | Pas-de-Calais |  | 73 |  |  |
-| [Jean-Pierre Grand](jean-pierre-grand-14211g.md) | Les Indépendants | senat | Hérault |  | 73 |  |  |
-| [Jean-Pierre Taite](jean-pierre-taite-pa794178.md) |  | Assemblée nationale |  | last period ended 8 July 2026 | 53 | 1 |  |
-| [Jean-Pierre Vigier](jean-pierre-vigier-pa607090.md) | DR | Assemblée nationale | Haute-Loire, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2012 | 94 |  |  |
-| [Jean-Raymond Hugonet](jean-raymond-hugonet-19399h.md) | Les Républicains | senat | Essonne |  | 73 |  |  |
-| [Jean-René Cazeneuve](jean-rene-cazeneuve-pa719472.md) | EPR | Assemblée nationale | Gers, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 109 |  |  |
-| [Jean-Victor Castor](jean-victor-castor-pa795868.md) | GDR | Assemblée nationale | Guyane, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 18 |  |  |
-| [Jean-Yves Bonnefoy](jean-yves-bonnefoy-pa794182.md) | DR | Assemblée nationale | Loire, circonscription 6 | serving since 9 July 2026 | 3 |  |  |
-| [Jean-Yves Bony](jean-yves-bony-pa266793.md) | DR | Assemblée nationale | Cantal, circonscription 2 | serving since 8 July 2024; 2 earlier period(s) from 20 July 2007 | 117 |  |  |
-| [Jean-Yves Roux](jean-yves-roux-14107h.md) | RDSE | senat | Alpes de Haute-Provence |  | 73 |  |  |
-| [Jérémie Iordanoff](jeremie-iordanoff-pa794022.md) | ECOS | Assemblée nationale | Isère, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 353 |  |  |
-| [Jérémie Patrier-Leitus](jeremie-patrier-leitus-pa793398.md) | HOR | Assemblée nationale | Calvados, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 447 |  |  |
-| [Jérémy Bacchi](jeremy-bacchi-20112s.md) | CRCE-K | senat | Bouches-du-Rhône |  | 73 |  |  |
-| [Jérôme Buisson](jerome-buisson-pa793134.md) | RN | Assemblée nationale | Ain, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 259 |  |  |
-| [Jérôme Darras](jerome-darras-21067k.md) | SER | senat | Pas-de-Calais |  | 73 |  |  |
-| [Jérôme Durain](jerome-durain-14151m.md) | SER | senat | Saône-et-Loire |  | 21 |  |  |
-| [Jérôme End](jerome-end-pa720390.md) | DR | Assemblée nationale | Moselle, circonscription 4 | serving since 21 April 2026 | 4 |  |  |
-| [Jérôme Guedj](jerome-guedj-pa1567.md) | SOC | Assemblée nationale | Essonne, circonscription 6 | serving since 8 July 2024; 3 earlier period(s) from 17 June 2012 | 328 | 1 |  |
-| [Jérôme Legavre](jerome-legavre-pa795298.md) | LFI-NFP | Assemblée nationale | Seine-Saint-Denis, circonscription 12 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 166 |  |  |
-| [Jérôme Nury](jerome-nury-pa720644.md) |  | Assemblée nationale |  | last period ended 14 April 2026 | 38 |  |  |
-| [Jimmy Pahun](jimmy-pahun-pa720334.md) | DEM | Assemblée nationale | Morbihan, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 57 |  |  |
-| [Jiovanny William](jiovanny-william-pa720992.md) | SOC | Assemblée nationale | Martinique, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 10 |  |  |
-| [Jocelyn Dessigny](jocelyn-dessigny-pa793166.md) | RN | Assemblée nationale | Aisne, circonscription 5 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 452 |  |  |
-| [Jocelyne Antoine](jocelyne-antoine-21042a.md) | UCI | senat | Meuse |  | 73 |  |  |
-| [Jocelyne Guidez](jocelyne-guidez-19691j.md) | UCI | senat | Essonne |  | 73 |  |  |
-| [Joël Aviragnet](joel-aviragnet-pa642764.md) | SOC | Assemblée nationale | Haute-Garonne, circonscription 8 | serving since 8 July 2024; 3 earlier period(s) from 4 July 2014 | 161 |  |  |
-| [Joël Bruneau](joel-bruneau-pa840817.md) | LIOT | Assemblée nationale | Calvados, circonscription 1 | serving since 8 July 2024 | 217 |  |  |
-| [Joël Guerriau](joel-guerriau-11064n.md) | Les Indépendants | senat | Loire-Atlantique |  | 21 |  |  |
-| [Joëlle Mélin](joelle-melin-pa793354.md) | RN | Assemblée nationale | Bouches-du-Rhône, circonscription 9 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 238 |  |  |
-| [Jonathan Gery](jonathan-gery-pa841737.md) | RN | Assemblée nationale | Rhône, circonscription 8 | serving since 8 July 2024 | 282 |  |  |
-| [Jordan Guitton](jordan-guitton-pa793218.md) | RN | Assemblée nationale | Aube, circonscription 1 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 363 |  |  |
-| [Jorys Bovet](jorys-bovet-pa793182.md) | RN | Assemblée nationale | Allier, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 545 |  |  |
-| [José Beaurain](jose-beaurain-pa793158.md) | RN | Assemblée nationale | Aisne, circonscription 4 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 377 |  |  |
-| [José Gonzalez](jose-gonzalez-pa793362.md) | RN | Assemblée nationale | Bouches-du-Rhône, circonscription 10 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 324 |  |  |
-| Joseph Francis | Les Républicains | senat | Hérault |  |  |  |  |
-| [Joseph Rivière](joseph-riviere-pa842227.md) | RN | Assemblée nationale | Réunion, circonscription 3 | serving since 8 July 2024 | 236 |  |  |
-| [Joséphine Missoffe](josephine-missoffe-pa795962.md) | EPR | Assemblée nationale | Paris, circonscription 14 | serving since 22 October 2024 | 447 |  |  |
-| [Joshua Hochart](joshua-hochart-21085m.md) | UNT | senat | Nord |  | 73 |  |  |
-| [Josiane Corneloup](josiane-corneloup-pa722390.md) | DR | Assemblée nationale | Saône-et-Loire, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 378 | 3 |  |
-| [Josy Poueyto](josy-poueyto-pa720720.md) | DEM | Assemblée nationale | Pyrénées-Atlantiques, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 343 |  |  |
-| [Julie Delpech](julie-delpech-pa794982.md) | EPR | Assemblée nationale | Sarthe, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 232 |  |  |
-| Julie Frêche | SER | senat | Hérault |  |  |  |  |
-| [Julie Laernoes](julie-laernoes-pa794146.md) | ECOS | Assemblée nationale | Loire-Atlantique, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 506 |  |  |
-| [Julie Lechanteux](julie-lechanteux-pa796026.md) | RN | Assemblée nationale | Var, circonscription 5 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 119 |  |  |
-| [Julie Ozenne](julie-ozenne-pa842045.md) | ECOS | Assemblée nationale | Essonne, circonscription 9 | serving since 8 July 2024 | 198 |  |  |
-| Julien Bounie | Les Républicains | senat | Corrèze |  |  |  |  |
-| [Julien Brugerolles](julien-brugerolles-pa794710.md) | GDR | Assemblée nationale | Puy-de-Dôme, circonscription 5 | serving since 1 April 2025 | 45 |  |  |
-| [Julien Dive](julien-dive-pa712015.md) | DR | Assemblée nationale | Aisne, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 March 2016 | 71 |  |  |
-| [Julien Gabarron](julien-gabarron-pa841139.md) | RN | Assemblée nationale | Hérault, circonscription 6 | serving since 8 July 2024 | 228 |  |  |
-| [Julien Gokel](julien-gokel-pa841539.md) |  | Assemblée nationale |  | last period ended 19 April 2026 | 104 |  |  |
-| [Julien Guibert](julien-guibert-pa841451.md) | RN | Assemblée nationale | Nièvre, circonscription 2 | serving since 8 July 2024 | 444 |  |  |
-| [Julien Limongi](julien-limongi-pa841873.md) | RN | Assemblée nationale | Seine-et-Marne, circonscription 4 | serving since 8 July 2024 | 437 |  |  |
-| [Julien Odoul](julien-odoul-pa795552.md) | RN | Assemblée nationale | Yonne, circonscription 3 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 134 | 2 |  |
-| [Julien Rancoule](julien-rancoule-pa793254.md) | RN | Assemblée nationale | Aude, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 505 |  |  |
-| [Justine Gruet](justine-gruet-pa794058.md) | DR | Assemblée nationale | Jura, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 846 |  |  |
-| [Karen Erodi](karen-erodi-pa795844.md) | LFI-NFP | Assemblée nationale | Tarn, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 1061 |  |  |
-| [Karim Ben Cheikh](karim-ben-cheikh-pa795454.md) | ECOS | Assemblée nationale | Français établis hors de France, circonscription 9 | serving since 8 July 2024; 2 earlier period(s) from 22 June 2022 | 384 |  |  |
-| [Karim Benbrahim](karim-benbrahim-pa841315.md) | SOC | Assemblée nationale | Loire-Atlantique, circonscription 1 | serving since 8 July 2024 | 264 |  |  |
-| [Karine Daniel](karine-daniel-18395y.md) | SER | senat | Loire-Atlantique |  | 73 |  |  |
-| [Karine Lebon](karine-lebon-pa774962.md) | GDR | Assemblée nationale | Réunion, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 28 September 2020 | 281 | 1 |  |
-| [Karl Olive](karl-olive-pa795722.md) | EPR | Assemblée nationale | Yvelines, circonscription 12 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 38 |  |  |
-| [Katiana Levavasseur](katiana-levavasseur-pa793608.md) | RN | Assemblée nationale | Eure, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 465 |  |  |
-| [Kévin Mauvieux](kevin-mauvieux-pa793616.md) | RN | Assemblée nationale | Eure, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 387 |  |  |
-| [Kévin Pfeffer](kevin-pfeffer-pa794582.md) | RN | Assemblée nationale | Moselle, circonscription 6 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 274 |  |  |
-| [Khalifé Khalifé](khalife-khalife-21081h.md) | Les Républicains | senat | Moselle |  | 73 |  |  |
-| [Kristina Pluchet](kristina-pluchet-20118y.md) | Les Républicains | senat | Eure |  | 73 |  |  |
-| [Laetitia Saint-Paul](laetitia-saint-paul-pa720138.md) | HOR | Assemblée nationale | Maine-et-Loire, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 77 |  |  |
-| Lafaele Tukumuli | RDPI | senat | Iles Wallis et Futuna |  |  |  |  |
-| [Lana Tetuanui](lana-tetuanui-14275y.md) | UCI | senat | Polynésie française |  | 73 |  |  |
-| [Laure Darcos](laure-darcos-19693l.md) | Les Indépendants | senat | Essonne |  | 73 |  |  |
-| [Laure Lavalette](laure-lavalette-pa795912.md) | RN | Assemblée nationale | Var, circonscription 2 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 80 |  |  |
-| [Laure Miller](laure-miller-pa817203.md) | EPR | Assemblée nationale | Marne, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 29 January 2023 | 136 | 2 |  |
-| [Laurence Gardet](laurence-gardet-pa841079.md) | RN | Assemblée nationale | Gard, circonscription 6 | serving since 8 October 2026 | 2 |  |  |
-| [Laurence Garnier](laurence-garnier-20172f.md) | Les Républicains | senat | Loire-Atlantique |  | 73 |  |  |
-| [Laurence Harribey](laurence-harribey-19725b.md) | SER | senat | Gironde |  | 73 |  |  |
-| [Laurence Muller-Bronn](laurence-muller-bronn-20096l.md) | Les Républicains | senat | Bas-Rhin |  | 73 |  |  |
-| [Laurence Robert-Dehault](laurence-robert-dehault-pa794442.md) | RN | Assemblée nationale | Haute-Marne, circonscription 2 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 584 |  |  |
-| [Laurence Rossignol](laurence-rossignol-11045k.md) | SER | senat | Val-de-Marne |  | 73 |  |  |
-| [Laurent Alexandre](laurent-alexandre-pa793262.md) | LFI-NFP | Assemblée nationale | Aveyron, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 399 |  |  |
-| [Laurent Baumel](laurent-baumel-pa606793.md) | SOC | Assemblée nationale | Indre-et-Loire, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2012 | 258 |  |  |
-| [Laurent Burgoa](laurent-burgoa-20090e.md) | Les Républicains | senat | Gard |  | 73 |  |  |
-| Laurent Castillo | UNT | senat | Alpes-Maritimes |  |  |  |  |
-| [Laurent Croizier](laurent-croizier-pa793716.md) | DEM | Assemblée nationale | Doubs, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 83 |  |  |
-| [Laurent Duplomb](laurent-duplomb-19507s.md) | Les Républicains | senat | Haute-Loire |  | 73 |  |  |
-| [Laurent Jacobelli](laurent-jacobelli-pa794598.md) | RN | Assemblée nationale | Moselle, circonscription 8 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 232 |  |  |
-| [Laurent Lafon](laurent-lafon-19611r.md) | UCI | senat | Val-de-Marne |  | 73 |  |  |
-| [Laurent Lhardit](laurent-lhardit-pa840765.md) | SOC | Assemblée nationale | Bouches-du-Rhône, circonscription 2 | serving since 8 July 2024 | 120 |  |  |
-| [Laurent Marcangeli](laurent-marcangeli-pa605782.md) | HOR | Assemblée nationale | Corse-du-Sud, circonscription 1 | serving since 6 November 2025; 3 earlier period(s) from 20 June 2012 | 39 |  |  |
-| [Laurent Mazaury](laurent-mazaury-pa841931.md) | LIOT | Assemblée nationale | Yvelines, circonscription 11 | serving since 8 July 2024 | 156 |  |  |
-| [Laurent Panifous](laurent-panifous-pa793210.md) |  | Assemblée nationale |  | last period ended 12 November 2025 | 331 |  |  |
-| [Laurent Somon](laurent-somon-20062a.md) | Les Républicains | senat | Somme |  | 73 |  |  |
-| [Laurent Wauquiez](laurent-wauquiez-pa267285.md) | DR | Assemblée nationale | Haute-Loire, circonscription 1 | serving since 8 July 2024; 2 earlier period(s) from 5 July 2004 | 25 | 2 |  |
-| [Lauriane Josende](lauriane-josende-21044c.md) | Les Républicains | senat | Pyrénées-Orientales |  | 73 |  |  |
-| [Léa Balage El Mariky](lea-balage-el-mariky-pa841701.md) | ECOS | Assemblée nationale | Paris, circonscription 3 | serving since 8 July 2024 | 343 |  |  |
-| Léon Levasseur | UNT | senat | Seine-Maritime |  |  |  |  |
-| [Liliana Tanguy](liliana-tanguy-pa719550.md) | EPR | Assemblée nationale | Finistère, circonscription 7 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 796 |  |  |
-| [Lionel Causse](lionel-causse-pa719922.md) | EPR | Assemblée nationale | Landes, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 40 |  |  |
-| [Lionel Duparay](lionel-duparay-pa870009.md) | DR | Assemblée nationale | Saône-et-Loire, circonscription 5 | serving since 13 November 2025 | 364 |  |  |
-| [Lionel Tivoli](lionel-tivoli-pa793298.md) | RN | Assemblée nationale | Alpes-Maritimes, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 280 |  |  |
-| [Lionel Vuibert](lionel-vuibert-pa793194.md) | NI | Assemblée nationale | Ardennes, circonscription 1 | serving since 9 December 2024; 1 earlier period(s) from 22 June 2022 | 248 |  |  |
-| [Lisa Belluco](lisa-belluco-pa795362.md) | ECOS | Assemblée nationale | Vienne, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 75 |  |  |
-| [Lise Magnier](lise-magnier-pa720230.md) | HOR | Assemblée nationale | Marne, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 629 |  |  |
-| [Lisette Pollet](lisette-pollet-pa793656.md) | RN | Assemblée nationale | Drôme, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 1086 |  |  |
-| [Loïc Hervé](loic-herve-14179a.md) | UCI | senat | Haute-Savoie |  | 73 |  |  |
-| Loïc Kervran | Les Indépendants | senat | Cher |  |  |  |  |
-| [Loïc Kervran](loic-kervran-pa719052.md) |  | Assemblée nationale |  | last period ended 30 September 2026 | 197 |  |  |
-| [Loïc Prud'homme](loic-prud-homme-pa719578.md) | LFI-NFP | Assemblée nationale | Gironde, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 195 |  |  |
-| [Louis Boyard](louis-boyard-pa795318.md) | LFI-NFP | Assemblée nationale | Val-de-Marne, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 340 | 3 |  |
-| [Louis Vogel](louis-vogel-21076l.md) | UCI | senat | Seine-et-Marne |  | 73 |  |  |
-| [Louis-Jean de Nicolaÿ](louis-jean-de-nicolay-14169x.md) | Les Républicains | senat | Sarthe |  | 73 |  |  |
-| [Louise Morel](louise-morel-pa794810.md) | DEM | Assemblée nationale | Bas-Rhin, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 416 |  |  |
-| [Lucien Stanzione](lucien-stanzione-20084g.md) | SER | senat | Vaucluse |  | 73 |  |  |
-| [Ludovic Haye](ludovic-haye-20128b.md) | UCI | senat | Haut-Rhin |  | 73 |  |  |
-| [Ludovic Mendes](ludovic-mendes-pa720370.md) | EPR | Assemblée nationale | Moselle, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 85 |  |  |
-| Magali Gasto Oustric | RDSE | senat | Haute-Garonne |  |  |  |  |
-| Manon Bouquin | UNT | senat | Hérault |  |  |  |  |
-| [Manon Bouquin](manon-bouquin-pa841131.md) |  | Assemblée nationale |  | last period ended 30 September 2026 | 641 |  |  |
-| [Manon Meunier](manon-meunier-pa795482.md) | LFI-NFP | Assemblée nationale | Haute-Vienne, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 108 | 1 |  |
-| [Manuel Bompard](manuel-bompard-pa793444.md) | LFI-NFP | Assemblée nationale | Bouches-du-Rhône, circonscription 4 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 213 |  |  |
-| [Marc Chavent](marc-chavent-pa840721.md) | UDDPLR | Assemblée nationale | Ain, circonscription 5 | serving since 8 July 2024 | 323 |  |  |
-| [Marc de Fleurian](marc-de-fleurian-pa841613.md) | RN | Assemblée nationale | Pas-de-Calais, circonscription 7 | serving since 8 July 2024 | 536 |  |  |
-| [Marc Ferracci](marc-ferracci-pa795884.md) | EPR | Assemblée nationale | Français établis hors de France, circonscription 6 | serving since 6 November 2025; 2 earlier period(s) from 22 June 2022 | 110 |  |  |
-| [Marc Fesneau](marc-fesneau-pa719938.md) | DEM | Assemblée nationale | Loir-et-Cher, circonscription 1 | serving since 8 July 2024; 2 earlier period(s) from 21 June 2017 | 109 |  |  |
-| [Marc Laménie](marc-lamenie-07029t.md) | Les Indépendants | senat | Ardennes |  | 73 |  |  |
-| [Marc Pena](marc-pena-pa840793.md) | SOC | Assemblée nationale | Bouches-du-Rhône, circonscription 11 | serving since 8 July 2024 | 38 |  |  |
-| Marc Péré | GEST | senat | Haute-Garonne |  |  |  |  |
-| [Marc Séné](marc-sene-21510h.md) | Les Républicains | senat | Bas-Rhin |  | 52 |  |  |
-| [Marc-Philippe Daubresse](marc-philippe-daubresse-04008a.md) | Les Républicains | senat | Nord |  | 73 |  |  |
-| [Marcellin Nadeau](marcellin-nadeau-pa795820.md) | GDR | Assemblée nationale | Martinique, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 25 |  |  |
-| [Marianne Margaté](marianne-margate-21075k.md) | CRCE-K | senat | Seine-et-Marne |  | 73 |  |  |
-| [Marianne Maximi](marianne-maximi-pa794686.md) | LFI-NFP | Assemblée nationale | Puy-de-Dôme, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 230 |  |  |
-| [Marie Lebec](marie-lebec-pa721852.md) | EPR | Assemblée nationale | Yvelines, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 83 |  |  |
-| [Marie Mercier](marie-mercier-14147r.md) | Les Républicains | senat | Saône-et-Loire |  | 73 |  |  |
-| [Marie Mesmeur](marie-mesmeur-pa841215.md) | LFI-NFP | Assemblée nationale | Ille-et-Vilaine, circonscription 1 | serving since 8 July 2024 | 301 |  |  |
-| [Marie Pochon](marie-pochon-pa793664.md) | ECOS | Assemblée nationale | Drôme, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 66 |  |  |
-| [Marie Récalde](marie-recalde-pa341981.md) | SOC | Assemblée nationale | Gironde, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2012 | 180 |  |  |
-| [Marie-Agnès Poussier-Winsback](marie-agnes-poussier-winsback-pa795270.md) | HOR | Assemblée nationale | Seine-Maritime, circonscription 9 | serving since 24 January 2025; 2 earlier period(s) from 22 June 2022 | 264 |  |  |
-| Marie-Ange Rousselot | RDPI | senat | Français établis hors de France |  |  |  |  |
-| [Marie-Ange Rousselot](marie-ange-rousselot-pa795888.md) |  | Assemblée nationale |  | last period ended 5 November 2025 | 116 |  |  |
-| [Marie-Arlette Carlotti](marie-arlette-carlotti-12028b.md) | SER | senat | Bouches-du-Rhône |  | 73 |  |  |
-| [Marie-Carole Ciuntu](marie-carole-ciuntu-21072g.md) | Les Républicains | senat | Val-de-Marne |  | 73 |  |  |
-| [Marie-Charlotte Garin](marie-charlotte-garin-pa795010.md) | ECOS | Assemblée nationale | Rhône, circonscription 3 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 181 | 2 |  |
-| [Marie-Christine Dalloz](marie-christine-dalloz-pa332523.md) | DR | Assemblée nationale | Jura, circonscription 2 | serving since 7 April 2025; 2 earlier period(s) from 20 June 2007 | 191 |  |  |
-| [Marie-Claire Carrère-Gée](marie-claire-carrere-gee-21090j.md) | Les Républicains | senat | Paris |  | 73 |  |  |
-| [Marie-Claude Lermytte](marie-claude-lermytte-21087p.md) | RDSE | senat | Nord |  | 73 |  |  |
-| [Marie-Claude Varaillas](marie-claude-varaillas-20046a.md) | CRCE-K | senat | Dordogne |  | 73 |  |  |
-| [Marie-Do Aeschlimann](marie-do-aeschlimann-21071f.md) | Les Républicains | senat | Hauts-de-Seine |  | 73 |  |  |
-| [Marie-France Lorho](marie-france-lorho-pa721932.md) | RN | Assemblée nationale | Vaucluse, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 August 2017 | 663 | 2 |  |
-| [Marie-Jeanne Bellamy](marie-jeanne-bellamy-21125c.md) | Les Républicains | senat | Vienne |  | 68 |  |  |
-| [Marie-José Allemand](marie-jose-allemand-pa840665.md) | SOC | Assemblée nationale | Hautes-Alpes, circonscription 1 | serving since 8 July 2024 | 420 | 1 |  |
-| [Marie-Laure Phinera-Horth](marie-laure-phinera-horth-20146d.md) | RDPI | senat | Guyane |  | 73 |  |  |
-| [Marie-Lise Housseau](marie-lise-housseau-21415k.md) | UCI | senat | Tarn |  | 64 |  |  |
-| [Marie-Noëlle Battistel](marie-noelle-battistel-pa342415.md) | SOC | Assemblée nationale | Isère, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 7 June 2010 | 739 |  |  |
-| [Marie-Philippe Lubet](marie-philippe-lubet-pa879389.md) | EPR | Assemblée nationale | Loiret, circonscription 1 | serving since 27 February 2026 | 112 |  |  |
-| [Marie-Pierre Bessin-Guérin](marie-pierre-bessin-guerin-21514m.md) | Les Indépendants | senat | Loire-Atlantique |  | 52 |  |  |
-| Marie-Pierre Callet | UNT | senat | Bouches-du-Rhône |  |  |  |  |
-| [Marie-Pierre de La Gontrie](marie-pierre-de-la-gontrie-19649g.md) | SER | senat | Paris |  | 73 |  |  |
-| Marie-Pierre Missioux | Les Républicains | senat | Deux-Sèvres |  |  |  |  |
-| [Marie-Pierre Monier](marie-pierre-monier-14109k.md) | SER | senat | Drôme |  | 73 |  |  |
-| [Marie-Pierre Mouton](marie-pierre-mouton-21534r.md) | Les Républicains | senat | Drôme |  | 52 |  |  |
-| [Marie-Pierre Richer](marie-pierre-richer-19798u.md) | Les Républicains | senat | Cher |  | 73 |  |  |
-| [Marie-Pierre Rixain](marie-pierre-rixain-pa722252.md) | EPR | Assemblée nationale | Essonne, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 103 |  |  |
-| [Marie-Sophie Bernadeau](marie-sophie-bernadeau-pa793924.md) | EPR | Assemblée nationale | Gironde, circonscription 10 | serving since 20 July 2026 | 3 |  |  |
-| [Marietta Karamanli](marietta-karamanli-pa335054.md) | SOC | Assemblée nationale | Sarthe, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2007 | 402 | 2 |  |
-| [Marina Ferrari](marina-ferrari-pa795120.md) |  | Assemblée nationale |  | last period ended 12 November 2025 | 123 |  |  |
-| [Marine Hamelet](marine-hamelet-pa795900.md) | RN | Assemblée nationale | Tarn-et-Garonne, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 1110 | 1 |  |
-| [Marine Le Pen](marine-le-pen-pa720614.md) | RN | Assemblée nationale | Pas-de-Calais, circonscription 11 | serving since 1 July 2024; 1 earlier period(s) from 21 June 2017 | 31 |  |  |
-| [Marion Canalès](marion-canales-21045d.md) | SER | senat | Puy-de-Dôme |  | 73 |  |  |
-| [Marta de Cidrac](marta-de-cidrac-19701s.md) | Les Républicains | senat | Yvelines |  | 73 |  |  |
-| [Martin Lévrier](martin-levrier-19697q.md) | RDPI | senat | Yvelines |  | 73 |  |  |
-| [Martine Berthet](martine-berthet-19575f.md) | Les Républicains | senat | Savoie |  | 73 |  |  |
-| [Martine Froger](martine-froger-pa822617.md) | SOC | Assemblée nationale | Ariège, circonscription 1 | serving since 1 July 2024; 1 earlier period(s) from 2 April 2023 | 242 |  |  |
-| [Maryse Carrère](maryse-carrere-19629c.md) | RDSE | senat | Hautes-Pyrénées |  | 73 |  |  |
-| [Mathieu Darnaud](mathieu-darnaud-14259y.md) | Les Républicains | senat | Ardèche |  | 73 |  |  |
-| [Mathieu Lefèvre](mathieu-lefevre-pa795386.md) |  | Assemblée nationale |  | last period ended 12 November 2025 | 11 |  |  |
-| [Mathilde Feld](mathilde-feld-pa841251.md) | LFI-NFP | Assemblée nationale | Gironde, circonscription 12 | serving since 8 July 2024 | 484 |  |  |
-| [Mathilde Hignet](mathilde-hignet-pa794082.md) | LFI-NFP | Assemblée nationale | Ille-et-Vilaine, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 457 |  |  |
-| [Mathilde Ollivier](mathilde-ollivier-21037d.md) | GEST | senat | Français établis hors de France |  | 73 |  |  |
-| [Mathilde Panot](mathilde-panot-pa720892.md) | LFI-NFP | Assemblée nationale | Val-de-Marne, circonscription 10 | serving since 1 July 2024; 1 earlier period(s) from 21 June 2017 | 399 | 1 |  |
-| [Matthias Renault](matthias-renault-pa841955.md) | RN | Assemblée nationale | Somme, circonscription 3 | serving since 8 July 2024 | 376 |  |  |
-| [Matthias Tavel](matthias-tavel-pa794166.md) | LFI-NFP | Assemblée nationale | Loire-Atlantique, circonscription 8 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 376 |  |  |
-| [Matthieu Bloch](matthieu-bloch-pa840889.md) | UDDPLR | Assemblée nationale | Doubs, circonscription 3 | serving since 8 July 2024 | 412 | 5 |  |
-| [Matthieu Marchio](matthieu-marchio-pa794530.md) | RN | Assemblée nationale | Nord, circonscription 16 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 159 |  |  |
-| [Maud Bregeon](maud-bregeon-pa795990.md) |  | Assemblée nationale |  | last period ended 12 November 2025 | 19 |  |  |
-| [Maud Petit](maud-petit-pa721234.md) | DEM | Assemblée nationale | Val-de-Marne, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 353 |  |  |
-| [Max Brisson](max-brisson-19621t.md) | Les Républicains | senat | Pyrénées-Atlantiques |  | 73 |  |  |
-| [Max Mathiasin](max-mathiasin-pa720976.md) | LIOT | Assemblée nationale | Guadeloupe, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 8 |  |  |
-| Maxence de Rugy | Les Républicains | senat | Vendée |  |  |  |  |
-| [Maxime Amblard](maxime-amblard-pa841495.md) | RN | Assemblée nationale | Meuse, circonscription 1 | serving since 8 July 2024 | 108 |  |  |
-| [Maxime Laisney](maxime-laisney-pa795516.md) | LFI-NFP | Assemblée nationale | Seine-et-Marne, circonscription 10 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 751 |  |  |
-| [Maxime Michelet](maxime-michelet-pa841395.md) | UDDPLR | Assemblée nationale | Marne, circonscription 3 | serving since 8 July 2024 | 231 |  |  |
-| [Mélanie Thomin](melanie-thomin-pa793816.md) | SOC | Assemblée nationale | Finistère, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 139 |  |  |
-| [Mélanie Vogel](melanie-vogel-20266l.md) | GEST | senat | Français établis hors de France |  | 73 |  |  |
-| [Melouka Hadj-Mimoune](melouka-hadj-mimoune-pa794910.md) | SOC | Assemblée nationale | Rhône, circonscription 6 | serving since 8 October 2026 | 1 |  |  |
-| [Mereana Reid Arbelot](mereana-reid-arbelot-pa795240.md) | GDR | Assemblée nationale | Polynésie Française, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 10 June 2023 | 13 |  |  |
-| [Michaël Taverne](michael-taverne-pa794502.md) | RN | Assemblée nationale | Nord, circonscription 12 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 264 |  |  |
-| [Michaël Weber](michael-weber-21082j.md) | SER | senat | Moselle |  | 73 |  |  |
-| [Michel Barnier](michel-barnier-pa368.md) | DR | Assemblée nationale | Paris, circonscription 2 | serving since 29 September 2025 | 29 |  |  |
-| [Michel Bonnus](michel-bonnus-20078j.md) | Les Républicains | senat | Var |  | 73 |  |  |
-| [Michel Canévet](michel-canevet-14083s.md) | UCI | senat | Finistère |  | 73 |  |  |
-| [Michel Castellani](michel-castellani-pa719138.md) | LIOT | Assemblée nationale | Haute-Corse, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 7 |  |  |
-| [Michel Criaud](michel-criaud-pa794430.md) | HOR | Assemblée nationale | Morbihan, circonscription 1 | serving since 13 November 2025 | 54 |  |  |
-| [Michel Guiniot](michel-guiniot-pa794734.md) | RN | Assemblée nationale | Oise, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 154 |  |  |
-| [Michel Herbillon](michel-herbillon-pa1630.md) | DR | Assemblée nationale | Val-de-Marne, circonscription 8 | serving since 8 July 2024; 1 earlier period(s) from 19 June 2002 | 22 |  |  |
-| [Michel Laugier](michel-laugier-19699s.md) | UCI | senat | Yvelines |  | 73 |  |  |
-| [Michel Lauzzana](michel-lauzzana-pa720022.md) | EPR | Assemblée nationale | Lot-et-Garonne, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 979 |  |  |
-| [Michel Masset](michel-masset-21040x.md) | RDSE | senat | Lot-et-Garonne |  | 73 |  |  |
-| [Michel Savin](michel-savin-11043h.md) | Les Républicains | senat | Isère |  | 73 |  |  |
-| [Michèle Martinez](michele-martinez-pa794770.md) | RN | Assemblée nationale | Pyrénées-Orientales, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 119 |  |  |
-| [Michèle Tabarot](michele-tabarot-pa267794.md) | DR | Assemblée nationale | Alpes-Maritimes, circonscription 9 | serving since 8 July 2024; 1 earlier period(s) from 19 June 2002 | 20 |  |  |
-| [Micheline Jacques](micheline-jacques-20034v.md) | Les Républicains | senat | Saint-Barthélemy |  | 73 |  |  |
-| [Michelle Gréaume](michelle-greaume-19565d.md) | CRCE-K | senat | Nord |  | 73 |  |  |
-| [Mickaël Bouloux](mickael-bouloux-pa794094.md) | SOC | Assemblée nationale | Ille-et-Vilaine, circonscription 8 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 556 |  |  |
-| [Mickaël Cosson](mickael-cosson-pa793520.md) | DEM | Assemblée nationale | Côtes-d'Armor, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 123 |  |  |
-| [Mickaël Vallet](mickael-vallet-20064c.md) | SER | senat | Charente-Maritime |  | 73 |  |  |
-| [Mikaele Kulimoetoke](mikaele-kulimoetoke-20016t.md) | RDPI | senat | Iles Wallis et Futuna |  | 73 |  |  |
-| [Mikaele Seo](mikaele-seo-pa757225.md) | EPR | Assemblée nationale | Wallis-et-Futuna, circonscription 1 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 8 |  |  |
-| [Mireille Conte Jaubert](mireille-conte-jaubert-21419p.md) | RDSE | senat | Gironde |  | 12 |  |  |
-| [Mireille Jouve](mireille-jouve-14241n.md) | RDSE | senat | Bouches-du-Rhône |  | 68 |  |  |
-| [Moerani Frébault](moerani-frebault-pa840235.md) | EPR | Assemblée nationale | Polynésie Française, circonscription 1 | serving since 1 July 2024 | 4 |  |  |
-| [Monique de Marco](monique-de-marco-20142y.md) | GEST | senat | Gironde |  | 73 |  |  |
-| [Monique Griseti](monique-griseti-pa840757.md) | RN | Assemblée nationale | Bouches-du-Rhône, circonscription 1 | serving since 8 July 2024 | 290 |  |  |
-| [Monique Lubin](monique-lubin-17779h.md) | SER | senat | Landes |  | 73 |  |  |
-| [Muriel Fiol](muriel-fiol-pa840195.md) | RN | Assemblée nationale | Var, circonscription 6 | serving since 8 October 2026 |  |  |  |
-| [Muriel Jourda](muriel-jourda-19447x.md) | Les Républicains | senat | Morbihan |  | 73 |  |  |
-| [Murielle Lepvraud](murielle-lepvraud-pa793532.md) | LFI-NFP | Assemblée nationale | Côtes-d'Armor, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 453 |  |  |
-| [Nadège Abomangoli](nadege-abomangoli-pa795228.md) | LFI-NFP | Assemblée nationale | Seine-Saint-Denis, circonscription 10 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 379 |  |  |
-| [Nadège Havet](nadege-havet-20106u.md) | RDPI | senat | Finistère |  | 73 |  |  |
-| [Nadia Sollogoub](nadia-sollogoub-19713w.md) | UCI | senat | Nièvre |  | 73 |  |  |
-| [Nadine Bellurot](nadine-bellurot-20022r.md) | Les Républicains | senat | Indre |  | 73 |  |  |
-| [Nadine Lechon](nadine-lechon-pa840857.md) | RN | Assemblée nationale | Dordogne, circonscription 1 | serving since 8 July 2024 | 314 |  |  |
-| [Naïma Moutchou](naima-moutchou-pa720908.md) |  | Assemblée nationale |  | last period ended 12 November 2025 | 48 |  |  |
-| [Natalia Pouzyreff](natalia-pouzyreff-pa721916.md) | EPR | Assemblée nationale | Yvelines, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 262 |  |  |
-| [Nathalie Coggia](nathalie-coggia-pa795402.md) | EPR | Assemblée nationale | Français établis hors de France, circonscription 5 | serving since 13 October 2025 | 190 |  |  |
-| [Nathalie Colin-Oesterlé](nathalie-colin-oesterle-pa841431.md) | HOR | Assemblée nationale | Moselle, circonscription 3 | serving since 8 July 2024 | 337 |  |  |
-| [Nathalie Da Conceicao Carvalho](nathalie-da-conceicao-carvalho-pa795644.md) | RN | Assemblée nationale | Essonne, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 606 |  |  |
-| [Nathalie Delattre](nathalie-delattre-19719d.md) | RDSE | senat | Gironde |  | 61 |  |  |
-| [Nathalie Goulet](nathalie-goulet-07004j.md) | UCI | senat | Orne |  | 73 |  |  |
-| Nathalie Nieson | RDPI | senat | Drôme |  |  |  |  |
-| [Nathalie Oziol](nathalie-oziol-pa793872.md) | LFI-NFP | Assemblée nationale | Hérault, circonscription 2 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 138 | 1 |  |
-| Nicolas Belloir | Les Républicains | senat | Ille-et-Vilaine |  |  |  |  |
-| [Nicolas Bonnet](nicolas-bonnet-pa841507.md) | ECOS | Assemblée nationale | Puy-de-Dôme, circonscription 3 | serving since 8 July 2024 | 353 |  |  |
-| [Nicolas Dragon](nicolas-dragon-pa793146.md) | RN | Assemblée nationale | Aisne, circonscription 1 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 753 |  |  |
-| [Nicolas Forissier](nicolas-forissier-pa1327.md) |  | Assemblée nationale |  | last period ended 12 November 2025 | 37 |  |  |
-| Nicolas Fricoteaux | RDPI | senat | Aisne |  |  |  |  |
-| [Nicolas Meizonnet](nicolas-meizonnet-pa719436.md) | RN | Assemblée nationale | Gard, circonscription 2 | serving since 1 July 2024; 1 earlier period(s) from 1 February 2020 | 90 |  |  |
-| [Nicolas Metzdorf](nicolas-metzdorf-pa795176.md) | EPR | Assemblée nationale | Nouvelle-Calédonie, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 230 |  |  |
-| [Nicolas Ray](nicolas-ray-pa793094.md) | DR | Assemblée nationale | Allier, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 100 |  |  |
-| [Nicolas Sansu](nicolas-sansu-pa605745.md) | GDR | Assemblée nationale | Cher, circonscription 2 | serving since 8 July 2024; 2 earlier period(s) from 20 June 2012 | 348 |  |  |
-| [Nicolas Thierry](nicolas-thierry-pa793948.md) | ECOS | Assemblée nationale | Gironde, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 237 |  |  |
-| [Nicolas Tryzna](nicolas-tryzna-pa842121.md) | DR | Assemblée nationale | Val-de-Marne, circonscription 7 | serving since 13 November 2025 | 90 |  |  |
-| [Nicolas Turquois](nicolas-turquois-pa722162.md) | DEM | Assemblée nationale | Vienne, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 559 |  |  |
-| [Nicole Bonnefoy](nicole-bonnefoy-08060w.md) | SER | senat | Charente |  | 73 |  |  |
-| [Nicole Dubré-Chirat](nicole-dubre-chirat-pa720154.md) | EPR | Assemblée nationale | Maine-et-Loire, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 1168 |  |  |
-| [Nicole Duranton](nicole-duranton-14249w.md) | RDPI | senat | Eure |  | 73 |  |  |
-| [Nicole Le Peih](nicole-le-peih-pa720342.md) | EPR | Assemblée nationale | Morbihan, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 277 |  |  |
-| [Nicole Sanquer](nicole-sanquer-pa721110.md) | LIOT | Assemblée nationale | Polynésie Française, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 15 |  |  |
-| [Océane Godard](oceane-godard-pa840939.md) | SOC | Assemblée nationale | Côte-d'Or, circonscription 1 | serving since 8 July 2024 | 804 |  |  |
-| [Olga Givernet](olga-givernet-pa718674.md) | EPR | Assemblée nationale | Ain, circonscription 3 | serving since 24 January 2025; 2 earlier period(s) from 21 June 2017 | 239 |  |  |
-| [Olivia Grégoire](olivia-gregoire-pa721764.md) | EPR | Assemblée nationale | Paris, circonscription 12 | serving since 8 July 2024; 2 earlier period(s) from 21 June 2017 | 73 |  |  |
-| [Olivia Richard](olivia-richard-21038e.md) | UCI | senat | Français établis hors de France |  | 73 |  |  |
-| [Olivier Becht](olivier-becht-pa642935.md) | EPR | Assemblée nationale | Haut-Rhin, circonscription 5 | serving since 8 July 2024; 2 earlier period(s) from 21 June 2017 | 38 |  |  |
-| [Olivier Bitz](olivier-bitz-21043b.md) | UCI | senat | Orne |  | 73 |  |  |
-| [Olivier Cadic](olivier-cadic-14255u.md) | UCI | senat | Français établis hors de France |  | 73 |  |  |
-| [Olivier Cigolotti](olivier-cigolotti-14267y.md) | UCI | senat | Haute-Loire |  | 73 |  |  |
-| [Olivier Falorni](olivier-falorni-pa605694.md) |  | Assemblée nationale |  | last period ended 26 April 2026 | 610 | 2 |  |
-| [Olivier Faure](olivier-faure-pa609332.md) | SOC | Assemblée nationale | Seine-et-Marne, circonscription 11 | serving since 1 July 2024; 1 earlier period(s) from 20 June 2012 | 21 |  |  |
-| [Olivier Fayssat](olivier-fayssat-pa840773.md) | UDDPLR | Assemblée nationale | Bouches-du-Rhône, circonscription 6 | serving since 8 July 2024 | 522 |  |  |
-| [Olivier Henno](olivier-henno-19569h.md) | UCI | senat | Nord |  | 73 |  |  |
-| [Olivier Jacquin](olivier-jacquin-19551w.md) | SER | senat | Meurthe-et-Moselle |  | 73 |  |  |
-| [Olivier Marleix](olivier-marleix-pa606098.md) |  | Assemblée nationale |  | last period ended 7 July 2025 | 31 | 1 |  |
-| [Olivier Paccaud](olivier-paccaud-19573d.md) | Les Républicains | senat | Oise |  | 73 |  |  |
-| [Olivier Rietmann](olivier-rietmann-20054a.md) | Les Républicains | senat | Haute-Saône |  | 73 |  |  |
-| [Olivier Serva](olivier-serva-pa720960.md) | LIOT | Assemblée nationale | Guadeloupe, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 10 |  |  |
-| [Pascal Allizard](pascal-allizard-14133k.md) | Les Républicains | senat | Calvados |  | 73 |  |  |
-| Pascal Coste | Les Républicains | senat | Corrèze |  |  |  |  |
-| [Pascal Jenft](pascal-jenft-pa841439.md) | RN | Assemblée nationale | Moselle, circonscription 5 | serving since 8 July 2024 | 411 |  |  |
-| [Pascal Lecamp](pascal-lecamp-pa795374.md) | DEM | Assemblée nationale | Vienne, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 421 |  |  |
-| [Pascal Markowsky](pascal-markowsky-pa840837.md) | RN | Assemblée nationale | Charente-Maritime, circonscription 4 | serving since 8 July 2024 | 455 |  |  |
-| [Pascal Martin](pascal-martin-19826f.md) | UCI | senat | Seine-Maritime |  | 73 |  |  |
-| [Pascal Savoldelli](pascal-savoldelli-19687n.md) | CRCE-K | senat | Val-de-Marne |  | 73 |  |  |
-| [Pascale Bordes](pascale-bordes-pa793844.md) |  | Assemblée nationale |  | last period ended 13 April 2026 | 240 |  |  |
-| [Pascale Got](pascale-got-pa331973.md) | SOC | Assemblée nationale | Gironde, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2007 | 560 |  |  |
-| [Pascale Gruny](pascale-gruny-14026u.md) | Les Républicains | senat | Aisne |  | 73 |  |  |
-| [Patrice Joly](patrice-joly-19531s.md) | SER | senat | Nièvre |  | 73 |  |  |
-| [Patrice Martin](patrice-martin-pa841825.md) | RN | Assemblée nationale | Seine-Maritime, circonscription 6 | serving since 8 July 2024 | 606 |  |  |
-| [Patricia Demas](patricia-demas-20140w.md) | Les Républicains | senat | Alpes-Maritimes |  | 73 |  |  |
-| [Patricia Lemoine](patricia-lemoine-pa721632.md) | EPR | Assemblée nationale | Seine-et-Marne, circonscription 5 | serving since 17 April 2026; 2 earlier period(s) from 17 November 2018 | 59 |  |  |
-| [Patricia Maussion](patricia-maussion-pa794262.md) | DEM | Assemblée nationale | Maine-et-Loire, circonscription 7 | serving since 27 April 2026 | 41 |  |  |
-| [Patricia Schillinger](patricia-schillinger-04045f.md) | RDPI | senat | Haut-Rhin |  | 73 |  |  |
-| [Patrick Chaize](patrick-chaize-14038y.md) | Les Républicains | senat | Ain |  | 73 |  |  |
-| [Patrick Chauvet](patrick-chauvet-20144b.md) | UCI | senat | Seine-Maritime |  | 73 |  |  |
-| [Patrick Hetzel](patrick-hetzel-pa608416.md) | DR | Assemblée nationale | Bas-Rhin, circonscription 7 | serving since 24 January 2025; 2 earlier period(s) from 20 June 2012 | 1099 |  |  |
-| [Patrick Kanner](patrick-kanner-14021p.md) | SER | senat | Nord |  | 73 |  |  |
-| Patrick Leclerc | Les Indépendants | senat | Finistère |  |  |  |  |
-| [Paul Christophe](paul-christophe-pa642868.md) |  | Assemblée nationale |  | last period ended 6 April 2026 | 81 |  |  |
-| [Paul Christophle](paul-christophle-pa840903.md) | SOC | Assemblée nationale | Drôme, circonscription 1 | serving since 8 July 2024 | 84 |  |  |
-| [Paul Midy](paul-midy-pa795664.md) | EPR | Assemblée nationale | Essonne, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 164 |  |  |
-| [Paul Molac](paul-molac-pa607619.md) | LIOT | Assemblée nationale | Morbihan, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2012 | 107 |  |  |
-| Paul Mougenot | NI | senat | Aisne |  |  |  |  |
-| [Paul Toussaint Parigi](paul-toussaint-parigi-20036x.md) | UCI | senat | Haute-Corse |  | 73 |  |  |
-| [Paul Vannier](paul-vannier-pa795596.md) | LFI-NFP | Assemblée nationale | Val-d'Oise, circonscription 5 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 150 |  |  |
-| [Paul Vidal](paul-vidal-21416l.md) | Les Républicains | senat | Rhône |  | 12 |  |  |
-| [Paul-André Colombani](paul-andre-colombani-pa719286.md) | LIOT | Assemblée nationale | Corse-du-Sud, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 13 |  |  |
-| [Paulette Matray](paulette-matray-21512k.md) | SER | senat | Saône-et-Loire |  | 52 |  |  |
-| [Pauline Cestrières](pauline-cestrieres-pa718820.md) | EPR | Assemblée nationale | Aveyron, circonscription 1 | serving since 27 April 2026 | 105 |  |  |
-| [Pauline Levasseur](pauline-levasseur-pa841601.md) |  | Assemblée nationale |  | last period ended 12 November 2025 | 209 |  |  |
-| [Pauline Martin](pauline-martin-21058j.md) | Les Républicains | senat | Loiret |  | 73 |  |  |
-| [Peio Dufau](peio-dufau-pa841633.md) | SOC | Assemblée nationale | Pyrénées-Atlantiques, circonscription 6 | serving since 8 July 2024 | 347 |  |  |
-| [Perceval Gaillard](perceval-gaillard-pa796070.md) | LFI-NFP | Assemblée nationale | Réunion, circonscription 7 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 557 |  |  |
-| Pernelle Richardot | SER | senat | Bas-Rhin |  |  |  |  |
-| [Perrine Goulet](perrine-goulet-pa720560.md) | DEM | Assemblée nationale | Nièvre, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 232 |  |  |
-| [Philippe Ballard](philippe-ballard-pa794562.md) | RN | Assemblée nationale | Oise, circonscription 2 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 226 |  |  |
-| [Philippe Bas](philippe-bas-05008e.md) | Les Républicains | senat | Manche |  | 16 |  |  |
-| [Philippe Bolo](philippe-bolo-pa720162.md) |  | Assemblée nationale |  | last period ended 26 April 2026 | 19 |  |  |
-| [Philippe Bonnecarrère](philippe-bonnecarrere-14089y.md) | UCI | senat | Tarn |  | 9 |  |  |
-| [Philippe Bonnecarrère](philippe-bonnecarrere-pa569.md) | NI | Assemblée nationale | Tarn, circonscription 1 | serving since 8 July 2024 | 162 |  |  |
-| [Philippe Brun](philippe-brun-pa793624.md) | NI | Assemblée nationale | Eure, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 21 |  |  |
-| [Philippe Fait](philippe-fait-pa794658.md) | HOR | Assemblée nationale | Pas-de-Calais, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 193 |  |  |
-| [Philippe Folliot](philippe-folliot-17023s.md) | UCI | senat | Tarn |  | 73 |  |  |
-| [Philippe Gosselin](philippe-gosselin-pa266797.md) | DR | Assemblée nationale | Manche, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2007 | 366 |  |  |
-| [Philippe Grosvalet](philippe-grosvalet-21066j.md) | RDSE | senat | Loire-Atlantique |  | 73 |  |  |
-| [Philippe Juvin](philippe-juvin-pa346782.md) | DR | Assemblée nationale | Hauts-de-Seine, circonscription 3 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 700 | 1 |  |
-| [Philippe Latombe](philippe-latombe-pa721984.md) | DEM | Assemblée nationale | Vendée, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 26 |  |  |
-| [Philippe Lottiaux](philippe-lottiaux-pa795974.md) | RN | Assemblée nationale | Var, circonscription 4 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 380 |  |  |
-| [Philippe Mouiller](philippe-mouiller-14071n.md) | Les Républicains | senat | Deux-Sèvres |  | 73 |  |  |
-| [Philippe Naillet](philippe-naillet-pa643157.md) | SOC | Assemblée nationale | Réunion, circonscription 1 | serving since 8 July 2024; 2 earlier period(s) from 12 March 2016 | 180 |  |  |
-| [Philippe Paul](philippe-paul-08047a.md) | Les Républicains | senat | Finistère |  | 73 |  |  |
-| [Philippe Schreck](philippe-schreck-pa796050.md) | RN | Assemblée nationale | Var, circonscription 8 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 648 |  |  |
-| [Philippe Tabarot](philippe-tabarot-20136b.md) | Les Républicains | senat | Alpes-Maritimes |  | 9 |  |  |
-| [Philippe Vigier](philippe-vigier-pa331582.md) | DEM | Assemblée nationale | Eure-et-Loir, circonscription 4 | serving since 8 July 2024; 2 earlier period(s) from 20 June 2007 | 782 |  |  |
-| [Pierre Barros](pierre-barros-21084l.md) | CRCE-K | senat | Val-d'Oise |  | 73 |  |  |
-| [Pierre Boileau](pierre-boileau-21584c.md) | Les Républicains | senat | Meurthe-et-Moselle |  | 24 |  |  |
-| [Pierre Cazeneuve](pierre-cazeneuve-pa795864.md) | EPR | Assemblée nationale | Hauts-de-Seine, circonscription 7 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 184 |  |  |
-| [Pierre Cordier](pierre-cordier-pa718850.md) | DR | Assemblée nationale | Ardennes, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 108 |  |  |
-| [Pierre Cuypers](pierre-cuypers-14357a.md) | Les Républicains | senat | Seine-et-Marne |  | 73 |  |  |
-| [Pierre Henriet](pierre-henriet-pa722070.md) | HOR | Assemblée nationale | Vendée, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 237 |  |  |
-| [Pierre Jean Rochette](pierre-jean-rochette-21070e.md) | Les Indépendants | senat | Loire |  | 73 |  |  |
-| [Pierre Marle](pierre-marle-pa794518.md) | HOR | Assemblée nationale | Nord, circonscription 14 | serving since 7 April 2026; 1 earlier period(s) from 22 October 2024 | 58 |  |  |
-| [Pierre Médevielle](pierre-medevielle-14221j.md) | UCI | senat | Haute-Garonne |  | 73 |  |  |
-| [Pierre Meurin](pierre-meurin-pa793852.md) | RN | Assemblée nationale | Gard, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 464 |  |  |
-| [Pierre Ouzoulias](pierre-ouzoulias-19593h.md) | CRCE-K | senat | Hauts-de-Seine |  | 73 |  |  |
-| [Pierre Pribetich](pierre-pribetich-pa840955.md) | SOC | Assemblée nationale | Côte-d'Or, circonscription 3 | serving since 8 July 2024 | 577 |  |  |
-| [Pierre-Alain Roiron](pierre-alain-roiron-21056g.md) | SER | senat | Indre-et-Loire |  | 73 |  |  |
-| [Pierre-Antoine Levi](pierre-antoine-levi-20052x.md) | UCI | senat | Tarn-et-Garonne |  | 73 |  |  |
-| [Pierre-Henri Carbonnel](pierre-henri-carbonnel-pa841973.md) | UDDPLR | Assemblée nationale | Tarn-et-Garonne, circonscription 1 | serving since 13 October 2025 | 242 |  |  |
-| [Pierre-Jean Verzelen](pierre-jean-verzelen-20122u.md) | Les Indépendants | senat | Aisne |  | 73 |  |  |
-| [Pierre-Yves Cadalen](pierre-yves-cadalen-pa841023.md) | LFI-NFP | Assemblée nationale | Finistère, circonscription 2 | serving since 8 July 2024 | 389 |  |  |
-| [Pierrick Courbon](pierrick-courbon-pa841295.md) | SOC | Assemblée nationale | Loire, circonscription 1 | serving since 8 July 2024 | 398 |  |  |
-| [Pieyre-Alexandre Anglade](pieyre-alexandre-anglade-pa721158.md) | EPR | Assemblée nationale | Français établis hors de France, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 451 |  |  |
-| [Pouria Amirshahi](pouria-amirshahi-pa610968.md) | ECOS | Assemblée nationale | Paris, circonscription 5 | serving since 1 July 2024; 1 earlier period(s) from 20 June 2012 | 576 |  |  |
-| [Prisca Thevenot](prisca-thevenot-pa795920.md) | EPR | Assemblée nationale | Hauts-de-Seine, circonscription 8 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 365 | 1 |  |
-| [Rachid Temal](rachid-temal-19669l.md) | SER | senat | Val-d'Oise |  | 73 |  |  |
-| [Raphaël Arnault](raphael-arnault-pa842105.md) | LFI-NFP | Assemblée nationale | Vaucluse, circonscription 1 | serving since 8 July 2024 | 465 |  |  |
-| [Raphaël Daubet](raphael-daubet-21041y.md) | RDSE | senat | Lot |  | 73 |  |  |
-| [Raphaël Schellenberger](raphael-schellenberger-pa721314.md) | NI | Assemblée nationale | Haut-Rhin, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 13 |  |  |
-| [Raymonde Poncet Monge](raymonde-poncet-monge-20130u.md) | GEST | senat | Rhône |  | 73 |  |  |
-| Régis Blanchet | UCI | senat | Indre |  |  |  |  |
-| [Rémi Cardon](remi-cardon-20060x.md) | SER | senat | Somme |  | 73 |  |  |
-| [Rémi Féraud](remi-feraud-19647e.md) | SER | senat | Paris |  | 73 |  |  |
-| [Rémy Pointereau](remy-pointereau-05012a.md) | Les Républicains | senat | Cher |  | 73 |  |  |
-| Renaud Muselier | UCI | senat | Bouches-du-Rhône |  |  |  |  |
-| [René Lioret](rene-lioret-pa840967.md) | RN | Assemblée nationale | Côte-d'Or, circonscription 5 | serving since 8 July 2024 | 236 |  |  |
-| [René Pilato](rene-pilato-pa817211.md) | LFI-NFP | Assemblée nationale | Charente, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 29 January 2023 | 1086 |  |  |
-| [Richard Ramos](richard-ramos-pa720092.md) | DEM | Assemblée nationale | Loiret, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 23 |  |  |
-| [Robert Le Bourgeois](robert-le-bourgeois-pa841837.md) | RN | Assemblée nationale | Seine-Maritime, circonscription 10 | serving since 8 July 2024 | 516 |  |  |
-| [Robert Wienie Xowie](robert-wienie-xowie-21030v.md) | CRCE-K | senat | Nouvelle-Calédonie |  | 73 |  |  |
-| Rodolphe Alexandre | RDPI | senat | Guyane |  |  |  |  |
-| [Rodrigo Arenas](rodrigo-arenas-pa795084.md) | LFI-NFP | Assemblée nationale | Paris, circonscription 10 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 264 |  |  |
-| [Roger Chudeau](roger-chudeau-pa794198.md) | RN | Assemblée nationale | Loir-et-Cher, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 337 |  |  |
-| [Roger Karoutchi](roger-karoutchi-99004r.md) | Les Républicains | senat | Hauts-de-Seine |  | 73 |  |  |
-| [Roger Vicot](roger-vicot-pa794494.md) | SOC | Assemblée nationale | Nord, circonscription 11 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 63 |  |  |
-| [Roland Lescure](roland-lescure-pa721134.md) |  | Assemblée nationale |  | last period ended 12 November 2025 | 107 |  |  |
-| [Romain Baubry](romain-baubry-pa793374.md) | RN | Assemblée nationale | Bouches-du-Rhône, circonscription 15 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 87 | 1 |  |
-| [Romain Daubié](romain-daubie-pa793122.md) | DEM | Assemblée nationale | Ain, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 141 |  |  |
-| [Romain Eskenazi](romain-eskenazi-pa842195.md) | SOC | Assemblée nationale | Val-d'Oise, circonscription 7 | serving since 8 July 2024 | 239 |  |  |
-| [Romain Tonussi](romain-tonussi-pa840781.md) | RN | Assemblée nationale | Bouches-du-Rhône, circonscription 8 | serving since 8 July 2024 | 144 |  |  |
-| [Ronan Dantec](ronan-dantec-11065p.md) | GEST | senat | Loire-Atlantique |  | 73 |  |  |
-| [Ronan Le Gleut](ronan-le-gleut-19709b.md) | Les Républicains | senat | Français établis hors de France |  | 73 |  |  |
-| Ryan Persaud | RDPI | senat | Guyane |  |  |  |  |
-| [Sabine Drexler](sabine-drexler-20124w.md) | Les Républicains | senat | Haut-Rhin |  | 73 |  |  |
-| [Sabine Gervais](sabine-gervais-pa793556.md) | DEM | Assemblée nationale | Charente-Maritime, circonscription 1 | serving since 27 April 2026 | 332 |  |  |
-| [Sabine Thillaye](sabine-thillaye-pa719822.md) | DEM | Assemblée nationale | Indre-et-Loire, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 191 |  |  |
-| [Sabrina Sebaihi](sabrina-sebaihi-pa795808.md) | ECOS | Assemblée nationale | Hauts-de-Seine, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 136 |  |  |
-| [Sacha Houlié](sacha-houlie-pa722150.md) | SOC | Assemblée nationale | Vienne, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 111 |  |  |
-| [Saïd Omar Oili](said-omar-oili-19331l.md) | SER | senat | Mayotte |  | 73 |  |  |
-| [Salama Ramia](salama-ramia-21422j.md) | RDPI | senat | Mayotte |  | 12 |  |  |
-| [Salvatore Castiglione](salvatore-castiglione-pa794554.md) |  | Assemblée nationale |  | last period ended 5 November 2025 | 4 |  |  |
-| [Samantha Cazebonne](samantha-cazebonne-19057m.md) | RDPI | senat | Français établis hors de France |  | 73 |  |  |
-| Samir Rhimini | Les Républicains | senat | Cher |  |  |  |  |
-| [Sandra Delannoy](sandra-delannoy-pa840119.md) | NI | Assemblée nationale | Nord, circonscription 3 | serving since 1 July 2024 | 372 |  |  |
-| [Sandra Marsaud](sandra-marsaud-pa719080.md) | EPR | Assemblée nationale | Charente, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 87 |  |  |
-| [Sandra Paire](sandra-paire-21592c.md) | Les Républicains | senat | Alpes-Maritimes |  | 24 |  |  |
-| [Sandra Regol](sandra-regol-pa794778.md) | ECOS | Assemblée nationale | Bas-Rhin, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 520 |  |  |
-| [Sandrine Dogor-Such](sandrine-dogor-such-pa794762.md) | RN | Assemblée nationale | Pyrénées-Orientales, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 1133 |  |  |
-| [Sandrine Josso](sandrine-josso-pa720038.md) | DEM | Assemblée nationale | Loire-Atlantique, circonscription 7 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 60 |  |  |
-| [Sandrine Lalanne](sandrine-lalanne-pa795390.md) | EPR | Assemblée nationale | Val-de-Marne, circonscription 5 | serving since 13 November 2025 | 141 |  |  |
-| [Sandrine Le Feur](sandrine-le-feur-pa719412.md) | EPR | Assemblée nationale | Finistère, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 60 |  |  |
-| [Sandrine Nosbé](sandrine-nosbe-pa841191.md) | LFI-NFP | Assemblée nationale | Isère, circonscription 9 | serving since 8 July 2024 | 442 |  |  |
-| [Sandrine Rousseau](sandrine-rousseau-pa795076.md) | ECOS | Assemblée nationale | Paris, circonscription 9 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 854 |  |  |
-| [Sandrine Runel](sandrine-runel-pa841717.md) | SOC | Assemblée nationale | Rhône, circonscription 4 | serving since 8 July 2024 | 748 |  |  |
-| [Sarah Legrain](sarah-legrain-pa791824.md) | LFI-NFP | Assemblée nationale | Paris, circonscription 16 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 800 |  |  |
-| [Sébastien Chenu](sebastien-chenu-pa720468.md) | RN | Assemblée nationale | Nord, circonscription 19 | serving since 1 July 2024; 1 earlier period(s) from 21 June 2017 | 127 |  |  |
-| [Sébastien Delogu](sebastien-delogu-pa793464.md) | LFI-NFP | Assemblée nationale | Bouches-du-Rhône, circonscription 7 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 188 |  |  |
-| [Sébastien Fagnen](sebastien-fagnen-21062e.md) | SER | senat | Manche |  | 73 |  |  |
-| [Sébastien Humbert](sebastien-humbert-pa842085.md) | RN | Assemblée nationale | Vosges, circonscription 4 | serving since 8 July 2024 | 585 |  |  |
-| [Sébastien Huyghe](sebastien-huyghe-pa267200.md) | EPR | Assemblée nationale | Nord, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 19 June 2002 | 285 | 1 |  |
-| [Sébastien Martin](sebastien-martin-pa870010.md) |  | Assemblée nationale |  | last period ended 12 November 2025 | 4 |  |  |
-| Sébastien Michel | Les Républicains | senat | Rhône |  |  |  |  |
-| [Sébastien Peytavie](sebastien-peytavie-pa793708.md) | ECOS | Assemblée nationale | Dordogne, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 511 |  |  |
-| [Sebastien Pla](sebastien-pla-20030r.md) | SER | senat | Aude |  | 73 |  |  |
-| [Sébastien Saint-Pasteur](sebastien-saint-pasteur-pa841243.md) | SOC | Assemblée nationale | Gironde, circonscription 7 | serving since 8 July 2024 | 402 |  |  |
-| [Ségolène Amiot](segolene-amiot-pa794138.md) | LFI-NFP | Assemblée nationale | Loire-Atlantique, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 713 | 1 |  |
-| Serge Berard | Les Républicains | senat | Rhône |  |  |  |  |
-| [Serge Mérillou](serge-merillou-20028x.md) | SER | senat | Dordogne |  | 73 |  |  |
-| [Serge Muller](serge-muller-pa793696.md) | RN | Assemblée nationale | Dordogne, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 346 |  |  |
-| [Shéhérazade Bentorki](sheherazade-bentorki-pa841531.md) | LFI-NFP | Assemblée nationale | Nord, circonscription 8 | serving since 8 April 2026 | 5 |  |  |
-| [Silvana Silvani](silvana-silvani-21049h.md) | CRCE-K | senat | Meurthe-et-Moselle |  | 73 |  |  |
-| [Simon Uzenat](simon-uzenat-21051b.md) | SER | senat | Morbihan |  | 73 |  |  |
-| [Solanges Nadille](solanges-nadille-21097r.md) | RDPI | senat | Guadeloupe |  | 73 |  |  |
-| [Sonia de La Provôté](sonia-de-la-provote-19735d.md) | UCI | senat | Calvados |  | 73 |  |  |
-| [Sophia Chikirou](sophia-chikirou-pa791812.md) | LFI-NFP | Assemblée nationale | Paris, circonscription 6 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 17 | 1 |  |
-| [Sophie Blanc](sophie-blanc-pa794886.md) | RN | Assemblée nationale | Pyrénées-Orientales, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 250 |  |  |
-| [Sophie Briante Guillemont](sophie-briante-guillemont-21404g.md) | RDSE | senat | Français établis hors de France |  | 64 |  |  |
-| [Sophie Errante](sophie-errante-pa607193.md) | NI | Assemblée nationale | Loire-Atlantique, circonscription 10 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2012 | 437 |  |  |
-| [Sophie Mette](sophie-mette-pa719640.md) | DEM | Assemblée nationale | Gironde, circonscription 9 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 382 |  |  |
-| [Sophie Panonacle](sophie-panonacle-pa719632.md) | EPR | Assemblée nationale | Gironde, circonscription 8 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 131 |  |  |
-| [Sophie Pantel](sophie-pantel-pa841381.md) | SOC | Assemblée nationale | Lozère, circonscription 1 | serving since 8 July 2024 | 507 |  |  |
-| [Sophie Primas](sophie-primas-11090q.md) | Les Républicains | senat | Yvelines |  | 61 |  |  |
-| [Sophie Ricourt Vaginay](sophie-ricourt-vaginay-pa840657.md) | UDDPLR | Assemblée nationale | Alpes-de-Haute-Provence, circonscription 2 | serving since 8 July 2024 | 333 |  |  |
-| [Sophie Taillé-Polian](sophie-taille-polian-pa736201.md) | ECOS | Assemblée nationale | Val-de-Marne, circonscription 11 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 226 | 1 |  |
-| [Sophie-Laurence Roy](sophie-laurence-roy-pa842097.md) | RN | Assemblée nationale | Yonne, circonscription 2 | serving since 8 July 2024 | 494 |  |  |
-| [Soumya Bourouaha](soumya-bourouaha-pa720838.md) | GDR | Assemblée nationale | Seine-Saint-Denis, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 143 |  |  |
-| [Steevy Gustave](steevy-gustave-pa842013.md) | ECOS | Assemblée nationale | Essonne, circonscription 3 | serving since 8 July 2024 | 588 |  |  |
-| [Stella Dupont](stella-dupont-pa643175.md) | NI | Assemblée nationale | Maine-et-Loire, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 411 |  |  |
-| [Stéphane Buchou](stephane-buchou-pa722000.md) | EPR | Assemblée nationale | Vendée, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 303 |  |  |
-| [Stéphane Delautrette](stephane-delautrette-pa795430.md) | SOC | Assemblée nationale | Haute-Vienne, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 1017 |  |  |
-| [Stéphane Demilly](stephane-demilly-17229f.md) | UCI | senat | Somme |  | 73 |  |  |
-| [Stéphane Fouassin](stephane-fouassin-21033y.md) | RDPI | senat | La Réunion |  | 73 |  |  |
-| [Stéphane Hablot](stephane-hablot-pa841471.md) | SOC | Assemblée nationale | Meurthe-et-Moselle, circonscription 2 | serving since 8 July 2024 | 153 |  |  |
-| [Stéphane Le Rudulier](stephane-le-rudulier-20108w.md) | Les Républicains | senat | Bouches-du-Rhône |  | 73 |  |  |
-| [Stéphane Lenormand](stephane-lenormand-pa795244.md) | LIOT | Assemblée nationale | Saint-Pierre-et-Miquelon, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 419 |  |  |
-| [Stéphane Mazars](stephane-mazars-pa677483.md) |  | Assemblée nationale |  | last period ended 26 April 2026 | 274 |  |  |
-| [Stéphane Peu](stephane-peu-pa721270.md) | GDR | Assemblée nationale | Seine-Saint-Denis, circonscription 2 | serving since 1 July 2024; 1 earlier period(s) from 21 June 2017 | 126 |  |  |
-| [Stéphane Piednoir](stephane-piednoir-19533u.md) | Les Républicains | senat | Maine-et-Loire |  | 73 |  |  |
-| [Stéphane Rambaud](stephane-rambaud-pa795966.md) | RN | Assemblée nationale | Var, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 260 |  |  |
-| [Stéphane Ravier](stephane-ravier-14055n.md) | NI | senat | Bouches-du-Rhône |  | 73 |  |  |
-| [Stéphane Sautarel](stephane-sautarel-20044x.md) | Les Républicains | senat | Cantal |  | 73 |  |  |
-| [Stéphane Travert](stephane-travert-pa607395.md) | EPR | Assemblée nationale | Manche, circonscription 3 | serving since 8 July 2024; 2 earlier period(s) from 20 June 2012 | 47 |  |  |
-| [Stéphane Viry](stephane-viry-pa721474.md) | LIOT | Assemblée nationale | Vosges, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 59 |  |  |
-| [Stéphane Vojetta](stephane-vojetta-pa721170.md) |  | Assemblée nationale |  | last period ended 11 July 2025 | 47 |  |  |
-| [Stéphanie Galzy](stephanie-galzy-pa793892.md) | RN | Assemblée nationale | Hérault, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 205 |  |  |
-| [Stéphanie Rist](stephanie-rist-pa720066.md) |  | Assemblée nationale |  | last period ended 26 February 2026 | 391 |  |  |
-| [Sylvain Berrios](sylvain-berrios-pa687214.md) | HOR | Assemblée nationale | Val-de-Marne, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 17 December 2012 | 232 |  |  |
-| [Sylvain Carrière](sylvain-carriere-pa793912.md) | LFI-NFP | Assemblée nationale | Hérault, circonscription 8 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 604 |  |  |
-| [Sylvain Maillard](sylvain-maillard-pa717379.md) | EPR | Assemblée nationale | Paris, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 107 |  |  |
-| [Sylviane Noël](sylviane-noel-19768n.md) | Les Républicains | senat | Haute-Savoie |  | 73 |  |  |
-| [Sylvie Bonnet](sylvie-bonnet-pa719968.md) | DR | Assemblée nationale | Loire, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 1 December 2023 | 304 |  |  |
-| [Sylvie Dezarnaud](sylvie-dezarnaud-pa794042.md) |  | Assemblée nationale |  | last period ended 5 November 2025 | 61 |  |  |
-| [Sylvie Ferrer](sylvie-ferrer-pa794870.md) | LFI-NFP | Assemblée nationale | Hautes-Pyrénées, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 386 |  |  |
-| [Sylvie Goy-Chavent](sylvie-goy-chavent-08056b.md) | UNT | senat | Ain |  | 73 |  |  |
-| Sylvie Josserand | UNT | senat | Gard |  |  |  |  |
-| [Sylvie Josserand](sylvie-josserand-pa841075.md) |  | Assemblée nationale |  | last period ended 30 September 2026 | 236 |  |  |
-| [Sylvie Robert](sylvie-robert-14229s.md) | SER | senat | Ille-et-Vilaine |  | 73 |  |  |
-| [Sylvie Valente Le Hir](sylvie-valente-le-hir-21061d.md) | Les Républicains | senat | Oise |  | 73 |  |  |
-| [Sylvie Vermeillet](sylvie-vermeillet-19479g.md) | UCI | senat | Jura |  | 73 |  |  |
-| [Teva Rohfritsch](teva-rohfritsch-20150y.md) | RDPI | senat | Polynésie française |  | 73 |  |  |
-| [Thani Mohamed Soilihi](thani-mohamed-soilihi-11072n.md) | RDPI | senat | Mayotte |  | 61 |  |  |
-| [Théo Bernhardt](theo-bernhardt-pa841645.md) | RN | Assemblée nationale | Bas-Rhin, circonscription 8 | serving since 8 July 2024 | 627 |  |  |
-| [Thibault Bazin](thibault-bazin-pa642847.md) | DR | Assemblée nationale | Meurthe-et-Moselle, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 958 | 3 |  |
-| [Thibaut Monnier](thibaut-monnier-pa840915.md) | RN | Assemblée nationale | Drôme, circonscription 4 | serving since 8 July 2024 | 839 |  |  |
-| [Thierry Benoit](thierry-benoit-pa332228.md) | HOR | Assemblée nationale | Ille-et-Vilaine, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2007 | 215 |  |  |
-| [Thierry Cozic](thierry-cozic-20070a.md) | SER | senat | Sarthe |  | 73 |  |  |
-| Thierry d'Aigremont | UNT | senat | Vaucluse |  |  |  |  |
-| [Thierry Frappé](thierry-frappe-pa794678.md) | RN | Assemblée nationale | Pas-de-Calais, circonscription 10 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 807 |  |  |
-| [Thierry Liger](thierry-liger-pa794750.md) | DR | Assemblée nationale | Orne, circonscription 2 | serving since 22 April 2026; 1 earlier period(s) from 24 January 2025 | 49 |  |  |
-| [Thierry Meignen](thierry-meignen-20252e.md) | Les Républicains | senat | Seine-Saint-Denis |  | 73 |  |  |
-| [Thierry Perez](thierry-perez-pa841199.md) | RN | Assemblée nationale | Isère, circonscription 10 | serving since 8 July 2024 | 286 |  |  |
-| [Thierry Sother](thierry-sother-pa841681.md) | SOC | Assemblée nationale | Bas-Rhin, circonscription 3 | serving since 8 July 2024 | 475 |  |  |
-| Thierry Suaud | SER | senat | Haute-Garonne |  |  |  |  |
-| [Thierry Tesson](thierry-tesson-pa841553.md) | RN | Assemblée nationale | Nord, circonscription 17 | serving since 8 July 2024 | 280 |  |  |
-| [Thomas Cazenave](thomas-cazenave-pa793940.md) |  | Assemblée nationale |  | last period ended 26 April 2026 | 67 |  |  |
-| [Thomas Dossus](thomas-dossus-20134y.md) | GEST | senat | Rhône |  | 73 |  |  |
-| [Thomas Gassilloud](thomas-gassilloud-pa722358.md) | EPR | Assemblée nationale | Rhône, circonscription 10 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 66 |  |  |
-| [Thomas Lam](thomas-lam-pa842125.md) | HOR | Assemblée nationale | Hauts-de-Seine, circonscription 2 | serving since 8 July 2024 | 546 |  |  |
-| [Thomas Ménagé](thomas-menage-pa794322.md) | RN | Assemblée nationale | Loiret, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 342 |  |  |
-| [Thomas Portes](thomas-portes-pa796062.md) | LFI-NFP | Assemblée nationale | Seine-Saint-Denis, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 262 |  |  |
-| [Tiffany Joncour](tiffany-joncour-pa841749.md) | RN | Assemblée nationale | Rhône, circonscription 13 | serving since 8 July 2024 | 773 |  |  |
-| [Timothée Houssin](timothee-houssin-pa793632.md) | RN | Assemblée nationale | Eure, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 295 |  |  |
-| [Tristan Lahais](tristan-lahais-pa841223.md) | ECOS | Assemblée nationale | Ille-et-Vilaine, circonscription 2 | serving since 8 July 2024 | 358 |  |  |
-| [Ugo Bernalicis](ugo-bernalicis-pa720430.md) | LFI-NFP | Assemblée nationale | Nord, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 141 |  |  |
-| Valérie Bazin-Malgras | Les Républicains | senat | Aube |  |  |  |  |
-| [Valérie Bazin-Malgras](valerie-bazin-malgras-pa718884.md) |  | Assemblée nationale |  | last period ended 30 September 2026 | 747 |  |  |
-| [Valérie Boyer](valerie-boyer-17737w.md) | Les Républicains | senat | Bouches-du-Rhône |  | 73 |  |  |
-| [Valérie Létard](valerie-letard-pa227089.md) | LIOT | Assemblée nationale | Nord, circonscription 21 | serving since 6 November 2025; 1 earlier period(s) from 8 July 2024 | 19 |  |  |
-| [Valérie Rossi](valerie-rossi-pa840673.md) | SOC | Assemblée nationale | Hautes-Alpes, circonscription 2 | serving since 8 July 2024 | 257 |  |  |
-| [Vanina Paoli-Gagin](vanina-paoli-gagin-20050v.md) | Les Indépendants | senat | Aube |  | 73 |  |  |
-| Véronique Baude | Les Républicains | senat | Ain |  |  |  |  |
-| [Véronique Besse](veronique-besse-pa309643.md) | NI | Assemblée nationale | Vendée, circonscription 4 | serving since 8 July 2024; 2 earlier period(s) from 24 January 2005 | 190 |  |  |
-| [Véronique Guillotin](veronique-guillotin-19553y.md) | RDSE | senat | Meurthe-et-Moselle |  | 49 |  |  |
-| [Véronique Louwagie](veronique-louwagie-pa608016.md) |  | Assemblée nationale |  | last period ended 21 April 2026 | 22 |  |  |
-| [Véronique Ludmann](veronique-ludmann-pa794578.md) | HOR | Assemblée nationale | Oise, circonscription 4 | serving since 2 March 2026 | 45 |  |  |
-| [Véronique Riotton](veronique-riotton-pa721426.md) | EPR | Assemblée nationale | Haute-Savoie, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 129 |  |  |
-| [Victorin Lurel](victorin-lurel-12016w.md) | SER | senat | Guadeloupe |  | 73 |  |  |
-| [Vincent Capo-Canellas](vincent-capo-canellas-11053k.md) | UCI | senat | Seine-Saint-Denis |  | 73 |  |  |
-| [Vincent Caure](vincent-caure-pa842311.md) | EPR | Assemblée nationale | Français établis hors de France, circonscription 3 | serving since 8 July 2024 | 483 |  |  |
-| [Vincent Delahaye](vincent-delahaye-11070l.md) | UCI | senat | Essonne |  | 73 |  |  |
-| [Vincent Descoeur](vincent-descoeur-pa330909.md) | DR | Assemblée nationale | Cantal, circonscription 1 | serving since 8 July 2024; 2 earlier period(s) from 20 June 2007 | 84 |  |  |
-| [Vincent Éblé](vincent-eble-11074q.md) | SER | senat | Seine-et-Marne |  | 73 |  |  |
-| [Vincent Jeanbrun](vincent-jeanbrun-pa842117.md) |  | Assemblée nationale |  | last period ended 12 November 2025 | 28 |  |  |
-| [Vincent Ledoux](vincent-ledoux-pa712014.md) | EPR | Assemblée nationale | Nord, circonscription 10 | serving since 24 January 2025; 2 earlier period(s) from 21 March 2016 | 53 |  |  |
-| [Vincent Louault](vincent-louault-21054e.md) | Les Indépendants | senat | Indre-et-Loire |  | 73 |  |  |
-| [Vincent Rolland](vincent-rolland-pa266808.md) | DR | Assemblée nationale | Savoie, circonscription 2 | serving since 8 July 2024; 2 earlier period(s) from 19 July 2002 | 175 |  |  |
-| [Vincent Thiébaut](vincent-thiebaut-pa722336.md) | HOR | Assemblée nationale | Bas-Rhin, circonscription 9 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 71 |  |  |
-| [Vincent Trébuchet](vincent-trebuchet-pa840685.md) | UDDPLR | Assemblée nationale | Ardèche, circonscription 2 | serving since 8 July 2024 | 412 |  |  |
-| [Violette Spillebout](violette-spillebout-pa794486.md) | EPR | Assemblée nationale | Nord, circonscription 9 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 129 | 2 |  |
-| [Virginie Duby-Muller](virginie-duby-muller-pa608826.md) | DR | Assemblée nationale | Haute-Savoie, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2012 | 116 | 2 |  |
-| Virginie Quentin | Les Républicains | senat | Eure-et-Loir |  |  |  |  |
-| [Vivette Lopez](vivette-lopez-14059s.md) | Les Républicains | senat | Gard |  | 73 |  |  |
-| [Viviane Artigalas](viviane-artigalas-19631v.md) | SER | senat | Hautes-Pyrénées |  | 73 |  |  |
-| [Viviane Malet](viviane-malet-19657g.md) | Les Républicains | senat | La Réunion |  | 73 |  |  |
-| [Xavier Albertini](xavier-albertini-pa794278.md) | HOR | Assemblée nationale | Marne, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 41 |  |  |
-| [Xavier Breton](xavier-breton-pa330008.md) | DR | Assemblée nationale | Ain, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2007 | 339 | 3 |  |
-| [Xavier Iacovelli](xavier-iacovelli-19591f.md) | RDPI | senat | Hauts-de-Seine |  | 73 |  |  |
-| [Xavier Lacombe](xavier-lacombe-pa719282.md) |  | Assemblée nationale |  | last period ended 5 November 2025 | 20 |  |  |
-| [Xavier Roseren](xavier-roseren-pa721458.md) | HOR | Assemblée nationale | Haute-Savoie, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 32 |  |  |
-| [Yaël Braun-Pivet](yael-braun-pivet-pa721908.md) | EPR | Assemblée nationale | Yvelines, circonscription 5 | serving since 8 July 2024; 2 earlier period(s) from 21 June 2017 | 1250 |  |  |
-| [Yaël Ménaché](yael-menache-pa795786.md) | RN | Assemblée nationale | Somme, circonscription 5 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 222 |  |  |
-| [Yan Chantrel](yan-chantrel-20264j.md) | SER | senat | Français établis hors de France |  | 73 |  |  |
-| [Yannick Chenevard](yannick-chenevard-pa795908.md) | EPR | Assemblée nationale | Var, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 37 |  |  |
-| [Yannick Favennec-Bécot](yannick-favennec-becot-pa267042.md) | LIOT | Assemblée nationale | Mayenne, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 19 June 2002 | 123 |  |  |
-| [Yannick Jadot](yannick-jadot-21093m.md) | GEST | senat | Paris |  | 73 |  |  |
-| [Yannick Monnet](yannick-monnet-pa793174.md) | GDR | Assemblée nationale | Allier, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 685 |  |  |
-| [Yannick Neuder](yannick-neuder-pa794038.md) | DR | Assemblée nationale | Isère, circonscription 7 | serving since 6 November 2025; 2 earlier period(s) from 22 June 2022 | 42 | 1 |  |
-| [Yoann Gillet](yoann-gillet-pa793832.md) | RN | Assemblée nationale | Gard, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 325 |  |  |
-| [Yves Bleunven](yves-bleunven-21050a.md) | UCI | senat | Morbihan |  | 73 |  |  |
-| [Yves Bouloux](yves-bouloux-19747h.md) | Les Républicains | senat | Vienne |  | 1 |  |  |
-| [Zahia Hamdane](zahia-hamdane-pa841947.md) | LFI-NFP | Assemblée nationale | Somme, circonscription 2 | serving since 8 July 2024 | 359 |  |  |
+| Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions | 5CA |
+|---|---|---|---|---|---|---|---|---|
+| [Abdelkader Lahmar](abdelkader-lahmar-pa841729.md) | LFI-NFP | Assemblée nationale | Rhône, circonscription 7 | serving since 8 July 2024 | 121 |  |  | 2 area(s) (1 auto) |
+| [Adel Ziane](adel-ziane-21077m.md) | SER | senat | Seine-Saint-Denis |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Agnès Canayer](agnes-canayer-14053l.md) | Les Républicains | senat | Seine-Maritime |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Agnès Evren](agnes-evren-21091k.md) | Les Républicains | senat | Paris |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Agnès Firmin Le Bodo](agnes-firmin-le-bodo-pa267780.md) | HOR | Assemblée nationale | Seine-Maritime, circonscription 7 | serving since 8 July 2024; 2 earlier period(s) from 21 June 2017 | 763 |  |  | 3 area(s) (1 auto) |
+| [Agnès Pannier-Runacher](agnes-pannier-runacher-pa759832.md) | EPR | Assemblée nationale | Pas-de-Calais, circonscription 2 | serving since 13 November 2025; 1 earlier period(s) from 8 July 2024 | 369 |  |  | 2 area(s) |
+| [Ahmed Laouedj](ahmed-laouedj-21078n.md) | RDSE | senat | Seine-Saint-Denis |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Akli Mellouli](akli-mellouli-21073h.md) | GEST | senat | Val-de-Marne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Alain Cadec](alain-cadec-20104s.md) | Les Républicains | senat | Côtes-d'Armor |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Alain Cazabonne](alain-cazabonne-19721w.md) | UCI | senat | Gironde |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Alain Chatillon](alain-chatillon-08028w.md) | Les Républicains | senat | Haute-Garonne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Alain David](alain-david-pa1008.md) | SOC | Assemblée nationale | Gironde, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 57 |  |  | 2 area(s) |
+| [Alain Duffourg](alain-duffourg-20040t.md) | UCI | senat | Gers |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Alain Houpert](alain-houpert-08069g.md) | Les Républicains | senat | Côte-d'Or |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Alain Joyandet](alain-joyandet-95041e.md) | Les Républicains | senat | Haute-Saône |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Alain Marc](alain-marc-14111d.md) | UCI | senat | Aveyron |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Alain Milon](alain-milon-04092n.md) | Les Républicains | senat | Vaucluse |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Albéric de Montgolfier](alberic-de-montgolfier-08011m.md) | Les Républicains | senat | Eure-et-Loir |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Alexandra Borchio Fontimp](alexandra-borchio-fontimp-20138d.md) | Les Républicains | senat | Alpes-Maritimes |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Alexandra Martin (Alpes-Maritimes)](alexandra-martin-alpes-maritimes-pa793342.md) | DR | Assemblée nationale | Alpes-Maritimes, circonscription 8 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 58 | 3 |  |  |
+| [Alexandra Martin (Gironde)](alexandra-martin-gironde-pa793944.md) | EPR | Assemblée nationale | Gironde, circonscription 1 | serving since 27 April 2026; 1 earlier period(s) from 21 August 2023 | 9 |  |  |  |
+| [Alexandra Masson](alexandra-masson-pa793314.md) |  | Assemblée nationale |  | last period ended 21 April 2026 | 8 |  |  | 1 area(s) |
+| [Alexandre Allegret-Pilot](alexandre-allegret-pilot-pa841067.md) | UDDPLR | Assemblée nationale | Gard, circonscription 5 | serving since 8 July 2024 | 481 | 1 |  | 4 area(s) (1 auto) |
+| [Alexandre Basquin](alexandre-basquin-21460q.md) | CRCE-K | senat | Nord |  | 64 |  |  | 4 area(s) (1 auto) |
+| [Alexandre Dufosset](alexandre-dufosset-pa840135.md) | RN | Assemblée nationale | Nord, circonscription 18 | serving since 1 July 2024 | 277 |  |  | 5 area(s) (4 auto) |
+| [Alexandre Loubet](alexandre-loubet-pa794590.md) | RN | Assemblée nationale | Moselle, circonscription 7 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 61 |  |  | 1 area(s) |
+| [Alexandre Ouizille](alexandre-ouizille-21060c.md) | SER | senat | Oise |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Alexandre Portier](alexandre-portier-pa794994.md) | DR | Assemblée nationale | Rhône, circonscription 9 | serving since 24 January 2025; 2 earlier period(s) from 22 June 2022 | 142 |  |  | 2 area(s) |
+| [Alexandre Sabatou](alexandre-sabatou-pa794570.md) | RN | Assemblée nationale | Oise, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 114 |  |  | 4 area(s) (3 auto) |
+| [Alexis Corbière](alexis-corbiere-pa721210.md) | ECOS | Assemblée nationale | Seine-Saint-Denis, circonscription 7 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 111 |  |  | 5 area(s) (3 auto) |
+| [Alexis Jolly](alexis-jolly-pa794030.md) | RN | Assemblée nationale | Isère, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 97 |  |  | 2 area(s) (1 auto) |
+| Alexis Robin | Les Républicains | senat | Eure-et-Loir |  |  |  |  |  |
+| [Alim Latrèche](alim-latreche-pa857021.md) | EPR | Assemblée nationale | Isère, circonscription 1 | serving since 27 March 2026 | 105 |  |  | 3 area(s) (1 auto) |
+| [Alix Fruchon](alix-fruchon-pa841151.md) | DR | Assemblée nationale | Indre, circonscription 2 | serving since 13 November 2025 | 126 |  |  | 4 area(s) (2 auto) |
+| [Alma Dufour](alma-dufour-pa795200.md) | LFI-NFP | Assemblée nationale | Seine-Maritime, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 182 |  |  | 4 area(s) (2 auto) |
+| [Aly Diouara](aly-diouara-pa842155.md) | LFI-NFP | Assemblée nationale | Seine-Saint-Denis, circonscription 5 | serving since 8 July 2024 | 45 |  |  | 3 area(s) (2 auto) |
+| [Amel Gacquerre](amel-gacquerre-20286q.md) | UCI | senat | Pas-de-Calais |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Amélia Lakrafi](amelia-lakrafi-pa721004.md) | EPR | Assemblée nationale | Français établis hors de France, circonscription 10 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 49 |  |  | 3 area(s) (1 auto) |
+| [Anaïs Belouassa-Cherifi](anais-belouassa-cherifi-pa841657.md) | LFI-NFP | Assemblée nationale | Rhône, circonscription 1 | serving since 8 July 2024 | 255 |  |  | 3 area(s) |
+| [Anaïs Sabatini](anais-sabatini-pa794894.md) | RN | Assemblée nationale | Pyrénées-Orientales, circonscription 2 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 713 |  |  | 4 area(s) (2 auto) |
+| [Anchya Bamana](anchya-bamana-pa842279.md) | RN | Assemblée nationale | Mayotte, circonscription 2 | serving since 8 July 2024 | 378 |  |  | 3 area(s) (2 auto) |
+| [André Guiol](andre-guiol-20072c.md) | RDSE | senat | Var |  | 73 |  |  | 5 area(s) (1 auto) |
+| [André Reichardt](andre-reichardt-10015m.md) | Les Républicains | senat | Bas-Rhin |  | 21 |  |  | 2 area(s) (1 auto) |
+| [Andrée Taurinya](andree-taurinya-pa794106.md) | LFI-NFP | Assemblée nationale | Loire, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 459 |  |  | 3 area(s) (1 auto) |
+| [Andy Kerbrat](andy-kerbrat-pa794130.md) | LFI-NFP | Assemblée nationale | Loire-Atlantique, circonscription 2 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 201 |  |  | 4 area(s) (1 auto) |
+| [Angélique Ranc](angelique-ranc-pa793230.md) | RN | Assemblée nationale | Aube, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 545 |  |  | 4 area(s) (2 auto) |
+| [Anna Pic](anna-pic-pa794270.md) | SOC | Assemblée nationale | Manche, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 279 |  |  | 3 area(s) (1 auto) |
+| [Annaïg Le Meur](annaig-le-meur-pa719388.md) | EPR | Assemblée nationale | Finistère, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 128 |  |  | 3 area(s) (1 auto) |
+| [Anne Bergantz](anne-bergantz-pa805166.md) | DEM | Assemblée nationale | Yvelines, circonscription 2 | serving since 22 October 2024; 1 earlier period(s) from 10 November 2022 | 639 | 1 |  | 6 area(s) (3 auto) |
+| [Anne Chain-Larché](anne-chain-larche-14329v.md) | Les Républicains | senat | Seine-et-Marne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Anne Genetet](anne-genetet-pa721024.md) | EPR | Assemblée nationale | Français établis hors de France, circonscription 11 | serving since 24 January 2025; 2 earlier period(s) from 21 June 2017 | 93 |  |  | 3 area(s) (1 auto) |
+| [Anne Le Hénanff](anne-le-henanff-pa794426.md) |  | Assemblée nationale |  | last period ended 12 November 2025 | 26 |  |  | 2 area(s) (1 auto) |
+| [Anne Sicard](anne-sicard-pa842255.md) | RN | Assemblée nationale | Val-d'Oise, circonscription 1 | serving since 8 July 2024 | 785 | 1 |  | 3 area(s) (2 auto) |
+| [Anne Souyris](anne-souyris-21094n.md) | GEST | senat | Paris |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Anne Stambach-Terrenoir](anne-stambach-terrenoir-pa793744.md) | LFI-NFP | Assemblée nationale | Haute-Garonne, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 583 |  |  | 5 area(s) (3 auto) |
+| [Anne Ventalon](anne-ventalon-20026v.md) | Les Républicains | senat | Ardèche |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Anne-Catherine Loisier](anne-catherine-loisier-14205j.md) | UCI | senat | Côte-d'Or |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Anne-Cécile Violland](anne-cecile-violland-pa795026.md) | HOR | Assemblée nationale | Haute-Savoie, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 152 |  |  | 2 area(s) |
+| [Anne-Laure Blin](anne-laure-blin-pa774954.md) | DR | Assemblée nationale | Maine-et-Loire, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 28 September 2020 | 367 |  |  | 2 area(s) (1 auto) |
+| [Anne-Marie Nédélec](anne-marie-nedelec-21039f.md) | Les Républicains | senat | Haute-Marne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Anne-Sophie Patru](anne-sophie-patru-21421h.md) | UCI | senat | Ille-et-Vilaine |  | 64 |  |  | 5 area(s) (1 auto) |
+| [Anne-Sophie Romagny](anne-sophie-romagny-21064g.md) | UCI | senat | Marne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Anne-Sophie Ronceret](anne-sophie-ronceret-pa841927.md) | EPR | Assemblée nationale | Yvelines, circonscription 10 | serving since 24 January 2025 | 115 |  |  | 4 area(s) (2 auto) |
+| [Annick Billon](annick-billon-14030q.md) | UCI | senat | Vendée |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Annick Girardin](annick-girardin-21032x.md) | RDSE | senat | Saint-Pierre-et-Miquelon |  | 61 |  |  | 5 area(s) (1 auto) |
+| [Annick Jacquemet](annick-jacquemet-20066e.md) | UCI | senat | Doubs |  | 73 |  |  | 5 area(s) (1 auto) |
+| Annick Merle | Les Républicains | senat | Isère |  |  |  |  |  |
+| [Annick Petrus](annick-petrus-20148f.md) | Les Républicains | senat | Saint-Martin |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Annie Genevard](annie-genevard-pa605991.md) |  | Assemblée nationale |  | last period ended 21 October 2024 |  | 1 |  |  |
+| [Annie Le Houerou](annie-le-houerou-18193q.md) | SER | senat | Côtes-d'Armor |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Annie Vidal](annie-vidal-pa722102.md) | EPR | Assemblée nationale | Seine-Maritime, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 937 | 1 |  | 3 area(s) (1 auto) |
+| [Anthony Boulogne](anthony-boulogne-pa841487.md) | RN | Assemblée nationale | Meurthe-et-Moselle, circonscription 6 | serving since 8 July 2024 | 260 |  |  | 4 area(s) (3 auto) |
+| [Anthony Brosse](anthony-brosse-pa794330.md) | EPR | Assemblée nationale | Loiret, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 1003 |  |  | 4 area(s) (1 auto) |
+| [Antoine Armand](antoine-armand-pa795144.md) |  | Assemblée nationale |  | last period ended 27 April 2026 | 30 |  |  | 2 area(s) |
+| [Antoine Golliot](antoine-golliot-pa841605.md) | RN | Assemblée nationale | Pas-de-Calais, circonscription 5 | serving since 8 July 2024 | 237 |  |  | 2 area(s) (1 auto) |
+| [Antoine Léaument](antoine-leaument-pa795746.md) | LFI-NFP | Assemblée nationale | Essonne, circonscription 10 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 192 |  |  | 5 area(s) (2 auto) |
+| [Antoine Lefèvre](antoine-lefevre-08010l.md) | Les Républicains | senat | Aisne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Antoine Valentin](antoine-valentin-pa878242.md) | UDDPLR | Assemblée nationale | Haute-Savoie, circonscription 3 | serving since 2 February 2026 | 82 |  |  | 2 area(s) |
+| [Antoine Vermorel](antoine-vermorel-pa794118.md) | DR | Assemblée nationale | Loire, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 68 | 1 |  | 3 area(s) (1 auto) |
+| [Antoine Villedieu](antoine-villedieu-pa794946.md) | RN | Assemblée nationale | Haute-Saône, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 310 |  |  | 4 area(s) (2 auto) |
+| [Antoinette Guhl](antoinette-guhl-21092l.md) | GEST | senat | Paris |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Arnaud Bazin](arnaud-bazin-19667j.md) | Les Républicains | senat | Val-d'Oise |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Arnaud Bonnet](arnaud-bonnet-pa841885.md) | ECOS | Assemblée nationale | Seine-et-Marne, circonscription 8 | serving since 8 July 2024 | 370 |  |  | 3 area(s) (1 auto) |
+| [Arnaud Le Gall](arnaud-le-gall-pa795672.md) | LFI-NFP | Assemblée nationale | Val-d'Oise, circonscription 9 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 315 |  |  | 5 area(s) (3 auto) |
+| Arnaud Marthey | SER | senat | Doubs |  |  |  |  |  |
+| [Arnaud Saint-Martin](arnaud-saint-martin-pa841845.md) | LFI-NFP | Assemblée nationale | Seine-et-Marne, circonscription 1 | serving since 8 July 2024 | 487 |  |  | 5 area(s) (2 auto) |
+| [Arnaud Sanvert](arnaud-sanvert-pa841777.md) |  | Assemblée nationale |  | last period ended 7 March 2025 | 3 |  |  |  |
+| [Arnaud Simion](arnaud-simion-pa841091.md) | SOC | Assemblée nationale | Haute-Garonne, circonscription 6 | serving since 8 July 2024 | 730 |  |  | 5 area(s) (3 auto) |
+| [Arthur Delaporte](arthur-delaporte-pa793394.md) | SOC | Assemblée nationale | Calvados, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 603 | 1 |  | 4 area(s) (1 auto) |
+| [Astrid Panosyan-Bouvet](astrid-panosyan-bouvet-pa795050.md) |  | Assemblée nationale |  | last period ended 4 August 2026 | 308 |  |  | 2 area(s) |
+| [Audrey Abadie-Amiel](audrey-abadie-amiel-pa793214.md) | LIOT | Assemblée nationale | Ariège, circonscription 2 | serving since 13 November 2025 | 630 |  |  | 4 area(s) (2 auto) |
+| [Audrey Bélim](audrey-belim-21035b.md) | SER | senat | La Réunion |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Audrey Linkenheld](audrey-linkenheld-18207d.md) | SER | senat | Nord |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Auguste Evrard](auguste-evrard-pa841621.md) | RN | Assemblée nationale | Pas-de-Calais, circonscription 8 | serving since 8 July 2024 | 99 |  |  | 2 area(s) (1 auto) |
+| [Aurélie Trouvé](aurelie-trouve-pa795164.md) | LFI-NFP | Assemblée nationale | Seine-Saint-Denis, circonscription 9 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 84 |  |  | 4 area(s) (2 auto) |
+| [Aurélien Dutremble](aurelien-dutremble-pa841761.md) | RN | Assemblée nationale | Saône-et-Loire, circonscription 3 | serving since 8 July 2024 | 111 |  |  | 3 area(s) (2 auto) |
+| [Aurélien Le Coq](aurelien-le-coq-pa841515.md) | LFI-NFP | Assemblée nationale | Nord, circonscription 1 | serving since 8 July 2024 | 170 |  |  | 4 area(s) (2 auto) |
+| [Aurélien Lopez-Liguori](aurelien-lopez-liguori-pa793904.md) |  | Assemblée nationale |  | last period ended 25 April 2026 | 474 |  |  | 3 area(s) (2 auto) |
+| [Aurélien Pradié](aurelien-pradie-pa720100.md) | NI | Assemblée nationale | Lot, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 38 |  |  | 1 area(s) |
+| [Aurélien Rousseau](aurelien-rousseau-pa826635.md) | SOC | Assemblée nationale | Yvelines, circonscription 7 | serving since 8 July 2024 | 480 |  |  | 5 area(s) (3 auto) |
+| [Aurélien Saintoul](aurelien-saintoul-pa795982.md) | LFI-NFP | Assemblée nationale | Hauts-de-Seine, circonscription 11 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 490 |  |  | 3 area(s) (1 auto) |
+| [Aurélien Taché](aurelien-tache-pa720952.md) | LFI-NFP | Assemblée nationale | Val-d'Oise, circonscription 10 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 21 |  |  | 2 area(s) |
+| [Aurore Bergé](aurore-berge-pa722046.md) |  | Assemblée nationale |  | last period ended 23 January 2025 |  | 2 |  |  |
+| [Ayda Hadizadeh](ayda-hadizadeh-pa842263.md) | SOC | Assemblée nationale | Val-d'Oise, circonscription 2 | serving since 8 July 2024 | 650 |  |  | 5 area(s) (3 auto) |
+| [Aymeric Caron](aymeric-caron-pa796090.md) | LFI-NFP | Assemblée nationale | Paris, circonscription 18 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 216 | 1 |  | 3 area(s) (1 auto) |
+| [Aymeric Durox](aymeric-durox-21074j.md) | UNT | senat | Seine-et-Marne |  | 73 |  |  | 3 area(s) (1 auto) |
+| [Bartolomé Lenoir](bartolome-lenoir-pa840983.md) | UDDPLR | Assemblée nationale | Creuse, circonscription 1 | serving since 8 July 2024 | 323 |  |  | 4 area(s) (2 auto) |
+| Bastien Coriton | SER | senat | Seine-Maritime |  |  |  |  |  |
+| [Bastien Lachaud](bastien-lachaud-pa720846.md) | LFI-NFP | Assemblée nationale | Seine-Saint-Denis, circonscription 6 | serving since 1 July 2024; 1 earlier period(s) from 21 June 2017 | 520 |  |  | 4 area(s) (1 auto) |
+| [Bastien Marchive](bastien-marchive-pa795730.md) | EPR | Assemblée nationale | Deux-Sèvres, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 578 |  |  | 3 area(s) (1 auto) |
+| [Béatrice Bellamy](beatrice-bellamy-pa795278.md) |  | Assemblée nationale |  | last period ended 24 May 2026 | 90 |  |  | 5 area(s) (2 auto) |
+| [Béatrice Bellay](beatrice-bellay-pa842211.md) | SOC | Assemblée nationale | Martinique, circonscription 3 | serving since 8 July 2024 | 52 |  |  | 3 area(s) (2 auto) |
+| [Béatrice Gosselin](beatrice-gosselin-20180f.md) | Les Républicains | senat | Manche |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Béatrice Piron](beatrice-piron-pa721844.md) | HOR | Assemblée nationale | Yvelines, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 436 |  |  | 4 area(s) (2 auto) |
+| [Béatrice Roullaud](beatrice-roullaud-pa795410.md) | RN | Assemblée nationale | Seine-et-Marne, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 299 | 1 |  | 4 area(s) (2 auto) |
+| [Belkhir Belhaddad](belkhir-belhaddad-pa720362.md) | SOC | Assemblée nationale | Moselle, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 141 |  |  | 5 area(s) (2 auto) |
+| [Bénédicte Auzanot](benedicte-auzanot-pa796118.md) | RN | Assemblée nationale | Vaucluse, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 224 |  |  | 3 area(s) (2 auto) |
+| [Benjamin Dirx](benjamin-dirx-pa722382.md) | EPR | Assemblée nationale | Saône-et-Loire, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 32 |  |  | 3 area(s) (1 auto) |
+| Benjamin Huin | RDPI | senat | Haut-Rhin |  |  |  |  |  |
+| [Benjamin Lucas-Lundy](benjamin-lucas-lundy-pa795636.md) | ECOS | Assemblée nationale | Yvelines, circonscription 8 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 113 |  |  | 1 area(s) |
+| [Benoît Biteau](benoit-biteau-pa840997.md) | ECOS | Assemblée nationale | Charente-Maritime, circonscription 2 | serving since 8 July 2024 | 119 |  |  | 2 area(s) (1 auto) |
+| [Benoît Blanchard](benoit-blanchard-pa842183.md) | HOR | Assemblée nationale | Val-d'Oise, circonscription 4 | serving since 13 November 2025 | 357 |  |  | 4 area(s) (2 auto) |
+| [Benoit Gilhet](benoit-gilhet-pa841135.md) | RN | Assemblée nationale | Hérault, circonscription 4 | serving since 8 October 2026 | 1 |  |  | 1 area(s) (1 auto) |
+| [Benoît Larrouquis](benoit-larrouquis-pa795334.md) | EPR | Assemblée nationale | Français établis hors de France, circonscription 2 | serving since 13 November 2025 | 52 |  |  | 3 area(s) (1 auto) |
+| [Bérenger Cernon](berenger-cernon-pa842037.md) | LFI-NFP | Assemblée nationale | Essonne, circonscription 8 | serving since 8 July 2024 | 306 |  |  | 5 area(s) (2 auto) |
+| [Bernard Buis](bernard-buis-19782l.md) | RDPI | senat | Drôme |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Bernard Chaix](bernard-chaix-pa840701.md) | UDDPLR | Assemblée nationale | Alpes-Maritimes, circonscription 3 | serving since 8 July 2024 | 372 |  |  | 3 area(s) (1 auto) |
+| [Bernard Chaumeil](bernard-chaumeil-pa840107.md) | RN | Assemblée nationale | Hérault, circonscription 7 | serving since 26 April 2026 | 60 |  |  | 2 area(s) (1 auto) |
+| [Bernard Delcros](bernard-delcros-14327t.md) | UCI | senat | Cantal |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Bernard Fialaire](bernard-fialaire-20132w.md) | RDSE | senat | Rhône |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Bernard Jomier](bernard-jomier-19683j.md) | GEST | senat | Paris |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Bernard Pillefer](bernard-pillefer-21053d.md) | UCI | senat | Loir-et-Cher |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Bertrand Bouyx](bertrand-bouyx-pa719032.md) | HOR | Assemblée nationale | Calvados, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 416 |  |  | 2 area(s) |
+| Bertrand Dupont | Les Républicains | senat | Français établis hors de France |  |  |  |  |  |
+| Bertrand Labar | Les Républicains | senat | Creuse |  |  |  |  |  |
+| [Bertrand Sorre](bertrand-sorre-pa720190.md) | EPR | Assemblée nationale | Manche, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 222 |  |  | 3 area(s) (1 auto) |
+| [Blandine Brocard](blandine-brocard-pa721336.md) | DEM | Assemblée nationale | Rhône, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 334 |  |  | 3 area(s) (1 auto) |
+| [Boris Tavernier](boris-tavernier-pa841713.md) | ECOS | Assemblée nationale | Rhône, circonscription 2 | serving since 8 July 2024 | 204 |  |  | 4 area(s) (3 auto) |
+| [Boris Vallaud](boris-vallaud-pa719930.md) | SOC | Assemblée nationale | Landes, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 239 |  |  | 4 area(s) (1 auto) |
+| [Brigitte Barèges](brigitte-bareges-pa267561.md) |  | Assemblée nationale |  | last period ended 11 July 2025 | 89 |  |  | 1 area(s) |
+| [Brigitte Bourguignon](brigitte-bourguignon-18045d.md) | UCI | senat | Pas-de-Calais |  | 52 |  |  | 4 area(s) |
+| [Brigitte Devésa](brigitte-devesa-20248j.md) | UCI | senat | Bouches-du-Rhône |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Brigitte Hybert](brigitte-hybert-21424l.md) | Les Républicains | senat | Vendée |  | 12 |  |  | 2 area(s) (1 auto) |
+| [Brigitte Klinkert](brigitte-klinkert-pa643184.md) | EPR | Assemblée nationale | Haut-Rhin, circonscription 1 | serving since 8 July 2024; 2 earlier period(s) from 29 July 2020 | 208 |  |  | 4 area(s) (2 auto) |
+| [Brigitte Liso](brigitte-liso-pa720446.md) | EPR | Assemblée nationale | Nord, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 1028 |  |  | 3 area(s) (1 auto) |
+| [Brigitte Micouleau](brigitte-micouleau-14223l.md) | Les Républicains | senat | Haute-Garonne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Bruno Belin](bruno-belin-20024t.md) | Les Républicains | senat | Vienne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Bruno Bilde](bruno-bilde-pa720822.md) | RN | Assemblée nationale | Pas-de-Calais, circonscription 12 | serving since 1 July 2024; 1 earlier period(s) from 21 June 2017 | 161 |  |  | 2 area(s) (1 auto) |
+| [Bruno Clavet](bruno-clavet-pa840159.md) | RN | Assemblée nationale | Pas-de-Calais, circonscription 3 | serving since 1 July 2024 | 43 |  |  | 4 area(s) (3 auto) |
+| [Bruno Fuchs](bruno-fuchs-pa722284.md) | DEM | Assemblée nationale | Haut-Rhin, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 59 |  |  | 2 area(s) |
+| [Bruno Retailleau](bruno-retailleau-04033b.md) | Les Républicains | senat | Vendée |  | 61 |  |  | 5 area(s) (1 auto) |
+| [Bruno Rojouan](bruno-rojouan-20020p.md) | Les Républicains | senat | Allier |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Bruno Sido](bruno-sido-01058x.md) | Les Républicains | senat | Haute-Marne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Bryan Masson](bryan-masson-pa793330.md) |  | Assemblée nationale |  | last period ended 1 April 2026 | 52 |  |  | 2 area(s) (1 auto) |
+| [Camille Galliard-Minier](camille-galliard-minier-pa719736.md) |  | Assemblée nationale |  | last period ended 26 March 2026 | 426 |  |  | 2 area(s) |
+| Carine Leroy | UNT | senat | Var |  |  |  |  |  |
+| [Carlos Martens Bilongo](carlos-martens-bilongo-pa795616.md) | LFI-NFP | Assemblée nationale | Val-d'Oise, circonscription 8 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 66 |  |  | 2 area(s) |
+| [Carole Guillerm](carole-guillerm-pa721612.md) | DEM | Assemblée nationale | Hauts-de-Seine, circonscription 12 | serving since 27 March 2026 | 15 |  |  | 2 area(s) |
+| Carole Rolando | SER | senat | Gers |  |  |  |  |  |
+| [Caroline Colombier](caroline-colombier-pa793548.md) | RN | Assemblée nationale | Charente, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 774 |  |  | 2 area(s) (1 auto) |
+| [Caroline Parmentier](caroline-parmentier-pa794670.md) | RN | Assemblée nationale | Pas-de-Calais, circonscription 9 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 176 |  |  | 4 area(s) (3 auto) |
+| [Caroline Yadan](caroline-yadan-pa795046.md) | EPR | Assemblée nationale | Français établis hors de France, circonscription 8 | serving since 8 July 2024; 1 earlier period(s) from 23 July 2022 | 97 |  |  | 5 area(s) (2 auto) |
+| [Catherine Belrhiti](catherine-belrhiti-19954n.md) | Les Républicains | senat | Moselle |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Catherine Conconne](catherine-conconne-19295a.md) | SER | senat | Martinique |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Catherine Dellong Meng](catherine-dellong-meng-pa841059.md) | RN | Assemblée nationale | Gard, circonscription 3 | serving since 14 April 2026 | 123 |  |  | 2 area(s) (1 auto) |
+| [Catherine Di Folco](catherine-di-folco-14215l.md) | Les Républicains | senat | Rhône |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Catherine Dumas](catherine-dumas-07033p.md) | Les Républicains | senat | Paris |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Catherine Hervieu](catherine-hervieu-pa840947.md) | ECOS | Assemblée nationale | Côte-d'Or, circonscription 2 | serving since 8 July 2024 | 238 |  |  | 5 area(s) (2 auto) |
+| [Catherine Ibled](catherine-ibled-pa795954.md) | EPR | Assemblée nationale | Paris, circonscription 13 | serving since 13 November 2025 | 64 |  |  | 5 area(s) (3 auto) |
+| [Catherine Morin-Desailly](catherine-morin-desailly-04070g.md) | UCI | senat | Seine-Maritime |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Catherine Rimbert](catherine-rimbert-pa841981.md) | RN | Assemblée nationale | Vaucluse, circonscription 5 | serving since 8 July 2024 | 549 |  |  | 4 area(s) (2 auto) |
+| [Cathy Apourceau-Poly](cathy-apourceau-poly-19760e.md) | CRCE-K | senat | Pas-de-Calais |  | 73 |  |  | 4 area(s) (1 auto) |
+| [Cécile Cukierman](cecile-cukierman-11056n.md) | CRCE-K | senat | Loire |  | 73 |  |  | 4 area(s) (1 auto) |
+| [Cédric Chevalier](cedric-chevalier-21065h.md) | Les Indépendants | senat | Marne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Cédric Perrin](cedric-perrin-14193x.md) | Les Républicains | senat | Territoire de Belfort |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Cédric Vial](cedric-vial-20058e.md) | Les Républicains | senat | Savoie |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Céline Brulin](celine-brulin-19758l.md) | CRCE-K | senat | Seine-Maritime |  | 73 |  |  | 4 area(s) (1 auto) |
+| [Céline Calvez](celine-calvez-pa721750.md) | EPR | Assemblée nationale | Hauts-de-Seine, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 420 |  |  | 4 area(s) (2 auto) |
+| [Céline Hervieu](celine-hervieu-pa841853.md) | SOC | Assemblée nationale | Paris, circonscription 11 | serving since 8 July 2024 | 225 |  |  | 2 area(s) |
+| [Céline Thiébault-Martinez](celine-thiebault-martinez-pa841893.md) | SOC | Assemblée nationale | Seine-et-Marne, circonscription 9 | serving since 8 July 2024 | 283 |  |  | 5 area(s) (2 auto) |
+| [Cendrine Chazé](cendrine-chaze-pa841595.md) | DR | Assemblée nationale | Orne, circonscription 3 | serving since 15 April 2026 | 39 |  |  | 2 area(s) |
+| [Chantal Bouloux](chantal-bouloux-pa793528.md) | EPR | Assemblée nationale | Côtes-d'Armor, circonscription 2 | serving since 5 August 2026; 1 earlier period(s) from 5 August 2022 |  |  |  |  |
+| [Chantal Deseyne](chantal-deseyne-14217n.md) | Les Républicains | senat | Eure-et-Loir |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Chantal Jourdan](chantal-jourdan-pa643192.md) | SOC | Assemblée nationale | Orne, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 3 August 2020 | 522 |  |  | 4 area(s) (3 auto) |
+| [Charles Alloncle](charles-alloncle-pa841207.md) | UDDPLR | Assemblée nationale | Hérault, circonscription 9 | serving since 8 July 2024 | 69 |  |  | 2 area(s) |
+| [Charles de Courson](charles-de-courson-pa942.md) | LIOT | Assemblée nationale | Marne, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 19 June 2002 | 88 |  |  | 2 area(s) |
+| [Charles Fournier](charles-fournier-pa793980.md) | ECOS | Assemblée nationale | Indre-et-Loire, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 217 |  |  | 2 area(s) (1 auto) |
+| [Charles Rodwell](charles-rodwell-pa795528.md) | EPR | Assemblée nationale | Yvelines, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 218 |  |  | 2 area(s) |
+| [Charles Sitzenstuhl](charles-sitzenstuhl-pa794802.md) | EPR | Assemblée nationale | Bas-Rhin, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 890 |  |  | 6 area(s) (3 auto) |
+| [Charlotte Parmentier-Lecocq](charlotte-parmentier-lecocq-pa720480.md) | HOR | Assemblée nationale | Nord, circonscription 6 | serving since 27 March 2026; 2 earlier period(s) from 21 June 2017 | 45 |  |  | 2 area(s) |
+| [Christelle D'Intorni](christelle-d-intorni-pa793322.md) | UDDPLR | Assemblée nationale | Alpes-Maritimes, circonscription 5 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 269 | 1 |  | 3 area(s) (1 auto) |
+| [Christelle Minard](christelle-minard-pa643104.md) | DR | Assemblée nationale | Eure-et-Loir, circonscription 2 | serving since 8 July 2025 | 396 |  |  | 4 area(s) (2 auto) |
+| [Christelle Petex](christelle-petex-pa721442.md) |  | Assemblée nationale |  | last period ended 6 November 2025 | 32 |  |  | 1 area(s) |
+| [Christian Baptiste](christian-baptiste-pa643143.md) | SOC | Assemblée nationale | Guadeloupe, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 37 |  |  | 2 area(s) (1 auto) |
+| [Christian Bilhac](christian-bilhac-20116w.md) | RDSE | senat | Hérault |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Christian Bruyen](christian-bruyen-21063f.md) | Les Républicains | senat | Marne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Christian Cambon](christian-cambon-04042c.md) | Les Républicains | senat | Val-de-Marne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Christian Girard](christian-girard-pa793102.md) | RN | Assemblée nationale | Alpes-de-Haute-Provence, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 574 |  |  | 5 area(s) (4 auto) |
+| [Christian Klinger](christian-klinger-20126y.md) | Les Républicains | senat | Haut-Rhin |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Christian Redon-Sarrazy](christian-redon-sarrazy-20082e.md) | SER | senat | Haute-Vienne |  | 73 |  |  | 5 area(s) (1 auto) |
+| Christian Simon | Les Républicains | senat | Var |  |  |  |  |  |
+| [Christine Arrighi](christine-arrighi-pa793780.md) | ECOS | Assemblée nationale | Haute-Garonne, circonscription 9 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 144 |  |  | 2 area(s) |
+| [Christine Bonfanti-Dossat](christine-bonfanti-dossat-19367y.md) | Les Républicains | senat | Lot-et-Garonne |  | 73 |  |  | 5 area(s) (1 auto) |
+| Christine Bost | SER | senat | Gironde |  |  |  |  |  |
+| [Christine Engrand](christine-engrand-pa794718.md) | NI | Assemblée nationale | Pas-de-Calais, circonscription 6 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 81 |  |  | 3 area(s) (1 auto) |
+| [Christine Herzog](christine-herzog-19685l.md) | UCI | senat | Moselle |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Christine Lavarde](christine-lavarde-19711u.md) | Les Républicains | senat | Hauts-de-Seine |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Christine Le Nabour](christine-le-nabour-pa719756.md) | HOR | Assemblée nationale | Ille-et-Vilaine, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 430 |  |  | 3 area(s) (1 auto) |
+| [Christine Loir](christine-loir-pa793672.md) | RN | Assemblée nationale | Eure, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 1017 |  |  | 4 area(s) (2 auto) |
+| [Christine Pirès Beaune](christine-pires-beaune-pa608172.md) | SOC | Assemblée nationale | Puy-de-Dôme, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2012 | 670 |  |  | 4 area(s) (2 auto) |
+| [Christophe Barthès](christophe-barthes-pa793238.md) |  | Assemblée nationale |  | last period ended 20 April 2026 | 222 |  |  | 2 area(s) (1 auto) |
+| [Christophe Bentz](christophe-bentz-pa794434.md) | RN | Assemblée nationale | Haute-Marne, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 1137 |  |  | 4 area(s) (2 auto) |
+| [Christophe Bex](christophe-bex-pa793772.md) | LFI-NFP | Assemblée nationale | Haute-Garonne, circonscription 7 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 413 | 1 |  | 3 area(s) (1 auto) |
+| [Christophe Blanchet](christophe-blanchet-pa719024.md) | DEM | Assemblée nationale | Calvados, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 277 |  |  | 2 area(s) |
+| [Christophe Chaillou](christophe-chaillou-21057h.md) | SER | senat | Loiret |  | 73 |  |  | 5 area(s) (1 auto) |
+| Christophe Guilloteau | Les Républicains | senat | Rhône |  |  |  |  |  |
+| [Christophe Marion](christophe-marion-pa794206.md) | EPR | Assemblée nationale | Loir-et-Cher, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 780 |  |  | 5 area(s) (2 auto) |
+| [Christophe Mongardien](christophe-mongardien-pa842147.md) | EPR | Assemblée nationale | Hauts-de-Seine, circonscription 13 | serving since 13 November 2025; 1 earlier period(s) from 22 October 2024 | 409 |  |  | 4 area(s) (1 auto) |
+| [Christophe Naegelen](christophe-naegelen-pa721486.md) | LIOT | Assemblée nationale | Vosges, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 51 | 2 |  | 3 area(s) (1 auto) |
+| Christophe Plassard | Les Indépendants | senat | Charente-Maritime |  |  |  |  |  |
+| [Christophe Plassard](christophe-plassard-pa793572.md) |  | Assemblée nationale |  | last period ended 30 September 2026 | 197 |  |  |  |
+| [Christophe Proença](christophe-proenca-pa841367.md) | SOC | Assemblée nationale | Lot, circonscription 2 | serving since 8 July 2024 | 366 |  |  | 5 area(s) (3 auto) |
+| [Christophe-André Frassa](christophe-andre-frassa-08018u.md) | Les Républicains | senat | Français établis hors de France |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Christopher Szczurek](christopher-szczurek-21069m.md) | UNT | senat | Pas-de-Calais |  | 73 |  |  | 3 area(s) (1 auto) |
+| [Christopher Weissberg](christopher-weissberg-pa795326.md) | EPR | Assemblée nationale | Français établis hors de France, circonscription 1 | serving since 13 November 2025; 1 earlier period(s) from 5 August 2022 | 152 |  |  | 3 area(s) (1 auto) |
+| [Claire Lejeune](claire-lejeune-pa842029.md) | LFI-NFP | Assemblée nationale | Essonne, circonscription 7 | serving since 8 July 2024 | 481 |  |  | 5 area(s) (2 auto) |
+| [Claire Marais-Beuil](claire-marais-beuil-pa841563.md) | RN | Assemblée nationale | Oise, circonscription 1 | serving since 8 July 2024 | 1052 |  |  | 5 area(s) (3 auto) |
+| [Claude Kern](claude-kern-14073q.md) | UCI | senat | Bas-Rhin |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Claude Malhuret](claude-malhuret-14251q.md) | Les Indépendants | senat | Allier |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Claude Nougein](claude-nougein-14253s.md) | Les Républicains | senat | Corrèze |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Claude Raynal](claude-raynal-14225n.md) | SER | senat | Haute-Garonne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Claudia Rouaux](claudia-rouaux-pa342196.md) | SOC | Assemblée nationale | Ille-et-Vilaine, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 12 February 2020 | 826 |  |  | 4 area(s) (3 auto) |
+| Claudie Faucon Mejean | SER | senat | Aude |  |  |  |  |  |
+| [Clémence Guetté](clemence-guette-pa795310.md) | LFI-NFP | Assemblée nationale | Val-de-Marne, circonscription 2 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 244 | 1 |  | 4 area(s) (1 auto) |
+| [Clément Pernot](clement-pernot-21047f.md) | Les Républicains | senat | Jura |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Clémentine Autain](clementine-autain-pa588884.md) | ECOS | Assemblée nationale | Seine-Saint-Denis, circonscription 11 | serving since 1 July 2024; 1 earlier period(s) from 21 June 2017 | 46 |  |  | 3 area(s) (1 auto) |
+| [Colette Capdevielle](colette-capdevielle-pa608264.md) | SOC | Assemblée nationale | Pyrénées-Atlantiques, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2012 | 573 |  |  | 5 area(s) (4 auto) |
+| [Colombe Brossel](colombe-brossel-21089r.md) | SER | senat | Paris |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Constance de Pélichy](constance-de-pelichy-pa841359.md) | LIOT | Assemblée nationale | Loiret, circonscription 3 | serving since 8 July 2024 | 196 | 1 |  | 3 area(s) (1 auto) |
+| [Constance Le Grip](constance-le-grip-pa345722.md) | EPR | Assemblée nationale | Hauts-de-Seine, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 78 | 3 |  | 4 area(s) (2 auto) |
+| [Corentin Le Fur](corentin-le-fur-pa840979.md) | DR | Assemblée nationale | Côtes-d'Armor, circonscription 3 | serving since 8 July 2024 | 261 |  |  | 4 area(s) (2 auto) |
+| [Corinne Bourcier](corinne-bourcier-21046e.md) | Les Indépendants | senat | Maine-et-Loire |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Corinne Féret](corinne-feret-14281w.md) | SER | senat | Calvados |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Corinne Imbert](corinne-imbert-14213j.md) | Les Républicains | senat | Charente-Maritime |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Corinne Narassiguin](corinne-narassiguin-18231d.md) | SER | senat | Seine-Saint-Denis |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Corinne Vignon](corinne-vignon-pa719512.md) | EPR | Assemblée nationale | Haute-Garonne, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 500 |  |  | 4 area(s) (2 auto) |
+| [Cyrielle Chatelain](cyrielle-chatelain-pa794008.md) | ECOS | Assemblée nationale | Isère, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 386 |  |  | 3 area(s) (1 auto) |
+| [Cyril Pellevat](cyril-pellevat-14237s.md) | UCI | senat | Haute-Savoie |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Cyril Tribuiani](cyril-tribuiani-pa793334.md) | RN | Assemblée nationale | Alpes-Maritimes, circonscription 6 | serving since 2 April 2026 | 5 |  |  | 2 area(s) (1 auto) |
+| [Cyrille Isaac-Sibille](cyrille-isaac-sibille-pa722374.md) | DEM | Assemblée nationale | Rhône, circonscription 12 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 332 |  |  | 3 area(s) (1 auto) |
+| [Damien Girard](damien-girard-pa841419.md) | ECOS | Assemblée nationale | Morbihan, circonscription 5 | serving since 8 July 2024 | 116 |  |  | 2 area(s) |
+| [Damien Maudet](damien-maudet-pa795422.md) | LFI-NFP | Assemblée nationale | Haute-Vienne, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 232 |  |  | 5 area(s) (3 auto) |
+| [Damien Michallet](damien-michallet-21080g.md) | Les Républicains | senat | Isère |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Daniel Chasseing](daniel-chasseing-14195a.md) | Les Indépendants | senat | Corrèze |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Daniel Fargeot](daniel-fargeot-21086n.md) | UCI | senat | Val-d'Oise |  | 73 |  |  | 5 area(s) (1 auto) |
+| Daniel Gibbs | Les Républicains | senat | Saint-Martin |  |  |  |  |  |
+| [Daniel Gremillet](daniel-gremillet-14033t.md) | Les Républicains | senat | Vosges |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Daniel Grenon](daniel-grenon-pa795540.md) | NI | Assemblée nationale | Yonne, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 88 |  |  | 1 area(s) |
+| [Daniel Gueret](daniel-gueret-20068g.md) | Les Républicains | senat | Eure-et-Loir |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Daniel Labaronne](daniel-labaronne-pa719798.md) | EPR | Assemblée nationale | Indre-et-Loire, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 88 |  |  | 3 area(s) (1 auto) |
+| [Daniel Laurent](daniel-laurent-08015r.md) | Les Républicains | senat | Charente-Maritime |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Daniel Salmon](daniel-salmon-20092g.md) | GEST | senat | Ille-et-Vilaine |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Danièle Carteron](daniele-carteron-pa841801.md) | EPR | Assemblée nationale | Haute-Savoie, circonscription 2 | serving since 28 April 2026; 1 earlier period(s) from 22 October 2024 | 257 |  |  | 3 area(s) (1 auto) |
+| [Danièle Obono](daniele-obono-pa721960.md) | LFI-NFP | Assemblée nationale | Paris, circonscription 17 | serving since 1 July 2024; 1 earlier period(s) from 21 June 2017 | 167 | 1 |  | 3 area(s) (1 auto) |
+| [Danielle Brulebois](danielle-brulebois-pa719890.md) | EPR | Assemblée nationale | Jura, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 134 |  |  | 2 area(s) |
+| [Danielle Simonnet](danielle-simonnet-pa796018.md) | ECOS | Assemblée nationale | Paris, circonscription 15 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 820 |  |  | 5 area(s) (3 auto) |
+| [Dany Wattebled](dany-wattebled-19585h.md) | RDSE | senat | Nord |  | 73 |  |  | 5 area(s) (1 auto) |
+| [David Amiel](david-amiel-pa795950.md) |  | Assemblée nationale |  | last period ended 12 November 2025 | 15 |  |  | 1 area(s) |
+| [David Guiraud](david-guiraud-pa794478.md) |  | Assemblée nationale |  | last period ended 7 April 2026 | 35 |  |  | 2 area(s) (1 auto) |
+| [David Habib](david-habib-pa1592.md) | LIOT | Assemblée nationale | Pyrénées-Atlantiques, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 19 June 2002 | 8 |  |  | 3 area(s) (1 auto) |
+| [David Magnier](david-magnier-pa841587.md) | RN | Assemblée nationale | Oise, circonscription 7 | serving since 8 July 2024 | 640 |  |  | 5 area(s) (4 auto) |
+| [David Margueritte](david-margueritte-21486b.md) | Les Républicains | senat | Manche |  | 57 |  |  | 5 area(s) (1 auto) |
+| [David Ros](david-ros-21059k.md) | SER | senat | Essonne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [David Taupiac](david-taupiac-pa793796.md) | LIOT | Assemblée nationale | Gers, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 33 |  |  | 3 area(s) (1 auto) |
+| [Davy Rimane](davy-rimane-pa795876.md) | GDR | Assemblée nationale | Guyane, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 12 |  |  | 3 area(s) (1 auto) |
+| [Delphine Batho](delphine-batho-pa335999.md) | ECOS | Assemblée nationale | Deux-Sèvres, circonscription 2 | serving since 8 July 2024; 3 earlier period(s) from 20 June 2007 | 28 |  |  | 4 area(s) (2 auto) |
+| [Delphine Lingemann](delphine-lingemann-pa794702.md) | DEM | Assemblée nationale | Puy-de-Dôme, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 334 | 1 |  | 4 area(s) (2 auto) |
+| [Denis Bouad](denis-bouad-20088l.md) | SER | senat | Gard |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Denis Fégné](denis-fegne-pa841665.md) | SOC | Assemblée nationale | Hautes-Pyrénées, circonscription 2 | serving since 8 July 2024 | 594 |  |  | 3 area(s) |
+| [Denis Masséglia](denis-masseglia-pa720146.md) | EPR | Assemblée nationale | Maine-et-Loire, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 61 |  |  | 3 area(s) (1 auto) |
+| [Denise Saint-Pé](denise-saint-pe-19619a.md) | UCI | senat | Pyrénées-Atlantiques |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Didier Le Gac](didier-le-gac-pa719404.md) | EPR | Assemblée nationale | Finistère, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 453 |  |  | 2 area(s) |
+| [Didier Lemaire](didier-lemaire-pa794838.md) | HOR | Assemblée nationale | Haut-Rhin, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 118 |  |  | 3 area(s) |
+| [Didier Mandelli](didier-mandelli-14031r.md) | Les Républicains | senat | Vendée |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Didier Marie](didier-marie-14001x.md) | SER | senat | Seine-Maritime |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Didier Padey](didier-padey-pa795124.md) | DEM | Assemblée nationale | Savoie, circonscription 1 | serving since 13 November 2025; 2 earlier period(s) from 9 March 2024 | 120 |  |  | 2 area(s) |
+| [Didier Rambaud](didier-rambaud-19349w.md) | RDPI | senat | Isère |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Dieynaba Diop](dieynaba-diop-pa841919.md) | SOC | Assemblée nationale | Yvelines, circonscription 9 | serving since 8 July 2024 | 441 |  |  | 4 area(s) (2 auto) |
+| Dimitri Doussot | Les Républicains | senat | Haute-Saône |  |  |  |  |  |
+| [Dominique de Legge](dominique-de-legge-08034u.md) | Les Républicains | senat | Ille-et-Vilaine |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Dominique Estrosi Sassone](dominique-estrosi-sassone-14187a.md) | Les Républicains | senat | Alpes-Maritimes |  | 73 |  |  | 5 area(s) (1 auto) |
+| Dominique Le Mèner | Les Républicains | senat | Sarthe |  |  |  |  |  |
+| [Dominique Paillat](dominique-paillat-pa841993.md) | HOR | Assemblée nationale | Vendée, circonscription 2 | serving since 25 May 2026 | 4 |  |  | 2 area(s) |
+| [Dominique Potier](dominique-potier-pa607553.md) | SOC | Assemblée nationale | Meurthe-et-Moselle, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2012 | 572 |  |  | 4 area(s) (2 auto) |
+| Dominique Santoni | Les Républicains | senat | Vaucluse |  |  |  |  |  |
+| [Dominique Théophile](dominique-theophile-19301e.md) | RDSE | senat | Guadeloupe |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Dominique Vérien](dominique-verien-19749k.md) | UCI | senat | Yonne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Dominique Voynet](dominique-voynet-pa2940.md) | ECOS | Assemblée nationale | Doubs, circonscription 2 | serving since 8 July 2024 | 363 |  |  |  |
+| [Dorine Bregman](dorine-bregman-pa840175.md) | SOC | Assemblée nationale | Paris, circonscription 7 | serving since 10 April 2026 | 196 |  |  | 1 area(s) |
+| [Eddy Casterman](eddy-casterman-pa840075.md) | RN | Assemblée nationale | Aisne, circonscription 3 | serving since 1 July 2024 | 340 |  |  | 3 area(s) (2 auto) |
+| [Édouard Bénard](edouard-benard-pa796106.md) | GDR | Assemblée nationale | Seine-Maritime, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 11 January 2024 | 160 | 1 |  | 4 area(s) (3 auto) |
+| [Édouard Courtial](edouard-courtial-11115u.md) | UCI | senat | Oise |  | 73 |  |  | 5 area(s) (1 auto) |
+| Édouard Fritch | Les Républicains | senat | Polynésie française |  |  |  |  |  |
+| [Édouard Jordan](edouard-jordan-pa840745.md) | RN | Assemblée nationale | Aude, circonscription 1 | serving since 21 April 2026 | 115 |  |  | 1 area(s) |
+| Edwige Diaz | UNT | senat | Gironde |  |  |  |  |  |
+| [Edwige Diaz](edwige-diaz-pa793928.md) |  | Assemblée nationale |  | last period ended 30 September 2026 | 494 |  |  |  |
+| [Eléonore Caroit](eleonore-caroit-pa795330.md) |  | Assemblée nationale |  | last period ended 12 November 2025 | 283 |  |  | 2 area(s) (1 auto) |
+| [Elie Califer](elie-califer-pa795762.md) | SOC | Assemblée nationale | Guadeloupe, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 151 |  |  | 5 area(s) (3 auto) |
+| [Élisa Martin](elisa-martin-pa342384.md) | LFI-NFP | Assemblée nationale | Isère, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 263 |  |  | 3 area(s) |
+| [Élisabeth Borne](elisabeth-borne-pa717161.md) | EPR | Assemblée nationale | Calvados, circonscription 6 | serving since 13 November 2025; 3 earlier period(s) from 22 June 2022 | 141 |  |  | 3 area(s) (1 auto) |
+| [Élisabeth de Maistre](elisabeth-de-maistre-pa842141.md) | DR | Assemblée nationale | Hauts-de-Seine, circonscription 9 | serving since 10 February 2025 | 586 |  |  | 4 area(s) (2 auto) |
+| [Élisabeth Doineau](elisabeth-doineau-14042u.md) | UCI | senat | Mayenne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Élise Leboucher](elise-leboucher-pa795108.md) | LFI-NFP | Assemblée nationale | Sarthe, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 1062 | 1 |  | 5 area(s) (2 auto) |
+| [Elsa Faucillon](elsa-faucillon-pa721896.md) | GDR | Assemblée nationale | Hauts-de-Seine, circonscription 1 | serving since 1 July 2024; 1 earlier period(s) from 21 June 2017 | 102 |  |  | 4 area(s) (3 auto) |
+| [Elsa Schalck](elsa-schalck-20098n.md) | Les Républicains | senat | Bas-Rhin |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Else Joseph](else-joseph-20056c.md) | Les Républicains | senat | Ardennes |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Émeline K/Bidi](emeline-k-bidi-pa795998.md) | GDR | Assemblée nationale | Réunion, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 128 |  |  | 4 area(s) (2 auto) |
+| [Emeline Rey-Rinchet](emeline-rey-rinchet-pa841377.md) | DR | Assemblée nationale | Lot-et-Garonne, circonscription 3 | serving since 21 April 2026 | 58 |  |  | 3 area(s) (1 auto) |
+| [Emeric Salmon](emeric-salmon-pa794954.md) | RN | Assemblée nationale | Haute-Saône, circonscription 2 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 668 |  |  | 5 area(s) (3 auto) |
+| [Émilie Bonnivard](emilie-bonnivard-pa721410.md) | DR | Assemblée nationale | Savoie, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 406 |  |  | 4 area(s) (1 auto) |
+| [Émilienne Poumirol](emilienne-poumirol-17965h.md) | SER | senat | Haute-Garonne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Emmanuel Blairy](emmanuel-blairy-pa720668.md) | RN | Assemblée nationale | Pas-de-Calais, circonscription 1 | serving since 1 July 2024; 1 earlier period(s) from 7 January 2022 | 135 |  |  | 2 area(s) (1 auto) |
+| [Emmanuel Capus](emmanuel-capus-19545y.md) | Les Indépendants | senat | Maine-et-Loire |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Emmanuel Duplessy](emmanuel-duplessy-pa841351.md) | ECOS | Assemblée nationale | Loiret, circonscription 2 | serving since 8 July 2024 | 203 |  |  | 3 area(s) (1 auto) |
+| [Emmanuel Fernandes](emmanuel-fernandes-pa794786.md) | LFI-NFP | Assemblée nationale | Bas-Rhin, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 824 |  |  | 6 area(s) (3 auto) |
+| [Emmanuel Fouquart](emmanuel-fouquart-pa840801.md) | RN | Assemblée nationale | Bouches-du-Rhône, circonscription 13 | serving since 8 July 2024 | 162 |  |  | 3 area(s) (2 auto) |
+| [Emmanuel Grégoire](emmanuel-gregoire-pa840171.md) |  | Assemblée nationale |  | last period ended 9 April 2026 | 262 | 1 |  | 4 area(s) (3 auto) |
+| [Emmanuel Mandon](emmanuel-mandon-pa794114.md) | DEM | Assemblée nationale | Loire, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 113 |  |  | 3 area(s) (1 auto) |
+| [Emmanuel Maurel](emmanuel-maurel-pa842271.md) | GDR | Assemblée nationale | Val-d'Oise, circonscription 3 | serving since 8 July 2024 | 16 |  |  | 3 area(s) (1 auto) |
+| [Emmanuel Riotte](emmanuel-riotte-pa840849.md) | HOR | Assemblée nationale | Cher, circonscription 3 | serving since 8 October 2026 | 1 |  |  |  |
+| [Emmanuel Taché](emmanuel-tache-pa793382.md) | RN | Assemblée nationale | Bouches-du-Rhône, circonscription 16 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 263 |  |  | 3 area(s) (2 auto) |
+| [Emmanuel Tjibaou](emmanuel-tjibaou-pa842299.md) | GDR | Assemblée nationale | Nouvelle-Calédonie, circonscription 2 | serving since 8 July 2024 | 36 |  |  | 1 area(s) |
+| [Emmanuelle Hoffman](emmanuelle-hoffman-pa841709.md) | EPR | Assemblée nationale | Paris, circonscription 4 | serving since 5 August 2026; 1 earlier period(s) from 22 October 2024 | 96 |  |  | 2 area(s) (1 auto) |
+| [Éric Bocquet](eric-bocquet-11040e.md) | CRCE-K | senat | Nord |  | 9 |  |  | 1 area(s) (1 auto) |
+| [Éric Bothorel](eric-bothorel-pa642695.md) | EPR | Assemblée nationale | Côtes-d'Armor, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 6 May 2017 | 390 |  |  | 3 area(s) (1 auto) |
+| [Éric Ciotti](eric-ciotti-pa330240.md) | UDDPLR | Assemblée nationale | Alpes-Maritimes, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2007 | 43 |  |  | 3 area(s) (1 auto) |
+| [Éric Coquerel](eric-coquerel-pa721202.md) | LFI-NFP | Assemblée nationale | Seine-Saint-Denis, circonscription 1 | serving since 1 July 2024; 1 earlier period(s) from 21 June 2017 | 50 |  |  | 3 area(s) (1 auto) |
+| [Éric Dumoulin](eric-dumoulin-21423k.md) | Les Républicains | senat | Yvelines |  | 12 |  |  | 2 area(s) (1 auto) |
+| Éric Gérard | LIOT | Assemblée nationale | Eure-et-Loir, circonscription 3 | serving since 26 July 2026 |  |  |  |  |
+| [Éric Gold](eric-gold-19387d.md) | RDSE | senat | Puy-de-Dôme |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Éric Jeansannetas](eric-jeansannetas-14121f.md) | SER | senat | Creuse |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Éric Kerrouche](eric-kerrouche-19489j.md) | SER | senat | Landes |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Eric Liégeon](eric-liegeon-pa642725.md) | DR | Assemblée nationale | Doubs, circonscription 5 | serving since 22 October 2024 | 143 |  |  | 4 area(s) (2 auto) |
+| [Éric Martineau](eric-martineau-pa795100.md) | DEM | Assemblée nationale | Sarthe, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 433 |  |  | 4 area(s) (1 auto) |
+| [Éric Michoux](eric-michoux-pa841769.md) | UDDPLR | Assemblée nationale | Saône-et-Loire, circonscription 4 | serving since 8 July 2024 | 233 | 2 |  | 3 area(s) (1 auto) |
+| [Éric Pauget](eric-pauget-pa718784.md) | DR | Assemblée nationale | Alpes-Maritimes, circonscription 7 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 53 | 1 |  | 3 area(s) (1 auto) |
+| [Éric Woerth](eric-woerth-pa2960.md) |  | Assemblée nationale |  | last period ended 1 March 2026 | 88 |  |  | 3 area(s) (1 auto) |
+| [Ersilia Soudais](ersilia-soudais-pa795466.md) | LFI-NFP | Assemblée nationale | Seine-et-Marne, circonscription 7 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 341 |  |  | 5 area(s) (3 auto) |
+| [Erwan Balanant](erwan-balanant-pa719558.md) | DEM | Assemblée nationale | Finistère, circonscription 8 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 107 |  |  | 3 area(s) (1 auto) |
+| [Estelle Mercier](estelle-mercier-pa841463.md) | SOC | Assemblée nationale | Meurthe-et-Moselle, circonscription 1 | serving since 8 July 2024 | 507 |  |  | 4 area(s) (2 auto) |
+| [Estelle Youssouffa](estelle-youssouffa-pa796078.md) | LIOT | Assemblée nationale | Mayotte, circonscription 1 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 8 |  |  | 3 area(s) (1 auto) |
+| [Étienne Blanc](etienne-blanc-17367q.md) | Les Républicains | senat | Rhône |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Eva Sas](eva-sas-pa610002.md) | ECOS | Assemblée nationale | Paris, circonscription 8 | serving since 1 July 2024; 2 earlier period(s) from 20 June 2012 | 193 |  |  | 4 area(s) (2 auto) |
+| [Evelyne Corbière Naminzo](evelyne-corbiere-naminzo-21034a.md) | CRCE-K | senat | La Réunion |  | 73 |  |  | 4 area(s) (1 auto) |
+| [Évelyne Perrot](evelyne-perrot-19745f.md) | UCI | senat | Aube |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Évelyne Renaud-Garabedian](evelyne-renaud-garabedian-19705w.md) | Les Républicains | senat | Français établis hors de France |  | 73 |  |  | 5 area(s) (1 auto) |
+| Fabien Bravi | UNT | senat | Bouches-du-Rhône |  |  |  |  |  |
+| [Fabien Di Filippo](fabien-di-filippo-pa720386.md) |  | Assemblée nationale |  | last period ended 20 April 2026 | 107 | 3 |  | 2 area(s) (1 auto) |
+| [Fabien Gay](fabien-gay-19695n.md) | CRCE-K | senat | Seine-Saint-Denis |  | 73 |  |  | 4 area(s) (1 auto) |
+| [Fabien Genet](fabien-genet-20120s.md) | Les Républicains | senat | Saône-et-Loire |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Fabrice Barusseau](fabrice-barusseau-pa840829.md) | SOC | Assemblée nationale | Charente-Maritime, circonscription 3 | serving since 8 July 2024 | 479 |  |  | 3 area(s) (1 auto) |
+| [Fabrice Brun](fabrice-brun-pa718838.md) | DR | Assemblée nationale | Ardèche, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 38 |  |  | 1 area(s) |
+| [Fabrice Roussel](fabrice-roussel-pa841327.md) | SOC | Assemblée nationale | Loire-Atlantique, circonscription 5 | serving since 8 July 2024 | 345 |  |  | 3 area(s) (2 auto) |
+| [Fanny Dombre Coste](fanny-dombre-coste-pa606573.md) | SOC | Assemblée nationale | Hérault, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2012 | 534 |  |  | 3 area(s) (2 auto) |
+| [Farida Amrani](farida-amrani-pa795588.md) | LFI-NFP | Assemblée nationale | Essonne, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 96 |  |  | 4 area(s) (2 auto) |
+| [Fatiha Keloua Hachi](fatiha-keloua-hachi-pa795156.md) | SOC | Assemblée nationale | Seine-Saint-Denis, circonscription 8 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 199 |  |  | 3 area(s) (2 auto) |
+| [Félicie Gérard](felicie-gerard-pa794470.md) | HOR | Assemblée nationale | Nord, circonscription 7 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 23 |  |  | 3 area(s) (1 auto) |
+| [Florence Blatrix Contat](florence-blatrix-contat-20094j.md) | SER | senat | Ain |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Florence Goulet](florence-goulet-pa794418.md) | RN | Assemblée nationale | Meuse, circonscription 2 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 319 |  |  | 4 area(s) (3 auto) |
+| [Florence Herouin-Léautey](florence-herouin-leautey-pa841813.md) | SOC | Assemblée nationale | Seine-Maritime, circonscription 1 | serving since 8 July 2024 | 361 | 1 |  | 3 area(s) (2 auto) |
+| [Florence Joubert](florence-joubert-pa840869.md) | RN | Assemblée nationale | Dordogne, circonscription 3 | serving since 8 July 2024 | 478 |  |  | 4 area(s) (2 auto) |
+| [Florence Lassarade](florence-lassarade-19723y.md) | Les Républicains | senat | Gironde |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Florent Boudié](florent-boudie-pa606507.md) |  | Assemblée nationale |  | last period ended 19 July 2026 | 182 |  |  | 2 area(s) |
+| Florent Brunet | Les Républicains | senat | Drôme |  |  |  |  |  |
+| Forough Dadkhah | SER | senat | Finistère |  |  |  |  |  |
+| [Francis Szpiner](francis-szpiner-21095p.md) | Les Républicains | senat | Paris |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Franck Allisio](franck-allisio-pa793432.md) | RN | Assemblée nationale | Bouches-du-Rhône, circonscription 12 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 25 |  |  | 1 area(s) |
+| [Franck Dhersin](franck-dhersin-15197g.md) | UCI | senat | Nord |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Franck Menonville](franck-menonville-19563b.md) | UCI | senat | Meuse |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Franck Montaugé](franck-montauge-14257w.md) | SER | senat | Gers |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Franck Riester](franck-riester-pa335758.md) |  | Assemblée nationale |  | last period ended 16 April 2026 | 64 |  |  | 2 area(s) |
+| François Aubey | RDSE | senat | Calvados |  |  |  |  |  |
+| [François Bonhomme](francois-bonhomme-14069u.md) | Les Républicains | senat | Tarn-et-Garonne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [François Bonneau](francois-bonneau-20042v.md) | UCI | senat | Charente |  | 73 |  |  | 5 area(s) (1 auto) |
+| [François Cormier-Bouligeon](francois-cormier-bouligeon-pa719118.md) | EPR | Assemblée nationale | Cher, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 582 |  |  | 4 area(s) (1 auto) |
+| [François Gernigon](francois-gernigon-pa794234.md) | HOR | Assemblée nationale | Maine-et-Loire, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 379 |  |  | 3 area(s) (1 auto) |
+| [François Hollande](francois-hollande-pa1654.md) | SOC | Assemblée nationale | Corrèze, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 19 June 2002 | 70 |  |  | 2 area(s) |
+| [François Jolivet](francois-jolivet-pa719778.md) | HOR | Assemblée nationale | Indre, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 56 | 1 |  | 2 area(s) |
+| [François Patriat](francois-patriat-08061x.md) | RDPI | senat | Côte-d'Or |  | 73 |  |  | 5 area(s) (1 auto) |
+| [François Piquemal](francois-piquemal-pa793756.md) | LFI-NFP | Assemblée nationale | Haute-Garonne, circonscription 4 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 132 |  |  | 2 area(s) |
+| François Rebsamen | SER | senat | Côte-d'Or |  |  |  |  |  |
+| [François Ruffin](francois-ruffin-pa722142.md) | ECOS | Assemblée nationale | Somme, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 54 | 2 |  | 2 area(s) (1 auto) |
+| [François-Noël Buffet](francois-noel-buffet-04047h.md) | Les Républicains | senat | Rhône |  | 61 |  |  | 5 area(s) (1 auto) |
+| [François-Xavier Ceccoli](francois-xavier-ceccoli-pa841047.md) | DR | Assemblée nationale | Haute-Corse, circonscription 2 | serving since 8 July 2024 | 81 |  |  | 2 area(s) |
+| [Françoise Buffet](francoise-buffet-pa794798.md) | EPR | Assemblée nationale | Bas-Rhin, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 217 |  |  | 3 area(s) (1 auto) |
+| [Françoise Dumont](francoise-dumont-20074e.md) | Les Républicains | senat | Var |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Françoise Gatel](francoise-gatel-14231l.md) | UCI | senat | Ille-et-Vilaine |  | 9 |  |  | 1 area(s) (1 auto) |
+| Frank Giletti | UNT | senat | Var |  |  |  |  |  |
+| [Frank Giletti](frank-giletti-pa796034.md) |  | Assemblée nationale |  | last period ended 30 September 2026 | 437 |  |  |  |
+| [Frantz Gumbs](frantz-gumbs-pa795258.md) | DEM | Assemblée nationale | Saint-Barthélemy et Saint-Martin, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 35 |  |  | 2 area(s) |
+| [Freddy Sertin](freddy-sertin-pa793416.md) |  | Assemblée nationale |  | last period ended 12 November 2025 | 7 |  |  |  |
+| [Frédéric Boccaletti](frederic-boccaletti-pa796042.md) | RN | Assemblée nationale | Var, circonscription 7 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 292 |  |  | 2 area(s) (1 auto) |
+| [Frédéric Buval](frederic-buval-21096q.md) | RDPI | senat | Martinique |  | 73 |  |  | 5 area(s) (1 auto) |
+| Frédéric Duché | Les Indépendants | senat | Eure |  |  |  |  |  |
+| [Frédéric Falcon](frederic-falcon-pa793246.md) | RN | Assemblée nationale | Aude, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 134 |  |  | 2 area(s) (1 auto) |
+| [Frédéric Maillot](frederic-maillot-pa796010.md) | GDR | Assemblée nationale | Réunion, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 82 |  |  | 4 area(s) (2 auto) |
+| [Frédéric Petit](frederic-petit-pa721182.md) | DEM | Assemblée nationale | Français établis hors de France, circonscription 7 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 316 |  |  | 3 area(s) (1 auto) |
+| [Frédéric Valletoux](frederic-valletoux-pa795350.md) | HOR | Assemblée nationale | Seine-et-Marne, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 1005 |  |  | 5 area(s) (2 auto) |
+| [Frédéric Weber](frederic-weber-pa841479.md) | RN | Assemblée nationale | Meurthe-et-Moselle, circonscription 3 | serving since 8 July 2024 | 285 |  |  | 4 area(s) (3 auto) |
+| [Frédéric-Pierre Vos](frederic-pierre-vos-pa841575.md) | RN | Assemblée nationale | Oise, circonscription 5 | serving since 8 July 2024 | 167 |  |  | 2 area(s) (1 auto) |
+| [Frédérique Espagnac](frederique-espagnac-11110b.md) | SER | senat | Pyrénées-Atlantiques |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Frédérique Gerbaud](frederique-gerbaud-14355x.md) | Les Républicains | senat | Indre |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Frédérique Meunier](frederique-meunier-pa719272.md) | DR | Assemblée nationale | Corrèze, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 238 |  |  | 2 area(s) |
+| [Frédérique Puissat](frederique-puissat-19679n.md) | Les Républicains | senat | Isère |  | 73 |  |  | 5 area(s) (1 auto) |
+| Gabriel Amard | NI | senat | Rhône |  |  |  |  |  |
+| [Gabriel Amard](gabriel-amard-pa794906.md) |  | Assemblée nationale |  | last period ended 30 September 2026 | 570 | 1 |  |  |
+| [Gabriel Attal](gabriel-attal-pa722190.md) | EPR | Assemblée nationale | Hauts-de-Seine, circonscription 10 | serving since 8 July 2024; 2 earlier period(s) from 21 June 2017 | 188 |  |  | 3 area(s) (1 auto) |
+| [Gabriel Tomatis](gabriel-tomatis-pa840067.md) | RN | Assemblée nationale | Alpes-Maritimes, circonscription 4 | serving since 22 April 2026 | 100 |  |  | 2 area(s) (1 auto) |
+| [Gabrielle Cathala](gabrielle-cathala-pa842187.md) | LFI-NFP | Assemblée nationale | Val-d'Oise, circonscription 6 | serving since 8 July 2024 | 405 | 2 |  | 6 area(s) (3 auto) |
+| Gaëlle Frontoni | UNT | senat | Alpes-Maritimes |  |  |  |  |  |
+| [Gaëtan Dussausaye](gaetan-dussausaye-pa842073.md) | RN | Assemblée nationale | Vosges, circonscription 2 | serving since 8 July 2024 | 634 |  |  | 5 area(s) (4 auto) |
+| [Geneviève Darrieussecq](genevieve-darrieussecq-pa719914.md) | DEM | Assemblée nationale | Landes, circonscription 1 | serving since 24 January 2025; 4 earlier period(s) from 21 June 2017 | 490 |  |  | 2 area(s) |
+| [Georges Naturel](georges-naturel-21029d.md) | UCI | senat | Nouvelle-Calédonie |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Georges Patient](georges-patient-08073c.md) | RDPI | senat | Guyane |  | 73 |  |  | 5 area(s) (1 auto) |
+| Géraldine Amouroux | Les Républicains | senat | Gironde |  |  |  |  |  |
+| [Géraldine Bannier](geraldine-bannier-pa720256.md) | DEM | Assemblée nationale | Mayenne, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 218 | 1 |  | 3 area(s) |
+| [Géraldine Grangier](geraldine-grangier-pa793592.md) | RN | Assemblée nationale | Doubs, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 196 |  |  | 4 area(s) (3 auto) |
+| [Gérard Lahellec](gerard-lahellec-20102q.md) | CRCE-K | senat | Côtes-d'Armor |  | 73 |  |  | 4 area(s) (1 auto) |
+| [Gérard Larcher](gerard-larcher-86034e.md) | Les Républicains | senat | Yvelines |  | 73 |  |  |  |
+| [Gérard Leseul](gerard-leseul-pa774958.md) | SOC | Assemblée nationale | Seine-Maritime, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 28 September 2020 | 686 |  |  | 3 area(s) (1 auto) |
+| [Gérault Verny](gerault-verny-pa840809.md) | UDDPLR | Assemblée nationale | Bouches-du-Rhône, circonscription 14 | serving since 8 July 2024 | 330 |  |  | 2 area(s) |
+| [Ghislaine Senée](ghislaine-senee-21079p.md) | GEST | senat | Yvelines |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Gilbert Bouchet](gilbert-bouchet-14105f.md) | Les Républicains | senat | Drôme |  | 21 |  |  | 2 area(s) (1 auto) |
+| [Gilbert Favreau](gilbert-favreau-20038a.md) | Les Républicains | senat | Deux-Sèvres |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Gilbert-Luc Devinaz](gilbert-luc-devinaz-19251m.md) | RDSE | senat | Rhône |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Gisèle Jourda](gisele-jourda-14097y.md) | SER | senat | Aude |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Gisèle Lelouis](gisele-lelouis-pa793290.md) | RN | Assemblée nationale | Bouches-du-Rhône, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 387 |  |  | 5 area(s) (3 auto) |
+| [Graziella Melchior](graziella-melchior-pa719338.md) | EPR | Assemblée nationale | Finistère, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 545 |  |  | 4 area(s) (1 auto) |
+| [Grégory Blanc](gregory-blanc-21048g.md) | GEST | senat | Maine-et-Loire |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Guillaume Bigot](guillaume-bigot-pa842001.md) | RN | Assemblée nationale | Territoire de Belfort, circonscription 2 | serving since 8 July 2024 | 97 | 2 |  | 4 area(s) (3 auto) |
+| [Guillaume Chevrollier](guillaume-chevrollier-18083k.md) | Les Républicains | senat | Mayenne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Guillaume Florquin](guillaume-florquin-pa840143.md) | RN | Assemblée nationale | Nord, circonscription 20 | serving since 1 July 2024 | 242 |  |  | 4 area(s) (3 auto) |
+| [Guillaume Garot](guillaume-garot-pa333285.md) | SOC | Assemblée nationale | Mayenne, circonscription 1 | serving since 8 July 2024; 2 earlier period(s) from 20 June 2007 | 480 |  |  | 4 area(s) (2 auto) |
+| [Guillaume Gontard](guillaume-gontard-19347u.md) | GEST | senat | Isère |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Guillaume Gouffier Valente](guillaume-gouffier-valente-pa721296.md) | EPR | Assemblée nationale | Val-de-Marne, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 352 | 1 |  | 5 area(s) (2 auto) |
+| [Guillaume Kasbarian](guillaume-kasbarian-pa719372.md) | EPR | Assemblée nationale | Eure-et-Loir, circonscription 1 | serving since 24 January 2025; 2 earlier period(s) from 21 June 2017 | 125 |  |  | 3 area(s) (1 auto) |
+| [Guillaume Lepers](guillaume-lepers-pa695512.md) |  | Assemblée nationale |  | last period ended 20 April 2026 | 91 |  |  | 2 area(s) |
+| [Guislain Cambier](guislain-cambier-21083k.md) | UCI | senat | Nord |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Guy Benarroche](guy-benarroche-20110q.md) | GEST | senat | Bouches-du-Rhône |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Guylène Pantel](guylene-pantel-19866p.md) | RDSE | senat | Lozère |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Hadrien Clouet](hadrien-clouet-pa793736.md) | LFI-NFP | Assemblée nationale | Haute-Garonne, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 845 | 1 |  | 3 area(s) (1 auto) |
+| [Hanane Mansouri](hanane-mansouri-pa841183.md) | UDDPLR | Assemblée nationale | Isère, circonscription 8 | serving since 8 July 2024 | 620 | 1 |  | 3 area(s) (1 auto) |
+| [Harold Huwart](harold-huwart-pa841017.md) |  | Assemblée nationale |  | last period ended 25 July 2026 | 32 |  |  | 2 area(s) |
+| [Hélène Conway-Mouret](helene-conway-mouret-11027h.md) | SER | senat | Français établis hors de France |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Hélène Laporte](helene-laporte-pa794354.md) | RN | Assemblée nationale | Lot-et-Garonne, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 378 |  |  | 3 area(s) (1 auto) |
+| [Hendrik Davi](hendrik-davi-pa793452.md) | ECOS | Assemblée nationale | Bouches-du-Rhône, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 265 |  |  | 3 area(s) (1 auto) |
+| [Henri Alfandari](henri-alfandari-pa793992.md) | HOR | Assemblée nationale | Indre-et-Loire, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 7 |  |  | 2 area(s) |
+| [Henri Cabanel](henri-cabanel-14207l.md) | RDSE | senat | Hérault |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Henri Leroy](henri-leroy-19729f.md) | Les Républicains | senat | Alpes-Maritimes |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Hervé Berville](herve-berville-pa719218.md) |  | Assemblée nationale |  | last period ended 4 August 2026 | 23 |  |  | 3 area(s) (1 auto) |
+| [Hervé de Lépinau](herve-de-lepinau-pa642988.md) | RN | Assemblée nationale | Vaucluse, circonscription 3 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 480 |  |  | 2 area(s) (1 auto) |
+| [Hervé Gillé](herve-gille-19820y.md) | SER | senat | Gironde |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Hervé Marseille](herve-marseille-11085t.md) | UCI | senat | Hauts-de-Seine |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Hervé Maurey](herve-maurey-08009t.md) | UCI | senat | Eure |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Hervé Reynaud](herve-reynaud-21068l.md) | Les Républicains | senat | Loire |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Hervé Saulignac](herve-saulignac-pa340343.md) | SOC | Assemblée nationale | Ardèche, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 240 | 1 |  | 2 area(s) |
+| [Hubert Brigand](hubert-brigand-pa793508.md) | DR | Assemblée nationale | Côte-d'Or, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 152 |  |  | 3 area(s) (1 auto) |
+| [Hubert Ott](hubert-ott-pa794830.md) | DEM | Assemblée nationale | Haut-Rhin, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 117 |  |  | 4 area(s) (1 auto) |
+| [Hugues Saury](hugues-saury-19421m.md) | Les Républicains | senat | Loiret |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Hussein Bourgi](hussein-bourgi-20114u.md) | SER | senat | Hérault |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Ian Boucard](ian-boucard-pa721816.md) | DR | Assemblée nationale | Territoire de Belfort, circonscription 1 | serving since 8 July 2024; 2 earlier period(s) from 21 June 2017 | 35 |  |  | 2 area(s) |
+| [Ian Brossat](ian-brossat-21088q.md) | CRCE-K | senat | Paris |  | 73 |  |  | 4 area(s) (1 auto) |
+| [Idir Boumertit](idir-boumertit-pa794938.md) | LFI-NFP | Assemblée nationale | Rhône, circonscription 14 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 172 | 1 |  | 3 area(s) (1 auto) |
+| [Iñaki Echaniz](inaki-echaniz-pa794854.md) | SOC | Assemblée nationale | Pyrénées-Atlantiques, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 262 |  |  | 6 area(s) (5 auto) |
+| [Isabelle Briquet](isabelle-briquet-20080c.md) | SER | senat | Haute-Vienne |  | 73 |  |  | 5 area(s) (1 auto) |
+| Isabelle Dollinger | UCI | senat | Bas-Rhin |  |  |  |  |  |
+| [Isabelle Florennes](isabelle-florennes-19111a.md) | UCI | senat | Hauts-de-Seine |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Isabelle Rauch](isabelle-rauch-pa720552.md) | HOR | Assemblée nationale | Moselle, circonscription 9 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 84 |  |  | 3 area(s) (1 auto) |
+| [Isabelle Santiago](isabelle-santiago-pa774960.md) | SOC | Assemblée nationale | Val-de-Marne, circonscription 9 | serving since 1 July 2024; 1 earlier period(s) from 28 September 2020 | 585 | 1 |  | 4 area(s) (1 auto) |
+| [Jacqueline Eustache-Brinio](jacqueline-eustache-brinio-19673g.md) | Les Républicains | senat | Val-d'Oise |  | 73 |  |  | 5 area(s) (1 auto) |
+| Jacques Breillat | Les Indépendants | senat | Gironde |  |  |  |  |  |
+| [Jacques Fernique](jacques-fernique-20100n.md) | GEST | senat | Bas-Rhin |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Jacques Grosperrin](jacques-grosperrin-14123h.md) | Les Républicains | senat | Doubs |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Jacques Oberti](jacques-oberti-pa841107.md) | SOC | Assemblée nationale | Haute-Garonne, circonscription 10 | serving since 8 July 2024 | 834 |  |  | 6 area(s) (3 auto) |
+| [Jean Bacci](jean-bacci-20076g.md) | Les Républicains | senat | Var |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Jean Bodart](jean-bodart-pa841543.md) | LIOT | Assemblée nationale | Nord, circonscription 13 | serving since 20 April 2026 | 3 |  |  | 2 area(s) |
+| [Jean Hingray](jean-hingray-20048c.md) | UCI | senat | Vosges |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Jean Laussucq](jean-laussucq-pa841693.md) |  | Assemblée nationale |  | last period ended 11 July 2025 | 10 |  |  | 2 area(s) (1 auto) |
+| [Jean Moulliere](jean-moulliere-pa794466.md) |  | Assemblée nationale |  | last period ended 26 March 2026 | 421 |  |  | 3 area(s) |
+| [Jean Pierre Vogel](jean-pierre-vogel-14173t.md) | Les Républicains | senat | Sarthe |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Jean Sol](jean-sol-19703u.md) | Les Républicains | senat | Pyrénées-Orientales |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Jean Terlier](jean-terlier-pa721584.md) | EPR | Assemblée nationale | Tarn, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 97 |  |  | 3 area(s) (1 auto) |
+| [Jean-Baptiste Blanc](jean-baptiste-blanc-20086j.md) | Les Républicains | senat | Vaucluse |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Jean-Baptiste Lemoyne](jean-baptiste-lemoyne-14037x.md) | RDPI | senat | Yonne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Jean-Carles Grelier](jean-carles-grelier-pa267318.md) | DEM | Assemblée nationale | Sarthe, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 17 |  |  | 2 area(s) |
+| [Jean-Claude Anglars](jean-claude-anglars-20032t.md) | Les Républicains | senat | Aveyron |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Jean-Claude Raux](jean-claude-raux-pa794154.md) | ECOS | Assemblée nationale | Loire-Atlantique, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 305 |  |  | 4 area(s) (1 auto) |
+| [Jean-Claude Tissot](jean-claude-tissot-19413m.md) | SER | senat | Loire |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Jean-Didier Berger](jean-didier-berger-pa408578.md) |  | Assemblée nationale |  | last period ended 26 March 2026 | 98 | 1 |  | 4 area(s) (3 auto) |
+| [Jean-François Coulomme](jean-francois-coulomme-pa795136.md) | LFI-NFP | Assemblée nationale | Savoie, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 440 | 2 |  | 4 area(s) (1 auto) |
+| [Jean-François Husson](jean-francois-husson-11048n.md) | Les Républicains | senat | Meurthe-et-Moselle |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Jean-François Longeot](jean-francois-longeot-14219q.md) | UCI | senat | Doubs |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Jean-François Portarrieu](jean-francois-portarrieu-pa719528.md) | HOR | Assemblée nationale | Haute-Garonne, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 50 |  |  | 2 area(s) |
+| [Jean-François Rapin](jean-francois-rapin-14331p.md) | Les Républicains | senat | Pas-de-Calais |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Jean-François Rousset](jean-francois-rousset-pa793270.md) | EPR | Assemblée nationale | Aveyron, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 898 |  |  | 5 area(s) (3 auto) |
+| [Jean-Gérard Paumier](jean-gerard-paumier-21055f.md) | Les Républicains | senat | Indre-et-Loire |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Jean-Hugues Ratenon](jean-hugues-ratenon-pa721062.md) | LFI-NFP | Assemblée nationale | Réunion, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 312 |  |  | 3 area(s) (1 auto) |
+| [Jean-Jacques Lozach](jean-jacques-lozach-08012n.md) | SER | senat | Creuse |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Jean-Jacques Michau](jean-jacques-michau-20018v.md) | RDSE | senat | Ariège |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Jean-Jacques Panunzi](jean-jacques-panunzi-14191v.md) | Les Républicains | senat | Corse-du-Sud |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Jean-Louis Roumégas](jean-louis-roumegas-pa606545.md) | ECOS | Assemblée nationale | Hérault, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2012 | 15 |  |  | 2 area(s) |
+| [Jean-Louis Thiériot](jean-louis-thieriot-pa643089.md) | DR | Assemblée nationale | Seine-et-Marne, circonscription 3 | serving since 24 January 2025; 2 earlier period(s) from 16 July 2018 | 127 |  |  | 2 area(s) |
+| [Jean-Luc Bourgeaux](jean-luc-bourgeaux-pa342240.md) | DR | Assemblée nationale | Ille-et-Vilaine, circonscription 7 | serving since 8 July 2024; 1 earlier period(s) from 1 August 2020 | 66 |  |  | 3 area(s) (1 auto) |
+| [Jean-Luc Brault](jean-luc-brault-21052c.md) | UCI | senat | Loir-et-Cher |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Jean-Luc Fichet](jean-luc-fichet-08045x.md) | SER | senat | Finistère |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Jean-Luc Fugit](jean-luc-fugit-pa722366.md) | EPR | Assemblée nationale | Rhône, circonscription 11 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 421 |  |  | 3 area(s) (1 auto) |
+| [Jean-Luc Ruelle](jean-luc-ruelle-21036c.md) | Les Républicains | senat | Français établis hors de France |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Jean-Luc Warsmann](jean-luc-warsmann-pa2952.md) | LIOT | Assemblée nationale | Ardennes, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 19 June 2002 | 9 |  |  | 2 area(s) |
+| [Jean-Marc Boyer](jean-marc-boyer-19383y.md) | Les Républicains | senat | Puy-de-Dôme |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Jean-Marc Delia](jean-marc-delia-21470s.md) | Les Républicains | senat | Alpes-Maritimes |  | 40 |  |  | 5 area(s) (1 auto) |
+| [Jean-Marc Ruel](jean-marc-ruel-21461r.md) | RDSE | senat | Saint-Pierre-et-Miquelon |  | 12 |  |  | 1 area(s) (1 auto) |
+| [Jean-Marc Vayssouze-Faure](jean-marc-vayssouze-faure-21031w.md) | SER | senat | Lot |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Jean-Marie Fiévet](jean-marie-fievet-pa722134.md) | EPR | Assemblée nationale | Deux-Sèvres, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 217 |  |  | 2 area(s) |
+| [Jean-Marie Mizzon](jean-marie-mizzon-19335q.md) | UCI | senat | Moselle |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Jean-Marie Vanlerenberghe](jean-marie-vanlerenberghe-01034p.md) | UCI | senat | Pas-de-Calais |  | 21 |  |  | 2 area(s) (1 auto) |
+| [Jean-Michel Arnaud](jean-michel-arnaud-14189c.md) | UCI | senat | Hautes-Alpes |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Jean-Michel Brard](jean-michel-brard-pa841339.md) | HOR | Assemblée nationale | Loire-Atlantique, circonscription 9 | serving since 8 July 2024 | 216 |  |  | 3 area(s) (1 auto) |
+| [Jean-Michel Jacques](jean-michel-jacques-pa720354.md) | EPR | Assemblée nationale | Morbihan, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 21 |  |  | 3 area(s) (1 auto) |
+| [Jean-Noël Guérini](jean-noel-guerini-98022p.md) | RDSE | senat | Bouches-du-Rhône |  | 5 |  |  | 1 area(s) (1 auto) |
+| [Jean-Paul Lecoq](jean-paul-lecoq-pa335612.md) | GDR | Assemblée nationale | Seine-Maritime, circonscription 8 | serving since 8 July 2024; 2 earlier period(s) from 20 June 2007 | 165 |  |  | 5 area(s) (4 auto) |
+| [Jean-Paul Mattei](jean-paul-mattei-pa720728.md) | DEM | Assemblée nationale | Pyrénées-Atlantiques, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 266 |  |  | 2 area(s) |
+| [Jean-Philippe Nilor](jean-philippe-nilor-pa610654.md) | LFI-NFP | Assemblée nationale | Martinique, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2012 | 47 |  |  | 2 area(s) (1 auto) |
+| [Jean-Philippe Tanguy](jean-philippe-tanguy-pa795778.md) | RN | Assemblée nationale | Somme, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 93 |  |  | 5 area(s) (4 auto) |
+| [Jean-Pierre Bansard](jean-pierre-bansard-19707y.md) | Les Républicains | senat | Français établis hors de France |  | 9 |  |  | 1 area(s) (1 auto) |
+| [Jean-Pierre Bataille](jean-pierre-bataille-pa267763.md) | LIOT | Assemblée nationale | Nord, circonscription 15 | serving since 8 July 2024 | 46 |  |  | 3 area(s) (1 auto) |
+| [Jean-Pierre Corbisez](jean-pierre-corbisez-19681g.md) | CRCE-K | senat | Pas-de-Calais |  | 73 |  |  | 4 area(s) (1 auto) |
+| [Jean-Pierre Grand](jean-pierre-grand-14211g.md) | Les Indépendants | senat | Hérault |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Jean-Pierre Taite](jean-pierre-taite-pa794178.md) |  | Assemblée nationale |  | last period ended 8 July 2026 | 53 | 1 |  | 2 area(s) (1 auto) |
+| [Jean-Pierre Vigier](jean-pierre-vigier-pa607090.md) | DR | Assemblée nationale | Haute-Loire, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2012 | 94 |  |  | 2 area(s) |
+| [Jean-Raymond Hugonet](jean-raymond-hugonet-19399h.md) | Les Républicains | senat | Essonne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Jean-René Cazeneuve](jean-rene-cazeneuve-pa719472.md) | EPR | Assemblée nationale | Gers, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 109 |  |  | 4 area(s) (2 auto) |
+| [Jean-Victor Castor](jean-victor-castor-pa795868.md) | GDR | Assemblée nationale | Guyane, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 18 |  |  | 1 area(s) |
+| [Jean-Yves Bonnefoy](jean-yves-bonnefoy-pa794182.md) | DR | Assemblée nationale | Loire, circonscription 6 | serving since 9 July 2026 | 3 |  |  | 2 area(s) |
+| [Jean-Yves Bony](jean-yves-bony-pa266793.md) | DR | Assemblée nationale | Cantal, circonscription 2 | serving since 8 July 2024; 2 earlier period(s) from 20 July 2007 | 117 |  |  | 2 area(s) |
+| [Jean-Yves Roux](jean-yves-roux-14107h.md) | RDSE | senat | Alpes de Haute-Provence |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Jérémie Iordanoff](jeremie-iordanoff-pa794022.md) | ECOS | Assemblée nationale | Isère, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 353 |  |  | 2 area(s) |
+| [Jérémie Patrier-Leitus](jeremie-patrier-leitus-pa793398.md) | HOR | Assemblée nationale | Calvados, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 447 |  |  | 3 area(s) (1 auto) |
+| [Jérémy Bacchi](jeremy-bacchi-20112s.md) | CRCE-K | senat | Bouches-du-Rhône |  | 73 |  |  | 4 area(s) (1 auto) |
+| [Jérôme Buisson](jerome-buisson-pa793134.md) | RN | Assemblée nationale | Ain, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 259 |  |  | 3 area(s) (2 auto) |
+| [Jérôme Darras](jerome-darras-21067k.md) | SER | senat | Pas-de-Calais |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Jérôme Durain](jerome-durain-14151m.md) | SER | senat | Saône-et-Loire |  | 21 |  |  | 2 area(s) (1 auto) |
+| [Jérôme End](jerome-end-pa720390.md) | DR | Assemblée nationale | Moselle, circonscription 4 | serving since 21 April 2026 | 4 |  |  | 1 area(s) |
+| [Jérôme Guedj](jerome-guedj-pa1567.md) | SOC | Assemblée nationale | Essonne, circonscription 6 | serving since 8 July 2024; 3 earlier period(s) from 17 June 2012 | 328 | 1 |  | 5 area(s) (2 auto) |
+| [Jérôme Legavre](jerome-legavre-pa795298.md) | LFI-NFP | Assemblée nationale | Seine-Saint-Denis, circonscription 12 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 166 |  |  | 4 area(s) (2 auto) |
+| [Jérôme Nury](jerome-nury-pa720644.md) |  | Assemblée nationale |  | last period ended 14 April 2026 | 38 |  |  | 2 area(s) (1 auto) |
+| [Jimmy Pahun](jimmy-pahun-pa720334.md) | DEM | Assemblée nationale | Morbihan, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 57 |  |  | 3 area(s) (1 auto) |
+| [Jiovanny William](jiovanny-william-pa720992.md) | SOC | Assemblée nationale | Martinique, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 10 |  |  | 1 area(s) |
+| [Jocelyn Dessigny](jocelyn-dessigny-pa793166.md) | RN | Assemblée nationale | Aisne, circonscription 5 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 452 |  |  | 5 area(s) (3 auto) |
+| [Jocelyne Antoine](jocelyne-antoine-21042a.md) | UCI | senat | Meuse |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Jocelyne Guidez](jocelyne-guidez-19691j.md) | UCI | senat | Essonne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Joël Aviragnet](joel-aviragnet-pa642764.md) | SOC | Assemblée nationale | Haute-Garonne, circonscription 8 | serving since 8 July 2024; 3 earlier period(s) from 4 July 2014 | 161 |  |  | 3 area(s) (2 auto) |
+| [Joël Bruneau](joel-bruneau-pa840817.md) | LIOT | Assemblée nationale | Calvados, circonscription 1 | serving since 8 July 2024 | 217 |  |  | 5 area(s) (2 auto) |
+| [Joël Guerriau](joel-guerriau-11064n.md) | Les Indépendants | senat | Loire-Atlantique |  | 21 |  |  |  |
+| [Joëlle Mélin](joelle-melin-pa793354.md) | RN | Assemblée nationale | Bouches-du-Rhône, circonscription 9 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 238 |  |  | 1 area(s) |
+| [Jonathan Gery](jonathan-gery-pa841737.md) | RN | Assemblée nationale | Rhône, circonscription 8 | serving since 8 July 2024 | 282 |  |  | 5 area(s) (4 auto) |
+| [Jordan Guitton](jordan-guitton-pa793218.md) | RN | Assemblée nationale | Aube, circonscription 1 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 363 |  |  | 4 area(s) (3 auto) |
+| [Jorys Bovet](jorys-bovet-pa793182.md) | RN | Assemblée nationale | Allier, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 545 |  |  | 4 area(s) (3 auto) |
+| [José Beaurain](jose-beaurain-pa793158.md) | RN | Assemblée nationale | Aisne, circonscription 4 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 377 |  |  | 3 area(s) (2 auto) |
+| [José Gonzalez](jose-gonzalez-pa793362.md) | RN | Assemblée nationale | Bouches-du-Rhône, circonscription 10 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 324 |  |  | 4 area(s) (3 auto) |
+| Joseph Francis | Les Républicains | senat | Hérault |  |  |  |  |  |
+| [Joseph Rivière](joseph-riviere-pa842227.md) | RN | Assemblée nationale | Réunion, circonscription 3 | serving since 8 July 2024 | 236 |  |  | 2 area(s) (1 auto) |
+| [Joséphine Missoffe](josephine-missoffe-pa795962.md) | EPR | Assemblée nationale | Paris, circonscription 14 | serving since 22 October 2024 | 447 |  |  | 6 area(s) (4 auto) |
+| [Joshua Hochart](joshua-hochart-21085m.md) | UNT | senat | Nord |  | 73 |  |  | 3 area(s) (1 auto) |
+| [Josiane Corneloup](josiane-corneloup-pa722390.md) | DR | Assemblée nationale | Saône-et-Loire, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 378 | 3 |  | 3 area(s) (1 auto) |
+| [Josy Poueyto](josy-poueyto-pa720720.md) | DEM | Assemblée nationale | Pyrénées-Atlantiques, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 343 |  |  | 2 area(s) |
+| [Julie Delpech](julie-delpech-pa794982.md) | EPR | Assemblée nationale | Sarthe, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 232 |  |  | 5 area(s) (2 auto) |
+| Julie Frêche | SER | senat | Hérault |  |  |  |  |  |
+| [Julie Laernoes](julie-laernoes-pa794146.md) | ECOS | Assemblée nationale | Loire-Atlantique, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 506 |  |  | 3 area(s) (1 auto) |
+| [Julie Lechanteux](julie-lechanteux-pa796026.md) | RN | Assemblée nationale | Var, circonscription 5 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 119 |  |  | 2 area(s) (1 auto) |
+| [Julie Ozenne](julie-ozenne-pa842045.md) | ECOS | Assemblée nationale | Essonne, circonscription 9 | serving since 8 July 2024 | 198 |  |  | 4 area(s) (1 auto) |
+| Julien Bounie | Les Républicains | senat | Corrèze |  |  |  |  |  |
+| [Julien Brugerolles](julien-brugerolles-pa794710.md) | GDR | Assemblée nationale | Puy-de-Dôme, circonscription 5 | serving since 1 April 2025 | 45 |  |  | 4 area(s) (2 auto) |
+| [Julien Dive](julien-dive-pa712015.md) | DR | Assemblée nationale | Aisne, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 March 2016 | 71 |  |  | 2 area(s) |
+| [Julien Gabarron](julien-gabarron-pa841139.md) | RN | Assemblée nationale | Hérault, circonscription 6 | serving since 8 July 2024 | 228 |  |  | 3 area(s) (2 auto) |
+| [Julien Gokel](julien-gokel-pa841539.md) |  | Assemblée nationale |  | last period ended 19 April 2026 | 104 |  |  | 2 area(s) |
+| [Julien Guibert](julien-guibert-pa841451.md) | RN | Assemblée nationale | Nièvre, circonscription 2 | serving since 8 July 2024 | 444 |  |  | 5 area(s) (4 auto) |
+| [Julien Limongi](julien-limongi-pa841873.md) | RN | Assemblée nationale | Seine-et-Marne, circonscription 4 | serving since 8 July 2024 | 437 |  |  | 5 area(s) (3 auto) |
+| [Julien Odoul](julien-odoul-pa795552.md) | RN | Assemblée nationale | Yonne, circonscription 3 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 134 | 2 |  | 3 area(s) (1 auto) |
+| [Julien Rancoule](julien-rancoule-pa793254.md) | RN | Assemblée nationale | Aude, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 505 |  |  | 5 area(s) (3 auto) |
+| [Justine Gruet](justine-gruet-pa794058.md) | DR | Assemblée nationale | Jura, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 846 |  |  | 2 area(s) |
+| [Karen Erodi](karen-erodi-pa795844.md) | LFI-NFP | Assemblée nationale | Tarn, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 1061 |  |  | 3 area(s) (1 auto) |
+| [Karim Ben Cheikh](karim-ben-cheikh-pa795454.md) | ECOS | Assemblée nationale | Français établis hors de France, circonscription 9 | serving since 8 July 2024; 2 earlier period(s) from 22 June 2022 | 384 |  |  | 5 area(s) (3 auto) |
+| [Karim Benbrahim](karim-benbrahim-pa841315.md) | SOC | Assemblée nationale | Loire-Atlantique, circonscription 1 | serving since 8 July 2024 | 264 |  |  | 3 area(s) (1 auto) |
+| [Karine Daniel](karine-daniel-18395y.md) | SER | senat | Loire-Atlantique |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Karine Lebon](karine-lebon-pa774962.md) | GDR | Assemblée nationale | Réunion, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 28 September 2020 | 281 | 1 |  | 4 area(s) (3 auto) |
+| [Karl Olive](karl-olive-pa795722.md) | EPR | Assemblée nationale | Yvelines, circonscription 12 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 38 |  |  | 2 area(s) |
+| [Katiana Levavasseur](katiana-levavasseur-pa793608.md) | RN | Assemblée nationale | Eure, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 465 |  |  | 4 area(s) (3 auto) |
+| [Kévin Mauvieux](kevin-mauvieux-pa793616.md) | RN | Assemblée nationale | Eure, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 387 |  |  | 5 area(s) (4 auto) |
+| [Kévin Pfeffer](kevin-pfeffer-pa794582.md) | RN | Assemblée nationale | Moselle, circonscription 6 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 274 |  |  | 4 area(s) (2 auto) |
+| [Khalifé Khalifé](khalife-khalife-21081h.md) | Les Républicains | senat | Moselle |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Kristina Pluchet](kristina-pluchet-20118y.md) | Les Républicains | senat | Eure |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Laetitia Saint-Paul](laetitia-saint-paul-pa720138.md) | HOR | Assemblée nationale | Maine-et-Loire, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 77 |  |  | 3 area(s) (1 auto) |
+| Lafaele Tukumuli | RDPI | senat | Iles Wallis et Futuna |  |  |  |  |  |
+| [Lana Tetuanui](lana-tetuanui-14275y.md) | UCI | senat | Polynésie française |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Laure Darcos](laure-darcos-19693l.md) | Les Indépendants | senat | Essonne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Laure Lavalette](laure-lavalette-pa795912.md) | RN | Assemblée nationale | Var, circonscription 2 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 80 |  |  | 2 area(s) (1 auto) |
+| [Laure Miller](laure-miller-pa817203.md) | EPR | Assemblée nationale | Marne, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 29 January 2023 | 136 | 2 |  | 4 area(s) (1 auto) |
+| [Laurence Gardet](laurence-gardet-pa841079.md) | RN | Assemblée nationale | Gard, circonscription 6 | serving since 8 October 2026 | 2 |  |  | 1 area(s) (1 auto) |
+| [Laurence Garnier](laurence-garnier-20172f.md) | Les Républicains | senat | Loire-Atlantique |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Laurence Harribey](laurence-harribey-19725b.md) | SER | senat | Gironde |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Laurence Muller-Bronn](laurence-muller-bronn-20096l.md) | Les Républicains | senat | Bas-Rhin |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Laurence Robert-Dehault](laurence-robert-dehault-pa794442.md) | RN | Assemblée nationale | Haute-Marne, circonscription 2 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 584 |  |  | 3 area(s) (1 auto) |
+| [Laurence Rossignol](laurence-rossignol-11045k.md) | SER | senat | Val-de-Marne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Laurent Alexandre](laurent-alexandre-pa793262.md) | LFI-NFP | Assemblée nationale | Aveyron, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 399 |  |  | 3 area(s) (1 auto) |
+| [Laurent Baumel](laurent-baumel-pa606793.md) | SOC | Assemblée nationale | Indre-et-Loire, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2012 | 258 |  |  | 3 area(s) (2 auto) |
+| [Laurent Burgoa](laurent-burgoa-20090e.md) | Les Républicains | senat | Gard |  | 73 |  |  | 5 area(s) (1 auto) |
+| Laurent Castillo | UNT | senat | Alpes-Maritimes |  |  |  |  |  |
+| [Laurent Croizier](laurent-croizier-pa793716.md) | DEM | Assemblée nationale | Doubs, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 83 |  |  | 2 area(s) |
+| [Laurent Duplomb](laurent-duplomb-19507s.md) | Les Républicains | senat | Haute-Loire |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Laurent Jacobelli](laurent-jacobelli-pa794598.md) | RN | Assemblée nationale | Moselle, circonscription 8 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 232 |  |  | 3 area(s) (1 auto) |
+| [Laurent Lafon](laurent-lafon-19611r.md) | UCI | senat | Val-de-Marne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Laurent Lhardit](laurent-lhardit-pa840765.md) | SOC | Assemblée nationale | Bouches-du-Rhône, circonscription 2 | serving since 8 July 2024 | 120 |  |  | 2 area(s) |
+| [Laurent Marcangeli](laurent-marcangeli-pa605782.md) | HOR | Assemblée nationale | Corse-du-Sud, circonscription 1 | serving since 6 November 2025; 3 earlier period(s) from 20 June 2012 | 39 |  |  | 2 area(s) |
+| [Laurent Mazaury](laurent-mazaury-pa841931.md) | LIOT | Assemblée nationale | Yvelines, circonscription 11 | serving since 8 July 2024 | 156 |  |  | 4 area(s) (1 auto) |
+| [Laurent Panifous](laurent-panifous-pa793210.md) |  | Assemblée nationale |  | last period ended 12 November 2025 | 331 |  |  | 2 area(s) (1 auto) |
+| [Laurent Somon](laurent-somon-20062a.md) | Les Républicains | senat | Somme |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Laurent Wauquiez](laurent-wauquiez-pa267285.md) | DR | Assemblée nationale | Haute-Loire, circonscription 1 | serving since 8 July 2024; 2 earlier period(s) from 5 July 2004 | 25 | 2 |  | 3 area(s) (1 auto) |
+| [Lauriane Josende](lauriane-josende-21044c.md) | Les Républicains | senat | Pyrénées-Orientales |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Léa Balage El Mariky](lea-balage-el-mariky-pa841701.md) | ECOS | Assemblée nationale | Paris, circonscription 3 | serving since 8 July 2024 | 343 |  |  | 4 area(s) (3 auto) |
+| Léon Levasseur | UNT | senat | Seine-Maritime |  |  |  |  |  |
+| [Liliana Tanguy](liliana-tanguy-pa719550.md) | EPR | Assemblée nationale | Finistère, circonscription 7 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 796 |  |  | 6 area(s) (4 auto) |
+| [Lionel Causse](lionel-causse-pa719922.md) | EPR | Assemblée nationale | Landes, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 40 |  |  | 2 area(s) |
+| [Lionel Duparay](lionel-duparay-pa870009.md) | DR | Assemblée nationale | Saône-et-Loire, circonscription 5 | serving since 13 November 2025 | 364 |  |  | 4 area(s) (2 auto) |
+| [Lionel Tivoli](lionel-tivoli-pa793298.md) | RN | Assemblée nationale | Alpes-Maritimes, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 280 |  |  | 4 area(s) (3 auto) |
+| [Lionel Vuibert](lionel-vuibert-pa793194.md) | NI | Assemblée nationale | Ardennes, circonscription 1 | serving since 9 December 2024; 1 earlier period(s) from 22 June 2022 | 248 |  |  | 2 area(s) |
+| [Lisa Belluco](lisa-belluco-pa795362.md) | ECOS | Assemblée nationale | Vienne, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 75 |  |  | 5 area(s) (3 auto) |
+| [Lise Magnier](lise-magnier-pa720230.md) | HOR | Assemblée nationale | Marne, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 629 |  |  | 3 area(s) (1 auto) |
+| [Lisette Pollet](lisette-pollet-pa793656.md) | RN | Assemblée nationale | Drôme, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 1086 |  |  | 3 area(s) (1 auto) |
+| [Loïc Hervé](loic-herve-14179a.md) | UCI | senat | Haute-Savoie |  | 73 |  |  | 5 area(s) (1 auto) |
+| Loïc Kervran | Les Indépendants | senat | Cher |  |  |  |  |  |
+| [Loïc Kervran](loic-kervran-pa719052.md) |  | Assemblée nationale |  | last period ended 30 September 2026 | 197 |  |  |  |
+| [Loïc Prud'homme](loic-prud-homme-pa719578.md) | LFI-NFP | Assemblée nationale | Gironde, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 195 |  |  | 1 area(s) |
+| [Louis Boyard](louis-boyard-pa795318.md) | LFI-NFP | Assemblée nationale | Val-de-Marne, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 340 | 3 |  | 5 area(s) (3 auto) |
+| [Louis Vogel](louis-vogel-21076l.md) | UCI | senat | Seine-et-Marne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Louis-Jean de Nicolaÿ](louis-jean-de-nicolay-14169x.md) | Les Républicains | senat | Sarthe |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Louise Morel](louise-morel-pa794810.md) | DEM | Assemblée nationale | Bas-Rhin, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 416 |  |  | 4 area(s) (2 auto) |
+| [Lucien Stanzione](lucien-stanzione-20084g.md) | SER | senat | Vaucluse |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Ludovic Haye](ludovic-haye-20128b.md) | UCI | senat | Haut-Rhin |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Ludovic Mendes](ludovic-mendes-pa720370.md) | EPR | Assemblée nationale | Moselle, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 85 |  |  | 3 area(s) (1 auto) |
+| Magali Gasto Oustric | RDSE | senat | Haute-Garonne |  |  |  |  |  |
+| Manon Bouquin | UNT | senat | Hérault |  |  |  |  |  |
+| [Manon Bouquin](manon-bouquin-pa841131.md) |  | Assemblée nationale |  | last period ended 30 September 2026 | 641 |  |  |  |
+| [Manon Meunier](manon-meunier-pa795482.md) | LFI-NFP | Assemblée nationale | Haute-Vienne, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 108 | 1 |  | 4 area(s) (2 auto) |
+| [Manuel Bompard](manuel-bompard-pa793444.md) | LFI-NFP | Assemblée nationale | Bouches-du-Rhône, circonscription 4 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 213 |  |  | 3 area(s) (1 auto) |
+| [Marc Chavent](marc-chavent-pa840721.md) | UDDPLR | Assemblée nationale | Ain, circonscription 5 | serving since 8 July 2024 | 323 |  |  | 3 area(s) (2 auto) |
+| [Marc de Fleurian](marc-de-fleurian-pa841613.md) | RN | Assemblée nationale | Pas-de-Calais, circonscription 7 | serving since 8 July 2024 | 536 |  |  | 4 area(s) (3 auto) |
+| [Marc Ferracci](marc-ferracci-pa795884.md) | EPR | Assemblée nationale | Français établis hors de France, circonscription 6 | serving since 6 November 2025; 2 earlier period(s) from 22 June 2022 | 110 |  |  | 3 area(s) (1 auto) |
+| [Marc Fesneau](marc-fesneau-pa719938.md) | DEM | Assemblée nationale | Loir-et-Cher, circonscription 1 | serving since 8 July 2024; 2 earlier period(s) from 21 June 2017 | 109 |  |  | 5 area(s) (3 auto) |
+| [Marc Laménie](marc-lamenie-07029t.md) | Les Indépendants | senat | Ardennes |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Marc Pena](marc-pena-pa840793.md) | SOC | Assemblée nationale | Bouches-du-Rhône, circonscription 11 | serving since 8 July 2024 | 38 |  |  | 3 area(s) (2 auto) |
+| Marc Péré | GEST | senat | Haute-Garonne |  |  |  |  |  |
+| [Marc Séné](marc-sene-21510h.md) | Les Républicains | senat | Bas-Rhin |  | 52 |  |  | 4 area(s) |
+| [Marc-Philippe Daubresse](marc-philippe-daubresse-04008a.md) | Les Républicains | senat | Nord |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Marcellin Nadeau](marcellin-nadeau-pa795820.md) | GDR | Assemblée nationale | Martinique, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 25 |  |  | 3 area(s) (1 auto) |
+| [Marianne Margaté](marianne-margate-21075k.md) | CRCE-K | senat | Seine-et-Marne |  | 73 |  |  | 4 area(s) (1 auto) |
+| [Marianne Maximi](marianne-maximi-pa794686.md) | LFI-NFP | Assemblée nationale | Puy-de-Dôme, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 230 |  |  | 3 area(s) (1 auto) |
+| [Marie Lebec](marie-lebec-pa721852.md) | EPR | Assemblée nationale | Yvelines, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 83 |  |  | 3 area(s) (1 auto) |
+| [Marie Mercier](marie-mercier-14147r.md) | Les Républicains | senat | Saône-et-Loire |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Marie Mesmeur](marie-mesmeur-pa841215.md) | LFI-NFP | Assemblée nationale | Ille-et-Vilaine, circonscription 1 | serving since 8 July 2024 | 301 |  |  | 3 area(s) (1 auto) |
+| [Marie Pochon](marie-pochon-pa793664.md) | ECOS | Assemblée nationale | Drôme, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 66 |  |  | 3 area(s) |
+| [Marie Récalde](marie-recalde-pa341981.md) | SOC | Assemblée nationale | Gironde, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2012 | 180 |  |  | 2 area(s) (1 auto) |
+| [Marie-Agnès Poussier-Winsback](marie-agnes-poussier-winsback-pa795270.md) | HOR | Assemblée nationale | Seine-Maritime, circonscription 9 | serving since 24 January 2025; 2 earlier period(s) from 22 June 2022 | 264 |  |  | 4 area(s) (2 auto) |
+| Marie-Ange Rousselot | RDPI | senat | Français établis hors de France |  |  |  |  |  |
+| [Marie-Ange Rousselot](marie-ange-rousselot-pa795888.md) |  | Assemblée nationale |  | last period ended 5 November 2025 | 116 |  |  |  |
+| [Marie-Arlette Carlotti](marie-arlette-carlotti-12028b.md) | SER | senat | Bouches-du-Rhône |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Marie-Carole Ciuntu](marie-carole-ciuntu-21072g.md) | Les Républicains | senat | Val-de-Marne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Marie-Charlotte Garin](marie-charlotte-garin-pa795010.md) | ECOS | Assemblée nationale | Rhône, circonscription 3 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 181 | 2 |  | 4 area(s) (1 auto) |
+| [Marie-Christine Dalloz](marie-christine-dalloz-pa332523.md) | DR | Assemblée nationale | Jura, circonscription 2 | serving since 7 April 2025; 2 earlier period(s) from 20 June 2007 | 191 |  |  | 4 area(s) (2 auto) |
+| [Marie-Claire Carrère-Gée](marie-claire-carrere-gee-21090j.md) | Les Républicains | senat | Paris |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Marie-Claude Lermytte](marie-claude-lermytte-21087p.md) | RDSE | senat | Nord |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Marie-Claude Varaillas](marie-claude-varaillas-20046a.md) | CRCE-K | senat | Dordogne |  | 73 |  |  | 4 area(s) (1 auto) |
+| [Marie-Do Aeschlimann](marie-do-aeschlimann-21071f.md) | Les Républicains | senat | Hauts-de-Seine |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Marie-France Lorho](marie-france-lorho-pa721932.md) | RN | Assemblée nationale | Vaucluse, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 August 2017 | 663 | 2 |  | 4 area(s) (2 auto) |
+| [Marie-Jeanne Bellamy](marie-jeanne-bellamy-21125c.md) | Les Républicains | senat | Vienne |  | 68 |  |  | 5 area(s) (1 auto) |
+| [Marie-José Allemand](marie-jose-allemand-pa840665.md) | SOC | Assemblée nationale | Hautes-Alpes, circonscription 1 | serving since 8 July 2024 | 420 | 1 |  | 3 area(s) (2 auto) |
+| [Marie-Laure Phinera-Horth](marie-laure-phinera-horth-20146d.md) | RDPI | senat | Guyane |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Marie-Lise Housseau](marie-lise-housseau-21415k.md) | UCI | senat | Tarn |  | 64 |  |  | 5 area(s) (1 auto) |
+| [Marie-Noëlle Battistel](marie-noelle-battistel-pa342415.md) | SOC | Assemblée nationale | Isère, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 7 June 2010 | 739 |  |  | 4 area(s) (1 auto) |
+| [Marie-Philippe Lubet](marie-philippe-lubet-pa879389.md) | EPR | Assemblée nationale | Loiret, circonscription 1 | serving since 27 February 2026 | 112 |  |  | 2 area(s) |
+| [Marie-Pierre Bessin-Guérin](marie-pierre-bessin-guerin-21514m.md) | Les Indépendants | senat | Loire-Atlantique |  | 52 |  |  | 4 area(s) (1 auto) |
+| Marie-Pierre Callet | UNT | senat | Bouches-du-Rhône |  |  |  |  |  |
+| [Marie-Pierre de La Gontrie](marie-pierre-de-la-gontrie-19649g.md) | SER | senat | Paris |  | 73 |  |  | 5 area(s) (1 auto) |
+| Marie-Pierre Missioux | Les Républicains | senat | Deux-Sèvres |  |  |  |  |  |
+| [Marie-Pierre Monier](marie-pierre-monier-14109k.md) | SER | senat | Drôme |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Marie-Pierre Mouton](marie-pierre-mouton-21534r.md) | Les Républicains | senat | Drôme |  | 52 |  |  | 4 area(s) |
+| [Marie-Pierre Richer](marie-pierre-richer-19798u.md) | Les Républicains | senat | Cher |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Marie-Pierre Rixain](marie-pierre-rixain-pa722252.md) | EPR | Assemblée nationale | Essonne, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 103 |  |  | 2 area(s) |
+| [Marie-Sophie Bernadeau](marie-sophie-bernadeau-pa793924.md) | EPR | Assemblée nationale | Gironde, circonscription 10 | serving since 20 July 2026 | 3 |  |  | 2 area(s) (1 auto) |
+| [Marietta Karamanli](marietta-karamanli-pa335054.md) | SOC | Assemblée nationale | Sarthe, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2007 | 402 | 2 |  | 4 area(s) (1 auto) |
+| [Marina Ferrari](marina-ferrari-pa795120.md) |  | Assemblée nationale |  | last period ended 12 November 2025 | 123 |  |  | 2 area(s) (1 auto) |
+| [Marine Hamelet](marine-hamelet-pa795900.md) | RN | Assemblée nationale | Tarn-et-Garonne, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 1110 | 1 |  | 3 area(s) (1 auto) |
+| [Marine Le Pen](marine-le-pen-pa720614.md) | RN | Assemblée nationale | Pas-de-Calais, circonscription 11 | serving since 1 July 2024; 1 earlier period(s) from 21 June 2017 | 31 |  |  | 1 area(s) |
+| [Marion Canalès](marion-canales-21045d.md) | SER | senat | Puy-de-Dôme |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Marta de Cidrac](marta-de-cidrac-19701s.md) | Les Républicains | senat | Yvelines |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Martin Lévrier](martin-levrier-19697q.md) | RDPI | senat | Yvelines |  | 73 |  |  | 5 area(s) (2 auto) |
+| [Martine Berthet](martine-berthet-19575f.md) | Les Républicains | senat | Savoie |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Martine Froger](martine-froger-pa822617.md) | SOC | Assemblée nationale | Ariège, circonscription 1 | serving since 1 July 2024; 1 earlier period(s) from 2 April 2023 | 242 |  |  | 2 area(s) (1 auto) |
+| [Maryse Carrère](maryse-carrere-19629c.md) | RDSE | senat | Hautes-Pyrénées |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Mathieu Darnaud](mathieu-darnaud-14259y.md) | Les Républicains | senat | Ardèche |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Mathieu Lefèvre](mathieu-lefevre-pa795386.md) |  | Assemblée nationale |  | last period ended 12 November 2025 | 11 |  |  | 2 area(s) (2 auto) |
+| [Mathilde Feld](mathilde-feld-pa841251.md) | LFI-NFP | Assemblée nationale | Gironde, circonscription 12 | serving since 8 July 2024 | 484 |  |  | 4 area(s) (2 auto) |
+| [Mathilde Hignet](mathilde-hignet-pa794082.md) | LFI-NFP | Assemblée nationale | Ille-et-Vilaine, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 457 |  |  | 5 area(s) (3 auto) |
+| [Mathilde Ollivier](mathilde-ollivier-21037d.md) | GEST | senat | Français établis hors de France |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Mathilde Panot](mathilde-panot-pa720892.md) | LFI-NFP | Assemblée nationale | Val-de-Marne, circonscription 10 | serving since 1 July 2024; 1 earlier period(s) from 21 June 2017 | 399 | 1 |  | 5 area(s) (2 auto) |
+| [Matthias Renault](matthias-renault-pa841955.md) | RN | Assemblée nationale | Somme, circonscription 3 | serving since 8 July 2024 | 376 |  |  | 4 area(s) (2 auto) |
+| [Matthias Tavel](matthias-tavel-pa794166.md) | LFI-NFP | Assemblée nationale | Loire-Atlantique, circonscription 8 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 376 |  |  | 3 area(s) (1 auto) |
+| [Matthieu Bloch](matthieu-bloch-pa840889.md) | UDDPLR | Assemblée nationale | Doubs, circonscription 3 | serving since 8 July 2024 | 412 | 5 |  | 2 area(s) |
+| [Matthieu Marchio](matthieu-marchio-pa794530.md) | RN | Assemblée nationale | Nord, circonscription 16 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 159 |  |  | 5 area(s) (4 auto) |
+| [Maud Bregeon](maud-bregeon-pa795990.md) |  | Assemblée nationale |  | last period ended 12 November 2025 | 19 |  |  | 2 area(s) (1 auto) |
+| [Maud Petit](maud-petit-pa721234.md) | DEM | Assemblée nationale | Val-de-Marne, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 353 |  |  | 4 area(s) (2 auto) |
+| [Max Brisson](max-brisson-19621t.md) | Les Républicains | senat | Pyrénées-Atlantiques |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Max Mathiasin](max-mathiasin-pa720976.md) | LIOT | Assemblée nationale | Guadeloupe, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 8 |  |  | 3 area(s) (2 auto) |
+| Maxence de Rugy | Les Républicains | senat | Vendée |  |  |  |  |  |
+| [Maxime Amblard](maxime-amblard-pa841495.md) | RN | Assemblée nationale | Meuse, circonscription 1 | serving since 8 July 2024 | 108 |  |  | 3 area(s) (2 auto) |
+| [Maxime Laisney](maxime-laisney-pa795516.md) | LFI-NFP | Assemblée nationale | Seine-et-Marne, circonscription 10 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 751 |  |  | 4 area(s) (2 auto) |
+| [Maxime Michelet](maxime-michelet-pa841395.md) | UDDPLR | Assemblée nationale | Marne, circonscription 3 | serving since 8 July 2024 | 231 |  |  | 6 area(s) (5 auto) |
+| [Mélanie Thomin](melanie-thomin-pa793816.md) | SOC | Assemblée nationale | Finistère, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 139 |  |  | 3 area(s) (1 auto) |
+| [Mélanie Vogel](melanie-vogel-20266l.md) | GEST | senat | Français établis hors de France |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Melouka Hadj-Mimoune](melouka-hadj-mimoune-pa794910.md) | SOC | Assemblée nationale | Rhône, circonscription 6 | serving since 8 October 2026 | 1 |  |  |  |
+| [Mereana Reid Arbelot](mereana-reid-arbelot-pa795240.md) | GDR | Assemblée nationale | Polynésie Française, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 10 June 2023 | 13 |  |  | 3 area(s) (1 auto) |
+| [Michaël Taverne](michael-taverne-pa794502.md) | RN | Assemblée nationale | Nord, circonscription 12 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 264 |  |  | 1 area(s) |
+| [Michaël Weber](michael-weber-21082j.md) | SER | senat | Moselle |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Michel Barnier](michel-barnier-pa368.md) | DR | Assemblée nationale | Paris, circonscription 2 | serving since 29 September 2025 | 29 |  |  |  |
+| [Michel Bonnus](michel-bonnus-20078j.md) | Les Républicains | senat | Var |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Michel Canévet](michel-canevet-14083s.md) | UCI | senat | Finistère |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Michel Castellani](michel-castellani-pa719138.md) | LIOT | Assemblée nationale | Haute-Corse, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 7 |  |  | 1 area(s) (1 auto) |
+| [Michel Criaud](michel-criaud-pa794430.md) | HOR | Assemblée nationale | Morbihan, circonscription 1 | serving since 13 November 2025 | 54 |  |  | 3 area(s) (1 auto) |
+| [Michel Guiniot](michel-guiniot-pa794734.md) | RN | Assemblée nationale | Oise, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 154 |  |  | 4 area(s) (3 auto) |
+| [Michel Herbillon](michel-herbillon-pa1630.md) | DR | Assemblée nationale | Val-de-Marne, circonscription 8 | serving since 8 July 2024; 1 earlier period(s) from 19 June 2002 | 22 |  |  | 2 area(s) (1 auto) |
+| [Michel Laugier](michel-laugier-19699s.md) | UCI | senat | Yvelines |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Michel Lauzzana](michel-lauzzana-pa720022.md) | EPR | Assemblée nationale | Lot-et-Garonne, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 979 |  |  | 3 area(s) (1 auto) |
+| [Michel Masset](michel-masset-21040x.md) | RDSE | senat | Lot-et-Garonne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Michel Savin](michel-savin-11043h.md) | Les Républicains | senat | Isère |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Michèle Martinez](michele-martinez-pa794770.md) | RN | Assemblée nationale | Pyrénées-Orientales, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 119 |  |  | 3 area(s) (2 auto) |
+| [Michèle Tabarot](michele-tabarot-pa267794.md) | DR | Assemblée nationale | Alpes-Maritimes, circonscription 9 | serving since 8 July 2024; 1 earlier period(s) from 19 June 2002 | 20 |  |  | 2 area(s) (1 auto) |
+| [Micheline Jacques](micheline-jacques-20034v.md) | Les Républicains | senat | Saint-Barthélemy |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Michelle Gréaume](michelle-greaume-19565d.md) | CRCE-K | senat | Nord |  | 73 |  |  | 4 area(s) (1 auto) |
+| [Mickaël Bouloux](mickael-bouloux-pa794094.md) | SOC | Assemblée nationale | Ille-et-Vilaine, circonscription 8 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 556 |  |  | 4 area(s) (2 auto) |
+| [Mickaël Cosson](mickael-cosson-pa793520.md) | DEM | Assemblée nationale | Côtes-d'Armor, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 123 |  |  | 4 area(s) (2 auto) |
+| [Mickaël Vallet](mickael-vallet-20064c.md) | SER | senat | Charente-Maritime |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Mikaele Kulimoetoke](mikaele-kulimoetoke-20016t.md) | RDPI | senat | Iles Wallis et Futuna |  | 73 |  |  | 5 area(s) (2 auto) |
+| [Mikaele Seo](mikaele-seo-pa757225.md) | EPR | Assemblée nationale | Wallis-et-Futuna, circonscription 1 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 8 |  |  | 3 area(s) (1 auto) |
+| [Mireille Conte Jaubert](mireille-conte-jaubert-21419p.md) | RDSE | senat | Gironde |  | 12 |  |  | 2 area(s) (1 auto) |
+| [Mireille Jouve](mireille-jouve-14241n.md) | RDSE | senat | Bouches-du-Rhône |  | 68 |  |  | 5 area(s) (1 auto) |
+| [Moerani Frébault](moerani-frebault-pa840235.md) | EPR | Assemblée nationale | Polynésie Française, circonscription 1 | serving since 1 July 2024 | 4 |  |  | 2 area(s) (1 auto) |
+| [Monique de Marco](monique-de-marco-20142y.md) | GEST | senat | Gironde |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Monique Griseti](monique-griseti-pa840757.md) | RN | Assemblée nationale | Bouches-du-Rhône, circonscription 1 | serving since 8 July 2024 | 290 |  |  | 4 area(s) (2 auto) |
+| [Monique Lubin](monique-lubin-17779h.md) | SER | senat | Landes |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Muriel Fiol](muriel-fiol-pa840195.md) | RN | Assemblée nationale | Var, circonscription 6 | serving since 8 October 2026 |  |  |  |  |
+| [Muriel Jourda](muriel-jourda-19447x.md) | Les Républicains | senat | Morbihan |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Murielle Lepvraud](murielle-lepvraud-pa793532.md) | LFI-NFP | Assemblée nationale | Côtes-d'Armor, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 453 |  |  | 5 area(s) (3 auto) |
+| [Nadège Abomangoli](nadege-abomangoli-pa795228.md) | LFI-NFP | Assemblée nationale | Seine-Saint-Denis, circonscription 10 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 379 |  |  | 5 area(s) (3 auto) |
+| [Nadège Havet](nadege-havet-20106u.md) | RDPI | senat | Finistère |  | 73 |  |  | 5 area(s) (2 auto) |
+| [Nadia Sollogoub](nadia-sollogoub-19713w.md) | UCI | senat | Nièvre |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Nadine Bellurot](nadine-bellurot-20022r.md) | Les Républicains | senat | Indre |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Nadine Lechon](nadine-lechon-pa840857.md) | RN | Assemblée nationale | Dordogne, circonscription 1 | serving since 8 July 2024 | 314 |  |  | 5 area(s) (4 auto) |
+| [Naïma Moutchou](naima-moutchou-pa720908.md) |  | Assemblée nationale |  | last period ended 12 November 2025 | 48 |  |  | 2 area(s) (1 auto) |
+| [Natalia Pouzyreff](natalia-pouzyreff-pa721916.md) | EPR | Assemblée nationale | Yvelines, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 262 |  |  | 2 area(s) |
+| [Nathalie Coggia](nathalie-coggia-pa795402.md) | EPR | Assemblée nationale | Français établis hors de France, circonscription 5 | serving since 13 October 2025 | 190 |  |  | 4 area(s) (2 auto) |
+| [Nathalie Colin-Oesterlé](nathalie-colin-oesterle-pa841431.md) | HOR | Assemblée nationale | Moselle, circonscription 3 | serving since 8 July 2024 | 337 |  |  | 3 area(s) (1 auto) |
+| [Nathalie Da Conceicao Carvalho](nathalie-da-conceicao-carvalho-pa795644.md) | RN | Assemblée nationale | Essonne, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 606 |  |  | 3 area(s) (2 auto) |
+| [Nathalie Delattre](nathalie-delattre-19719d.md) | RDSE | senat | Gironde |  | 61 |  |  | 5 area(s) (2 auto) |
+| [Nathalie Goulet](nathalie-goulet-07004j.md) | UCI | senat | Orne |  | 73 |  |  | 5 area(s) (1 auto) |
+| Nathalie Nieson | RDPI | senat | Drôme |  |  |  |  |  |
+| [Nathalie Oziol](nathalie-oziol-pa793872.md) | LFI-NFP | Assemblée nationale | Hérault, circonscription 2 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 138 | 1 |  | 2 area(s) (1 auto) |
+| Nicolas Belloir | Les Républicains | senat | Ille-et-Vilaine |  |  |  |  |  |
+| [Nicolas Bonnet](nicolas-bonnet-pa841507.md) | ECOS | Assemblée nationale | Puy-de-Dôme, circonscription 3 | serving since 8 July 2024 | 353 |  |  | 5 area(s) (2 auto) |
+| [Nicolas Dragon](nicolas-dragon-pa793146.md) | RN | Assemblée nationale | Aisne, circonscription 1 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 753 |  |  | 2 area(s) (1 auto) |
+| [Nicolas Forissier](nicolas-forissier-pa1327.md) |  | Assemblée nationale |  | last period ended 12 November 2025 | 37 |  |  | 1 area(s) |
+| Nicolas Fricoteaux | RDPI | senat | Aisne |  |  |  |  |  |
+| [Nicolas Meizonnet](nicolas-meizonnet-pa719436.md) | RN | Assemblée nationale | Gard, circonscription 2 | serving since 1 July 2024; 1 earlier period(s) from 1 February 2020 | 90 |  |  | 2 area(s) (1 auto) |
+| [Nicolas Metzdorf](nicolas-metzdorf-pa795176.md) | EPR | Assemblée nationale | Nouvelle-Calédonie, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 230 |  |  | 3 area(s) (1 auto) |
+| [Nicolas Ray](nicolas-ray-pa793094.md) | DR | Assemblée nationale | Allier, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 100 |  |  | 3 area(s) (1 auto) |
+| [Nicolas Sansu](nicolas-sansu-pa605745.md) | GDR | Assemblée nationale | Cher, circonscription 2 | serving since 8 July 2024; 2 earlier period(s) from 20 June 2012 | 348 |  |  | 5 area(s) (3 auto) |
+| [Nicolas Thierry](nicolas-thierry-pa793948.md) | ECOS | Assemblée nationale | Gironde, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 237 |  |  | 3 area(s) (1 auto) |
+| [Nicolas Tryzna](nicolas-tryzna-pa842121.md) | DR | Assemblée nationale | Val-de-Marne, circonscription 7 | serving since 13 November 2025 | 90 |  |  | 5 area(s) (3 auto) |
+| [Nicolas Turquois](nicolas-turquois-pa722162.md) | DEM | Assemblée nationale | Vienne, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 559 |  |  | 3 area(s) (1 auto) |
+| [Nicole Bonnefoy](nicole-bonnefoy-08060w.md) | SER | senat | Charente |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Nicole Dubré-Chirat](nicole-dubre-chirat-pa720154.md) | EPR | Assemblée nationale | Maine-et-Loire, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 1168 |  |  | 4 area(s) (1 auto) |
+| [Nicole Duranton](nicole-duranton-14249w.md) | RDPI | senat | Eure |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Nicole Le Peih](nicole-le-peih-pa720342.md) | EPR | Assemblée nationale | Morbihan, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 277 |  |  | 3 area(s) (1 auto) |
+| [Nicole Sanquer](nicole-sanquer-pa721110.md) | LIOT | Assemblée nationale | Polynésie Française, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 15 |  |  | 4 area(s) (3 auto) |
+| [Océane Godard](oceane-godard-pa840939.md) | SOC | Assemblée nationale | Côte-d'Or, circonscription 1 | serving since 8 July 2024 | 804 |  |  | 3 area(s) (2 auto) |
+| [Olga Givernet](olga-givernet-pa718674.md) | EPR | Assemblée nationale | Ain, circonscription 3 | serving since 24 January 2025; 2 earlier period(s) from 21 June 2017 | 239 |  |  | 2 area(s) |
+| [Olivia Grégoire](olivia-gregoire-pa721764.md) | EPR | Assemblée nationale | Paris, circonscription 12 | serving since 8 July 2024; 2 earlier period(s) from 21 June 2017 | 73 |  |  | 4 area(s) (2 auto) |
+| [Olivia Richard](olivia-richard-21038e.md) | UCI | senat | Français établis hors de France |  | 73 |  |  | 4 area(s) (1 auto) |
+| [Olivier Becht](olivier-becht-pa642935.md) | EPR | Assemblée nationale | Haut-Rhin, circonscription 5 | serving since 8 July 2024; 2 earlier period(s) from 21 June 2017 | 38 |  |  | 2 area(s) |
+| [Olivier Bitz](olivier-bitz-21043b.md) | UCI | senat | Orne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Olivier Cadic](olivier-cadic-14255u.md) | UCI | senat | Français établis hors de France |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Olivier Cigolotti](olivier-cigolotti-14267y.md) | UCI | senat | Haute-Loire |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Olivier Falorni](olivier-falorni-pa605694.md) |  | Assemblée nationale |  | last period ended 26 April 2026 | 610 | 2 |  | 1 area(s) |
+| [Olivier Faure](olivier-faure-pa609332.md) | SOC | Assemblée nationale | Seine-et-Marne, circonscription 11 | serving since 1 July 2024; 1 earlier period(s) from 20 June 2012 | 21 |  |  | 1 area(s) |
+| [Olivier Fayssat](olivier-fayssat-pa840773.md) | UDDPLR | Assemblée nationale | Bouches-du-Rhône, circonscription 6 | serving since 8 July 2024 | 522 |  |  | 5 area(s) (2 auto) |
+| [Olivier Henno](olivier-henno-19569h.md) | UCI | senat | Nord |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Olivier Jacquin](olivier-jacquin-19551w.md) | SER | senat | Meurthe-et-Moselle |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Olivier Marleix](olivier-marleix-pa606098.md) |  | Assemblée nationale |  | last period ended 7 July 2025 | 31 | 1 |  | 1 area(s) |
+| [Olivier Paccaud](olivier-paccaud-19573d.md) | Les Républicains | senat | Oise |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Olivier Rietmann](olivier-rietmann-20054a.md) | Les Républicains | senat | Haute-Saône |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Olivier Serva](olivier-serva-pa720960.md) | LIOT | Assemblée nationale | Guadeloupe, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 10 |  |  | 3 area(s) (1 auto) |
+| [Pascal Allizard](pascal-allizard-14133k.md) | Les Républicains | senat | Calvados |  | 73 |  |  | 5 area(s) (1 auto) |
+| Pascal Coste | Les Républicains | senat | Corrèze |  |  |  |  |  |
+| [Pascal Jenft](pascal-jenft-pa841439.md) | RN | Assemblée nationale | Moselle, circonscription 5 | serving since 8 July 2024 | 411 |  |  | 4 area(s) (2 auto) |
+| [Pascal Lecamp](pascal-lecamp-pa795374.md) | DEM | Assemblée nationale | Vienne, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 421 |  |  | 2 area(s) |
+| [Pascal Markowsky](pascal-markowsky-pa840837.md) | RN | Assemblée nationale | Charente-Maritime, circonscription 4 | serving since 8 July 2024 | 455 |  |  | 4 area(s) (2 auto) |
+| [Pascal Martin](pascal-martin-19826f.md) | UCI | senat | Seine-Maritime |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Pascal Savoldelli](pascal-savoldelli-19687n.md) | CRCE-K | senat | Val-de-Marne |  | 73 |  |  | 4 area(s) (1 auto) |
+| [Pascale Bordes](pascale-bordes-pa793844.md) |  | Assemblée nationale |  | last period ended 13 April 2026 | 240 |  |  | 4 area(s) (2 auto) |
+| [Pascale Got](pascale-got-pa331973.md) | SOC | Assemblée nationale | Gironde, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2007 | 560 |  |  | 2 area(s) |
+| [Pascale Gruny](pascale-gruny-14026u.md) | Les Républicains | senat | Aisne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Patrice Joly](patrice-joly-19531s.md) | SER | senat | Nièvre |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Patrice Martin](patrice-martin-pa841825.md) | RN | Assemblée nationale | Seine-Maritime, circonscription 6 | serving since 8 July 2024 | 606 |  |  | 5 area(s) (4 auto) |
+| [Patricia Demas](patricia-demas-20140w.md) | Les Républicains | senat | Alpes-Maritimes |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Patricia Lemoine](patricia-lemoine-pa721632.md) | EPR | Assemblée nationale | Seine-et-Marne, circonscription 5 | serving since 17 April 2026; 2 earlier period(s) from 17 November 2018 | 59 |  |  | 3 area(s) (1 auto) |
+| [Patricia Maussion](patricia-maussion-pa794262.md) | DEM | Assemblée nationale | Maine-et-Loire, circonscription 7 | serving since 27 April 2026 | 41 |  |  | 2 area(s) |
+| [Patricia Schillinger](patricia-schillinger-04045f.md) | RDPI | senat | Haut-Rhin |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Patrick Chaize](patrick-chaize-14038y.md) | Les Républicains | senat | Ain |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Patrick Chauvet](patrick-chauvet-20144b.md) | UCI | senat | Seine-Maritime |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Patrick Hetzel](patrick-hetzel-pa608416.md) | DR | Assemblée nationale | Bas-Rhin, circonscription 7 | serving since 24 January 2025; 2 earlier period(s) from 20 June 2012 | 1099 |  |  | 2 area(s) |
+| [Patrick Kanner](patrick-kanner-14021p.md) | SER | senat | Nord |  | 73 |  |  | 5 area(s) (1 auto) |
+| Patrick Leclerc | Les Indépendants | senat | Finistère |  |  |  |  |  |
+| [Paul Christophe](paul-christophe-pa642868.md) |  | Assemblée nationale |  | last period ended 6 April 2026 | 81 |  |  | 3 area(s) (2 auto) |
+| [Paul Christophle](paul-christophle-pa840903.md) | SOC | Assemblée nationale | Drôme, circonscription 1 | serving since 8 July 2024 | 84 |  |  | 3 area(s) (2 auto) |
+| [Paul Midy](paul-midy-pa795664.md) | EPR | Assemblée nationale | Essonne, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 164 |  |  | 4 area(s) (2 auto) |
+| [Paul Molac](paul-molac-pa607619.md) | LIOT | Assemblée nationale | Morbihan, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2012 | 107 |  |  | 3 area(s) (1 auto) |
+| Paul Mougenot | NI | senat | Aisne |  |  |  |  |  |
+| [Paul Toussaint Parigi](paul-toussaint-parigi-20036x.md) | UCI | senat | Haute-Corse |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Paul Vannier](paul-vannier-pa795596.md) | LFI-NFP | Assemblée nationale | Val-d'Oise, circonscription 5 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 150 |  |  | 4 area(s) (1 auto) |
+| [Paul Vidal](paul-vidal-21416l.md) | Les Républicains | senat | Rhône |  | 12 |  |  | 2 area(s) (1 auto) |
+| [Paul-André Colombani](paul-andre-colombani-pa719286.md) | LIOT | Assemblée nationale | Corse-du-Sud, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 13 |  |  | 3 area(s) (1 auto) |
+| [Paulette Matray](paulette-matray-21512k.md) | SER | senat | Saône-et-Loire |  | 52 |  |  | 4 area(s) |
+| [Pauline Cestrières](pauline-cestrieres-pa718820.md) | EPR | Assemblée nationale | Aveyron, circonscription 1 | serving since 27 April 2026 | 105 |  |  | 2 area(s) |
+| [Pauline Levasseur](pauline-levasseur-pa841601.md) |  | Assemblée nationale |  | last period ended 12 November 2025 | 209 |  |  | 2 area(s) (1 auto) |
+| [Pauline Martin](pauline-martin-21058j.md) | Les Républicains | senat | Loiret |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Peio Dufau](peio-dufau-pa841633.md) | SOC | Assemblée nationale | Pyrénées-Atlantiques, circonscription 6 | serving since 8 July 2024 | 347 |  |  | 3 area(s) (2 auto) |
+| [Perceval Gaillard](perceval-gaillard-pa796070.md) | LFI-NFP | Assemblée nationale | Réunion, circonscription 7 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 557 |  |  | 4 area(s) (2 auto) |
+| Pernelle Richardot | SER | senat | Bas-Rhin |  |  |  |  |  |
+| [Perrine Goulet](perrine-goulet-pa720560.md) | DEM | Assemblée nationale | Nièvre, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 232 |  |  | 2 area(s) |
+| [Philippe Ballard](philippe-ballard-pa794562.md) | RN | Assemblée nationale | Oise, circonscription 2 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 226 |  |  | 4 area(s) (3 auto) |
+| [Philippe Bas](philippe-bas-05008e.md) | Les Républicains | senat | Manche |  | 16 |  |  | 2 area(s) (1 auto) |
+| [Philippe Bolo](philippe-bolo-pa720162.md) |  | Assemblée nationale |  | last period ended 26 April 2026 | 19 |  |  | 2 area(s) (1 auto) |
+| [Philippe Bonnecarrère](philippe-bonnecarrere-14089y.md) | UCI | senat | Tarn |  | 9 |  |  |  |
+| [Philippe Bonnecarrère](philippe-bonnecarrere-pa569.md) | NI | Assemblée nationale | Tarn, circonscription 1 | serving since 8 July 2024 | 162 |  |  |  |
+| [Philippe Brun](philippe-brun-pa793624.md) | NI | Assemblée nationale | Eure, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 21 |  |  | 4 area(s) (2 auto) |
+| [Philippe Fait](philippe-fait-pa794658.md) | HOR | Assemblée nationale | Pas-de-Calais, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 193 |  |  | 2 area(s) |
+| [Philippe Folliot](philippe-folliot-17023s.md) | UCI | senat | Tarn |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Philippe Gosselin](philippe-gosselin-pa266797.md) | DR | Assemblée nationale | Manche, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2007 | 366 |  |  | 2 area(s) (1 auto) |
+| [Philippe Grosvalet](philippe-grosvalet-21066j.md) | RDSE | senat | Loire-Atlantique |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Philippe Juvin](philippe-juvin-pa346782.md) | DR | Assemblée nationale | Hauts-de-Seine, circonscription 3 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 700 | 1 |  | 2 area(s) |
+| [Philippe Latombe](philippe-latombe-pa721984.md) | DEM | Assemblée nationale | Vendée, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 26 |  |  | 3 area(s) |
+| [Philippe Lottiaux](philippe-lottiaux-pa795974.md) | RN | Assemblée nationale | Var, circonscription 4 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 380 |  |  | 3 area(s) (2 auto) |
+| [Philippe Mouiller](philippe-mouiller-14071n.md) | Les Républicains | senat | Deux-Sèvres |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Philippe Naillet](philippe-naillet-pa643157.md) | SOC | Assemblée nationale | Réunion, circonscription 1 | serving since 8 July 2024; 2 earlier period(s) from 12 March 2016 | 180 |  |  | 3 area(s) (2 auto) |
+| [Philippe Paul](philippe-paul-08047a.md) | Les Républicains | senat | Finistère |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Philippe Schreck](philippe-schreck-pa796050.md) | RN | Assemblée nationale | Var, circonscription 8 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 648 |  |  | 2 area(s) (1 auto) |
+| [Philippe Tabarot](philippe-tabarot-20136b.md) | Les Républicains | senat | Alpes-Maritimes |  | 9 |  |  | 1 area(s) (1 auto) |
+| [Philippe Vigier](philippe-vigier-pa331582.md) | DEM | Assemblée nationale | Eure-et-Loir, circonscription 4 | serving since 8 July 2024; 2 earlier period(s) from 20 June 2007 | 782 |  |  | 3 area(s) (2 auto) |
+| [Pierre Barros](pierre-barros-21084l.md) | CRCE-K | senat | Val-d'Oise |  | 73 |  |  | 4 area(s) (1 auto) |
+| [Pierre Boileau](pierre-boileau-21584c.md) | Les Républicains | senat | Meurthe-et-Moselle |  | 24 |  |  | 3 area(s) |
+| [Pierre Cazeneuve](pierre-cazeneuve-pa795864.md) | EPR | Assemblée nationale | Hauts-de-Seine, circonscription 7 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 184 |  |  | 5 area(s) (2 auto) |
+| [Pierre Cordier](pierre-cordier-pa718850.md) | DR | Assemblée nationale | Ardennes, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 108 |  |  | 3 area(s) (1 auto) |
+| [Pierre Cuypers](pierre-cuypers-14357a.md) | Les Républicains | senat | Seine-et-Marne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Pierre Henriet](pierre-henriet-pa722070.md) | HOR | Assemblée nationale | Vendée, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 237 |  |  | 2 area(s) (1 auto) |
+| [Pierre Jean Rochette](pierre-jean-rochette-21070e.md) | Les Indépendants | senat | Loire |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Pierre Marle](pierre-marle-pa794518.md) | HOR | Assemblée nationale | Nord, circonscription 14 | serving since 7 April 2026; 1 earlier period(s) from 22 October 2024 | 58 |  |  | 3 area(s) (1 auto) |
+| [Pierre Médevielle](pierre-medevielle-14221j.md) | UCI | senat | Haute-Garonne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Pierre Meurin](pierre-meurin-pa793852.md) | RN | Assemblée nationale | Gard, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 464 |  |  | 2 area(s) (1 auto) |
+| [Pierre Ouzoulias](pierre-ouzoulias-19593h.md) | CRCE-K | senat | Hauts-de-Seine |  | 73 |  |  | 3 area(s) (1 auto) |
+| [Pierre Pribetich](pierre-pribetich-pa840955.md) | SOC | Assemblée nationale | Côte-d'Or, circonscription 3 | serving since 8 July 2024 | 577 |  |  | 6 area(s) (5 auto) |
+| [Pierre-Alain Roiron](pierre-alain-roiron-21056g.md) | SER | senat | Indre-et-Loire |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Pierre-Antoine Levi](pierre-antoine-levi-20052x.md) | UCI | senat | Tarn-et-Garonne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Pierre-Henri Carbonnel](pierre-henri-carbonnel-pa841973.md) | UDDPLR | Assemblée nationale | Tarn-et-Garonne, circonscription 1 | serving since 13 October 2025 | 242 |  |  | 2 area(s) (1 auto) |
+| [Pierre-Jean Verzelen](pierre-jean-verzelen-20122u.md) | Les Indépendants | senat | Aisne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Pierre-Yves Cadalen](pierre-yves-cadalen-pa841023.md) | LFI-NFP | Assemblée nationale | Finistère, circonscription 2 | serving since 8 July 2024 | 389 |  |  | 4 area(s) (2 auto) |
+| [Pierrick Courbon](pierrick-courbon-pa841295.md) | SOC | Assemblée nationale | Loire, circonscription 1 | serving since 8 July 2024 | 398 |  |  | 2 area(s) |
+| [Pieyre-Alexandre Anglade](pieyre-alexandre-anglade-pa721158.md) | EPR | Assemblée nationale | Français établis hors de France, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 451 |  |  | 3 area(s) (1 auto) |
+| [Pouria Amirshahi](pouria-amirshahi-pa610968.md) | ECOS | Assemblée nationale | Paris, circonscription 5 | serving since 1 July 2024; 1 earlier period(s) from 20 June 2012 | 576 |  |  | 6 area(s) (4 auto) |
+| [Prisca Thevenot](prisca-thevenot-pa795920.md) | EPR | Assemblée nationale | Hauts-de-Seine, circonscription 8 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 365 | 1 |  | 4 area(s) (1 auto) |
+| [Rachid Temal](rachid-temal-19669l.md) | SER | senat | Val-d'Oise |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Raphaël Arnault](raphael-arnault-pa842105.md) | LFI-NFP | Assemblée nationale | Vaucluse, circonscription 1 | serving since 8 July 2024 | 465 |  |  | 3 area(s) (1 auto) |
+| [Raphaël Daubet](raphael-daubet-21041y.md) | RDSE | senat | Lot |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Raphaël Schellenberger](raphael-schellenberger-pa721314.md) | NI | Assemblée nationale | Haut-Rhin, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 13 |  |  | 1 area(s) |
+| [Raymonde Poncet Monge](raymonde-poncet-monge-20130u.md) | GEST | senat | Rhône |  | 73 |  |  | 5 area(s) (1 auto) |
+| Régis Blanchet | UCI | senat | Indre |  |  |  |  |  |
+| [Rémi Cardon](remi-cardon-20060x.md) | SER | senat | Somme |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Rémi Féraud](remi-feraud-19647e.md) | SER | senat | Paris |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Rémy Pointereau](remy-pointereau-05012a.md) | Les Républicains | senat | Cher |  | 73 |  |  | 5 area(s) (1 auto) |
+| Renaud Muselier | UCI | senat | Bouches-du-Rhône |  |  |  |  |  |
+| [René Lioret](rene-lioret-pa840967.md) | RN | Assemblée nationale | Côte-d'Or, circonscription 5 | serving since 8 July 2024 | 236 |  |  | 2 area(s) (1 auto) |
+| [René Pilato](rene-pilato-pa817211.md) | LFI-NFP | Assemblée nationale | Charente, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 29 January 2023 | 1086 |  |  | 3 area(s) (1 auto) |
+| [Richard Ramos](richard-ramos-pa720092.md) | DEM | Assemblée nationale | Loiret, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 23 |  |  | 1 area(s) |
+| [Robert Le Bourgeois](robert-le-bourgeois-pa841837.md) | RN | Assemblée nationale | Seine-Maritime, circonscription 10 | serving since 8 July 2024 | 516 |  |  | 2 area(s) (1 auto) |
+| [Robert Wienie Xowie](robert-wienie-xowie-21030v.md) | CRCE-K | senat | Nouvelle-Calédonie |  | 73 |  |  | 4 area(s) (1 auto) |
+| Rodolphe Alexandre | RDPI | senat | Guyane |  |  |  |  |  |
+| [Rodrigo Arenas](rodrigo-arenas-pa795084.md) | LFI-NFP | Assemblée nationale | Paris, circonscription 10 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 264 |  |  | 4 area(s) (1 auto) |
+| [Roger Chudeau](roger-chudeau-pa794198.md) | RN | Assemblée nationale | Loir-et-Cher, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 337 |  |  | 3 area(s) (1 auto) |
+| [Roger Karoutchi](roger-karoutchi-99004r.md) | Les Républicains | senat | Hauts-de-Seine |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Roger Vicot](roger-vicot-pa794494.md) | SOC | Assemblée nationale | Nord, circonscription 11 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 63 |  |  | 3 area(s) (2 auto) |
+| [Roland Lescure](roland-lescure-pa721134.md) |  | Assemblée nationale |  | last period ended 12 November 2025 | 107 |  |  | 1 area(s) |
+| [Romain Baubry](romain-baubry-pa793374.md) | RN | Assemblée nationale | Bouches-du-Rhône, circonscription 15 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 87 | 1 |  | 1 area(s) |
+| [Romain Daubié](romain-daubie-pa793122.md) | DEM | Assemblée nationale | Ain, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 141 |  |  | 4 area(s) (1 auto) |
+| [Romain Eskenazi](romain-eskenazi-pa842195.md) | SOC | Assemblée nationale | Val-d'Oise, circonscription 7 | serving since 8 July 2024 | 239 |  |  | 4 area(s) (1 auto) |
+| [Romain Tonussi](romain-tonussi-pa840781.md) | RN | Assemblée nationale | Bouches-du-Rhône, circonscription 8 | serving since 8 July 2024 | 144 |  |  | 3 area(s) (2 auto) |
+| [Ronan Dantec](ronan-dantec-11065p.md) | GEST | senat | Loire-Atlantique |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Ronan Le Gleut](ronan-le-gleut-19709b.md) | Les Républicains | senat | Français établis hors de France |  | 73 |  |  | 5 area(s) (1 auto) |
+| Ryan Persaud | RDPI | senat | Guyane |  |  |  |  |  |
+| [Sabine Drexler](sabine-drexler-20124w.md) | Les Républicains | senat | Haut-Rhin |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Sabine Gervais](sabine-gervais-pa793556.md) | DEM | Assemblée nationale | Charente-Maritime, circonscription 1 | serving since 27 April 2026 | 332 |  |  | 2 area(s) |
+| [Sabine Thillaye](sabine-thillaye-pa719822.md) | DEM | Assemblée nationale | Indre-et-Loire, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 191 |  |  | 3 area(s) (1 auto) |
+| [Sabrina Sebaihi](sabrina-sebaihi-pa795808.md) | ECOS | Assemblée nationale | Hauts-de-Seine, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 136 |  |  | 3 area(s) (1 auto) |
+| [Sacha Houlié](sacha-houlie-pa722150.md) | SOC | Assemblée nationale | Vienne, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 111 |  |  | 3 area(s) (1 auto) |
+| [Saïd Omar Oili](said-omar-oili-19331l.md) | SER | senat | Mayotte |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Salama Ramia](salama-ramia-21422j.md) | RDPI | senat | Mayotte |  | 12 |  |  | 1 area(s) (1 auto) |
+| [Salvatore Castiglione](salvatore-castiglione-pa794554.md) |  | Assemblée nationale |  | last period ended 5 November 2025 | 4 |  |  | 2 area(s) (1 auto) |
+| [Samantha Cazebonne](samantha-cazebonne-19057m.md) | RDPI | senat | Français établis hors de France |  | 73 |  |  | 5 area(s) (2 auto) |
+| Samir Rhimini | Les Républicains | senat | Cher |  |  |  |  |  |
+| [Sandra Delannoy](sandra-delannoy-pa840119.md) | NI | Assemblée nationale | Nord, circonscription 3 | serving since 1 July 2024 | 372 |  |  | 3 area(s) (1 auto) |
+| [Sandra Marsaud](sandra-marsaud-pa719080.md) | EPR | Assemblée nationale | Charente, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 87 |  |  | 3 area(s) (1 auto) |
+| [Sandra Paire](sandra-paire-21592c.md) | Les Républicains | senat | Alpes-Maritimes |  | 24 |  |  | 3 area(s) |
+| [Sandra Regol](sandra-regol-pa794778.md) | ECOS | Assemblée nationale | Bas-Rhin, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 520 |  |  | 5 area(s) (2 auto) |
+| [Sandrine Dogor-Such](sandrine-dogor-such-pa794762.md) | RN | Assemblée nationale | Pyrénées-Orientales, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 1133 |  |  | 3 area(s) (2 auto) |
+| [Sandrine Josso](sandrine-josso-pa720038.md) | DEM | Assemblée nationale | Loire-Atlantique, circonscription 7 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 60 |  |  | 4 area(s) (1 auto) |
+| [Sandrine Lalanne](sandrine-lalanne-pa795390.md) | EPR | Assemblée nationale | Val-de-Marne, circonscription 5 | serving since 13 November 2025 | 141 |  |  | 5 area(s) (3 auto) |
+| [Sandrine Le Feur](sandrine-le-feur-pa719412.md) | EPR | Assemblée nationale | Finistère, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 60 |  |  | 3 area(s) (1 auto) |
+| [Sandrine Nosbé](sandrine-nosbe-pa841191.md) | LFI-NFP | Assemblée nationale | Isère, circonscription 9 | serving since 8 July 2024 | 442 |  |  | 3 area(s) (1 auto) |
+| [Sandrine Rousseau](sandrine-rousseau-pa795076.md) | ECOS | Assemblée nationale | Paris, circonscription 9 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 854 |  |  | 5 area(s) (2 auto) |
+| [Sandrine Runel](sandrine-runel-pa841717.md) | SOC | Assemblée nationale | Rhône, circonscription 4 | serving since 8 July 2024 | 748 |  |  | 3 area(s) (1 auto) |
+| [Sarah Legrain](sarah-legrain-pa791824.md) | LFI-NFP | Assemblée nationale | Paris, circonscription 16 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 800 |  |  | 6 area(s) (3 auto) |
+| [Sébastien Chenu](sebastien-chenu-pa720468.md) | RN | Assemblée nationale | Nord, circonscription 19 | serving since 1 July 2024; 1 earlier period(s) from 21 June 2017 | 127 |  |  | 3 area(s) (2 auto) |
+| [Sébastien Delogu](sebastien-delogu-pa793464.md) | LFI-NFP | Assemblée nationale | Bouches-du-Rhône, circonscription 7 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 188 |  |  | 3 area(s) (1 auto) |
+| [Sébastien Fagnen](sebastien-fagnen-21062e.md) | SER | senat | Manche |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Sébastien Humbert](sebastien-humbert-pa842085.md) | RN | Assemblée nationale | Vosges, circonscription 4 | serving since 8 July 2024 | 585 |  |  | 4 area(s) (2 auto) |
+| [Sébastien Huyghe](sebastien-huyghe-pa267200.md) | EPR | Assemblée nationale | Nord, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 19 June 2002 | 285 | 1 |  | 4 area(s) (2 auto) |
+| [Sébastien Martin](sebastien-martin-pa870010.md) |  | Assemblée nationale |  | last period ended 12 November 2025 | 4 |  |  | 1 area(s) |
+| Sébastien Michel | Les Républicains | senat | Rhône |  |  |  |  |  |
+| [Sébastien Peytavie](sebastien-peytavie-pa793708.md) | ECOS | Assemblée nationale | Dordogne, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 511 |  |  | 5 area(s) (2 auto) |
+| [Sebastien Pla](sebastien-pla-20030r.md) | SER | senat | Aude |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Sébastien Saint-Pasteur](sebastien-saint-pasteur-pa841243.md) | SOC | Assemblée nationale | Gironde, circonscription 7 | serving since 8 July 2024 | 402 |  |  | 3 area(s) (1 auto) |
+| [Ségolène Amiot](segolene-amiot-pa794138.md) | LFI-NFP | Assemblée nationale | Loire-Atlantique, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 713 | 1 |  | 5 area(s) (2 auto) |
+| Serge Berard | Les Républicains | senat | Rhône |  |  |  |  |  |
+| [Serge Mérillou](serge-merillou-20028x.md) | SER | senat | Dordogne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Serge Muller](serge-muller-pa793696.md) | RN | Assemblée nationale | Dordogne, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 346 |  |  | 5 area(s) (3 auto) |
+| [Shéhérazade Bentorki](sheherazade-bentorki-pa841531.md) | LFI-NFP | Assemblée nationale | Nord, circonscription 8 | serving since 8 April 2026 | 5 |  |  | 2 area(s) (1 auto) |
+| [Silvana Silvani](silvana-silvani-21049h.md) | CRCE-K | senat | Meurthe-et-Moselle |  | 73 |  |  | 4 area(s) (1 auto) |
+| [Simon Uzenat](simon-uzenat-21051b.md) | SER | senat | Morbihan |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Solanges Nadille](solanges-nadille-21097r.md) | RDPI | senat | Guadeloupe |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Sonia de La Provôté](sonia-de-la-provote-19735d.md) | UCI | senat | Calvados |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Sophia Chikirou](sophia-chikirou-pa791812.md) | LFI-NFP | Assemblée nationale | Paris, circonscription 6 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 17 | 1 |  | 2 area(s) |
+| [Sophie Blanc](sophie-blanc-pa794886.md) | RN | Assemblée nationale | Pyrénées-Orientales, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 250 |  |  | 2 area(s) (1 auto) |
+| [Sophie Briante Guillemont](sophie-briante-guillemont-21404g.md) | RDSE | senat | Français établis hors de France |  | 64 |  |  | 5 area(s) (1 auto) |
+| [Sophie Errante](sophie-errante-pa607193.md) | NI | Assemblée nationale | Loire-Atlantique, circonscription 10 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2012 | 437 |  |  | 2 area(s) |
+| [Sophie Mette](sophie-mette-pa719640.md) | DEM | Assemblée nationale | Gironde, circonscription 9 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 382 |  |  | 4 area(s) (2 auto) |
+| [Sophie Panonacle](sophie-panonacle-pa719632.md) | EPR | Assemblée nationale | Gironde, circonscription 8 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 131 |  |  | 3 area(s) (1 auto) |
+| [Sophie Pantel](sophie-pantel-pa841381.md) | SOC | Assemblée nationale | Lozère, circonscription 1 | serving since 8 July 2024 | 507 |  |  | 3 area(s) (1 auto) |
+| [Sophie Primas](sophie-primas-11090q.md) | Les Républicains | senat | Yvelines |  | 61 |  |  | 5 area(s) (1 auto) |
+| [Sophie Ricourt Vaginay](sophie-ricourt-vaginay-pa840657.md) | UDDPLR | Assemblée nationale | Alpes-de-Haute-Provence, circonscription 2 | serving since 8 July 2024 | 333 |  |  | 3 area(s) (1 auto) |
+| [Sophie Taillé-Polian](sophie-taille-polian-pa736201.md) | ECOS | Assemblée nationale | Val-de-Marne, circonscription 11 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 226 | 1 |  |  |
+| [Sophie-Laurence Roy](sophie-laurence-roy-pa842097.md) | RN | Assemblée nationale | Yonne, circonscription 2 | serving since 8 July 2024 | 494 |  |  | 3 area(s) (2 auto) |
+| [Soumya Bourouaha](soumya-bourouaha-pa720838.md) | GDR | Assemblée nationale | Seine-Saint-Denis, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 143 |  |  | 4 area(s) (2 auto) |
+| [Steevy Gustave](steevy-gustave-pa842013.md) | ECOS | Assemblée nationale | Essonne, circonscription 3 | serving since 8 July 2024 | 588 |  |  | 5 area(s) (3 auto) |
+| [Stella Dupont](stella-dupont-pa643175.md) | NI | Assemblée nationale | Maine-et-Loire, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 411 |  |  | 3 area(s) (1 auto) |
+| [Stéphane Buchou](stephane-buchou-pa722000.md) | EPR | Assemblée nationale | Vendée, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 303 |  |  | 2 area(s) |
+| [Stéphane Delautrette](stephane-delautrette-pa795430.md) | SOC | Assemblée nationale | Haute-Vienne, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 1017 |  |  | 4 area(s) (2 auto) |
+| [Stéphane Demilly](stephane-demilly-17229f.md) | UCI | senat | Somme |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Stéphane Fouassin](stephane-fouassin-21033y.md) | RDPI | senat | La Réunion |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Stéphane Hablot](stephane-hablot-pa841471.md) | SOC | Assemblée nationale | Meurthe-et-Moselle, circonscription 2 | serving since 8 July 2024 | 153 |  |  | 5 area(s) (2 auto) |
+| [Stéphane Le Rudulier](stephane-le-rudulier-20108w.md) | Les Républicains | senat | Bouches-du-Rhône |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Stéphane Lenormand](stephane-lenormand-pa795244.md) | LIOT | Assemblée nationale | Saint-Pierre-et-Miquelon, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 419 |  |  | 3 area(s) (1 auto) |
+| [Stéphane Mazars](stephane-mazars-pa677483.md) |  | Assemblée nationale |  | last period ended 26 April 2026 | 274 |  |  |  |
+| [Stéphane Peu](stephane-peu-pa721270.md) | GDR | Assemblée nationale | Seine-Saint-Denis, circonscription 2 | serving since 1 July 2024; 1 earlier period(s) from 21 June 2017 | 126 |  |  | 4 area(s) (3 auto) |
+| [Stéphane Piednoir](stephane-piednoir-19533u.md) | Les Républicains | senat | Maine-et-Loire |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Stéphane Rambaud](stephane-rambaud-pa795966.md) | RN | Assemblée nationale | Var, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 260 |  |  | 2 area(s) (1 auto) |
+| [Stéphane Ravier](stephane-ravier-14055n.md) | NI | senat | Bouches-du-Rhône |  | 73 |  |  | 4 area(s) (1 auto) |
+| [Stéphane Sautarel](stephane-sautarel-20044x.md) | Les Républicains | senat | Cantal |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Stéphane Travert](stephane-travert-pa607395.md) | EPR | Assemblée nationale | Manche, circonscription 3 | serving since 8 July 2024; 2 earlier period(s) from 20 June 2012 | 47 |  |  | 3 area(s) (1 auto) |
+| [Stéphane Viry](stephane-viry-pa721474.md) | LIOT | Assemblée nationale | Vosges, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 59 |  |  | 2 area(s) |
+| [Stéphane Vojetta](stephane-vojetta-pa721170.md) |  | Assemblée nationale |  | last period ended 11 July 2025 | 47 |  |  | 1 area(s) |
+| [Stéphanie Galzy](stephanie-galzy-pa793892.md) | RN | Assemblée nationale | Hérault, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 205 |  |  | 3 area(s) (2 auto) |
+| [Stéphanie Rist](stephanie-rist-pa720066.md) |  | Assemblée nationale |  | last period ended 26 February 2026 | 391 |  |  | 2 area(s) (1 auto) |
+| [Sylvain Berrios](sylvain-berrios-pa687214.md) | HOR | Assemblée nationale | Val-de-Marne, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 17 December 2012 | 232 |  |  | 2 area(s) |
+| [Sylvain Carrière](sylvain-carriere-pa793912.md) | LFI-NFP | Assemblée nationale | Hérault, circonscription 8 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 604 |  |  | 5 area(s) (2 auto) |
+| [Sylvain Maillard](sylvain-maillard-pa717379.md) | EPR | Assemblée nationale | Paris, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 107 |  |  | 4 area(s) (2 auto) |
+| [Sylviane Noël](sylviane-noel-19768n.md) | Les Républicains | senat | Haute-Savoie |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Sylvie Bonnet](sylvie-bonnet-pa719968.md) | DR | Assemblée nationale | Loire, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 1 December 2023 | 304 |  |  | 3 area(s) (1 auto) |
+| [Sylvie Dezarnaud](sylvie-dezarnaud-pa794042.md) |  | Assemblée nationale |  | last period ended 5 November 2025 | 61 |  |  | 2 area(s) (2 auto) |
+| [Sylvie Ferrer](sylvie-ferrer-pa794870.md) | LFI-NFP | Assemblée nationale | Hautes-Pyrénées, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 386 |  |  | 4 area(s) (1 auto) |
+| [Sylvie Goy-Chavent](sylvie-goy-chavent-08056b.md) | UNT | senat | Ain |  | 73 |  |  | 5 area(s) (1 auto) |
+| Sylvie Josserand | UNT | senat | Gard |  |  |  |  |  |
+| [Sylvie Josserand](sylvie-josserand-pa841075.md) |  | Assemblée nationale |  | last period ended 30 September 2026 | 236 |  |  |  |
+| [Sylvie Robert](sylvie-robert-14229s.md) | SER | senat | Ille-et-Vilaine |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Sylvie Valente Le Hir](sylvie-valente-le-hir-21061d.md) | Les Républicains | senat | Oise |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Sylvie Vermeillet](sylvie-vermeillet-19479g.md) | UCI | senat | Jura |  | 73 |  |  | 4 area(s) (1 auto) |
+| [Teva Rohfritsch](teva-rohfritsch-20150y.md) | RDPI | senat | Polynésie française |  | 73 |  |  | 5 area(s) (2 auto) |
+| [Thani Mohamed Soilihi](thani-mohamed-soilihi-11072n.md) | RDPI | senat | Mayotte |  | 61 |  |  | 5 area(s) (1 auto) |
+| [Théo Bernhardt](theo-bernhardt-pa841645.md) | RN | Assemblée nationale | Bas-Rhin, circonscription 8 | serving since 8 July 2024 | 627 |  |  | 5 area(s) (3 auto) |
+| [Thibault Bazin](thibault-bazin-pa642847.md) | DR | Assemblée nationale | Meurthe-et-Moselle, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 958 | 3 |  | 4 area(s) (2 auto) |
+| [Thibaut Monnier](thibaut-monnier-pa840915.md) | RN | Assemblée nationale | Drôme, circonscription 4 | serving since 8 July 2024 | 839 |  |  | 2 area(s) (1 auto) |
+| [Thierry Benoit](thierry-benoit-pa332228.md) | HOR | Assemblée nationale | Ille-et-Vilaine, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2007 | 215 |  |  | 2 area(s) |
+| [Thierry Cozic](thierry-cozic-20070a.md) | SER | senat | Sarthe |  | 73 |  |  | 5 area(s) (1 auto) |
+| Thierry d'Aigremont | UNT | senat | Vaucluse |  |  |  |  |  |
+| [Thierry Frappé](thierry-frappe-pa794678.md) | RN | Assemblée nationale | Pas-de-Calais, circonscription 10 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 807 |  |  | 3 area(s) (2 auto) |
+| [Thierry Liger](thierry-liger-pa794750.md) | DR | Assemblée nationale | Orne, circonscription 2 | serving since 22 April 2026; 1 earlier period(s) from 24 January 2025 | 49 |  |  | 2 area(s) |
+| [Thierry Meignen](thierry-meignen-20252e.md) | Les Républicains | senat | Seine-Saint-Denis |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Thierry Perez](thierry-perez-pa841199.md) | RN | Assemblée nationale | Isère, circonscription 10 | serving since 8 July 2024 | 286 |  |  | 4 area(s) (2 auto) |
+| [Thierry Sother](thierry-sother-pa841681.md) | SOC | Assemblée nationale | Bas-Rhin, circonscription 3 | serving since 8 July 2024 | 475 |  |  | 4 area(s) (2 auto) |
+| Thierry Suaud | SER | senat | Haute-Garonne |  |  |  |  |  |
+| [Thierry Tesson](thierry-tesson-pa841553.md) | RN | Assemblée nationale | Nord, circonscription 17 | serving since 8 July 2024 | 280 |  |  | 1 area(s) |
+| [Thomas Cazenave](thomas-cazenave-pa793940.md) |  | Assemblée nationale |  | last period ended 26 April 2026 | 67 |  |  | 1 area(s) |
+| [Thomas Dossus](thomas-dossus-20134y.md) | GEST | senat | Rhône |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Thomas Gassilloud](thomas-gassilloud-pa722358.md) | EPR | Assemblée nationale | Rhône, circonscription 10 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 66 |  |  | 2 area(s) |
+| [Thomas Lam](thomas-lam-pa842125.md) | HOR | Assemblée nationale | Hauts-de-Seine, circonscription 2 | serving since 8 July 2024 | 546 |  |  | 5 area(s) (2 auto) |
+| [Thomas Ménagé](thomas-menage-pa794322.md) | RN | Assemblée nationale | Loiret, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 342 |  |  | 4 area(s) (3 auto) |
+| [Thomas Portes](thomas-portes-pa796062.md) | LFI-NFP | Assemblée nationale | Seine-Saint-Denis, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 262 |  |  | 6 area(s) (3 auto) |
+| [Tiffany Joncour](tiffany-joncour-pa841749.md) | RN | Assemblée nationale | Rhône, circonscription 13 | serving since 8 July 2024 | 773 |  |  | 4 area(s) (3 auto) |
+| [Timothée Houssin](timothee-houssin-pa793632.md) | RN | Assemblée nationale | Eure, circonscription 5 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 295 |  |  | 4 area(s) (3 auto) |
+| [Tristan Lahais](tristan-lahais-pa841223.md) | ECOS | Assemblée nationale | Ille-et-Vilaine, circonscription 2 | serving since 8 July 2024 | 358 |  |  | 4 area(s) (2 auto) |
+| [Ugo Bernalicis](ugo-bernalicis-pa720430.md) | LFI-NFP | Assemblée nationale | Nord, circonscription 2 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 141 |  |  | 4 area(s) (2 auto) |
+| Valérie Bazin-Malgras | Les Républicains | senat | Aube |  |  |  |  |  |
+| [Valérie Bazin-Malgras](valerie-bazin-malgras-pa718884.md) |  | Assemblée nationale |  | last period ended 30 September 2026 | 747 |  |  |  |
+| [Valérie Boyer](valerie-boyer-17737w.md) | Les Républicains | senat | Bouches-du-Rhône |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Valérie Létard](valerie-letard-pa227089.md) | LIOT | Assemblée nationale | Nord, circonscription 21 | serving since 6 November 2025; 1 earlier period(s) from 8 July 2024 | 19 |  |  |  |
+| [Valérie Rossi](valerie-rossi-pa840673.md) | SOC | Assemblée nationale | Hautes-Alpes, circonscription 2 | serving since 8 July 2024 | 257 |  |  | 4 area(s) (1 auto) |
+| [Vanina Paoli-Gagin](vanina-paoli-gagin-20050v.md) | Les Indépendants | senat | Aube |  | 73 |  |  | 5 area(s) (1 auto) |
+| Véronique Baude | Les Républicains | senat | Ain |  |  |  |  |  |
+| [Véronique Besse](veronique-besse-pa309643.md) | NI | Assemblée nationale | Vendée, circonscription 4 | serving since 8 July 2024; 2 earlier period(s) from 24 January 2005 | 190 |  |  | 2 area(s) (1 auto) |
+| [Véronique Guillotin](veronique-guillotin-19553y.md) | RDSE | senat | Meurthe-et-Moselle |  | 49 |  |  | 5 area(s) (1 auto) |
+| [Véronique Louwagie](veronique-louwagie-pa608016.md) |  | Assemblée nationale |  | last period ended 21 April 2026 | 22 |  |  | 1 area(s) |
+| [Véronique Ludmann](veronique-ludmann-pa794578.md) | HOR | Assemblée nationale | Oise, circonscription 4 | serving since 2 March 2026 | 45 |  |  | 2 area(s) |
+| [Véronique Riotton](veronique-riotton-pa721426.md) | EPR | Assemblée nationale | Haute-Savoie, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 129 |  |  | 4 area(s) (2 auto) |
+| [Victorin Lurel](victorin-lurel-12016w.md) | SER | senat | Guadeloupe |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Vincent Capo-Canellas](vincent-capo-canellas-11053k.md) | UCI | senat | Seine-Saint-Denis |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Vincent Caure](vincent-caure-pa842311.md) | EPR | Assemblée nationale | Français établis hors de France, circonscription 3 | serving since 8 July 2024 | 483 |  |  | 3 area(s) (1 auto) |
+| [Vincent Delahaye](vincent-delahaye-11070l.md) | UCI | senat | Essonne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Vincent Descoeur](vincent-descoeur-pa330909.md) | DR | Assemblée nationale | Cantal, circonscription 1 | serving since 8 July 2024; 2 earlier period(s) from 20 June 2007 | 84 |  |  | 3 area(s) |
+| [Vincent Éblé](vincent-eble-11074q.md) | SER | senat | Seine-et-Marne |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Vincent Jeanbrun](vincent-jeanbrun-pa842117.md) |  | Assemblée nationale |  | last period ended 12 November 2025 | 28 |  |  | 2 area(s) (1 auto) |
+| [Vincent Ledoux](vincent-ledoux-pa712014.md) | EPR | Assemblée nationale | Nord, circonscription 10 | serving since 24 January 2025; 2 earlier period(s) from 21 March 2016 | 53 |  |  | 3 area(s) (1 auto) |
+| [Vincent Louault](vincent-louault-21054e.md) | Les Indépendants | senat | Indre-et-Loire |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Vincent Rolland](vincent-rolland-pa266808.md) | DR | Assemblée nationale | Savoie, circonscription 2 | serving since 8 July 2024; 2 earlier period(s) from 19 July 2002 | 175 |  |  | 5 area(s) (2 auto) |
+| [Vincent Thiébaut](vincent-thiebaut-pa722336.md) | HOR | Assemblée nationale | Bas-Rhin, circonscription 9 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 71 |  |  | 2 area(s) |
+| [Vincent Trébuchet](vincent-trebuchet-pa840685.md) | UDDPLR | Assemblée nationale | Ardèche, circonscription 2 | serving since 8 July 2024 | 412 |  |  | 3 area(s) (1 auto) |
+| [Violette Spillebout](violette-spillebout-pa794486.md) | EPR | Assemblée nationale | Nord, circonscription 9 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 129 | 2 |  | 2 area(s) |
+| [Virginie Duby-Muller](virginie-duby-muller-pa608826.md) | DR | Assemblée nationale | Haute-Savoie, circonscription 4 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2012 | 116 | 2 |  | 4 area(s) (2 auto) |
+| Virginie Quentin | Les Républicains | senat | Eure-et-Loir |  |  |  |  |  |
+| [Vivette Lopez](vivette-lopez-14059s.md) | Les Républicains | senat | Gard |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Viviane Artigalas](viviane-artigalas-19631v.md) | SER | senat | Hautes-Pyrénées |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Viviane Malet](viviane-malet-19657g.md) | Les Républicains | senat | La Réunion |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Xavier Albertini](xavier-albertini-pa794278.md) | HOR | Assemblée nationale | Marne, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 41 |  |  | 2 area(s) |
+| [Xavier Breton](xavier-breton-pa330008.md) | DR | Assemblée nationale | Ain, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 20 June 2007 | 339 | 3 |  | 3 area(s) (1 auto) |
+| [Xavier Iacovelli](xavier-iacovelli-19591f.md) | RDPI | senat | Hauts-de-Seine |  | 73 |  |  | 4 area(s) (1 auto) |
+| [Xavier Lacombe](xavier-lacombe-pa719282.md) |  | Assemblée nationale |  | last period ended 5 November 2025 | 20 |  |  | 2 area(s) (1 auto) |
+| [Xavier Roseren](xavier-roseren-pa721458.md) | HOR | Assemblée nationale | Haute-Savoie, circonscription 6 | serving since 8 July 2024; 1 earlier period(s) from 21 June 2017 | 32 |  |  | 3 area(s) |
+| [Yaël Braun-Pivet](yael-braun-pivet-pa721908.md) | EPR | Assemblée nationale | Yvelines, circonscription 5 | serving since 8 July 2024; 2 earlier period(s) from 21 June 2017 | 1250 |  |  | 1 area(s) |
+| [Yaël Ménaché](yael-menache-pa795786.md) | RN | Assemblée nationale | Somme, circonscription 5 | serving since 1 July 2024; 1 earlier period(s) from 22 June 2022 | 222 |  |  | 2 area(s) (1 auto) |
+| [Yan Chantrel](yan-chantrel-20264j.md) | SER | senat | Français établis hors de France |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Yannick Chenevard](yannick-chenevard-pa795908.md) | EPR | Assemblée nationale | Var, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 37 |  |  | 2 area(s) |
+| [Yannick Favennec-Bécot](yannick-favennec-becot-pa267042.md) | LIOT | Assemblée nationale | Mayenne, circonscription 3 | serving since 8 July 2024; 1 earlier period(s) from 19 June 2002 | 123 |  |  | 4 area(s) (2 auto) |
+| [Yannick Jadot](yannick-jadot-21093m.md) | GEST | senat | Paris |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Yannick Monnet](yannick-monnet-pa793174.md) | GDR | Assemblée nationale | Allier, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 685 |  |  | 3 area(s) (2 auto) |
+| [Yannick Neuder](yannick-neuder-pa794038.md) | DR | Assemblée nationale | Isère, circonscription 7 | serving since 6 November 2025; 2 earlier period(s) from 22 June 2022 | 42 | 1 |  | 2 area(s) |
+| [Yoann Gillet](yoann-gillet-pa793832.md) | RN | Assemblée nationale | Gard, circonscription 1 | serving since 8 July 2024; 1 earlier period(s) from 22 June 2022 | 325 |  |  | 4 area(s) (2 auto) |
+| [Yves Bleunven](yves-bleunven-21050a.md) | UCI | senat | Morbihan |  | 73 |  |  | 5 area(s) (1 auto) |
+| [Yves Bouloux](yves-bouloux-19747h.md) | Les Républicains | senat | Vienne |  | 1 |  |  |  |
+| [Zahia Hamdane](zahia-hamdane-pa841947.md) | LFI-NFP | Assemblée nationale | Somme, circonscription 2 | serving since 8 July 2024 | 359 |  |  | 5 area(s) (4 auto) |
 
 ## Votes against their party's majority on our ground
 
@@ -1776,8 +1776,8 @@ DERIVED from each roll call, as the UK's whip lists are read: a party's line is 
 Committees, cross-party groups and declared interests whose NAME the config reads as on our ground (config/member-intel-groups.yaml), with the members the parliament records in them. Membership is not a stance.
 
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège** (cross-party; a study group on Christians in the East or the Holy See; 84 member(s)): [Alexandre Allegret-Pilot](alexandre-allegret-pilot-pa841067.md), [Alexandre Dufosset](alexandre-dufosset-pa840135.md), [Alexandre Loubet](alexandre-loubet-pa794590.md), [Anne Bergantz](anne-bergantz-pa805166.md), [Anne-Laure Blin](anne-laure-blin-pa774954.md), [Annie Vidal](annie-vidal-pa722102.md), [Anthony Boulogne](anthony-boulogne-pa841487.md), [Antoine Valentin](antoine-valentin-pa878242.md), [Auguste Evrard](auguste-evrard-pa841621.md), [Aurélien Pradié](aurelien-pradie-pa720100.md), [Aurélien Saintoul](aurelien-saintoul-pa795982.md), [Bartolomé Lenoir](bartolome-lenoir-pa840983.md), [Bastien Lachaud](bastien-lachaud-pa720846.md), [Béatrice Piron](beatrice-piron-pa721844.md), [Benjamin Lucas-Lundy](benjamin-lucas-lundy-pa795636.md), [Bernard Chaumeil](bernard-chaumeil-pa840107.md), [Blandine Brocard](blandine-brocard-pa721336.md), [Carole Guillerm](carole-guillerm-pa721612.md), [Caroline Colombier](caroline-colombier-pa793548.md), [Caroline Yadan](caroline-yadan-pa795046.md), [Catherine Dellong Meng](catherine-dellong-meng-pa841059.md), [Catherine Hervieu](catherine-hervieu-pa840947.md), [Catherine Ibled](catherine-ibled-pa795954.md), [Cendrine Chazé](cendrine-chaze-pa841595.md), [Charles Sitzenstuhl](charles-sitzenstuhl-pa794802.md), [Christophe Bentz](christophe-bentz-pa794434.md), [Christophe Naegelen](christophe-naegelen-pa721486.md), [Claire Marais-Beuil](claire-marais-beuil-pa841563.md), [Constance Le Grip](constance-le-grip-pa345722.md), [Corentin Le Fur](corentin-le-fur-pa840979.md), [Cyrille Isaac-Sibille](cyrille-isaac-sibille-pa722374.md), [Delphine Lingemann](delphine-lingemann-pa794702.md), [Eddy Casterman](eddy-casterman-pa840075.md), [Édouard Jordan](edouard-jordan-pa840745.md), [Emeline Rey-Rinchet](emeline-rey-rinchet-pa841377.md), [Emeric Salmon](emeric-salmon-pa794954.md), [Emmanuel Mandon](emmanuel-mandon-pa794114.md), [Emmanuel Taché](emmanuel-tache-pa793382.md), [Éric Martineau](eric-martineau-pa795100.md), [Franck Allisio](franck-allisio-pa793432.md), [François-Xavier Ceccoli](francois-xavier-ceccoli-pa841047.md), [Gabriel Tomatis](gabriel-tomatis-pa840067.md), [Guillaume Florquin](guillaume-florquin-pa840143.md), [Hadrien Clouet](hadrien-clouet-pa793736.md), [Hanane Mansouri](hanane-mansouri-pa841183.md), [Hervé de Lépinau](herve-de-lepinau-pa642988.md), [Jean-Carles Grelier](jean-carles-grelier-pa267318.md), [Jean-François Portarrieu](jean-francois-portarrieu-pa719528.md), [Jocelyn Dessigny](jocelyn-dessigny-pa793166.md), [Karl Olive](karl-olive-pa795722.md), [Lionel Duparay](lionel-duparay-pa870009.md), [Lisette Pollet](lisette-pollet-pa793656.md), [Ludovic Mendes](ludovic-mendes-pa720370.md), [Marc de Fleurian](marc-de-fleurian-pa841613.md), [Marie Pochon](marie-pochon-pa793664.md), [Marie-France Lorho](marie-france-lorho-pa721932.md), [Matthieu Marchio](matthieu-marchio-pa794530.md), [Maxime Michelet](maxime-michelet-pa841395.md), [Michel Guiniot](michel-guiniot-pa794734.md), [Michel Herbillon](michel-herbillon-pa1630.md), [Michèle Martinez](michele-martinez-pa794770.md), [Michèle Tabarot](michele-tabarot-pa267794.md), [Mickaël Cosson](mickael-cosson-pa793520.md), [Nadège Abomangoli](nadege-abomangoli-pa795228.md), [Nicolas Meizonnet](nicolas-meizonnet-pa719436.md), [Pascal Markowsky](pascal-markowsky-pa840837.md), [Philippe Bonnecarrère](philippe-bonnecarrere-pa569.md), [Philippe Gosselin](philippe-gosselin-pa266797.md), [Philippe Lottiaux](philippe-lottiaux-pa795974.md), [Pierre Meurin](pierre-meurin-pa793852.md), [Raphaël Schellenberger](raphael-schellenberger-pa721314.md), [Sébastien Chenu](sebastien-chenu-pa720468.md), [Sébastien Huyghe](sebastien-huyghe-pa267200.md), [Serge Muller](serge-muller-pa793696.md), [Stéphane Rambaud](stephane-rambaud-pa795966.md), [Sylvain Maillard](sylvain-maillard-pa717379.md), [Sylvie Bonnet](sylvie-bonnet-pa719968.md), [Thibault Bazin](thibault-bazin-pa642847.md), [Thibaut Monnier](thibaut-monnier-pa840915.md), [Valérie Rossi](valerie-rossi-pa840673.md), [Véronique Besse](veronique-besse-pa309643.md), [Vincent Ledoux](vincent-ledoux-pa712014.md), [Vincent Trébuchet](vincent-trebuchet-pa840685.md), [Xavier Breton](xavier-breton-pa330008.md).
-- **Commission des affaires sociales** (committee; the social affairs committee (end of life, bioethics, abortion); 73 member(s)): [Agnès Pannier-Runacher](agnes-pannier-runacher-pa759832.md), [Alim Latrèche](alim-latreche-pa857021.md), [Anaïs Belouassa-Cherifi](anais-belouassa-cherifi-pa841657.md), [Anchya Bamana](anchya-bamana-pa842279.md), [Angélique Ranc](angelique-ranc-pa793230.md), [Annie Vidal](annie-vidal-pa722102.md), [Audrey Abadie-Amiel](audrey-abadie-amiel-pa793214.md), [Ayda Hadizadeh](ayda-hadizadeh-pa842263.md), [Brigitte Liso](brigitte-liso-pa720446.md), [Chantal Bouloux](chantal-bouloux-pa793528.md), [Christine Le Nabour](christine-le-nabour-pa719756.md), [Christine Loir](christine-loir-pa793672.md), [Christophe Bentz](christophe-bentz-pa794434.md), [Christophe Mongardien](christophe-mongardien-pa842147.md), [Christopher Weissberg](christopher-weissberg-pa795326.md), [Cyrille Isaac-Sibille](cyrille-isaac-sibille-pa722374.md), [Danielle Simonnet](danielle-simonnet-pa796018.md), [Didier Le Gac](didier-le-gac-pa719404.md), [Élise Leboucher](elise-leboucher-pa795108.md), [Éric Michoux](eric-michoux-pa841769.md), [Fanny Dombre Coste](fanny-dombre-coste-pa606573.md), [François Gernigon](francois-gernigon-pa794234.md), [Frédéric Valletoux](frederic-valletoux-pa795350.md), [Gabrielle Cathala](gabrielle-cathala-pa842187.md), [Gaëtan Dussausaye](gaetan-dussausaye-pa842073.md), [Guillaume Florquin](guillaume-florquin-pa840143.md), [Hadrien Clouet](hadrien-clouet-pa793736.md), [Hendrik Davi](hendrik-davi-pa793452.md), [Jacques Oberti](jacques-oberti-pa841107.md), [Jean-Carles Grelier](jean-carles-grelier-pa267318.md), [Jean-François Rousset](jean-francois-rousset-pa793270.md), [Jérôme End](jerome-end-pa720390.md), [Jérôme Guedj](jerome-guedj-pa1567.md), [Jiovanny William](jiovanny-william-pa720992.md), [Joël Aviragnet](joel-aviragnet-pa642764.md), [Joëlle Mélin](joelle-melin-pa793354.md), [Joséphine Missoffe](josephine-missoffe-pa795962.md), [Josiane Corneloup](josiane-corneloup-pa722390.md), [Julie Ozenne](julie-ozenne-pa842045.md), [Justine Gruet](justine-gruet-pa794058.md), [Karen Erodi](karen-erodi-pa795844.md), [Karine Lebon](karine-lebon-pa774962.md), [Lionel Tivoli](lionel-tivoli-pa793298.md), [Louis Boyard](louis-boyard-pa795318.md), [Marianne Maximi](marianne-maximi-pa794686.md), [Marie-Charlotte Garin](marie-charlotte-garin-pa795010.md), [Martine Froger](martine-froger-pa822617.md), [Melouka Hadj-Mimoune](melouka-hadj-mimoune-pa794910.md), [Michel Lauzzana](michel-lauzzana-pa720022.md), [Muriel Fiol](muriel-fiol-pa840195.md), [Nathalie Colin-Oesterlé](nathalie-colin-oesterle-pa841431.md), [Nicolas Turquois](nicolas-turquois-pa722162.md), [Océane Godard](oceane-godard-pa840939.md), [Olivier Fayssat](olivier-fayssat-pa840773.md), [Paul-André Colombani](paul-andre-colombani-pa719286.md), [Philippe Naillet](philippe-naillet-pa643157.md), [Philippe Vigier](philippe-vigier-pa331582.md), [Pierre Marle](pierre-marle-pa794518.md), [René Lioret](rene-lioret-pa840967.md), [Sabine Gervais](sabine-gervais-pa793556.md), [Sandrine Dogor-Such](sandrine-dogor-such-pa794762.md), [Sandrine Rousseau](sandrine-rousseau-pa795076.md), [Ségolène Amiot](segolene-amiot-pa794138.md), [Serge Muller](serge-muller-pa793696.md), [Stéphane Viry](stephane-viry-pa721474.md), [Sylvie Bonnet](sylvie-bonnet-pa719968.md), [Théo Bernhardt](theo-bernhardt-pa841645.md), [Thibault Bazin](thibault-bazin-pa642847.md), [Thierry Frappé](thierry-frappe-pa794678.md), [Thomas Ménagé](thomas-menage-pa794322.md), [Yannick Monnet](yannick-monnet-pa793174.md), [Yannick Neuder](yannick-neuder-pa794038.md), [Zahia Hamdane](zahia-hamdane-pa841947.md).
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République** (committee; the law committee (constitution, civil law, freedoms); 72 member(s)): [Agnès Firmin Le Bodo](agnes-firmin-le-bodo-pa267780.md), [Andrée Taurinya](andree-taurinya-pa794106.md), [Anne Bergantz](anne-bergantz-pa805166.md), [Antoine Léaument](antoine-leaument-pa795746.md), [Antoine Villedieu](antoine-villedieu-pa794946.md), [Béatrice Bellay](beatrice-bellay-pa842211.md), [Benjamin Lucas-Lundy](benjamin-lucas-lundy-pa795636.md), [Bernard Chaumeil](bernard-chaumeil-pa840107.md), [Blandine Brocard](blandine-brocard-pa721336.md), [Caroline Yadan](caroline-yadan-pa795046.md), [Céline Thiébault-Martinez](celine-thiebault-martinez-pa841893.md), [Christophe Marion](christophe-marion-pa794206.md), [Christophe Naegelen](christophe-naegelen-pa721486.md), [Colette Capdevielle](colette-capdevielle-pa608264.md), [Cyril Tribuiani](cyril-tribuiani-pa793334.md), [Danièle Obono](daniele-obono-pa721960.md), [David Taupiac](david-taupiac-pa793796.md), [Élisa Martin](elisa-martin-pa342384.md), [Élisabeth de Maistre](elisabeth-de-maistre-pa842141.md), [Elsa Faucillon](elsa-faucillon-pa721896.md), [Émeline K/Bidi](emeline-k-bidi-pa795998.md), [Émilie Bonnivard](emilie-bonnivard-pa721410.md), [Emmanuel Duplessy](emmanuel-duplessy-pa841351.md), [Emmanuel Riotte](emmanuel-riotte-pa840849.md), [Emmanuelle Hoffman](emmanuelle-hoffman-pa841709.md), [Éric Pauget](eric-pauget-pa718784.md), [Gabriel Tomatis](gabriel-tomatis-pa840067.md), [Gisèle Lelouis](gisele-lelouis-pa793290.md), [Guillaume Gouffier Valente](guillaume-gouffier-valente-pa721296.md), [Hanane Mansouri](hanane-mansouri-pa841183.md), [Hervé Saulignac](herve-saulignac-pa340343.md), [Ian Boucard](ian-boucard-pa721816.md), [Jean Terlier](jean-terlier-pa721584.md), [Jean-François Coulomme](jean-francois-coulomme-pa795136.md), [Jean-Luc Warsmann](jean-luc-warsmann-pa2952.md), [Jean-Philippe Nilor](jean-philippe-nilor-pa610654.md), [Jérôme Legavre](jerome-legavre-pa795298.md), [Jordan Guitton](jordan-guitton-pa793218.md), [Julien Rancoule](julien-rancoule-pa793254.md), [Katiana Levavasseur](katiana-levavasseur-pa793608.md), [Laure Miller](laure-miller-pa817203.md), [Léa Balage El Mariky](lea-balage-el-mariky-pa841701.md), [Lisette Pollet](lisette-pollet-pa793656.md), [Louise Morel](louise-morel-pa794810.md), [Ludovic Mendes](ludovic-mendes-pa720370.md), [Marc Pena](marc-pena-pa840793.md), [Marie-France Lorho](marie-france-lorho-pa721932.md), [Marie-José Allemand](marie-jose-allemand-pa840665.md), [Michaël Taverne](michael-taverne-pa794502.md), [Monique Griseti](monique-griseti-pa840757.md), [Nicolas Metzdorf](nicolas-metzdorf-pa795176.md), [Patrick Hetzel](patrick-hetzel-pa608416.md), [Paul Christophle](paul-christophle-pa840903.md), [Philippe Bonnecarrère](philippe-bonnecarrere-pa569.md), [Philippe Gosselin](philippe-gosselin-pa266797.md), [Philippe Latombe](philippe-latombe-pa721984.md), [Pierre-Yves Cadalen](pierre-yves-cadalen-pa841023.md), [Pouria Amirshahi](pouria-amirshahi-pa610968.md), [Roger Vicot](roger-vicot-pa794494.md), [Sacha Houlié](sacha-houlie-pa722150.md), [Sandra Regol](sandra-regol-pa794778.md), [Sandrine Lalanne](sandrine-lalanne-pa795390.md), [Sophie Blanc](sophie-blanc-pa794886.md), [Sophie Ricourt Vaginay](sophie-ricourt-vaginay-pa840657.md), [Stella Dupont](stella-dupont-pa643175.md), [Stéphane Rambaud](stephane-rambaud-pa795966.md), [Sylvain Berrios](sylvain-berrios-pa687214.md), [Thomas Portes](thomas-portes-pa796062.md), [Vincent Caure](vincent-caure-pa842311.md), [Violette Spillebout](violette-spillebout-pa794486.md), [Xavier Albertini](xavier-albertini-pa794278.md), [Yoann Gillet](yoann-gillet-pa793832.md).
+- **Commission des affaires sociales** (committee; the social affairs committee (end of life, bioethics, abortion); 73 member(s)): [Agnès Pannier-Runacher](agnes-pannier-runacher-pa759832.md), [Alim Latrèche](alim-latreche-pa857021.md), [Anaïs Belouassa-Cherifi](anais-belouassa-cherifi-pa841657.md), [Anchya Bamana](anchya-bamana-pa842279.md), [Angélique Ranc](angelique-ranc-pa793230.md), [Annie Vidal](annie-vidal-pa722102.md), [Arnaud Simion](arnaud-simion-pa841091.md), [Audrey Abadie-Amiel](audrey-abadie-amiel-pa793214.md), [Brigitte Liso](brigitte-liso-pa720446.md), [Chantal Bouloux](chantal-bouloux-pa793528.md), [Christine Le Nabour](christine-le-nabour-pa719756.md), [Christine Loir](christine-loir-pa793672.md), [Christine Pirès Beaune](christine-pires-beaune-pa608172.md), [Christophe Bentz](christophe-bentz-pa794434.md), [Christophe Mongardien](christophe-mongardien-pa842147.md), [Claire Lejeune](claire-lejeune-pa842029.md), [Cyrille Isaac-Sibille](cyrille-isaac-sibille-pa722374.md), [Danielle Simonnet](danielle-simonnet-pa796018.md), [Didier Le Gac](didier-le-gac-pa719404.md), [Élise Leboucher](elise-leboucher-pa795108.md), [Éric Michoux](eric-michoux-pa841769.md), [Fanny Dombre Coste](fanny-dombre-coste-pa606573.md), [François Gernigon](francois-gernigon-pa794234.md), [Frédéric Valletoux](frederic-valletoux-pa795350.md), [Gaëtan Dussausaye](gaetan-dussausaye-pa842073.md), [Guillaume Florquin](guillaume-florquin-pa840143.md), [Hadrien Clouet](hadrien-clouet-pa793736.md), [Hendrik Davi](hendrik-davi-pa793452.md), [Jean-Carles Grelier](jean-carles-grelier-pa267318.md), [Jean-François Rousset](jean-francois-rousset-pa793270.md), [Jean-Hugues Ratenon](jean-hugues-ratenon-pa721062.md), [Jean-Philippe Nilor](jean-philippe-nilor-pa610654.md), [Jérôme End](jerome-end-pa720390.md), [Jérôme Guedj](jerome-guedj-pa1567.md), [Jiovanny William](jiovanny-william-pa720992.md), [Joël Aviragnet](joel-aviragnet-pa642764.md), [Joëlle Mélin](joelle-melin-pa793354.md), [Joséphine Missoffe](josephine-missoffe-pa795962.md), [Josiane Corneloup](josiane-corneloup-pa722390.md), [Justine Gruet](justine-gruet-pa794058.md), [Karen Erodi](karen-erodi-pa795844.md), [Karine Lebon](karine-lebon-pa774962.md), [Lionel Tivoli](lionel-tivoli-pa793298.md), [Marie-Charlotte Garin](marie-charlotte-garin-pa795010.md), [Martine Froger](martine-froger-pa822617.md), [Melouka Hadj-Mimoune](melouka-hadj-mimoune-pa794910.md), [Michel Lauzzana](michel-lauzzana-pa720022.md), [Muriel Fiol](muriel-fiol-pa840195.md), [Nathalie Colin-Oesterlé](nathalie-colin-oesterle-pa841431.md), [Nicolas Turquois](nicolas-turquois-pa722162.md), [Nicole Dubré-Chirat](nicole-dubre-chirat-pa720154.md), [Océane Godard](oceane-godard-pa840939.md), [Olivier Fayssat](olivier-fayssat-pa840773.md), [Paul-André Colombani](paul-andre-colombani-pa719286.md), [Philippe Vigier](philippe-vigier-pa331582.md), [Pierre Marle](pierre-marle-pa794518.md), [René Lioret](rene-lioret-pa840967.md), [Sabine Gervais](sabine-gervais-pa793556.md), [Sandrine Dogor-Such](sandrine-dogor-such-pa794762.md), [Sandrine Rousseau](sandrine-rousseau-pa795076.md), [Sandrine Runel](sandrine-runel-pa841717.md), [Sébastien Peytavie](sebastien-peytavie-pa793708.md), [Ségolène Amiot](segolene-amiot-pa794138.md), [Serge Muller](serge-muller-pa793696.md), [Stéphane Viry](stephane-viry-pa721474.md), [Sylvie Bonnet](sylvie-bonnet-pa719968.md), [Théo Bernhardt](theo-bernhardt-pa841645.md), [Thibault Bazin](thibault-bazin-pa642847.md), [Thierry Frappé](thierry-frappe-pa794678.md), [Thomas Ménagé](thomas-menage-pa794322.md), [Yannick Monnet](yannick-monnet-pa793174.md), [Yannick Neuder](yannick-neuder-pa794038.md), [Zahia Hamdane](zahia-hamdane-pa841947.md).
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République** (committee; the law committee (constitution, civil law, freedoms); 72 member(s)): [Agnès Firmin Le Bodo](agnes-firmin-le-bodo-pa267780.md), [Andrée Taurinya](andree-taurinya-pa794106.md), [Anne Bergantz](anne-bergantz-pa805166.md), [Anthony Brosse](anthony-brosse-pa794330.md), [Antoine Villedieu](antoine-villedieu-pa794946.md), [Benjamin Lucas-Lundy](benjamin-lucas-lundy-pa795636.md), [Bernard Chaumeil](bernard-chaumeil-pa840107.md), [Blandine Brocard](blandine-brocard-pa721336.md), [Caroline Yadan](caroline-yadan-pa795046.md), [Céline Thiébault-Martinez](celine-thiebault-martinez-pa841893.md), [Christophe Marion](christophe-marion-pa794206.md), [Christophe Naegelen](christophe-naegelen-pa721486.md), [Colette Capdevielle](colette-capdevielle-pa608264.md), [Cyril Tribuiani](cyril-tribuiani-pa793334.md), [Danièle Obono](daniele-obono-pa721960.md), [Élisabeth de Maistre](elisabeth-de-maistre-pa842141.md), [Elsa Faucillon](elsa-faucillon-pa721896.md), [Émeline K/Bidi](emeline-k-bidi-pa795998.md), [Émilie Bonnivard](emilie-bonnivard-pa721410.md), [Emmanuel Duplessy](emmanuel-duplessy-pa841351.md), [Emmanuel Riotte](emmanuel-riotte-pa840849.md), [Éric Martineau](eric-martineau-pa795100.md), [Éric Pauget](eric-pauget-pa718784.md), [Gabriel Tomatis](gabriel-tomatis-pa840067.md), [Gabrielle Cathala](gabrielle-cathala-pa842187.md), [Gisèle Lelouis](gisele-lelouis-pa793290.md), [Guillaume Gouffier Valente](guillaume-gouffier-valente-pa721296.md), [Hanane Mansouri](hanane-mansouri-pa841183.md), [Hervé Saulignac](herve-saulignac-pa340343.md), [Ian Boucard](ian-boucard-pa721816.md), [Jean Terlier](jean-terlier-pa721584.md), [Jean-François Coulomme](jean-francois-coulomme-pa795136.md), [Jean-Luc Warsmann](jean-luc-warsmann-pa2952.md), [Jordan Guitton](jordan-guitton-pa793218.md), [Julien Rancoule](julien-rancoule-pa793254.md), [Katiana Levavasseur](katiana-levavasseur-pa793608.md), [Laure Miller](laure-miller-pa817203.md), [Laurent Baumel](laurent-baumel-pa606793.md), [Léa Balage El Mariky](lea-balage-el-mariky-pa841701.md), [Lisette Pollet](lisette-pollet-pa793656.md), [Ludovic Mendes](ludovic-mendes-pa720370.md), [Manon Meunier](manon-meunier-pa795482.md), [Marc Pena](marc-pena-pa840793.md), [Marianne Maximi](marianne-maximi-pa794686.md), [Marie-France Lorho](marie-france-lorho-pa721932.md), [Marie-José Allemand](marie-jose-allemand-pa840665.md), [Mathilde Feld](mathilde-feld-pa841251.md), [Michaël Taverne](michael-taverne-pa794502.md), [Mickaël Bouloux](mickael-bouloux-pa794094.md), [Monique Griseti](monique-griseti-pa840757.md), [Patrick Hetzel](patrick-hetzel-pa608416.md), [Paul Christophle](paul-christophle-pa840903.md), [Paul Molac](paul-molac-pa607619.md), [Philippe Bonnecarrère](philippe-bonnecarrere-pa569.md), [Philippe Gosselin](philippe-gosselin-pa266797.md), [Philippe Latombe](philippe-latombe-pa721984.md), [Pouria Amirshahi](pouria-amirshahi-pa610968.md), [Roger Vicot](roger-vicot-pa794494.md), [Sandra Regol](sandra-regol-pa794778.md), [Sébastien Huyghe](sebastien-huyghe-pa267200.md), [Sophie Blanc](sophie-blanc-pa794886.md), [Sophie Ricourt Vaginay](sophie-ricourt-vaginay-pa840657.md), [Stella Dupont](stella-dupont-pa643175.md), [Stéphane Rambaud](stephane-rambaud-pa795966.md), [Sylvain Berrios](sylvain-berrios-pa687214.md), [Thomas Portes](thomas-portes-pa796062.md), [Ugo Bernalicis](ugo-bernalicis-pa720430.md), [Vincent Caure](vincent-caure-pa842311.md), [Violette Spillebout](violette-spillebout-pa794486.md), [Xavier Albertini](xavier-albertini-pa794278.md), [Yaël Braun-Pivet](yael-braun-pivet-pa721908.md), [Yoann Gillet](yoann-gillet-pa793832.md).
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales** (committee; a special committee on sexual violence or child protection; 71 member(s)): [Agnès Firmin Le Bodo](agnes-firmin-le-bodo-pa267780.md), [Alexandra Martin (Alpes-Maritimes)](alexandra-martin-alpes-maritimes-pa793342.md), [Alexandra Martin (Gironde)](alexandra-martin-gironde-pa793944.md), [Anaïs Belouassa-Cherifi](anais-belouassa-cherifi-pa841657.md), [Andrée Taurinya](andree-taurinya-pa794106.md), [Anne Bergantz](anne-bergantz-pa805166.md), [Anne Sicard](anne-sicard-pa842255.md), [Arnaud Bonnet](arnaud-bonnet-pa841885.md), [Aurélien Pradié](aurelien-pradie-pa720100.md), [Ayda Hadizadeh](ayda-hadizadeh-pa842263.md), [Béatrice Roullaud](beatrice-roullaud-pa795410.md), [Bernard Chaumeil](bernard-chaumeil-pa840107.md), [Bertrand Bouyx](bertrand-bouyx-pa719032.md), [Brigitte Liso](brigitte-liso-pa720446.md), [Caroline Parmentier](caroline-parmentier-pa794670.md), [Caroline Yadan](caroline-yadan-pa795046.md), [Catherine Ibled](catherine-ibled-pa795954.md), [Céline Thiébault-Martinez](celine-thiebault-martinez-pa841893.md), [Christelle D'Intorni](christelle-d-intorni-pa793322.md), [Christine Loir](christine-loir-pa793672.md), [Christophe Bentz](christophe-bentz-pa794434.md), [Christopher Weissberg](christopher-weissberg-pa795326.md), [Clémentine Autain](clementine-autain-pa588884.md), [Colette Capdevielle](colette-capdevielle-pa608264.md), [Constance de Pélichy](constance-de-pelichy-pa841359.md), [Danièle Obono](daniele-obono-pa721960.md), [David Magnier](david-magnier-pa841587.md), [David Taupiac](david-taupiac-pa793796.md), [Élisa Martin](elisa-martin-pa342384.md), [Élise Leboucher](elise-leboucher-pa795108.md), [Elsa Faucillon](elsa-faucillon-pa721896.md), [Émilie Bonnivard](emilie-bonnivard-pa721410.md), [Emmanuel Taché](emmanuel-tache-pa793382.md), [Erwan Balanant](erwan-balanant-pa719558.md), [Estelle Mercier](estelle-mercier-pa841463.md), [Fatiha Keloua Hachi](fatiha-keloua-hachi-pa795156.md), [Florence Herouin-Léautey](florence-herouin-leautey-pa841813.md), [Frédéric Valletoux](frederic-valletoux-pa795350.md), [Gabrielle Cathala](gabrielle-cathala-pa842187.md), [Graziella Melchior](graziella-melchior-pa719338.md), [Guillaume Gouffier Valente](guillaume-gouffier-valente-pa721296.md), [Isabelle Rauch](isabelle-rauch-pa720552.md), [Jocelyn Dessigny](jocelyn-dessigny-pa793166.md), [Joël Aviragnet](joel-aviragnet-pa642764.md), [Julie Delpech](julie-delpech-pa794982.md), [Julien Dive](julien-dive-pa712015.md), [Karen Erodi](karen-erodi-pa795844.md), [Karim Benbrahim](karim-benbrahim-pa841315.md), [Karine Lebon](karine-lebon-pa774962.md), [Marie-Charlotte Garin](marie-charlotte-garin-pa795010.md), [Marie-France Lorho](marie-france-lorho-pa721932.md), [Mathilde Feld](mathilde-feld-pa841251.md), [Maud Petit](maud-petit-pa721234.md), [Nicolas Dragon](nicolas-dragon-pa793146.md), [Paul Molac](paul-molac-pa607619.md), [Perrine Goulet](perrine-goulet-pa720560.md), [Philippe Gosselin](philippe-gosselin-pa266797.md), [Sabrina Sebaihi](sabrina-sebaihi-pa795808.md), [Sandrine Josso](sandrine-josso-pa720038.md), [Sandrine Rousseau](sandrine-rousseau-pa795076.md), [Sarah Legrain](sarah-legrain-pa791824.md), [Sébastien Huyghe](sebastien-huyghe-pa267200.md), [Sophie Blanc](sophie-blanc-pa794886.md), [Sophie Ricourt Vaginay](sophie-ricourt-vaginay-pa840657.md), [Sylvie Bonnet](sylvie-bonnet-pa719968.md), [Thierry Frappé](thierry-frappe-pa794678.md), [Thomas Ménagé](thomas-menage-pa794322.md), [Véronique Riotton](veronique-riotton-pa721426.md), [Violette Spillebout](violette-spillebout-pa794486.md), [Virginie Duby-Muller](virginie-duby-muller-pa608826.md), [Yaël Ménaché](yael-menache-pa795786.md).
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants** (committee; a special committee on sexual violence or child protection; 70 member(s)): [Agnès Firmin Le Bodo](agnes-firmin-le-bodo-pa267780.md), [Alexandra Martin (Alpes-Maritimes)](alexandra-martin-alpes-maritimes-pa793342.md), [Alexandra Martin (Gironde)](alexandra-martin-gironde-pa793944.md), [Alix Fruchon](alix-fruchon-pa841151.md), [Anne Sicard](anne-sicard-pa842255.md), [Anne Stambach-Terrenoir](anne-stambach-terrenoir-pa793744.md), [Anne-Laure Blin](anne-laure-blin-pa774954.md), [Antoine Valentin](antoine-valentin-pa878242.md), [Arnaud Bonnet](arnaud-bonnet-pa841885.md), [Arnaud Saint-Martin](arnaud-saint-martin-pa841845.md), [Ayda Hadizadeh](ayda-hadizadeh-pa842263.md), [Béatrice Roullaud](beatrice-roullaud-pa795410.md), [Caroline Parmentier](caroline-parmentier-pa794670.md), [Caroline Yadan](caroline-yadan-pa795046.md), [Catherine Ibled](catherine-ibled-pa795954.md), [Catherine Rimbert](catherine-rimbert-pa841981.md), [Céline Thiébault-Martinez](celine-thiebault-martinez-pa841893.md), [Charlotte Parmentier-Lecocq](charlotte-parmentier-lecocq-pa720480.md), [Christelle D'Intorni](christelle-d-intorni-pa793322.md), [Christine Loir](christine-loir-pa793672.md), [Christophe Mongardien](christophe-mongardien-pa842147.md), [Colette Capdevielle](colette-capdevielle-pa608264.md), [Constance de Pélichy](constance-de-pelichy-pa841359.md), [David Magnier](david-magnier-pa841587.md), [David Taupiac](david-taupiac-pa793796.md), [Denis Fégné](denis-fegne-pa841665.md), [Élise Leboucher](elise-leboucher-pa795108.md), [Émilie Bonnivard](emilie-bonnivard-pa721410.md), [Emmanuel Fouquart](emmanuel-fouquart-pa840801.md), [Ersilia Soudais](ersilia-soudais-pa795466.md), [Fatiha Keloua Hachi](fatiha-keloua-hachi-pa795156.md), [Florence Herouin-Léautey](florence-herouin-leautey-pa841813.md), [Gabriel Tomatis](gabriel-tomatis-pa840067.md), [Gabrielle Cathala](gabrielle-cathala-pa842187.md), [Géraldine Bannier](geraldine-bannier-pa720256.md), [Hervé Saulignac](herve-saulignac-pa340343.md), [Isabelle Santiago](isabelle-santiago-pa774960.md), [Jean-Claude Raux](jean-claude-raux-pa794154.md), [Jocelyn Dessigny](jocelyn-dessigny-pa793166.md), [Josiane Corneloup](josiane-corneloup-pa722390.md), [Julie Ozenne](julie-ozenne-pa842045.md), [Julien Gabarron](julien-gabarron-pa841139.md), [Karen Erodi](karen-erodi-pa795844.md), [Laure Miller](laure-miller-pa817203.md), [Laurent Croizier](laurent-croizier-pa793716.md), [Laurent Mazaury](laurent-mazaury-pa841931.md), [Marianne Maximi](marianne-maximi-pa794686.md), [Marie-Charlotte Garin](marie-charlotte-garin-pa795010.md), [Marine Hamelet](marine-hamelet-pa795900.md), [Mathilde Feld](mathilde-feld-pa841251.md), [Maud Petit](maud-petit-pa721234.md), [Nathalie Colin-Oesterlé](nathalie-colin-oesterle-pa841431.md), [Nicolas Dragon](nicolas-dragon-pa793146.md), [Patricia Lemoine](patricia-lemoine-pa721632.md), [Pauline Cestrières](pauline-cestrieres-pa718820.md), [Perrine Goulet](perrine-goulet-pa720560.md), [Prisca Thevenot](prisca-thevenot-pa795920.md), [René Lioret](rene-lioret-pa840967.md), [Sabine Gervais](sabine-gervais-pa793556.md), [Sébastien Huyghe](sebastien-huyghe-pa267200.md), [Sébastien Peytavie](sebastien-peytavie-pa793708.md), [Sophie Blanc](sophie-blanc-pa794886.md), [Soumya Bourouaha](soumya-bourouaha-pa720838.md), [Véronique Besse](veronique-besse-pa309643.md), [Véronique Ludmann](veronique-ludmann-pa794578.md), [Violette Spillebout](violette-spillebout-pa794486.md), [Virginie Duby-Muller](virginie-duby-muller-pa608826.md), [Yaël Ménaché](yael-menache-pa795786.md), [Yannick Monnet](yannick-monnet-pa793174.md), [Zahia Hamdane](zahia-hamdane-pa841947.md).
 - **Chrétiens d'Orient** (cross-party; a study group on Christians in the East or the Holy See; 69 member(s)): [Alexandra Martin (Alpes-Maritimes)](alexandra-martin-alpes-maritimes-pa793342.md), [Amélia Lakrafi](amelia-lakrafi-pa721004.md), [Anne Sicard](anne-sicard-pa842255.md), [Anne-Laure Blin](anne-laure-blin-pa774954.md), [Aurélien Pradié](aurelien-pradie-pa720100.md), [Aurélien Taché](aurelien-tache-pa720952.md), [Bartolomé Lenoir](bartolome-lenoir-pa840983.md), [Bastien Lachaud](bastien-lachaud-pa720846.md), [Béatrice Roullaud](beatrice-roullaud-pa795410.md), [Bernard Chaumeil](bernard-chaumeil-pa840107.md), [Carole Guillerm](carole-guillerm-pa721612.md), [Caroline Colombier](caroline-colombier-pa793548.md), [Catherine Ibled](catherine-ibled-pa795954.md), [Catherine Rimbert](catherine-rimbert-pa841981.md), [Cendrine Chazé](cendrine-chaze-pa841595.md), [Charles de Courson](charles-de-courson-pa942.md), [Charles Sitzenstuhl](charles-sitzenstuhl-pa794802.md), [Christophe Bentz](christophe-bentz-pa794434.md), [Constance Le Grip](constance-le-grip-pa345722.md), [Corentin Le Fur](corentin-le-fur-pa840979.md), [Cyrille Isaac-Sibille](cyrille-isaac-sibille-pa722374.md), [Dominique Potier](dominique-potier-pa607553.md), [Élisabeth de Maistre](elisabeth-de-maistre-pa842141.md), [Emeric Salmon](emeric-salmon-pa794954.md), [Emmanuel Mandon](emmanuel-mandon-pa794114.md), [Éric Ciotti](eric-ciotti-pa330240.md), [Eric Liégeon](eric-liegeon-pa642725.md), [Éric Martineau](eric-martineau-pa795100.md), [Éric Michoux](eric-michoux-pa841769.md), [Éric Pauget](eric-pauget-pa718784.md), [Franck Allisio](franck-allisio-pa793432.md), [Frédéric Falcon](frederic-falcon-pa793246.md), [Frédéric Valletoux](frederic-valletoux-pa795350.md), [Gabriel Tomatis](gabriel-tomatis-pa840067.md), [Gérault Verny](gerault-verny-pa840809.md), [Gisèle Lelouis](gisele-lelouis-pa793290.md), [Guillaume Florquin](guillaume-florquin-pa840143.md), [Hanane Mansouri](hanane-mansouri-pa841183.md), [Hervé de Lépinau](herve-de-lepinau-pa642988.md), [Jean-Yves Bonnefoy](jean-yves-bonnefoy-pa794182.md), [Jimmy Pahun](jimmy-pahun-pa720334.md), [Jocelyn Dessigny](jocelyn-dessigny-pa793166.md), [Joël Bruneau](joel-bruneau-pa840817.md), [Julien Odoul](julien-odoul-pa795552.md), [Lionel Duparay](lionel-duparay-pa870009.md), [Lisette Pollet](lisette-pollet-pa793656.md), [Marc Chavent](marc-chavent-pa840721.md), [Marc de Fleurian](marc-de-fleurian-pa841613.md), [Marie-France Lorho](marie-france-lorho-pa721932.md), [Michel Guiniot](michel-guiniot-pa794734.md), [Michèle Tabarot](michele-tabarot-pa267794.md), [Monique Griseti](monique-griseti-pa840757.md), [Nicolas Meizonnet](nicolas-meizonnet-pa719436.md), [Nicolas Metzdorf](nicolas-metzdorf-pa795176.md), [Patrick Hetzel](patrick-hetzel-pa608416.md), [Philippe Gosselin](philippe-gosselin-pa266797.md), [Raphaël Schellenberger](raphael-schellenberger-pa721314.md), [Richard Ramos](richard-ramos-pa720092.md), [Robert Le Bourgeois](robert-le-bourgeois-pa841837.md), [Romain Eskenazi](romain-eskenazi-pa842195.md), [Stéphane Rambaud](stephane-rambaud-pa795966.md), [Sylvain Berrios](sylvain-berrios-pa687214.md), [Sylvain Maillard](sylvain-maillard-pa717379.md), [Thibault Bazin](thibault-bazin-pa642847.md), [Tiffany Joncour](tiffany-joncour-pa841749.md), [Véronique Besse](veronique-besse-pa309643.md), [Vincent Rolland](vincent-rolland-pa266808.md), [Vincent Trébuchet](vincent-trebuchet-pa840685.md), [Xavier Breton](xavier-breton-pa330008.md).
@@ -1829,10 +1829,11 @@ Committees, cross-party groups and declared interests whose NAME the config read
 - On our ground means what the France edition shows: the collector's classification (taxonomy and watchlist), the edition's noise rules and mutes, and the session judge's score where it has read the vote. Titles are the source's own, verbatim.
 - Party: The political group the scrutin names at each vote.
 - In the vote table, the party's basis: 'at the vote' (the record names it), 'as listed, not at the vote' (X6: the record names none), 'group's vote, X5' (the position is DERIVED from the group's vote, never recorded per member), or the party-history source that covers the day.
-- No verdicts: which way a vote cut for our side is a signed judgement (5CA) that this country does not have yet.
+- Verdicts: a recorded Yes or No is marked with us or against us only where the vote has a verdict: a signed reading (5CA), or an AUTOMATIC verdict from our settled positions (src/vote_verdicts.py), which every line marks as automatic and not signed off. A DERIVED (X5) position is never marked.
 - 'Their vote meant' (watched and tier-1 votes) says what the member's Yes or No did, in English, by rule from the vote's wording and the bill, by the free session judge, or as a person wrote it in config/vote-meanings-fr.yaml (which wins); it is what the vote did, never whose side it was on.
+- 5CA placement: the country's 5CA sheets (data/5ca/fr-5ca-*.csv, src/country5ca.py), from votes a named person signed off; where none places the member, from SPEECH READINGS, the free session judge's reading of their own speeches and questions (src/stance_pass.py), and then from AUTOMATIC verdicts, neither signed off.
 - Party line: no whip line is published here, so it is DERIVED from each roll call (src/party_line.py): the side most of the party's members who voted Yes or No took, for parties of three or more on that vote, ties left out, members with no group line never counted; only where the party is the party at the vote. 'Against their party's majority' marks a recorded Yes or No the other way; a free vote or an allowed split looks the same.
 - Length of service: the parliament's own record of each member's periods (src/member_service.py; fr-amo30 read 17 October 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
-- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; fr-hatvp read 2026-10-17 (7337 row(s)); fr-organes read 2026-10-21 (6601 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml). Declared interests in France: the HATVP's declarations of interests and activities (open data, Licence Ouverte), the member's own items only; spouses' and collaborators' activities are never read.
-- Attendance: sittings from the parliament's own open data (src/attendance.py; fr-agenda read 2026-10-21 (Agenda.json.zip, legislature 17)). Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences. 268 member(s) in the attendance record matched no listed member and are not shown.
+- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; fr-hatvp read 2026-10-17 (7337 row(s)); fr-organes read 2026-10-24 (6627 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml). Declared interests in France: the HATVP's declarations of interests and activities (open data, Licence Ouverte), the member's own items only; spouses' and collaborators' activities are never read.
+- Attendance: sittings from the parliament's own open data (src/attendance.py; fr-agenda read 2026-10-24 (Agenda.json.zip, legislature 17)). Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences. 271 member(s) in the attendance record matched no listed member and are not shown.
 - Generated by tools/member_profiles.py from the store each week; do not edit by hand.

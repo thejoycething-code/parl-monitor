@@ -14,9 +14,15 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (8 April 2026 to 8 April 2026); LFI-NFP (9 April 2026 to now).
 
+## 5CA placement
+
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 April 2026, last 20 October 2026).
+- Recorded at votes in the store: LFI-NFP (first 8 April 2026, last 23 October 2026).
 
 ## Votes on our ground (5)
 
@@ -44,7 +50,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 53 of 77 sitting(s), 2026-04-09 to 2026-10-19.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 62 of 86 sitting(s), 2026-04-09 to 2026-10-23.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 12 of 41 sitting(s), 2026-06-17 to 2026-10-14.
 - **Commission des affaires économiques**: attended 5 of 5 sitting(s), 2026-09-16 to 2026-09-22.
 - **Commission des affaires sociales**: attended 1 of 2 sitting(s), 2026-10-16 to 2026-10-16.

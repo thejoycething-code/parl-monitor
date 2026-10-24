@@ -15,9 +15,15 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (29 June 2022 to 9 June 2024); NI (1 July 2024 to 18 July 2024); RN (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: RN (first 22 October 2024, last 20 October 2026).
+- Recorded at votes in the store: RN (first 22 October 2024, last 23 October 2026).
 
 ## Votes on our ground (80)
 
@@ -76,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **Commission des affaires économiques**: attended 11 of 100 sitting(s), 2024-07-20 to 2025-05-27.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 63 sitting(s), 2025-10-02 to 2026-04-02.
-- **Commission de la défense nationale et des forces armées**: attended 7 of 52 sitting(s), 2026-04-08 to 2026-10-15.
+- **Commission de la défense nationale et des forces armées**: attended 8 of 55 sitting(s), 2026-04-08 to 2026-10-21.
 - **Commission des affaires sociales**: attended 0 of 19 sitting(s) (10 excused or with a reason given), 2025-05-28 to 2025-09-30.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 5 sitting(s), 2025-05-06 to 2025-05-14.
 

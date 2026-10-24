@@ -14,6 +14,11 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: RRDP (26 June 2012 to 20 June 2017); NI (21 June 2017 to 17 October 2018); LT (18 October 2018 to 21 June 2022); NI (22 June 2022 to 28 September 2022); Dem (29 September 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); Dem (19 July 2024 to 26 April 2026).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: DEM (first 9 October 2024, last 14 April 2026).

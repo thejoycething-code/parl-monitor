@@ -14,9 +14,18 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LFI-NFP (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 21 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (481)
 
@@ -54,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (10)
 
-- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 4 October 2024); Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026); Commission du développement durable et de l'aménagement du territoire (Membre, since 21 October 2026); Commission spéciale chargée de vérifier et d'apurer les comptes (Membre, since 9 October 2026).
+- **Committees:** **Commission des affaires sociales (Membre, since 24 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); Comité d'évaluation et de contrôle des politiques publiques (Membre, since 4 October 2024); Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026); Commission spéciale chargée de vérifier et d'apurer les comptes (Membre, since 9 October 2026).
 - **Cross-party groups:** Impact des changements climatiques (Membre, since 12 March 2025); Logement et écoconstruction (Membre, since 4 March 2025); Logement et écoconstruction (Vice-Président, since 4 March 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Conseil national de l'enseignement supérieur et de la recherche artistiques et culturels (Membre titulaire, since 6 November 2024).
 
@@ -76,8 +85,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 79 of 152 sitting(s) (3 excused or with a reason given), 2024-10-28 to 2026-10-19.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 42 of 62 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-10-07.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 81 of 154 sitting(s) (3 excused or with a reason given), 2024-10-28 to 2026-10-20.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 43 of 63 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 4 of 49 sitting(s) (2 excused or with a reason given), 2024-10-22 to 2025-04-02.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 11 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission des affaires économiques**: attended 15 of 17 sitting(s), 2024-10-24 to 2026-10-15.

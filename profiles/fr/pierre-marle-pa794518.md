@@ -15,9 +15,16 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 October 2024 to 22 October 2024); HOR (23 October 2024 to 23 January 2025); NI (7 April 2026 to 7 April 2026); HOR (8 April 2026 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: HOR (first 22 October 2024, last 20 October 2026).
+- Recorded at votes in the store: HOR (first 22 October 2024, last 22 October 2026).
 
 ## Votes on our ground (58)
 
@@ -71,7 +78,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 53 of 77 sitting(s), 2024-10-23 to 2026-10-20.
+- **Commission des affaires sociales**: attended 54 of 78 sitting(s), 2024-10-23 to 2026-10-21.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 3 sitting(s), 2026-06-09 to 2026-06-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 0 of 2 sitting(s), 2026-04-08 to 2026-04-09.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 1 sitting(s), 2024-12-04 to 2024-12-04.

@@ -15,9 +15,14 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM (27 June 2017 to 20 June 2022); NI (22 June 2022 to 28 June 2022); RE (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); EPR (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: EPR (first 8 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 8 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (1250)
 
@@ -55,7 +60,7 @@ The latest 20:
 
 ## Committees and groups (7)
 
-- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Comité d'évaluation et de contrôle des politiques publiques (Président, since 20 September 2024); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 21 October 2026).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 22 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Comité d'évaluation et de contrôle des politiques publiques (Président, since 20 September 2024).
 - **Delegations:** Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 8 July 2024); Groupe français de l'Union interparlementaire (U.I.P.) (Président de droit, since 8 July 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 18 July 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Président, since 18 July 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -84,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 0 of 90 sitting(s) (79 excused or with a reason given), 2025-11-17 to 2026-10-19.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 0 of 93 sitting(s) (82 excused or with a reason given), 2025-11-17 to 2026-10-21.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 50 sitting(s) (39 excused or with a reason given), 2024-07-20 to 2025-10-15.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 17 sitting(s) (16 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 13 sitting(s) (13 excused or with a reason given), 2024-10-16 to 2025-11-04.

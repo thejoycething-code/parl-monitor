@@ -14,9 +14,13 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (8 July 2024 to now).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: NI (first 23 October 2024, last 20 October 2026).
+- Recorded at votes in the store: NI (first 23 October 2024, last 22 October 2026).
 
 ## Votes on our ground (162)
 
@@ -74,7 +78,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 35 of 94 sitting(s) (5 excused or with a reason given), 2025-10-02 to 2026-10-20.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 38 of 97 sitting(s) (5 excused or with a reason given), 2025-10-02 to 2026-10-21.
 - **Commission de la défense nationale et des forces armées**: attended 35 of 90 sitting(s) (21 excused or with a reason given), 2024-07-20 to 2025-09-30.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 8 of 52 sitting(s) (5 excused or with a reason given), 2025-06-24 to 2026-02-11.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 2 of 49 sitting(s), 2024-10-22 to 2025-04-02.

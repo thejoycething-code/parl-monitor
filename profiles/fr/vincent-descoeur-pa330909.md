@@ -15,9 +15,16 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); UMP (27 June 2007 to 19 June 2012); NI (21 June 2017 to 26 June 2017); LR (27 June 2017 to 21 June 2022); NI (22 June 2022 to 28 June 2022); LR (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); DR (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: DR (first 22 October 2024, last 20 October 2026).
+- Recorded at votes in the store: DR (first 22 October 2024, last 21 October 2026).
 
 ## Votes on our ground (84)
 
@@ -80,9 +87,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 99 of 135 sitting(s), 2024-07-20 to 2026-10-15.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 100 of 136 sitting(s), 2024-07-20 to 2026-10-21.
 - **Commission des affaires économiques**: attended 3 of 10 sitting(s), 2024-11-13 to 2026-09-30.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 1 of 4 sitting(s), 2026-06-09 to 2026-10-13.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2026-10-21 to 2026-10-21.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2026-07-01 to 2026-07-01.
 - **Commission des affaires sociales**: attended 1 of 1 sitting(s), 2025-03-26 to 2025-03-26.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 1 sitting(s), 2025-03-03 to 2025-03-03.

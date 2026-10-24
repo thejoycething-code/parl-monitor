@@ -15,9 +15,17 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); GDR - NUPES (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); GDR (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: GDR (first 8 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: GDR (first 8 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (128)
 
@@ -55,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (28)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 2 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 24 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
 - **Cross-party groups:** **Racisme et discriminations raciales ou religieuses (Membre, since 28 January 2025)** (on our ground: the study group on racial and religious discrimination); Alzheimer et maladies neurodégénératives (Membre, since 28 January 2025); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 28 January 2025); Cancer (Membre, since 28 January 2025); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 28 January 2025); Eau et biodiversité (Membre, since 28 January 2025); Francophonie (Membre, since 28 January 2025); Gestion des déchets, économie circulaire et économie verte (Membre, since 28 January 2025); Handicap et inclusion (Membre, since 28 January 2025); Illettrisme et illectronisme (Co-Président, since 28 January 2025); Illettrisme et illectronisme (Membre, since 28 January 2025); Impact des changements climatiques (Membre, since 28 January 2025); Insertion professionnelle des jeunes (Membre, since 28 January 2025); Langues et cultures régionales (Membre, since 28 January 2025); Littoral (Membre, since 28 January 2025); Logement et écoconstruction (Membre, since 28 January 2025); Maladies rares (Membre, since 28 January 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 28 January 2025); Santé mentale (Membre, since 28 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 28 January 2025).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Conseil d'administration du Conservatoire de l'espace littoral et des rivages lacustres (Membre titulaire, since 6 November 2024); Mission d'information sur l’évaluation de la mise en œuvre de la loi n° 2025-532 du 13 juin 2025 visant à sortir la France du piège du narcotrafic (Membre, since 8 January 2026); Mission d'information sur la stratégie de développement économique des outre-mer (Co-rapporteur, since 2 April 2026); Mission d'information sur la stratégie de développement économique des outre-mer (Membre, since 2 April 2026).
@@ -79,9 +87,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 54 of 170 sitting(s) (105 excused or with a reason given), 2024-07-20 to 2026-10-20.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 57 of 173 sitting(s) (105 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Délégation aux outre-mer**: attended 7 of 22 sitting(s), 2024-10-02 to 2026-10-01.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 14 sitting(s) (4 excused or with a reason given), 2024-10-31 to 2026-10-01.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 18 sitting(s) (4 excused or with a reason given), 2024-10-31 to 2026-10-23.
 - **Commission des affaires économiques**: attended 3 of 12 sitting(s), 2024-10-30 to 2026-07-08.
 - **Commission des affaires sociales**: attended 8 of 9 sitting(s) (1 excused or with a reason given), 2024-10-23 to 2025-11-13.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 6 sitting(s) (4 excused or with a reason given), 2025-06-18 to 2026-02-04.

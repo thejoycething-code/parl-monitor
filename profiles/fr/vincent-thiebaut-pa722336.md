@@ -15,6 +15,12 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM (27 June 2017 to 21 June 2022); NI (22 June 2022 to 28 June 2022); HOR (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); HOR (19 July 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: HOR (first 9 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
@@ -55,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (23)
 
-- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 21 October 2026); Commission du développement durable et de l'aménagement du territoire (Vice-président, since 21 October 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à la raison impérative d'intérêt public majeur de la liaison autoroutière entre Castres et Toulouse (Membre suppléant, since 19 June 2025); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Rapporteur thématique, since 1 October 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Secrétaire, since 8 April 2025).
+- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 23 October 2026); Commission du développement durable et de l'aménagement du territoire (Vice-président, since 23 October 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à la raison impérative d'intérêt public majeur de la liaison autoroutière entre Castres et Toulouse (Membre suppléant, since 19 June 2025); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Rapporteur thématique, since 1 October 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Secrétaire, since 8 April 2025).
 - **Cross-party groups:** Aéronautique et espace (Membre, since 10 February 2025); Économie, sécurité et souveraineté numériques (Membre, since 10 February 2025); Économie, sécurité et souveraineté numériques (Secrétaire, since 18 February 2025); Filière brassicole (Membre, since 10 February 2025); Forêt et filière bois (Membre, since 10 February 2025); Forêt et filière bois (Vice-Président, since 18 February 2025); Gestion des déchets, économie circulaire et économie verte (Membre, since 10 February 2025); Groupe d'études à vocation internationale Taïwan (Membre, since 10 February 2025); Handicap et inclusion (Membre, since 10 February 2025); Handicap et inclusion (Secrétaire, since 29 April 2025); Industries de défense (Membre, since 10 February 2025); Langues et cultures régionales (Membre, since 10 February 2025); Logement et écoconstruction (Membre, since 10 February 2025); Réseaux sociaux (Membre, since 10 February 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 10 February 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Conseil d’orientation des infrastructures (Membre titulaire, since 6 November 2024).
 
@@ -86,12 +92,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 95 of 131 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-10-15.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 96 of 132 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 3 of 56 sitting(s) (4 excused or with a reason given), 2025-03-05 to 2025-07-10.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 10 of 47 sitting(s) (2 excused or with a reason given), 2026-02-18 to 2026-07-08.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 15 of 23 sitting(s) (1 excused or with a reason given), 2025-04-08 to 2026-10-14.
 - **Commission des affaires sociales**: attended 5 of 12 sitting(s), 2024-11-19 to 2026-06-03.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 5 sitting(s), 2026-10-20 to 2026-10-22.
 - **Commission des affaires économiques**: attended 2 of 4 sitting(s), 2026-04-08 to 2026-04-08.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 3 sitting(s), 2024-10-02 to 2026-03-25.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2026-06-24 to 2026-06-24.

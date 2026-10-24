@@ -15,9 +15,16 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM (27 June 2017 to 21 June 2022); NI (22 June 2022 to 28 June 2022); RE (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); EPR (19 July 2024 to 22 July 2026); HOR (23 July 2026 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: EPR (first 15 October 2024, last 21 July 2026); PO0 (first 2 December 2024, last 2 December 2024); HOR (first 6 October 2026, last 20 October 2026).
+- Recorded at votes in the store: EPR (first 15 October 2024, last 21 July 2026); PO0 (first 2 December 2024, last 2 December 2024); HOR (first 6 October 2026, last 23 October 2026).
 
 ## Votes on our ground (430)
 
@@ -79,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 113 of 207 sitting(s), 2024-07-20 to 2026-10-20.
+- **Commission des affaires sociales**: attended 113 of 208 sitting(s), 2024-07-20 to 2026-10-21.
 - **Délégation aux droits des enfants**: attended 9 of 36 sitting(s) (4 excused or with a reason given), 2024-10-02 to 2026-10-14.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 10 of 27 sitting(s), 2024-10-31 to 2025-04-01.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 2 of 10 sitting(s), 2026-06-17 to 2026-07-22.

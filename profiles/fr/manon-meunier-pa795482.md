@@ -15,9 +15,17 @@ France, Assemblée nationale. From the parliamentary monitor's store; positions 
 
 Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI - NUPES (29 June 2022 to 9 June 2024); NI (8 July 2024 to 18 July 2024); LFI-NFP (19 July 2024 to now).
 
+## 5CA placement
+
+- abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (108)
 
@@ -61,7 +69,7 @@ The latest 20:
 
 ## Committees and groups (13)
 
-- **Committees:** Commission des affaires économiques (Membre, since 2 May 2026).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 23 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
 - **Cross-party groups:** Condition et bien-être des animaux (Membre, since 20 January 2025); Déserts médicaux et accès aux soins (Membre, since 20 January 2025); Eau et biodiversité (Membre, since 20 January 2025); Élevage et pastoralisme (Membre, since 20 January 2025); Gestion des déchets, économie circulaire et économie verte (Membre, since 20 January 2025); Impact des changements climatiques (Membre, since 20 January 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 20 January 2025); Ruralité (Membre, since 20 January 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Conseil d'administration de l'Etablissement national des produits de l'agriculture et de la mer (Membre titulaire, since 6 November 2024).
 
@@ -85,9 +93,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 111 of 262 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-10-20.
+- **Commission des affaires économiques**: attended 112 of 263 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 11 of 12 sitting(s), 2024-10-28 to 2026-10-22.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 9 of 11 sitting(s), 2024-11-07 to 2025-04-08.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 9 of 9 sitting(s), 2024-10-28 to 2026-01-09.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 6 of 6 sitting(s), 2025-05-06 to 2026-04-29.
 - **Commission des affaires étrangères**: attended 1 of 4 sitting(s), 2025-01-29 to 2025-11-26.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 3 sitting(s), 2025-11-19 to 2025-12-10.

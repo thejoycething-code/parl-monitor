@@ -33,15 +33,15 @@ Freedom
 
 ### 🔒 Background / Context
 
-What: La nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des Frères musulmans. Who: [CAMPAIGNER: who brought it]. The decision lies with the Sénat. Where it stands: Renvoi préalable (last recorded event: 2026-10-20). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: La nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des Frères musulmans. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assemblée nationale. Where it stands: Renvoi préalable (last recorded event: 2026-10-20). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 173 with us, 102 against, 73 undecided or with no record (Sénat). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 58 with us, 87 against, 429 undecided or with no record (Assemblée nationale). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: La nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des Frères musulmans (DLR5L17N55124)
-- Who: [CAMPAIGNER: who brought it]; Sénat
+- Who: [CAMPAIGNER: who brought it]; Assemblée nationale
 - Stage: Renvoi préalable (2026-10-20)
 - Next date: none published
-- 5CA summary: 173 with us, 102 against, 73 undecided or with no record (Sénat).
+- 5CA summary: 58 with us, 87 against, 429 undecided or with no record (Assemblée nationale).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -54,15 +54,15 @@ Path to victory: 173 with us, 102 against, 73 undecided or with no record (Séna
 Method:
 1. emails to the députés during the campaign, one per signature
 2. on the delivery date, each member receives the number of signatures from their own constituency
-3. a photographed handover at the Sénat and a PDF of the total for every member
+3. a photographed handover at the Assemblée nationale and a PDF of the total for every member
 
 ### ✏️ Ideas for eventual Offline Actions
 
-1. **Handover.** A photographed delivery of the signatures at the Sénat on 2026-11-16. Cost: €. Owner: Media Campaigner.
+1. **Handover.** A photographed delivery of the signatures at the Assemblée nationale on 2026-11-16. Cost: €. Owner: Media Campaigner.
 2. **Constituency letters.** Supporters write to their own députés in the week before 2026-11-16. Cost: €. Owner: Media Campaigner.
-3. **Press conference.** With allied experts on the day of the handover, in front of the Sénat. Cost: €€. Owner: Media Campaigner.
+3. **Press conference.** With allied experts on the day of the handover, in front of the Assemblée nationale. Cost: €€. Owner: Media Campaigner.
 4. **Geo-targeted ads.** In the constituencies of the undecided members, in the last two weeks before 2026-11-16. Cost: €€. Owner: Media Campaigner.
-5. **Vigil.** Near the Sénat on the eve of 2026-11-16, where it fits the list. Cost: €. Owner: Media Campaigner.
+5. **Vigil.** Near the Assemblée nationale on the eve of 2026-11-16, where it fits the list. Cost: €. Owner: Media Campaigner.
 
 ### 🔒 Petitions related TIM project (Targeting Inactive Members)
 
@@ -80,8 +80,8 @@ Christopher Joyce
 
 ### ✏️ Who is the petition addressed to?
 
-All members of the Sénat (députés).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 79; allies (++): 167; firm opponents (--): 102, no petition.
+All members of the Assemblée nationale (députés).
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 574; allies (++): 0; firm opponents (--): 0, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 79; all
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 173 with us, 102 against, 73 undecided or with no record (Sénat).
+1. **Vote arithmetic:** 58 with us, 87 against, 429 undecided or with no record (Assemblée nationale).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -134,7 +134,7 @@ N/A: AA emails carry the generic monthly-donation footer only.
 
 ### ✏️ What should the image for this campaign look like?
 
-Text-free 16:9 editorial photograph: the empty chamber of the Sénat in soft morning light, papers on a desk in the foreground. Mood: a decision is coming. Avoid: identifiable real people, party colours or logos, anything graphic.
+Text-free 16:9 editorial photograph: the empty chamber of the Assemblée nationale in soft morning light, papers on a desk in the foreground. Mood: a decision is coming. Avoid: identifiable real people, party colours or logos, anything graphic.
 Alternative 1: a close-up of a voting button panel, shallow depth of field.
 Alternative 2: the building's facade at dusk, lights on in the windows.
 Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Sénat): ++ x167  + x6  0 x73  - x0  -- x102. Targets (Y): 79. The sheet is beside this file: fr-la-necessite-pour-l-union-europeenne-de-se-doter-dlr5l17n55124-5ca.csv.
+Five Column Analysis (Assemblée nationale): ++ x0  + x58  0 x429  - x87  -- x0. Targets (Y): 574. The sheet is beside this file: fr-la-necessite-pour-l-union-europeenne-de-se-doter-dlr5l17n55124-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -163,11 +163,12 @@ Left blank at build time (rulebook cell 35).
 - Tier: B (open parliamentary data, the FR store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `DLR5L17N55124`, https://www.assemblee-nationale.fr/dyn/17/dossiers/necessite_Union_europeenne_doter_strategie_cvontre_entrisme_islamiste_influence_reseau_Freres_musulmans, areas 8 (religious freedom).
 - Store takeaway: Résolution; latest act on 20 October 2026
+- Session judge: A new French resolution urges an EU strategy against Islamist entryism and the Muslim Brotherhood. It is a political signal on religion in public life, not binding law, so it merits a digest line.
 - Key dates: introduced 2026-10-20; last recorded event 2026-10-20; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-26; delivery 2026-11-16 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `DLR5L17N55124`. Add a `bill_directions` line (direction with/against, why) to config/fr_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc fr --confirm-direction DLR5L17N55124 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
-- 5CA: senat religious freedom, from CONFIRMED readings only. Readings for area 8: 2 signed, 6 unsigned. Only signed readings place anyone; unsigned divisions appear in Comments as evidence.
+- 5CA: an religious freedom, from CONFIRMED readings only. NO SIGNED READINGS for area 8: 4 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 1 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in French (France).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Possible Survival: a free-speech or religious-freedom measure can reach CitizenGO itself; check before typing it Opportunity.
@@ -176,3 +177,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-21 tools/country_briefs.py drafted every cell
+- 2026-10-24 tools/country_briefs.py refreshed by the builder
