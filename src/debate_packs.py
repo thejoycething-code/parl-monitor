@@ -762,10 +762,6 @@ PAGE_SCRIPT = """
     var d = e.target.closest('[data-drive]');
     if (d && frame) { e.preventDefault(); show('video'); frame.src = 'https://drive.google.com/file/d/' + d.dataset.drive + '/preview';
       if (now) now.textContent = 'Playing ' + d.dataset.label + ' from Drive.'; frame.scrollIntoView({block: 'nearest', behavior: 'smooth'}); return; }
-    var a = e.target.closest('[data-ask]');
-    if (a) { save({type: 'request', kind: a.dataset.ask, quote: a.dataset.quote || '', speaker: a.dataset.speaker || '', key: a.dataset.key || ''}, function(ok){
-        toast(ok ? (a.dataset.ask === 'card' ? 'Asked for a card from this quote.' : 'Asked for posts from this debate.') + ' Drafts arrive after the next run (07:06 or 12:30).'
-                 : "Couldn't send that. Check you're online and try again."); }); return; }
     var c = e.target.closest('[data-copy]');
     if (c) { var t = c.dataset.copy, done = function(){ c.textContent = 'Copied'; setTimeout(function(){ c.textContent = 'Copy'; }, 1500); };
       if (navigator.clipboard) navigator.clipboard.writeText(t).then(done, function(){}); }
@@ -778,15 +774,7 @@ PAGE_SCRIPT = """
         r.hidden = f !== 'all' && (' ' + r.dataset.g + ' ').indexOf(' ' + f + ' ') < 0; }); }); });
   [].forEach.call(document.querySelectorAll('[data-tab-link]'), function(a){ a.onclick = function(ev){ ev.preventDefault(); show(a.dataset.tabLink);
     document.getElementById('pk-tabs').scrollIntoView({behavior: 'smooth'}); }; });
-  var pack = (document.getElementById('pk-tabs') || {}).dataset ? document.getElementById('pk-tabs').dataset.pack : '';
   function toast(t){ var d = document.createElement('div'); d.className = 'pk-toast'; d.textContent = t; document.body.appendChild(d); setTimeout(function(){ d.remove(); }, 4500); }
-  function paint(state){ if (!state) return;
-    var list = document.getElementById('pk-asks');
-    if (list && state.requests) list.innerHTML = state.requests.slice(0, 8).map(function(r){ return '<li>Asked for ' + (r.kind === 'card' ? 'a card' : 'posts') + ' · ' + String(r.at).slice(0, 10) + '</li>'; }).join(''); }
-  function save(payload, done){
-    fetch('/api/packs?pack=' + encodeURIComponent(pack), {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(payload), credentials: 'same-origin'})
-      .then(function(r){ if (!r.ok) throw r; return r.json(); }).then(function(s){ paint(s); done(true); }).catch(function(){ done(false); }); }
-  if (pack) fetch('/api/packs?pack=' + encodeURIComponent(pack), {credentials: 'same-origin'}).then(function(r){ return r.ok ? r.json() : null; }).then(paint).catch(function(){});
 })();
 """
 
@@ -1005,7 +993,6 @@ R3_JS = r"""
       '<button data-ratio="r11" class="' + (ratio === 'r11' ? 'on' : '') + '">1:1</button></span></div>' +
       '<div class="acts"><button data-png="' + i + '" class="p">Download PNG</button>' + clip + '<button data-copy="' + esc('"' + x.q + '" (' + x.n + ')') + '">Copy text</button>' +
       (x.h ? '<a href="' + esc(x.h) + '" target="_blank" rel="noopener">Hansard ↗</a>' : '') +
-      (x.s === 'for' ? '<button data-ask="card" data-quote="' + esc(x.q) + '" data-speaker="' + esc(x.n) + '" data-key="' + esc(x.k || '') + '">Ask for a designed card</button>' : '') +
       (x.s === 'against' ? '<small class="pk-note" style="margin:0">picked by length, not judgement</small>' : '') + '</div>';
   }
   function draw(){ if (!grid) return; var list = Q.map(function(x, i){ return [x, i]; }).filter(function(p){ return side === 'all' || p[0].s === side; });
@@ -1154,7 +1141,7 @@ def page(folder, names=None, site_dir=None):
         for text, link in items:
             at, clock = cue(text, link)
             qcards += ('<div class="pk-quote"><q>{text}</q><div class="who">{tag}{name}{seat}</div><div class="acts">'
-                       '<button data-copy="{copy}">Copy</button>{play}<button data-ask="card" data-quote="{qattr}" data-speaker="{name}" data-key="{key}">Make a card</button>'
+                       '<button data-copy="{copy}">Copy</button>{play}'
                        '<a href="{link}" target="_blank" rel="noopener">Hansard ↗</a></div></div>').format(
                 qattr=e(text, quote=True), key=e(key_by_name.get(name, ""), quote=True),
                 text=e(text), tag=_ptag(party), name=profile_link(e(name), key_by_name.get(name), row["house"]), seat=e(" · " + seat) if seat else "",
@@ -1428,13 +1415,13 @@ def page(folder, names=None, site_dir=None):
     who_tab = who_tab.replace('<section data-pane="who">', '<section data-pane="who">' + sides_html, 1)
 
     asks = [r for r in site_inputs(folder).get("requests") or []]
-    ask_box = ('<div class="pk-panel pk-ask"><div><h3>Ask for posts from this debate</h3><p>The content engine drafts posts and cards from the '
-               'onside quotes. They arrive for approval after its next run (07:06 or 12:30); the clips, quotes and report here can be used '
-               'straight away by anyone.</p></div><div><button class="pk-btn" data-ask="posts">Ask for posts</button></div>'
-               '<ul class="pk-asks" id="pk-asks">' + "".join('<li>{0} · {1}</li>'.format(e(r.get("kind", "")), e((r.get("at") or "")[:10])) for r in asks) + '</ul></div>')
+    # No requests to the content engine from here (Christopher, 25 October 2026:
+    # the packs "should act as a standalone self-sufficient app"); the drafts it
+    # already made are shown below as text to copy.
+    ask_box = ""
     social_tab = '<section data-pane="social">' + ask_box + '<div class="pk-panel">' + (
         so_html or (markdown(social, drop_title=True) if social else '<p class="pk-empty">No social posts yet: ask for them above.</p>')) + (
-        '<p class="pk-note">Drafted by the content engine for staff to edit; the count is against each platform\'s limit. Nothing is posted from here.</p>' if so_html else "") + '</div></section>'
+        '<p class="pk-note">Drafts to copy and edit; the count is against each platform\'s limit. Nothing is posted from here.</p>' if so_html else "") + '</div></section>'
 
     files = [("Hansard: the full debate", hansard, "hansard.parliament.uk")]
     if footage:

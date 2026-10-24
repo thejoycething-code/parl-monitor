@@ -190,11 +190,12 @@ class SecondRound(unittest.TestCase):
         self.assertEqual(debatepack.score_checklist(path, {"1": {"stance": 2}, "2": {"stance": 2}}, {"yes": set(), "no": {"1"}}),
                          {"1": "no", "2": "yes"})
 
-    def test_2_ask_for_posts_and_cards(self):
+    def test_2_standalone_no_content_engine_requests(self):
+        """25 October 2026: the packs are a standalone app; no asks to the content engine."""
         page = debate_packs.page(self.folder)
-        self.assertIn('data-ask="posts"', page)
         self.assertIn('"q": "Babies are not goods to be ordered."', page)          # the quote card studio's data (24 Oct 2026)
-        self.assertIn('data-ask="card" data-quote="', page)
+        self.assertNotIn('data-ask=', page)
+        self.assertNotIn('/api/packs', page)
 
     def test_3_clips_play_here_and_download_with_captions(self):
         page = debate_packs.page(self.folder)
