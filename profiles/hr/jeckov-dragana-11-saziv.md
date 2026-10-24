@@ -12,6 +12,10 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 - **Terms in the source:** saziv 10, SDSS; saziv 11, SDSS (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** the 10th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
+
 ## Party history
 
 - SDSS: 16 May 2024 to 15 October 2026 (the Sabor's transcripts, seen in debate 72 time(s))
@@ -31,7 +35,8 @@ Every vote:
 
 ## Committees and groups (2)
 
-- **Committees:** Odbor za ljudska prava i prava nacionalnih manjina (Članovi); Odbor za poljoprivredu (Potpredsjednica).
+- **Committees:** Odbor za ljudska prava i prava nacionalnih manjina (Članovi).
+- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Bosna i Hercegovina (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

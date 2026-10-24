@@ -11,6 +11,13 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 - Not in the service source read (hr-sazivi, 17 October 2026: the 10th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates): nothing is said about this member's service.
 
+## 5CA placement
+
+- free speech and civil liberties (Sabor): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-06; weak (automatic verdict, not signed off)).
+- marriage and family (Sabor): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-30; weak (automatic verdict, not signed off)).
+- parental rights and education (Sabor): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-06; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/hr-5ca-*.csv).
+
 ## Party history
 
 - SDP: 16 May 2024 to 23 September 2026 (the Sabor's transcripts, seen in debate 108 time(s))
@@ -43,11 +50,22 @@ Every vote:
 | 21 Jun 2024 | for | SDP (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2022. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2022-godinu-4?t=146926&tid=212732) | sex-based rights, tier 2 |
 | 24 May 2024 | for | SDP (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2022. GODINU - podnositeljica: pravobraniteljica za djecu](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-djecu-za-2022-godinu-podnositeljica-4?t=145970&tid=212661) | parental rights and education, tier 2 |
 
-## Committees and groups (4)
+## Committees and groups (29)
 
 - **Committees:** Odbor za europske poslove (Potpredsjednici); Odbor za informiranje, informatizaciju i medije (Članovi); Odbor za međuparlamentarnu suradnju (Članovi); Odbor za vanjsku politiku (Članovi).
+- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Argentina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Australija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Azerbajdžan (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Brazil (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Francuska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Grčka (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Indija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Indonezija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Irak (Voditelj); Međuparlamentarna skupina prijateljstva Hrvatska - Japan (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Južna Afrika (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kazahstan (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kirgistan (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Malezija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Meksiko (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Mongolija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Namibija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Novi Zeland (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Republika Koreja (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Rumunjska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - SAD (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Saudijska Arabija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Uzbekistan (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska -Čile (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (1)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Povezana društva (registar Povjerenstva za odlučivanje o sukobu interesa) | MAKSIMA KOMUNIKACIJE d.o.o. | Osobno |  |  |
+
+Companies in which the member holds a stake of their own, from the register of connected companies of the Commission for the Resolution of Conflicts of Interest (open data); stakes of family members never stored; [the source's page](https://www.sukobinteresa.hr/export/registar_povezana_drustva.csv).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

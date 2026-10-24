@@ -33,15 +33,15 @@ Family & Education
 
 ### 🔒 Background / Context
 
-What: PRIJEDLOG ZAKONA O PRESTANKU VAŽENJA ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O SPREČAVANJU I BORBI PROTIV NASILJA NAD ŽENAMA I NASILJA U OBITELJI, prvo čitanje, P.Z. br. 41 - predlagatelj: zastupnik Marijan Pavliček. Who: [CAMPAIGNER: who brought it]. The decision lies with the Hrvatski sabor. Where it stands: [CAMPAIGNER: the current stage] (last recorded event: 2026-10-21). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: PRIJEDLOG ZAKONA O PRESTANKU VAŽENJA ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O SPREČAVANJU I BORBI PROTIV NASILJA NAD ŽENAMA I NASILJA U OBITELJI, prvo čitanje, P.Z. br. 41 - predlagatelj: zastupnik Marijan Pavliček. Who: [CAMPAIGNER: who brought it]. The decision lies with the Sabor. Where it stands: [CAMPAIGNER: the current stage] (last recorded event: 2026-10-24). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Path to victory: 77 with us, 41 against, 32 undecided or with no record (Sabor). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: PRIJEDLOG ZAKONA O PRESTANKU VAŽENJA ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O SPREČAVANJU I BORBI PROTIV NASILJA NAD ŽENAMA I NASILJA U OBITELJI, prvo čitanje, P.Z. br. 41 - predlagatelj: zastupnik Marijan Pavliček (11/41)
-- Who: [CAMPAIGNER: who brought it]; Hrvatski sabor
-- Stage: ? (2026-10-21)
+- Who: [CAMPAIGNER: who brought it]; Sabor
+- Stage: ? (2026-10-24)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Sabor: HDZ 55, SDP 34, NZ 12, Možemo! 10, Most 7, DP 7, DOMINO 3, SDSS 3, NPS 2, Centar 2, HSLS 2, IDS 2, Drito 2, HSU 1, Hrvatski suverenisti 1, stranka Nezavisni 1, GLAS 1, DO i SIP 1, HNS 1, HSS 1, HDS 1, Dario Zurovec - NL 1.
+- 5CA summary: 77 with us, 41 against, 32 undecided or with no record (Sabor).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -54,15 +54,15 @@ Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nob
 Method:
 1. emails to the zastupnici during the campaign, one per signature
 2. on the delivery date, each member receives the number of signatures from their own constituency
-3. a photographed handover at the Hrvatski sabor and a PDF of the total for every member
+3. a photographed handover at the Sabor and a PDF of the total for every member
 
 ### ✏️ Ideas for eventual Offline Actions
 
-1. **Handover.** A photographed delivery of the signatures at the Hrvatski sabor on 2026-11-11. Cost: €. Owner: Media Campaigner.
+1. **Handover.** A photographed delivery of the signatures at the Sabor on 2026-11-11. Cost: €. Owner: Media Campaigner.
 2. **Constituency letters.** Supporters write to their own zastupnici in the week before 2026-11-11. Cost: €. Owner: Media Campaigner.
-3. **Press conference.** With allied experts on the day of the handover, in front of the Hrvatski sabor. Cost: €€. Owner: Media Campaigner.
+3. **Press conference.** With allied experts on the day of the handover, in front of the Sabor. Cost: €€. Owner: Media Campaigner.
 4. **Geo-targeted ads.** In the constituencies of the undecided members, in the last two weeks before 2026-11-11. Cost: €€. Owner: Media Campaigner.
-5. **Vigil.** Near the Hrvatski sabor on the eve of 2026-11-11, where it fits the list. Cost: €. Owner: Media Campaigner.
+5. **Vigil.** Near the Sabor on the eve of 2026-11-11, where it fits the list. Cost: €. Owner: Media Campaigner.
 
 ### 🔒 Petitions related TIM project (Targeting Inactive Members)
 
@@ -80,7 +80,8 @@ Christopher Joyce
 
 ### ✏️ Who is the petition addressed to?
 
-All members of the Hrvatski sabor (zastupnici).
+All members of the Sabor (zastupnici).
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 150; allies (++): 0; firm opponents (--): 0, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -90,13 +91,13 @@ All members of the Hrvatski sabor (zastupnici).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Sabor: HDZ 55, SDP 34, NZ 12, Možemo! 10, Most 7, DP 7, DOMINO 3, SDSS 3, NPS 2, Centar 2, HSLS 2, IDS 2, Drito 2, HSU 1, Hrvatski suverenisti 1, stranka Nezavisni 1, GLAS 1, DO i SIP 1, HNS 1, HSS 1, HDS 1, Dario Zurovec - NL 1.
+1. **Vote arithmetic:** 77 with us, 41 against, 32 undecided or with no record (Sabor).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
 ### 🔒 What is happening that we are responding to?
 
-2026-10-21: PRIJEDLOG ZAKONA O PRESTANKU VAŽENJA ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O SPREČAVANJU I BORBI PROTIV NASI..., stage '?'.
+2026-10-24: PRIJEDLOG ZAKONA O PRESTANKU VAŽENJA ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O SPREČAVANJU I BORBI PROTIV NASI..., stage '?'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -133,7 +134,7 @@ N/A: AA emails carry the generic monthly-donation footer only.
 
 ### ✏️ What should the image for this campaign look like?
 
-Text-free 16:9 editorial photograph: the empty chamber of the Hrvatski sabor in soft morning light, papers on a desk in the foreground. Mood: a decision is coming. Avoid: identifiable real people, party colours or logos, anything graphic.
+Text-free 16:9 editorial photograph: the empty chamber of the Sabor in soft morning light, papers on a desk in the foreground. Mood: a decision is coming. Avoid: identifiable real people, party colours or logos, anything graphic.
 Alternative 1: a close-up of a voting button panel, shallow depth of field.
 Alternative 2: the building's facade at dusk, lights on in the windows.
 Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
@@ -151,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-No recorded vote on this bill yet. the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Five Column Analysis (Sabor): ++ x0  + x77  0 x32  - x41  -- x0. Targets (Y): 150. The sheet is beside this file: hr-prijedlog-zakona-o-prestanku-vazenja-zakona-o-po-11-41-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -163,10 +164,11 @@ Left blank at build time (rulebook cell 35).
 - Subject: WATCHED `11/41`, https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-prestanku-vazenja-zakona-o-potvrdivanju-konvencije-vijeca-europe?t=161439&tid=214661, areas 5 (sex-based rights), 9 (marriage and family).
 - Watchlist note: Withdrawal from the Istanbul Convention (repeal of the ratification act). Private member's bill, Marijan Pavlicek; on the agenda of every session since the 2nd, never debated.
 - Store takeaway: On the agenda of session 12, not yet debated; on 10 sessions' agendas of this Sabor so far.
-- Key dates: introduced 2026-10-21; last recorded event 2026-10-21; next none in the store (no Urgent proposed: news-only dates never trigger it).
+- Key dates: introduced 2026-10-24; last recorded event 2026-10-24; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-21; delivery 2026-11-11 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: bill direction `11/41` = with is a DRAFT (Withdrawal from the Istanbul Convention (repeal of the ratification act). Private member's bill, Marijan Pavlicek; on the agenda of every session since the 2...). Confirm with `python3 tools/country_5ca.py --cc hr --confirm-direction 11/41 --by NAME`; the ask, the storytelling line and the campaign name wait for it.
 - No watched or tier-1 vote on this bill in the store yet.
+- 5CA: sabor marriage and family, from CONFIRMED readings only. NO SIGNED READINGS for area 9: 1 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 1 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Croatian.
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Main Purposes; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Why is it urgent that we take action now?; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
@@ -175,3 +177,4 @@ Changelog:
 
 - 2026-10-17 tools/country_briefs.py drafted every cell
 - 2026-10-21 tools/country_briefs.py refreshed by the builder
+- 2026-10-24 tools/country_briefs.py refreshed by the builder

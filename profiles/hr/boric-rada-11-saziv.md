@@ -12,6 +12,13 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 - **Terms in the source:** saziv 10, NL; saziv 11, Možemo! (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** the 10th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- free speech and civil liberties (Sabor): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-06; weak (automatic verdict, not signed off)).
+- marriage and family (Sabor): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-30; weak (automatic verdict, not signed off)).
+- parental rights and education (Sabor): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-06; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/hr-5ca-*.csv).
+
 ## Party history
 
 - Možemo!: 16 May 2024 to 14 October 2026 (the Sabor's transcripts, seen in debate 116 time(s))
@@ -46,7 +53,8 @@ Every vote:
 
 ## Committees and groups (3)
 
-- **Committees:** Odbor za izbor, imenovanja i upravne poslove (Članovi); Odbor za međuparlamentarnu suradnju (Članovi); Odbor za ravnopravnost spolova (Članovi).
+- **Committees:** Odbor za međuparlamentarnu suradnju (Članovi); Odbor za ravnopravnost spolova (Članovi).
+- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Finska (Voditeljica).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

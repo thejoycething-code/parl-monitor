@@ -11,6 +11,10 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 - Not in the service source read (hr-sazivi, 17 October 2026: the 10th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates): nothing is said about this member's service.
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
+
 ## Party history
 
 - MOST: 16 May 2024 to 30 September 2026 (the Sabor's transcripts, seen in debate 56 time(s))

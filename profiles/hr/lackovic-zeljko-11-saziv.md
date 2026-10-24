@@ -12,6 +12,13 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 - **Terms in the source:** saziv 11, stranka Nezavisni (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** the 10th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- free speech and civil liberties (Sabor): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-06; weak (automatic verdict, not signed off)).
+- marriage and family (Sabor): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-30; weak (automatic verdict, not signed off)).
+- parental rights and education (Sabor): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-06; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/hr-5ca-*.csv).
+
 ## Party history
 
 - Nezavisni: 16 May 2024 to 17 May 2024 (the Sabor's transcripts, seen in debate 2 time(s))
@@ -53,6 +60,16 @@ Every vote:
 - **Committees:** Odbor za pravosuđe (Članovi); Odbor za Ustav, Poslovnik i politički sustav (Članovi); Odbor za zaštitu okoliša i prirode (Potpredsjednik).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (1)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Povezana društva (registar Povjerenstva za odlučivanje o sukobu interesa) | ODVJETNIČKO DRUŠTVO LACKOVIĆ&RUKAVINA d.o.o. | Osobno |  |  |
+
+Companies in which the member holds a stake of their own, from the register of connected companies of the Commission for the Resolution of Conflicts of Interest (open data); stakes of family members never stored; [the source's page](https://www.sukobinteresa.hr/export/registar_povezana_drustva.csv).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

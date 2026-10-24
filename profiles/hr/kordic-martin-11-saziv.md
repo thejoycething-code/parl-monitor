@@ -12,6 +12,10 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 - **Terms in the source:** saziv 11, Hrvatski suverenisti (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** the 10th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
+
 ## Party history
 
 - Hrvatski suverenisti: 21 November 2025 to 15 September 2026 (the Sabor's transcripts, seen in debate 8 time(s))
@@ -30,9 +34,9 @@ Every vote:
 | 6 Mar 2026 | against | Hrvatski suverenisti (seen in debate, transcripts) | [KONAČNI PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2024/1083 O USPOSTAVI ZAJEDNIČKOG OKVIRA ZA MEDIJSKE USLUGE NA UNUTARNJEM TRŽIŠTU I IZMJENI…](https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-provedbi-uredbe-eu-2024/1083-o-uspostavi-zajednickog?t=159362&tid=214304) · their vote meant: voting against passing the government law that implements the EU European Media Freedom Act in Croatia (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 6 Mar 2026 | abstained | Hrvatski suverenisti (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O DIGITALNOJ ZAŠTITI DJECE, prvo čitanje, P.Z. br. 213 - predlagatelj: Klub zastupnika Možemo!](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-digitalnoj-zastiti-djece-prvo-citanje-pz-br-213-predlagatelj?t=158537&tid=214147) · **watched** · question put: a conclusion not to accept the bill, so 'for' was to reject it | parental rights and education, free speech and civil liberties, tier 1 |
 
-## Committees and groups (2)
+## Committees and groups (1)
 
-- **Committees:** Odbor za Hrvate izvan Republike Hrvatske (Članovi); Odbor za izbor, imenovanja i upravne poslove (Članovi).
+- **Committees:** Odbor za Hrvate izvan Republike Hrvatske (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
