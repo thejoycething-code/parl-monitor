@@ -21,6 +21,7 @@ import html
 import json
 import os
 import re
+import shutil
 
 from src import brand
 
@@ -204,42 +205,243 @@ SCRIPT = """
 """
 
 
-def render(rows, built=None, coming="", today=None):
+# Christopher, 24 October 2026 (packs mock-ups, round 3): the library keeps the
+# live-today tile, quote search and Coming up as a five-day calendar (a weekend
+# column only in a week something sits then), shows the packs as cards with a
+# frame of the footage (3A), each with its with-us bar (4A), ticks for what is
+# ready that open that part (5A), one main issue with the rest as "also
+# mentioned" (6A), and, last, who spoke for us and against across packs (8B).
+
+PART_TAB = {"Round-up": "summary", "Report": "report", "Videos": "video", "Quotes": "quotes", "Social": "social"}
+
+
+def main_issue(p, names=None):
+    """(main issue, [also mentioned]) for a pack row (6A): primary_area's pick,
+    the rest after it."""
+    names = names or _area_names()
+    meta = json.loads(_read(os.path.join(PACKS, p["slug"], "pack.json")) or "{}")
+    main = primary_area(meta, names)
+    main = short_area(main) if main else (p["areas"][0] if len(p["areas"]) == 1 else None)
+    return main, [a for a in p["areas"] if a != main]
+
+
+def quote_index(root=PACKS):
+    """Every key quote in every UK pack, for the library's search (7A)."""
+    out = []
+    for folder in sorted(glob.glob(os.path.join(root, "*", "")), reverse=True):
+        slug = os.path.basename(folder.rstrip(os.sep))
+        if not UK_DIR.match(slug):
+            continue
+        meta = json.loads(_read(os.path.join(folder, "pack.json")) or "{}")
+        keys = {sp.get("name"): str(sp.get("key")) for sp in meta.get("speakers") or [] if sp.get("key")}
+        times = quote_times(folder, shotlist(folder))
+        for name, party, _seat, items in quotes(folder):
+            for text, _link in items:
+                at = times.get(text)
+                out.append({"q": text, "n": name, "p": party, "k": keys.get(name, ""), "s": slug, "t": meta.get("title", ""),
+                            "d": meta.get("date", ""), "h": meta.get("house", "Commons"), "a": at})
+    return out
+
+
+def allies_board(root=PACKS, n=8):
+    """(for us, against us): [(name, party, key, house, packs)] across packs,
+    from each pack's stance reading of its speakers (pack.json directions)."""
+    tally = {}
+    for folder in glob.glob(os.path.join(root, "*", "")):
+        if not UK_DIR.match(os.path.basename(folder.rstrip(os.sep))):
+            continue
+        meta = json.loads(_read(os.path.join(folder, "pack.json")) or "{}")
+        who = {str(sp.get("key")): sp for sp in meta.get("speakers") or [] if sp.get("key")}
+        for key, d in (meta.get("directions") or {}).items():
+            st = (d or {}).get("stance")
+            sp = who.get(str(key))
+            if sp is None or not isinstance(st, (int, float)) or st == 0 or not sp.get("party"):
+                continue
+            t = tally.setdefault(str(key), {"name": sp.get("name"), "party": sp.get("party"), "house": meta.get("house", "Commons"), "for": 0, "against": 0})
+            t["for" if st > 0 else "against"] += 1
+    ranked = lambda side: sorted((t for t in tally.values() if t[side] and t[side] >= t["against" if side == "for" else "for"]),
+                                 key=lambda t: (-t[side], t["name"]))[:n]
+    return [(t["name"], t["party"], k, t["house"], t["for"]) for k, t in tally.items() if t in ranked("for")], \
+           [(t["name"], t["party"], k, t["house"], t["against"]) for k, t in tally.items() if t in ranked("against")]
+
+
+def calendar_html(site_dir, today=None, weeks=6):
+    """Coming up as a calendar, Monday to Friday; Saturday and Sunday appear
+    only in a week where something is announced for them (Christopher: "default
+    to a 5-day view"). Each debate opens its prep sheet (P8A)."""
     e = html.escape
-    areas = sorted({a for p in rows for a in p["areas"]})
-    latest = rows[0] if rows else None
+    today = today or datetime.date.today()
+    by_day = {}
+    for g in upcoming(site_dir, today, days=7 * weeks):
+        for d in g["dates"]:
+            by_day.setdefault(d, []).append(g)
+    if not by_day:
+        return ('<div class="dp-cal"><p class="dp-empty">No debate on our issues announced in the next six weeks.</p></div>')
+    monday = today - datetime.timedelta(days=today.weekday())
+    rows = ""
+    for w in range(weeks):
+        start = monday + datetime.timedelta(days=7 * w)
+        days = [start + datetime.timedelta(days=i) for i in range(7)]
+        shown = [d for d in days if d.weekday() < 5 or by_day.get(d.isoformat())]
+        cells = ""
+        for d in shown:
+            iso = d.isoformat()
+            evs = "".join('<a class="cal-ev" href="/debate-packs/prep/{0}.html" title="{1}"><b>{2}</b><span>{3}</span></a>'.format(
+                e(prep_slug(g), quote=True), e(g["title"], quote=True), e(_trim(g["title"], 60)), e(g["house"] or "")) for g in by_day.get(iso, []))
+            cells += '<div class="cal-d{0}{1}"><span class="n">{2}</span>{3}</div>'.format(
+                " past" if d < today else "", " now" if d == today else "", e(d.strftime("%a %-d %b")), evs)
+        rows += '<div class="cal-w" style="grid-template-columns:repeat({0},minmax(0,1fr))">{1}</div>'.format(len(shown), cells)
+    return '<div class="dp-cal">' + rows + '</div>'
+
+
+def prep_slug(g):
+    return "{0}-{1}".format(g["dates"][0], re.sub(r"[^a-z0-9]+", "-", (g["title"] or "").lower()).strip("-")[:60])
+
+
+def _card(p, names):
+    e = html.escape
+    main, also = main_issue(p, names)
+    total = (p["yes"] or 0) + (p["no"] or 0) + (p["blank"] or 0)
+    pct = lambda n: 100.0 * n / total if total else 0
+    bar = ('<div class="pc-bar" title="{0} onside · {1} not onside · {2} not scored"><i class="y" style="width:{3:.1f}%"></i>'
+           '<i class="n" style="width:{4:.1f}%"></i><i class="u" style="width:{5:.1f}%"></i></div>'
+           '<span class="pc-sub">{0} onside · {1} not · {2} not scored</span>').format(
+        p["yes"], p["no"], p["blank"], pct(p["yes"]), pct(p["no"]), pct(p["blank"])) if total else '<span class="pc-sub">Not scored yet</span>'
+    ticks = "".join('<a class="{0}" href="/debate-packs/{1}.html#{2}">{3}{4}</a>'.format(
+        "on" if label in p["parts"] else "", e(p["slug"], quote=True), PART_TAB[label], "✓ " if label in p["parts"] else "", label)
+        for label, _ in PARTS)
+    thumb = os.path.exists(os.path.join(PACKS, p["slug"], "thumb.jpg"))
+    issue = ('<span class="pc-main">{0}</span>'.format(e(main)) if main else "") + (
+        '<span class="pc-also" title="{0}">also mentioned: {1}</span>'.format(e(", ".join(also), quote=True), e(", ".join(also[:2]) + (" +{0}".format(len(also) - 2) if len(also) > 2 else "")))
+        if also else "")
+    return ('<article class="pc" data-main="{main}"><a class="pc-th" href="/debate-packs/{slug}.html#video"{img}><span>▶ {place}</span></a>'
+            '<div class="pc-bd"><span class="pc-d">{day} · {speakers} speakers</span><a class="pc-t" href="/debate-packs/{slug}.html">{title}</a>'
+            '{bar}<div class="pc-iss">{issue}</div><div class="pc-tk">{ticks}</div></div></article>').format(
+        main=e(main or "", quote=True), slug=e(p["slug"], quote=True),
+        img=' style="background-image:url(/debate-packs/{0}.jpg)"'.format(e(p["slug"], quote=True)) if thumb else "",
+        place=e(p["place"]), day=e(_day(p["date"])), speakers=p["speakers"], title=e(p["title"]), bar=bar, issue=issue, ticks=ticks)
+
+
+LIB_CSS = """
+.dp-top { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:1rem; margin-bottom:1rem; }
+.dp-live { background:#fff; border-radius:16px; box-shadow:0 1px 3px #2B2F3314; padding:.9rem 1.1rem; display:grid; gap:.25rem; align-content:start; }
+.dp-live .k { font:900 .68rem Roboto, sans-serif; letter-spacing:.12em; color:#B80000; } .dp-live .k::before { content:"● "; }
+.dp-live b { font:900 1.05rem/1.25 Roboto, sans-serif; color:#20242a; } .dp-live small { color:#5F6670; font-size:.82rem; }
+.dp-live a { font-weight:700; color:#2F6FE0; text-decoration:none; }
+#pk-today ~ .dp-top .dp-live { display:none; }
+.dp-search { background:#fff; border-radius:16px; box-shadow:0 1px 3px #2B2F3314; padding:.9rem 1.1rem; display:grid; gap:.5rem; align-content:start; }
+.dp-search input { font:500 .9rem Roboto, sans-serif; border:1.5px solid #D6E4FD; border-radius:999px; padding:.55rem .95rem; }
+.dp-qr { display:grid; gap:.45rem; max-height:22rem; overflow:auto; }
+.dp-qr div { border-left:3px solid #4285f4; padding:.2rem 0 .2rem .7rem; font-size:.85rem; }
+.dp-qr small { display:block; color:#8A9097; font-size:.74rem; margin-top:.15rem; } .dp-qr a { color:#2F6FE0; font-weight:700; text-decoration:none; }
+.dp-qr mark { background:#FFF3CD; }
+.dp-cal { display:grid; gap:.4rem; margin-bottom:.5rem; }
+.cal-w { display:grid; gap:.4rem; }
+.cal-d { background:#fff; border-radius:10px; box-shadow:0 1px 2px #2B2F3314; min-height:4.4rem; padding:.4rem .45rem; display:grid; gap:.3rem; align-content:start; }
+.cal-d .n { font:700 .7rem "Roboto Mono", ui-monospace, monospace; color:#8A9097; }
+.cal-d.now { outline:2px solid #4285f4; } .cal-d.past { opacity:.45; }
+.cal-ev { display:grid; background:#E8F0FE; border-radius:7px; padding:.3rem .4rem; text-decoration:none; }
+.cal-ev b { font:700 .74rem/1.25 Roboto, sans-serif; color:#20242a; } .cal-ev span { font-size:.66rem; color:#2F6FE0; }
+.cal-ev:hover { background:#D6E4FD; }
+.dp-cards { display:grid; grid-template-columns:repeat(auto-fill, minmax(17rem, 1fr)); gap:.9rem; }
+.pc { background:#fff; border-radius:16px; box-shadow:0 1px 3px #2B2F3314; overflow:hidden; display:grid; grid-template-rows:auto 1fr; }
+.pc-th { display:block; aspect-ratio:16/9; background:#2f3b52 linear-gradient(135deg,#2f3b52,#4a5d80) center/cover no-repeat; position:relative; }
+.pc-th span { position:absolute; left:.6rem; bottom:.5rem; color:#fff; font:700 .72rem Roboto, sans-serif; background:#000a; padding:.25rem .5rem; border-radius:6px; }
+.pc-bd { padding:.75rem .85rem .85rem; display:grid; gap:.45rem; align-content:start; }
+.pc-d { font:700 .72rem "Roboto Mono", ui-monospace, monospace; color:#8A9097; }
+.pc-t { font:900 1rem/1.25 Roboto, sans-serif; color:#20242a; text-decoration:none; } .pc-t:hover { color:#2F6FE0; }
+.pc-bar { display:flex; height:10px; border-radius:5px; overflow:hidden; background:#EEF1F6; }
+.pc-bar i { display:block; height:100%; } .pc-bar .y { background:#1B7F3B; } .pc-bar .n { background:#B80000; } .pc-bar .u { background:#C9CED6; }
+.pc-sub { font-size:.74rem; color:#5F6670; }
+.pc-iss { display:flex; flex-wrap:wrap; gap:.3rem .5rem; align-items:center; }
+.pc-main { font:700 .7rem Roboto, sans-serif; background:#DFF3E5; color:#1E6B34; padding:.28rem .5rem; border-radius:999px; }
+.pc-also { font-size:.72rem; color:#8A9097; }
+.pc-tk { display:flex; flex-wrap:wrap; gap:.25rem; }
+.pc-tk a { font:700 .68rem/1 Roboto, sans-serif; padding:.32rem .45rem; border-radius:6px; background:#F1F3F6; color:#A3AAB3; text-decoration:none; }
+.pc-tk a.on { background:#DFF3E5; color:#1E6B34; } .pc-tk a:hover { outline:1.5px solid #4285f4; }
+.dp-allies { display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
+.dp-allies > div { background:#fff; border-radius:16px; box-shadow:0 1px 3px #2B2F3314; padding:.9rem 1.1rem; }
+.dp-allies h3 { font:900 .95rem Roboto, sans-serif; margin:0 0 .5rem; } .dp-allies .f h3 { color:#1B7F3B; } .dp-allies .a h3 { color:#B80000; }
+.dp-allies li { display:flex; justify-content:space-between; gap:.5rem; font-size:.86rem; padding:.3rem 0; border-bottom:1px solid #EEF1F6; }
+.dp-allies ul { list-style:none; margin:0; padding:0; } .dp-allies em { font-style:normal; color:#8A9097; font-size:.78rem; white-space:nowrap; }
+@media (max-width: 900px) { .dp-top, .dp-allies { grid-template-columns:1fr; } .cal-w { grid-template-columns:1fr !important; } .cal-d.past { display:none; } }
+"""
+
+LIB_JS = r"""
+(function(){
+  var Q = window.PK_QUOTES || [], box = document.getElementById('dp-q'), out = document.getElementById('dp-qr');
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function pad(n){ return (n < 10 ? '0' : '') + n; }
+  if (box) box.addEventListener('input', function(){
+    var q = this.value.trim().toLowerCase();
+    if (q.length < 3) { out.innerHTML = ''; return; }
+    var hits = Q.filter(function(x){ return (x.q + ' ' + x.n + ' ' + x.t).toLowerCase().indexOf(q) >= 0; }).slice(0, 40);
+    var rx = new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'ig');
+    out.innerHTML = hits.map(function(x){
+      var who = x.k && /^\d+$/.test(x.k) ? '<a href="/politicians/' + (x.h === 'Lords' ? 'peers' : 'mps') + '/' + x.k + '.html">' + esc(x.n) + '</a>' : esc(x.n);
+      var play = x.a != null ? ' · <a href="/debate-packs/' + x.s + '.html#video" data-seek="' + x.a + '">▶ ' + pad(Math.floor(x.a / 3600)) + ':' + pad(Math.floor(x.a % 3600 / 60)) + '</a>' : '';
+      return '<div>“' + esc(x.q).replace(rx, function(m){ return '<mark>' + m + '</mark>'; }) + '”<small>' + who + (x.p ? ' (' + esc(x.p) + ')' : '') + ' · <a href="/debate-packs/' + x.s + '.html#quotes">' + esc(x.t) + '</a> · ' + esc(x.d) + play + '</small></div>';
+    }).join('') || '<p class="dp-empty">No quote matches.</p>';
+  });
+  var sel = document.getElementById('dp-area'), n = document.getElementById('dp-n');
+  if (sel) sel.onchange = function(){ var v = this.value, k = 0;
+    [].forEach.call(document.querySelectorAll('.pc'), function(c){ var ok = !v || c.dataset.main === v; c.hidden = !ok; if (ok) k++; });
+    n.textContent = k + (k === 1 ? ' pack' : ' packs'); };
+})();
+"""
+
+
+def render(rows, built=None, coming="", today=None, site_dir=None, root=PACKS):
+    e = html.escape
+    names = _area_names()
+    mains = sorted({m for m in (main_issue(p, names)[0] for p in rows) if m})
     head = brand.header("Debate packs", "Every key debate, ready to use")
-    banner = ""
-    if latest:
-        banner = ('<div class="dp-latest"><div><div class="k">Latest pack</div><a href="/debate-packs/{5}.html"><b>{0}</b></a><small>{1}, {2} · {3} speakers</small></div>'
-                  '{4}</div>').format(e(latest["title"]), e(latest["place"]), e(_day(latest["date"])), latest["speakers"], _check(latest), e(latest["slug"], quote=True))
-    body = ('<table class="dp"><thead><tr><th>Date</th><th>Debate</th><th>Issues</th><th>Speakers</th><th>Onside</th>'
-            '<th>What\'s in it</th></tr></thead><tbody>' + "".join(_row(p) for p in rows) + '</tbody></table>'
-            if rows else '<p class="dp-empty">No debate packs yet. The evening check makes one when a key debate happens.</p>')
+    nxt = upcoming(site_dir) if site_dir else []
+    live = ('<div class="dp-live"><span class="k">LIVE TODAY</span><b>No key debate on our issues today</b><small>{0}</small></div>').format(
+        'Next: <a href="/debate-packs/prep/{0}.html">{1}</a>, {2}, {3}'.format(e(prep_slug(nxt[0]), quote=True), e(nxt[0]["title"]), e(nxt[0]["where"]), e(_day(nxt[0]["dates"][0])))
+        if nxt else "Nothing announced on our issues in the next six weeks.")
+    search = ('<div class="dp-search"><b>Search every quote</b><input id="dp-q" type="search" placeholder="What did anyone say about palliative care, surrogacy…" '
+              'aria-label="Search every quote in every pack"><div class="dp-qr" id="dp-qr"></div></div>')
+    cards = ('<div class="dp-cards">' + "".join(_card(p, names) for p in rows) + '</div>') if rows else \
+        '<p class="dp-empty">No debate packs yet. The evening check makes one when a key debate happens.</p>'
+    allies, against = allies_board(root)
+    from src import parties
+
+    def lst(items):
+        return "".join('<li><span>{0}{1}</span><em>{2} pack{3}</em></li>'.format(
+            parties.tag(PARTY_NAMES.get(p, p)), profile_link(e(nm), k, h), n, "" if n == 1 else "s") for nm, p, k, h, n in
+            sorted(items, key=lambda x: -x[4])) or '<li class="mu">None yet</li>'
+    board = ('<h2 class="dp-h2">Who speaks for us, and against</h2><p class="dp-sub">Across every pack, from the monitor\'s reading of what each '
+             'member said. Names open their profile.</p><div class="dp-allies"><div class="f"><h3>For us</h3><ul>{0}</ul></div>'
+             '<div class="a"><h3>Against us</h3><ul>{1}</ul></div></div>').format(lst(allies), lst(against))
     return ("<!doctype html><html lang=\"en-GB\"><head><meta charset=\"utf-8\">"
             "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
             "<title>Debate packs · CitizenGO staff</title>"
             "<link href=\"https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&family=Roboto+Mono:wght@500&display=swap\" rel=\"stylesheet\">"
-            "<style>body{font-family:Roboto,-apple-system,'Segoe UI',sans-serif;color:#20242a;margin:0}/*__BRAND_CSS__*//*__PARTY_CSS__*/" + CSS + CU_CSS + TODAY_CSS + "</style></head>"
-            "<script>window.PK_TODAY = " + json.dumps(today or {}, ensure_ascii=False) + ";</script>"
+            "<style>body{font-family:Roboto,-apple-system,'Segoe UI',sans-serif;color:#20242a;margin:0}/*__BRAND_CSS__*//*__PARTY_CSS__*/" + CSS + CU_CSS + TODAY_CSS + LIB_CSS + "</style></head>"
+            "<script>window.PK_TODAY = " + json.dumps(today or {}, ensure_ascii=False) + ";window.PK_QUOTES = " +
+            json.dumps(quote_index(root), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + ";</script>"
             "<body>" + head +
-            '<p class="dp-lede">One pack per key debate in Parliament: the round-up, the onside check, the report, the videos, '
-            'the key quotes and the social posts. A blue tag means that part is ready.</p>' + banner + coming +
-            '<div class="dp-filters"><select id="dp-area" aria-label="Issue"><option value="">All issues</option>' +
-            "".join('<option>{0}</option>'.format(e(a)) for a in areas) + '</select><span class="pill" id="dp-n">{0} packs</span></div>'.format(len(rows)) +
-            '<div class="dp-wrap">' + body + '</div>'
-            '<p class="dp-foot">UK packs only for now. Footage is Parliament\'s, licensed by the Parliamentary Recording Unit: '
+            '<p class="dp-lede">One pack per key debate in Parliament: the round-up, the report, the videos, the key quotes and the social posts.</p>' +
+            '<div class="dp-top">' + live + search + '</div>' +
+            '<h2 class="dp-h2" id="coming">Coming up</h2><p class="dp-sub">Announced debates on our issues, six weeks ahead. Open one for its prep sheet.</p>' +
+            (calendar_html(site_dir) if site_dir else "") +
+            '<h2 class="dp-h2">Packs</h2><div class="dp-filters"><select id="dp-area" aria-label="Main issue"><option value="">All issues</option>' +
+            "".join('<option>{0}</option>'.format(e(a)) for a in mains) + '</select><span class="pill" id="dp-n">{0} packs</span></div>'.format(len(rows)) +
+            cards + board +
+            '<p class="dp-foot">UK packs only for now. Footage and thumbnails are Parliament\'s, licensed by the Parliamentary Recording Unit: '
             'check its terms before a clip goes into anything public.' + (" Built " + e(built) + "." if built else "") + '</p>'
-            "<script>" + SCRIPT + TODAY_JS + "pkToday(document.querySelector('.dp-lede'), window.PK_TODAY);</script></body></html>")
+            "<script>" + LIB_JS + TODAY_JS + "pkToday(document.querySelector('.dp-lede'), window.PK_TODAY);</script></body></html>")
 
 
 def write(site_dir, root=PACKS, built=None):
     from src import home_page
     from src import parties
-    page = parties.inject(brand.inject(render(packs(root), built, coming_up_html(site_dir, root), today_data(site_dir, root))))
+    page = parties.inject(brand.inject(render(packs(root), built, "", today_data(site_dir, root), site_dir=site_dir, root=root)))
     path = os.path.join(site_dir, "debate-packs.html")
     with open(path, "w", encoding="utf-8") as handle:
         handle.write(home_page.wrap(page, "debate-packs.html"))
+    write_prep_pages(site_dir, root)
     return path
 
 
@@ -589,6 +791,223 @@ PAGE_SCRIPT = """
 """
 
 
+# ---------------------------------------------------------------- pack page, round 3
+#
+# Christopher, 24 October 2026 (pack mock-ups): the result as an info card
+# (P1A); the video with its speaker bar (P2A), the cuts as a gallery (P2B) and
+# the transcript beside it (P2C); For us / Against columns on Who spoke (P3A);
+# quote cards in many templates at 1:1 and 4:5, filterable by side, All by
+# default (P4B, P4C); a draft per platform with its length (P5A); Follow-up
+# (P6: who to thank, who to lobby, what happens next); Votes (P7: the result,
+# a find-a-member box, and speakers whose vote differed from what they said).
+
+SOCIAL_LIMITS = {"x": 280, "twitter": 280, "bluesky": 300, "threads": 500, "instagram": 2200, "facebook": 63206, "linkedin": 3000, "tiktok": 2200}
+_SENT = re.compile(r"(?<=[.!?])\s+(?=[A-Z“\"'])")
+
+
+def transcript(folder, shots):
+    """[(seconds into the footage, clock 'HH:MM', speaker, text)] from speeches.md."""
+    base = next((s["clock"] - s["at"] for s in shots if s["clock"] is not None and s["at"] is not None), None)
+    text = _read(os.path.join(folder, "speeches.md"))
+    if base is None or not text:
+        return []
+    out, name = [], ""
+    parts = re.split(r"^(## .+|\*\d{2}:\d{2}:\d{2}, \d+ words.*\*)\s*$", text, flags=re.M)
+    clock = None
+    for chunk in parts:
+        if chunk.startswith("## "):
+            m = _HEAD.match(chunk[3:].strip())
+            name, clock = (m.group(1) if m else chunk[3:].strip()), None
+        elif re.match(r"^\*\d{2}:\d{2}:\d{2},", chunk):
+            clock = _clock(chunk[1:9])
+        elif clock is not None and name:
+            body = re.sub(r"^\*\*Pass read:\*\*.*$", "", chunk, flags=re.M).strip()
+            if body:
+                out.append((max(0, clock - base), "{0:02d}:{1:02d}".format(clock // 3600, clock % 3600 // 60), name, re.sub(r"\s+", " ", body)))
+            clock = None
+    return sorted(out)
+
+
+def against_quotes(folder, speakers, limit=12):
+    """One sentence from each speaker read as against us (80-240 characters,
+    their longest), so the quote filter's Against has something to show.
+    Picked by length, not judgement: labelled so on the page."""
+    by = {}
+    for at, _clock_, name, body in transcript(folder, shotlist(folder)):
+        sp = speakers.get(name)
+        if not sp or not (sp.get("direction") or "").lower().startswith("against") or not sp.get("party"):
+            continue
+        for sent in _SENT.split(body):
+            if 80 <= len(sent) <= 240 and len(sent) > len(by.get(name, ("", 0))[0]):
+                by[name] = (sent, at)
+    return [(n, speakers[n]["party"], speakers[n]["seat"], t, at) for n, (t, at) in list(by.items())[:limit]]
+
+
+def social_drafts(text):
+    """[(platform, body)] from social.md's ### sections; the lead post first."""
+    out = []
+    for m in re.finditer(r"^#{2,3} (.+?)\n(.*?)(?=^#{2,3} |\Z)", text or "", re.M | re.S):
+        body = m.group(2).strip()
+        if body:
+            out.append((m.group(1).strip(), body))
+    return out
+
+
+_CONTACTS = None
+
+
+def contacts():
+    """{member id: email} from the store's Members API contacts, for Follow-up."""
+    global _CONTACTS
+    if _CONTACTS is None:
+        _CONTACTS = {}
+        try:
+            import sqlite3
+            conn = sqlite3.connect(os.path.join(ROOT, "data", "parl-monitor.db"))
+            _CONTACTS = {str(mid): v for mid, v in conn.execute("SELECT member_id, value FROM member_contact WHERE kind = 'email'")}
+            conn.close()
+        except Exception:                                   # noqa: BLE001
+            pass
+    return _CONTACTS
+
+
+def next_step(site_dir, title, date=None):
+    """What happens next for the debate's Bill: the tracker's next date and
+    stage, else the vote tracker's status line, else None."""
+    t = (title or "").lower()
+    for i in _page_data(os.path.join(site_dir or "", "tracker", "index.html")).get("items") or []:
+        it = (i.get("title") or "").lower()
+        if i.get("type") == "bill" and it and (it in t or t.split(":")[0] in it):
+            if i.get("next"):
+                return "{0}: {1}.".format(i.get("next_label") or "Next", _day(i["next"]))
+    try:
+        import yaml
+        with open(os.path.join(ROOT, "config", "vote_tracker.yaml"), encoding="utf-8") as handle:
+            cfg = yaml.safe_load(handle) or {}
+        found = [i_ for i_ in cfg.get("issues") or [] if (i_.get("bill") or "").lower() and (i_.get("bill") or "").lower() in t and i_.get("status")]
+        try:                                    # one Bill title can be two tracker issues (2025's and 2026's): the debate's own first
+            d_ = datetime.date.fromisoformat(date or "")
+            mine = [i_ for i_ in found if d_.strftime("%-d %B %Y") in i_["status"] or str(d_.year) in (i_.get("id") or "")]
+        except ValueError:
+            mine = []
+        if mine or found:
+            return (mine or found[-1:])[0]["status"]
+    except Exception:                                       # noqa: BLE001
+        pass
+    return None
+
+
+CARD_TEMPLATES = (("blue", "Blue"), ("ink", "Ink"), ("paper", "Paper"), ("bold", "Bold"), ("split", "Party band"),
+                  ("photo", "Portrait"), ("headline", "Headline"), ("minimal", "Minimal"))
+
+R3_CSS = """
+.pk-info { border-radius:16px; padding:1rem 1.2rem; margin-bottom:1rem; display:grid; gap:.35rem; background:#E8F0FE; }
+.pk-info.win { background:#DFF3E5; } .pk-info.loss { background:#FBE1DF; }
+.pk-info h2 { margin:0; font:900 1.2rem/1.25 Roboto, sans-serif; color:#2F6FE0; }
+.pk-info.win h2 { color:#1B7F3B; } .pk-info.loss h2 { color:#B80000; }
+.pk-info ul { margin:.1rem 0 0; padding-left:1.1rem; font-size:.9rem; display:grid; gap:.2rem; color:#20242a; }
+.pk-info a { font-weight:700; color:#2F6FE0; text-decoration:none; }
+.pk-gal { display:grid; grid-template-columns:repeat(auto-fill, minmax(13rem, 1fr)); gap:.7rem; }
+.pk-gal .pk-cut { padding:0; overflow:hidden; gap:0; }
+.pk-gal .pk-cut-th { aspect-ratio:16/9; background:#1C2330 center/cover no-repeat; display:grid; place-items:center; color:#fff; font-size:1.4rem; border:0; cursor:pointer; }
+.pk-gal .pk-cut > div:not(.pk-cut-th) { padding:.5rem .6rem; }
+.pk-tr { max-height:30rem; overflow-y:auto; display:grid; gap:.2rem; }
+.pk-tr button { text-align:left; border:0; background:none; padding:.4rem .5rem; border-radius:8px; font:400 .84rem/1.45 Roboto, sans-serif; color:#20242a; cursor:pointer; }
+.pk-tr button:hover { background:#F4F7FC; } .pk-tr button b { color:#2F6FE0; font-weight:700; } .pk-tr button small { font:700 .7rem "Roboto Mono", monospace; color:#8A9097; margin-right:.4rem; }
+.pk-trq { font:500 .86rem Roboto, sans-serif; border:1.5px solid #D6E4FD; border-radius:999px; padding:.45rem .85rem; width:100%; box-sizing:border-box; margin-bottom:.5rem; }
+.pk-sides { display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin-bottom:1rem; }
+.pk-sides > div { background:#fff; border-radius:16px; box-shadow:0 1px 3px #2B2F3314; padding:.9rem 1.1rem; }
+.pk-sides h3 { margin:0 0 .5rem; font:900 1rem Roboto, sans-serif; } .pk-sides .f h3 { color:#1B7F3B; } .pk-sides .a h3 { color:#B80000; }
+.pk-sides ul { list-style:none; margin:0; padding:0; display:grid; gap:.3rem; font-size:.86rem; max-height:22rem; overflow:auto; }
+.pk-sides li small { color:#8A9097; margin-left:.3rem; }
+.qs-bar { display:flex; flex-wrap:wrap; gap:.5rem; align-items:center; margin-bottom:1rem; }
+.qs-bar .seg { display:inline-flex; background:#EEF1F6; border-radius:999px; padding:3px; gap:2px; }
+.qs-bar .seg button { border:0; background:none; font:700 .8rem Roboto, sans-serif; color:#5F6670; padding:.42rem .75rem; border-radius:999px; cursor:pointer; }
+.qs-bar .seg button.on { background:#fff; color:#4285f4; box-shadow:0 1px 2px #0002; }
+.qs-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(17rem, 1fr)); gap:1rem; }
+.qs-item { display:grid; gap:.45rem; }
+.qs-item .acts { display:flex; flex-wrap:wrap; gap:.3rem; }
+.qs-item .acts button, .qs-item .acts a { font:700 .72rem Roboto, sans-serif; color:#2F6FE0; background:#E8F0FE; border:0; border-radius:999px; padding:.3rem .6rem; cursor:pointer; text-decoration:none; }
+.qc { --w:1080px; position:relative; width:100%; overflow:hidden; border-radius:10px; container-type:inline-size; }
+.qc.r11 { aspect-ratio:1/1; } .qc.r45 { aspect-ratio:4/5; }
+.qc .in { position:absolute; inset:0; display:flex; flex-direction:column; justify-content:space-between; padding:7cqw; box-sizing:border-box; }
+.qc .q { font:900 6.4cqw/1.22 Roboto, sans-serif; } .qc.long .q { font-size:5cqw; } .qc.xlong .q { font-size:4cqw; }
+.qc .by { font:700 3.4cqw/1.3 Roboto, sans-serif; } .qc .by small { display:block; font-weight:400; opacity:.85; font-size:2.8cqw; }
+.qc .mark { font:900 16cqw/0.6 Georgia, serif; opacity:.35; }
+.qc .brand { font:900 2.6cqw Roboto, sans-serif; letter-spacing:.12em; opacity:.8; }
+.qc.t-blue { background:linear-gradient(140deg,#4285f4,#1f4fb8); color:#fff; }
+.qc.t-ink { background:#16202e; color:#fff; } .qc.t-ink .q span { background:linear-gradient(transparent 62%,#E8B400 62%); }
+.qc.t-paper { background:#F7F1E3; color:#2a2418; } .qc.t-paper .q { font:italic 500 5.4cqw/1.3 Georgia, serif; }
+.qc.t-paper.long .q { font-size:4.5cqw; } .qc.t-paper.xlong .q { font-size:3.7cqw; } .qc.t-paper .in { border:1.2cqw solid #F7F1E3; outline:.4cqw solid #2a2418; outline-offset:-3cqw; }
+.qc.t-bold { background:#FBD85D; color:#111; } .qc.t-bold .q { text-transform:uppercase; letter-spacing:-.01em; }
+.qc.t-split { background:#fff; color:#20242a; } .qc.t-split::before { content:""; position:absolute; left:0; top:0; bottom:0; width:6cqw; background:var(--pc,#4285f4); }
+.qc.t-split .in { padding-left:13cqw; }
+.qc.t-photo { background:#fff; color:#20242a; } .qc.t-photo .face { width:22cqw; height:22cqw; border-radius:50%; background:#C9D3E3 center/cover no-repeat; border:1cqw solid var(--pc,#4285f4); }
+.qc.t-headline { background:#fff; color:#20242a; } .qc.t-headline .kick { font:900 3cqw Roboto, sans-serif; letter-spacing:.14em; color:#B80000; }
+.qc.t-minimal { background:#fff; color:#111; } .qc.t-minimal .q { font-weight:500; }
+.so-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(19rem, 1fr)); gap:.8rem; }
+.so { border:1px solid #E3E8F0; border-radius:12px; padding:.75rem .85rem; display:grid; gap:.45rem; align-content:start; }
+.so header { display:flex; justify-content:space-between; align-items:baseline; } .so header b { font:900 .95rem Roboto, sans-serif; }
+.so .n { font:700 .72rem "Roboto Mono", monospace; color:#1B7F3B; } .so .n.over { color:#B80000; }
+.so p { margin:0; font-size:.86rem; line-height:1.5; white-space:pre-wrap; }
+.so button { justify-self:start; font:700 .72rem Roboto, sans-serif; color:#2F6FE0; background:#E8F0FE; border:0; border-radius:999px; padding:.3rem .65rem; cursor:pointer; }
+.fu { display:grid; grid-template-columns:repeat(auto-fit, minmax(18rem, 1fr)); gap:1rem; }
+.fu ul { list-style:none; margin:0; padding:0; display:grid; gap:.35rem; font-size:.86rem; }
+.fu li { display:flex; justify-content:space-between; gap:.6rem; border-bottom:1px solid #EEF1F6; padding:.3rem 0; } .fu li a.m { color:#2F6FE0; font-weight:700; text-decoration:none; white-space:nowrap; }
+.vt-find { font:500 .88rem Roboto, sans-serif; border:1.5px solid #D6E4FD; border-radius:999px; padding:.5rem .9rem; width:100%; max-width:24rem; margin:.4rem 0 .6rem; }
+.vt-mis li { font-size:.86rem; }
+@media (max-width: 900px) { .pk-sides { grid-template-columns:1fr; } }
+"""
+
+R3_JS = r"""
+(function(){
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  // P2C: transcript search
+  var tq = document.getElementById('pk-trq');
+  if (tq) tq.addEventListener('input', function(){ var q = this.value.toLowerCase();
+    [].forEach.call(document.querySelectorAll('#pk-tr button'), function(b){ b.hidden = q.length > 2 && b.textContent.toLowerCase().indexOf(q) < 0; }); });
+  // P4B/P4C: the quote card studio
+  var Q = window.PK_QS || [], tpl = 'blue', ratio = 'r11', side = 'all', grid = document.getElementById('qs-grid');
+  function card(x, i){
+    var cap = ratio === 'r11' ? 200 : 260, txt = x.q;
+    if (txt.length > cap) { var cut = txt.slice(0, cap), end = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('? '), cut.lastIndexOf('! '));
+      txt = end > 80 ? cut.slice(0, end + 1) : cut.replace(/\s+\S*$/, '') + '…'; }
+    var len = txt.length, cls = 'qc t-' + tpl + ' ' + ratio + (len > 170 ? ' xlong' : len > 110 ? ' long' : '');
+    var q = tpl === 'ink' ? '<span>' + esc(txt) + '</span>' : esc(txt);
+    var top = tpl === 'photo' ? '<div class="face" style="background-image:url(' + esc(x.ph || '') + ')"></div>' : tpl === 'headline' ? '<div class="kick">SAID IN PARLIAMENT</div>' :
+      (tpl === 'minimal' || tpl === 'bold' ? '' : '<div class="mark">“</div>');
+    return '<div class="qs-item" data-side="' + x.s + '"><div class="' + cls + '" id="qc-' + i + '" style="--pc:' + esc(x.c || '#4285f4') + '"><div class="in">' + top +
+      '<div class="q">' + (tpl === 'paper' || tpl === 'minimal' ? '“' + q + '”' : q) + '</div>' +
+      '<div class="by">' + esc(x.n) + '<small>' + esc(x.r) + ' · ' + esc(x.d) + '</small></div><div class="brand">CITIZENGO</div></div></div>' +
+      '<div class="acts"><button data-png="' + i + '">Download PNG</button><button data-copy="' + esc('"' + x.q + '" (' + x.n + ')') + '">Copy text</button>' +
+      (x.a != null ? '<button data-at="' + x.a + '" data-label="' + esc(x.n) + '">▶ Play</button>' : '') +
+      (x.h ? '<a href="' + esc(x.h) + '" target="_blank" rel="noopener">Hansard ↗</a>' : '') +
+      (x.s === 'for' ? '<button data-ask="card" data-quote="' + esc(x.q) + '" data-speaker="' + esc(x.n) + '" data-key="' + esc(x.k || '') + '">Ask for a designed card</button>' : '') + (x.s === 'against' ? '<small class="pk-note" style="margin:0">picked by length, not judgement</small>' : '') + '</div></div>';
+  }
+  function draw(){ if (!grid) return; var list = Q.map(function(x, i){ return [x, i]; }).filter(function(p){ return side === 'all' || p[0].s === side; });
+    grid.innerHTML = list.map(function(p){ return card(p[0], p[1]); }).join('') || '<p class="pk-empty">No quote on this side.</p>'; }
+  function seg(id, set){ var el = document.getElementById(id); if (!el) return; el.addEventListener('click', function(ev){ var b = ev.target.closest('button'); if (!b) return;
+    [].forEach.call(el.querySelectorAll('button'), function(x){ x.classList.toggle('on', x === b); }); set(b.dataset.v); draw(); }); }
+  seg('qs-side', function(v){ side = v; }); seg('qs-tpl', function(v){ tpl = v; }); seg('qs-ratio', function(v){ ratio = v; });
+  draw();
+  document.addEventListener('click', function(ev){
+    var b = ev.target.closest('[data-png]'); if (!b) return;
+    var el = document.getElementById('qc-' + b.dataset.png);
+    function go(){ var w = el.getBoundingClientRect().width;
+      window.html2canvas(el, {scale: 1080 / w, useCORS: true, backgroundColor: null}).then(function(c){
+        var a = document.createElement('a'); a.download = 'quote-' + b.dataset.png + '-' + tpl + '-' + (ratio === 'r11' ? '1x1' : '4x5') + '.png'; a.href = c.toDataURL('image/png'); a.click(); })
+      .catch(function(){ alert('Could not make the image (a portrait from another site can block it): try another template.'); }); }
+    if (window.html2canvas) go(); else { var s = document.createElement('script'); s.src = 'https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js'; s.onload = go; document.head.appendChild(s); }
+  });
+  // P7: find a member in the division lists
+  var vf = document.getElementById('vt-find');
+  if (vf) vf.addEventListener('input', function(){ var q = this.value.toLowerCase();
+    [].forEach.call(document.querySelectorAll('.pk-lob li'), function(li){ li.style.display = q.length > 1 && li.textContent.toLowerCase().indexOf(q) < 0 ? 'none' : ''; });
+    if (q.length > 1) [].forEach.call(document.querySelectorAll('details.pk-div'), function(d){ d.open = true; }); });
+})();
+"""
+
+
 def page(folder, names=None, site_dir=None):
     """One pack folder -> its page (unwrapped), or None when it has no pack.json."""
     row = pack(folder, names)
@@ -657,21 +1076,29 @@ def page(folder, names=None, site_dir=None):
     # its captions) in one click -- for anyone the Shared Drive is shared
     # with, review board or not.
     cuts = "".join(
-        '<div class="pk-cut"><div><b>{label}</b><span>{mb} MB</span></div><div class="pk-cut-a">'
+        '<div class="pk-cut"><button class="pk-cut-th" data-drive="{id}" data-label="{label}" aria-label="Play {label}" '
+        'style="background-image:url(https://drive.google.com/thumbnail?id={id}&amp;sz=w480)">▶</button>'
+        '<div><b>{label}</b><span>{mb} MB</span></div><div class="pk-cut-a">'
         '<button data-drive="{id}" data-label="{label}">▶ Play here</button>'
         '<a href="https://drive.google.com/uc?export=download&amp;id={id}">Download</a>{srt}</div></div>'.format(
             id=e(f["id"], quote=True), label=e(_video_label(f["name"]), quote=True), mb=round((f.get("bytes") or 0) / 1e6),
             srt='<a href="https://drive.google.com/uc?export=download&amp;id={0}">Captions</a>'.format(e(captions[f["name"]]["id"], quote=True))
             if captions.get(f["name"]) else "") for f in vids)
     if cuts:
-        cuts_html = ('<div class="pk-cuts">' + cuts + '</div><p class="pk-note">Clips play and download for anyone with access to the Automated Briefs '
+        cuts_html = ('<div class="pk-gal">' + cuts + '</div><p class="pk-note">Clips play and download for anyone with access to the Automated Briefs '
                      'shared drive (Parliamentary Monitor folder). ' + ('<a href="{0}" target="_blank" rel="noopener">Open the folder</a> to download them all at once.'.format(
                          e(drive_url, quote=True)) if drive_url else "") + '</p>')
     elif any(p == "Videos" for p in row["parts"]):
         cuts_html = '<p class="pk-empty">The cuts for this debate were made before packs went to Drive, so they are on the laptop only. Ask for them to be uploaded.</p>'
     else:
         cuts_html = '<p class="pk-empty">No cuts yet. The social cut and speech clips are made from the speakers scored onside.</p>'
-    video_tab = ('<section data-pane="video"><div class="pk-panel">' + video + '</div>'
+    tr = transcript(folder, shots)
+    tr_html = ('<div class="pk-panel"><h3>Transcript</h3><input class="pk-trq" id="pk-trq" type="search" placeholder="Find words in the debate" '
+               'aria-label="Find words in the transcript"><div class="pk-tr" id="pk-tr">' + "".join(
+                   '<button data-at="{0}" data-label="{1}"><small>{2}</small><b>{3}</b> {4}</button>'.format(
+                       at, e("{0}, {1}".format(nm, ck), quote=True), e(ck), e(nm), e(body)) for at, ck, nm, body in tr) +
+               '</div><p class="pk-note">Hansard\'s words; click any line to play from it.</p></div>') if tr else ""
+    video_tab = ('<section data-pane="video"><div class="pk-panel">' + video + '</div>' + tr_html +
                  '<div class="pk-panel"><h3>Cuts and speech clips</h3>' + cuts_html +
                  '<p class="pk-note">Footage is Parliament\'s, licensed by the Parliamentary Recording Unit. Its terms restrict use in '
                  'political campaigning and advertising: check them before a clip goes into anything public.</p></div></section>')
@@ -815,31 +1242,142 @@ def page(folder, names=None, site_dir=None):
         '<div style="overflow-x:auto">' + table + '</div>' if sp_rows else '<p class="pk-empty">No speakers recorded.</p>') +
         '<p class="pk-note">Onside is scored by the monitor: by the vote where the debate ended in one, otherwise by the stance pass\'s '
         'reading of the member\'s own words. Only onside speakers are quoted or clipped. Highlighted rows are surprises: what they said, '
-        'or how they voted, differs from their 5CA record.</p></div>' +
-        votes_html + '</section>')
+        'or how they voted, differs from their 5CA record.</p></div></section>')
 
     # 5C: the result under the title when the debate ended in a vote
-    result_bar = ""
+    result_bar, wins = "", []
     if votes:
         bars = ""
         for v in votes:
             g = good.get(str(v["id"]))
             won = None if not g else ((v["aye_count"] or 0) > (v["no_count"] or 0)) == (g == "aye")
+            wins.append(won)
             passed = (v["aye_count"] or 0) > (v["no_count"] or 0)
             bars += ('<div class="{cls}"><b class="t">{tag}</b><span><b>{title}</b>: Ayes {a}, Noes {n} ({res}, division {num}, {time})</span>'
-                     '<a href="#who" data-tab-link="who">How they voted ↓</a></div>').format(
+                     '</div>').format(
                 cls="" if won is None else ("win" if won else "loss"), tag="Vote" if won is None else ("A win" if won else "A loss"),
                 title=e(_short_div(v["title"])), a=v["aye_count"], n=v["no_count"], res="agreed" if passed else "defeated",
                 num=e(str(v.get("number") or "")), time=e(v.get("time") or ""))
         result_bar = '<div class="pk-res">' + bars + '</div>'
+    result_bar_inner = result_bar
+
+    # ---- round 3 (24 October 2026): sides, quote studio, social drafts, follow-up, votes, info card
+    from src import parties as _parties
+    side_of = {}
+    for name_, p_ in speakers.items():
+        if not p_["party"]:
+            continue
+        st_ = scores.get(key_by_name.get(name_, ""), (p_["onside"], ""))[0]
+        sd_ = said_side(p_["direction"], st_)
+        side_of[name_] = "for" if sd_ > 0 else "against" if sd_ < 0 else "neutral"
+
+    def side_list(which):
+        names_ = sorted((n_ for n_, v_ in side_of.items() if v_ == which), key=lambda n_: -len(speakers[n_]["rows"]))
+        return "".join('<li>{0}{1}<small>{2} · {3}</small></li>'.format(
+            _ptag(speakers[n_]["party"]), profile_link(e(n_), key_by_name.get(n_), row["house"]), e(speakers[n_]["seat"]),
+            "{0} contribution{1}".format(len(speakers[n_]["rows"]), "" if len(speakers[n_]["rows"]) == 1 else "s")) for n_ in names_) or '<li class="mu">None</li>'
+    n_for, n_against = sum(1 for v_ in side_of.values() if v_ == "for"), sum(1 for v_ in side_of.values() if v_ == "against")
+    sides_html = ('<div class="pk-sides"><div class="f"><h3>For us · {0}</h3><ul>{1}</ul></div><div class="a"><h3>Against us · {2}</h3><ul>{3}</ul></div></div>').format(
+        n_for, side_list("for"), n_against, side_list("against"))
+
+    try:
+        long_date = datetime.date.fromisoformat(row["date"]).strftime("%-d %B %Y")
+    except ValueError:
+        long_date = row["date"]
+    studio = []
+    for name_, party_, seat_, items_ in qs:
+        k_ = key_by_name.get(name_, "")
+        for text_, link_ in items_:
+            at_, _c = cue(text_, link_)
+            studio.append({"q": text_, "n": name_, "k": k_, "r": PARTY_NAMES.get(party_, party_) + (", " + seat_ if seat_ else ""), "d": long_date,
+                           "s": "for", "a": at_, "h": link_, "c": _parties.info(PARTY_NAMES.get(party_, party_))[0] if party_ else "#5B6770",
+                           "ph": "https://members-api.parliament.uk/api/Members/{0}/Thumbnail".format(k_) if k_.isdigit() else ""})
+    for name_, party_, seat_, text_, at_ in against_quotes(folder, speakers):
+        k_ = key_by_name.get(name_, "")
+        studio.append({"q": text_, "n": name_, "r": PARTY_NAMES.get(party_, party_) + (", " + seat_ if seat_ else ""), "d": long_date,
+                       "s": "against", "a": at_, "h": "", "c": _parties.info(PARTY_NAMES.get(party_, party_))[0] if party_ else "#5B6770",
+                       "ph": "https://members-api.parliament.uk/api/Members/{0}/Thumbnail".format(k_) if k_.isdigit() else ""})
+    quotes_tab = ('<section data-pane="quotes"><div class="pk-panel"><div class="qs-bar">'
+                  '<div class="seg" id="qs-side"><button data-v="all" class="on">All</button><button data-v="for">For us</button><button data-v="against">Against</button></div>'
+                  '<div class="seg" id="qs-tpl">' + "".join('<button data-v="{0}" class="{1}">{2}</button>'.format(k_, "on" if i_ == 0 else "", e(l_))
+                                                            for i_, (k_, l_) in enumerate(CARD_TEMPLATES)) + '</div>'
+                  '<div class="seg" id="qs-ratio"><button data-v="r11" class="on">1:1</button><button data-v="r45">4:5</button></div></div>'
+                  '<div class="qs-grid" id="qs-grid"></div><p class="pk-note">For us: whole sentences from speakers scored onside, each linked to Hansard. '
+                  'Against: one sentence from each speaker read as against us, picked by length, not judgement. Download makes a 1080-pixel PNG. '
+                  'Portraits are Parliament\'s (CC BY 3.0).</p></div>'
+                  '<script>window.PK_QS = ' + json.dumps(studio, ensure_ascii=False).replace("</", "<\\/") + ';</script></section>') if studio else \
+        '<section data-pane="quotes"><div class="pk-panel"><p class="pk-empty">No quotes yet: they are taken from speakers scored onside.</p></div></section>'
+    nq = sum(1 for x_ in studio if x_["s"] == "for")
+
+    drafts = social_drafts(social)
+    so_html = '<div class="so-grid">' + "".join(
+        '<div class="so"><header><b>{0}</b><span class="n{1}">{2}{3}</span></header><p>{4}</p><button data-copy="{5}">Copy</button></div>'.format(
+            e(pl), " over" if SOCIAL_LIMITS.get(pl.lower()) and len(body) > SOCIAL_LIMITS[pl.lower()] else "", len(body),
+            "/{0}".format(SOCIAL_LIMITS[pl.lower()]) if SOCIAL_LIMITS.get(pl.lower()) and SOCIAL_LIMITS[pl.lower()] < 10000 else " characters",
+            e(body), e(body, quote=True)) for pl, body in drafts) + '</div>' if drafts else ""
+
+    mail = contacts()
+    thank = [n_ for n_, v_ in side_of.items() if v_ == "for"]
+    lobby = [n_ for n_, v_ in side_of.items() if v_ == "neutral"]
+
+    def fu_list(ns):
+        return "".join('<li><span>{0}{1}</span>{2}</li>'.format(
+            _ptag(speakers[n_]["party"]), profile_link(e(n_), key_by_name.get(n_), row["house"]),
+            '<a class="m" href="mailto:{0}">✉ {0}</a>'.format(e(mail[key_by_name[n_]], quote=True)) if mail.get(key_by_name.get(n_, "")) else '<span class="mu">no email held</span>')
+            for n_ in sorted(ns, key=lambda n_: n_.split()[-1])) or '<li class="mu">None</li>'
+    nxt_ = next_step(site_dir, row["title"], row["date"])
+    followup_tab = ('<section data-pane="followup"><div class="fu"><div class="pk-panel"><h3>Thank · {0}</h3><p class="pk-note" style="margin-top:0">Spoke for us.</p><ul>{1}</ul></div>'
+                    '<div class="pk-panel"><h3>Lobby · {2}</h3><p class="pk-note" style="margin-top:0">Spoke, but neither for nor against us.</p><ul>{3}</ul></div>'
+                    '<div class="pk-panel"><h3>What happens next</h3><p>{4}</p></div></div>'
+                    '<p class="pk-note">A list for staff to work through by hand: the monitor never sends anything. Emails are Parliament\'s published addresses.</p></section>').format(
+        len(thank), fu_list(thank), len(lobby), fu_list(lobby), e(nxt_ or "Nothing scheduled yet for this business."))
+
+    mis = []
+    for i_, v_ in enumerate(votes):
+        g_ = good.get(str(v_["id"]))
+        if not g_:
+            continue
+        for n_, sd_ in side_of.items():
+            mid_ = key_by_name.get(n_, "")
+            vote_ = vote_of[i_].get(mid_)
+            if not vote_ or sd_ == "neutral":
+                continue
+            if (sd_ == "for") != (vote_ == g_):
+                mis.append('<li>{0}{1} spoke {2} us but voted {3} on {4}</li>'.format(
+                    _ptag(speakers[n_]["party"]), profile_link(e(n_), mid_, row["house"]), "with" if sd_ == "for" else "against",
+                    "against us" if sd_ == "for" else "with us", e(_short_div(v_["title"]))))
+    votes_tab = ('<section data-pane="votes">' + ('<div class="pk-panel">' + result_bar_inner + '<input class="vt-find" id="vt-find" type="search" '
+                 'placeholder="Find a member in the lists" aria-label="Find a member">' + '</div>' if votes else "") +
+                 ('<div class="pk-panel"><h3>Said one thing, voted another · {0}</h3><ul class="vt-mis">{1}</ul></div>'.format(len(mis), "".join(mis)) if mis else "") +
+                 (votes_html or '<div class="pk-panel"><p class="pk-empty">This debate did not end in a recorded vote.</p></div>') + '</section>')
+
+    sum_kind = "" if not votes else next(("win" if w_ else "loss" for w_ in reversed(wins) if w_ is not None), "")
+    last = votes[-1] if votes else None
+    if last:
+        passed_ = (last["aye_count"] or 0) > (last["no_count"] or 0)
+        head_ = "{0}: {1} {2}, Ayes {3} to Noes {4}".format({"win": "A win", "loss": "A loss"}.get(sum_kind, "The vote"),
+                                                          _short_div(last["title"]), "agreed" if passed_ else "defeated", last["aye_count"], last["no_count"])
+    else:
+        head_ = "{0} spoke; {1} for us, {2} against".format(len(side_of), n_for, n_against)
+    bullets = ["{0} of {1} speakers argued for us; {2} against".format(n_for, len(side_of), n_against)]
+    bullets += ["{0}: Ayes {1}, Noes {2}{3}".format(_short_div(v_["title"]), v_["aye_count"], v_["no_count"],
+                                                     "" if w_ is None else " (with us)" if w_ else " (against us)") for v_, w_ in zip(votes[:-1], wins[:-1])]
+    bullets.append("{0} key quote{1} · {2} of footage · {3} contributions".format(
+        nq, "" if nq == 1 else "s", "{0}h {1:02d}m".format(total // 3600, total % 3600 // 60) if total >= 3600 else "{0}m".format(total // 60),
+        row["contributions"] or len(shots)))
+    if nxt_:
+        bullets.append("Next: " + nxt_)
+    info_card = '<div class="pk-info {0}"><h2>{1}</h2><ul>{2}</ul></div>'.format(sum_kind, e(head_), "".join("<li>{0}</li>".format(e(b_)) for b_ in bullets))
+    who_tab = who_tab.replace('<section data-pane="who">', '<section data-pane="who">' + sides_html, 1)
 
     asks = [r for r in site_inputs(folder).get("requests") or []]
     ask_box = ('<div class="pk-panel pk-ask"><div><h3>Ask for posts from this debate</h3><p>The content engine drafts posts and cards from the '
                'onside quotes. They arrive for approval after its next run (07:06 or 12:30); the clips, quotes and report here can be used '
                'straight away by anyone.</p></div><div><button class="pk-btn" data-ask="posts">Ask for posts</button></div>'
                '<ul class="pk-asks" id="pk-asks">' + "".join('<li>{0} · {1}</li>'.format(e(r.get("kind", "")), e((r.get("at") or "")[:10])) for r in asks) + '</ul></div>')
-    social_tab = '<section data-pane="social">' + ask_box + '<div class="pk-panel pk-md">' + (
-        markdown(social, drop_title=True) if social else '<p class="pk-empty">No social posts yet: ask for them above.</p>') + '</div></section>'
+    social_tab = '<section data-pane="social">' + ask_box + '<div class="pk-panel">' + (
+        so_html or (markdown(social, drop_title=True) if social else '<p class="pk-empty">No social posts yet: ask for them above.</p>')) + (
+        '<p class="pk-note">Drafted by the content engine for staff to edit; the count is against each platform\'s limit. Nothing is posted from here.</p>' if so_html else "") + '</div></section>'
 
     files = [("Hansard: the full debate", hansard, "hansard.parliament.uk")]
     if footage:
@@ -853,8 +1391,9 @@ def page(folder, names=None, site_dir=None):
     files_tab = '<section data-pane="files"><div class="pk-panel"><div class="pk-files">' + "".join(
         '<a href="{0}" target="_blank" rel="noopener">{1}<span>{2}</span></a>'.format(e(u, quote=True), e(t), e(s)) for t, u, s in files) + '</div></div></section>'
 
-    tabs = (("video", "Video", ""), ("summary", "Summary", ""), ("report", "Report", ""), ("quotes", "Key quotes", nq or ""),
-            ("who", "Who spoke", len(speakers) or ""), ("social", "Social", ""), ("files", "Files", ""))
+    tabs = (("video", "Video", ""), ("summary", "Summary", ""), ("report", "Report", ""), ("quotes", "Quote cards", len(studio) or ""),
+            ("who", "Who spoke", len(speakers) or ""), ("votes", "Votes", len(votes) or ""), ("social", "Social", ""),
+            ("followup", "Follow-up", ""), ("files", "Files", ""))
     tab_bar = '<nav class="pk-tabs" role="tablist" id="pk-tabs" data-pack="' + e(row["slug"], quote=True) + '">' + "".join(
         '<button data-tab="{0}" role="tab">{1}{2}</button>'.format(k, label, "<em>{0}</em>".format(n) if n != "" else "") for k, label, n in tabs) + '</nav>'
 
@@ -877,11 +1416,11 @@ def page(folder, names=None, site_dir=None):
             "<title>" + e(row["title"]) + " · Debate pack</title>"
             "<link href=\"https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&family=Roboto+Mono:wght@500&display=swap\" rel=\"stylesheet\">"
             "<style>body{font-family:Roboto,-apple-system,'Segoe UI',sans-serif;color:#20242a;margin:0}/*__BRAND_CSS__*/"
-            "/*__PARTY_CSS__*/" + CSS + PAGE_CSS + VOTE_CSS + "</style></head><body>" + head +
-            '<div class="pk-meta">' + links + pills + '</div>' + result_bar + stat_html + tab_bar +
-            video_tab + summary_tab + report_tab + quotes_tab + who_tab + social_tab + files_tab +
+            "/*__PARTY_CSS__*/" + CSS + PAGE_CSS + VOTE_CSS + R3_CSS + "</style></head><body>" + head +
+            '<div class="pk-meta">' + links + pills + '</div>' + info_card + tab_bar +
+            video_tab + summary_tab + report_tab + quotes_tab + who_tab + votes_tab + social_tab + followup_tab + files_tab +
             ('<p class="pk-note">Pack generated ' + e(m.group(1)) + '.</p>' if m else "") +
-            "<script>" + PAGE_SCRIPT + "</script></body></html>")
+            "<script>" + PAGE_SCRIPT + R3_JS + "</script></body></html>")
 
 
 def _trim(text, n=220):
@@ -905,8 +1444,69 @@ def write_pages(site_dir, root=PACKS):
         rel = "debate-packs/{0}.html".format(slug)
         with open(os.path.join(site_dir, rel), "w", encoding="utf-8") as handle:
             handle.write(home_page.wrap(parties.inject(brand.inject(html_page)), rel))
+        thumb = os.path.join(folder, "thumb.jpg")              # tools/pack_thumbs.py
+        if os.path.exists(thumb):
+            shutil.copyfile(thumb, os.path.join(out_dir, slug + ".jpg"))
         done.append(slug)
     return done
+
+
+PREP_CSS = """
+.pr-checks { display:flex; flex-wrap:wrap; gap:.35rem; margin-bottom:1rem; }
+.pr-checks span { font:700 .74rem Roboto, sans-serif; padding:.35rem .6rem; border-radius:999px; background:#DFF3E5; color:#1E6B34; }
+.pr-checks span.no { background:#EEF1F6; color:#8A9097; }
+.pr-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(18rem, 1fr)); gap:1rem; }
+.pr-grid ul { margin:0; padding-left:1rem; display:grid; gap:.4rem; font-size:.88rem; }
+"""
+
+
+def write_prep_pages(site_dir, root=PACKS, today=None):
+    """P8A (Christopher, 24 October 2026): a pack exists before its debate.
+    Each announced debate on Coming up gets debate-packs/prep/<date>-<title>.html:
+    what's at stake, who is likely to speak (our strongest allies and opponents
+    on its issue in that House, from the 5CA), our lines (what was said before on
+    the issue, from earlier packs) and the video, which comes after."""
+    from src import home_page, parties
+    e = html.escape
+    out_dir = os.path.join(site_dir, "debate-packs", "prep")
+    os.makedirs(out_dir, exist_ok=True)
+    for old in glob.glob(os.path.join(out_dir, "*.html")):
+        os.remove(old)
+    names = _area_names()
+    n = 0
+    for g in upcoming(site_dir, today):
+        area = g["areas"][0]
+        house = g["house"] or "Commons"
+        allies, opp = _members_on(site_dir, house, area)
+        past = _past_quotes(root, area, names, limit=5)
+        when = ", ".join(_day(d) for d in g["dates"])
+        checks = [("What's at stake", bool(g.get("why"))), ("Who's likely to speak", bool(allies or opp)), ("Our lines", bool(past)),
+                  ("Video and quotes (after the debate)", False)]
+        body = (brand.header("Prep sheet · {0} · {1}".format(e(g["where"]), e(when)), e(g["title"])) +
+                '<div class="pk-meta"><a class="b" href="/debate-packs.html#coming">← Coming up</a>' +
+                ('<a class="b" href="{0}" target="_blank" rel="noopener">What\'s On ↗</a>'.format(e(g["url"], quote=True)) if g.get("url") else "") +
+                '<a class="b" href="/tracker/#item/{0}">In the tracker</a></div>'.format(e(g.get("id") or "", quote=True)) +
+                '<div class="pr-checks">' + "".join('<span class="{0}">{1}{2}</span>'.format("" if ok else "no", "✓ " if ok else "", e(t)) for t, ok in checks) + '</div>'
+                '<div class="pr-grid"><div class="pk-panel"><h3>What\'s at stake</h3><p>{0}</p><p class="pk-note">{1}{2}</p></div>'.format(
+                    e(g.get("why") or "The monitor has no note on this debate yet."), e(", ".join(short_area(a) for a in g["areas"])),
+                    e(" · led by " + g["lead"]) if g.get("lead") else "") +
+                '<div class="pk-panel"><h3>Who\'s likely to speak</h3><h4 class="pk-note">Strongest with us on {0} ({1})</h4><div class="cu-ms">{2}</div>'
+                '<h4 class="pk-note">Strongest against</h4><div class="cu-ms">{3}</div></div>'.format(
+                    e(short_area(area).lower()), e(house), _who_list(allies, 10, house), _who_list(opp, 6, house)) +
+                '<div class="pk-panel"><h3>Our lines</h3><ul>{0}</ul></div></div>'.format(
+                    "".join('<li>“{0}” <span class="mu">{1}, {2} · <a href="/debate-packs/{3}.html#quotes">{4}</a></span></li>'.format(
+                        e(_trim(q, 220)), e(nm), e(pt), e(slug, quote=True), e(t)) for q, nm, pt, t, slug in past)
+                    or '<li class="mu">No earlier pack on this issue.</li>') +
+                '<p class="pk-note">After the debate this becomes its pack: the evening check adds the video, the round-up, the quotes and who spoke.</p>')
+        page_html = ("<!doctype html><html lang=\"en-GB\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
+                     "<title>" + e(g["title"]) + " · Prep sheet</title><link href=\"https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&family=Roboto+Mono:wght@500&display=swap\" rel=\"stylesheet\">"
+                     "<style>body{font-family:Roboto,-apple-system,'Segoe UI',sans-serif;color:#20242a;margin:0}/*__BRAND_CSS__*//*__PARTY_CSS__*/" + CSS + CU_CSS + PAGE_CSS + PREP_CSS +
+                     "</style></head><body>" + body + "</body></html>")
+        rel = "debate-packs/prep/{0}.html".format(prep_slug(g))
+        with open(os.path.join(site_dir, rel), "w", encoding="utf-8") as handle:
+            handle.write(home_page.wrap(parties.inject(brand.inject(page_html)), rel))
+        n += 1
+    return n
 
 
 # ---------------------------------------------------------------- coming up
