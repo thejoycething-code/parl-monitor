@@ -16,6 +16,11 @@ Spain, Congreso de los Diputados. From the parliamentary monitor's store; positi
 
 Group spells, as the source dates them: Grupo Parlamentario Popular en el Congreso (18 August 2023 to 7 June 2024).
 
+## 5CA placement
+
+- prostitution and trafficking (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/es-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: GP (first 19 September 2023, last 30 May 2024).
@@ -31,7 +36,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 28 May 2024 | Sí | GP (at the vote) | [Proposición de Ley del Grupo Parlamentario Socialista, para la mejora de la protección de las personas donantes en vivo de órganos para su…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=28/05/2024) | organ donation, tier 2 |
+| 28 May 2024 | Sí | GP (at the vote) | [Proposición de Ley del Grupo Parlamentario Socialista, para la mejora de la protección de las personas donantes en vivo de órganos para su…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=28/05/2024) · their vote meant: to pass the text “Proposición de Ley del Grupo Parlamentario Socialista, para la mejora de la protección de…” as a whole (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
 | 21 May 2024 | No | GP (at the vote) | [Proposición de Ley del Grupo Parlamentario Socialista, Orgánica por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Cód…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=21/05/2024) · **against us** (confirmed reading) · their vote meant: to reject taking into consideration the Socialist bill that would ban pimping in all its forms in the Criminal Code (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 23 Apr 2024 | Sí | GP (at the vote) | [Propuesta de la Comisión de seguimiento y evaluación de los acuerdos del Pacto de Estado en materia de Violencia de Género, de creación de…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=23/04/2024) | sex-based rights, tier 2 |
 | 10 Jan 2024 | No | GP (at the vote) | [Real Decreto-ley 7/2023, de 19 de diciembre, por el que se adoptan medidas urgentes, para completar la transposición de la Directiva (UE) 2…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=10/01/2024) | marriage and family, tier 2 |

@@ -16,6 +16,10 @@ Spain, Congreso de los Diputados. From the parliamentary monitor's store; positi
 
 Group spells, as the source dates them: Grupo Parlamentario VOX (23 May 2019 to 11 January 2024).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/es-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: GVOX (first 19 September 2023, last 10 January 2024).

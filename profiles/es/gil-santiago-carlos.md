@@ -16,6 +16,16 @@ Spain, Congreso de los Diputados. From the parliamentary monitor's store; positi
 
 Group spells, as the source dates them: Grupo Parlamentario Popular en el Congreso (18 August 2023 to 9 January 2026).
 
+## 5CA placement
+
+- conversion practices (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 16 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Congreso): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-04-10; weak (automatic verdict, not signed off)).
+- marriage and family (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
+- sex-based rights (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 16 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/es-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: GP (first 19 September 2023, last 11 December 2025).
@@ -23,7 +33,7 @@ Group spells, as the source dates them: Grupo Parlamentario Popular en el Congre
 ## Votes on our ground (65)
 
 Recorded positions (65): “Sí” 35, “No” 17, “Abstención” 12, “No vota” 1.
-By area (every vote): abortion: “Abstención” 1, “Sí” 1; assisted dying: “No” 1; conversion practices: “Sí” 1; sex-based rights: “No” 10, “Sí” 9, “Abstención” 5, “No vota” 1; parental rights and education: “Sí” 15, “Abstención” 1; free speech and civil liberties: “Abstención” 5, “No” 3, “Sí” 2; marriage and family: “Sí” 5, “Abstención” 2, “No” 1; prostitution and trafficking: “No” 2, “Sí” 2, “No vota” 1; organ donation: “Sí” 2.
+By area (every vote): abortion: “Abstención” 1, “Sí” 1; assisted dying: “No” 1; conversion practices: “Sí” 1; sex-based rights: “No” 10, “Sí” 9, “Abstención” 5, “No vota” 1; parental rights and education: “Sí” 15, “Abstención” 1; free speech and civil liberties: “Abstención” 5, “No” 3, “Sí” 2; marriage and family: “Sí” 6, “Abstención” 2, “No” 1; prostitution and trafficking: “No” 2, “Sí” 2, “No vota” 1; organ donation: “Sí” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 52 vote(s): with their party's majority 52, against it 0.
 With us or against us, on the 8 recorded vote(s) with a verdict: with us 6, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -47,7 +57,7 @@ The latest 20:
 | 9 Sep 2025 | Sí | GP (at the vote) | [Real Decreto-ley 9/2025, de 29 de julio, por el que se amplía el permiso de nacimiento y cuidado, mediante la modificación del texto refund…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=09/09/2025) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 9 Sep 2025 | Sí | GP (at the vote) | [Tramitación como Proyecto de Ley por el procedimiento de urgencia del Real Decreto-ley 9/2025, de 29 de julio, por el que se amplía el perm…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=09/09/2025) | marriage and family, tier 2 |
 | 26 Jun 2025 | Sí | GP (at the vote) | [Convenio relativo a la revisión del Convenio sobre la protección de la maternidad (revisado), 1952, hecho en Ginebra el 15 de junio de 2000.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=26/06/2025) | abortion, tier 2 |
-| 24 Jun 2025 | Sí | GP (at the vote) | [Proposición de Ley del Grupo Parlamentario Socialista, Orgánica por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Cód…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=24/06/2025) · **against us** (confirmed reading) · their vote meant: voted to take up for debate the Socialist bill making conversion therapies, aimed at removing or denying sexual orientation, identity or gender expression, a criminal offence (read by the free session judge) | conversion practices, sex-based rights, tier 1 |
+| 24 Jun 2025 | Sí | GP (at the vote) | [Proposición de Ley del Grupo Parlamentario Socialista, Orgánica por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Cód…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=24/06/2025) · **against us** (confirmed reading) · their vote meant: voted to take up for debate the Socialist bill making conversion therapies, aimed at removing or denying sexual orientation, identity or gender expression, a criminal offence (read by the free session judge) | conversion practices, sex-based rights, marriage and family, tier 1 |
 | 19 Jun 2025 | Abstención | GP (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, relativa a la condena de la prohibición de la marcha del orgullo LGTBI en Hungría…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=19/06/2025) | sex-based rights, tier 1 |
 | 8 May 2025 | Abstención | GP (at the vote) | [Proposición no de Ley del Grupo Parlamentario VOX, en defensa de la libertad de expresión.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=08/05/2025) | free speech and civil liberties, tier 1 |
 | 6 May 2025 | Sí | GP (at the vote) | [Proposición de Ley del Grupo Parlamentario VOX, Orgánica de modificación de la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal,…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=06/05/2025) · **with us** (confirmed reading) · their vote meant: voted to take up for debate the VOX bill increasing the criminal penalties for forced marriage (read by the free session judge) | marriage and family, prostitution and trafficking, tier 1 |
@@ -58,7 +68,7 @@ The latest 20:
 
 - **Plenary votes** (derived): cast a vote in 360 of 360 recorded vote(s), 2025-10-07 to 2025-12-11.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congreso's records list 'No vota' (did not vote, present or not)); the 365 days to 2026-09-30. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congreso's records list 'No vota' (did not vote, present or not)); the 365 days to 2026-10-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

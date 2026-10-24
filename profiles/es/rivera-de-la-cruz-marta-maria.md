@@ -16,6 +16,10 @@ Spain, Congreso de los Diputados. From the parliamentary monitor's store; positi
 
 Group spells, as the source dates them: Grupo Parlamentario Ciudadanos (20 January 2016 to 19 July 2016); Grupo Parlamentario Ciudadanos (27 July 2016 to 21 May 2019); Grupo Parlamentario Ciudadanos (30 May 2019 to 19 August 2019); Grupo Parlamentario Popular en el Congreso (18 August 2023 to 19 January 2024).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/es-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: GP (first 19 September 2023, last 16 January 2024).

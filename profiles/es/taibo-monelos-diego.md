@@ -16,6 +16,10 @@ Spain, Congreso de los Diputados. From the parliamentary monitor's store; positi
 
 Group spells, as the source dates them: Grupo Parlamentario Socialista (26 March 2020 to 30 May 2023); Grupo Parlamentario Socialista (15 September 2026 to 6 October 2026).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/es-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: GS (first 15 September 2026, last 30 September 2026).
@@ -37,7 +41,7 @@ Every vote:
 
 - **Plenary votes** (derived): cast a vote in 95 of 95 recorded vote(s), 2026-09-15 to 2026-09-30.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congreso's records list 'No vota' (did not vote, present or not)); the 365 days to 2026-09-30. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congreso's records list 'No vota' (did not vote, present or not)); the 365 days to 2026-10-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

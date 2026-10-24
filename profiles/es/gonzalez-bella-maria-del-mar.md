@@ -16,6 +16,12 @@ Spain, Congreso de los Diputados. From the parliamentary monitor's store; positi
 
 Group spells, as the source dates them: Grupo Parlamentario Popular en el Congreso (18 August 2023 to 13 December 2024).
 
+## 5CA placement
+
+- parental rights and education (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/es-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: GP (first 19 September 2023, last 12 December 2024).
@@ -33,7 +39,7 @@ The latest 20:
 |---|---|---|---|---|
 | 12 Dec 2024 | Sí | GP (at the vote) | [Enmiendas a la totalidad de texto alternativo. Enmienda a la totalidad de texto alternativo presentada por el Grupo Parlamentario Popular e…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=12/12/2024) · their vote meant: voted to replace the organic bill on protecting freedoms and citizen security with the alternative text put forward by the People's Party (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 12 Dec 2024 | Abstención | GP (at the vote) | [Enmiendas a la totalidad de texto alternativo. Enmienda a la totalidad de texto alternativo presentada por el Grupo Parlamentario VOX. Prop…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=12/12/2024) | free speech and civil liberties, tier 1 |
-| 12 Dec 2024 | Sí | GP (at the vote) | [Proposición de Ley para la mejora de la protección de las personas donantes en vivo de órganos o tejidos para su posterior trasplante. Vota…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=12/12/2024) | organ donation, tier 2 |
+| 12 Dec 2024 | Sí | GP (at the vote) | [Proposición de Ley para la mejora de la protección de las personas donantes en vivo de órganos o tejidos para su posterior trasplante. Vota…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=12/12/2024) · their vote meant: to adopt the amendment or part put to the vote (“Proposición de Ley para la mejora de la protección de las personas…”) on the text “Proposición de Ley para la mejora de la protección de las personas donantes en vivo de…” (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
 | 10 Dec 2024 | No | GP (at the vote) | [Proposición de Ley del Grupo Parlamentario Socialista, sobre el derecho a otorgar instrucciones previas.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=10/12/2024) | assisted dying, tier 2 |
 | 21 Nov 2024 | Abstención | GP (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, sobre el compromiso con el derecho a la igualdad efectiva entre hombres y mujeres…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=21/11/2024) | abortion, tier 2 |
 | 12 Nov 2024 | Sí | GP (at the vote) | [Proposición de Ley del Parlamento de Cataluña, de modificación de la prescripción de los delitos contra la libertad sexual cometidos contra…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=12/11/2024) | sex-based rights, prostitution and trafficking, tier 2 |

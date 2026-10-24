@@ -16,6 +16,10 @@ Spain, Congreso de los Diputados. From the parliamentary monitor's store; positi
 
 Group spells, as the source dates them: Grupo Parlamentario Socialista del Congreso (13 April 2004 to 1 April 2008); Grupo Parlamentario Socialista (2 April 2008 to 27 September 2011); Grupo Parlamentario Socialista (23 May 2019 to 24 September 2019); Grupo Parlamentario Socialista (4 December 2019 to 17 August 2023); Grupo Parlamentario Socialista (28 August 2023 to 13 February 2024).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/es-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: GS (first 19 September 2023, last 6 February 2024).

@@ -16,6 +16,12 @@ Spain, Congreso de los Diputados. From the parliamentary monitor's store; positi
 
 Group spells, as the source dates them: Grupo Parlamentario Socialista (5 December 2023 to 21 June 2024).
 
+## 5CA placement
+
+- free speech and civil liberties (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/es-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: GS (first 12 December 2023, last 20 June 2024).
@@ -49,7 +55,7 @@ The latest 20:
 | 13 Jun 2024 | Abstención | GS (at the vote) | [Votación separada por puntos. Punto 13. Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la protección de los men…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=13/06/2024) | parental rights and education, tier 1 |
 | 13 Jun 2024 | Abstención | GS (at the vote) | [Votación separada por puntos. Punto 14. Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la protección de los men…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=13/06/2024) | parental rights and education, tier 1 |
 | 13 Jun 2024 | Abstención | GS (at the vote) | [Votación separada por puntos. Punto 15. Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la protección de los men…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=13/06/2024) | parental rights and education, tier 1 |
-| 28 May 2024 | Sí | GS (at the vote) | [Proposición de Ley del Grupo Parlamentario Socialista, para la mejora de la protección de las personas donantes en vivo de órganos para su…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=28/05/2024) | organ donation, tier 2 |
+| 28 May 2024 | Sí | GS (at the vote) | [Proposición de Ley del Grupo Parlamentario Socialista, para la mejora de la protección de las personas donantes en vivo de órganos para su…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=28/05/2024) · their vote meant: to pass the text “Proposición de Ley del Grupo Parlamentario Socialista, para la mejora de la protección de…” as a whole (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
 | 21 May 2024 | Sí | GS (at the vote) | [Proposición de Ley del Grupo Parlamentario Socialista, Orgánica por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Cód…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=21/05/2024) · **with us** (confirmed reading) · their vote meant: to take into consideration the Socialist bill changing the Criminal Code to ban pimping in all its forms, so that it proceeds to detailed examination (read by the free session judge) | prostitution and trafficking, tier 1 |
 
 4 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.

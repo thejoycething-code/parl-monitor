@@ -16,6 +16,14 @@ Spain, Congreso de los Diputados. From the parliamentary monitor's store; positi
 
 Group spells, as the source dates them: Grupo Parlamentario Popular en el Congreso (10 June 2026 to 6 October 2026).
 
+## 5CA placement
+
+- assisted dying (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- conversion practices (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- sex-based rights (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/es-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: GP (first 11 June 2026, last 30 September 2026).
@@ -23,7 +31,7 @@ Group spells, as the source dates them: Grupo Parlamentario Popular en el Congre
 ## Votes on our ground (17)
 
 Recorded positions (17): “No” 7, “Sí” 6, “Abstención” 4.
-By area (every vote): assisted dying: “No” 1; conversion practices: “Sí” 5, “Abstención” 2, “No” 2; sex-based rights: “Sí” 5, “No” 3, “Abstención” 2; parental rights and education: “No” 1; free speech and civil liberties: “Abstención” 2, “Sí” 2; marriage and family: “No” 2.
+By area (every vote): assisted dying: “No” 1; conversion practices: “Sí” 5, “Abstención” 2, “No” 2; sex-based rights: “Sí” 5, “No” 3, “Abstención” 2; parental rights and education: “No” 1; free speech and civil liberties: “Abstención” 2, “Sí” 2; marriage and family: “Abstención” 2, “No” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 13 vote(s): with their party's majority 13, against it 0.
 With us or against us, on the 9 recorded vote(s) with a verdict: with us 9, against us 0.
 
@@ -44,8 +52,8 @@ Every vote:
 | 25 Jun 2026 | Sí | GP (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Popular en el Congreso Enmienda 29. Proposición de Ley Orgánica por la que se modifica la…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2026) · **with us** (confirmed reading) · their vote meant: to adopt the People's Party amendment 29 to the bill making conversion therapies a criminal offence (read by the free session judge) | conversion practices, sex-based rights, tier 1 |
 | 25 Jun 2026 | Sí | GP (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Popular en el Congreso Enmienda 31. Proposición de Ley Orgánica por la que se modifica la…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2026) · **with us** (confirmed reading) · their vote meant: to adopt the People's Party amendment 31 to the bill making conversion therapies a criminal offence (read by the free session judge) | conversion practices, sex-based rights, tier 1 |
 | 25 Jun 2026 | Sí | GP (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Popular en el Congreso Resto de las enmiendas. Proposición de Ley Orgánica por la que se m…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2026) · **with us** (confirmed reading) · their vote meant: to adopt all the remaining People's Party amendments, voted together, to the bill making conversion therapies a criminal offence (read by the free session judge) | conversion practices, sex-based rights, tier 1 |
-| 25 Jun 2026 | Abstención | GP (at the vote) | [Votación del dictamen. Proposición de Ley Orgánica por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal, pa…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2026) | conversion practices, sex-based rights, tier 1 |
-| 25 Jun 2026 | Abstención | GP (at the vote) | [Votación de conjunto. Votación de conjunto de la Proposición de Ley Orgánica por la que se modifica la Ley Orgánica 10/1995, de 23 de novie…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2026) | conversion practices, sex-based rights, tier 1 |
+| 25 Jun 2026 | Abstención | GP (at the vote) | [Votación del dictamen. Proposición de Ley Orgánica por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal, pa…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2026) | conversion practices, sex-based rights, marriage and family, tier 1 |
+| 25 Jun 2026 | Abstención | GP (at the vote) | [Votación de conjunto. Votación de conjunto de la Proposición de Ley Orgánica por la que se modifica la Ley Orgánica 10/1995, de 23 de novie…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2026) | conversion practices, sex-based rights, marriage and family, tier 1 |
 | 18 Jun 2026 | Abstención | GP (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, sobre medidas para combatir los discursos de odio en el deporte español. Se vota…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=18/06/2026) | free speech and civil liberties, tier 1 |
 | 11 Jun 2026 | No | GP (at the vote) | [Proposición de Ley del Parlamento de Cataluña, de modificación de algunas disposiciones normativas procesales con relación al derecho de mo…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=11/06/2026) · **with us** (confirmed reading) · their vote meant: to refuse to take the Catalan Parliament's bill on the right to die with dignity into consideration, so it goes no further (read by the free session judge) | assisted dying, tier 1 |
 
@@ -53,7 +61,7 @@ Every vote:
 
 - **Plenary votes** (derived): cast a vote in 296 of 297 recorded vote(s) (1 absent), 2026-06-11 to 2026-09-30.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congreso's records list 'No vota' (did not vote, present or not)); the 365 days to 2026-09-30. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congreso's records list 'No vota' (did not vote, present or not)); the 365 days to 2026-10-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

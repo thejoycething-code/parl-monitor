@@ -16,6 +16,12 @@ Spain, Congreso de los Diputados. From the parliamentary monitor's store; positi
 
 Group spells, as the source dates them: Grupo Parlamentario Podemos-En Comú Podem-En Marea (20 January 2016 to 19 July 2016); Grupo Parlamentario Confederal de Unidos Podemos-En Comú Podem-En Marea (27 July 2016 to 21 January 2019); Grupo Parlamentario Plural (23 December 2019 to 17 August 2023); Grupo Parlamentario Plurinacional SUMAR (28 August 2023 to 24 October 2024).
 
+## 5CA placement
+
+- free speech and civil liberties (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/es-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: GSUMAR (first 19 September 2023, last 23 October 2024).

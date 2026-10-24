@@ -16,15 +16,25 @@ Spain, Congreso de los Diputados. From the parliamentary monitor's store; positi
 
 Group spells, as the source dates them: Grupo Parlamentario Popular en el Congreso (18 August 2023 to 6 October 2026).
 
+## 5CA placement
+
+- abortion (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- conversion practices (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- sex-based rights (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/es-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: GP (first 11 December 2025, last 30 September 2026).
 
-## Votes on our ground (23)
+## Votes on our ground (26)
 
-Recorded positions (23): “No” 9, “Sí” 9, “Abstención” 5.
-By area (every vote): abortion: “No” 1, “Sí” 1; assisted dying: “No” 1; conversion practices: “Sí” 5, “Abstención” 2, “No” 2; sex-based rights: “Sí” 5, “No” 3, “Abstención” 2; parental rights and education: “No” 2; free speech and civil liberties: “Abstención” 2, “Sí” 2, “No” 1; religious freedom: “Sí” 2; marriage and family: “No” 2, “Abstención” 1; prostitution and trafficking: “Abstención” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 18 vote(s): with their party's majority 18, against it 0.
+Recorded positions (26): “No” 10, “Sí” 10, “Abstención” 6.
+By area (every vote): abortion: “No” 1, “Sí” 1; assisted dying: “No” 1; conversion practices: “Sí” 5, “Abstención” 2, “No” 2; sex-based rights: “Sí” 5, “No” 3, “Abstención” 2; parental rights and education: “No” 2; free speech and civil liberties: “Abstención” 2, “Sí” 2, “No” 1; religious freedom: “Sí” 2, “No” 1; marriage and family: “Abstención” 3, “No” 2; surrogacy and embryology: “Sí” 1; prostitution and trafficking: “Abstención” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 20 vote(s): with their party's majority 20, against it 0.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 12, against us 0.
 
 The latest 20:
@@ -44,21 +54,21 @@ The latest 20:
 | 25 Jun 2026 | Sí | GP (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Popular en el Congreso Enmienda 29. Proposición de Ley Orgánica por la que se modifica la…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2026) · **with us** (confirmed reading) · their vote meant: to adopt the People's Party amendment 29 to the bill making conversion therapies a criminal offence (read by the free session judge) | conversion practices, sex-based rights, tier 1 |
 | 25 Jun 2026 | Sí | GP (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Popular en el Congreso Enmienda 31. Proposición de Ley Orgánica por la que se modifica la…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2026) · **with us** (confirmed reading) · their vote meant: to adopt the People's Party amendment 31 to the bill making conversion therapies a criminal offence (read by the free session judge) | conversion practices, sex-based rights, tier 1 |
 | 25 Jun 2026 | Sí | GP (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Popular en el Congreso Resto de las enmiendas. Proposición de Ley Orgánica por la que se m…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2026) · **with us** (confirmed reading) · their vote meant: to adopt all the remaining People's Party amendments, voted together, to the bill making conversion therapies a criminal offence (read by the free session judge) | conversion practices, sex-based rights, tier 1 |
-| 25 Jun 2026 | Abstención | GP (at the vote) | [Votación del dictamen. Proposición de Ley Orgánica por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal, pa…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2026) | conversion practices, sex-based rights, tier 1 |
-| 25 Jun 2026 | Abstención | GP (at the vote) | [Votación de conjunto. Votación de conjunto de la Proposición de Ley Orgánica por la que se modifica la Ley Orgánica 10/1995, de 23 de novie…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2026) | conversion practices, sex-based rights, tier 1 |
+| 25 Jun 2026 | Abstención | GP (at the vote) | [Votación del dictamen. Proposición de Ley Orgánica por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal, pa…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2026) | conversion practices, sex-based rights, marriage and family, tier 1 |
+| 25 Jun 2026 | Abstención | GP (at the vote) | [Votación de conjunto. Votación de conjunto de la Proposición de Ley Orgánica por la que se modifica la Ley Orgánica 10/1995, de 23 de novie…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2026) | conversion practices, sex-based rights, marriage and family, tier 1 |
 | 18 Jun 2026 | Abstención | GP (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, sobre medidas para combatir los discursos de odio en el deporte español. Se vota…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=18/06/2026) | free speech and civil liberties, tier 1 |
 | 11 Jun 2026 | No | GP (at the vote) | [Proposición de Ley del Parlamento de Cataluña, de modificación de algunas disposiciones normativas procesales con relación al derecho de mo…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=11/06/2026) · **with us** (confirmed reading) · their vote meant: to refuse to take the Catalan Parliament's bill on the right to die with dignity into consideration, so it goes no further (read by the free session judge) | assisted dying, tier 1 |
 | 30 Apr 2026 | Sí | GP (at the vote) | [Votación conjunta de las enmiendas a la totalidad de devolución al Proyecto de reforma del artículo 43 de la Constitución Española, present…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=30/04/2026) · **watched** · **with us** (confirmed reading) · their vote meant: to send 15/102/000001 (the Government's bill to write abortion into the Constitution) back to the government (an amendment to the whole) (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 28 Apr 2026 | Abstención | GP (at the vote) | [Proposición de Ley del Grupo Parlamentario VOX, de modificación del Código Civil, para la protección de los menores tutelados en situación…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=28/04/2026) · bill's areas | prostitution and trafficking, tier 1 |
 | 22 Apr 2026 | Abstención | GP (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, para impulsar la erradicación del matrimonio forzado a nivel global.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=22/04/2026) | marriage and family, prostitution and trafficking, tier 1 |
-| 18 Mar 2026 | Sí | GP (at the vote) | [Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, relativa a la defensa de los cristianos perseguidos en el mundo y la…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=18/03/2026) · **with us** (confirmed reading) · their vote meant: adopting the People's Party motion calling for the defence of persecuted Christians worldwide and international action to stop massacres carried out for religious reasons (read by the free session judge) | religious freedom, tier 1 |
 
-3 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
 - **Plenary votes** (derived): cast a vote in 570 of 570 recorded vote(s), 2025-12-11 to 2026-09-30.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congreso's records list 'No vota' (did not vote, present or not)); the 365 days to 2026-09-30. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congreso's records list 'No vota' (did not vote, present or not)); the 365 days to 2026-10-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

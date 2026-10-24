@@ -16,6 +16,10 @@ Spain, Congreso de los Diputados. From the parliamentary monitor's store; positi
 
 Group spells, as the source dates them: Grupo Parlamentario Mixto (5 December 2023 to 26 January 2024).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/es-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: GSUMAR (first 19 September 2023, last 28 November 2023); GMx (first 12 December 2023, last 16 January 2024).
