@@ -65,7 +65,7 @@ class Library(unittest.TestCase):
         self.assertNotIn('to check', page)                      # onside is scored, never a person's check
         self.assertIn('2 onside', page)
         self.assertNotIn("Transplantationsgesetz", page)
-        self.assertEqual(page.count("<tr data-check="), 2)
+        self.assertEqual(page.count('<article class="pc"'), 2)            # 3A cards (24 October 2026)
 
     def test_long_issue_lists_are_capped(self):
         self.assertIn("+2 more", debate_packs._areas(["A", "B", "C", "D", "E"]))
@@ -114,7 +114,7 @@ class PackPage(unittest.TestCase):
     def test_video_is_the_first_tab_and_plays_parliaments_footage(self):
         page = debate_packs.page(self.folder)
         tabs = re.findall(r'data-tab="(\w+)"', page)
-        self.assertEqual(tabs, ["video", "summary", "report", "quotes", "who", "social", "files"])
+        self.assertEqual(tabs, ["video", "summary", "report", "quotes", "who", "votes", "social", "followup", "files"])
         self.assertIn("videoplayback.parliamentlive.tv/Player/Index/ev1?", page)
         self.assertIn('data-at="750"', page)
         self.assertIn("Open on Parliament TV", page)
@@ -193,7 +193,8 @@ class SecondRound(unittest.TestCase):
     def test_2_ask_for_posts_and_cards(self):
         page = debate_packs.page(self.folder)
         self.assertIn('data-ask="posts"', page)
-        self.assertIn('data-ask="card" data-quote="Babies are not goods to be ordered."', page)
+        self.assertIn('"q": "Babies are not goods to be ordered."', page)          # the quote card studio's data (24 Oct 2026)
+        self.assertIn('data-ask="card" data-quote="', page)
 
     def test_3_clips_play_here_and_download_with_captions(self):
         page = debate_packs.page(self.folder)
@@ -310,3 +311,35 @@ class ThirdRound(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class RoundThree(unittest.TestCase):
+    """Christopher, 24 October 2026: the library and pack page picks."""
+
+    def test_calendar_is_five_days_unless_a_weekend_sits(self):
+        import datetime as _dt
+        from unittest import mock
+        g = {"title": "Health Bill", "where": "Lords, Main Chamber", "house": "Lords", "areas": ["Assisted dying"], "lead": None,
+             "category": None, "dates": ["2026-10-27"], "url": None, "id": "x", "why": None}
+        sat = dict(g, title="Emergency sitting", dates=["2026-11-07"])
+        with mock.patch.object(debate_packs, "upcoming", return_value=[g, sat]):
+            cal = debate_packs.calendar_html("/nonexistent", _dt.date(2026, 10, 26), weeks=3)
+        weeks = re.findall(r'repeat\((\d)', cal)
+        self.assertEqual(weeks, ["5", "6", "5"])                  # the week with a Saturday sitting shows it
+        self.assertIn('href="/debate-packs/prep/2026-10-27-health-bill.html"', cal)
+        self.assertNotIn("Sun 1 Nov", cal)
+
+    def test_social_drafts_by_platform(self):
+        got = debate_packs.social_drafts("## Lead post\nA lead.\n\n### X\nShort post.\n\n### Facebook\nLonger post.\n")
+        self.assertEqual([p for p, _ in got], ["Lead post", "X", "Facebook"])
+
+    def test_prep_pages_and_quote_search(self):
+        from unittest import mock
+        g = {"title": "Health Bill", "where": "Lords, Main Chamber", "house": "Lords", "areas": ["Assisted dying"], "lead": "Baroness Merron",
+             "category": None, "dates": ["2026-10-28"], "url": "https://w", "id": "x", "why": "Clauses on assisted dying."}
+        with tempfile.TemporaryDirectory() as site, mock.patch.object(debate_packs, "upcoming", return_value=[g]):
+            self.assertEqual(debate_packs.write_prep_pages(site, self.root if hasattr(self, "root") else debate_packs.PACKS), 1)
+            with open(os.path.join(site, "debate-packs", "prep", "2026-10-28-health-bill.html"), encoding="utf-8") as h:
+                page = h.read()
+        self.assertIn("Clauses on assisted dying.", page)
+        self.assertIn("Video and quotes (after the debate)", page)

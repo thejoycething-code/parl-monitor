@@ -171,6 +171,7 @@ fi
 # built by make_country_tracker), the member photos packed one file per
 # country (never fatal: without them the cards show initials), then every
 # page wrapped in the staff site's sidebar (idempotent).
+python3 tools/pack_thumbs.py || echo "[gap] pack thumbnails not made; cards keep a plain tile"
 python3 tools/make_debate_packs.py partner_site || exit 1
 python3 tools/make_vote_briefs.py partner_site || exit 1
 # Politician Profiles: every sitting MP, peer, MSP, MS and MLA (src/politicians.py,
