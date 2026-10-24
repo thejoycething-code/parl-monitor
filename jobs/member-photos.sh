@@ -22,7 +22,11 @@
 set -o pipefail
 cd "$(dirname "$0")/.."
 export PYTHONUNBUFFERED=1
-python3 tools/raw_state.py --pull || exit 1
+# RAW_PULL_ARGS narrows the pull on a GitHub runner, where the whole
+# archive outgrows the disk; its workflow sets it (24 October 2026: Chris,
+# "Apply all these fixes"). Unset on the Mac Mini, which keeps the archive
+# and pulls it all.
+python3 tools/raw_state.py --pull ${RAW_PULL_ARGS:-} || exit 1
 
 rc=0
 # The time budget is what the hour leaves after the raw publish (one tar of

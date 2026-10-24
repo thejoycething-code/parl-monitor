@@ -146,7 +146,10 @@ jobs:
         # (tests/test_raw_state.py). It merges, never clobbers.
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/raw_state.py --pull
+        # The recent day folders and member-photos (every page with a member
+        # card embeds its thumbnail), never the whole archive, which outgrows
+        # a runner's disk (24 October 2026: Chris, "Apply all these fixes").
+        run: python3 tools/raw_state.py --pull --since-days 1 --include member-photos
       #
       # ONE STEP PER PROVINCE, EACH ON ITS OWN CLOCK, EACH RUN WHATEVER THE ONE
       # BEFORE DID. A collector exits 1 on any gap, which fails its step (and so

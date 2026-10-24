@@ -40,6 +40,7 @@ config/google-service-account.json
 data/.store-pulled
 data/raw/
 data/.raw-pulled
+data/.raw-partial.json
 # Debate pack footage: large, licensed, local
 data/packs/*/clips/
 # Speech clips, new countries (tools/country_clips.py): source windows and
