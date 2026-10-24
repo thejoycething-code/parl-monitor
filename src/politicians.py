@@ -121,9 +121,22 @@ def westminster_facts(conn):
             f.setdefault("com", []).append(name)
         elif kind in ("government", "opposition") and "post" not in f:
             f["post"] = name
-    for mid, majority, date, result in conn.execute("SELECT member_id, majority, election_date, result FROM member_seat"):
+    for mid, majority, date, result, electorate, turnout in conn.execute(
+            "SELECT member_id, majority, election_date, result, electorate, turnout FROM member_seat"):
         if majority:
             at(mid)["maj"] = [majority, (date or "")[:4], result or ""]
+        if electorate and turnout:
+            at(mid)["turn"] = [turnout, electorate]
+    for mid, started, ended, seat in conn.execute(
+            "SELECT member_id, started, ended, seat FROM member_service ORDER BY started"):
+        at(mid).setdefault("served", []).append([started, ended, seat or ""])
+    for mid, party, started, ended in conn.execute(
+            "SELECT member_id, party, started, ended FROM member_party ORDER BY started"):
+        spells = at(mid).setdefault("parties", [])
+        if spells and spells[-1][0] == party:
+            spells[-1][2] = ended                       # one party across re-elections is one spell
+        else:
+            spells.append([party, started, ended])
     for mid, n in conn.execute("SELECT member_id, COUNT(*) FROM member_interest GROUP BY member_id"):
         at(mid)["int"] = [n, "https://members.parliament.uk/member/{0}/registeredinterests".format(mid)]
     for mid, since in conn.execute("SELECT id, since FROM members"):
@@ -231,6 +244,49 @@ def roster(conn, slug):
         return []
 
 
+def devolved_facts(conn):
+    """{(chamber slug, member key): card facts} for MLAs and MSPs from
+    tools/pull_devolved_profiles.py's dv_contact and dv_post (24 October 2026:
+    Christopher asked for a contact box beyond Westminster). The Assembly
+    publishes emails, offices, committee seats, posts and all-party groups;
+    Holyrood its government posts (its committee rows name the role, not the
+    committee, so they are left out); the Senedd neither, so MSs get nothing."""
+    out = {}
+    try:
+        for nation, pid, kind, value in conn.execute(
+                "SELECT nation, person_id, kind, value FROM dv_contact ORDER BY value"):
+            if nation != "ni":
+                continue
+            f = out.setdefault(("mlas", str(pid)), {})
+            if kind == "email":
+                f.setdefault("ct", {})["email"] = value
+            elif kind == "phone":
+                f.setdefault("ct", {})["phone"] = value
+            elif kind == "website":
+                f.setdefault("ct", {})["web"] = value
+            elif kind in ("office", "address") and not value.upper().startswith("TBC"):
+                f.setdefault("office", value)
+        for nation, pid, kind, name in conn.execute(
+                "SELECT nation, person_id, kind, name FROM dv_post WHERE ended IS NULL ORDER BY name"):
+            slug = {"ni": "mlas", "scotland": "msps"}.get(nation)
+            if not slug:
+                continue
+            f = out.setdefault((slug, str(pid)), {})
+            role, _, body = name.partition(" -- ")
+            if kind == "government":
+                f.setdefault("post", name.replace(" -- ", ", "))
+            elif nation == "ni" and kind == "committee" and body:
+                lead = role.replace("Committee ", "")
+                f.setdefault("com", []).append(body if lead == "Member" else "{0}, {1}".format(lead, body))
+            elif nation == "ni" and kind == "other" and body.startswith("All-Party Group"):
+                lead = role.replace("Assembly Party Group ", "")
+                body = body.replace("All-Party Group", "APG")
+                f.setdefault("grp", []).append(body if lead == "Member" else "{0}, {1}".format(lead, body))
+    except Exception:                                       # noqa: BLE001
+        return out
+    return out
+
+
 TRACKER = os.path.join(ROOT, "config", "vote_tracker.yaml")
 
 
@@ -254,7 +310,8 @@ def tracker_notes(path=TRACKER):
         house = (d.get("house") or "").lower()
         key = ("l" if house == "lords" else "h" if d.get("source") == "hansard" else "c") + str(d.get("id"))
         text = " ".join(str(x or "") for x in (d.get("context"), issue.get("note"))).lower()
-        free = d.get("whip") == "free" or ("free vote" in text and "not a free vote" not in text)
+        free = (d.get("whip") == "free" or ("free vote" in text and "not a free vote" not in text)
+                or "not a whipped vote" in text or "not whipped" in text)
         whipped = d.get("whip") == "whipped"
         out[key] = {"whip": "Free vote" if free else "Whipped" if whipped else None,
                     "ctx": (d.get("context") or "").strip(), "status": (issue.get("status") or "").strip()}
@@ -289,6 +346,30 @@ def gather(conn, today, site_dir):
             conn.row_factory = sqlite3.Row
     tracker = _page_data(os.path.join(site_dir, "tracker", "index.html")).get("items") or []
     notes = tracker_notes()
+    dv_facts = devolved_facts(conn)
+    try:
+        tellers = uvp.uk_tellers()
+    except Exception:                                       # noqa: BLE001
+        tellers = {}
+
+    def told(key, voted, code, data, notes):
+        """The divisions a Westminster member told in: a vote row each, marked as a teller's."""
+        if code != "uk":
+            return []
+        out = []
+        for d in data["divisions"]:
+            word = (tellers.get(d["k"]) or {}).get(key)
+            if not word or d["k"] in voted:
+                continue
+            bill, stage = bill_and_stage(d["t"])
+            side = (d.get("v") or {}).get("s")
+            ours = {"aye": ("Aye", "Content"), "no": ("No", "Not content")}.get(side, ())
+            verdict = None if not ours else "good" if word in ours else "bad"
+            out.append({"d": d["d"], "bill": bill, "stage": stage, "word": word + " (teller)", "party": "",
+                        "v": verdict, "auto": bool(d.get("v") and d["v"].get("auto")) and verdict is not None,
+                        "reb": False, "u": d.get("u"), "a": d.get("a") or [], "res": d.get("r"), "y": d.get("y"),
+                        "n": d.get("n"), "teller": True, **notes.get(d["k"], {})})
+        return out
     try:
         with open(BIOS, encoding="utf-8") as handle:
             bios = json.load(handle)
@@ -300,7 +381,7 @@ def gather(conn, today, site_dir):
         people = []
 
         def _person(key, name, party, seat, votes, own, slug=slug, code=code):
-            f = facts.get(key, {}) if code == "uk" else {}
+            f = facts.get(key, {}) if code == "uk" else dv_facts.get((slug, key), {})
             return {
                 "key": key, "slug": slug, "name": name, "party": party, "seat": seat or "",
                 "colour": parties.info(party)[0] if party else None,
@@ -345,6 +426,8 @@ def gather(conn, today, site_dir):
                                   "reb": i in (d.get("rb") or []), "u": d.get("u"), "a": d.get("a") or [],
                                   "res": d.get("r"), "y": d.get("y"), "n": d.get("n"),
                                   **(notes.get(d["k"], {}) if code == "uk" else {})})
+                votes += told(key, {d["k"] for d, _p in rows}, code, data, notes)
+                votes.sort(key=lambda v: v["d"] or "", reverse=True)
                 people.append(_person(key, m[0], m[1], m[3], votes, len(own)))
         # Sitting members no division we hold names (Sinn Féin's abstentionist
         # MPs, peers who rarely vote, members newly elected): a profile all the
@@ -354,7 +437,7 @@ def gather(conn, today, site_dir):
         own = len([d for d in data["divisions"] if not chamber or chamber in (d.get("c") or "")]) if data else 0
         for key, name, party, seat in roster(conn, slug):
             if key not in seen:
-                people.append(_person(key, name, party, seat, [], own))
+                people.append(_person(key, name, party, seat, told(key, set(), code, data, notes) if data else [], own))
         people.sort(key=lambda p: (p["name"].split()[-1].lower() if p["name"] else "", p["name"]))
         out.append({"slug": slug, "label": label, "code": code, "chamber": chamber, "title": title,
                     "parliament": parliament, "people": people,
@@ -422,6 +505,8 @@ PAGE_CSS = """
 .pp-st .d { font:700 .74rem "Roboto Mono", ui-monospace, monospace; color:#8A9097; }
 .pp-st small { display:block; color:#8A9097; font-size:.74rem; }
 .pp-st small.ctx { color:#5F6670; margin-top:.15rem; }
+.pp-bq { padding:.5rem .95rem .5rem 1.1rem; border-left:3px solid #4285f4; margin:.4rem .95rem; font-size:.84rem; color:#20242a; }
+.pp-bq small { display:block; color:#8A9097; font-size:.74rem; margin-top:.2rem; }
 .pp-out { margin:0; padding:.5rem .95rem; font-size:.8rem; color:#5F6670; background:#F7F9FC; border-bottom:1px solid #EEF1F6; }
 .pp-v { font:700 .74rem Roboto, sans-serif; border-radius:7px; padding:.35rem .5rem; text-align:center; background:#EEF1F6; color:#5F6670; }
 .pp-v.good { background:#DFF3E5; color:#1B7F3B; } .pp-v.bad { background:#FBE1DF; color:#B80000; }
@@ -470,6 +555,11 @@ def card_input(person, ch):
     if f.get("maj"):
         lines.append("Majority <b>{0:,}</b> at the {1} general election{2}".format(
             f["maj"][0], e(f["maj"][1]), " · " + e(f["maj"][2]) if len(f["maj"]) > 2 and f["maj"][2] else ""))
+    if f.get("turn"):
+        t, el = f["turn"]
+        lines.append("Turnout {0:,} of {1:,} ({2:.0%})".format(t, el, t / el))
+    if f.get("office"):
+        lines.append("Office: " + e(f["office"]))
     if f.get("x"):
         lines.append('<a href="{0}" target="_blank" rel="noopener">{1}</a> on X'.format(
             e(f["x"]), e("@" + f["x"].rstrip("/").rsplit("/", 1)[-1])))
@@ -522,6 +612,10 @@ def _votes_tab(person, ch):
                 ctx='<small class="ctx">{0}</small>'.format(e(v["ctx"])) if v.get("ctx") else "",
                 auto="*" if v["auto"] else "")
         status = next((v["status"] for v in groups[bill] if v.get("status")), "")
+        quotes = [q for q in person.get("said") or [] if q[2] and (q[2] == bill or q[2].startswith(bill) or bill.startswith(q[2]))]
+        rows += "".join('<div class="pp-bq">“{0}”<small>{1}{2}</small></div>'.format(
+            e(q[0]), e(_day(q[1])), ' · <a href="/debate-packs/{0}.html#quotes">Debate pack</a>'.format(e(q[3])) if q[3] else "")
+            for q in quotes[:2])
         cards += '<div class="pp-bill"><div class="bh"><b>{0}</b><span>{1} vote{2}</span></div>{4}{3}</div>'.format(
             e(bill), len(groups[bill]), "" if len(groups[bill]) == 1 else "s", rows,
             '<p class="pp-out">{0}</p>'.format(e(status)) if status else "")
@@ -564,14 +658,33 @@ def _age(born, today=None):
     return t.year - b.year - ((t.month, t.day) < (b.month, b.day))
 
 
+def _history_panel(person):
+    """In Parliament: each spell of service and each party, from the Members
+    API's history (the old MP page's "served" and "parties", 24 October 2026)."""
+    f = person.get("facts") or {}
+    served, parties = f.get("served") or [], f.get("parties") or []
+    if not served and not parties:
+        return ""
+
+    def span(a, b):
+        return "{0} to {1}".format(_day(a), _day(b) if b else "now")
+    rows = "".join('<div><span class="d">{0}</span><span>{1}</span></div>'.format(
+        "Seat" if i == 0 else "", e(span(a, b) + (" · " + seat if seat else ""))) for i, (a, b, seat) in enumerate(reversed(served)))
+    rows += "".join('<div><span class="d">{0}</span><span>{1}</span></div>'.format(
+        "Party" if i == 0 else "", e(party + " · " + span(a, b))) for i, (party, a, b) in enumerate(reversed(parties)))
+    return ('<div class="pp-panel" style="margin-top:1rem"><h3>In Parliament</h3><div class="pp-facts">{0}</div>'
+            '<p class="pp-note">From the UK Parliament Members API.</p></div>').format(rows)
+
+
 def _bio_tab(person):
     """Biography (Christopher, 23 October 2026: "Wikipedia and other sources can
     help greatly"): Wikidata's facts and the lead of the English Wikipedia
     article, credited under its licence wherever it shows."""
     b = person.get("bio")
+    hist = _history_panel(person)
     if not b:
         return ('<section data-pane="bio"><div class="pp-panel"><p class="pp-empty">No Wikidata entry is matched to this member yet, '
-                'so there is no biography to show.</p></div></section>')
+                'so there is no biography to show.</p></div>' + hist + '</section>')
     facts = []
     if b.get("born"):
         age = _age(b["born"])
@@ -589,8 +702,8 @@ def _bio_tab(person):
         '<p class="pp-empty">No English Wikipedia article.</p>' if not b.get("wiki") else "")
     return ('<section data-pane="bio"><div class="pp-two"><div class="pp-panel"><h3>Biography</h3>{0}</div>'
             '<div class="pp-panel"><h3>Facts</h3>{1}<p class="pp-note">From <a href="https://www.wikidata.org/wiki/{2}" target="_blank" '
-            'rel="noopener">Wikidata ({2})</a>, public domain.</p></div></div></section>').format(
-        text, '<div class="pp-facts">' + rows + '</div>' if rows else '<p class="pp-empty">None recorded.</p>', e(b["qid"]))
+            'rel="noopener">Wikidata ({2})</a>, public domain.</p></div></div>{3}</section>').format(
+        text, '<div class="pp-facts">' + rows + '</div>' if rows else '<p class="pp-empty">None recorded.</p>', e(b["qid"]), hist)
 
 
 def profile_page(person, ch):
