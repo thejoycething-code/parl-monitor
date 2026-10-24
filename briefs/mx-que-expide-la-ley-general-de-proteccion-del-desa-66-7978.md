@@ -35,13 +35,13 @@ Family & Education
 
 What: Que expide la Ley General de Protección del Desarrollo Evolutivo de las Niñas, Niños y Adolescentes en Entornos Digitales. Who: [CAMPAIGNER: who brought it]. The decision lies with the Cámara de Diputados. Where it stands: Turnada a la Comisión de Derechos de la Niñez y Adolescencia, con opinión de la Comisión de Presupuesto y Cuenta Pública. (last recorded event: 2026-10-13). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Path to victory: 445 with us, 0 against, 121 undecided or with no record (Cámara de Diputados). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Que expide la Ley General de Protección del Desarrollo Evolutivo de las Niñas, Niños y Adolescentes en Entornos Digitales. (66/7978)
 - Who: [CAMPAIGNER: who brought it]; Cámara de Diputados
 - Stage: Turnada a la Comisión de Derechos de la Niñez y Adolescencia, con opinión de la Comisión de Presupuesto y Cuenta Pública. (2026-10-13)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Cámara de Diputados: MORENA 259, PAN 69, PVEM 61, ? 58, PT 49, PRI 37, MC 29, IND 1.
+- 5CA summary: 445 with us, 0 against, 121 undecided or with no record (Cámara de Diputados).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,6 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Cámara de Diputados (diputados).
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 566; allies (++): 0; firm opponents (--): 0, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -90,7 +91,7 @@ All members of the Cámara de Diputados (diputados).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Cámara de Diputados: MORENA 259, PAN 69, PVEM 61, ? 58, PT 49, PRI 37, MC 29, IND 1.
+1. **Vote arithmetic:** 445 with us, 0 against, 121 undecided or with no record (Cámara de Diputados).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -151,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-No recorded vote on this bill yet. the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Five Column Analysis (Cámara de Diputados): ++ x0  + x445  0 x121  - x0  -- x0. Targets (Y): 566. The sheet is beside this file: mx-que-expide-la-ley-general-de-proteccion-del-desa-66-7978-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -163,10 +164,12 @@ Left blank at build time (rulebook cell 35).
 - Subject: tier 1 `66/7978`, https://gaceta.diputados.gob.mx/PDF/66/2026/oct/20261013-II-3-2.pdf#page=35, areas 6 (parental rights and education), 7 (free speech and civil liberties).
 - Topic runner-up: Freedom.
 - Store takeaway: Iniciativa from a deputy or group (PVEM). Now: sent to committee
+- Session judge: A PVEM initiative for a general law on children's protection online is in committee. It could bring parental role and online safety overreach questions, so read the text before it moves.
 - Key dates: introduced 2026-10-13; last recorded event 2026-10-13; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-26; delivery 2026-11-16 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `66/7978`. Add a `bill_directions` line (direction with/against, why) to config/mx_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc mx --confirm-direction 66/7978 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
+- 5CA: diputados free speech and civil liberties, from CONFIRMED readings only. NO SIGNED READINGS for area 7: 2 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 1 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Spanish (Latin American, Mexico).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Possible Survival: a free-speech or religious-freedom measure can reach CitizenGO itself; check before typing it Opportunity.
@@ -175,3 +178,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-21 tools/country_briefs.py drafted every cell
+- 2026-10-24 tools/country_briefs.py refreshed by the builder

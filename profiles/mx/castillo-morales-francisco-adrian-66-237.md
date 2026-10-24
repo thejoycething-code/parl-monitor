@@ -1,4 +1,4 @@
-# Castillo Morales Francisco Adrián (LICENCIA)
+# Castillo Morales Francisco Adrián
 
 Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Mexico members](index.md).
 
@@ -11,9 +11,15 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 - **Terms in the source:** legislature 66, MORENA (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** the legislatures the store has read from SITL only; no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- free speech and civil liberties (Cámara de Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-04; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Cámara de Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-03; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/mx-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: MORENA (first 3 September 2024, last 7 October 2026).
+- Recorded at votes in the store: MORENA (first 3 September 2024, last 13 October 2026).
 
 ## Votes on our ground (15)
 
