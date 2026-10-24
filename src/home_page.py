@@ -1358,6 +1358,48 @@ def _not_sitting(line):
     return "recess" in low or "no plenary" in low or "nothing on the published" in low
 
 
+# Home as a live page (Christopher, 24 October 2026: "I want the home page
+# live"): the Mini rebuilds it every weekday morning (the deploy's launchd
+# schedule), and in the browser a day that has passed drops out of This week
+# (one click brings it back), today is marked, and anything not on the page at
+# the reader's last visit is tagged NEW (remembered in their browser only).
+LIVE_JS = r"""<style>
+.day.past{display:none}.wk-past-on .day.past{display:flex;opacity:.55}
+.day.today .dt{outline:3px solid #d93025;outline-offset:2px}
+.live-today{font:900 .62rem Roboto,sans-serif;letter-spacing:.1em;color:#d93025;margin-left:.35rem;vertical-align:.1em}
+.live-new{font:900 .6rem Roboto,sans-serif;background:#d93025;color:#fff;border-radius:999px;padding:.12rem .38rem;margin-right:.3rem;vertical-align:.12em}
+.live-past{background:none;border:0;padding:.4rem 0 0;font:700 .8rem Roboto,sans-serif;color:#2F6FE0;cursor:pointer}
+</style><script>
+(function(){
+  var now = new Date(), y = now.getFullYear(), m = String(now.getMonth() + 1).padStart(2, '0'), d = String(now.getDate()).padStart(2, '0');
+  var today = y + '-' + m + '-' + d, past = 0, wrap = null;
+  document.querySelectorAll('.day[id^="day-"]').forEach(function(el){
+    var when = el.id.slice(4);
+    if (el.closest('details.fa')) return;                     // Further afield stays as published
+    wrap = wrap || el.parentNode;
+    if (when < today) { el.classList.add('past'); past++; }
+    else if (when === today) { el.classList.add('today'); var t = el.querySelector('.ev'); if (t) t.insertAdjacentHTML('afterbegin', '<span class="live-today">TODAY</span> '); }
+  });
+  if (past && wrap) {
+    var b = document.createElement('button'); b.className = 'live-past';
+    b.textContent = 'Show ' + past + ' earlier day' + (past > 1 ? 's' : '') + ' this week';
+    b.onclick = function(){ var on = wrap.classList.toggle('wk-past-on'); b.textContent = (on ? 'Hide ' : 'Show ') + past + ' earlier day' + (past > 1 ? 's' : '') + ' this week'; };
+    var first = wrap.querySelector('.day:not(.past)'); wrap.insertBefore(b, first || null);
+  }
+  var KEY = 'pm-home-seen', seen = null, items = document.querySelectorAll('.ev, .lst > div, .q, .later');
+  try { seen = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) {}
+  var now_seen = [];
+  items.forEach(function(el){
+    var h = 0, t = (el.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 160);
+    for (var i = 0; i < t.length; i++) h = (h * 31 + t.charCodeAt(i)) | 0;
+    now_seen.push(h);
+    if (seen && seen.indexOf(h) < 0) el.insertAdjacentHTML('afterbegin', '<span class="live-new">NEW</span>');
+  });
+  try { localStorage.setItem(KEY, JSON.stringify(now_seen)); } catch (e) {}
+})();
+</script>"""
+
+
 def render(doc, counts=None, built=None, extra=None):
     extra = extra or {}
     start = edition_day(doc.get("date"))
@@ -1502,7 +1544,7 @@ def render(doc, counts=None, built=None, extra=None):
     for k, v in fill.items():
         page = page.replace("{{" + k + "}}", v)
     page = parties.inject(page)
-    return page
+    return page.replace("</body>", LIVE_JS + "</body>", 1)
 
 
 def build(site_dir, markdown, counts=None, built=None, db=None):
