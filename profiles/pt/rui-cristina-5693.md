@@ -15,6 +15,13 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 
 Group spells, as the source dates them: PSD (23 October 2015 to 21 January 2024); Ninsc (22 January 2024 to 25 March 2024); CH (26 March 2024 to 16 October 2026).
 
+## 5CA placement
+
+- abortion (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-11; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-09-19; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-10-17; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/pt-5ca-*.csv).
+
 ## Votes on our ground (10)
 
 DERIVED positions (10, from the group's vote, X5; not recorded per member): “A Favor” 8, “Abstenção” 1, “Contra” 1.
@@ -44,6 +51,12 @@ Every vote:
 | 4 Sep 2025 | [Recomenda ao Governo que se oponha, no seio da União Europeia, à aprovação da “Chat Control Law”](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315517) | XVII/R/260 | author | free speech and civil liberties, **watched** |
 | 4 Jul 2025 | [Pela garantia de proteção à mulher grávida e ao nascituro em todas as fases e circunstâncias e o reforço de redes de apoio e cuidados](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315264) | XVII/J/88 | author | abortion, **watched** |
 | 4 Jul 2025 | [Procede à criação de Centros de Nascimento para reforçar o direito das mulheres grávidas à escolha do local de nascimento](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315263) | XVII/J/87 | author | abortion |
+
+## Attendance
+
+- **Plenary**: present at 12 of 21 sitting(s) (9 excused or with a reason given), 2025-07-02 to 2025-10-28.
+
+Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

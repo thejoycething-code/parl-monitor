@@ -15,6 +15,12 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 
 Group spells, as the source dates them: BE (20 June 2011 to 16 October 2026).
 
+## 5CA placement
+
+- abortion (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-11; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-19; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pt-5ca-*.csv).
+
 ## Votes on our ground (2)
 
 DERIVED positions (2, from the group's vote, X5; not recorded per member): “A Favor” 1, “Contra” 1.
@@ -33,6 +39,12 @@ Every vote:
 |---|---|---|---|---|
 | 12 Dec 2025 | [Criminaliza a esterilização forçada de pessoas com deficiência e/ou incapazes e garante a proteção dos seus direitos sexuais e reprodutivos](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315871) | XVII/J/329 | author | abortion |
 | 12 Sep 2025 | [Recomenda ao Governo que rejeite a proposta de Regulamento da Comissão Europeia (COM/2022/209), conhecido por “Chat Control”](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315571) | XVII/R/287 | author | free speech and civil liberties, **watched** |
+
+## Attendance
+
+- **Plenary**: present at 24 of 28 sitting(s) (4 excused or with a reason given), 2025-07-02 to 2025-12-19.
+
+Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

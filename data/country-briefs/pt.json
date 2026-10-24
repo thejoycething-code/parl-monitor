@@ -12,13 +12,14 @@
  },
  "pt-aprova-o-estatuto-do-conselho-nacional-de-procri-xvii-j-623": {
   "changelog": [
-   "2026-10-21 tools/country_briefs.py drafted every cell"
+   "2026-10-21 tools/country_briefs.py drafted every cell",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "b904631ba9e0ffb95a1b23ae15a27d6b71bd6beba7816c4f1c96a42aae3b73c9",
+  "content": "63883d3192324feb8eb7b87c0f8eda6b8635e223acc23106a792cfc4a562f935",
   "generated": "2026-10-21",
   "key": "XVII/J/623",
   "ready": false,
-  "sha": "9e4bcf2f10bc020a63f2d265497724070eee7f4ee98bc338634467ada128a7c7",
+  "sha": "10ce6bdbb678104de943491fb36430da5bea679cd466598852743b0929fd8c10",
   "title": "Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e procede à nona alteração à Lei n.º 32/2006, de 26 de julho"
  },
  "pt-definicao-da-metodologia-de-apreciacao-na-especi-48488-5": {
@@ -82,24 +83,26 @@
  "pt-recomenda-ao-governo-o-reforco-das-competencias-xvii-r-1294": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell",
-   "2026-10-21 tools/country_briefs.py refreshed by the builder"
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "b1611add31154fb2a09b7a7be5a8f9d2649db39bdbf816c1461ad2cc6d1890dd",
+  "content": "7478cf0e6fe62f29d59a081710baf30653bb9a1b8a88bac94395c5a6fb03e313",
   "generated": "2026-10-10",
   "key": "XVII/R/1294",
   "ready": false,
-  "sha": "71e5827f5b748b37a9cee65c08c9a61d4d65419a7db6425d37ec6dd32aca965d",
+  "sha": "1fff934f574d6c0bb381d4901bf9ae0af9f9a12278078589d6a450508d6e5adc",
   "title": "Recomenda ao Governo o reforço das competências do Conselho Nacional de Procriação Medicamente Assistida em caso de encerramento súbito de centros de PMA"
  },
  "pt-recomenda-ao-governo-o-reforco-do-acesso-a-procr-xvii-r-727": {
   "changelog": [
-   "2026-10-21 tools/country_briefs.py drafted every cell"
+   "2026-10-21 tools/country_briefs.py drafted every cell",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "94a2c80e4a607abe01c572b6addf9494a9675fcdbe76cb5fc86732cfe1269c91",
+  "content": "55b2f362260001234ba00990fed91f0b33d76b0afdf8eff9f18be6501ea05a69",
   "generated": "2026-10-21",
   "key": "XVII/R/727",
   "ready": false,
-  "sha": "a1b2a47f00d515bfa38ba4ffcaa044ba3a92942ece99002d3d5336cd4bc1821d",
+  "sha": "9331b547f1b5f34dd970db186f0b5aaf50c76735755dc29dc98f2c862dc992e2",
   "title": "Recomenda ao Governo o reforço do acesso à Procriação Medicamente Assistida no SNS, o reforço do Banco Público de Gâmetas e a consolidação do estatuto e instrumentos de regulação do Conselho Nacional de Procriação Medicamente Assistida"
  },
  "pt-recomenda-ao-governo-que-garanta-a-sustentabilid-xvii-r-1008": {

@@ -15,6 +15,10 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 
 Group spells, as the source dates them: IL (29 March 2022 to 16 October 2026).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/pt-5ca-*.csv).
+
 ## Votes on our ground (4)
 
 DERIVED positions (4, from the group's vote, X5; not recorded per member): “A Favor” 4.

@@ -15,6 +15,12 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 
 Group spells, as the source dates them: CH (29 March 2022 to 16 October 2026).
 
+## 5CA placement
+
+- abortion (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-11; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-09-19; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/pt-5ca-*.csv).
+
 ## Votes on our ground (8)
 
 DERIVED positions (8, from the group's vote, X5; not recorded per member): “A Favor” 6, “Abstenção” 1, “Contra” 1.
@@ -41,6 +47,12 @@ Every vote:
 | 19 Sep 2025 | [Recomenda ao Governo o apoio urgente e estável ao financiamento dos Estabelecimentos de Ensino Particular e Cooperativo de ensino especial](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315622) | XVII/R/304 | author | parental rights and education |
 | 4 Sep 2025 | [Recomenda ao Governo que se oponha, no seio da União Europeia, à aprovação da “Chat Control Law”](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315517) | XVII/R/260 | author | free speech and civil liberties, **watched** |
 | 11 Jul 2025 | [Recomenda ao Governo que faça uma atualização nos contratos de associação, cooperação, bem como às escolas profissionais privadas](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315358) | XVII/R/178 | author | parental rights and education |
+
+## Attendance
+
+- **Plenary**: present at 11 of 11 sitting(s), 2025-07-02 to 2025-09-19.
+
+Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

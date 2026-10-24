@@ -15,6 +15,11 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 
 Group spells, as the source dates them: CH (29 March 2022 to 16 October 2026).
 
+## 5CA placement
+
+- marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-23; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pt-5ca-*.csv).
+
 ## Votes on our ground (5)
 
 DERIVED positions (5, from the group's vote, X5; not recorded per member): “A Favor” 5.
@@ -41,7 +46,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 6 of 6 sitting(s), 2026-01-21 to 2026-01-30.
+- **Plenary**: present at 9 of 9 sitting(s), 2026-01-07 to 2026-01-30.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

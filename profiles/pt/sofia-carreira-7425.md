@@ -15,6 +15,14 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 
 Group spells, as the source dates them: PSD (29 March 2022 to 16 October 2026).
 
+## 5CA placement
+
+- abortion (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-11; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-09-19; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-19; weak (automatic verdict, not signed off)).
+- religious freedom (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-10-17; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/pt-5ca-*.csv).
+
 ## Votes on our ground (28)
 
 DERIVED positions (28, from the group's vote, X5; not recorded per member): “Abstenção” 14, “Contra” 10, “A Favor” 4.
@@ -49,7 +57,7 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary**: present at 13 of 14 sitting(s) (1 excused or with a reason given), 2026-01-21 to 2026-02-27.
+- **Plenary**: present at 42 of 53 sitting(s) (11 excused or with a reason given), 2025-07-02 to 2026-02-27.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

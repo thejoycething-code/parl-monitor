@@ -15,6 +15,14 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 
 Group spells, as the source dates them: PSD (3 June 2025 to 16 October 2026).
 
+## 5CA placement
+
+- abortion (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-11; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-09-19; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-19; weak (automatic verdict, not signed off)).
+- religious freedom (Assembleia da República): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-10-17; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/pt-5ca-*.csv).
+
 ## Votes on our ground (11)
 
 DERIVED positions (11, from the group's vote, X5; not recorded per member): “Contra” 7, “A Favor” 2, “Abstenção” 2.
@@ -35,6 +43,12 @@ Every vote:
 | 19 Sep 2025 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo que rejeite o Regulamento COM/2022/209, conhecido como ‘‘Chat Control’’](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315507) · **watched** · bill's areas · their vote meant: against approving it in principle (by rule, from the vote's wording and the bill) | free speech and civil liberties |
 | 19 Sep 2025 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Assegura a execução, na ordem jurídica interna, do Regulamento (UE) 2022/2065, relativo a um mercado único par…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315445) · bill's areas | free speech and civil liberties |
 | 11 Jul 2025 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Pela garantia de proteção à mulher grávida e ao nascituro em todas as fases e circunstâncias e o reforço de re…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315264) · **watched** · bill's areas · their vote meant: against approving it in principle (by rule, from the vote's wording and the bill) | abortion |
+
+## Attendance
+
+- **Plenary**: present at 35 of 36 sitting(s) (1 excused or with a reason given), 2025-07-02 to 2025-12-19.
+
+Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

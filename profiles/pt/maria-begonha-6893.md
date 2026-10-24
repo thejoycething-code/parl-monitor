@@ -15,6 +15,12 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 
 Group spells, as the source dates them: PS (25 October 2019 to 16 October 2026).
 
+## 5CA placement
+
+- free speech and civil liberties (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-09-25; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-18; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pt-5ca-*.csv).
+
 ## Votes on our ground (3)
 
 DERIVED positions (3, from the group's vote, X5; not recorded per member): “A Favor” 1, “Abstenção” 1, “Contra” 1.

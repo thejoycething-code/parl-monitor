@@ -15,6 +15,17 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 
 Group spells, as the source dates them: PS (20 June 2011 to 16 October 2026).
 
+## 5CA placement
+
+- abortion (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-11; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-09-25; derived (group vote, confirmed reading; not the member's own record)).
+- gender medicine and children (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-18; weak (automatic verdict, not signed off)).
+- religious freedom (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-17; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-16; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pt-5ca-*.csv).
+
 ## Votes on our ground (74)
 
 DERIVED positions (74, from the group's vote, X5; not recorded per member): “A Favor” 34, “Abstenção” 23, “Contra” 17.
@@ -64,22 +75,25 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (6)
+## Declared interests (9)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
 | Hospitalidades | Estadia (1 noite); Local: Atenas (Hotel Next Door Athens); Ofertante: Foundation for European Progressive Studies (fundação associada ao Partido Socialista Europeu) - no âmbito da participação na Conferência Shaping the Political Future; Duração: 1 noite ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=4453&lg=XVII), made public 19 March 2026) |  |  |  |
+| Hospitalidades | Estadia (2 noites) no Citadines Saint-Germain Paris; Local: Paris; Ofertante: Deslocação em representação do GPPS em seminário da rede de parlamentares promovida pela Fundação Friedrich Ebert sobre estratégias de combate ao extremismo; Duração: 2 noites ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=4453&lg=XVII), made public 18 October 2026) |  |  |  |
 | Hospitalidades | Estadia (2 noites) no The First One Madrid Preciados; Local: Madrid; Ofertante: Deslocação em representação do GPPS em seminário da rede de parlamentares promovida pela Fundação Friedrich Ebert sobre estratégias de combate ao extremismo; Duração: 2 noites ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=4453&lg=XVII), made public 26 October 2025) |  |  |  |
 | Hospitalidades | Transporte aéreo; Local: Atenas-Lisboa; Ofertante: Foundation for European Progressive Studies (fundação associada ao Partido Socialista Europeu) - no âmbito da participação na Conferência Shaping the Political Future; Duração: 4h ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=4453&lg=XVII), made public 20 March 2026) |  |  |  |
 | Hospitalidades | Transporte aéreo; Local: Lisboa-Atenas; Ofertante: Foundation for European Progressive Studies (fundação associada ao Partido Socialista Europeu) - no âmbito da participação na Conferência Shaping the Political Future; Duração: 4h ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=4453&lg=XVII), made public 19 March 2026) |  |  |  |
 | Hospitalidades | Transporte aéreo; Local: Lisboa-Madrid; Ofertante: Fundação Friedrich Ebert (fundação política do SPD); Duração: 1h30 ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=4453&lg=XVII), made public 26 October 2025) |  |  |  |
+| Hospitalidades | Transporte aéreo; Local: Lisboa-Paris; Ofertante: Fundação Friedrich Ebert (fundação política do SPD); Duração: 2h30 ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=4453&lg=XVII), made public 18 October 2026) |  |  |  |
 | Hospitalidades | Transporte aéreo; Local: Madrid-Lisboa; Ofertante: Fundação Friedrich Ebert (fundação política do SPD); Duração: 1h30 ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=4453&lg=XVII), made public 28 October 2025) |  |  |  |
+| Hospitalidades | Transporte aéreo; Local: Paris-Lisboa; Ofertante: Fundação Friedrich Ebert (fundação política do SPD); Duração: 2h30 ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=4453&lg=XVII), made public 20 October 2026) |  |  |  |
 
 The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 74 of 80 sitting(s) (6 excused or with a reason given), 2026-01-21 to 2026-10-16.
+- **Plenary**: present at 111 of 120 sitting(s) (9 excused or with a reason given), 2025-07-02 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
