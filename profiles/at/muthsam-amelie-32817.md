@@ -13,6 +13,13 @@ Austria, Bundesrat. From the parliamentary monitor's store; positions are as the
 
 Group spells, as the source dates them: SPÖ (27 March 2025 to now).
 
+## 5CA placement
+
+- assisted dying (Bundesrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-07-15; weak (automatic verdict, not signed off)).
+- marriage and family (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-07-17; weak (automatic verdict, not signed off)).
+- religious freedom (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-18; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (16)
 
 DERIVED positions (16, from the group's vote, X5; not recorded per member): “Dagegen” 10, “Dafür” 6.
@@ -45,11 +52,34 @@ Every vote:
 |---|---|---|---|---|
 | 14 Jul 2026 | [Sterbeverfügungsgesetz-Novelle 2026 - StVfG-Nov 2026](https://www.parlament.gv.at/gegenstand/BR/I-BR/11848) | BR/I-BR/11848 | named on the item (Ausschussbericht - BR) | assisted dying |
 
-## Committees and groups (13)
+## Committees and groups (16)
 
 - **Committees:** **Ausschuss für Familie und Jugend des Bundesrates (Ersatzmitglied, since 26 June 2025)** (on our ground: the family committee); **Gleichbehandlungsausschuss des Bundesrates (Mitglied, since 26 June 2025)** (on our ground: the equal treatment committee); **Gleichbehandlungsausschuss des Bundesrates (Vorsitzende, since 26 June 2025)** (on our ground: the equal treatment committee); **Justizausschuss des Bundesrates (Ersatzmitglied, since 26 June 2025)** (on our ground: the justice committee); Ausschuss für auswärtige Angelegenheiten des Bundesrates (Ersatzmitglied, since 26 June 2025); Ausschuss für Sportangelegenheiten des Bundesrates (Ersatzmitglied, since 26 June 2025); Ausschuss für Verfassung und Föderalismus des Bundesrates (Ersatzmitglied, since 26 June 2025); Ausschuss für Wissenschaft und Forschung des Bundesrates (Mitglied, since 26 June 2025); Ausschuss für Wissenschaft und Forschung des Bundesrates (Stellvertretende Ausschussvorsitzende, since 26 June 2025); Kinderrechteausschuss des Bundesrates (Mitglied, since 26 June 2025); Kinderrechteausschuss des Bundesrates (Schriftführerin, since 26 June 2025); Unterrichtsausschuss des Bundesrates (Mitglied, since 26 June 2025); Unterrichtsausschuss des Bundesrates (Schriftführerin, since 16 December 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Dänemark, Island, Norwegen (Mitglied); Parlamentarische Gruppe Österreich-Frankreich (Mitglied); Parlamentarische Gruppe Österreich-Südamerika (Argentinien, Bolivien, Chile, Ecuador, Kolumbien, Paraguay, Peru, Uruguay, Venezuela) (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (13)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 (von 1.151 bis 4.000 Euro) für 2025 |  | 2 (von 1.151 bis 4.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Bruno Kreisky StudentInnenhilfswerk | Vorsitzender Stv. | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Sozialistische Jugend Niederösterreich | Landesvorsitzende | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Sozialistische Jugend Österreich | Verbandsvorsitzende Stv. (bis 30.05.2026) | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Bezirksorganisation Krems | Mitglied des erweiterten Bezirksparteivorstandes | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Krems - Sektion Altstadt | Schriftührerin Stv. | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Krems an der Donau | Schriftführerin Stv. | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Niederösterreich | Mitglied des Landesparteivorstands | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Niederösterreich | Schriftführerin Stv. | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Niederösterreich | Landesparteivorsitzender Stv. (bis 30.05.2026) | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Niederösterreich | Mitglied des Landesparteipräsidiums | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Krems an der Donau | Gemeinderätin | Vermögensvorteile (lit. c) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | SPÖ Niederösterreich | Landesvorsitzende der Sozialistischen Jugend Niederösterreich (bis 09.04.2025) | Vermögensvorteile (lit. a) |  |
+
+From the declaration lodged with the the register on 3 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-BR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

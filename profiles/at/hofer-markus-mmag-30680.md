@@ -13,6 +13,17 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: NEOS (24 October 2024 to now).
 
+## 5CA placement
+
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (56)
 
 DERIVED positions (56, from the group's vote, X5; not recorded per member): “Dafür” 36, “Dagegen” 20.
@@ -45,11 +56,27 @@ The latest 20:
 
 36 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (12)
+## Committees and groups (14)
 
 - **Committees:** **Justizausschuss (Ersatzmitglied, since 24 November 2025)** (on our ground: the justice committee); Ausschuss für Bauten und Wohnen (Ersatzmitglied, since 26 February 2025); Ausschuss für Verkehr und Mobilität (Ersatzmitglied, since 26 February 2025); Ausschuss für Wirtschaft, Industrie und Energie (Mitglied, since 26 February 2025); Ausschuss für Wirtschaft, Industrie und Energie (Schriftführer, since 2 April 2025); Budgetausschuss (Mitglied, since 24 February 2025); Finanzausschuss (Mitglied, since 26 February 2025); Rechnungshofausschuss (Mitglied, since 26 February 2025); Ständiger gemeinsamer Ausschuss im Sinne des § 9 des Finanz-Verfassungsgesetzes 1948 (Ersatzmitglied, since 14 March 2025); Ständiger Unterausschuss des Budgetausschusses (Mitglied, since 24 March 2025); Ständiger Unterausschuss des Rechnungshofausschusses (Ersatzmitglied, since 26 February 2025); Ständiger Unterausschuss in ESM-Angelegenheiten (Ersatzmitglied, since 14 March 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-China (Mitglied); Parlamentarische Gruppe Österreich-Kasachstan, Kirgisistan, Mongolei, Tadschikistan, Turkmenistan, Usbekistan (Obmann).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (6)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 1 (von 1 bis 1.150 Euro) für 2024 |  | 1 (von 1 bis 1.150 Euro) | 2024-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 1 (von 1 bis 1.150 Euro) für 2025 |  | 1 (von 1 bis 1.150 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | NEOS | Finanzreferent, Mitglied des Bundesvorstands | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Rotary Club Mondsee Land | Vorstandsmitglied | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | UNOS Unternehmerisches Österreich | Bundessprecher Stellvertreter | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Fountainhead GmbH, Wagnermühle 59, 5310 St. Lorenz, FN 617732f | Geschäftsführender Gesellschafter | Vermögensvorteile |  |
+
+From the declaration lodged with the the register on 12 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

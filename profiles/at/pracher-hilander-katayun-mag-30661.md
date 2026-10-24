@@ -13,6 +13,17 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: FPÖ (24 October 2024 to now).
 
+## 5CA placement
+
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- gender medicine and children (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (56)
 
 DERIVED positions (56, from the group's vote, X5; not recorded per member): “Dagegen” 31, “Dafür” 25.
@@ -55,11 +66,22 @@ The latest 20:
 | 13 May 2025 | [Rolle der "Faktenchecker" als "vertrauenswürdige Hinweisgeber (Trusted Flagger)" zur Überwachung von Hassrede und Desinformation auf Online…](https://www.parlament.gv.at/gegenstand/XXVIII/J/2367) | XXVIII/J/2367 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
 | 13 May 2025 | [Rolle der "Faktenchecker" als "vertrauenswürdige Hinweisgeber (Trusted Flagger)" zur Überwachung von Hassrede und Desinformation auf Online…](https://www.parlament.gv.at/gegenstand/XXVIII/J/2366) | XXVIII/J/2366 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
 
-## Committees and groups (10)
+## Committees and groups (14)
 
 - **Committees:** **Ausschuss für Menschenrechte und Volksanwaltschaft (Mitglied, since 24 September 2026)** (on our ground: the human rights committee); **Gesundheitsausschuss (Mitglied, since 26 February 2025)** (on our ground: the health committee); **Gleichbehandlungsausschuss (Mitglied, since 26 February 2025)** (on our ground: the equal treatment committee); **Justizausschuss (Ersatzmitglied, since 26 February 2025)** (on our ground: the justice committee); Ausschuss für Wissenschaft, Forschung und Digitalisierung (Mitglied, since 26 February 2025); Außenpolitischer Ausschuss (Ersatzmitglied, since 26 February 2025); Bildungsausschuss (Mitglied, since 26 February 2025); Kulturausschuss (Ersatzmitglied, since 26 February 2025); Umweltausschuss (Ersatzmitglied, since 26 February 2025); Verfassungsausschuss (Ersatzmitglied, since 26 February 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Finnland, Schweden (Mitglied); Parlamentarische Gruppe Österreich-Iran (Mitglied); Parlamentarische Gruppe Österreich-Israel (Mitglied); Parlamentarische Gruppe Österreich-Naher und Mittlerer Osten (Bahrain, Jemen, Jordanien, Katar, Kuwait, Libanon, Oman, Palästinensische Gebiete, Saudi-Arabien, Syrien, VAE) (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (1)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Politische Beratung | Politische Beratung | Vermögensvorteile (lit. b) |  |
+
+From the declaration lodged with the the register on 1 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

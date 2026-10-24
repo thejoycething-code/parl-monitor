@@ -13,6 +13,20 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: GRÜNE (23 October 2019 to now).
 
+## 5CA placement
+
+- abortion (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-03-01; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-07-09; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (185)
 
 DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 132, “Dagegen” 53.
@@ -52,11 +66,28 @@ The latest 20:
 | 15 Oct 2025 | [Implementierung des telemedizinisch begleiteten medikamentösen Schwangerschaftsabbruchs in Österreich (GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVIII/A/526) | XXVIII/A/526 | named on the item (Selbständiger Entschließungsantrag) | abortion |
 | 4 Jul 2024 | [Gesundheitstelematikgesetz 2012, Allgemeines Sozialversicherungsgesetz, Epidemiegesetz 1950, Patientenverfügungs-Gesetz und Suchtmittelgese…](https://www.parlament.gv.at/gegenstand/XXVII/AA/410) | XXVII/AA/410 | named on the item (Abänderungsantrag im Plenum) | assisted dying |
 
-## Committees and groups (10)
+## Committees and groups (12)
 
 - **Committees:** **Ausschuss für Familie und Jugend (Ersatzmitglied, since 26 February 2025)** (on our ground: the family committee); **Gesundheitsausschuss (Mitglied, since 26 February 2025)** (on our ground: the health committee); **Gesundheitsausschuss (Obmannstellvertreter, since 26 February 2025)** (on our ground: the health committee); **Gleichbehandlungsausschuss (Ersatzmitglied, since 26 February 2025)** (on our ground: the equal treatment committee); Ausschuss für Arbeit und Soziales (Mitglied, since 26 February 2025); Ausschuss für Konsumentenschutz (Ersatzmitglied, since 11 December 2025); Ausschuss für Petitionen und Bürgerinitiativen (Ersatzmitglied, since 26 February 2025); Ausschuss für Petitionen und Bürgerinitiativen (Mitglied, since 5 March 2026); Ausschuss für Wissenschaft, Forschung und Digitalisierung (Ersatzmitglied, since 26 February 2025); Unvereinbarkeitsausschuss (Ersatzmitglied, since 24 October 2024).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Serbien, Montenegro (Mitglied); Parlamentarische Gruppe Österreich-Slowakei (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (7)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 (von 1.151 bis 4.000 Euro) für 2024 |  | 2 (von 1.151 bis 4.000 Euro) | 2024-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 (von 1.151 bis 4.000 Euro) für 2025 |  | 2 (von 1.151 bis 4.000 Euro) | 2025-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 (von 1.151 bis 4.000 Euro) für 2026 |  | 2 (von 1.151 bis 4.000 Euro) | 2026-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Die Grünen Wels Land | Bezirkssprecher | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Verein "Freunde des Welser Tiergartens" | Vorstandsmitglied (ab 24.09.2026) | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Verein „Kirchliche Jugendarbeit Wels“ | Obmann (bis 02.11.2026) | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Marktgemeinde Thalheim | Vizebürgermeister | Vermögensvorteile (lit. c) |  |
+
+From the declaration lodged with the the register on 8 October 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

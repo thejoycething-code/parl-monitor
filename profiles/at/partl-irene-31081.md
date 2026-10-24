@@ -13,6 +13,13 @@ Austria, Bundesrat. From the parliamentary monitor's store; positions are as the
 
 Group spells, as the source dates them: FPÖ (24 October 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Bundesrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-07-15; weak (automatic verdict, not signed off)).
+- marriage and family (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-07-17; weak (automatic verdict, not signed off)).
+- religious freedom (Bundesrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-18; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (17)
 
 DERIVED positions (17, from the group's vote, X5; not recorded per member): “Dagegen” 12, “Dafür” 5.
@@ -47,11 +54,30 @@ Every vote:
 | 18 Dec 2025 | [Kopftuchverbot für Lehrerinnen und Schulpersonal (FPÖ)](https://www.parlament.gv.at/gegenstand/BR/UEA-BR/792) | BR/UEA-BR/792 | named on the item (Unselbständiger Entschließungsantrag - BR) | religious freedom |
 | 17 Jul 2025 | [Kopftuchverbot an Österreichs Schulen (FPÖ)](https://www.parlament.gv.at/gegenstand/BR/UEA-BR/761) | BR/UEA-BR/761 | named on the item (Unselbständiger Entschließungsantrag - BR) | religious freedom |
 
-## Committees and groups (12)
+## Committees and groups (13)
 
 - **Committees:** **Ausschuss für Familie und Jugend des Bundesrates (Ersatzmitglied, since 26 June 2025)** (on our ground: the family committee); **Gesundheitsausschuss des Bundesrates (Ersatzmitglied, since 26 June 2025)** (on our ground: the health committee); **Gleichbehandlungsausschuss des Bundesrates (Mitglied, since 26 June 2025)** (on our ground: the equal treatment committee); Ausschuss für Arbeit, Soziales und Konsumentenschutz des Bundesrates (Mitglied, since 26 June 2025); Ausschuss für BürgerInnenrechte und Petitionen des Bundesrates (Mitglied, since 26 June 2025); Ausschuss für Tourismus, Kunst und Kultur des Bundesrates (Mitglied, since 26 June 2025); Ausschuss für Verkehr des Bundesrates (Ersatzmitglied, since 26 June 2025); Finanzausschuss des Bundesrates (Ersatzmitglied, since 26 June 2025); Ständiger gemeinsamer Ausschuss im Sinne des § 9 des Finanz-Verfassungsgesetzes 1948 vom Bundesrat entsendet (Ersatzmitglied, since 26 June 2025); Unterrichtsausschuss des Bundesrates (Mitglied, since 26 June 2025); Unterrichtsausschuss des Bundesrates (Vorsitzende, since 26 June 2025); Wirtschaftsausschuss des Bundesrates (Mitglied, since 26 June 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Russland, Belarus (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (9)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 1 (von 1 bis 1.150 Euro) für 2024 |  | 1 (von 1 bis 1.150 Euro) | 2024-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Bezirk Innsbruck Land | Mitglied der Bezirksparteileitung | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Hall in Tirol | Obmann-Stellvertreterin (bis 26.11.2024) | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Innsbruck Land | Bezirksparteiobmann-Stellvertreterin | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Tirol | Mitglied des Landesparteivorstandes | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Freiheitliche Wirtschaft Tirol | Mitglied des Vorstandes | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Tiroler Seniorenring | Mitglied des Vorstandes (bis 06.02.2025) | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Gemeinde Hall in Tirol | Gemeinderätin (bis 13.11.2024) | Vermögensvorteile (lit. c) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Wirtin (bis 03.10.2025) | Wirtin (bis 03.10.2025) | Vermögensvorteile (lit. b) |  |
+
+From the declaration lodged with the the register on 25 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-BR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

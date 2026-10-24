@@ -13,6 +13,20 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: GRÜNE (23 October 2019 to now).
 
+## 5CA placement
+
+- abortion (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-03-01; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-07-09; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (185)
 
 DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 132, “Dagegen” 53.
@@ -52,11 +66,22 @@ The latest 20:
 | 1 Aug 2025 | [Verhetzung und verbotene Symbole bei Aufmarsch der rechtsextremen Identitären in Wien - beantwortet durch 2632/AB (GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVIII/J/3106) | XXVIII/J/3106 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
 | 3 Jun 2025 | [Einstellung des Angebots des Parlaments zur Sensibilisierung gegen Antisemitismus unter Nationalratspräsident Rosenkranz - beantwortet durc…](https://www.parlament.gv.at/gegenstand/XXVIII/JPR/15) | XXVIII/JPR/15 | named on the item (Schriftliche Anfrage an Präsidentin/Präsident/Ausschussvorsitzende) | religious freedom |
 
-## Committees and groups (17)
+## Committees and groups (19)
 
 - **Committees:** **Justizausschuss (Ersatzmitglied, since 26 February 2025)** (on our ground: the justice committee); Ausschuss für Bauten und Wohnen (Ersatzmitglied, since 26 February 2025); Ausschuss für Land- und Forstwirtschaft (Mitglied, since 26 February 2025); Ausschuss für Verkehr und Mobilität (Ersatzmitglied, since 25 September 2025); Ausschuss für Verkehr und Mobilität (Mitglied, since 26 February 2025); Ausschuss für Verkehr und Mobilität (Obmannstellvertreter, since 20 March 2025); Ausschuss für Wirtschaft, Industrie und Energie (Ersatzmitglied, since 26 February 2025); Ausschuss für Wirtschaft, Industrie und Energie (Mitglied, since 25 September 2025); Ausschuss für Wirtschaft, Industrie und Energie (Schriftführer, since 1 October 2025); Geschäftsordnungsausschuss (Ersatzmitglied, since 24 October 2024); Kulturausschuss (Mitglied, since 26 February 2025); Rechnungshofausschuss (Ersatzmitglied, since 26 February 2025); Ständiger Unterausschuss des Rechnungshofausschusses (Mitglied, since 15 October 2025); Ständiger Unterausschuss in Angelegenheiten der Europäischen Union (Ersatzmitglied, since 24 October 2024); Tourismusausschuss (Ersatzmitglied, since 26 February 2025); Umweltausschuss (Mitglied, since 26 February 2025); Umweltausschuss (Obmann, since 26 February 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Spanien, Portugal, Andorra (Mitglied); Parlamentarische Gruppe Österreich-Südamerika (Argentinien, Bolivien, Chile, Ecuador, Kolumbien, Paraguay, Peru, Uruguay, Venezuela) (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (1)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | BIV - Grün-Alternativer Verein zur Unterstützung von BürgerInneninitiativen | Obmann | keine Vermögensvorteile |  |
+
+From the declaration lodged with the the register on 22 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

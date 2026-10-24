@@ -13,6 +13,11 @@ Austria, Bundesrat. From the parliamentary monitor's store; positions are as the
 
 Group spells, as the source dates them: SPÖ (25 March 2026 to now).
 
+## 5CA placement
+
+- assisted dying (Bundesrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-07-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (6)
 
 DERIVED positions (6, from the group's vote, X5; not recorded per member): “Dafür” 4, “Dagegen” 2.
@@ -29,11 +34,30 @@ Every vote:
 | 3 Jun 2026 | Dagegen (DERIVED) | SPÖ (group's vote on the day, X5) | [Unselbständiger Entschließungsantrag der Bundesräte Günter Pröller, Kolleginnen und Kollegen betreffend Verpflichtende Altersfestsetzung be…](https://www.parlament.gv.at/dokument/BR/BRSITZ/991/A_-_12_28_30_00969110.html#38.1) | marriage and family, tier 2 |
 | 10 Apr 2026 | Dagegen (DERIVED) | SPÖ (group's vote on the day, X5) | [Antrag; on: Verpflichtende Frauenquoten auch für Vorstände von börsennotierten Unternehmen (OF)](https://www.parlament.gv.at/dokument/BR/BRSITZ/989/A_-_11_32_42_00939340.html#34.2) | sex-based rights, tier 2 |
 
-## Committees and groups (6)
+## Committees and groups (7)
 
 - **Committees:** EU-Ausschuss des Bundesrates (Ersatzmitglied, since 10 April 2026); Finanzausschuss des Bundesrates (Mitglied, since 10 April 2026); Finanzausschuss des Bundesrates (Vorsitzender, since 1 June 2026); Geschäftsordnungsausschuss des Bundesrates (Ersatzmitglied, since 10 April 2026); Unvereinbarkeitsausschuss des Bundesrates (Mitglied, since 10 April 2026); Wirtschaftsausschuss des Bundesrates (Ersatzmitglied, since 10 April 2026).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Deutschland (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (9)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 4 (von 8.001 bis 12.000 Euro) für 2026 |  | 4 (von 8.001 bis 12.000 Euro) | 2026-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FRANZ SIEGEL VEREIN | Obmann (bis 18.05.2026) | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Bildung Hernals | Vorsitzender | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Hernals | Mitglied des Bezirksparteivorstands | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Wiener Arbeiter Turn- und Sportverein-Sport 17 (kurz WAT-Sport 17) | Obmann (bis 01.04.2026) | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Wiener SPÖ Bildung | Mitglied des Landesvorstands | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | SPÖ | Bundesbildungsgeschäftsführer | Vermögensvorteile (lit. a) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Volkshochschule | Vortragstätigkeit | Vermögensvorteile (lit. b) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Wiener Bildungsakademie | Politische Erwachsenenbildung | Vermögensvorteile (lit. a) |  |
+
+From the declaration lodged with the the register on 27 May 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-BR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

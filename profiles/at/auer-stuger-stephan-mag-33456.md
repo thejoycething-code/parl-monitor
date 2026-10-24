@@ -13,6 +13,13 @@ Austria, Bundesrat. From the parliamentary monitor's store; positions are as the
 
 Group spells, as the source dates them: SPÖ (10 June 2025 to now).
 
+## 5CA placement
+
+- assisted dying (Bundesrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-07-15; weak (automatic verdict, not signed off)).
+- marriage and family (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-07-17; weak (automatic verdict, not signed off)).
+- religious freedom (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-18; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (15)
 
 DERIVED positions (15, from the group's vote, X5; not recorded per member): “Dagegen” 10, “Dafür” 5.
@@ -38,11 +45,26 @@ Every vote:
 | 17 Jul 2025 | Dagegen (DERIVED) | SPÖ (group's vote on the day, X5) | [Antrag; on: Stärkung des Staatsschutzes im Kampf gegen den islamistischen Terrorismus (FPÖ)](https://www.parlament.gv.at/dokument/BR/BRSITZ/980/fnameorig_1752660.html#51) | religious freedom, tier 2 |
 | 17 Jul 2025 | Dagegen (DERIVED) | SPÖ (group's vote on the day, X5) | [Antrag; on: Kopftuchverbot an Österreichs Schulen (FPÖ)](https://www.parlament.gv.at/dokument/BR/BRSITZ/980/fnameorig_1752660.html#28) · their vote meant: to oppose the motion on a headscarf ban in Austrian schools (read by the free session judge) | religious freedom, tier 1 |
 
-## Committees and groups (11)
+## Committees and groups (13)
 
 - **Committees:** **Gleichbehandlungsausschuss des Bundesrates (Mitglied, since 26 June 2025)** (on our ground: the equal treatment committee); Ausschuss für BürgerInnenrechte und Petitionen des Bundesrates (Ersatzmitglied, since 17 July 2025); Ausschuss für Innovation, Technologie und Zukunft des Bundesrates (Mitglied, since 17 July 2025); Ausschuss für Tourismus, Kunst und Kultur des Bundesrates (Ersatzmitglied, since 26 June 2025); Ausschuss für Wissenschaft und Forschung des Bundesrates (Mitglied, since 17 July 2025); EU-Ausschuss des Bundesrates (Mitglied, since 17 July 2025); EU-Ausschuss des Bundesrates (Schriftführer, since 8 October 2025); Landesverteidigungsausschuss des Bundesrates (Ersatzmitglied, since 17 June 2025); Ständiger gemeinsamer Ausschuss im Sinne des § 9 des Finanz-Verfassungsgesetzes 1948 vom Bundesrat entsendet (Ersatzmitglied, since 26 June 2025); Umweltausschuss des Bundesrates (Mitglied, since 26 June 2025); Wirtschaftsausschuss des Bundesrates (Ersatzmitglied, since 17 July 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Albanien, Nordmazedonien (Mitglied); Parlamentarische Gruppe Österreich-Serbien, Montenegro (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (5)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 3 (von 4.001 bis 8.000 Euro) für 2025 |  | 3 (von 4.001 bis 8.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Gemeindevertreter:innenverband Österreich GVV | Vorsitzender-Stellvertreter | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Margareten | Mitglied des Bezirksvorstands | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Eltern für Kinder Österreich EFKÖ | Pflegeelternschaft | Vermögensvorteile (lit. a) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Magistrat der Stadt Wien | Fachreferent | Vermögensvorteile (lit. a) |  |
+
+From the declaration lodged with the the register on 27 June 2025; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-BR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

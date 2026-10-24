@@ -13,6 +13,11 @@ Austria, Bundesrat. From the parliamentary monitor's store; positions are as the
 
 Group spells, as the source dates them: FPÖ (25 March 2026 to now).
 
+## 5CA placement
+
+- assisted dying (Bundesrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-07-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (6)
 
 DERIVED positions (6, from the group's vote, X5; not recorded per member): “Dagegen” 4, “Dafür” 2.
@@ -34,6 +39,18 @@ Every vote:
 - **Committees:** **Ausschuss für Familie und Jugend des Bundesrates (Ersatzmitglied, since 29 September 2026)** (on our ground: the family committee); **Gesundheitsausschuss des Bundesrates (Mitglied, since 7 April 2026)** (on our ground: the health committee); **Justizausschuss des Bundesrates (Mitglied, since 7 April 2026)** (on our ground: the justice committee); Ausschuss für Arbeit, Soziales und Konsumentenschutz des Bundesrates (Ersatzmitglied, since 7 April 2026); Ausschuss für auswärtige Angelegenheiten des Bundesrates (Mitglied, since 7 April 2026); Ausschuss für BürgerInnenrechte und Petitionen des Bundesrates (Mitglied, since 29 September 2026); Ausschuss für Land-, Forst- und Wasserwirtschaft des Bundesrates (Ersatzmitglied, since 29 September 2026); Ausschuss für Sportangelegenheiten des Bundesrates (Ersatzmitglied, since 7 April 2026); Ausschuss für Tourismus, Kunst und Kultur des Bundesrates (Ersatzmitglied, since 29 September 2026); Ausschuss für Verfassung und Föderalismus des Bundesrates (Mitglied, since 7 April 2026); Ausschuss für Verfassung und Föderalismus des Bundesrates (Schriftführer, since 8 April 2026); Finanzausschuss des Bundesrates (Ersatzmitglied, since 29 September 2026); Landesverteidigungsausschuss des Bundesrates (Ersatzmitglied, since 29 September 2026); Ständiger gemeinsamer Ausschuss im Sinne des § 9 des Finanz-Verfassungsgesetzes 1948 vom Bundesrat entsendet (Mitglied, since 10 April 2026); Unvereinbarkeitsausschuss des Bundesrates (Mitglied, since 7 April 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (3)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Land Salzburg Gesundheits-Holding GmbH, Sebastian-Stief-Gasse 2, 5020 Salzburg, FN 649409p | stv. Vorsitzender des Aufsichtsrats | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | on.project.Projektmanagementgesellschaft m.b.H., Stampferau 5 5730 Mittersill, FN 218050 m | Geschäftsführer | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Privatstiftung Sparkasse Mittersill, Stadtplatz 4, 5730 Mittersill, 234952v | Mitglied des Vorstands (bis 15.04.2026) | keine Vermögensvorteile |  |
+
+From the declaration lodged with the the register on 9 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-BR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

@@ -13,6 +13,10 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: FPÖ (21 September 2026 to now).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (6)
 
 DERIVED positions (6, from the group's vote, X5; not recorded per member): “Dagegen” 4, “Dafür” 2.
@@ -29,11 +33,29 @@ Every vote:
 | 23 Sep 2026 | Dafür (DERIVED) | FPÖ (group's vote on the day, X5) | [Abstimmung über die dem Auschussbericht beigedruckten Entschließung 22/AEA; on: Abbau von Hürden bei Kinderbetreuungsgeldanträgen (FPÖ)](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/96/A_-_20_18_11_01019168.html#173.3) | marriage and family, tier 2 |
 | 23 Sep 2026 | Dagegen (DERIVED) | FPÖ (group's vote on the day, X5) | [Antrag, den ablehnenden Ausschussbericht zur Kenntnis zu nehmen; on: Abbau von Hürden bei Kinderbetreuungsgeldanträgen (FPÖ)](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/96/A_-_20_18_11_01019168.html#173.2) | marriage and family, tier 2 |
 
-## Committees and groups (5)
+## Committees and groups (7)
 
 - **Committees:** **Ausschuss für Familie und Jugend (Mitglied, since 24 September 2026)** (on our ground: the family committee); **Gleichbehandlungsausschuss (Mitglied, since 24 September 2026)** (on our ground: the equal treatment committee); **Justizausschuss (Ersatzmitglied, since 24 September 2026)** (on our ground: the justice committee); Finanzausschuss (Ersatzmitglied, since 24 September 2026); Umweltausschuss (Ersatzmitglied, since 24 September 2026).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Armenien, Georgien (Mitglied); Parlamentarische Gruppe Österreich-Schweiz (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (8)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | **Freiheitlicher Familienverband Österreich** (on our ground: the family committee) | Bundesobfrau | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | **Freiheitlicher Familienverband Steiermark** (on our ground: the family committee) | Landesobfrau | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ | Mitglied des Bundesparteivorstands | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Graz | Mitglied der Stadtparteileitung | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Graz St. Leonhard | Bezirksparteiobfrau | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Steiermark | Mitglied der Landesparteileitung | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Amt der Steiermärkischen Landesregierung | Amtssachverständige (bis 30.09.2026) | Vermögensvorteile (lit. a) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Amt der Steiermärkischen Landesregierung | Amtssachverständige (ab 01.10.2026) | Vermögensvorteile (lit. a) |  |
+
+From the declaration lodged with the the register on 21 October 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

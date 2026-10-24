@@ -13,6 +13,20 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: GRÜNE (23 October 2019 to now).
 
+## 5CA placement
+
+- abortion (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-03-01; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-07-09; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (185)
 
 DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 132, “Dagegen” 53.
@@ -50,7 +64,7 @@ The latest 20:
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 14 Oct 2026 | [Unterstützungsfondsgesetz - Alleinerziehende, Änderung (GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVIII/A/1080) | XXVIII/A/1080 | named on the item (Selbständiger Antrag) | marriage and family |
-| 24 Feb 2022 | [Hospiz- und Palliativfondsgesetz - HosPalFG](https://www.parlament.gv.at/gegenstand/XXVII/AA/225) | XXVII/AA/225 | named on the item (Abänderungsantrag im Plenum) | assisted dying |
+| 24 Feb 2022 | [Hospiz- und Palliativfondsgesetz - HosPalFG (ÖVP, GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVII/AA/225) | XXVII/AA/225 | named on the item (Abänderungsantrag im Plenum) | assisted dying |
 
 ## Questions on our ground (1)
 
@@ -58,9 +72,10 @@ The latest 20:
 |---|---|---|---|---|
 | 9 Oct 2025 | [Vorbereitung der Schaffung einer Kindergrundsicherung - beantwortet durch 3151/AB (GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVIII/J/3624) | XXVIII/J/3624 | named on the item (Schriftliche Anfrage) | marriage and family |
 
-## Committees and groups (9)
+## Committees and groups (11)
 
 - **Committees:** **Ausschuss für Familie und Jugend (Ersatzmitglied, since 26 February 2025)** (on our ground: the family committee); **Gesundheitsausschuss (Mitglied, since 26 February 2025)** (on our ground: the health committee); Ausschuss für Arbeit und Soziales (Mitglied, since 26 February 2025); Ausschuss für Arbeit und Soziales (Schriftführer, since 26 February 2025); Budgetausschuss (Ersatzmitglied, since 24 October 2024); Finanzausschuss (Ersatzmitglied, since 26 February 2025); Rechnungshofausschuss (Mitglied, since 26 February 2025); Ständiger Unterausschuss des Budgetausschusses (Ersatzmitglied, since 24 October 2024); Verfassungsausschuss (Ersatzmitglied, since 26 February 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Dänemark, Island, Norwegen (Mitglied); Parlamentarische Gruppe Österreich-Griechenland, Zypern, Malta (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

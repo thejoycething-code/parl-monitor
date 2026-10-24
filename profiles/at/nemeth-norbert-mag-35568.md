@@ -13,6 +13,17 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: FPÖ (24 October 2024 to now).
 
+## 5CA placement
+
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- gender medicine and children (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (56)
 
 DERIVED positions (56, from the group's vote, X5; not recorded per member): “Dagegen” 31, “Dafür” 25.
@@ -53,12 +64,34 @@ The latest 20:
 | 16 Dec 2025 | [Welchen Beitrag leistet die österreichische Diplomatie zum Schutz von verfolgten Christen in Europa und in der Welt? - beantwortet durch 37…](https://www.parlament.gv.at/gegenstand/XXVIII/J/4267) | XXVIII/J/4267 | named on the item (Schriftliche Anfrage) | religious freedom |
 | 12 Dec 2025 | [Welchen Beitrag leistet die österreichische Diplomatie zum Schutz von verfolgten Christen in Europa und in der Welt? - beantwortet durch 37…](https://www.parlament.gv.at/gegenstand/XXVIII/J/4218) | XXVIII/J/4218 | named on the item (Schriftliche Anfrage) | religious freedom |
 
-## Committees and groups (13)
+## Committees and groups (14)
 
 - **Committees:** Ausschuss für Bauten und Wohnen (Ersatzmitglied, since 26 February 2025); Geschäftsordnungsausschuss (Mitglied, since 24 October 2024); Geschäftsordnungsausschuss (Obmannstellvertreter, since 24 October 2024); Hauptausschuss (Mitglied, since 24 October 2024); Immunitätsausschuss (Mitglied, since 24 October 2024); Immunitätsausschuss (Obfraustellvertreter, since 22 January 2025); Immunitätsausschuss (Schriftführer, since 24 October 2024); Ständiger Unterausschuss des Hauptausschusses (Ersatzmitglied, since 19 March 2025); Ständiger Unterausschuss des Hauptausschusses (Mitglied, since 24 October 2024); Ständiger Unterausschuss des Hauptausschusses (Schriftführer, since 24 October 2024); Unvereinbarkeitsausschuss (Ersatzmitglied, since 24 October 2024); Verfassungsausschuss (Ersatzmitglied, since 26 February 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Afrika südlich der Sahara (Mitglied).
 - **Inquiries:** Untersuchungsausschuss: Pilnacek-Untersuchungsausschuss (Vorsitzender-Stellvertreter, since 17 November 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (12)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 5 (über 12.000 Euro) für 2024 |  | 5 (über 12.000 Euro) | 2024-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 5 (über 12.000 Euro) für 2025 |  | 5 (über 12.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Altherrenverband "Nibelungia" | Schriftführer | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ | Mitglied der Bundesparteileitung | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ | Mitglied des Bundesparteivorstands (ab 27.09.2025) | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Oberösterreich | Mitglied der Landesparteileitung | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Oberösterreich | Mitglied der Bezirksparteileitung Vöcklabruck | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Freiheitlicher Arbeitskreis Attersee (Atterseekreis) | Präsident | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Freiheitliches Bildungsinstitut | Präsidiumsmitglied | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Verein studentische Publikationen | Vorstandsmitglied | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Freiheitlicher Parlamentsklub | Klubdirektor (bis 31.12.2024) | Vermögensvorteile (lit. a) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Parlamentsdirektion | Parlamentsklubdirektor | Vermögensvorteile (lit. a) |  |
+
+From the declaration lodged with the the register on 14 October 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

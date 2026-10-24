@@ -13,6 +13,10 @@ Austria, Bundesrat. From the parliamentary monitor's store; positions are as the
 
 Group spells, as the source dates them: Grüne Fraktion im Bundesrat (23 March 2023 to 17 December 2024); OF (18 December 2024 to now).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (1)
 
 DERIVED positions (1, from the group's vote, X5; not recorded per member): “Dafür” 1.
@@ -30,6 +34,32 @@ Every vote:
 |---|---|---|---|---|
 | 23 Oct 2025 | [Ausweitung der Ausnahmetatbestände für ukrainische Bezieher:innen von Familienbeihilfe und Kinderbetreuungsgeld (OF)](https://www.parlament.gv.at/gegenstand/BR/UEA-BR/775) | BR/UEA-BR/775 | named on the item (Unselbständiger Entschließungsantrag - BR) | marriage and family |
 | 9 Oct 2025 | [Waffen sichern - Leben schützen. Klare Gesetze für Waffenverwahrung zum Schutz vor Suiziden und Femiziden (OF)](https://www.parlament.gv.at/gegenstand/BR/UEA-BR/771) | BR/UEA-BR/771 | named on the item (Unselbständiger Entschließungsantrag - BR) | sex-based rights |
+
+## Committees and groups (2)
+
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Brasilien, Guyana, Suriname (Mitglied); Parlamentarische Gruppe Österreich-Irland (Mitglied).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (11)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 1 (von 1 bis 1.150 Euro) für 2025 |  | 1 (von 1 bis 1.150 Euro) | 2025-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 1 voraussichtlich (von 1 bis 1.150 Euro) für 2024 |  | 1 voraussichtlich (von 1 bis 1.150 Euro) | 2024-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 voraussichtlich (von 1.151 bis 4.000 Euro) für 2023 |  | 2 voraussichtlich (von 1.151 bis 4.000 Euro) | 2023-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Bezirksvorstand Die Grünen Bezirk Mödling | Vorstandsmitglied | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Elternverein Mittelschule | Obfrau | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Grüner Gemeindevertreter:innenverband Bezirk Mödling | Sprecherin | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Kulturinitiative Mödling | Obmann Stellvertreterin | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Landesausschuss der Grünen Niederösterreich | Landesausschussmitglied | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Gemeinde Biedermannsdorf | geschäftsführende Gemeinderätin (bis 14.02.2025) | Vermögensvorteile (lit. c) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Gemeinde Biedermannsdorf | Gemeinderätin (ab 15.02.2025) | Vermögensvorteile (lit. c) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Tagesmutter (bis 31.08.2024) | Tagesmutter (bis 31.08.2024) | Vermögensvorteile (lit. b) |  |
+
+From the declaration lodged with the the register on 25 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-BR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

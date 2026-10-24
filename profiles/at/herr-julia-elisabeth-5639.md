@@ -13,6 +13,20 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: SPÖ (23 October 2019 to now).
 
+## 5CA placement
+
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-03-01; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-07-09; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (185)
 
 DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 125, “Dagegen” 60.
@@ -49,15 +63,29 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 24 Feb 2023 | [Religionsunterricht für SkilehrerInnen - beantwortet durch 13866/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/14346) | XXVII/J/14346 | named on the item (Schriftliche Anfrage) | religious freedom |
-| 7 Sep 2021 | [Probleme bei Antragstellung für die Familienbeihilfe - beantwortet durch 7618/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/7753) | XXVII/J/7753 | named on the item (Schriftliche Anfrage) | marriage and family |
-| 7 Sep 2021 | [Probleme bei Antragstellung für die Familienbeihilfe - beantwortet durch 7622/AB](https://www.parlament.gv.at/gegenstand/XXVII/J/7752) | XXVII/J/7752 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 24 Feb 2023 | [Religionsunterricht für SkilehrerInnen - beantwortet durch 13866/AB (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/14346) | XXVII/J/14346 | named on the item (Schriftliche Anfrage) | religious freedom |
+| 7 Sep 2021 | [Probleme bei Antragstellung für die Familienbeihilfe - beantwortet durch 7618/AB (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/7753) | XXVII/J/7753 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 7 Sep 2021 | [Probleme bei Antragstellung für die Familienbeihilfe - beantwortet durch 7622/AB (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/J/7752) | XXVII/J/7752 | named on the item (Schriftliche Anfrage) | marriage and family |
 
-## Committees and groups (19)
+## Committees and groups (21)
 
 - **Committees:** **Ausschuss für Familie und Jugend (Ersatzmitglied, since 6 March 2025)** (on our ground: the family committee); **Ausschuss für Familie und Jugend (Mitglied, since 26 February 2025)** (on our ground: the family committee); **Justizausschuss (Ersatzmitglied, since 6 March 2025)** (on our ground: the justice committee); **Justizausschuss (Mitglied, since 26 February 2025)** (on our ground: the justice committee); Ausschuss für Arbeit und Soziales (Mitglied, since 6 March 2025); Ausschuss für Bauten und Wohnen (Ersatzmitglied, since 26 February 2025); Ausschuss für Konsumentenschutz (Mitglied, since 26 February 2025); Ausschuss für Wissenschaft, Forschung und Digitalisierung (Ersatzmitglied, since 26 February 2025); Bildungsausschuss (Ersatzmitglied, since 26 February 2025); Budgetausschuss (Ersatzmitglied, since 25 February 2025); Budgetausschuss (Mitglied, since 24 October 2024); Budgetausschuss (Schriftführerin, since 24 October 2024); Geschäftsordnungsausschuss (Mitglied, since 24 October 2024); Hauptausschuss (Mitglied, since 7 March 2025); Ständiger Unterausschuss des Hauptausschusses (Mitglied, since 19 March 2025); Ständiger Unterausschuss in ESM-Angelegenheiten (Mitglied, since 24 October 2024); Ständiger Unterausschuss in ESM-Angelegenheiten (Obmannstellvertreterin, since 24 October 2024); Umweltausschuss (Mitglied, since 26 February 2025); Umweltausschuss (Obmannstellvertreterin, since 26 February 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Australien, Neuseeland, Ozeanien (Mitglied); Parlamentarische Gruppe Österreich-USA, Kanada (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (4)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Naturfreunde | Mitglied des Bundespräsidiums | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ | Stv. Bundesparteivorsitzende | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ | Mitglied im Bundesparteivorstand | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Penzing | Stv. Bezirksparteivorsitzende | keine Vermögensvorteile |  |
+
+From the declaration lodged with the the register on 2 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

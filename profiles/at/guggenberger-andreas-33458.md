@@ -13,6 +13,13 @@ Austria, Bundesrat. From the parliamentary monitor's store; positions are as the
 
 Group spells, as the source dates them: FPÖ (10 June 2025 to now).
 
+## 5CA placement
+
+- assisted dying (Bundesrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-07-15; weak (automatic verdict, not signed off)).
+- marriage and family (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-07-17; weak (automatic verdict, not signed off)).
+- religious freedom (Bundesrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-18; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (15)
 
 DERIVED positions (15, from the group's vote, X5; not recorded per member): “Dagegen” 10, “Dafür” 5.
@@ -43,6 +50,19 @@ Every vote:
 - **Committees:** Ausschuss für Arbeit, Soziales und Konsumentenschutz des Bundesrates (Mitglied, since 26 June 2025); Ausschuss für innere Angelegenheiten des Bundesrates (Ersatzmitglied, since 29 September 2026); Ausschuss für Innovation, Technologie und Zukunft des Bundesrates (Mitglied, since 29 September 2026); Ausschuss für Sportangelegenheiten des Bundesrates (Ersatzmitglied, since 26 June 2025); Ausschuss für Verkehr des Bundesrates (Ersatzmitglied, since 26 June 2025); Ausschuss für Wissenschaft und Forschung des Bundesrates (Mitglied, since 26 June 2025); EU-Ausschuss des Bundesrates (Ersatzmitglied, since 26 June 2025); Finanzausschuss des Bundesrates (Mitglied, since 26 June 2025); Kinderrechteausschuss des Bundesrates (Ersatzmitglied, since 26 June 2025); Unvereinbarkeitsausschuss des Bundesrates (Mitglied, since 26 June 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (4)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 4 (von 8.001 bis 12.000 Euro) für 2025 |  | 4 (von 8.001 bis 12.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Freiheitliche Partei Österreichs | Mitglied der Bundesparteileitung | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Freiheitliche Partei Österreichs Landesgruppe Wien | Mitglied des Landesvorstands | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Freiheitliche Partei Österreichs Landesgruppe Wien | Landesgeschäftsführer (bis 31.01.2026) | Vermögensvorteile (lit. a) |  |
+
+From the declaration lodged with the the register on 11 May 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-BR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

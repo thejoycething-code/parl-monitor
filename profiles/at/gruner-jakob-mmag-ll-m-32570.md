@@ -13,6 +13,17 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: ÖVP (7 March 2025 to now).
 
+## 5CA placement
+
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- gender medicine and children (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (55)
 
 DERIVED positions (55, from the group's vote, X5; not recorded per member): “Dafür” 36, “Dagegen” 19.
@@ -45,12 +56,27 @@ The latest 20:
 
 35 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (10)
 
 - **Committees:** **Ausschuss für Menschenrechte und Volksanwaltschaft (Mitglied, since 7 March 2025)** (on our ground: the human rights committee); **Justizausschuss (Mitglied, since 7 March 2025)** (on our ground: the justice committee); Ausschuss für Bauten und Wohnen (Ersatzmitglied, since 7 March 2025); Ausschuss für Konsumentenschutz (Mitglied, since 7 March 2025); Ausschuss für Konsumentenschutz (Schriftführer, since 11 March 2025); Rechnungshofausschuss (Mitglied, since 7 March 2025); Sportausschuss (Ersatzmitglied, since 7 March 2025); Verfassungsausschuss (Ersatzmitglied, since 7 March 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Bosnien-Herzegowina, Kosovo (Mitglied).
 - **Inquiries:** Untersuchungsausschuss: Pilnacek-Untersuchungsausschuss (Mitglied, since 22 October 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (5)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 4 (von 8.001 bis 12.000 Euro) für 2025 |  | 4 (von 8.001 bis 12.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Netzwerk Tirol Hilft | Obmann-Stellvertreter | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Republik Malta | Honorarkonsul in Tirol (bis 11.03.2025) | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | GSR Grüner Seekirchner Rechtsanwälte GmbH | Geschäftsführender Gesellschafter | Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Hypo Tirol Bank AG, Innsbruck, FN 171611 w | Mitglied des Aufsichtsrats (bis 31.03.2025) | Vermögensvorteile |  |
+
+From the declaration lodged with the the register on 29 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

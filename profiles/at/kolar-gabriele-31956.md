@@ -13,6 +13,13 @@ Austria, Bundesrat. From the parliamentary monitor's store; positions are as the
 
 Group spells, as the source dates them: SPÖ (18 December 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Bundesrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-07-15; weak (automatic verdict, not signed off)).
+- marriage and family (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-07-17; weak (automatic verdict, not signed off)).
+- religious freedom (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-18; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (17)
 
 DERIVED positions (17, from the group's vote, X5; not recorded per member): “Dagegen” 10, “Dafür” 7.
@@ -40,11 +47,29 @@ Every vote:
 | 8 May 2025 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Unselbständiger Entschließungsantrag; on: Menschenrechte der LGBTIQ+ Community auf europäischer und internationaler Ebene (ÖVP, SPÖ, OF)](https://www.parlament.gv.at/dokument/BR/BRSITZ/977/fnameorig_1726283.html#80) | sex-based rights, tier 2 |
 | 13 Mar 2025 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Antrag, keinen Einspruch zu erheben; on: Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung (ÖVP, SPÖ, NEOS, GRÜNE)](https://www.parlament.gv.at/dokument/BR/BRSITZ/975/fnameorig_1708974.html#55) | marriage and family, tier 2 |
 
-## Committees and groups (18)
+## Committees and groups (19)
 
 - **Committees:** **Ausschuss für Familie und Jugend des Bundesrates (Ersatzmitglied, since 26 June 2025)** (on our ground: the family committee); **Gesundheitsausschuss des Bundesrates (Mitglied, since 17 July 2025)** (on our ground: the health committee); **Gesundheitsausschuss des Bundesrates (Stellvertretende Ausschussvorsitzende, since 21 October 2025)** (on our ground: the health committee); **Gleichbehandlungsausschuss des Bundesrates (Ersatzmitglied, since 26 June 2025)** (on our ground: the equal treatment committee); Ausschuss für BürgerInnenrechte und Petitionen des Bundesrates (Mitglied, since 17 June 2025); Ausschuss für BürgerInnenrechte und Petitionen des Bundesrates (Stellvertretende Ausschussvorsitzende, since 5 May 2026); Ausschuss für Land-, Forst- und Wasserwirtschaft des Bundesrates (Ersatzmitglied, since 17 July 2025); Ausschuss für Tourismus, Kunst und Kultur des Bundesrates (Ersatzmitglied, since 26 June 2025); Ausschuss für Verfassung und Föderalismus des Bundesrates (Mitglied, since 26 June 2025); Ausschuss für Verkehr des Bundesrates (Ersatzmitglied, since 26 June 2025); Finanzausschuss des Bundesrates (Mitglied, since 26 June 2025); Geschäftsordnungsausschuss des Bundesrates (Mitglied, since 26 June 2025); Geschäftsordnungsausschuss des Bundesrates (Vorsitzende, since 26 June 2025); Landesverteidigungsausschuss des Bundesrates (Ersatzmitglied, since 26 June 2025); Ständiger gemeinsamer Ausschuss im Sinne des § 9 des Finanz-Verfassungsgesetzes 1948 vom Bundesrat entsendet (Mitglied, since 26 June 2025); Umweltausschuss des Bundesrates (Mitglied, since 17 July 2025); Wirtschaftsausschuss des Bundesrates (Mitglied, since 26 June 2025); Wirtschaftsausschuss des Bundesrates (Schriftführerin, since 26 June 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Spanien, Portugal, Andorra (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (8)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Bund sozialdemokratischer AkademikerInnen Steiermark | Mitglied des Landesvorstands | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ | Mitglied des Bundesfrauenvorstands | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Judenburg | Mitglied des Vorstands | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Obersteiermark West | Regionsfrauenvorsitzende | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Obersteiermark West | stv. Regionsparteivorsitzende | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Steiermark | Mitglied des Landesparteivorstands | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Steiermark | Mitglied des Landesfrauenvorstands | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Steiermark | Mitglied des Landesfrauenpräsidiums | keine Vermögensvorteile |  |
+
+From the declaration lodged with the the register on 19 August 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-BR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

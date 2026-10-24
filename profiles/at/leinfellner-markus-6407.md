@@ -14,6 +14,20 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: FPÖ (17 December 2019 to now).
 
+## 5CA placement
+
+- assisted dying (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-22; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-20; weak (automatic verdict, not signed off)).
+- marriage and family (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-10-06; weak (automatic verdict, not signed off)).
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- gender medicine and children (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (70)
 
 DERIVED positions (70, from the group's vote, X5; not recorded per member): “Dagegen” 37, “Dafür” 33.
@@ -61,16 +75,32 @@ The latest 20:
 | 12 Feb 2026 | [NGO-Business: 109.418,60 € für queer feministische Kämpfe on Air - beantwortet durch 4358/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/4878) | XXVIII/J/4878 | named on the item (Schriftliche Anfrage) | sex-based rights |
 | 27 Oct 2025 | [NGO-Business: 34.264 € queere Stadtspaziergänge in Wien - beantwortet durch 3345/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/3861) | XXVIII/J/3861 | named on the item (Schriftliche Anfrage) | sex-based rights |
 | 20 Oct 2025 | [NGO-Business: 61.018 € für queer feministische Kämpfe on Air - beantwortet durch 3285/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/3757) | XXVIII/J/3757 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 14 Apr 2023 | ["Queere" Inhaltsvermittlung und "Dragqueen"-Auftritte als Teil des Schulunterrichtes? - beantwortet durch 3798/AB-BR/2023](https://www.parlament.gv.at/gegenstand/BR/J-BR/4099) | BR/J-BR/4099 | named on the item (Schriftliche Anfrage - BR) | sex-based rights |
-| 14 Jul 2022 | [kommunale Impfkampagne als Totgeburt - wo sind die Mittel sinnvoller eingesetzt? - beantwortet durch 3732/AB-BR/2022](https://www.parlament.gv.at/gegenstand/BR/J-BR/4024) | BR/J-BR/4024 | named on the item (Schriftliche Anfrage - BR) | abortion |
+| 14 Apr 2023 | ["Queere" Inhaltsvermittlung und "Dragqueen"-Auftritte als Teil des Schulunterrichtes? - beantwortet durch 3798/AB-BR/2023 (FPÖ)](https://www.parlament.gv.at/gegenstand/BR/J-BR/4099) | BR/J-BR/4099 | named on the item (Schriftliche Anfrage - BR) | sex-based rights |
+| 14 Jul 2022 | [kommunale Impfkampagne als Totgeburt - wo sind die Mittel sinnvoller eingesetzt? - beantwortet durch 3732/AB-BR/2022 (FPÖ)](https://www.parlament.gv.at/gegenstand/BR/J-BR/4024) | BR/J-BR/4024 | named on the item (Schriftliche Anfrage - BR) | abortion |
 | 12 Jul 2022 | [Erkenntnisse des Österreichischen Fonds zur Dokumentation von religiös motiviertem politischen Extremismus (Dokumentationsstelle-Politische…](https://www.parlament.gv.at/gegenstand/BR/J-BR/4022) | BR/J-BR/4022 | named on the item (Schriftliche Anfrage - BR) | religious freedom |
-| 13 Feb 2020 | [Einhaltung der Schulpflicht in der Steiermark - beantwortet durch 3455/AB-BR/2020](https://www.parlament.gv.at/gegenstand/BR/J-BR/3730) | BR/J-BR/3730 | named on the item (Schriftliche Anfrage - BR) | parental rights and education |
+| 13 Feb 2020 | [Einhaltung der Schulpflicht in der Steiermark - beantwortet durch 3455/AB-BR/2020 (FPÖ)](https://www.parlament.gv.at/gegenstand/BR/J-BR/3730) | BR/J-BR/3730 | named on the item (Schriftliche Anfrage - BR) | parental rights and education |
 
-## Committees and groups (10)
+## Committees and groups (15)
 
 - **Committees:** **Gleichbehandlungsausschuss (Mitglied, since 26 February 2025)** (on our ground: the equal treatment committee); **Justizausschuss (Mitglied, since 26 February 2025)** (on our ground: the justice committee); Ausschuss für innere Angelegenheiten (Mitglied, since 26 February 2025); Ausschuss für Land- und Forstwirtschaft (Ersatzmitglied, since 26 February 2025); Außenpolitischer Ausschuss (Ersatzmitglied, since 26 February 2025); Landesverteidigungsausschuss (Ersatzmitglied, since 26 February 2025); Sportausschuss (Mitglied, since 26 February 2025); Sportausschuss (Obfraustellvertreter, since 26 February 2025); Ständiger Unterausschuss des Landesverteidigungsausschusses (Ersatzmitglied, since 24 September 2026); Tourismusausschuss (Ersatzmitglied, since 26 February 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Armenien, Georgien (Mitglied); Parlamentarische Gruppe Österreich-Bosnien-Herzegowina, Kosovo (Mitglied); Parlamentarische Gruppe Österreich-Finnland, Schweden (Mitglied); Parlamentarische Gruppe Österreich-Slowenien (Mitglied); Parlamentarische Gruppe Österreich-Vereinigtes Königreich Großbritannien, Nordirland (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (6)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 1 (von 1 bis 1.150 Euro) für 2024 |  | 1 (von 1 bis 1.150 Euro) | 2024-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 (von 1.151 bis 4.000 Euro) für 2025 |  | 2 (von 1.151 bis 4.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ | Bezirksparteiobmann Voitsberg | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ | Ortsparteiobmann Voitsberg | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Steiermark | Landesparteiobmann-Stellvertreter | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Stadtgemeinde Voitsberg | Gemeinderat | Vermögensvorteile (lit. c) |  |
+
+From the declaration lodged with the the register on 1 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

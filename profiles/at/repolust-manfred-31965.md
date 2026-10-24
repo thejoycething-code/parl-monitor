@@ -13,6 +13,13 @@ Austria, Bundesrat. From the parliamentary monitor's store; positions are as the
 
 Group spells, as the source dates them: FPÖ (18 December 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Bundesrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-07-15; weak (automatic verdict, not signed off)).
+- marriage and family (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-07-17; weak (automatic verdict, not signed off)).
+- religious freedom (Bundesrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-18; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (17)
 
 DERIVED positions (17, from the group's vote, X5; not recorded per member): “Dagegen” 12, “Dafür” 5.
@@ -45,6 +52,22 @@ Every vote:
 - **Committees:** **Ausschuss für Familie und Jugend des Bundesrates (Mitglied, since 26 June 2025)** (on our ground: the family committee); **Gleichbehandlungsausschuss des Bundesrates (Ersatzmitglied, since 26 June 2025)** (on our ground: the equal treatment committee); Ausschuss für Arbeit, Soziales und Konsumentenschutz des Bundesrates (Ersatzmitglied, since 26 June 2025); Ausschuss für auswärtige Angelegenheiten des Bundesrates (Ersatzmitglied, since 29 September 2026); Ausschuss für Sportangelegenheiten des Bundesrates (Mitglied, since 26 June 2025); Ausschuss für Tourismus, Kunst und Kultur des Bundesrates (Mitglied, since 26 June 2025); Ausschuss für Wissenschaft und Forschung des Bundesrates (Ersatzmitglied, since 26 June 2025); Kinderrechteausschuss des Bundesrates (Ersatzmitglied, since 26 June 2025); Landesverteidigungsausschuss des Bundesrates (Ersatzmitglied, since 26 June 2025); Umweltausschuss des Bundesrates (Ersatzmitglied, since 26 June 2025); Unvereinbarkeitsausschuss des Bundesrates (Mitglied, since 26 June 2025); Unvereinbarkeitsausschuss des Bundesrates (Stellvertretender Ausschussvorsitzender, since 26 June 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (7)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 voraussichtlich (von 1.151 bis 4.000 Euro) für 2025 |  | 2 voraussichtlich (von 1.151 bis 4.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FC Gamlitz | Obmann-Stellvertreter | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Leibnitz | Mitglied des Bezirksparteivorstands | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Steiermark | Mitglied des Landesparteivorstands | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Steiermark | Mitglied der Landesparteileitung | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Weidwerk mit Zukunft | Obmann-Stellvertreter | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Handelsbetrieb | Handelsbetrieb | Vermögensvorteile (lit. b) |  |
+
+From the declaration lodged with the the register on 19 August 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-BR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

@@ -14,10 +14,24 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: FPÖ (23 October 2015 to now).
 
-## Votes on our ground (185)
+## 5CA placement
 
-DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 94, “Dagegen” 91.
-By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 8, “Dagegen” 4; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dagegen” 4, “Dafür” 2; sex-based rights: “Dagegen” 33, “Dafür” 21; parental rights and education: “Dafür” 4, “Dagegen” 3; free speech and civil liberties: “Dagegen” 6, “Dafür” 4; religious freedom: “Dafür” 16, “Dagegen” 9; marriage and family: “Dafür” 30, “Dagegen” 29; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 2, “Dagegen” 2; organ donation: “Dafür” 2.
+- abortion (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-03-01; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-07-09; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
+## Votes on our ground (186)
+
+DERIVED positions (186, from the group's vote, X5; not recorded per member): “Dafür” 95, “Dagegen” 91.
+By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 8, “Dagegen” 4; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dagegen” 4, “Dafür” 2; sex-based rights: “Dagegen” 33, “Dafür” 21; parental rights and education: “Dafür” 4, “Dagegen” 3; free speech and civil liberties: “Dagegen” 6, “Dafür” 4; religious freedom: “Dafür” 16, “Dagegen” 9; marriage and family: “Dafür” 31, “Dagegen” 29; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 2, “Dagegen” 2; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -44,7 +58,7 @@ The latest 20:
 | 20 May 2026 | Dafür (DERIVED) | FPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at third and final reading (read by the free session judge) | organ donation, tier 1 |
 | 20 May 2026 | Dafür (DERIVED) | FPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at second reading (read by the free session judge) | organ donation, tier 1 |
 
-165 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+166 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (16)
 
@@ -57,15 +71,15 @@ The latest 20:
 | 15 Oct 2025 | [Abbau von Hürden bei Kinderbetreuungsgeldanträgen (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/A/505) | XXVIII/A/505 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
 | 10 Jul 2025 | [Wiedereinführung der Valorisierung der Familienleistungen ab 2028 und Anpassung der Familienbeihilfe zur Verhinderung von Wertverlusten (FP…](https://www.parlament.gv.at/gegenstand/XXVIII/A/394) | XXVIII/A/394 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
 | 26 Feb 2025 | [Echte Wahlfreiheit bei der Kinderbetreuung (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/A/30) | XXVIII/A/30 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
-| 14 Jun 2023 | [dringende Reform des Kinderbetreuungsgeldes](https://www.parlament.gv.at/gegenstand/XXVII/UEA/1071) | XXVII/UEA/1071 | named on the item (Unselbständiger Entschließungsantrag) | marriage and family |
+| 14 Jun 2023 | [dringende Reform des Kinderbetreuungsgeldes (SPÖ, FPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/UEA/1071) | XXVII/UEA/1071 | named on the item (Unselbständiger Entschließungsantrag) | marriage and family |
 | 7 Jun 2023 | [Härtefall-Regelung beim einkommensabhängigen Kinderbetreuungsgeld](https://www.parlament.gv.at/gegenstand/XXVII/I/2064) | XXVII/I/2064 | named on the item (Ausschussbericht) | marriage and family |
-| 25 May 2023 | [dringende Reform des Kinderbetreuungsgeldes](https://www.parlament.gv.at/gegenstand/XXVII/A/3422) | XXVII/A/3422 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
-| 24 May 2023 | [Abbau von Hürden im Zuge von Kinderbetreuungsgeldanträgen](https://www.parlament.gv.at/gegenstand/XXVII/A/3375) | XXVII/A/3375 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
-| 24 Feb 2023 | [Verbot der Leihmutterschaft](https://www.parlament.gv.at/gegenstand/XXVII/A/3169) | XXVII/A/3169 | named on the item (Selbständiger Entschließungsantrag) | surrogacy and embryology |
-| 26 Mar 2021 | [Erstellung einer Statistik über Kinderehen in Österreich](https://www.parlament.gv.at/gegenstand/XXVII/A/1461) | XXVII/A/1461 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
-| 26 Mar 2021 | [Erstellung einer Statistik über Kinderehen in Österreich](https://www.parlament.gv.at/gegenstand/XXVII/A/1460) | XXVII/A/1460 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
-| 25 Mar 2021 | [Erstellung einer Statistik über Kinderehen in Österreich](https://www.parlament.gv.at/gegenstand/XXVII/UEA/496) | XXVII/UEA/496 | named on the item (Unselbständiger Entschließungsantrag) | marriage and family |
-| 28 Apr 2020 | [Familienbonus Plus - Verbesserungen und mehr Rechtssicherheit für Pflegeeltern und getrennt lebende Eltern](https://www.parlament.gv.at/gegenstand/XXVII/A/515) | XXVII/A/515 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
+| 25 May 2023 | [dringende Reform des Kinderbetreuungsgeldes (SPÖ, FPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/3422) | XXVII/A/3422 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
+| 24 May 2023 | [Abbau von Hürden im Zuge von Kinderbetreuungsgeldanträgen (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/A/3375) | XXVII/A/3375 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
+| 24 Feb 2023 | [Verbot der Leihmutterschaft (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/A/3169) | XXVII/A/3169 | named on the item (Selbständiger Entschließungsantrag) | surrogacy and embryology |
+| 26 Mar 2021 | [Erstellung einer Statistik über Kinderehen in Österreich (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/A/1461) | XXVII/A/1461 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
+| 26 Mar 2021 | [Erstellung einer Statistik über Kinderehen in Österreich (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/A/1460) | XXVII/A/1460 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
+| 25 Mar 2021 | [Erstellung einer Statistik über Kinderehen in Österreich (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/UEA/496) | XXVII/UEA/496 | named on the item (Unselbständiger Entschließungsantrag) | marriage and family |
+| 28 Apr 2020 | [Familienbonus Plus - Verbesserungen und mehr Rechtssicherheit für Pflegeeltern und getrennt lebende Eltern (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/A/515) | XXVII/A/515 | named on the item (Selbständiger Entschließungsantrag) | marriage and family |
 
 ## Questions on our ground (178)
 
@@ -94,11 +108,32 @@ The latest 20:
 
 158 earlier item(s) are in the store.
 
-## Committees and groups (9)
+## Committees and groups (12)
 
 - **Committees:** **Ausschuss für Familie und Jugend (Mitglied, since 26 February 2025)** (on our ground: the family committee); **Ausschuss für Familie und Jugend (Schriftführerin, since 26 February 2025)** (on our ground: the family committee); **Ausschuss für Menschenrechte und Volksanwaltschaft (Mitglied, since 26 February 2025)** (on our ground: the human rights committee); **Gesundheitsausschuss (Ersatzmitglied, since 26 February 2025)** (on our ground: the health committee); **Gleichbehandlungsausschuss (Mitglied, since 26 February 2025)** (on our ground: the equal treatment committee); **Gleichbehandlungsausschuss (Obfraustellvertreterin, since 26 February 2025)** (on our ground: the equal treatment committee); Ausschuss für Land- und Forstwirtschaft (Ersatzmitglied, since 26 February 2025); Kulturausschuss (Mitglied, since 26 February 2025); Umweltausschuss (Ersatzmitglied, since 26 February 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Deutschland (Mitglied); Parlamentarische Gruppe Österreich-Kroatien (Mitglied); Parlamentarische Gruppe Österreich-Ukraine (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (11)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | **Freiheitlicher Familienverband** (on our ground: the family committee) | Vorstandsmitglied als Bundesfinanzreferentin | keine Vermögensvorteile |  |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 1 (von 1 bis 1.150 Euro) für 2024 |  | 1 (von 1 bis 1.150 Euro) | 2024-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 1 (von 1 bis 1.150 Euro) für 2025 |  | 1 (von 1 bis 1.150 Euro) | 2025-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 1 voraussichtlich (von 1 bis 1.150 Euro) für 2026 |  | 1 voraussichtlich (von 1 bis 1.150 Euro) | 2026-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Bezirk Perg | Bezirksparteiobfrau | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ OÖ | Landesparteiobmann- Stellvertreterin | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Saxen | Ortsparteiobfrau | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Gemeinde Saxen | Gemeindevorstand | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Initiative Freiheitliche Frauen | Bundesobfrau | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Initiative Freiheitliche Frauen OÖ | Landesobfrau | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Marktgemeinde Saxen | Fraktionsvorsitzende | Vermögensvorteile (lit. c) |  |
+
+From the declaration lodged with the the register on 20 May 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

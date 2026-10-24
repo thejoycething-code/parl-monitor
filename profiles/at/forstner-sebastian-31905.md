@@ -13,6 +13,13 @@ Austria, Bundesrat. From the parliamentary monitor's store; positions are as the
 
 Group spells, as the source dates them: SPÖ (10 December 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Bundesrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-07-15; weak (automatic verdict, not signed off)).
+- marriage and family (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-07-17; weak (automatic verdict, not signed off)).
+- religious freedom (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-18; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (17)
 
 DERIVED positions (17, from the group's vote, X5; not recorded per member): “Dagegen” 10, “Dafür” 7.
@@ -40,11 +47,28 @@ Every vote:
 | 8 May 2025 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Unselbständiger Entschließungsantrag; on: Menschenrechte der LGBTIQ+ Community auf europäischer und internationaler Ebene (ÖVP, SPÖ, OF)](https://www.parlament.gv.at/dokument/BR/BRSITZ/977/fnameorig_1726283.html#80) | sex-based rights, tier 2 |
 | 13 Mar 2025 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Antrag, keinen Einspruch zu erheben; on: Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung (ÖVP, SPÖ, NEOS, GRÜNE)](https://www.parlament.gv.at/dokument/BR/BRSITZ/975/fnameorig_1708974.html#55) | marriage and family, tier 2 |
 
-## Committees and groups (11)
+## Committees and groups (13)
 
 - **Committees:** **Ausschuss für Familie und Jugend des Bundesrates (Mitglied, since 17 July 2025)** (on our ground: the family committee); **Gesundheitsausschuss des Bundesrates (Mitglied, since 26 June 2025)** (on our ground: the health committee); **Justizausschuss des Bundesrates (Ersatzmitglied, since 26 June 2025)** (on our ground: the justice committee); Ausschuss für BürgerInnenrechte und Petitionen des Bundesrates (Ersatzmitglied, since 26 June 2025); Ausschuss für innere Angelegenheiten des Bundesrates (Ersatzmitglied, since 26 June 2025); Ausschuss für Innovation, Technologie und Zukunft des Bundesrates (Mitglied, since 26 June 2025); Ausschuss für Sportangelegenheiten des Bundesrates (Mitglied, since 17 July 2025); Geschäftsordnungsausschuss des Bundesrates (Ersatzmitglied, since 26 June 2025); Kinderrechteausschuss des Bundesrates (Mitglied, since 17 July 2025); Wirtschaftsausschuss des Bundesrates (Mitglied, since 17 July 2025); Wirtschaftsausschuss des Bundesrates (Stellvertretender Ausschussvorsitzender, since 23 June 2026).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Bulgarien, Rumänien, Moldau (Mitglied); Parlamentarische Gruppe Österreich-USA, Kanada (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (7)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 (von 1.151 bis 4.000 Euro) für 2025 |  | 2 (von 1.151 bis 4.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Naturfreunde Ried im Innkreis | Obmann | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Bezirk Ried im Innkreis | Mitglied des Bezirksvorstands | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Bezirk Ried im Innkreis | Stv. Bezirksvorsitzender | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Oberösterreich | Mitglied des Landesvorstands | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Fischer Sports GmbH | Produktmanager | Vermögensvorteile (lit. a) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Stadtgemeinde Ried im Innkreis | Stadtrat (bis 06.02.2025) | Vermögensvorteile (lit. c) |  |
+
+From the declaration lodged with the the register on 19 August 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-BR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

@@ -13,6 +13,10 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 
 Group spells, as the source dates them: SPÖ (7 March 2025 to now).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (55)
 
 DERIVED positions (55, from the group's vote, X5; not recorded per member): “Dafür” 36, “Dagegen” 19.
@@ -45,11 +49,24 @@ The latest 20:
 
 35 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (8)
+## Committees and groups (10)
 
 - **Committees:** Ausschuss für Wissenschaft, Forschung und Digitalisierung (Mitglied, since 7 March 2025); Budgetausschuss (Mitglied, since 7 March 2025); Finanzausschuss (Ersatzmitglied, since 7 March 2025); Ständiger Unterausschuss des Budgetausschusses (Ersatzmitglied, since 24 March 2025); Tourismusausschuss (Mitglied, since 7 March 2025); Umweltausschuss (Ersatzmitglied, since 7 March 2025); Unterausschuss des Ausschusses für Wissenschaft, Forschung und Digitalisierung: Weltraum- und Raumfahrtforschung (Mitglied, since 3 June 2026); Unterausschuss des Budgetausschusses: Budgetvollzug (Mitglied, since 21 January 2026).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Indien, Pakistan, Bangladesch (Mitglied); Parlamentarische Gruppe Österreich-Irland (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (3)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 (von 1.151 bis 4.000 Euro) für 2025 |  | 2 (von 1.151 bis 4.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Passail | Ortsparteiobmann | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Marktgemeinde Passail | Vizebürgermeister | Vermögensvorteile (lit. c) |  |
+
+From the declaration lodged with the the register on 1 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

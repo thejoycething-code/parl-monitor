@@ -13,6 +13,13 @@ Austria, Bundesrat. From the parliamentary monitor's store; positions are as the
 
 Group spells, as the source dates them: SPÖ (21 November 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Bundesrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-07-15; weak (automatic verdict, not signed off)).
+- marriage and family (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-07-17; weak (automatic verdict, not signed off)).
+- religious freedom (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-18; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (17)
 
 DERIVED positions (17, from the group's vote, X5; not recorded per member): “Dagegen” 10, “Dafür” 7.
@@ -40,11 +47,28 @@ Every vote:
 | 8 May 2025 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Unselbständiger Entschließungsantrag; on: Menschenrechte der LGBTIQ+ Community auf europäischer und internationaler Ebene (ÖVP, SPÖ, OF)](https://www.parlament.gv.at/dokument/BR/BRSITZ/977/fnameorig_1726283.html#80) | sex-based rights, tier 2 |
 | 13 Mar 2025 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Antrag, keinen Einspruch zu erheben; on: Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung (ÖVP, SPÖ, NEOS, GRÜNE)](https://www.parlament.gv.at/dokument/BR/BRSITZ/975/fnameorig_1708974.html#55) | marriage and family, tier 2 |
 
-## Committees and groups (15)
+## Committees and groups (18)
 
 - **Committees:** **Gesundheitsausschuss des Bundesrates (Mitglied, since 26 June 2025)** (on our ground: the health committee); **Gleichbehandlungsausschuss des Bundesrates (Ersatzmitglied, since 26 June 2025)** (on our ground: the equal treatment committee); **Justizausschuss des Bundesrates (Mitglied, since 26 June 2025)** (on our ground: the justice committee); Ausschuss für Arbeit, Soziales und Konsumentenschutz des Bundesrates (Mitglied, since 26 June 2025); Ausschuss für Arbeit, Soziales und Konsumentenschutz des Bundesrates (Vorsitzender, since 26 June 2025); Ausschuss für auswärtige Angelegenheiten des Bundesrates (Ersatzmitglied, since 26 June 2025); Ausschuss für Innovation, Technologie und Zukunft des Bundesrates (Ersatzmitglied, since 26 June 2025); Ausschuss für Sportangelegenheiten des Bundesrates (Ersatzmitglied, since 26 June 2025); Ausschuss für Verfassung und Föderalismus des Bundesrates (Mitglied, since 26 June 2025); Ausschuss für Verfassung und Föderalismus des Bundesrates (Stellvertretender Ausschussvorsitzender, since 26 June 2025); Ausschuss für Verkehr des Bundesrates (Ersatzmitglied, since 16 July 2025); Ausschuss für Wissenschaft und Forschung des Bundesrates (Ersatzmitglied, since 26 June 2025); EU-Ausschuss des Bundesrates (Ersatzmitglied, since 26 June 2025); Finanzausschuss des Bundesrates (Mitglied, since 26 June 2025); Ständiger gemeinsamer Ausschuss im Sinne des § 9 des Finanz-Verfassungsgesetzes 1948 vom Bundesrat entsendet (Mitglied, since 26 June 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Japan (Mitglied); Parlamentarische Gruppe Österreich-Türkei, Aserbaidschan (Mitglied); Parlamentarische Gruppe Österreich-Vereinigtes Königreich Großbritannien, Nordirland (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (7)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 4 (von 8.001 bis 12.000 Euro) für 2025 |  | 4 (von 8.001 bis 12.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Mariahilf | Vorsitzender Stellvertreter | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Mariahilf | Präsidiumsmitglied | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Mariahilf | Vorstandsmitglied | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Mariahilf | Mitglied des Bezirksausschusses | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | FSG VeranstaltungsGmbH, Johann-Böhm-Platz 1, 1020 Wien, FN 362039 k | Geschäftsführer | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | ÖGB | Landesgeschäftsführer FSG | Vermögensvorteile (lit. a) |  |
+
+From the declaration lodged with the the register on 22 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-BR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

@@ -13,6 +13,13 @@ Austria, Bundesrat. From the parliamentary monitor's store; positions are as the
 
 Group spells, as the source dates them: FPÖ (18 December 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Bundesrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-07-15; weak (automatic verdict, not signed off)).
+- marriage and family (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-07-17; weak (automatic verdict, not signed off)).
+- religious freedom (Bundesrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-18; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (17)
 
 DERIVED positions (17, from the group's vote, X5; not recorded per member): “Dagegen” 12, “Dafür” 5.
@@ -40,11 +47,30 @@ Every vote:
 | 8 May 2025 | Dagegen (DERIVED) | FPÖ (group's vote on the day, X5) | [Unselbständiger Entschließungsantrag; on: Menschenrechte der LGBTIQ+ Community auf europäischer und internationaler Ebene (ÖVP, SPÖ, OF)](https://www.parlament.gv.at/dokument/BR/BRSITZ/977/fnameorig_1726283.html#80) | sex-based rights, tier 2 |
 | 13 Mar 2025 | Dagegen (DERIVED) | FPÖ (group's vote on the day, X5) | [Antrag, keinen Einspruch zu erheben; on: Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung (ÖVP, SPÖ, NEOS, GRÜNE)](https://www.parlament.gv.at/dokument/BR/BRSITZ/975/fnameorig_1708974.html#55) | marriage and family, tier 2 |
 
-## Committees and groups (15)
+## Committees and groups (16)
 
 - **Committees:** **Gleichbehandlungsausschuss des Bundesrates (Mitglied, since 26 June 2025)** (on our ground: the equal treatment committee); **Justizausschuss des Bundesrates (Ersatzmitglied, since 26 June 2025)** (on our ground: the justice committee); Ausschuss für Arbeit, Soziales und Konsumentenschutz des Bundesrates (Ersatzmitglied, since 26 June 2025); Ausschuss für Innovation, Technologie und Zukunft des Bundesrates (Ersatzmitglied, since 26 June 2025); Ausschuss für Land-, Forst- und Wasserwirtschaft des Bundesrates (Ersatzmitglied, since 29 September 2026); Ausschuss für Sportangelegenheiten des Bundesrates (Mitglied, since 26 June 2025); Ausschuss für Verfassung und Föderalismus des Bundesrates (Ersatzmitglied, since 26 June 2025); Ausschuss für Verkehr des Bundesrates (Ersatzmitglied, since 26 June 2025); Geschäftsordnungsausschuss des Bundesrates (Ersatzmitglied, since 26 June 2025); Landesverteidigungsausschuss des Bundesrates (Mitglied, since 26 June 2025); Ständiger gemeinsamer Ausschuss im Sinne des § 9 des Finanz-Verfassungsgesetzes 1948 vom Bundesrat entsendet (Ersatzmitglied, since 26 June 2025); Umweltausschuss des Bundesrates (Mitglied, since 26 June 2025); Unterrichtsausschuss des Bundesrates (Mitglied, since 26 June 2025); Unvereinbarkeitsausschuss des Bundesrates (Mitglied, since 26 June 2025); Wirtschaftsausschuss des Bundesrates (Ersatzmitglied, since 26 June 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Polen (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (9)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 voraussichtlich (von 1.151 bis 4.000 Euro) für 2025 |  | 2 voraussichtlich (von 1.151 bis 4.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ | Mitglied der Bundesparteileitung | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Feldbach | Stadtparteiobmann | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Steiermark | Mitglied des Landesparteivorstands | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Steiermark | Mitglied der Landesparteileitung | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Südoststeiermark | Bezirksparteiobmann-Stellvertreter | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | BMLV | Technischer Unteroffizier (bis 31.03.2025) | Vermögensvorteile (lit. a) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Stadtgemeinde Feldbach | Gemeinderat (bis 28.04.2025) | Vermögensvorteile (lit. c) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Stadtgemeinde Feldbach | Vizebürgermeister (ab 29.04.2025) | Vermögensvorteile (lit. c) |  |
+
+From the declaration lodged with the the register on 19 August 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-BR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

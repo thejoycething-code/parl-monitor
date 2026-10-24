@@ -13,6 +13,13 @@ Austria, Bundesrat. From the parliamentary monitor's store; positions are as the
 
 Group spells, as the source dates them: ÖVP (25 January 2024 to now).
 
+## 5CA placement
+
+- assisted dying (Bundesrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-07-15; weak (automatic verdict, not signed off)).
+- marriage and family (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-07-17; weak (automatic verdict, not signed off)).
+- religious freedom (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-18; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (17)
 
 DERIVED positions (17, from the group's vote, X5; not recorded per member): “Dagegen” 10, “Dafür” 7.
@@ -40,11 +47,32 @@ Every vote:
 | 8 May 2025 | Dafür (DERIVED) | ÖVP (group's vote on the day, X5) | [Unselbständiger Entschließungsantrag; on: Menschenrechte der LGBTIQ+ Community auf europäischer und internationaler Ebene (ÖVP, SPÖ, OF)](https://www.parlament.gv.at/dokument/BR/BRSITZ/977/fnameorig_1726283.html#80) | sex-based rights, tier 2 |
 | 13 Mar 2025 | Dafür (DERIVED) | ÖVP (group's vote on the day, X5) | [Antrag, keinen Einspruch zu erheben; on: Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung (ÖVP, SPÖ, NEOS, GRÜNE)](https://www.parlament.gv.at/dokument/BR/BRSITZ/975/fnameorig_1708974.html#55) | marriage and family, tier 2 |
 
-## Committees and groups (15)
+## Committees and groups (16)
 
 - **Committees:** **Gesundheitsausschuss des Bundesrates (Ersatzmitglied, since 26 June 2025)** (on our ground: the health committee); **Justizausschuss des Bundesrates (Mitglied, since 26 June 2025)** (on our ground: the justice committee); **Justizausschuss des Bundesrates (Schriftführer, since 26 June 2025)** (on our ground: the justice committee); Ausschuss für auswärtige Angelegenheiten des Bundesrates (Ersatzmitglied, since 26 June 2025); Ausschuss für innere Angelegenheiten des Bundesrates (Ersatzmitglied, since 26 June 2025); Ausschuss für Innovation, Technologie und Zukunft des Bundesrates (Mitglied, since 26 June 2025); Ausschuss für Sportangelegenheiten des Bundesrates (Ersatzmitglied, since 26 June 2025); Ausschuss für Tourismus, Kunst und Kultur des Bundesrates (Ersatzmitglied, since 26 June 2025); Ausschuss für Verkehr des Bundesrates (Mitglied, since 26 June 2025); Ausschuss für Wissenschaft und Forschung des Bundesrates (Mitglied, since 26 June 2025); Ausschuss für Wissenschaft und Forschung des Bundesrates (Stellvertretender Ausschussvorsitzender, since 26 June 2025); Geschäftsordnungsausschuss des Bundesrates (Ersatzmitglied, since 26 June 2025); Umweltausschuss des Bundesrates (Ersatzmitglied, since 26 June 2025); Unterrichtsausschuss des Bundesrates (Mitglied, since 26 June 2025); Unterrichtsausschuss des Bundesrates (Stellvertretender Ausschussvorsitzender, since 26 June 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Südkorea, Südostasien (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (11)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 3 (von 4.001 bis 8.000 Euro) für 2024 |  | 3 (von 4.001 bis 8.000 Euro) | 2024-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 4 (von 8.001 bis 12.000 Euro) für 2025 |  | 4 (von 8.001 bis 12.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Klima & Energie Traunviertler Alpenvorland | Obmann (ab 16.05.2024) | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | LEADER Region Traunviertler Alpenvorland | Obmann | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | ÖVP Steyr Land | Bezirksparteiobmann | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | OÖ Thermenholding GmbH, 4701 Bad Schallerbach, Promenade 1 | Aufsichtsrat | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Privatstiftung Sparkasse Kremstal Pyhrn, 4560 Kirchdorf/Krems, Hauptplatz 18 | Vorstand | keine Vermögensvorteile |  |
+| Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Pyhrn-Priel Tourismus GmbH | Mitglied des Aufsichtsrats (ab 01.01.2025) | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | BürgerEnergie Traunviertler Alpenvorland eGen. | Vorstand | Vermögensvorteile (lit. d) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Sozialhilfeverband Steyr Land | Vorstand | Vermögensvorteile (lit. d) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Stadtgemeinde Bad Hall | Bürgermeister | Vermögensvorteile (lit. c) |  |
+
+From the declaration lodged with the the register on 11 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-BR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

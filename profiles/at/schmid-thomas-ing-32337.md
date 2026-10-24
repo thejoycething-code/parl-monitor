@@ -13,6 +13,13 @@ Austria, Bundesrat. From the parliamentary monitor's store; positions are as the
 
 Group spells, as the source dates them: SPÖ (6 February 2025 to now).
 
+## 5CA placement
+
+- assisted dying (Bundesrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-07-15; weak (automatic verdict, not signed off)).
+- marriage and family (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-07-17; weak (automatic verdict, not signed off)).
+- religious freedom (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-18; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (17)
 
 DERIVED positions (17, from the group's vote, X5; not recorded per member): “Dagegen” 10, “Dafür” 7.
@@ -47,11 +54,29 @@ Every vote:
 | 23 Jun 2026 | [Unterstützungsfondsgesetz - Alleinerziehende - UFG-AE](https://www.parlament.gv.at/gegenstand/BR/I-BR/11823) | BR/I-BR/11823 | named on the item (Ausschussbericht - BR) | marriage and family |
 | 1 Jun 2026 | [Obsorge für unbegleitete Minderjährige-Gesetz - ObUM-G](https://www.parlament.gv.at/gegenstand/BR/I-BR/11815) | BR/I-BR/11815 | named on the item (Ausschussbericht - BR) | marriage and family |
 
-## Committees and groups (15)
+## Committees and groups (17)
 
 - **Committees:** **Gleichbehandlungsausschuss des Bundesrates (Ersatzmitglied, since 26 June 2025)** (on our ground: the equal treatment committee); **Justizausschuss des Bundesrates (Mitglied, since 17 July 2025)** (on our ground: the justice committee); Ausschuss für Arbeit, Soziales und Konsumentenschutz des Bundesrates (Mitglied, since 17 July 2025); Ausschuss für BürgerInnenrechte und Petitionen des Bundesrates (Ersatzmitglied, since 26 June 2025); Ausschuss für innere Angelegenheiten des Bundesrates (Ersatzmitglied, since 26 June 2025); Ausschuss für Sportangelegenheiten des Bundesrates (Ersatzmitglied, since 26 June 2025); Ausschuss für Tourismus, Kunst und Kultur des Bundesrates (Mitglied, since 26 June 2025); Ausschuss für Verkehr des Bundesrates (Mitglied, since 26 June 2025); Ausschuss für Verkehr des Bundesrates (Schriftführer, since 26 June 2025); Geschäftsordnungsausschuss des Bundesrates (Mitglied, since 26 June 2025); Landesverteidigungsausschuss des Bundesrates (Ersatzmitglied, since 26 June 2025); Ständiger gemeinsamer Ausschuss im Sinne des § 9 des Finanz-Verfassungsgesetzes 1948 vom Bundesrat entsendet (Mitglied, since 26 June 2025); Umweltausschuss des Bundesrates (Ersatzmitglied, since 26 June 2025); Unvereinbarkeitsausschuss des Bundesrates (Mitglied, since 26 June 2025); Unvereinbarkeitsausschuss des Bundesrates (Stellvertretender Ausschussvorsitzender, since 26 June 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Australien, Neuseeland, Ozeanien (Mitglied); Parlamentarische Gruppe Österreich-Griechenland, Zypern, Malta (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (8)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 3 (von 4.001 bis 8.000 Euro) für 2025 |  | 3 (von 4.001 bis 8.000 Euro) | 2025-01-01 to now |
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 3 (von 4.001 bis 8.000 Euro) für 2026 |  | 3 (von 4.001 bis 8.000 Euro) | 2026-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Gemeindevertreterverband Burgenland | Mitglied des Vorstands | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Reinhalteverband Neusiedler See Westufer | Mitglied des Vorstands | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Eisenstadt Umgebung | Mitglied des Vorstands | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Oggau | Vorsitzender | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Burgenland Energie | Technischer Angestellter-Projektleiter | Vermögensvorteile (lit. a) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Gemeinde Oggau am Neusiedler See | Bürgermeister | Vermögensvorteile (lit. c) |  |
+
+From the declaration lodged with the the register on 3 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-BR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

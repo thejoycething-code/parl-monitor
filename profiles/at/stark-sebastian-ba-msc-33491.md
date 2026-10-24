@@ -13,6 +13,13 @@ Austria, Bundesrat. From the parliamentary monitor's store; positions are as the
 
 Group spells, as the source dates them: ÖVP (12 June 2025 to now).
 
+## 5CA placement
+
+- assisted dying (Bundesrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-07-15; weak (automatic verdict, not signed off)).
+- marriage and family (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-07-17; weak (automatic verdict, not signed off)).
+- religious freedom (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-18; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (15)
 
 DERIVED positions (15, from the group's vote, X5; not recorded per member): “Dagegen” 10, “Dafür” 5.
@@ -38,11 +45,28 @@ Every vote:
 | 17 Jul 2025 | Dagegen (DERIVED) | ÖVP (group's vote on the day, X5) | [Antrag; on: Stärkung des Staatsschutzes im Kampf gegen den islamistischen Terrorismus (FPÖ)](https://www.parlament.gv.at/dokument/BR/BRSITZ/980/fnameorig_1752660.html#51) | religious freedom, tier 2 |
 | 17 Jul 2025 | Dagegen (DERIVED) | ÖVP (group's vote on the day, X5) | [Antrag; on: Kopftuchverbot an Österreichs Schulen (FPÖ)](https://www.parlament.gv.at/dokument/BR/BRSITZ/980/fnameorig_1752660.html#28) · their vote meant: to oppose the motion on a headscarf ban in Austrian schools (read by the free session judge) | religious freedom, tier 1 |
 
-## Committees and groups (12)
+## Committees and groups (13)
 
 - **Committees:** Ausschuss für Innovation, Technologie und Zukunft des Bundesrates (Mitglied, since 26 June 2025); Ausschuss für Sportangelegenheiten des Bundesrates (Mitglied, since 26 June 2025); Ausschuss für Sportangelegenheiten des Bundesrates (Schriftführer, since 26 June 2025); Ausschuss für Tourismus, Kunst und Kultur des Bundesrates (Ersatzmitglied, since 26 June 2025); Ausschuss für Verfassung und Föderalismus des Bundesrates (Ersatzmitglied, since 26 June 2025); Ausschuss für Wissenschaft und Forschung des Bundesrates (Ersatzmitglied, since 26 June 2025); Kinderrechteausschuss des Bundesrates (Ersatzmitglied, since 26 June 2025); Landesverteidigungsausschuss des Bundesrates (Mitglied, since 26 June 2025); Umweltausschuss des Bundesrates (Ersatzmitglied, since 26 June 2025); Unterrichtsausschuss des Bundesrates (Mitglied, since 26 June 2025); Unvereinbarkeitsausschuss des Bundesrates (Mitglied, since 26 June 2025); Unvereinbarkeitsausschuss des Bundesrates (Schriftführer, since 26 June 2025).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Armenien, Georgien (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (7)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 (von 1.151 bis 4.000 Euro) für 2025 |  | 2 (von 1.151 bis 4.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Bundesjugendvertretung | Vorsitzender (bis 26.03.2026) | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Junge Volkspartei | Bundesobfrau Stellvertreter | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Junge Volkspartei Niederösterreich | Landesobmann | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Niederösterreichischer Jugendrat | Stellvertretender Vorsitzender | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Volkspartei Niederösterreich | Mitglied des Landesparteivorstands | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | STRABAG AG | Baukaufmann | Vermögensvorteile (lit. a) |  |
+
+From the declaration lodged with the the register on 16 April 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-BR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

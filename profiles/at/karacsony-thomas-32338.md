@@ -13,6 +13,13 @@ Austria, Bundesrat. From the parliamentary monitor's store; positions are as the
 
 Group spells, as the source dates them: FPÖ (6 February 2025 to now).
 
+## 5CA placement
+
+- assisted dying (Bundesrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-07-15; weak (automatic verdict, not signed off)).
+- marriage and family (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-07-17; weak (automatic verdict, not signed off)).
+- religious freedom (Bundesrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-18; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/at-5ca-*.csv).
+
 ## Votes on our ground (17)
 
 DERIVED positions (17, from the group's vote, X5; not recorded per member): “Dagegen” 12, “Dafür” 5.
@@ -45,6 +52,23 @@ Every vote:
 - **Committees:** **Ausschuss für Familie und Jugend des Bundesrates (Ersatzmitglied, since 26 June 2025)** (on our ground: the family committee); **Gleichbehandlungsausschuss des Bundesrates (Ersatzmitglied, since 29 September 2026)** (on our ground: the equal treatment committee); Ausschuss für Innovation, Technologie und Zukunft des Bundesrates (Mitglied, since 26 June 2025); Ausschuss für Land-, Forst- und Wasserwirtschaft des Bundesrates (Mitglied, since 26 June 2025); Ausschuss für Land-, Forst- und Wasserwirtschaft des Bundesrates (Stellvertretender Ausschussvorsitzender, since 26 June 2025); Ausschuss für Tourismus, Kunst und Kultur des Bundesrates (Ersatzmitglied, since 26 June 2025); Ausschuss für Verkehr des Bundesrates (Mitglied, since 26 June 2025); Ausschuss für Wissenschaft und Forschung des Bundesrates (Ersatzmitglied, since 29 September 2026); EU-Ausschuss des Bundesrates (Ersatzmitglied, since 29 September 2026); Kinderrechteausschuss des Bundesrates (Mitglied, since 29 September 2026); Ständiger gemeinsamer Ausschuss im Sinne des § 9 des Finanz-Verfassungsgesetzes 1948 vom Bundesrat entsendet (Ersatzmitglied, since 26 June 2025); Umweltausschuss des Bundesrates (Mitglied, since 26 June 2025); Wirtschaftsausschuss des Bundesrates (Ersatzmitglied, since 26 June 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (8)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 2 (von 1.151 bis 4.000 Euro) für 2025 |  | 2 (von 1.151 bis 4.000 Euro) | 2025-01-01 to now |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Burgenland | Landesparteiobmann Stellvertreter | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Landtagsklub | Rechnungsprüfer | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Rechnitz | Ortsparteiobmann | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Freiheitliche Bauernschaft Burgenland | Obmann | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Handelsgewerbe mit Ausnahme der reglementierten Handelsgewerbe und Handelsagent (ab 19.02.2026) | Handelsgewerbe mit Ausnahme der reglementierten Handelsgewerbe und Handelsagent (ab 19.02.2026) | Vermögensvorteile (lit. b) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Holzschlägerung, -bringung und -zerkleinerung (ab 19.02.2026) | Holzschlägerung, -bringung und -zerkleinerung (ab 19.02.2026) | Vermögensvorteile (lit. b) |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Landwirt | Landwirt | Vermögensvorteile (lit. b) |  |
+
+From the declaration lodged with the the register on 1 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-BR.html).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 
