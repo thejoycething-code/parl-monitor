@@ -495,15 +495,14 @@ def sidebar(active="home", counts=None, built=None, edition=None):
     return """<nav class="side" id="side" aria-label="Main">
   {head}
   <div class="nav">
-    {home}{cal}{track}
+    {home}{cal}
     <h6>Tools</h6>{tools}
   </div>
-  <div class="foot">{built}CitizenGO staff only · <a href="/photo-credits.html" style="color:inherit">Photo credits</a></div>{today}
+  <div class="foot">{built}CitizenGO staff only<span class="fl"><a href="/site-index.html">Index</a><a href="/photo-credits.html">Photo credits</a></span></div>{today}
 </nav>""".format(
         head=side_head(edition),
         home=nav("◉", "Home", base, None, active == "home"),
         cal=nav("▦", "Calendar", base + "tracker/#calendar", None, active == "calendar"),
-        track=nav("≡", "Everything we track", base + "tracker/#tracker/all", counts.get("tracked"), active == "tracker"),
         tools=tools,
         built="Built {0} · ".format(e(built)) if built else "",
         # Key debate today (debate packs 8A/8C, 20 October 2026): a badge on the

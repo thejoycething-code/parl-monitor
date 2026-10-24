@@ -163,7 +163,8 @@ class Switch(unittest.TestCase):
         with _on("ca"):
             side = home_page.sidebar("home", {"tracked": 25}, None, country_site.edition("ca"))
         self.assertIn("<b>Canada</b>", side)
-        for href in ('href="/ca/"', 'href="/ca/tracker/#calendar"', 'href="/ca/tracker/#tracker/all"',
+        self.assertNotIn('href="/ca/tracker/#tracker/all"', side)     # Everything we track left the menu (25 Oct 2026)
+        for href in ('href="/ca/"', 'href="/ca/tracker/#calendar"', 'href="/site-index.html"',
                      'href="/ca-votes.html"', 'href="/ca/edition.html"'):
             self.assertIn(href, side)
         self.assertNotIn('href="/mp-votes.html"', side)

@@ -280,7 +280,8 @@ class Render(unittest.TestCase):
         self.assertIn('class="st live">LIVE', page)
         self.assertIn("Germany", page)
         self.assertIn('class="st plan">PLANNED', page)
-        self.assertIn(">456<", page)
+        self.assertNotIn(">456<", page)                              # the tracked count went with Everything we track (25 Oct 2026)
+        self.assertIn('href="/site-index.html"', page)
 
     def test_an_older_edition_and_unknown_sections_still_render(self):
         page = self._page("2026-10-12")
