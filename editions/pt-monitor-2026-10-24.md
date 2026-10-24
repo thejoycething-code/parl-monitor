@@ -83,38 +83,20 @@ _Assembleia da República. Edition 5, covering 22 October 2026 to 24 October 202
 | XVII/R/557 | - | none set | prostitution and trafficking | National plan to help women leave prostitution. | no change |
 | XVII/R/897 | - | none set | surrogacy and embryology | IL resolution calling on the Government to regulate surrogacy (gestacao de substituicao) under the existing law. | no change |
 
-> **How to read this edition.** Items come from the Portugal store, classified by taxonomy-pt v0.2 (approved without a native read, X4) and config/watchlist-pt.yaml. The AI judge is off (X16): nothing has been read for relevance by a model, items are ordered by tier (watched and tier 1 first), and a tier-2 match can still be noise. Titles are the source's own Portuguese, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Portugal votes by group: the record names a deputy only when they broke from their group, so member positions shown are DERIVED from the group vote (X5), with the deputy's latest group, and labelled as derived. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-pt.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
-
 ### In brief
 
-**1 item(s) on our ground**: 1 court ruling; none watched.
+**A quiet week.** Nothing on our ground in the Assembleia da República between 22 October 2026 and 24 October 2026.
 
-### Court rulings
+- Watchlist: 45 item(s), none moved.
+- Store last read 24 October 2026.
+- Left out by the noise filters: 1 item the judge scored 0.
+- Week ahead (the Assembleia's Agenda Parlamentar): read 24 October 2026, 50 point(s), 0 on our ground or watched; the agenda reaches 11 December 2026; next sitting 27 October 2026.
 
-- **Court ruling** · 2026/847 · 6 Oct · abortion · tier 2
-  *Acórdão n.º 847/2026 (Recurso, Plen.)*
-  Ruling of the Tribunal Constitucional, case Acórdão 847/26, Proc. 1104-A/22, Plen..
-  Decision as the court words it: “Pelo exposto, requer-se a V. Exa. que, por força do disposto no artigo 43.º, n.ºs 1 e 4, do CPP, ex vi do artigo 29.º, n.ºs 1 e 3, da LTC, seja submetido à apreciação do Plenário o presente pedido de escusa ». 2. Nos termos do artigo 29.º, n.º 1, da Lei n.º 28/82 de 15 de novembro (Lei da Organização, Funcionamento e Processo do Tribunal Constitucional), é aplicável aos juízes do Tribunal Constitu”
-  [Source](https://www.tribunalconstitucional.pt/tc/acordaos/20260847.html)
-
-### Watchlist
-
-None of the 45 watched item(s) moved in this edition's period.
-
-### Coverage
+### Coverage notes
 
 - Countdown: the tables read the latest agenda run (country_agenda), 0 row(s) on our ground or watched to Sun 27 Dec; the collector reads 63 days ahead where the source publishes that far.
 - Government publications (gov_docs): nothing on our ground in the window.
 - Secondary legislation: Apreciação parlamentar requests on decree-laws (mirrored): read 2026-10-24, 17 in the window, 0 on our ground; Diário da República portarias and regulations; draft decrees on ConsultaLEX (mirrored from gov docs): read 2026-10-24, 2 in the window, 2 on our ground.
 - Big dates are rows the free session judge scored 3 (0 of 0 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - Key questions: none on our ground scored 2 or 3 (or tier 1 while unread) in the last three weeks.
-- Store last read 24 October 2026.
-- Initiatives, votes and deputies come from the Assembleia's open data (Iniciativas and InformacaoBase, XVII legislature).
-- Constitutional court: the Tribunal Constitucional's acórdãos of the Plenário and the Secções, read slowly (it rate-limits), on their opening and dispositivo.
-- A vote's areas are mostly its initiative's: the record describes amendments and requerimentos only. The record does not tell a deputy who voted with their group from one who was absent.
-- Questions: 2 batch(es) read in the window, 2663 questions in them, 70 on our ground.
-- Petitions and consultations: Assembleia da República petitions: read 24 October 2026, 101 listed, 3 on our ground (246 petitions in the legislature, 101 not concluded).
-- Week ahead (the Assembleia's Agenda Parlamentar): read 24 October 2026, 50 point(s), 0 on our ground or watched; the agenda reaches 11 December 2026; next sitting 27 October 2026.
-- **Left out by the noise filters** (config/edition-noise-pt.yaml, config/edition-mute-pt.yaml; never a watched item): nothing.
-- Decisions: [docs/country-decisions-2026-10-10.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md).
 

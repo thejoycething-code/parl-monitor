@@ -20,13 +20,11 @@
 | Mon 26 Oct | SENATE | [Bill S-235, An Act respecting the National Strategy to Combat Human Trafficking](https://sencanada.ca/en/committees/RIDR/noticeofmeeting/706881/45-1), Human Rights | prostitution and trafficking |
 | Tue 27 Oct | SENATE | [Case of privilege concerning the leak of information relating to the first report of the Special Joint Committee on Medical Assistance in Dying](https://sencanada.ca/en/committees/RPRD/noticeofmeeting/707312/45-1), Rules, Procedures and the Rights of Parliament | assisted dying |
 | **Tue 27 Oct · BIG DATE** | SENATE | **[Resuming debate on the motion of the Honourable Senator Wallin, seconded by the Honourable Senator Quinn, for the second reading of Bill S-231, An Act to amend the Criminal Code. -](https://sencanada.ca/en/content/sen/chamber/451/orderpaper/096op_2026-10-27-e)**, Senate (Order Paper); also on the agenda: Second reading of Bill S-240, An Act to amend the Criminal Code of the Charter; Second reading of Bill S-252, An Act to amend the Criminal Code. -. *Debate on Senator Wallin's motion for second reading of Bill S-231, which would amend the Criminal Code on medical assistance in dying, may resume in the Senate.* | assisted dying · parental rights and education · free speech and civil liberties |
-| Tue 27 Oct | ONTARIO LEGISLATURE | [Second Reading: Bill 132, An Act to provide for the development of a provincial paediatric hospice palliative care strategy](https://www.ola.org/en/legislative-business/house-documents/parliament-44/session-1/2026-10-27/orders-notices), bill stage, Legislative Assembly; also on the agenda: Second Reading: Bill 15, An Act to proclaim the month of October as Kids’ Online Safety; Second Reading: Bill 137, An Act to create a committee respecting the online safety of | assisted dying · free speech and civil liberties |
+| Tue 27 Oct | ONTARIO LEGISLATURE | [Second Reading: Bill 132, An Act to provide for the development of a provincial paediatric hospice palliative care strategy](https://www.ola.org/en/legislative-business/house-documents/parliament-44/session-1/2026-10-27/orders-notices), bill stage, Legislative Assembly; also on the agenda: Second Reading: Bill 137, An Act to create a committee respecting the online safety of; Second Reading: Bill 15, An Act to proclaim the month of October as Kids’ Online Safety | assisted dying · free speech and civil liberties |
 
 ## Further afield · Mon 2 November to 27 December
 
-| When | Where | What | Issue |
-|---|---|---|---|
-| Fri 18 Dec | GOVT | Employment and Social Development Canada, [Public Consultation on Sustainable Development Goals for Canada's 2027 Voluntary National Review](https://www.canada.ca/en/employment-social-development/programs/sustainable-development-goals/2026-vnr-consultation.html), consultation closes | free speech and civil liberties |
+*Nothing on our issues in the published agendas yet.*
 
 ## Petitions (0 on our ground this week, 0 distinct texts)
 
@@ -167,11 +165,13 @@
 - **Senate**, [2026-10-21](https://sencanada.ca/en/content/sen/chamber/451/debates/094db_2026-10-21-e): Lawful Access Bill, 2026 - Second Reading-Debate Continued (C-22). 1 speech(es) by Hon. Danièle Henkel. *Areas: Free speech, privacy and civil liberties.*
   - Hon. Danièle Henkel: Danièle Henkel, speaking on Bill C-22 as a victim of identity theft, said victims of fraud, sextortion and online threats expect police to identify those responsible.
 - **House**, [2026-10-21](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-152/hansard): Safe Social Media Act (C-34). 7 speech(es) by Hon. Marc Miller, Hon. Rachel Bendayan, Rachael Thomas, Martin Champoux, Sameer Zuberi and 1 more (Lib 3, CPC 1). *Areas: Parental rights education, Free speech, privacy and civil liberties.*
+  - *Judge 3/3: Canada's online harms bill passed to second reading debate with a new Digital Safety Commission and age verification duties. This is a live free speech and parental rights fight, so prepare to lobby at committee.*
   - *Source: openparliament.ca (republishing House of Commons data).*
   - Hon. Marc Miller (Lib): Marc Miller moved that Bill C-34, which would enact the Digital Safety Act and create the Digital Safety Commission of Canada, be read a second time and referred to committee.
   - Hon. Marc Miller: Marc Miller argued that Bill C-34 is needed to protect Canadians, particularly young Canadians, from online harms, citing the Tumbler Ridge shooting and rising reports of online child sexual exploitation.
   - Hon. Rachel Bendayan (Lib): Rachel Bendayan argued that Parliament must protect young people from online harm while preserving their rights and freedom to learn, connect and express themselves.
 - **House**, [2026-10-21](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-152/hansard): Privilege - Freedom of Speech in Members' Parliamentary Work. 1 speech(es) by Hon. Kevin Lamoureux (Lib 1). *Areas: Assisted dying, Free speech, privacy and civil liberties.*
+  - *Judge 2/3: A privilege dispute over a member's dissenting opinion in the Canadian assisted dying committee report. It tests how freely MPs can criticise assisted dying, so it belongs in the digest.*
   - *Source: openparliament.ca (republishing House of Commons data).*
   - Hon. Kevin Lamoureux (Lib): Kevin Lamoureux argued that the matter raised about a member's parliamentary work is not a question of privilege, citing Article 9 of the Bill of Rights.
 
@@ -224,11 +224,12 @@
 
 ### Coverage
 
-- Countdown: the tables read the shared agenda (country_agenda, src/agendas/ca.py: the House's committee notices, Projected Order of Business and sitting calendar; the Senate's committee schedule and Order Paper), 5 row(s) on our ground or watched to Sun 27 Dec; agenda read Fri 23 Oct (agenda run 2026-10-23), 84 point(s), 5 on our ground or watched.
+- Countdown: the tables read the shared agenda (country_agenda, src/agendas/ca.py: the House's committee notices, Projected Order of Business and sitting calendar; the Senate's committee schedule and Order Paper), 4 row(s) on our ground or watched to Sun 27 Dec; agenda read Fri 23 Oct (agenda run 2026-10-23), 84 point(s), 5 on our ground or watched.
 - The agenda's own state: Senate committees: 19 meeting(s) scheduled; the Senate's Order Paper for 2026-10-27: 47 bill item(s) that may be called; House committees: 18 meeting(s) ahead, 18 with study titles, from openparliament.ca (republishing House of Commons data); the House's business ahead: no Business of the House statement in the last 10 days; the House sitting calendar was not read: 0 sitting day(s) to 2026-12-25 from the Business of the House and the Hansard, via openparliament.ca (republishing House of Commons data).
-- Big dates are rows the free session judge scored 3 (4 of 5 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Left out of the tables: 1 item the judge scored 0.
+- Big dates are rows the free session judge scored 3 (4 of 4 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - **Secondary legislation:** Canada Gazette Parts I and II (mirrored) and the Scrutiny of Regulations committee's minutes: read 2026-10-23, 391 in the window, 8 on our ground (gap: REGS meetings: robots.txt for www.parl.ca not asked: closed earlier in this job (refused 3 request(s) in a row (HTTP 403)); host skipped this run).
-- **Collected:** 4129 House and 404 Senate divisions (154 on our ground, members' votes with their caucus at the vote), 2903 bills (194 this session), 1806 House and 1174 Senate sittings read, 4009 committee meetings read, House and Senate (7535 witness testimonies on our ground; 85 committee reports), 6299 petitions (1673 judged), 1523 Gazette issues, 1012 Supreme Court judgments and 136 leave decisions. Last pull: 2026-10-23.
+- **Collected:** 4129 House and 404 Senate divisions (154 on our ground, members' votes with their caucus at the vote), 2903 bills (194 this session), 1806 House and 1174 Senate sittings read, 4009 committee meetings read, House and Senate (7535 witness testimonies on our ground; 85 committee reports), 6299 petitions (1673 judged), 1524 Gazette issues, 1012 Supreme Court judgments and 136 leave decisions. Last pull: 2026-10-23.
 - **Read with a lag:** the Debates (Hansard) are read when the House publishes them, so the last sitting or two of a week can arrive next week; the Supreme Court's pages stop at Lexum's bot check and resume next run.
 - **Not collected:** the full House Order Paper (only the next sitting's Projected Order of Business), bill texts (PDF), the text of written-question responses, provincial legislatures and courts (CanLII needs a key).
 - **Unscored:** testimony, committee reports and the Gazette. The judge scores petitions and Supreme Court judgments (tools/ca_triage.py) and, since 22 October 2026, divisions, bills, debates and written questions (tools/edition_judge.py).

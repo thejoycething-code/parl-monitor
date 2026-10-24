@@ -24,10 +24,10 @@ _Assemblée nationale and Sénat. Edition 5, covering 22 October 2026 to 24 Octo
 
 | Date | Where | Question | Asked / why it matters |
 |---|---|---|---|
-| Tue 20 Oct | ASSEMBLÉE NATIONALE | [QE 19054](https://questions.assemblee-nationale.fr/q17/17-19054QE.htm), Mme Sandrine Lalanne (EPR): *Statut des écoles hors contrat accueillant des élèves à besoins particuliers* | to Ministère de l’éducation nationale |
-| Tue 13 Oct | ASSEMBLÉE NATIONALE | [QE 18982](https://questions.assemblee-nationale.fr/q17/17-18982QE.htm), M. Arnaud Saint-Martin (LFI-NFP): *Temple BAPS à Bussy-Saint-Georges* | to Ministère de l'intérieur |
-| Tue 13 Oct | ASSEMBLÉE NATIONALE | [QE 18986](https://questions.assemblee-nationale.fr/q17/17-18986QE.htm), M. Thierry Sother (SOC): *Difficultés d'accès à l'interruption volontaire de grossesse (IVG)* | to Ministère de la santé, des familles, de l’autonomie et des personnes handicapées |
-| Tue 13 Oct | ASSEMBLÉE NATIONALE | [QE 19007](https://questions.assemblee-nationale.fr/q17/17-19007QE.htm), Mme Constance Le Grip (EPR): *Stratégie européenne contre l'entrisme islamiste et les Frères musulmans* | to Ministère délégué auprès du ministre de l’Europe et des affaires étrangères, chargé de l'Europe |
+| Tue 20 Oct | ASSEMBLÉE NATIONALE | [QE 19054](https://questions.assemblee-nationale.fr/q17/17-19054QE.htm), Mme Sandrine Lalanne (EPR): *Statut des écoles hors contrat accueillant des élèves à besoins particuliers* | Sandrine Lalanne (EPR) asked the education ministry in a written question about the status of private schools outside state contract that take pupils with special needs; no answer is recorded. The question concerns how such schools are regulated, which affects the schooling options open to parents. |
+| Tue 13 Oct | ASSEMBLÉE NATIONALE | [QE 18982](https://questions.assemblee-nationale.fr/q17/17-18982QE.htm), M. Arnaud Saint-Martin (LFI-NFP): *Temple BAPS à Bussy-Saint-Georges* | Arnaud Saint-Martin (LFI-NFP) asked the interior ministry in a written question about the BAPS temple at Bussy-Saint-Georges; the record gives no further detail and no answer. The subject is a place of worship, which falls under religious freedom. |
+| Tue 13 Oct | ASSEMBLÉE NATIONALE | [QE 18986](https://questions.assemblee-nationale.fr/q17/17-18986QE.htm), M. Thierry Sother (SOC): *Difficultés d'accès à l'interruption volontaire de grossesse (IVG)* | Thierry Sother (SOC) asked the health and families ministry in a written question about difficulties in access to abortion (IVG); no answer is recorded. The question concerns how abortion services are provided and accessed. |
+| Tue 13 Oct | ASSEMBLÉE NATIONALE | [QE 19007](https://questions.assemblee-nationale.fr/q17/17-19007QE.htm), Mme Constance Le Grip (EPR): *Stratégie européenne contre l'entrisme islamiste et les Frères musulmans* | Constance Le Grip (EPR) asked the minister for Europe in a written question about a European strategy against Islamist entryism and the Muslim Brotherhood; no answer is recorded. The question concerns how governments respond to religious movements. |
 | Tue 6 Oct | ASSEMBLÉE NATIONALE | [QE 18741](https://questions.assemblee-nationale.fr/q17/17-18741QE.htm), Mme Constance de Pélichy (LIOT): *Coparentalité après séparation et projet familial* | Constance de Pélichy (LIOT) asked the Ministry of Justice about co-parenting after separation and family planning; no answer is recorded. The question concerns how parental responsibility is shared when a couple separates. |
 | Tue 6 Oct | ASSEMBLÉE NATIONALE | [QE 18742](https://questions.assemblee-nationale.fr/q17/17-18742QE.htm), M. Yannick Monnet (GDR): *Inégalité dans les règles d'établissement de la filiation lors d'une AMP* | Yannick Monnet (GDR) asked the minister for equality between women and men about unequal rules for establishing legal parentage after medically assisted procreation; no answer is recorded. The question concerns how the law assigns parentage in assisted reproduction. |
 
@@ -69,27 +69,18 @@ _Assemblée nationale and Sénat. Edition 5, covering 22 October 2026 to 24 Octo
 | DLR5L17N53187 | - | none set | free speech and civil liberties | Protect minors from the risks of social networks (ppl25-304): the under-15 social media rule and age checks. | no change |
 | DLR5L17N53403 | - | none set | sex-based rights | Droits des personnes LGBTQIA+, intersex children and 'reconnaissance du genre a l'etat civil'. | no change |
 
-> **How to read this edition.** Items come from the France store, classified by taxonomy-fr v0.4 (approved without a native read, X4) and config/watchlist-fr.yaml. The AI judge is off (X16): nothing has been read for relevance by a model, items are ordered by tier (watched and tier 1 first), and a tier-2 match can still be noise. Titles are the source's own French, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every scrutin public names every deputy's or senator's position with the group at the vote; nothing is derived, and a mise au point is counted, never applied. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-fr.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the France store, classified by taxonomy-fr v0.4 (approved without a native read, X4) and config/watchlist-fr.yaml. 1 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own French, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every scrutin public names every deputy's or senator's position with the group at the vote; nothing is derived, and a mise au point is counted, never applied. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-fr.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
-**2 item(s) on our ground**: 1 petition or consultation, 1 question; none watched.
-
-### Petitions and consultations
-
-- **Petition or consultation** · an:i-7070 · 24 Oct · free speech and civil liberties · tier 2
-  *Notre Carte d'Identité ne doit pas révéler notre adresse*
-  Petition (Commission des lois constitutionnelles, de la législation et de l’administration générale de la République): new in this edition. Status: “Enregistrée”.
-  Signatures: 8; 100,000 needed: online for the Conférence des présidents, which may decide a debate.
-  Dates: opened 18 September 2026, closes 19 June 2029.
-  In its own words: “Imaginez la situation : Vous vous faites voler votre sac à main. À l’intérieur : votre carte n”
-  [Source](https://petitions.assemblee-nationale.fr/initiatives/i-7070)
+**1 item(s) on our ground**: 1 question; none watched.
 
 ### Questions
 
 - **Question** · SEQ261010450 · 22 Oct · marriage and family · tier 2
   *Mariage en France d'un étranger résidant à l'étranger et publication des bans*
   Written question (Sénat) from Mme Denise Saint-Pé (UCI) to Justice; no answer recorded yet.
+  _Judge 1/3: A technical, unanswered question on marriage formalities for foreign residents is background on French marriage procedure only, with no policy change at stake._
   No answer yet.
   [Source](https://www.senat.fr/questions/base/2026/qSEQ261010450.html)
 
@@ -102,7 +93,7 @@ None of the 7 watched item(s) moved in this edition's period.
 - Countdown: the tables read the latest agenda run (country_agenda), 4 row(s) on our ground or watched to Sun 27 Dec; the collector reads 63 days ahead where the source publishes that far.
 - Government publications (gov_docs): nothing on our ground in the window.
 - Secondary legislation: Journal officiel décrets and arrêtés; draft décrets and arrêtés out to the environment ministry's public consultation (mirrored from gov docs): read 2026-10-24, 2 in the window, 2 on our ground.
-- Big dates are rows the free session judge scored 3 (1 of 4 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Big dates are rows the free session judge scored 3 (2 of 4 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - Store last read 24 October 2026.
 - Dossiers, scrutins and deputies come from the Assemblée nationale's open data (the weekly zips are archived, FR3).
 - The Sénat (FR5) comes from data.senat.fr's Dosleg dump, read at most weekly and only when it changed; it records no outcome word, so Senate votes show their counts and the majority required.
@@ -112,6 +103,6 @@ None of the 7 watched item(s) moved in this edition's period.
 - Questions: 4 batch(es) read in the window, 26091 questions in them, 573 on our ground.
 - Petitions and consultations: Assemblée nationale e-petitions: read 24 October 2026, 2051 listed, 75 on our ground (21 listing page(s), open petitions; pages read only when the listed words match); Sénat e-petitions: read 24 October 2026, 98 listed, 0 on our ground (1 listing page(s), open petitions).
 - Week ahead (the Assemblée nationale's open data, Agenda.json.zip): read 24 October 2026, 234 point(s), 3 on our ground or watched; the agenda reaches 1 December 2026; next sitting 27 October 2026.
-- **Left out by the noise filters** (config/edition-noise-fr.yaml, config/edition-mute-fr.yaml; never a watched item): nothing.
+- **Left out by the noise filters** (config/edition-noise-fr.yaml, config/edition-mute-fr.yaml; never a watched item): 1 item the judge scored 0.
 - Decisions: [docs/country-decisions-2026-10-10.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md).
 

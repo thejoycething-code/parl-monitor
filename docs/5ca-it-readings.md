@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc it --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/it_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 2 proposed, 13 procedural (evidence only), 102 need reading, 106 confirmed (106 automatically). 215 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 2 proposed, 13 procedural (evidence only), 149 need reading, 106 confirmed (106 automatically). 295 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Proposed readings
 
@@ -111,6 +111,28 @@ Counts: 2 proposed, 13 procedural (evidence only), 102 need reading, 106 confirm
 ## Needs reading (no box: write the values first)
 
 - `camera-vs19_727_035` 2026-10-14 RIS 6-300 - Votazione Risoluzione 6_00300 [other]: The kind of vote could not be read from its wording ('RIS 6-300 - Votazione Risoluzione 6_00300'): read the question put, then write yea/nay.
+- `camera-vs19_718_018` 2026-10-01 ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10 [amendment]: An amendment, an article or one point ('ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_704_037` 2026-08-05 ODG 9/3053/40 - Votazione Ordine del giorno 9/3053/40 [amendment]: An amendment, an article or one point ('ODG 9/3053/40 - Votazione Ordine del giorno 9/3053/40'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 12 giugno 2026, n. 100, recante misure urgenti in…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_687_024` 2026-07-08 EM 1.33 - Votazione [amendment]: An amendment, an article or one point ('EM 1.33 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt amendment 1 to the text “Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_687_023` 2026-07-08 EM 1.32 - Votazione [amendment]: An amendment, an article or one point ('EM 1.32 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt amendment 1 to the text “Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_687_022` 2026-07-08 EM 1.31 - Votazione [amendment]: An amendment, an article or one point ('EM 1.31 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt amendment 1 to the text “Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_687_021` 2026-07-08 EM 1.30 - Votazione [amendment]: An amendment, an article or one point ('EM 1.30 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt amendment 1 to the text “Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_687_020` 2026-07-08 EM 1.29 - Votazione [amendment]: An amendment, an article or one point ('EM 1.29 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt amendment 1 to the text “Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_687_019` 2026-07-08 EM 1.28 - Votazione [amendment]: An amendment, an article or one point ('EM 1.28 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt amendment 1 to the text “Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_687_018` 2026-07-08 EM 1.27 - Votazione [amendment]: An amendment, an article or one point ('EM 1.27 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt amendment 1 to the text “Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_687_017` 2026-07-08 EM 1.26 - Votazione [amendment]: An amendment, an article or one point ('EM 1.26 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt amendment 1 to the text “Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_687_016` 2026-07-08 EM 1.25 - Votazione [amendment]: An amendment, an article or one point ('EM 1.25 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt amendment 1 to the text “Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `camera-vs19_683_009` 2026-06-30 MOZ 1-586 - Votazione [other]: The kind of vote could not be read from its wording ('MOZ 1-586 - Votazione'): read the question put, then write yea/nay.
 - `senato-19-424-11` 2026-06-04 Em. 2.0.104, Maiorino e altri [amendment]: An amendment, an article or one point ('Em. 2.0.104, Maiorino e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - **Read, side unclear:** Off the bill's subject; may be better not_scored. (text: https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00059761/emend/01503375-em.akn.xml)
@@ -118,24 +140,95 @@ Counts: 2 proposed, 13 procedural (evidence only), 102 need reading, 106 confirm
 - `senato-19-424-10` 2026-06-04 Em. 2.0.2 (1a parte) , D'Elia e altri [amendment]: An amendment, an article or one point ('Em. 2.0.2 (1a parte) , D'Elia e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - **Read, side unclear:** Split vote (1st part only). (text: https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00059761/emend/01503336-em.akn.xml)
   - Meaning: **Favorevole** = adopted the first part of amendment 2.0.2 to the school informed-consent bill, an opposition amendment adding new text after article 2; **Contrario** = rejected that amendment, leaving the school informed-consent bill as drafted. _(read by the free session judge)_
+- `camera-vs19_666_041` 2026-05-27 ODG 9/632-A E ABB/6 - Votazione Ordine del giorno 9/632-A E ABB/6 [amendment]: An amendment, an article or one point ('ODG 9/632-A E ABB/6 - Votazione Ordine del giorno 9/632-A E ABB/6'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Modifiche al codice di cui al decreto legislativo 30 giugno 2003, n. 196, in materia di…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_666_040` 2026-05-27 ODG 9/632-A E ABB/5 - Votazione Ordine del giorno 9/632-A E ABB/5 [amendment]: An amendment, an article or one point ('ODG 9/632-A E ABB/5 - Votazione Ordine del giorno 9/632-A E ABB/5'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Modifiche al codice di cui al decreto legislativo 30 giugno 2003, n. 196, in materia di…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_648_118` 2026-04-22 ODG 9/2886/143 - Votazione Ordine del giorno 9/2886/143 [amendment]: An amendment, an article or one point ('ODG 9/2886/143 - Votazione Ordine del giorno 9/2886/143'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 24 febbraio 2026, n. 23…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_648_106` 2026-04-22 ODG 9/2886/126 - Votazione Ordine del giorno 9/2886/126 [amendment]: An amendment, an article or one point ('ODG 9/2886/126 - Votazione Ordine del giorno 9/2886/126'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 24 febbraio 2026, n. 23…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_648_104` 2026-04-22 ODG 9/2886/124 - Votazione Ordine del giorno 9/2886/124 [amendment]: An amendment, an article or one point ('ODG 9/2886/124 - Votazione Ordine del giorno 9/2886/124'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 24 febbraio 2026, n. 23…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_648_007` 2026-04-22 ODG 9/2886/9 - Votazione Ordine del giorno 9/2886/9 [amendment]: An amendment, an article or one point ('ODG 9/2886/9 - Votazione Ordine del giorno 9/2886/9'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 24 febbraio 2026, n. 23…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_641_005` 2026-04-09 ODG 9/2807-A/8 - Votazione Ordine del giorno 9/2807-A/8 [amendment]: An amendment, an article or one point ('ODG 9/2807-A/8 - Votazione Ordine del giorno 9/2807-A/8'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 19 febbraio 2026, n. 19…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
 - `camera-vs19_626_001` 2026-03-04 MOZ 1-545 NF - Votazione [other]: The kind of vote could not be read from its wording ('MOZ 1-545 NF - Votazione'): read the question put, then write yea/nay.
+- `camera-vs19_620_009` 2026-02-23 ODG 9/2753-A/21 - Votazione Ordine del giorno 9/2753-A/21 [amendment]: An amendment, an article or one point ('ODG 9/2753-A/21 - Votazione Ordine del giorno 9/2753-A/21'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 31 dicembre 2025, n. 200…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
 - `camera-vs19_618_004` 2026-02-18 MOZ 1-542 NF RIF NO CPV 11 DISP - Votazione [other]: The kind of vote could not be read from its wording ('MOZ 1-542 NF RIF NO CPV 11 DISP - Votazione'): read the question put, then write yea/nay.
 - `camera-vs19_618_002` 2026-02-18 MOZ 1-518 NF RIF CPV 2,3,8,13 DISP - Votazione [other]: The kind of vote could not be read from its wording ('MOZ 1-518 NF RIF CPV 2,3,8,13 DISP - Votazione'): read the question put, then write yea/nay.
 - `camera-vs19_618_001` 2026-02-18 MOZ 1-518 NF RIF NO C 2,3,6,8,13 DI - Votazione [other]: The kind of vote could not be read from its wording ('MOZ 1-518 NF RIF NO C 2,3,6,8,13 DI - Votazione'): read the question put, then write yea/nay.
+- `camera-vs19_599_038` 2026-01-22 EM 4.1000 - Votazione [amendment]: An amendment, an article or one point ('EM 4.1000 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt amendment 4 to the text “Delega al Governo per il sostegno delle attività educative e ricreative non formali”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `camera-vs19_598_009` 2026-01-21 RIS 6-234 - Votazione Risoluzione 6_00234 [other]: The kind of vote could not be read from its wording ('RIS 6-234 - Votazione Risoluzione 6_00234'): read the question put, then write yea/nay.
 - `camera-vs19_598_002` 2026-01-21 RIS 6-229 NO CPV 9, 10, 11, 20 DISP - Votazione Risoluzione 6_00229 [other]: The kind of vote could not be read from its wording ('RIS 6-229 NO CPV 9, 10, 11, 20 DISP - Votazione Risoluzione 6_00229'): read the question put, then write yea/nay.
+- `camera-vs19_589_097` 2025-12-29 ODG 9/2750/141 - Votazione Ordine del giorno 9/2750/141 [amendment]: An amendment, an article or one point ('ODG 9/2750/141 - Votazione Ordine del giorno 9/2750/141'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Bilancio di previsione dello Stato per l'anno finanziario 2026 e bilancio pluriennale per…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
 - `camera-vs19_582_009` 2025-12-11 MOZ 1-526 RIF NO CPV 12 DIS, 6,16 P - Votazione [other]: The kind of vote could not be read from its wording ('MOZ 1-526 RIF NO CPV 12 DIS, 6,16 P - Votazione'): read the question put, then write yea/nay.
 - `camera-vs19_582_004` 2025-12-11 MOZ 1-529 - Votazione [other]: The kind of vote could not be read from its wording ('MOZ 1-529 - Votazione'): read the question put, then write yea/nay.
 - `camera-vs19_582_002` 2025-12-11 MOZ 1-524 - Votazione [other]: The kind of vote could not be read from its wording ('MOZ 1-524 - Votazione'): read the question put, then write yea/nay.
 - `camera-vs19_582_001` 2025-12-11 MOZ 1-519 NF - Votazione [other]: The kind of vote could not be read from its wording ('MOZ 1-519 NF - Votazione'): read the question put, then write yea/nay.
+- `camera-vs19_580_034` 2025-12-09 EM 1.199 - Votazione [amendment]: An amendment, an article or one point ('EM 1.199 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt amendment 1 to the text “Legge annuale per il mercato e la concorrenza per il 2025”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_577_087` 2025-12-03 ODG 9/2574-A/3 - Votazione Ordine del giorno 9/2574-A/3 [amendment]: An amendment, an article or one point ('ODG 9/2574-A/3 - Votazione Ordine del giorno 9/2574-A/3'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Delega al Governo per il recepimento delle direttive europee e l'attuazione di altri atti…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_577_085` 2025-12-03 ODG 9/2574-A/1 - Votazione Ordine del giorno 9/2574-A/1 [amendment]: An amendment, an article or one point ('ODG 9/2574-A/1 - Votazione Ordine del giorno 9/2574-A/1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Delega al Governo per il recepimento delle direttive europee e l'attuazione di altri atti…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
 - `camera-vs19_576_030` 2025-12-02 ODG 9/2423-A E ABB/12 - Votazione Ordine del giorno 9/2423-A E ABB/12 [amendment]: An amendment, an article or one point ('ODG 9/2423-A E ABB/12 - Votazione Ordine del giorno 9/2423-A E ABB/12'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - **Read, side unclear:** Check (text: https://www.camera.it/leg19/410?idSeduta=0576&tipo=documenti_seduta)
   - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
 - `camera-vs19_576_003` 2025-12-02 EM 1.145 - Votazione [amendment]: An amendment, an article or one point ('EM 1.145 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - **Read, side unclear:** Check (text: https://www.camera.it/leg19/410?idSeduta=0576&tipo=documenti_seduta)
   - Meaning: **Favorevole** = to adopt amendment 1 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_571_044` 2025-11-25 ODG 9/2528/25 - Votazione Ordine del giorno 9/2528/25 [amendment]: An amendment, an article or one point ('ODG 9/2528/25 - Votazione Ordine del giorno 9/2528/25'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_571_042` 2025-11-25 ODG 9/2528/23 - Votazione Ordine del giorno 9/2528/23 [amendment]: An amendment, an article or one point ('ODG 9/2528/23 - Votazione Ordine del giorno 9/2528/23'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_571_036` 2025-11-25 ODG 9/2528/16 - Votazione Ordine del giorno 9/2528/16 [amendment]: An amendment, an article or one point ('ODG 9/2528/16 - Votazione Ordine del giorno 9/2528/16'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_571_035` 2025-11-25 ODG 9/2528/12 - Votazione Ordine del giorno 9/2528/12 [amendment]: An amendment, an article or one point ('ODG 9/2528/12 - Votazione Ordine del giorno 9/2528/12'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_571_033` 2025-11-25 ODG 9/2528/7 - Votazione Ordine del giorno 9/2528/7 [amendment]: An amendment, an article or one point ('ODG 9/2528/7 - Votazione Ordine del giorno 9/2528/7'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_571_032` 2025-11-25 ODG 9/2528/4 - Votazione Ordine del giorno 9/2528/4 [amendment]: An amendment, an article or one point ('ODG 9/2528/4 - Votazione Ordine del giorno 9/2528/4'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_571_015` 2025-11-25 EM 4.1000 - Votazione [amendment]: An amendment, an article or one point ('EM 4.1000 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt amendment 4 to the text “Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_571_007` 2025-11-25 EM 2.4 - Votazione [amendment]: An amendment, an article or one point ('EM 2.4 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt amendment 2 to the text “Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_569_002` 2025-11-19 ODG 9/1693-A/4 - Votazione Ordine del giorno 9/1693-A/4 [amendment]: An amendment, an article or one point ('ODG 9/1693-A/4 - Votazione Ordine del giorno 9/1693-A/4'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Modifica dell'articolo 609-bis del codice penale in materia di violenza sessuale e di…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_569_001` 2025-11-19 PDL 1693-A - ODG 9/1693-A/1 - Votazione Ordine del giorno 9/1693-A/1 [amendment]: An amendment, an article or one point ('PDL 1693-A - ODG 9/1693-A/1 - Votazione Ordine del giorno 9/1693-A/1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Modifica dell'articolo 609-bis del codice penale in materia di violenza sessuale e di…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_555_107` 2025-10-29 EM 19.9, 19.10 - Votazione [amendment]: An amendment, an article or one point ('EM 19.9, 19.10 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt amendment 19 to the text “Misure per la semplificazione normativa e il miglioramento della qualità della normazione…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_555_104` 2025-10-29 EM 19.5 - Votazione [amendment]: An amendment, an article or one point ('EM 19.5 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt amendment 19 to the text “Misure per la semplificazione normativa e il miglioramento della qualità della normazione…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `camera-vs19_548_001` 2025-10-15 Mozione n. 1-00498 SCHLEIN ELLY (PD-IDP), FRATOIANNI NICOLA (AVS), BOSCHI MARIA ELENA (IVICRE), MAGI RICCARDO  [other]: The kind of vote could not be read from its wording ('Mozione n. 1-00498 SCHLEIN ELLY (PD-IDP), FRATOIANNI NICOLA (AVS), BOSCHI MARIA ELENA (IVICRE), MAGI RICCARDO (M-+EUR) e'): read the question put, then write yea/nay.
+- `camera-vs19_519_035` 2025-07-29 ODG 9/2526/7 - Votazione Ordine del giorno 9/2526/7 [amendment]: An amendment, an article or one point ('ODG 9/2526/7 - Votazione Ordine del giorno 9/2526/7'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 24 giugno 2025, n. 90, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_498_194` 2025-06-24 SUBEM 0.19.200.4 - Votazione [other]: The kind of vote could not be read from its wording ('SUBEM 0.19.200.4 - Votazione'): read the question put, then write yea/nay.
+- `camera-vs19_498_050` 2025-06-24 EM 7.2 - Votazione [amendment]: An amendment, an article or one point ('EM 7.2 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt amendment 7 to the text “Disposizioni e deleghe al Governo in materia di intelligenza artificiale”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_498_002` 2025-06-24 EM 1.2 - Votazione [amendment]: An amendment, an article or one point ('EM 1.2 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt amendment 1 to the text “Disposizioni e deleghe al Governo in materia di intelligenza artificiale”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `camera-vs19_495_011` 2025-06-17 MOZ 1-457 - Votazione [other]: The kind of vote could not be read from its wording ('MOZ 1-457 - Votazione'): read the question put, then write yea/nay.
+- `camera-vs19_491_134` 2025-06-11 ODG 9/2280/6 - Votazione Ordine del giorno 9/2280/6 [amendment]: An amendment, an article or one point ('ODG 9/2280/6 - Votazione Ordine del giorno 9/2280/6'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Delega al Governo per il recepimento delle direttive europee e l'attuazione di altri atti…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_489_025` 2025-06-03 ODG 9/2420/43 - Votazione Ordine del giorno 9/2420/43 [amendment]: An amendment, an article or one point ('ODG 9/2420/43 - Votazione Ordine del giorno 9/2420/43'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 7 aprile 2025, n. 45, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_489_004` 2025-06-03 ODG 9/2420/5 - Votazione Ordine del giorno 9/2420/5 [amendment]: An amendment, an article or one point ('ODG 9/2420/5 - Votazione Ordine del giorno 9/2420/5'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 7 aprile 2025, n. 45, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_489_002` 2025-06-03 ODG 9/2420/3 - Votazione Ordine del giorno 9/2420/3 [amendment]: An amendment, an article or one point ('ODG 9/2420/3 - Votazione Ordine del giorno 9/2420/3'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 7 aprile 2025, n. 45, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_487_077` 2025-05-28 ODG 9/2355/107 - Votazione Ordine del giorno 9/2355/107 [amendment]: An amendment, an article or one point ('ODG 9/2355/107 - Votazione Ordine del giorno 9/2355/107'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 11 aprile 2025, n. 48, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_487_042` 2025-05-28 ODG 9/2355/71 - Votazione Ordine del giorno 9/2355/71 [amendment]: An amendment, an article or one point ('ODG 9/2355/71 - Votazione Ordine del giorno 9/2355/71'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 11 aprile 2025, n. 48, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_487_033` 2025-05-28 ODG 9/2355/59 - Votazione Ordine del giorno 9/2355/59 [amendment]: An amendment, an article or one point ('ODG 9/2355/59 - Votazione Ordine del giorno 9/2355/59'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge del decreto-legge 11 aprile 2025, n. 48, recante disposizioni…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
 - `camera-vs19_475_012` 2025-05-06 Mozione n. 1-00403 (Nuova formulazione) BONAFE' SIMONA (PD-IDP) ed altri - Votazione Mozione 1_00403 [other]: The kind of vote could not be read from its wording ('Mozione n. 1-00403 (Nuova formulazione) BONAFE' SIMONA (PD-IDP) ed altri - Votazione Mozione 1_00403'): read the question put, then write yea/nay.
 - `camera-vs19_452_003` 2025-03-20 Mozione n. 1-00407, ad eccezione del capoverso quattordicesimo della parte dispositiva, D'ORSO VALENTINA (M5S) [other]: The kind of vote could not be read from its wording ('Mozione n. 1-00407, ad eccezione del capoverso quattordicesimo della parte dispositiva, D'ORSO VALENTINA (M5S) ed altri '): read the question put, then write yea/nay.
 - `camera-vs19_450_078` 2025-03-19 Ordine del giorno n. 9/2084/20 DI BIASE MICHELA (PD-IDP) - Votazione Ordine del giorno 9/2084/20 PDL n. 2084 [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/2084/20 DI BIASE MICHELA (PD-IDP) - Votazione Ordine del giorno 9/2084/20 PDL n. 2084'): which side is ours depends on its text, which the store does not hol
@@ -812,12 +905,42 @@ Counts: 2 proposed, 13 procedural (evidence only), 102 need reading, 106 confirm
 - `camera-vs19_727_041` 2026-10-14 RIS 6-303 NO PREM, CPV 5 E 15 DISP - Votazione Risoluzione 6_00303
 - `camera-vs19_727_039` 2026-10-14 RIS 6-302 NO PREM E CPV 2 DISP - Votazione Risoluzione 6_00302
 - `camera-vs19_727_036` 2026-10-14 RIS 6-301 NO PREM, CPV 1 E 21 DISP - Votazione Risoluzione 6_00301
+- `camera-vs19_704_033` 2026-08-05 ODG 9/3053/36 - Votazione Ordine del giorno 9/3053/36
+- `camera-vs19_704_027` 2026-08-05 ODG 9/3053/30 - Votazione Ordine del giorno 9/3053/30
+- `camera-vs19_704_026` 2026-08-05 ODG 9/3053/28 - Votazione Ordine del giorno 9/3053/28
+- `camera-vs19_704_024` 2026-08-05 ODG 9/3053/26 - Votazione Ordine del giorno 9/3053/26
+- `camera-vs19_704_022` 2026-08-05 ODG 9/3053/24 - Votazione Ordine del giorno 9/3053/24
+- `camera-vs19_704_017` 2026-08-05 ODG 9/3053/17 - Votazione Ordine del giorno 9/3053/17
+- `camera-vs19_704_014` 2026-08-05 ODG 9/3053/14 - Votazione Ordine del giorno 9/3053/14
+- `camera-vs19_704_013` 2026-08-05 ODG 9/3053/13 - Votazione Ordine del giorno 9/3053/13
+- `camera-vs19_704_012` 2026-08-05 ODG 9/3053/12 - Votazione Ordine del giorno 9/3053/12
+- `camera-vs19_704_010` 2026-08-05 ODG 9/3053/9 - Votazione Ordine del giorno 9/3053/9
 - `camera-vs19_702_053` 2026-08-03 Ratifica accordo di cooperazione con l'Albania su diversi temi tra cui l'immigrazione
+- `camera-vs19_687_097` 2026-07-08 ODG 9/2825-A/23 - Votazione Ordine del giorno 9/2825-A/23
+- `camera-vs19_687_066` 2026-07-08 EM 3.2 - Votazione
+- `camera-vs19_687_042` 2026-07-08 EM 2.15 - Votazione
 - `camera-vs19_683_004` 2026-06-30 RIS 6-266 - Votazione Risoluzione 6_00266
+- `camera-vs19_676_042` 2026-06-16 ODG 9/2947/16 - Votazione Ordine del giorno 9/2947/16
+- `camera-vs19_676_041` 2026-06-16 ODG 9/2947/15 - Votazione Ordine del giorno 9/2947/15
+- `camera-vs19_676_038` 2026-06-16 ODG 9/2947/11 - Votazione Ordine del giorno 9/2947/11
+- `camera-vs19_676_035` 2026-06-16 ODG 9/2947/8 - Votazione Ordine del giorno 9/2947/8
+- `camera-vs19_676_031` 2026-06-16 ODG 9/2947/4 - Votazione Ordine del giorno 9/2947/4
+- `camera-vs19_676_030` 2026-06-16 ODG 9/2947/3 - Votazione Ordine del giorno 9/2947/3
+- `camera-vs19_676_016` 2026-06-16 EM 1.26, 1.27 - Votazione
+- `camera-vs19_676_011` 2026-06-16 EM 1.17 - Votazione
+- `camera-vs19_676_006` 2026-06-16 EM 1.9 - Votazione
+- `camera-vs19_676_004` 2026-06-16 EM 1.8 - Votazione
 - `camera-vs19_673_016` 2026-06-11 RIS 6-260 NO PREM NO CPV 4, 22 DISP - Votazione Risoluzione 6_00260
 - `camera-vs19_673_011` 2026-06-11 RIS 6-258 NO PREM NO CPV2,3,7,10DIS - Votazione Risoluzione 6_00258
 - `camera-vs19_673_007` 2026-06-11 RIS 6-256 NO CPV 1, 11, 13 DISP - Votazione Risoluzione 6_00256
 - `camera-vs19_659_003` 2026-05-13 MOZ 1-534 NF CPV 17 DISP - Votazione
+- `camera-vs19_648_110` 2026-04-22 ODG 9/2886/130 - Votazione Ordine del giorno 9/2886/130
+- `camera-vs19_648_086` 2026-04-22 ODG 9/2886/102 - Votazione Ordine del giorno 9/2886/102
+- `camera-vs19_648_074` 2026-04-22 ODG 9/2886/86 - Votazione Ordine del giorno 9/2886/86
+- `camera-vs19_648_035` 2026-04-22 ODG 9/2886/39 - Votazione Ordine del giorno 9/2886/39
+- `camera-vs19_648_019` 2026-04-22 ODG 9/2886/23 - Votazione Ordine del giorno 9/2886/23
+- `camera-vs19_648_017` 2026-04-22 ODG 9/2886/21 - Votazione Ordine del giorno 9/2886/21
+- `camera-vs19_648_005` 2026-04-22 ODG 9/2886/7 - Votazione Ordine del giorno 9/2886/7
 - `camera-vs19_643_002` 2026-04-14 MOZ 1-565 - Votazione
 - `camera-vs19_631_017` 2026-03-11 RIS 6-246 NO CPV 13 DISP - Votazione Risoluzione 6_00246
 - `camera-vs19_631_011` 2026-03-11 RIS 6-244 NO PREC NO CPV 2 E 5 DISP - Votazione Risoluzione 6_00244
@@ -826,6 +949,18 @@ Counts: 2 proposed, 13 procedural (evidence only), 102 need reading, 106 confirm
 - `camera-vs19_586_012` 2025-12-17 RIS 6-218 NO CPV 7 DISP - Votazione Risoluzione 6_00218
 - `camera-vs19_586_009` 2025-12-17 RIS 6-217 NO CPV 2-4, 7 E 8-16 DISP - Votazione Risoluzione 6_00217
 - `camera-vs19_586_002` 2025-12-17 RIS 6-215 NO CPV 2, 11,12 E 14 DISP - Votazione Risoluzione 6_00215
+- `camera-vs19_581_084` 2025-12-10 ODG 9/2678-A/28 - Votazione Ordine del giorno 9/2678-A/28
+- `camera-vs19_572_210` 2025-11-26 ODG 9/2655/32 - Votazione Ordine del giorno 9/2655/32
+- `camera-vs19_568_075` 2025-11-18 ODG 9/2643-A/26 - Votazione Ordine del giorno 9/2643-A/26
+- `camera-vs19_568_073` 2025-11-18 ODG 9/2643-A/24 - Votazione Ordine del giorno 9/2643-A/24
+- `camera-vs19_568_067` 2025-11-18 ODG 9/2643-A/10 - Votazione Ordine del giorno 9/2643-A/10
+- `camera-vs19_568_066` 2025-11-18 ODG 9/2643-A/9 - Votazione Ordine del giorno 9/2643-A/9
+- `camera-vs19_568_065` 2025-11-18 ODG 9/2643-A/8 - Votazione Ordine del giorno 9/2643-A/8
+- `camera-vs19_568_063` 2025-11-18 ODG 9/2643-A/4 - Votazione Ordine del giorno 9/2643-A/4
+- `camera-vs19_568_058` 2025-11-18 EM 8.3 - Votazione
+- `camera-vs19_568_051` 2025-11-18 EM 7.10 - Votazione
+- `camera-vs19_568_031` 2025-11-18 EM 3.6 - Votazione
+- `camera-vs19_568_030` 2025-11-18 EM 3.5 - Votazione
 - `camera-vs19_552_042` 2025-10-22 Risoluzione n. 6-00212, ad eccezione del capoverso terzo della parte dispositiva, BOSCHI MARIA ELENA (IVICRE) 
 - `camera-vs19_552_037` 2025-10-22 Risoluzione n. 6-00210, ad eccezione dei capoversi primo, secondo, terzo, quarto, quinto, ottavo e nono della 
 - `camera-vs19_552_034` 2025-10-22 Risoluzione n. 6-00209, ad eccezione dei capoversi primo e decimo della parte dispositiva, BRAGA CHIARA (PD-ID
@@ -835,7 +970,45 @@ Counts: 2 proposed, 13 procedural (evidence only), 102 need reading, 106 confirm
 - `camera-vs19_547_019` 2025-10-14 Emendamento 1.4 RICCIARDI TONI (PD-IDP) - Votazione Emendamento 1.4 DDL n. 2369
 - `camera-vs19_495_014` 2025-06-17 MOZ 1-461 - Votazione
 - `camera-vs19_495_009` 2025-06-17 MOZ 1-426 - Votazione
+- `camera-vs19_487_113` 2025-05-28 ODG 9/2355/151 - Votazione Ordine del giorno 9/2355/151
 - `camera-vs19_482_086` 2025-05-20 Conversione decreto cittadinanza italiana
+- `camera-vs19_482_085` 2025-05-20 ODG 9/2402/20 - Votazione Ordine del giorno 9/2402/20
+- `camera-vs19_482_084` 2025-05-20 ODG 9/2402/19 - Votazione Ordine del giorno 9/2402/19
+- `camera-vs19_482_083` 2025-05-20 ODG 9/2402/18 - Votazione Ordine del giorno 9/2402/18
+- `camera-vs19_482_081` 2025-05-20 ODG 9/2402/16 - Votazione Ordine del giorno 9/2402/16
+- `camera-vs19_482_079` 2025-05-20 ODG 9/2402/14 - Votazione Ordine del giorno 9/2402/14
+- `camera-vs19_482_076` 2025-05-20 ODG 9/2402/10 - Votazione Ordine del giorno 9/2402/10
+- `camera-vs19_482_075` 2025-05-20 ODG 9/2402/9 - Votazione Ordine del giorno 9/2402/9
+- `camera-vs19_482_074` 2025-05-20 ODG 9/2402/8 - Votazione Ordine del giorno 9/2402/8
+- `camera-vs19_482_073` 2025-05-20 ODG 9/2402/7 - Votazione Ordine del giorno 9/2402/7
+- `camera-vs19_482_072` 2025-05-20 ODG 9/2402/6 - Votazione Ordine del giorno 9/2402/6
+- `camera-vs19_482_071` 2025-05-20 ODG 9/2402/5 - Votazione Ordine del giorno 9/2402/5
+- `camera-vs19_482_070` 2025-05-20 ODG 9/2402/3 - Votazione Ordine del giorno 9/2402/3
+- `camera-vs19_482_069` 2025-05-20 ODG 9/2402/2 - Votazione Ordine del giorno 9/2402/2
+- `camera-vs19_482_068` 2025-05-20 ODG 9/2402/1 - Votazione Ordine del giorno 9/2402/1
+- `camera-vs19_482_061` 2025-05-20 EM 1-TER.3 - Votazione
+- `camera-vs19_482_060` 2025-05-20 EM 1-TER.2 - Votazione
+- `camera-vs19_482_057` 2025-05-20 EM 1.64 - Votazione
+- `camera-vs19_482_056` 2025-05-20 EM 1.63 - Votazione
+- `camera-vs19_482_055` 2025-05-20 EM 1.62 - Votazione
+- `camera-vs19_482_054` 2025-05-20 EM 1.57 - Votazione
+- `camera-vs19_482_043` 2025-05-20 EM 1.43 - Votazione
+- `camera-vs19_482_042` 2025-05-20 EM 1.42 - Votazione
+- `camera-vs19_482_030` 2025-05-20 EM 1.30 - Votazione
+- `camera-vs19_482_029` 2025-05-20 EM 1.1006 - Votazione
+- `camera-vs19_482_028` 2025-05-20 EM 1.29 - Votazione
+- `camera-vs19_482_025` 2025-05-20 EM 1.1011 - Votazione
+- `camera-vs19_482_018` 2025-05-20 EM 1.18 - Votazione
+- `camera-vs19_482_008` 2025-05-20 EM 1.6 - Votazione
+- `camera-vs19_482_006` 2025-05-20 EM 1.7 - Votazione
+- `camera-vs19_481_054` 2025-05-15 ODG 9/2329-A/57 - Votazione Ordine del giorno 9/2329-A/57
+- `camera-vs19_481_053` 2025-05-15 ODG 9/2329-A/56 - Votazione Ordine del giorno 9/2329-A/56
+- `camera-vs19_481_050` 2025-05-15 ODG 9/2329-A/50 - Votazione Ordine del giorno 9/2329-A/50
+- `camera-vs19_481_028` 2025-05-15 ODG 9/2329-A/28 - Votazione Ordine del giorno 9/2329-A/28
+- `camera-vs19_481_026` 2025-05-15 ODG 9/2329-A/26 - Votazione Ordine del giorno 9/2329-A/26
+- `camera-vs19_481_020` 2025-05-15 ODG 9/2329-A/20 - Votazione Ordine del giorno 9/2329-A/20
+- `camera-vs19_481_014` 2025-05-15 ODG 9/2329-A/14 - Votazione Ordine del giorno 9/2329-A/14
+- `camera-vs19_481_003` 2025-05-15 ODG 9/2329-A/3 - Votazione Ordine del giorno 9/2329-A/3
 - `camera-vs19_460_003` 2025-04-01 Emendamento 2.1 ZARATTI FILIBERTO (AVS) - Votazione Emendamento 2.1 DDL n. 2139
 - `camera-vs19_450_047` 2025-03-19 Risoluzione n. 6-00165 BOSCHI MARIA ELENA (IVICRE) ed altri - Votazione Risoluzione 6_00165
 - `camera-vs19_450_046` 2025-03-19 Risoluzione n. 6-00164 MANTOVANI LUCREZIA MARIA BENEDETTA (FDI), CANDIANI STEFANO (LEGA), ROSSELLO CRISTINA (F

@@ -8,8 +8,7 @@ _Câmara dos Deputados and Senado Federal. Edition 4, covering 22 October 2026 t
 
 | When | Where | What | Issue |
 |---|---|---|---|
-| Wed 28 Oct | CÂMARA | [Dispõe sobre medidas de prevenção, combate e responsabilização relacionadas à criação e disseminação de manipulação digital de conteúdo sexual](https://www.camara.leg.br/evento-legislativo/83091), Comissão de Educação | prostitution and trafficking |
-| Wed 28 Oct | CÂMARA | [Altera a da Lei nº 13.756, de 12 de dezembro de 2018, para destinar percentual do produto da arrecadação dos operadores da loteria de apostas de quota fixa para o Fundo Nacional de Assistência Social - FNAS.](https://www.camara.leg.br/evento-legislativo/83069), Comissão de Previdência, Assistência Social, Infância, Adolescência e Família; also on the agenda: Institui a "Semana Nacional de Combate à Ludopatia e Proteção de Crianças e Adolescentes | gambling and betting |
+| Wed 28 Oct | CÂMARA | [Dispõe sobre medidas de prevenção, combate e responsabilização relacionadas à criação e disseminação de manipulação digital de conteúdo sexual](https://www.camara.leg.br/evento-legislativo/83091), Comissão de Educação. *The Chamber's education committee considers the rapporteur's opinion, recommending approval with amendments, of a bill on preventing and penalising sexual deepfakes and other technology misuse against the sexual dignity of children and adolescents.* | prostitution and trafficking |
 
 ## Further afield · Mon 2 November to 27 December
 
@@ -78,10 +77,11 @@ _Câmara dos Deputados and Senado Federal. Edition 4, covering 22 October 2026 t
 
 ### Coverage notes
 
-- Countdown: the tables read the latest agenda run (country_agenda), 2 row(s) on our ground or watched to Sun 27 Dec; the collector reads 63 days ahead where the source publishes that far.
+- Countdown: the tables read the latest agenda run (country_agenda), 1 row(s) on our ground or watched to Sun 27 Dec; the collector reads 63 days ahead where the source publishes that far.
 - Government publications (gov_docs): nothing on our ground in the window.
 - Secondary legislation: Federal decrees from the Senado's legislation open data (mirrored from gov docs): read 2026-10-24, 1 in the window, 1 on our ground.
-- Big dates are rows the free session judge scored 3 (0 of 2 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Left out of the tables: 2 items the judge scored 0.
+- Big dates are rows the free session judge scored 3 (1 of 1 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 
 ### State assemblies
 

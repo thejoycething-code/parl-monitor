@@ -4,14 +4,14 @@
    "cc": "at",
    "id": "1wTt7MR8AbjVrYaRG3KgUk_elWxRn0NJDjsKreuqsARk",
    "month": "2026-10",
-   "sha": "29cab3e0986d0fac",
+   "sha": "9c641c7504cd3636",
    "title": "2026-10 AT Brief DRAFT: Anti-Gesichtsverhüllungsgesetz- und Strafgesetzbuch-Novelle 2026 (FPÖ)"
   },
   "at-verscharfung-des-schutzes-vor-zwangsverschleieru-xxviii-a-1059": {
    "cc": "at",
    "id": "1G52fwukZcTJbdeilyajAGYe78j5hp8qrzn9N9uaa83A",
    "month": "2026-10",
-   "sha": "2cd106caa686b02c",
+   "sha": "a94423004c48d428",
    "title": "2026-10 AT Brief DRAFT: Verschärfung des Schutzes vor Zwangsverschleierung und Anpassung des Anti-Gesichtsverhüllungsgesetzes nach internationalem Vorbild (FPÖ)"
   }
  },
@@ -63,6 +63,18 @@
    },
    "folder_id": "1nqNn4h3wkCLusSJDKNyEP5f_MWZu-1D5",
    "url": "https://drive.google.com/drive/folders/1nqNn4h3wkCLusSJDKNyEP5f_MWZu-1D5"
+  },
+  "be-2026-11-04-voorstel-tot-herziening-van-de-grondwet-tene": {
+   "cc": "be",
+   "files": {
+    "README.md": "446a91c53c24e6aea893298a93112244",
+    "checklist.md": "4c2989c1175c9a6725c35afe32311bb9",
+    "members.csv": "257b3cc80f72de9303b8eb55a9bb77bd",
+    "pack.md": "41c0f2a2f99e954b259fa911f34aff93",
+    "summary.md": "1be19b79df8b8be9355ba5b03140b018"
+   },
+   "folder_id": "1c7GNIoLNZ-yvWO7BkYSXC0IOFjQPzllj",
+   "url": "https://drive.google.com/drive/folders/1c7GNIoLNZ-yvWO7BkYSXC0IOFjQPzllj"
   },
   "ca-2026-10-20-resuming-debate-on-the-motion-of-the-honoura": {
    "cc": "ca",
@@ -139,11 +151,11 @@
   "it-2026-10-27-seguito-dell-esame-della-proposta-di-legge-n": {
    "cc": "it",
    "files": {
-    "README.md": "12db82a98cc13f8de26983f70da34328",
-    "checklist.md": "fbd6d4b37a047e41a12c12984441ab86",
-    "members.csv": "af7591124a356be81f34145de2e293d5",
-    "pack.md": "6075e2cb3aa7c86c03be97cc3dbd4fa8",
-    "summary.md": "ec778395e131e238c7f4cbce8d149059"
+    "README.md": "e7792d82db2170aebc8460a88c67d87f",
+    "checklist.md": "83fe44127563dd6421c254e1e0004d03",
+    "members.csv": "1e800c5a5a72649d38549c1c293d1537",
+    "pack.md": "d2034f01c855629676494165219a651c",
+    "summary.md": "520e96a0a335eb146b9c87ac7c437080"
    },
    "folder_id": "17WaYMLtWHCm8f-HVIAaOGGn3Mgmlbd9u",
    "url": "https://drive.google.com/drive/folders/17WaYMLtWHCm8f-HVIAaOGGn3Mgmlbd9u"
@@ -151,11 +163,11 @@
   "it-2026-10-30-modifiche-al-codice-penale-e-altre-disposizi": {
    "cc": "it",
    "files": {
-    "README.md": "d5f7d0a1ae9e65f8e3a1dd8dad717dae",
-    "checklist.md": "5b5182a878dff93edd28dac0ce836958",
-    "members.csv": "0e8fc5d058e98d770b3c7f8a991da60a",
-    "pack.md": "7fc86ffbf01957ba673366d2b0ee6b90",
-    "summary.md": "cfe4b57aa88f65b5a02cd39f26b7ec95"
+    "README.md": "27c390f2e67ba062c15a837b108fb4b5",
+    "checklist.md": "a748ccb86f584da2d0e27b4454d0a39e",
+    "members.csv": "fc39d161088f0e607e88022476aa0a52",
+    "pack.md": "73f9846a811a2878de95318404449a88",
+    "summary.md": "f7d36fde6e57f737db5f2aa2a65eb213"
    },
    "folder_id": "1auVgFNKo-iiTwN3POgJk2knx0HLmfWXd",
    "url": "https://drive.google.com/drive/folders/1auVgFNKo-iiTwN3POgJk2knx0HLmfWXd"

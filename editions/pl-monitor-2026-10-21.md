@@ -95,11 +95,11 @@ _Sejm. Edition 3, covering 19 October 2026 to 21 October 2026. Weekly, to Chris 
 | sk/XXVII/369/20 | - | none set | sex-based rights | Świętokrzyskie, December 2020: petition to repeal the position adopted by X/125/19. | no change |
 | sk/XXXV/486/21 | - | none set | sex-based rights | Świętokrzyskie, 22 September 2021: the position 'w sprawie poszanowania wielowiekowej tradycji i kultury Rzeczypospolitej Polskiej oraz równouprawnienia i sprawiedliwego traktowania', adopted when th… | no change |
 
-> **How to read this edition.** Items come from the Poland store, classified by taxonomy-pl v0.3 (approved without a native read, X4) and config/watchlist-pl.yaml. 11 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Polish, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every deputy's position on every vote is stored, with the club at the vote. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-pl.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Poland store, classified by taxonomy-pl v0.3 (approved without a native read, X4) and config/watchlist-pl.yaml. 13 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Polish, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every deputy's position on every vote is stored, with the club at the vote. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-pl.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
-**14 item(s) on our ground**: 8 recorded votes, 5 stage moves, 1 question; 10 watched.
+**13 item(s) on our ground**: 8 recorded votes, 4 stage moves, 1 question; 10 watched.
 
 Leading:
 - Recorded vote: *Pkt. 3 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkieg…* (abortion, watched)
@@ -162,18 +162,16 @@ Leading:
   Legislative process 10/611, projekt ustawy; passed; latest stage on 20 October 2026. Status: “III czytanie na posiedzeniu Sejmu”. Watched: Kodeks karny: partial decriminalisation of abortion and of helping a woman to one.
   _Judge 3/3: A bill to decriminalise abortion and assistance with it has passed first reading and is now in committee. This is the moment to lobby Polish MPs._
   [Source](https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=611)
-- **Stage move** · 10/3172 · 20 Oct · religious freedom · tier 2
-  *Poselski projekt ustawy o zmianie ustawy - Prawo ochrony środowiska*
-  Legislative process 10/3172, projekt ustawy; latest stage on 20 October 2026. Status: “Skierowano do I czytania w komisjach”.
-  [Source](https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3172)
-- **Stage move** · 10/3231 · 20 Oct · marriage and family · tier 2
-  *Rządowy projekt ustawy o zmianie ustawy - Prawo o szkolnictwie wyższym i nauce oraz niektórych innych ustaw*
-  Legislative process 10/3231, projekt ustawy; latest stage on 20 October 2026. Status: “Skierowano do I czytania w komisjach”.
-  [Source](https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3231)
 - **Stage move** · 10/671 · 20 Oct · parental rights and education · tier 2
   *Poselski projekt ustawy o wychowaniu patriotycznym zmieniająca niektóre ustawy*
   Legislative process 10/671, projekt ustawy; passed; latest stage on 20 October 2026. Status: “Praca w komisjach nad stanowiskiem Senatu”.
+  _Judge 2/3: The Sejm has passed a patriotic education bill and it now goes through the Senate committees. It shapes school curricula, so it belongs in the edition as an education and parental role story._
   [Source](https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=671)
+- **Stage move** · 10/3231 · 20 Oct · marriage and family · tier 2
+  *Rządowy projekt ustawy o zmianie ustawy - Prawo o szkolnictwie wyższym i nauce oraz niektórych innych ustaw*
+  Legislative process 10/3231, projekt ustawy; latest stage on 20 October 2026. Status: “Skierowano do I czytania w komisjach”.
+  _Judge 1/3: A government higher education omnibus bill matched on a parenthood term only, so any family provisions are buried in a long title and this is background at most._
+  [Source](https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3231)
 
 ### Questions
 
@@ -210,6 +208,6 @@ Regional coverage:
 - Questions: 2 batch(es) read in the window, 420 questions in them, 12 on our ground.
 - Petitions and consultations: Sejm public consultations on bills: read 21 October 2026, 25 listed, 4 on our ground (from 1342 bills in the term); citizens' bills (Sejm): read 21 October 2026, 2 listed, 0 on our ground (from 1342 bills in the term).
 - Week ahead (the Sejm API's proceedings, with planned sittings): read 21 October 2026, 116 point(s), 8 on our ground or watched; the agenda reaches 23 October 2026; next sitting 21 October 2026.
-- **Left out by the noise filters** (config/edition-noise-pl.yaml, config/edition-mute-pl.yaml; never a watched item): 1 item the judge scored 0.
+- **Left out by the noise filters** (config/edition-noise-pl.yaml, config/edition-mute-pl.yaml; never a watched item): 2 items the judge scored 0.
 - Decisions: [docs/country-decisions-2026-10-10.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md).
 

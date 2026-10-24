@@ -7328,3 +7328,1909 @@ divisions:
     read_first: "The kind of vote could not be read from its wording ('RIS 6-306 - Votazione Risoluzione 6_00306'): read the question put, then write yea/nay."
     reasoning: "Area 11 (migration). Nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  # --- drafted 2026-10-24 by tools/country_5ca.py (rules, no AI) ---
+  - key: "camera-vs19_481_003"
+    status: needs_reading
+    title: "ODG 9/2329-A/3 - Votazione Ordine del giorno 9/2329-A/3"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 37, recante disposizioni urgenti per il contrasto dell'immigrazione irregolare"
+    dated: "2025-05-15"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 46, M5S 21, AVS 8, APERRE 5, IVICRE 3, M-MIN 3, M-ALT 2, M-+EUR 1. Contrario: FDI 72, LEGA 32, FI-PPE 21, NM-M-C 3, M-ALT 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2329-A/3 - Votazione Ordine del giorno 9/2329-A/3'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_481_014"
+    status: needs_reading
+    title: "ODG 9/2329-A/14 - Votazione Ordine del giorno 9/2329-A/14"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 37, recante disposizioni urgenti per il contrasto dell'immigrazione irregolare"
+    dated: "2025-05-15"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 49, M5S 25, AVS 9, APERRE 6, IVICRE 3, M-+EUR 1, M-ALT 1. Contrario: FDI 76, LEGA 36, FI-PPE 25, NM-M-C 3, M-ALT 2. Abstain: M-MIN 3, M-ALT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2329-A/14 - Votazione Ordine del giorno 9/2329-A/14'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_481_020"
+    status: needs_reading
+    title: "ODG 9/2329-A/20 - Votazione Ordine del giorno 9/2329-A/20"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 37, recante disposizioni urgenti per il contrasto dell'immigrazione irregolare"
+    dated: "2025-05-15"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 51, M5S 25, AVS 8, APERRE 5, IVICRE 2, M-+EUR 1, M-ALT 1. Contrario: FDI 78, LEGA 35, FI-PPE 25, NM-M-C 4, M-ALT 2. Abstain: M-MIN 3, M-ALT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2329-A/20 - Votazione Ordine del giorno 9/2329-A/20'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_481_026"
+    status: needs_reading
+    title: "ODG 9/2329-A/26 - Votazione Ordine del giorno 9/2329-A/26"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 37, recante disposizioni urgenti per il contrasto dell'immigrazione irregolare"
+    dated: "2025-05-15"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 51, M5S 26, AVS 8, APERRE 5, IVICRE 3, M-ALT 2, M-+EUR 2, M-MIN 1. Contrario: FDI 74, LEGA 34, FI-PPE 26, NM-M-C 4, M5S 2, M-ALT 2. Abstain: M-MIN 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2329-A/26 - Votazione Ordine del giorno 9/2329-A/26'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_481_028"
+    status: needs_reading
+    title: "ODG 9/2329-A/28 - Votazione Ordine del giorno 9/2329-A/28"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 37, recante disposizioni urgenti per il contrasto dell'immigrazione irregolare"
+    dated: "2025-05-15"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 50, M5S 28, AVS 8, APERRE 5, IVICRE 3, M-ALT 2, M-+EUR 2, M-MIN 1. Contrario: FDI 76, LEGA 36, FI-PPE 25, NM-M-C 4, M-ALT 2. Abstain: M-MIN 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2329-A/28 - Votazione Ordine del giorno 9/2329-A/28'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_481_050"
+    status: needs_reading
+    title: "ODG 9/2329-A/50 - Votazione Ordine del giorno 9/2329-A/50"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 37, recante disposizioni urgenti per il contrasto dell'immigrazione irregolare"
+    dated: "2025-05-15"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 44, M5S 27, AVS 9, APERRE 4, IVICRE 2, M-ALT 1. Contrario: FDI 75, LEGA 32, FI-PPE 22, NM-M-C 4. Abstain: M-MIN 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2329-A/50 - Votazione Ordine del giorno 9/2329-A/50'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_481_053"
+    status: needs_reading
+    title: "ODG 9/2329-A/56 - Votazione Ordine del giorno 9/2329-A/56"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 37, recante disposizioni urgenti per il contrasto dell'immigrazione irregolare"
+    dated: "2025-05-15"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 42, M5S 24, AVS 9, APERRE 4, IVICRE 2, M-+EUR 1, M-ALT 1. Contrario: FDI 75, LEGA 31, FI-PPE 19, NM-M-C 4, M-MIN 1. Abstain: M-ALT 1, M-MIN 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2329-A/56 - Votazione Ordine del giorno 9/2329-A/56'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_481_054"
+    status: needs_reading
+    title: "ODG 9/2329-A/57 - Votazione Ordine del giorno 9/2329-A/57"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 37, recante disposizioni urgenti per il contrasto dell'immigrazione irregolare"
+    dated: "2025-05-15"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 42, M5S 23, AVS 9, APERRE 4, IVICRE 2, M-+EUR 1, M-ALT 1. Contrario: FDI 76, LEGA 31, FI-PPE 21, NM-M-C 4, M-ALT 1, M-MIN 1. Abstain: M-MIN 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2329-A/57 - Votazione Ordine del giorno 9/2329-A/57'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_482_006"
+    status: needs_reading
+    title: "EM 1.7 - Votazione"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante disposizioni urgenti in materia di cittadinanza"
+    dated: "2025-05-20"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 56, M5S 27, AVS 5, APERRE 4, IVICRE 3, M-+EUR 1, NM-M-C 1. Contrario: FDI 71, LEGA 37, FI-PPE 32, NM-M-C 1. Abstain: M-MIN 3, M-ALT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 1.7 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_482_008"
+    status: needs_reading
+    title: "EM 1.6 - Votazione"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante disposizioni urgenti in materia di cittadinanza"
+    dated: "2025-05-20"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 52, M5S 27, APERRE 4, AVS 4, IVICRE 3, M-+EUR 1, M-ALT 1, NM-M-C 1. Contrario: FDI 72, LEGA 37, FI-PPE 32, NM-M-C 1. Abstain: M-MIN 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 1.6 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_482_018"
+    status: needs_reading
+    title: "EM 1.18 - Votazione"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante disposizioni urgenti in materia di cittadinanza"
+    dated: "2025-05-20"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 54, M5S 33, AVS 6, APERRE 4, M-MIN 4, IVICRE 3, M-+EUR 1, M-ALT 1, NM-M-C 1. Contrario: FDI 77, LEGA 36, FI-PPE 31, NM-M-C 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 1.18 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_482_025"
+    status: needs_reading
+    title: "EM 1.1011 - Votazione"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante disposizioni urgenti in materia di cittadinanza"
+    dated: "2025-05-20"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 51, M5S 31, AVS 7, APERRE 3, IVICRE 3, M-+EUR 1, M-MIN 1, NM-M-C 1. Contrario: FDI 76, LEGA 34, FI-PPE 30, NM-M-C 2. Abstain: M-MIN 2, M-ALT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 1.1011 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_482_028"
+    status: needs_reading
+    title: "EM 1.29 - Votazione"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante disposizioni urgenti in materia di cittadinanza"
+    dated: "2025-05-20"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 51, M5S 29, AVS 7, APERRE 4, IVICRE 3, M-+EUR 1, NM-M-C 1. Contrario: FDI 73, LEGA 34, FI-PPE 26, NM-M-C 2, PD-IDP 1. Abstain: M-MIN 3, M-ALT 1, PD-IDP 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 1.29 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_482_029"
+    status: needs_reading
+    title: "EM 1.1006 - Votazione"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante disposizioni urgenti in materia di cittadinanza"
+    dated: "2025-05-20"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 54, M5S 30, AVS 7, APERRE 4, IVICRE 3, M-+EUR 1, NM-M-C 1. Contrario: FDI 75, LEGA 35, FI-PPE 26, NM-M-C 2. Abstain: M-MIN 3, M-ALT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 1.1006 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_482_030"
+    status: needs_reading
+    title: "EM 1.30 - Votazione"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante disposizioni urgenti in materia di cittadinanza"
+    dated: "2025-05-20"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 50, M5S 29, AVS 6, APERRE 4, IVICRE 3, M-+EUR 1, NM-M-C 1. Contrario: FDI 74, LEGA 36, FI-PPE 26, NM-M-C 2. Abstain: M-MIN 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 1.30 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_482_042"
+    status: needs_reading
+    title: "EM 1.42 - Votazione"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante disposizioni urgenti in materia di cittadinanza"
+    dated: "2025-05-20"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 47, M5S 29, AVS 6, APERRE 4, IVICRE 2, M-+EUR 1, NM-M-C 1. Contrario: FDI 80, LEGA 35, FI-PPE 30, NM-M-C 1. Abstain: M-MIN 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 1.42 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_482_043"
+    status: needs_reading
+    title: "EM 1.43 - Votazione"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante disposizioni urgenti in materia di cittadinanza"
+    dated: "2025-05-20"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 47, M5S 28, AVS 6, APERRE 4, IVICRE 2, NM-M-C 1. Contrario: FDI 76, LEGA 34, FI-PPE 29, NM-M-C 1. Abstain: M-MIN 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 1.43 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_482_054"
+    status: needs_reading
+    title: "EM 1.57 - Votazione"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante disposizioni urgenti in materia di cittadinanza"
+    dated: "2025-05-20"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 50, M5S 33, AVS 6, APERRE 4, IVICRE 2, M-+EUR 1, NM-M-C 1. Contrario: FDI 77, LEGA 33, FI-PPE 30, NM-M-C 1. Abstain: M-MIN 3, M-ALT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 1.57 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_482_055"
+    status: needs_reading
+    title: "EM 1.62 - Votazione"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante disposizioni urgenti in materia di cittadinanza"
+    dated: "2025-05-20"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 50, M5S 33, AVS 6, APERRE 4, IVICRE 2, M-+EUR 1, NM-M-C 1. Contrario: FDI 75, LEGA 34, FI-PPE 31, NM-M-C 1. Abstain: M-MIN 3, M-ALT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 1.62 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_482_056"
+    status: needs_reading
+    title: "EM 1.63 - Votazione"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante disposizioni urgenti in materia di cittadinanza"
+    dated: "2025-05-20"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 50, M5S 30, AVS 6, APERRE 4, IVICRE 2, M-+EUR 1, NM-M-C 1. Contrario: FDI 78, LEGA 34, FI-PPE 31, NM-M-C 1. Abstain: M-MIN 3, M-ALT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 1.63 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_482_057"
+    status: needs_reading
+    title: "EM 1.64 - Votazione"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante disposizioni urgenti in materia di cittadinanza"
+    dated: "2025-05-20"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 50, M5S 28, AVS 6, APERRE 4, IVICRE 2, M-+EUR 1, NM-M-C 1. Contrario: FDI 78, LEGA 32, FI-PPE 31, NM-M-C 1. Abstain: M-MIN 3, M-ALT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 1.64 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_482_060"
+    status: needs_reading
+    title: "EM 1-TER.2 - Votazione"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante disposizioni urgenti in materia di cittadinanza"
+    dated: "2025-05-20"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 51, M5S 28, AVS 6, APERRE 4, IVICRE 2, M-+EUR 1, NM-M-C 1. Contrario: FDI 77, LEGA 34, FI-PPE 30, NM-M-C 1. Abstain: M-MIN 3, FI-PPE 1, M-ALT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 1-TER.2 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_482_061"
+    status: needs_reading
+    title: "EM 1-TER.3 - Votazione"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante disposizioni urgenti in materia di cittadinanza"
+    dated: "2025-05-20"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 52, M5S 27, AVS 6, APERRE 4, IVICRE 2, M-+EUR 1, NM-M-C 1. Contrario: FDI 79, LEGA 36, FI-PPE 29, NM-M-C 1. Abstain: M-MIN 3, M-ALT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 1-TER.3 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_482_068"
+    status: needs_reading
+    title: "ODG 9/2402/1 - Votazione Ordine del giorno 9/2402/1"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante disposizioni urgenti in materia di cittadinanza"
+    dated: "2025-05-20"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 44, M5S 30, AVS 4, APERRE 3, IVICRE 2, M-+EUR 1, NM-M-C 1. Contrario: FDI 67, LEGA 31, FI-PPE 22. Abstain: M-MIN 2, M-ALT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2402/1 - Votazione Ordine del giorno 9/2402/1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_482_069"
+    status: needs_reading
+    title: "ODG 9/2402/2 - Votazione Ordine del giorno 9/2402/2"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante disposizioni urgenti in materia di cittadinanza"
+    dated: "2025-05-20"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 42, M5S 31, AVS 5, APERRE 3, IVICRE 2, M-+EUR 1, NM-M-C 1. Contrario: FDI 71, LEGA 32, FI-PPE 25. Abstain: M-MIN 3, M-ALT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2402/2 - Votazione Ordine del giorno 9/2402/2'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_482_070"
+    status: needs_reading
+    title: "ODG 9/2402/3 - Votazione Ordine del giorno 9/2402/3"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante disposizioni urgenti in materia di cittadinanza"
+    dated: "2025-05-20"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 50, M5S 34, AVS 6, IVICRE 2, M-+EUR 1, NM-M-C 1. Contrario: FDI 75, LEGA 35, FI-PPE 30, APERRE 4, M-MIN 2. Abstain: M-ALT 1, M-MIN 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2402/3 - Votazione Ordine del giorno 9/2402/3'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_482_071"
+    status: needs_reading
+    title: "ODG 9/2402/5 - Votazione Ordine del giorno 9/2402/5"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante disposizioni urgenti in materia di cittadinanza"
+    dated: "2025-05-20"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 47, M5S 33, AVS 6, APERRE 4, IVICRE 3, M-+EUR 1, M-ALT 1, NM-M-C 1. Contrario: FDI 80, LEGA 36, FI-PPE 30. Abstain: M-MIN 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2402/5 - Votazione Ordine del giorno 9/2402/5'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_482_072"
+    status: needs_reading
+    title: "ODG 9/2402/6 - Votazione Ordine del giorno 9/2402/6"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante disposizioni urgenti in materia di cittadinanza"
+    dated: "2025-05-20"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 47, M5S 32, AVS 6, APERRE 4, IVICRE 2, M-+EUR 1, M-ALT 1, NM-M-C 1. Contrario: FDI 76, LEGA 35, FI-PPE 31. Abstain: M-MIN 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2402/6 - Votazione Ordine del giorno 9/2402/6'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_482_073"
+    status: needs_reading
+    title: "ODG 9/2402/7 - Votazione Ordine del giorno 9/2402/7"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante disposizioni urgenti in materia di cittadinanza"
+    dated: "2025-05-20"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 46, M5S 34, AVS 6, APERRE 3, NM-M-C 1. Contrario: FDI 80, LEGA 36, FI-PPE 32. Abstain: IVICRE 3, M-MIN 3, M-+EUR 1, M-ALT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2402/7 - Votazione Ordine del giorno 9/2402/7'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_482_074"
+    status: needs_reading
+    title: "ODG 9/2402/8 - Votazione Ordine del giorno 9/2402/8"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante disposizioni urgenti in materia di cittadinanza"
+    dated: "2025-05-20"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 46, M5S 34, AVS 6, APERRE 3, IVICRE 3, M-+EUR 1, NM-M-C 1. Contrario: FDI 76, LEGA 34, FI-PPE 32, M-MIN 1. Abstain: M-ALT 1, M-MIN 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2402/8 - Votazione Ordine del giorno 9/2402/8'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_482_075"
+    status: needs_reading
+    title: "ODG 9/2402/9 - Votazione Ordine del giorno 9/2402/9"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante disposizioni urgenti in materia di cittadinanza"
+    dated: "2025-05-20"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 47, M5S 32, AVS 6, APERRE 3, IVICRE 3, M-+EUR 1, NM-M-C 1. Contrario: FDI 78, LEGA 36, FI-PPE 32. Abstain: M-MIN 3, M-ALT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2402/9 - Votazione Ordine del giorno 9/2402/9'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_482_076"
+    status: needs_reading
+    title: "ODG 9/2402/10 - Votazione Ordine del giorno 9/2402/10"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante disposizioni urgenti in materia di cittadinanza"
+    dated: "2025-05-20"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 45, M5S 32, AVS 6, IVICRE 3, APERRE 2, M-+EUR 1, NM-M-C 1. Contrario: FDI 77, LEGA 35, FI-PPE 32. Abstain: M-MIN 3, PD-IDP 1, M-ALT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2402/10 - Votazione Ordine del giorno 9/2402/10'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_482_079"
+    status: needs_reading
+    title: "ODG 9/2402/14 - Votazione Ordine del giorno 9/2402/14"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante disposizioni urgenti in materia di cittadinanza"
+    dated: "2025-05-20"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 45, M5S 33, AVS 6, APERRE 4, IVICRE 3, M-+EUR 1, M-ALT 1, M-MIN 1, NM-M-C 1. Contrario: FDI 78, LEGA 36, FI-PPE 30. Abstain: M-MIN 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2402/14 - Votazione Ordine del giorno 9/2402/14'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_482_081"
+    status: needs_reading
+    title: "ODG 9/2402/16 - Votazione Ordine del giorno 9/2402/16"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante disposizioni urgenti in materia di cittadinanza"
+    dated: "2025-05-20"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 44, M5S 34, AVS 6, APERRE 4, IVICRE 3, M-+EUR 1, M-ALT 1, M-MIN 1, NM-M-C 1. Contrario: FDI 78, LEGA 35, FI-PPE 31. Abstain: M-MIN 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2402/16 - Votazione Ordine del giorno 9/2402/16'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_482_083"
+    status: needs_reading
+    title: "ODG 9/2402/18 - Votazione Ordine del giorno 9/2402/18"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante disposizioni urgenti in materia di cittadinanza"
+    dated: "2025-05-20"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 45, M5S 34, AVS 6, APERRE 4, IVICRE 3, M-+EUR 1, NM-M-C 1. Contrario: FDI 80, LEGA 36, FI-PPE 31. Abstain: M-MIN 3, M-ALT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2402/18 - Votazione Ordine del giorno 9/2402/18'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_482_084"
+    status: needs_reading
+    title: "ODG 9/2402/19 - Votazione Ordine del giorno 9/2402/19"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante disposizioni urgenti in materia di cittadinanza"
+    dated: "2025-05-20"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 47, M5S 32, AVS 6, APERRE 4, IVICRE 3, M-+EUR 1, M-ALT 1, NM-M-C 1. Contrario: FDI 79, LEGA 36, FI-PPE 31. Abstain: M-MIN 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2402/19 - Votazione Ordine del giorno 9/2402/19'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_482_085"
+    status: needs_reading
+    title: "ODG 9/2402/20 - Votazione Ordine del giorno 9/2402/20"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante disposizioni urgenti in materia di cittadinanza"
+    dated: "2025-05-20"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: APERRE 4, IVICRE 2. Contrario: FDI 79, PD-IDP 48, LEGA 36, M5S 34, FI-PPE 31, AVS 6, M-+EUR 1, M-ALT 1, M-MIN 1, NM-M-C 1. Abstain: M-MIN 2, IVICRE 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2402/20 - Votazione Ordine del giorno 9/2402/20'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_487_033"
+    status: needs_reading
+    title: "ODG 9/2355/59 - Votazione Ordine del giorno 9/2355/59"
+    "on": "Conversione in legge del decreto-legge 11 aprile 2025, n. 48, recante disposizioni urgenti in materia di sicurezza pubblica, di tutela del personale in servizio, nonché di vittime dell'usura e di ordi"
+    dated: "2025-05-28"
+    chamber: "camera"
+    areas: [7]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 48, M5S 33, AVS 8, APERRE 5, IVICRE 4, M-+EUR 2, M-ALT 1. Contrario: FDI 81, LEGA 44, FI-PPE 28, NM-M-C 4, M-ALT 1. Abstain: M-MIN 3, M-ALT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2355/59 - Votazione Ordine del giorno 9/2355/59'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_487_042"
+    status: needs_reading
+    title: "ODG 9/2355/71 - Votazione Ordine del giorno 9/2355/71"
+    "on": "Conversione in legge del decreto-legge 11 aprile 2025, n. 48, recante disposizioni urgenti in materia di sicurezza pubblica, di tutela del personale in servizio, nonché di vittime dell'usura e di ordi"
+    dated: "2025-05-28"
+    chamber: "camera"
+    areas: [7]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 47, M5S 31, AVS 7, APERRE 6, IVICRE 3, M-+EUR 1, M-ALT 1. Contrario: FDI 78, LEGA 41, FI-PPE 29, NM-M-C 1. Abstain: M-MIN 3, M-ALT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2355/71 - Votazione Ordine del giorno 9/2355/71'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_487_077"
+    status: needs_reading
+    title: "ODG 9/2355/107 - Votazione Ordine del giorno 9/2355/107"
+    "on": "Conversione in legge del decreto-legge 11 aprile 2025, n. 48, recante disposizioni urgenti in materia di sicurezza pubblica, di tutela del personale in servizio, nonché di vittime dell'usura e di ordi"
+    dated: "2025-05-28"
+    chamber: "camera"
+    areas: [7]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 49, M5S 32, AVS 9, APERRE 3, IVICRE 1, M-+EUR 1, M-ALT 1. Contrario: FDI 82, LEGA 42, FI-PPE 25, NM-M-C 3, M-MIN 1. Abstain: M-MIN 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2355/107 - Votazione Ordine del giorno 9/2355/107'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_487_113"
+    status: needs_reading
+    title: "ODG 9/2355/151 - Votazione Ordine del giorno 9/2355/151"
+    "on": "Conversione in legge del decreto-legge 11 aprile 2025, n. 48, recante disposizioni urgenti in materia di sicurezza pubblica, di tutela del personale in servizio, nonché di vittime dell'usura e di ordi"
+    dated: "2025-05-28"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 32, M5S 26, AVS 5, APERRE 3, M-ALT 1. Contrario: FDI 84, LEGA 40, FI-PPE 19, NM-M-C 2, M-MIN 1. Abstain: FI-PPE 5, M-MIN 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2355/151 - Votazione Ordine del giorno 9/2355/151'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_489_002"
+    status: needs_reading
+    title: "ODG 9/2420/3 - Votazione Ordine del giorno 9/2420/3"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 7 aprile 2025, n. 45, recante ulteriori disposizioni urgenti in materia di attuazione delle misure del Piano nazionale di ripresa e resilienz"
+    dated: "2025-06-03"
+    chamber: "camera"
+    areas: [6]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 47, M5S 29, APERRE 6, AVS 6, IVICRE 4, M-+EUR 2, M-MIN 2, M-ALT 1. Contrario: FDI 78, LEGA 41, FI-PPE 32, NM-M-C 4. Abstain: M5S 2, M-MIN 2, M-ALT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2420/3 - Votazione Ordine del giorno 9/2420/3'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_489_004"
+    status: needs_reading
+    title: "ODG 9/2420/5 - Votazione Ordine del giorno 9/2420/5"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 7 aprile 2025, n. 45, recante ulteriori disposizioni urgenti in materia di attuazione delle misure del Piano nazionale di ripresa e resilienz"
+    dated: "2025-06-03"
+    chamber: "camera"
+    areas: [6]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 52, M5S 31, APERRE 7, AVS 7, IVICRE 4, M-+EUR 2, M-MIN 2, M-ALT 2. Contrario: FDI 81, LEGA 43, FI-PPE 32, NM-M-C 4. Abstain: M-MIN 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2420/5 - Votazione Ordine del giorno 9/2420/5'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_489_025"
+    status: needs_reading
+    title: "ODG 9/2420/43 - Votazione Ordine del giorno 9/2420/43"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 7 aprile 2025, n. 45, recante ulteriori disposizioni urgenti in materia di attuazione delle misure del Piano nazionale di ripresa e resilienz"
+    dated: "2025-06-03"
+    chamber: "camera"
+    areas: [6]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 51, M5S 31, APERRE 8, AVS 7, IVICRE 4, M-+EUR 2, M-MIN 2, M-ALT 1. Contrario: FDI 80, LEGA 43, FI-PPE 29, NM-M-C 5. Abstain: M-MIN 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2420/43 - Votazione Ordine del giorno 9/2420/43'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_491_134"
+    status: needs_reading
+    title: "ODG 9/2280/6 - Votazione Ordine del giorno 9/2280/6"
+    "on": "Delega al Governo per il recepimento delle direttive europee e l'attuazione di altri atti dell'Unione europea - Legge di delegazione europea 2024"
+    dated: "2025-06-11"
+    chamber: "camera"
+    areas: [5, 6]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 45, M5S 31, APERRE 8, AVS 7, IVICRE 3, M-+EUR 3, M-ALT 3, M-MIN 1. Contrario: FDI 80, LEGA 36, FI-PPE 29, NM-M-C 3. Abstain: M-MIN 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2280/6 - Votazione Ordine del giorno 9/2280/6'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights), 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_498_002"
+    status: needs_reading
+    title: "EM 1.2 - Votazione"
+    "on": "Disposizioni e deleghe al Governo in materia di intelligenza artificiale"
+    dated: "2025-06-24"
+    chamber: "camera"
+    areas: [7]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 51, M5S 29, AVS 7, APERRE 5, IVICRE 4, M-ALT 2. Contrario: FDI 75, LEGA 33, FI-PPE 28, NM-M-C 4, M-ALT 1. Abstain: M-MIN 3, M-ALT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 1.2 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_498_050"
+    status: needs_reading
+    title: "EM 7.2 - Votazione"
+    "on": "Disposizioni e deleghe al Governo in materia di intelligenza artificiale"
+    dated: "2025-06-24"
+    chamber: "camera"
+    areas: [2]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 47, M5S 35, AVS 8, APERRE 6, IVICRE 3, FDI 1, LEGA 1, M-+EUR 1, M-ALT 1. Contrario: FDI 71, LEGA 33, FI-PPE 28, NM-M-C 5, M-ALT 1. Abstain: M-MIN 3, M-ALT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 7.2 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_498_194"
+    status: needs_reading
+    title: "SUBEM 0.19.200.4 - Votazione"
+    "on": "Disposizioni e deleghe al Governo in materia di intelligenza artificiale"
+    dated: "2025-06-24"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 49, M5S 35, AVS 7, APERRE 4, IVICRE 3, M-MIN 1, M-+EUR 1, M-ALT 1. Contrario: FDI 77, LEGA 35, FI-PPE 26, NM-M-C 2. Abstain: M-MIN 2, M-ALT 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('SUBEM 0.19.200.4 - Votazione'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_519_035"
+    status: needs_reading
+    title: "ODG 9/2526/7 - Votazione Ordine del giorno 9/2526/7"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 24 giugno 2025, n. 90, recante disposizioni urgenti in materia di università e ricerca, istruzione e salute"
+    dated: "2025-07-29"
+    chamber: "camera"
+    areas: [6]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 57, M5S 37, AVS 9, APERRE 6, IVICRE 4, M-+EUR 3, M-ALT 2, M-MIN 1. Contrario: FDI 85, LEGA 42, FI-PPE 31, NM-M-C 3. Abstain: M-MIN 3, NM-M-C 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2526/7 - Votazione Ordine del giorno 9/2526/7'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_555_104"
+    status: needs_reading
+    title: "EM 19.5 - Votazione"
+    "on": "Misure per la semplificazione normativa e il miglioramento della qualità della normazione e deleghe al Governo per la semplificazione, il riordino e il riassetto in determinate materie"
+    dated: "2025-10-29"
+    chamber: "camera"
+    areas: [12]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 39, M5S 20, AVS 8, APERRE 6, IVICRE 3, M-ALT 1. Contrario: FDI 65, LEGA 34, FI-PPE 24, NM-M-C 2, M-ALT 1. Abstain: M-MIN 4, M-ALT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 19.5 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_555_107"
+    status: needs_reading
+    title: "EM 19.9, 19.10 - Votazione"
+    "on": "Misure per la semplificazione normativa e il miglioramento della qualità della normazione e deleghe al Governo per la semplificazione, il riordino e il riassetto in determinate materie"
+    dated: "2025-10-29"
+    chamber: "camera"
+    areas: [12]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 39, M5S 20, AVS 8, APERRE 6, IVICRE 3, M-ALT 1. Contrario: FDI 64, LEGA 35, FI-PPE 26, NM-M-C 2, M-ALT 1. Abstain: M-MIN 4, M-ALT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 19.9, 19.10 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_568_030"
+    status: needs_reading
+    title: "EM 3.5 - Votazione"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 3 ottobre 2025, n. 146, recante disposizioni urgenti in materia di ingresso regolare di lavoratori e cittadini stranieri, nonché di gestione"
+    dated: "2025-11-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 54, M5S 28, AVS 8, APERRE 7, IVICRE 3, M-ALT 1. Contrario: FDI 75, LEGA 29, FI-PPE 24, M-ALT 1, NM-M-C 1. Abstain: M-MIN 4, M-ALT 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 3.5 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_568_031"
+    status: needs_reading
+    title: "EM 3.6 - Votazione"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 3 ottobre 2025, n. 146, recante disposizioni urgenti in materia di ingresso regolare di lavoratori e cittadini stranieri, nonché di gestione"
+    dated: "2025-11-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 52, M5S 29, AVS 8, APERRE 7, IVICRE 3, M-+EUR 1, M-ALT 1. Contrario: FDI 73, LEGA 30, FI-PPE 23, M-ALT 1, NM-M-C 1. Abstain: M-MIN 4, M-ALT 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 3.6 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_568_051"
+    status: needs_reading
+    title: "EM 7.10 - Votazione"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 3 ottobre 2025, n. 146, recante disposizioni urgenti in materia di ingresso regolare di lavoratori e cittadini stranieri, nonché di gestione"
+    dated: "2025-11-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 52, M5S 29, APERRE 8, AVS 8, IVICRE 2, M-+EUR 1, M-ALT 1. Contrario: FDI 79, LEGA 32, FI-PPE 24, NM-M-C 1. Abstain: M-MIN 4, M-ALT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 7.10 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_568_058"
+    status: needs_reading
+    title: "EM 8.3 - Votazione"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 3 ottobre 2025, n. 146, recante disposizioni urgenti in materia di ingresso regolare di lavoratori e cittadini stranieri, nonché di gestione"
+    dated: "2025-11-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 51, M5S 29, APERRE 8, AVS 8, IVICRE 3, M-+EUR 1, M-ALT 1. Contrario: FDI 77, LEGA 33, FI-PPE 25, M-ALT 1, NM-M-C 1. Abstain: M-MIN 4, M-ALT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 8.3 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_568_063"
+    status: needs_reading
+    title: "ODG 9/2643-A/4 - Votazione Ordine del giorno 9/2643-A/4"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 3 ottobre 2025, n. 146, recante disposizioni urgenti in materia di ingresso regolare di lavoratori e cittadini stranieri, nonché di gestione"
+    dated: "2025-11-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 51, M5S 25, AVS 8, APERRE 7, IVICRE 3, M-MIN 1, M-+EUR 1, M-ALT 1. Contrario: FDI 79, LEGA 33, FI-PPE 24, NM-M-C 1. Abstain: M-MIN 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2643-A/4 - Votazione Ordine del giorno 9/2643-A/4'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_568_065"
+    status: needs_reading
+    title: "ODG 9/2643-A/8 - Votazione Ordine del giorno 9/2643-A/8"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 3 ottobre 2025, n. 146, recante disposizioni urgenti in materia di ingresso regolare di lavoratori e cittadini stranieri, nonché di gestione"
+    dated: "2025-11-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 49, M5S 27, AVS 8, APERRE 7, IVICRE 3, M-+EUR 1, M-ALT 1. Contrario: FDI 78, LEGA 33, FI-PPE 24, M-ALT 1, NM-M-C 1. Abstain: M-MIN 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2643-A/8 - Votazione Ordine del giorno 9/2643-A/8'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_568_066"
+    status: needs_reading
+    title: "ODG 9/2643-A/9 - Votazione Ordine del giorno 9/2643-A/9"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 3 ottobre 2025, n. 146, recante disposizioni urgenti in materia di ingresso regolare di lavoratori e cittadini stranieri, nonché di gestione"
+    dated: "2025-11-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 53, M5S 27, AVS 8, APERRE 7, IVICRE 3, LEGA 1, M-MIN 1, M-+EUR 1, M-ALT 1. Contrario: FDI 78, LEGA 31, FI-PPE 24, M-ALT 1, NM-M-C 1. Abstain: M-MIN 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2643-A/9 - Votazione Ordine del giorno 9/2643-A/9'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_568_067"
+    status: needs_reading
+    title: "ODG 9/2643-A/10 - Votazione Ordine del giorno 9/2643-A/10"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 3 ottobre 2025, n. 146, recante disposizioni urgenti in materia di ingresso regolare di lavoratori e cittadini stranieri, nonché di gestione"
+    dated: "2025-11-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 53, M5S 26, AVS 8, APERRE 7, IVICRE 2, M-+EUR 1, M-ALT 1. Contrario: FDI 79, LEGA 33, FI-PPE 24, M-ALT 1, NM-M-C 1. Abstain: M-MIN 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2643-A/10 - Votazione Ordine del giorno 9/2643-A/10'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_568_073"
+    status: needs_reading
+    title: "ODG 9/2643-A/24 - Votazione Ordine del giorno 9/2643-A/24"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 3 ottobre 2025, n. 146, recante disposizioni urgenti in materia di ingresso regolare di lavoratori e cittadini stranieri, nonché di gestione"
+    dated: "2025-11-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 52, M5S 27, AVS 8, APERRE 7, IVICRE 3, M-+EUR 1, M-ALT 1. Contrario: FDI 77, LEGA 33, FI-PPE 25, M-ALT 1, NM-M-C 1. Abstain: M-MIN 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2643-A/24 - Votazione Ordine del giorno 9/2643-A/24'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_568_075"
+    status: needs_reading
+    title: "ODG 9/2643-A/26 - Votazione Ordine del giorno 9/2643-A/26"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 3 ottobre 2025, n. 146, recante disposizioni urgenti in materia di ingresso regolare di lavoratori e cittadini stranieri, nonché di gestione"
+    dated: "2025-11-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 52, M5S 27, AVS 8, APERRE 7, IVICRE 3, M-+EUR 1, M-ALT 1. Contrario: FDI 75, LEGA 33, FI-PPE 24, M-ALT 1, NM-M-C 1. Abstain: M-MIN 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2643-A/26 - Votazione Ordine del giorno 9/2643-A/26'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_569_001"
+    status: needs_reading
+    title: "PDL 1693-A - ODG 9/1693-A/1 - Votazione Ordine del giorno 9/1693-A/1"
+    "on": "Modifica dell'articolo 609-bis del codice penale in materia di violenza sessuale e di libera manifestazione del consenso"
+    dated: "2025-11-19"
+    chamber: "camera"
+    areas: [6, 12]
+    tier: 1
+    result: "Respinta; Favorevole 103, Contrario 121, Abstain 1"
+    lobbies: "Favorevole: PD-IDP 57, M5S 22, AZ-PER-RE 7, AVS 7, IV-C-RE 5, MISTO 5. Contrario: FDI 66, LEGA 28, FI-PPE 22, NM(N-C-U-I)-M 4, MISTO 1. Abstain: MISTO 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('PDL 1693-A - ODG 9/1693-A/1 - Votazione Ordine del giorno 9/1693-A/1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_569_002"
+    status: needs_reading
+    title: "ODG 9/1693-A/4 - Votazione Ordine del giorno 9/1693-A/4"
+    "on": "Modifica dell'articolo 609-bis del codice penale in materia di violenza sessuale e di libera manifestazione del consenso"
+    dated: "2025-11-19"
+    chamber: "camera"
+    areas: [6, 12]
+    tier: 1
+    result: "Respinta; Favorevole 104, Contrario 125, Abstain 1"
+    lobbies: "Favorevole: PD-IDP 57, M5S 23, AZ-PER-RE 7, AVS 7, IV-C-RE 5, MISTO 5. Contrario: FDI 69, LEGA 30, FI-PPE 21, NM(N-C-U-I)-M 4, MISTO 1. Abstain: MISTO 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/1693-A/4 - Votazione Ordine del giorno 9/1693-A/4'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_571_007"
+    status: needs_reading
+    title: "EM 2.4 - Votazione"
+    "on": "Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto alla violenza nei confronti delle donne e per la tutela delle vittime"
+    dated: "2025-11-25"
+    chamber: "camera"
+    areas: [5, 9]
+    tier: 1
+    result: "Respinta; Favorevole 94, Contrario 136, Abstain 7"
+    lobbies: "Favorevole: PD-IDP 43, M5S 32, AVS 10, AZ-PER-RE 6, MISTO 2, LEGA 1. Contrario: FDI 75, LEGA 31, FI-PPE 24, NM(N-C-U-I)-M 6. Abstain: IV-C-RE 4, MISTO 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 2.4 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights), 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_571_015"
+    status: needs_reading
+    title: "EM 4.1000 - Votazione"
+    "on": "Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto alla violenza nei confronti delle donne e per la tutela delle vittime"
+    dated: "2025-11-25"
+    chamber: "camera"
+    areas: [5, 9]
+    tier: 1
+    result: "Respinta; Favorevole 98, Contrario 144, Abstain 7"
+    lobbies: "Favorevole: PD-IDP 46, M5S 34, AVS 10, AZ-PER-RE 6, MISTO 2. Contrario: FDI 78, LEGA 32, FI-PPE 26, NM(N-C-U-I)-M 8. Abstain: IV-C-RE 4, MISTO 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 4.1000 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights), 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_571_032"
+    status: needs_reading
+    title: "ODG 9/2528/4 - Votazione Ordine del giorno 9/2528/4"
+    "on": "Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto alla violenza nei confronti delle donne e per la tutela delle vittime"
+    dated: "2025-11-25"
+    chamber: "camera"
+    areas: [5, 6]
+    tier: 1
+    result: "Respinta; Favorevole 103, Contrario 139, Abstain 3"
+    lobbies: "Favorevole: PD-IDP 50, M5S 30, AVS 10, AZ-PER-RE 6, IV-C-RE 4, MISTO 3. Contrario: FDI 75, LEGA 31, FI-PPE 24, NM(N-C-U-I)-M 9. Abstain: MISTO 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2528/4 - Votazione Ordine del giorno 9/2528/4'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights), 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_571_033"
+    status: needs_reading
+    title: "ODG 9/2528/7 - Votazione Ordine del giorno 9/2528/7"
+    "on": "Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto alla violenza nei confronti delle donne e per la tutela delle vittime"
+    dated: "2025-11-25"
+    chamber: "camera"
+    areas: [5, 6]
+    tier: 1
+    result: "Respinta; Favorevole 104, Contrario 138, Abstain 3"
+    lobbies: "Favorevole: PD-IDP 50, M5S 31, AVS 10, AZ-PER-RE 6, IV-C-RE 4, MISTO 3. Contrario: FDI 76, LEGA 30, FI-PPE 23, NM(N-C-U-I)-M 9. Abstain: MISTO 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2528/7 - Votazione Ordine del giorno 9/2528/7'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights), 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_571_035"
+    status: needs_reading
+    title: "ODG 9/2528/12 - Votazione Ordine del giorno 9/2528/12"
+    "on": "Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto alla violenza nei confronti delle donne e per la tutela delle vittime"
+    dated: "2025-11-25"
+    chamber: "camera"
+    areas: [5, 6]
+    tier: 1
+    result: "Respinta; Favorevole 108, Contrario 140, Abstain 3"
+    lobbies: "Favorevole: PD-IDP 52, M5S 34, AVS 10, AZ-PER-RE 5, IV-C-RE 4, MISTO 3. Contrario: FDI 77, LEGA 30, FI-PPE 25, NM(N-C-U-I)-M 8. Abstain: MISTO 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2528/12 - Votazione Ordine del giorno 9/2528/12'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights), 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_571_036"
+    status: needs_reading
+    title: "ODG 9/2528/16 - Votazione Ordine del giorno 9/2528/16"
+    "on": "Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto alla violenza nei confronti delle donne e per la tutela delle vittime"
+    dated: "2025-11-25"
+    chamber: "camera"
+    areas: [5, 6]
+    tier: 1
+    result: "Respinta; Favorevole 106, Contrario 137, Abstain 3"
+    lobbies: "Favorevole: PD-IDP 50, M5S 34, AVS 10, AZ-PER-RE 5, IV-C-RE 4, MISTO 3. Contrario: FDI 76, LEGA 29, FI-PPE 24, NM(N-C-U-I)-M 8. Abstain: MISTO 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2528/16 - Votazione Ordine del giorno 9/2528/16'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights), 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_571_042"
+    status: needs_reading
+    title: "ODG 9/2528/23 - Votazione Ordine del giorno 9/2528/23"
+    "on": "Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto alla violenza nei confronti delle donne e per la tutela delle vittime"
+    dated: "2025-11-25"
+    chamber: "camera"
+    areas: [5, 6]
+    tier: 1
+    result: "Respinta; Favorevole 99, Contrario 121"
+    lobbies: "Favorevole: PD-IDP 46, M5S 29, AVS 9, AZ-PER-RE 6, MISTO 5, IV-C-RE 4. Contrario: FDI 64, LEGA 30, FI-PPE 23, NM(N-C-U-I)-M 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2528/23 - Votazione Ordine del giorno 9/2528/23'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights), 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_571_044"
+    status: needs_reading
+    title: "ODG 9/2528/25 - Votazione Ordine del giorno 9/2528/25"
+    "on": "Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto alla violenza nei confronti delle donne e per la tutela delle vittime"
+    dated: "2025-11-25"
+    chamber: "camera"
+    areas: [5, 12]
+    tier: 1
+    result: "Respinta; Favorevole 101, Contrario 128"
+    lobbies: "Favorevole: PD-IDP 48, M5S 29, AVS 9, AZ-PER-RE 6, MISTO 5, IV-C-RE 4. Contrario: FDI 70, LEGA 30, FI-PPE 23, NM(N-C-U-I)-M 5"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2528/25 - Votazione Ordine del giorno 9/2528/25'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights), 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_572_210"
+    status: needs_reading
+    title: "ODG 9/2655/32 - Votazione Ordine del giorno 9/2655/32"
+    "on": "Disposizioni per la semplificazione e la digitalizzazione dei procedimenti in materia di attività economiche e di servizi a favore dei cittadini e delle imprese"
+    dated: "2025-11-26"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 49, M5S 30, AVS 7, APERRE 6, IVICRE 4, M-+EUR 1, M-ALT 1. Contrario: FDI 70, LEGA 34, FI-PPE 25, NM-M-C 3. Abstain: M-MIN 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2655/32 - Votazione Ordine del giorno 9/2655/32'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_577_085"
+    status: needs_reading
+    title: "ODG 9/2574-A/1 - Votazione Ordine del giorno 9/2574-A/1"
+    "on": "Delega al Governo per il recepimento delle direttive europee e l'attuazione di altri atti dell'Unione europea - Legge di delegazione europea 2025"
+    dated: "2025-12-03"
+    chamber: "camera"
+    areas: [1]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 41, IVICRE 5, APERRE 4, M-+EUR 1, M-ALT 1. Contrario: FDI 67, LEGA 35, FI-PPE 26, NM-M-C 2, ------ 1. Abstain: M5S 35, AVS 8, M-MIN 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2574-A/1 - Votazione Ordine del giorno 9/2574-A/1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_577_087"
+    status: needs_reading
+    title: "ODG 9/2574-A/3 - Votazione Ordine del giorno 9/2574-A/3"
+    "on": "Delega al Governo per il recepimento delle direttive europee e l'attuazione di altri atti dell'Unione europea - Legge di delegazione europea 2025"
+    dated: "2025-12-03"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 40, M5S 34, AVS 8, IVICRE 5, APERRE 4, M-+EUR 1, M-ALT 1. Contrario: FDI 65, LEGA 35, FI-PPE 25, ------ 1, NM-M-C 1. Abstain: M-MIN 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2574-A/3 - Votazione Ordine del giorno 9/2574-A/3'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_580_034"
+    status: needs_reading
+    title: "EM 1.199 - Votazione"
+    "on": "Legge annuale per il mercato e la concorrenza per il 2025"
+    dated: "2025-12-09"
+    chamber: "camera"
+    areas: [7]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 52, AVS 7, IVICRE 5, APERRE 4, M-ALT 2, M5S 1, M-+EUR 1. Contrario: FDI 70, LEGA 40, FI-PPE 27, NM-M-C 3, PD-IDP 1, M-ALT 1. Abstain: M5S 34, M-MIN 2, PD-IDP 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 1.199 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_581_084"
+    status: needs_reading
+    title: "ODG 9/2678-A/28 - Votazione Ordine del giorno 9/2678-A/28"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 29 ottobre 2025, n. 156, recante misure urgenti in materia economica"
+    dated: "2025-12-10"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 49, M5S 30, AVS 7, IVICRE 1, M-+EUR 1, M-ALT 1. Contrario: FDI 77, LEGA 33, FI-PPE 28, APERRE 4, NM-M-C 2, M-ALT 2, M-MIN 1. Abstain: IVICRE 2, M-MIN 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2678-A/28 - Votazione Ordine del giorno 9/2678-A/28'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_589_097"
+    status: needs_reading
+    title: "ODG 9/2750/141 - Votazione Ordine del giorno 9/2750/141"
+    "on": "Bilancio di previsione dello Stato per l'anno finanziario 2026 e bilancio pluriennale per il triennio 2026-2028"
+    dated: "2025-12-29"
+    chamber: "camera"
+    areas: [6]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 51, M5S 31, APERRE 7, AVS 6, IVICRE 4, M-+EUR 3, M-ALT 2. Contrario: FDI 94, LEGA 45, FI-PPE 42, NM-M-C 5. Abstain: M-MIN 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2750/141 - Votazione Ordine del giorno 9/2750/141'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_599_038"
+    status: needs_reading
+    title: "EM 4.1000 - Votazione"
+    "on": "Delega al Governo per il sostegno delle attività educative e ricreative non formali"
+    dated: "2026-01-22"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 50, M5S 31, AVS 7, IVICRE 4, FI-PPE 2, M-ALT 2, LEGA 1, M-MIN 1. Contrario: FDI 77, LEGA 37, FI-PPE 27, APERRE 8, NM-M-C 2. Abstain: M-MIN 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 4.1000 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_620_009"
+    status: needs_reading
+    title: "ODG 9/2753-A/21 - Votazione Ordine del giorno 9/2753-A/21"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 31 dicembre 2025, n. 200, recante disposizioni urgenti in materia di termini normativi"
+    dated: "2026-02-23"
+    chamber: "camera"
+    areas: [7]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 46, M5S 25, AVS 7, APERRE 5, IVICRE 4, M-ALT 2, M-+EUR 1. Contrario: FDI 77, LEGA 35, FI-PPE 25, NM-M-C 6, M-ALT 1. Abstain: FI-PPE 10, M-MIN 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2753-A/21 - Votazione Ordine del giorno 9/2753-A/21'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_641_005"
+    status: needs_reading
+    title: "ODG 9/2807-A/8 - Votazione Ordine del giorno 9/2807-A/8"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 19 febbraio 2026, n. 19, recante ulteriori disposizioni urgenti per l'attuazione del Piano nazionale di ripresa e resilienza (PNRR) e in mate"
+    dated: "2026-04-09"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 47, M5S 33, AVS 6, IVICRE 4, M-+EUR 1, M-ALT 1. Contrario: FDI 88, LEGA 39, FI-PPE 38, NM-M-C 5, M-ALT 3. Abstain: APERRE 10, M-MIN 3, M-ALT 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2807-A/8 - Votazione Ordine del giorno 9/2807-A/8'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_648_005"
+    status: needs_reading
+    title: "ODG 9/2886/7 - Votazione Ordine del giorno 9/2886/7"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 24 febbraio 2026, n. 23, recante disposizioni urgenti in materia di sicurezza pubblica, di attività di indagine dell'autorità giudiziaria in"
+    dated: "2026-04-22"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 108, Contrario 159, Abstain 1"
+    lobbies: "Favorevole: PD-IDP 57, M5S 31, AVS 8, AZ-PER-RE 6, IV-C-RE 3, MISTO 3. Contrario: FDI 76, LEGA 44, FI-PPE 36, MISTO 2, NM(N-C-U-I)-M 1. Abstain: MISTO 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2886/7 - Votazione Ordine del giorno 9/2886/7'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_648_007"
+    status: needs_reading
+    title: "ODG 9/2886/9 - Votazione Ordine del giorno 9/2886/9"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 24 febbraio 2026, n. 23, recante disposizioni urgenti in materia di sicurezza pubblica, di attività di indagine dell'autorità giudiziaria in"
+    dated: "2026-04-22"
+    chamber: "camera"
+    areas: [6, 11]
+    tier: 1
+    result: "Respinta; Favorevole 107, Contrario 159"
+    lobbies: "Favorevole: PD-IDP 54, M5S 31, AVS 8, AZ-PER-RE 6, MISTO 5, IV-C-RE 3. Contrario: FDI 77, LEGA 45, FI-PPE 34, MISTO 2, NM(N-C-U-I)-M 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2886/9 - Votazione Ordine del giorno 9/2886/9'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_648_017"
+    status: needs_reading
+    title: "ODG 9/2886/21 - Votazione Ordine del giorno 9/2886/21"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 24 febbraio 2026, n. 23, recante disposizioni urgenti in materia di sicurezza pubblica, di attività di indagine dell'autorità giudiziaria in"
+    dated: "2026-04-22"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 99, Contrario 160, Abstain 3"
+    lobbies: "Favorevole: PD-IDP 57, M5S 27, AVS 7, MISTO 4, AZ-PER-RE 2, IV-C-RE 2. Contrario: FDI 83, LEGA 41, FI-PPE 34, MISTO 2. Abstain: MISTO 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2886/21 - Votazione Ordine del giorno 9/2886/21'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_648_019"
+    status: needs_reading
+    title: "ODG 9/2886/23 - Votazione Ordine del giorno 9/2886/23"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 24 febbraio 2026, n. 23, recante disposizioni urgenti in materia di sicurezza pubblica, di attività di indagine dell'autorità giudiziaria in"
+    dated: "2026-04-22"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 100, Contrario 160, Abstain 2"
+    lobbies: "Favorevole: PD-IDP 56, M5S 28, AVS 7, MISTO 4, AZ-PER-RE 3, IV-C-RE 2. Contrario: FDI 82, LEGA 40, FI-PPE 35, MISTO 3. Abstain: MISTO 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2886/23 - Votazione Ordine del giorno 9/2886/23'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_648_035"
+    status: needs_reading
+    title: "ODG 9/2886/39 - Votazione Ordine del giorno 9/2886/39"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 24 febbraio 2026, n. 23, recante disposizioni urgenti in materia di sicurezza pubblica, di attività di indagine dell'autorità giudiziaria in"
+    dated: "2026-04-22"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 102, Contrario 164, Abstain 3"
+    lobbies: "Favorevole: PD-IDP 55, M5S 31, AVS 7, MISTO 4, AZ-PER-RE 3, IV-C-RE 2. Contrario: FDI 83, LEGA 43, FI-PPE 36, MISTO 2. Abstain: MISTO 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2886/39 - Votazione Ordine del giorno 9/2886/39'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_648_074"
+    status: needs_reading
+    title: "ODG 9/2886/86 - Votazione Ordine del giorno 9/2886/86"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 24 febbraio 2026, n. 23, recante disposizioni urgenti in materia di sicurezza pubblica, di attività di indagine dell'autorità giudiziaria in"
+    dated: "2026-04-22"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 104, Contrario 163, Abstain 3"
+    lobbies: "Favorevole: PD-IDP 56, M5S 30, AVS 8, AZ-PER-RE 4, MISTO 4, IV-C-RE 2. Contrario: FDI 79, LEGA 45, FI-PPE 36, MISTO 2, NM(N-C-U-I)-M 1. Abstain: MISTO 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2886/86 - Votazione Ordine del giorno 9/2886/86'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_648_086"
+    status: needs_reading
+    title: "ODG 9/2886/102 - Votazione Ordine del giorno 9/2886/102"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 24 febbraio 2026, n. 23, recante disposizioni urgenti in materia di sicurezza pubblica, di attività di indagine dell'autorità giudiziaria in"
+    dated: "2026-04-22"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 106, Contrario 168, Abstain 3"
+    lobbies: "Favorevole: PD-IDP 56, M5S 32, AVS 8, AZ-PER-RE 4, MISTO 4, IV-C-RE 2. Contrario: FDI 82, LEGA 44, FI-PPE 36, NM(N-C-U-I)-M 4, MISTO 2. Abstain: MISTO 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2886/102 - Votazione Ordine del giorno 9/2886/102'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_648_104"
+    status: needs_reading
+    title: "ODG 9/2886/124 - Votazione Ordine del giorno 9/2886/124"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 24 febbraio 2026, n. 23, recante disposizioni urgenti in materia di sicurezza pubblica, di attività di indagine dell'autorità giudiziaria in"
+    dated: "2026-04-22"
+    chamber: "camera"
+    areas: [6, 11]
+    tier: 1
+    result: "Respinta; Favorevole 105, Contrario 167, Abstain 3"
+    lobbies: "Favorevole: PD-IDP 58, M5S 30, AVS 8, AZ-PER-RE 4, MISTO 3, IV-C-RE 2. Contrario: FDI 83, LEGA 43, FI-PPE 36, NM(N-C-U-I)-M 3, MISTO 2. Abstain: MISTO 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2886/124 - Votazione Ordine del giorno 9/2886/124'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_648_106"
+    status: needs_reading
+    title: "ODG 9/2886/126 - Votazione Ordine del giorno 9/2886/126"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 24 febbraio 2026, n. 23, recante disposizioni urgenti in materia di sicurezza pubblica, di attività di indagine dell'autorità giudiziaria in"
+    dated: "2026-04-22"
+    chamber: "camera"
+    areas: [6, 11]
+    tier: 1
+    result: "Respinta; Favorevole 105, Contrario 167, Abstain 3"
+    lobbies: "Favorevole: PD-IDP 56, M5S 32, AVS 8, AZ-PER-RE 4, MISTO 3, IV-C-RE 2. Contrario: FDI 83, LEGA 43, FI-PPE 36, NM(N-C-U-I)-M 3, MISTO 2. Abstain: MISTO 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2886/126 - Votazione Ordine del giorno 9/2886/126'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_648_110"
+    status: needs_reading
+    title: "ODG 9/2886/130 - Votazione Ordine del giorno 9/2886/130"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 24 febbraio 2026, n. 23, recante disposizioni urgenti in materia di sicurezza pubblica, di attività di indagine dell'autorità giudiziaria in"
+    dated: "2026-04-22"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 106, Contrario 158, Abstain 3"
+    lobbies: "Favorevole: PD-IDP 57, M5S 32, AVS 8, AZ-PER-RE 4, MISTO 3, IV-C-RE 2. Contrario: FDI 80, LEGA 43, FI-PPE 31, NM(N-C-U-I)-M 2, MISTO 2. Abstain: MISTO 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2886/130 - Votazione Ordine del giorno 9/2886/130'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_648_118"
+    status: needs_reading
+    title: "ODG 9/2886/143 - Votazione Ordine del giorno 9/2886/143"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 24 febbraio 2026, n. 23, recante disposizioni urgenti in materia di sicurezza pubblica, di attività di indagine dell'autorità giudiziaria in"
+    dated: "2026-04-22"
+    chamber: "camera"
+    areas: [7, 11]
+    tier: 1
+    result: "Respinta; Favorevole 103, Contrario 162, Abstain 2"
+    lobbies: "Favorevole: PD-IDP 55, M5S 32, AVS 8, AZ-PER-RE 4, MISTO 2, IV-C-RE 2. Contrario: FDI 82, LEGA 42, FI-PPE 33, MISTO 3, NM(N-C-U-I)-M 2. Abstain: MISTO 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2886/143 - Votazione Ordine del giorno 9/2886/143'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties), 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_666_040"
+    status: needs_reading
+    title: "ODG 9/632-A E ABB/5 - Votazione Ordine del giorno 9/632-A E ABB/5"
+    "on": "Modifiche al codice di cui al decreto legislativo 30 giugno 2003, n. 196, in materia di pubblicità delle sentenze di assoluzione o proscioglimento"
+    dated: "2026-05-27"
+    chamber: "camera"
+    areas: [7]
+    tier: 1
+    result: "Respinta; Favorevole 94, Contrario 134, Abstain 4"
+    lobbies: "Favorevole: PD-IDP 49, M5S 29, AVS 7, AZ-PER-RE 5, IV-C-RE 3, MISTO 1. Contrario: FDI 70, FI-PPE 31, LEGA 30, MISTO 3. Abstain: MISTO 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/632-A E ABB/5 - Votazione Ordine del giorno 9/632-A E ABB/5'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_666_041"
+    status: needs_reading
+    title: "ODG 9/632-A E ABB/6 - Votazione Ordine del giorno 9/632-A E ABB/6"
+    "on": "Modifiche al codice di cui al decreto legislativo 30 giugno 2003, n. 196, in materia di pubblicità delle sentenze di assoluzione o proscioglimento"
+    dated: "2026-05-27"
+    chamber: "camera"
+    areas: [7]
+    tier: 1
+    result: "Respinta; Favorevole 92, Contrario 131, Abstain 4"
+    lobbies: "Favorevole: PD-IDP 49, M5S 29, AVS 6, AZ-PER-RE 5, IV-C-RE 2, MISTO 1. Contrario: FDI 69, FI-PPE 31, LEGA 29, MISTO 2. Abstain: MISTO 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/632-A E ABB/6 - Votazione Ordine del giorno 9/632-A E ABB/6'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_676_004"
+    status: needs_reading
+    title: "EM 1.8 - Votazione"
+    "on": "Conversione in legge del decreto-legge 24 aprile 2026, n. 55, recante disposizioni urgenti in materia di rimpatri volontari assistiti"
+    dated: "2026-06-16"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 100, Contrario 135, Abstain 4"
+    lobbies: "Favorevole: PD-IDP 47, M5S 31, AZ-PER-RE 8, AVS 6, IV-C-RE 4, MISTO 4. Contrario: FDI 70, FI-PPE 28, LEGA 28, MISTO 8, NM(N-C-U-I)-M 1. Abstain: MISTO 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 1.8 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_676_006"
+    status: needs_reading
+    title: "EM 1.9 - Votazione"
+    "on": "Conversione in legge del decreto-legge 24 aprile 2026, n. 55, recante disposizioni urgenti in materia di rimpatri volontari assistiti"
+    dated: "2026-06-16"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 104, Contrario 141, Abstain 5"
+    lobbies: "Favorevole: PD-IDP 51, M5S 32, AZ-PER-RE 8, AVS 6, IV-C-RE 4, MISTO 3. Contrario: FDI 72, LEGA 30, FI-PPE 29, MISTO 8, NM(N-C-U-I)-M 2. Abstain: MISTO 5"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 1.9 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_676_011"
+    status: needs_reading
+    title: "EM 1.17 - Votazione"
+    "on": "Conversione in legge del decreto-legge 24 aprile 2026, n. 55, recante disposizioni urgenti in materia di rimpatri volontari assistiti"
+    dated: "2026-06-16"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 105, Contrario 139, Abstain 3"
+    lobbies: "Favorevole: PD-IDP 50, M5S 33, AZ-PER-RE 8, AVS 6, IV-C-RE 4, MISTO 4. Contrario: FDI 72, FI-PPE 29, LEGA 28, MISTO 8, NM(N-C-U-I)-M 2. Abstain: MISTO 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 1.17 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_676_016"
+    status: needs_reading
+    title: "EM 1.26, 1.27 - Votazione"
+    "on": "Conversione in legge del decreto-legge 24 aprile 2026, n. 55, recante disposizioni urgenti in materia di rimpatri volontari assistiti"
+    dated: "2026-06-16"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 107, Contrario 142, Abstain 4"
+    lobbies: "Favorevole: PD-IDP 53, M5S 32, AZ-PER-RE 9, AVS 6, IV-C-RE 4, MISTO 3. Contrario: FDI 71, LEGA 30, FI-PPE 29, MISTO 9, NM(N-C-U-I)-M 3. Abstain: MISTO 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 1.26, 1.27 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_676_030"
+    status: needs_reading
+    title: "ODG 9/2947/3 - Votazione Ordine del giorno 9/2947/3"
+    "on": "Conversione in legge del decreto-legge 24 aprile 2026, n. 55, recante disposizioni urgenti in materia di rimpatri volontari assistiti"
+    dated: "2026-06-16"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 106, Contrario 142, Abstain 2"
+    lobbies: "Favorevole: PD-IDP 51, M5S 32, AZ-PER-RE 8, AVS 7, IV-C-RE 4, MISTO 4. Contrario: FDI 74, LEGA 31, FI-PPE 25, MISTO 9, NM(N-C-U-I)-M 3. Abstain: PD-IDP 1, MISTO 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2947/3 - Votazione Ordine del giorno 9/2947/3'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_676_031"
+    status: needs_reading
+    title: "ODG 9/2947/4 - Votazione Ordine del giorno 9/2947/4"
+    "on": "Conversione in legge del decreto-legge 24 aprile 2026, n. 55, recante disposizioni urgenti in materia di rimpatri volontari assistiti"
+    dated: "2026-06-16"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 107, Contrario 148"
+    lobbies: "Favorevole: PD-IDP 53, M5S 31, AZ-PER-RE 7, AVS 7, MISTO 5, IV-C-RE 4. Contrario: FDI 76, LEGA 33, FI-PPE 27, MISTO 9, NM(N-C-U-I)-M 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2947/4 - Votazione Ordine del giorno 9/2947/4'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_676_035"
+    status: needs_reading
+    title: "ODG 9/2947/8 - Votazione Ordine del giorno 9/2947/8"
+    "on": "Conversione in legge del decreto-legge 24 aprile 2026, n. 55, recante disposizioni urgenti in materia di rimpatri volontari assistiti"
+    dated: "2026-06-16"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 96, Contrario 137, Abstain 5"
+    lobbies: "Favorevole: PD-IDP 50, M5S 29, AVS 7, AZ-PER-RE 5, MISTO 4, IV-C-RE 1. Contrario: FDI 71, LEGA 29, FI-PPE 25, MISTO 9, NM(N-C-U-I)-M 3. Abstain: IV-C-RE 3, MISTO 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2947/8 - Votazione Ordine del giorno 9/2947/8'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_676_038"
+    status: needs_reading
+    title: "ODG 9/2947/11 - Votazione Ordine del giorno 9/2947/11"
+    "on": "Conversione in legge del decreto-legge 24 aprile 2026, n. 55, recante disposizioni urgenti in materia di rimpatri volontari assistiti"
+    dated: "2026-06-16"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 7, Contrario 241, Abstain 2"
+    lobbies: "Favorevole: MISTO 7. Contrario: FDI 75, PD-IDP 49, LEGA 33, M5S 31, FI-PPE 26, AZ-PER-RE 8, AVS 7, MISTO 6, IV-C-RE 4, NM(N-C-U-I)-M 2. Abstain: MISTO 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2947/11 - Votazione Ordine del giorno 9/2947/11'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_676_041"
+    status: needs_reading
+    title: "ODG 9/2947/15 - Votazione Ordine del giorno 9/2947/15"
+    "on": "Conversione in legge del decreto-legge 24 aprile 2026, n. 55, recante disposizioni urgenti in materia di rimpatri volontari assistiti"
+    dated: "2026-06-16"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 104, Contrario 149, Abstain 3"
+    lobbies: "Favorevole: PD-IDP 50, M5S 31, AZ-PER-RE 8, AVS 7, IV-C-RE 4, MISTO 4. Contrario: FDI 79, LEGA 32, FI-PPE 28, MISTO 8, NM(N-C-U-I)-M 2. Abstain: MISTO 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2947/15 - Votazione Ordine del giorno 9/2947/15'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_676_042"
+    status: needs_reading
+    title: "ODG 9/2947/16 - Votazione Ordine del giorno 9/2947/16"
+    "on": "Conversione in legge del decreto-legge 24 aprile 2026, n. 55, recante disposizioni urgenti in materia di rimpatri volontari assistiti"
+    dated: "2026-06-16"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 103, Contrario 149, Abstain 1"
+    lobbies: "Favorevole: PD-IDP 49, M5S 31, AZ-PER-RE 8, AVS 7, IV-C-RE 4, MISTO 4. Contrario: FDI 79, LEGA 32, FI-PPE 27, MISTO 9, NM(N-C-U-I)-M 2. Abstain: MISTO 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2947/16 - Votazione Ordine del giorno 9/2947/16'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_687_016"
+    status: needs_reading
+    title: "EM 1.25 - Votazione"
+    "on": "Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per il riordino della materia"
+    dated: "2026-07-08"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Respinta; Favorevole 99, Contrario 156, Abstain 3"
+    lobbies: "Favorevole: PD-IDP 53, M5S 34, AVS 9, MISTO 3. Contrario: FDI 69, LEGA 36, FI-PPE 33, AZ-PER-RE 7, MISTO 6, IV-C-RE 3, NM(N-C-U-I)-M 2. Abstain: MISTO 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 1.25 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_687_017"
+    status: needs_reading
+    title: "EM 1.26 - Votazione"
+    "on": "Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per il riordino della materia"
+    dated: "2026-07-08"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Respinta; Favorevole 99, Contrario 149, Abstain 16"
+    lobbies: "Favorevole: PD-IDP 54, M5S 34, AVS 9, MISTO 2. Contrario: FDI 70, LEGA 37, FI-PPE 33, MISTO 7, NM(N-C-U-I)-M 2. Abstain: AZ-PER-RE 8, MISTO 5, IV-C-RE 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 1.26 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_687_018"
+    status: needs_reading
+    title: "EM 1.27 - Votazione"
+    "on": "Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per il riordino della materia"
+    dated: "2026-07-08"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Respinta; Favorevole 100, Contrario 151, Abstain 15"
+    lobbies: "Favorevole: PD-IDP 52, M5S 36, AVS 9, MISTO 3. Contrario: FDI 72, LEGA 38, FI-PPE 32, MISTO 6, NM(N-C-U-I)-M 3. Abstain: AZ-PER-RE 8, MISTO 4, IV-C-RE 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 1.27 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_687_019"
+    status: needs_reading
+    title: "EM 1.28 - Votazione"
+    "on": "Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per il riordino della materia"
+    dated: "2026-07-08"
+    chamber: "camera"
+    areas: [5, 6, 9]
+    tier: 1
+    result: "Respinta; Favorevole 99, Contrario 148, Abstain 15"
+    lobbies: "Favorevole: PD-IDP 51, M5S 36, AVS 9, MISTO 3. Contrario: FDI 70, LEGA 37, FI-PPE 32, MISTO 6, NM(N-C-U-I)-M 3. Abstain: AZ-PER-RE 8, MISTO 4, IV-C-RE 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 1.28 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights), 6 (parental rights and education), 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_687_020"
+    status: needs_reading
+    title: "EM 1.29 - Votazione"
+    "on": "Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per il riordino della materia"
+    dated: "2026-07-08"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Respinta; Favorevole 100, Contrario 150, Abstain 15"
+    lobbies: "Favorevole: PD-IDP 52, M5S 36, AVS 9, MISTO 3. Contrario: FDI 72, LEGA 37, FI-PPE 31, MISTO 7, NM(N-C-U-I)-M 3. Abstain: AZ-PER-RE 8, MISTO 4, IV-C-RE 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 1.29 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_687_021"
+    status: needs_reading
+    title: "EM 1.30 - Votazione"
+    "on": "Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per il riordino della materia"
+    dated: "2026-07-08"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Respinta; Favorevole 99, Contrario 152, Abstain 15"
+    lobbies: "Favorevole: PD-IDP 52, M5S 35, AVS 9, MISTO 3. Contrario: FDI 72, LEGA 38, FI-PPE 32, MISTO 7, NM(N-C-U-I)-M 3. Abstain: AZ-PER-RE 8, MISTO 4, IV-C-RE 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 1.30 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_687_022"
+    status: needs_reading
+    title: "EM 1.31 - Votazione"
+    "on": "Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per il riordino della materia"
+    dated: "2026-07-08"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Respinta; Favorevole 98, Contrario 151, Abstain 14"
+    lobbies: "Favorevole: PD-IDP 51, M5S 35, AVS 9, MISTO 3. Contrario: FDI 71, LEGA 38, FI-PPE 32, MISTO 7, NM(N-C-U-I)-M 3. Abstain: AZ-PER-RE 7, MISTO 4, IV-C-RE 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 1.31 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_687_023"
+    status: needs_reading
+    title: "EM 1.32 - Votazione"
+    "on": "Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per il riordino della materia"
+    dated: "2026-07-08"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Respinta; Favorevole 98, Contrario 149, Abstain 14"
+    lobbies: "Favorevole: PD-IDP 51, M5S 34, AVS 9, MISTO 4. Contrario: FDI 70, LEGA 38, FI-PPE 31, MISTO 7, NM(N-C-U-I)-M 3. Abstain: AZ-PER-RE 7, IV-C-RE 3, MISTO 3, M5S 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 1.32 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_687_024"
+    status: needs_reading
+    title: "EM 1.33 - Votazione"
+    "on": "Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per il riordino della materia"
+    dated: "2026-07-08"
+    chamber: "camera"
+    areas: [6]
+    tier: 1
+    result: "Respinta; Favorevole 112, Contrario 151, Abstain 3"
+    lobbies: "Favorevole: PD-IDP 52, M5S 36, AVS 9, AZ-PER-RE 8, MISTO 4, IV-C-RE 3. Contrario: FDI 70, LEGA 38, FI-PPE 33, MISTO 7, NM(N-C-U-I)-M 3. Abstain: MISTO 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 1.33 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_687_042"
+    status: needs_reading
+    title: "EM 2.15 - Votazione"
+    "on": "Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per il riordino della materia"
+    dated: "2026-07-08"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 108, Contrario 153, Abstain 4"
+    lobbies: "Favorevole: PD-IDP 51, M5S 35, AVS 9, AZ-PER-RE 8, MISTO 3, IV-C-RE 2. Contrario: FDI 71, LEGA 37, FI-PPE 33, MISTO 8, NM(N-C-U-I)-M 4. Abstain: MISTO 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 2.15 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_687_066"
+    status: needs_reading
+    title: "EM 3.2 - Votazione"
+    "on": "Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per il riordino della materia"
+    dated: "2026-07-08"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 116, Contrario 151, Abstain 4"
+    lobbies: "Favorevole: PD-IDP 54, M5S 36, AVS 9, AZ-PER-RE 7, MISTO 4, IV-C-RE 4, FI-PPE 2. Contrario: FDI 72, LEGA 37, FI-PPE 30, MISTO 8, NM(N-C-U-I)-M 4. Abstain: MISTO 2, M5S 1, PD-IDP 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 3.2 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_687_097"
+    status: needs_reading
+    title: "ODG 9/2825-A/23 - Votazione Ordine del giorno 9/2825-A/23"
+    "on": "Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per il riordino della materia"
+    dated: "2026-07-08"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 112, Contrario 147, Abstain 2"
+    lobbies: "Favorevole: PD-IDP 52, M5S 37, AVS 9, AZ-PER-RE 7, MISTO 4, IV-C-RE 3. Contrario: FDI 71, LEGA 35, FI-PPE 30, MISTO 7, NM(N-C-U-I)-M 4. Abstain: MISTO 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2825-A/23 - Votazione Ordine del giorno 9/2825-A/23'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_704_010"
+    status: needs_reading
+    title: "ODG 9/3053/9 - Votazione Ordine del giorno 9/3053/9"
+    "on": "Conversione in legge del decreto-legge 12 giugno 2026, n. 100, recante misure urgenti in materia di giustizia e per l'attuazione del Patto dell'Unione europea sulla migrazione e l'asilo del 14 maggio"
+    dated: "2026-08-05"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 106, Contrario 165, Abstain 4"
+    lobbies: "Favorevole: PD-IDP 54, M5S 32, AVS 7, AZ-PER-RE 6, IV-C-RE 4, MISTO 3. Contrario: FDI 91, LEGA 38, FI-PPE 33, NM(N-C-U-I)-M 2, M5S 1. Abstain: MISTO 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/3053/9 - Votazione Ordine del giorno 9/3053/9'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_704_012"
+    status: needs_reading
+    title: "ODG 9/3053/12 - Votazione Ordine del giorno 9/3053/12"
+    "on": "Conversione in legge del decreto-legge 12 giugno 2026, n. 100, recante misure urgenti in materia di giustizia e per l'attuazione del Patto dell'Unione europea sulla migrazione e l'asilo del 14 maggio"
+    dated: "2026-08-05"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 107, Contrario 163, Abstain 3"
+    lobbies: "Favorevole: PD-IDP 53, M5S 34, AVS 7, AZ-PER-RE 5, IV-C-RE 4, MISTO 4. Contrario: FDI 92, LEGA 36, FI-PPE 33, NM(N-C-U-I)-M 2. Abstain: MISTO 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/3053/12 - Votazione Ordine del giorno 9/3053/12'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_704_013"
+    status: needs_reading
+    title: "ODG 9/3053/13 - Votazione Ordine del giorno 9/3053/13"
+    "on": "Conversione in legge del decreto-legge 12 giugno 2026, n. 100, recante misure urgenti in materia di giustizia e per l'attuazione del Patto dell'Unione europea sulla migrazione e l'asilo del 14 maggio"
+    dated: "2026-08-05"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 106, Contrario 164, Abstain 3"
+    lobbies: "Favorevole: PD-IDP 53, M5S 33, AVS 7, AZ-PER-RE 5, IV-C-RE 4, MISTO 4. Contrario: FDI 92, LEGA 37, FI-PPE 34, NM(N-C-U-I)-M 1. Abstain: MISTO 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/3053/13 - Votazione Ordine del giorno 9/3053/13'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_704_014"
+    status: needs_reading
+    title: "ODG 9/3053/14 - Votazione Ordine del giorno 9/3053/14"
+    "on": "Conversione in legge del decreto-legge 12 giugno 2026, n. 100, recante misure urgenti in materia di giustizia e per l'attuazione del Patto dell'Unione europea sulla migrazione e l'asilo del 14 maggio"
+    dated: "2026-08-05"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 110, Contrario 164, Abstain 3"
+    lobbies: "Favorevole: PD-IDP 54, M5S 35, AVS 7, AZ-PER-RE 6, IV-C-RE 4, MISTO 4. Contrario: FDI 91, LEGA 37, FI-PPE 34, NM(N-C-U-I)-M 2. Abstain: MISTO 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/3053/14 - Votazione Ordine del giorno 9/3053/14'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_704_017"
+    status: needs_reading
+    title: "ODG 9/3053/17 - Votazione Ordine del giorno 9/3053/17"
+    "on": "Conversione in legge del decreto-legge 12 giugno 2026, n. 100, recante misure urgenti in materia di giustizia e per l'attuazione del Patto dell'Unione europea sulla migrazione e l'asilo del 14 maggio"
+    dated: "2026-08-05"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 97, Contrario 177, Abstain 1"
+    lobbies: "Favorevole: PD-IDP 51, M5S 35, AVS 7, MISTO 3, AZ-PER-RE 1. Contrario: FDI 91, LEGA 39, FI-PPE 34, AZ-PER-RE 5, IV-C-RE 3, MISTO 3, NM(N-C-U-I)-M 2. Abstain: MISTO 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/3053/17 - Votazione Ordine del giorno 9/3053/17'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_704_022"
+    status: needs_reading
+    title: "ODG 9/3053/24 - Votazione Ordine del giorno 9/3053/24"
+    "on": "Conversione in legge del decreto-legge 12 giugno 2026, n. 100, recante misure urgenti in materia di giustizia e per l'attuazione del Patto dell'Unione europea sulla migrazione e l'asilo del 14 maggio"
+    dated: "2026-08-05"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 100, Contrario 163, Abstain 4"
+    lobbies: "Favorevole: PD-IDP 49, M5S 33, AZ-PER-RE 6, AVS 6, IV-C-RE 3, MISTO 3. Contrario: FDI 88, LEGA 38, FI-PPE 35, NM(N-C-U-I)-M 2. Abstain: MISTO 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/3053/24 - Votazione Ordine del giorno 9/3053/24'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_704_024"
+    status: needs_reading
+    title: "ODG 9/3053/26 - Votazione Ordine del giorno 9/3053/26"
+    "on": "Conversione in legge del decreto-legge 12 giugno 2026, n. 100, recante misure urgenti in materia di giustizia e per l'attuazione del Patto dell'Unione europea sulla migrazione e l'asilo del 14 maggio"
+    dated: "2026-08-05"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 102, Contrario 164, Abstain 4"
+    lobbies: "Favorevole: PD-IDP 49, M5S 34, AVS 7, AZ-PER-RE 6, IV-C-RE 3, MISTO 3. Contrario: FDI 89, LEGA 39, FI-PPE 35, NM(N-C-U-I)-M 1. Abstain: MISTO 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/3053/26 - Votazione Ordine del giorno 9/3053/26'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_704_026"
+    status: needs_reading
+    title: "ODG 9/3053/28 - Votazione Ordine del giorno 9/3053/28"
+    "on": "Conversione in legge del decreto-legge 12 giugno 2026, n. 100, recante misure urgenti in materia di giustizia e per l'attuazione del Patto dell'Unione europea sulla migrazione e l'asilo del 14 maggio"
+    dated: "2026-08-05"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 105, Contrario 165, Abstain 4"
+    lobbies: "Favorevole: PD-IDP 51, M5S 35, AVS 7, AZ-PER-RE 6, IV-C-RE 3, MISTO 3. Contrario: FDI 91, LEGA 37, FI-PPE 35, NM(N-C-U-I)-M 2. Abstain: MISTO 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/3053/28 - Votazione Ordine del giorno 9/3053/28'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_704_027"
+    status: needs_reading
+    title: "ODG 9/3053/30 - Votazione Ordine del giorno 9/3053/30"
+    "on": "Conversione in legge del decreto-legge 12 giugno 2026, n. 100, recante misure urgenti in materia di giustizia e per l'attuazione del Patto dell'Unione europea sulla migrazione e l'asilo del 14 maggio"
+    dated: "2026-08-05"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 102, Contrario 163, Abstain 3"
+    lobbies: "Favorevole: PD-IDP 51, M5S 35, AVS 6, AZ-PER-RE 4, IV-C-RE 3, MISTO 3. Contrario: FDI 89, LEGA 36, FI-PPE 35, NM(N-C-U-I)-M 2, PD-IDP 1. Abstain: MISTO 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/3053/30 - Votazione Ordine del giorno 9/3053/30'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_704_033"
+    status: needs_reading
+    title: "ODG 9/3053/36 - Votazione Ordine del giorno 9/3053/36"
+    "on": "Conversione in legge del decreto-legge 12 giugno 2026, n. 100, recante misure urgenti in materia di giustizia e per l'attuazione del Patto dell'Unione europea sulla migrazione e l'asilo del 14 maggio"
+    dated: "2026-08-05"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 105, Contrario 167, Abstain 2"
+    lobbies: "Favorevole: PD-IDP 51, M5S 35, AVS 7, AZ-PER-RE 6, IV-C-RE 3, MISTO 3. Contrario: FDI 92, LEGA 37, FI-PPE 35, NM(N-C-U-I)-M 2, MISTO 1. Abstain: MISTO 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/3053/36 - Votazione Ordine del giorno 9/3053/36'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_704_037"
+    status: needs_reading
+    title: "ODG 9/3053/40 - Votazione Ordine del giorno 9/3053/40"
+    "on": "Conversione in legge del decreto-legge 12 giugno 2026, n. 100, recante misure urgenti in materia di giustizia e per l'attuazione del Patto dell'Unione europea sulla migrazione e l'asilo del 14 maggio"
+    dated: "2026-08-05"
+    chamber: "camera"
+    areas: [8, 11]
+    tier: 1
+    result: "Respinta; Favorevole 107, Contrario 166, Abstain 3"
+    lobbies: "Favorevole: PD-IDP 52, M5S 35, AVS 7, AZ-PER-RE 6, MISTO 4, IV-C-RE 3. Contrario: FDI 91, LEGA 39, FI-PPE 34, NM(N-C-U-I)-M 2. Abstain: MISTO 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/3053/40 - Votazione Ordine del giorno 9/3053/40'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 8 (religious freedom), 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "camera-vs19_718_018"
+    status: needs_reading
+    title: "ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143, recante disposizioni urgenti in materia di obbligo di compostabilità di determinate tipologie di imballaggi"
+    dated: "2026-10-01"
+    chamber: "camera"
+    areas: [2]
+    tier: 1
+    result: "Respinta; Favorevole 118, Contrario 157, Abstain 4"
+    lobbies: "Favorevole: PD-IDP 60, M5S 33, AZ-PER-RE 8, IV-C-RE 6, AVS 6, MISTO 5. Contrario: FDI 87, FI-PPE 30, LEGA 29, MISTO 9, NM(N-C-U-I)-M 2. Abstain: MISTO 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"

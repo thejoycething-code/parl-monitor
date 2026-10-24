@@ -1,6 +1,6 @@
 # Slovakia 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-10-23, by rules, no AI call. **This list confirms nothing.** It ranks the 24 readings waiting in `config/sk_stance.yaml` (1 proposed, 20 procedural, 3 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-sk-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-10-24, by rules, no AI call. **This list confirms nothing.** It ranks the 24 readings waiting in `config/sk_stance.yaml` (1 proposed, 20 procedural, 3 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-sk-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
@@ -256,7 +256,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **abortion** (1 waiting): #5 `56671` 2025-06-17, 20 pts
 - **sex-based rights** (8 waiting): #3 `55573` 2024-11-05, 40 pts; #6 `56689` 2025-06-17, 20 pts; #7 `56691` 2025-06-17, 20 pts
 - **parental rights and education** (7 waiting): #6 `56689` 2025-06-17, 20 pts; #7 `56691` 2025-06-17, 20 pts; #8 `56692` 2025-06-17, 20 pts
-- **religious freedom** (3 waiting): #21 `55669` 2024-11-27, -5 pts; #22 `55670` 2024-11-27, -10 pts; #24 `55400` 2024-10-23, -25 pts
+- **religious freedom** (3 waiting): #21 `55669` 2024-11-27, -5 pts; #22 `55670` 2024-11-27, -10 pts; #24 `55400` 2024-10-23, -30 pts
 - **marriage and family** (20 waiting): #1 `56534` 2025-06-03, 50 pts; #2 `58250` 2026-09-15, 40 pts; #3 `55573` 2024-11-05, 40 pts
 - **surrogacy and embryology** (7 waiting): #6 `56689` 2025-06-17, 20 pts; #7 `56691` 2025-06-17, 20 pts; #8 `56692` 2025-06-17, 20 pts
 

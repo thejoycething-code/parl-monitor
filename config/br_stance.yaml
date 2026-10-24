@@ -736,3 +736,49 @@ divisions:
     read_first: "An amendment, an article or one point ('Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313; Não: 119; Abstenção: 1; Total: 433.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
     reasoning: "Area 1 (abortion)."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  # --- drafted 2026-10-24 by tools/country_5ca.py (rules, no AI) ---
+  - key: "camara-2374400-58"
+    status: needs_reading
+    title: "Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367."
+    "on": "Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 2001, a Lei nº 5.768, de 20 de dezembro de 1971, e a Lei nº 13.756, de 12 de dezembro de 2018. NOVA EMENTA: Dispõe sobre a modalidade lotéric"
+    dated: "2023-09-13"
+    chamber: "camara"
+    areas: [14]
+    tier: 1
+    result: "approved; Sim 203, Não 164, Abstain 1"
+    lobbies: "Sim: PL 69, REPUBLICANOS 34, MDB 29, PSD 26, UNIÃO 14, PSDB 10, PP 7, NOVO 3, PT 3, PODE 3, CIDADANIA 2, SOLIDARIEDADE 1, PDT 1, PATRIOTA 1. Não: PT 44, UNIÃO 33, PP 29, PDT 11, PSB 10, PODE 8, PSOL 7, PCdoB 6, PL 4, AVANTE 4, REDE 1, REPUBLICANOS 1, MDB 1, PATRIOTA 1, SOLIDARIEDADE 1, PSD 1, CIDADANIA 1, PV 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 14 (gambling and betting)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "senado-6797"
+    status: needs_reading
+    title: "Votação nominal da Emenda nº 139 ao Projeto de Lei nº 3.626, de 2023, destacada."
+    "on": "Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 2001, a Lei nº 5.768, de 20 de dezembro de 1971, e a Lei nº 13.756, de 12 de dezembro de 2018. NOVA EMENTA: Dispõe sobre a modalidade lotéric"
+    dated: "2023-12-12"
+    chamber: "senado"
+    areas: [14]
+    tier: 1
+    result: "A; Sim 37, Não 27, Abstain 17"
+    lobbies: "Sim: PL 11, PODE 5, REPUBLICANOS 4, UNIÃO 3, PSD 3, PP 2, PSB 2, PSDB 2, PT 2, NOVO 1, PDT 1, MDB 1. Não: MDB 6, PSD 6, PT 6, PP 3, UNIÃO 2, PSB 2, REDE 1, PODE 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Votação nominal da Emenda nº 139 ao Projeto de Lei nº 3.626, de 2023, destacada.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 14 (gambling and betting)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
+
+  - key: "senado-6798"
+    status: needs_reading
+    title: "Votação nominal da Emenda nº 147 ao Projeto de Lei nº 3.626, de 2023, destacada."
+    "on": "Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 2001, a Lei nº 5.768, de 20 de dezembro de 1971, e a Lei nº 13.756, de 12 de dezembro de 2018. NOVA EMENTA: Dispõe sobre a modalidade lotéric"
+    dated: "2023-12-12"
+    chamber: "senado"
+    areas: [14]
+    tier: 1
+    result: "A; Sim 45, Não 23, Abstain 13"
+    lobbies: "Sim: PL 11, PP 6, PODE 5, MDB 5, PSD 5, UNIÃO 4, REPUBLICANOS 4, PSB 2, PSDB 1, NOVO 1, PDT 1. Não: PT 8, PSD 6, MDB 2, PSB 2, UNIÃO 1, REDE 1, PL 1, PDT 1, PODE 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Votação nominal da Emenda nº 147 ao Projeto de Lei nº 3.626, de 2023, destacada.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 14 (gambling and betting)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"

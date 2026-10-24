@@ -4,13 +4,21 @@ _Nationalrat and Ständerat. Edition 6, covering 22 October 2026 to 24 October 2
 
 *Sitting this week:* Federal Assembly: nothing on the published agenda; no sittings ahead in the open data (the councils sit only in session) · Canton Ti: on its agenda Mon 26 Oct · Canton Zh: on its agenda Mon 26, Tue 27, Wed 28, Thu 29 and Fri 30 Oct · Canton Vd: on its agenda Tue 27 Oct · Canton Ge: on its agenda Thu 29 Oct · Canton Zg: on its agenda Thu 29 Oct
 
+## Big dates
+
+> **BIG DATE** · **Monday 26 October** · CANTON ZH · conversion practices
+>
+> **[Standesinitiative: Konversionsmassnahmen wirksam verbieten (Reduzierte Debatte)](https://parlzhcdws.cmicloud.ch/parlzh3/cdws/Files/70e1058596ea4188a0ff9bd656d30fce-332/1/pdf)**, debate, Kantonsrat.
+>
+> *Why it matters:* The Zurich cantonal parliament holds a reduced debate on a cantonal initiative to ban conversion practices effectively, which concerns how the law treats conversion practices.
+
 ## This week · Sat 24 October to Sun 1 November
 
 | When | Where | What | Issue |
 |---|---|---|---|
 | Mon 26 Oct | CANTON TI | [Iniziativa popolare legislativa elaborata 2 settembre 2025 presentata da Fiorenzo Dadò (primo firmatario) “Smartphone: a scuola no!” (Esame della ricevibilità - art. 38 Cost. TI)](https://www4.ti.ch/index.php?id=83064&r=1&user_gcparlamento_pi8[attid]=131457&user_gcparlamento_pi8[tatid]=104), chamber business, Gran Consiglio. *The Ticino Grand Council examines whether the popular initiative "Smartphone: a scuola no!", submitted by Fiorenzo Dadò and concerning smartphones in schools, is admissible under the cantonal constitution.* | parental rights and education |
 | Mon 26 Oct | CANTON ZH | [Lernen aus Femiziden: Standardisierte indikatorengestütztes Monitoring und interdisziplinäre Reviews](https://parlzhcdws.cmicloud.ch/parlzh3/cdws/Files/70e1058596ea4188a0ff9bd656d30fce-332/1/pdf), chamber business, Kantonsrat | sex-based rights |
-| Mon 26 Oct | CANTON ZH | [Standesinitiative: Konversionsmassnahmen wirksam verbieten (Reduzierte Debatte)](https://parlzhcdws.cmicloud.ch/parlzh3/cdws/Files/70e1058596ea4188a0ff9bd656d30fce-332/1/pdf), debate, Kantonsrat | conversion practices |
+| **Mon 26 Oct · BIG DATE** | CANTON ZH | **[Standesinitiative: Konversionsmassnahmen wirksam verbieten (Reduzierte Debatte)](https://parlzhcdws.cmicloud.ch/parlzh3/cdws/Files/70e1058596ea4188a0ff9bd656d30fce-332/1/pdf)**, debate, Kantonsrat. *The Zurich cantonal parliament holds a reduced debate on a cantonal initiative to ban conversion practices effectively, which concerns how the law treats conversion practices.* | conversion practices |
 | Tue 27 Oct | CANTON ZH | [28/2021 Finanzierung familienergänzende Kinderbetreuung](https://www.kantonsrat.zh.ch/ratsbetrieb/sitzungenundprotokolle), committee business, Kommission für Bildung und Kultur | marriage and family |
 | Tue 27 Oct | CANTON VD | [Réponse du Conseil d'Etat au Grand Conseil à l'interpellation Cédric Weissert et consorts - Imposition individuelle - Quels impacts pour notre canton ? (25_INT_79).](https://www.vd.ch/gc/seances-du-grand-conseil/point-seance/point/d38eb264-92b1-4c4e-b3a6-d86aca3cd3a7/meeting/1033713), questions, Grand Conseil | marriage and family |
 | Thu 29 Oct | CANTON GE | [Initiative populaire cantonale « Pour une contraception gratuite »](https://ge.ch/grandconseil/sessions/seances-odj-lion/115/?session=154), chamber business, Grand Conseil | abortion |
@@ -21,13 +29,13 @@ _Nationalrat and Ständerat. Edition 6, covering 22 October 2026 to 24 October 2
 
 | When | Where | What | Issue |
 |---|---|---|---|
-| Tue 3 Nov | CANTON SO | [Interpellation André Wyss (EVP, Rohr): Ausstieg aus der Prostitution/Sexarbeit und berufliche Neuorientierung](https://ratsinfo.so.ch/sessionen/2), questions, Kantonsrat; also on the agenda: Kleine Anfrage André Wyss: Niederschwelliger Zugang zu Tests auf sexuell übertragbare | prostitution and trafficking |
+| Tue 3 Nov | CANTON SO | [Interpellation André Wyss (EVP, Rohr): Ausstieg aus der Prostitution/Sexarbeit und berufliche Neuorientierung](https://ratsinfo.so.ch/sessionen/2), questions, Kantonsrat | prostitution and trafficking |
 | Tue 3 Nov | CANTON SO | [Petition «Aufforderung zur gesetzlichen Verankerung der vollständigen Freiwilligkeit, Gleichbehandlung und Kostenfreiheit der E-ID»](https://ratsinfo.so.ch/sessionen/2), petition, Kantonsrat | free speech and civil liberties |
-| Thu 5 Nov | CANTON BL | [Perspektive Berufsbildung: Geschlechtergerechte MINT-Förderung ab Kindergartenbeginn](https://baselland.talus.ch/de/politik/cdws/sitzung.php?gid=9f426350842b4bd4a7b1b097bebc88a7), chamber business, Landrat; also on the agenda: Verbindlicher Deutscherwerb für Eltern schulpflichtiger Kinder und Einschränkung des | sex-based rights · parental rights and education |
-| Wed 11 Nov | CANTON VS | [Interpellation Rahel Zimmermann, PS, Lisa Salamin, PS, und Noémie Constantin, PS: Deepfakes, pornografische Inhalte und digitale sexualisierte Gewalt im Kanton Wallis 2026.05.137](https://parlement.vs.ch/app/de/search/parl_session/280737), questions, Grand Conseil | free speech and civil liberties · prostitution and trafficking |
-| Thu 12 Nov | CANTON VS | [Motion Marie-Claude Schöpfer-Pfaffen, neo - Die sozialliberale Mitte, Caroline Kreuzer-Pfammatter, neo - Die sozialliberale Mitte, Philipp Loretan, neo - Die sozialliberale Mitte, und Marco Wenger, neo](https://parlement.vs.ch/app/de/search/parl_session/280737), motion, Grand Conseil; also on the agenda: Motion Sarah Constantin, PS, Françoise Métrailler, Le Centre, und Urs Juon | sex-based rights · marriage and family |
+| Thu 5 Nov | CANTON BL | [Perspektive Berufsbildung: Geschlechtergerechte MINT-Förderung ab Kindergartenbeginn](https://baselland.talus.ch/de/politik/cdws/sitzung.php?gid=9f426350842b4bd4a7b1b097bebc88a7), chamber business, Landrat; also on the agenda: Verbindlicher Deutscherwerb für Eltern schulpflichtiger Kinder und Einschränkung des. *The cantonal parliament takes an item on promoting science and technology subjects in a way that is fair to both sexes from the start of kindergarten, which touches on sex-based rights and schooling.* | sex-based rights · parental rights and education |
+| Wed 11 Nov | CANTON VS | [Interpellation Rahel Zimmermann, PS, Lisa Salamin, PS, und Noémie Constantin, PS: Deepfakes, pornografische Inhalte und digitale sexualisierte Gewalt im Kanton Wallis 2026.05.137](https://parlement.vs.ch/app/de/search/parl_session/280737), questions, Grand Conseil. *The Valais Grand Council hears an interpellation from three Socialist members on deepfakes, pornographic content and digital sexualised violence in the canton, which bears on online content and sexual exploitation.* | free speech and civil liberties · prostitution and trafficking |
+| Thu 12 Nov | CANTON VS | [Motion Marie-Claude Schöpfer-Pfaffen, neo - Die sozialliberale Mitte, Caroline Kreuzer-Pfammatter, neo - Die sozialliberale Mitte, Philipp Loretan, neo - Die sozialliberale Mitte, und Marco Wenger, neo](https://parlement.vs.ch/app/de/search/parl_session/280737), motion, Grand Conseil; also on the agenda: Motion Sarah Constantin, PS, Françoise Métrailler, Le Centre, und Urs Juon. *The Valais Grand Council takes a motion from four members of the neo group to introduce individual taxation in the canton, which bears on how couples and families are taxed.* | sex-based rights · marriage and family |
 | Mon 23 Nov | CANTON BE | [Lernen aus Femiziden: standardisiertes, indikatorengestütztes Monitoring und interdisziplinäre Reviews](https://www.gr.be.ch/de/start/sessionen/sessionen-auswahl/sessionsdetail.html?guid=c65135376a4343ff9cc3deef915ba552), chamber business, Grosser Rat; also on the agenda: Restkostenfinanzierung der spezialisierten Palliativpflege: Abbildung; «Deepfakes im Klassenzimmer?» - Umgang mit digitaler und KI-generierter sexualisierter | assisted dying · sex-based rights · free speech and civil liberties |
-| Mon 30 Nov | CANTON SG | [Gesetzliche Grundlagen für die Zulassung des assistierten Suizids schaffen](https://www.ratsinfo.sg.ch/sessionen/110), bill stage, Kantonsrat | assisted dying |
+| Mon 30 Nov | CANTON SG | [Gesetzliche Grundlagen für die Zulassung des assistierten Suizids schaffen](https://www.ratsinfo.sg.ch/sessionen/110), bill stage, Kantonsrat. *The St Gallen cantonal parliament takes a bill stage on creating a legal basis for permitting assisted suicide, which goes to the question of whether and how assisted dying is regulated.* | assisted dying |
 | Mon 30 Nov | CANTON SG | [Kostenexplosion bei schulergänzender Kinderbetreuung - Überforderung kleiner Schulgemeinden?](https://www.ratsinfo.sg.ch/sessionen/110), chamber business, Kantonsrat | marriage and family |
 
 ## Petitions
@@ -97,7 +105,8 @@ The cantonal parliaments' own business on our ground: Zürich, Bern, Geneva, Vau
 - Countdown: the tables read the latest agenda run (country_agenda), 16 row(s) on our ground or watched to Sun 27 Dec; the collector reads 63 days ahead where the source publishes that far.
 - Cantonal agendas marked be, bl, sg, so: Source: OpenParlData.ch (https://openparldata.ch), CC BY 4.0.
 - Secondary legislation: Bundesrat and departmental ordinances (AS) and draft ordinances in Vernehmlassung (mirrored from gov docs): read 2026-10-24, 0 in the window, 0 on our ground (gov docs last read 2026-10-24: as 111 listed, 1 on our ground; nsb 499 listed, 2 on our ground; vl 36 listed, 0 on our ground).
-- Big dates are rows the free session judge scored 3 (8 of 16 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Left out of the tables: 1 item the judge scored 0.
+- Big dates are rows the free session judge scored 3 (12 of 16 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - Key questions: none on our ground scored 2 or 3 (or tier 1 while unread) in the last three weeks.
 - Store last read 24 October 2026.
 - Businesses and Nationalrat votes come from the Parliament's OData service; Ständerat votes from its session spreadsheets.

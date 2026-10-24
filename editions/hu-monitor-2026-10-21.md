@@ -20,7 +20,7 @@ _Országgyűlés (its W-API) and the Magyar Közlöny. Edition 3, covering 15 Oc
 
 | Date | Where | Question | Asked / why it matters |
 |---|---|---|---|
-| Fri 16 Oct | ORSZÁGGYŰLÉS | [K/853](https://www.parlament.hu/irom43/00853/00853.pdf): *Maradnak-e a családtámogatások?* | Zsófia Koncz (Fidesz) asked the state secretary at the Ministry of Social and Family Affairs whether family support payments will continue; no answer is recorded, and the record lists the matter as closed. The question concerns the future of family support policy. |
+| Fri 16 Oct | ORSZÁGGYŰLÉS | [K/853](https://www.parlament.hu/irom43/00853/00853.pdf): *Maradnak-e a családtámogatások?* | Zsófia Koncz (Fidesz) put a written question to the state secretary at the Ministry of Social and Family Affairs asking whether family support payments will remain; no answer is recorded, and the record's status is "tárgyalása lezárva" (consideration closed). The question concerns state support for families. |
 
 ## Secondary legislation
 
@@ -59,7 +59,7 @@ _Országgyűlés (its W-API) and the Magyar Közlöny. Edition 3, covering 15 Oc
 | T/51 | - | none set | - | Sixteenth amendment to the Fundamental Law; passed 15 June 2026 (135-50-6, two-thirds of all MPs needed), promulgated in Magyar Közlöny No. 74 of 19 June 2026. | no change |
 | T/573 | - | none set | prostitution and trafficking | Chemical castration for paedophile offenders. | no change |
 
-> **How to read this edition.** Items come from the Hungary store, classified by taxonomy-hu v0.2 (approved without a native read, X4) and config/watchlist-hu.yaml. 2 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Hungarian, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every member's position on every recorded vote, from the Országgyűlés's own record (its W-API, by name, joined to the members' list), the group as the record gives it at the vote. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-hu.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Hungary store, classified by taxonomy-hu v0.2 (approved without a native read, X4) and config/watchlist-hu.yaml. 5 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Hungarian, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every member's position on every recorded vote, from the Országgyűlés's own record (its W-API, by name, joined to the members' list), the group as the record gives it at the vote. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-hu.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
@@ -74,6 +74,7 @@ Leading:
   *önálló indítvány elfogadva*
   On: *A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjának megválasztásáról*
   The final vote on S/874. S/874 is an appointment.
+  _Judge 1/3: A unanimous 182 to 0 vote filled a seat on Hungary's Media Council, the media regulator, which is background on who oversees broadcast speech but is a procedural appointment._
   Matched (its paper's title): Médiatanács*.
   Tally: 182 for, 0 against (needing two-thirds of those present); result as recorded: “Elfogadva”
   By group at the vote (for-against, then abstaining where any): TISZA 133-0, Fidesz 36-0, KDNP 7-0, Mi Hazánk 6-0
@@ -84,7 +85,8 @@ Leading:
 
 - **New item** · S/874 · 19 Oct · free speech and civil liberties · tier 2
   *A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjának megválasztásáról*
-  Appointment S/874, submitted 19 October 2026 by Művelődési Bizottság. Status on 21 October 2026, as recorded: “kihirdetve”. Promulgated in Magyar Közlöny No. 154 of 19 October 2026 as 76.
+  Appointment S/874, submitted 19 October 2026 by Művelődési Bizottság. Status on 24 October 2026, as recorded: “kihirdetve”. Promulgated in Magyar Közlöny No. 154 of 19 October 2026 as 76.
+  _Judge 1/3: Parliament elected a new member of the Media Council and the decision is already promulgated. A routine appointment, but the council regulates media, so it is background on speech oversight._
   Matched: Médiatanács*.
   [Source](https://www.parlament.hu/irom43/00874/00874.pdf)
 
@@ -92,13 +94,14 @@ Leading:
 
 - **Question** · K/853 · 16 Oct · marriage and family · tier 1
   *Maradnak-e a családtámogatások?*
-  Written question K/853, submitted 16 October 2026 by Dr. Koncz Zsófia (Fidesz). Put to the Szociális és Családügyi Minisztérium államtitkára. Status on 21 October 2026, as recorded: “tárgyalása lezárva”.
+  Written question K/853, submitted 16 October 2026 by Dr. Koncz Zsófia (Fidesz). Put to the Szociális és Családügyi Minisztérium államtitkára. Status on 24 October 2026, as recorded: “tárgyalása lezárva”.
   _Judge 2/3: Fidesz asks the family ministry whether family support payments will survive. The question itself signals worry over the future of Hungary's family policy, so any answer is worth tracking in the weekly edition._
   Matched: családtámogatás*.
   [Source](https://www.parlament.hu/irom43/00853/00853.pdf)
 - **Question** · A/882 · 19 Oct · free speech and civil liberties · tier 2
   *Méltó közmédia?*
-  Urgent question A/882, submitted 19 October 2026 by Szentkirályi Alexandra (Fidesz). Put to the Társadalmi Kapcsolatokért és Kultúráért Felelős Minisztérium államtitkára. Status on 21 October 2026, as recorded: “visszavonva”.
+  Urgent question A/882, submitted 19 October 2026 by Szentkirályi Alexandra (Fidesz). Put to the Társadalmi Kapcsolatokért és Kultúráért Felelős Minisztérium államtitkára. Status on 24 October 2026, as recorded: “visszavonva”.
+  _Judge 1/3: An urgent question on public media standards was withdrawn within days, so with no answer on record there is nothing to act on beyond background on Hungary's media debate._
   Matched: közmédia*.
 
 ### Gazette notices
@@ -120,7 +123,7 @@ None of the 13 watched item(s) moved in this edition's period.
 - Government publications (gov_docs): nothing on our ground in the window.
 - Secondary legislation: Draft decrees in social consultation (mirrored from gov docs): read 2026-10-21, 19 in the window, 19 on our ground; Magyar Közlöny decrees (mirrored from the gazette collector): read 2026-10-21, 235 in the window, 13 on our ground.
 - Big dates are rows the free session judge scored 3 (0 of 0 row(s) read so far); a row it has not read shows on its tier and is never a big date.
-- Store last read 21 October 2026.
+- Store last read 24 October 2026.
 - The Magyar Közlöny is read in full, every issue; each contents entry is classified by its Hungarian title.
 - Presidential (KE) and Prime Minister's (ME) decisions, mostly appointments, and the Kúria's local-government rulings are stored but not shown unless watched.
 - The Hivatalos Értesítő and the Indokolások Tára (the explanatory memoranda) are not read.
