@@ -7345,7 +7345,9 @@
    }
   },
   "S:1672": {
-   "why": "no freely licensed Wikimedia Commons photo",
+   "checked": "2026-10-24",
+   "image_url": "https://www.senato.it/leg/19/Immagini/Senatori/00001672.jpg",
+   "why": "not an image",
    "checked_by": {
     "senato-della-repubblica-wikimedia-commons": "2026-10-23"
    }

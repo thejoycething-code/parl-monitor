@@ -540,11 +540,11 @@
       "sha256": "d1a5d1c5d775d2cea9141516c60db2aa3dd6f76738be63a157becc66b7af012a"
     },
     "member-photos": {
-      "bytes": 34290190,
-      "files": 6080,
+      "bytes": 38635159,
+      "files": 6766,
       "published_by": "local",
-      "published_utc": "2026-10-23T00:02:08Z",
-      "sha256": "ea09a3fc833ea4c684ed87327a349897d23000c711db2ff233aec6c7b9068cee"
+      "published_utc": "2026-10-24T03:57:23Z",
+      "sha256": "302b0a8ed83cd19a981bd35c39104050bd34239bae1824bca7f9fe34ff605a23"
     }
   },
   "note": "Derived state; the bytes live as release assets, one tar per day folder. See tools/raw_state.py.",
