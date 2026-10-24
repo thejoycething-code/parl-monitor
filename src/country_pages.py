@@ -1880,7 +1880,7 @@ def archive_pages(code, eds):
     index = partner.to_html("# Edition archive: {0}\n\n".format(country_site.name_of(code)) + "\n".join(
         "- [Edition of {1}](/{0}/archive/{1}.html)".format(code, d) for d, _p in eds),
         "Edition archive - {0}".format(country_site.name_of(code))).replace(
-        "</h1>", '</h1>\n<nav><a href="/{0}/">This week</a> | <a href="/{0}/edition.html">This week\'s edition</a></nav>'.format(code), 1)
+        "</h1>", '</h1>\n<nav><a href="/{0}/">Home</a> | <a href="/{0}/edition.html">This week\'s edition</a></nav>'.format(code), 1)
     rel = "{0}/archive/index.html".format(code)
     out[rel] = index
     return out

@@ -297,7 +297,7 @@ class GlobalBar(unittest.TestCase):
         self.assertNotIn('class="home"', page)
 
     def test_the_logo_goes_home(self):
-        self.assertIn('<a class="logo" href="/" title="This week">', home_page.side_head())
+        self.assertIn('<a class="logo" href="/" title="Home">', home_page.side_head())
 
 
 class FcaPage(unittest.TestCase):
