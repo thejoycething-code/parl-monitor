@@ -2,25 +2,27 @@
  "ar-expresar-beneplacito-por-el-20-aniversario-de-la-dip-5270-d-2026": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell",
-   "2026-10-21 tools/country_briefs.py refreshed by the builder"
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "64568f59719f93463ab59ac4148902a1260da56f0889dbf7381a0ed2ecf3cace",
+  "content": "eb0acd1fd73e806f449b81f80a9b628a65729c9dc8f0cd05323000f99b11a7fe",
   "generated": "2026-10-10",
   "key": "dip/5270-D-2026",
   "ready": false,
-  "sha": "6bbac0e9496b5b8f2df37f59504db79346cfd37305094602589407757b273940",
+  "sha": "ad48efc9c02021569bb4895b4b8769845dd965c7988f9ff12a4ecacca840ee7e",
   "title": "EXPRESAR BENEPLACITO POR EL 20° ANIVERSARIO DE LA LEY 26150 DE EDUCACION SEXUAL INTEGRAL (ESI), SANCIONADA EL 4 DE OCTUBRE DE 2006."
  },
  "ar-expresar-beneplacito-por-el-vigesimo-aniversario-dip-5342-d-2026": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell",
-   "2026-10-21 tools/country_briefs.py refreshed by the builder"
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-24 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "27d0189aa1506f253a9f14c915b5f476be845235862746aefda6dcf0288c9b3d",
+  "content": "9c4f5c6dc47e447d0be6f289effeed8eafe586ffa8e94b0e05c284f0c1c3ad53",
   "generated": "2026-10-10",
   "key": "dip/5342-D-2026",
   "ready": false,
-  "sha": "c3e02c871a459d3ba16dc9367d7aff911a8ffb809c084a94ffba07b775157a02",
+  "sha": "d59e2b2822c6e8e7eccf86b9625a61d5853a8ca41e181c90b92ea8fc555be94c",
   "title": "EXPRESAR BENEPLÁCITO POR EL VIGÉSIMO ANIVERSARIO DE LA SANCIÓN DE LA LEY 26150, DE EDUCACIÓN SEXUAL INTEGRAL, Y EXHORTAR AL PODER EJECUTIVO NACIONAL A GARANTIZAR SU EFECTIVO CUMPLIMIENTO."
  },
  "ar-reunion-de-la-comision-de-relaciones-exteriores-34551": {

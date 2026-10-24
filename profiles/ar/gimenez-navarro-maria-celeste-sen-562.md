@@ -9,18 +9,24 @@ Argentina, Senado. From the parliamentary monitor's store; positions are as the 
 
 ## Length of service
 
-- **Terms in the source:** term, 10 December 2023 to 9 December 2029, JUSTICIALISTA (the source says which terms the member sat in, not when they took or left the seat)
-- **What the source covers:** the current mandate term on the Senate roster only (the term's dates, not the member's own seat dates); earlier terms are not read. Service outside it is not in it, and nothing here says whether this is a first term.
+- **Serving since:** at least 10 December 2023 (Senado; JUSTICIALISTA; the current unbroken run of periods, as the source dates them)
+- **What the source covers:** each sitting member's current mandate on the Senate and Diputados rosters (the member's own mandate dates); earlier mandates are not read. Service outside it is not in it, and nothing here says whether this is a first term.
+
+## 5CA placement
+
+- prostitution and trafficking (Senado): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-07-04; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
 - Recorded at votes in the store: JUSTICIALISTA (first 23 February 2024, last 24 September 2026).
 
-## Votes on our ground (3)
+## Votes on our ground (6)
 
-Recorded positions (3): “ABSTENCIÓN” 1, “AFIRMATIVO” 1, “NEGATIVO” 1.
-By area (every vote): free speech and civil liberties: “NEGATIVO” 1; prostitution and trafficking: “ABSTENCIÓN” 1, “AFIRMATIVO” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
+Recorded positions (6): “AFIRMATIVO” 4, “ABSTENCIÓN” 1, “NEGATIVO” 1.
+By area (every vote): free speech and civil liberties: “NEGATIVO” 1; religious freedom: “AFIRMATIVO” 1; prostitution and trafficking: “AFIRMATIVO” 3, “ABSTENCIÓN” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -28,7 +34,17 @@ Every vote:
 |---|---|---|---|---|
 | 21 Aug 2025 | NEGATIVO | JUSTICIALISTA (at the vote) | [Decreto de Necesidad de Urgencia Nº 340/25 del Poder Ejecutivo Nacional, en los términos de la ley 26.122.; on: JEFATURA DE GABINETE: REMIT…](https://www.senado.gob.ar/votaciones/detalleActa/2568) · bill's areas | free speech and civil liberties |
 | 26 Sep 2024 | ABSTENCIÓN | JUSTICIALISTA (at the vote) | [Ampliación del Registro Nacional de Datos Genéticos.; on: PROYECTO DE LEY EN REVISION QUE MODIFICA SU SIMILAR 26.879 - CREACION DEL REGISTR…](https://www.senado.gob.ar/votaciones/detalleActa/2517) · bill's areas | prostitution and trafficking |
-| 4 Jul 2024 | AFIRMATIVO | JUSTICIALISTA (at the vote) | [Modificación del art. 139 del Código Penal tipificando la sustracción y/o comercialización de menores de edad.; on: LOSADA Y GALARETTO: PRO…](https://www.senado.gob.ar/votaciones/detalleActa/2480) · their vote meant: to adopt the amendment or part put to the vote (“EN GENERAL: Modificación del art. 139 del Código Penal tipificando la…”) on the text “Modificación del art. 139 del Código Penal tipificando la sustracción y/o…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 26 Sep 2024 | AFIRMATIVO | JUSTICIALISTA (at the vote) | [Ampliación del Registro Nacional de Datos Genéticos.; on: PROYECTO DE LEY EN REVISION QUE MODIFICA SU SIMILAR 26.879 - CREACION DEL REGISTR…](https://www.senado.gob.ar/votaciones/detalleActa/2516) · bill's areas | prostitution and trafficking |
+| 22 Aug 2024 | AFIRMATIVO | JUSTICIALISTA (at the vote) | [Modificación del Código Penal de la Nación sobre la sustracción y/o comercialización de menores de edad.; on: LOSADA Y GALARETTO: PROYECTO…](https://www.senado.gob.ar/votaciones/detalleActa/2486) · their vote meant: to approve the text “Modificación del Código Penal de la Nación sobre la sustracción y/o comercialización de…” in general and in its articles, in one vote (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 4 Jul 2024 | AFIRMATIVO | JUSTICIALISTA (at the vote) | [Modificación del art. 139 del Código Penal tipificando la sustracción y/o comercialización de menores de edad.; on: LOSADA Y GALARETTO: PRO…](https://www.senado.gob.ar/votaciones/detalleActa/2480) · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to adopt the amendment or part put to the vote (“EN GENERAL: Modificación del art. 139 del Código Penal tipificando la…”) on the text “Modificación del art. 139 del Código Penal tipificando la sustracción y/o…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 18 Apr 2024 | AFIRMATIVO | JUSTICIALISTA (at the vote) | [Acuerdos internacionales relacionados con el Mercosur, servicios aéreos, asistencia jurídica y tratados de extradición. Establecimiento del…](https://www.senado.gob.ar/votaciones/detalleActa/2443) | religious freedom, tier 2 |
+
+## Committees and groups (17)
+
+- **Committees:** Banca de la Mujer (Vocal); Bicameral Permanente de Fiscalización de los Órganos y Actividades de Seguridad Interior (Ley 24.059 y Sus Modificatorias Leyes 24.194 y 25.520) (Vocal); De Ciencia y Tecnología (Vocal); De Educación y Cultura (Vocal); De Población y Desarrollo Humano (Vocal); De Salud (Vocal); De Sistemas, Medios de Comunicación y Libertad de Expresión (Vocal).
+- **Cross-party groups:** Grupo de Amistad con América Latina y el Caribe (Integrante); Grupo de Amistad con Canadá (Integrante); Grupo de Amistad con Estado Plurinacional de Bolivia (Vicepresidencia); Grupo de Amistad con Federación de Rusia (Integrante); Grupo de Amistad con Japón (Integrante); Grupo de Amistad con Nórdica (Integrante); Grupo de Amistad con Oceanía (Vicepresidencia); Grupo de Amistad con Países limítrofes con Argentina (Integrante); Grupo de Amistad con República Francesa (Integrante); Grupo de Amistad con República Popular China (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 

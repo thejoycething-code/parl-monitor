@@ -3,6 +3,18 @@
  "history": [
   {
    "actas_listed": 0,
+   "date": "2026-10-24",
+   "divisions_stored": 0,
+   "formats": {},
+   "listing_status": "no listing link",
+   "member_by_member": null,
+   "newest_date": null,
+   "requests": 1,
+   "run_at": "2026-10-24T18:21Z",
+   "verdict": "not-found"
+  },
+  {
+   "actas_listed": 0,
    "date": "2026-10-21",
    "divisions_stored": 0,
    "formats": {},
@@ -17,7 +29,7 @@
  "latest": {
   "actas_listed": 0,
   "candidates": [],
-  "date": "2026-10-21",
+  "date": "2026-10-24",
   "divisions_stored": 0,
   "doc_hosts": {},
   "documents": [],
@@ -52,7 +64,7 @@
     ]
    }
   },
-  "run_at": "2026-10-21T01:30Z",
+  "run_at": "2026-10-24T18:21Z",
   "verdict": "not-found"
  }
 }

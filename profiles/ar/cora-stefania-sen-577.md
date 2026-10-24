@@ -4,11 +4,16 @@ Argentina, Senado. From the parliamentary monitor's store; positions are as the 
 
 - **Party:** UNIDAD CIUDADANA; latest seen in the member list
 - **Constituency or region:** ENTRE RÍOS
+- **Status:** not on the source's current list
 - **Source id:** `sen/577`
 
 ## Length of service
 
-- Not in the service source read (ar-roster, 17 October 2026: the current mandate term on the Senate roster only (the term's dates, not the member's own seat dates); earlier terms are not read): nothing is said about this member's service.
+- Not in the service source read (ar-roster, 24 October 2026: each sitting member's current mandate on the Senate and Diputados rosters (the member's own mandate dates); earlier mandates are not read): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
