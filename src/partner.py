@@ -626,7 +626,7 @@ def write_archive_index(site_dir, archive_weeks):
     with open(os.path.join(site_dir, "archive", "index.html"), "w", encoding="utf-8") as handle:
         handle.write(to_html("# Edition archive\n\n" + "\n".join(
             "- [Week commencing {0}](/archive/{0}.html)".format(w) for w in sorted(archive_weeks, reverse=True)),
-            "Edition archive").replace("</h1>", '</h1>\n<nav><a href="/">This week</a> | '
+            "Edition archive").replace("</h1>", '</h1>\n<nav><a href="/">Home</a> | '
                                        '<a href="/edition.html">This week\'s edition</a></nav>', 1))
 
 

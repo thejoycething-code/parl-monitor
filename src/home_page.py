@@ -472,7 +472,7 @@ def side_head(edition=None):
                 cls.strip(), flag(code), e(name), status, STATUS_WORD[status],
                 ' aria-current="page"' if code == current else ""))
     home = "/{0}/".format(edition["code"]) if edition and edition.get("code") else "/"
-    return """<a class="logo" href="{home}" title="This week"><i>GO</i><span><b>Parliamentary Monitor</b><small>CitizenGO staff edition</small></span></a>
+    return """<a class="logo" href="{home}" title="Home"><i>GO</i><span><b>Parliamentary Monitor</b><small>CitizenGO staff edition</small></span></a>
   <details class="edition">
     <summary><span class="flag">{0}</span><span><b>{2}</b><small>&#9679; Live edition</small></span><span class="car">&#9662;</span></summary>
     <div class="menu">{1}</div>
@@ -501,7 +501,7 @@ def sidebar(active="home", counts=None, built=None, edition=None):
   <div class="foot">{built}CitizenGO staff only · <a href="/photo-credits.html" style="color:inherit">Photo credits</a></div>{today}
 </nav>""".format(
         head=side_head(edition),
-        home=nav("◉", "This week", base, None, active == "home"),
+        home=nav("◉", "Home", base, None, active == "home"),
         cal=nav("▦", "Calendar", base + "tracker/#calendar", None, active == "calendar"),
         track=nav("≡", "Everything we track", base + "tracker/#tracker/all", counts.get("tracked"), active == "tracker"),
         tools=tools,
