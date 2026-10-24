@@ -666,6 +666,17 @@ def pull():
     return install_download(got_path)
 
 
+def disk_free_line(path):
+    """What is left beside the store once it is in, for the run's log
+    (24 October 2026: mx-weekly GitHub half ran out of disk, and the log
+    did not say how close the store pull had come)."""
+    try:
+        usage = shutil.disk_usage(os.path.dirname(os.path.abspath(path)))
+    except OSError:
+        return "disk: unknown"
+    return "disk: {0:.1f} GB free of {1:.1f} GB".format(usage.free / 1e9, usage.total / 1e9)
+
+
 def install_compressed(gz_path, got_path, db=None, sidecar=None, pulled=None, log=print):
     """Decompress a downloaded .gz beside the working store, then verify and
     install it as install_download does. A corrupt or truncated file leaves
@@ -711,6 +722,7 @@ def install_download(got_path, db=None, sidecar=None, pulled=None, log=print,
             handle.write(got + "\n")
         log("store pulled and verified ({0:.1f} MB, sha {1}).".format(
             os.path.getsize(db) / 1e6, got[:12]))
+        log("  " + disk_free_line(db))
     else:
         os.replace(got_path, db)
         log("store pulled ({0:.1f} MB); no sidecar to verify against yet."

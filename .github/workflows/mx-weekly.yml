@@ -103,6 +103,9 @@ jobs:
       - uses: actions/checkout@v7
         with:
           ref: ${{ github.ref_name }}
+      # Room for the store and the raw archive (24 October 2026: mx-weekly
+      # GitHub half ran out of disk).
+      - uses: ./.github/actions/free-disk
       - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
@@ -114,9 +117,14 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 tools/db_state.py --pull
       - name: Fetch the raw archive
+        # Today's and yesterday's folders only (24 October 2026: mx-weekly
+        # GitHub half ran out of disk; the archive is 7.7 GB in 78 folders).
+        # The collectors' cache is today's folder and nothing this job runs
+        # reads an older one; the push merges the published copy of any
+        # folder it uploads and leaves the folders not pulled as they are.
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/raw_state.py --pull
+        run: python3 tools/raw_state.py --pull --since-days 1
       - name: Deputies, iniciativas, votes and positions (LXVI)
         # Phase 1 stores; it writes no edition and sends no DM yet.
         if: steps.fetch.outcome == 'success'
