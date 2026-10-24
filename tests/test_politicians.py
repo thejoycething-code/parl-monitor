@@ -206,3 +206,61 @@ class HouseTallies(unittest.TestCase):
                 with gzip.open(os.path.join(day, name), "wb") as handle:
                     handle.write(_json.dumps(payload).encode())
             self.assertEqual(uk_vote_pages.uk_tallies(raw), {"c2428": (270, 286), "l981": (148, 100), "h20438": (211, 288)})
+
+
+class RestoredDetailRoundTwo(unittest.TestCase):
+    """Christopher, 24 October 2026: tellers, turnout, service and party
+    history, quotes under each Bill, and contact for the devolved members."""
+
+    def test_turnout_office_and_history(self):
+        f = dict(PERSON["facts"], turn=[38909, 74525], served=[["2010-05-06", "2015-03-30", "Strangford"], ["2015-05-07", None, "Strangford"]],
+                 parties=[["Democratic Unionist Party", "2010-05-06", None]])
+        o = politicians.card_input(dict(PERSON, facts=f), CH)
+        self.assertIn("Turnout 38,909 of 74,525 (52%)", o["lines"])
+        page = politicians.profile_page(dict(PERSON, facts=f), CH)
+        self.assertIn("In Parliament", page)
+        self.assertIn("7 May 2015 to now · Strangford", page)
+        self.assertIn("Democratic Unionist Party · 6 May 2010 to now", page)
+        mla = politicians.card_input(dict(PERSON, slug="mlas", facts={"office": "81 Main Street, Dungiven"}), dict(CH, slug="mlas"))
+        self.assertIn("Office: 81 Main Street, Dungiven", mla["lines"])
+
+    def test_quotes_sit_under_their_bill(self):
+        page = politicians.profile_page(PERSON, CH)
+        votes = page.split('data-pane="votes"')[1]
+        self.assertIn('<div class="pp-bq">“A quote.”', votes)
+
+    def test_devolved_facts(self):
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE dv_contact (nation, person_id, kind, value)")
+        conn.execute("CREATE TABLE dv_post (nation, person_id, kind, name, started, ended)")
+        conn.executemany("INSERT INTO dv_contact VALUES (?,?,?,?)", [("ni", "10076", "email", "a@mla.test"),
+                                                                    ("ni", "10076", "office", "TBC, Parliament Buildings"),
+                                                                    ("ni", "10076", "office", "1 Main Street")])
+        conn.executemany("INSERT INTO dv_post VALUES (?,?,?,?,NULL,NULL)", [
+            ("ni", "10076", "committee", "Committee Member -- Committee for Education"),
+            ("ni", "10076", "committee", "Committee Deputy Chair -- Public Accounts Committee"),
+            ("ni", "10076", "other", "Assembly Party Group Treasurer -- All-Party Group on Rare Disease"),
+            ("ni", "10076", "government", "Minister -- Department for the Economy"),
+            ("scotland", "16175", "committee", "Convener"),
+            ("scotland", "16175", "government", "Minister for Business")])
+        f = politicians.devolved_facts(conn)
+        self.assertEqual(f[("mlas", "10076")]["ct"], {"email": "a@mla.test"})
+        self.assertEqual(f[("mlas", "10076")]["office"], "1 Main Street")             # a TBC office is skipped
+        self.assertEqual(f[("mlas", "10076")]["com"], ["Deputy Chair, Public Accounts Committee", "Committee for Education"])
+        self.assertEqual(f[("mlas", "10076")]["grp"], ["Treasurer, APG on Rare Disease"])
+        self.assertEqual(f[("mlas", "10076")]["post"], "Minister, Department for the Economy")
+        self.assertEqual(f[("msps", "16175")], {"post": "Minister for Business"})      # no nameless committee roles
+
+
+class Tellers(unittest.TestCase):
+    def test_tellers_come_from_the_raw_archive(self):
+        import gzip
+        import json as _json
+        import tempfile
+        from src import uk_vote_pages
+        with tempfile.TemporaryDirectory() as raw:
+            os.makedirs(os.path.join(raw, "2026-09-11"))
+            with gzip.open(os.path.join(raw, "2026-09-11", "division_cdetail-2428.json.gz"), "wb") as handle:
+                handle.write(_json.dumps({"DivisionId": 2428, "AyeTellers": [{"MemberId": 4456}],
+                                          "NoTellers": [{"MemberId": 5309}]}).encode())
+            self.assertEqual(uk_vote_pages.uk_tellers(raw), {"c2428": {"4456": "Aye", "5309": "No"}})

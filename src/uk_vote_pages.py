@@ -437,6 +437,36 @@ def uk_tallies(raw_dir=None):
     return out
 
 
+def uk_tellers(raw_dir=None):
+    """{division key: {member id: word}} for the tellers, from the raw archive's
+    Commons and Lords division files. Tellers are counted in neither lobby and
+    the ledger leaves them out, so a profile would otherwise show no vote for a
+    member who told (the old MP page's teller marks, restored 24 October 2026)."""
+    import glob
+    import gzip
+    raw_dir = raw_dir or os.path.join(ROOT, "data", "raw")
+    out = {}
+    for pattern, prefix, id_key, sides in (
+            ("division_cdetail-*.json.gz", "c", "DivisionId", (("AyeTellers", "MemberId", "Aye"), ("NoTellers", "MemberId", "No"))),
+            ("division_ldetail-*.json.gz", "l", "divisionId", (("contentTellers", "memberId", "Content"),
+                                                               ("notContentTellers", "memberId", "Not content")))):
+        for path in sorted(glob.glob(os.path.join(raw_dir, "*", pattern))):
+            try:
+                with gzip.open(path, "rb") as handle:
+                    got = json.loads(handle.read().decode("utf-8"))
+            except Exception:                               # noqa: BLE001
+                continue
+            if not got.get(id_key):
+                continue
+            told = {}
+            for field, mid_key, word in sides:
+                for m in got.get(field) or []:
+                    if m.get(mid_key):
+                        told[str(m[mid_key])] = word
+            out["{0}{1}".format(prefix, got[id_key])] = told
+    return out
+
+
 def _devolved_cards(conn, code, by_key, ros, today):
     """{member index: card facts} for a devolved chamber's page: the shared
     card's facts (src/member_cards.fields through country_votes._cards), the
