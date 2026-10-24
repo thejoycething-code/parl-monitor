@@ -310,6 +310,8 @@ def pull(conn, client, today, log=print, days=None, refetch=False, on_day=None,
                          (today, "eu-rollcalls",
                           "{0}: {1}".format(sid, exc.cause)))
             log("  [gap] {0}: {1}".format(sid, exc.cause))
+            # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+            conn.commit()
             gaps += 1
             continue
         for v in (reply or {}).get("data") or []:
@@ -350,6 +352,7 @@ def pull(conn, client, today, log=print, days=None, refetch=False, on_day=None,
             annotated = annotate_known(conn, already, splits)
             if annotated:
                 log("  split texts added to {0} stored roll call(s): {1}".format(annotated, label[:50]))
+            conn.commit()
             for full_id in events:
                 if full_id in known:
                     continue
@@ -385,6 +388,7 @@ def pull(conn, client, today, log=print, days=None, refetch=False, on_day=None,
                 except (FetchError, ValueError) as exc:
                     log("  [gap] roll call {0}: {1}".format(full_id, exc))
                     gaps += 1
+                conn.commit()
                 if fav is None and agn is None:
                     # A decision event with no tallies at all is plumbing
                     # (source-motion placeholders, section headers), not a
@@ -406,6 +410,7 @@ def pull(conn, client, today, log=print, days=None, refetch=False, on_day=None,
                     (full_id, sid, date, ev_label, fav, agn, abst, outcome,
                      json.dumps(areas), json.dumps(terms),
                      tier, inherited, today, today))
+                conn.commit()
     conn.commit()
     if held:
         log("  eu-rollcalls: {0} decision(s) not fetched this run (max_events {1}); the next "

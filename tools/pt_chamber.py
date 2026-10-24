@@ -268,6 +268,8 @@ def speeches(run):
         if cs.read_state(run.conn, CC, doc_id)[1] == "read":
             if not run.dry_run:
                 cs.seen(run.conn, CC, doc_id, run.today)
+                # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+                run.conn.commit()
             continue
         if fetched >= cap:
             run.log("  [DAR] {0} issue(s) read this run; the rest next run".format(fetched))
@@ -281,6 +283,8 @@ def speeches(run):
         except FetchError as exc:
             if not cs.not_found(exc):
                 run.gap("Diário {0} unreadable: {1}".format(doc_id, str(exc)[:100]))
+                if not run.dry_run:
+                    run.conn.commit()
             continue
         fetched += 1
         dar_issue(run, doc_id, date, DAR + path, dar_text(page))

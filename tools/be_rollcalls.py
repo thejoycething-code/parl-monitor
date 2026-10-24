@@ -630,6 +630,8 @@ def pull_index(conn, client, today, legislature=CURRENT_LEGISLATURE, log=print):
             except FetchError as exc:
                 gaps += 1
                 _gap(conn, today, "dossier index {0}-{1} ({2}): {3}".format(a, b, lang, exc))
+                # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+                conn.commit()
                 log("  [gap] dossier index {0}-{1} ({2})".format(a, b, lang))
                 continue
             for number, title, desc in rows:
@@ -640,6 +642,7 @@ def pull_index(conn, client, today, legislature=CURRENT_LEGISLATURE, log=print):
                 else:
                     _upsert_dossier(conn, legislature, number, today, title_nl=title,
                                     descriptor_nl=desc)
+            conn.commit()
     conn.commit()
     return len(seen), gaps
 

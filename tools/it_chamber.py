@@ -352,6 +352,8 @@ def speeches(run):
         if not due(entry, run.today):
             if not run.dry_run:
                 cs.seen(run.conn, CC, doc_id, run.today)
+                # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+                run.conn.commit()
             n += 1
             continue
         if run.out_of_time("stenografici", read):
@@ -363,6 +365,8 @@ def speeches(run):
         except FetchError as exc:
             if not cs.not_found(exc):
                 run.gap("stenografico {0} unreadable: {1}".format(doc_id, str(exc)[:100]))
+                if not run.dry_run:
+                    run.conn.commit()
             empty += n > top
             n += 1
             continue

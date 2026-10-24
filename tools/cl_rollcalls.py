@@ -685,11 +685,14 @@ def pull_camara(conn, client, tax, today, since=PERIOD_START, log=print, limit=N
                                                      "votaciones-{0}".format(year)))
         except FetchError as exc:
             _gap(conn, today, "Cámara votes {0}: {1}".format(year, exc))
+            # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+            conn.commit()
             log("  [gap] Cámara votes {0}: {1}".format(year, str(exc)[:70]))
             gaps += 1
             continue
         if votes is None:
             _gap(conn, today, "Cámara votes {0}: not a vote list".format(year))
+            conn.commit()
             gaps += 1
             continue
         new = sorted((v for v in votes if (v["date"] or "") >= since and v["id"] is not None
@@ -714,6 +717,7 @@ def pull_camara(conn, client, tax, today, since=PERIOD_START, log=print, limit=N
                     bills[b] = None
                 if bills[b]:
                     store_bill(conn, tax, bills[b], today)
+                conn.commit()
             try:
                 d = parse_vote_detail(client.get_bytes(VOTE_DETAIL.format(v["id"]), FEED,
                                                        "vote-{0}".format(v["id"]),
@@ -721,11 +725,13 @@ def pull_camara(conn, client, tax, today, since=PERIOD_START, log=print, limit=N
             except FetchError as exc:
                 # Stop the year rather than skip: the next run resumes here.
                 _gap(conn, today, "Cámara vote {0}: {1}".format(v["id"], exc))
+                conn.commit()
                 log("  [gap] Cámara vote {0}: {1}".format(v["id"], str(exc)[:70]))
                 gaps += 1
                 break
             if d is None:
                 _gap(conn, today, "Cámara vote {0}: not a vote".format(v["id"]))
+                conn.commit()
                 gaps += 1
                 continue
             text, stage, _vt = (bills.get(b) or {}).get("votes", {}).get(v["id"], (None, None, None))

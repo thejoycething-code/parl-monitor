@@ -173,8 +173,13 @@ CREATE TABLE IF NOT EXISTS history_backfill_progress (
 """
 
 
+RECORD_ATTEMPTS = 5          # progress writes: tries on "database is locked"
+RECORD_BACKOFF_S = 5.0       # first wait; doubles (5, 10, 20, 40 s) on top of the busy wait
+
+
 def ensure_schema(conn):
-    conn.executescript(SCHEMA)
+    from src import db
+    db.write_retry(conn, lambda: conn.executescript(SCHEMA), log=print)
 
 
 def progress(conn, cc=None, kind=None):
@@ -191,8 +196,13 @@ def progress(conn, cc=None, kind=None):
 
 
 def record(conn, plan, period, status, exit_code, seconds, note, now=None):
+    """One period's outcome, committed at once. Retried with backoff on
+    "database is locked" (24 October 2026: Chris, "fix the Ecuador lock issue
+    now"): on 23 October another plan's collector held the store's write lock
+    and this progress row, the last write of ec:votes, failed with it."""
+    from src import db
     now = now or datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    conn.execute(
+    db.write_retry(conn, lambda: conn.execute(
         "INSERT INTO history_backfill_progress (cc, kind, period, period_from, period_to, "
         "status, runs, exit_code, seconds, first_run, last_run, note) "
         "VALUES (?,?,?,?,?,?,1,?,?,?,?,?) ON CONFLICT(cc, kind, period) DO UPDATE SET "
@@ -201,8 +211,8 @@ def record(conn, plan, period, status, exit_code, seconds, note, now=None):
         "seconds=COALESCE(history_backfill_progress.seconds, 0)+excluded.seconds, "
         "last_run=excluded.last_run, note=excluded.note",
         (plan.cc, plan.kind, period.label, period.start, period.end or "", status, exit_code,
-         round(seconds, 1), now, now, (note or "")[:400]))
-    conn.commit()
+         round(seconds, 1), now, now, (note or "")[:400])), attempts=RECORD_ATTEMPTS,
+        base_s=RECORD_BACKOFF_S, log=print)
 
 
 def due(plan, since, done_rows):
@@ -235,6 +245,10 @@ def pacing_env(plan, counts_file, cap=HOST_CAP_DEFAULT, base=None):
     env["PYTHONUNBUFFERED"] = "1"
     # The collectors leave the weekly's step heartbeat alone (src/db.step_heartbeat).
     env["PM_BACKFILL"] = "1"
+    # Commit before every request (src/db.COMMIT_BEFORE_FETCH_ENV; 24 October
+    # 2026: Chris, "fix the Ecuador lock issue now"): a collector never holds
+    # the store's write lock across a paced fetch while other plans wait.
+    env["PM_COMMIT_BEFORE_FETCH"] = "1"
     return env
 
 

@@ -137,23 +137,39 @@ def schedule(items, workers):
 
 # --- the store -------------------------------------------------------------------------
 
-def store_to_wal(path):
+def _pool_write(path, fn, attempts=4, base_s=5.0, sleep=None, log=None):
+    """The pool's own store writes, through src/db.write_retry: retried with
+    backoff on "database is locked" (24 October 2026: Chris, "fix the Ecuador
+    lock issue now")."""
+    from src import db
     conn = sqlite3.connect(path, timeout=BUSY_MS / 1000.0)
     try:
-        return conn.execute("PRAGMA journal_mode=WAL").fetchone()[0]
+        return db.write_retry(conn, lambda: fn(conn), attempts=attempts, base_s=base_s,
+                              sleep=sleep, log=log)
     finally:
         conn.close()
+
+
+def store_to_wal(path):
+    return _pool_write(path, lambda c: c.execute("PRAGMA journal_mode=WAL").fetchone()[0])
 
 
 def store_back(path):
     """Checkpoint the WAL into the store and go back to the rollback
     journal, so the store is one complete file for db_state --push."""
-    conn = sqlite3.connect(path, timeout=BUSY_MS / 1000.0)
-    try:
+    def back(conn):
         conn.execute("PRAGMA wal_checkpoint(TRUNCATE)")
         return conn.execute("PRAGMA journal_mode=DELETE").fetchone()[0]
-    finally:
-        conn.close()
+    return _pool_write(path, back)
+
+
+LOCKED = "database is locked"
+
+
+def failed_on_lock(rc, lines):
+    """A plan that exited non-zero with SQLite's "database is locked" in its
+    output: another plan held the store's write lock, not a fault of its own."""
+    return rc not in (0, None) and any(LOCKED in (l or "") for l in lines)
 
 
 # --- the live pool ---------------------------------------------------------------------
@@ -177,6 +193,7 @@ def run_pool(keys, plans, db_path, since, minutes, workers=WORKERS_DEFAULT, extr
     running = {}                            # key -> (proc, sites, started, thread)
     lines = {k: [] for k in keys}
     results = {}                            # key -> (rc, last line, seconds)
+    retried = set()                         # plans already given their lock retry
     lock = threading.Lock()
     fd, counts = tempfile.mkstemp(prefix="hb-pool-counts-", suffix=".json")
     os.close(fd)
@@ -202,6 +219,23 @@ def run_pool(keys, plans, db_path, since, minutes, workers=WORKERS_DEFAULT, extr
                 proc, sites, t0, th = running[key]
                 if proc.poll() is not None:
                     th.join(timeout=5)
+                    # Kept even when retried: if the clock runs out before the
+                    # retry starts, the summary shows this failure.
+                    results[key] = (proc.returncode, hb.last_line("\n".join(lines[key])),
+                                    clock() - t0)
+                    if key not in retried and failed_on_lock(proc.returncode, lines[key]):
+                        # One automatic retry later in the same run (24 October
+                        # 2026: Chris, "fix the Ecuador lock issue now"): back
+                        # to the END of the queue, its periods resume from the
+                        # progress table, instead of being marked failed.
+                        retried.add(key)
+                        log("history backfill pool: {0}:{1} failed on \"{2}\"; queued "
+                            "again for one retry later in this run".format(key[0], key[1],
+                                                                          LOCKED))
+                        lines[key] = []
+                        del running[key]
+                        waiting.append((key, sites))
+                        continue
                     results[key] = (proc.returncode, hb.last_line("\n".join(lines[key])),
                                     clock() - t0)
                     log("history backfill pool: {0}:{1} finished, exit {2}".format(

@@ -2488,9 +2488,102 @@ EU_TRIAGED = ("eu_consultations", "eu_agenda", "eu_texts", "eu_divisions", "eu_p
               "eu_cmte_docs", "eu_judgments", "eu_ecis", "eu_speeches")
 
 
+# --- the write lock (24 October 2026: Chris, "fix the Ecuador lock issue now") ----------
+#
+# SQLite has ONE writer. A connection that has run an INSERT/UPDATE/DELETE
+# holds the write lock until it commits, and the parallel history backfill
+# (src/backfill_pool.py) runs several collectors on one store: on 23 October
+# a collector writing inside a paced fetch loop and committing only after it
+# (tools/eu_pqs.py, up to 3,000 requests) held the lock past everyone's
+# 10-minute busy wait, and ec:votes died "database is locked" twice. The
+# collectors now commit per item (src/write_hold_scan.py guards them); two
+# nets sit under that:
+#   * COMMIT_BEFORE_FETCH_ENV (set by src/history_backfill.pacing_env for every
+#     backfill collector): connections from connect() are remembered, and
+#     src/http.HttpClient calls release_write_lock() before every request,
+#     committing any of them (this thread's) left inside a transaction. A
+#     request is never sent with the write lock held.
+#   * write_retry(): a short write retried with backoff on "database is
+#     locked" instead of failing the plan.
+COMMIT_BEFORE_FETCH_ENV = "PM_COMMIT_BEFORE_FETCH"
+_LIVE = None                        # weakref.WeakSet of tracked connections, once enabled
+
+
+class _TrackedConnection(sqlite3.Connection):
+    """A plain sqlite3 connection that can be weakly referenced (the base
+    class cannot), remembering the thread that opened it."""
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        import threading
+        self._owner = threading.get_ident()
+
+
+def _tracking():
+    return (os.environ.get(COMMIT_BEFORE_FETCH_ENV) or "").strip() not in ("", "0")
+
+
+def release_write_lock():
+    """Commit every tracked connection of this thread that is inside a
+    transaction. Returns how many were committed. Nothing unless
+    COMMIT_BEFORE_FETCH_ENV is set."""
+    if _LIVE is None:
+        return 0
+    import threading
+    me, n = threading.get_ident(), 0
+    for conn in list(_LIVE):
+        if getattr(conn, "_owner", None) != me:
+            continue
+        try:
+            if conn.in_transaction:
+                conn.commit()
+                n += 1
+        except sqlite3.Error:       # closed, or the commit itself is refused: leave it
+            continue
+    return n
+
+
+def is_locked(exc):
+    """True for SQLite's "database is locked" / "database table is locked"."""
+    return isinstance(exc, sqlite3.OperationalError) and "locked" in str(exc).lower()
+
+
+def write_retry(conn, fn, attempts=5, base_s=1.0, sleep=None, log=None):
+    """Run fn() (a short write) and commit; on "database is locked" roll back,
+    wait (base_s, 2x, 4x ...) and try again, up to `attempts` times. The last
+    failure is raised. Returns fn()'s value."""
+    import time as _time
+    sleep = sleep or _time.sleep
+    for attempt in range(1, max(1, attempts) + 1):
+        try:
+            out = fn()
+            conn.commit()
+            return out
+        except sqlite3.OperationalError as exc:
+            if not is_locked(exc) or attempt >= attempts:
+                raise
+            try:
+                conn.rollback()
+            except sqlite3.Error:
+                pass
+            wait = base_s * (2 ** (attempt - 1))
+            if log:
+                log("  [store] database is locked; retry {0}/{1} in {2:.0f}s".format(
+                    attempt, attempts - 1, wait))
+            sleep(wait)
+
+
 def connect(path):
     """Open a connection with dict-like rows and foreign keys enabled."""
-    conn = sqlite3.connect(path)
+    global _LIVE
+    if _tracking():
+        import weakref
+        conn = sqlite3.connect(path, factory=_TrackedConnection)
+        if _LIVE is None:
+            _LIVE = weakref.WeakSet()
+        _LIVE.add(conn)
+    else:
+        conn = sqlite3.connect(path)
     conn.row_factory = sqlite3.Row
     conn.execute("PRAGMA foreign_keys = ON")
     # Backfills may run concurrently (e.g. Hansard alongside PQ/EDM); both

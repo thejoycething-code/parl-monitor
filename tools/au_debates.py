@@ -340,11 +340,15 @@ def pull(conn, client, today, tax=None, wl=None, log=print, budget=None, limit=N
                                                         "listing-" + folder, archive=False))
         except FetchError as exc:
             _gap(conn, today, "listing {0}: {1}".format(folder, exc))
+            if not dry:
+                conn.commit()
             log("  [gap] {0} listing: {1}".format(folder, str(exc)[:70]))
             stats["gaps"] += 1
             continue
         if not listing:
             _gap(conn, today, "listing {0}: no day files on the page".format(folder))
+            if not dry:
+                conn.commit()
             stats["gaps"] += 1
             continue
         held = dict(conn.execute("SELECT path, listed_modified FROM au_debate_days "
@@ -358,6 +362,9 @@ def pull(conn, client, today, tax=None, wl=None, log=print, budget=None, limit=N
                     conn.execute("UPDATE au_debate_days SET last_seen=? WHERE path=?", (today, path))
                 continue
             todo.append((date, chamber, folder, path, modified))
+        if not dry:
+            # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+            conn.commit()
     todo.sort(reverse=True)
     if dry:
         stats["left"] = len(todo)
@@ -377,6 +384,7 @@ def pull(conn, client, today, tax=None, wl=None, log=print, budget=None, limit=N
                                               people, titles, watch)
         except (FetchError, ET.ParseError) as exc:
             _gap(conn, today, "{0}: {1}".format(path, exc))
+            conn.commit()
             log("  [gap] {0}: {1}".format(path, str(exc)[:70]))
             stats["gaps"] += 1
             continue

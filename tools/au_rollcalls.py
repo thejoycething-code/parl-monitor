@@ -536,11 +536,14 @@ def pull_days(conn, client, today, parliament=CURRENT_PARLIAMENT, tax=None, wl=N
                                                     "listing-" + folder))
         except FetchError as exc:
             _gap(conn, today, "listing {0}: {1}".format(folder, exc))
+            # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+            conn.commit()
             log("  [gap] {0} listing: {1}".format(folder, str(exc)[:70]))
             stats["gaps"] += 1
             continue
         if not listing:
             _gap(conn, today, "listing {0}: no day files on the page".format(folder))
+            conn.commit()
             log("  [gap] {0} listing: no day files (a challenge page?)".format(folder))
             stats["gaps"] += 1
             continue
@@ -565,6 +568,7 @@ def pull_days(conn, client, today, parliament=CURRENT_PARLIAMENT, tax=None, wl=N
                 day = parse_day(raw, chamber, date)
             except (FetchError, ET.ParseError) as exc:
                 _gap(conn, today, "{0}: {1}".format(path, exc))
+                conn.commit()
                 log("  [gap] {0}: {1}".format(path, str(exc)[:70]))
                 stats["gaps"] += 1
                 continue
@@ -618,6 +622,7 @@ def pull_acts(conn, client, today, parliament=CURRENT_PARLIAMENT, tax=None, wl=N
             rows = rows.get("value") or []
         except (FetchError, ValueError, AttributeError) as exc:
             _gap(conn, today, "FRL Acts {0}: {1}".format(year, exc))
+            conn.commit()
             log("  [gap] FRL Acts {0}: {1}".format(year, str(exc)[:70]))
             gaps += 1
             continue
@@ -638,6 +643,7 @@ def pull_acts(conn, client, today, parliament=CURRENT_PARLIAMENT, tax=None, wl=N
             conn.execute("UPDATE au_bills SET act_id=?, act_name=?, assent_date=?, "
                          "last_seen=? WHERE bill_id=?",
                          (a.get("id"), a.get("name"), made, today, bid))
+        conn.commit()
     conn.commit()
     return acts, matched, added, gaps
 

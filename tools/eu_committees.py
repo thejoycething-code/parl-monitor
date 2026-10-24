@@ -199,6 +199,7 @@ def pull_meetings(conn, client, today, log=print):
                     (e.get("uid"), cmte, e.get("meetingReference"), date,
                      e.get("title"), e.get("venue"), today, today))
                 n += 1
+            conn.commit()     # per month: never hold the write lock across a request
     conn.commit()
     return n, gaps
 
@@ -265,6 +266,10 @@ def pull_docs(conn, client, today, log=print, budget_s=BUDGET_S, year=None, cap=
              (d.get("work_type") or "").rsplit("/", 1)[-1],
              d.get("document_date"), title, json.dumps(areas),
              json.dumps(res.matched_terms or []), res.tier, today, today))
+        # Commit per document: the drain is paced and runs to --cap record
+        # fetches; committing only after it held the write lock across all
+        # of them while other backfill plans waited (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+        conn.commit()
     conn.commit()
     return new, ours, 0
 

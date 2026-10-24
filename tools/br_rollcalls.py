@@ -400,6 +400,8 @@ def pull_camara_year(conn, client, today, year, log=print):
                                           "camara-{0}-{1}".format(name, year))
         except (FetchError, ValueError) as exc:
             _gap(conn, today, "camara {0} {1}: {2}".format(name, year, exc))
+            # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+            conn.commit()
             log("  [gap] camara {0} {1}: {2}".format(name, year, str(exc)[:80]))
             if name == "votacoes":
                 return 0, 1
@@ -509,7 +511,7 @@ def pull_senado_year(conn, client, today, year, log=print):
 
 def pull_members(conn, client, today, log=print):
     """The deputies and senators in office. Returns (count, gaps)."""
-    rows, gaps = [], 0
+    rows, gaps, reset = [], 0, []
     for url, slug, parse in (
             ("{0}/deputados?itens=1000".format(CAMARA_API), "camara-deputados", parse_camara_deputados),
             ("{0}/senador/lista/atual.json".format(SENADO), "senado-senadores", parse_senadores)):
@@ -517,13 +519,18 @@ def pull_members(conn, client, today, log=print):
             got = parse(client.get_json(url, FEED, slug))
         except (FetchError, ValueError) as exc:
             _gap(conn, today, "{0}: {1}".format(slug, exc))
+            conn.commit()
             log("  [gap] {0}: {1}".format(slug, str(exc)[:80]))
             gaps += 1
             continue
         chamber = got[0]["chamber"] if got else None
         if chamber:
-            conn.execute("UPDATE br_members SET in_office=0 WHERE chamber=?", (chamber,))
+            reset.append(chamber)
         rows += got
+    # Both lists are fetched before any write: the reset and the upserts that
+    # follow are one transaction, never held open across the next request.
+    for chamber in reset:
+        conn.execute("UPDATE br_members SET in_office=0 WHERE chamber=?", (chamber,))
     for m in rows:
         conn.execute(br_store.MEMBER_UPSERT,
                      (m["member_key"], m["chamber"], m["source_id"], m["name"], m["party"],

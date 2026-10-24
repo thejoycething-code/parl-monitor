@@ -101,6 +101,12 @@ def pull(conn, client, today, log=print, budget_s=BUDGET_S, year=None, cap=FETCH
             (ident, d.get("document_date"), title, asker,
              json.dumps(areas), json.dumps(res.matched_terms or []),
              res.tier, today, today))
+        # Commit per question: this loop is paced (THROTTLE_S and the
+        # backfill's floor) for up to --cap 3000 questions, and committing
+        # only after it held SQLite's write lock for the whole drain, so
+        # every other backfill plan died "database is locked" (ec:votes, 23
+        # October) (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+        conn.commit()
     conn.commit()
     return new, ours, 0
 

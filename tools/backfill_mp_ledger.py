@@ -102,6 +102,8 @@ def backfill_pqs(conn, client, tax, wl, terms, cutoff, end, cache):
                             "INSERT OR REPLACE INTO pq_link (pq_id, uin, tabled) "
                             "VALUES (?,?,?)",
                             (str(q.id), str(q.uin), q.date_tabled.isoformat()))
+                        # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+                        conn.commit()
                     written += 1
                 if len(batch) < 100:
                     break

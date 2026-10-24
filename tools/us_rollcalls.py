@@ -368,6 +368,8 @@ def pull_rolls(conn, client, today, congress=None, tax=None, wl=None,
                 # year rather than skip: the next run resumes from this roll.
                 _gap(conn, today, "{0} roll {1}: {2}".format(year, roll, exc))
                 log("  [gap] {0} roll {1}: {2}".format(year, roll, str(exc)[:70]))
+                # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+                conn.commit()
                 gaps += 1
                 break
             d = parse_roll(raw)
@@ -572,6 +574,7 @@ def pull_senate(conn, client, today, congress=None, tax=None, wl=None,
                 "senate-menu-{0}-{1}".format(congress, session), archive=False))
         except FetchError as exc:
             _gap(conn, today, "senate menu {0}-{1}: {2}".format(congress, session, exc))
+            conn.commit()
             log("  [gap] Senate menu {0}-{1}: {2} (senate.gov refuses some networks; "
                 "it answers CI)".format(congress, session, str(exc)[:60]))
             gaps += 1
@@ -597,6 +600,7 @@ def pull_senate(conn, client, today, congress=None, tax=None, wl=None,
                 why = "not a vote file"
             if d is None:
                 _gap(conn, today, "senate {0}-{1} vote {2}: {3}".format(congress, session, n, why))
+                conn.commit()
                 gaps += 1
                 continue
             if not d["legis_num"]:

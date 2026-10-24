@@ -393,6 +393,8 @@ def pull_decisions(conn, client, today, start, tax, log=print, budget=None,
             log(budget.disclose("decision pages", n["pages"]))
             _gap(conn, today, "decisions from {0}: time budget reached after {1} page(s)".format(
                 start, n["pages"]))
+            # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+            conn.commit()
             n["gaps"] += 1
             break
         if max_pages is not None and n["pages"] >= max_pages:
@@ -402,6 +404,7 @@ def pull_decisions(conn, client, today, start, tax, log=print, budget=None,
         except (FetchError, ValueError) as exc:
             _gap(conn, today, "decisions from {0}, page {1}: {2}".format(start, n["pages"], exc))
             log("  [gap] decisions page {0}: {1}".format(n["pages"], str(exc)[:80]))
+            conn.commit()
             n["gaps"] += 1
             break
         n["pages"] += 1

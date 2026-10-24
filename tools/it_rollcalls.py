@@ -930,12 +930,15 @@ def pull_bills(conn, client, today, tax, wl, leg=LEGISLATURE, log=print, budget=
         lo, hi = int(rng[0]["lo"]), int(rng[0]["hi"])
     except (FetchError, KeyError, IndexError, TypeError, ValueError) as exc:
         _gap(conn, today, "Senate SPARQL bill range: {0}".format(exc), log)
+        # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+        conn.commit()
         return 0, 0, 1
     read = ours = gaps = 0
     for start in range(lo, hi + 1, BILL_RANGE):
         if budget is not None and budget.exhausted():
             log(budget.disclose("bill ranges", read))
             _gap(conn, today, "bills: budget spent at idFase {0}".format(start), log)
+            conn.commit()
             return read, ours, gaps + 1
         end = start + BILL_RANGE
         try:
@@ -944,6 +947,7 @@ def pull_bills(conn, client, today, tax, wl, leg=LEGISLATURE, log=print, budget=
         except FetchError as exc:
             _gap(conn, today, "bills idFase {0}-{1}: {2}".format(start, end, exc), log)
             gaps += 1
+            conn.commit()
             continue
         if len(rows) >= SPARQL_CAP or len(subj) >= SPARQL_CAP:
             _gap(conn, today, "bills idFase {0}-{1}: answer at the {2}-row cap".format(
@@ -968,6 +972,7 @@ def pull_senators(conn, client, today, leg=LEGISLATURE, log=print):
         members = stored_senators(conn)
         _gap(conn, today, "Senate SPARQL senators: {0}; the {1} stored senator(s) used".format(
             exc, len(members)), log)
+        conn.commit()
         return members, 1
     for m in members.values():
         upsert_member(conn, m["key"], "senato", m["name"], m["grp"], m["groups"], today)
@@ -990,6 +995,7 @@ def pull_senate_votes(conn, client, today, tax, wl, leg=LEGISLATURE, log=print, 
     def from_openpolis(lo, why):
         _gap(conn, today, "Senate SPARQL votes from sitting {0}: {1}; read from Openpolis "
              "instead".format(lo, why), log)
+        conn.commit()
         r, o, g = openpolis_senate_votes(conn, client, today, tax, wl, lo,
                                          members if members else stored_senators(conn), leg,
                                          log, budget)
@@ -1002,12 +1008,14 @@ def pull_senate_votes(conn, client, today, tax, wl, leg=LEGISLATURE, log=print, 
         return from_openpolis(start, exc)
     except (KeyError, IndexError, TypeError, ValueError) as exc:
         _gap(conn, today, "Senate SPARQL sittings: {0}".format(exc), log)
+        conn.commit()
         return 0, 0, 1
     read = ours = gaps = 0
     for lo in range(start, hi + 1, SITTING_RANGE):
         if budget is not None and budget.exhausted():
             log(budget.disclose("Senate sitting ranges", read))
             _gap(conn, today, "Senate votes: budget spent at sitting {0}".format(lo), log)
+            conn.commit()
             return read, ours, gaps + 1
         try:
             rows = sparql(client, q_senate_votes(leg, lo, lo + SITTING_RANGE),
@@ -1019,6 +1027,7 @@ def pull_senate_votes(conn, client, today, tax, wl, leg=LEGISLATURE, log=print, 
             _gap(conn, today, "Senate votes sittings {0}-{1}: {2}".format(
                 lo, lo + SITTING_RANGE, exc), log)
             gaps += 1
+            conn.commit()
             continue
         if len(rows) >= SPARQL_CAP:
             _gap(conn, today, "Senate votes sittings {0}-{1}: answer at the cap".format(
@@ -1047,6 +1056,7 @@ def _openpolis_list(conn, client, today, leg, cutoff, log, budget):
             log(budget.disclose("Camera vote pages", page))
             _gap(conn, today, "Camera votes: budget spent at page {0}".format(page + 1), log)
             gaps += 1
+            conn.commit()
             break
         try:
             data = client.get_json(url, FEED, "camera-votings-{0}-p{1}".format(leg, page + 1))
@@ -1056,6 +1066,7 @@ def _openpolis_list(conn, client, today, leg, cutoff, log, budget):
                 return [], 0, True
             _gap(conn, today, "Camera votes page {0}: {1}".format(page + 1, exc), log)
             gaps += 1
+            conn.commit()
             break
         page += 1
         batch = parse_camera_list(data.get("results"), leg)
@@ -1091,6 +1102,7 @@ def camera_sparql_list(conn, client, today, leg, cutoff, log=print, budget=None)
         if budget is not None and budget.exhausted():
             log(budget.disclose("Camera vote months", len(seen)))
             _gap(conn, today, "Camera votes (dati.camera.it): budget spent at {0}".format(lo), log)
+            conn.commit()
             return seen, gaps + 1
         try:
             rows = sparql(client, q_camera_votes(leg, lo, hi),
@@ -1098,6 +1110,7 @@ def camera_sparql_list(conn, client, today, leg, cutoff, log=print, budget=None)
         except (FetchError, ValueError) as exc:
             _gap(conn, today, "Camera votes (dati.camera.it) {0}: {1}".format(lo, exc), log)
             gaps += 1
+            conn.commit()
             continue
         if len(rows) >= SPARQL_CAP:
             _gap(conn, today, "Camera votes (dati.camera.it) {0}: answer at the cap".format(lo), log)
@@ -1264,6 +1277,7 @@ def openpolis_senate_votes(conn, client, today, tax, wl, start, members, leg=LEG
             data = client.get_json(url, FEED, "senate-votings-{0}-p{1}".format(leg, page + 1))
         except FetchError as exc:
             _gap(conn, today, "Senate votes from Openpolis, page {0}: {1}".format(page + 1, exc), log)
+            conn.commit()
             return 0, 0, 1
         page += 1
         batch = [r for r in data.get("results") or []
@@ -1287,6 +1301,7 @@ def openpolis_senate_votes(conn, client, today, tax, wl, start, members, leg=LEG
             log(budget.disclose("Senate votes from Openpolis", read))
             _gap(conn, today, "Senate votes from Openpolis: budget spent with {0} still to "
                  "read".format(len(listed) - read), log)
+            conn.commit()
             return read, ours, gaps + 1
         try:
             rec = senate_detail_openpolis(client, ident, leg)
@@ -1295,16 +1310,19 @@ def openpolis_senate_votes(conn, client, today, tax, wl, start, members, leg=LEG
             if len(failures) >= POSITIONS_FAILURES_TO_STOP:
                 _gap(conn, today, "Senate votes from Openpolis: stopped after {0} failures in a "
                      "row (last {1})".format(len(failures), failures[-1][:200]), log)
+                conn.commit()
                 return read, ours, gaps + 1
             continue
         for f in failures:
             _gap(conn, today, "Senate vote from Openpolis " + f, log)
         gaps += len(failures)
         failures = []
+        conn.commit()
         d, _plist, _pub = parse_openpolis_senate_detail(rec, leg)
         if d is None:
             continue
         areas = store_division(conn, d, tax, wl, today)
+        conn.commit()
         positions = senate_positions_openpolis(conn, client, today, d["key"], d["date"], members,
                                                names, leg, rec=rec)
         if positions is not None:
@@ -1388,11 +1406,13 @@ def pull_positions(conn, client, today, members, leg=LEGISLATURE, log=print, bud
     # with ONE gap (21 October 2026: 481 refused requests, 481 gap lines).
     failing = []
     for i, (key, chamber, date, _areas) in enumerate(todo):
+        conn.commit()   # the previous division's writes, before this one's requests
         if len(failing) >= POSITIONS_FAILURES_TO_STOP:
             _gap(conn, today, "positions: stopped after {0} failures in a row ({1} to {2}; last: "
                  "{3}); {4} division(s) left for the next run".format(
                      len(failing), failing[0][0], failing[-1][0], failing[-1][1][:240],
                      len(todo) - i + len(failing)), log)
+            conn.commit()
             return fetched, gaps + 1
         if budget is not None and budget.exhausted():
             for k, err in failing:
@@ -1402,9 +1422,11 @@ def pull_positions(conn, client, today, members, leg=LEGISLATURE, log=print, bud
             if fetched < len(ours):
                 _gap(conn, today, "positions: budget spent with {0} division(s) on our ground "
                      "left".format(len(ours) - fetched), log)
+                conn.commit()
                 return fetched, gaps + 1
             log("  positions: {0} division(s) off our ground still owed; next run".format(
                 len(todo) - fetched))
+            conn.commit()
             return fetched, gaps
         try:
             if chamber == "senato":
@@ -1418,6 +1440,7 @@ def pull_positions(conn, client, today, members, leg=LEGISLATURE, log=print, bud
                     continue
                 conn.execute("UPDATE it_divisions SET positions_source=? WHERE division_key=?",
                              (used, key))
+                conn.commit()
             else:
                 if names is None:
                     names = CameraNames(conn)
@@ -1442,6 +1465,7 @@ def pull_positions(conn, client, today, members, leg=LEGISLATURE, log=print, bud
                                              "abstentions=? WHERE division_key=?",
                                              (counts["ayes"], counts["noes"],
                                               counts["abstentions"], key))
+                            conn.commit()
                         else:
                             positions = camera_positions_sparql(conn, client, today, key,
                                                                 names, log)
@@ -1450,6 +1474,7 @@ def pull_positions(conn, client, today, members, leg=LEGISLATURE, log=print, bud
                     except (FetchError, ValueError) as exc:
                         errors.append("{0}: {1}".format(src, exc))
                         positions = None
+                    conn.commit()
                     if positions is not None:
                         used = src
                         break
