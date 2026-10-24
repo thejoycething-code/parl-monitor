@@ -121,9 +121,9 @@ def westminster_facts(conn):
             f.setdefault("com", []).append(name)
         elif kind in ("government", "opposition") and "post" not in f:
             f["post"] = name
-    for mid, majority, date in conn.execute("SELECT member_id, majority, election_date FROM member_seat"):
+    for mid, majority, date, result in conn.execute("SELECT member_id, majority, election_date, result FROM member_seat"):
         if majority:
-            at(mid)["maj"] = [majority, (date or "")[:4]]
+            at(mid)["maj"] = [majority, (date or "")[:4], result or ""]
     for mid, n in conn.execute("SELECT member_id, COUNT(*) FROM member_interest GROUP BY member_id"):
         at(mid)["int"] = [n, "https://members.parliament.uk/member/{0}/registeredinterests".format(mid)]
     for mid, since in conn.execute("SELECT id, since FROM members"):
@@ -133,7 +133,16 @@ def westminster_facts(conn):
     # since 2010, and members.since says 2024 (his latest return).
     for mid, first in conn.execute("SELECT member_id, MIN(started) FROM member_service GROUP BY member_id"):
         if first:
-            at(mid)["since"] = first[:4]
+            at(mid)["since"] = _day(first) or first[:4]
+    # APPG offices from the register (the old MP page's APPG chips, restored
+    # 24 October 2026): "Co-Chair, APPG on Dying Well".
+    try:
+        for mid, role, group in conn.execute(
+                "SELECT member_id, role, group_name FROM appg_officers WHERE member_id IS NOT NULL ORDER BY group_name"):
+            name = re.sub(r"^All-Party Parliamentary Group (on |for )?", "APPG ", group or "").strip()
+            at(mid).setdefault("grp", []).append("{0}, {1}".format(role, name) if role else name)
+    except Exception:                                       # noqa: BLE001
+        pass
     return out
 
 
@@ -222,6 +231,36 @@ def roster(conn, slug):
         return []
 
 
+TRACKER = os.path.join(ROOT, "config", "vote_tracker.yaml")
+
+
+def tracker_notes(path=TRACKER):
+    """{Westminster division key: {whip, ctx, status}} from the signed-off
+    tracker config: what the old MP page printed beside each vote (restored
+    24 October 2026, Christopher: profiles were "missing quite a bit of the
+    detail that was there before"). whip: "Free vote" where the config or the
+    issue's note says so, else None (the page says "whip not recorded");
+    ctx: the division's own context line; status: the Bill's outcome."""
+    try:
+        import yaml
+        with open(path, encoding="utf-8") as handle:
+            cfg = yaml.safe_load(handle) or {}
+    except (OSError, ImportError):
+        return {}
+    issues = {i.get("id"): i for i in cfg.get("issues") or []}
+    out = {}
+    for d in cfg.get("divisions") or []:
+        issue = issues.get(d.get("issue")) or {}
+        house = (d.get("house") or "").lower()
+        key = ("l" if house == "lords" else "h" if d.get("source") == "hansard" else "c") + str(d.get("id"))
+        text = " ".join(str(x or "") for x in (d.get("context"), issue.get("note"))).lower()
+        free = d.get("whip") == "free" or ("free vote" in text and "not a free vote" not in text)
+        whipped = d.get("whip") == "whipped"
+        out[key] = {"whip": "Free vote" if free else "Whipped" if whipped else None,
+                    "ctx": (d.get("context") or "").strip(), "status": (issue.get("status") or "").strip()}
+    return out
+
+
 def gather(conn, today, site_dir):
     """[{chamber row, members: [person]}] for the five chambers."""
     from src import parties, uk_vote_pages as uvp
@@ -249,6 +288,7 @@ def gather(conn, today, site_dir):
         finally:
             conn.row_factory = sqlite3.Row
     tracker = _page_data(os.path.join(site_dir, "tracker", "index.html")).get("items") or []
+    notes = tracker_notes()
     try:
         with open(BIOS, encoding="utf-8") as handle:
             bios = json.load(handle)
@@ -303,7 +343,8 @@ def gather(conn, today, site_dir):
                                   "party": groups[p[2]] if isinstance(p[2], int) and p[2] < len(groups) else "",
                                   "v": verdict, "auto": bool(d.get("v") and d["v"].get("auto")) and verdict is not None,
                                   "reb": i in (d.get("rb") or []), "u": d.get("u"), "a": d.get("a") or [],
-                                  "res": d.get("r"), "y": d.get("y"), "n": d.get("n")})
+                                  "res": d.get("r"), "y": d.get("y"), "n": d.get("n"),
+                                  **(notes.get(d["k"], {}) if code == "uk" else {})})
                 people.append(_person(key, m[0], m[1], m[3], votes, len(own)))
         # Sitting members no division we hold names (Sinn Féin's abstentionist
         # MPs, peers who rarely vote, members newly elected): a profile all the
@@ -380,6 +421,8 @@ PAGE_CSS = """
 .pp-st:last-child { border-bottom:0; }
 .pp-st .d { font:700 .74rem "Roboto Mono", ui-monospace, monospace; color:#8A9097; }
 .pp-st small { display:block; color:#8A9097; font-size:.74rem; }
+.pp-st small.ctx { color:#5F6670; margin-top:.15rem; }
+.pp-out { margin:0; padding:.5rem .95rem; font-size:.8rem; color:#5F6670; background:#F7F9FC; border-bottom:1px solid #EEF1F6; }
 .pp-v { font:700 .74rem Roboto, sans-serif; border-radius:7px; padding:.35rem .5rem; text-align:center; background:#EEF1F6; color:#5F6670; }
 .pp-v.good { background:#DFF3E5; color:#1B7F3B; } .pp-v.bad { background:#FBE1DF; color:#B80000; }
 .pp-empty { color:#5F6670; font-size:.9rem; }
@@ -413,12 +456,20 @@ PAGE_JS = r"""
 """
 
 
+def _spoke(person):
+    """[debates on our ground they spoke in, latest date] for the card."""
+    debates = ((person.get("events") or {}).get("debate")) or []
+    distinct = {(d[0], d[1]) for d in debates}          # one debate, however many times they rose in it
+    return [len(distinct), _day(max(d[0] for d in debates))] if debates else None
+
+
 def card_input(person, ch):
     """The object memberCard(o) draws (templates/member-card.html)."""
     f = person["facts"]
     lines = []
     if f.get("maj"):
-        lines.append("Majority <b>{0:,}</b> at the {1} general election".format(f["maj"][0], e(f["maj"][1])))
+        lines.append("Majority <b>{0:,}</b> at the {1} general election{2}".format(
+            f["maj"][0], e(f["maj"][1]), " · " + e(f["maj"][2]) if len(f["maj"]) > 2 and f["maj"][2] else ""))
     if f.get("x"):
         lines.append('<a href="{0}" target="_blank" rel="noopener">{1}</a> on X'.format(
             e(f["x"]), e("@" + f["x"].rstrip("/").rsplit("/", 1)[-1])))
@@ -428,7 +479,10 @@ def card_input(person, ch):
               if isinstance(photo, dict) and photo.get("credit") else None)
     return {"name": person["name"], "photo": _photo_src(photo), "credit": credit,
             "party": person["party"], "colour": person["colour"],
-            "seat": person["seat"], "chamber": ch["parliament"], "since": since, "post": f.get("post"),
+            "seat": person["seat"], "chamber": ch["parliament"], "since": since,
+            "post": f.get("post") or ("Backbencher" if ch["slug"] == "mps" and f else None),
+            "groups": f.get("grp") or [],
+            "spoke": _spoke(person),
             "interests": f.get("int"), "committees": f.get("com"), "contact": f.get("ct"),
             "took": [person["took"], person["own"]], "good": person["good"], "bad": person["bad"],
             "auto": person["auto"], "rebels": person["rebels"], "fca": person["chips"],
@@ -456,16 +510,21 @@ def _votes_tab(person, ch):
         for v in groups[bill]:
             f = ["all"] + (["good"] if v["v"] == "good" else ["bad"] if v["v"] == "bad" else []) + (["reb"] if v["reb"] else [])
             badge = '{0}{1}'.format(e(v["word"]), " · with us" if v["v"] == "good" else " · against us" if v["v"] == "bad" else "")
-            tally = " · ".join(x for x in ((v["res"] or ""), ("Ayes {0}, Noes {1}".format(v["y"], v["n"]) if v["y"] is not None else "")) if x)
-            rows += ('<div class="pp-st" data-f="{f}"><span class="d">{d}</span><span>{stage}{link}<small>{tally}{party}{reb}</small></span>'
+            margin = " by {0}".format(abs(v["y"] - v["n"])) if v["y"] is not None and v["n"] is not None and v["res"] else ""
+            tally = " · ".join(x for x in (((v["res"] or "") + margin), ("{0} to {1}".format(v["y"], v["n"]) if v["y"] is not None else ""),
+                                           (v.get("whip") or ("Whip not recorded" if "whip" in v else ""))) if x)
+            rows += ('<div class="pp-st" data-f="{f}"><span class="d">{d}</span><span>{stage}{link}<small>{tally}{party}{reb}</small>{ctx}</span>'
                      '<span class="pp-v {cls}">{badge}{auto}</span></div>').format(
                 f=" ".join(f), d=e(_day(v["d"])), stage=e(v["stage"]),
                 link=' <a href="{0}" target="_blank" rel="noopener">↗</a>'.format(e(v["u"])) if v.get("u") else "",
                 tally=e(tally), party=e((" · " if tally else "") + "voted as " + v["party"]) if v["party"] else "",
                 reb=" · against their group's majority" if v["reb"] else "", cls=v["v"] or "", badge=badge,
+                ctx='<small class="ctx">{0}</small>'.format(e(v["ctx"])) if v.get("ctx") else "",
                 auto="*" if v["auto"] else "")
-        cards += '<div class="pp-bill"><div class="bh"><b>{0}</b><span>{1} vote{2}</span></div>{3}</div>'.format(
-            e(bill), len(groups[bill]), "" if len(groups[bill]) == 1 else "s", rows)
+        status = next((v["status"] for v in groups[bill] if v.get("status")), "")
+        cards += '<div class="pp-bill"><div class="bh"><b>{0}</b><span>{1} vote{2}</span></div>{4}{3}</div>'.format(
+            e(bill), len(groups[bill]), "" if len(groups[bill]) == 1 else "s", rows,
+            '<p class="pp-out">{0}</p>'.format(e(status)) if status else "")
     years = sorted({(v["d"] or "")[:4] for v in votes if v["d"]})
     span = "" if not years else (years[0] if years[0] == years[-1] else "{0} to {1}".format(years[0], years[-1]))
     filt = ('<div class="pp-filt"><button class="on" data-f="all">All<em>{0}</em></button><button data-f="good">With us<em>{1}</em></button>'
