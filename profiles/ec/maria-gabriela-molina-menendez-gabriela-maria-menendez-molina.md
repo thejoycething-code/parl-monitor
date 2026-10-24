@@ -20,6 +20,12 @@ Every vote:
 | 10 Sep 2025 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasp… · their vote meant: to reconsider the decision to archive the organ donation and transplant reform bill, reopening that decision (read by the free session judge) | organ donation, tier 1 |
 | 10 Sep 2025 | NO | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasp… · their vote meant: against archiving the bill, so it stays alive (read by the free session judge) | organ donation, tier 1 |
 
+## Committees and groups (1)
+
+- **Cross-party groups:** Grupo Interparlamentario de Amistad Ecuador - Türkiye (Miembro).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Notes
 
 - Party: The vote service prints no party; the party shown is the Asamblea's current roster's, as listed, not party at the vote.

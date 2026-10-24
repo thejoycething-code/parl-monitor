@@ -16,6 +16,12 @@ Every vote:
 |---|---|---|---|---|
 | 9 Dec 2025 | NO | not known (as listed, not at the vote) | Conocer el Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de personas y el tráfico… | prostitution and trafficking, tier 1 |
 
+## Committees and groups (1)
+
+- **Cross-party groups:** Grupo Interparlamentario de Amistad Ecuador - Israel (Miembro).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Notes
 
 - Party: The vote service prints no party; the party shown is the Asamblea's current roster's, as listed, not party at the vote.

@@ -18,6 +18,12 @@ Every vote:
 | 20 Oct 2026 | SI | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de… · their vote meant: to approve the text “Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica…” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 7 May 2026 | NO | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver respecto a la Objeción Total al Proyecto de Ley Orgánica de fomento, apoyo y protección a la lactancia materna / Ratific… | marriage and family, tier 2 |
 
+## Committees and groups (1)
+
+- **Cross-party groups:** Grupo Interparlamentario de Amistad Ecuador - EEUU Estados Unidos de América (Presidente).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Notes
 
 - Party: The vote service prints no party; the party shown is the Asamblea's current roster's, as listed, not party at the vote.

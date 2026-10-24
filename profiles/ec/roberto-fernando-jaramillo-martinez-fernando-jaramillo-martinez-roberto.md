@@ -19,6 +19,12 @@ Every vote:
 | 7 May 2026 | NO | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver respecto a la Objeción Total al Proyecto de Ley Orgánica de fomento, apoyo y protección a la lactancia materna / Ratific… | marriage and family, tier 2 |
 | 9 Dec 2025 | ABSTENCION | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer el Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de personas y el tráfico… | prostitution and trafficking, tier 1 |
 
+## Committees and groups (2)
+
+- **Cross-party groups:** Grupo Interparlamentario de Amistad Ecuador - Emiratos Árabes Unidos (Miembro); Grupo Interparlamentario de Amistad Ecuador - Rusia (Miembro).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Notes
 
 - Party: The vote service prints no party; the party shown is the Asamblea's current roster's, as listed, not party at the vote.
