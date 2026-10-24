@@ -1227,6 +1227,18 @@ class CompressedStoreTests(unittest.TestCase):
         self.assertEqual(held, [gz_sha, sha], "the store's own sha must be the last line")
         self.assertFalse(os.path.exists(gz), "the downloaded .gz is cleared once installed")
 
+    def test_the_pull_logs_the_disk_left_beside_the_store(self):
+        """24 October 2026: mx-weekly GitHub half ran out of disk, and no log
+        line said how much room the store pull had left the next step."""
+        gz = os.path.join(self.d, "store.db.gz")
+        sha, _size, gz_sha, _gz_size = db_state.compress(self.store, gz)
+        self._sidecar(sha256=sha, gz_sha256=gz_sha)
+        lines = []
+        rc = db_state.install_compressed(gz, os.path.join(self.d, "work.db.download"), db=self.db,
+                                         sidecar=self.side, pulled=self.pulled, log=lines.append)
+        self.assertEqual(rc, 0)
+        self.assertRegex(lines[-1], r"disk: [0-9.]+ GB free of [0-9.]+ GB")
+
     def test_compression_is_deterministic(self):
         a, b = os.path.join(self.d, "a.gz"), os.path.join(self.d, "b.gz")
         self.assertEqual(db_state.compress(self.store, a)[2], db_state.compress(self.store, b)[2])

@@ -170,6 +170,111 @@ class AssetVerificationTests(unittest.TestCase):
         self.assertNotEqual(rs.folder_digest(local)[0], rs.tar_digest(tar))     # and that is fine
 
 
+class PullDiskTests(unittest.TestCase):
+    """24 October 2026: mx-weekly GitHub half ran out of disk. Run
+    40116859340 died in raw_state.py --pull (Errno 28 in extract_union):
+    every downloaded tar waited in tmp until the end, so a full pull held
+    the 7.7 GB archive twice, and the half needed one folder of 78."""
+
+    def _pull(self, side, since_days=None, today=None):
+        import datetime
+        raw = tempfile.mkdtemp()
+        tars, alive, lines = {}, [], []
+        for folder in side:
+            src = _folder({folder + ".json.gz": folder.encode()})
+            tar = os.path.join(tempfile.mkdtemp(), folder + ".tar")
+            rs.make_tar(src, tar)
+            tars[folder] = tar
+            side[folder] = {"sha256": rs.folder_digest(src)[0]}
+        downloaded = []
+
+        def download(folder, dest):
+            # Every tar still in the pull's tmp when the next one lands.
+            alive.append(len([n for n in os.listdir(os.path.dirname(dest)) if n.endswith(".tar")]))
+            downloaded.append(folder)
+            shutil.copy(tars[folder], dest)
+            return True
+
+        saved = {k: getattr(rs, k) for k in ("RAW", "load_sidecar", "install_merge_driver",
+                                             "_hold", "have_gh", "download_asset")}
+        try:
+            rs.RAW = raw
+            rs.load_sidecar = lambda *a, **k: {"folders": side}
+            rs.install_merge_driver = lambda: None
+            rs._hold = lambda *a, **k: None
+            rs.have_gh = lambda: True
+            rs.download_asset = download
+            rc = rs.pull(log=lines.append, since_days=since_days,
+                         today=today or datetime.date(2026, 10, 24))
+        finally:
+            for k, v in saved.items():
+                setattr(rs, k, v)
+        return rc, raw, downloaded, alive, lines
+
+    def test_each_tar_is_removed_once_unpacked(self):
+        rc, raw, downloaded, alive, lines = self._pull(
+            {"2026-10-22": None, "2026-10-23": None, "2026-10-24": None})
+        self.assertEqual(rc, 0)
+        self.assertEqual(len(downloaded), 3)
+        self.assertEqual(alive, [0, 0, 0], "an earlier tar was still on disk")
+        for folder in downloaded:
+            self.assertTrue(os.path.exists(os.path.join(raw, folder, folder + ".json.gz")))
+        self.assertIn("disk:", lines[-1])
+
+    def test_since_days_pulls_only_the_recent_day_folders(self):
+        rc, raw, downloaded, _alive, lines = self._pull(
+            {"2026-10-05": None, "2026-10-23": None, "2026-10-24": None,
+             "member-photos": None, "eu-probe-2026-09-01": None}, since_days=1)
+        self.assertEqual(rc, 0)
+        self.assertEqual(downloaded, ["2026-10-23", "2026-10-24"])
+        self.assertFalse(os.path.exists(os.path.join(raw, "2026-10-05")))
+        self.assertTrue(any("3 older or undated folder(s) not pulled" in l for l in lines))
+
+    def test_without_since_days_every_folder_is_pulled(self):
+        _rc, _raw, downloaded, _alive, _lines = self._pull(
+            {"2026-10-05": None, "member-photos": None})
+        self.assertEqual(sorted(downloaded), ["2026-10-05", "member-photos"])
+
+    def test_a_mismatched_tar_is_removed_too(self):
+        import datetime
+        side = {"2026-10-24": None}
+        raw = tempfile.mkdtemp()
+        src = _folder({"a.json.gz": b"a"})
+        tar = os.path.join(tempfile.mkdtemp(), "x.tar")
+        rs.make_tar(src, tar)
+        seen = []
+        saved = {k: getattr(rs, k) for k in ("RAW", "load_sidecar", "install_merge_driver",
+                                             "_hold", "have_gh", "download_asset")}
+        try:
+            rs.RAW = raw
+            rs.load_sidecar = lambda *a, **k: {"folders": {"2026-10-24": {"sha256": "0" * 64}}}
+            rs.install_merge_driver = lambda: None
+            rs._hold = lambda *a, **k: None
+            rs.have_gh = lambda: True
+            rs.download_asset = lambda folder, dest: seen.append(dest) or shutil.copy(tar, dest) or True
+            rc = rs.pull(log=lambda *a: None)
+        finally:
+            for k, v in saved.items():
+                setattr(rs, k, v)
+        self.assertEqual(rc, 1)
+        self.assertFalse(os.path.exists(seen[0]))
+
+    def test_recent_folders_keeps_today_the_days_before_and_a_clock_ahead(self):
+        import datetime
+        kept, skipped = rs.recent_folders(
+            ["2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "member-photos"],
+            1, today=datetime.date(2026, 10, 24))
+        self.assertEqual(kept, ["2026-10-23", "2026-10-24", "2026-10-25"])
+        self.assertEqual(skipped, ["2026-10-22", "member-photos"])
+
+    def test_since_days_argument(self):
+        self.assertIsNone(rs.since_days_arg(["raw_state.py", "--pull"]))
+        self.assertEqual(rs.since_days_arg(["raw_state.py", "--pull", "--since-days", "1"]), 1)
+        for bad in (["--since-days"], ["--since-days", "x"], ["--since-days", "-1"]):
+            with self.assertRaises(SystemExit):
+                rs.since_days_arg(["raw_state.py", "--pull"] + bad)
+
+
 class MergeDriverTests(unittest.TestCase):
     def test_union_of_folders_later_publish_wins(self):
         ours = {"folders": {"a": {"sha256": "o", "published_utc": "2026-09-07T10:00:00Z"},

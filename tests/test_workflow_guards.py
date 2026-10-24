@@ -240,5 +240,96 @@ class SkipGateGuardTests(unittest.TestCase):
 
 
 
+class RunnerDiskGuardTests(unittest.TestCase):
+    """24 October 2026: mx-weekly GitHub half ran out of disk. Run
+    40116859340 died in raw_state.py --pull with Errno 28: the store is
+    ~2.9 GB and the raw archive 7.7 GB against ~14 GB free on an
+    ubuntu-latest runner. Every job that pulls the store frees the runner
+    first, through one shared action."""
+
+    WORKFLOWS = os.path.join(ROOT, ".github", "workflows")
+    ACTION = "./.github/actions/free-disk"
+    SCRIPT = os.path.join(ROOT, "tools", "free_runner_disk.sh")
+    PULL = re.compile(r"(db_state|raw_state)\.py --pull")
+
+    def _jobs(self):
+        import glob
+        import yaml
+        for path in sorted(glob.glob(os.path.join(self.WORKFLOWS, "*.yml"))):
+            with open(path, encoding="utf-8") as fh:
+                flow = yaml.safe_load(fh) or {}
+            for name, job in (flow.get("jobs") or {}).items():
+                yield os.path.basename(path), name, job.get("steps") or []
+
+    def test_every_job_that_pulls_frees_the_runner_first(self):
+        pulling = 0
+        for flow, name, steps in self._jobs():
+            pulls = [i for i, st in enumerate(steps) if self.PULL.search(st.get("run") or "")]
+            if not pulls:
+                continue
+            pulling += 1
+            frees = [i for i, st in enumerate(steps) if st.get("uses") == self.ACTION]
+            where = "{0} job {1}".format(flow, name)
+            self.assertTrue(frees, where + " pulls the store without freeing the runner")
+            self.assertLess(frees[0], pulls[0], where + " frees the runner after its pull")
+            checkout = [i for i, st in enumerate(steps)
+                        if str(st.get("uses", "")).startswith("actions/checkout")]
+            self.assertTrue(checkout and checkout[0] < frees[0],
+                            where + ": a local action needs the checkout first")
+        self.assertGreaterEqual(pulling, 49, "expected every store-pulling job")
+
+    def test_the_action_runs_the_shared_script(self):
+        with open(os.path.join(ROOT, ".github", "actions", "free-disk", "action.yml"),
+                  encoding="utf-8") as fh:
+            src = fh.read()
+        self.assertIn("using: composite", src)
+        self.assertIn("tools/free_runner_disk.sh", src)
+
+    def test_the_script_removes_only_unused_toolchains_and_prints_df(self):
+        with open(self.SCRIPT, encoding="utf-8") as fh:
+            src = fh.read()
+        for gone in ("/usr/share/dotnet", "/usr/local/lib/android", "/opt/ghc",
+                     "/opt/hostedtoolcache/CodeQL", "docker image prune"):
+            self.assertIn(gone, src)
+        removed = re.findall(r"(/[\w./-]+)", src[src.index("for dir in"):src.index("wait")])
+        for path in removed:
+            self.assertNotIn("Python", path)
+            self.assertNotIn("node", path.lower())
+            self.assertNotEqual(path, "/opt/hostedtoolcache")
+        self.assertGreaterEqual(src.count("df -h /"), 2, "df -h before and after")
+
+    def test_the_script_refuses_off_a_github_hosted_runner(self):
+        import subprocess
+        base = {k: v for k, v in os.environ.items()
+                if k not in ("GITHUB_ACTIONS", "RUNNER_OS", "RUNNER_ENVIRONMENT")}
+        for extra in ({}, {"GITHUB_ACTIONS": "true", "RUNNER_OS": "macOS",
+                           "RUNNER_ENVIRONMENT": "github-hosted"},
+                      {"GITHUB_ACTIONS": "true", "RUNNER_OS": "Linux",
+                       "RUNNER_ENVIRONMENT": "self-hosted"}):
+            env = dict(base, PATH="/nonexistent", **extra)      # no sudo reachable either way
+            out = subprocess.run(["/bin/bash", self.SCRIPT], env=env, capture_output=True,
+                                 text=True, timeout=30)
+            self.assertEqual(out.returncode, 0, out.stderr)
+            self.assertIn("nothing removed", out.stdout, extra)
+
+    def test_the_github_halves_pull_only_recent_raw_folders(self):
+        halves = {"mx-weekly.yml", "us-weekly.yml", "br-weekly.yml", "gt-weekly.yml"}
+        seen = set()
+        for flow, _name, steps in self._jobs():
+            for st in steps:
+                run = st.get("run") or ""
+                if "raw_state.py --pull" not in run:
+                    continue
+                if flow in halves:
+                    seen.add(flow)
+                    self.assertIn("--since-days 1", run, flow)
+                if flow == "deploy-tracker.yml":
+                    self.fail("deploy-tracker pulls the archive in its job script")
+        self.assertEqual(seen, halves)
+        with open(os.path.join(ROOT, "jobs", "deploy-tracker.sh"), encoding="utf-8") as fh:
+            self.assertNotIn("--since-days", fh.read(),
+                             "the tracker build reads old folders (member photos, quotes)")
+
+
 if __name__ == "__main__":
     unittest.main()

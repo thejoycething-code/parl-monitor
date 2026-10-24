@@ -1,7 +1,13 @@
 """The raw archive is a build ARTIFACT, not source: fetch and publish it.
 
     python3 tools/raw_state.py --pull     # before work
+    python3 tools/raw_state.py --pull --since-days 1   # today's and yesterday's folders only
     python3 tools/raw_state.py --push     # after work
+
+--since-days is for a GitHub half (mx, us, br, gt weekly): its collectors
+read only today's folder, and a push touches only the folders held here,
+merging a published copy in before it uploads one, so the folders not
+pulled stay published as they are.
 
 Why. data/raw -- every API payload the collectors ever fetched, gzipped,
 one folder per day -- was tracked in git so provenance was durable. By
@@ -312,7 +318,37 @@ def upload_asset(folder, tar_path):
 
 # -- pull / push ------------------------------------------------------------------
 
-def pull(log=print):
+def recent_folders(names, since_days, today=None):
+    """-> (kept, skipped): the day folders dated today or in the `since_days`
+    UTC days before it (a later date is kept too: a clock ahead of ours).
+    Folders not named as a date (member-photos, probes) are skipped: a
+    collector's cache is today's folder (src/http.py _from_todays_archive),
+    and nothing a GitHub half runs reads an older one.
+
+    (24 October 2026: mx-weekly GitHub half ran out of disk.) Run
+    40116859340 died in this pull with Errno 28: the archive is 7.7 GB in 78
+    folders and the half needs one of them."""
+    today = today or datetime.datetime.utcnow().date()
+    first = today - datetime.timedelta(days=since_days)
+    kept, skipped = [], []
+    for name in names:
+        try:
+            day = datetime.date.fromisoformat(name)
+        except ValueError:
+            day = None
+        (kept if day is not None and day >= first else skipped).append(name)
+    return kept, skipped
+
+
+def disk_free_line(path=ROOT):
+    try:
+        usage = shutil.disk_usage(path)
+    except OSError:
+        return "disk: unknown"
+    return "disk: {0:.1f} GB free of {1:.1f} GB".format(usage.free / 1e9, usage.total / 1e9)
+
+
+def pull(log=print, since_days=None, today=None):
     install_merge_driver()
     side = load_sidecar()["folders"]
     if not side:
@@ -325,9 +361,16 @@ def pull(log=print):
         return 1
     os.makedirs(RAW, exist_ok=True)
     fetched = kept = 0
+    wanted = sorted(side)
+    if since_days is not None:
+        wanted, skipped = recent_folders(wanted, since_days, today=today)
+        if skipped:
+            log("  --since-days {0}: {1} older or undated folder(s) not pulled; a push "
+                "leaves their published copies as they are".format(since_days, len(skipped)))
     tmp = tempfile.mkdtemp(prefix="raw-pull-")
     try:
-        for folder, meta in sorted(side.items()):
+        for folder in wanted:
+            meta = side[folder]
             path = os.path.join(RAW, folder)
             if os.path.isdir(path) and folder_digest(path)[0] == meta["sha256"]:
                 kept += 1
@@ -341,21 +384,29 @@ def pull(log=print):
             # may hold a same-named payload fetched at another time whose
             # gzip header differs while the JSON inside is identical, and on
             # 2026-09-07 that read as a "mismatch" on a perfectly good asset.
-            got = tar_digest(dest)
-            if got != meta["sha256"]:
-                log("SHA MISMATCH on {0}: sidecar {1}, asset {2}. Refusing to trust it; the folder "
-                    "is left as it was.".format(folder, meta["sha256"][:12], got[:12]))
-                return 1
-            # The published tar is the union of everything anyone archived;
-            # local files that are not in it (this run's own new payloads,
-            # or a laptop's) stay, because nothing here deletes or overwrites.
-            extract_union(dest, path)
+            try:
+                got = tar_digest(dest)
+                if got != meta["sha256"]:
+                    log("SHA MISMATCH on {0}: sidecar {1}, asset {2}. Refusing to trust it; the "
+                        "folder is left as it was.".format(folder, meta["sha256"][:12], got[:12]))
+                    return 1
+                # The published tar is the union of everything anyone archived;
+                # local files that are not in it (this run's own new payloads,
+                # or a laptop's) stay, because nothing here deletes or overwrites.
+                extract_union(dest, path)
+            finally:
+                # Each tar goes as soon as it is unpacked (24 October 2026:
+                # mx-weekly GitHub half ran out of disk): every tar used to
+                # wait in tmp until the end, so a full pull held the archive
+                # twice, 15 GB of a runner's ~14 GB free.
+                if os.path.exists(dest):
+                    os.remove(dest)
             _hold(folder, meta["sha256"])
             fetched += 1
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
-    log("raw archive pulled: {0} folder(s) fetched, {1} already current, {2} local folder(s)."
-        .format(fetched, kept, len(local_folders())))
+    log("raw archive pulled: {0} folder(s) fetched, {1} already current, {2} local folder(s); {3}."
+        .format(fetched, kept, len(local_folders()), disk_free_line()))
     return 0
 
 
@@ -468,9 +519,23 @@ def push(log=print):
     return 0
 
 
+def since_days_arg(argv):
+    """`--since-days N` -> N (an int >= 0), absent -> None."""
+    if "--since-days" not in argv:
+        return None
+    i = argv.index("--since-days")
+    try:
+        n = int(argv[i + 1])
+    except (IndexError, ValueError):
+        raise SystemExit("--since-days needs a whole number of days")
+    if n < 0:
+        raise SystemExit("--since-days needs a whole number of days")
+    return n
+
+
 def main():
     if "--pull" in sys.argv:
-        return pull()
+        return pull(since_days=since_days_arg(sys.argv))
     if "--push" in sys.argv:
         return push()
     print(__doc__)
