@@ -543,6 +543,89 @@ class ClosedHosts:
                 for host, (reason, n) in sorted(self.hosts.items())]
 
 
+# A DOOR THAT REFUSES ONE RUNNER IS ASKED AGAIN, TWICE (24 October 2026:
+# Chris, "add the retry"). senate.gov refuses some networks and answers
+# others; GitHub's runners are usually among the answered, but on 24 October
+# at 05:06Z one runner was refused the Senate's session menu and the whole
+# US division watch failed on a single request: a 403 is a caller's fault to
+# the retry ladder above, so it was asked once. retry_refused asks such a
+# "door" (the one request a run cannot do without) at most REFUSAL_ATTEMPTS
+# times in all, waiting REFUSAL_RETRY_WAITS between (or the server's
+# Retry-After, capped at RETRY_AFTER_CAP_S, when it asks for longer), and only
+# when the failure is a network error, a 5xx, or a refusal (403, 408, 429).
+# Each attempt is ONE request (the client's own ladder is held at no retries
+# meanwhile), so a door is never asked more than three times a run. A request
+# never sent (robots.txt says no, the host is closed) is not retried; a 404 or
+# 400 is not either. When every attempt fails the last FetchError is raised,
+# counting them all, so the caller's gap and failure alert stand as before.
+REFUSAL_ATTEMPTS = 3
+REFUSAL_RETRY_WAITS = (20.0, 60.0)
+RETRY_REFUSED_STATUS = frozenset({403, 408, 429})
+
+
+def _retryable_failure(exc):
+    """True when a FetchError is worth one more try later: a network error,
+    a 5xx, or a refusal (RETRY_REFUSED_STATUS). Never a request that was not
+    sent (RobotsRefused, HostClosed: attempts 0)."""
+    if isinstance(exc, (RobotsRefused, HostClosed)) or getattr(exc, "host_skipped", False):
+        return False
+    if not getattr(exc, "attempts", 0):
+        return False
+    cause = getattr(exc, "cause", None)
+    if isinstance(cause, urllib.error.HTTPError):
+        return cause.code in RETRY_REFUSED_STATUS or cause.code >= 500
+    if isinstance(cause, (urllib.error.URLError, socket.timeout, TimeoutError, OSError,
+                          http.client.IncompleteRead)):
+        hit = re.search(r"HTTP (\d{3})\b", str(cause))      # curl's fallback reports a status
+        if hit:
+            code = int(hit.group(1))
+            return code in RETRY_REFUSED_STATUS or code >= 500
+        return True
+    return False
+
+
+@contextlib.contextmanager
+def _single_attempts(client):
+    """Hold the HttpClient under `client` (a GuardedClient or the client
+    itself) at max_retries=0 for the block, so each call is one request."""
+    inner = client
+    while not isinstance(inner, HttpClient) and getattr(inner, "_client", None) is not None:
+        inner = inner._client
+    if not isinstance(inner, HttpClient):
+        yield
+        return
+    held = inner.max_retries
+    inner.max_retries = 0
+    try:
+        yield
+    finally:
+        inner.max_retries = held
+
+
+def retry_refused(client, call, what, waits=REFUSAL_RETRY_WAITS, sleep=None, log=print):
+    """call() (which fetches through `client`), at most len(waits) + 1 times
+    (block comment above). Returns what call() returns; raises the last
+    FetchError, its attempts counting every try, when all fail."""
+    sleep = sleep or time.sleep
+    total = len(waits) + 1
+    for attempt in range(1, total + 1):
+        try:
+            with _single_attempts(client):
+                return call()
+        except FetchError as exc:
+            if not _retryable_failure(exc):
+                raise
+            if attempt >= total:
+                raise FetchError(exc.url, exc.feed, exc.slug, attempt, exc.cause)
+            wait = waits[attempt - 1]
+            cause = exc.cause
+            if isinstance(cause, urllib.error.HTTPError):
+                wait = max(wait, _retry_after_seconds(cause.headers))
+            log("  [retry] {0}: attempt {1} of {2} failed ({3}); asking again in {4:.0f}s".format(
+                what, attempt, total, str(cause)[:60], wait))
+            sleep(wait)
+
+
 class _Breaker:
     """One host's refusals in a row, and whether it is closed."""
 
