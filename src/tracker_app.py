@@ -535,6 +535,69 @@ def render(items, change_list, meta):
     return global_bar(page, "tracker/index.html", marker='<div class="main">')
 
 
+RECESS_NAMES = (((12, 15), (1, 10), "Christmas recess"), ((2, 5), (2, 28), "February recess"), ((3, 20), (4, 30), "Easter recess"),
+                ((5, 15), (6, 15), "Whitsun recess"), ((7, 10), (9, 5), "Summer recess"), ((9, 6), (10, 20), "Conference recess"),
+                ((10, 21), (11, 20), "November recess"))
+
+
+def recess_name(start, label, legislature=""):
+    """A non-sitting period's reason, in staff words: the source's own name
+    where it gives one (the NI Assembly's "Halloween 2026", "Non-sitting
+    Friday"), else the recess named from its dates (Westminster's feed says only
+    "Recess - Commons"; Holyrood's names the motion)."""
+    lab = (label or "").strip()
+    if lab.lower().startswith("non-sitting friday"):
+        return "Non-sitting Friday"
+    if lab and not lab.lower().startswith("recess") and not re.match(r"^S\d+M-", lab):
+        return re.sub(r"\s+\d{4}$", "", lab) + (" recess" if "recess" not in lab.lower() else "")
+    try:
+        d = datetime.date.fromisoformat(start)
+    except ValueError:
+        return "Recess"
+    md = (d.month, d.day)
+    if legislature != "Commons" and legislature != "Lords" and d.month == 10:
+        return "October recess"                     # Holyrood's and the Assembly's autumn break, not party conferences
+    for lo, hi, name in RECESS_NAMES:
+        if (lo <= md <= hi) if lo <= hi else (md >= lo or md <= hi):
+            return name
+    return "Recess"
+
+
+def calendar_meta(conn, today, items):
+    """What the calendar needs beyond the items (Christopher, 25 October 2026):
+    the days each House is not sitting, with why (sitting_calendar, as
+    src/sitting_days.py stores it); each announced debate's prep sheet; and
+    the debate pack made after a debate."""
+    out = {"sitting": [], "prep": {}, "packs": []}
+    lo, hi = (today - datetime.timedelta(days=14)).isoformat(), (today + datetime.timedelta(days=200)).isoformat()
+    try:
+        for leg, kind, start, end, label in conn.execute(
+                "SELECT legislature, kind, start, end, label FROM sitting_calendar WHERE kind IN ('recess', 'non-sitting') "
+                "AND end >= ? AND start <= ? ORDER BY start", (lo, hi)):
+            out["sitting"].append([leg, start, end, recess_name(start, label, leg)])
+    except Exception:                                       # noqa: BLE001
+        pass
+    try:
+        from src import debate_packs as dp
+        groups = {}
+        until = (today + datetime.timedelta(days=42)).isoformat()
+        for it in items:
+            areas = [a for a in it.get("areas") or [] if a not in dp.HIDDEN]
+            if it.get("type") != "event" or not areas or not (today.isoformat() <= (it.get("date") or "") <= until):
+                continue
+            title = dp._DAYN.sub("", dp._TIMED.sub("", it.get("title") or "")).strip()
+            groups.setdefault((title, it.get("where")), []).append(it)
+        for (title, _where), its in groups.items():
+            first = min(i["date"] for i in its)
+            slug = dp.prep_slug({"dates": [first], "title": title})
+            for i in its:
+                out["prep"][i["id"]] = slug
+        out["packs"] = [[p["date"], p["title"], p["slug"]] for p in dp.packs()]
+    except Exception:                                       # noqa: BLE001
+        pass
+    return out
+
+
 def build(site_dir, conn, today, labels, countries=(), snap_dir=SNAP_DIR, excluded_petitions=None):
     """Write partner_site/tracker/*. Returns (path, item count, change count)."""
     t = today.isoformat()
@@ -543,6 +606,7 @@ def build(site_dir, conn, today, labels, countries=(), snap_dir=SNAP_DIR, exclud
     change_list = changes(items, prev)
     meta = {"built": t, "since": since, "areas": sorted({a for it in items for a in it.get("areas") or []}),
             "countries": sorted({(it["cc"], it.get("country") or "United Kingdom") for it in items})}
+    meta.update(calendar_meta(conn, today, items))
     out = os.path.join(site_dir, "tracker")
     os.makedirs(out, exist_ok=True)
     files = {"index.html": render(items, change_list, meta),
