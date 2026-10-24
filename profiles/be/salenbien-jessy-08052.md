@@ -11,6 +11,11 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 - **Terms in the source:** legislature 56 (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** the Chamber's member list of each legislature from the 48th; no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- assisted dying (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-08; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/be-5ca-*.csv).
+
 ## Votes on our ground (2)
 
 Recorded positions (2): “no” 1, “yes” 1.
@@ -29,6 +34,21 @@ Every vote:
 - **Committees:** ECONOMIE, CONSUMENTENBESCHERMING EN DIGITALISERING (Vaste Leden); ENERGIE, LEEFMILIEU EN KLIMAAT (Plaatsvervangers); FINANCIËN EN BEGROTING (Plaatsvervangers).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (6)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Mandaten, ambten en beroepen 2024 | Bediende, Notaris Pieterjan Tailly bv | van 01/07/2024 | 12 262,00 - 61 301,00 |  |
+| Mandaten, ambten en beroepen 2024 | Lid van de raad van bestuur, Intergemeentelijke Cultuurpartners GINTER | tot 31/12/2024 | Niet bezoldigd |  |
+| Mandaten, ambten en beroepen 2024 | Lid van de raad van bestuur, MIROM Roeselare - Milieuzorg Roeselare en Menen, Roeselare |  | 2 580,10 |  |
+| Mandaten, ambten en beroepen 2024 | Schepen (titelvoerend of wnd.), Koekelare (Gemeente) |  | 12 262,00 - 61 301,00 |  |
+| Mandaten, ambten en beroepen 2024 | Voorzitter van de raad van bestuur, Polderrand Intergemeentelijke Onroerend Erfgoeddienst | tot 31/12/2024 | Niet bezoldigd |  |
+| Mandaten, ambten en beroepen 2024 | Voorzitter, Dienstenchequesonderneming Koelibri vzw | tot 31/12/2024 | 1,00 - 6 129,00 |  |
+
+From the list of mandates, offices and professions the Court of Audit published on 13 February 2026 (laws of 2 May 1995 and 26 June 2004): the member's own list as filed, remuneration as the Court publishes it (an amount or a band); the asset declaration is sealed and never published; [the source's page](https://www.ccrek.be/sites/default/files/PDF/20260213_Mandatory2024.pdf).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

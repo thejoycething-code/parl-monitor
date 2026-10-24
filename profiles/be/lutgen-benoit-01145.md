@@ -11,6 +11,12 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 - **Terms in the source:** legislature 53; legislature 54; legislature 56 (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** the Chamber's member list of each legislature from the 48th; no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- marriage and family (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-04; weak (automatic verdict, not signed off)).
+- religious freedom (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/be-5ca-*.csv).
+
 ## Votes on our ground (5)
 
 Recorded positions (5): “yes” 5.
@@ -32,6 +38,21 @@ Every vote:
 - **Committees:** BINNENLANDSE ZAKEN, VEILIGHEID, MIGRATIE EN BESTUURSZAKEN (Vaste Leden); BUITENLANDSE BETREKKINGEN (Plaatsvervangers); CONTROLE BETREFFENDE DE VERKIEZINGSUITGAVEN EN DE BOEKHOUDING VAN DE POLITIEKE PARTIJEN (Plaatsvervangers); EUROPESE AANGELEGENHEDEN (Vaste Leden); LANDSVERDEDIGING (Plaatsvervangers); PARLEMENTAIRE VERGADERING VAN DE RAAD VAN EUROPA (Plaatsvervangers); VAST COMITÉ P EN I (Vaste Leden).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (6)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Mandaten, ambten en beroepen 2024 | Bourgmestre (titulaire ou f.f.), Bastogne (ville de) | tot 02/12/2024 | 61 302,00 - 122 602,00 |  |
+| Mandaten, ambten en beroepen 2024 | Bourgmestre (titulaire ou f.f.), Bastogne (ville de) | van 02/12/2024 | 6 130,00 - 12 261,00 |  |
+| Mandaten, ambten en beroepen 2024 | Député, Parlement européen | tot 09/06/2024 | 138 921,60 |  |
+| Mandaten, ambten en beroepen 2024 | Membre du bureau et du comité de gouvernance, Chambre des représentants | van 18/07/2024 | 1,00 - 6 129,00 |  |
+| Mandaten, ambten en beroepen 2024 | Président du collège de police, Zone de police Centre Ardenne |  | Non rémunéré |  |
+| Mandaten, ambten en beroepen 2024 | Représentant, Chambre des représentants | van 09/06/2024 | 77 901,23 |  |
+
+From the list of mandates, offices and professions the Court of Audit published on 13 February 2026 (laws of 2 May 1995 and 26 June 2004): the member's own list as filed, remuneration as the Court publishes it (an amount or a band); the asset declaration is sealed and never published; [the source's page](https://www.ccrek.be/sites/default/files/PDF/20260213_Mandatory2024.pdf).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

@@ -11,6 +11,11 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 - **Terms in the source:** legislature 52; legislature 55; legislature 56 (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** the Chamber's member list of each legislature from the 48th; no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- marriage and family (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-04; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/be-5ca-*.csv).
+
 ## Votes on our ground (3)
 
 Recorded positions (3): “yes” 2, “no” 1.

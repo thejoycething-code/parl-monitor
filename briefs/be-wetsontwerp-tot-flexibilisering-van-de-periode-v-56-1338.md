@@ -35,13 +35,13 @@ Life
 
 What: Wetsontwerp tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van palliatief verlof. Who: [CAMPAIGNER: who brought it]. The decision lies with the Kamer. Where it stands: ADOPTE CHAMBRE (last recorded event: 2026-10-08). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Path to victory: 1 with us, 133 against, 16 undecided or with no record (Kamer). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Wetsontwerp tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van palliatief verlof. (56/1338)
 - Who: [CAMPAIGNER: who brought it]; Kamer
 - Stage: ADOPTE CHAMBRE (2026-10-08)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Kamer: N-VA 23, VB 20, MR 18, PS 16, PVDA-PTB 15, Les Engagés 15, Vooruit 13, cd&v 11, Ecolo-Groen 9, Anders. 8, INDEP 1, DéFI 1.
+- 5CA summary: 1 with us, 133 against, 16 undecided or with no record (Kamer).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,6 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Kamer (Kamerleden).
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 149; allies (++): 0; firm opponents (--): 1, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -90,7 +91,7 @@ All members of the Kamer (Kamerleden).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Kamer: N-VA 23, VB 20, MR 18, PS 16, PVDA-PTB 15, Les Engagés 15, Vooruit 13, cd&v 11, Ecolo-Groen 9, Anders. 8, INDEP 1, DéFI 1.
+1. **Vote arithmetic:** 1 with us, 133 against, 16 undecided or with no record (Kamer).
 2. **Earlier votes:** 2026-10-08 'Aangehouden amendement en artikel van het wetsvoorstel tot flexibilisering van de perio...' (Ja / Oui 55, Nee / Non 75, Abst. 5); 2026-10-08 'Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval...' (Ja / Oui 134, Nee / Non 0, Abst. 1)
 3. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 4. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
@@ -152,7 +153,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-5CA awaiting sign-off. Readings of this bill's votes waiting for a named person: 2. Nobody is placed and no target is set until they are confirmed.
+Five Column Analysis (Kamer): ++ x0  + x1  0 x16  - x132  -- x1. Targets (Y): 149. The sheet is beside this file: be-wetsontwerp-tot-flexibilisering-van-de-periode-v-56-1338-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -171,6 +172,7 @@ Left blank at build time (rulebook cell 35).
   - `56/143/4` 2026-10-08 Aangehouden amendement en artikel van het wetsvoorstel tot flexibilisering va...: needs reading
   - `56/143/5` 2026-10-08 Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof...: draft
 - Confirm in docs/5ca-be-readings.md (tick, then `python3 tools/country_5ca.py --cc be --sign-from-doc --by NAME`).
+- 5CA: kamer assisted dying, from CONFIRMED readings only. NO SIGNED READINGS for area 2: 2 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 1 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Recorded votes on the bill (2), newest last:
   - 2026-10-08 kamer 'Aangehouden amendement en artikel van het wetsvoorstel tot flexibilisering van de perio...' Ja / Oui 55, Nee / Non 75, Abst. 5 rejected
   - 2026-10-08 kamer 'Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval...' Ja / Oui 134, Nee / Non 0, Abst. 1 adopted
@@ -181,3 +183,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-10 tools/country_briefs.py drafted every cell
+- 2026-10-24 tools/country_briefs.py refreshed by the builder

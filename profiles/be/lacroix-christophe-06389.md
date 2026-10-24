@@ -11,18 +11,26 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 - **Terms in the source:** legislature 53; legislature 55; legislature 56 (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** the Chamber's member list of each legislature from the 48th; no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
 
-## Votes on our ground (10)
+## 5CA placement
 
-Recorded positions (10): “yes” 5, “no” 4, “abstain” 1.
-By area (every vote): assisted dying: “abstain” 1, “yes” 1; sex-based rights: “no” 3, “yes” 2; religious freedom: “no” 1; marriage and family: “yes” 2.
+- assisted dying (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-08; weak (automatic verdict, not signed off)).
+- marriage and family (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-04; weak (automatic verdict, not signed off)).
+- religious freedom (Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/be-5ca-*.csv).
+
+## Votes on our ground (41)
+
+Recorded positions (41): “yes” 22, “no” 18, “abstain” 1.
+By area (every vote): abortion: “no” 4, “yes” 2; assisted dying: “yes” 2, “abstain” 1; sex-based rights: “no” 6, “yes” 5; free speech and civil liberties: “no” 2, “yes” 1; religious freedom: “no” 1, “yes” 1; marriage and family: “yes” 5, “no” 2; surrogacy and embryology: “no” 3, “yes” 3; prostitution and trafficking: “yes” 3; organ donation: “no” 3, “yes” 1.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 8 Oct 2026 | yes | PS (as listed, not at the vote) | [Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van pallia…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole (by rule, from the vote's wording and the bill) | assisted dying |
 | 8 Oct 2026 | abstain | PS (as listed, not at the vote) | [Aangehouden amendement en artikel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie e…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** | assisted dying |
+| 11 Jun 2026 | no | PS (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 15 december 1980 betreffende de toegang tot het gron…](https://www.lachambre.be/doc/PCRI/html/56/ip127x.html) | marriage and family |
 | 12 Mar 2026 | yes | PS (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van daders van seksuele mi…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | yes | PS (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | no | PS (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
@@ -31,19 +39,55 @@ Every vote:
 | 18 Dec 2025 | no | PS (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel teneinde vrouwenmoord in het Strafwetboek op te nemen (355/1-2…](https://www.lachambre.be/doc/PCRI/html/56/ip088x.html) | sex-based rights |
 | 4 Dec 2025 | yes | PS (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het Burgerlijk Wetboek, teneinde bij een echtscheiding de mogelijkheden tot toewijzing van de gezinswoning t…](https://www.lachambre.be/doc/PCRI/html/56/ip080x.html) | marriage and family |
 | 4 Dec 2025 | yes | PS (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Sociale Zaken, Werk en Pensioenen van het voorstel van resolutie betreffende de overdraagbaa…](https://www.lachambre.be/doc/PCRI/html/56/ip080x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 2 May 2024 | yes | PS (as listed, not at the vote) | [Wetsontwerp houdende bepalingen betreffende sekswerk onder arbeidsovereenkomst (3926/3); on: Wetsontwerp houdende bepalingen betreffende se…](https://www.lachambre.be/doc/PCRI/html/55/ip304x.html) | prostitution and trafficking |
+| 21 Mar 2024 | yes | PS (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de arbeidswet van 16 maart 1971 en van de wet van 10 mei 2007 ter bestrijding van discriminatie tussen vrouw…](https://www.lachambre.be/doc/PCRI/html/55/ip295x.html) | surrogacy and embryology |
+| 1 Feb 2024 | yes | PS (as listed, not at the vote) | [Voorstel van resolutie waarbij wordt opgeroepen de herinnering aan het lot van de lgbtqia+'ers in België tijdens de Tweede Wereldoorlog bet…](https://www.lachambre.be/doc/PCRI/html/55/ip288x.html) | sex-based rights |
+| 14 Dec 2023 | yes | PS (as listed, not at the vote) | [Geheel van het voorstel van resolutie met betrekking tot de verlenging van het geboorte­verlof voor vaders en co-ouders bij de zieken­huis­…](https://www.lachambre.be/doc/PCRI/html/55/ip276x.html) | marriage and family |
+| 14 Dec 2023 | no | PS (as listed, not at the vote) | [Aangehouden amendement op het voorstel van resolutie met betrekking tot de verlenging van het geboorteverlof voor vaders en co-ouders bij d…](https://www.lachambre.be/doc/PCRI/html/55/ip276x.html) | marriage and family |
+| 16 Nov 2023 | yes | PS (as listed, not at the vote) | [Geheel van het wetsontwerp tot wijziging van de wet van 21 augustus 2008 houdende oprichting en organisatie van het eHealth-platform en div…](https://www.lachambre.be/doc/PCRI/html/55/ip271x.html) | free speech and civil liberties |
+| 16 Nov 2023 | no | PS (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp tot wijziging van de wet van 21 augustus 2008 houdende oprichting en organisatie va…](https://www.lachambre.be/doc/PCRI/html/55/ip271x.html) | free speech and civil liberties |
+| 16 Nov 2023 | no | PS (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp tot wijziging van de wet van 21 augustus 2008 houdende oprichting en organisatie va…](https://www.lachambre.be/doc/PCRI/html/55/ip271x.html) | free speech and civil liberties |
+| 9 Nov 2023 | yes | PS (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Binnenlandse Zaken, Veiligheid, Migratie en Bestuurszaken van het wetsvoorstel betreffende d…](https://www.lachambre.be/doc/PCRI/html/55/ip269x.html) | religious freedom |
 
-## Bills and items on our ground they authored or introduced (2)
+21 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (4)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 20 Oct 2025 | [Proposition de révision visant à insérer un article 23bis protégeant les droits sexuels et reproductifs, en ce compris le droit à l'avortem…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1122) | 56/1122 | author | abortion, **watched** |
 | 26 Mar 2025 | [Proposition de loi modifiant diverses dispositions législatives en vue d'assouplir les conditions pour recourir à l'interruption volontaire…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0822) | 56/822 | author | abortion, **watched** |
+| 26 Aug 2024 | [Proposition de loi modifiant l'arrêté royal du 16 septembre 2013 fixant une intervention spécifique dans le coût des contraceptifs pour les…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0151) | 56/151 | author | abortion, **watched** |
+| 17 Jul 2024 | [Proposition de loi modifiant diverses dispositions législatives en vue d'assouplir les conditions pour recourir à l'interruption volontaire…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0035) | 56/35 | author | abortion, **watched** |
 
 ## Committees and groups (11)
 
 - **Committees:** BUITENLANDSE BETREKKINGEN (Vaste Leden); CONTROLE BETREFFENDE DE VERKIEZINGSUITGAVEN EN DE BOEKHOUDING VAN DE POLITIEKE PARTIJEN (Plaatsvervangers); ECONOMIE, CONSUMENTENBESCHERMING EN DIGITALISERING (Plaatsvervangers); EUROPESE AANGELEGENHEDEN (Plaatsvervangers); FINANCIËN EN BEGROTING (Plaatsvervangers); LANDSVERDEDIGING (Ondervoorzitters); LANDSVERDEDIGING (Vaste Leden); LEGERAANKOPEN EN -VERKOPEN (Vaste Leden); OPVOLGING VAN DE MILITAIRE MISSIES (Vaste Leden); PARLEMENTAIRE VERGADERING VAN DE ORGANISATIE VOOR DE VEILIGHEID EN DE SAMENWERKING IN EUROPA (Vaste Leden); PARLEMENTAIRE VERGADERING VAN DE RAAD VAN EUROPA (Vaste Leden).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (14)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Mandaten, ambten en beroepen 2024 | Bourgmestre (titulaire ou f.f.), Wanze (commune de) | tot 02/12/2024 | 61 302,00 - 122 602,00 |  |
+| Mandaten, ambten en beroepen 2024 | Bourgmestre (titulaire ou f.f.), Wanze (commune de) | van 02/12/2024 | 6 130,00 - 12 261,00 |  |
+| Mandaten, ambten en beroepen 2024 | Membre de l'assemblée, UIP - Union interparlementaire |  | Non rémunéré |  |
+| Mandaten, ambten en beroepen 2024 | Membre de la délégation belge de l'assemblée parlementaire, OSCE - Organisation pour la sécurité et la coopération en Europe |  | Non rémunéré |  |
+| Mandaten, ambten en beroepen 2024 | Membre du collège de police, Zone de police Meuse Hesbaye |  | Non rémunéré |  |
+| Mandaten, ambten en beroepen 2024 | Membre du conseil d'administration, ALE - Agence locale pour l'emploi de Wanze, asbl | tot 02/12/2024 | Non rémunéré |  |
+| Mandaten, ambten en beroepen 2024 | Membre du conseil d'administration, Association de projet Pays Burdinale Mehaigne | tot 02/12/2024 | Non rémunéré |  |
+| Mandaten, ambten en beroepen 2024 | Membre du conseil d'administration, CEMCH - Conférence des élus de Meuse-Condroz-Hesbaye, asbl |  | Non rémunéré |  |
+| Mandaten, ambten en beroepen 2024 | Membre du conseil de zone, Zone de secours Hemeco |  | Non rémunéré |  |
+| Mandaten, ambten en beroepen 2024 | Président de la section bilatérale Belgique-Espagne, UIP - Union interparlementaire |  | Non rémunéré |  |
+| Mandaten, ambten en beroepen 2024 | Président de la section bilatérale Belgique-Portugal, UIP - Union interparlementaire |  | Non rémunéré |  |
+| Mandaten, ambten en beroepen 2024 | Représentant, Chambre des représentants | tot 09/06/2024 | 79 832,95 |  |
+| Mandaten, ambten en beroepen 2024 | Représentant, Chambre des représentants | van 09/06/2024 | 76 834,65 |  |
+| Mandaten, ambten en beroepen 2024 | Vice-président de la délégation belge, Assemblée parlementaire du Conseil de l'Europe |  | Non rémunéré |  |
+
+From the list of mandates, offices and professions the Court of Audit published on 13 February 2026 (laws of 2 May 1995 and 26 June 2004): the member's own list as filed, remuneration as the Court publishes it (an amount or a band); the asset declaration is sealed and never published; [the source's page](https://www.ccrek.be/sites/default/files/PDF/20260213_Mandatory2024.pdf).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

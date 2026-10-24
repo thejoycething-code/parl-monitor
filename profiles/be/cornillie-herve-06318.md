@@ -11,10 +11,16 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 - **Terms in the source:** legislature 56 (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** the Chamber's member list of each legislature from the 48th; no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
 
-## Votes on our ground (8)
+## 5CA placement
 
-Recorded positions (8): “yes” 5, “no” 3.
-By area (every vote): abortion: “yes” 1; assisted dying: “yes” 1; sex-based rights: “no” 3, “yes” 2; religious freedom: “yes” 1.
+- abortion (Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/be-5ca-*.csv).
+
+## Votes on our ground (10)
+
+Recorded positions (10): “no” 5, “yes” 5.
+By area (every vote): abortion: “yes” 1; assisted dying: “yes” 1; sex-based rights: “no” 3, “yes” 2; religious freedom: “yes” 1; marriage and family: “no” 1; prostitution and trafficking: “no” 1.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1.
 
 Every vote:
@@ -22,6 +28,8 @@ Every vote:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 25 Jun 2026 | yes | MR (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van de regelgeving met betrekking tot de vrijwil…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) · **watched** · **with us** (confirmed reading) · their vote meant: to reject 56/40 (Bill amending the abortion rules) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | abortion |
+| 25 Jun 2026 | no | MR (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp houdende de eerste aanpassing van de Algemene uitgavenbegroting voor het begrotings…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) | prostitution and trafficking |
+| 11 Jun 2026 | no | MR (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 15 december 1980 betreffende de toegang tot het gron…](https://www.lachambre.be/doc/PCRI/html/56/ip127x.html) | marriage and family |
 | 4 Jun 2026 | yes | MR (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, teneinde de uitsluiting van de poging tot zelfdoding o…](https://www.lachambre.be/doc/PCRI/html/56/ip124x.html) | assisted dying |
 | 12 Mar 2026 | yes | MR (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van daders van seksuele mi…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | no | MR (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
@@ -35,6 +43,18 @@ Every vote:
 - **Committees:** BUITENLANDSE BETREKKINGEN (Plaatsvervangers); COMPTABILITEIT (Ondervoorzitters); COMPTABILITEIT (Vaste Leden); ENERGIE, LEEFMILIEU EN KLIMAAT (Vaste Leden); GRONDWET EN INSTITUTIONELE VERNIEUWING (Plaatsvervangers); LANDSVERDEDIGING (Vaste Leden); LEGERAANKOPEN EN -VERKOPEN (Vaste Leden); MAATSCHAPPELIJKE EMANCIPATIE (Plaatsvervangers); NATURALISATIES (Vaste Leden); PARLEMENTAIRE OVERLEGCOMMISSIE (Vaste Leden); REKENHOF (Plaatsvervangers).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (3)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Mandaten, ambten en beroepen 2024 | Bourgmestre (titulaire ou f.f.), Leuze-en-Hainaut (ville de) | van 02/12/2024 | 1,00 - 6 129,00 |  |
+| Mandaten, ambten en beroepen 2024 | Collaborateur chargé de rendre des avis sur la politique, la stratégie politique et la communication, des cabinets ministériels, Gouvernement wallon, Budget et Finances, Aéroports et Infrastructures sportives | van 22/01/2024 tot 30/06/2024 | 12 262,00 - 61 301,00 |  |
+| Mandaten, ambten en beroepen 2024 | Représentant, Chambre des représentants | van 09/06/2024 | 70 150,25 |  |
+
+From the list of mandates, offices and professions the Court of Audit published on 13 February 2026 (laws of 2 May 1995 and 26 June 2004): the member's own list as filed, remuneration as the Court publishes it (an amount or a band); the asset declaration is sealed and never published; [the source's page](https://www.ccrek.be/sites/default/files/PDF/20260213_Mandatory2024.pdf).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

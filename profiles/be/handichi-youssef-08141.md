@@ -11,10 +11,16 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 - **Terms in the source:** legislature 56 (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** the Chamber's member list of each legislature from the 48th; no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
 
-## Votes on our ground (10)
+## 5CA placement
 
-Recorded positions (10): “yes” 6, “no” 4.
-By area (every vote): assisted dying: “yes” 2, “no” 1; sex-based rights: “no” 3, “yes” 2; marriage and family: “yes” 2.
+- assisted dying (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-08; weak (automatic verdict, not signed off)).
+- marriage and family (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-04; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/be-5ca-*.csv).
+
+## Votes on our ground (11)
+
+Recorded positions (11): “yes” 6, “no” 5.
+By area (every vote): assisted dying: “yes” 2, “no” 1; sex-based rights: “no” 3, “yes” 2; marriage and family: “yes” 2, “no” 1.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
@@ -23,6 +29,7 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | yes | MR (as listed, not at the vote) | [Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van pallia…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole (by rule, from the vote's wording and the bill) | assisted dying |
 | 8 Oct 2026 | no | MR (as listed, not at the vote) | [Aangehouden amendement en artikel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie e…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | assisted dying |
+| 11 Jun 2026 | no | MR (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 15 december 1980 betreffende de toegang tot het gron…](https://www.lachambre.be/doc/PCRI/html/56/ip127x.html) | marriage and family |
 | 4 Jun 2026 | yes | MR (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, teneinde de uitsluiting van de poging tot zelfdoding o…](https://www.lachambre.be/doc/PCRI/html/56/ip124x.html) | assisted dying |
 | 12 Mar 2026 | yes | MR (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van daders van seksuele mi…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | no | MR (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
@@ -37,6 +44,22 @@ Every vote:
 - **Committees:** BUITENLANDSE BETREKKINGEN (Plaatsvervangers); ECONOMIE, CONSUMENTENBESCHERMING EN DIGITALISERING (Vaste Leden); ENERGIE, LEEFMILIEU EN KLIMAAT (Plaatsvervangers); LANDSVERDEDIGING (Plaatsvervangers); MOBILITEIT, OVERHEIDSBEDRIJVEN EN FEDERALE INSTELLINGEN (Plaatsvervangers); PARLEMENTAIRE ASSEMBLEE UNIE MIDDELLANDSE ZEE (Plaatsvervangers); VERZOEKSCHRIFTEN (Plaatsvervangers).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (7)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Mandaten, ambten en beroepen 2024 | Administrateur, CSB - Cleaning solutions Belgium, srl |  | Non rémunéré |  |
+| Mandaten, ambten en beroepen 2024 | Député, Parlement de la Région de Bruxelles- Capitale | tot 09/06/2024 | 72 085,16 |  |
+| Mandaten, ambten en beroepen 2024 | Membre du conseil d'administration, Caisse de retraite des membres du Parlement de la région de Bruxelles- Capitale, asbl |  | Non rémunéré |  |
+| Mandaten, ambten en beroepen 2024 | Ouvrier (en congé pour mandat politique), Stib - Société des transports intercommunaux de Bruxelles |  | Non rémunéré |  |
+| Mandaten, ambten en beroepen 2024 | Représentant, Chambre des représentants | van 09/06/2024 | 70 113,17 |  |
+| Mandaten, ambten en beroepen 2024 | Secrétaire, Parlement de la Région de Bruxelles- Capitale | tot 22/02/2024 | 1,00 - 6 129,00 |  |
+| Mandaten, ambten en beroepen 2024 | Vice-président de commission permanente, Parlement de la Région de Bruxelles- Capitale |  | Non rémunéré |  |
+
+From the list of mandates, offices and professions the Court of Audit published on 13 February 2026 (laws of 2 May 1995 and 26 June 2004): the member's own list as filed, remuneration as the Court publishes it (an amount or a band); the asset declaration is sealed and never published; [the source's page](https://www.ccrek.be/sites/default/files/PDF/20260213_Mandatory2024.pdf).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

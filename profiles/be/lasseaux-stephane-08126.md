@@ -11,10 +11,18 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 - **Terms in the source:** legislature 56 (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** the Chamber's member list of each legislature from the 48th; no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
 
-## Votes on our ground (12)
+## 5CA placement
 
-Recorded positions (12): “yes” 8, “no” 4.
-By area (every vote): abortion: “yes” 1; assisted dying: “yes” 2, “no” 1; sex-based rights: “no” 3, “yes” 2; religious freedom: “yes” 1; marriage and family: “yes” 2.
+- abortion (Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-08; weak (automatic verdict, not signed off)).
+- marriage and family (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-04; weak (automatic verdict, not signed off)).
+- religious freedom (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/be-5ca-*.csv).
+
+## Votes on our ground (14)
+
+Recorded positions (14): “yes” 8, “no” 6.
+By area (every vote): abortion: “yes” 1; assisted dying: “yes” 2, “no” 1; sex-based rights: “no” 3, “yes” 2; religious freedom: “yes” 1; marriage and family: “yes” 2, “no” 1; prostitution and trafficking: “no” 1.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 1, against us 3 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
@@ -24,6 +32,8 @@ Every vote:
 | 8 Oct 2026 | yes | Les Engagés (as listed, not at the vote) | [Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van pallia…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole (by rule, from the vote's wording and the bill) | assisted dying |
 | 8 Oct 2026 | no | Les Engagés (as listed, not at the vote) | [Aangehouden amendement en artikel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie e…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | assisted dying |
 | 25 Jun 2026 | yes | Les Engagés (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van de regelgeving met betrekking tot de vrijwil…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) · **watched** · **with us** (confirmed reading) · their vote meant: to reject 56/40 (Bill amending the abortion rules) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | abortion |
+| 25 Jun 2026 | no | Les Engagés (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp houdende de eerste aanpassing van de Algemene uitgavenbegroting voor het begrotings…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) | prostitution and trafficking |
+| 11 Jun 2026 | no | Les Engagés (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 15 december 1980 betreffende de toegang tot het gron…](https://www.lachambre.be/doc/PCRI/html/56/ip127x.html) | marriage and family |
 | 4 Jun 2026 | yes | Les Engagés (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, teneinde de uitsluiting van de poging tot zelfdoding o…](https://www.lachambre.be/doc/PCRI/html/56/ip124x.html) | assisted dying |
 | 12 Mar 2026 | yes | Les Engagés (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van daders van seksuele mi…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | no | Les Engagés (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
@@ -45,6 +55,27 @@ Every vote:
 - **Committees:** BUITENLANDSE BETREKKINGEN (Plaatsvervangers); COMPTABILITEIT (Vaste Leden); FINANCIËN EN BEGROTING (Vaste Leden); GEZONDHEID EN GELIJKE KANSEN (Plaatsvervangers); GRONDWET EN INSTITUTIONELE VERNIEUWING (Plaatsvervangers); LANDSVERDEDIGING (Vaste Leden); LEGERAANKOPEN EN -VERKOPEN (Ondervoorzitters); LEGERAANKOPEN EN -VERKOPEN (Vaste Leden); NATURALISATIES (Plaatsvervangers); PARLEMENTAIRE VERGADERING VAN DE ORGANISATIE VOOR DE VEILIGHEID EN DE SAMENWERKING IN EUROPA (Plaatsvervangers).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (12)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Mandaten, ambten en beroepen 2024 | Bourgmestre (titulaire ou f.f.), Florennes (commune de) | tot 02/12/2024 | 61 302,00 - 122 602,00 |  |
+| Mandaten, ambten en beroepen 2024 | Gérant, Orcofis@, sprl |  | 1,00 - 6 129,00 |  |
+| Mandaten, ambten en beroepen 2024 | Membre d’un comité d’avis du comité de contrôle de l’eau, UVCW - Union des villes et communes de Wallonie, asbl |  | 1,00 - 6 129,00 |  |
+| Mandaten, ambten en beroepen 2024 | Membre du collège de zone, Zone de secours Dinaphi | tot 02/12/2024 | Non rémunéré |  |
+| Mandaten, ambten en beroepen 2024 | Membre du conseil d'administration, Pensions des députés, asbl | van 27/11/2024 | Non rémunéré |  |
+| Mandaten, ambten en beroepen 2024 | Membre du conseil provincial, Province de Namur | tot 14/06/2024 | 1,00 - 6 129,00 |  |
+| Mandaten, ambten en beroepen 2024 | Président du conseil communal, Florennes (commune de) | van 02/12/2024 | Non rémunéré |  |
+| Mandaten, ambten en beroepen 2024 | Président du conseil d'administration, BEP - Bureau économique de la province de Namur, sc | tot 19/06/2024 | 14 617,17 |  |
+| Mandaten, ambten en beroepen 2024 | Président du conseil de police, Zone de police Flowal | tot 02/12/2024 | Non rémunéré |  |
+| Mandaten, ambten en beroepen 2024 | Représentant, Chambre des représentants | van 09/06/2024 | 69 848,27 |  |
+| Mandaten, ambten en beroepen 2024 | Vice-président du conseil d'administration, Carp - Centre d'adaptation et de reclassement professionnel, asbl | tot 28/06/2024 | Non rémunéré |  |
+| Mandaten, ambten en beroepen 2024 | Vice-président du conseil d'administration, RCA - Régie communale autonome de Florennes pour le sport et la culture |  | Non rémunéré |  |
+
+From the list of mandates, offices and professions the Court of Audit published on 13 February 2026 (laws of 2 May 1995 and 26 June 2004): the member's own list as filed, remuneration as the Court publishes it (an amount or a band); the asset declaration is sealed and never published; [the source's page](https://www.ccrek.be/sites/default/files/PDF/20260213_Mandatory2024.pdf).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

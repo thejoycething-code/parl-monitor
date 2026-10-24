@@ -11,10 +11,16 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 - **Terms in the source:** legislature 56 (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** the Chamber's member list of each legislature from the 48th; no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
 
-## Votes on our ground (8)
+## 5CA placement
 
-Recorded positions (8): “no” 4, “yes” 3, “abstain” 1.
-By area (every vote): abortion: “no” 1; assisted dying: “no” 1, “yes” 1; sex-based rights: “no” 2, “yes” 2; religious freedom: “abstain” 1.
+- abortion (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-08; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/be-5ca-*.csv).
+
+## Votes on our ground (9)
+
+Recorded positions (9): “no” 5, “yes” 3, “abstain” 1.
+By area (every vote): abortion: “no” 1; assisted dying: “no” 1, “yes” 1; sex-based rights: “no” 2, “yes” 2; religious freedom: “abstain” 1; prostitution and trafficking: “no” 1.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
@@ -24,6 +30,7 @@ Every vote:
 | 8 Oct 2026 | yes | Anders. (as listed, not at the vote) | [Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van pallia…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole (by rule, from the vote's wording and the bill) | assisted dying |
 | 8 Oct 2026 | no | Anders. (as listed, not at the vote) | [Aangehouden amendement en artikel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie e…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | assisted dying |
 | 25 Jun 2026 | no | Anders. (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van de regelgeving met betrekking tot de vrijwil…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) · **watched** · **against us** (confirmed reading) · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | abortion |
+| 25 Jun 2026 | no | Anders. (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp houdende de eerste aanpassing van de Algemene uitgavenbegroting voor het begrotings…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) | prostitution and trafficking |
 | 12 Mar 2026 | yes | Anders. (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van daders van seksuele mi…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | no | Anders. (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | no | Anders. (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
@@ -42,6 +49,21 @@ Every vote:
 - **Other bodies:** POLITIEKE PARTIJEN (Vaste Leden).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (6)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Mandaten, ambten en beroepen 2024 | Bestuurder, Art Assist vzw |  | Niet bezoldigd |  |
+| Mandaten, ambten en beroepen 2024 | Bestuurslid, Open Vld Riemst |  | Niet bezoldigd |  |
+| Mandaten, ambten en beroepen 2024 | Bestuurslid, Team Burgemeester (Bilzen) |  | Niet bezoldigd |  |
+| Mandaten, ambten en beroepen 2024 | Deelstaatsenator, Senaat | tot 27/05/2024 | 1 369,60 |  |
+| Mandaten, ambten en beroepen 2024 | Parlementslid, Vlaams Parlement | tot 08/06/2024 | 76 461,55 |  |
+| Mandaten, ambten en beroepen 2024 | Volksvertegenwoordiger, Kamer van volksvertegenwoordigers | van 09/06/2024 | 76 756,49 |  |
+
+From the list of mandates, offices and professions the Court of Audit published on 13 February 2026 (laws of 2 May 1995 and 26 June 2004): the member's own list as filed, remuneration as the Court publishes it (an amount or a band); the asset declaration is sealed and never published; [the source's page](https://www.ccrek.be/sites/default/files/PDF/20260213_Mandatory2024.pdf).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

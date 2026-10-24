@@ -11,10 +11,17 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 - **Terms in the source:** legislature 56 (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** the Chamber's member list of each legislature from the 48th; no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
 
-## Votes on our ground (10)
+## 5CA placement
 
-Recorded positions (10): “yes” 6, “no” 4.
-By area (every vote): assisted dying: “no” 1, “yes” 1; sex-based rights: “no” 3, “yes” 2; religious freedom: “yes” 1; marriage and family: “yes” 2.
+- assisted dying (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-08; weak (automatic verdict, not signed off)).
+- marriage and family (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-04; weak (automatic verdict, not signed off)).
+- religious freedom (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/be-5ca-*.csv).
+
+## Votes on our ground (12)
+
+Recorded positions (12): “no” 6, “yes” 6.
+By area (every vote): assisted dying: “no” 1, “yes” 1; sex-based rights: “no” 3, “yes” 2; religious freedom: “yes” 1; marriage and family: “yes” 2, “no” 1; prostitution and trafficking: “no” 1.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 0, against us 3 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
@@ -23,6 +30,8 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | yes | MR (as listed, not at the vote) | [Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van pallia…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole (by rule, from the vote's wording and the bill) | assisted dying |
 | 8 Oct 2026 | no | MR (as listed, not at the vote) | [Aangehouden amendement en artikel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie e…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | assisted dying |
+| 25 Jun 2026 | no | MR (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp houdende de eerste aanpassing van de Algemene uitgavenbegroting voor het begrotings…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) | prostitution and trafficking |
+| 11 Jun 2026 | no | MR (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 15 december 1980 betreffende de toegang tot het gron…](https://www.lachambre.be/doc/PCRI/html/56/ip127x.html) | marriage and family |
 | 12 Mar 2026 | yes | MR (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van daders van seksuele mi…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | no | MR (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | no | MR (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
@@ -37,6 +46,30 @@ Every vote:
 - **Committees:** ECONOMIE, CONSUMENTENBESCHERMING EN DIGITALISERING (Plaatsvervangers).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (15)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Mandaten, ambten en beroepen 2024 | Administrateur, Alph - Action libérale province du Hainaut, asbl |  | Non rémunéré |  |
+| Mandaten, ambten en beroepen 2024 | Administrateur, Anciens du collège Saint-Stanislas, asbl |  | Non rémunéré |  |
+| Mandaten, ambten en beroepen 2024 | Administrateur, Fondation Mons 2025, fondation d'utilité publique |  | Non rémunéré |  |
+| Mandaten, ambten en beroepen 2024 | Administrateur, Francs Borains, srl | van 18/07/2024 | Non rémunéré |  |
+| Mandaten, ambten en beroepen 2024 | Administrateur, QLJ - Quand les jeunes..., asbl |  | Non rémunéré |  |
+| Mandaten, ambten en beroepen 2024 | Administrateur, Reform - Recherche et formation socio-culturelles, asbl |  | Non rémunéré |  |
+| Mandaten, ambten en beroepen 2024 | Membre du conseil communal, Mons (ville de) |  | 1,00 - 6 129,00 |  |
+| Mandaten, ambten en beroepen 2024 | Membre du conseil d'administration, Idea - Intercommunale de développement économique et d'aménagement du territoire, sc |  | 1 064,97 |  |
+| Mandaten, ambten en beroepen 2024 | Membre du conseil de police, Zone de police Mons-Quévy |  | Non rémunéré |  |
+| Mandaten, ambten en beroepen 2024 | Président, Centre Jean Gol, asbl |  | Non rémunéré |  |
+| Mandaten, ambten en beroepen 2024 | Président, GAL - Gestion et action libérale, asbl |  | Arrondi à 200 000,00 |  |
+| Mandaten, ambten en beroepen 2024 | Président, Mons en mieux, asbl |  | Non rémunéré |  |
+| Mandaten, ambten en beroepen 2024 | Président, Royal francs borains, asbl |  | Non rémunéré |  |
+| Mandaten, ambten en beroepen 2024 | Représentant, Chambre des représentants | van 10/07/2024 | 69 848,27 |  |
+| Mandaten, ambten en beroepen 2024 | Sénateur coopté, Sénat | tot 27/05/2024 | 40 801,48 |  |
+
+From the list of mandates, offices and professions the Court of Audit published on 13 February 2026 (laws of 2 May 1995 and 26 June 2004): the member's own list as filed, remuneration as the Court publishes it (an amount or a band); the asset declaration is sealed and never published; [the source's page](https://www.ccrek.be/sites/default/files/PDF/20260213_Mandatory2024.pdf).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 
