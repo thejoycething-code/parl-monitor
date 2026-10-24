@@ -424,6 +424,8 @@ def refetch_businesses(conn, client, tax, today, ids, log=print, budget=None):
             except (FetchError, ValueError) as exc:
                 _gap(conn, today, "businesses {0}..{1} {2}: {3}".format(
                     chunk[0], chunk[-1], lang, exc))
+                # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+                conn.commit()
                 gaps += 1
                 failed = True
         for bid in chunk:
@@ -1047,13 +1049,16 @@ def backfill_positions(conn, client, today, sessions, cache, log=print, budget=N
                 positions = fetch_nr_positions(conn, client, vote_id, today)
             except (FetchError, ValueError) as exc:
                 _gap(conn, today, "nr voting {0}: {1}".format(vote_id, exc))
+                conn.commit()
                 gaps += 1
                 continue
             if not positions:
                 _gap(conn, today, "nr voting {0}: no positions published".format(vote_id))
+                conn.commit()
                 gaps += 1
                 continue
             store_positions(conn, key, positions, tally=True)
+            conn.commit()
         else:
             sheet = cache.get(session_id)
             if sheet is None and session_id in by_id:
@@ -1063,6 +1068,7 @@ def backfill_positions(conn, client, today, sessions, cache, log=print, budget=N
             vote = next((v for v in (sheet or {}).get("votes", []) if v["key"] == key), None)
             if vote is None:
                 _gap(conn, today, "sr {0}: not in its session sheet".format(key))
+                conn.commit()
                 gaps += 1
                 continue
             positions, unknown = sr_positions(conn, sheet, vote, names, today)
@@ -1131,6 +1137,7 @@ def pull_divisions(conn, client, tax, today, sessions, log=print, budget=None):
             else:
                 sr_note = "SR sheet not out yet (within {0} days of the end)".format(
                     SESSION_GRACE_DAYS)
+        conn.commit()
         log("  {0}: {1} new NR, {2}".format(s["name"], n_nr, sr_note))
     return nr_new, sr_new, gaps, cache, sr_found, nr_gap_ids
 

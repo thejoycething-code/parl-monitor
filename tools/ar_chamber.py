@@ -256,6 +256,8 @@ def speeches(run):
         if not due(run.conn, doc_id, date, run.today):
             if not run.dry_run:
                 cs.seen(run.conn, CC, doc_id, run.today)
+                # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+                run.conn.commit()
             continue
         if fetched >= MAX_PDFS or run.out_of_time("versiones taquigráficas", fetched):
             return
@@ -522,6 +524,7 @@ def questions(run):
         if status == "read" and version == READER:
             if not run.dry_run:
                 cs.seen(run.conn, CC, doc_id, run.today)
+                run.conn.commit()
             continue
         if run.out_of_time("asuntos entrados", run.docs):
             return

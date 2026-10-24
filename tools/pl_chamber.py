@@ -518,6 +518,8 @@ def speeches(run):
         if cs.read_state(run.conn, CC, doc_id)[1] == "read":
             if not run.dry_run:
                 cs.seen(run.conn, CC, doc_id, run.today)
+                # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+                run.conn.commit()
             continue
         if run.out_of_time("speeches", fetched):
             return
@@ -529,6 +531,8 @@ def speeches(run):
             if cs.not_found(exc):
                 continue
             run.gap("statement list {0} unreadable: {1}".format(doc_id, str(exc)[:100]))
+            if not run.dry_run:
+                run.conn.commit()
             continue
         everyone = (listed or {}).get("statements") or []
         statements = [st for st in everyone if wanted(st)]
@@ -586,6 +590,8 @@ def speeches(run):
                     if cs.not_found(exc):
                         continue
                     run.gap("statement {0} unreadable: {1}".format(file_id, str(exc)[:80]))
+                    if not run.dry_run:
+                        run.conn.commit()
                     continue
                 fetched += 1
                 pages += 1
@@ -618,6 +624,7 @@ def speeches(run):
             if not run.dry_run:
                 cs.mark_read(run.conn, CC, file_id, "speech-file", date, source, 1, hit,
                              len(got["text"]), run.today)
+                run.conn.commit()
         complete = done >= len(statements)
         prior = run.conn.execute("SELECT matched FROM pl_record_reads WHERE doc_id=?",
                                  (doc_id,)).fetchone()

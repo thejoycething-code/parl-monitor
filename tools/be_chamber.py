@@ -146,6 +146,8 @@ def speeches(run):
         if status == "read":
             if not run.dry_run:
                 cs.seen(run.conn, CC, doc_id, run.today)
+                # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+                run.conn.commit()
             if old and old <= run.since:
                 break
             continue

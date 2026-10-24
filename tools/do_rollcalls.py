@@ -219,12 +219,14 @@ def pull_bills(conn, client, today, period=CURRENT_PERIOD, tax=None, wl=None, wa
         if budget is not None and budget.exhausted():
             log(budget.disclose("iniciativa pages", page - 1))
             _gap(conn, today, "budget spent before iniciativas {0} page {1}".format(period, page))
+            conn.commit()
             return read, ours, gaps + 1
         url = api("iniciativa/getIniciativas", pid, page=page, keyword="")
         try:
             reply = client.get_json(url, FEED, "bills-{0}-p{1}".format(period, page))
         except (FetchError, ValueError) as exc:
             _gap(conn, today, "iniciativas {0} page {1}: {2}".format(period, page, exc))
+            conn.commit()
             gaps += 1
             page += 1
             if total is None or gaps >= 5:
@@ -242,8 +244,8 @@ def pull_bills(conn, client, today, period=CURRENT_PERIOD, tax=None, wl=None, wa
             store_bill(conn, b, res, today)
             read += 1
             ours += on_our_ground(res.issue_areas)
-        if page % 50 == 0:
-            conn.commit()
+        # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+        conn.commit()
         page += 1
     conn.commit()
     return read, ours, gaps
@@ -315,6 +317,7 @@ def pull_members(conn, client, today, period=CURRENT_PERIOD, log=print):
                 reply = client.get_json(url, FEED, "members-{0}-p{1}".format(kw, page))
             except (FetchError, ValueError) as exc:
                 _gap(conn, today, "members '{0}' page {1}: {2}".format(kw, page, exc))
+                conn.commit()
                 gaps += 1
                 break
             total = int(reply.get("total") or 0)
@@ -327,6 +330,7 @@ def pull_members(conn, client, today, period=CURRENT_PERIOD, log=print):
                     m["period"] = m["period"] or period
                     store_member(conn, m, today)
                     seen.add(m["member_key"])
+            conn.commit()
             page += 1
     conn.commit()
     log("do-rollcalls: {0} legislator(s) from the SIL list".format(len(seen)))
@@ -488,6 +492,7 @@ def linked_bills(conn, client, today, d, period_id, tax, wl, watch):
         if sil_id and not conn.execute("SELECT 1 FROM do_bills WHERE bill_key=?", (key,)).fetchone():
             try:
                 fetch_bill(conn, client, today, sil_id, period_id, tax, wl, watch)
+                conn.commit()
             except (FetchError, ValueError):
                 pass   # the key still stands; its areas arrive with the next bill pass
         if key not in keys:
@@ -542,6 +547,7 @@ def sessions_to_read(conn, client, today, period, log=print):
                 stop = True
                 continue
             todo.append(s)
+        conn.commit()
         if stop:
             break
         page += 1
@@ -564,17 +570,20 @@ def pull_votes(conn, client, today, period=CURRENT_PERIOD, tax=None, wl=None, wa
         todo = sessions_to_read(conn, client, today, period, log=log)
     except (FetchError, ValueError) as exc:
         _gap(conn, today, "session list {0}: {1}".format(period, exc))
+        conn.commit()
         return 0, 0, 0, 1
     for s in todo:
         if budget is not None and budget.exhausted():
             log(budget.disclose("votes", stored))
             _gap(conn, today, "budget spent before session {0} ({1}) was read".format(
                 s["number"], s["date"]))
+            conn.commit()
             return stored, ours, with_positions, gaps + 1
         try:
             recs = session_votes(client, s["session_id"], pid)
         except (FetchError, ValueError) as exc:
             _gap(conn, today, "votes of session {0}: {1}".format(s["number"], exc))
+            conn.commit()
             gaps += 1
             continue
         complete = True
@@ -589,6 +598,7 @@ def pull_votes(conn, client, today, period=CURRENT_PERIOD, tax=None, wl=None, wa
                     refs = linked_bills(conn, client, today, d, pid, tax, wl, watch)
                 except (FetchError, ValueError) as exc:
                     _gap(conn, today, "iniciativas of vote {0}: {1}".format(d["division_key"], exc))
+                    conn.commit()
                     gaps += 1
                     complete = False
                     continue
@@ -599,6 +609,7 @@ def pull_votes(conn, client, today, period=CURRENT_PERIOD, tax=None, wl=None, wa
             store_division(conn, d, refs, own, areas, today)
             stored += 1
             ours += on_our_ground(areas)
+            conn.commit()
             if (row is None or not row[1]) and wants_positions(d, areas, refs, watch, today,
                                                                contested_days):
                 try:

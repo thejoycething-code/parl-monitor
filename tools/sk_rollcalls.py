@@ -589,6 +589,8 @@ def read_documents(conn, client, today, term=CURRENT_TERM, tax=None, wl=None, bu
         except FetchError as exc:
             _gap(conn, today, "print {0} page: {1}".format(bkey, exc))
             log("  [gap] print {0}: {1}".format(bkey, str(exc)[:70]))
+            # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+            conn.commit()
             gaps += 1
             continue
         texts, notes = [], []
@@ -613,6 +615,7 @@ def read_documents(conn, client, today, term=CURRENT_TERM, tax=None, wl=None, bu
             # A document refused: not marked read, so the whole print is
             # tried again next week.
             _gap(conn, today, "print {0}: a document was refused".format(bkey))
+            conn.commit()
             gaps += 1
             continue
         areas, terms, excerpt = classify_documents(tax, wl, texts, json.loads(areas_raw or "[]"))

@@ -138,6 +138,8 @@ def pull(conn, client, today, log=print, days=None):
             (sid, pid, date, debate, text, json.dumps(areas),
              json.dumps(res.matched_terms or []), res.tier, today, today))
         stored += 1
+        # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+        conn.commit()
     conn.commit()
     return len(candidates), stored, gaps
 

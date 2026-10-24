@@ -430,6 +430,8 @@ def pull_roster(conn, client, today, log=print, budget=None):
         else:
             report["matched"] += 1
         seen.add(pid)
+        # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+        conn.commit()
     if len(seen) >= MIN_ROSTER and not report["unresolved"]:
         for pid, name, riding in conn.execute(
                 "SELECT person_id, name, constituency FROM ca_members WHERE sitting=1").fetchall():
@@ -482,6 +484,7 @@ def person_for(conn, client, slug, today, cache, budget=None):
              province=PROVINCES.get(prov, prov), party=party,
              parl_mp_id=pid if how == "parl_mp_id" else None, memberships=ships, how=how)
     store_member(conn, pid, got.get("name"), party, riding, PROVINCES.get(prov, prov), today)
+    conn.commit()
     cache[slug] = (pid, ships, party)
     return cache[slug]
 
@@ -498,6 +501,7 @@ def participants(conn, client, ballots, today, budget=None):
         if not position or not slug:
             continue
         pid, ships, party = person_for(conn, client, slug, today, cache, budget)
+        conn.commit()
         if not pid:
             continue
         party = ships.get(b.get("politician_membership_url")) or party
@@ -527,6 +531,7 @@ def pull_divisions(conn, client, today, session=CURRENT_SESSION, tax=None, wl=No
         conn.execute("UPDATE ca_divisions SET source=? WHERE division_key=?", (SOURCE, key))
         if rc.on_our_ground(res.issue_areas):
             ours += 1
+        conn.commit()
     conn.commit()
     want = conn.execute("SELECT division_key, parliament, session, number, areas FROM ca_divisions "
                         "WHERE chamber='commons' AND parliament=? AND session=? AND positions_fetched=0 "
@@ -553,6 +558,7 @@ def fetch_ballots(conn, client, today, want, log=print, budget=None):
             people = participants(conn, client, ballots, today, budget)
         except FetchError as exc:
             rc._gap(conn, today, "{0} (openparliament.ca): {1}".format(key, exc))
+            conn.commit()
             log("  [gap] {0}: {1}".format(key, str(exc)[:80]))
             gaps += 1
             if getattr(exc, "host_skipped", False):
@@ -560,6 +566,7 @@ def fetch_ballots(conn, client, today, want, log=print, budget=None):
             continue
         if not people:
             rc._gap(conn, today, "{0} (openparliament.ca): no ballots returned".format(key))
+            conn.commit()
             gaps += 1
             continue
         short = tally_short(conn, key, people)
@@ -569,6 +576,7 @@ def fetch_ballots(conn, client, today, want, log=print, budget=None):
             # the rest would mark the division read with half its members
             # (23 October 2026: 80-84 stored of 159-170). Left pending instead.
             rc._gap(conn, today, "{0} (openparliament.ca): ballots short of the tally ({1})".format(key, short))
+            conn.commit()
             log("  [gap] {0}: ballots short of the tally ({1}); left for the next run".format(key, short))
             gaps += 1
             continue
@@ -666,12 +674,14 @@ def pull_speeches(conn, client, today, session=CURRENT_SESSION, limit=DEFAULT_SI
         except FetchError as exc:
             conn.execute("INSERT OR IGNORE INTO gaps (edition, feed, detail) VALUES (?,?,?)",
                          (today, FEED, "{0}: {1}".format(key, exc)))
+            conn.commit()
             log("  [gap] sitting {0}: {1}".format(key, str(exc)[:80]))
             gaps += 1
             break               # sittings are read in order; never skip one
         if not speeches:
             conn.execute("INSERT OR IGNORE INTO gaps (edition, feed, detail) VALUES (?,?,?)",
                          (today, FEED, "{0}: no speeches published yet".format(key)))
+            conn.commit()
             gaps += 1
             break
         ivs = [intervention(s, slugs.get(slug_of(s.get("politician_url")))) for s in speeches]
@@ -751,10 +761,17 @@ def sponsor_of(conn, client, d, today, cache, budget=None):
     return (row[0] if row else None), pid
 
 
+def _parl_sess(code):
+    """(parliament, session) of a '45-1' code. A named helper so the write-hold
+    scan (src/write_hold_scan.py) does not take a session string for an HTTP
+    session (24 October 2026)."""
+    return rc.parse_session(code)
+
+
 def link_votes(conn, d, session):
     """A stored division with no bill gains the bill whose record lists it.
     Returns how many."""
-    parl, sess = rc.parse_session(session)
+    parl, sess = _parl_sess(session)
     n = 0
     for url in d.get("vote_urls") or []:
         bits = [b for b in url.split("/") if b]
@@ -794,6 +811,7 @@ def pull_bills(conn, client, today, session=CURRENT_SESSION, tax=None, wl=None, 
         if budget is not None and budget.exhausted():
             log(budget.disclose("openparliament new bills", len(report["added"])))
             break
+        conn.commit()
         try:
             d = bill_detail(client, session, number)
         except FetchError as exc:
@@ -837,6 +855,7 @@ def pull_bills(conn, client, today, session=CURRENT_SESSION, tax=None, wl=None, 
         if budget is not None and budget.exhausted():
             log(budget.disclose("openparliament bill records", report["read"]))
             break
+        conn.commit()
         try:
             d = bill_detail(client, session, number)
         except FetchError as exc:
@@ -981,7 +1000,7 @@ def store_written(conn, found, session, date, today, slugs=None, taxes=None):
     Chris, the backfill never overwrites House-sourced rows); it gains only
     the answer date it lacked."""
     slugs = slugs or {}
-    parl, sess = rc.parse_session(session)
+    parl, sess = _parl_sess(session)
     counts = {"printed": 0, "ours": 0, "marked": 0}
     if not found:
         return counts
@@ -1180,6 +1199,7 @@ def pull_committees(conn, client, today, session=CURRENT_SESSION, log=print, bud
              int(bool(m.get("has_evidence"))), key, today, today))
         report["meetings"] += 1
         report["ahead"] += 1 if (m.get("date") or "") >= today else 0
+        conn.commit()
     conn.commit()
     return report
 
@@ -1539,6 +1559,7 @@ def run(conn, client, today, parts=PARTS, session=CURRENT_SESSION, if_refused=Fa
         except FetchError as exc:
             db.record_gaps(conn, FEED, ["openparliament.ca {0} unreadable: {1}".format(part, exc)],
                            edition=today)
+            conn.commit()
             log("  [gap] ca-openparliament: {0}: {1}".format(part, str(exc)[:160]))
             gaps += 1
             if getattr(exc, "host_skipped", False) or isinstance(exc, robots_guard.RobotsRefused) \

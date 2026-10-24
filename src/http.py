@@ -71,6 +71,7 @@ import os
 import re
 import socket
 import ssl
+import sys
 import threading
 import time
 import urllib.error
@@ -236,6 +237,18 @@ def _maybe_gunzip(raw, headers):
         return gzip.decompress(raw)
     except (OSError, EOFError):
         return raw
+
+
+def _release_store_writes():
+    """Commit any store connection of this thread still inside a write
+    transaction before a request goes out, when the history backfill asks for
+    it (src/db.COMMIT_BEFORE_FETCH_ENV; 24 October 2026: Chris, "fix the
+    Ecuador lock issue now"). A collector's paced request must never be sent
+    while it holds SQLite's one write lock: the other plans on the store wait
+    on it and die "database is locked"."""
+    db = sys.modules.get("src.db")
+    if db is not None and getattr(db, "_LIVE", None) is not None:
+        db.release_write_lock()
 
 
 class FetchError(Exception):
@@ -1058,6 +1071,7 @@ class HttpClient:
         """Run `request()` (one request with its retries) through the
         breaker: refused before it is sent when the host is closed; its
         outcome counted. A refused redirect hop is ours, not the host's."""
+        _release_store_writes()
         self._breaker_check(url, feed, slug)
         self._pace(url, feed, slug)
         try:
@@ -1171,6 +1185,7 @@ class HttpClient:
     def _throttle(self, state):
         """Ensure at least `throttle` seconds (or the host's own floor) since
         this host's last request."""
+        _release_store_writes()      # before the wait, not only before the send
         with state.lock:
             now = self._clock()
             if state.last_request_at is not None:

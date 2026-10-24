@@ -166,6 +166,9 @@ def questions(run):
                       "title": ementa, "text": None, "asker": name, "party": party,
                       "addressee": addressee(ementa), "answered": "untracked",
                       "url": PAGE_URL.format(p["id"])}, m)
+        if not run.dry_run:
+            # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+            run.conn.commit()
     run.read("ric:{0}:{1}".format(run.since, until), "questions", run.today, None,
              len(listed), matched, 0)
     run.log("  [ric] {0} request(s) for information presented since {1}, {2} on our ground"
@@ -346,6 +349,7 @@ def speeches(run):
         if not run.dry_run:
             cs.mark_read(run.conn, CC, sid, "speech-file", sp["data"], None, 1, hit, len(words),
                          run.today)
+            run.conn.commit()
     for (sessao, data), s in sorted(sessions.items(), key=lambda x: (x[0][1] or "", x[0][0])):
         run.read("sessao-{0}".format(sessao), "speeches", data,
                  "{0} pre-filtered on the summary".format(s["pre"]), s["n"], s["matched"],

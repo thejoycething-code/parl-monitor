@@ -497,6 +497,7 @@ def pull_members(conn, client, today, leg, log=print):
         if not url:
             _gap(conn, today, "members page: no {0} file linked".format(stem))
             log("  [gap] members page: no {0} file linked".format(stem))
+            conn.commit()
             gaps += 1
             continue
         try:
@@ -504,11 +505,14 @@ def pull_members(conn, client, today, leg, log=print):
         except (FetchError, ValueError) as exc:
             _gap(conn, today, "{0}: {1}".format(stem, exc))
             log("  [gap] {0}: {1}".format(stem, str(exc)[:90]))
+            conn.commit()
             gaps += 1
             continue
         for m in parse_members(records, sitting):
             store_member(conn, leg, m, today)
             n += 1
+        # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+        conn.commit()
     conn.commit()
     return n, gaps
 
@@ -574,6 +578,7 @@ def pull_initiatives(conn, client, today, tax=None, log=print):
         if not url:
             _gap(conn, today, "initiatives page: no {0} file linked".format(stem))
             log("  [gap] initiatives page: no {0} file linked".format(stem))
+            conn.commit()
             gaps += 1
             continue
         try:
@@ -581,12 +586,14 @@ def pull_initiatives(conn, client, today, tax=None, log=print):
         except (FetchError, ValueError) as exc:
             _gap(conn, today, "{0}: {1}".format(stem, exc))
             log("  [gap] {0}: {1}".format(stem, str(exc)[:90]))
+            conn.commit()
             gaps += 1
             continue
         for i in parse_initiatives(records):
             _key, areas = store_initiative(conn, i, tax, today)
             read += 1
             ours += on_our_ground(areas)
+        conn.commit()
     conn.commit()
     return read, ours, gaps
 

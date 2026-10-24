@@ -286,6 +286,9 @@ def interventions(conn, search, tax, since, until, today, budget_s, log=print):
                      ini.get("objeto_iniciativa"), r.get("edia"), url,
                      json.dumps(sorted(res.issue_areas)), json.dumps(res.matched_terms), res.tier,
                      today, today))
+            # Commit each page: a busy day runs to several paced pages, and
+            # never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+            conn.commit()
             if not rows or page * PAGE >= total:
                 break
             page += 1

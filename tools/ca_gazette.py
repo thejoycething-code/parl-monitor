@@ -336,6 +336,7 @@ def read_issue(conn, client, issue, tax, wl, today, log=print):
         return 0, 0, 0
     if not items:
         _gap(conn, today, "{0}: index listed no items (markup changed?)".format(issue["issue_key"]))
+        conn.commit()
         log("  [gap] {0}: the index parsed to nothing".format(issue["issue_key"]))
         return 0, 0, 1
     ours = gaps = 0
@@ -351,6 +352,8 @@ def read_issue(conn, client, issue, tax, wl, today, log=print):
             page = _get(client, base, "notices-" + os.path.basename(base))
         except FetchError as exc:
             _gap(conn, today, "{0}: {1}".format(base, exc))
+            # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
+            conn.commit()
             log("  [gap] {0}: {1}".format(os.path.basename(base), str(exc)[:60]))
             gaps += 1
             continue
@@ -366,6 +369,7 @@ def read_issue(conn, client, issue, tax, wl, today, log=print):
                     _get(client, it["url"], "item-" + os.path.basename(it["url"])))
             except FetchError as exc:
                 _gap(conn, today, "{0}: {1}".format(it["url"], exc))
+                conn.commit()
                 log("  [gap] {0}: {1}".format(os.path.basename(it["url"]), str(exc)[:60]))
                 gaps += 1
                 continue
@@ -389,6 +393,7 @@ def read_issue(conn, client, issue, tax, wl, today, log=print):
         ours += on_our_ground(areas)
         _store(conn, issue, it, registration, days, until, areas, terms, tier, excerpt,
                matched_on, text, today)
+        conn.commit()
     if not gaps:
         _mark_read(conn, issue, len(items), ours, today)
     conn.commit()
