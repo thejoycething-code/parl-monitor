@@ -689,6 +689,15 @@ CREATE TABLE IF NOT EXISTS dv_post (
   first_seen TEXT NOT NULL, last_seen TEXT NOT NULL,
   PRIMARY KEY (nation, person_id, kind, name, started)
 );
+-- Westminster written questions on our issues still awaiting an answer
+-- (tools/pull_pq_awaiting.py, 24 October 2026): a snapshot of what waits now.
+CREATE TABLE IF NOT EXISTS pq_awaiting (
+  id TEXT PRIMARY KEY,
+  uin TEXT, house TEXT, heading TEXT, question_text TEXT,
+  member_id INTEGER, member TEXT, party TEXT,
+  department TEXT, tabled TEXT, due TEXT, areas TEXT, url TEXT,
+  seen TEXT NOT NULL
+);
 CREATE TABLE IF NOT EXISTS ni_committees (
   committee_id TEXT PRIMARY KEY,  -- OrganisationId from organisations.asmx
   name TEXT NOT NULL,
@@ -2477,6 +2486,7 @@ TABLES = (
     "sp_scored",
     "dv_contact",
     "dv_post",
+    "pq_awaiting",
     "ni_committees",
     "ni_sittings",
     "ni_votes",

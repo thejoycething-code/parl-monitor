@@ -27,6 +27,7 @@ WEEK=$(TZ=Europe/London python3 -c "import datetime; t=datetime.date.today(); pr
 echo "Pulling for week commencing $WEEK"
 TRIAGE=auto python3 run_weekly.py --pull "$WEEK" || rc=1
 python3 tools/backfill_pq_text.py --limit 400 || rc=1
+python3 tools/pull_pq_awaiting.py || rc=1        # questions still awaiting an answer (24 Oct 2026)
 python3 tools/pull_pbc_attendance.py || rc=1
 python3 tools/load_appgs.py || rc=1
 python3 tools/pull_interests.py || rc=1
