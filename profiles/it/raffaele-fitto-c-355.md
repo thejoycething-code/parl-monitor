@@ -13,6 +13,10 @@ Italy, Camera dei deputati. From the parliamentary monitor's store; positions ar
 
 Group spells, as the source dates them: FORZA ITALIA (3 May 2006 to 28 April 2008); POPOLO DELLA LIBERTA' (5 May 2008 to 14 March 2013); IL POPOLO DELLA LIBERTA' - BERLUSCONI PRESIDENTE (19 March 2013 to 25 June 2014); FRATELLI D'ITALIA (18 October 2022 to 2 December 2024).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: FDI (first 23 November 2022, last 27 November 2024).

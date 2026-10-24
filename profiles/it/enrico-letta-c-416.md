@@ -13,6 +13,11 @@ Italy, Camera dei deputati. From the parliamentary monitor's store; positions ar
 
 Group spells, as the source dates them: MARGHERITA, DL-L'ULIVO (4 June 2001 to 19 July 2004); L'ULIVO (3 May 2006 to 28 April 2008); PARTITO DEMOCRATICO (5 May 2008 to 14 March 2013); PARTITO DEMOCRATICO (19 March 2013 to 23 July 2015); PARTITO DEMOCRATICO (6 October 2021 to 12 October 2022); PARTITO DEMOCRATICO - ITALIA DEMOCRATICA E PROGRESSISTA (18 October 2022 to 20 December 2024).
 
+## 5CA placement
+
+- assisted dying (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-01-19; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/it-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: PD-IDP (first 23 November 2022, last 27 November 2024).

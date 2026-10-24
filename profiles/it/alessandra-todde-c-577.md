@@ -13,6 +13,14 @@ Italy, Camera dei deputati. From the parliamentary monitor's store; positions ar
 
 Group spells, as the source dates them: MOVIMENTO 5 STELLE (18 October 2022 to 9 April 2024).
 
+## 5CA placement
+
+- abortion (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-01-24; weak (automatic verdict, not signed off)).
+- assisted dying (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-01-19; weak (automatic verdict, not signed off)).
+- sex-based rights (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-01-24; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/it-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: M5S (first 23 November 2022, last 4 April 2024).

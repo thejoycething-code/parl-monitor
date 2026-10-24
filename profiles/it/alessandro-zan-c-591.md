@@ -13,6 +13,14 @@ Italy, Camera dei deputati. From the parliamentary monitor's store; positions ar
 
 Group spells, as the source dates them: SINISTRA ECOLOGIA LIBERTA' (19 March 2013 to 24 June 2014); MISTO (24 June 2014 to 17 November 2014); PARTITO DEMOCRATICO (17 November 2014 to 22 March 2018); PARTITO DEMOCRATICO (27 March 2018 to 12 October 2022); PARTITO DEMOCRATICO - ITALIA DEMOCRATICA E PROGRESSISTA (18 October 2022 to 9 July 2024).
 
+## 5CA placement
+
+- abortion (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-04-18; weak (automatic verdict, not signed off)).
+- assisted dying (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-01-19; weak (automatic verdict, not signed off)).
+- sex-based rights (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-01-24; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/it-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: PD-IDP (first 23 November 2022, last 3 July 2024).

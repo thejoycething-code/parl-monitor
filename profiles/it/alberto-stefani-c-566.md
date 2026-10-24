@@ -13,49 +13,57 @@ Italy, Camera dei deputati. From the parliamentary monitor's store; positions ar
 
 Group spells, as the source dates them: LEGA - SALVINI PREMIER (27 March 2018 to 12 October 2022); LEGA - SALVINI PREMIER (18 October 2022 to 9 December 2025).
 
+## 5CA placement
+
+- abortion (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-07-23; weak (automatic verdict, not signed off)).
+- assisted dying (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-01-19; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-09-18; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/it-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: LEGA (first 23 November 2022, last 4 December 2025).
 
-## Votes on our ground (337)
+## Votes on our ground (352)
 
-Recorded positions (337): “mission” 146, “no” 77, “absent” 67, “aye” 46, “abstain” 1.
-By area (every vote): abortion: “absent” 4, “no” 4, “aye” 3, “mission” 2; assisted dying: “no” 6, “mission” 2, “absent” 1; sex-based rights: “mission” 46, “absent” 35, “aye” 27, “no” 21; parental rights and education: “mission” 50, “no” 12, “absent” 1, “abstain” 1, “aye” 1; free speech and civil liberties: “no” 5, “aye” 4, “absent” 1, “mission” 1; religious freedom: “aye” 5, “absent” 1, “mission” 1; marriage and family: “mission” 40, “no” 8, “absent” 7, “aye” 4, “abstain” 1; surrogacy and embryology: “no” 24, “absent” 18, “aye” 2; prostitution and trafficking: “mission” 6, “absent” 4, “no” 3, “abstain” 1, “aye” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 123 vote(s): with their party's majority 123, against it 0.
+Recorded positions (352): “mission” 146, “no” 83, “absent” 76, “aye” 46, “abstain” 1.
+By area (every vote): abortion: “absent” 5, “no” 4, “aye” 3, “mission” 2; assisted dying: “no” 7, “mission” 2, “absent” 1; sex-based rights: “mission” 46, “absent” 35, “aye” 27, “no” 22; parental rights and education: “mission” 57, “no” 16, “absent” 2, “abstain” 1, “aye” 1; free speech and civil liberties: “absent” 5, “no” 5, “aye” 4, “mission” 1; religious freedom: “aye” 5, “absent” 1, “mission” 1; marriage and family: “mission” 42, “no” 9, “absent” 8, “aye” 4, “abstain” 1; surrogacy and embryology: “no” 24, “absent” 18, “aye” 2; prostitution and trafficking: “mission” 7, “absent” 6, “no” 3, “abstain” 1, “aye” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 129 vote(s): with their party's majority 129, against it 0.
 With us or against us, on the 32 recorded vote(s) with a verdict: with us 29, against us 3 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/25 - Votazione Ordine del giorno 9/2423-A E ABB/25; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
+| 3 Dec 2025 | absent | LEGA (at the vote) | [ODG 9/2574-A/3 - Votazione Ordine del giorno 9/2574-A/3; on: Delega al Governo per il recepimento delle direttive europee e l'attuazione di…](https://www.camera.it/leg19/126?leg=19&idDocumento=2574) · bill's areas | marriage and family, tier 1 |
+| 3 Dec 2025 | absent | LEGA (at the vote) | [ODG 9/2574-A/1 - Votazione Ordine del giorno 9/2574-A/1; on: Delega al Governo per il recepimento delle direttive europee e l'attuazione di…](https://www.camera.it/leg19/126?leg=19&idDocumento=2574) · bill's areas | abortion, tier 1 |
+| 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/25 - Votazione Ordine del giorno 9/2423-A E ABB/25; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education, tier 1 |
 | 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/24 - Votazione Ordine del giorno 9/2423-A E ABB/24; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
 | 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/23 - Votazione Ordine del giorno 9/2423-A E ABB/23; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
 | 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/22 - Votazione Ordine del giorno 9/2423-A E ABB/22; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
-| 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/21 - Votazione Ordine del giorno 9/2423-A E ABB/21; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
+| 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/21 - Votazione Ordine del giorno 9/2423-A E ABB/21; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education, tier 1 |
 | 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/20 - Votazione Ordine del giorno 9/2423-A E ABB/20; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
-| 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/19 - Votazione Ordine del giorno 9/2423-A E ABB/19; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
-| 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/18 - Votazione Ordine del giorno 9/2423-A E ABB/18; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
-| 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/17 - Votazione Ordine del giorno 9/2423-A E ABB/17; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
+| 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/19 - Votazione Ordine del giorno 9/2423-A E ABB/19; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education, tier 1 |
+| 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/18 - Votazione Ordine del giorno 9/2423-A E ABB/18; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education, tier 1 |
+| 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/17 - Votazione Ordine del giorno 9/2423-A E ABB/17; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education, tier 1 |
 | 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/14 - Votazione Ordine del giorno 9/2423-A E ABB/14; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
-| 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/13 - Votazione Ordine del giorno 9/2423-A E ABB/13; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
-| 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/12 - Votazione Ordine del giorno 9/2423-A E ABB/12; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
+| 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/13 - Votazione Ordine del giorno 9/2423-A E ABB/13; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education, tier 1 |
+| 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/12 - Votazione Ordine del giorno 9/2423-A E ABB/12; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education, tier 1 |
 | 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/11 - Votazione Ordine del giorno 9/2423-A E ABB/11; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
 | 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/10 - Votazione Ordine del giorno 9/2423-A E ABB/10; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
 | 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/9 - Votazione Ordine del giorno 9/2423-A E ABB/9; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
-| 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/8 - Votazione Ordine del giorno 9/2423-A E ABB/8; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
-| 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/6 - Votazione Ordine del giorno 9/2423-A E ABB/6; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
-| 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/5 - Votazione Ordine del giorno 9/2423-A E ABB/5; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
-| 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/4 - Votazione Ordine del giorno 9/2423-A E ABB/4; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
-| 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/3 - Votazione Ordine del giorno 9/2423-A E ABB/3; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
+| 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/8 - Votazione Ordine del giorno 9/2423-A E ABB/8; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education, tier 1 |
+| 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/6 - Votazione Ordine del giorno 9/2423-A E ABB/6; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education, tier 1 |
+| 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/5 - Votazione Ordine del giorno 9/2423-A E ABB/5; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education, tier 1 |
 
-317 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+332 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1 of 941 recorded vote(s) (809 absent, 131 excused or on leave), 2025-10-21 to 2025-12-04.
+- **Plenary votes** (derived): cast a vote in 1 of 862 recorded vote(s) (766 absent, 95 excused or on leave), 2025-10-22 to 2025-12-04.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-20. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-22. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

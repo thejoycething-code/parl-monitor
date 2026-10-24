@@ -13,14 +13,23 @@ Italy, Camera dei deputati. From the parliamentary monitor's store; positions ar
 
 Group spells, as the source dates them: MOVIMENTO 5 STELLE (18 October 2022 to 22 July 2025).
 
+## 5CA placement
+
+- abortion (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-01-24; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-07-09; weak (automatic verdict, not signed off)).
+- religious freedom (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-05-07; weak (automatic verdict, not signed off)).
+- sex-based rights (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-01-24; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/it-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: M5S (first 23 November 2022, last 17 July 2025).
 
-## Votes on our ground (206)
+## Votes on our ground (216)
 
-Recorded positions (206): “absent” 102, “aye” 91, “no” 8, “abstain” 4, “mission” 1.
-By area (every vote): abortion: “aye” 8, “absent” 4, “abstain” 1; assisted dying: “aye” 5, “absent” 4; sex-based rights: “absent” 71, “aye” 13; parental rights and education: “aye” 12, “absent” 5, “mission” 1, “no” 1; free speech and civil liberties: “absent” 7, “aye” 4; religious freedom: “absent” 6, “aye” 1; marriage and family: “aye” 13, “absent” 5, “no” 4, “abstain” 2; surrogacy and embryology: “aye” 36, “absent” 4, “no” 3, “abstain” 1; prostitution and trafficking: “aye” 6, “absent” 3, “abstain” 1, “no” 1.
+Recorded positions (216): “absent” 112, “aye” 91, “no” 8, “abstain” 4, “mission” 1.
+By area (every vote): abortion: “aye” 8, “absent” 4, “abstain” 1; assisted dying: “absent” 5, “aye” 5; sex-based rights: “absent” 72, “aye” 13; parental rights and education: “aye” 12, “absent” 9, “mission” 1, “no” 1; free speech and civil liberties: “absent” 11, “aye” 4; religious freedom: “absent” 6, “aye” 1; marriage and family: “aye” 13, “absent” 6, “no” 4, “abstain” 2; surrogacy and embryology: “aye” 36, “absent” 4, “no” 3, “abstain” 1; prostitution and trafficking: “aye” 6, “absent” 3, “abstain” 1, “no” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 99 vote(s): with their party's majority 99, against it 0.
 With us or against us, on the 39 recorded vote(s) with a verdict: with us 4, against us 35 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -28,7 +37,17 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 24 Jun 2025 | absent | M5S (at the vote) | [SUBEM 0.19.200.4 - Votazione; on: Disposizioni e deleghe al Governo in materia di intelligenza artificiale](https://www.camera.it/leg19/126?leg=19&idDocumento=2316) · bill's areas | marriage and family, tier 1 |
+| 24 Jun 2025 | absent | M5S (at the vote) | [EM 7.2 - Votazione; on: Disposizioni e deleghe al Governo in materia di intelligenza artificiale](https://www.camera.it/leg19/126?leg=19&idDocumento=2316) · bill's areas | assisted dying, tier 1 |
+| 24 Jun 2025 | absent | M5S (at the vote) | [EM 1.2 - Votazione; on: Disposizioni e deleghe al Governo in materia di intelligenza artificiale](https://www.camera.it/leg19/126?leg=19&idDocumento=2316) · bill's areas | free speech and civil liberties, tier 1 |
 | 17 Jun 2025 | absent | M5S (at the vote) | MOZ 1-457 - Votazione · bill's areas | free speech and civil liberties, tier 1 |
+| 11 Jun 2025 | absent | M5S (at the vote) | [ODG 9/2280/6 - Votazione Ordine del giorno 9/2280/6; on: Delega al Governo per il recepimento delle direttive europee e l'attuazione di alt…](https://www.camera.it/leg19/126?leg=19&idDocumento=2280) · bill's areas | sex-based rights, parental rights and education, tier 1 |
+| 3 Jun 2025 | absent | M5S (at the vote) | [ODG 9/2420/43 - Votazione Ordine del giorno 9/2420/43; on: Conversione in legge, con modificazioni, del decreto-legge 7 aprile 2025, n. 45,…](https://www.camera.it/leg19/126?leg=19&idDocumento=2420) · bill's areas | parental rights and education, tier 1 |
+| 3 Jun 2025 | absent | M5S (at the vote) | [ODG 9/2420/5 - Votazione Ordine del giorno 9/2420/5; on: Conversione in legge, con modificazioni, del decreto-legge 7 aprile 2025, n. 45, r…](https://www.camera.it/leg19/126?leg=19&idDocumento=2420) · bill's areas | parental rights and education, tier 1 |
+| 3 Jun 2025 | absent | M5S (at the vote) | [ODG 9/2420/3 - Votazione Ordine del giorno 9/2420/3; on: Conversione in legge, con modificazioni, del decreto-legge 7 aprile 2025, n. 45, r…](https://www.camera.it/leg19/126?leg=19&idDocumento=2420) · bill's areas | parental rights and education, tier 1 |
+| 28 May 2025 | absent | M5S (at the vote) | [ODG 9/2355/107 - Votazione Ordine del giorno 9/2355/107; on: Conversione in legge del decreto-legge 11 aprile 2025, n. 48, recante disposiz…](https://www.camera.it/leg19/126?leg=19&idDocumento=2355) · bill's areas | free speech and civil liberties, tier 1 |
+| 28 May 2025 | absent | M5S (at the vote) | [ODG 9/2355/71 - Votazione Ordine del giorno 9/2355/71; on: Conversione in legge del decreto-legge 11 aprile 2025, n. 48, recante disposizio…](https://www.camera.it/leg19/126?leg=19&idDocumento=2355) · bill's areas | free speech and civil liberties, tier 1 |
+| 28 May 2025 | absent | M5S (at the vote) | [ODG 9/2355/59 - Votazione Ordine del giorno 9/2355/59; on: Conversione in legge del decreto-legge 11 aprile 2025, n. 48, recante disposizio…](https://www.camera.it/leg19/126?leg=19&idDocumento=2355) · bill's areas | free speech and civil liberties, tier 1 |
 | 6 May 2025 | absent | M5S (at the vote) | [Ratifica accordo emendativo con la Santa Sede per l'assistenza spirituale delle forze armate; on: Ratifica ed esecuzione dello Scambio di l…](https://www.camera.it/leg19/126?leg=19&idDocumento=2307) | religious freedom, tier 2 |
 | 6 May 2025 | absent | M5S (at the vote) | [Articolo 5 - Votazione Articolo 5 DDL n. 2307; on: Ratifica ed esecuzione dello Scambio di lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg19/126?leg=19&idDocumento=2307) · bill's areas | religious freedom |
 | 6 May 2025 | absent | M5S (at the vote) | [Articolo 4 - Votazione Articolo 4 DDL n. 2307; on: Ratifica ed esecuzione dello Scambio di lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg19/126?leg=19&idDocumento=2307) · bill's areas | religious freedom |
@@ -38,18 +57,8 @@ The latest 20:
 | 6 May 2025 | absent | M5S (at the vote) | Mozione n. 1-00403 (Nuova formulazione) BONAFE' SIMONA (PD-IDP) ed altri - Votazione Mozione 1\_00403 · bill's areas | assisted dying, tier 1 |
 | 20 Mar 2025 | absent | M5S (at the vote) | Mozione n. 1-00407, ad eccezione del capoverso quattordicesimo della parte dispositiva, D'ORSO VALENTINA (M5S) ed altri - Votazione Mozione… · bill's areas | marriage and family, tier 1 |
 | 19 Mar 2025 | absent | M5S (at the vote) | [Ordine del giorno n. 9/2084/20 DI BIASE MICHELA (PD-IDP) - Votazione Ordine del giorno 9/2084/20 PDL n. 2084; on: Modifiche alla disciplina…](https://www.camera.it/leg19/126?leg=19&idDocumento=2084) · bill's areas | prostitution and trafficking, tier 1 |
-| 11 Feb 2025 | aye | M5S (at the vote) | Mozione n. 1-00391, ad eccezione dei capoversi terzo, sesto e decimo della parte dispositiva, BENZONI FABRIZIO (APERRE) ed altri - Votazion… · bill's areas | assisted dying, tier 1 |
-| 5 Feb 2025 | aye | M5S (at the vote) | [Ordine del giorno n. 9/2183/76 CARAMIELLO ALESSANDRO (M5S) - Votazione Ordine del giorno 9/2183/76 DDL n. 2183; on: Conversione in legge, c…](https://www.camera.it/leg19/126?leg=19&idDocumento=2183) · bill's areas · their vote meant: to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 27 dicembre 2024, n. 201…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
-| 22 Jan 2025 | aye | M5S (at the vote) | Risoluzione n. 6-00158, limitatamente al capoverso trentesimo della parte dispositiva, D'ORSO VALENTINA (M5S) ed altri - Votazione Risoluzi… · bill's areas | assisted dying, tier 1 |
-| 22 Jan 2025 | aye | M5S (at the vote) | Risoluzione n. 6-00158, limitatamente al capoverso ventisettesimo della parte dispositiva, D'ORSO VALENTINA (M5S) ed altri - Votazione Riso… · bill's areas | parental rights and education, tier 1 |
-| 22 Jan 2025 | aye | M5S (at the vote) | Risoluzione n. 6-00158, limitatamente ai capoversi dodicesimo, tredicesimo, quattordicesimo, quindicesimo, diciannovesimo, ventunesimo, ven… · bill's areas | free speech and civil liberties, tier 1 |
-| 21 Jan 2025 | absent | M5S (at the vote) | [Emendamento 7.6 ASCARI STEFANIA (M5S) - Votazione Emendamento 7.6 DDL n. 2196; on: Conversione in legge, con modificazioni, del decreto-leg…](https://www.camera.it/leg19/126?leg=19&idDocumento=2196) · bill's areas | marriage and family, tier 1 |
-| 20 Dec 2024 | aye | M5S (at the vote) | [Ordine del giorno n. 9/2112-bis/203 FERRARI SARA (PD-IDP) - Votazione Ordine del giorno 9/2112-bis/203 DDL n. 2112-bis](https://www.camera.it/leg19/126?leg=19&idDocumento=2112) · bill's areas · their vote meant: to adopt the order of the day 9 (a non-binding motion) on the text “Ordine del giorno n. 9/2112-bis/203 FERRARI SARA (PD-IDP) - Votazione Ordine del giorno…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
-| 20 Dec 2024 | aye | M5S (at the vote) | [Ordine del giorno n. 9/2112-bis/97 QUARTINI ANDREA (M5S) - Votazione Ordine del giorno 9/2112-bis/97 DDL n. 2112-bis](https://www.camera.it/leg19/126?leg=19&idDocumento=2112) · bill's areas · their vote meant: to adopt the order of the day 9 (a non-binding motion) on the text “Ordine del giorno n. 9/2112-bis/97 QUARTINI ANDREA (M5S) - Votazione Ordine del giorno…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
-| 20 Dec 2024 | aye | M5S (at the vote) | [Ordine del giorno n. 9/2112-bis/84 ASCARI STEFANIA (M5S) - Votazione Ordine del giorno 9/2112-bis/84 DDL n. 2112-bis](https://www.camera.it/leg19/126?leg=19&idDocumento=2112) · bill's areas · their vote meant: to adopt the order of the day 9 (a non-binding motion) on the text “Ordine del giorno n. 9/2112-bis/84 ASCARI STEFANIA (M5S) - Votazione Ordine del giorno…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
-| 27 Nov 2024 | absent | M5S (at the vote) | Mozione n. 1-00355, limitatamente al capoverso quarto della parte dispositiva, ASCARI STEFANIA (M5S) ed altri - Votazione Mozione 1\_00355 · bill's areas | parental rights and education, tier 1 |
 
-186 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+196 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -9,6 +9,10 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 - Not in the service source read (it-camera, 12 October 2026: every Camera dei deputati mandate of the Republic (legislatures 1 to 19); the Senate is not read (its SPARQL refuses us)): nothing is said about this member's service.
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
+
 ## Party history
 
 - Aut (SVP-PATT, Cb): 18 October 2022 to 22 September 2023 (the Senate's group spells)

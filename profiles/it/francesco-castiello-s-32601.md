@@ -9,6 +9,11 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 - Not in the service source read (it-camera, 12 October 2026: every Camera dei deputati mandate of the Republic (legislatures 1 to 19); the Senate is not read (its SPARQL refuses us)): nothing is said about this member's service.
 
+## 5CA placement
+
+- surrogacy and embryology (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/it-5ca-*.csv).
+
 ## Party history
 
 - M5S: 18 October 2022 to 31 December 2024 (the Senate's group spells)

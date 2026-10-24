@@ -18,105 +18,71 @@ Non modificare le righe ###.
 ## Gruppi
 
 ### group: FDI
-- voti: 2026-03-04, MOZ 1-545 NF - Votazione: Contrario 73
+- voti: 2026-07-08, EM 1.28 - Votazione: Contrario 70
 ONSIDE: 
 NOTE: 
 
 ### group: PD-IDP
-- voti: 2026-03-04, MOZ 1-545 NF - Votazione: Favorevole 62
-ONSIDE: 
-NOTE: 
-
-### group: M5S
-- voti: 2026-03-04, MOZ 1-545 NF - Votazione: Favorevole 33
+- voti: 2026-07-08, EM 1.28 - Votazione: Favorevole 51
 ONSIDE: 
 NOTE: 
 
 ### group: LEGA
-- voti: 2026-03-04, MOZ 1-545 NF - Votazione: Contrario 32
+- voti: 2026-07-08, EM 1.28 - Votazione: Contrario 37
+ONSIDE: 
+NOTE: 
+
+### group: M5S
+- voti: 2026-07-08, EM 1.28 - Votazione: Favorevole 36
 ONSIDE: 
 NOTE: 
 
 ### group: FI-PPE
-- voti: 2026-03-04, MOZ 1-545 NF - Votazione: Contrario 30
+- voti: 2026-07-08, EM 1.28 - Votazione: Contrario 32
+ONSIDE: 
+NOTE: 
+
+### group: MISTO
+- voti: 2026-07-08, EM 1.28 - Votazione: Favorevole 3, Contrario 6, Astenuto 4
 ONSIDE: 
 NOTE: 
 
 ### group: AVS
-- voti: 2026-03-04, MOZ 1-545 NF - Votazione: Favorevole 9
+- voti: 2026-07-08, EM 1.28 - Votazione: Favorevole 9
 ONSIDE: 
 NOTE: 
 
-### group: APERRE
-- voti: 2026-03-04, MOZ 1-545 NF - Votazione: Favorevole 6
+### group: AZ-PER-RE
+- voti: 2026-07-08, EM 1.28 - Votazione: Astenuto 8
 ONSIDE: 
 NOTE: 
 
-### group: M-ALT
-- voti: 2026-03-04, MOZ 1-545 NF - Votazione: Favorevole 3, Contrario 3
+### group: NM(N-C-U-I)-M
+- voti: 2026-07-08, EM 1.28 - Votazione: Contrario 3
 ONSIDE: 
 NOTE: 
 
-### group: IVICRE
-- voti: 2026-03-04, MOZ 1-545 NF - Votazione: Favorevole 4
-ONSIDE: 
-NOTE: 
-
-### group: NM-M-C
-- voti: 2026-03-04, MOZ 1-545 NF - Votazione: Contrario 4
-ONSIDE: 
-NOTE: 
-
-### group: M-MIN
-- voti: 2026-03-04, MOZ 1-545 NF - Votazione: Favorevole 4
-ONSIDE: 
-NOTE: 
-
-### group: M-+EUR
-- voti: 2026-03-04, MOZ 1-545 NF - Votazione: Favorevole 1
+### group: IV-C-RE
+- voti: 2026-07-08, EM 1.28 - Votazione: Astenuto 3
 ONSIDE: 
 NOTE: 
 
 ## Membri
 
-### member: Andrea De Bertoldi
-- Gruppo: FDI
-- Su questo tema: Favorevole 1, Contrario 5
-ONSIDE: 
-NOTE: 
-
-### member: Dieter Steger
+### member: Benedetto Della Vedova
 - Gruppo: MISTO
-- Su questo tema: Favorevole 4, Contrario 1, Astenuto 1
+- Su questo tema: Favorevole 2, nessun dato 4
 ONSIDE: 
 NOTE: 
 
-### member: Edoardo Ziello
-- Gruppo: LEGA
-- Su questo tema: Contrario 6
+### member: Luca Pastorino
+- Gruppo: MISTO
+- Su questo tema: Favorevole 1, nessun dato 5
 ONSIDE: 
 NOTE: 
 
-### member: Enrico Costa
-- Gruppo: AZ-PER-RE
-- Su questo tema: Favorevole 1, Contrario 1, nessun dato 4
-ONSIDE: 
-NOTE: 
-
-### member: Giulio Centemero
-- Gruppo: LEGA
-- Su questo tema: Contrario 5, nessun dato 1
-ONSIDE: 
-NOTE: 
-
-### member: Silvana Comaroli
-- Gruppo: LEGA
-- Su questo tema: Contrario 6
-ONSIDE: 
-NOTE: 
-
-### member: Valentina Grippo
-- Gruppo: AZ-PER-RE
-- Su questo tema: Favorevole 3, Astenuto 1, nessun dato 2
+### member: Riccardo Magi
+- Gruppo: MISTO
+- Su questo tema: Favorevole 5, nessun dato 1
 ONSIDE: 
 NOTE:

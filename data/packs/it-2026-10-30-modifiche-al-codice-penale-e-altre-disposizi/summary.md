@@ -13,15 +13,15 @@
 
 ## What the pack holds
 
-- 0 recorded vote(s) on the bill (0 decisive), 1 recent vote(s) on the same issues.
-- 400 member(s) with a record on them; 2 broke with their group (arithmetic on the record, never a stance).
-- Agenda: 3 slot(s) found (collected).
+- 0 recorded vote(s) on the bill (0 decisive), 2 recent vote(s) on the same issues.
+- 413 member(s) with a record on them; 2 broke with their group (arithmetic on the record, never a stance).
+- Agenda: 4 slot(s) found (collected).
 - Placements: awaiting sign-off (no confirmed reading on these issues), so nobody is placed.
 
 ## Before the debate
 
 Work through the checklist (checklist.md): write yes or no on each ONSIDE line. Blank is not agreement. Add the speakers once the list is published (tools/country_debate_pack.py --speakers).
 
-Built 2026-10-21 by the Italy weekly (tools/country_debate_packs.py) from the store alone: nothing fetched, no AI called, nothing sent.
+Built 2026-10-24 by the Italy weekly (tools/country_debate_packs.py) from the store alone: nothing fetched, no AI called, nothing sent.
 
 On the staff site: /it/debate-packs/it-2026-10-30-modifiche-al-codice-penale-e-altre-disposizi.html
