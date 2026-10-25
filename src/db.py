@@ -718,6 +718,13 @@ CREATE TABLE IF NOT EXISTS seat_results (
   url TEXT,
   PRIMARY KEY (current, election, position)   -- two "Greg Smith"s stood in Mid Bucks in 2024
 );
+-- Each seat's Wikipedia infobox facts (tools/pull_seat_results.py, 25 October
+-- 2026): when it was created, from which seats, its type, county and towns.
+CREATE TABLE IF NOT EXISTS seat_info (
+  current TEXT PRIMARY KEY,       -- 2024 seat code
+  created TEXT, abolished TEXT, type TEXT, previous TEXT, county TEXT, towns TEXT, members TEXT,
+  url TEXT
+);
 CREATE TABLE IF NOT EXISTS ni_committees (
   committee_id TEXT PRIMARY KEY,  -- OrganisationId from organisations.asmx
   name TEXT NOT NULL,
@@ -2508,6 +2515,7 @@ TABLES = (
     "dv_post",
     "pq_awaiting",
     "seat_results",
+    "seat_info",
     "ni_committees",
     "ni_sittings",
     "ni_votes",

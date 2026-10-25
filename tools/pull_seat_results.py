@@ -29,6 +29,8 @@ from __future__ import annotations
 
 import argparse
 import csv
+import datetime
+import html
 import io
 import os
 import re
@@ -172,13 +174,25 @@ def party_name(value):
     return s.strip()
 
 
+MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
+
+
 def election_label(title):
-    """'[[1974 ...|General election October 1974]]: Blackburn' -> 'Oct 1974'."""
+    """'[[1974 ...|General election October 1974]]: Blackburn' -> 'Oct 1974';
+    'By-election, 2 Oct 1875' or '[[2025 Runcorn and Helsby by-election]]'
+    -> 'Oct 1875 by-election' / '2025 by-election'."""
     t = plain(title)
-    m = re.search(r"\b(18\d\d|19\d\d|20\d\d)\b", t)
-    if not m or "general election" not in t.lower():
+    m = re.search(r"\b(1[6-9]\d\d|20\d\d)\b", t)
+    if not m:
         return None
-    year = m.group(1)
+    year, low = m.group(1), t.lower()
+    if "by-election" in low or "by election" in low:
+        d = re.search(r"\b\d{1,2}(?:st|nd|rd|th)?\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+(\d{4})", t)
+        if not d:
+            d = re.search(r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+(\d{4})", t)
+        return "{0} {1} by-election".format(d.group(1), d.group(2)) if d else year + " by-election"
+    if "general election" not in low:
+        return None
     if year == "1974" or year == "1910":
         if re.search(r"\bFeb|January|Jan\b", t):
             return ("Jan " if year == "1910" else "Feb ") + year
@@ -187,8 +201,80 @@ def election_label(title):
     return year
 
 
+def label_year(label):
+    return int(re.search(r"\d{4}", label).group(0))
+
+
+INFOBOX = {"year": "created", "abolished": "abolished", "type": "type", "previous": "previous",
+           "county": "county", "towns": "towns", "elects_howmany": "members"}
+
+
+def infobox(text):
+    """The article's Infobox UK constituency, facts only: {created, type, previous, county, towns, ...}."""
+    for name, p in templates(text):
+        if name.lower().startswith("infobox uk"):
+            out = {}
+            for key, col in INFOBOX.items():
+                value = plain(p.get(key, ""))
+                if col == "created":
+                    m = re.search(r"\d{4}", value)
+                    value = m.group(0) if m else ""
+                if value:
+                    out[col] = value[:400]
+            return out
+    return {}
+
+
+# -- Parliament's by-elections (2010 onwards) ------------------------------------
+
+PERIODS = (55, 56, 57, 58, 59)     # the 2010, 2015, 2017, 2019 and 2024 Parliaments
+PERIOD = "https://electionresults.parliament.uk/parliament-periods/{0}"
+ELECTION = "https://electionresults.parliament.uk/elections/{0}"
+
+
+def by_election(page, text, url):
+    """One by-election page (HTML) and its candidate-results CSV -> rows, or [] if it is not one."""
+    t = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", page)).split())
+    m = re.search(r"By-election for the constituency of (.+?) on (\d{1,2} [A-Z][a-z]+ \d{4})", t)
+    if not m:
+        return []
+    seat, when = m.group(1).strip(), datetime.datetime.strptime(m.group(2), "%d %B %Y").date()
+    label = "{0} {1} by-election".format(MONTHS[when.month - 1], when.year)
+    pick = lambda pattern: _int((re.search(pattern, t) or [None, ""])[1])       # noqa: E731
+    majority, electorate, valid = pick(r"majority of ([\d,]+)"), pick(r"electorate of ([\d,]+)"), pick(r"valid vote count of ([\d,]+)")
+    out = []
+    for r in csv.DictReader(io.StringIO(text.lstrip("\ufeff"))):
+        name = " ".join(x for x in (r.get("Candidate given name"), r.get("Candidate family name")) if x)
+        party = r.get("Main party name") or ""
+        if r.get("Candidate is standing as independent") == "true":
+            party = "Independent"
+        share, change = _float(r.get("Candidate vote share")), _float(r.get("Candidate vote change"))
+        pos = _int(r.get("Candidate result position"))
+        out.append({"seat": seat, "election": label, "poll_date": when.isoformat(), "candidate": name or party, "party": party,
+                    "votes": _int(r.get("Candidate vote count")),
+                    "share": round(share * 100, 2) if share is not None else None,
+                    "change": round(change * 100, 2) if change is not None else None,
+                    "position": pos, "elected": 1 if pos == 1 else 0, "electorate": electorate, "turnout": valid,
+                    "majority": majority if pos == 1 else None, "url": url})
+    return out
+
+
+def parliament_by_elections(client):
+    rows = []
+    for period in PERIODS:
+        page = client.get_text(PERIOD.format(period), FEED, "period-%d" % period, archive=False)
+        for eid in dict.fromkeys(re.findall(r'/elections/(\d+)"', page)):
+            url = ELECTION.format(eid)
+            try:
+                rows += by_election(client.get_text(url, FEED, "by-%s" % eid, archive=False),
+                                    client.get_text(url + "/candidate-results.csv", FEED, "by-%s-csv" % eid, archive=False), url)
+            except FetchError as exc:
+                print("  by-election %s not read: %s" % (eid, exc))
+    return rows
+
+
 def wiki_results(text):
-    """Every general election box in an article -> {label: (candidates, majority, turnout)}."""
+    """Every general election and by-election box in an article -> {label: (candidates, majority, turnout)}."""
     out, current = {}, None
     for name, p in templates(text):
         low = name.lower()
@@ -302,7 +388,8 @@ def main(argv=None):
     args = ap.parse_args(argv)
     client = HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"), throttle=1.0)
     conn = db.init_db(db.connect(args.db))   # seat_results is in src/db.py's schema
-    if args.if_empty and conn.execute("SELECT 1 FROM seat_results LIMIT 1").fetchone():
+    if args.if_empty and conn.execute("SELECT 1 FROM seat_results WHERE election LIKE '%by-election' LIMIT 1").fetchone() \
+            and conn.execute("SELECT 1 FROM seat_info LIMIT 1").fetchone():
         print("seat_results: already filled; nothing to do")
         return 0
 
@@ -318,6 +405,9 @@ def main(argv=None):
     for label, rows in by_election.items():
         for r in rows:
             by_name.setdefault((label, norm(r["seat"]), r["code"]), []).append(r)
+    byes = {}
+    for r in parliament_by_elections(client):     # a by-election counts for the 2024 seat of the same name
+        byes.setdefault(norm(r["seat"]), []).append(r)
 
     linked = wiki_rows = 0
     for code in codes:
@@ -328,6 +418,7 @@ def main(argv=None):
                (label not in ("2024", "2019 notional") and name == key):
                 for r in group:
                     rows.append(dict(r, current=code, source="parliament"))
+        rows += [dict(r, current=code, source="parliament") for r in byes.get(key, [])]
         store(conn, code, "parliament", rows)
         linked += len(rows)
     conn.commit()
@@ -337,8 +428,13 @@ def main(argv=None):
         for code, (text, title) in articles.items():
             url = WIKI.format(quote(title.replace(" ", "_")))
             out = []
+            facts = infobox(text)
+            conn.execute("INSERT OR REPLACE INTO seat_info (current, created, abolished, type, previous, county, towns, members, url) "
+                         "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)", (code, facts.get("created"), facts.get("abolished"), facts.get("type"),
+                                                               facts.get("previous"), facts.get("county"), facts.get("towns"),
+                                                               facts.get("members"), url))
             for label, res in wiki_results(text).items():
-                if int(label[-4:]) >= FIRST_PARLIAMENT_YEAR:
+                if label_year(label) >= FIRST_PARLIAMENT_YEAR:      # Parliament's results from 2010, by-elections too
                     continue
                 for r in res["rows"]:
                     out.append(dict(r, current=code, election=label, poll_date=None, seat=seats[code]["seat"],
@@ -348,7 +444,8 @@ def main(argv=None):
             store(conn, code, "wikipedia", out)
             wiki_rows += len(out)
         conn.commit()
-    print("seat_results: %d seats, %d Parliament rows, %d Wikipedia rows" % (len(codes), linked, wiki_rows))
+    print("seat_results: %d seats, %d Parliament rows (%d by-elections), %d Wikipedia rows" % (
+        len(codes), linked, len({r["url"] for v in byes.values() for r in v}), wiki_rows))
     for code, w in sorted(missing.items()):
         print("  no Wikipedia article showing its 2024 winner: %s" % w["seat"])
     return 0

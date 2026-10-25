@@ -52,13 +52,39 @@ class SeatResults(unittest.TestCase):
     def test_election_labels(self):
         self.assertEqual(psr.election_label("[[x|General election February 1974]]: Y"), "Feb 1974")
         self.assertEqual(psr.election_label("General election December 1910: Y"), "Dec 1910")
-        self.assertIsNone(psr.election_label("By-election 1962: Y"))
+        self.assertEqual(psr.election_label("By-election 1962: Y"), "1962 by-election")
+        self.assertIsNone(psr.election_label("Referendum 1975: Y"))
 
     def test_parliament_rows_keep_namesakes(self):
         rows = psr.parliament_rows("﻿" + CSV, "2024")
         self.assertEqual([(r["candidate"], r["party"], r["position"], r["elected"]) for r in rows],
                          [("Greg Smith", "Conservative", 1, 1), ("Greg Smith", "Independent", 5, 0)])
         self.assertEqual(rows[0]["share"], 40.0)
+
+    def test_by_election_labels(self):
+        self.assertEqual(psr.election_label("[[1875 Blackburn by-election|By-election, 2 Oct 1875]]"), "Oct 1875 by-election")
+        self.assertEqual(psr.election_label("[[1853 Blackburn by-election|By-election, 24 March 1853]]: Blackburn"), "Mar 1853 by-election")
+        self.assertEqual(psr.election_label("[[2025 Runcorn and Helsby by-election]]"), "2025 by-election")
+
+    def test_parliament_by_election_page(self):
+        page = ("<main><h1>By-election for the constituency of Runcorn and Helsby on 1 May 2025</h1>"
+                "<p>Reform UK gain from Labour by Sarah Pochin with a majority of 6 - 0.0% - on a turnout of 46.2%.</p>"
+                "<p>The constituency had an electorate of 70,666, having a valid vote count of 32,655 and an invalid vote count of 1.</p></main>")
+        text = ("Candidate family name,Candidate given name,Main party name,Candidate is standing as independent,"
+                "Candidate vote count,Candidate vote share,Candidate vote change,Candidate result position\n"
+                "Pochin,Sarah,Reform UK,false,12645,0.3872,0.205,1\nShore,Karen,Labour,false,12639,0.387,-0.143,2\n")
+        rows = psr.by_election(page, text, "u")
+        self.assertEqual([(r["election"], r["candidate"], r["elected"], r["majority"]) for r in rows],
+                         [("May 2025 by-election", "Sarah Pochin", 1, 6), ("May 2025 by-election", "Karen Shore", 0, None)])
+        self.assertEqual((rows[0]["poll_date"], rows[0]["electorate"], rows[0]["turnout"], rows[0]["seat"]),
+                         ("2025-05-01", 70666, 32655, "Runcorn and Helsby"))
+        self.assertEqual(psr.by_election("<main>General election 2024</main>", text, "u"), [])
+
+    def test_infobox_facts(self):
+        facts = psr.infobox("{{Infobox UK constituency |name = Blackburn |year = 1955 |type = Borough "
+                            "|previous = [[Blackburn East]] and [[Blackburn West]] |county = [[Lancashire]]}}")
+        self.assertEqual(facts, {"created": "1955", "type": "Borough", "previous": "Blackburn East and Blackburn West",
+                                 "county": "Lancashire"})
 
     def test_article_must_show_the_winner(self):
         text = "{{Infobox UK constituency main}} {{Election box begin}} Emma Lewell won"
