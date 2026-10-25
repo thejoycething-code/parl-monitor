@@ -61,7 +61,7 @@ TOOLS = (
     # October 2026): every MP, peer, MSP, MS and MLA, each with their votes under
     # the profile (src/politicians.py); the vote pages stay, linked from there.
     ("✓", "Politician Profiles", "/politicians.html", None, False),
-    ("⌂", "Constituencies", "/constituencies.html", None, False),
+    ("⌂", "Constituencies & Councils", "/constituencies.html", None, False),     # councils added 25 Oct 2026
     ("◐", "5CA", "/5ca.html", None, False),      # By issue and Matrix, MPs and peers: the page's own toolbar
     ("✎", "Petitions", "/petitions.html", "petitions", False),
     ("?", "Questions and answers", "/questions.html", None, False),
@@ -254,7 +254,7 @@ def shell(active, counts=None, built=None, edition=None):
 ACTIVE = (
     (r"^5ca(-.*)?\.html$", "/5ca.html"),
     (r"^(home|index)\.html$", "home"), (r"^politicians(/.*)?\.html$", "/politicians.html"),
-    (r"^(uk|sp|sd|ni)-votes\.html$", "/politicians.html"), (r"^constituencies(/.*)?\.html$", "/constituencies.html"), (r"^petitions\.html$", "/petitions.html"), (r"^debate-packs(/.*)?\.html$", "/debate-packs.html"), (r"^questions\.html$", "/questions.html"),
+    (r"^(uk|sp|sd|ni)-votes\.html$", "/politicians.html"), (r"^(constituencies|councils)(/.*)?\.html$", "/constituencies.html"), (r"^petitions\.html$", "/petitions.html"), (r"^debate-packs(/.*)?\.html$", "/debate-packs.html"), (r"^questions\.html$", "/questions.html"),
     (r"^vote-briefs(/.*)?\.html$", "/vote-briefs.html"),
 
 )
@@ -362,7 +362,7 @@ GBAR_JS = """(function () {
   if (!box) return;
   const INDEX = box.dataset.index;
   let rows = null, sel = -1;
-  const ORDER = ["MP", "Seat", "Peer", "Bill", "Issue", "Question", "Petition", "Event", "Statement", "Amendment", "Vote", "SI", "Consultation", "Evidence call", "Report", "Judgment", "EDM"];
+  const ORDER = ["MP", "Seat", "Council", "Peer", "Bill", "Issue", "Question", "Petition", "Event", "Statement", "Amendment", "Vote", "SI", "Consultation", "Evidence call", "Report", "Judgment", "EDM"];
   const fold = s => (s || "").normalize("NFD").replace(/\\p{M}/gu, "").toLowerCase();
   const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const mark = (s, ws) => { let o = esc(s); ws.forEach(w => { if (w.length > 1) o = o.replace(new RegExp("(" + w.replace(/[.*+?^${}()|[\\]\\\\]/g, "\\\\$&") + ")", "ig"), "<mark>$1</mark>"); }); return o; };

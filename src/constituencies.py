@@ -389,7 +389,7 @@ def map_data(rows, dv, hist, ladder):
             d = ["sen", holding(pt, sen, "cd")]
         seats[cd] = {"n": r["seat"], "s": r["slug"], "mp": r["mp"], "mid": r["mid"], "pt": r["party"], "c": colour(r["party"]),
                      "maj": r["maj"], "to": round(100.0 * r["to"] / r["el"]) if r.get("el") and r.get("to") else None,
-                     "la": holding(pt, councils, "n"), "nat": nations.get(cd[0], ""),
+                     "la": holding(pt, councils, "n"), "lc": holding(pt, councils, "cd"), "nat": nations.get(cd[0], ""),
                      "mla": mlas.get(ni_key(r["seat"]), []) if cd[0] == "N" else [],
                      "top": top, "strip": story["strip"] if story else [],
                      "since": story["runs"][0][1] if story and story["runs"] else None,
@@ -469,7 +469,7 @@ var NOTE = {'Ireland':'Ireland · a separate state', 'Isle of Man':'Isle of Man 
 
 INDEX_JS = r"""
 (function(){
-  var D = window.CS, SEATS = D.seats, DEV = D.dev, G = {}, map, layers = [], lyr = 'pcon', mode = 'party';
+  var D = window.CS, SEATS = D.seats, DEV = D.dev, CN = D.councils || {}, G = {}, map, layers = [], lyr = 'pcon', mode = 'party';
   var TAB = {pcon:'westminster', hol:'holyrood', sen:'senedd', ni:'stormont', lad:'councils'};
   function norm(s){ return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
   function majCol(m){ return m == null ? '#ccc' : m < 1000 ? '#B80000' : m < 5000 ? '#F28B82' : m < 10000 ? '#FAD2CF' : '#E8F0FE'; }
@@ -494,8 +494,23 @@ INDEX_JS = r"""
     else if (lyr === 'hol') { Object.keys(DEV.hol).forEach(function(k){ DEV.hol[k].m.forEach(function(m){ add(m[1], m[3]); }); }); Object.keys(DEV.reg).forEach(function(k){ DEV.reg[k].forEach(function(m){ add(m[1], m[3]); }); }); label = 'MSPs'; }
     else if (lyr === 'sen') { Object.keys(DEV.sen).forEach(function(k){ DEV.sen[k].m.forEach(function(m){ add(m[1], m[3]); }); }); label = 'MSs'; }
     else if (lyr === 'ni') { Object.keys(SEATS).forEach(function(k){ SEATS[k].mla.forEach(function(m){ add(m[1], m[3]); }); }); label = 'MLAs'; }
-    else { el.innerHTML = '<div class="h"><b>361 councils</b><span>Councillors by party: Democracy Club\'s open data, still to add</span></div>'; return; }
+    else {        // councils: the chamber is every council, by the party leading it; councillors by party beside
+      var people = {}, pcol = {}, firm = 0;
+      var leads = {}, outright = {};
+      Object.keys(CN).forEach(function(k){ var c = CN[k], key = c.lead || 'No overall control';
+        leads[key] = (leads[key] || 0) + 1; if (c.firm) outright[key] = (outright[key] || 0) + 1;
+        add(c.lead ? (c.firm ? c.lead : c.lead + ' (minority or coalition)') : 'No overall control', c.firm || !c.lead ? c.c : c.c + '99'); if (c.firm) firm++;
+        c.comp.forEach(function(x){ people[x[0]] = (people[x[0]] || 0) + x[2]; pcol[x[0]] = x[1]; }); });
+      label = 'councils'; var extra = Object.keys(people).sort(function(a, b){ return people[b] - people[a]; }).slice(0, 14);
+      var nPeople = Object.keys(people).reduce(function(a, k){ return a + people[k]; }, 0);
+      coop = -1; var sub = firm + ' run by one party; ' + nPeople.toLocaleString('en-GB') + ' councillors: ' +
+        extra.map(function(p){ return '<span class="cs-mu"><i class="cs-sw" style="background:' + pcol[p] + '"></i>' + esc(p) + ' ' + people[p].toLocaleString('en-GB') + '</span>'; }).join(' ');
+    }
     var rows = Object.keys(t).map(function(p){ return [p, pc[p], t[p]]; }).sort(function(a, b){ return b[2] - a[2]; });
+    if (coop < 0) {        // councils: each lead party's outright councils, then its minorities and coalitions, paler
+      var order = Object.keys(leads).sort(function(a, b){ return (a === 'No overall control') - (b === 'No overall control') || leads[b] - leads[a]; });
+      rows = []; order.forEach(function(p){ if (outright[p]) rows.push([p, pc[p], outright[p]]); if (t[p + ' (minority or coalition)']) rows.push([p + ' (minority or coalition)', pc[p + ' (minority or coalition)'], t[p + ' (minority or coalition)']]); if (p === 'No overall control') rows.push([p, '#C9CED6', leads[p]]); });
+    }
     var total = rows.reduce(function(a, r){ return a + r[2]; }, 0);
     // T3 (Christopher, 25 October 2026): the chamber as a hemicycle of dots, largest party from the left, with the counts beside it
     var rings = Math.max(4, Math.round(Math.sqrt(total / 3.2))), R0 = 40, R1 = 118, radii = [], seats = [], cols = [];
@@ -509,8 +524,11 @@ INDEX_JS = r"""
     var svg = '<svg viewBox="-125 -125 250 130" class="cs-hemi" role="img" aria-label="' + total + ' ' + label + ' by party">' + seats.map(function(x, i){
       return '<circle cx="' + (x[1] * Math.cos(x[0])).toFixed(1) + '" cy="' + (-x[1] * Math.sin(x[0])).toFixed(1) + '" r="' + dot + '" fill="' + cols[i] + '"/>'; }).join('') +
       '<text x="0" y="-6" text-anchor="middle" font-size="22" font-weight="900" fill="#20242a">' + total + '</text></svg>';
-    el.innerHTML = '<div class="cs-hemiw">' + svg + '<div style="display:grid;gap:.45rem"><div class="h"><b>' + total + ' ' + label + '</b><span>' + (Math.floor(total / 2) + 1) + ' for a majority' + (coop ? ' · Labour includes ' + coop + ' Labour Co-op' : '') + '</span></div>' +
-      '<div class="cs-chips">' + rows.map(function(r){ return '<span><i style="background:' + r[1] + '"></i>' + esc(short(r[0])) + ' <b>' + r[2] + '</b></span>'; }).join('') + '</div></div></div>';
+    el.innerHTML = '<div class="cs-hemiw">' + svg + '<div style="display:grid;gap:.45rem"><div class="h"><b>' + total + ' ' + label + '</b><span>' + (coop < 0 ? 'Open Council Data UK, after each May\'s elections' : (Math.floor(total / 2) + 1) + ' for a majority' + (coop ? ' · Labour includes ' + coop + ' Labour Co-op' : '')) + '</span></div>' +
+      '<div class="cs-chips">' + (coop < 0 ? order.map(function(p){ return '<span><i style="background:' + (p === 'No overall control' ? '#C9CED6' : pc[p]) + '"></i>' + esc(short(p)) + ' <b>' + leads[p] + '</b>' +
+          (outright[p] && outright[p] !== leads[p] ? ' <small class="cs-mu">· ' + outright[p] + ' outright</small>' : '') + '</span>'; }).join('')
+        : rows.map(function(r){ return '<span><i style="background:' + r[1] + '"></i>' + esc(short(r[0])) + ' <b>' + r[2] + '</b></span>'; }).join('')) + '</div>' +
+      (coop < 0 ? '<div class="cs-note" style="line-height:1.7">' + sub + '</div>' : '') + '</div></div>';
   }
 
   // ---- side panel ----
@@ -533,10 +551,28 @@ INDEX_JS = r"""
     if (s.d.length && s.d[0] === 'hol' && DEV.hol[s.d[1]]) { var hh = DEV.hol[s.d[1]]; also += hh.m.map(function(m){ return rep(m[3], m[0], 'MSP', hh.n + ' · ' + m[1], m[2], devPhoto('sp', m)); }).join('') + '<span class="cs-mu" style="font-size:.76rem">Plus ' + (DEV.reg[hh.r] || []).length + ' regional MSPs for ' + esc(hh.r) + '</span>'; }
     if (s.d.length && s.d[0] === 'sen' && DEV.sen[s.d[1]]) { var ss = DEV.sen[s.d[1]]; also += '<span class="cs-mu" style="font-size:.76rem">' + ss.m.length + ' MSs for ' + esc(ss.n) + '</span>' + ss.m.map(function(m){ return rep(m[3], m[0], 'MS', m[1], m[2], devPhoto('sd', m)); }).join(''); }
     if (s.mla.length) also += '<span class="cs-mu" style="font-size:.76rem">' + s.mla.length + ' MLAs</span>' + s.mla.map(function(m){ return rep(m[3], m[0], 'MLA', short(m[1]), m[2], devPhoto('ni', m)); }).join('');
-    if (s.la) also += '<div class="cs-rp"><i style="background:#7aa7ff"></i><span><b>' + esc(s.la) + '</b> council<br><small class="cs-mu">Councillors: Democracy Club\'s open data, still to add</small></span></div>';
+    if (s.lc && CN[s.lc]) { also += councilLine(s.lc); if (CN[s.lc].cty) also += councilLine(CN[s.lc].cty); }
+    else if (s.la) also += '<div class="cs-rp"><i style="background:#7aa7ff"></i><span><b>' + esc(s.la) + '</b> council</span></div>';
+    if (s.nc) also += '<span class="cs-mu" style="font-size:.76rem">' + s.nc + ' councillors for the wards in this seat, on the seat page</span>';
     if (also) h += '<div class="cs-lvl">Also represented by</div>' + also;
     h += '<div class="cs-btns"><a href="/constituencies/' + s.s + '.html">Seat page →</a><a href="/politicians/mps/' + s.mid + '.html">MP profile →</a></div>';
     panel(h); last = function(){ panelSeat(cd); };
+  }
+  function chips(comp){ return '<div class="cs-chips">' + comp.map(function(x){ return '<span><i style="background:' + x[1] + '"></i>' + esc(x[0]) + ' <b>' + x[2] + '</b></span>'; }).join('') + '</div>'; }
+  function councilLine(code){ var c = CN[code]; if (!c) return '';
+    return '<div class="cs-rp"><i style="background:' + c.c + '"></i><span><a href="/councils/' + c.s + '.html">' + esc(c.n) + '</a><br><small class="cs-mu">' + esc(c.t) + ' · ' + esc(c.ctl) + '</small></span></div>'; }
+  function panelCouncil(code, name){
+    var c = CN[code], h = '<div><h3>' + esc(c ? c.n : name) + '</h3><span class="cs-mu">' + esc(c ? c.t : 'Council') + '</span></div>';
+    if (c) {
+      h += '<span><span class="cs-badge" style="background:' + c.c + ';color:#fff">' + esc(c.ctl) + '</span></span>';
+      h += '<div class="cs-lvl">' + c.total + ' councillors</div>' + chips(c.comp);
+      if (c.last) h += '<span class="cs-mu">Last election ' + esc(c.last) + (c.next ? ' · next ' + esc(new Date(c.next).toLocaleDateString('en-GB', {month:'long', year:'numeric'})) : '') + '</span>';
+      if (c.cty && CN[c.cty]) h += '<div class="cs-lvl">County council</div>' + councilLine(c.cty);
+    } else h += '<span class="cs-mu">No council data for this area yet.</span>';
+    var here = Object.keys(SEATS).filter(function(k){ return SEATS[k].lc === code; });
+    if (here.length) h += '<div class="cs-lvl">Westminster seats centred here</div>' + here.map(function(k){ var s = SEATS[k]; return rep(s.c, s.n, '', s.mp + ' · ' + s.pt, '/constituencies/' + s.s + '.html'); }).join('');
+    if (c) h += '<div class="cs-btns"><a href="/councils/' + c.s + '.html">Council page →</a></div>';
+    panel(h); last = function(){ panelCouncil(code, name); };
   }
   function others(test){ return L.geoJSON(G.westminster, {filter:function(f){ return test(f.properties.cd); }, style:{color:'#fff', weight:.4, fillColor:'#C9CED6', fillOpacity:.9}, interactive:false}); }
   function add(l){ layers.push(l.addTo(map)); return l; }
@@ -546,12 +582,12 @@ INDEX_JS = r"""
     layers.forEach(function(l){ map.removeLayer(l); }); layers = [];
     var leg = document.getElementById('cs-leg'), seen = {};
     if (lyr === 'lad') {
-      add(L.geoJSON(G.councils, {style:{color:'#fff', weight:.6, fillColor:'#7aa7ff', fillOpacity:.6}, onEachFeature:function(f, l){
-        l.bindTooltip(esc(f.properties.n));
-        l.on('click', function(){ panel('<h3>' + esc(f.properties.n) + '</h3><div class="cs-lvl">Council</div><span class="cs-mu">Councillors and control: Democracy Club\'s open data, still to add</span><div class="cs-lvl">Westminster seats centred here</div>' +
-          Object.keys(SEATS).filter(function(k){ return SEATS[k].la === f.properties.n; }).map(function(k){ var s = SEATS[k]; return rep(s.c, s.n, '', s.mp + ' · ' + s.pt, '/constituencies/' + s.s + '.html'); }).join('')); });
-      }}));
-      leg.innerHTML = '<span><i style="background:#7aa7ff"></i>Local councils (361)</span>'; return;
+      add(L.geoJSON(G.councils, {style:function(f){ var c = CN[f.properties.cd]; return {color:'#fff', weight:.6, fillColor:c ? c.c : '#C9CED6', fillOpacity:c && c.firm ? .88 : .45}; },
+        onEachFeature:function(f, l){ var c = CN[f.properties.cd]; l.bindTooltip(esc(f.properties.n) + (c ? ' · ' + esc(c.ctl) : ''));
+          l.on('click', function(){ panelCouncil(f.properties.cd, f.properties.n); }); }}));
+      var seenC = {}; Object.keys(CN).forEach(function(k){ var c = CN[k]; if (c.lead) seenC[c.lead] = c.c; });
+      leg.innerHTML = Object.keys(seenC).sort().map(function(p){ return '<span><i style="background:' + seenC[p] + '"></i>' + esc(short(p)) + '</span>'; }).join('') +
+        '<span><i style="background:#C9CED6"></i>No overall control</span><span class="cs-mu">Paler: a minority or coalition</span>'; return;
     }
     if (lyr === 'hol' || lyr === 'sen') {
       var nat = lyr === 'hol' ? 'S' : 'W', GG = lyr === 'hol' ? G.holyrood : G.senedd, DD = lyr === 'hol' ? DEV.hol : DEV.sen;
@@ -602,11 +638,12 @@ INDEX_JS = r"""
       n.textContent = rows.length + ' seats';
       [].forEach.call(body.querySelectorAll('th[data-s]'), function(th){ th.onclick = function(){ dir = sort === th.dataset.s ? -dir : 1; sort = th.dataset.s; table(); }; });
     } else if (cur === 'councils') {
-      var by = {}; Object.keys(SEATS).forEach(function(k){ var s = SEATS[k]; if (s.la) (by[s.la] = by[s.la] || []).push(s); });
-      var names = Object.keys(by).filter(function(c){ return !qq || norm(c + ' ' + by[c].map(function(s){ return s.n; }).join(' ')).indexOf(qq) >= 0; }).sort();
-      body.innerHTML = '<table class="cs"><thead><tr><th>Council</th><th>Westminster seats centred in it</th></tr></thead><tbody>' + names.map(function(c){
-        return '<tr><td><b>' + esc(c) + '</b></td><td>' + by[c].map(function(s){ return '<a href="/constituencies/' + s.s + '.html">' + esc(s.n) + '</a>'; }).join(', ') + '</td></tr>'; }).join('') + '</tbody></table>';
-      n.textContent = names.length + ' councils';
+      var codes = Object.keys(CN).filter(function(k){ var c = CN[k]; return !qq || norm(c.n + ' ' + c.t + ' ' + c.ctl).indexOf(qq) >= 0; })
+        .sort(function(a, b){ return CN[a].n > CN[b].n ? 1 : -1; });
+      body.innerHTML = '<table class="cs"><thead><tr><th>Council</th><th>Type</th><th>Run by</th><th class="n">Councillors</th><th>Last election</th><th>Next election</th></tr></thead><tbody>' + codes.map(function(k){ var c = CN[k];
+        return '<tr><td><a href="/councils/' + c.s + '.html">' + esc(c.n) + '</a></td><td>' + esc(c.t) + '</td><td><i class="cs-sw" style="background:' + c.c + '"></i>' + esc(c.ctl) + '</td><td class="n">' + c.total +
+          '</td><td>' + esc(c.last || '') + '</td><td>' + esc(c.next || '') + '</td></tr>'; }).join('') + '</tbody></table>';
+      n.textContent = codes.length + ' councils';
     } else {
       var list = D.devolved[cur].filter(function(r){ return !qq || norm(r.seat + ' ' + r.name + ' ' + r.party).indexOf(qq) >= 0; });
       body.innerHTML = '<table class="cs"><thead><tr><th>Seat or region</th><th>Member</th><th>Party</th></tr></thead><tbody>' + list.map(function(r){
@@ -658,6 +695,7 @@ INDEX_JS = r"""
     Object.keys(SEATS).forEach(function(k){ var s = SEATS[k];
       if (norm(s.n).indexOf(qq) >= 0) picks.push({cd:k, t:s.n, sub:'Seat · ' + s.mp + ' · ' + s.pt, rank:norm(s.n).indexOf(qq) === 0 ? 0 : 1});
       else if (norm(s.mp).indexOf(qq) >= 0) picks.push({cd:k, t:s.mp, sub:'MP for ' + s.n, rank:2}); });
+    Object.keys(CN).forEach(function(k){ var c = CN[k]; if (norm(c.n).indexOf(qq) >= 0) picks.push({href:'/councils/' + c.s + '.html', t:c.n, sub:c.t + ' · ' + c.ctl, rank:norm(c.n).indexOf(qq) === 0 ? 1 : 2}); });
     ['holyrood', 'senedd', 'stormont'].forEach(function(h){ D.devolved[h].forEach(function(m){
       if (norm(m.name).indexOf(qq) >= 0) picks.push({href:m.href, t:m.name, sub:{holyrood:'MSP', senedd:'MS', stormont:'MLA'}[h] + ' · ' + m.seat + ' · ' + m.party, rank:3}); }); });
     picks.sort(function(a, b){ return a.rank - b.rank || (a.t > b.t ? 1 : -1); }); picks = picks.slice(0, 8);
@@ -765,17 +803,17 @@ def _data(obj):
     return json.dumps(obj, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
 
-def index_page(rows, dv, ch, areas, seats, dev):
+def index_page(rows, dv, ch, areas, seats, dev, councils=None):
     from src import brand
     code = {s["s"]: cd for cd, s in seats.items()}
     for r in rows:
         r["cd"] = code.get(r["slug"])
-    data = {"westminster": rows, "devolved": dv, "seats": seats, "dev": dev}      # no issue column (25 Oct 2026): 5CA lines are on the profiles
-    return (_head("Constituencies · CitizenGO staff") + brand.header("Constituencies", "Every seat, and who represents it") +
+    data = {"westminster": rows, "devolved": dv, "seats": seats, "dev": dev, "councils": councils or {}}      # no issue column (25 Oct 2026): 5CA lines are on the profiles
+    return (_head("Constituencies & councils · CitizenGO staff") + brand.header("Constituencies &amp; councils", "Every seat and council, and who represents it") +
             '<div class="cs-bar"><div class="cs-seg" id="cs-tabs"><button data-l="pcon" class="on">Westminster</button><button data-l="hol">Holyrood</button>'
             '<button data-l="sen">Senedd</button><button data-l="ni">Stormont</button><button data-l="lad">Councils</button></div>'
             '<div class="cs-seg" id="cs-mode"><button data-c="party" class="on">Party</button><button data-c="maj">Majority</button></div>'
-            '<span class="cs-qw"><input id="cs-q" type="search" placeholder="Seat, member or postcode" aria-label="Seat, member or postcode" autocomplete="off"><span class="cs-sug" id="cs-sug" hidden></span></span>'
+            '<span class="cs-qw"><input id="cs-q" type="search" placeholder="Seat, council, member or postcode" aria-label="Seat, council, member or postcode" autocomplete="off"><span class="cs-sug" id="cs-sug" hidden></span></span>'
             '<span class="cs-note" id="cs-n"></span></div>'
             '<div class="cs-tot" id="cs-tot"></div>'
             '<div class="cs-mapwrap"><div><div id="cs-map"></div><div class="cs-leg" id="cs-leg"></div></div><div class="cs-panel" id="cs-panel"><h3>Click a seat</h3><span class="cs-mu">Who represents it at every level.</span></div></div>'
@@ -840,7 +878,12 @@ def _ini(name):
     return "".join(w[0] for w in words[:2])
 
 
-def seat_page(r, seat, story, by, ch, dev, info=None, slugs=None):
+def _party_colour(name):
+    from src import councils as cn
+    return cn.colour(name)
+
+
+def seat_page(r, seat, story, by, ch, dev, info=None, slugs=None, councils=None, cllrs=None):
     from src import brand
     fc = family_colours()
     mp = re.sub(r"^(Mr|Mrs|Ms|Miss|Dr) ", "", r["mp"] or "")
@@ -915,8 +958,22 @@ def seat_page(r, seat, story, by, ch, dev, info=None, slugs=None):
         who += '<div class="cs-lvl">Senedd · {0}</div>'.format(e(s["n"])) + "".join(_dev_rep("sd", m, "MS") for m in s["m"])
     if seat.get("mla"):
         who += '<div class="cs-lvl">NI Assembly · {0} MLAs</div>'.format(len(seat["mla"])) + "".join(_dev_rep("ni", m, "MLA") for m in seat["mla"])
-    if seat.get("la"):
-        who += '<div class="cs-lvl">{0} council</div><span class="cs-note">The wards in this seat and their councillors: Democracy Club\'s open data, still to add.</span>'.format(e(seat["la"]))
+    councils, cllrs = councils or {}, cllrs or []
+    for code in (seat.get("lc"), (councils.get(seat.get("lc")) or {}).get("cty")):
+        c = councils.get(code)
+        if c:
+            who += ('<div class="cs-lvl">{0}</div><div class="cs-rp"><i style="background:{1}"></i><span><a href="/councils/{2}.html">{3}</a>'
+                    '<br><small class="cs-mu">{4}</small></span></div>').format(e(c["t"]), e(c["c"]), e(c["s"]), e(c["n"]), e(c["ctl"]))
+    if not seat.get("lc") and seat.get("la"):
+        who += '<div class="cs-lvl">Council</div><span>{0}</span>'.format(e(seat["la"]))
+    if cllrs:
+        n_c = sum(len(p) for _c, _w, p in cllrs)
+        rows_c = "".join('<tr><td><b>{0}</b><br><small class="cs-mu">{1}</small></td><td>{2}</td></tr>'.format(
+            e(ward), e((councils.get(code) or {}).get("n", "")), "<br>".join(
+                '<i class="cs-sw" style="background:{0}"></i>{1} <small class="cs-mu">{2}</small>'.format(e(_party_colour(p[1])), e(p[0]), e(p[1])) for p in people))
+            for code, ward, people in cllrs)
+        who += ('<details class="sp-el"><summary><b>{0} councillors</b> for the wards in this seat</summary><div class="sp-tw"><table class="cs">'
+                '<tr><th>Ward or division</th><th>Councillors</th></tr>{1}</table></div></details>').format(n_c, rows_c)
     # results, newest first, grouped by decade as a Wikipedia constituency article does
     results, mps = "", ""
     if by:
@@ -982,6 +1039,13 @@ def write(site_dir, conn):
     hist = history(conn)
     ladder = ladder_of(hist)
     seats, dev, stories = map_data(rows, dv, hist, ladder)
+    from src import councils as cn
+    council_map = cn.map_data(conn)
+    seat_cllrs = cn.seat_councillors(conn)
+    for cd, s in seats.items():
+        n_c = sum(len(people) for _code, _w, people in seat_cllrs.get(cd, []))
+        if n_c:
+            s["nc"] = n_c
     info = seat_info(conn)
     slugs = {r["seat"]: r["slug"] for r in rows}
     areas = [a for a in intel.area_names(os.path.join(ROOT, "config", "taxonomy.yaml")).values() if a != "Migration"]
@@ -993,7 +1057,7 @@ def write(site_dir, conn):
             shutil.copyfile(src, os.path.join(geo_dir, name + ".geojson"))
     path = os.path.join(site_dir, "constituencies.html")
     with open(path, "w", encoding="utf-8") as handle:
-        handle.write(home_page.wrap(brand.inject(index_page(rows, dv, ch, areas, seats, dev)), "constituencies.html"))
+        handle.write(home_page.wrap(brand.inject(index_page(rows, dv, ch, areas, seats, dev, council_map)), "constituencies.html"))
     out_dir = os.path.join(site_dir, "constituencies")
     os.makedirs(out_dir, exist_ok=True)
     by_slug = {s["s"]: (cd, s) for cd, s in seats.items()}
@@ -1008,5 +1072,6 @@ def write(site_dir, conn):
         rel = "constituencies/{0}.html".format(r["slug"])
         with open(os.path.join(site_dir, rel), "w", encoding="utf-8") as handle:
             handle.write(home_page.wrap(brand.inject(seat_page(r, seat, stories.get(cd), hist.get(cd, {}), ch, dev,
-                                                               info.get(cd), slugs)), rel))
+                                                               info.get(cd), slugs, council_map, seat_cllrs.get(cd))), rel))
+    cn.write(site_dir, conn, {cd: s["n"] for cd, s in seats.items()})
     return path, len(rows)

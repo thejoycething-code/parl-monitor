@@ -505,7 +505,7 @@ class UKUnchanged(unittest.TestCase):
     def test_uk_search_index(self):
         rows = site_search.build(SITE, None)
         with open(os.path.join(SITE, "search.json"), encoding="utf-8") as h:
-            committed = [r for r in json.load(h) if r["k"] not in ("MP", "Peer", "Seat")]
+            committed = [r for r in json.load(h) if r["k"] not in ("MP", "Peer", "Seat", "Council")]
         self.assertEqual(rows, committed)
 
     def test_uk_pages_never_get_a_country_toolbar(self):
