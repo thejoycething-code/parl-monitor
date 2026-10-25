@@ -10,9 +10,10 @@ map with a side panel for the clicked seat, then the sortable table. The UK
 and Ireland only: Ireland and the Isle of Man are drawn grey for context.
 
 A seat page: our own vote-share chart (lines, majority, or a table) over the
-seat's unbroken single-member run, At a glance (the seat's facts), where it
-is, who represents it (the people), every result we hold, its MPs, and the
-MP's 5CA lines.
+seat's unbroken single-member run of general elections, At a glance (the
+seat's facts, its origins from the Wikipedia infobox), where it is, who
+represents it (the people), every result we hold by decade, by-elections
+included, and its MPs.
 
 Sources: Members API tables (members, member_seat) for the sitting MP and
 majority; seat_results (tools/pull_seat_results.py) for history; sp_members,
@@ -123,9 +124,22 @@ def family_colours():
 SHORT = {"Lib Dem / Liberal": "Lib Dem", "Reform / UKIP": "Reform", "Workers Party": "Workers", "Plaid Cymru": "Plaid"}
 
 
+MONTH = {m: i for i, m in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(), 1)}
+
+
 def order_key(label):
+    """'1955', 'Oct 1974', 'May 2025 by-election', '1997 by-election' in polling order."""
     year = int(re.search(r"\d{4}", label).group(0))
-    return year + {"Jan": .1, "Feb": .2, "Oct": .8, "Dec": .9}.get(label[:3], .5)
+    m = MONTH.get(label[:3])
+    return year + ((m - .5) / 12 if m else .5) + (.001 if "by-election" in label else 0)
+
+
+def is_general(label):
+    return "by-election" not in label and "notional" not in label
+
+
+def title_of(label):
+    return label if not is_general(label) else label + " general election"
 
 
 # -- geometry ------------------------------------------------------------------
@@ -242,8 +256,9 @@ def seat_story(by, ladder=None):
     that did not exist for a while (Leeds East, 1918-1955) breaks its run there.
     """
     fc = family_colours()
-    every = sorted((k for k in by if "notional" not in k), key=order_key)
-    recent = unbroken(every, ladder or {})
+    every = sorted((k for k in by if "notional" not in k), key=order_key)       # by-elections included
+    generals = [k for k in every if is_general(k)]
+    recent = unbroken(generals, ladder or {})
     elections, uncontested = [], []
     for label in recent:
         if sum(1 for r in by[label] if r["won"]) != 1:
@@ -266,21 +281,37 @@ def seat_story(by, ladder=None):
         majs[label] = [w["mj"], round(100.0 * w["mj"] / w["to"], 1) if w["mj"] and w["to"] else None]
     names = {k: names[k] for k in elections}
     shown = [f for f in fc if any(series[x].get(f, 0) >= 5 for x in elections)]
-    # unbroken runs by one party, newest first, through the single-member era
-    runs = []
+    # unbroken runs by one party, newest first, by-elections included, back to
+    # the first break in the general elections (a gap, or more than one MP)
+    oldest = None
     for label in recent:
-        won = [r for r in by[label] if r["won"]]
-        if len(won) != 1:
+        if sum(1 for r in by[label] if r["won"]) != 1:
             break
+        oldest = label
+    runs = []
+    for label in reversed(every):
+        if oldest is None or order_key(label) < order_key(oldest):
+            break
+        won = [r for r in by[label] if r["won"]] or by[label][:1]
         f = family(won[0]["p"])
         if runs and runs[-1][0] == f:
             runs[-1][1] = label
         else:
-            runs.append([f, label, label])
+            runs.append([f, label, label, won[0]["p"]])
     strip = [[x, fc[family(by[x][0]["p"])]] for x in every[-10:]]
     return {"every": every, "chart": {"el": elections, "fam": shown, "col": {f: fc[f] for f in shown}, "sh": series,
                                       "win": winners, "wname": names, "maj": majs},
             "uncontested": uncontested, "runs": runs, "strip": strip}
+
+
+def seat_info(conn):
+    """{seat code: Wikipedia infobox facts} (empty if not pulled)."""
+    try:
+        cols = ("created", "abolished", "type", "previous", "county", "towns", "members", "url")
+        return {row[0]: dict(zip(cols, row[1:])) for row in conn.execute(
+            "SELECT current, " + ", ".join(cols) + " FROM seat_info")}
+    except Exception:                                       # noqa: BLE001
+        return {}
 
 
 def chips(site_dir):
@@ -289,7 +320,7 @@ def chips(site_dir):
 
 
 def ladder_of(hist):
-    labels = {k for by in hist.values() for k in by if "notional" not in k}
+    labels = {k for by in hist.values() for k in by if is_general(k)}
     return {k: i for i, k in enumerate(sorted(labels, key=order_key))}
 
 
@@ -338,9 +369,11 @@ def map_data(rows, dv, hist, ladder):
         story = seat_story(by, ladder) if by else None
         stories[cd] = story
         r24 = by.get("2024", [])
-        tot = sum(x["v"] or 0 for x in r24) or 1
+        latest = (story["every"][-1] if story and story["every"] else "2024")
+        rl = by.get(latest, [])
+        tot = sum(x["v"] or 0 for x in rl) or 1
         top = []
-        for x in r24[:4]:
+        for x in rl[:4]:
             fam = family(x["p"])
             top.append([fc[fam], SHORT.get(fam, fam) if fam != "Others" else (x["p"] or "Other")[:22],
                         round(x["s"] if x["s"] is not None else 100.0 * (x["v"] or 0) / tot, 1), x["cand"]])
@@ -359,14 +392,18 @@ def map_data(rows, dv, hist, ladder):
                      "since": story["runs"][0][1] if story and story["runs"] else None,
                      "gain": f19 if f19 and f24 and f19 != f24 else None,
                      "first": story["every"][0] if story and story["every"] else None, "d": d if d and d[1] else [],
-                     "by": [r["date"], r["res"]] if r.get("date") and r["date"] != GENERAL_ELECTION else None}
+                     "by": [r["date"], r["res"]] if r.get("date") and r["date"] != GENERAL_ELECTION else None,
+                     "lab": title_of(latest)}
     return seats, dev, stories
 
 
 CSS = """
 .cs-bar { display:flex; flex-wrap:wrap; gap:.5rem; align-items:center; background:#fff; border-radius:14px; box-shadow:0 1px 3px #2B2F3314; padding:.55rem .7rem; margin-bottom:.75rem; }
 .cs-bar input, .cs-bar select { font:500 .86rem Roboto, sans-serif; border:1.5px solid #D6E4FD; border-radius:999px; padding:.45rem .9rem; background:#fff; }
-.cs-bar input { flex:1; min-width:14rem; }
+.cs-qw { position:relative; flex:1; min-width:14rem; display:flex; } .cs-qw input { flex:1; width:100%; }
+.cs-sug { position:absolute; top:calc(100% + 4px); left:0; right:0; background:#fff; border-radius:12px; box-shadow:0 8px 24px #0002; z-index:1000; overflow:hidden; }
+.cs-sug button { display:grid; width:100%; text-align:left; border:0; background:none; padding:.5rem .8rem; cursor:pointer; font:500 .86rem Roboto, sans-serif; color:#20242a; }
+.cs-sug button:hover, .cs-sug button:first-child { background:#F4F7FC; } .cs-sug small { color:#8A9097; font-size:.74rem; }
 .cs-seg { display:inline-flex; background:#EEF1F6; border-radius:999px; padding:3px; gap:2px; }
 .cs-seg button { border:0; background:none; font:700 .8rem Roboto, sans-serif; color:#5F6670; padding:.42rem .75rem; border-radius:999px; cursor:pointer; }
 .cs-seg button.on { background:#fff; color:#4285f4; box-shadow:0 1px 2px #0002; }
@@ -411,6 +448,8 @@ table.cs { border-collapse:collapse; width:100%; font-size:.88rem; min-width:42r
 .sp-tip b { display:block; margin-bottom:.25rem; } .sp-tip div { display:flex; justify-content:space-between; gap:.75rem; } .sp-tip i { display:inline-block; width:.5rem; height:.5rem; border-radius:2px; margin-right:.3rem; }
 details.sp-el { border-top:1px solid #EEF1F6; padding:.4rem 0; } details.sp-el summary { cursor:pointer; font-size:.84rem; }
 .sp-gain { font:700 .64rem Roboto, sans-serif; background:#FFF3CD; color:#6b5300; border-radius:4px; padding:.05rem .35rem; margin-left:.25rem; }
+.sp-card .cs { min-width:0; } .sp-tw { overflow-x:auto; } .sp-tw .cs td, .sp-tw .cs th { padding:.45rem .5rem; }
+.sp-card { overflow:hidden; } details.sp-el[open] summary { margin-bottom:.35rem; }
 .cs tr.won td { font-weight:700; } .cs tr.sum td { color:#8A9097; }
 @media (max-width: 900px) { .cs-mapwrap, .sp-two, .sp-row3 { grid-template-columns:1fr; } #cs-map { height:26rem; } }
 """
@@ -470,10 +509,10 @@ INDEX_JS = r"""
     else if (s.gain) h += '<span><span class="cs-badge">Gained from ' + esc(s.gain) + ' in 2024</span></span>';
     else if (s.since) h += '<span class="cs-mu">Held by the same party since ' + esc(s.since) + '</span>';
     if (top.length) {
-      h += '<div class="cs-lvl">2024 general election</div><div class="cs-bar2">' + top.map(function(t){ return '<i title="' + esc(t[1]) + ' ' + t[2] + '%" style="width:' + t[2] + '%;background:' + t[0] + '"></i>'; }).join('') + '<i style="flex:1;background:#EEF1F6"></i></div>';
+      h += '<div class="cs-lvl">' + esc(s.lab || '2024 general election') + '</div><div class="cs-bar2">' + top.map(function(t){ return '<i title="' + esc(t[1]) + ' ' + t[2] + '%" style="width:' + t[2] + '%;background:' + t[0] + '"></i>'; }).join('') + '<i style="flex:1;background:#EEF1F6"></i></div>';
       h += top.slice(0, 3).map(function(t){ return '<div class="cs-rp"><i style="background:' + t[0] + '"></i><span style="display:flex;justify-content:space-between;gap:.4rem"><span>' + esc(t[1]) + ' <small class="cs-mu">' + esc(t[3]) + '</small></span><b>' + t[2] + '%</b></span></div>'; }).join('');
     }
-    if (s.maj != null && !s.by) h += '<span class="cs-mu">Majority <b style="color:#20242a">' + s.maj.toLocaleString('en-GB') + '</b>' + (lead ? ' (' + lead + ' points)' : '') + (s.to ? ' · turnout ' + s.to + '%' : '') + '</span>';
+    if (s.maj != null) h += '<span class="cs-mu">Majority <b style="color:#20242a">' + s.maj.toLocaleString('en-GB') + '</b>' + (lead ? ' (' + lead + ' points)' : '') + (s.to ? ' · turnout ' + s.to + '%' : '') + '</span>';
     if (s.strip.length > 1) h += '<div class="cs-lvl">Who won, last ' + s.strip.length + ' elections</div><div class="cs-hist">' + s.strip.map(function(x){ return '<i title="' + esc(x[0]) + '" style="background:' + x[1] + '"></i>'; }).join('') + '</div>' +
       '<span class="cs-mu" style="display:flex;justify-content:space-between;font-size:.7rem"><span>' + esc(s.strip[0][0]) + '</span><span>Results back to ' + esc(s.first) + '</span><span>' + esc(s.strip[s.strip.length - 1][0]) + '</span></span>';
     var also = '';
@@ -569,10 +608,32 @@ INDEX_JS = r"""
   document.getElementById('cs-mode').addEventListener('click', function(ev){ var b = ev.target.closest('button'); if (!b) return;
     [].forEach.call(this.querySelectorAll('button'), function(x){ x.classList.toggle('on', x === b); }); mode = b.dataset.c; draw(); });
   document.getElementById('cs-area').onchange = function(){ area = this.value; table(); };
+  // suggestions as you type: seats and members; a seat moves the map and panel to it
+  var sug = document.getElementById('cs-sug'), picks = [];
+  function suggest(){
+    var qq = norm(q.value.trim()); picks = [];
+    if (qq.length < 2 || PC.test(q.value.trim())) { sug.hidden = true; return; }
+    Object.keys(SEATS).forEach(function(k){ var s = SEATS[k];
+      if (norm(s.n).indexOf(qq) >= 0) picks.push({cd:k, t:s.n, sub:'Seat · ' + s.mp + ' · ' + s.pt, rank:norm(s.n).indexOf(qq) === 0 ? 0 : 1});
+      else if (norm(s.mp).indexOf(qq) >= 0) picks.push({cd:k, t:s.mp, sub:'MP for ' + s.n, rank:2}); });
+    ['holyrood', 'senedd', 'stormont'].forEach(function(h){ D.devolved[h].forEach(function(m){
+      if (norm(m.name).indexOf(qq) >= 0) picks.push({href:m.href, t:m.name, sub:{holyrood:'MSP', senedd:'MS', stormont:'MLA'}[h] + ' · ' + m.seat + ' · ' + m.party, rank:3}); }); });
+    picks.sort(function(a, b){ return a.rank - b.rank || (a.t > b.t ? 1 : -1); }); picks = picks.slice(0, 8);
+    sug.innerHTML = picks.map(function(p, i){ return '<button type="button" data-i="' + i + '"><b>' + esc(p.t) + '</b><small>' + esc(p.sub) + '</small></button>'; }).join('') ||
+      '<div class="cs-mu" style="padding:.5rem .7rem">No seat or member matches</div>';
+    sug.hidden = false;
+  }
+  function choose(p){ if (!p) return; sug.hidden = true;
+    if (p.href) { location.href = p.href; return; }
+    goSeat(p.cd); document.querySelector('.cs-mapwrap').scrollIntoView({behavior:'smooth', block:'start'}); }
+  sug.addEventListener('mousedown', function(ev){ var b = ev.target.closest('button'); if (b) { ev.preventDefault(); choose(picks[+b.dataset.i]); } });
+  q.addEventListener('keydown', function(ev){ if (ev.key === 'Enter') { ev.preventDefault(); choose(picks[0]); } if (ev.key === 'Escape') sug.hidden = true; });
+  q.addEventListener('blur', function(){ setTimeout(function(){ sug.hidden = true; }, 150); });
+  q.addEventListener('input', suggest);
   q.addEventListener('input', function(){ var v = q.value.trim(); pcSeat = '';
     if (PC.test(v)) { fetch('https://api.postcodes.io/postcodes/' + encodeURIComponent(v)).then(function(r){ return r.json(); }).then(function(j){
       var res = j && j.result; if (res) { pcSeat = res.parliamentary_constituency_2024 || res.parliamentary_constituency || '';
-        var hit = Object.keys(SEATS).filter(function(k){ return norm(SEATS[k].n) === norm(pcSeat); })[0]; if (hit) goSeat(hit); }
+        var hit = Object.keys(SEATS).filter(function(k){ return norm(SEATS[k].n) === norm(pcSeat); })[0]; if (hit) { goSeat(hit); document.querySelector('.cs-mapwrap').scrollIntoView({behavior:'smooth', block:'start'}); } }
       table(); }).catch(table); return; }
     table(); });
 
@@ -678,7 +739,7 @@ def index_page(rows, dv, ch, areas, seats, dev):
             '<div class="cs-bar"><div class="cs-seg" id="cs-tabs"><button data-l="pcon" class="on">Westminster</button><button data-l="hol">Holyrood</button>'
             '<button data-l="sen">Senedd</button><button data-l="ni">Stormont</button><button data-l="lad">Councils</button></div>'
             '<div class="cs-seg" id="cs-mode"><button data-c="party" class="on">Party</button><button data-c="maj">Majority</button></div>'
-            '<input id="cs-q" type="search" placeholder="Seat, member or postcode" aria-label="Seat, member or postcode">'
+            '<span class="cs-qw"><input id="cs-q" type="search" placeholder="Seat, member or postcode" aria-label="Seat, member or postcode" autocomplete="off"><span class="cs-sug" id="cs-sug" hidden></span></span>'
             '<select id="cs-area" aria-label="Issue"><option value="">Issue column…</option>' + "".join('<option>{0}</option>'.format(e(a)) for a in areas) + '</select>'
             '<span class="cs-note" id="cs-n"></span></div>'
             '<div class="cs-tot" id="cs-tot"></div>'
@@ -699,8 +760,9 @@ def _results_table(rows, fc):
             "{0:+.1f}".format(r["ch"]) if r["ch"] is not None else "")
     w = rows[0]
     if w["mj"]:
+        share = 100.0 * w["mj"] / w["to"] if w["to"] else None
         t += '<tr class="sum"><td></td><td colspan="2">Majority</td><td class="n">{0:,}</td><td class="n">{1}</td><td></td></tr>'.format(
-            w["mj"], "{0:.1f}".format(100.0 * w["mj"] / w["to"]) if w["to"] else "")
+            w["mj"], "" if share is None else "{0:.2f}".format(share) if share < .1 else "{0:.1f}".format(share))
     if w["to"]:
         t += '<tr class="sum"><td></td><td colspan="2">Valid votes</td><td class="n">{0:,}</td><td class="n">{1}</td><td></td></tr>'.format(
             w["to"], "{0:.1f}".format(100.0 * w["to"] / w["el"]) if w["el"] else "")
@@ -709,8 +771,10 @@ def _results_table(rows, fc):
 
 
 def span(run):
-    """['Labour', '1955', '2019'] -> 'Labour 1955–2019'; one election -> 'Sinn Féin in 2017'."""
-    return "{0} in {1}".format(run[0], run[1]) if run[1] == run[2] else "{0} {1}–{2}".format(*run)
+    """['Labour', '1955', '2019', 'Labour'] -> 'Labour 1955–2019'; one election -> 'Sinn Féin in 2017'."""
+    party, start, end = run[3] if len(run) > 3 else run[0], run[1], run[2]
+    start, end = start.replace(" by-election", ""), end.replace(" by-election", "")
+    return "{0} in {1}".format(party, start) if start == end else "{0} {1}–{2}".format(party, start, end)
 
 
 def _ini(name):
@@ -718,13 +782,22 @@ def _ini(name):
     return "".join(w[0] for w in words[:2])
 
 
-def seat_page(r, seat, story, by, ch, dev):
+def seat_page(r, seat, story, by, ch, dev, info=None, slugs=None):
     from src import brand
     fc = family_colours()
     mp = re.sub(r"^(Mr|Mrs|Ms|Miss|Dr) ", "", r["mp"] or "")
     every = story["every"] if story else []
     # At a glance: the seat's facts
+    info, slugs = info or {}, slugs or {}
     glance = [("Nation", seat.get("nat") or "")]
+    if info.get("created"):
+        glance.append(("Created", info["created"] + (" · " + info["type"].lower() + " constituency" if info.get("type") else "")))
+    if info.get("previous"):
+        glance.append(("Formed from", info["previous"]))
+    if info.get("county"):
+        glance.append(("County", info["county"]))
+    if info.get("towns"):
+        glance.append(("Takes in", info["towns"]))
     if seat.get("la"):
         glance.append(("Council area", seat["la"]))
     if r.get("el"):
@@ -733,28 +806,35 @@ def seat_page(r, seat, story, by, ch, dev):
         glance.append(("Turnout", "{0:.1f}%".format(100.0 * r["to"] / r["el"])))
     if r.get("maj") is not None:
         over = ""
-        if r.get("date") == GENERAL_ELECTION and len(seat.get("top") or []) > 1:
+        if len(seat.get("top") or []) > 1:
             over = " over " + seat["top"][1][1]
-        pct = " ({0:.1f}%)".format(100.0 * r["maj"] / r["to"]) if r.get("to") else ""
+        share = 100.0 * r["maj"] / r["to"] if r.get("to") else None
+        pct = "" if share is None else " ({0:.2f}%)".format(share) if share < .1 else " ({0:.1f}%)".format(share)
         glance.append(("Majority", "{0:,} votes{1}{2}".format(r["maj"], pct, over)))
-    by_election = r.get("date") and r["date"] != GENERAL_ELECTION
     if story and story["runs"]:
         runs = story["runs"]
-        if by_election and family(r["party"]) != runs[0][0]:
-            held = "{0} since the {1} by-election; {2}".format(r["party"], r["date"][:4], span(runs[0]))
-        else:
-            held = "{0} since {1}".format(runs[0][0], runs[0][1])
-            if len(runs) > 1:
-                held += "; " + span(runs[1])
+        held = "{0} since {1}".format(runs[0][3], ("the " + runs[0][1]) if "by-election" in runs[0][1] else runs[0][1])
+        if len(runs) > 1:
+            held += "; " + span(runs[1])
         glance.append(("Held by", held))
     if every:
+        gens = [k for k in every if is_general(k)]
+        byes = len(every) - len(gens)
         single = story["chart"]["el"][0] if story["chart"]["el"] else None
-        glance.append(("On record", "the 2024 general election only (a new seat)" if len(every) == 1 else
-                       "{0} general elections since {1}".format(len(every), every[0]) +
-                       ("; one MP since {0}".format(single) if single and single != every[0] else "")))
-    if by_election and r.get("res"):
-        glance.append(("By-election", "{0} · {1}".format(r["date"], r["res"])))
-    glance_html = '<table class="sp-kv">' + "".join("<tr><td>{0}</td><td>{1}</td></tr>".format(e(k), e(v)) for k, v in glance) + "</table>"
+        rec = "the 2024 general election only" if len(gens) == 1 else "{0} general elections since {1}".format(len(gens), gens[0])
+        if byes:
+            rec += " and {0} by-election{1}".format(byes, "" if byes == 1 else "s")
+        if single and single != gens[0]:
+            rec += "; one MP since {0}".format(single)
+        glance.append(("On record", rec))
+    def linked(text):       # a predecessor that is still a seat links to its page
+        out = e(text)
+        for name in sorted(slugs, key=len, reverse=True):
+            if len(name) > 3 and name in text and name != r["seat"]:
+                out = out.replace(e(name), '<a href="/constituencies/{0}.html">{1}</a>'.format(slugs[name], e(name)), 1)
+        return out
+    glance_html = '<table class="sp-kv">' + "".join("<tr><td>{0}</td><td>{1}</td></tr>".format(
+        e(k), linked(v) if k == "Formed from" else e(v)) for k, v in glance) + "</table>"
     # Who represents it: the people
     when = ""
     if r.get("date"):
@@ -783,56 +863,60 @@ def seat_page(r, seat, story, by, ch, dev):
                 e(m[3]), e(m[2]), e(m[0]), e(m[1])) for m in seat["mla"])
     if seat.get("la"):
         who += '<div class="cs-lvl">{0} council</div><span class="cs-note">The wards in this seat and their councillors: Democracy Club\'s open data, still to add.</span>'.format(e(seat["la"]))
-    # results and MPs
+    # results, newest first, grouped by decade as a Wikipedia constituency article does
     results, mps = "", ""
     if by:
         order = sorted(by, key=order_key, reverse=True)
-        newest = [k for k in order if "notional" not in k][0]
-        results = '<h3>{0} general election</h3>'.format(e(newest)) + _results_table(by[newest], fc)
-        older = [k for k in order if k != newest]
-        winners = {k: family(by[k][0]["p"]) for k in by}
-        folds = []
-        for i, k in enumerate(older):
-            nxt = next((x for x in older[i + 1:] if "notional" not in x), None)
-            gain = "notional" not in k and nxt and winners[k] != winners[nxt]
-            label = "{0} · on the 2024 boundaries (Parliament's estimate)".format(k) if "notional" in k else "{0} · {1} <span class=\"cs-mu\">({2})</span>{3}".format(
-                e(k), e(by[k][0]["cand"]), e(by[k][0]["p"]), ' <span class="sp-gain">gain</span>' if gain else "")
-            folds.append('<details class="sp-el"><summary><b>{0}</summary>{1}</details>'.format(
-                label.replace(" · ", "</b> · ", 1) if "</b>" not in label else label, _results_table(by[k], fc)))
-        if folds:
-            results += '<div class="cs-lvl" style="margin-top:.5rem">Earlier elections</div>' + "".join(folds)
-        held = []
+        real = [k for k in order if "notional" not in k]
+        winners = {k: family((([x for x in by[k] if x["won"]] or by[k])[0])["p"]) for k in by}
+        parts, decade = [], None
+        for i, k in enumerate(order):
+            if "notional" in k:
+                summary = "<b>2019 notional</b> · the 2019 result on the 2024 boundaries (Parliament's estimate)"
+            else:
+                nxt = next((x for x in real if order_key(x) < order_key(k)), None)
+                won = [x for x in by[k] if x["won"]] or by[k][:1]
+                gain = nxt and winners[k] != winners[nxt]
+                summary = "<b>{0}</b> · {1} <span class=\"cs-mu\">({2})</span>{3}".format(
+                    e(title_of(k)), e(" and ".join(x["cand"] for x in won)), e(won[0]["p"]),
+                    ' <span class="sp-gain">gain</span>' if gain else "")
+            dec = "{0}0s".format(str(int(re.search(r"\d{4}", k).group(0)))[:3])
+            if dec != decade:
+                parts.append('<div class="cs-lvl" style="margin-top:.6rem">Elections in the {0}</div>'.format(dec))
+                decade = dec
+            parts.append('<details class="sp-el"{0}><summary>{1}</summary><div class="sp-tw">{2}</div></details>'.format(
+                " open" if k == real[0] else "", summary, _results_table(by[k], fc)))
+        results = "<h3>Election results</h3>" + "".join(parts)
+        held, sitting = [], set()       # an MP is listed when first elected, not at each re-election
         for k in every:
             won = [x for x in by[k] if x["won"]]
             for w in won:
-                if not held or held[-1][1] != w["cand"]:
-                    held.append([k, w["cand"], w["p"]])
-        mps = '<table class="cs"><tr><th>Elected</th><th>MP</th><th>Party</th></tr>' + "".join(
+                if w["cand"] not in sitting:
+                    held.append([title_of(k).replace(" general election", ""), w["cand"], w["p"]])
+            names = {w["cand"] for w in won}
+            sitting = sitting | names if not is_general(k) else names
+        mps = '<div class="sp-tw"><table class="cs"><tr><th>Elected</th><th>MP</th><th>Party</th></tr>' + "".join(
             '<tr><td>{0}</td><td><b>{1}</b></td><td><i class="cs-sw" style="background:{2}"></i>{3}</td></tr>'.format(
-                e(k), e(n), fc[family(p)], e(p)) for k, n, p in reversed(held)) + "</table>"
+                e(k), e(n), fc[family(p)], e(p)) for k, n, p in reversed(held)) + "</table></div>"
     else:
-        results = '<h3>Results</h3><p class="cs-note">No results stored for this seat yet.</p>'
-    mp_chips = " ".join('<span class="cs-chip {0}">{1} {2}</span>'.format(
-        {"++": "s2", "+": "s1", "-": "sm1", "--": "sm2"}.get(c, ""), e(c), e(a)) for a, c in (ch.get(r["mid"]) or []))
+        results = '<h3>Election results</h3><p class="cs-note">No results stored for this seat yet.</p>'
     chart = story["chart"] if story else {"el": []}
     chart_card = ""
     if len(chart["el"]) > 1:
         chart_card = ('<div class="sp-card"><h3>Vote share since {0} <span class="cs-seg" id="sp-pick"><button data-k="A" class="on">Lines</button>'
                       '<button data-k="C">Majority</button><button data-k="T">Table</button></span></h3><div class="sp-chart" id="sp-chart"></div>'
-                      '<div class="cs-leg" id="sp-leg"></div><span class="cs-note">Our chart, from the results we store: Parliament\'s for 2010–2024, the seat\'s '
+                      '<div class="cs-leg" id="sp-leg"></div><span class="cs-note">Our chart of general elections, from the results we store: Parliament\'s for 2010–2024, the seat\'s '
                       'Wikipedia article for earlier elections (CC BY-SA). The larger point is the winner. Lib Dem / Liberal includes the SDP and the Alliance; '
-                      'Reform / UKIP includes the Brexit Party.{1}</span></div>').format(
+                      'Reform / UKIP includes the Brexit Party. By-elections are in the results below.{1}</span></div>').format(
             e(chart["el"][0]), " Before {0} the seat elected more than one MP or did not exist; those results are listed below.".format(e(chart["el"][0]))
             if every and every[0] != chart["el"][0] else "")
-    nat = (seat.get("nat") or "").replace("England", "England")
+    nat = seat.get("nat") or ""
     body = (brand.header("Constituency · " + e(nat), e(r["seat"])) + chart_card +
             '<div class="sp-row3"><div class="sp-card"><h3>At a glance</h3>{0}</div><div class="sp-card"><h3>Where it is</h3><div id="sp-mini"></div></div>'
             '<div class="sp-card"><h3>Who represents it</h3>{1}</div></div>'
-            '<div class="sp-two"><div class="sp-card">{2}</div><div style="display:grid;gap:.85rem;align-content:start">'
-            '<div class="sp-card"><h3>MPs</h3>{3}</div><div class="sp-card"><h3>On our issues</h3>{4}</div></div></div>'
-            '<p class="cs-foot"><a href="/constituencies.html">← All constituencies</a></p>').format(
-        glance_html, who, results, mps or '<p class="cs-note">No results stored yet.</p>',
-        mp_chips or '<span class="cs-note">No 5CA lines for this MP yet.</span>')
+            '<div class="sp-two"><div class="sp-card">{2}</div><div class="sp-card"><h3>MPs</h3>{3}</div></div>'
+            '<p class="cs-foot"><a href="/constituencies.html">← All constituencies</a> · Seat facts and results before 2010 from Wikipedia (CC BY-SA), '
+            'linked on each result.</p>').format(glance_html, who, results, mps or '<p class="cs-note">No results stored yet.</p>')
     sp = {"chart": chart if len(chart["el"]) > 1 else {"el": []}, "cd": seat.get("cd"), "la": seat.get("la"), "colour": seat.get("c")}
     return (_head(e(r["seat"]) + " · Constituencies") + body + "<script>" + COMMON_JS + "window.SP = " + _data(sp) + ";" + SEAT_JS + "</script></body></html>")
 
@@ -844,6 +928,8 @@ def write(site_dir, conn):
     hist = history(conn)
     ladder = ladder_of(hist)
     seats, dev, stories = map_data(rows, dv, hist, ladder)
+    info = seat_info(conn)
+    slugs = {r["seat"]: r["slug"] for r in rows}
     areas = [a for a in intel.area_names(os.path.join(ROOT, "config", "taxonomy.yaml")).values() if a != "Migration"]
     geo_dir = os.path.join(site_dir, "geo")
     os.makedirs(geo_dir, exist_ok=True)
@@ -867,5 +953,6 @@ def write(site_dir, conn):
         seat = dict(seat, cd=cd)
         rel = "constituencies/{0}.html".format(r["slug"])
         with open(os.path.join(site_dir, rel), "w", encoding="utf-8") as handle:
-            handle.write(home_page.wrap(brand.inject(seat_page(r, seat, stories.get(cd), hist.get(cd, {}), ch, dev)), rel))
+            handle.write(home_page.wrap(brand.inject(seat_page(r, seat, stories.get(cd), hist.get(cd, {}), ch, dev,
+                                                               info.get(cd), slugs)), rel))
     return path, len(rows)

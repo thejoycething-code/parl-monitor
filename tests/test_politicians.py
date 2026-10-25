@@ -314,6 +314,8 @@ class Constituencies(unittest.TestCase):
         self.assertIn("Seat, member or postcode", index)
         self.assertIn("api.postcodes.io", index)
         self.assertIn("leaflet", index)                              # the map
+        self.assertNotIn("On our issues", seat)                       # an MP's 5CA lines live on the profile
+        self.assertIn('id="cs-sug"', index)                          # search suggestions
         self.assertIn('id="cs-tot"', index)                         # party totals (T3 chamber)
         self.assertIn("'/geo/' + k + '.geojson'", index)          # shapes served from /geo/
 
@@ -324,6 +326,9 @@ class Constituencies(unittest.TestCase):
         self.assertEqual(c.ni_key("Belfast South and Mid Down"), c.ni_key("South Belfast"))
         self.assertEqual(c.family("Social Democratic & Labour Party"), "SDLP")
         self.assertEqual(c.family("Labour (Co-op)"), "Labour")
+        self.assertLess(c.order_key("2024"), c.order_key("May 2025 by-election"))
+        self.assertLess(c.order_key("Feb 1974"), c.order_key("Oct 1974"))
+        self.assertFalse(c.is_general("May 2025 by-election"))
         row = lambda cand, p, v, won: {"cand": cand, "p": p, "v": v, "s": None, "ch": None, "pos": 1 if won else 2, "won": won,
                                        "el": 1000, "to": 900, "mj": 100 if won else None, "src": "wikipedia", "url": ""}
         by = {"1945": [row("A", "Labour", 500, 1), row("B", "Conservative", 450, 1)],          # two-member borough
@@ -334,8 +339,8 @@ class Constituencies(unittest.TestCase):
         story = c.seat_story(by, ladder)
         # 1959 -> 2024 skips 1964, an election we hold, so the unbroken run is 2024 alone
         self.assertEqual(story["chart"]["el"], ["2024"])
-        self.assertEqual(story["runs"], [["Independent", "2024", "2024"]])
+        self.assertEqual(story["runs"], [["Independent", "2024", "2024", "Independent"]])
         story = c.seat_story(by, {})
         self.assertEqual(story["chart"]["el"], ["1955", "1959", "2024"])           # stops at the two-member 1945
-        self.assertEqual(story["runs"][0], ["Independent", "2024", "2024"])
-        self.assertEqual(story["runs"][1], ["Labour", "1955", "1959"])
+        self.assertEqual(story["runs"][0], ["Independent", "2024", "2024", "Independent"])
+        self.assertEqual(story["runs"][1], ["Labour", "1955", "1959", "Labour"])
