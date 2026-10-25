@@ -147,6 +147,45 @@ class DominicanAgenda(unittest.TestCase):
         self.assertTrue(all(p["refs"] and p["refs"][0].endswith("-CD") for p in got.points))
 
 
+    def test_an_empty_order_list_reads_the_orders_from_the_sittings(self):
+        # 25 October 2026 (Chris, 'fix the 13 readers that stored nothing'):
+        # on the Sunday of the DO weekly sesion/ordenes answered total 0;
+        # the 21 October order (document 265520) was filed with its sitting.
+        client = BytesClient({"robots.txt": ROBOTS,
+                              "sesion/ordenes": {"page": 1, "pageSize": 6, "total": 0, "results": []},
+                              "sesion/sesiones": js("do-sesiones.json.gz"),
+                              "sesion/documentos?page=1&id=134549": js("do-documentos-134549.json.gz"),
+                              "sesion/documentos": {"page": 1, "total": 0, "results": []}})
+        saved = do.pdf_text
+        do.pdf_text = lambda raw: text("do-orden-265520.txt.gz")
+        try:
+            got = do.fetch(client, "2026-10-25", 56, log=lambda *a: None)
+        finally:
+            do.pdf_text = saved
+        docs = [u for u in client.asked if "sesion/documentos" in u]
+        self.assertEqual(sorted(u.rsplit("=", 1)[1] for u in docs), ["134548", "134549"])
+        pdfs = [u for u in client.asked if "VerDocumento" in u]
+        self.assertEqual(pdfs, [do.DOC.format(265520)])
+        self.assertEqual(len(got.points), 53)
+        self.assertEqual({(p["date"], p["time"]) for p in got.points}, {("2026-10-21", "10:00")})
+        self.assertEqual(got.gaps, [])
+        self.assertIn("read from the sittings", got.note)
+
+    def test_the_order_presented_is_picked_from_the_documents(self):
+        doc = do.presented_order(js("do-documentos-134549.json.gz"))
+        self.assertEqual(doc["id"], 265520)
+        self.assertIsNone(do.presented_order({"results": [{"id": 1, "tipoAgenda": None,
+                                                           "descripcion": "Debates de la sesión"}]}))
+
+    def test_no_sitting_in_the_window_stores_nothing_and_is_no_gap(self):
+        client = BytesClient({"robots.txt": ROBOTS,
+                              "sesion/ordenes": {"results": []},
+                              "sesion/sesiones": js("do-sesiones.json.gz")})
+        got = do.fetch(client, "2026-12-20", 56, log=lambda *a: None)
+        self.assertEqual((got.points, got.gaps), ([], []))
+        self.assertFalse([u for u in client.asked if "documentos" in u])
+
+
 class ChileAgenda(unittest.TestCase):
     def test_sittings_convened_ahead_only(self):
         sessions = cl.parse_sessions(text("cl-sesiones-2026.xml.gz"))

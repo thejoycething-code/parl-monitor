@@ -71,7 +71,7 @@ request a second; median reply about a second.
 | `votacion/iniciativas/?page=1&id={votacion}` | the iniciativas a vote is linked to | see "votes and bills" |
 | `votacion/legisladores/?page=N&id={votacion}` | every deputy's position, with party at the vote | 190 rows, 19 pages, 19 s per vote |
 | `legislador/legisladores?page=N&keyword=a` | legislators (and the institutions that may propose laws) | 224 rows under 'a' |
-| `sesion/ordenes?page=1` | the next session's order of the day (PDF) | 1: the 7 October 2026 session, posted 6 October |
+| `sesion/ordenes?page=1` | the next session's order of the day (PDF) | 1: the 7 October 2026 session, posted 6 October; empty (total 0) on Sunday 25 October once the 20th's and 21st's were filed with their sittings, so src/agendas/do.py then reads them from `sesion/documentos` (tipoAgenda 1) |
 | `sesion/documentos?page=1&id={sesionId}` | the session's documents: debates transcript, verified votes, order of the day (PDF) | 4 for the 7 October session |
 
 - **Iniciativas.** Each row: `numero` ('06342-2024-2028-CD', our key),
