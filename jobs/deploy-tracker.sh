@@ -188,7 +188,9 @@ python3 tools/wrap_site.py partner_site || exit 1
 
 # Vercel prints its labelled lines (Inspect, Production) to STDERR, so both
 # are kept (7 Sept 2026); the summary line never fails a deploy that happened.
-npx --yes vercel@latest deploy partner_site --prod --yes --token "$VERCEL_TOKEN" 2>&1 | tee "$WORK/deploy.log"
+# --archive=tgz (25 October 2026): the site passed the CLI's 15,000-file limit
+# when the seat pages arrived (15,356); one archive upload has no file count.
+npx --yes vercel@latest deploy partner_site --prod --yes --archive=tgz --token "$VERCEL_TOKEN" 2>&1 | tee "$WORK/deploy.log"
 [ "${PIPESTATUS[0]}" -eq 0 ] || { echo "vercel deploy failed"; exit 1; }
 grep -E "Production" "$WORK/deploy.log" | tail -1 || echo "deployed (see log)"
 
