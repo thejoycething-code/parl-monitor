@@ -448,33 +448,166 @@ document.addEventListener('click', e => { const d = document.querySelector('.edi
   document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== box && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); box.focus(); } });
 })();
 </script>
-<style>
+<script>window.HOME_SIT = [["Holyrood","recess","2026-10-10","2026-10-25","S7M-00153"],["Senedd","plenary","2026-10-13","2026-10-13","16315"],["Senedd","plenary","2026-10-14","2026-10-14","16316"],["Lords","non-sitting","2026-10-16","2026-10-16","Non-sitting Friday - Lords"],["Senedd","plenary","2026-10-20","2026-10-20","16317"],["Senedd","plenary","2026-10-21","2026-10-21","16318"],["Commons","non-sitting","2026-10-23","2026-10-23","Non-sitting Friday - Commons"],["NI Assembly","recess","2026-10-24","2026-11-01","Halloween 2026"],["Commons","non-sitting","2026-10-30","2026-10-30","Non-sitting Friday - Commons"],["Lords","non-sitting","2026-10-30","2026-10-30","Non-sitting Friday - Lords"],["Senedd","plenary","2026-11-03","2026-11-03","16420"],["Senedd","plenary","2026-11-04","2026-11-04","16421"],["Commons","recess","2026-11-05","2026-11-09","Recess - Commons"],["Lords","recess","2026-11-05","2026-11-06","Recess - Lords"],["Commons","non-sitting","2026-11-06","2026-11-06","Non-sitting Friday - Commons"],["Senedd","plenary","2026-11-10","2026-11-10","16422"],["Senedd","plenary","2026-11-11","2026-11-11","16423"],["Lords","non-sitting","2026-11-13","2026-11-13","Non-sitting Friday - Lords"],["Senedd","plenary","2026-11-17","2026-11-17","16424"],["Senedd","plenary","2026-11-18","2026-11-18","16425"],["Commons","non-sitting","2026-11-20","2026-11-20","Non-sitting Friday - Commons"],["Senedd","plenary","2026-11-24","2026-11-24","16426"],["Senedd","plenary","2026-11-25","2026-11-25","16427"],["Lords","non-sitting","2026-11-27","2026-11-27","Non-sitting Friday - Lords"],["Senedd","plenary","2026-12-01","2026-12-01","16472"],["Senedd","plenary","2026-12-02","2026-12-02","16473"],["Senedd","plenary","2026-12-08","2026-12-08","16474"],["Senedd","plenary","2026-12-09","2026-12-09","16475"],["Commons","non-sitting","2026-12-11","2026-12-11","Non-sitting Friday - Commons"],["NI Assembly","recess","2026-12-12","2027-01-03","Christmas 2026"],["Senedd","plenary","2026-12-15","2026-12-15","16476"],["Senedd","plenary","2026-12-16","2026-12-16","16477"],["Commons","recess","2026-12-18","2027-01-04","Recess - Commons"],["Lords","recess","2026-12-18","2027-01-04","Recess - Lords"],["Holyrood","recess","2026-12-19","2027-01-03","S7M-00153"],["Commons","non-sitting","2026-12-25","2026-12-25","Christmas Day"],["Commons","non-sitting","2026-12-28","2026-12-28","Boxing Day"],["Holyrood","recess","2027-02-13","2027-02-21","S7M-01014"]];</script><style>
 .day.past{display:none}.wk-past-on .day.past{display:flex;opacity:.55}
 .day.today .dt{outline:3px solid #d93025;outline-offset:2px}
 .live-today{font:900 .62rem Roboto,sans-serif;letter-spacing:.1em;color:#d93025;margin-left:.35rem;vertical-align:.1em}
 .live-new{font:900 .6rem Roboto,sans-serif;background:#d93025;color:#fff;border-radius:999px;padding:.12rem .38rem;margin-right:.3rem;vertical-align:.12em}
 .live-past{background:none;border:0;padding:.4rem 0 0;font:700 .8rem Roboto,sans-serif;color:#2F6FE0;cursor:pointer}
+.day.empty .dt{opacity:.6}.day.empty .why-empty{color:#8A9097;font-size:.85rem;padding-top:.45rem}
+.day.weekend .dt{background:transparent;border:1px dashed #cfd7e4}
+.live-range{font:500 .8rem Roboto,sans-serif;color:#8A9097;margin-left:.5rem}
+.hero.live{padding-bottom:1.2rem}.hero.live h1{font-size:1.45rem;margin:.2rem 0 .7rem}.hero.live+.wrap{margin-top:1rem}
+.wrap>.grid:first-child{margin-top:0}
+.st-board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.5rem;max-width:60rem}
+.st-tile{background:#ffffff24;border-radius:12px;padding:.55rem .7rem;font-size:.8rem;line-height:1.35}
+.st-tile b{display:block;font:900 .9rem Roboto,sans-serif}
+.st-tile .st{display:inline-block;font:900 .62rem Roboto,sans-serif;letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:.1rem .45rem;margin:.25rem 0 .15rem}
+.st-tile .st.on{background:#fff;color:#1a56c4}.st-tile .st.off{background:#00000026;color:#fff}
+@media (max-width:900px){.st-board{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cal-live .cal-g{grid-template-columns:repeat(7,1fr)}.cal-live .cal-d.past{opacity:.4}.cal-live .cal-d.now{outline:2px solid #20242a;font-weight:900}
+.cal-live .cal-wk{grid-column:1/-1;font:700 .62rem Roboto,sans-serif;letter-spacing:.1em;color:#8A9097;text-transform:uppercase;text-align:left;margin-top:.2rem}
 </style><script>
 (function(){
-  var now = new Date(), y = now.getFullYear(), m = String(now.getMonth() + 1).padStart(2, '0'), d = String(now.getDate()).padStart(2, '0');
-  var today = y + '-' + m + '-' + d, past = 0, wrap = null;
-  document.querySelectorAll('.day[id^="day-"]').forEach(function(el){
-    var when = el.id.slice(4);
-    if (el.closest('details.fa')) return;                     // Further afield stays as published
-    wrap = wrap || el.parentNode;
-    if (when < today) { el.classList.add('past'); past++; }
-    else if (when === today) { el.classList.add('today'); var t = el.querySelector('.ev'); if (t) t.insertAdjacentHTML('afterbegin', '<span class="live-today">TODAY</span> '); }
-  });
-  if (past && wrap) {
-    var b = document.createElement('button'); b.className = 'live-past';
-    b.textContent = 'Show ' + past + ' earlier day' + (past > 1 ? 's' : '') + ' this week';
-    b.onclick = function(){ var on = wrap.classList.toggle('wk-past-on'); b.textContent = (on ? 'Hide ' : 'Show ') + past + ' earlier day' + (past > 1 ? 's' : '') + ' this week'; };
-    var first = wrap.querySelector('.day:not(.past)'); wrap.insertBefore(b, first || null);
+  // Home as a live page (24 and 25 October 2026). Everything below is worked
+  // out in the browser from today's date, so the page rolls over at midnight
+  // without a rebuild: the week card is the next seven days (W1), Further
+  // afield the fourteen after (kept folded), the calendar four weeks from this
+  // Sunday (C2), the hero a status board for each legislature (H3), and an
+  // empty day says why (the sitting calendar, window.HOME_SIT).
+  var SIT = window.HOME_SIT || [], DAY = 864e5;
+  function iso(d){ return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+  function parse(s){ var p = s.split('-'); return new Date(+p[0], +p[1] - 1, +p[2]); }
+  function add(d, n){ var x = new Date(d.getTime()); x.setDate(x.getDate() + n); return x; }
+  function wd(d){ return d.toLocaleDateString('en-GB', {weekday:'short'}); }
+  function short(d){ return wd(d) + ' ' + d.getDate() + ' ' + d.toLocaleDateString('en-GB', {month:'short'}); }
+  var now = new Date(), T = new Date(now.getFullYear(), now.getMonth(), now.getDate()), today = iso(T);
+
+  // ---- the sitting calendar ----
+  function period(leg, day, kinds){ for (var i = 0; i < SIT.length; i++) { var r = SIT[i];
+    if (r[0] === leg && kinds.indexOf(r[1]) >= 0 && r[2] <= day && day <= r[3]) return r; } return null; }
+  var LEGS = {
+    Westminster: function(d){ var s = iso(d), w = d.getDay(); if (w === 0 || w === 6) return {on:false, why:'weekend'};
+      var c = period('Commons', s, ['recess', 'non-sitting']), l = period('Lords', s, ['recess', 'non-sitting']);
+      if (c && l) return {on:false, why:c[1] === 'recess' ? 'recess' : 'not sitting', p:c};
+      return {on:true, who:(c ? 'Lords' : l ? 'Commons' : 'Commons and Lords')}; },
+    Holyrood: function(d){ var s = iso(d), w = d.getDay(), r = period('Holyrood', s, ['recess']);
+      if (r) return {on:false, why:'recess', p:r}; if (w < 2 || w > 4) return {on:false, why:w === 0 || w === 6 ? 'weekend' : 'no chamber business'}; return {on:true}; },
+    Senedd: function(d){ var s = iso(d), p = period('Senedd', s, ['plenary']); return p ? {on:true} : {on:false, why:'no plenary'}; },
+    'NI Assembly': function(d){ var s = iso(d), w = d.getDay(), r = period('NI Assembly', s, ['recess']);
+      if (r) return {on:false, why:'recess', p:r}; if (w < 1 || w > 2) return {on:false, why:w === 0 || w === 6 ? 'weekend' : 'no plenary'}; return {on:true}; }
+  };
+  function next(leg, from){ for (var i = 1; i <= 130; i++) { var d = add(from, i); if (LEGS[leg](d).on) return d; } return null; }
+  function whyEmpty(d){
+    var w = d.getDay();
+    if (!SIT.length) return w === 0 || w === 6 ? 'Weekend.' : 'Nothing on our issues on the published agendas.';
+    if (w === 0 || w === 6) return 'Weekend: nothing sits.';
+    var on = [], off = [];
+    Object.keys(LEGS).forEach(function(k){ var st = LEGS[k](d);
+      if (st.on) on.push(k === 'Westminster' ? st.who : k);
+      else if (st.why === 'recess') off.push(k === 'Westminster' ? 'Commons and Lords in recess' : k + ' in recess');
+      else if (k === 'Westminster' && st.why === 'not sitting') off.push('Commons and Lords not sitting'); });
+    if (!on.length) return 'Nothing sits' + (off.length ? ': ' + off.join(', ') + '.' : '.');
+    return 'Nothing on our issues. Sitting: ' + on.join(', ') + '.' + (off.length ? ' ' + off.join(', ') + '.' : '');
   }
-  var KEY = 'pm-home-seen', seen = null, items = document.querySelectorAll('.ev, .lst > div, .q, .later');
+
+  // ---- W1: the next seven days, then fourteen in Further afield ----
+  var all = [].slice.call(document.querySelectorAll('.day[id^="day-"]'));
+  var events = {};
+  all.forEach(function(el){ var k = el.id.slice(4); var big = !!el.querySelector('.dt.bigd');
+    events[k] = events[k] ? (events[k] === 'hot' || big ? 'hot' : 'has') : (big ? 'hot' : 'has'); });
+  var fa = document.querySelector('details.fa'), card = all.length ? all[0].closest('.card') : null;
+  var main = null; all.forEach(function(el){ if (!main && !el.closest('details.fa')) main = el.parentNode; });
+  if (card && SIT.length) {
+    if (!main) { main = document.createElement('div'); var h2 = card.querySelector('h2'); h2.parentNode.insertBefore(main, h2.nextSibling); }
+    var byDay = {}; all.forEach(function(el){ byDay[el.id.slice(4)] = el; });
+    var anchor = main.querySelector('.day') || null, past = 0;
+    all.forEach(function(el){ if (el.id.slice(4) < today && !el.closest('details.fa')) { el.classList.add('past'); past++; } });
+    [].slice.call(main.querySelectorAll('.day:not([id])')).forEach(function(el){ el.classList.add('past'); past++; });   // the edition's "All week"
+    var before = fa && fa.parentNode === main ? fa : null;
+    var tail = null;
+    for (var i = 0; i < 7; i++) {
+      var d = add(T, i), k = iso(d), el = byDay[k];
+      if (!el) {
+        el = document.createElement('div'); el.className = 'day empty' + (d.getDay() === 0 || d.getDay() === 6 ? ' weekend' : ''); el.id = 'day-' + k;
+        el.innerHTML = '<span class="dt"><small>' + wd(d) + '</small>' + d.getDate() + '</span><div class="why-empty">' + whyEmpty(d) + '</div>';
+      }
+      main.insertBefore(el, before);
+      if (k === today) { el.classList.add('today'); var t = el.querySelector('.ev') || el.querySelector('.why-empty'); if (t) t.insertAdjacentHTML('afterbegin', '<span class="live-today">TODAY</span> '); }
+    }
+    [].slice.call(main.querySelectorAll('p.sub')).forEach(function(p){ main.insertBefore(p, before); });
+    if (past) {
+      var b = document.createElement('button'); b.className = 'live-past';
+      var lab = function(on){ return (on ? 'Hide ' : 'Show ') + past + ' earlier day' + (past > 1 ? 's' : ''); };
+      b.textContent = lab(false); b.onclick = function(){ b.textContent = lab(main.classList.toggle('wk-past-on')); };
+      main.insertBefore(b, main.firstChild);
+    }
+    var h = card.querySelector('h2'); if (h) { var a = h.querySelector('a'); h.innerHTML = 'Next 7 days<span class="live-range">' + short(T) + ' – ' + short(add(T, 6)) + '</span>'; if (a) h.appendChild(a); }
+    if (fa) {
+      var box = fa, items = 0, key = null, last = null;
+      [].slice.call(fa.querySelectorAll('.day')).forEach(function(el){ el.remove(); });
+      for (var j = 7; j < 21; j++) { var dd = add(T, j), kk = iso(dd), e2 = byDay[kk];
+        if (e2 && e2.parentNode !== main) { box.appendChild(e2); items += e2.querySelectorAll('.ev').length; last = dd;
+          if (!key && e2.querySelector('.dt.bigd')) key = [dd, e2]; } }
+      var first = key || (function(){ var x = box.querySelector('.day'); return x ? [parse(x.id.slice(4)), x] : null; })();
+      var sum = fa.querySelector('summary span');
+      if (!items) { fa.outerHTML = '<div class="fa fa-none"><b>Further afield</b> <span>Nothing on our issues in the 14 days to ' + short(add(T, 20)) + '.</span></div>'; }
+      else if (sum && first) {
+        var ev = first[1].querySelector('.ev a') || first[1].querySelector('.ev');
+        var title = (ev ? ev.textContent : '').replace(/\s+/g, ' ').trim(); if (title.length > 60) title = title.slice(0, 58).replace(/\s\S*$/, '') + '…';
+        sum.innerHTML = (key ? 'Next key date: ' : 'Next: ') + '<b>' + short(first[0]) + '</b>, ' + title.replace(/[&<>]/g, '') + ' · ' + items + ' item' + (items > 1 ? 's' : '') + ' to ' + short(last);
+      }
+    }
+  }
+
+  // ---- C2: the calendar, four weeks from this Sunday ----
+  var cal = document.querySelector('.card.cal');
+  if (cal) {
+    var sun = add(T, -T.getDay()), cells = ['S','M','T','W','T','F','S'].map(function(x){ return '<span class="cal-h">' + x + '</span>'; });
+    for (var w = 0; w < 4; w++) {
+      cells.push('<span class="cal-wk">' + (w === 0 ? 'This week' : w === 1 ? 'Next week' : 'From ' + short(add(sun, 7 * w))) + '</span>');
+      for (var q = 0; q < 7; q++) { var cd = add(sun, 7 * w + q), ck = iso(cd), cls = events[ck] || '';
+        if (ck < today) cls += ' past'; if (ck === today) cls += ' now';
+        cells.push(events[ck] ? '<button type="button" class="cal-d ' + cls + '" data-date="' + ck + '">' + cd.getDate() + '</button>' : '<span class="cal-d ' + cls + '" data-date="' + ck + '">' + cd.getDate() + '</span>'); }
+    }
+    var head = cal.querySelector('h2');
+    [].slice.call(cal.querySelectorAll('.cal-m')).forEach(function(m){ m.remove(); });
+    var g = document.createElement('div'); g.className = 'cal-m cal-live on';
+    g.innerHTML = '<div class="cal-top"><b>' + short(sun) + ' – ' + short(add(sun, 27)) + '</b></div><div class="cal-g">' + cells.join('') + '</div>';
+    head.parentNode.insertBefore(g, head.nextSibling);
+    g.addEventListener('click', function(ev){ var b = ev.target.closest('button.cal-d'); if (!b) return;
+      var target = document.getElementById('day-' + b.dataset.date);
+      if (!target) { location.href = '/tracker/#calendar'; return; }
+      var det = target.closest('details'); if (det) det.open = true;
+      if (target.classList.contains('past')) { var m2 = target.parentNode; if (!m2.classList.contains('wk-past-on')) { var pb = m2.querySelector('.live-past'); if (pb) pb.click(); } }
+      target.scrollIntoView({behavior:'smooth', block:'center'}); });
+  }
+
+  // ---- H3: the status board in the hero ----
+  var hero = document.querySelector('.hero');
+  if (hero && SIT.length) {
+    var tiles = Object.keys(LEGS).map(function(k){
+      var st = LEGS[k](T), nx = st.on ? null : next(k, T), line = '', label;
+      if (st.on) label = k === 'Senedd' ? 'Plenary today' : 'Sitting today';
+      else if (st.why === 'recess') label = (st.p && st.p[3] === today ? 'Recess ends today' : 'Recess' + (st.p && st.p[3] ? ' until ' + short(parse(st.p[3])) : ''));
+      else label = 'Not sitting today';
+      if (nx) line = (k === 'Senedd' ? 'Next plenary ' : k === 'Holyrood' ? 'Chamber back ' : 'Back ') + short(nx);
+      else if (st.on) { var after = next(k, T); line = after ? 'Next ' + short(after) : ''; }
+      if (k === 'Westminster') { for (var z = 1; z <= 21; z++) { var rz = period('Commons', iso(add(T, z)), ['recess']); if (rz && rz[2] > today) { line += (line ? ' · ' : '') + 'recess ' + short(parse(rz[2])); break; } } }
+      return '<div class="st-tile"><b>' + k + '</b><span class="st ' + (st.on ? 'on' : 'off') + '">' + label + '</span><br><span>' + line + '</span></div>';
+    });
+    var ed = hero.querySelector('.ed'); if (ed) ed.textContent = 'United Kingdom · ' + T.toLocaleDateString('en-GB', {weekday:'long', day:'numeric', month:'long', year:'numeric'});
+    var sittingNow = Object.keys(LEGS).filter(function(k){ return LEGS[k](T).on; });
+    var h1 = hero.querySelector('h1'); if (h1) h1.textContent = sittingNow.length ? 'Sitting today: ' + sittingNow.map(function(k){ return k === 'Westminster' ? LEGS[k](T).who : k; }).join(', ') : 'Nothing sits today';
+    var sit = hero.querySelector('.sitting'); if (sit) { sit.className = 'st-board'; sit.innerHTML = tiles.join(''); }
+    hero.classList.add('live');
+  }
+
+  // ---- NEW since the reader's last visit ----
+  var KEY = 'pm-home-seen', seen = null, items2 = document.querySelectorAll('.ev, .lst > div, .q, .later');
   try { seen = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) {}
   var now_seen = [];
-  items.forEach(function(el){
+  items2.forEach(function(el){
     var h = 0, t = (el.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 160);
     for (var i = 0; i < t.length; i++) h = (h * 31 + t.charCodeAt(i)) | 0;
     now_seen.push(h);
