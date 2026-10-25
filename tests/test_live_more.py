@@ -171,6 +171,64 @@ class ItalyWalkTests(unittest.TestCase):
         self.assertEqual(start, 728)
         self.assertEqual(len(asked), 1)
 
+    # 25 October 2026 (Chris: "fix the 13 readers that stored nothing"): the IT
+    # weekly of 24 October stored no speech because the sittings query failed.
+
+    def failing_run(self, divisions=()):
+        import sqlite3
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE it_divisions (division_key TEXT, chamber TEXT, "
+                     "legislature INTEGER, sitting INTEGER, date TEXT)")
+        conn.executemany("INSERT INTO it_divisions VALUES (?,?,?,?,?)", divisions)
+
+        class Run:
+            since = "2026-09-01"
+
+            def __init__(self):
+                self.conn, self.gaps = conn, []
+
+            def gap(self, d):
+                self.gaps.append(d)
+        return Run()
+
+    def walk_failing(self, run):
+        it = self.it
+
+        def fake(run, query, slug):
+            raise FetchError("https://dati.camera.it/sparql?query=" + "x" * 300, "it-chamber",
+                             slug, 4, "HTTP Error 504: Gateway Time-out")
+        old = it.sparql
+        it.sparql = fake
+        try:
+            return it.walk_start(run, {})
+        finally:
+            it.sparql = old
+
+    def test_a_failed_query_falls_back_to_the_stores_camera_votes(self):
+        run = self.failing_run([("camera-vs19_731_001", "camera", 19, 731, "2026-10-22"),
+                                ("camera-vs19_706_001", "camera", 19, 706, "2026-09-09"),
+                                ("camera-vs19_705_001", "camera", 19, 705, "2026-08-06"),
+                                ("senato-19-467-1", "senato", 19, 467, "2026-10-15")])
+        self.assertEqual(self.walk_failing(run), (706, [706, 731]))
+        self.assertIn("HTTP Error 504", run.gaps[0])
+
+    def test_a_failed_query_and_an_empty_store_find_nothing(self):
+        run = self.failing_run()
+        self.assertEqual(self.walk_failing(run), (None, []))
+        self.assertEqual(len(run.gaps), 2)
+
+    def test_the_query_is_scoped_to_the_legislature(self):
+        q = self.it.q_sittings("2026-09-01")
+        self.assertIn("repubblica_19>", q)
+        self.assertIn('"20260901"', q)
+        self.assertIn("repubblica_17>", self.it.q_sittings("2014-01-01", 17))
+
+    def test_votes_before_the_window_are_dropped(self):
+        rows = [{"s": "s19_702", "date": "20260803"}, {"s": "s19_706", "date": "20260909"},
+                {"s": "s19_707"}]
+        self.assertEqual([r["s"] for r in self.it._in_window(rows, "2026-09-01")],
+                         ["s19_706", "s19_707"])
+
 
 if __name__ == "__main__":
     unittest.main()
