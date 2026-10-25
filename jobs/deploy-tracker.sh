@@ -126,6 +126,7 @@ python3 tools/raw_state.py --pull ${RAW_PULL_ARGS:-} || exit 1
 # eu-votes.html of old) are gone (23 October 2026: Chris, 'Remove the partner vote trackers'); the UK's chambers and the EU
 # are built by make_country_votes on the shared template.
 python3 tools/make_tracker.py --no-snapshot || exit 1      # the UK tracker and its Calendar, every deploy (25 Oct 2026; was Monday only)
+python3 tools/make_home.py partner_site || echo "home page not rebuilt; Monday's stands"   # Home live every weekday (25 Oct 2026)
 python3 -c "from src import site_search; site_search.write('partner_site', 'data/parl-monitor.db')" || exit 1   # search follows the rebuilt tracker
 python3 tools/make_country_tracker.py --no-snapshot || exit 1
 # Germany's, the US's, Ireland's and Australia's pages too, from their data

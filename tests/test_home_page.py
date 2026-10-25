@@ -75,10 +75,11 @@ class Render(unittest.TestCase):
                      "<h2>Petitions", "<h2>Government publications", "<h2>Statements and announcements"):
             self.assertNotIn(gone, page, gone)
         order = lambda *hs: [page.index(h) for h in hs]
-        # This week and the calendar side by side at the top (20 October 2026),
-        # then the two columns, then Bills at the bottom. No big-date cards:
-        # they repeated This week.
-        a = order('<div class="wk2">', "<h2>This week", 'class="card cal"', '<div class="grid">', "<h2>Bills we track")
+        # One section of two columns (25 October 2026): This week leads the left,
+        # the calendar the right; Bills full width at the bottom. No big-date
+        # cards: they repeated This week.
+        a = order('<div class="grid">', "<h2>This week", 'class="card cal"', "<h2>Bills we track")
+        self.assertNotIn('<div class="wk2">', page)
         self.assertEqual(a, sorted(a))
         self.assertNotIn("<h2>Big dates", page)
         self.assertNotIn("BIG DATE", page)
@@ -86,12 +87,12 @@ class Render(unittest.TestCase):
         # written answers; statements above decisions; key questions folded in.
         cols = page.split('<div class="grid">', 1)[1].split('<div class="col">')
         left, right = cols[1], cols[2]
-        self.assertEqual(re.findall(r"<h2>([^<]+?)\s*(?:<a|</h2>)", left)[:2],
-                         ["What ministers were asked, and what they said", "Parliamentarians on our issues"])
+        self.assertEqual(re.findall(r"<h2>([^<]+?)\s*(?:<a|</h2>)", left)[:3],
+                         ["This week · Mon 19 to Sun 25 October", "What ministers were asked, and what they said", "Parliamentarians on our issues"])
         side = [right.index(h) for h in ("<h2>Statements and publications", "<h2>Early day motions", "<h2>Courts")]
-        # What changed sits under the calendar, beside This week (20 October 2026).
-        top = page.split('<div class="wk2">', 1)[1].split('<div class="grid">', 1)[0]
-        self.assertLess(top.index('class="card cal"'), top.index("<h2>What changed"))
+        # What changed sits under the calendar, at the head of the right column (25 October 2026).
+        self.assertLess(right.index('class="card cal"'), right.index("<h2>What changed"))
+        self.assertLess(right.index("<h2>What changed"), right.index("<h2>Statements and publications"))
         self.assertEqual(page.count("<h2>What changed"), 1)
         self.assertEqual(side, sorted(side))
         self.assertNotIn("<h2>Key questions", page)
@@ -101,7 +102,7 @@ class Render(unittest.TestCase):
         """Option F1 (20 October 2026): one line, leading with the biggest
         upcoming item -- the key date itself, not the first item on its day."""
         page = self._page("2026-10-19")
-        week = page.split('<div class="wk2">', 1)[1].split('class="card cal"', 1)[0]
+        week = page.split('<div class="grid">', 1)[1].split('class="card cal"', 1)[0]
         self.assertIn('<details class="fa"><summary><b>Further afield</b><span>Next key date: <b>Tue 27 Oct</b>, '
                       'Courts and Tribunals Bill - second reading (Lords) · 9 items to Fri 4 Dec</span>', week)
         self.assertNotIn("<h2>Further afield", page)
@@ -133,10 +134,10 @@ class Render(unittest.TestCase):
 
     def test_calendar_sits_beside_this_week(self):
         page = self._page("2026-10-19")
-        top = page.split('<div class="wk2">', 1)[1].split('<div class="grid">', 1)[0]
+        right = page.split('<div class="grid">', 1)[1].split('<div class="col">')[2]
         # Since 23 October 2026 every card carries its template id (Chris, the
         # UK dashboard as the template: src/home_template.py).
-        self.assertIn('<div data-sec="calendar" class="card cal">', top)      # beside This week, not in the right column
+        self.assertTrue(right.lstrip().startswith('<div data-sec="calendar" class="card cal">'))   # heads the right column
         self.assertNotIn("cal-ev", page)                          # it marks days; it does not list them again
         self.assertIn("<b>October 2026</b>", page)
         self.assertIn("<b>December 2026</b>", page)            # the furthest date (Fri 4 Dec)

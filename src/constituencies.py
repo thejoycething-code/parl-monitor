@@ -20,8 +20,11 @@ majority; seat_results (tools/pull_seat_results.py) for history; sp_members,
 sd_members, ni_members for devolved members; data/geo (tools/
 fetch_boundaries.py, ONS OGL and Natural Earth) for the shapes, served from
 /geo/. A seat's Holyrood or Senedd constituency and its council are the ones
-holding the seat's centre point. An Assembly constituency has the same area
-as the Westminster seat ("East Belfast" is "Belfast East").
+holding the seat's ONS label point. Assembly members are those of the
+Assembly constituency (still the 2008 lines) the Westminster seat grew from:
+"East Belfast" is "Belfast East", "South Belfast" is "Belfast South and Mid
+Down". Faces: MPs from Parliament's thumbnails, MSPs, MSs and MLAs from the
+member photo packs (src/member_photos.py); initials only without one.
 """
 
 from __future__ import annotations
@@ -201,12 +204,12 @@ def devolved(conn):
         for pid, name, pref, party, seat in conn.execute(
                 "SELECT person_id, name, preferred_name, party, constituency FROM sp_members WHERE is_current = 1"):
             full = (pref or name.split(", ", 1)[-1]) + " " + name.split(", ", 1)[0] if ", " in (name or "") else name
-            out["holyrood"].append({"seat": seat or "", "name": full, "party": party or "No party", "href": "/politicians/msps/{0}.html".format(pid)})
+            out["holyrood"].append({"seat": seat or "", "name": full, "party": party or "No party", "href": "/politicians/msps/{0}.html".format(pid), "pid": str(pid)})
     except Exception:                                       # noqa: BLE001
         pass
     try:
         for pid, name, party, post in conn.execute("SELECT person_id, name, party, post FROM sd_members WHERE end_date IS NULL OR end_date = ''"):
-            out["senedd"].append({"seat": post or "", "name": name, "party": party, "href": "/politicians/ms/{0}.html".format(pid)})
+            out["senedd"].append({"seat": post or "", "name": name, "party": party, "href": "/politicians/ms/{0}.html".format(pid), "pid": str(pid)})
     except Exception:                                       # noqa: BLE001
         pass
     try:
@@ -214,7 +217,7 @@ def devolved(conn):
         for pid, name, party, seat in conn.execute(
                 "SELECT person_id, COALESCE(display_name, name), party, constituency FROM ni_members "
                 "WHERE last_seen = '' OR last_seen IS NULL OR last_seen >= date(?, '-14 day')", (latest,)):
-            out["stormont"].append({"seat": seat or "", "name": name, "party": party, "href": "/politicians/mlas/{0}.html".format(pid)})
+            out["stormont"].append({"seat": seat or "", "name": name, "party": party, "href": "/politicians/mlas/{0}.html".format(pid), "pid": str(pid)})
     except Exception:                                       # noqa: BLE001
         pass
     for k in out:
@@ -331,8 +334,8 @@ def map_data(rows, dv, hist, ladder):
     regions, councils = _load("holyrood-regions"), _load("councils")
     by_name = {norm(r["seat"]): r for r in rows}
 
-    def member(m):
-        return [m["name"], m["party"], m["href"], colour(m["party"])]
+    def member(m):          # [name, party, profile, colour, photo key]
+        return [m["name"], m["party"], m["href"], colour(m["party"]), m.get("pid")]
     mlas, msp_by, ms_by = {}, {}, {}
     for m in dv["stormont"]:
         mlas.setdefault(ni_key(m["seat"]), []).append(member(m))
@@ -421,6 +424,9 @@ CSS = """
 .cs-lvl { font:700 .64rem Roboto, sans-serif; letter-spacing:.1em; color:#8A9097; text-transform:uppercase; margin-top:.25rem; }
 .cs-who { display:grid; grid-template-columns:2.4rem minmax(0,1fr) auto; gap:.6rem; align-items:center; }
 .cs-av { width:2.4rem; height:2.4rem; border-radius:50%; display:grid; place-items:center; color:#fff; font:900 .8rem Roboto, sans-serif; text-shadow:0 0 2px #0006; }
+.cs-av { overflow:hidden; } .cs-av img, .cs-av2 img { width:100%; height:100%; object-fit:cover; display:block; }
+.cs-av2 { width:1.7rem; height:1.7rem; border-radius:50%; display:grid; place-items:center; color:#fff; font:900 .62rem Roboto, sans-serif; overflow:hidden; text-shadow:0 0 2px #0006; flex:none; }
+.cs-rp2 { display:grid; grid-template-columns:1.7rem minmax(0,1fr); gap:.5rem; align-items:center; }
 .cs-rp { display:grid; grid-template-columns:.62rem minmax(0,1fr); gap:.45rem; align-items:start; } .cs-rp > i { width:.62rem; height:.62rem; border-radius:2px; margin-top:.3rem; }
 .cs-bar2 { display:flex; height:.75rem; border-radius:4px; overflow:hidden; gap:2px; } .cs-bar2 i { display:block; height:100%; }
 .cs-hist { display:flex; gap:2px; } .cs-hist i { flex:1; height:.85rem; border-radius:2px; }
@@ -469,7 +475,15 @@ INDEX_JS = r"""
   function majCol(m){ return m == null ? '#ccc' : m < 1000 ? '#B80000' : m < 5000 ? '#F28B82' : m < 10000 ? '#FAD2CF' : '#E8F0FE'; }
   function ini(n){ return String(n || '').replace(/^(Mr|Mrs|Ms|Miss|Dr|Sir|Dame) /, '').split(' ').filter(Boolean).map(function(w){ return w[0]; }).slice(0, 2).join(''); }
   function short(p){ return String(p).replace('Scottish National Party','SNP').replace('Democratic Unionist Party','DUP').replace('Social Democratic & Labour Party','SDLP').replace('Social Democratic and Labour Party','SDLP').replace('Traditional Unionist Voice','TUV').replace('Ulster Unionist Party','UUP').replace('Scottish Conservative and Unionist Party','Scottish Conservative').replace('No Party Affiliation','No party'); }
-  function rep(c, name, role, party, href){ return '<div class="cs-rp"><i style="background:' + c + '"></i><span>' + (href ? '<a href="' + esc(href) + '">' + esc(name) + '</a>' : '<b>' + esc(name) + '</b>') + ' ' + role + '<br><small class="cs-mu">' + esc(party) + '</small></span></div>'; }
+  // faces (25 October 2026): MPs from Parliament's thumbnails, MSPs, MSs and MLAs from our photo packs; initials only without one
+  var PH = {}, last = null, PACK = {hol:'sp', sen:'sd', ni:'ni'};
+  ['sp', 'sd', 'ni'].forEach(function(c){ getJSON('/member-photos/' + c + '.json').then(function(j){ PH[c] = (j && j.photos) || {}; if (last) last(); }).catch(function(){}); });
+  function mpPhoto(mid){ return 'https://members-api.parliament.uk/api/Members/' + mid + '/Thumbnail'; }
+  function face(src, name, c, cls){ var i = esc(ini(name));
+    return src ? '<span class="' + (cls || 'cs-av') + '" style="background:' + c + '"><img src="' + esc(src) + '" alt="" loading="lazy" onerror="this.parentNode.textContent=\'' + i + '\'"></span>'
+               : '<span class="' + (cls || 'cs-av') + '" style="background:' + c + '">' + i + '</span>'; }
+  function devPhoto(code, m){ return m && m[4] && PH[code] ? PH[code][m[4]] : null; }
+  function rep(c, name, role, party, href, photo){ return '<div class="cs-rp2">' + face(photo, name, c, 'cs-av2') + '<span>' + (href ? '<a href="' + esc(href) + '">' + esc(name) + '</a>' : '<b>' + esc(name) + '</b>') + ' ' + role + '<br><small class="cs-mu">' + esc(party) + '</small></span></div>'; }
   function panel(h){ document.getElementById('cs-panel').innerHTML = h; }
 
   // ---- totals ----
@@ -504,7 +518,7 @@ INDEX_JS = r"""
     var s = SEATS[cd]; if (!s) return;
     var mp = String(s.mp).replace(/^(Mr|Mrs|Ms|Miss|Dr) /, ''), top = s.top, lead = top.length > 1 ? (top[0][2] - top[1][2]).toFixed(1) : null;
     var h = '<div><h3>' + esc(s.n) + '</h3><span class="cs-mu">' + esc(s.nat) + (s.la ? ' · ' + esc(s.la) : '') + '</span></div>';
-    h += '<div class="cs-who"><span class="cs-av" style="background:' + s.c + '">' + esc(ini(mp)) + '</span><span><a href="/politicians/mps/' + s.mid + '.html">' + esc(mp) + '</a> MP<br><small class="cs-mu">' + esc(s.pt) + '</small></span><span></span></div>';
+    h += '<div class="cs-who">' + face(mpPhoto(s.mid), mp, s.c) + '<span><a href="/politicians/mps/' + s.mid + '.html">' + esc(mp) + '</a> MP<br><small class="cs-mu">' + esc(s.pt) + '</small></span><span></span></div>';
     if (s.by) h += '<span><span class="cs-badge">By-election ' + esc(new Date(s.by[0]).toLocaleDateString('en-GB', {day:'numeric', month:'long', year:'numeric'})) + (s.by[1] ? ' · ' + esc(s.by[1]) : '') + '</span></span>';
     else if (s.gain) h += '<span><span class="cs-badge">Gained from ' + esc(s.gain) + ' in 2024</span></span>';
     else if (s.since) h += '<span class="cs-mu">Held by the same party since ' + esc(s.since) + '</span>';
@@ -516,13 +530,13 @@ INDEX_JS = r"""
     if (s.strip.length > 1) h += '<div class="cs-lvl">Who won, last ' + s.strip.length + ' elections</div><div class="cs-hist">' + s.strip.map(function(x){ return '<i title="' + esc(x[0]) + '" style="background:' + x[1] + '"></i>'; }).join('') + '</div>' +
       '<span class="cs-mu" style="display:flex;justify-content:space-between;font-size:.7rem"><span>' + esc(s.strip[0][0]) + '</span><span>Results back to ' + esc(s.first) + '</span><span>' + esc(s.strip[s.strip.length - 1][0]) + '</span></span>';
     var also = '';
-    if (s.d.length && s.d[0] === 'hol' && DEV.hol[s.d[1]]) { var hh = DEV.hol[s.d[1]]; also += hh.m.map(function(m){ return rep(m[3], m[0], 'MSP', hh.n + ' · ' + m[1], m[2]); }).join('') + '<span class="cs-mu" style="font-size:.76rem">Plus ' + (DEV.reg[hh.r] || []).length + ' regional MSPs for ' + esc(hh.r) + '</span>'; }
-    if (s.d.length && s.d[0] === 'sen' && DEV.sen[s.d[1]]) { var ss = DEV.sen[s.d[1]]; also += '<div class="cs-rp"><i style="background:' + ss.c + '"></i><span><b>' + ss.m.length + ' MSs</b> for ' + esc(ss.n) + '<br><small class="cs-mu">' + ss.m.map(function(m){ return '<a href="' + esc(m[2]) + '">' + esc(m[0]) + '</a>'; }).join(', ') + '</small></span></div>'; }
-    if (s.mla.length) also += '<div class="cs-rp"><i style="background:#999"></i><span><b>' + s.mla.length + ' MLAs</b><br><small class="cs-mu">' + s.mla.map(function(m){ return '<a href="' + esc(m[2]) + '">' + esc(m[0]) + '</a> (' + esc(short(m[1])) + ')'; }).join(', ') + '</small></span></div>';
+    if (s.d.length && s.d[0] === 'hol' && DEV.hol[s.d[1]]) { var hh = DEV.hol[s.d[1]]; also += hh.m.map(function(m){ return rep(m[3], m[0], 'MSP', hh.n + ' · ' + m[1], m[2], devPhoto('sp', m)); }).join('') + '<span class="cs-mu" style="font-size:.76rem">Plus ' + (DEV.reg[hh.r] || []).length + ' regional MSPs for ' + esc(hh.r) + '</span>'; }
+    if (s.d.length && s.d[0] === 'sen' && DEV.sen[s.d[1]]) { var ss = DEV.sen[s.d[1]]; also += '<span class="cs-mu" style="font-size:.76rem">' + ss.m.length + ' MSs for ' + esc(ss.n) + '</span>' + ss.m.map(function(m){ return rep(m[3], m[0], 'MS', m[1], m[2], devPhoto('sd', m)); }).join(''); }
+    if (s.mla.length) also += '<span class="cs-mu" style="font-size:.76rem">' + s.mla.length + ' MLAs</span>' + s.mla.map(function(m){ return rep(m[3], m[0], 'MLA', short(m[1]), m[2], devPhoto('ni', m)); }).join('');
     if (s.la) also += '<div class="cs-rp"><i style="background:#7aa7ff"></i><span><b>' + esc(s.la) + '</b> council<br><small class="cs-mu">Councillors: Democracy Club\'s open data, still to add</small></span></div>';
     if (also) h += '<div class="cs-lvl">Also represented by</div>' + also;
     h += '<div class="cs-btns"><a href="/constituencies/' + s.s + '.html">Seat page →</a><a href="/politicians/mps/' + s.mid + '.html">MP profile →</a></div>';
-    panel(h);
+    panel(h); last = function(){ panelSeat(cd); };
   }
   function others(test){ return L.geoJSON(G.westminster, {filter:function(f){ return test(f.properties.cd); }, style:{color:'#fff', weight:.4, fillColor:'#C9CED6', fillOpacity:.9}, interactive:false}); }
   function add(l){ layers.push(l.addTo(map)); return l; }
@@ -546,10 +560,10 @@ INDEX_JS = r"""
         var s = DD[f.properties.cd]; if (!s) return; l.bindTooltip(esc(s.n));
         l.on('click', function(){
           var h = '<h3>' + esc(s.n) + '</h3>';
-          if (lyr === 'hol') { h += '<div class="cs-lvl">Constituency MSP</div>' + s.m.map(function(m){ return rep(m[3], m[0], 'MSP', m[1], m[2]); }).join('');
-            h += '<div class="cs-lvl">' + esc(s.r) + ' · regional MSPs</div>' + (DEV.reg[s.r] || []).map(function(m){ return rep(m[3], m[0], 'MSP', m[1], m[2]); }).join(''); }
-          else h += '<div class="cs-lvl">' + s.m.length + ' MSs</div>' + s.m.map(function(m){ return rep(m[3], m[0], 'MS', m[1], m[2]); }).join('');
-          panel(h); });
+          if (lyr === 'hol') { h += '<div class="cs-lvl">Constituency MSP</div>' + s.m.map(function(m){ return rep(m[3], m[0], 'MSP', m[1], m[2], devPhoto('sp', m)); }).join('');
+            h += '<div class="cs-lvl">' + esc(s.r) + ' · regional MSPs</div>' + (DEV.reg[s.r] || []).map(function(m){ return rep(m[3], m[0], 'MSP', m[1], m[2], devPhoto('sp', m)); }).join(''); }
+          else h += '<div class="cs-lvl">' + s.m.length + ' MSs</div>' + s.m.map(function(m){ return rep(m[3], m[0], 'MS', m[1], m[2], devPhoto('sd', m)); }).join('');
+          panel(h); }); l.on('click', function(){ var me = this; last = function(){ me.fire('click'); }; });
       }}));
       Object.keys(DD).forEach(function(k){ DD[k].m.forEach(function(m){ seen[m[1]] = m[3]; }); });
       map.fitBounds(lay.getBounds().pad(.05));
@@ -572,21 +586,19 @@ INDEX_JS = r"""
   }
 
   // ---- table ----
-  var q = document.getElementById('cs-q'), body = document.getElementById('cs-body'), n = document.getElementById('cs-n'), sort = 'maj', dir = 1, area = '', pcSeat = '';
+  var q = document.getElementById('cs-q'), body = document.getElementById('cs-body'), n = document.getElementById('cs-n'), sort = 'maj', dir = 1, pcSeat = '';
   var PC = /^[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}$/i;
-  function chip(c){ if (!c) return ''; var k = {'++':'s2','+':'s1','0':'s0','-':'sm1','--':'sm2'}[c] || ''; return '<span class="cs-chip ' + k + '">' + esc(c) + '</span>'; }
   function table(){
     var cur = TAB[lyr], qq = norm(q.value);
     if (cur === 'westminster') {
       var rows = D.westminster.filter(function(r){ return pcSeat ? norm(r.seat) === norm(pcSeat) : (!qq || norm(r.seat + ' ' + r.mp + ' ' + r.party).indexOf(qq) >= 0); });
       rows.sort(function(a, b){ var x = a[sort], y = b[sort]; if (sort === 'to') { x = a.el ? a.to / a.el : 0; y = b.el ? b.to / b.el : 0; }
         return (x == null) - (y == null) || (x > y ? 1 : x < y ? -1 : 0) * dir; });
-      body.innerHTML = '<table class="cs"><thead><tr><th data-s="seat">Seat</th><th data-s="mp">MP</th><th data-s="party">Party</th><th data-s="maj" class="n">Majority</th><th data-s="to" class="n">Turnout</th><th>Council</th><th>' +
-        (area ? esc(area) : 'Issue') + ' (5CA)</th></tr></thead><tbody>' + rows.map(function(r){
+      body.innerHTML = '<table class="cs"><thead><tr><th data-s="seat">Seat</th><th data-s="mp">MP</th><th data-s="party">Party</th><th data-s="maj" class="n">Majority</th><th data-s="to" class="n">Turnout</th><th>Council</th></tr></thead><tbody>' + rows.map(function(r){
           var s = SEATS[r.cd] || {};
           return '<tr><td><a href="/constituencies/' + r.slug + '.html">' + esc(r.seat) + '</a></td><td><a href="/politicians/mps/' + r.mid + '.html">' + esc(r.mp) + '</a></td><td><i class="cs-sw" style="background:' + (s.c || '#ccc') + '"></i>' + esc(r.party) +
             '</td><td class="n' + (r.maj != null && r.maj < 1000 ? ' mg' : '') + '">' + (r.maj == null ? '' : r.maj.toLocaleString('en-GB')) + '</td><td class="n">' +
-            (r.el ? Math.round(100 * r.to / r.el) + '%' : '') + '</td><td>' + esc(s.la || '') + '</td><td>' + chip(area ? (D.chips[r.mid] || {})[area] : '') + '</td></tr>'; }).join('') + '</tbody></table>';
+            (r.el ? Math.round(100 * r.to / r.el) + '%' : '') + '</td><td>' + esc(s.la || '') + '</td></tr>'; }).join('') + '</tbody></table>';
       n.textContent = rows.length + ' seats';
       [].forEach.call(body.querySelectorAll('th[data-s]'), function(th){ th.onclick = function(){ dir = sort === th.dataset.s ? -dir : 1; sort = th.dataset.s; table(); }; });
     } else if (cur === 'councils') {
@@ -607,35 +619,59 @@ INDEX_JS = r"""
     if (map && (lyr === 'pcon' || lyr === 'lad')) map.setView([54.6, -3.6], 5.5); draw(); });
   document.getElementById('cs-mode').addEventListener('click', function(ev){ var b = ev.target.closest('button'); if (!b) return;
     [].forEach.call(this.querySelectorAll('button'), function(x){ x.classList.toggle('on', x === b); }); mode = b.dataset.c; draw(); });
-  document.getElementById('cs-area').onchange = function(){ area = this.value; table(); };
   // suggestions as you type: seats and members; a seat moves the map and panel to it
   var sug = document.getElementById('cs-sug'), picks = [];
+  var OUT = /^([A-Z]{1,2}\d[A-Z\d]?)(\s+\d[A-Z]?)?$/i, seq = 0;
+  function byCode(code){ return SEATS[code] ? code : null; }
+  function byName(name){ return Object.keys(SEATS).filter(function(k){ return norm(SEATS[k].n) === norm(name); })[0]; }
+  function showPicks(head){
+    sug.innerHTML = (head ? '<div class="cs-mu" style="padding:.45rem .8rem .2rem;font-size:.74rem">' + esc(head) + '</div>' : '') +
+      (picks.map(function(p, i){ return '<button type="button" data-i="' + i + '"><b>' + esc(p.t) + '</b><small>' + esc(p.sub) + '</small></button>'; }).join('') ||
+       '<div class="cs-mu" style="padding:.5rem .7rem">No seat or member matches</div>');
+    sug.hidden = false;
+  }
+  function seatPick(cd){ var s = SEATS[cd]; return {cd:cd, t:s.n, sub:'Seat · ' + String(s.mp).replace(/^(Mr|Mrs|Ms|Miss|Dr) /, '') + ' · ' + s.pt}; }
+  // a postcode: the full one finds its seat by ONS code; a district (BB1) or a half-typed one (BB1 7) lists the seats it covers
+  function postcode(v, go){
+    var mine = ++seq, full = PC.test(v);
+    sug.innerHTML = '<div class="cs-mu" style="padding:.5rem .7rem">Looking up ' + esc(v.toUpperCase()) + '…</div>'; sug.hidden = false;
+    var url = full ? 'https://api.postcodes.io/postcodes/' + encodeURIComponent(v) : 'https://api.postcodes.io/outcodes/' + encodeURIComponent(v.match(OUT)[1]);
+    return fetch(url).then(function(r){ return r.json(); }).then(function(j){
+      if (mine !== seq) return;
+      var res = j && j.result;
+      if (!res) { picks = []; sug.innerHTML = '<div class="cs-mu" style="padding:.5rem .7rem">No postcode ' + esc(v.toUpperCase()) + ' found</div>'; return; }
+      if (full) {
+        var cd = byCode((res.codes || {}).parliamentary_constituency_2024) || byName(res.parliamentary_constituency_2024 || res.parliamentary_constituency || '');
+        picks = cd ? [seatPick(cd)] : []; pcSeat = cd ? SEATS[cd].n : ''; table();
+        showPicks(res.postcode + ' is in');
+        if (cd && go !== false) { goSeat(cd); }
+      } else {
+        picks = (res.parliamentary_constituency || []).map(byName).filter(Boolean).map(seatPick);
+        showPicks('Seats in the ' + res.outcode + ' postcode district');
+      }
+    }).catch(function(){ if (mine === seq) { picks = []; sug.innerHTML = '<div class="cs-mu" style="padding:.5rem .7rem">Postcode lookup is unavailable right now</div>'; } });
+  }
   function suggest(){
-    var qq = norm(q.value.trim()); picks = [];
-    if (qq.length < 2 || PC.test(q.value.trim())) { sug.hidden = true; return; }
+    var v = q.value.trim(), qq = norm(v); picks = [];
+    if (PC.test(v) || (OUT.test(v) && /\d/.test(v) && v.length <= 7)) { postcode(v); return; }
+    if (qq.length < 2) { sug.hidden = true; return; }
     Object.keys(SEATS).forEach(function(k){ var s = SEATS[k];
       if (norm(s.n).indexOf(qq) >= 0) picks.push({cd:k, t:s.n, sub:'Seat · ' + s.mp + ' · ' + s.pt, rank:norm(s.n).indexOf(qq) === 0 ? 0 : 1});
       else if (norm(s.mp).indexOf(qq) >= 0) picks.push({cd:k, t:s.mp, sub:'MP for ' + s.n, rank:2}); });
     ['holyrood', 'senedd', 'stormont'].forEach(function(h){ D.devolved[h].forEach(function(m){
       if (norm(m.name).indexOf(qq) >= 0) picks.push({href:m.href, t:m.name, sub:{holyrood:'MSP', senedd:'MS', stormont:'MLA'}[h] + ' · ' + m.seat + ' · ' + m.party, rank:3}); }); });
     picks.sort(function(a, b){ return a.rank - b.rank || (a.t > b.t ? 1 : -1); }); picks = picks.slice(0, 8);
-    sug.innerHTML = picks.map(function(p, i){ return '<button type="button" data-i="' + i + '"><b>' + esc(p.t) + '</b><small>' + esc(p.sub) + '</small></button>'; }).join('') ||
-      '<div class="cs-mu" style="padding:.5rem .7rem">No seat or member matches</div>';
-    sug.hidden = false;
+    showPicks('');
   }
-  function choose(p){ if (!p) return; sug.hidden = true;
+  function choose(p){ if (!p) return; sug.hidden = true; if (p.cd && PC.test(q.value.trim())) pcSeat = SEATS[p.cd].n;
     if (p.href) { location.href = p.href; return; }
     goSeat(p.cd); document.querySelector('.cs-mapwrap').scrollIntoView({behavior:'smooth', block:'start'}); }
   sug.addEventListener('mousedown', function(ev){ var b = ev.target.closest('button'); if (b) { ev.preventDefault(); choose(picks[+b.dataset.i]); } });
-  q.addEventListener('keydown', function(ev){ if (ev.key === 'Enter') { ev.preventDefault(); choose(picks[0]); } if (ev.key === 'Escape') sug.hidden = true; });
+  q.addEventListener('keydown', function(ev){ if (ev.key === 'Enter') { ev.preventDefault(); if (picks[0]) choose(picks[0]); else if (PC.test(q.value.trim())) postcode(q.value.trim()); }
+    if (ev.key === 'Escape') sug.hidden = true; });
   q.addEventListener('blur', function(){ setTimeout(function(){ sug.hidden = true; }, 150); });
   q.addEventListener('input', suggest);
-  q.addEventListener('input', function(){ var v = q.value.trim(); pcSeat = '';
-    if (PC.test(v)) { fetch('https://api.postcodes.io/postcodes/' + encodeURIComponent(v)).then(function(r){ return r.json(); }).then(function(j){
-      var res = j && j.result; if (res) { pcSeat = res.parliamentary_constituency_2024 || res.parliamentary_constituency || '';
-        var hit = Object.keys(SEATS).filter(function(k){ return norm(SEATS[k].n) === norm(pcSeat); })[0]; if (hit) { goSeat(hit); document.querySelector('.cs-mapwrap').scrollIntoView({behavior:'smooth', block:'start'}); } }
-      table(); }).catch(table); return; }
-    table(); });
+  q.addEventListener('input', function(){ pcSeat = ''; if (!PC.test(q.value.trim())) table(); });
 
   // ---- map ----
   draw();
@@ -734,13 +770,12 @@ def index_page(rows, dv, ch, areas, seats, dev):
     code = {s["s"]: cd for cd, s in seats.items()}
     for r in rows:
         r["cd"] = code.get(r["slug"])
-    data = {"westminster": rows, "devolved": dv, "chips": {mid: dict(c) for mid, c in ch.items()}, "seats": seats, "dev": dev}
+    data = {"westminster": rows, "devolved": dv, "seats": seats, "dev": dev}      # no issue column (25 Oct 2026): 5CA lines are on the profiles
     return (_head("Constituencies · CitizenGO staff") + brand.header("Constituencies", "Every seat, and who represents it") +
             '<div class="cs-bar"><div class="cs-seg" id="cs-tabs"><button data-l="pcon" class="on">Westminster</button><button data-l="hol">Holyrood</button>'
             '<button data-l="sen">Senedd</button><button data-l="ni">Stormont</button><button data-l="lad">Councils</button></div>'
             '<div class="cs-seg" id="cs-mode"><button data-c="party" class="on">Party</button><button data-c="maj">Majority</button></div>'
             '<span class="cs-qw"><input id="cs-q" type="search" placeholder="Seat, member or postcode" aria-label="Seat, member or postcode" autocomplete="off"><span class="cs-sug" id="cs-sug" hidden></span></span>'
-            '<select id="cs-area" aria-label="Issue"><option value="">Issue column…</option>' + "".join('<option>{0}</option>'.format(e(a)) for a in areas) + '</select>'
             '<span class="cs-note" id="cs-n"></span></div>'
             '<div class="cs-tot" id="cs-tot"></div>'
             '<div class="cs-mapwrap"><div><div id="cs-map"></div><div class="cs-leg" id="cs-leg"></div></div><div class="cs-panel" id="cs-panel"><h3>Click a seat</h3><span class="cs-mu">Who represents it at every level.</span></div></div>'
@@ -775,6 +810,29 @@ def span(run):
     party, start, end = run[3] if len(run) > 3 else run[0], run[1], run[2]
     start, end = start.replace(" by-election", ""), end.replace(" by-election", "")
     return "{0} in {1}".format(party, start) if start == end else "{0} {1}–{2}".format(party, start, end)
+
+
+def _face(src, name, colour, cls="cs-av"):
+    """A round face: the photo, or the initials when there is none (or it fails to load)."""
+    ini = e(_ini(name))
+    if src:
+        return '<span class="{0}" style="background:{1}"><img src="{2}" alt="" loading="lazy" onerror="this.parentNode.textContent=\'{3}\'"></span>'.format(
+            cls, e(colour), e(src), ini)
+    return '<span class="{0}" style="background:{1}">{2}</span>'.format(cls, e(colour), ini)
+
+
+def _dev_photo(code, key):
+    try:
+        from src import member_photos as mph
+        got = mph.photo(code, key) if key else None
+    except Exception:                                       # noqa: BLE001
+        return None
+    return got and got.get("src")
+
+
+def _dev_rep(code, m, role):
+    return '<div class="cs-rp2">{0}<span><a href="{1}">{2}</a> {3}<br><small class="cs-mu">{4}</small></span></div>'.format(
+        _face(_dev_photo(code, m[4] if len(m) > 4 else None), m[0], m[3], "cs-av2"), e(m[2]), e(m[0]), role, e(m[1]))
 
 
 def _ini(name):
@@ -840,27 +898,23 @@ def seat_page(r, seat, story, by, ch, dev, info=None, slugs=None):
     if r.get("date"):
         y, m = r["date"][:4], int(r["date"][5:7] or 1)
         when = " · elected {0} {1}".format(("January February March April May June July August September October November December").split()[m - 1], y)
-    who = ('<div class="cs-who"><span class="cs-av" style="background:{0}">{1}</span><span><a href="/politicians/mps/{2}.html">{3}</a> MP<br>'
-           '<small class="cs-mu">{4}{5}</small></span><a href="/politicians/mps/{2}.html">Profile →</a></div>').format(
-        e(seat.get("c") or "#999"), e(_ini(mp)), e(r["mid"]), e(mp), e(r["party"]), e(when))
+    who = ('<div class="cs-who">{0}<span><a href="/politicians/mps/{1}.html">{2}</a> MP<br>'
+           '<small class="cs-mu">{3}{4}</small></span><a href="/politicians/mps/{1}.html">Profile →</a></div>').format(
+        _face("https://members-api.parliament.uk/api/Members/{0}/Thumbnail".format(r["mid"]), mp, seat.get("c") or "#999"),
+        e(r["mid"]), e(mp), e(r["party"]), e(when))
     d = seat.get("d") or []
     if d and d[0] == "hol" and d[1] in dev["hol"]:
         h = dev["hol"][d[1]]
-        who += '<div class="cs-lvl">Holyrood · {0}</div>'.format(e(h["n"])) + "".join(
-            '<div class="cs-rp"><i style="background:{0}"></i><span><a href="{1}">{2}</a> MSP<br><small class="cs-mu">{3}</small></span></div>'.format(
-                e(m[3]), e(m[2]), e(m[0]), e(m[1])) for m in h["m"])
+        who += '<div class="cs-lvl">Holyrood · {0}</div>'.format(e(h["n"])) + "".join(_dev_rep("sp", m, "MSP") for m in h["m"])
         regional = dev["reg"].get(h["r"]) or []
         if regional:
             who += '<span class="cs-note">Regional MSPs for {0}: {1}</span>'.format(
                 e(h["r"]), ", ".join('<a href="{0}">{1}</a>'.format(e(m[2]), e(m[0])) for m in regional))
     if d and d[0] == "sen" and d[1] in dev["sen"]:
         s = dev["sen"][d[1]]
-        who += '<div class="cs-lvl">Senedd · {0}</div>'.format(e(s["n"])) + '<span class="cs-note">{0}</span>'.format(
-            ", ".join('<a href="{0}">{1}</a> ({2})'.format(e(m[2]), e(m[0]), e(m[1])) for m in s["m"]))
+        who += '<div class="cs-lvl">Senedd · {0}</div>'.format(e(s["n"])) + "".join(_dev_rep("sd", m, "MS") for m in s["m"])
     if seat.get("mla"):
-        who += '<div class="cs-lvl">NI Assembly · {0} MLAs</div>'.format(len(seat["mla"])) + "".join(
-            '<div class="cs-rp"><i style="background:{0}"></i><span><a href="{1}">{2}</a> MLA<br><small class="cs-mu">{3}</small></span></div>'.format(
-                e(m[3]), e(m[2]), e(m[0]), e(m[1])) for m in seat["mla"])
+        who += '<div class="cs-lvl">NI Assembly · {0} MLAs</div>'.format(len(seat["mla"])) + "".join(_dev_rep("ni", m, "MLA") for m in seat["mla"])
     if seat.get("la"):
         who += '<div class="cs-lvl">{0} council</div><span class="cs-note">The wards in this seat and their councillors: Democracy Club\'s open data, still to add.</span>'.format(e(seat["la"]))
     # results, newest first, grouped by decade as a Wikipedia constituency article does
@@ -945,7 +999,7 @@ def write(site_dir, conn):
     by_slug = {s["s"]: (cd, s) for cd, s in seats.items()}
     mlas_by = {}
     for m in dv["stormont"]:
-        mlas_by.setdefault(ni_key(m["seat"]), []).append([m["name"], m["party"], m["href"], colour(m["party"])])
+        mlas_by.setdefault(ni_key(m["seat"]), []).append([m["name"], m["party"], m["href"], colour(m["party"]), m.get("pid")])
     for r in rows:
         cd, seat = by_slug.get(r["slug"], (None, None))
         if seat is None:      # no boundary match (or no geo files): still a page, without history or map
