@@ -2028,9 +2028,10 @@
       "sha256": "eb8e38e3df3e0402bc8272c0f5039136b1ba8b64550265469e8f3ed19b07cb64"
     },
     "2026-10-25": {
-      "bytes": 154150938,
+      "bytes": 157742960,
       "feeds": [
         "attendance",
+        "bills",
         "br-agenda",
         "br-chamber",
         "br-govdocs",
@@ -2039,12 +2040,25 @@
         "br-regional-agenda",
         "br-rollcalls",
         "br-states",
-        "member-intel"
+        "committee",
+        "committees",
+        "consultation",
+        "division",
+        "edm",
+        "govuk",
+        "hansard",
+        "member-intel",
+        "pq",
+        "si",
+        "stats",
+        "uk",
+        "whatson",
+        "wms"
       ],
-      "files": 295,
+      "files": 910,
       "published_by": "local",
-      "published_utc": "2026-10-25T01:27:50Z",
-      "sha256": "b9464d54154427e34b8d04e68fa499cf2d9572472ccc41b967087194ec4112a3"
+      "published_utc": "2026-10-25T02:26:33Z",
+      "sha256": "8ff288b9a3602ec6e5104435994ff154f0641151049a9dc5cefe618ccf2e5b0d"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
