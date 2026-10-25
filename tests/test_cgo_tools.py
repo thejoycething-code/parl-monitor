@@ -360,7 +360,7 @@ class WrapSite(unittest.TestCase):
         fresh = home_page.wrap(old, "petitions.html")
         self.assertNotIn("/edition.html", fresh)
         self.assertNotIn("Slack", fresh)
-        self.assertIn("Built Mon 12 Oct 2026 · ", fresh)
+        self.assertNotIn("Built Mon 12 Oct 2026", fresh)                 # no date in the foot (25 Oct 2026)
         self.assertIn('<a href="/petitions.html" class="on">', fresh)
         self.assertEqual(fresh.count('id="side"'), 1)
         self.assertEqual(home_page.wrap(fresh, "petitions.html"), fresh)

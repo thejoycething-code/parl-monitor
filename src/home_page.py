@@ -253,7 +253,7 @@ def shell(active, counts=None, built=None, edition=None):
 ACTIVE = (
     (r"^5ca(-.*)?\.html$", "/5ca.html"),
     (r"^(home|index)\.html$", "home"), (r"^politicians(/.*)?\.html$", "/politicians.html"),
-    (r"^(uk|sp|sd|ni)-votes\.html$", "/politicians.html"), (r"^petitions\.html$", "/petitions.html"), (r"^debate-packs(/.*)?\.html$", "/debate-packs.html"), (r"^questions\.html$", "/questions.html"),
+    (r"^(uk|sp|sd|ni)-votes\.html$", "/politicians.html"), (r"^constituencies(/.*)?\.html$", "/politicians.html"), (r"^petitions\.html$", "/petitions.html"), (r"^debate-packs(/.*)?\.html$", "/debate-packs.html"), (r"^questions\.html$", "/questions.html"),
     (r"^vote-briefs(/.*)?\.html$", "/vote-briefs.html"),
 
 )
@@ -361,14 +361,33 @@ GBAR_JS = """(function () {
   if (!box) return;
   const INDEX = box.dataset.index;
   let rows = null, sel = -1;
-  const ORDER = ["MP", "Peer", "Bill", "Issue", "Question", "Petition", "Event", "Statement", "Amendment", "Vote", "SI", "Consultation", "Evidence call", "Report", "Judgment", "EDM"];
+  const ORDER = ["MP", "Seat", "Peer", "Bill", "Issue", "Question", "Petition", "Event", "Statement", "Amendment", "Vote", "SI", "Consultation", "Evidence call", "Report", "Judgment", "EDM"];
   const fold = s => (s || "").normalize("NFD").replace(/\\p{M}/gu, "").toLowerCase();
   const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const mark = (s, ws) => { let o = esc(s); ws.forEach(w => { if (w.length > 1) o = o.replace(new RegExp("(" + w.replace(/[.*+?^${}()|[\\]\\\\]/g, "\\\\$&") + ")", "ig"), "<mark>$1</mark>"); }); return o; };
   const load = () => rows ? Promise.resolve(rows) : fetch(INDEX).then(r => r.json()).then(d => { rows = d.map(x => Object.assign(x, {f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || ""))})); return rows; });
+  // A postcode (S1, 25 October 2026): the seat from postcodes.io (ONS data), then
+  // its MP and seat page from the index, and the Holyrood seat in Scotland.
+  const PC = /^[A-Z]{1,2}\\d[A-Z\\d]?\\s*\\d[A-Z]{2}$/i;
+  function postcode(q) {
+    Promise.all([load(), fetch('https://api.postcodes.io/postcodes/' + encodeURIComponent(q)).then(r => r.json())]).then(([all, j]) => {
+      const r = j && j.result;
+      if (!r) { res.innerHTML = '<div class="none">No seat found for \u201c' + esc(q) + '\u201d.</div>'; res.hidden = false; return; }
+      const seat = r.parliamentary_constituency_2024 || r.parliamentary_constituency || '';
+      const page = all.find(x => x.k === 'Seat' && fold(x.t) === fold(seat)), mp = all.find(x => x.k === 'MP' && fold(x.s).endsWith(fold(seat)));
+      let h = '<h6>' + esc(seat || 'Your seat') + '</h6>';
+      if (mp) h += '<a href="' + esc(mp.u) + '" data-n="0"><b>' + esc(mp.t) + '</b><small>MP · ' + esc(mp.s) + '</small></a>';
+      if (page) h += '<a href="' + esc(page.u) + '" data-n="1"><b>' + esc(page.t) + '</b><small>Constituency page</small></a>';
+      if (r.scottish_parliamentary_constituency) h += '<a href="/politicians.html#msps" data-n="2"><b>MSPs for ' + esc(r.scottish_parliamentary_constituency) + '</b><small>Holyrood constituency and region</small></a>';
+      if (r.country === 'Northern Ireland' && page) h += '<a href="' + esc(page.u) + '" data-n="3"><b>MLAs for ' + esc(seat) + '</b><small>NI Assembly, listed on the seat page</small></a>';
+      if (r.country === 'Wales') h += '<a href="/politicians.html#ms" data-n="4"><b>Senedd members</b><small>Senedd constituency for this area</small></a>';
+      res.innerHTML = h; res.hidden = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; });
+  }
   function run() {
     const q = box.value.trim(), ws = fold(q).split(/\\s+/).filter(Boolean);
     if (!ws.length) { res.hidden = true; return; }
+    if (PC.test(q)) { postcode(q); return; }
     load().then(all => {
       const hits = all.filter(x => ws.every(w => x.f.includes(w))).sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])));
       const g = {}; hits.slice(0, 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
@@ -411,7 +430,7 @@ def global_bar(page, path, marker='<div class="cgo-main">'):
     base = site_base(path)
     bar = ('<!--gbar--><style>{0}</style><div class="gbar" role="search"><div class="gs">'
            '<input id="gq" type="search" autocomplete="off" data-index="{1}search.json" '
-           'placeholder="Search questions, Bills, MPs, peers, petitions, issues …" aria-label="Search the monitor">'
+           'placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor">'
            '<div class="gres" id="gres" hidden></div></div></div>'
            # No home link in the bar (Christopher, 21 October 2026): the sidebar's logo and This week do that.
            '<script>{2}</script><!--/gbar-->').format(GBAR_CSS, base, GBAR_JS)
@@ -441,8 +460,10 @@ def fca_bar(page, path):
 _NAV = re.compile(r'<nav class="side" id="side" aria-label="Main">.*?</nav>', re.S)
 
 
-FOOT_CSS = (".side .foot .fl { display:grid; gap:.1rem; margin-top:.5rem; } .side .foot .fl a { color:inherit; text-decoration:none; "
-            "padding:.1rem 0; } .side .foot .fl a:hover { color:#2F6FE0; }")
+# The foot (Christopher, 25 October 2026, F5 with F7): one line, links
+# underlined, no "Built" date (the live site is rebuilt every weekday).
+FOOT_CSS = (".side .foot a { display:inline !important; color:inherit !important; text-decoration:underline; text-underline-offset:2px; padding:0 !important; } "
+            ".side .foot a:hover { color:#2F6FE0 !important; }")
 
 
 def _refresh(page, path):
@@ -458,7 +479,7 @@ def _refresh(page, path):
     page = page[:m.start()] + fresh + page[m.end():]
     # A page wrapped before the footer links (25 October 2026) has the old
     # sidebar styles: the new footer gets its own rules so it never runs together.
-    if ".side .foot .fl" not in page and "</head>" in page:
+    if "text-underline-offset:2px; padding:0 !important" not in page and "</head>" in page:
         page = page.replace("</head>", "<style>" + FOOT_CSS + "</style></head>", 1)
     return page
 
@@ -507,13 +528,12 @@ def sidebar(active="home", counts=None, built=None, edition=None):
     {home}{cal}
     <h6>Tools</h6>{tools}
   </div>
-  <div class="foot">{built}CitizenGO staff only<span class="fl"><a href="/site-index.html">Index</a><a href="/photo-credits.html">Photo credits</a></span></div>{today}
+  <div class="foot"><a href="/site-index.html">Index</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>{today}
 </nav>""".format(
         head=side_head(edition),
         home=nav("◉", "Home", base, None, active == "home"),
         cal=nav("▦", "Calendar", base + "tracker/#calendar", None, active == "calendar"),
         tools=tools,
-        built="Built {0} · ".format(e(built)) if built else "",
         # Key debate today (debate packs 8A/8C, 20 October 2026): a badge on the
         # Debate packs link and a box on This week, UK edition only.
         # Since 22 October 2026 a country edition gets it too, over its own

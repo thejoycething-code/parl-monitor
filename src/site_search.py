@@ -64,11 +64,16 @@ def _members(db_path):
         conn.close()
     except sqlite3.Error:
         return []
-    return [{"k": "MP" if mp else "Peer", "t": name, "s": " · ".join(x for x in (party, seat) if x),
-             # The member's Politician Profile (src/politicians.py, 23 October 2026),
-             # which carries their votes under it.
-             "u": "/politicians/{0}/{1}.html".format("mps" if mp else "peers", mid)}
-            for mid, name, party, seat, mp in rows]
+    out = [{"k": "MP" if mp else "Peer", "t": name, "s": " · ".join(x for x in (party, seat) if x),
+            # The member's Politician Profile (src/politicians.py, 23 October 2026),
+            # which carries their votes under it.
+            "u": "/politicians/{0}/{1}.html".format("mps" if mp else "peers", mid)}
+           for mid, name, party, seat, mp in rows]
+    # Each Westminster seat's page (src/constituencies.py, 25 October 2026).
+    from src.constituencies import slug
+    out += [{"k": "Seat", "t": seat, "s": "Constituency · {0}{1}".format(name, ", " + party if party else ""),
+             "u": "/constituencies/{0}.html".format(slug(seat))} for mid, name, party, seat, mp in rows if mp and seat]
+    return out
 
 
 def _vote_briefs(site_dir, base="/"):

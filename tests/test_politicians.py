@@ -50,7 +50,7 @@ class Profiles(unittest.TestCase):
 
     def test_tabs_and_the_votes_tab_keeps_the_old_structure(self):
         page = politicians.profile_page(PERSON, CH)
-        self.assertEqual(re.findall(r'data-tab="(\w+)"', page), ["overview", "votes", "debate", "pq", "edm", "bio"])
+        self.assertEqual(re.findall(r'data-tab="(\w+)"', page), ["overview", "timeline", "votes", "debate", "pq", "edm", "bio"])
         self.assertLess(page.index("Live now"), page.index("The record"))
         self.assertIn("<b>Terminally Ill Adults (End of Life) Bill</b>", page)
         self.assertIn('class="pp-v good">No · with us', page)
@@ -264,3 +264,52 @@ class Tellers(unittest.TestCase):
                 handle.write(_json.dumps({"DivisionId": 2428, "AyeTellers": [{"MemberId": 4456}],
                                           "NoTellers": [{"MemberId": 5309}]}).encode())
             self.assertEqual(uk_vote_pages.uk_tellers(raw), {"c2428": {"4456": "Aye", "5309": "No"}})
+
+
+class RoundThree(unittest.TestCase):
+    """Christopher, 25 October 2026: W1, R1 and T1, I1, K1, C1, P1, S1."""
+
+    def test_whip_verdicts(self):
+        base = dict(PERSON, party="Labour")
+        page = politicians.profile_page(dict(base, whip={"n": 38, "defied": [("2026-09-08", "Health Bill: Report Stage: New Clause 142", "Labour")]}), CH)
+        self.assertIn("Evidence of willingness to defy the whip", page)
+        self.assertIn("Voted against Labour&#x27;s line 1 time in 38 whipped votes", page)
+        self.assertIn("Unlikely to defy the whip", politicians.profile_page(dict(base, whip={"n": 57, "defied": []}), CH))
+        self.assertIn("No evidence either way yet", politicians.profile_page(dict(base, whip={"n": 17, "defied": []}), CH))
+
+    def test_party_lines_skip_free_votes_and_small_splits(self):
+        data = {"words": ["Aye", "No"], "groups": ["Labour"], "divisions": [
+            {"k": "c1", "p": [[i, 0, 0] for i in range(10)]},                       # all Labour Aye: whipped
+            {"k": "c2", "p": [[i, i % 2, 0] for i in range(10)]},                   # split: not whipped
+            {"k": "c3", "p": [[i, 0, 0] for i in range(10)]}]}                      # a declared free vote
+        self.assertEqual(politicians.party_lines(data, {"c3": {"whip": "Free vote"}}), {"c1": {"Labour": "aye"}})
+
+    def test_timeline_and_recent_activity(self):
+        page = politicians.profile_page(PERSON, CH)
+        self.assertIn('data-pane="timeline"', page)
+        self.assertIn('data-go="timeline">Full timeline →', page)
+        self.assertIn("Spoke: a debate", page)
+
+
+class Constituencies(unittest.TestCase):
+    def test_index_and_seat_pages(self):
+        import tempfile
+        from src import constituencies
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE members (id, name, party, seat, house, current_mp, since, list_as, current_peer)")
+        conn.execute("CREATE TABLE member_seat (member_id, constituency_id, majority, electorate, turnout, result, election_date, synopsis)")
+        conn.execute("INSERT INTO members VALUES (4131, 'Jim Shannon', 'Democratic Unionist Party', 'Strangford', 'Commons', 1, NULL, NULL, 0)")
+        conn.execute("INSERT INTO member_seat VALUES (4131, 1, 5131, 74525, 38909, 'DUP Hold', '2024-07-04', '')")
+        conn.execute("CREATE TABLE ni_members (person_id, name, display_name, party, constituency, first_seen, last_seen)")
+        conn.execute("INSERT INTO ni_members VALUES (1, 'Nesbitt, Mike', 'Mr Mike Nesbitt', 'Ulster Unionist Party', 'Strangford', '', '')")
+        with tempfile.TemporaryDirectory() as site:
+            path, n = constituencies.write(site, conn)
+            self.assertEqual(n, 1)
+            with open(os.path.join(site, "constituencies", "strangford.html"), encoding="utf-8") as h:
+                seat = h.read()
+            with open(path, encoding="utf-8") as h:
+                index = h.read()
+        self.assertIn("5,131", seat)
+        self.assertIn("Mr Mike Nesbitt", seat)                       # the Assembly seat shares its name and area
+        self.assertIn("Seat, member or postcode", index)
+        self.assertIn("api.postcodes.io", index)
