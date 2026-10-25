@@ -43,8 +43,9 @@ SPEECHES: the versiones taquigráficas.
     that surname (and given name, where the record prints it), and takes
     their bloc as party; otherwise the record's own label is kept and no
     member is guessed.
-  * The record is published days after the sitting (the newest on 21 October
-    2026 was of 24 September): a sitting is read once its PDF is up, and
+  * The record is published weeks after the sitting (the newest on 21 October
+    2026 was of 24 September): the speeches step reads SPEECH_LOOKBACK_DAYS
+    back, not the layer's three weeks; a sitting is read once its PDF is up, and
     re-read while it is under REREAD_DAYS old (the PDF says "PENDIENTE DE
     APROBACIÓN" until the Senate approves it).
 
@@ -66,9 +67,12 @@ QUESTIONS: pedidos de informes, from the Asuntos Entrados.
     Comunicación, solicitando informes ...". Both layouts are read by
     entries_in(); a sitting read by an older reader (READER) is read again
     (23 October 2026: Chris, 'Do whatever else is possible for parity').
-  * ANSWERED: the Senate does not publish the Executive's replies against
-    the expediente in any list we read, so `answered` is 'untracked': the
-    edition says nothing of an answer, rather than "no answer yet".
+  * ANSWERED: `answered` stays 'untracked' here (the Asuntos Entrados say
+    nothing of a reply against the pedido's own entry). The replies ARE
+    published, on each pedido's expediente page (its table PRESIDENCIA/OFICIALES
+    VARIOS: "PE RP 138/25 16-10-2025" for S-372/24): src/pq_answers_ar.py reads
+    them into pq_answers after this step (tools/chamber_step.sh), 25 October
+    2026: Chris, "fix the 13 readers that stored nothing".
 
 Exit codes as every chamber collector: 0, 3 (stored with gaps), 1.
 """
@@ -96,7 +100,20 @@ OPEN = SENADO + "/micrositios/DatosAbiertos/{0}/json"
 VER_EXP = SENADO + "/parlamentario/comisiones/verExp/{0}.{1}/S/{2}"
 TIMEOUT = 180
 REREAD_DAYS = 10
-MAX_PDFS = 6              # versiones taquigráficas read in one run, at most
+MAX_PDFS = 6              # versiones taquigráficas read in one weekly run, at most
+# THE RECORD COMES LATE (25 October 2026: Chris, "fix the 13 readers that stored
+# nothing"). The weekly of 24 October read "0 Senate sitting(s) since 2026-10-03" and
+# ar_speeches stayed empty: the newest versión taquigráfica listed was of 24 September
+# (published weeks after the sitting), so the chamber layer's three-week window never
+# reached a published record, and the first-run reach back to FIRST_RUN_FROM was
+# skipped because the history backfill had already written ar_record_reads. The
+# speeches step reads back SPEECH_LOOKBACK_DAYS instead; a sitting already read is
+# only re-stamped (due()), so the wider window costs no request.
+SPEECH_LOOKBACK_DAYS = 60
+# What a sitting's record was read with: a read by an older reader (or none) is read
+# again. 'vt-2' reads the older layout too (SUMARIO, an item's number on its own line,
+# "Sr. Senador Pichetto. –"): every record before about 2011 read as 0 contributions.
+VT_READER = "vt-2"
 THROTTLE_S = 2.0
 
 
@@ -139,7 +156,11 @@ def pdf_text(raw):
 
 _RUNNING = re.compile(r"(?i)^\s*(?:\d{1,2} de \w+ de \d{4} .*P[áa]g\.\s*\d+|Direcci[óo]n General de "
                       r"Taqu[íi]grafos)\s*$")
-_LABEL = re.compile(r"^\s*(Sra?\.\s+[A-ZÁÉÍÓÚÑ][^\n]{0,80}?)\s*\.\s*-\s*")
+# The separator after the speaker is ".-" in the recent records ("Sr. Abad.-") and
+# ". –" (an en dash) in the older ones ("Sr. Senador Pichetto. –", 1 March 2010).
+_LABEL = re.compile(r"^\s*(Sra?\.\s+[A-ZÁÉÍÓÚÑ][^\n]{0,80}?)\s*\.\s*[-–—]\s*")
+_NUM_ONLY = re.compile(r"^\s*(\d{1,3})\s*$")
+_SENADOR = re.compile(r"(?i)^senador(?:a)?\s+")
 _ITEM = re.compile(r"^\s*(\d{1,3})\.\s+(\S.*?)\s*$")
 _CHAIR = re.compile(r"(?i)^sra?\.(?:president|vicepresident|secretari|prosecretari)")
 
@@ -152,7 +173,8 @@ def is_chair(label):
 
 def index_items(lines):
     """[(n, title)] from the ÍNDICE, and the line where the record begins."""
-    start = next((i for i, ln in enumerate(lines) if fold(ln) == "indice"), None)
+    # ÍNDICE in the recent records; SUMARIO in the older ones (1 March 2010).
+    start = next((i for i, ln in enumerate(lines) if fold(ln) in ("indice", "sumario")), None)
     if start is None:
         return [], 0
     items, i = [], start + 1
@@ -171,16 +193,36 @@ def index_items(lines):
     return items, i
 
 
+def same_head(line, title):
+    """A heading line that opens the item's title from the index: their first
+    twelve letters, or all of the shorter ("APÉNDICE" under "Apéndice: Memoria ...")."""
+    a, b = fold(line)[:12], fold(title)[:12]
+    n = min(len(a), len(b))
+    return n >= 6 and a[:n] == b[:n]
+
+
 def vt_turns(text):
     """[{'label', 'debate', 'text'}] from a versión taquigráfica's text."""
     lines = [ln for ln in (text or "").split("\n") if not _RUNNING.match(ln)]
     items, i = index_items(lines)
     titles = dict(items)
     want, debate, cur, out = 1, None, None, []
-    for ln in lines[i:]:
+    body = lines[i:]
+    skip = -1
+    for k, ln in enumerate(body):
+        if k == skip:
+            continue
         m = _ITEM.match(ln)
-        if m and int(m.group(1)) == want and want in titles and \
-                fold(m.group(2))[:12] == fold(titles[want])[:12]:
+        head = m and int(m.group(1)) == want and want in titles and \
+            fold(m.group(2))[:12] == fold(titles[want])[:12]
+        # The older records head an item with its number alone on a line and its
+        # title in capitals on the next ("1" / "IZAMIENTO DE LA BANDERA NACIONAL").
+        n = _NUM_ONLY.match(ln)
+        if not head and n and int(n.group(1)) == want and want in titles:
+            nxt = next((j for j in range(k + 1, min(k + 4, len(body))) if body[j].strip()), None)
+            if nxt is not None and same_head(body[nxt], titles[want]):
+                head, skip = True, nxt
+        if head:
             if fold(titles[want]).startswith("apendice"):
                 break
             debate, want, cur = titles[want], want + 1, None
@@ -210,7 +252,7 @@ def resolve(label, roster):
     """(member_key, name, bloc) of the one sitting senator the label names, or None.
     'Sr. Abad' -> ABAD, MAXIMILIANO; 'Sra. López, María Florencia' -> the
     López whose given names begin so."""
-    who = re.sub(r"^Sra?\.\s+", "", label or "").strip()
+    who = _SENADOR.sub("", re.sub(r"^Sra?\.\s+", "", label or "").strip())
     sur, _, given = who.partition(",")
     sur, given = fold(sur), fold(given)
     hits = []
@@ -221,35 +263,51 @@ def resolve(label, roster):
     return hits[0] if len(hits) == 1 else None
 
 
-def sittings(run):
+def sittings(run, since=None):
+    since = since or run.since
     rows = load_export(run.client.get_bytes(OPEN.format("ExportarListadoVersionesTac"), FEED,
                                             "versiones-tac", timeout=TIMEOUT))
     out = []
     for r in rows:
         date = dmy(r.get("FECHA DE SESION"))
         url = local_url(r.get("URL VESION TAQUIGRAFICA") or r.get("URL VERSION TAQUIGRAFICA"))
-        if date and url and date >= run.since:
+        if date and url and date >= since and (not run.until or date <= run.until):
             out.append((date, url, (r.get("TIPO DE SESION") or "").strip(),
                         (r.get("NRO DE REUNION") or "").strip()))
     return sorted(set(out))
 
 
 def due(conn, doc_id, date, today):
-    status = cs.read_state(conn, CC, doc_id)[1]
-    if status != "read":
+    version, status = cs.read_state(conn, CC, doc_id)
+    if status != "read" or version != VT_READER:
         return True
     return (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(date)).days \
         < REREAD_DAYS
 
 
+def speech_since(run):
+    """The weekly's window, widened to SPEECH_LOOKBACK_DAYS (the record comes late);
+    an explicit earlier --since (the history backfill) stands."""
+    back = (datetime.date.fromisoformat(run.today)
+            - datetime.timedelta(days=SPEECH_LOOKBACK_DAYS)).isoformat()
+    return min(run.since, back)
+
+
 def speeches(run):
+    since = speech_since(run)
     try:
-        listed = sittings(run)
+        listed = sittings(run, since)
     except (FetchError, ValueError) as exc:
         run.gap("Senate versiones taquigráficas list unreadable: {0}".format(str(exc)[:100]))
         return
     roster = senators(run.conn)
-    run.log("  [taquigráficas] {0} Senate sitting(s) since {1}".format(len(listed), run.since))
+    run.log("  [taquigráficas] {0} Senate sitting(s) since {1}".format(len(listed), since))
+    # MAX_PDFS bounds the weekly only. A window reaching before FIRST_RUN_FROM is the
+    # history backfill: the time budget alone bounds it, and a run that stops says so
+    # (run.stopped, "next run"), so the backfill does not record the period as done
+    # after six records (it did on 23 October 2026: "done back to 2010-01-01" after
+    # reading the first six sittings of 2010).
+    cap = MAX_PDFS if run.since >= cs.FIRST_RUN_FROM else None
     fetched = 0
     for date, url, kind, meeting in listed:
         doc_id = "senado/{0}/{1}".format(date, meeting or "0")
@@ -259,7 +317,11 @@ def speeches(run):
                 # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
                 run.conn.commit()
             continue
-        if fetched >= MAX_PDFS or run.out_of_time("versiones taquigráficas", fetched):
+        if cap is not None and fetched >= cap:
+            run.log("  [taquigráficas] {0} record(s) read, the most one run reads; the rest "
+                    "next run".format(fetched))
+            return
+        if run.out_of_time("versiones taquigráficas", fetched):
             return
         try:
             raw = run.client.get_bytes(url, FEED, "vt-{0}-{1}".format(date, meeting),
@@ -305,7 +367,7 @@ def process(run, doc_id, date, url, kind, turns, roster):
                     "title_areas": titles[debate].areas}, m)
     if not run.dry_run:
         cs.forget_speeches(run.conn, CC, doc_id, keep)
-    run.read(doc_id, "speeches", date, None, members, matched, chars,
+    run.read(doc_id, "speeches", date, VT_READER, members, matched, chars,
              "read" if turns else "partial")
     run.log("  [taquigráfica] {0}: {1} contribution(s), {2} on our ground".format(
         doc_id, members, matched))

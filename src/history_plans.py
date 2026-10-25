@@ -733,7 +733,14 @@ SPEECHES = [
          hosts=("www.camara.leg.br", "dadosabertos.camara.leg.br")),
     Plan("ar", "speeches", "ready", "Senate versiones taquigráficas (senado.gob.ar only)", "2010",
          "A sitting at a time, resumed by the sittings read; never hcdn (AR4).",
-         periods=chamber_since("ar", 2000), hosts=("www.senado.gob.ar",), blocked=(".hcdn.gob.ar",)),
+         # 'since-2010-vt2': the first pass ('since-2010') read the first six sittings of
+         # 2010 (the weekly's cap), parsed none of them (the older layout) and was
+         # recorded done; the new label is a fresh, pending period, and ar_chamber
+         # re-reads each sitting read by an older reader (VT_READER) (25 October 2026:
+         # Chris, "fix the 13 readers that stored nothing").
+         periods=once("since-2010-vt2", "2010-01-01",
+                      ["tools/ar_chamber.py", "--only", "speeches", "--since", "2010-01-01",
+                       "--budget-seconds", B], 2000), hosts=("www.senado.gob.ar",), blocked=(".hcdn.gob.ar",)),
     Plan("sd", "speeches", "with-votes", "the Record's XML export, read by sd_divisions"),
 ]
 def chamber_terms(cc, rows, host, est):
