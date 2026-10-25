@@ -441,6 +441,10 @@ def fca_bar(page, path):
 _NAV = re.compile(r'<nav class="side" id="side" aria-label="Main">.*?</nav>', re.S)
 
 
+FOOT_CSS = (".side .foot .fl { display:grid; gap:.1rem; margin-top:.5rem; } .side .foot .fl a { color:inherit; text-decoration:none; "
+            "padding:.1rem 0; } .side .foot .fl a:hover { color:#2F6FE0; }")
+
+
 def _refresh(page, path):
     """A page wrapped (or built with shell()) earlier gets today's sidebar, so
     a link dropped from the sidebar (the editions, 19 October 2026) goes from
@@ -451,7 +455,12 @@ def _refresh(page, path):
     built = re.search(r'<div class="foot">Built (.*?) · ', m.group(0))
     active, edition = country_site.page_edition(path, active_for(path))
     fresh = sidebar(active, built=html.unescape(built.group(1)) if built else None, edition=edition)
-    return page[:m.start()] + fresh + page[m.end():]
+    page = page[:m.start()] + fresh + page[m.end():]
+    # A page wrapped before the footer links (25 October 2026) has the old
+    # sidebar styles: the new footer gets its own rules so it never runs together.
+    if ".side .foot .fl" not in page and "</head>" in page:
+        page = page.replace("</head>", "<style>" + FOOT_CSS + "</style></head>", 1)
+    return page
 
 
 def side_head(edition=None):
