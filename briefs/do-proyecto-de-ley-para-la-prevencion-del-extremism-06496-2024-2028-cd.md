@@ -33,13 +33,13 @@ Freedom
 
 ### 🔒 Background / Context
 
-What: Proyecto de ley para la prevención del extremismo religioso de la Sharía, la construcción de mezquitas y la protección de la identidad cultura dominicana. Who: [CAMPAIGNER: who brought it]. The decision lies with the Cámara de Diputados. Where it stands: Depositado (last recorded event: 2026-10-19). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Proyecto de ley para la prevención del extremismo religioso de la Sharía, la construcción de mezquitas y la protección de la identidad cultura dominicana. Who: [CAMPAIGNER: who brought it]. The decision lies with the Cámara de Diputados. Where it stands: Enviado a Comisión (last recorded event: 2026-10-19). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
 
 - What: Proyecto de ley para la prevención del extremismo religioso de la Sharía, la construcción de mezquitas y la protección de la identidad cultura dominicana. (06496-2024-2028-CD)
 - Who: [CAMPAIGNER: who brought it]; Cámara de Diputados
-- Stage: Depositado (2026-10-19)
+- Stage: Enviado a Comisión (2026-10-19)
 - Next date: none published
 - 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Cámara de Diputados: PRM 169, FP 31, PLD 12, PRSC 3, DXC 2, PLR 1, ALPAIS 1, PRD 1, PQDC 1, PCR 1, PPG 1.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
@@ -96,7 +96,7 @@ All members of the Cámara de Diputados (diputados).
 
 ### 🔒 What is happening that we are responding to?
 
-2026-10-19: Proyecto de ley para la prevención del extremismo religioso de la Sharía, la construcción de mezquitas y la protecció..., stage 'Depositado'.
+2026-10-19: Proyecto de ley para la prevención del extremismo religioso de la Sharía, la construcción de mezquitas y la protecció..., stage 'Enviado a Comisión'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -160,6 +160,7 @@ Left blank at build time (rulebook cell 35).
 
 - Tier: B (open parliamentary data, the DO store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `06496-2024-2028-CD`, no link, areas 8 (religious freedom).
+- Session judge: A bill filed on 19 October would restrict mosque construction in the name of countering Sharia extremism. Limits on building places of worship raise direct religious freedom questions, and any precedent could be turned against churches.
 - Key dates: introduced 2026-10-19; last recorded event 2026-10-19; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-26; delivery 2026-11-16 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `06496-2024-2028-CD`. Add a `bill_directions` line (direction with/against, why) to config/do_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc do --confirm-direction 06496-2024-2028-CD --by NAME`.
@@ -172,3 +173,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-21 tools/country_briefs.py drafted every cell
+- 2026-10-25 tools/country_briefs.py refreshed by the builder

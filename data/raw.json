@@ -2028,7 +2028,7 @@
       "sha256": "eb8e38e3df3e0402bc8272c0f5039136b1ba8b64550265469e8f3ed19b07cb64"
     },
     "2026-10-25": {
-      "bytes": 170528809,
+      "bytes": 172736501,
       "feeds": [
         "attendance",
         "bills",
@@ -2044,6 +2044,10 @@
         "committees",
         "consultation",
         "division",
+        "do-agenda",
+        "do-amendment-text",
+        "do-govdocs",
+        "do-rollcalls",
         "edm",
         "govuk",
         "hansard",
@@ -2065,10 +2069,10 @@
         "whatson",
         "wms"
       ],
-      "files": 1807,
+      "files": 2951,
       "published_by": "local",
-      "published_utc": "2026-10-25T08:16:13Z",
-      "sha256": "c2514b4190a844447e1de3380ec205a956bf96cc3f0a27a60d9834b88de0ea4c"
+      "published_utc": "2026-10-25T09:25:34Z",
+      "sha256": "73abd63705fc8e31b7ae407dc73d6423d59c76a74b90874599aae3d4262ec27d"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
