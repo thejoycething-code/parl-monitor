@@ -1276,6 +1276,11 @@ EXEMPT = {
 # get no heartbeat expectation. They still stamp one when they run, which
 # is what makes the clobber check work for them too.
 ON_DEMAND = {
+    "EU second pass": "Mac Mini only (jobs/eu-second-pass.sh, Saturdays 17:00 "
+                      "after the EU weekly, 25 October 2026): re-asks the EU "
+                      "reads a refused or failed morning run left empty; a week "
+                      "the morning run was not refused publishes nothing, so no "
+                      "cadence is expected; mini_run.sh DMs its failures.",
     "Historic backfill": "workflow_dispatch only: a sweep run by hand "
                          "when the taxonomy or the cutoff changes.",
     "Score stance": "workflow_dispatch only: scores outstanding refs "
