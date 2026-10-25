@@ -73,6 +73,16 @@ def _members(db_path):
     from src.constituencies import slug
     out += [{"k": "Seat", "t": seat, "s": "Constituency · {0}{1}".format(name, ", " + party if party else ""),
              "u": "/constituencies/{0}.html".format(slug(seat))} for mid, name, party, seat, mp in rows if mp and seat]
+    # Each council's page (src/councils.py, 25 October 2026).
+    try:
+        from src import councils as cn
+        conn = sqlite3.connect("file:{0}?mode=ro".format(db_path), uri=True)
+        found = conn.execute("SELECT code, name, control FROM council ORDER BY name").fetchall()
+        conn.close()
+        out += [{"k": "Council", "t": name, "s": "{0} · {1}".format(cn.type_of(code), cn.control(ctl)["label"]),
+                 "u": "/councils/{0}.html".format(cn.slug(name))} for code, name, ctl in found]
+    except sqlite3.Error:
+        pass
     return out
 
 

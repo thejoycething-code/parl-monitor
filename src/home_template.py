@@ -17,11 +17,11 @@ to prove each country home has the UK home's skeleton in the UK's order.
 
   id                heading                                        where
   header            (edition, headline, sitting line)              hero
-  this-week         This week                                      top, full width
-  calendar          Calendar                                       beside This week
-  what-changed      What changed since last Monday                 beside This week
+  this-week         This week                                      left column, first
   ministers         What ministers were asked, and what they said  left column
   parliamentarians  Parliamentarians on our issues                 left column
+  calendar          Calendar                                       right column, first
+  what-changed      What changed since last Monday                 right column
   statements        Statements and publications                    right column
   edms              Early day motions                              right column
   courts            Courts                                         right column
@@ -42,11 +42,11 @@ import re
 
 SKELETON = (
     ("header", None),
-    ("this-week", "This week"),
-    ("calendar", "Calendar"),
-    ("what-changed", "What changed since last Monday"),
+    ("this-week", "This week"),            # one two-column section since 25 October 2026: the left column,
     ("ministers", "What ministers were asked, and what they said"),
     ("parliamentarians", "Parliamentarians on our issues"),
+    ("calendar", "Calendar"),              # then the right
+    ("what-changed", "What changed since last Monday"),
     ("statements", "Statements and publications"),
     ("edms", "Early day motions"),
     ("courts", "Courts"),

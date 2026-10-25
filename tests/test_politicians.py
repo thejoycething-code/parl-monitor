@@ -311,7 +311,7 @@ class Constituencies(unittest.TestCase):
                 index = h.read()
         self.assertIn("5,131", seat)
         self.assertIn("Mr Mike Nesbitt", seat)                       # the Assembly seat it grew from
-        self.assertIn("Seat, member or postcode", index)
+        self.assertIn("Seat, council, member or postcode", index)
         self.assertIn("api.postcodes.io", index)
         self.assertIn("leaflet", index)                              # the map
         self.assertNotIn("On our issues", seat)                       # an MP's 5CA lines live on the profile

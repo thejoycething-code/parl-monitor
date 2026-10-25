@@ -725,6 +725,33 @@ CREATE TABLE IF NOT EXISTS seat_info (
   created TEXT, abolished TEXT, type TEXT, previous TEXT, county TEXT, towns TEXT, members TEXT,
   url TEXT
 );
+-- Councils (tools/pull_councils.py, 25 October 2026): Open Council Data UK's
+-- compositions and councillors (public domain CSVs), ONS ward lookups, and each
+-- council's latest election results from Wikipedia (CC BY-SA, URL per row).
+CREATE TABLE IF NOT EXISTS council (
+  code TEXT PRIMARY KEY,          -- ONS code: E06/E07/E08/E09 district or unitary, E10 county, S12, W06, N09
+  name TEXT NOT NULL, year INTEGER, total INTEGER,
+  seats TEXT,                     -- JSON {con, lab, ld, green, ukip, ref, pc, snp, other}
+  control TEXT,                   -- as Open Council Data gives it: 'LAB', 'NOC', 'SNP plurality'
+  next_election TEXT, last_election TEXT, wiki_url TEXT
+);
+CREATE TABLE IF NOT EXISTS council_history (
+  code TEXT NOT NULL, name TEXT, year INTEGER NOT NULL, total INTEGER, seats TEXT, control TEXT,
+  PRIMARY KEY (code, year)
+);
+CREATE TABLE IF NOT EXISTS councillors (
+  council_code TEXT NOT NULL, ward TEXT, ward_code TEXT,   -- ward_code: an ONS ward or county division
+  name TEXT NOT NULL, party TEXT, next_election TEXT
+);
+CREATE TABLE IF NOT EXISTS council_wards (
+  ward_code TEXT PRIMARY KEY, ward TEXT, lad_code TEXT, pcon_code TEXT, ctyua_code TEXT,
+  ced_code TEXT, ced TEXT          -- the county division holding the ward, in two-tier England
+);
+CREATE TABLE IF NOT EXISTS local_results (
+  council_code TEXT NOT NULL, election TEXT NOT NULL, ward TEXT NOT NULL, position INTEGER NOT NULL,
+  candidate TEXT, party TEXT, votes INTEGER, share REAL, elected INTEGER, url TEXT,
+  PRIMARY KEY (council_code, election, ward, position)
+);
 CREATE TABLE IF NOT EXISTS ni_committees (
   committee_id TEXT PRIMARY KEY,  -- OrganisationId from organisations.asmx
   name TEXT NOT NULL,
@@ -2516,6 +2543,11 @@ TABLES = (
     "pq_awaiting",
     "seat_results",
     "seat_info",
+    "council",
+    "council_history",
+    "councillors",
+    "council_wards",
+    "local_results",
     "ni_committees",
     "ni_sittings",
     "ni_votes",
