@@ -15,6 +15,7 @@ PAGES = (
     ("Home", "/", "What's on this week and what changed, rebuilt every weekday morning."),
     ("Calendar", "/tracker/#calendar", "Every dated item: sittings, Bill stages, deadlines, petition debates; four parliaments."),
     ("Politician Profiles", "/politicians.html", "Every MP, peer, MSP, MS and MLA: card, votes, debates, questions, biography."),
+    ("Constituencies", "/constituencies.html", "Every seat, marginal first, with its MP, majority and turnout; search by postcode."),
     ("5CA", "/5ca.html", "Where each member stands, issue by issue, in five columns."),
     ("Petitions", "/petitions.html", "E-petitions on our issues at Westminster, the Senedd and Holyrood."),
     ("Questions and answers", "/questions.html", "Written questions on our issues and what the answers revealed."),

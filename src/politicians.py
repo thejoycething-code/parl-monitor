@@ -114,6 +114,9 @@ def westminster_facts(conn):
             at(mid).setdefault("ct", {})["web" if kind == "website" else kind] = value
         elif kind == "x":
             at(mid)["x"] = value
+    for mid, kind, name, started, ended in conn.execute(
+            "SELECT member_id, kind, name, started, ended FROM member_post ORDER BY started DESC"):
+        at(mid).setdefault("posts", []).append([kind, name, (started or "")[:10], (ended or "")[:10]])
     for mid, kind, name in conn.execute(
             "SELECT member_id, kind, name FROM member_post WHERE ended IS NULL ORDER BY started DESC"):
         f = at(mid)
@@ -287,6 +290,51 @@ def devolved_facts(conn):
     return out
 
 
+# Loyalty and the whip (Christopher, 25 October 2026, option W1). Parliament
+# doesn't publish whips, so a vote counts as whipped for a party when it wasn't a
+# declared free vote and at least WHIP_SHARE of the party's members voting (at
+# least WHIP_MIN of them) went one way. A member's verdict: any vote against
+# their party's line is evidence of willingness to defy the whip; none in
+# UNLIKELY_AFTER or more whipped votes makes it unlikely; fewer is no evidence yet.
+WHIP_SHARE, WHIP_MIN, UNLIKELY_AFTER = 0.9, 10, 40
+_SIDE = {"Aye": "aye", "Content": "aye", "Yes": "aye", "For": "aye", "No": "no", "Not content": "no", "Against": "no"}
+
+
+def party_lines(data, notes):
+    """{division key: {party: 'aye' | 'no'}} for the votes that look whipped."""
+    words, groups = data["words"], data["groups"]
+    out = {}
+    for d in data["divisions"]:
+        if (notes.get(d["k"]) or {}).get("whip") == "Free vote":
+            continue
+        tally = {}
+        for p in d["p"]:
+            side = _SIDE.get(words[p[1]] if p[1] < len(words) else "")
+            g = groups[p[2]] if isinstance(p[2], int) and p[2] < len(groups) else ""
+            if side and g:
+                tally.setdefault(g, {"aye": 0, "no": 0})[side] += 1
+        line = {g: max(t, key=t.get) for g, t in tally.items()
+                if sum(t.values()) >= WHIP_MIN and max(t.values()) >= WHIP_SHARE * sum(t.values())}
+        if line:
+            out[d["k"]] = line
+    return out
+
+
+def whip_record(i, rows, lines, words, groups):
+    """{n: whipped votes, defied: [(date, title)]} for member index i."""
+    n, defied = 0, []
+    for d, p in rows:
+        line = lines.get(d["k"]) or {}
+        g = groups[p[2]] if isinstance(p[2], int) and p[2] < len(groups) else ""
+        side = _SIDE.get(words[p[1]] if p[1] < len(words) else "")
+        if g in line and side:
+            n += 1
+            if side != line[g]:
+                defied.append((d["d"], d["t"], g))
+    defied.sort(reverse=True)
+    return {"n": n, "defied": defied}
+
+
 TRACKER = os.path.join(ROOT, "config", "vote_tracker.yaml")
 
 
@@ -404,6 +452,7 @@ def gather(conn, today, site_dir):
             for d in data["divisions"]:
                 for p in d["p"]:
                     rows_of.setdefault(p[0], []).append((d, p))
+            lines = party_lines(data, notes if code == "uk" else {})
             for i, m in enumerate(data["members"]):
                 # Sitting members: Westminster's list says who sits; the NI Assembly's
                 # store doesn't (current is None for all 91), so a devolved member is
@@ -427,8 +476,9 @@ def gather(conn, today, site_dir):
                                   "res": d.get("r"), "y": d.get("y"), "n": d.get("n"),
                                   **(notes.get(d["k"], {}) if code == "uk" else {})})
                 votes += told(key, {d["k"] for d, _p in rows}, code, data, notes)
+                whip = whip_record(i, rows, lines, words, groups)
                 votes.sort(key=lambda v: v["d"] or "", reverse=True)
-                people.append(_person(key, m[0], m[1], m[3], votes, len(own)))
+                people.append(dict(_person(key, m[0], m[1], m[3], votes, len(own)), whip=whip))
         # Sitting members no division we hold names (Sinn Féin's abstentionist
         # MPs, peers who rarely vote, members newly elected): a profile all the
         # same, from the member list, with an empty voting record (Christopher,
@@ -468,6 +518,19 @@ def _live_bills(items, parliament, today):
 # ---------------------------------------------------------------- one profile
 
 PAGE_CSS = """
+.pp-pos { display:grid; gap:.15rem; padding:.45rem 0; border-bottom:1px solid #EEF1F6; font-size:.88rem; } .pp-pos:last-child { border:0; }
+.pp-pos small { color:#8A9097; font-size:.76rem; }
+.pp-meter { display:grid; grid-template-columns:repeat(5,1.6rem); gap:2px; } .pp-meter i { height:.45rem; border-radius:2px; background:#E3E8F0; } .pp-meter i.on { background:#1B7F3B; }
+.pp-whip b { display:block; font:900 .95rem Roboto, sans-serif; margin-bottom:.2rem; } .pp-whip p { margin:.2rem 0; font-size:.88rem; }
+.pp-whip.def { background:#FFF8E1; } .pp-whip.def b { color:#7A5B00; } .pp-whip.unl b { color:#2F6FE0; } .pp-whip.none b { color:#5F6670; }
+.pp-low h3 a { font:700 .75rem Roboto, sans-serif; color:#2F6FE0; float:right; text-decoration:none; }
+.pp-tl { display:grid; grid-template-columns:6.5rem auto minmax(0,1fr); gap:.6rem; align-items:baseline; padding:.4rem 0; border-bottom:1px solid #EEF1F6; font-size:.86rem; }
+.pp-tl .d { font:700 .72rem "Roboto Mono", ui-monospace, monospace; color:#8A9097; }
+.pp-tl a { color:#20242a; text-decoration:none; } .pp-tl a:hover { color:#2F6FE0; }
+.pp-tlm { font:900 .7rem Roboto, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:#8A9097; margin:1rem 0 .2rem; }
+.pp-k.vote { background:#E8F0FE; color:#2F6FE0; } .pp-k.post { background:#EDE7F6; color:#5E35B1; } .pp-k.election { background:#DFF3E5; color:#1E6B34; }
+#pp-tlf { margin-bottom:.6rem; }
+
 .pp-tabs { display:flex; flex-wrap:wrap; gap:.15rem; border-bottom:1px solid #E3E8F0; margin:0 0 1rem; position:sticky; top:0; background:#F4F7FC; z-index:30; }
 .pp-tabs button { border:0; background:none; font:700 .86rem Roboto, sans-serif; color:#5F6670; padding:.7rem .85rem; border-bottom:3px solid transparent; cursor:pointer; }
 .pp-tabs button.on { color:#4285f4; border-color:#4285f4; }
@@ -520,6 +583,12 @@ PAGE_CSS = """
 """
 
 PAGE_JS = r"""
+(function(){ document.addEventListener('click', function(ev){ var b = ev.target.closest('#pp-tlf [data-tl]'); if (!b) return;
+  var k = b.dataset.tl; [].forEach.call(document.querySelectorAll('#pp-tlf button'), function(x){ x.classList.toggle('on', x === b); });
+  [].forEach.call(document.querySelectorAll('.pp-tl'), function(r){ if (r.closest('[data-pane="timeline"]')) r.hidden = k !== 'all' && r.dataset.k !== k; });
+  [].forEach.call(document.querySelectorAll('[data-pane="timeline"] .pp-tlm'), function(m){ var n = m.nextElementSibling, any = false;
+    while (n && !n.classList.contains('pp-tlm')) { if (n.classList.contains('pp-tl') && !n.hidden) any = true; n = n.nextElementSibling; } m.hidden = !any; }); }); })();
+
 (function(){
   var tabs = [].slice.call(document.querySelectorAll('.pp-tabs button')), panes = [].slice.call(document.querySelectorAll('[data-pane]'));
   function show(id){ tabs.forEach(function(t){ t.classList.toggle('on', t.dataset.tab === id); });
@@ -706,6 +775,153 @@ def _bio_tab(person):
         text, '<div class="pp-facts">' + rows + '</div>' if rows else '<p class="pp-empty">None recorded.</p>', e(b["qid"]), hist)
 
 
+
+# ---------------------------------------------------------------- overview cards and timeline (25 October 2026)
+
+_AREA_NAMES = None
+
+
+def _area_name(a):
+    global _AREA_NAMES
+    if _AREA_NAMES is None:
+        try:
+            from src import intel
+            _AREA_NAMES = intel.area_names(os.path.join(ROOT, "config", "taxonomy.yaml"))
+        except Exception:                                   # noqa: BLE001
+            _AREA_NAMES = {}
+    return _AREA_NAMES.get(a, str(a))
+
+
+def positions(person):
+    """[(issue, sentence, with, against, meter 0-5)] per issue from the scored votes (P-A)."""
+    tally = {}
+    for v in person["votes"]:
+        if v["v"] not in ("good", "bad"):
+            continue
+        for a in v.get("a") or []:
+            if a in HIDDEN:
+                continue
+            t = tally.setdefault(a, [0, 0])
+            t[0 if v["v"] == "good" else 1] += 1
+    out = []
+    for a, (g, b) in sorted(tally.items(), key=lambda kv: -sum(kv[1])):
+        n = g + b
+        share = g / n
+        word = ("Consistently voted with us" if share == 1 else "Almost always voted with us" if share >= .8 else
+                "Generally voted with us" if share >= .6 else "Mixed record" if share > .4 else
+                "Generally voted against us" if share > .2 else "Almost always voted against us" if share > 0 else "Consistently voted against us")
+        from src import debate_packs as _dp
+        out.append((_dp.short_area(_area_name(a)), word, g, b, round(5 * share)))
+    return out
+
+
+def timeline(person, ch):
+    """[(date, kind, label, text, url)] newest first: votes, speeches, questions,
+    EDMs, committee seats and posts, elections (T1; H1 folded in)."""
+    out = []
+    for v in person["votes"]:
+        out.append((v["d"] or "", "vote", "Vote", "{0}, {1}: {2}{3}".format(v["bill"], v["stage"], v["word"],
+                    " · with us" if v["v"] == "good" else " · against us" if v["v"] == "bad" else ""), v.get("u")))
+    for kind, label in (("debate", "Speech"), ("pq", "Question"), ("edm", "EDM")):
+        for d, line, u in ((person.get("events") or {}).get(kind) or []):
+            out.append((d or "", kind, label, line, u))
+    f = person.get("facts") or {}
+    for kind, name, started, ended in f.get("posts") or []:
+        what = "committee" if kind == "committee" else "post"
+        if started:
+            out.append((started, "post", "Committee" if what == "committee" else "Post",
+                        ("Joined the {0}" if what == "committee" else "Became {0}").format(name), None))
+        if ended:
+            out.append((ended, "post", "Committee" if what == "committee" else "Post",
+                        ("Left the {0}" if what == "committee" else "Left the post of {0}").format(name), None))
+    served = f.get("served") or []
+    for k, (a, _b, seat) in enumerate(served):
+        last = k == len(served) - 1
+        maj = f.get("maj") if last else None
+        out.append((a or "", "election", "Election", "{0}, {1}{2}".format("First elected" if k == 0 else "Re-elected", seat,
+                    ", majority {0:,}".format(maj[0]) if maj else ""), None))
+    out.sort(key=lambda r: r[0], reverse=True)
+    return out
+
+
+def _tl_rows(items):
+    return "".join('<div class="pp-tl" data-k="{1}"><span class="d">{0}</span><span class="pp-k {1}">{2}</span><span>{3}</span></div>'.format(
+        e(_day(d)), k, e(lab), '<a href="{0}" target="_blank" rel="noopener">{1}</a>'.format(e(u), e(t)) if u else e(t)) for d, k, lab, t, u in items)
+
+
+def _timeline_tab(person, ch):
+    items = timeline(person, ch)
+    kinds = [("all", "All"), ("vote", "Votes"), ("debate", "Speeches"), ("pq", "Questions"), ("edm", "EDMs"),
+             ("post", "Committees and posts"), ("election", "Elections")]
+    have = {k for _d, k, *_r in items}
+    chips = "".join('<button data-tl="{0}" class="{1}">{2}</button>'.format(k, "on" if k == "all" else "", e(l)) for k, l in kinds if k == "all" or k in have)
+    body, month = "", None
+    for it in items:
+        m = (it[0] or "")[:7]
+        if m != month:
+            month = m
+            try:
+                body += '<div class="pp-tlm" data-m>{0}</div>'.format(e(datetime.date.fromisoformat(m + "-01").strftime("%B %Y")))
+            except ValueError:
+                body += '<div class="pp-tlm" data-m>Undated</div>'
+        body += _tl_rows([it])
+    return ('<section data-pane="timeline"><div class="pp-panel"><div class="pp-filt" id="pp-tlf">' + chips + '</div>' +
+            (body or '<p class="pp-empty">Nothing tracked yet.</p>') +
+            '<p class="pp-note">Everything the monitor has tracked for this member on our issues, newest first: votes, speeches, questions, '
+            'EDMs, committee seats, posts and elections.</p></div></section>')
+
+
+def _loyalty_card(person, ch):
+    w = person.get("whip") or {"n": 0, "defied": []}
+    party = person.get("party") or "their party"
+    if w["defied"]:
+        kinds = []
+        for _d, t, _g in w["defied"]:
+            b, _s = bill_and_stage(t)
+            if b not in kinds:
+                kinds.append(b)
+        head = "Evidence of willingness to defy the whip"
+        cls = "def"
+        line = "Voted against {0}'s line {1} time{2} in {3} whipped vote{4} on our issues{5}.".format(
+            party, len(w["defied"]), "" if len(w["defied"]) == 1 else "s", w["n"], "" if w["n"] == 1 else "s",
+            ", on " + ", ".join(kinds[:3]) + (" and more" if len(kinds) > 3 else "") if kinds else "")
+        rows = "".join('<div><span class="d">{0}</span><span>{1}</span></div>'.format(e(_day(d)), e(t)) for d, t, _g in w["defied"][:3])
+    elif w["n"] >= UNLIKELY_AFTER:
+        head, cls, rows = "Unlikely to defy the whip", "unl", ""
+        line = "Has voted with {0}'s line in all {1} whipped votes on our issues.".format(party, w["n"])
+    else:
+        head, cls, rows = "No evidence either way yet", "none", ""
+        line = ("Voted with {0}'s line in all {1} whipped vote{2} so far; too few to call.".format(party, w["n"], "" if w["n"] == 1 else "s")
+                if w["n"] else "No whipped vote on our issues recorded for this member (a party needs {0} or more members voting for its line to show).".format(WHIP_MIN))
+    return ('<div class="pp-panel pp-whip {0}"><h3>Loyalty and the whip</h3><b>{1}</b><p>{2}</p>{3}<p class="pp-note">Whips aren\'t published: a vote '
+            'counts as whipped when it wasn\'t a free vote and {4:.0%} or more of the party voted one way.</p></div>').format(
+        cls, e(head), e(line), '<div class="pp-ev">' + rows + '</div>' if rows else "", WHIP_SHARE)
+
+
+def _committees_card(person):
+    f = person.get("facts") or {}
+    now = f.get("com") or []
+    past = [(n, a, b) for k, n, a, b in f.get("posts") or [] if k == "committee" and b]
+    grp = f.get("grp") or []
+    if not (now or past or grp):
+        return ""
+    return ('<div class="pp-panel"><h3>Committees and APPGs</h3>' +
+            ('<p><b>Now:</b> ' + e(" · ".join(now)) + '</p>' if now else "") + ('<p><b>APPGs:</b> ' + e(" · ".join(grp)) + '</p>' if grp else "") +
+            ('<details><summary>Past ({0})</summary><ul>{1}</ul></details>'.format(len(past), "".join(
+                '<li>{0} <span class="pp-note">{1} to {2}</span></li>'.format(e(n), e(_day(a)), e(_day(b))) for n, a, b in past)) if past else "") +
+            '</div>')
+
+
+def _interests_card(person, ch):
+    f = person.get("facts") or {}
+    i = f.get("int")
+    if not i:
+        return ""
+    return ('<div class="pp-panel pp-low"><h3>Interests and money <a href="{1}" target="_blank" rel="noopener">Register ↗</a></h3>'
+            '<p>{0} entr{2} on the Register of Members\' Financial Interests.</p></div>').format(i[0], e(i[1]), "y" if i[0] == 1 else "ies")
+
+
+
 def profile_page(person, ch):
     from src import brand
     latest = [(v["d"], "vote", "Vote", "{0}, {1}: {2}{3}".format(v["bill"], v["stage"], v["word"],
@@ -721,21 +937,28 @@ def profile_page(person, ch):
                    '<a href="{4}" target="_blank" rel="noopener">Hansard ↗</a></small></div>'.format(
                        e(q if len(q) < 260 else q[:259].rsplit(" ", 1)[0] + "…"), e(title), e(_day(d)), e(slug), e(url))
                    for q, d, title, slug, url in person["said"][:3])
-    overview = ('<section data-pane="overview"><div class="pp-two"><div class="pp-panel"><h3>Latest on our issues</h3>{0}</div>'
-                '<div><div class="pp-panel"><h3>What they\'ve said{1}</h3>{2}</div>'
-                '<div class="pp-panel"><h3>Votes on our issues <button data-go="votes">Full record →</button></h3>'
-                '<p class="pp-empty">{3} recorded vote{4} · {5} with us · {6} against us{7}</p></div></div></div></section>').format(
-        '<div class="pp-ev">' + ev_html + '</div>' if ev_html else '<p class="pp-empty">Nothing on our issues recorded yet.</p>',
+    pos = positions(person)
+    pos_html = "".join('<div class="pp-pos"><b>{0} on {1}</b><span class="pp-meter">{2}</span><small>{3} with us · {4} against</small></div>'.format(
+        e(word), e(area.lower() if area != "Assisted dying" else "assisted dying"), "".join('<i class="{0}"></i>'.format("on" if k < m else "") for k in range(5)), g, b)
+        for area, word, g, b, m in pos[:4])
+    recent = _tl_rows(timeline(person, ch)[:5])
+    overview = ('<section data-pane="overview"><div class="pp-two"><div>'
+                '<div class="pp-panel"><h3>Positions <button data-go="votes">Votes →</button></h3>{0}</div>'
+                '<div class="pp-panel"><h3>Recent activity <button data-go="timeline">Full timeline →</button></h3>{1}</div>'
+                '<div class="pp-panel"><h3>What they\'ve said{2}</h3>{3}</div></div>'
+                '<div>{4}{5}{6}</div></div></section>').format(
+        pos_html or '<p class="pp-empty">No scored vote on our issues yet.</p>',
+        '<div class="pp-ev">' + recent + '</div>' if recent else '<p class="pp-empty">Nothing on our issues recorded yet.</p>',
         " · {0}".format(len(person["said"])) if person["said"] else "",
-        said or '<p class="pp-empty">No quote from a debate pack yet.</p>', person["took"], "" if person["took"] == 1 else "s",
-        person["good"], person["bad"], " (some automatic)" if person["auto"] else "")
+        said or '<p class="pp-empty">No quote from a debate pack yet.</p>',
+        _loyalty_card(person, ch), _committees_card(person), _interests_card(person, ch))
     counts = {k: len((person["events"] or {}).get(k) or []) for k, _l in EVENT_KINDS}
     kinds = [(k, label) for k, label in EVENT_KINDS if not (k == "edm" and ch["slug"] != "mps")]      # EDMs are the Commons' alone
-    tabs = [("overview", "Overview", "")] + [("votes", "Votes", len(person["votes"]))] + [
+    tabs = [("overview", "Overview", ""), ("timeline", "Timeline", "")] + [("votes", "Votes", len(person["votes"]))] + [
         (k, label, counts[k] if person["events"] is not None else "") for k, label in kinds] + [("bio", "Biography", "")]
     bar = '<nav class="pp-tabs" role="tablist">' + "".join(
         '<button data-tab="{0}" role="tab">{1}{2}</button>'.format(k, label, "<em>{0}</em>".format(n) if n != "" else "") for k, label, n in tabs) + '</nav>'
-    body = overview + _votes_tab(person, ch) + "".join(_event_tab(person, k, label) for k, label in kinds) + _bio_tab(person)
+    body = overview + _timeline_tab(person, ch) + _votes_tab(person, ch) + "".join(_event_tab(person, k, label) for k, label in kinds) + _bio_tab(person)
     page = ("<!doctype html><html lang=\"en-GB\"><head><meta charset=\"utf-8\">"
             "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
             "<title>" + e(person["name"]) + " · Politician Profiles</title>"
@@ -780,8 +1003,8 @@ INDEX_JS = r"""
   function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
   function norm(s){ return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
   function draw(){
-    var c = D[cur], qq = norm(q.value), pp = party.value, ww = who.value, set = ww ? new Set(G[ww] || []) : null;
-    var rows = c.people.filter(function(p){ return (!qq || norm(p[1] + ' ' + p[3]).indexOf(qq) >= 0) && (!pp || p[2] === pp) && (!set || set.has(p[0])); });
+    var c = D[cur], qq = norm(pcSeat || q.value), pp = party.value, ww = who.value, set = ww ? new Set(G[ww] || []) : null;
+    var rows = c.people.filter(function(p){ return (!qq || (pcSeat ? norm(p[3]) === qq : norm(p[1] + ' ' + p[3]).indexOf(qq) >= 0)) && (!pp || p[2] === pp) && (!set || set.has(p[0])); });
     n.textContent = rows.length + ' of ' + c.people.length;
     grid.innerHTML = rows.map(function(p){
       var ini = p[1].split(/\s+/).filter(function(w){ return /^[A-Za-zÀ-ÿ]/.test(w) && !/^(Mr|Mrs|Ms|Miss|Dr|Sir|Dame|Lord|Lady|Baroness|Baron|Viscount|Earl|The|Rt|Hon|Professor|Prof)\.?$/i.test(w); }).slice(0, 2).map(function(w){ return w[0]; }).join('');
@@ -811,7 +1034,17 @@ INDEX_JS = r"""
     }
   }
   tabs.forEach(function(t){ t.onclick = function(){ open(t.dataset.c); }; });
-  [q, party, who].forEach(function(el){ el.addEventListener('input', draw); });
+  [party, who].forEach(function(el){ el.addEventListener('input', draw); });
+  // A postcode finds the seat (S1, 25 October 2026): postcodes.io, ONS data.
+  var pcSeat = '', PC = /^[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}$/i, pcNote = document.getElementById('pi-pc');
+  q.addEventListener('input', function(){ var v = q.value.trim(); pcSeat = ''; if (pcNote) pcNote.innerHTML = '';
+    if (!PC.test(v)) { draw(); return; }
+    fetch('https://api.postcodes.io/postcodes/' + encodeURIComponent(v)).then(function(r){ return r.json(); }).then(function(j){
+      var r = j && j.result; if (!r) { draw(); return; }
+      var seat = r.parliamentary_constituency_2024 || r.parliamentary_constituency || '';
+      if (cur === 'mps' || cur === 'mlas') pcSeat = seat; else if (cur === 'msps') pcSeat = r.scottish_parliamentary_constituency || seat;
+      if (pcNote) pcNote.innerHTML = 'Postcode ' + esc(v.toUpperCase()) + ': <a href="/constituencies/' + seat.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '.html">' + esc(seat) + ' →</a>';
+      draw(); }).catch(draw); });
   var start = (location.hash || '').slice(1);
   open(D[start] ? start : 'mps');
 })();
@@ -833,10 +1066,12 @@ def index_page(chambers, site_dir):
             data[ch["slug"]]["pack"] = photo_pack(ch["code"])
     tabs = '<nav class="pi-tabs" role="tablist">' + "".join(
         '<button data-c="{0}" role="tab">{1}<em>{2}</em></button>'.format(ch["slug"], e(ch["label"]), len(ch["people"])) for ch in chambers) + '</nav>'
-    bar = ('<div class="pi-bar"><input id="pi-q" type="search" placeholder="Find by name or seat" aria-label="Find a politician">'
+    bar = ('<div class="pi-bar"><input id="pi-q" type="search" placeholder="Find by name, seat or postcode" aria-label="Find a politician">'
            '<select id="pi-party" aria-label="Party"></select><select id="pi-who" aria-label="Who"><option value="">Everyone</option>'
            '<option value="cabinet">Cabinet</option><option value="shadow">Shadow Cabinet</option><option value="ministers">All ministers</option>'
-           '<option value="marginal">Marginal seats</option></select><span class="n" id="pi-n"></span></div>')
+           '<option value="marginal">Marginal seats</option></select><span class="n" id="pi-n"></span>'
+           '<a class="n" href="/constituencies.html" style="margin-left:auto;color:#2F6FE0">Constituencies →</a></div>'
+           '<p class="n" id="pi-pc" style="margin:-.4rem 0 .8rem"></p>')
     page = ("<!doctype html><html lang=\"en-GB\"><head><meta charset=\"utf-8\">"
             "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Politician Profiles · CitizenGO staff</title>"
             "<link href=\"https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap\" rel=\"stylesheet\">"

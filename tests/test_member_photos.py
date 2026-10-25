@@ -500,11 +500,10 @@ class JobAndDeployTests(unittest.TestCase):
     def test_sidebar_foot_links_the_credits(self):
         from src import home_page
         side = home_page.sidebar("home")
-        self.assertRegex(side, r'<div class="foot">[^<]*CitizenGO staff only<span class="fl"><a href="/site-index\.html">Index</a>'
-                               r'<a href="/photo-credits\.html">Photo credits</a></span></div>')     # S2 (25 Oct 2026)
-        # the Built stamp still survives a refresh
+        self.assertIn('<div class="foot"><a href="/site-index.html">Index</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>', side)
+        # F5 with F7 (25 Oct 2026): no "Built" date, even when a page passes one
         page = "<html><body>" + home_page.sidebar("home", built="1 Jan") + "</body></html>"
-        self.assertIn("Built 1 Jan · ", home_page._refresh(page, "issues.html"))
+        self.assertNotIn("Built 1 Jan", home_page._refresh(page, "issues.html"))
 
 
 if __name__ == "__main__":
