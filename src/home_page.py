@@ -370,10 +370,26 @@ GBAR_JS = """(function () {
   // A postcode (S1, 25 October 2026): the seat from postcodes.io (ONS data), then
   // its MP and seat page from the index, and the Holyrood seat in Scotland.
   const PC = /^[A-Z]{1,2}\\d[A-Z\\d]?\\s*\\d[A-Z]{2}$/i;
+  // A postcode district on its own (BB1) or half-typed (BB1 7): the seats it covers.
+  const OUT = /^([A-Z]{1,2}\d[A-Z\d]?)(\s+\d[A-Z]?)?$/i;
+  let pcGo = false;
+  function district(q) {
+    Promise.all([load(), fetch('https://api.postcodes.io/outcodes/' + encodeURIComponent(q.match(OUT)[1])).then(r => r.json())]).then(([all, j]) => {
+      const r = j && j.result;
+      if (!r) { res.innerHTML = '<div class="none">No postcode district \u201c' + esc(q.toUpperCase()) + '\u201d.</div>'; res.hidden = false; return; }
+      let n = 0;
+      res.innerHTML = '<h6>Seats in ' + esc(r.outcode) + '</h6>' + (r.parliamentary_constituency || []).map(seat => {
+        const page = all.find(x => x.k === 'Seat' && fold(x.t) === fold(seat));
+        return page ? '<a href="' + esc(page.u) + '" data-n="' + (n++) + '"><b>' + esc(seat) + '</b><small>Constituency page</small></a>' : '';
+      }).join('');
+      res.hidden = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; });
+  }
   function postcode(q) {
+    res.innerHTML = '<div class="none">Looking up ' + esc(q.toUpperCase()) + '\u2026</div>'; res.hidden = false;
     Promise.all([load(), fetch('https://api.postcodes.io/postcodes/' + encodeURIComponent(q)).then(r => r.json())]).then(([all, j]) => {
       const r = j && j.result;
-      if (!r) { res.innerHTML = '<div class="none">No seat found for \u201c' + esc(q) + '\u201d.</div>'; res.hidden = false; return; }
+      if (!r) { res.innerHTML = '<div class="none">No seat found for \u201c' + esc(q) + '\u201d.</div>'; res.hidden = false; pcGo = false; return; }
       const seat = r.parliamentary_constituency_2024 || r.parliamentary_constituency || '';
       const page = all.find(x => x.k === 'Seat' && fold(x.t) === fold(seat)), mp = all.find(x => x.k === 'MP' && fold(x.s).endsWith(fold(seat)));
       let h = '<h6>' + esc(seat || 'Your seat') + '</h6>';
@@ -383,12 +399,15 @@ GBAR_JS = """(function () {
       if (r.country === 'Northern Ireland' && page) h += '<a href="' + esc(page.u) + '" data-n="3"><b>MLAs for ' + esc(seat) + '</b><small>NI Assembly, listed on the seat page</small></a>';
       if (r.country === 'Wales') h += '<a href="/politicians.html#ms" data-n="4"><b>Senedd members</b><small>Senedd constituency for this area</small></a>';
       res.innerHTML = h; res.hidden = false;
-    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; });
+      if (pcGo && page) location.href = page.u;      // Enter pressed before the lookup came back: go to the seat
+      pcGo = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; pcGo = false; });
   }
   function run() {
     const q = box.value.trim(), ws = fold(q).split(/\\s+/).filter(Boolean);
     if (!ws.length) { res.hidden = true; return; }
     if (PC.test(q)) { postcode(q); return; }
+    if (OUT.test(q) && /\d/.test(q) && !/^\d/.test(q)) { district(q); return; }
     load().then(all => {
       const hits = all.filter(x => ws.every(w => x.f.includes(w))).sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])));
       const g = {}; hits.slice(0, 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
@@ -405,7 +424,7 @@ GBAR_JS = """(function () {
     const ls = [...res.querySelectorAll('a[data-n]')];
     if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); sel = Math.max(0, Math.min(ls.length - 1, sel + (e.key === 'ArrowDown' ? 1 : -1)));
       ls.forEach((a, i) => a.classList.toggle('on', i === sel)); if (ls[sel]) ls[sel].scrollIntoView({block: 'nearest'}); }
-    else if (e.key === 'Enter') { const a = ls[sel >= 0 ? sel : 0]; if (a) location.href = a.href; }
+    else if (e.key === 'Enter') { const a = ls[sel >= 0 ? sel : 0]; if (a && !/Looking up/.test(res.textContent)) location.href = a.href; else if (PC.test(box.value.trim())) pcGo = true; }
     else if (e.key === 'Escape') { res.hidden = true; box.blur(); }
   });
   document.addEventListener('click', e => { if (!box.parentNode.contains(e.target)) res.hidden = true; });
@@ -1563,9 +1582,12 @@ def render(doc, counts=None, built=None, extra=None):
         "HEADLINE": e(headline),
         "SITTING": sitting,
         "BIGS": "",
-        "THIS_WEEK": '<div class="wk2">{0}{1}</div>'.format(week, '<div class="wk2-side">{0}{1}</div>'.format(cal, changed)),
-        "MAIN": "".join(h for _, h in main),
-        "SIDE": "".join(h for _, h in side),
+        # One section, two columns (Christopher, 25 October 2026: "don't create a new
+        # row until we get to the full width Bills"): this week leads the left
+        # column, the calendar and what changed lead the right.
+        "THIS_WEEK": "",
+        "MAIN": week + "".join(h for _, h in main),
+        "SIDE": cal + changed + "".join(h for _, h in side),
         "BOTTOM": home_template.tag(_bills(bills), "bills") if bills else empty_card("bills", gap("bills")),
         "COVERAGE": '<ul class="cov"><li><b>Coverage notes:</b> {0}</li></ul>'.format(
             "; ".join(md(c) for c in coverage)) if coverage else "",
