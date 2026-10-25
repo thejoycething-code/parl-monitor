@@ -299,6 +299,96 @@ class ArgentinaTests(unittest.TestCase):
         self.assertEqual(g["senators"], "MORENO")
 
 
+class ArgentinaSpeechesWindowTests(unittest.TestCase):
+    """ar_speeches stayed empty after the weekly of 24 October 2026 (25 October
+    2026: Chris, "fix the 13 readers that stored nothing"): the three-week window
+    never reached a published record, the older layout parsed as nothing, and the
+    history backfill was recorded done after six records."""
+
+    OLD = "\n".join([
+        "1° de marzo de 2010 Asamblea Legislativa      Pág. 4", "", "SUMARIO", "",
+        "1. Izamiento de la Bandera Nacional", "2. Comisiones de recepción",
+        "3. Apéndice: Memoria detallada del estado de la Nación (Año 2009)", "",
+        "Sr. Presidente.  – Queda abierta la sesión.", "1", "IZAMIENTO DE LA BANDERA NACIONAL",
+        "Sr. Presidente. – Invito al señor presidente a izar la bandera.", "2",
+        "COMISIONES DE RECEPCIÓN", "Sr. Senador Pichetto. – Pido la palabra.",
+        "Sr. Presidente. – Tiene la palabra el senador Pichetto.",
+        "Sr. Senador Pichetto. – Voy a mocionar para que la Asamblea autorice",
+        "a la Presidencia a designar las comisiones.", "3", "APÉNDICE", "Sr. Nadie. – fuera."])
+
+    @classmethod
+    def setUpClass(cls):
+        import ar_chamber
+        cls.ar = ar_chamber
+
+    def test_older_layout(self):
+        turns = self.ar.vt_turns(self.OLD)
+        members = [t for t in turns if not self.ar.is_chair(t["label"])]
+        self.assertEqual([t["label"] for t in members], ["Sr. Senador Pichetto"] * 2)
+        self.assertEqual(members[1]["debate"], "Comisiones de recepción")
+        self.assertTrue(members[1]["text"].endswith("designar las comisiones."))
+        self.assertEqual(self.ar.resolve("Sr. Senador Pichetto", [("sen/1", "PICHETTO, MIGUEL", "PJ")])[0],
+                         "sen/1")
+
+    def test_window_reaches_the_late_record(self):
+        run = Recorder("ar", store())
+        run.today, run.since = "2026-10-24", "2026-10-03"
+        self.assertEqual(self.ar.speech_since(run), "2026-08-25")    # 24 September is in
+        run.since = "2010-01-01"
+        self.assertEqual(self.ar.speech_since(run), "2010-01-01")    # the backfill's stands
+
+    def listing(self, n):
+        import json
+        rows = [{"FECHA DE SESION": "{0:02d}-09-2026".format(d), "TIPO DE SESION": "ORDINARIA",
+                 "NRO DE REUNION": str(d), "URL VESION TAQUIGRAFICA":
+                 "https://www.senado.gov.ar/parlamentario/sesiones/{0:02d}-09-2026/{0}/downloadTac".format(d)}
+                for d in range(1, n + 1)]
+        return json.dumps({"table": {"rows": rows}}).encode()
+
+    def run_with(self, since, n=8):
+        conn = store()
+        logs, asked = [], []
+        listing = self.listing(n)
+
+        class Client:
+            def get_bytes(self, url, *a, **k):
+                asked.append(url)
+                return listing if "DatosAbiertos" in url else b"%PDF-1.4"
+
+        run = Recorder("ar", conn)
+        run.client, run.today, run.since, run.log = Client(), "2026-10-24", since, logs.append
+        real = self.ar.pdf_text
+        self.ar.pdf_text = lambda raw: self.OLD
+        try:
+            self.ar.speeches(run)
+        finally:
+            self.ar.pdf_text = real
+        return run, asked, logs, conn
+
+    def test_weekly_cap_and_backfill_budget(self):
+        run, asked, logs, conn = self.run_with("2026-10-03")
+        self.assertEqual(len(asked), 1 + self.ar.MAX_PDFS)
+        self.assertTrue(any("next run" in ln for ln in logs))
+        self.assertEqual(cs.read_state(conn, "ar", "senado/2026-09-01/1"), (self.ar.VT_READER, "read"))
+        run, asked, logs, conn = self.run_with("2010-01-01")            # the history backfill
+        self.assertEqual(len(asked), 1 + 8)
+
+    def test_a_record_read_by_the_older_reader_is_read_again(self):
+        conn = store()
+        cs.mark_read(conn, "ar", "senado/2010-02-24/01", "speeches", "2010-02-24", None, 0, 0, 1000,
+                     "2026-10-23")
+        self.assertTrue(self.ar.due(conn, "senado/2010-02-24/01", "2010-02-24", "2026-10-25"))
+        cs.mark_read(conn, "ar", "senado/2010-02-24/01", "speeches", "2010-02-24", self.ar.VT_READER,
+                     5, 0, 1000, "2026-10-25")
+        self.assertFalse(self.ar.due(conn, "senado/2010-02-24/01", "2010-02-24", "2026-10-25"))
+
+    def test_backfill_period_is_fresh(self):
+        from src import history_plans
+        plan = history_plans.all_plans()[("ar", "speeches")]
+        self.assertEqual([p.label for p in plan.periods], ["since-2010-vt2"])
+        self.assertIn("speeches", plan.periods[0].argv)
+
+
 class ArgentinaOlderAsuntosTests(unittest.TestCase):
     """The history backfill read every sitting before the recent layout as 0
     pedidos (23 October 2026: Chris, 'Do whatever else is possible for parity')."""
