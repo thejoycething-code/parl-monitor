@@ -6,6 +6,7 @@ vote-share chart; "if we need to scrape and store historic data do that").
     python3 tools/pull_seat_results.py               # both sources, all 650 seats
     python3 tools/pull_seat_results.py --limit 5     # a quick sample
     python3 tools/pull_seat_results.py --no-wiki     # Parliament's results only
+    python3 tools/pull_seat_results.py --if-empty    # the deploy: only if the store has none yet
 
 Two sources, both free and open:
 
@@ -297,9 +298,13 @@ def main(argv=None):
     ap.add_argument("--limit", type=int, default=0, help="seats to read (0: all)")
     ap.add_argument("--no-wiki", action="store_true", help="Parliament's results only")
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
+    ap.add_argument("--if-empty", action="store_true", help="do nothing if seat_results already has rows (the deploy)")
     args = ap.parse_args(argv)
     client = HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"), throttle=1.0)
     conn = db.init_db(db.connect(args.db))   # seat_results is in src/db.py's schema
+    if args.if_empty and conn.execute("SELECT 1 FROM seat_results LIMIT 1").fetchone():
+        print("seat_results: already filled; nothing to do")
+        return 0
 
     by_election = {}
     for gid, label in ELECTIONS:
