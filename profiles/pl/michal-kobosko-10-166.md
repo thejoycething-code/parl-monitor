@@ -13,6 +13,15 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 - **Periods:** 13 November 2023 to 10 June 2024 (Sejm; term 10; Polska2050-TD)
 - **What the source covers:** every Sejm term with a member list in the API (from term 3, 20 October 1997). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- abortion (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- marriage and family (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- religious freedom (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/pl-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: Polska2050 (first 13 November 2023, last 13 November 2023); Polska2050-TD (first 14 November 2023, last 23 May 2024).

@@ -27,26 +27,28 @@
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
    "2026-10-18 tools/country_briefs.py refreshed by the builder",
-   "2026-10-21 tools/country_briefs.py refreshed by the builder"
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-25 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "1b58df7d06e23b7c7011994671a5fa23e5f25e79299c638e82e68f73f4aa1a7b",
+  "content": "02b50074837fa30995b1dd16a296589427e15b1b3170a5af479ec96660887bce",
   "generated": "2026-10-11",
   "key": "10/2110",
   "ready": false,
-  "sha": "348456e362dc4ca0719c9c8261b2471b23585d85353df738c092009b96fe18ea",
+  "sha": "190345dcfd39b724859de0dd25869e0e3eedca812d39a335cd801f09e9207dc9",
   "title": "Rządowy projekt ustawy o statusie osoby najbliższej w związku i umowie o wspólnym pożyciu"
  },
  "pl-rzadowy-projekt-ustawy-przepisy-wprowadzajace-us-10-2111": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
    "2026-10-18 tools/country_briefs.py refreshed by the builder",
-   "2026-10-21 tools/country_briefs.py refreshed by the builder"
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-25 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "62872f5b6efb7b589bce890126d4d64f99f6341204aef20d0b5218d77d91aa05",
+  "content": "ab1e349e86d881ecfe906d1959f8c2ddc7b8601adb2db69d5d15f6af3bfa4829",
   "generated": "2026-10-11",
   "key": "10/2111",
   "ready": false,
-  "sha": "2f2c2b75f63fe9972ae5a404b48cfaf126349943149b0665245751353da55e1c",
+  "sha": "ba33d4fa9639a5de9bf5f7f98f5eeea454bfe5364699cdeb9521de5c5abddf59",
   "title": "Rządowy projekt ustawy - Przepisy wprowadzające ustawę o statusie osoby najbliższej w związku i umowie o wspólnym pożyciu"
  },
  "pl-sprawozdanie-komisji-nadzwyczajnej-o-poselskim-p-67-13": {

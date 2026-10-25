@@ -173,7 +173,7 @@ Left blank at build time (rulebook cell 35).
   - `pl-10-58-77` 2026-05-29 poprawka 31: draft
   - `pl-10-58-81` 2026-05-29 poprawka 36: draft
 - Confirm in docs/5ca-pl-readings.md (tick, then `python3 tools/country_5ca.py --cc pl --sign-from-doc --by NAME`).
-- 5CA: sejm marriage and family, from CONFIRMED readings only. Readings for area 9: 60 signed, 11 unsigned. Only signed readings place anyone; unsigned divisions appear in Comments as evidence.
+- 5CA: sejm marriage and family, from CONFIRMED readings only. Readings for area 9: 60 signed, 14 unsigned; 2 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Recorded votes on the bill (44), newest last:
   - 2026-05-29 sejm 'poprawka 60' Za 229, Przeciw 197
   - 2026-05-29 sejm 'poprawka 61' Za 231, Przeciw 199
@@ -190,3 +190,4 @@ Changelog:
 - 2026-10-11 tools/country_briefs.py drafted every cell
 - 2026-10-18 tools/country_briefs.py refreshed by the builder
 - 2026-10-21 tools/country_briefs.py refreshed by the builder
+- 2026-10-25 tools/country_briefs.py refreshed by the builder

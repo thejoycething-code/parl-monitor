@@ -13,6 +13,13 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 - **Periods:** 12 November 2019 to 10 April 2024 (Sejm; term 9, 10; KO)
 - **What the source covers:** every Sejm term with a member list in the API (from term 3, 20 October 1997). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- marriage and family (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- sex-based rights (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/pl-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: KO (first 13 November 2023, last 10 April 2024).

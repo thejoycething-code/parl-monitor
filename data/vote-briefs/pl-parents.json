@@ -182,6 +182,8 @@
 "10/3223": "10/671",
 "10/3231": "10/3231",
 "10/326": "10/326",
+"10/3267": "10/3267",
+"10/3268": "10/3268",
 "10/343": "10/343",
 "10/376": "10/319",
 "10/384": "10/384",
@@ -1697,6 +1699,28 @@
 "term": 10,
 "tier": 2,
 "title": "Rządowy projekt ustawy o zmianie ustawy - Prawo o szkolnictwie wyższym i nauce oraz niektórych innych ustaw"
+},
+{
+"areas": "[9]",
+"document_type": "projekt ustawy",
+"matched_terms": "[\"800+\"]",
+"number": "3267",
+"process_key": "10/3267",
+"start_date": "2026-10-21",
+"term": 10,
+"tier": 2,
+"title": "Rządowy projekt ustawy o zmianie ustawy o pomocy państwa w wychowywaniu dzieci"
+},
+{
+"areas": "[7]",
+"document_type": "projekt ustawy",
+"matched_terms": "[\"pornograf*\"]",
+"number": "3268",
+"process_key": "10/3268",
+"start_date": "2026-10-07",
+"term": 10,
+"tier": 2,
+"title": "Poselski projekt ustawy o zmianie ustawy - Kodeks karny"
 }
 ]
 }

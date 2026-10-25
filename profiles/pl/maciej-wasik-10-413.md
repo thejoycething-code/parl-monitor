@@ -13,6 +13,11 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 - **Periods:** 12 November 2015 to 20 December 2023 (Sejm; term 8, 9, 10; PiS)
 - **What the source covers:** every Sejm term with a member list in the API (from term 3, 20 October 1997). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- surrogacy and embryology (Sejm): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/pl-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: PiS (first 13 November 2023, last 21 December 2023).

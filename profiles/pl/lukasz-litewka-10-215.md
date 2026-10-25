@@ -13,6 +13,18 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 - **Periods:** 13 November 2023 to 23 April 2026 (Sejm; term 10; Lewica)
 - **What the source covers:** every Sejm term with a member list in the API (from term 3, 20 October 1997). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- abortion (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- conversion practices (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 20 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Sejm): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
+- sex-based rights (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 20 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Sejm): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/pl-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: Nowa\_Lewica (first 13 November 2023, last 13 November 2023); Lewica (first 14 November 2023, last 17 April 2026).
@@ -22,7 +34,7 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 Recorded positions (251): “YES” 117, “NO” 111, “ABSENT” 15, “ABSTAIN” 8.
 By area (every vote): abortion: “NO” 8, “YES” 6, “ABSENT” 3; conversion practices: “YES” 4, “NO” 2; sex-based rights: “YES” 6, “NO” 2; parental rights and education: “YES” 36, “NO” 33, “ABSTAIN” 8, “ABSENT” 4; free speech and civil liberties: “YES” 48, “NO” 40, “ABSENT” 6; religious freedom: “NO” 6, “YES” 6; marriage and family: “NO” 39, “YES” 26, “ABSENT” 4; surrogacy and embryology: “NO” 4, “YES” 2; watched only: “NO” 5, “YES” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 228 vote(s): with their party's majority 228, against it 0.
-With us or against us, on the 46 recorded vote(s) with a verdict: with us 7, against us 39 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 47 recorded vote(s) with a verdict: with us 8, against us 39 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,7 +67,7 @@ The latest 20:
 
 - **Plenary votes** (derived): cast a vote in 1045 of 1146 recorded vote(s) (89 absent, 12 present, not voting), 2025-11-05 to 2026-04-17.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Sejm's records list ABSENT and PRESENT (present, not voting)); the 365 days to 2026-10-21. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Sejm's records list ABSENT and PRESENT (present, not voting)); the 365 days to 2026-10-22. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 
