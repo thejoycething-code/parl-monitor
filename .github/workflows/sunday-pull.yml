@@ -160,6 +160,15 @@ jobs:
         if: always() && steps.fetch.outcome == 'success'
           && env.SKIP != '1'
         run: python3 tools/pull_pq_awaiting.py
+      - name: Seat results history
+        # tools/pull_seat_results.py (25 October 2026): every candidate at
+        # every general election for the 650 seats, from Parliament's results
+        # site (2010-2024) and each seat's Wikipedia article (earlier), into
+        # seat_results for the constituency pages. About a minute; replaces
+        # per seat, so a weekly run picks up corrections.
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/pull_seat_results.py
       - name: Record bill committee attendance
         # Rosters from the PBC transcripts of the bills named in
         # config/vote_tracker.yaml (pbc_attendance). Idempotent: sittings
