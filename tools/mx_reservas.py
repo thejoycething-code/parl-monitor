@@ -23,18 +23,35 @@ nominal votes WITH THEIR COUNTS ("En votación nominal, por 351 votos a favor y
 reservas' own DICE / DEBE DECIR texts are the day's Anexos R<L> PDFs, one per
 group; they are not read here.
 
-THE LINK. The acta of the sitting of day D is printed in the next issue: the
-reader asks for the issues of D+1 to D+LOOKAHEAD days (a 404 is a day with no
-issue) and takes the first that narrates D. A block is tied to a stored vote
-ONLY when the acta's nominal vote on the reserved articles has the same date
-and the same favor and contra counts as exactly one stored vote; anything
-else is a gap ("no acta block matches"), never a guess.
+THE LINK. The acta of the sitting of day D is printed in the issue of the
+NEXT SITTING, which can be a week or more later (the morning and afternoon
+actas of one day in different issues). The reader asks for the issues of D+1
+to D+LOOKAHEAD days (a 404 is a day with no issue), reads in each only the
+acta(s) headed "celebrada el <weekday> <D>", and stops once every vote of D
+has its block. A block opens at the nominal vote on "lo no reservado" and
+closes at the next nominal vote (the one on the reserved articles). It is
+tied to a stored vote ONLY when that vote has the same favor and contra
+counts as exactly one stored vote of D, or, failing any exact match, is
+within NEAR votes of exactly one (SITL's electronic tally and the acta can
+differ by a late vote or two); anything else is a gap ("no acta block
+matches"), never a guess. Joint debates (several laws' "lo no reservado"
+voted together, then all their reservas, then the reserved votes) stay gaps:
+their reservas cannot be told apart.
+
+25 October 2026 (Chris, "fix the reservas matching now"): the first reader
+took the first issue with any reservas, so a vote was matched against
+another day's acta; it read only "se han reservado ..." blocks, numeric
+"N votos a favor y M en contra" counts and bulleted reservas, and dropped
+each block's last reserva when the closing sentence began in lower case.
+33 of the Chamber's reserved-articles votes stood as gaps; replayed over the
+archived issues, 3 remain. Reservas stored before REREAD_BEFORE are read
+once more.
 
 UNMEASURED FROM HERE: the hosts time out from the UK (TCP connect, 20
 October 2026), so robots.txt is asked on the runner, through the guard, and
 the counts are not known yet. Built and tested on Wayback copies of the
-issue of 25 June 2025 (the Guardia Nacional law of 24 June 2025: 45
-reservas, 30 desechadas, 12 retiradas, 3 aceptadas; votes 349-132 and
+issue of 25 June 2025 (the Guardia Nacional law of 24 June 2025: 46
+reservas, 30 desechadas, 13 retiradas, 3 aceptadas; votes 349-132 and
 351-124, stored as dip-66-118 and dip-66-119).
 
 CLASSIFIED: taxonomy-es for mx over the acta's words on each reserva,
@@ -65,14 +82,37 @@ from src.robots_guard import guard  # noqa: E402
 FEED = "mx-reservas"
 BASE = "https://gaceta.diputados.gob.mx"
 MONTHS = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
-LOOKAHEAD = 7
+LOOKAHEAD = 14                          # the next sitting can be a week or more away
 RESERVED = "%ARTÍCULOS RESERVADOS%"
+REREAD_BEFORE = "2026-10-25"            # reservas read before the matching fix dropped each block's last one
 
 RESERVA = re.compile(
     r"• ([A-ZÁÉÍÓÚÑ][^•;]{3,80}?), (?:de |del )(Morena|Partido [A-Za-zÁÉÍÓÚáéíóúñ ]+?|Movimiento Ciudadano)"
-    r"(?=[,.;]| misma| quien| que)(.{0,4000}?)(?=• |La Presidencia, de conformidad|$)")
-NOMINAL = re.compile(r"En votación nominal, por (\d+) votos a favor(?:,| y) (\d+)(?: votos)? en contra"
-                     r"(?:(?:,| y) (\d+) abstenci\w+)?, se aprueba[n]?, ([^.]{0,400})")
+    r"(?=[,.;]| misma| quien| que)(.{0,4000}?)(?=• |[Ll]a Presidencia, de conformidad|$)")
+PARTY = r"(?:de |del )(Morena|Partido [A-Za-zÁÉÍÓÚáéíóúñ ]+?|Movimiento Ciudadano)(?=[,.;]| misma| quien| que)"
+NAME = r"(?<=[.:] )[A-ZÁÉÍÓÚÑ][^•;,.:]{3,60}?"
+UNBULLETED = re.compile(r"(" + NAME + r"), " + PARTY + r"(.{0,4000}?)(?=" + NAME + r", (?:de |del )(?:Morena|"
+                        r"Partido|Movimiento Ciudadano)|[Ll]a Presidencia, de conformidad|$)")
+NOMINAL = re.compile(r"En votación nominal,? por (.{3,220}?),? se aprueba[n]?,? ([^.]{0,400})")
+UNANIMOUS = re.compile(r"unanimidad (?:y mayoría calificada )?de (\S+(?: \S+){0,5}?) votos")
+COUNT = re.compile(r"(\d+|[a-zé]+(?: [a-zé]+){0,5}?) (?:votos? )?"
+                   r"(?:a favor|en pro|en contra|(?:en |de )?abs?t?enci\w*)")
+NEAR = 3                                # SITL's tally and the acta's may differ by a late vote or two
+NO_RESERVADO = re.compile(r"(?=En votación nominal,? por [^.]{3,220}?,? se aprueba,? en lo general y en lo "
+                          r"particular,? lo no reservado)")
+SESSION = re.compile(r"Cámara de Diputados del Congreso de la Unión,? celebrada el (?:lunes|martes|miércoles|"
+                     r"jueves|viernes|sábado|domingo) (\d{1,2}|primero) de ([a-z]+) de (\d{4})")
+MONTH_NAMES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre",
+               "octubre", "noviembre", "diciembre"]
+UNITS = {"un": 1, "uno": 1, "una": 1, "dos": 2, "tres": 3, "cuatro": 4, "cinco": 5, "seis": 6, "siete": 7,
+         "ocho": 8, "nueve": 9, "diez": 10, "once": 11, "doce": 12, "trece": 13, "catorce": 14, "quince": 15,
+         "dieciséis": 16, "dieciseis": 16, "diecisiete": 17, "dieciocho": 18, "diecinueve": 19, "veinte": 20,
+         "veintiún": 21, "veintiuno": 21, "veintiuna": 21, "veintidós": 22, "veintidos": 22, "veintitrés": 23,
+         "veintitres": 23, "veinticuatro": 24, "veinticinco": 25, "veintiséis": 26, "veintiseis": 26,
+         "veintisiete": 27, "veintiocho": 28, "veintinueve": 29, "treinta": 30, "cuarenta": 40,
+         "cincuenta": 50, "sesenta": 60, "setenta": 70, "ochenta": 80, "noventa": 90, "cien": 100,
+         "ciento": 100, "doscientos": 200, "trescientos": 300, "cuatrocientos": 400, "quinientos": 500,
+         "seiscientos": 600}
 
 
 def day_url(iso):
@@ -98,46 +138,120 @@ def fate_of(s):
     return None
 
 
-def parse_acta(page):
+def number(words):
+    """A count as the acta prints it: "351", or spelled out ("trescientos
+    cuarenta y dos", "una"). None when the words are not all a number."""
+    if words.isdigit():
+        return int(words)
+    total = 0
+    for w in words.split():
+        if w == "y":
+            continue
+        if w not in UNITS:
+            return None
+        total += UNITS[w]
+    return total or None
+
+
+def tally_of(counts, what):
+    """The acta's counts in any of its wordings: "351 votos a favor y 124 en
+    contra", "278 votos a favor, 25 en contra y 136 en abtención", "324 votos a
+    favor, 119 en contra y una abstención", "368 votos a favor y 104
+    abstenciones" (no contra), "unanimidad de 421 votos". None when no favor
+    count is legible."""
+    u = UNANIMOUS.search(counts)
+    if u and number(u.group(1)):
+        return {"favor": number(u.group(1)), "contra": 0, "abstencion": 0, "what": what.strip()}
+    got = {}
+    for m in COUNT.finditer(counts):
+        words = m.group(1).split()
+        n = None
+        for i in range(len(words)):           # the longest tail that is a number ("de trescientos ...")
+            n = number(" ".join(words[i:]))
+            if n is not None:
+                break
+        if n is None:
+            continue
+        kind = m.group(0)
+        key = "favor" if ("favor" in kind or "en pro" in kind) else "contra" if "contra" in kind else "abstencion"
+        got.setdefault(key, n)
+    if not got:                         # "por 483 votos, se aprueba"
+        n = number(re.sub(r"^(?:mayoría calificada )?de ", "", counts)[:-len(" votos")]) \
+            if counts.endswith(" votos") else None
+        got = {"favor": n} if n else {}
+    if "favor" not in got:
+        return None
+    return {"favor": got["favor"], "contra": got.get("contra", 0), "abstencion": got.get("abstencion", 0),
+            "what": what.strip()}
+
+
+def narrating(text, date):
+    """The parts of an issue's text that narrate the sitting(s) of `date`:
+    from each acta heading of that day to the next acta heading. None of the
+    text when no acta of that day is printed."""
+    heads = [(m.start(), "{0}-{1:02d}-{2:02d}".format(m.group(3), MONTH_NAMES.index(m.group(2)) + 1,
+                                                    1 if m.group(1) == "primero" else int(m.group(1))))
+             for m in SESSION.finditer(text) if m.group(2) in MONTH_NAMES]
+    return " ".join(text[a:(heads[i + 1][0] if i + 1 < len(heads) else len(text))]
+                    for i, (a, day) in enumerate(heads) if day == date)
+
+
+def parse_acta(page, date=None):
     """Per dictamen discussed in particular: the reserved articles, the
-    reservas (presenter, group, fate, words) and the nominal votes."""
+    reservas (presenter, group, fate, words) and the nominal votes. A block
+    opens at the vote on "lo no reservado" (every acta prints it, whatever
+    else it says about the reservas) and runs to the next such vote or the
+    next point of business. With `date`, only the acta(s) of that sitting."""
     t = text_of(page)
+    if date:
+        t = narrating(t, date)
     out = []
-    for blk in re.split(r"(?=se han reservado para su discusión en lo particular)", t)[1:]:
+    starts = [m.start() for m in NO_RESERVADO.finditer(t)]
+    for i, a in enumerate(starts):
+        blk = t[a:starts[i + 1] if i + 1 < len(starts) else len(t)]
         end = blk.find("El siguiente punto del orden del día")
         blk = blk if end < 0 else blk[:end]
-        votes = [{"favor": int(a), "contra": int(b), "abstencion": int(c) if c else 0, "what": w.strip()}
-                 for a, b, c, w in NOMINAL.findall(blk)]
+        later = [m for m in NOMINAL.finditer(blk) if m.start() > 0]
+        if later:                       # the block closes with the vote on the reserved articles,
+            blk = blk[:later[0].end()]  # not the next dictamen's votes "en un solo acto"
+        before = t[max(0, a - 3000):a]
+        r = before.rfind("se han reservado")
+        votes = [v for v in (tally_of(c, w) for c, w in NOMINAL.findall(blk)) if v]
         reservas = [{"presenter": m.group(1).strip(), "party": m.group(2).strip(),
                      "fate": fate_of(m.group(3)), "text": m.group(3).strip()[:600]}
-                    for m in RESERVA.finditer(blk)]
-        out.append({"reserved": blk[:blk.find("La Presidencia, de conformidad")][:1500],
-                    "votes": votes, "reservas": reservas})
+                    for m in (RESERVA if "•" in blk else UNBULLETED).finditer(blk)]
+        block = {"reserved": before[r:][:1500] if r >= 0 else "", "votes": votes, "reservas": reservas}
+        if block not in out:            # an issue can print the same acta twice
+            out.append(block)
     return out
 
 
 def match(block, divisions):
     """The one stored vote whose (favor, contra) equal the block's nominal vote
-    on the reserved articles (never the 'lo no reservado' vote), else None."""
-    keys = set()
-    for v in block["votes"]:
-        if "no reservado" in v["what"]:
-            continue
-        for d in divisions:
-            if (d["favor"], d["contra"]) == (v["favor"], v["contra"]):
-                keys.add(d["division_key"])
+    on the reserved articles (never the 'lo no reservado' vote), else the one
+    within NEAR votes of it, else None."""
+    votes = [v for v in block["votes"] if "no reservado" not in v["what"]]
+    keys = {d["division_key"] for v in votes for d in divisions
+            if (d["favor"], d["contra"]) == (v["favor"], v["contra"])}
+    if not keys:                        # SITL counted a vote or two the acta did not (or the reverse)
+        keys = {d["division_key"] for v in votes for d in divisions
+                if abs(d["favor"] - v["favor"]) + abs(d["contra"] - v["contra"]) <= NEAR}
     return keys.pop() if len(keys) == 1 else None
 
 
 def candidates(conn):
-    """Reserved-articles votes with a tally and no reservas stored, newest first."""
+    """Reserved-articles votes with a tally and no reservas stored (or only
+    reservas stored before REREAD_BEFORE: read once more, then restamped),
+    newest first."""
     return [dict(zip(("division_key", "date", "favor", "contra"), r)) for r in conn.execute(
         "SELECT d.division_key, d.date, d.favor, d.contra FROM mx_divisions d WHERE d.chamber='diputados' "
-        "AND d.title LIKE ? AND d.favor IS NOT NULL AND NOT EXISTS (SELECT 1 FROM mx_reservas r "
-        "WHERE r.division_key = d.division_key) ORDER BY d.date DESC, d.division_key DESC", (RESERVED,))]
+        "AND d.title LIKE ? AND d.favor IS NOT NULL AND COALESCE((SELECT MAX(r.first_seen) FROM mx_reservas r "
+        "WHERE r.division_key = d.division_key), '') < ? ORDER BY d.date DESC, d.division_key DESC",
+        (RESERVED, REREAD_BEFORE))]
 
 
 def store(conn, key, block, url, tax, today):
+    conn.execute("DELETE FROM mx_reservas WHERE division_key = ?", (key,))
     for i, r in enumerate(block["reservas"], 1):
         areas, terms, tier = courts.classify(tax, r["text"] or "")
         conn.execute("INSERT OR REPLACE INTO mx_reservas (division_key, seq, presenter, party, fate, text, "
@@ -162,7 +276,7 @@ def run(conn, client, today, tax, budget=None, log=print):
         divs = [dict(zip(("division_key", "favor", "contra"), r)) for r in conn.execute(
             "SELECT division_key, favor, contra FROM mx_divisions WHERE chamber='diputados' AND date=?",
             (date,))]
-        found = None
+        blocks, days = [], []           # (issue day, block): every acta of `date`, wherever printed
         d = datetime.date.fromisoformat(date)
         for k in range(1, LOOKAHEAD + 1):
             day = (d + datetime.timedelta(days=k)).isoformat()
@@ -176,24 +290,28 @@ def run(conn, client, today, tax, budget=None, log=print):
                 db.record_gap(conn, FEED, "Gaceta of {0} unreadable: {1}".format(day, str(exc)[:110]), today)
                 gaps += 1
                 break
-            blocks = parse_acta(page)
-            if blocks:
-                found = (day, blocks)
-                break
-        if not found:
+            got = parse_acta(page, date)
+            if got:
+                days.append(day)
+                blocks += [(day, b) for b in got]
+                if all(any(match(b, divs) == c["division_key"] for _, b in blocks) for c in by_date[date]):
+                    break               # every vote of the day has its block
+        if not blocks:
             continue                    # no acta yet (or none narrated): asked again next run
-        day, blocks = found
         for c in by_date[date]:
             read += 1
-            hits = [b for b in blocks if match(b, divs) == c["division_key"]]
+            hits = [(day, b) for day, b in blocks if match(b, divs) == c["division_key"]]
+            if len({tuple((v["favor"], v["contra"]) for v in b["votes"]) for _, b in hits}) == 1:
+                hits = [max(hits, key=lambda h: len(h[1]["reservas"]))]    # one dictamen, printed twice
             if len(hits) != 1:
                 db.record_gap(conn, FEED, "{0} ({1}): no acta block of {2} matches its tally {3}-{4}".format(
-                    c["division_key"], date, day, c["favor"], c["contra"]), today)
+                    c["division_key"], date, ", ".join(days), c["favor"], c["contra"]), today)
                 gaps += 1
                 continue
-            store(conn, c["division_key"], hits[0], day_url(day), tax, today)
-            stored += len(hits[0]["reservas"])
-            log("  [reservas] {0} {1}: {2} reserva(s)".format(c["division_key"], date, len(hits[0]["reservas"])))
+            day, hit = hits[0]
+            store(conn, c["division_key"], hit, day_url(day), tax, today)
+            stored += len(hit["reservas"])
+            log("  [reservas] {0} {1}: {2} reserva(s)".format(c["division_key"], date, len(hit["reservas"])))
     return read, stored, gaps
 
 
