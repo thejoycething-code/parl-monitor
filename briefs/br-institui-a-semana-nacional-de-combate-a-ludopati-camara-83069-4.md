@@ -41,7 +41,7 @@ Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nob
 - Who: [CAMPAIGNER: who brought it]; Congresso Nacional
 - Stage: Convocada (2026-10-28)
 - Next date: 2026-10-28
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Câmara dos Deputados: PL 101, PT 66, UNIÃO 52, PSD 52, PP 48, REPUBLICANOS 45, MDB 41, PODE 27, PSDB 20, PSB 18, PSOL 13, PCdoB 11, PDT 10, PV 6, NOVO 5, AVANTE 5, SOLIDARIEDADE 4, REDE 3, PRD 3, CIDADANIA 2, DC 1, MISSÃO 1, PROS 1, PSC 1. seats in the Senado Federal: PL 15, PSD 14, MDB 9, PT 9, PP 8, PSB 7, REPUBLICANOS 6, PSDB 4, UNIÃO 3, PODE 3, AVANTE 1, S/Partido 1, PDT 1.
+- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Câmara dos Deputados: PL 99, PT 70, PSD 52, UNIÃO 50, PP 49, REPUBLICANOS 45, MDB 40, PODE 29, PSDB 21, PSB 20, PSOL 14, PDT 11, PCdoB 11, PV 6, AVANTE 6, NOVO 5, SOLIDARIEDADE 4, CIDADANIA 3, REDE 3, PRD 3, DEM 2, PROS 2, PSL 2, DC 1, MISSÃO 1, PTB 1, PFL 1. seats in the Senado Federal: PL 15, PSD 14, MDB 9, PT 9, PP 8, PSB 7, REPUBLICANOS 6, PSDB 4, UNIÃO 3, PODE 3, AVANTE 1, S/Partido 1, PDT 1.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -90,7 +90,7 @@ All members of the Congresso Nacional (parlamentares).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Câmara dos Deputados: PL 101, PT 66, UNIÃO 52, PSD 52, PP 48, REPUBLICANOS 45, MDB 41, PODE 27, PSDB 20, PSB 18, PSOL 13, PCdoB 11, PDT 10, PV 6, NOVO 5, AVANTE 5, SOLIDARIEDADE 4, REDE 3, PRD 3, CIDADANIA 2, DC 1, MISSÃO 1, PROS 1, PSC 1. seats in the Senado Federal: PL 15, PSD 14, MDB 9, PT 9, PP 8, PSB 7, REPUBLICANOS 6, PSDB 4, UNIÃO 3, PODE 3, AVANTE 1, S/Partido 1, PDT 1.
+1. **Vote arithmetic:** seats in the Câmara dos Deputados: PL 99, PT 70, PSD 52, UNIÃO 50, PP 49, REPUBLICANOS 45, MDB 40, PODE 29, PSDB 21, PSB 20, PSOL 14, PDT 11, PCdoB 11, PV 6, AVANTE 6, NOVO 5, SOLIDARIEDADE 4, CIDADANIA 3, REDE 3, PRD 3, DEM 2, PROS 2, PSL 2, DC 1, MISSÃO 1, PTB 1, PFL 1. seats in the Senado Federal: PL 15, PSD 14, MDB 9, PT 9, PP 8, PSB 7, REPUBLICANOS 6, PSDB 4, UNIÃO 3, PODE 3, AVANTE 1, S/Partido 1, PDT 1.
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -176,3 +176,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-24 tools/country_briefs.py drafted every cell
+- 2026-10-25 tools/country_briefs.py refreshed by the builder

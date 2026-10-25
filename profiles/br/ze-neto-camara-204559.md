@@ -15,17 +15,18 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 22 February 2022, last 14 October 2026).
+- Recorded at votes in the store: PT (first 9 October 2019, last 14 October 2026).
 
-## Votes on our ground (47)
+## Votes on our ground (82)
 
-Recorded positions (47): “Sim” 26, “Não” 13, “Abstenção” 5, “Obstrução” 3.
-By area (every vote): abortion: “Sim” 7, “Não” 4; sex-based rights: “Sim” 2; parental rights and education: “Sim” 7, “Não” 5, “Obstrução” 3; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Abstenção” 5, “Sim” 5; marriage and family: “Sim” 3, “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 2, “Sim” 1; drug decriminalisation: “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 46 vote(s): followed 39, differed 6, free vote 1.
+Recorded positions (82): “Sim” 47, “Não” 27, “Abstenção” 5, “Obstrução” 3.
+By area (every vote): abortion: “Sim” 12, “Não” 8; sex-based rights: “Sim” 3; parental rights and education: “Sim” 8, “Não” 7, “Obstrução” 3; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 16, “Não” 6, “Abstenção” 5; marriage and family: “Sim” 6, “Não” 3; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 2, “Sim” 2; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 81 vote(s): followed 72, differed 6, free vote 3.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -53,7 +54,7 @@ The latest 20:
 | 26 Nov 2024 | Sim | PT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 357; Não: 56; Abstenção: 1; Total: 414.; on: PL 3821/2024: Altera o Decreto-Le…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2461213) · bill's areas · party line (Fdr PT-PCdoB-PV): Sim | free speech and civil liberties, prostitution and trafficking, tier 2 |
 | 26 Nov 2024 | Sim | PT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 355; Não: 35; Total: 390.; on: PL 3224/2024: Institui a Campanha Nacional de U…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas · party line (Fdr PT-PCdoB-PV): Sim | parental rights and education, tier 2 |
 
-27 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+62 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (29)
 

@@ -4,6 +4,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** MDB; latest seen in the member list
 - **Constituency or region:** RJ
+- **Status:** not on the source's current list
 - **Source id:** `camara-74254`
 
 ## Length of service
@@ -16,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 22 February 2022, last 31 March 2022).
+- Recorded at votes in the store: MDB (first 29 June 2021, last 31 March 2022).
 
-## Votes on our ground (3)
+## Votes on our ground (19)
 
-Recorded positions (3): “Sim” 3.
-By area (every vote): gambling and betting: “Sim” 3.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 3 vote(s): followed 2, differed 1.
+Recorded positions (19): “Sim” 13, “Não” 5, “Abstenção” 1.
+By area (every vote): abortion: “Não” 4, “Sim” 4; parental rights and education: “Sim” 2, “Não” 1; religious freedom: “Sim” 3, “Abstenção” 1; gambling and betting: “Sim” 4.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 16 vote(s): followed 13, differed 3.
 
 Every vote:
 
@@ -31,6 +32,22 @@ Every vote:
 | 24 Feb 2022 | Sim | MDB (at the vote) | [Mantido o texto. Sim: 234; não: 175; abstenção: 9; total: 418.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 | 23 Feb 2022 | Sim | MDB (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei 442, de 1991, adotada pelo relator da Comissão Especial, ressalvados os Destaque…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 | 23 Feb 2022 | Sim | MDB (at the vote) | [Rejeitado o Requerimento. Sim: 211; não: 243; abstenção: 1; total: 455.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , ref…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
+| 17 Feb 2022 | Não | MDB (at the vote) | [Rejeitada a Emenda de Plenário n° 14. Sim: 136; não: 310; abstenção: 1; total: 447.; on: PL 9432/2017: Altera dispositivos do Decreto-lei n…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2166877) · bill's areas · party line: Não | parental rights and education, tier 2 |
+| 17 Feb 2022 | Sim | MDB (at the vote) | [Mantido o texto. Sim: 291; não: 134; abstenção: 1; total: 426.; on: PL 9432/2017: Altera dispositivos do Decreto-lei nº 1.001, de 21 de out…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2166877) · bill's areas · party line: Sim | parental rights and education, tier 2 |
+| 16 Feb 2022 | Sim | MDB (at the vote) | [Rejeitada a Emenda do Senado Federal ao Projeto de Lei nº 2.058, de 2021. Sim: 121; não: 235; abstenção: 2; total: 358.; on: PL 2058/2021:…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
+| 16 Feb 2022 | Sim | MDB (at the vote) | [Rejeitado o Requerimento. Sim: 106; não: 267; abstenção: 1; total: 374.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, p…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
+| 16 Feb 2022 | Não | MDB (at the vote) | [Rejeitado o Requerimento. Sim: 115; não: 286; abstenção: 1; total: 402.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, p…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
+| 16 Feb 2022 | Não | MDB (at the vote) | [Rejeitado o Requerimento. Sim: 113; não: 288; abstenção: 1; total: 402.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, p…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
+| 16 Dec 2021 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 293; não: 138; abstenção: 11; total: 442.; on: PL 2234/2022: Revoga os disposi…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
+| 16 Dec 2021 | Sim | MDB (at the vote) | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 200, de 2016. Sim: 393; não: 37; abstenção: 4; total: 434.; on: PEC 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · party line: Sim | religious freedom, tier 2 |
+| 28 Oct 2021 | Abstenção | MDB (at the vote) | [Rejeitada a Emenda de Plenário nº 6. Sim: 112; não: 221; abstenção: 1; total: 334.; on: PLP 134/2019: Estabelece as condições legais requer…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas | religious freedom, tier 2 |
+| 28 Oct 2021 | Sim | MDB (at the vote) | [Suprimido o texto. Sim: 251; não: 75; abstenção: 1; total: 327.; on: PLP 134/2019: Estabelece as condições legais requeridas pelo preceito…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas | religious freedom, tier 2 |
+| 28 Oct 2021 | Sim | MDB (at the vote) | [Aprovada a Submenda Substitutiva Global ao Projeto de Lei Complementar nº 134, de 2019, adotado pelo relator da Comissão de Seguridade Soci…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas | religious freedom, tier 2 |
+| 6 Oct 2021 | Não | MDB (at the vote) | [Rejeitado o Requerimento. Sim: 107; não: 300; total: 407.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para disciplina…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
+| 6 Oct 2021 | Não | MDB (at the vote) | [Rejeitado o Requerimento. Sim: 121; não: 318; total: 439.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para disciplina…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
+| 5 Oct 2021 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 315; não: 97; total: 412.; on: PL 9432/2017: Altera dispositivos do Decreto-le…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2166877) · bill's areas · party line: Sim | parental rights and education, tier 2 |
+| 15 Jul 2021 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 334; não: 103; total: 437.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Sim | abortion, tier 2 |
+| 6 Jul 2021 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 428; não: 8; total: 436.; on: PL 2112/2021: Altera a Lei nº 14.124, de 10 de m…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2288319) · bill's areas · party line: Sim | abortion, tier 2 |
 
 ## Notes
 

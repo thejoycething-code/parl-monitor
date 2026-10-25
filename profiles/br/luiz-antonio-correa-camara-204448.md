@@ -14,17 +14,18 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 22 February 2022, last 29 March 2022); PP (first 30 March 2022, last 25 February 2026).
+- Recorded at votes in the store: PL (first 9 October 2019, last 29 March 2022); PP (first 11 December 2019, last 25 February 2026).
 
-## Votes on our ground (38)
+## Votes on our ground (86)
 
-Recorded positions (38): “Sim” 21, “Não” 17.
-By area (every vote): abortion: “Sim” 9, “Não” 1; sex-based rights: “Sim” 1; parental rights and education: “Não” 9, “Sim” 4; free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 2; marriage and family: “Sim” 4; gambling and betting: “Não” 7, “Sim” 3.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 27 vote(s): followed 19, free vote 8.
+Recorded positions (86): “Não” 45, “Sim” 41.
+By area (every vote): abortion: “Sim” 11, “Não” 8; sex-based rights: “Sim” 2; parental rights and education: “Não” 10, “Sim” 5; free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 11, “Não” 7; marriage and family: “Não” 13, “Sim” 11; gambling and betting: “Não” 7, “Sim” 4.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 74 vote(s): followed 64, differed 1, free vote 9.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +53,7 @@ The latest 20:
 | 19 May 2022 | Não | PP (at the vote) | [Rejeitada a Emenda de Plenário n° 14. Sim: 123; não: 220; total: 343.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 19 May 2022 | Não | PP (at the vote) | [Rejeitada a Emenda de Plenário n° 6. Sim: 111; não: 252: total: 363.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 
-18 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+66 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 

@@ -20,13 +20,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 22 February 2022, last 2 September 2026).
+- Recorded at votes in the store: PP (first 9 October 2019, last 2 September 2026).
 
-## Votes on our ground (25)
+## Votes on our ground (63)
 
-Recorded positions (25): “Sim” 14, “Não” 11.
-By area (every vote): abortion: “Sim” 4; parental rights and education: “Não” 2; religious freedom: “Sim” 4; marriage and family: “Sim” 3; gambling and betting: “Não” 9, “Sim” 5.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 12 vote(s): followed 11, differed 1.
+Recorded positions (63): “Sim” 33, “Não” 30.
+By area (every vote): abortion: “Sim” 8, “Não” 7; parental rights and education: “Não” 3, “Sim” 2; religious freedom: “Sim” 10, “Não” 6; marriage and family: “Sim” 9, “Não” 5; gambling and betting: “Não” 9, “Sim” 6.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 47 vote(s): followed 43, differed 4.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0.
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 4 May 2022 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; não: 32; abstenção: 1; total: 391.; on: PL 4606/2019: Veda qualquer alter…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2216376) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 24 Feb 2022 | Não | PP (at the vote) | [Rejeitada a Emenda de Plenário nº 11. Sim: 166; não: 240; abstenção: 6; total: 412.; on: PL 2234/2022: Revoga os dispositivos legais que me…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
 
-5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+43 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (5)
 

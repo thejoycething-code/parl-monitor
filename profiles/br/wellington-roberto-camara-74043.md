@@ -19,13 +19,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 22 February 2022, last 25 March 2026); PSD (first 22 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PL (first 15 October 2019, last 25 March 2026); PSD (first 22 April 2026, last 14 October 2026).
 
-## Votes on our ground (43)
+## Votes on our ground (59)
 
-Recorded positions (43): “Sim” 30, “Não” 13.
-By area (every vote): abortion: “Sim” 7, “Não” 2; sex-based rights: “Sim” 1; parental rights and education: “Não” 4, “Sim” 3; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 8, “Não” 1; marriage and family: “Sim” 4; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 7, “Não” 4; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 28 vote(s): followed 19, differed 4, free vote 5.
+Recorded positions (59): “Sim” 39, “Não” 20.
+By area (every vote): abortion: “Sim” 9, “Não” 5; sex-based rights: “Sim” 1; parental rights and education: “Não” 4, “Sim” 4; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 13, “Não” 5; marriage and family: “Sim” 4; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 8, “Não” 4; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 44 vote(s): followed 35, differed 4, free vote 5.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -53,7 +53,7 @@ The latest 20:
 | 8 Oct 2025 | Sim | PL (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 | 12 Aug 2025 | Sim | PL (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 
-23 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+39 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (19)
 

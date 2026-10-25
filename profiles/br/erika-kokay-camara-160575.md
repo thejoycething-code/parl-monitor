@@ -15,18 +15,19 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 22 February 2022, last 14 October 2026).
+- Recorded at votes in the store: PT (first 9 October 2019, last 14 October 2026).
 
-## Votes on our ground (82)
+## Votes on our ground (132)
 
-Recorded positions (82): “Sim” 44, “Não” 36, “Obstrução” 2.
-By area (every vote): abortion: “Sim” 9, “Não” 6; conversion practices: “Sim” 1; sex-based rights: “Sim” 3; parental rights and education: “Sim” 9, “Não” 7, “Obstrução” 2; free speech and civil liberties: “Não” 4, “Sim” 4; religious freedom: “Não” 8, “Sim” 5; marriage and family: “Não” 4, “Sim” 3; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Não” 1, “Sim” 1; gambling and betting: “Sim” 11, “Não” 6; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 76 vote(s): followed 73, differed 2, free vote 1.
+Recorded positions (132): “Sim” 71, “Não” 59, “Obstrução” 2.
+By area (every vote): abortion: “Sim” 21, “Não” 11; conversion practices: “Sim” 1; sex-based rights: “Sim” 4; parental rights and education: “Não” 10, “Sim” 10, “Obstrução” 2; free speech and civil liberties: “Não” 4, “Sim” 4; religious freedom: “Não” 18, “Sim” 14; marriage and family: “Não” 8, “Sim” 8; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Não” 1, “Sim” 1; gambling and betting: “Sim” 11, “Não” 7; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 126 vote(s): followed 117, differed 6, free vote 3.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 0, against us 7 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +55,7 @@ The latest 20:
 | 5 Nov 2025 | Não | PT (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line (Fdr PT-PCdoB-PV): Não · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | PT (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line (Fdr PT-PCdoB-PV): Sim · their vote meant: to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 
-62 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+112 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (36)
 

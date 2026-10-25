@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSL (first 22 February 2022, last 22 February 2022); UNIÃO (first 23 February 2022, last 21 December 2022).
+- Recorded at votes in the store: PSL (first 9 October 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 21 December 2022).
 
-## Votes on our ground (22)
+## Votes on our ground (79)
 
-Recorded positions (22): “Não” 11, “Sim” 11.
-By area (every vote): abortion: “Sim” 2; parental rights and education: “Não” 8, “Sim” 2; religious freedom: “Sim” 2; marriage and family: “Sim” 2; gambling and betting: “Sim” 5, “Não” 3.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 22 vote(s): followed 20, differed 2.
+Recorded positions (79): “Não” 41, “Sim” 31, “Abstenção” 7.
+By area (every vote): abortion: “Não” 13, “Sim” 6, “Abstenção” 1; sex-based rights: “Não” 1; parental rights and education: “Não” 9, “Sim” 4; religious freedom: “Sim” 11, “Não” 6, “Abstenção” 2; marriage and family: “Não” 9, “Sim” 7, “Abstenção” 4; gambling and betting: “Sim” 5, “Não” 4.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 78 vote(s): followed 67, differed 11.
 
 The latest 20:
 
@@ -34,7 +34,7 @@ The latest 20:
 | 19 May 2022 | Não | UNIÃO (at the vote) | [Rejeitada a Emenda de Plenário n° 5. Sim: 99; não: 229; total: 328.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 19 May 2022 | Não | UNIÃO (at the vote) | [Rejeitada a Emenda de Plenário n° 14. Sim: 123; não: 220; total: 343.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 19 May 2022 | Não | UNIÃO (at the vote) | [Rejeitada a Emenda de Plenário n° 6. Sim: 111; não: 252: total: 363.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
-| 19 May 2022 | Não | UNIÃO (at the vote) | [Rejeitada a Emenda de Plenário n° 4. Sim: 54; não: 271; total: 325.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
+| 19 May 2022 | Não | UNIÃO (at the vote) | [Rejeitada a Emenda de Plenário n° 4. Sim: 54; não: 271; total: 325.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 | 19 May 2022 | Não | UNIÃO (at the vote) | [Mantido o texto. Sim: 227; não: 105; total: 332.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Sim · their vote meant: to strike the challenged part out (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 19 May 2022 | Não | UNIÃO (at the vote) | [Rejeitada a Emenda de Plenário n° 11. Sim: 42; não: 231; abstenção: 2; total: 275.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Le…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 19 May 2022 | Não | UNIÃO (at the vote) | [Rejeitado o Requerimento. Sim: 29; não: 228; abstenção: 1; total: 258.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: against the request (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
@@ -50,7 +50,7 @@ The latest 20:
 | 24 Feb 2022 | Sim | UNIÃO (at the vote) | [Mantido o texto. Sim: 355; não: 36; abstenção: 5; total: 396.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 | 24 Feb 2022 | Não | UNIÃO (at the vote) | [Rejeitada a Emenda de Plenário nº 37. Sim: 162; não: 224; abstenção: 5; total: 391.; on: PL 2234/2022: Revoga os dispositivos legais que me…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
 
-2 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+59 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

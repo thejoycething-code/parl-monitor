@@ -21,12 +21,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: SOLIDARIEDADE (first 22 February 2022, last 31 March 2022); PODE (first 5 April 2022, last 14 October 2026).
+- Recorded at votes in the store: SOLIDARIEDADE (first 9 October 2019, last 31 March 2022); PODE (first 5 April 2022, last 14 October 2026).
 
-## Votes on our ground (44)
+## Votes on our ground (97)
 
-Recorded positions (44): “Sim” 23, “Não” 21.
-By area (every vote): abortion: “Sim” 5, “Não” 2; sex-based rights: “Sim” 1; parental rights and education: “Não” 11, “Sim” 2; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 9, “Não” 1; marriage and family: “Sim” 3; gambling and betting: “Não” 5, “Sim” 2; drug decriminalisation: “Não” 1, “Sim” 1.
+Recorded positions (97): “Não” 48, “Sim” 48, “Artigo 17” 1.
+By area (every vote): abortion: “Não” 14, “Sim” 11; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 11, “Sim” 3, “Artigo 17” 1; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 19, “Não” 8; marriage and family: “Sim” 10, “Não” 8; gambling and betting: “Não” 5, “Sim” 3; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 14 vote(s): followed 12, differed 2.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +55,7 @@ The latest 20:
 | 4 Nov 2025 | Sim | PODE (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
 | 27 Oct 2025 | Não | PODE (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 
-24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+77 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (7)
 

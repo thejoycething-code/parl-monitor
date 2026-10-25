@@ -16,17 +16,18 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PCdoB (first 5 April 2022, last 14 October 2026).
+- Recorded at votes in the store: PCdoB (first 9 October 2019, last 14 October 2026).
 
-## Votes on our ground (53)
+## Votes on our ground (64)
 
-Recorded positions (53): “Sim” 31, “Não” 19, “Obstrução” 3.
-By area (every vote): abortion: “Sim” 7, “Não” 4; sex-based rights: “Sim” 2; parental rights and education: “Sim” 7, “Não” 6, “Obstrução” 3; free speech and civil liberties: “Sim” 5, “Não” 1; religious freedom: “Sim” 6; marriage and family: “Sim” 2, “Não” 1; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 6, “Sim” 3; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 47 vote(s): followed 43, differed 3, free vote 1.
+Recorded positions (64): “Sim” 38, “Não” 23, “Obstrução” 3.
+By area (every vote): abortion: “Sim” 7, “Não” 4; sex-based rights: “Sim” 3; parental rights and education: “Sim” 7, “Não” 6, “Obstrução” 3; free speech and civil liberties: “Sim” 5, “Não” 1; religious freedom: “Sim” 7; marriage and family: “Sim” 8, “Não” 5; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 6, “Sim” 3; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 54 vote(s): followed 50, differed 3, free vote 1.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +55,7 @@ The latest 20:
 | 28 May 2025 | Sim | PCdoB (at the vote) | [Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Sim | PCdoB (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 3.224, de 2024, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-33 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+44 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (25)
 

@@ -18,12 +18,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: REPUBLICANOS (first 22 February 2022, last 25 March 2026).
+- Recorded at votes in the store: REPUBLICANOS (first 9 October 2019, last 25 March 2026).
 
-## Votes on our ground (48)
+## Votes on our ground (99)
 
-Recorded positions (48): “Sim” 29, “Não” 19.
-By area (every vote): abortion: “Sim” 8, “Não” 1; parental rights and education: “Não” 12, “Sim” 7; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 3; marriage and family: “Sim” 3; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 7, “Não” 5; drug decriminalisation: “Sim” 1.
+Recorded positions (99): “Sim” 50, “Não” 49.
+By area (every vote): abortion: “Sim” 15, “Não” 13; sex-based rights: “Não” 1; parental rights and education: “Não” 13, “Sim” 8; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 13, “Não” 9; marriage and family: “Não” 7, “Sim” 6; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 7, “Não” 6; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 11 vote(s): followed 11.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +52,7 @@ The latest 20:
 | 30 Oct 2023 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 401; não: 37; total: 438.; on: PL 2275/2022: Dispõe sobre medidas para prevenç…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2391621) · bill's areas | abortion, tier 2 |
 | 30 Oct 2023 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; não: 55; total: 413.; on: PL 4968/2020: Altera a Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2305739) · bill's areas | abortion, tier 2 |
 
-28 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+79 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 

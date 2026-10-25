@@ -20,16 +20,16 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSL (first 22 February 2022, last 22 February 2022); UNIÃO (first 23 February 2022, last 15 March 2022); PL (first 16 March 2022, last 4 March 2026); PODE (first 15 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PSL (first 9 October 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 15 March 2022); PL (first 16 March 2022, last 4 March 2026); PODE (first 15 April 2026, last 14 October 2026).
 
-## Votes on our ground (20)
+## Votes on our ground (67)
 
-Recorded positions (20): “Sim” 15, “Não” 5.
-By area (every vote): abortion: “Sim” 2; sex-based rights: “Sim” 1; parental rights and education: “Sim” 3, “Não” 1; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 7, “Não” 2; marriage and family: “Sim” 2; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 11 vote(s): followed 9, differed 2.
+Recorded positions (67): “Sim” 39, “Não” 28.
+By area (every vote): abortion: “Não” 11, “Sim” 8; sex-based rights: “Sim” 1; parental rights and education: “Sim” 5, “Não” 2; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 16, “Não” 7; marriage and family: “Sim” 7, “Não” 6; surrogacy and embryology: “Não” 1, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 2, “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 58 vote(s): followed 56, differed 2.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -53,6 +53,8 @@ Every vote:
 | 11 May 2022 | Sim | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 334; não: 17; abstenção: 1; total: 352.; on: PL 4188/2020: Dispõe sobre as Gar…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2259975) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 23 Feb 2022 | Não | UNIÃO (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei 442, de 1991, adotada pelo relator da Comissão Especial, ressalvados os Destaque…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 | 23 Feb 2022 | Sim | UNIÃO (at the vote) | [Rejeitado o Requerimento. Sim: 211; não: 243; abstenção: 1; total: 455.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , ref…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
+
+47 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 

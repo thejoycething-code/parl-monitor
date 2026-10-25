@@ -20,13 +20,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 22 February 2022, last 5 April 2022); UNIÃO (first 6 April 2022, last 8 April 2026); REPUBLICANOS (first 15 April 2026, last 14 October 2026).
+- Recorded at votes in the store: MDB (first 15 October 2019, last 5 April 2022); UNIÃO (first 6 April 2022, last 8 April 2026); REPUBLICANOS (first 15 April 2026, last 14 October 2026).
 
-## Votes on our ground (54)
+## Votes on our ground (103)
 
-Recorded positions (54): “Sim” 32, “Não” 22.
-By area (every vote): abortion: “Sim” 4; sex-based rights: “Sim” 1; parental rights and education: “Não” 9, “Sim” 9; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 9, “Não” 2; marriage and family: “Sim” 2; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 9, “Sim” 6; drug decriminalisation: “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 24 vote(s): followed 12, differed 12.
+Recorded positions (103): “Não” 53, “Sim” 50.
+By area (every vote): abortion: “Não” 7, “Sim” 5; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 10, “Sim” 10; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 18, “Não” 11; marriage and family: “Não” 13, “Sim” 9; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 10, “Sim” 6; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 70 vote(s): followed 52, differed 14, free vote 4.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0.
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 26 Nov 2024 | Sim | UNIÃO (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 355; Não: 35; Total: 390.; on: PL 3224/2024: Institui a Campanha Nacional de U…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 16 Oct 2024 | Sim | UNIÃO (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 149; Não: 204; Total: 353.; on: PL 5010/2013: Dispõe sobre o controle de material genético animal…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=565397) · bill's areas | surrogacy and embryology, tier 2 |
 
-34 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+83 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (7)
 

@@ -20,13 +20,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSOL (first 22 February 2022, last 14 October 2026).
+- Recorded at votes in the store: PSOL (first 9 October 2019, last 14 October 2026).
 
-## Votes on our ground (65)
+## Votes on our ground (102)
 
-Recorded positions (65): “Sim” 35, “Não” 27, “Obstrução” 3.
-By area (every vote): abortion: “Não” 5, “Sim” 4; sex-based rights: “Sim” 2; parental rights and education: “Sim” 8, “Não” 7, “Obstrução” 3; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Não” 7, “Sim” 4; marriage and family: “Não” 2, “Sim” 1; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 11, “Não” 6; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 59 vote(s): followed 59.
+Recorded positions (102): “Sim” 53, “Não” 46, “Obstrução” 3.
+By area (every vote): abortion: “Sim” 16, “Não” 11; sex-based rights: “Sim” 3; parental rights and education: “Não” 10, “Sim” 8, “Obstrução” 3; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Não” 12, “Sim” 6; marriage and family: “Não” 7, “Sim” 5; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 11, “Não” 6; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 93 vote(s): followed 89, differed 4.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 0, against us 6 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 4 Nov 2025 | Sim | PSOL (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · party line (Fdr PSOL-REDE): Sim | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | PSOL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas · party line (Fdr PSOL-REDE): Sim | abortion, tier 2 |
 
-45 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (21)
 

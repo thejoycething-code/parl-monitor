@@ -15,18 +15,19 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 22 February 2022, last 14 October 2026).
+- Recorded at votes in the store: MDB (first 9 October 2019, last 14 October 2026).
 
-## Votes on our ground (46)
+## Votes on our ground (93)
 
-Recorded positions (46): “Sim” 30, “Não” 16.
-By area (every vote): abortion: “Sim” 8, “Não” 4; sex-based rights: “Sim” 1; parental rights and education: “Sim” 7, “Não” 6; free speech and civil liberties: “Sim” 3; religious freedom: “Sim” 3; marriage and family: “Sim” 4; surrogacy and embryology: “Sim” 1; gambling and betting: “Não” 6, “Sim” 6; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 23 vote(s): followed 17, differed 4, free vote 2.
+Recorded positions (93): “Sim” 55, “Não” 38.
+By area (every vote): abortion: “Sim” 18, “Não” 9; sex-based rights: “Sim” 2; parental rights and education: “Sim” 9, “Não” 7; free speech and civil liberties: “Sim” 3; religious freedom: “Sim” 9, “Não” 4; marriage and family: “Não” 12, “Sim” 11; surrogacy and embryology: “Sim” 1; gambling and betting: “Não” 6, “Sim” 6; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 66 vote(s): followed 46, differed 17, free vote 3.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +55,7 @@ The latest 20:
 | 14 Jun 2023 | Sim | MDB (at the vote) | [Aprovada a Medida Provisória nº 1.165 de 2023, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 353; não: 58; absten…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351990) · bill's areas | abortion, marriage and family, tier 2 |
 | 25 Apr 2023 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 154 do RICD). Sim: 238; não: 192; total: 430.; on: PL 2630/2020: Institui a Lei Brasileira de Lib…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to grant urgency procedure to the bill regulating internet platforms and online disinformation (the "fake news" bill), so it could be taken up faster (read by the free session judge) | free speech and civil liberties, tier 2 |
 
-26 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+73 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (24)
 

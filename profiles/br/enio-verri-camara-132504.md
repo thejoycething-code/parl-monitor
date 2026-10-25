@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 22 February 2022, last 21 December 2022).
+- Recorded at votes in the store: PT (first 9 October 2019, last 21 December 2022).
 
-## Votes on our ground (21)
+## Votes on our ground (58)
 
-Recorded positions (21): “Sim” 12, “Não” 6, “Obstrução” 3.
-By area (every vote): abortion: “Não” 1, “Sim” 1; parental rights and education: “Não” 3, “Obstrução” 3, “Sim” 2; religious freedom: “Sim” 2; marriage and family: “Não” 1, “Sim” 1; gambling and betting: “Sim” 7, “Não” 2.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 21 vote(s): followed 21.
+Recorded positions (58): “Sim” 39, “Não” 16, “Obstrução” 3.
+By area (every vote): abortion: “Sim” 11, “Não” 3; sex-based rights: “Sim” 1; parental rights and education: “Não” 5, “Obstrução” 3, “Sim” 3; religious freedom: “Sim” 15, “Não” 6; marriage and family: “Sim” 3, “Não” 1; gambling and betting: “Sim” 8, “Não” 2.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 58 vote(s): followed 56, free vote 2.
 
 The latest 20:
 
@@ -45,12 +45,12 @@ The latest 20:
 | 24 Feb 2022 | Sim | PT (at the vote) | [Rejeitada a Emenda de Plenário nº 11. Sim: 166; não: 240; abstenção: 6; total: 412.; on: PL 2234/2022: Revoga os dispositivos legais que me…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 | 24 Feb 2022 | Sim | PT (at the vote) | [Rejeitada a Emenda de Plenário nº 7. Sim: 166; não: 255; abstenção: 6; total: 427.; on: PL 2234/2022: Revoga os dispositivos legais que men…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 | 24 Feb 2022 | Não | PT (at the vote) | [Mantido o texto. Sim: 234; não: 175; abstenção: 9; total: 418.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
-| 24 Feb 2022 | Sim | PT (at the vote) | [Rejeitada a Emenda de Plenário nº 6. Sim: 129; não: 265; abstenção: 7; total: 401.; on: PL 2234/2022: Revoga os dispositivos legais que men…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
+| 24 Feb 2022 | Sim | PT (at the vote) | [Rejeitada a Emenda de Plenário nº 6. Sim: 129; não: 265; abstenção: 7; total: 401.; on: PL 2234/2022: Revoga os dispositivos legais que men…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim · their vote meant: to adopt the amendment or part put to the vote (“Rejeitada a Emenda de Plenário nº 6. Sim: 129; não: 265; abstenção…”) on the text “Revoga os dispositivos legais que menciona , referentes à prática do " jogo do bicho "…” (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
 | 24 Feb 2022 | Sim | PT (at the vote) | [Mantido o texto. Sim: 355; não: 36; abstenção: 5; total: 396.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 | 24 Feb 2022 | Sim | PT (at the vote) | [Rejeitada a Emenda de Plenário nº 37. Sim: 162; não: 224; abstenção: 5; total: 391.; on: PL 2234/2022: Revoga os dispositivos legais que me…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 | 23 Feb 2022 | Não | PT (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei 442, de 1991, adotada pelo relator da Comissão Especial, ressalvados os Destaque…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
 
-1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+38 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 

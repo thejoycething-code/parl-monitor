@@ -15,18 +15,19 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSOL (first 22 February 2022, last 14 October 2026).
+- Recorded at votes in the store: PSOL (first 9 October 2019, last 14 October 2026).
 
-## Votes on our ground (53)
+## Votes on our ground (94)
 
-Recorded positions (53): “Não” 26, “Sim” 26, “Obstrução” 1.
-By area (every vote): abortion: “Não” 6, “Sim” 6; sex-based rights: “Sim” 2; parental rights and education: “Não” 4, “Sim” 3, “Obstrução” 1; free speech and civil liberties: “Sim” 4, “Não” 3; religious freedom: “Não” 9, “Sim” 4; marriage and family: “Não” 2, “Sim” 2; gambling and betting: “Sim” 6, “Não” 3; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 47 vote(s): followed 46, free vote 1.
+Recorded positions (94): “Sim” 48, “Não” 45, “Obstrução” 1.
+By area (every vote): abortion: “Sim” 16, “Não” 11; sex-based rights: “Sim” 3, “Não” 1; parental rights and education: “Não” 6, “Sim” 4, “Obstrução” 1; free speech and civil liberties: “Sim” 4, “Não” 3; religious freedom: “Não” 17, “Sim” 9; marriage and family: “Sim” 7, “Não” 5; gambling and betting: “Sim” 7, “Não” 3; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 85 vote(s): followed 83, differed 1, free vote 1.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 0, against us 7 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +55,7 @@ The latest 20:
 | 5 Nov 2025 | Não | PSOL (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line (Fdr PSOL-REDE): Não · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | PSOL (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line (Fdr PSOL-REDE): Sim · their vote meant: to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 
-33 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+74 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (29)
 

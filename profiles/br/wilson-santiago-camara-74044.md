@@ -19,13 +19,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PTB (first 22 February 2022, last 16 March 2022); REPUBLICANOS (first 22 March 2022, last 14 October 2026).
+- Recorded at votes in the store: PTB (first 9 October 2019, last 16 March 2022); REPUBLICANOS (first 22 March 2022, last 14 October 2026).
 
-## Votes on our ground (49)
+## Votes on our ground (97)
 
-Recorded positions (49): “Sim” 33, “Não” 16.
-By area (every vote): abortion: “Sim” 8; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Sim” 8, “Não” 7; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 8, “Não” 1; marriage and family: “Sim” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 6, “Sim” 3; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 2 vote(s): followed 1, differed 1.
+Recorded positions (97): “Sim” 56, “Não” 41.
+By area (every vote): abortion: “Sim” 14, “Não” 9; sex-based rights: “Não” 2, “Sim” 1; parental rights and education: “Sim” 10, “Não” 8; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 16, “Não” 7; marriage and family: “Não” 9, “Sim” 8; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 6, “Sim” 4; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 38 vote(s): followed 35, differed 3.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -53,7 +53,7 @@ The latest 20:
 | 28 May 2025 | Sim | REPUBLICANOS (at the vote) | [Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 3.224, de 2024, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-29 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+77 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (36)
 

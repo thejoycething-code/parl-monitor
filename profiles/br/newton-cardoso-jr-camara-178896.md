@@ -21,13 +21,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 22 February 2022, last 14 October 2026).
+- Recorded at votes in the store: MDB (first 9 October 2019, last 14 October 2026).
 
-## Votes on our ground (38)
+## Votes on our ground (74)
 
-Recorded positions (38): “Sim” 26, “Não” 12.
-By area (every vote): abortion: “Sim” 9; sex-based rights: “Não” 1; parental rights and education: “Sim” 4, “Não” 3; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 4, “Não” 1; marriage and family: “Sim” 1; gambling and betting: “Sim” 8, “Não” 7.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 17 vote(s): followed 10, differed 5, free vote 2.
+Recorded positions (74): “Sim” 43, “Não” 31.
+By area (every vote): abortion: “Sim” 14, “Não” 7; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Sim” 5, “Não” 4; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 10, “Não” 8; marriage and family: “Sim” 5, “Não” 4; gambling and betting: “Sim” 9, “Não” 7.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 52 vote(s): followed 39, differed 7, free vote 6.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 1 Aug 2023 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 328; não: 48; total: 376.; on: PL 1037/2023: Altera a Lei nº 8.036, de 11 de m…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2350875) · bill's areas | abortion, tier 2 |
 | 14 Jun 2023 | Sim | MDB (at the vote) | [Aprovada a Medida Provisória nº 1.165 de 2023, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 353; não: 58; absten…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351990) · bill's areas | abortion, marriage and family, tier 2 |
 
-18 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+54 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (31)
 

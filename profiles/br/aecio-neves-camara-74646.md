@@ -18,13 +18,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 22 February 2022, last 14 October 2026).
+- Recorded at votes in the store: PSDB (first 9 October 2019, last 14 October 2026).
 
-## Votes on our ground (35)
+## Votes on our ground (60)
 
-Recorded positions (35): “Sim” 24, “Não” 11.
-By area (every vote): abortion: “Sim” 3; sex-based rights: “Sim” 1; parental rights and education: “Sim” 5, “Não” 1; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 6, “Não” 1; marriage and family: “Não” 1, “Sim” 1; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 7, “Sim” 5.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 10 vote(s): followed 10.
+Recorded positions (60): “Sim” 35, “Não” 25.
+By area (every vote): abortion: “Sim” 6, “Não” 5; sex-based rights: “Sim” 2; parental rights and education: “Sim” 6, “Não” 3; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 12, “Não” 6; marriage and family: “Não” 3, “Sim” 1; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 7, “Sim” 6.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 33 vote(s): followed 32, differed 1.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 4, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 16 Oct 2024 | Sim | PSDB (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 149; Não: 204; Total: 353.; on: PL 5010/2013: Dispõe sobre o controle de material genético animal…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=565397) · bill's areas | surrogacy and embryology, tier 2 |
 | 27 Feb 2024 | Sim | PSDB (at the vote) | [Rejeitado o Requerimento. Sim: 237; não: 171; abstenção: 3; total: 411.; on: PL 5996/2023: Altera a Lei no 9.394, de 20 de dezembro de 1996…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2412941) · bill's areas | parental rights and education, tier 2 |
 
-15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+40 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 

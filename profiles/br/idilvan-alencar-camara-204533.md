@@ -15,18 +15,19 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
+- free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 22 February 2022, last 8 April 2026); PSB (first 15 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PDT (first 9 October 2019, last 8 April 2026); PSB (first 15 April 2026, last 14 October 2026).
 
-## Votes on our ground (51)
+## Votes on our ground (100)
 
-Recorded positions (51): “Sim” 33, “Não” 17, “Obstrução” 1.
-By area (every vote): abortion: “Sim” 6, “Não” 1; sex-based rights: “Sim” 2; parental rights and education: “Não” 7, “Sim” 7, “Obstrução” 1; free speech and civil liberties: “Sim” 3; religious freedom: “Sim” 7, “Não” 2; marriage and family: “Sim” 2, “Não” 1; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 7, “Sim” 7; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 16 vote(s): followed 14, differed 2.
+Recorded positions (100): “Sim” 65, “Não” 34, “Obstrução” 1.
+By area (every vote): abortion: “Sim” 17, “Não” 6; sex-based rights: “Sim” 3; parental rights and education: “Sim” 9, “Não” 8, “Obstrução” 1; free speech and civil liberties: “Sim” 3; religious freedom: “Sim” 19, “Não” 9; marriage and family: “Sim” 8, “Não” 5; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 8, “Não” 7; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 63 vote(s): followed 56, differed 6, free vote 1.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 3, against us 3 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +55,7 @@ The latest 20:
 | 13 Sep 2023 | Não | PDT (at the vote) | [Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de ag…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
 | 13 Sep 2023 | Sim | PDT (at the vote) | [Suprimido o texto. Sim: 222; não: 242; abstenção: 2; total: 466.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 
-31 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+80 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (17)
 

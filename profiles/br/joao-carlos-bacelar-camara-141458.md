@@ -20,13 +20,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 22 February 2022, last 14 October 2026).
+- Recorded at votes in the store: PL (first 22 October 2019, last 14 October 2026).
 
-## Votes on our ground (38)
+## Votes on our ground (67)
 
-Recorded positions (38): “Sim” 27, “Não” 11.
-By area (every vote): abortion: “Sim” 6, “Não” 2; parental rights and education: “Sim” 3, “Não” 2; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 9; marriage and family: “Sim” 3; surrogacy and embryology: “Sim” 1; gambling and betting: “Não” 6, “Sim” 6; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 37 vote(s): followed 16, differed 14, free vote 7.
+Recorded positions (67): “Sim” 41, “Não” 26.
+By area (every vote): abortion: “Sim” 9, “Não” 8; parental rights and education: “Sim” 4, “Não” 3; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 15, “Não” 2; marriage and family: “Não” 6, “Sim” 6; surrogacy and embryology: “Sim” 1; gambling and betting: “Sim” 7, “Não” 6; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 66 vote(s): followed 44, differed 15, free vote 7.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0.
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 21 Dec 2023 | Sim | PL (at the vote) | [Aprovadas as Emendas do Senado Federal nº 1 (na parte em que altera os arts. 1º e 14 do PL 3.626, de 2023); e das Emendas nºs 2, 4 a 7, 10…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · party line: Não | gambling and betting, tier 2 |
 | 21 Dec 2023 | Não | PL (at the vote) | [Rejeitado o Requerimento. Sim: 100; não: 275; total: 375.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 
-18 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+47 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (29)
 

@@ -16,18 +16,19 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSL (first 22 February 2022, last 22 February 2022); UNIÃO (first 23 February 2022, last 15 March 2022); PL (first 16 March 2022, last 14 October 2026).
+- Recorded at votes in the store: PSL (first 14 December 2020, last 22 February 2022); UNIÃO (first 23 February 2022, last 15 March 2022); PL (first 16 March 2022, last 14 October 2026).
 
-## Votes on our ground (54)
+## Votes on our ground (80)
 
-Recorded positions (54): “Sim” 29, “Não” 24, “Obstrução” 1.
-By area (every vote): abortion: “Sim” 7, “Não” 3; sex-based rights: “Não” 1; parental rights and education: “Não” 9, “Sim” 6; free speech and civil liberties: “Não” 3, “Obstrução” 1; religious freedom: “Sim” 9, “Não” 1; marriage and family: “Sim” 3, “Não” 1; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 7, “Sim” 5; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 50 vote(s): followed 42, differed 4, free vote 4.
+Recorded positions (80): “Sim” 41, “Não” 38, “Obstrução” 1.
+By area (every vote): abortion: “Não” 11, “Sim” 11; sex-based rights: “Não” 2; parental rights and education: “Não” 9, “Sim” 8; free speech and civil liberties: “Não” 3, “Obstrução” 1; religious freedom: “Sim” 15, “Não” 7; marriage and family: “Sim” 3, “Não” 1; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 7, “Sim” 5; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 76 vote(s): followed 68, differed 4, free vote 4.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +56,7 @@ The latest 20:
 | 16 Oct 2024 | Não | PL (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 149; Não: 204; Total: 353.; on: PL 5010/2013: Dispõe sobre o controle de material genético animal…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=565397) · bill's areas · party line: Não | surrogacy and embryology, tier 2 |
 | 27 Feb 2024 | Não | PL (at the vote) | [Rejeitado o Requerimento. Sim: 237; não: 171; abstenção: 3; total: 411.; on: PL 5996/2023: Altera a Lei no 9.394, de 20 de dezembro de 1996…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2412941) · bill's areas · party line: Não | parental rights and education, tier 2 |
 
-34 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+60 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (31)
 

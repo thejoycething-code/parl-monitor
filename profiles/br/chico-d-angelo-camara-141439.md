@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 22 February 2022, last 21 December 2022).
+- Recorded at votes in the store: PDT (first 16 October 2019, last 21 December 2022).
 
-## Votes on our ground (24)
+## Votes on our ground (75)
 
-Recorded positions (24): “Sim” 15, “Não” 9.
-By area (every vote): abortion: “Não” 1, “Sim” 1; parental rights and education: “Sim” 6, “Não” 5; religious freedom: “Sim” 2; marriage and family: “Não” 1, “Sim” 1; gambling and betting: “Sim” 6, “Não” 3.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 15 vote(s): followed 13, differed 2.
+Recorded positions (75): “Sim” 48, “Não” 27.
+By area (every vote): abortion: “Sim” 11, “Não” 7; sex-based rights: “Sim” 1; parental rights and education: “Sim” 8, “Não” 6; religious freedom: “Sim” 14, “Não” 7; marriage and family: “Sim” 7, “Não” 3; gambling and betting: “Sim” 6, “Não” 4; drug decriminalisation: “Sim” 3, “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 62 vote(s): followed 54, differed 7, free vote 1.
 
 The latest 20:
 
@@ -48,9 +48,9 @@ The latest 20:
 | 24 Feb 2022 | Não | PDT (at the vote) | [Rejeitada a Emenda de Plenário nº 11. Sim: 166; não: 240; abstenção: 6; total: 412.; on: PL 2234/2022: Revoga os dispositivos legais que me…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
 | 24 Feb 2022 | Não | PDT (at the vote) | [Rejeitada a Emenda de Plenário nº 7. Sim: 166; não: 255; abstenção: 6; total: 427.; on: PL 2234/2022: Revoga os dispositivos legais que men…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
 | 24 Feb 2022 | Sim | PDT (at the vote) | [Mantido o texto. Sim: 234; não: 175; abstenção: 9; total: 418.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
-| 24 Feb 2022 | Não | PDT (at the vote) | [Rejeitada a Emenda de Plenário nº 6. Sim: 129; não: 265; abstenção: 7; total: 401.; on: PL 2234/2022: Revoga os dispositivos legais que men…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
+| 24 Feb 2022 | Não | PDT (at the vote) | [Rejeitada a Emenda de Plenário nº 6. Sim: 129; não: 265; abstenção: 7; total: 401.; on: PL 2234/2022: Revoga os dispositivos legais que men…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
 
-4 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+55 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

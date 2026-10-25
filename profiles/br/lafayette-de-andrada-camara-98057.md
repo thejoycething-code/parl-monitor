@@ -15,18 +15,19 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: REPUBLICANOS (first 22 February 2022, last 25 March 2026); PL (first 7 April 2026, last 14 October 2026).
+- Recorded at votes in the store: REPUBLICANOS (first 9 October 2019, last 25 March 2026); PL (first 7 April 2026, last 14 October 2026).
 
-## Votes on our ground (42)
+## Votes on our ground (81)
 
-Recorded positions (42): “Sim” 27, “Não” 15.
-By area (every vote): abortion: “Sim” 6, “Não” 1; sex-based rights: “Sim” 2; parental rights and education: “Sim” 6, “Não” 5; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 5, “Não” 3; marriage and family: “Sim” 3; gambling and betting: “Sim” 5, “Não” 4; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 9 vote(s): followed 8, free vote 1.
+Recorded positions (81): “Sim” 43, “Não” 38.
+By area (every vote): abortion: “Não” 9, “Sim” 7; sex-based rights: “Sim” 3, “Não” 1; parental rights and education: “Sim” 8, “Não” 6; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 12, “Não” 11; marriage and family: “Sim” 7, “Não” 5; gambling and betting: “Sim” 6, “Não” 4; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 21 vote(s): followed 18, differed 2, free vote 1.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 5, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +55,7 @@ The latest 20:
 | 21 Dec 2023 | Sim | REPUBLICANOS (at the vote) | [Rejeitado o Requerimento. Sim: 106; não: 281; total: 387.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 | 30 Oct 2023 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 401; não: 37; total: 438.; on: PL 2275/2022: Dispõe sobre medidas para prevenç…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2391621) · bill's areas | abortion, tier 2 |
 
-22 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+61 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (56)
 

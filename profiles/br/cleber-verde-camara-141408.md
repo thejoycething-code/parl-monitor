@@ -16,17 +16,19 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: REPUBLICANOS (first 22 February 2022, last 30 May 2023); MDB (first 31 May 2023, last 14 October 2026).
+- Recorded at votes in the store: REPUBLICANOS (first 9 October 2019, last 30 May 2023); MDB (first 31 May 2023, last 14 October 2026).
 
-## Votes on our ground (69)
+## Votes on our ground (117)
 
-Recorded positions (69): “Sim” 47, “Não” 22.
-By area (every vote): abortion: “Sim” 11, “Não” 1; sex-based rights: “Sim” 2; parental rights and education: “Não” 10, “Sim” 8; free speech and civil liberties: “Sim” 5, “Não” 1; religious freedom: “Sim” 12; marriage and family: “Sim” 4; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 9, “Sim” 8; drug decriminalisation: “Não” 1, “Sim” 1.
+Recorded positions (117): “Sim” 70, “Não” 47.
+By area (every vote): abortion: “Sim” 17, “Não” 10; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Não” 11, “Sim” 10; free speech and civil liberties: “Sim” 5, “Não” 1; religious freedom: “Sim” 20, “Não” 4; marriage and family: “Não” 11, “Sim” 10; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 9, “Sim” 9; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 18 vote(s): followed 17, differed 1.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +56,7 @@ The latest 20:
 | 5 Nov 2025 | Não | MDB (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 4 Nov 2025 | Sim | MDB (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
 
-49 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+97 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (49)
 

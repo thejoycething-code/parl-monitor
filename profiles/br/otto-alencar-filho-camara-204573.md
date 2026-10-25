@@ -14,17 +14,18 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 22 February 2022, last 16 December 2025).
+- Recorded at votes in the store: PSD (first 9 October 2019, last 16 December 2025).
 
-## Votes on our ground (50)
+## Votes on our ground (93)
 
-Recorded positions (50): “Sim” 28, “Não” 22.
-By area (every vote): abortion: “Sim” 8, “Não” 1; parental rights and education: “Não” 10, “Sim” 7; free speech and civil liberties: “Sim” 2; religious freedom: “Sim” 3; marriage and family: “Sim” 2; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 10, “Sim” 7.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 23 vote(s): followed 23.
+Recorded positions (93): “Sim” 48, “Não” 45.
+By area (every vote): abortion: “Sim” 14, “Não” 10; sex-based rights: “Não” 1; parental rights and education: “Não” 11, “Sim” 8; free speech and civil liberties: “Sim” 2; religious freedom: “Sim” 14, “Não” 6; marriage and family: “Não” 7, “Sim” 3; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 10, “Sim” 8.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 65 vote(s): followed 62, differed 1, free vote 2.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +53,7 @@ The latest 20:
 | 21 Dec 2023 | Não | PSD (at the vote) | [Rejeitado o Requerimento. Sim: 100; não: 275; total: 375.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 | 21 Dec 2023 | Não | PSD (at the vote) | [Rejeitado o Requerimento. Sim: 106; não: 281; total: 387.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 
-30 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+73 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (24)
 

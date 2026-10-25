@@ -21,13 +21,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 22 February 2022, last 14 October 2026).
+- Recorded at votes in the store: PP (first 15 June 2021, last 14 October 2026).
 
-## Votes on our ground (43)
+## Votes on our ground (67)
 
-Recorded positions (43): “Sim” 32, “Não” 11.
-By area (every vote): abortion: “Sim” 8, “Não” 2; sex-based rights: “Sim” 2; parental rights and education: “Sim” 4, “Não” 2; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 7; marriage and family: “Sim” 2; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 7, “Não” 5.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 9 vote(s): followed 9.
+Recorded positions (67): “Sim” 44, “Não” 23.
+By area (every vote): abortion: “Sim” 12, “Não” 10; sex-based rights: “Sim” 2; parental rights and education: “Sim” 6, “Não” 3; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 12, “Não” 3; marriage and family: “Sim” 2; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 8, “Não” 5.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 32 vote(s): followed 32.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 28 May 2025 | Não | PP (at the vote) | [Suprimido o texto. Sim: 152; Não: 220; Abstenção: 1; Total: 373.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Sim | PP (at the vote) | [Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-23 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+47 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (50)
 

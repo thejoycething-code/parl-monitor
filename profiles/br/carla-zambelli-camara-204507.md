@@ -13,17 +13,18 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSL (first 22 February 2022, last 22 February 2022); UNIÃO (first 23 February 2022, last 16 March 2022); PL (first 22 March 2022, last 2 June 2025).
+- Recorded at votes in the store: PSL (first 15 October 2019, last 22 February 2022); PL (first 11 December 2019, last 2 June 2025); UNIÃO (first 23 February 2022, last 16 March 2022).
 
-## Votes on our ground (43)
+## Votes on our ground (83)
 
-Recorded positions (43): “Não” 22, “Sim” 21.
-By area (every vote): abortion: “Sim” 4, “Não” 1; sex-based rights: “Não” 1; parental rights and education: “Não” 10, “Sim” 5; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 2; marriage and family: “Sim” 2; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 9, “Não” 8.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 39 vote(s): followed 28, differed 8, free vote 3.
+Recorded positions (83): “Não” 43, “Sim” 40.
+By area (every vote): abortion: “Não” 13, “Sim” 10; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 11, “Sim” 7; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 12, “Não” 7; marriage and family: “Sim” 2; surrogacy and embryology: “Não” 1, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 9, “Sim” 9.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 79 vote(s): followed 66, differed 10, free vote 3.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +52,7 @@ The latest 20:
 | 1 Aug 2023 | Sim | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 328; não: 48; total: 376.; on: PL 1037/2023: Altera a Lei nº 8.036, de 11 de m…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2350875) · bill's areas · party line: Sim | abortion, tier 2 |
 | 25 Apr 2023 | Não | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 154 do RICD). Sim: 238; não: 192; total: 430.; on: PL 2630/2020: Institui a Lei Brasileira de Lib…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas · party line: Não · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against granting urgency, so the bill would follow the normal, slower timetable (read by the free session judge) | free speech and civil liberties, tier 2 |
 
-23 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+63 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (20)
 

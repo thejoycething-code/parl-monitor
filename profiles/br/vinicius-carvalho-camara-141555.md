@@ -21,13 +21,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: REPUBLICANOS (first 22 February 2022, last 24 March 2026); PL (first 25 March 2026, last 14 October 2026).
+- Recorded at votes in the store: REPUBLICANOS (first 9 October 2019, last 24 March 2026); PL (first 11 December 2019, last 14 October 2026).
 
-## Votes on our ground (51)
+## Votes on our ground (94)
 
-Recorded positions (51): “Sim” 38, “Não” 13.
-By area (every vote): abortion: “Sim” 8, “Não” 2; sex-based rights: “Sim” 1; parental rights and education: “Sim” 7, “Não” 5; free speech and civil liberties: “Sim” 3, “Não” 2; religious freedom: “Sim” 8, “Não” 2; marriage and family: “Sim” 4; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 9, “Não” 3; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 8 vote(s): followed 8.
+Recorded positions (94): “Sim” 54, “Não” 40.
+By area (every vote): abortion: “Sim” 14, “Não” 12; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Sim” 9, “Não” 6; free speech and civil liberties: “Sim” 3, “Não” 2; religious freedom: “Sim” 13, “Não” 9; marriage and family: “Não” 9, “Sim” 7; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 9, “Não” 3; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 21 vote(s): followed 21.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 12 Aug 2025 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 | 28 May 2025 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 3.224, de 2024, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-31 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+74 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (47)
 

@@ -20,13 +20,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PTB (first 22 February 2022, last 16 March 2022); PSD (first 22 March 2022, last 28 April 2026); UNIÃO (first 6 May 2026, last 14 October 2026).
+- Recorded at votes in the store: PTB (first 9 October 2019, last 16 March 2022); PSD (first 22 March 2022, last 28 April 2026); UNIÃO (first 6 May 2026, last 14 October 2026).
 
-## Votes on our ground (40)
+## Votes on our ground (72)
 
-Recorded positions (40): “Sim” 25, “Não” 15.
-By area (every vote): abortion: “Sim” 4, “Não” 1; sex-based rights: “Sim” 1; parental rights and education: “Não” 8, “Sim” 4; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 7, “Não” 1; marriage and family: “Sim” 1; gambling and betting: “Sim” 6, “Não” 3; drug decriminalisation: “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 13 vote(s): followed 13.
+Recorded positions (72): “Sim” 38, “Não” 34.
+By area (every vote): abortion: “Não” 7, “Sim” 7; sex-based rights: “Sim” 2; parental rights and education: “Não” 9, “Sim” 4; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 13, “Não” 4; marriage and family: “Não” 9, “Sim” 5; gambling and betting: “Sim” 6, “Não” 3; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 39 vote(s): followed 37, differed 2.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 28 May 2025 | Não | PSD (at the vote) | [Suprimido o texto. Sim: 152; Não: 220; Abstenção: 1; Total: 373.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 26 Nov 2024 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 355; Não: 35; Total: 390.; on: PL 3224/2024: Institui a Campanha Nacional de U…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+52 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (38)
 

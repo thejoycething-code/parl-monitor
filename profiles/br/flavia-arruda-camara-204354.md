@@ -17,15 +17,15 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 5 April 2022, last 21 December 2022).
+- Recorded at votes in the store: PL (first 9 October 2019, last 21 December 2022).
 
-## Votes on our ground (8)
+## Votes on our ground (27)
 
-Recorded positions (8): “Sim” 5, “Não” 3.
-By area (every vote): abortion: “Sim” 2; parental rights and education: “Não” 3, “Sim” 2; religious freedom: “Sim” 1; marriage and family: “Sim” 2.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 8 vote(s): followed 8.
+Recorded positions (27): “Sim” 14, “Não” 13.
+By area (every vote): abortion: “Sim” 2; sex-based rights: “Sim” 1; parental rights and education: “Não” 3, “Sim” 2; religious freedom: “Sim” 2; marriage and family: “Não” 10, “Sim” 10.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 26 vote(s): followed 23, differed 2, free vote 1.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -37,6 +37,20 @@ Every vote:
 | 18 May 2022 | Não | PL (at the vote) | [Rejeitado o Requerimento. Sim: 47; não: 275; abstenção: 2; total: 324.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: against the request (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 18 May 2022 | Sim | PL (at the vote) | [Aprovado o Requerimento. Sim: 290; não: 144; abstenção: 1; total: 435.; on: PL 2401/2019: Dispõe sobre o exercício do direito à educação do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2198615) · bill's areas · party line: Sim | parental rights and education, tier 2 |
 | 4 May 2022 | Sim | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; não: 32; abstenção: 1; total: 391.; on: PL 4606/2019: Veda qualquer alter…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2216376) · bill's areas · party line: Sim | religious freedom, tier 2 |
+| 22 Dec 2020 | Sim | PL (at the vote) | [Rejeitado o Requerimento de Urgência (Art. 155 do RICD). Sim: 223; não: 217; abstenção: 2; total: 442.; on: PL 1531/2015: Altera a Lei nº 9…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1278746) · bill's areas · party line: Liberado | sex-based rights, religious freedom, tier 2 |
+| 3 Dec 2020 | Não | PL (at the vote) | [Rejeitada a Emenda de Comissão nº 27. Sim: 110; não: 242; abstenção: 1; total: 353.; on: MPV 996/2020: Institui o Programa Casa Verde e Ama…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
+| 3 Dec 2020 | Sim | PL (at the vote) | [Aprovada a Subemenda Substitutiva oferecida ao Projeto de Lei de Conversão, ressalvados os destaques. Sim: 367; não: 7; abstenção: 1; total…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Sim | marriage and family, tier 2 |
+| 3 Dec 2020 | Não | PL (at the vote) | [Rejeitada a admissibilidade dos destaques simples. Em consequência, ficam prejudicados os referidos destaques. Sim: 9; não: 266; total: 275…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
+| 3 Dec 2020 | Sim | PL (at the vote) | [Aprovado o Requerimento. Sim: 291; não: 1; total: 292.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENTA: Institui o…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Sim | marriage and family, tier 2 |
+| 3 Dec 2020 | Sim | PL (at the vote) | [Aprovado, em apreciação preliminar, o Parecer da Comissão Mista, na parte em que manifesta opinião favorável quanto ao atendimento dos pres…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Sim | marriage and family, tier 2 |
+| 3 Dec 2020 | Não | PL (at the vote) | [Rejeitado o Requerimento. Sim: 2; não: 269; total: 271.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENTA: Institui o…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
+| 3 Dec 2020 | Não | PL (at the vote) | [Rejeitado o Requerimento. Sim: 1: não: 290; total: 291.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENTA: Institui o…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
+| 3 Dec 2020 | Não | PL (at the vote) | [Rejeitado o Requerimento. Sim: 3; não: 269; abstenção: 1; total: 273.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMEN…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
+| 3 Dec 2020 | Não | PL (at the vote) | [Rejeitado o Requerimento. Sim: 3; não: 328; total: 331.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENTA: Institui o…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
+| 3 Dec 2020 | Não | PL (at the vote) | [Rejeitado o Requerimento. Sim: 2; não: 255; abstenção: 1; total: 258.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMEN…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
+| 3 Dec 2020 | Sim | PL (at the vote) | [Rejeitado o Requerimento. Sim: 4; não: 308; total: 312.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENTA: Institui o…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
+
+7 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

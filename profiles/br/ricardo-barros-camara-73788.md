@@ -21,13 +21,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 22 February 2022, last 14 October 2026).
+- Recorded at votes in the store: PP (first 15 October 2019, last 14 October 2026).
 
-## Votes on our ground (41)
+## Votes on our ground (87)
 
-Recorded positions (41): “Sim” 24, “Não” 17.
-By area (every vote): abortion: “Sim” 2; sex-based rights: “Sim” 1; parental rights and education: “Não” 9, “Sim” 5; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 9, “Não” 1; marriage and family: “Sim” 1; gambling and betting: “Não” 5, “Sim” 4; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 21 vote(s): followed 21.
+Recorded positions (87): “Sim” 44, “Não” 43.
+By area (every vote): abortion: “Não” 11, “Sim” 7; sex-based rights: “Sim” 2; parental rights and education: “Não” 10, “Sim” 7; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 16, “Não” 6; marriage and family: “Não” 9, “Sim” 6; gambling and betting: “Não” 5, “Sim” 5; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 65 vote(s): followed 63, differed 1, free vote 1.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 28 May 2025 | Sim | PP (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 3.224, de 2024, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Não | PP (at the vote) | [Rejeitado o Requerimento. Sim: 64; Não: 197; Abstenção: 1; Total: 262.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consci…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-21 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+67 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 

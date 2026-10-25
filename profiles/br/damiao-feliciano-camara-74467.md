@@ -21,13 +21,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 22 February 2022, last 6 April 2022); UNIÃO (first 11 April 2022, last 14 October 2026).
+- Recorded at votes in the store: PDT (first 9 October 2019, last 6 April 2022); UNIÃO (first 11 April 2022, last 14 October 2026).
 
-## Votes on our ground (47)
+## Votes on our ground (81)
 
-Recorded positions (47): “Sim” 32, “Não” 15.
-By area (every vote): abortion: “Sim” 11; sex-based rights: “Sim” 2; parental rights and education: “Não” 6, “Sim” 4; free speech and civil liberties: “Sim” 2; religious freedom: “Sim” 6, “Não” 1; marriage and family: “Sim” 3; surrogacy and embryology: “Sim” 1; gambling and betting: “Não” 8, “Sim” 6; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 23 vote(s): followed 17, differed 6.
+Recorded positions (81): “Sim” 54, “Não” 27.
+By area (every vote): abortion: “Sim” 25, “Não” 4; sex-based rights: “Sim” 3; parental rights and education: “Não” 7, “Sim” 4; free speech and civil liberties: “Sim” 2; religious freedom: “Sim” 11, “Não” 3; marriage and family: “Não” 5, “Sim” 5; surrogacy and embryology: “Sim” 1; gambling and betting: “Não” 8, “Sim” 7; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 57 vote(s): followed 48, differed 9.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 30 Oct 2023 | Sim | UNIÃO (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; não: 55; total: 413.; on: PL 4968/2020: Altera a Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2305739) · bill's areas | abortion, tier 2 |
 | 13 Sep 2023 | Não | UNIÃO (at the vote) | [Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de ag…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
 
-27 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+61 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (13)
 

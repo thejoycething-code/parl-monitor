@@ -14,17 +14,18 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 22 February 2022, last 22 March 2022); REPUBLICANOS (first 23 March 2022, last 25 March 2026).
+- Recorded at votes in the store: PDT (first 9 October 2019, last 22 March 2022); REPUBLICANOS (first 23 March 2022, last 25 March 2026).
 
-## Votes on our ground (40)
+## Votes on our ground (89)
 
-Recorded positions (40): “Sim” 24, “Não” 14, “Abstenção” 2.
-By area (every vote): abortion: “Sim” 9, “Não” 1; sex-based rights: “Sim” 1; parental rights and education: “Não” 8, “Sim” 4; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 2; marriage and family: “Sim” 3; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 5, “Não” 3, “Abstenção” 2; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 7 vote(s): followed 3, differed 4.
+Recorded positions (89): “Sim” 47, “Não” 40, “Abstenção” 2.
+By area (every vote): abortion: “Sim” 15, “Não” 11; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 8, “Sim” 5; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 11, “Não” 8; marriage and family: “Sim” 9, “Não” 8; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 6, “Não” 3, “Abstenção” 2; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 54 vote(s): followed 22, differed 31, free vote 1.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +53,7 @@ The latest 20:
 | 21 Mar 2023 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 397; não: 1 ; total: 398.; on: PRC 31/2023: Altera o Regimento Interno da Câma…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349730) · bill's areas | abortion, tier 2 |
 | 30 Aug 2022 | Sim | REPUBLICANOS (at the vote) | [Mantido o texto. Sim: 238; não:100; total: 338.; on: MPV 1116/2022: Institui o Programa Emprega + Mulheres e Jovens e altera a Lei nº 11.77…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas | abortion, marriage and family, tier 2 |
 
-20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+69 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (8)
 

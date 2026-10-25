@@ -20,13 +20,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSC (first 22 February 2022, last 21 December 2022); REPUBLICANOS (first 14 March 2023, last 14 October 2026).
+- Recorded at votes in the store: PSC (first 9 October 2019, last 21 December 2022); REPUBLICANOS (first 14 March 2023, last 14 October 2026).
 
-## Votes on our ground (28)
+## Votes on our ground (71)
 
-Recorded positions (28): “Sim” 19, “Não” 9.
-By area (every vote): abortion: “Sim” 8, “Não” 1; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 2; marriage and family: “Sim” 3; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 7, “Não” 6; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 11 vote(s): followed 10, differed 1.
+Recorded positions (71): “Sim” 40, “Não” 31.
+By area (every vote): abortion: “Sim” 13, “Não” 7; sex-based rights: “Não” 1; parental rights and education: “Sim” 1; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 11, “Não” 5; marriage and family: “Não” 10, “Sim” 9; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 7, “Sim” 7; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 42 vote(s): followed 40, differed 2.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 30 Aug 2022 | Sim | PSC (at the vote) | [Aprovada a Medida Provisória nº 1.116 de 2022, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 395; não: 7; total:…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas · party line: Sim | abortion, marriage and family, tier 2 |
 | 11 May 2022 | Sim | PSC (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 334; não: 17; abstenção: 1; total: 352.; on: PL 4188/2020: Dispõe sobre as Gar…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2259975) · bill's areas · party line: Sim | religious freedom, tier 2 |
 
-8 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+51 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (8)
 

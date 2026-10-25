@@ -15,18 +15,19 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
+- free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 5 April 2022, last 14 October 2026).
+- Recorded at votes in the store: DEM (first 9 October 2019, last 17 November 2021); PSD (first 5 April 2022, last 14 October 2026).
 
-## Votes on our ground (35)
+## Votes on our ground (48)
 
-Recorded positions (35): “Sim” 30, “Não” 5.
-By area (every vote): abortion: “Sim” 8; sex-based rights: “Sim” 1; parental rights and education: “Sim” 9, “Não” 2; free speech and civil liberties: “Sim” 2; religious freedom: “Sim” 10, “Não” 1; marriage and family: “Sim” 3; gambling and betting: “Não” 2, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 12 vote(s): followed 6, differed 6.
+Recorded positions (48): “Sim” 35, “Não” 13.
+By area (every vote): abortion: “Sim” 8; sex-based rights: “Sim” 1; parental rights and education: “Sim” 9, “Não” 2; free speech and civil liberties: “Sim” 2; religious freedom: “Sim” 10, “Não” 1; marriage and family: “Não” 8, “Sim” 8; gambling and betting: “Não” 2, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 25 vote(s): followed 19, differed 6.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 5, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +55,7 @@ The latest 20:
 | 30 Oct 2023 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 401; não: 37; total: 438.; on: PL 2275/2022: Dispõe sobre medidas para prevenç…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2391621) · bill's areas | abortion, tier 2 |
 | 1 Aug 2023 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 328; não: 48; total: 376.; on: PL 1037/2023: Altera a Lei nº 8.036, de 11 de m…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2350875) · bill's areas | abortion, tier 2 |
 
-15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+28 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (10)
 

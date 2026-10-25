@@ -2027,6 +2027,25 @@
       "published_utc": "2026-10-24T23:52:58Z",
       "sha256": "eb8e38e3df3e0402bc8272c0f5039136b1ba8b64550265469e8f3ed19b07cb64"
     },
+    "2026-10-25": {
+      "bytes": 154150938,
+      "feeds": [
+        "attendance",
+        "br-agenda",
+        "br-chamber",
+        "br-govdocs",
+        "br-petitions",
+        "br-pq-answers",
+        "br-regional-agenda",
+        "br-rollcalls",
+        "br-states",
+        "member-intel"
+      ],
+      "files": 295,
+      "published_by": "local",
+      "published_utc": "2026-10-25T01:27:50Z",
+      "sha256": "b9464d54154427e34b8d04e68fa499cf2d9572472ccc41b967087194ec4112a3"
+    },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
       "feeds": [

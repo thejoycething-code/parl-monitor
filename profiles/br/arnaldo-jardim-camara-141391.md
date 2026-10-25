@@ -20,13 +20,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: CIDADANIA (first 22 February 2022, last 14 October 2026).
+- Recorded at votes in the store: CIDADANIA (first 9 October 2019, last 14 October 2026).
 
-## Votes on our ground (48)
+## Votes on our ground (100)
 
-Recorded positions (48): “Sim” 31, “Não” 17.
-By area (every vote): abortion: “Sim” 7, “Não” 2; sex-based rights: “Sim” 2; parental rights and education: “Sim” 5, “Não” 3; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 5, “Não” 3; marriage and family: “Sim” 3; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 8, “Sim” 8; drug decriminalisation: “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 12 vote(s): followed 12.
+Recorded positions (100): “Sim” 55, “Não” 45.
+By area (every vote): abortion: “Não” 13, “Sim” 13; sex-based rights: “Sim” 3; parental rights and education: “Sim” 7, “Não” 4; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 13, “Não” 11; marriage and family: “Sim” 10, “Não” 8; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 9, “Não” 8; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 61 vote(s): followed 60, differed 1.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 2, against us 2.
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 26 Nov 2024 | Sim | CIDADANIA (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 355; Não: 35; Total: 390.; on: PL 3224/2024: Institui a Campanha Nacional de U…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 27 Feb 2024 | Sim | CIDADANIA (at the vote) | [Rejeitado o Requerimento. Sim: 237; não: 171; abstenção: 3; total: 411.; on: PL 5996/2023: Altera a Lei no 9.394, de 20 de dezembro de 1996…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2412941) · bill's areas | parental rights and education, tier 2 |
 
-28 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+80 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (24)
 

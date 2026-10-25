@@ -15,18 +15,19 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 22 February 2022, last 14 October 2026).
+- Recorded at votes in the store: PSD (first 9 October 2019, last 14 October 2026).
 
-## Votes on our ground (25)
+## Votes on our ground (64)
 
-Recorded positions (25): “Sim” 18, “Não” 7.
-By area (every vote): abortion: “Sim” 5, “Não” 1; parental rights and education: “Não” 3, “Sim” 3; free speech and civil liberties: “Sim” 2; religious freedom: “Sim” 6; marriage and family: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 3, “Sim” 2.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 7 vote(s): followed 7.
+Recorded positions (64): “Sim” 40, “Não” 24.
+By area (every vote): abortion: “Sim” 8, “Não” 4; parental rights and education: “Não” 5, “Sim” 4; free speech and civil liberties: “Sim” 2; religious freedom: “Sim” 19, “Não” 4; marriage and family: “Não” 8, “Sim” 6; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 3, “Sim” 2.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 45 vote(s): followed 44, differed 1.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +55,7 @@ The latest 20:
 | 30 Aug 2022 | Sim | PSD (at the vote) | [Aprovada a Medida Provisória nº 1.116 de 2022, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 395; não: 7; total:…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas · party line: Sim | abortion, marriage and family, tier 2 |
 | 19 May 2022 | Sim | PSD (at the vote) | [Mantido o texto. Sim: 206; não: 89; total: 295.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Sim · their vote meant: to keep the challenged part of PL 1338/2022 (Home education (educação domiciliar)) as drafted (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 
-5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+44 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (33)
 

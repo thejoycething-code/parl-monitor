@@ -17,15 +17,15 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: NOVO (first 22 February 2022, last 21 December 2022).
+- Recorded at votes in the store: NOVO (first 15 October 2019, last 21 December 2022).
 
-## Votes on our ground (14)
+## Votes on our ground (71)
 
-Recorded positions (14): “Não” 8, “Sim” 6.
-By area (every vote): abortion: “Sim” 2; parental rights and education: “Sim” 2, “Não” 1; religious freedom: “Não” 2; marriage and family: “Sim” 2; gambling and betting: “Não” 5, “Sim” 2.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 14 vote(s): followed 14.
+Recorded positions (71): “Não” 38, “Sim” 33.
+By area (every vote): abortion: “Não” 13, “Sim” 7; sex-based rights: “Não” 1; parental rights and education: “Sim” 5, “Não” 1; religious freedom: “Sim” 11, “Não” 9; marriage and family: “Não” 10, “Sim” 9; gambling and betting: “Não” 5, “Sim” 3.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 71 vote(s): followed 66, differed 2, free vote 3.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -43,6 +43,14 @@ Every vote:
 | 24 Feb 2022 | Não | NOVO (at the vote) | [Mantido o texto. Sim: 355; não: 36; abstenção: 5; total: 396.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
 | 23 Feb 2022 | Sim | NOVO (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei 442, de 1991, adotada pelo relator da Comissão Especial, ressalvados os Destaque…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 | 23 Feb 2022 | Não | NOVO (at the vote) | [Rejeitado o Requerimento. Sim: 211; não: 243; abstenção: 1; total: 455.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , ref…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
+| 17 Feb 2022 | Sim | NOVO (at the vote) | [Rejeitada a Emenda de Plenário n° 14. Sim: 136; não: 310; abstenção: 1; total: 447.; on: PL 9432/2017: Altera dispositivos do Decreto-lei n…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2166877) · bill's areas · party line: Sim | parental rights and education, tier 2 |
+| 17 Feb 2022 | Sim | NOVO (at the vote) | [Mantido o texto. Sim: 291; não: 134; abstenção: 1; total: 426.; on: PL 9432/2017: Altera dispositivos do Decreto-lei nº 1.001, de 21 de out…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2166877) · bill's areas · party line: Sim | parental rights and education, tier 2 |
+| 16 Feb 2022 | Não | NOVO (at the vote) | [Rejeitado o destaque. Sim: 115; não: 244; abstenção: 1; total: 360.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
+| 16 Feb 2022 | Não | NOVO (at the vote) | [Rejeitado o destaque. Sim: 116; não: 258; abstenção: 1; total: 375.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
+| 16 Feb 2022 | Não | NOVO (at the vote) | [Rejeitado o destaque. Sim: 128; não: 255; abstenção: 1; total: 384.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
+| 16 Feb 2022 | Não | NOVO (at the vote) | [Rejeitada a Emenda do Senado Federal ao Projeto de Lei nº 2.058, de 2021. Sim: 121; não: 235; abstenção: 2; total: 358.; on: PL 2058/2021:…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
+
+51 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

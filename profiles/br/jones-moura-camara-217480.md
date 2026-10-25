@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 22 February 2022, last 21 December 2023).
+- Recorded at votes in the store: PSD (first 15 September 2021, last 21 December 2023).
 
-## Votes on our ground (30)
+## Votes on our ground (62)
 
-Recorded positions (30): “Sim” 16, “Não” 14.
-By area (every vote): abortion: “Sim” 6; parental rights and education: “Não” 8, “Sim” 4; religious freedom: “Sim” 1; marriage and family: “Sim” 3; gambling and betting: “Não” 6, “Sim” 5.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 18 vote(s): followed 18.
+Recorded positions (62): “Sim” 33, “Não” 29.
+By area (every vote): abortion: “Não” 12, “Sim” 10; parental rights and education: “Não” 9, “Sim” 6; religious freedom: “Sim” 11, “Não” 2; marriage and family: “Sim” 3; gambling and betting: “Não” 6, “Sim” 6.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 50 vote(s): followed 49, free vote 1.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 19 May 2022 | Não | PSD (at the vote) | [Rejeitada a Emenda de Plenário n° 14. Sim: 123; não: 220; total: 343.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 19 May 2022 | Não | PSD (at the vote) | [Rejeitada a Emenda de Plenário n° 6. Sim: 111; não: 252: total: 363.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 
-10 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+42 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 

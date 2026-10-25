@@ -1,13 +1,14 @@
 {
  "br-altera-a-da-lei-n-13-756-de-12-de-dezembro-de-20-camara-83069-9": {
   "changelog": [
-   "2026-10-24 tools/country_briefs.py drafted every cell"
+   "2026-10-24 tools/country_briefs.py drafted every cell",
+   "2026-10-25 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "f7fbba72653a63bff3f1d6af0de673fe34954642c727e597d8b2d2d986ffed5a",
+  "content": "fb5ea12d186f56d4c5e64b4308496721aa617002542b4059dcc6581feaa4e061",
   "generated": "2026-10-24",
   "key": "camara-83069-9",
   "ready": false,
-  "sha": "0c331351bff14347f4906db0f4bbf7039cf9444bc7db2badb1710ab6bbbdfa55",
+  "sha": "a4a724b3b14862fc1ead268e549d22019a2b7edf03beb62e79b57367bab34a50",
   "title": "Altera a da Lei nº 13.756, de 12 de dezembro de 2018, para destinar percentual do produto da arrecadação dos operadores da loteria de apostas de quota fixa para o Fundo Nacional de Assistência Social - FNAS."
  },
  "br-altera-a-lei-n-14-597-de-14-de-junho-de-2023-par-camara-83045-3": {
@@ -23,13 +24,14 @@
  },
  "br-institui-a-semana-nacional-de-combate-a-ludopati-camara-83069-4": {
   "changelog": [
-   "2026-10-24 tools/country_briefs.py drafted every cell"
+   "2026-10-24 tools/country_briefs.py drafted every cell",
+   "2026-10-25 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "c56c19554a5c95edf7e322d1de5575424956e7ba1b8660f86160d0967c63fb8e",
+  "content": "827f3d96a71715af023fed3480aab496bbd4934450cbfd566e1ac18429144f61",
   "generated": "2026-10-24",
   "key": "camara-83069-4",
   "ready": false,
-  "sha": "b67f6d667d694695164d575290b1cc0aaaf944670d1253170c94e9037683223c",
+  "sha": "00b5024b887e2c5500a241efa970585997bcd5d720dabd25970551cde88639fc",
   "title": "Institui a \"Semana Nacional de Combate à Ludopatia e Proteção de Crianças e Adolescentes contra os Perigos dos Jogos de Azar\" e dá outras providências."
  }
 }

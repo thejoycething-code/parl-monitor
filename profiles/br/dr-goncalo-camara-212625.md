@@ -17,18 +17,20 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PODE (first 9 July 2024, last 16 October 2024).
+- Recorded at votes in the store: AVANTE (first 4 December 2019, last 11 December 2019); REPUBLICANOS (first 16 December 2019, last 15 July 2021); PODE (first 9 July 2024, last 16 October 2024).
 
-## Votes on our ground (1)
+## Votes on our ground (3)
 
-Recorded positions (1): “Sim” 1.
-By area (every vote): surrogacy and embryology: “Sim” 1.
+Recorded positions (3): “Sim” 3.
+By area (every vote): abortion: “Sim” 2; surrogacy and embryology: “Sim” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 16 Oct 2024 | Sim | PODE (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 149; Não: 204; Total: 353.; on: PL 5010/2013: Dispõe sobre o controle de material genético animal…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=565397) · bill's areas | surrogacy and embryology, tier 2 |
+| 15 Jul 2021 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 334; não: 103; total: 437.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas | abortion, tier 2 |
+| 6 Jul 2021 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 428; não: 8; total: 436.; on: PL 2112/2021: Altera a Lei nº 14.124, de 10 de m…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2288319) · bill's areas | abortion, tier 2 |
 
 ## Notes
 

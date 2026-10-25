@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PROS (first 7 June 2022, last 8 June 2022); UNIÃO (first 14 June 2022, last 31 August 2022).
+- Recorded at votes in the store: PROS (first 5 August 2020, last 8 June 2022); UNIÃO (first 14 June 2022, last 31 August 2022).
 
 ## Votes on our ground (2)
 

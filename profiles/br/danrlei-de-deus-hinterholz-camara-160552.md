@@ -21,13 +21,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 5 April 2022, last 1 September 2026).
+- Recorded at votes in the store: PSD (first 9 October 2019, last 1 September 2026).
 
-## Votes on our ground (34)
+## Votes on our ground (41)
 
-Recorded positions (34): “Sim” 20, “Não” 14.
-By area (every vote): abortion: “Sim” 4, “Não” 2; sex-based rights: “Sim” 1; parental rights and education: “Não” 10, “Sim” 4; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 8, “Não” 1; marriage and family: “Sim” 2; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 13 vote(s): followed 13.
+Recorded positions (41): “Sim” 24, “Não” 17.
+By area (every vote): abortion: “Sim” 4, “Não” 2; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 10, “Sim” 4; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 8, “Não” 2; marriage and family: “Sim” 6, “Não” 2; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 20 vote(s): followed 18, differed 1, free vote 1.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 28 May 2025 | Não | PSD (at the vote) | [Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Não | PSD (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 3.224, de 2024, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-14 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+21 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 

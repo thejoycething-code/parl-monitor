@@ -20,13 +20,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PATRIOTA (first 22 February 2022, last 29 March 2022); PL (first 30 March 2022, last 8 April 2026); PSDB (first 15 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PATRIOTA (first 9 October 2019, last 29 March 2022); PSDB (first 11 December 2019, last 14 October 2026); PL (first 30 March 2022, last 8 April 2026).
 
-## Votes on our ground (72)
+## Votes on our ground (134)
 
-Recorded positions (72): “Sim” 46, “Não” 26.
-By area (every vote): abortion: “Sim” 12, “Não” 2; sex-based rights: “Não” 1; parental rights and education: “Não” 11, “Sim” 7; free speech and civil liberties: “Não” 3, “Sim” 2; religious freedom: “Sim” 11, “Não” 3; marriage and family: “Sim” 6; prostitution and trafficking: “Não” 1; gambling and betting: “Sim” 11, “Não” 7.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 56 vote(s): followed 45, differed 7, free vote 4.
+Recorded positions (134): “Sim” 72, “Não” 62.
+By area (every vote): abortion: “Sim” 18, “Não” 13; sex-based rights: “Não” 2, “Sim” 2; parental rights and education: “Não” 12, “Sim” 9; free speech and civil liberties: “Não” 3, “Sim” 2; religious freedom: “Sim” 19, “Não” 13; marriage and family: “Sim” 13, “Não” 11; prostitution and trafficking: “Não” 1; gambling and betting: “Sim” 11, “Não” 8; drug decriminalisation: “Não” 2, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 104 vote(s): followed 90, differed 9, free vote 5.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 8 Oct 2025 | Sim | PL (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 | 20 Aug 2025 | Sim | PL (at the vote) | [Aprovada a matéria destacada. Fica mantido o texto do Relator. Resultado: 27 votos "Sim", 18 votos "Não". Quórum de votação: 45 votos.; on:…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2428122) · bill's areas · party line: Sim | free speech and civil liberties, tier 2 |
 
-52 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+114 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (36)
 

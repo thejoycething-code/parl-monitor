@@ -21,13 +21,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 22 February 2022, last 14 October 2026).
+- Recorded at votes in the store: PSD (first 9 October 2019, last 14 October 2026).
 
-## Votes on our ground (46)
+## Votes on our ground (97)
 
-Recorded positions (46): “Sim” 30, “Não” 16.
-By area (every vote): abortion: “Sim” 5, “Não” 1; parental rights and education: “Não” 10, “Sim” 9; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 7, “Não” 2; marriage and family: “Sim” 3; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 6, “Não” 1; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 22 vote(s): followed 20, differed 2.
+Recorded positions (97): “Sim” 56, “Não” 41.
+By area (every vote): abortion: “Não” 11, “Sim” 11; sex-based rights: “Não” 2; parental rights and education: “Não” 11, “Sim” 10; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 18, “Não” 8; marriage and family: “Sim” 10, “Não” 7; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 7, “Não” 1; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 72 vote(s): followed 65, differed 5, free vote 2.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 28 May 2025 | Sim | PSD (at the vote) | [Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Sim | PSD (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 3.224, de 2024, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-26 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+77 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (28)
 

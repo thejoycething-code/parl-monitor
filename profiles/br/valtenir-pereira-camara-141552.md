@@ -4,6 +4,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** MDB; latest seen in the member list
 - **Constituency or region:** MT
+- **Status:** not on the source's current list
 - **Source id:** `camara-141552`
 
 ## Length of service
@@ -16,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 8 March 2022, last 14 July 2022).
+- Recorded at votes in the store: MDB (first 12 May 2021, last 14 July 2022).
 
-## Votes on our ground (4)
+## Votes on our ground (14)
 
-Recorded positions (4): “Sim” 3, “Não” 1.
-By area (every vote): parental rights and education: “Sim” 2, “Não” 1; religious freedom: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 3 vote(s): followed 1, differed 1, free vote 1.
+Recorded positions (14): “Sim” 9, “Não” 5.
+By area (every vote): abortion: “Sim” 5, “Não” 4; parental rights and education: “Sim” 2, “Não” 1; religious freedom: “Sim” 2.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 13 vote(s): followed 10, differed 2, free vote 1.
 
 Every vote:
 
@@ -32,6 +33,16 @@ Every vote:
 | 18 May 2022 | Sim | MDB (at the vote) | [Rejeitado o Requerimento. Sim: 47; não: 275; abstenção: 2; total: 324.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: to approve a procedural request (requerimento) on PL 1338/2022 (Home education (educação domiciliar)) (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 18 May 2022 | Não | MDB (at the vote) | [Aprovado o Requerimento. Sim: 290; não: 144; abstenção: 1; total: 435.; on: PL 2401/2019: Dispõe sobre o exercício do direito à educação do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2198615) · bill's areas · party line: Liberado | parental rights and education, tier 2 |
 | 4 May 2022 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; não: 32; abstenção: 1; total: 391.; on: PL 4606/2019: Veda qualquer alter…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2216376) · bill's areas · party line: Sim | religious freedom, tier 2 |
+| 6 Oct 2021 | Não | MDB (at the vote) | [Mantido o texto. Sim: 272; não: 108; total: 380.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para disciplinar as ativ…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Sim | abortion, tier 2 |
+| 6 Oct 2021 | Sim | MDB (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 2.058, de 2021, adotada pela relatora da Comissão de Defesa dos Direitos da M…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Sim | abortion, tier 2 |
+| 6 Oct 2021 | Não | MDB (at the vote) | [Rejeitado o Requerimento. Sim: 105; não: 285; total: 390.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para disciplina…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
+| 6 Oct 2021 | Não | MDB (at the vote) | [Rejeitado o Requerimento. Sim: 121; não: 318; total: 439.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para disciplina…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
+| 6 Oct 2021 | Não | MDB (at the vote) | [Rejeitado o Destaque. Sim: 123; não: 267; total: 390.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para disciplinar as…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
+| 6 Oct 2021 | Sim | MDB (at the vote) | [Mantido o texto. Sim: 263; não: 116; total: 379.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para disciplinar as ativ…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Sim | abortion, tier 2 |
+| 6 Oct 2021 | Sim | MDB (at the vote) | [Mantido o texto. Sim: 282; não: 108; total: 390.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para disciplinar as ativ…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Sim | abortion, tier 2 |
+| 21 Sep 2021 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 413; não: 6; total: 419.; on: PLP 134/2019: Estabelece as condições legais req…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas · party line: Sim | religious freedom, tier 2 |
+| 15 Jul 2021 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 334; não: 103; total: 437.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Sim | abortion, tier 2 |
+| 6 Jul 2021 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 428; não: 8; total: 436.; on: PL 2112/2021: Altera a Lei nº 14.124, de 10 de m…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2288319) · bill's areas · party line: Sim | abortion, tier 2 |
 
 ## Notes
 

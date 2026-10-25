@@ -20,13 +20,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 22 February 2022, last 18 September 2024); PSB (first 12 February 2025, last 14 October 2026).
+- Recorded at votes in the store: PL (first 9 October 2019, last 18 September 2024); PSB (first 11 December 2019, last 14 October 2026).
 
-## Votes on our ground (31)
+## Votes on our ground (56)
 
-Recorded positions (31): “Sim” 20, “Não” 11.
-By area (every vote): abortion: “Sim” 4, “Não” 2; parental rights and education: “Não” 3, “Sim” 1; free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 6; marriage and family: “Sim” 2; gambling and betting: “Sim” 7, “Não” 6; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 22 vote(s): followed 5, differed 10, free vote 7.
+Recorded positions (56): “Sim” 32, “Não” 24.
+By area (every vote): abortion: “Sim” 9, “Não” 7; parental rights and education: “Não” 4, “Sim” 3; free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 9; marriage and family: “Não” 7, “Sim” 4; gambling and betting: “Sim” 7, “Não” 6; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 46 vote(s): followed 29, differed 10, free vote 7.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0.
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 13 Sep 2023 | Não | PL (at the vote) | [Suprimido o texto. Sim: 222; não: 242; abstenção: 2; total: 466.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · party line: Não | gambling and betting, tier 2 |
 | 14 Jun 2023 | Sim | PL (at the vote) | [Aprovada a Medida Provisória nº 1.165 de 2023, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 353; não: 58; absten…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351990) · bill's areas · party line: Liberado | abortion, marriage and family, tier 2 |
 
-11 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+36 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (26)
 
