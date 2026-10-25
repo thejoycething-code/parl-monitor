@@ -43,9 +43,10 @@ Every vote:
 | 17 Feb 2026 | [Anlasslose IP-Adressspeicherung und die verfassungsrechtlichen Grenzen der Vorratsdatenspeicherung](https://dip.bundestag.de/vorgang/-/331274) | 331274 | Kleine Anfrage: named on the cover with the Fraktion | free speech and civil liberties |
 | 29 Sep 2025 | [Umgang der Bundesregierung mit dem Abschlussbericht der Kommission zur reproduktiven Selbstbestimmung und Fortpflanzungsmedizin](https://dip.bundestag.de/vorgang/-/326260) | 326260 | Kleine Anfrage: named on the cover with the Fraktion | surrogacy and embryology |
 
-## Committees and groups (4)
+## Committees and groups (5)
 
 - **Committees:** **Ausschuss für Bildung, Familie, Senioren, Frauen und Jugend (ordentliches Mitglied)** (on our ground: the family committee (Bildung, Familie, Senioren, Frauen und Jugend)); **Kinderkommission - Kommission zur Wahrnehmung der Belange der Kinder (stellvertretendes Mitglied)** (on our ground: the Kinderkommission, the children's commission of the family committee); Auswärtiger Ausschuss (ordentliches Mitglied); Unterausschuss Auswärtige Kultur- und Bildungspolitik (ordentliches Mitglied).
+- **Cross-party groups:** Deutsch-Portugiesische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

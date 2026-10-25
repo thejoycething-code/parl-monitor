@@ -30,9 +30,10 @@ Every vote:
 | 15 Oct 2025 | [Privatsphäre schützen - Nein zur EU-Chatkontrolle](https://dip.bundestag.de/vorgang/-/326902) | 326902 | Antrag: named on the cover with the Fraktion | free speech and civil liberties |
 | 7 Oct 2025 | [Dem Deutschen Volke - Unsere Zukunft gestalten und durch geeignete Familienpolitik sichern](https://dip.bundestag.de/vorgang/-/326581) | 326581 | Antrag: named on the cover with the Fraktion | marriage and family |
 
-## Committees and groups (2)
+## Committees and groups (3)
 
 - **Committees:** Ausschuss für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (ordentliches Mitglied); Parlamentarischer Beirat für nachhaltige Entwicklung und Zukunftsfragen (ordentliches Mitglied).
+- **Cross-party groups:** Deutsch-Spanische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -23,9 +23,10 @@ Every vote:
 | 8 Oct 2026 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 29 Jan 2026 | no\_show | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
 
-## Committees and groups (3)
+## Committees and groups (4)
 
 - **Committees:** **Ausschuss für Bildung, Familie, Senioren, Frauen und Jugend (ordentliches Mitglied)** (on our ground: the family committee (Bildung, Familie, Senioren, Frauen und Jugend)); **Ausschuss für Gesundheit (stellvertretendes Mitglied)** (on our ground: the health committee (abortion, assisted dying, gender medicine, embryology)); Ausschuss für Forschung, Technologie, Raumfahrt und Technikfolgenabschätzung (Obmann; ordentliches Mitglied).
+- **Cross-party groups:** Deutsch-Ägyptische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -36,9 +36,10 @@ Every vote:
 |---|---|---|---|---|
 | 24 Apr 2026 | [Mögliche Einführung des Nordischen Modells für Prostitution](https://dip.bundestag.de/vorgang/-/334886) | 334886 | Schriftliche Frage: named by DIP | prostitution and trafficking |
 
-## Committees and groups (2)
+## Committees and groups (3)
 
 - **Committees:** Ausschuss für Landwirtschaft, Ernährung und Heimat (ordentliches Mitglied); Haushaltsausschuss (ordentliches Mitglied).
+- **Cross-party groups:** Deutsch-Griechische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -29,9 +29,10 @@ Every vote:
 |---|---|---|---|---|
 | 23 Jun 2026 | [Steuern auf kleine und mittlere Einkommen senken - Spitzen- und Kapitaleinkommen gerecht besteuern - Ehegattensplitting reformieren](https://dip.bundestag.de/vorgang/-/336554) | 336554 | Antrag: named on the cover with the Fraktion | marriage and family |
 
-## Committees and groups (2)
+## Committees and groups (3)
 
 - **Committees:** Haushaltsausschuss (ordentliches Mitglied); Innenausschuss (stellvertretendes Mitglied).
+- **Cross-party groups:** Parlamentariergruppe Anden-Staaten (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

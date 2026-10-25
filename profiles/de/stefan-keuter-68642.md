@@ -36,9 +36,10 @@ Every vote:
 | 17 Feb 2026 | [Anlasslose IP-Adressspeicherung und die verfassungsrechtlichen Grenzen der Vorratsdatenspeicherung](https://dip.bundestag.de/vorgang/-/331274) | 331274 | Kleine Anfrage: named on the cover with the Fraktion | free speech and civil liberties |
 | 15 Jan 2026 | [Lagebild Organisierte Kriminalität - Clankriminalität, Cybercrime und Menschenhandel](https://dip.bundestag.de/vorgang/-/330148) | 330148 | Kleine Anfrage: named on the cover with the Fraktion | prostitution and trafficking |
 
-## Committees and groups (3)
+## Committees and groups (4)
 
 - **Committees:** Auswärtiger Ausschuss (Obmann; ordentliches Mitglied); Gemeinsamer Ausschuss (ordentliches Mitglied); Unterausschuss Internationale Ordnung, Vereinte Nationen und internationale Organisationen (Obmann; ordentliches Mitglied).
+- **Cross-party groups:** Parlamentariergruppe Cono Sur-Staaten (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

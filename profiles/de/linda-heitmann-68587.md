@@ -30,9 +30,10 @@ Every vote:
 | 29 Jul 2026 | [Selbstbestimmung und Versorgungssicherheit bei Geschlechtsinkongruenz gewährleisten](https://dip.bundestag.de/vorgang/-/337917) | 337917 | Antrag: named on the cover with the Fraktion | gender medicine and children |
 | 28 Jan 2026 | [Kassenzulassung des nicht-invasiven Pränataltests - Monitoring der Konsequenzen und Einrichtung eines Gremiums](https://dip.bundestag.de/vorgang/-/330644) | 330644 | Antrag: co-signed (the signature block) | abortion |
 
-## Committees and groups (4)
+## Committees and groups (5)
 
 - **Committees:** **Ausschuss für Gesundheit (ordentliches Mitglied)** (on our ground: the health committee (abortion, assisted dying, gender medicine, embryology)); Ausschuss für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (stellvertretendes Mitglied); Ausschuss für Wahlprüfung, Immunität und Geschäftsordnung (stellvertretendes Mitglied); Wahlprüfungsausschuss (ordentliches Mitglied).
+- **Cross-party groups:** Deutsch-Irische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

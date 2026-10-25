@@ -30,9 +30,10 @@ Every vote:
 | 12 Feb 2026 | [Kirchenasyl in Deutschland - Stand: 31. Dezember 2025](https://dip.bundestag.de/vorgang/-/331092) | 331092 | Kleine Anfrage: named by DIP | religious freedom |
 | 8 Apr 2025 | [Kirchenasyl in Deutschland - Stand: 31. März 2025](https://dip.bundestag.de/vorgang/-/321187) | 321187 | Kleine Anfrage: named by DIP | religious freedom |
 
-## Committees and groups (3)
+## Committees and groups (4)
 
 - **Committees:** Gemeinsamer Ausschuss (stellvertretendes Mitglied); Innenausschuss (Obmann; ordentliches Mitglied); Verteidigungsausschuss (stellvertretendes Mitglied).
+- **Cross-party groups:** Deutsch-Österreichische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

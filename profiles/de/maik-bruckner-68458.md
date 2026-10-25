@@ -52,9 +52,10 @@ Every vote:
 | 23 May 2025 | [Bereitstellung der Funktion zur automatischen Verarbeitung des Geschlechtseintrags "unbestimmt/divers" im IT-Fachverfahren ALLEGRO](https://dip.bundestag.de/vorgang/-/322132) | 322132 | Schriftliche Frage: named by DIP | sex-based rights |
 | 25 Apr 2025 | [Einreise in die USA für nichtbinäre Personen](https://dip.bundestag.de/vorgang/-/321596) | 321596 | Schriftliche Frage: named by DIP | sex-based rights |
 
-## Committees and groups (4)
+## Committees and groups (5)
 
 - **Committees:** **Ausschuss für Bildung, Familie, Senioren, Frauen und Jugend (stellvertretendes Mitglied)** (on our ground: the family committee (Bildung, Familie, Senioren, Frauen und Jugend)); **Ausschuss für Gesundheit (stellvertretendes Mitglied)** (on our ground: the health committee (abortion, assisted dying, gender medicine, embryology)); Ausschuss für die Angelegenheiten der Europäischen Union (ordentliches Mitglied); Ausschuss für Kultur und Medien (stellvertretendes Mitglied).
+- **Cross-party groups:** Deutsch-Kanadische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

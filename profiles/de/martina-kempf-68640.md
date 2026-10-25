@@ -40,9 +40,10 @@ Every vote:
 | 31 Mar 2026 | [Erfassung psychischer Vorerkrankungen bei Jugendlichen und jungen Erwachsenen mit Geschlechtsdysphorie-Diagnose vor und nach Transitionieru…](https://dip.bundestag.de/vorgang/-/333274) | 333274 | Kleine Anfrage: named on the cover with the Fraktion | gender medicine and children |
 | 29 Sep 2025 | [Umgang der Bundesregierung mit dem Abschlussbericht der Kommission zur reproduktiven Selbstbestimmung und Fortpflanzungsmedizin](https://dip.bundestag.de/vorgang/-/326260) | 326260 | Kleine Anfrage: named on the cover with the Fraktion | surrogacy and embryology |
 
-## Committees and groups (4)
+## Committees and groups (5)
 
 - **Committees:** **Ausschuss für Bildung, Familie, Senioren, Frauen und Jugend (stellvertretendes Mitglied)** (on our ground: the family committee (Bildung, Familie, Senioren, Frauen und Jugend)); **Ausschuss für Gesundheit (stellvertretendes Mitglied)** (on our ground: the health committee (abortion, assisted dying, gender medicine, embryology)); **Ausschuss für Recht und Verbraucherschutz (ordentliches Mitglied)** (on our ground: the legal affairs committee (sex-based rights, free speech, family law, surrogacy)); Unterausschuss Europarecht (stellvertretendes Mitglied).
+- **Cross-party groups:** Deutsch-Tschechische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

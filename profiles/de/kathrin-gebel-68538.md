@@ -36,9 +36,10 @@ Every vote:
 | 24 Feb 2026 | [Wirtschafts- und gleichstellungspolitische Auswirkungen des Ehegattensplittings](https://dip.bundestag.de/vorgang/-/331608) | 331608 | Kleine Anfrage: named by DIP | marriage and family |
 | 26 Sep 2025 | [Einsatz einer unabhängigen Experten-Kommission zu den Evaluationsergebnissen des Prostituiertenschutzgesetzes](https://dip.bundestag.de/vorgang/-/327144) | 327144 | Schriftliche Frage: named by DIP | prostitution and trafficking |
 
-## Committees and groups (2)
+## Committees and groups (3)
 
 - **Committees:** **Ausschuss für Bildung, Familie, Senioren, Frauen und Jugend (ordentliches Mitglied)** (on our ground: the family committee (Bildung, Familie, Senioren, Frauen und Jugend)); **Ausschuss für Gesundheit (stellvertretendes Mitglied)** (on our ground: the health committee (abortion, assisted dying, gender medicine, embryology)).
+- **Cross-party groups:** Parlamentariergruppe Cono Sur-Staaten (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

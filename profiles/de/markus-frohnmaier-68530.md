@@ -29,9 +29,10 @@ Every vote:
 |---|---|---|---|---|
 | 27 Jun 2025 | [Förderung sowie Unterstützung von LGBTIQ- und Gender-Projekten sowie Abtreibung im Ausland](https://dip.bundestag.de/vorgang/-/322913) | 322913 | Große Anfrage: named on the cover with the Fraktion | abortion |
 
-## Committees and groups (1)
+## Committees and groups (2)
 
 - **Committees:** Auswärtiger Ausschuss (ordentliches Mitglied).
+- **Cross-party groups:** Deutsch-Indische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

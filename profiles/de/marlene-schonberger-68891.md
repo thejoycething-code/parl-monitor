@@ -36,9 +36,10 @@ Every vote:
 | 7 Aug 2025 | [Speicherung und Weitergabe von persönlichen Daten von Menschen, die das Selbstbestimmungsgesetz in Anspruch nehmen](https://dip.bundestag.de/vorgang/-/324509) | 324509 | Kleine Anfrage: named on the cover with the Fraktion | sex-based rights |
 | 25 Jul 2025 | [Anzahl der Betroffenen von Menschenhandel seit 2024](https://dip.bundestag.de/vorgang/-/324516) | 324516 | Schriftliche Frage: named by DIP | prostitution and trafficking |
 
-## Committees and groups (3)
+## Committees and groups (4)
 
 - **Committees:** Ausschuss für Forschung, Technologie, Raumfahrt und Technikfolgenabschätzung (stellvertretendes Mitglied); Ausschuss für Kultur und Medien (Obfrau; ordentliches Mitglied); Innenausschuss (ordentliches Mitglied).
+- **Cross-party groups:** Deutsch-Israelische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

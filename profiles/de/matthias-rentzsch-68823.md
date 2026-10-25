@@ -28,9 +28,10 @@ Every vote:
 |---|---|---|---|---|
 | 3 Mar 2026 | [Förderung von LGBTIQ-, Gender-Projekten und Abtreibung im Ausland](https://dip.bundestag.de/vorgang/-/332003) | 332003 | Kleine Anfrage: named on the cover with the Fraktion | abortion |
 
-## Committees and groups (2)
+## Committees and groups (3)
 
 - **Committees:** Ausschuss für wirtschaftliche Zusammenarbeit und Entwicklung (ordentliches Mitglied); Parlamentarischer Beirat für nachhaltige Entwicklung und Zukunftsfragen (stellvertretendes Mitglied).
+- **Cross-party groups:** Deutsch-Mexikanische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

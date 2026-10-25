@@ -39,9 +39,10 @@ Every vote:
 | 1 Sep 2026 | [Lage der christlichen Minderheit im Jemen im Kontext des langjährigen Bürgerkriegs und der dschihadistischen Bedrohung](https://dip.bundestag.de/vorgang/-/338726) | 338726 | Kleine Anfrage: named on the cover with the Fraktion | religious freedom |
 | 15 Jan 2026 | [Lagebild Organisierte Kriminalität - Clankriminalität, Cybercrime und Menschenhandel](https://dip.bundestag.de/vorgang/-/330148) | 330148 | Kleine Anfrage: named on the cover with the Fraktion | prostitution and trafficking |
 
-## Committees and groups (2)
+## Committees and groups (3)
 
 - **Committees:** **Ausschuss für Menschenrechte und humanitäre Hilfe (ordentliches Mitglied)** (on our ground: the human rights committee); Ausschuss für Arbeit und Soziales (stellvertretendes Mitglied).
+- **Cross-party groups:** Deutsch-Türkische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

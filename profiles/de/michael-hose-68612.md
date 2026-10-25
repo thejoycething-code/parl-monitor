@@ -29,7 +29,7 @@ Every vote:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (16)
+## Declared interests (17)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
@@ -40,8 +40,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 |  | Mitglied des Kuratoriums (ab 19.03.2026), Stiftung Haus der Geschichte der Bundesrepublik Deutschland |  |  |  |
 |  | Mitglied des Stadtrates, Stadt Erfurt |  |  |  |
 |  | Schulleiter, Rückkehrrecht (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Thüringer Ministerium für Bildung, Wissenschaft und Kultur |  |  |  |
-|  | Stellv. Generalsekretär (ab 21.09.2026), Christlich Demokratische Union Deutschlands |  |  |  |
+| Einkommen ab 01.11.2026 | Stellv. Generalsekretär (ab 21.09.2026), Christlich Demokratische Union Deutschlands |  | income level 2 |  |
 | Einkommen ab August 2025 | Fraktionsvorsitzender, Stadt Erfurt |  |  |  |
+| Einkommen bis 31.10.2026 | Stellv. Generalsekretär (ab 21.09.2026), Christlich Demokratische Union Deutschlands |  | income level 2 |  |
 | Einkommen bis Juli 2025 | Fraktionsvorsitzender, Stadt Erfurt |  |  |  |
 | Einkommen im Jahr 2025 | Fraktionsvorsitzender, Stadt Erfurt |  |  |  |
 | Einkommen im Jahr 2025 | Mitglied des Aufsichtsrates, SWE Stadtwerke Erfurt GmbH |  | income level 2 |  |
@@ -50,7 +51,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Einkommen im Jahr 2026 | Mitglied des Aufsichtsrates, SWE Stadtwerke Erfurt GmbH |  | income level 1 |  |
 | Einkommen im Jahr 2026 | Stellv. Vorsitzender des Aufsichtsrates, KoWo-Kommunale Wohnungsgesellschaft mbH Erfurt |  | income level 2 |  |
 
-Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 15 October 2026.
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 22 October 2026.
 
 The register's own words; nothing here is a judgement of the interest.
 

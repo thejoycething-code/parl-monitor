@@ -29,9 +29,10 @@ Every vote:
 |---|---|---|---|---|
 | 28 Jan 2026 | [Kassenzulassung des nicht-invasiven Pränataltests - Monitoring der Konsequenzen und Einrichtung eines Gremiums](https://dip.bundestag.de/vorgang/-/330644) | 330644 | Antrag: co-signed (the signature block) | abortion |
 
-## Committees and groups (5)
+## Committees and groups (6)
 
 - **Committees:** **Ausschuss für Bildung, Familie, Senioren, Frauen und Jugend (stellvertretendes Mitglied)** (on our ground: the family committee (Bildung, Familie, Senioren, Frauen und Jugend)); **Ausschuss für Menschenrechte und humanitäre Hilfe (stellvertretendes Mitglied)** (on our ground: the human rights committee); Ausschuss für wirtschaftliche Zusammenarbeit und Entwicklung (stellvertretendes Mitglied); Finanzen (Obmann; ordentliches Mitglied); Unterausschuss Internationale Ordnung, Vereinte Nationen und internationale Organisationen (ordentliches Mitglied).
+- **Cross-party groups:** Deutsch-Italienische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

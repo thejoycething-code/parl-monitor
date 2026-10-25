@@ -32,9 +32,10 @@ Every vote:
 | 15 Jan 2026 | [Lagebild Organisierte Kriminalität - Clankriminalität, Cybercrime und Menschenhandel](https://dip.bundestag.de/vorgang/-/330148) | 330148 | Kleine Anfrage: named on the cover with the Fraktion | prostitution and trafficking |
 | 21 Nov 2025 | [Menschenhandel mit vietnamesischen Auszubildenden im Hotel- und Gaststättengewerbe](https://dip.bundestag.de/vorgang/-/328677) | 328677 | Schriftliche Frage: named by DIP | prostitution and trafficking |
 
-## Committees and groups (3)
+## Committees and groups (4)
 
 - **Committees:** **Ausschuss für Recht und Verbraucherschutz (stellvertretendes Mitglied)** (on our ground: the legal affairs committee (sex-based rights, free speech, family law, surrogacy)); Ausschuss für die Angelegenheiten der Europäischen Union (stellvertretendes Mitglied); Innenausschuss (ordentliches Mitglied).
+- **Cross-party groups:** Deutsch-Südosteuropäische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

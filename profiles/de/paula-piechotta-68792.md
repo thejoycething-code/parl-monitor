@@ -29,9 +29,10 @@ Every vote:
 |---|---|---|---|---|
 | 31 Jul 2026 | [Initiativen des ehemaligen Bundesministers Jens Spahn zur Verhinderung bzw. Einschränkung von Leihmutterschaft](https://dip.bundestag.de/vorgang/-/338272) | 338272 | Schriftliche Frage: named by DIP | surrogacy and embryology |
 
-## Committees and groups (4)
+## Committees and groups (5)
 
 - **Committees:** **Ausschuss für Gesundheit (stellvertretendes Mitglied)** (on our ground: the health committee (abortion, assisted dying, gender medicine, embryology)); Bundesfinanzierungsgremium (ordentliches Mitglied); Haushaltsausschuss (ordentliches Mitglied); Verteidigungsausschuss (stellvertretendes Mitglied).
+- **Cross-party groups:** Deutsch-Japanische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

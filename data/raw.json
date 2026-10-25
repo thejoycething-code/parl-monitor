@@ -2028,7 +2028,7 @@
       "sha256": "eb8e38e3df3e0402bc8272c0f5039136b1ba8b64550265469e8f3ed19b07cb64"
     },
     "2026-10-25": {
-      "bytes": 176824332,
+      "bytes": 182848736,
       "feeds": [
         "attendance",
         "bills",
@@ -2045,6 +2045,8 @@
         "committee",
         "committees",
         "consultation",
+        "de-agenda",
+        "de-govdocs",
         "division",
         "do-agenda",
         "do-amendment-text",
@@ -2073,10 +2075,10 @@
         "whatson",
         "wms"
       ],
-      "files": 3172,
+      "files": 3320,
       "published_by": "local",
-      "published_utc": "2026-10-25T14:01:49Z",
-      "sha256": "1454ea5e508192fd111bb8c594c00fa5bcda4ec8255c8ce2585ab9806efd6756"
+      "published_utc": "2026-10-25T20:33:58Z",
+      "sha256": "528b5340ae44281cfd9d23c271f6ba6b7d69fe652cc4cd716e113ad1955b1c9d"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

@@ -32,9 +32,10 @@ Every vote:
 | 16 Dec 2025 | [Keine digitale Überwachung - Gegen jede Form einer Chatkontrolle](https://dip.bundestag.de/vorgang/-/329373) | 329373 | Antrag: named on the cover with the Fraktion | free speech and civil liberties |
 | 24 Jun 2025 | [Familien entlasten - Das Ehegattensplitting zu einer umfassenden Familienförderung umbauen](https://dip.bundestag.de/vorgang/-/322836) | 322836 | Antrag: named on the cover with the Fraktion | marriage and family |
 
-## Committees and groups (3)
+## Committees and groups (4)
 
 - **Committees:** Ausschuss für Digitales und Staatsmodernisierung (stellvertretendes Mitglied); Ausschuss für Landwirtschaft, Ernährung und Heimat (stellvertretendes Mitglied); Innenausschuss (ordentliches Mitglied).
+- **Cross-party groups:** Deutsch-Mittelamerikanische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -23,9 +23,10 @@ Every vote:
 | 8 Oct 2026 | abstain | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 29 Jan 2026 | no | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
 
-## Committees and groups (6)
+## Committees and groups (7)
 
 - **Committees:** **Ausschuss für Recht und Verbraucherschutz (amtierender Vorsitzender; ordentliches Mitglied)** (on our ground: the legal affairs committee (sex-based rights, free speech, family law, surrogacy)); Ausschuss für Wahlprüfung, Immunität und Geschäftsordnung (ordentliches Mitglied); Ausschuss für Wirtschaft und Energie (stellvertretendes Mitglied); Finanzen (stellvertretendes Mitglied); Wahlausschuss (ordentliches Mitglied); Wahlprüfungsausschuss (stellvertretender Vorsitzender; ordentliches Mitglied).
+- **Cross-party groups:** Deutsch-Pazifische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

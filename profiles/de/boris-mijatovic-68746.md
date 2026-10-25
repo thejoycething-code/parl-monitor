@@ -23,9 +23,10 @@ Every vote:
 | 8 Oct 2026 | no\_show | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 29 Jan 2026 | no | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
 
-## Committees and groups (4)
+## Committees and groups (5)
 
 - **Committees:** **Ausschuss für Menschenrechte und humanitäre Hilfe (Obmann; ordentliches Mitglied)** (on our ground: the human rights committee); Ausschuss für die Angelegenheiten der Europäischen Union (stellvertretendes Mitglied); Auswärtiger Ausschuss (ordentliches Mitglied); Unterausschuss Internationale Ordnung, Vereinte Nationen und internationale Organisationen (Vorsitzender; ordentliches Mitglied).
+- **Cross-party groups:** Deutsch-Südosteuropäische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

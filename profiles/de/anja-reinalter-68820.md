@@ -29,9 +29,10 @@ Every vote:
 |---|---|---|---|---|
 | 9 Jun 2026 | [Betroffene besser schützen - Menschenhandel und Zwangsprostitution bekämpfen](https://dip.bundestag.de/vorgang/-/336173) | 336173 | Antrag: named on the cover with the Fraktion | prostitution and trafficking |
 
-## Committees and groups (2)
+## Committees and groups (3)
 
 - **Committees:** **Ausschuss für Bildung, Familie, Senioren, Frauen und Jugend (ordentliches Mitglied)** (on our ground: the family committee (Bildung, Familie, Senioren, Frauen und Jugend)); Ausschuss für Forschung, Technologie, Raumfahrt und Technikfolgenabschätzung (ordentliches Mitglied).
+- **Cross-party groups:** Deutsch-Indische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -33,9 +33,10 @@ Every vote:
 |---|---|---|---|---|
 | 10 Jul 2026 | [Sicherung der Presse- und Meinungsfreiheit im Rahmen der geplanten Ausweitung der Medienaufsicht auf digitale Plattformen](https://dip.bundestag.de/vorgang/-/337361) | 337361 | Schriftliche Frage: named by DIP | free speech and civil liberties |
 
-## Committees and groups (3)
+## Committees and groups (4)
 
 - **Committees:** Ausschuss für Landwirtschaft, Ernährung und Heimat (ordentliches Mitglied); Gemeinsamer Ausschuss (stellvertretendes Mitglied); Verteidigungsausschuss (stellvertretendes Mitglied).
+- **Cross-party groups:** Deutsch-Chinesische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

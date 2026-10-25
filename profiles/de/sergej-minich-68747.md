@@ -34,9 +34,10 @@ Every vote:
 |---|---|---|---|---|
 | 5 Jun 2026 | [Aussagen der UN-Sonderberichterstatterin zur Meinungsfreiheit in Deutschland](https://dip.bundestag.de/vorgang/-/336119) | 336119 | Schriftliche Frage: named by DIP | free speech and civil liberties |
 
-## Committees and groups (2)
+## Committees and groups (3)
 
 - **Committees:** Ausschuss für Forschung, Technologie, Raumfahrt und Technikfolgenabschätzung (stellvertretendes Mitglied); Haushaltsausschuss (ordentliches Mitglied).
+- **Cross-party groups:** Deutsch-Zentralasiatische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

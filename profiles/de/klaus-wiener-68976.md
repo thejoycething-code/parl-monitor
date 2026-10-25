@@ -37,9 +37,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 |  | Geschäftsführer und Chefvolkswirt (Tätigkeit vor Mitgliedschaft im Bundestag), Gesamtverband der Deutschen Versicherungswirtschaft |  |  |  |
 |  | Vorsitzender des Beirates für Wirtschaft und Wirtschaftsrecht, ehrenamtlich, Gesellschaft zum Studium strukturpolitischer Fragen e.V. |  |  |  |
 | Einkommen im Jahr 2025 | Freier Dozent, Deutsche Aktuar Akademie |  | income level 2 |  |
-| Einkommen im Jahr 2026 | Freier Dozent, Deutsche Aktuar Akademie |  | income level 1 |  |
+| Einkommen im Jahr 2026 | Freier Dozent, Deutsche Aktuar Akademie |  | income level 2 |  |
 
-Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 9 September 2026.
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 22 October 2026.
 
 The register's own words; nothing here is a judgement of the interest.
 

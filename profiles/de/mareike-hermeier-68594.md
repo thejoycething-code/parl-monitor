@@ -29,9 +29,10 @@ Every vote:
 |---|---|---|---|---|
 | 9 Jul 2026 | [Versorgung von transgeschlechtlichen und nichtbinären Menschen sicherstellen](https://dip.bundestag.de/vorgang/-/337315) | 337315 | Antrag: named on the cover with the Fraktion | sex-based rights |
 
-## Committees and groups (4)
+## Committees and groups (5)
 
 - **Committees:** **Ausschuss für Bildung, Familie, Senioren, Frauen und Jugend (stellvertretendes Mitglied)** (on our ground: the family committee (Bildung, Familie, Senioren, Frauen und Jugend)); **Kinderkommission - Kommission zur Wahrnehmung der Belange der Kinder (ordentliches Mitglied)** (on our ground: the Kinderkommission, the children's commission of the family committee); Ausschuss für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (ordentliches Mitglied); Parlamentarischer Beirat für nachhaltige Entwicklung und Zukunftsfragen (ordentliches Mitglied).
+- **Cross-party groups:** Parlamentariergruppe Arabischsprachige Staaten des Nahen und Mittleren Ostens (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

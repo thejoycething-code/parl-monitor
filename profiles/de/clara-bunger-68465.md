@@ -35,9 +35,10 @@ Every vote:
 |---|---|---|---|---|
 | 11 Sep 2025 | [Statistik zur Anwendung von Online-Durchsuchung und Quellen-Telekommunikationsüberwachung (Staatstrojanern)](https://dip.bundestag.de/vorgang/-/325625) | 325625 | Kleine Anfrage: named on the cover with the Fraktion | free speech and civil liberties |
 
-## Committees and groups (5)
+## Committees and groups (7)
 
 - **Committees:** **Ausschuss für Recht und Verbraucherschutz (stellvertretendes Mitglied)** (on our ground: the legal affairs committee (sex-based rights, free speech, family law, surrogacy)); Ausschuss für Digitales und Staatsmodernisierung (stellvertretendes Mitglied); Gemeinsamer Ausschuss (stellvertretendes Mitglied); Innenausschuss (Obfrau; ordentliches Mitglied); Wahlausschuss (ordentliches Mitglied).
+- **Cross-party groups:** Parlamentariergruppe Östliches Afrika (Vorstand); Parlamentariergruppe Westafrika (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

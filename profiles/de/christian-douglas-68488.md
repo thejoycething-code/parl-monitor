@@ -30,9 +30,10 @@ Every vote:
 | 14 Apr 2026 | [Wissenschafts- und Meinungsfreiheit an deutschen Universitäten und Hochschulen wirksam schützen - Offenen Diskurs sowie freie Forschung und…](https://dip.bundestag.de/vorgang/-/333700) | 333700 | Antrag: named on the cover with the Fraktion | free speech and civil liberties |
 | 24 Jun 2025 | [Familien entlasten - Das Ehegattensplitting zu einer umfassenden Familienförderung umbauen](https://dip.bundestag.de/vorgang/-/322836) | 322836 | Antrag: named on the cover with the Fraktion | marriage and family |
 
-## Committees and groups (2)
+## Committees and groups (3)
 
 - **Committees:** Ausschuss für Wirtschaft und Energie (stellvertretendes Mitglied); Finanzen (ordentliches Mitglied).
+- **Cross-party groups:** Deutsch-Koreanische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -28,9 +28,10 @@ Every vote:
 | 3 Mar 2026 | [Förderung von LGBTIQ-, Gender-Projekten und Abtreibung im Ausland](https://dip.bundestag.de/vorgang/-/332003) | 332003 | Kleine Anfrage: named on the cover with the Fraktion | abortion |
 | 17 Feb 2026 | [Anlasslose IP-Adressspeicherung und die verfassungsrechtlichen Grenzen der Vorratsdatenspeicherung](https://dip.bundestag.de/vorgang/-/331274) | 331274 | Kleine Anfrage: named on the cover with the Fraktion | free speech and civil liberties |
 
-## Committees and groups (2)
+## Committees and groups (3)
 
 - **Committees:** **Ausschuss für Recht und Verbraucherschutz (stellvertretendes Mitglied)** (on our ground: the legal affairs committee (sex-based rights, free speech, family law, surrogacy)); Innenausschuss (ordentliches Mitglied).
+- **Cross-party groups:** Parlamentariergruppe Nördliche Adria (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -29,9 +29,10 @@ Every vote:
 |---|---|---|---|---|
 | 9 Jun 2026 | [Betroffene besser schützen - Menschenhandel und Zwangsprostitution bekämpfen](https://dip.bundestag.de/vorgang/-/336173) | 336173 | Antrag: named on the cover with the Fraktion | prostitution and trafficking |
 
-## Committees and groups (4)
+## Committees and groups (5)
 
 - **Committees:** Finanzen (stellvertretendes Mitglied); Haushaltsausschuss (Sprecher; ordentliches Mitglied); Verteidigungsausschuss (stellvertretendes Mitglied); Vertrauensgremium (ordentliches Mitglied).
+- **Cross-party groups:** Parlamentariergruppe USA (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -30,9 +30,10 @@ Every vote:
 | 9 Jul 2026 | [Versorgung von transgeschlechtlichen und nichtbinären Menschen sicherstellen](https://dip.bundestag.de/vorgang/-/337315) | 337315 | Antrag: named on the cover with the Fraktion | sex-based rights |
 | 23 Jun 2026 | [Steuern auf kleine und mittlere Einkommen senken - Spitzen- und Kapitaleinkommen gerecht besteuern - Ehegattensplitting reformieren](https://dip.bundestag.de/vorgang/-/336554) | 336554 | Antrag: named on the cover with the Fraktion | marriage and family |
 
-## Committees and groups (4)
+## Committees and groups (6)
 
 - **Committees:** Ausschuss für Sport und Ehrenamt (Obmann; ordentliches Mitglied); Ausschuss für Wahlprüfung, Immunität und Geschäftsordnung (stellvertretendes Mitglied); Finanzen (amtierender Vorsitzender; ordentliches Mitglied); Vermittlungsausschuss (ordentliches Mitglied).
+- **Cross-party groups:** Deutsch-Portugiesische Parlamentariergruppe (Vorstand); Deutsch-Zentralasiatische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

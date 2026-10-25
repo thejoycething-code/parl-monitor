@@ -35,9 +35,10 @@ Every vote:
 |---|---|---|---|---|
 | 11 Sep 2025 | [Statistik zur Anwendung von Online-Durchsuchung und Quellen-Telekommunikationsüberwachung (Staatstrojanern)](https://dip.bundestag.de/vorgang/-/325625) | 325625 | Kleine Anfrage: named on the cover with the Fraktion | free speech and civil liberties |
 
-## Committees and groups (4)
+## Committees and groups (5)
 
 - **Committees:** Ausschuss für Forschung, Technologie, Raumfahrt und Technikfolgenabschätzung (stellvertretendes Mitglied); Ausschuss für Kultur und Medien (Obmann; ordentliches Mitglied); Unterausschuss Auswärtige Kultur- und Bildungspolitik (stellvertretendes Mitglied); Verkehrsausschuss (ordentliches Mitglied).
+- **Cross-party groups:** Deutsch-Chinesische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

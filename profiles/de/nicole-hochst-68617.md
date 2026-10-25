@@ -50,9 +50,10 @@ Every vote:
 | 29 Sep 2025 | [Umgang der Bundesregierung mit dem Abschlussbericht der Kommission zur reproduktiven Selbstbestimmung und Fortpflanzungsmedizin](https://dip.bundestag.de/vorgang/-/326260) | 326260 | Kleine Anfrage: named on the cover with the Fraktion | surrogacy and embryology |
 | 14 Jul 2025 | [Zur aktuellen Lage der Religionsfreiheit in der Ukraine und den russisch besetzten Gebieten sowie im Baltikum und der Republik Moldau](https://dip.bundestag.de/vorgang/-/323696) | 323696 | Kleine Anfrage: named on the cover with the Fraktion | religious freedom |
 
-## Committees and groups (3)
+## Committees and groups (4)
 
 - **Committees:** **Ausschuss für Bildung, Familie, Senioren, Frauen und Jugend (stellvertretendes Mitglied)** (on our ground: the family committee (Bildung, Familie, Senioren, Frauen und Jugend)); Ausschuss für Forschung, Technologie, Raumfahrt und Technikfolgenabschätzung (Obfrau; ordentliches Mitglied); Auswärtiger Ausschuss (stellvertretendes Mitglied).
+- **Cross-party groups:** Deutsch-Japanische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

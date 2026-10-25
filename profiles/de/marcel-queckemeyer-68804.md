@@ -29,9 +29,10 @@ Every vote:
 |---|---|---|---|---|
 | 15 Jan 2026 | [Lagebild Organisierte Kriminalität - Clankriminalität, Cybercrime und Menschenhandel](https://dip.bundestag.de/vorgang/-/330148) | 330148 | Kleine Anfrage: named on the cover with the Fraktion | prostitution and trafficking |
 
-## Committees and groups (3)
+## Committees and groups (4)
 
 - **Committees:** Ausschuss für Tourismus (stellvertretendes Mitglied); Ausschuss für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (Obmann; ordentliches Mitglied); Finanzen (stellvertretendes Mitglied).
+- **Cross-party groups:** Deutsch-Niederländische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

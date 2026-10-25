@@ -32,9 +32,10 @@ Every vote:
 | 16 Dec 2025 | [Keine digitale Überwachung - Gegen jede Form einer Chatkontrolle](https://dip.bundestag.de/vorgang/-/329373) | 329373 | Antrag: named on the cover with the Fraktion | free speech and civil liberties |
 | 15 Oct 2025 | [Privatsphäre schützen - Nein zur EU-Chatkontrolle](https://dip.bundestag.de/vorgang/-/326902) | 326902 | Antrag: named on the cover with the Fraktion | free speech and civil liberties |
 
-## Committees and groups (2)
+## Committees and groups (3)
 
 - **Committees:** Haushaltsausschuss (ordentliches Mitglied); Innenausschuss (stellvertretendes Mitglied).
+- **Cross-party groups:** Deutsch-Irische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

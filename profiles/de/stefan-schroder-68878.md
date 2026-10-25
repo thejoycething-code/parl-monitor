@@ -29,9 +29,10 @@ Every vote:
 |---|---|---|---|---|
 | 14 Apr 2026 | [Wissenschafts- und Meinungsfreiheit an deutschen Universitäten und Hochschulen wirksam schützen - Offenen Diskurs sowie freie Forschung und…](https://dip.bundestag.de/vorgang/-/333700) | 333700 | Antrag: named on the cover with the Fraktion | free speech and civil liberties |
 
-## Committees and groups (2)
+## Committees and groups (3)
 
 - **Committees:** Ausschuss für Forschung, Technologie, Raumfahrt und Technikfolgenabschätzung (ordentliches Mitglied); Ausschuss für Landwirtschaft, Ernährung und Heimat (stellvertretendes Mitglied).
+- **Cross-party groups:** Deutsch-Südasiatische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

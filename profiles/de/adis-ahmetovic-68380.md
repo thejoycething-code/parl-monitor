@@ -23,9 +23,10 @@ Every vote:
 | 8 Oct 2026 | yes | SPD (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 29 Jan 2026 | no | SPD (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
 
-## Committees and groups (5)
+## Committees and groups (6)
 
 - **Committees:** **Ausschuss für Gesundheit (stellvertretendes Mitglied)** (on our ground: the health committee (abortion, assisted dying, gender medicine, embryology)); Ausschuss für die Angelegenheiten der Europäischen Union (stellvertretendes Mitglied); Ausschuss für Kultur und Medien (stellvertretendes Mitglied); Auswärtiger Ausschuss (Obmann; ordentliches Mitglied); Verteidigungsausschuss (stellvertretendes Mitglied).
+- **Cross-party groups:** Deutsch-Ägyptische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

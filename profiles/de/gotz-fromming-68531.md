@@ -40,9 +40,10 @@ Every vote:
 | 13 Jul 2026 | [Fragen zur LSBTQ-Politik der Bundesregierung und zum Selbstbestimmungsgesetz](https://dip.bundestag.de/vorgang/-/337162) | 337162 | Kleine Anfrage: named on the cover with the Fraktion | gender medicine and children, sex-based rights |
 | 29 Sep 2025 | [Umgang der Bundesregierung mit dem Abschlussbericht der Kommission zur reproduktiven Selbstbestimmung und Fortpflanzungsmedizin](https://dip.bundestag.de/vorgang/-/326260) | 326260 | Kleine Anfrage: named on the cover with the Fraktion | surrogacy and embryology |
 
-## Committees and groups (4)
+## Committees and groups (5)
 
 - **Committees:** **Ausschuss für Bildung, Familie, Senioren, Frauen und Jugend (ordentliches Mitglied)** (on our ground: the family committee (Bildung, Familie, Senioren, Frauen und Jugend)); Ausschuss für Kultur und Medien (Obmann; ordentliches Mitglied); Gemeinsamer Ausschuss (stellvertretendes Mitglied); Vermittlungsausschuss (ordentliches Mitglied).
+- **Cross-party groups:** Deutsch-Polnische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

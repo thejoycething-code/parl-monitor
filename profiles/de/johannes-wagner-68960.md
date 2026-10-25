@@ -29,9 +29,10 @@ Every vote:
 |---|---|---|---|---|
 | 29 Jul 2026 | [Selbstbestimmung und Versorgungssicherheit bei Geschlechtsinkongruenz gewährleisten](https://dip.bundestag.de/vorgang/-/337917) | 337917 | Antrag: named on the cover with the Fraktion | gender medicine and children |
 
-## Committees and groups (4)
+## Committees and groups (6)
 
 - **Committees:** **Ausschuss für Gesundheit (ordentliches Mitglied)** (on our ground: the health committee (abortion, assisted dying, gender medicine, embryology)); Ausschuss für Landwirtschaft, Ernährung und Heimat (stellvertretendes Mitglied); Ausschuss für Wirtschaft und Energie (stellvertretendes Mitglied); Parlamentarischer Beirat für nachhaltige Entwicklung und Zukunftsfragen (ordentliches Mitglied).
+- **Cross-party groups:** Deutsch-Mexikanische Parlamentariergruppe (Vorstand); Deutsch-Mittelamerikanische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -29,9 +29,10 @@ Every vote:
 |---|---|---|---|---|
 | 9 Jul 2026 | [Versorgung von transgeschlechtlichen und nichtbinären Menschen sicherstellen](https://dip.bundestag.de/vorgang/-/337315) | 337315 | Antrag: named on the cover with the Fraktion | sex-based rights |
 
-## Committees and groups (2)
+## Committees and groups (4)
 
 - **Committees:** **Ausschuss für Gesundheit (stellvertretendes Mitglied)** (on our ground: the health committee (abortion, assisted dying, gender medicine, embryology)); Petitionsausschuss (ordentliches Mitglied).
+- **Cross-party groups:** Deutsch-Italienische Parlamentariergruppe (Vorstand); Parlamentariergruppe Südliches Afrika (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

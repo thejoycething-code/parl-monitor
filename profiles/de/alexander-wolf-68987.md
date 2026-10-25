@@ -35,9 +35,10 @@ Every vote:
 | 17 Jul 2026 | [Lage der christlichen Minderheit im Sudan im Kontext des Bürgerkriegs seit April 2023](https://dip.bundestag.de/vorgang/-/337316) | 337316 | Kleine Anfrage: named on the cover with the Fraktion | religious freedom |
 | 3 Mar 2026 | [Förderung von LGBTIQ-, Gender-Projekten und Abtreibung im Ausland](https://dip.bundestag.de/vorgang/-/332003) | 332003 | Kleine Anfrage: named on the cover with the Fraktion | abortion |
 
-## Committees and groups (3)
+## Committees and groups (5)
 
 - **Committees:** Ausschuss für wirtschaftliche Zusammenarbeit und Entwicklung (stellvertretendes Mitglied); Auswärtiger Ausschuss (ordentliches Mitglied); Unterausschuss Auswärtige Kultur- und Bildungspolitik (Obmann; ordentliches Mitglied).
+- **Cross-party groups:** Deutsch-Italienische Parlamentariergruppe (Vorstand); Parlamentariergruppe Zentralafrika (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

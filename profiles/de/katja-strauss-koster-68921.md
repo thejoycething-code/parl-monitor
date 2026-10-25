@@ -29,13 +29,14 @@ Every vote:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (1)
+## Declared interests (2)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
 |  | Bürgermeisterin (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Stadt Herdecke |  |  |  |
+|  | Stellv. Mitglied des Stiftungsrates (ab 15.10.2026), Bundesstiftung Bauakademie |  |  |  |
 
-Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 20 October 2025.
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 22 October 2026.
 
 The register's own words; nothing here is a judgement of the interest.
 

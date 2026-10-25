@@ -36,9 +36,10 @@ Every vote:
 |---|---|---|---|---|
 | 7 Aug 2025 | [Speicherung und Weitergabe von persönlichen Daten von Menschen, die das Selbstbestimmungsgesetz in Anspruch nehmen](https://dip.bundestag.de/vorgang/-/324509) | 324509 | Kleine Anfrage: named on the cover with the Fraktion | sex-based rights |
 
-## Committees and groups (2)
+## Committees and groups (4)
 
 - **Committees:** **Ausschuss für Bildung, Familie, Senioren, Frauen und Jugend (ordentliches Mitglied)** (on our ground: the family committee (Bildung, Familie, Senioren, Frauen und Jugend)); Ausschuss für wirtschaftliche Zusammenarbeit und Entwicklung (stellvertretendes Mitglied).
+- **Cross-party groups:** Deutsch-Südasiatische Parlamentariergruppe (Vorstand); Parlamentariergruppe Östliches Afrika (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

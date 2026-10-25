@@ -35,9 +35,10 @@ Every vote:
 |---|---|---|---|---|
 | 12 Nov 2025 | [Beibehaltung des Ehegattensplittings und Auswirkungen eines Familiensplittings](https://dip.bundestag.de/vorgang/-/328056) | 328056 | Mündliche Frage: named by DIP | marriage and family |
 
-## Committees and groups (2)
+## Committees and groups (5)
 
 - **Committees:** **Ausschuss für Bildung, Familie, Senioren, Frauen und Jugend (ordentliches Mitglied)** (on our ground: the family committee (Bildung, Familie, Senioren, Frauen und Jugend)); Innenausschuss (stellvertretendes Mitglied).
+- **Cross-party groups:** Deutsch-Südasiatische Parlamentariergruppe (Vorstand); Parlamentariergruppe Nördliche Adria (Vorstand); Parlamentarischer Freundeskreis Berlin-Taipei (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

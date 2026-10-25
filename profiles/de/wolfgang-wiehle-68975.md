@@ -28,9 +28,10 @@ Every vote:
 |---|---|---|---|---|
 | 17 Feb 2026 | [Anlasslose IP-Adressspeicherung und die verfassungsrechtlichen Grenzen der Vorratsdatenspeicherung](https://dip.bundestag.de/vorgang/-/331274) | 331274 | Kleine Anfrage: named on the cover with the Fraktion | free speech and civil liberties |
 
-## Committees and groups (2)
+## Committees and groups (3)
 
 - **Committees:** Haushaltsausschuss (ordentliches Mitglied); Verkehrsausschuss (Obmann; ordentliches Mitglied).
+- **Cross-party groups:** Deutsch-Nordische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

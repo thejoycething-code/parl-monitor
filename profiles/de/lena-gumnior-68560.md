@@ -37,9 +37,10 @@ Every vote:
 | 7 Aug 2025 | [Speicherung und Weitergabe von persönlichen Daten von Menschen, die das Selbstbestimmungsgesetz in Anspruch nehmen](https://dip.bundestag.de/vorgang/-/324509) | 324509 | Kleine Anfrage: named on the cover with the Fraktion | sex-based rights |
 | 30 May 2025 | [Bericht der Arbeitsgruppe 1 der Kommission zur reproduktiven Selbstbestimmung und Fortpflanzungsmedizin](https://dip.bundestag.de/vorgang/-/322410) | 322410 | Schriftliche Frage: named by DIP | surrogacy and embryology |
 
-## Committees and groups (5)
+## Committees and groups (6)
 
 - **Committees:** **Ausschuss für Recht und Verbraucherschutz (Obfrau; ordentliches Mitglied)** (on our ground: the legal affairs committee (sex-based rights, free speech, family law, surrogacy)); Ausschuss für Arbeit und Soziales (stellvertretendes Mitglied); Innenausschuss (stellvertretendes Mitglied); Unterausschuss Europarecht (ordentliches Mitglied); Wahlausschuss (stellvertretendes Mitglied).
+- **Cross-party groups:** Parlamentariergruppe Westafrika (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

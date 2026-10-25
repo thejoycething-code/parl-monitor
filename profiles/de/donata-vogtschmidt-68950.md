@@ -36,9 +36,10 @@ Every vote:
 | 10 Oct 2025 | [Maßnahmen zur Reduzierung polizeilich irrelevanter Meldungen im Rahmen des Digital Services Act](https://dip.bundestag.de/vorgang/-/327324) | 327324 | Schriftliche Frage: named by DIP | free speech and civil liberties |
 | 11 Sep 2025 | [Statistik zur Anwendung von Online-Durchsuchung und Quellen-Telekommunikationsüberwachung (Staatstrojanern)](https://dip.bundestag.de/vorgang/-/325625) | 325625 | Kleine Anfrage: named on the cover with the Fraktion | free speech and civil liberties |
 
-## Committees and groups (3)
+## Committees and groups (4)
 
 - **Committees:** Ausschuss für Digitales und Staatsmodernisierung (Obfrau; ordentliches Mitglied); Ausschuss für Forschung, Technologie, Raumfahrt und Technikfolgenabschätzung (stellvertretendes Mitglied); Verteidigungsausschuss (ordentliches Mitglied).
+- **Cross-party groups:** Deutsch-Indische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

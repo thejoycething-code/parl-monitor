@@ -30,9 +30,10 @@ Every vote:
 | 9 Jun 2026 | [Betroffene besser schützen - Menschenhandel und Zwangsprostitution bekämpfen](https://dip.bundestag.de/vorgang/-/336173) | 336173 | Antrag: named on the cover with the Fraktion | prostitution and trafficking |
 | 28 Jan 2026 | [Kassenzulassung des nicht-invasiven Pränataltests - Monitoring der Konsequenzen und Einrichtung eines Gremiums](https://dip.bundestag.de/vorgang/-/330644) | 330644 | Antrag: co-signed (the signature block) | abortion |
 
-## Committees and groups (6)
+## Committees and groups (7)
 
 - **Committees:** **Ausschuss für Menschenrechte und humanitäre Hilfe (Sprecher; ordentliches Mitglied)** (on our ground: the human rights committee); Auswärtiger Ausschuss (stellvertretendes Mitglied); Finanzen (ordentliches Mitglied); Gremium nach § 28a des Geldwäschegesetzes (ordentliches Mitglied); Petitionsausschuss (stellvertretendes Mitglied); Unterausschuss Krisenprävention, strategische Vorausschau, Stabilisierung und Friedensförderung (stellvertretender Vorsitzender; ordentliches Mitglied).
+- **Cross-party groups:** Deutsch-Zentralasiatische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

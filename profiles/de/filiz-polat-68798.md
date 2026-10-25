@@ -36,9 +36,10 @@ Every vote:
 |---|---|---|---|---|
 | 7 Aug 2025 | [Speicherung und Weitergabe von persönlichen Daten von Menschen, die das Selbstbestimmungsgesetz in Anspruch nehmen](https://dip.bundestag.de/vorgang/-/324509) | 324509 | Kleine Anfrage: named on the cover with the Fraktion | sex-based rights |
 
-## Committees and groups (3)
+## Committees and groups (5)
 
 - **Committees:** **Ausschuss für Menschenrechte und humanitäre Hilfe (stellvertretendes Mitglied)** (on our ground: the human rights committee); Ausschuss für Wahlprüfung, Immunität und Geschäftsordnung (Obfrau; ordentliches Mitglied); Innenausschuss (stellvertretendes Mitglied).
+- **Cross-party groups:** Deutsch-Pazifische Parlamentariergruppe (Vorstand); Parlamentariergruppe Malta-Zypern (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

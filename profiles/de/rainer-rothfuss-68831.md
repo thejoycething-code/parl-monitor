@@ -50,9 +50,10 @@ Every vote:
 | 14 Jul 2025 | [Zur aktuellen Lage der Religionsfreiheit in der Ukraine und den russisch besetzten Gebieten sowie im Baltikum und der Republik Moldau](https://dip.bundestag.de/vorgang/-/323696) | 323696 | Kleine Anfrage: named on the cover with the Fraktion | religious freedom |
 | 27 Jun 2025 | [Förderung sowie Unterstützung von LGBTIQ- und Gender-Projekten sowie Abtreibung im Ausland](https://dip.bundestag.de/vorgang/-/322913) | 322913 | Große Anfrage: named on the cover with the Fraktion | abortion |
 
-## Committees and groups (3)
+## Committees and groups (4)
 
 - **Committees:** **Ausschuss für Menschenrechte und humanitäre Hilfe (Obmann; ordentliches Mitglied)** (on our ground: the human rights committee); Auswärtiger Ausschuss (stellvertretendes Mitglied); Unterausschuss Krisenprävention, strategische Vorausschau, Stabilisierung und Friedensförderung (Obmann; ordentliches Mitglied).
+- **Cross-party groups:** Deutsch-Brasilianische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

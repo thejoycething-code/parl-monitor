@@ -30,9 +30,10 @@ Every vote:
 | 15 Jan 2026 | [Lagebild Organisierte Kriminalität - Clankriminalität, Cybercrime und Menschenhandel](https://dip.bundestag.de/vorgang/-/330148) | 330148 | Kleine Anfrage: named on the cover with the Fraktion | prostitution and trafficking |
 | 9 May 2025 | [Anzahl von Geschlechts- bzw. Namensänderungen seit dem Inkrafttreten des Selbstbestimmungsgesetzes](https://dip.bundestag.de/vorgang/-/321868) | 321868 | Schriftliche Frage: named by DIP | sex-based rights |
 
-## Committees and groups (3)
+## Committees and groups (4)
 
 - **Committees:** Ausschuss für die Angelegenheiten der Europäischen Union (stellvertretendes Mitglied); Ausschuss für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (stellvertretendes Mitglied); Ausschuss für Wirtschaft und Energie (ordentliches Mitglied).
+- **Cross-party groups:** Parlamentariergruppe Bulgarien-Moldau-Rumänien (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

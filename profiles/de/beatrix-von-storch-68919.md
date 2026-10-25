@@ -39,9 +39,10 @@ Every vote:
 | 5 Sep 2025 | [Mögliche Projektförderungen für den Lebensschutz, zur Senkung der Abtreibungszahlen und der Schärfung des Bewusstseins für ungeborenes Leben](https://dip.bundestag.de/vorgang/-/325959) | 325959 | Schriftliche Frage: named by DIP | abortion |
 | 27 Jun 2025 | [Förderung sowie Unterstützung von LGBTIQ- und Gender-Projekten sowie Abtreibung im Ausland](https://dip.bundestag.de/vorgang/-/322913) | 322913 | Große Anfrage: named on the cover with the Fraktion | abortion |
 
-## Committees and groups (4)
+## Committees and groups (5)
 
 - **Committees:** **Ausschuss für Bildung, Familie, Senioren, Frauen und Jugend (stellvertretendes Mitglied)** (on our ground: the family committee (Bildung, Familie, Senioren, Frauen und Jugend)); Ausschuss für Digitales und Staatsmodernisierung (stellvertretendes Mitglied); Auswärtiger Ausschuss (ordentliches Mitglied); Gemeinsamer Ausschuss (stellvertretendes Mitglied).
+- **Cross-party groups:** Parlamentariergruppe USA (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

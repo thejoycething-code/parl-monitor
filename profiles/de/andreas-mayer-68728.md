@@ -35,9 +35,10 @@ Every vote:
 |---|---|---|---|---|
 | 12 Jan 2026 | [Forderung des Verbots der Leihmutterschaft im UNO-Bericht "Violence against women and girls, its causes and consequences"](https://dip.bundestag.de/vorgang/-/330669) | 330669 | Schriftliche Frage: named by DIP | surrogacy and embryology |
 
-## Committees and groups (4)
+## Committees and groups (5)
 
 - **Committees:** Ausschuss für Forschung, Technologie, Raumfahrt und Technikfolgenabschätzung (ordentliches Mitglied); Ausschuss für Wirtschaft und Energie (stellvertretendes Mitglied); Finanzen (stellvertretendes Mitglied); Verkehrsausschuss (stellvertretendes Mitglied).
+- **Cross-party groups:** Deutsch-Israelische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

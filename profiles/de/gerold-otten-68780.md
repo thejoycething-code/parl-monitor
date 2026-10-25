@@ -36,9 +36,10 @@ Every vote:
 | 3 Mar 2026 | [Förderung von LGBTIQ-, Gender-Projekten und Abtreibung im Ausland](https://dip.bundestag.de/vorgang/-/332003) | 332003 | Kleine Anfrage: named on the cover with the Fraktion | abortion |
 | 27 Jun 2025 | [Förderung sowie Unterstützung von LGBTIQ- und Gender-Projekten sowie Abtreibung im Ausland](https://dip.bundestag.de/vorgang/-/322913) | 322913 | Große Anfrage: named on the cover with the Fraktion | abortion |
 
-## Committees and groups (4)
+## Committees and groups (5)
 
 - **Committees:** Auswärtiger Ausschuss (ordentliches Mitglied); Gemeinsamer Ausschuss (ordentliches Mitglied); Unterausschuss Rüstungs- und Proliferationskontrolle, Nichtverbreitung und internationale Abrüstung (Obmann; ordentliches Mitglied); Verteidigungsausschuss (stellvertretendes Mitglied).
+- **Cross-party groups:** Parlamentariergruppe Südliches Afrika (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

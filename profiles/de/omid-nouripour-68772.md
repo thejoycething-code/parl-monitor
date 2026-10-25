@@ -29,9 +29,10 @@ Every vote:
 |---|---|---|---|---|
 | 10 Apr 2026 | [Mögliche Abschaffung des Ehegattensplittings](https://dip.bundestag.de/vorgang/-/333955) | 333955 | Schriftliche Frage: named by DIP | marriage and family |
 
-## Committees and groups (2)
+## Committees and groups (4)
 
 - **Committees:** Auswärtiger Ausschuss (ordentliches Mitglied); Gemeinsamer Ausschuss (stellvertretendes Mitglied).
+- **Cross-party groups:** Deutsch-Chinesische Parlamentariergruppe (Vorstand); Parlamentariergruppe Slowakei-Ungarn (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

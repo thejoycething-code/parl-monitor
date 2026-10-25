@@ -29,9 +29,10 @@ Every vote:
 |---|---|---|---|---|
 | 7 Aug 2025 | [Speicherung und Weitergabe von persönlichen Daten von Menschen, die das Selbstbestimmungsgesetz in Anspruch nehmen](https://dip.bundestag.de/vorgang/-/324509) | 324509 | Kleine Anfrage: named on the cover with the Fraktion | sex-based rights |
 
-## Committees and groups (2)
+## Committees and groups (4)
 
 - **Committees:** Auswärtiger Ausschuss (stellvertretendes Mitglied); Innenausschuss (ordentliches Mitglied).
+- **Cross-party groups:** Parlamentariergruppe Arabischsprachige Staaten des Nahen und Mittleren Ostens (Vorstand); Parlamentariergruppe ASEAN (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

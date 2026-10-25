@@ -29,9 +29,10 @@ Every vote:
 |---|---|---|---|---|
 | 9 Jul 2026 | [Versorgung von transgeschlechtlichen und nichtbinären Menschen sicherstellen](https://dip.bundestag.de/vorgang/-/337315) | 337315 | Antrag: named on the cover with the Fraktion | sex-based rights |
 
-## Committees and groups (6)
+## Committees and groups (7)
 
 - **Committees:** Ausschuss für Landwirtschaft, Ernährung und Heimat (ordentliches Mitglied); Ausschuss für Tourismus (stellvertretendes Mitglied); Ausschuss für Wahlprüfung, Immunität und Geschäftsordnung (Obfrau; ordentliches Mitglied); Gemeinsamer Ausschuss (ordentliches Mitglied); Petitionsausschuss (ordentliches Mitglied); Wahlprüfungsausschuss (stellvertretendes Mitglied).
+- **Cross-party groups:** Parlamentariergruppe Malta-Zypern (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
