@@ -23,6 +23,11 @@ SPEECHES: the Camera's resoconto stenografico, one page per sitting.
     numbers from the lowest of them upward, through the sittings without a
     vote (a Friday of question time, a Monday general discussion), and on
     past the newest until the Camera answers an empty page twice in a row.
+    The query is scoped to the legislature, and when it fails the sitting
+    numbers come from the store's Camera votes (it_divisions, read by
+    tools/it_rollcalls.py earlier in the weekly): 25 October 2026, Chris,
+    "fix the 13 readers that stored nothing" (the unscoped query failed
+    four times on the Mini on 24 October, and no speech was stored).
   * THE TEXT. www.camera.it/leg19/410?idSeduta=<NNNN>&tipo=stenografico
     (robots.txt: "User-agent: *" and nothing disallowed; dati.camera.it's
     intervento records point at the same document through
@@ -146,10 +151,49 @@ def compact(iso):
 
 # --- speeches --------------------------------------------------------------------------
 
-def q_sittings(since):
-    """The sittings with a recorded vote on or after `since`."""
-    return ("SELECT DISTINCT ?s ?date WHERE {{ ?v a ocd:votazione ; dc:date ?date ; "
-            "ocd:rif_seduta ?s . FILTER(?date >= \"{0}\") }}".format(compact(since)))
+def q_sittings(since, leg=LEG):
+    """The sittings of legislature `leg` with a recorded vote on or after
+    `since`. Scoped to the legislature (25 October 2026, Chris: "fix the 13
+    readers that stored nothing"): unscoped, the query scanned every vote of
+    every legislature and failed four times on the Mini in the IT weekly of
+    24 October (no sitting, no speech), while the scoped vote list of
+    tools/it_rollcalls.py answered in the same run; scoped, it answers in
+    under a second (measured 25 October 2026: sittings 702 to 731)."""
+    return ("SELECT DISTINCT ?s ?date WHERE {{ ?v a ocd:votazione ; "
+            "ocd:rif_leg <http://dati.camera.it/ocd/legislatura.rdf/repubblica_{1}> ; "
+            "dc:date ?date ; ocd:rif_seduta ?s . FILTER(?date >= \"{0}\") }}").format(
+                compact(since), int(leg))
+
+
+def _in_window(rows, since):
+    """The rows dated on or after `since`: the endpoint's string FILTER lets
+    some earlier votes through (sittings 702 to 705, 3 to 6 August, for a
+    window from 1 September, measured 25 October 2026). A row with no
+    readable date is kept."""
+    return [r for r in rows if not ymd(r.get("date")) or ymd(r.get("date")) >= since]
+
+
+def store_sittings(conn, since, leg=LEG):
+    """The Camera sitting numbers with a vote on or after `since` in
+    it_divisions, which tools/it_rollcalls.py fills earlier in the same
+    weekly (25 October 2026, Chris: "fix the 13 readers that stored
+    nothing"): the walk's start when dati.camera.it does not answer the
+    sittings query. [] without the table (a scratch store)."""
+    if conn is None:
+        return []
+    try:
+        return sorted({int(n) for (n,) in conn.execute(
+            "SELECT DISTINCT sitting FROM it_divisions WHERE chamber = 'camera' "
+            "AND legislature = ? AND date >= ? AND sitting IS NOT NULL", (int(leg), since))})
+    except Exception:                               # noqa: BLE001 - a store without the table
+        return []
+
+
+def _cause(exc):
+    """A FetchError's cause ('HTTP Error 504: Gateway Time-out'), not its
+    URL: the SPARQL URL alone filled the hundred characters a gap keeps, so
+    the gap of 24 October 2026 never said why the query failed."""
+    return str(getattr(exc, "cause", None) or exc)[:200]
 
 
 def sitting_number(iri, leg=LEG):
@@ -275,12 +319,16 @@ def walk_start(run, known, leg=LEG):
     already read, else the newest with a vote in the LOOKBACK_DAYS before
     the window; (None, []) when none is known."""
     try:
-        rows = sparql(run, q_sittings(run.since), "sedute-{0}".format(run.since))
+        rows = _in_window(sparql(run, q_sittings(run.since, leg), "sedute-{0}".format(run.since)),
+                          run.since)
     except (FetchError, ValueError) as exc:
-        run.gap("dati.camera.it sittings since {0} unreadable: {1}".format(run.since,
-                                                                           str(exc)[:100]))
+        run.gap("dati.camera.it sittings since {0} unreadable: {1}".format(run.since, _cause(exc)))
         rows = []
     nums = sorted({n for n in (sitting_number(r.get("s"), leg) for r in rows) if n})
+    if not nums:
+        # The store's Camera votes (25 October 2026): the same sitting numbers,
+        # read by tools/it_rollcalls.py earlier in the weekly.
+        nums = store_sittings(getattr(run, "conn", None), run.since, leg)
     if nums:
         return nums[0], nums
     if known:
@@ -296,11 +344,12 @@ def walk_start(run, known, leg=LEG):
     since = (datetime.date.fromisoformat(run.since)
              - datetime.timedelta(days=LOOKBACK_DAYS)).isoformat()
     try:
-        rows = sparql(run, q_sittings(since), "sedute-{0}".format(since))
+        rows = sparql(run, q_sittings(since, leg), "sedute-{0}".format(since))
     except (FetchError, ValueError) as exc:
-        run.gap("dati.camera.it sittings since {0} unreadable: {1}".format(since, str(exc)[:100]))
-        return None, []
-    wider = [n for n in (sitting_number(r.get("s"), leg) for r in rows) if n]
+        run.gap("dati.camera.it sittings since {0} unreadable: {1}".format(since, _cause(exc)))
+        rows = []
+    wider = [n for n in (sitting_number(r.get("s"), leg) for r in rows) if n] \
+        or store_sittings(getattr(run, "conn", None), since, leg)
     return (max(wider) if wider else None), []
 
 
