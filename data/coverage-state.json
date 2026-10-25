@@ -1,7 +1,7 @@
 {
-  "empty:ar_rulings": {
-    "first": "2026-10-21",
-    "reported": "2026-10-21",
+  "empty:ar_speeches": {
+    "first": "2026-10-25",
+    "reported": "2026-10-25",
     "reported_age": null
   },
   "empty:cl_resolutions": {
@@ -9,24 +9,9 @@
     "reported": "2026-10-24",
     "reported_age": null
   },
-  "empty:eu_dossier_events": {
-    "first": "2026-10-22",
-    "reported": "2026-10-22",
-    "reported_age": null
-  },
-  "empty:hr_questions": {
-    "first": "2026-10-20",
-    "reported": "2026-10-20",
-    "reported_age": null
-  },
   "empty:sk_slovlex": {
     "first": "2026-10-22",
     "reported": "2026-10-22",
-    "reported_age": null
-  },
-  "empty:stats_releases": {
-    "first": "2026-10-23",
-    "reported": "2026-10-23",
     "reported_age": null
   },
   "feed:pa_bills": {
