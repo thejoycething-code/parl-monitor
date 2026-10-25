@@ -184,6 +184,7 @@ class EPReader(amendtext.Reader):
         self._tax = None
         self._docs = {}
         self._files = {}
+        self._backoff = None
 
     def taxonomy(self):
         if self._tax is None:
@@ -224,11 +225,28 @@ class EPReader(amendtext.Reader):
             self._files[url] = amendments(data)
         return self._files[url]
 
+    def _refused(self, exc):
+        """A host-wide refusal (robots.txt answering 429, a closed host): no
+        more requests this run (25 October 2026, below)."""
+        if getattr(exc, "host_skipped", False) or getattr(exc, "host_closed", False):
+            self._backoff = "{0}: {1}".format(type(exc).__name__, str(exc)[:160])
+
     def fetch(self, row, refs):
+        # 25 October 2026 (Chris: "fix the 13 readers that stored nothing").
+        # On 24 October data.europarl.europa.eu's robots.txt answered 429 at
+        # the first DOCX, which the guard reads as "back off: Disallow: / for
+        # this run" (src/prov_fetch, 22 October); every DOCX was refused, yet
+        # the reader went on asking the same host's API for 38 more documents.
+        # Once the host is refused as a whole, nothing more is asked of it:
+        # every remaining vote is unreadable with the same reason (not stored,
+        # so read again next run).
+        if self._backoff:
+            return amendtext.unreadable(refs, self._backoff)
         ident = doc_id(row["ref"])
         try:
             got = [r for r in self._ranges(ident) if r[0] <= row["number"] <= r[1]]
         except Exception as exc:                        # noqa: BLE001
+            self._refused(exc)
             return amendtext.unreadable(refs, "{0}: {1}".format(type(exc).__name__, str(exc)[:160]))
         if len(got) != 1:
             return amendtext.unreadable(refs, "{0}: {1} amendment document(s) hold Am {2}".format(
@@ -240,6 +258,7 @@ class EPReader(amendtext.Reader):
         try:
             ams = self._file(url, am_id)
         except Exception as exc:                        # noqa: BLE001
+            self._refused(exc)
             return amendtext.unreadable(refs, "{0}: {1}".format(type(exc).__name__, str(exc)[:160]))
         a = ams.get(row["number"])
         if not a or not a["words"]:

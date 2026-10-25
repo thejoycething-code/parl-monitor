@@ -75,7 +75,7 @@ class EuropeanParliament(unittest.TestCase):
         self.assertEqual(mr.parse_eu_dci({"data": [none, fam]}), [])
 
     def test_fetch_pages_through_the_documented_api(self):
-        client = FakeClient({"meps-declarations": json.loads(text("eu-dci.json.gz"))})
+        client = FakeClient({"meps-declarations": text("eu-dci.json.gz")})
         conn = store("CREATE TABLE eu_meps (person_id TEXT, name TEXT)",
                      "INSERT INTO eu_meps VALUES ('124760', 'Nicolas BAY')")
         got = mi.collect(conn, client, "eu", "2026-10-21", **QUIET)
@@ -85,6 +85,122 @@ class EuropeanParliament(unittest.TestCase):
         self.assertEqual(len([u for u in client.asked if "meps-declarations" in u]), 1)
         self.assertIn("filter-output=awareness-of-conflict", client.asked[0])
         self.assertFalse([u for u in client.asked if "www.europarl.europa.eu" in u])
+
+
+class EuropeanParliamentFlakyApi(unittest.TestCase):
+    """25 October 2026 (Chris: "fix the 13 readers that stored nothing"). The
+    EU weekly of 24 October stored no declared conflict and no intergroup:
+    /meps-declarations answered HTTP 500 and its FetchError ended
+    member_intel.fetch_eu before the intergroups were asked. Probed on 25
+    October: the endpoint fails at random, big pages always."""
+
+    class Api:
+        """Serves the declared conflicts by offset and limit; `bad` offsets
+        fail whenever a request covers them; `down` fails everything."""
+
+        def __init__(self, records, bad=(), down=False):
+            self.records, self.bad, self.down, self.asked = records, set(bad), down, []
+            self.raw_dir, self.user_agent = None, "test"
+
+        def get_text(self, url, feed, slug, **kw):
+            import re as _re
+            from src.http import FetchError
+            self.asked.append(url)
+            if "meps-declarations" not in url:
+                raise AssertionError("unexpected URL " + url)
+            off = int(_re.search(r"offset=(\d+)", url).group(1))
+            lim = int(_re.search(r"limit=(\d+)", url).group(1))
+            if self.down or self.bad & set(range(off, off + lim)):
+                raise FetchError(url, feed, slug, 2, Exception("HTTP Error 500: Internal Server Error"))
+            got = self.records[off:off + lim]
+            return json.dumps({"data": got}) if got else ""
+
+        get_json = None
+
+    def records(self, n):
+        one = json.loads(text("eu-dci.json.gz"))["data"]
+        bay = next(d for d in one if "124760" in json.dumps(d.get("workHadParticipation")))
+        out = []
+        for k in range(n):
+            d = json.loads(json.dumps(bay))
+            d["conflictDescription"] = {"en": "Conflict number {0}".format(k)}
+            d["is_realized_by"] = [{"is_embodied_by": [{"is_exemplified_by": "doc/{0}.pdf".format(k)}]}]
+            out.append(d)
+        return out
+
+    def test_small_pages_and_a_bad_record_skipped_with_last_rows_kept(self):
+        conn = store()
+        mi.replace(conn, "eu", "eu-dci", "2026-10-21", [], [mi.interest(
+            member_key="124760", text="Conflict number 12", category=mr.EU_CATEGORY,
+            url="https://data.europarl.europa.eu/doc/old-12.pdf")])
+        api = self.Api(self.records(23), bad={12})
+        got = mr.fetch_eu(conn, api, "2026-10-25", **QUIET)
+        _, rows, full, note = got["eu-dci"]
+        self.assertFalse(full)
+        self.assertIn("1 record(s) not read", note)
+        texts = sorted(r["text"] for r in rows)
+        self.assertEqual(len(texts), 23)                   # 22 read + 1 kept from the last run
+        self.assertIn("Conflict number 13", texts)
+        self.assertTrue(all("limit=500" not in u for u in api.asked))
+        # page 10-19 failed and was read one by one; 20-29 a short page: the end
+        self.assertEqual(sum(1 for u in api.asked if "limit=1&" in u or u.endswith("limit=1")), 10)
+
+    def test_an_empty_body_is_the_end(self):
+        api = self.Api(self.records(10))
+        _, rows, full, _ = mr.fetch_eu(store(), api, "2026-10-25", **QUIET)["eu-dci"]
+        self.assertTrue(full)
+        self.assertEqual(len(rows), 10)
+        self.assertEqual(len(api.asked), 2)                # a full page, then an empty body
+
+    def test_the_api_down_is_a_failure_not_an_empty_register(self):
+        from src.http import FetchError
+        api = self.Api(self.records(5), down=True)
+        with self.assertRaises(FetchError):
+            mr.fetch_eu(store(), api, "2026-10-25", **QUIET)
+        self.assertEqual(len(api.asked), 1 + mr.EU_PAGE)  # one page, its ten records, then stop
+
+    def test_out_of_time_is_a_partial_read(self):
+        conn = store()
+        api = self.Api(self.records(23), bad={12})
+        _, rows, full, note = mr.fetch_eu(conn, api, "2026-10-25", budget_s=-1, **QUIET)["eu-dci"]
+        self.assertFalse(full)
+        self.assertEqual(len(rows), 10)                    # the first page only
+        self.assertEqual(len(api.asked), 1)
+
+    def test_intergroups_are_read_when_the_declarations_fail(self):
+        from src.http import FetchError
+        mep = EuropeanParliamentIntergroupsFixture.MEP
+        client = FakeClient({
+            "meps-declarations": FetchError("u", "member-intel", "s", 2,
+                                            Exception("HTTP Error 500: Internal Server Error")),
+            "meps/show-current": {"data": [{"identifier": "1909", "label": "Some MEMBER"}]},
+            "meps/1909": mep,
+            "corporate-bodies/7882": {"data": [{"label": "IG10-01", "prefLabel": {
+                "en": "Intergroup on Anti-Corruption"}}]}})
+        conn = store()
+        mi.replace(conn, "eu", "eu-dci", "2026-10-21", [], [mi.interest(
+            member_key="124760", text="kept", category=mr.EU_CATEGORY, url="u")])
+        lines = []
+        import unittest.mock as mock
+        with mock.patch.object(mi, "EU_THROTTLE_S", 0):
+            got = mi.collect(conn, client, "eu", "2026-10-25", log=lines.append)
+        self.assertEqual(got, {"eu-intergroups": (1, 0)})
+        self.assertTrue(any("[gap] member-intel eu-dci" in x for x in lines))
+        self.assertEqual(conn.execute("SELECT text FROM mi_interests WHERE cc='eu'").fetchall(),
+                         [("kept",)])                     # the declarations' last rows stand
+
+    def test_both_failing_is_the_countrys_failure(self):
+        from src.http import FetchError
+        err = FetchError("u", "member-intel", "s", 2, Exception("HTTP Error 500"))
+        client = FakeClient({"meps-declarations": err, "meps/show-current": err})
+        with self.assertRaises(ValueError):
+            mi.collect(store(), client, "eu", "2026-10-25", **QUIET)
+
+
+class EuropeanParliamentIntergroupsFixture:
+    MEP = {"data": [{"identifier": "1909", "hasMembership": [
+        {"membershipClassification": "def/ep-entities/WORKING_GROUP", "organization": "org/7882",
+         "role": "def/ep-roles/MEMBER", "memberDuring": {"startDate": "2024-12-11"}}]}]}
 
 
 class Portugal(unittest.TestCase):

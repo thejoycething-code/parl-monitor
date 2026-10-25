@@ -951,28 +951,109 @@ def parse_eu_dci(reply):
     return keep(out)
 
 
-def fetch_eu(conn, client, today, log=print, **_):
+# 25 October 2026 (Chris: "fix the 13 readers that stored nothing"). The EU
+# weekly of 24 October stored no row: /meps-declarations answered HTTP 500 to
+# the one page of 500 (twice), the FetchError ended fetch_eu, and with it the
+# intergroups that src/member_intel.fetch_eu asks next. Probed through the
+# guard on 25 October: the endpoint now fails a request at random, and the
+# more records a page holds the likelier it fails (limit=1 mostly answers,
+# limit=10 sometimes, limit=50 and up every time; the same offset answers on
+# one try and 500s on the next). The filter returns only the declared
+# conflicts (under 40 in term 10; offset 40 is an empty body, the API's "no
+# more"). So pages are EU_PAGE (10) long; a page that still fails after the
+# client's own retries is asked one record at a time, and a record that fails
+# even then is skipped: the read is partial (full=False), last run's rows are
+# kept beside this run's (by their PDF's address), and the log line counts
+# the records not read. Only a run that reads nothing at all is a FetchError.
+EU_PAGE = 10
+EU_MAX_OFFSET = 2000       # a stop if the API ever ignores the filter (about 9,000 rows)
+# A failing request costs up to half a minute with the client's retries, so
+# the read has a budget: past it the rest is not asked, the read is partial
+# and last run's rows are kept, as for a record that failed.
+EU_DCI_BUDGET_S = 300
+
+
+def _eu_dci_page(g, offset, limit):
+    """One page of declared conflicts ([] past the end: an empty body)."""
+    import json
+    body = g.get_text(EU_DCI.format(EU_TERM, offset, limit), FEED,
+                      "eu-dci-{0}-{1}".format(offset, limit), archive=False)
+    if not (body or "").strip():
+        return []
+    return (json.loads(body) or {}).get("data") or []
+
+
+def fetch_eu(conn, client, today, log=print, budget_s=None, **_):
     """The European Parliament's declared conflicts of interest (EP Open Data)."""
+    import time
+    from src.http import FetchError, RobotsRefused
     from src.robots_guard import guard
     g = guard(client, FEED)
-    rows, offset = [], 0
-    while True:
+    budget_s = EU_DCI_BUDGET_S if budget_s is None else budget_s
+    started = time.monotonic()
+    records, unread, offset, answered, last_exc = [], [], 0, 0, None
+    while offset < EU_MAX_OFFSET:
+        if answered and time.monotonic() - started > budget_s:
+            unread.append(offset)          # the rest not asked: a partial read
+            break
         # archive=False: a Member's own description could name a relative
         # (the family rule drops the row; the raw archive is published).
-        got = g.get_json(EU_DCI.format(EU_TERM, offset, EU_PAGE), FEED,
-                         "eu-dci-{0}".format(offset), archive=False)
-        page = (got or {}).get("data") or []
-        rows += parse_eu_dci(got)
+        try:
+            page = _eu_dci_page(g, offset, EU_PAGE)
+            answered += 1
+        except RobotsRefused:
+            raise
+        except FetchError as exc:
+            last_exc, page, end = exc, [], False
+            for k in range(EU_PAGE):
+                if time.monotonic() - started > budget_s:
+                    unread.append(offset + k)
+                    end = True             # out of time: the rest not asked
+                    break
+                try:
+                    one = _eu_dci_page(g, offset + k, 1)
+                    answered += 1
+                except RobotsRefused:
+                    raise
+                except FetchError as exc1:
+                    last_exc = exc1
+                    unread.append(offset + k)
+                    continue
+                if not one:
+                    end = True
+                    break
+                page += one
+            records += page
+            if end or unread[-EU_PAGE:] == list(range(offset, offset + EU_PAGE)):
+                # the end, or not one record of ten answered: stop asking
+                break
+            offset += EU_PAGE
+            continue
+        records += page
         offset += EU_PAGE
         if len(page) < EU_PAGE:
             break
+    if not answered:
+        raise last_exc
+    rows = parse_eu_dci({"data": records})
+    kept = []
+    if unread:
+        seen = {r["url"] for r in rows}
+        kept = [r for r in _stored(conn, "eu", EU_SOURCE) if r["url"] not in seen]
+        rows += kept
     keys = mi.member_keys(conn, "SELECT person_id FROM eu_meps") or set()
     matched = len({r["member_key"] for r in rows if r["member_key"] in keys})
-    log("  eu: {0} declared conflict(s) of interest in term {1}, {2} Member(s), {3} in eu_meps; "
+    log("  eu: {0} declared conflict(s) of interest in term {1}, {2} Member(s), {3} in eu_meps{4}; "
         "the Declarations of private interests are behind www.europarl.europa.eu's bot "
-        "check: [gap]".format(len(rows), EU_TERM, len({r["member_key"] for r in rows}), matched))
-    return {EU_SOURCE: ([], rows, True, "term {0}: declared conflicts of interest; the DPI register "
-                                       "is not reachable (WAF)".format(EU_TERM))}
+        "check: [gap]".format(len(rows), EU_TERM, len({r["member_key"] for r in rows}), matched,
+                              "" if not unread else
+                              "; {0} record(s) not read (the API answered HTTP 500), {1} row(s) "
+                              "kept from the last run".format(len(unread), len(kept))))
+    note = "term {0}: declared conflicts of interest; the DPI register is not reachable (WAF)".format(
+        EU_TERM)
+    if unread:
+        note += "; {0} record(s) not read this run (HTTP 500)".format(len(unread))
+    return {EU_SOURCE: ([], rows, not unread, note)}
 
 
 # Portugal ---------------------------------------------------------------------------
