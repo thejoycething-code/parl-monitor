@@ -32,6 +32,19 @@ discusión ...') as its status. Matched to do_bills by key, never by title.
 The order's fixed headings with nothing under them ('No hay Iniciativas a
 tratar en esta categoría') are not points.
 
+THE LIST EMPTIES (25 October 2026: Chris, "fix the 13 readers that stored
+nothing"). sesion/ordenes holds only the orders not yet filed with their
+sitting: on 21 October it listed the 20th's and 21st's, on Sunday 25
+October it answered total 0, so the DO weekly (Sundays) read no order at all
+and stored nothing, though the 21st's order was still published. When the
+list holds no order in the window, the sittings themselves are read
+instead: sesion/sesiones (the current period, newest first, one request)
+gives the sittings held from LOOKBACK_DAYS before today, and each one's
+sesion/documentos (one request a sitting) carries the order of the day
+presented for it (tipoAgenda 1, 'Orden del día presentado para la sesión
+...', the same document id the list gave: 265520 for the 21st). The PDF is
+then read as before.
+
 NOT READ: the Senate (www.senadord.gob.do publishes its order of the day as
 a news post; not probed for this pass); committee agendas.
 """
@@ -52,6 +65,12 @@ BILLS = ("do_bills", "bill_key", "title", "tier")
 FEED = "do-agenda"
 API = "https://www.diputadosrd.gob.do/sil/api/"
 ORDERS = API + "sesion/ordenes?page=1"
+# The current period's sittings, newest first, and one sitting's documents
+# (25 October 2026: the fallback when the order list is empty). 2761 is the
+# SIL's 2024-2028 period (tools/do_rollcalls.py PERIODS).
+PERIOD_ID = 2761
+SESSIONS = API + "sesion/sesiones?page=1&keyword=&periodoId={0}".format(PERIOD_ID)
+DOCUMENTS = API + "sesion/documentos?page=1&id={0}"
 DOC = "https://s-sil.camaradediputados.gob.do:8095/ReportesGenerales/VerDocumento?documentoId={0}"
 BODY = "Pleno de la Cámara de Diputados"
 LOOKBACK_DAYS = 7
@@ -140,6 +159,46 @@ def points_for(items, dated, clock, url):
             for it in items]
 
 
+def presented_order(documents):
+    """The order of the day presented for a sitting from its sesion/documentos
+    reply: tipoAgenda 1, or the description's own words when that is unset."""
+    for r in (documents or {}).get("results") or []:
+        if r.get("tipoAgenda") == 1 or (r.get("descripcion") or "").lower().startswith(
+                "orden del día presentado"):
+            if r.get("id"):
+                return r
+    return None
+
+
+def orders_from_sessions(client, first, end, log=print):
+    """(orders, gaps) from the sittings held in the window, when sesion/ordenes
+    lists none: [(date, clock, document id, name)], newest first, at most
+    MAX_PDFS sittings."""
+    orders, gaps = [], []
+    try:
+        listed = client.get_json(SESSIONS, FEED, "sesiones")
+    except (FetchError, ValueError, json.JSONDecodeError) as exc:
+        log("  [gap] do-agenda: the sittings list unreadable: {0}".format(str(exc)[:120]))
+        return [], ["sittings list unreadable: {0}".format(str(exc)[:120])]
+    held = [r for r in (listed or {}).get("results") or []
+            if r.get("sesionId") and first <= (r.get("fecha") or "")[:10] <= end]
+    held.sort(key=lambda r: r["fecha"], reverse=True)
+    for r in held[:MAX_PDFS]:
+        try:
+            docs = client.get_json(DOCUMENTS.format(r["sesionId"]), FEED,
+                                   "documentos-{0}".format(r["sesionId"]))
+        except (FetchError, ValueError, json.JSONDecodeError) as exc:
+            gaps.append("documents of sitting {0} unreadable: {1}".format(
+                r.get("numeroSesion") or r["sesionId"], str(exc)[:120]))
+            continue
+        doc = presented_order(docs)
+        if not doc:
+            continue
+        dated, clock = sitting(doc.get("documento"))
+        orders.append((dated or r["fecha"][:10], clock, doc["id"], doc.get("documento")))
+    return orders, gaps
+
+
 def fetch(client, today, days, log=print):
     first = (datetime.date.fromisoformat(today) - datetime.timedelta(days=LOOKBACK_DAYS)).isoformat()
     end = (datetime.date.fromisoformat(today) + datetime.timedelta(days=days)).isoformat()
@@ -148,12 +207,20 @@ def fetch(client, today, days, log=print):
         listed = client.get_json(ORDERS, FEED, "ordenes")
     except (FetchError, ValueError, json.JSONDecodeError) as exc:
         log("  [gap] do-agenda: the order-of-the-day list unreadable: {0}".format(str(exc)[:120]))
-        return agenda.fetched([], gaps=["order-of-the-day list unreadable: {0}".format(str(exc)[:120])])
+        gaps.append("order-of-the-day list unreadable: {0}".format(str(exc)[:120]))
+        listed = None
     orders = []
     for r in (listed or {}).get("results") or []:
         dated, clock = sitting(r.get("documento"))
         if dated and first <= dated <= end and r.get("id"):
             orders.append((dated, clock, r["id"], r.get("documento")))
+    from_sittings = False
+    if not orders:
+        # The list empties once the orders are filed with their sittings
+        # (module docstring, 25 October 2026): read them from the sittings.
+        orders, more = orders_from_sessions(client, first, end, log)
+        gaps += more
+        from_sittings = bool(orders)
     orders.sort(reverse=True)
     for dated, clock, doc_id, name in orders[:MAX_PDFS]:
         url = DOC.format(doc_id)
@@ -167,9 +234,12 @@ def fetch(client, today, days, log=print):
         points += points_for(items, dated, clock, url)
     ahead = sorted({p["date"] for p in points if p["date"] >= today} |
                    {o[0] for o in orders if o[0] >= today})
-    note = ("{0} order(s) of the day from {1}".format(len(orders), first) if orders else
+    note = ("{0} order(s) of the day from {1}{2}".format(
+                len(orders), first, " (read from the sittings: the order list was empty)"
+                if from_sittings else "") if orders else
             "no order of the day posted from {0} (it is posted the afternoon before a "
             "sitting)".format(first))
-    log("do-agenda: {0} point(s) from {1} order(s); sittings ahead: {2}".format(
-        len(points), len(orders), ", ".join(ahead) or "none"))
+    log("do-agenda: {0} point(s) from {1} order(s){2}; sittings ahead: {3}".format(
+        len(points), len(orders), " (from the sittings)" if from_sittings else "",
+        ", ".join(ahead) or "none"))
     return agenda.fetched(points, next_sitting=ahead[0] if ahead else None, note=note, gaps=gaps)
