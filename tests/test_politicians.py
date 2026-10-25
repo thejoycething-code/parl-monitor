@@ -310,6 +310,32 @@ class Constituencies(unittest.TestCase):
             with open(path, encoding="utf-8") as h:
                 index = h.read()
         self.assertIn("5,131", seat)
-        self.assertIn("Mr Mike Nesbitt", seat)                       # the Assembly seat shares its name and area
+        self.assertIn("Mr Mike Nesbitt", seat)                       # the Assembly seat it grew from
         self.assertIn("Seat, member or postcode", index)
         self.assertIn("api.postcodes.io", index)
+        self.assertIn("leaflet", index)                              # the map
+        self.assertIn('id="cs-tot"', index)                         # party totals (T3 chamber)
+        self.assertIn("'/geo/' + k + '.geojson'", index)          # shapes served from /geo/
+
+    def test_seat_story_and_names(self):
+        from src import constituencies as c
+        self.assertEqual(c.norm("Montgomeryshire and Glyndŵr"), c.norm("Montgomeryshire and Glyndwr"))
+        self.assertEqual(c.ni_key("East Belfast"), c.ni_key("Belfast East"))
+        self.assertEqual(c.ni_key("Belfast South and Mid Down"), c.ni_key("South Belfast"))
+        self.assertEqual(c.family("Social Democratic & Labour Party"), "SDLP")
+        self.assertEqual(c.family("Labour (Co-op)"), "Labour")
+        row = lambda cand, p, v, won: {"cand": cand, "p": p, "v": v, "s": None, "ch": None, "pos": 1 if won else 2, "won": won,
+                                       "el": 1000, "to": 900, "mj": 100 if won else None, "src": "wikipedia", "url": ""}
+        by = {"1945": [row("A", "Labour", 500, 1), row("B", "Conservative", 450, 1)],          # two-member borough
+              "1955": [row("C", "Labour", 500, 1), row("D", "Conservative", 400, 0)],
+              "1959": [row("C", "Labour", 520, 1), row("D", "Conservative", 380, 0)],
+              "2024": [row("E", "Independent", 300, 1), row("F", "Labour", 290, 0)]}
+        ladder = {"1945": 0, "1950": 1, "1951": 2, "1955": 3, "1959": 4, "1964": 5, "2024": 6}
+        story = c.seat_story(by, ladder)
+        # 1959 -> 2024 skips 1964, an election we hold, so the unbroken run is 2024 alone
+        self.assertEqual(story["chart"]["el"], ["2024"])
+        self.assertEqual(story["runs"], [["Independent", "2024", "2024"]])
+        story = c.seat_story(by, {})
+        self.assertEqual(story["chart"]["el"], ["1955", "1959", "2024"])           # stops at the two-member 1945
+        self.assertEqual(story["runs"][0], ["Independent", "2024", "2024"])
+        self.assertEqual(story["runs"][1], ["Labour", "1955", "1959"])
