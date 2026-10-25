@@ -3370,11 +3370,21 @@ def fetch_us(conn, client, today, log=print, **kw):
 
 def fetch_eu(conn, client, today, log=print, **kw):
     """The European Parliament's declared conflicts of interest (EP Open
-    Data, src/member_registers.py), 21 October 2026."""
+    Data, src/member_registers.py), 21 October 2026, and its intergroups.
+
+    25 October 2026 (Chris: "fix the 13 readers that stored nothing"): the
+    declarations are a source of their own (_with_sources), as Argentina's
+    are. On 24 October their FetchError (/meps-declarations answered HTTP
+    500) ended this function before the intergroups were asked, so neither
+    stored a row; now a failure of either is a [gap] line and the other is
+    still read. Only when both fail is it the country's failure."""
     from src import member_registers as mr
-    out = mr.fetch_eu(conn, client, today, log=log, **kw)
+    out = _with_sources({}, mr.EU_SOURCE, mr.fetch_eu, log, conn, client, today, **kw)
     # The intergroups (EP Open Data, 21 October 2026, UK-parity package 8).
-    return _with_sources(out, "eu-intergroups", fetch_eu_intergroups, log, conn, client, today)
+    out = _with_sources(out, "eu-intergroups", fetch_eu_intergroups, log, conn, client, today)
+    if not out:
+        raise ValueError("neither the declared conflicts nor the intergroups were read")
+    return out
 
 
 def fetch_ar(conn, client, today, log=print, **kw):

@@ -75,6 +75,41 @@ class EPTests(unittest.TestCase):
         lk = r.fetch(dict(row, number=40), r.refs(dict(row, number=40)))
         self.assertIn("0 amendment document(s)", lk.gap)
 
+    def test_a_host_wide_refusal_stops_every_request(self):
+        # 25 October 2026: on 24 October the robots.txt of
+        # data.europarl.europa.eu answered 429 at the first DOCX (Disallow: /
+        # for the run); the reader then asked the API for 38 more documents.
+        from src.http import RobotsRefused
+
+        class Refusing(FakeClient):
+            def get_bytes(self, url, feed, slug, **kw):
+                self.asked.append(url)
+                raise RobotsRefused(url, feed, slug, "robots.txt for data.europarl.europa.eu "
+                                    "answered HTTP 429 (too many requests); host skipped this run",
+                                    host_skipped=True)
+        client = Refusing()
+        r = eu.EPReader(client)
+        row = {"key": "MTG-1", "ref": "B10-0423/2026", "number": 4, "part": None, "title": LABEL}
+        self.assertIn("429", r.fetch(row, r.refs(row)).gap)
+        asked = len(client.asked)
+        other = dict(row, ref="A10-0136/2025", number=2)
+        lk = r.fetch(other, r.refs(other))
+        self.assertEqual(lk.status, "unreadable")
+        self.assertIn("429", lk.gap)
+        self.assertEqual(len(client.asked), asked)          # nothing more asked of the host
+
+    def test_a_single_refused_file_does_not_stop_the_run(self):
+        from src.http import RobotsRefused
+
+        class OneRefused(FakeClient):
+            def get_bytes(self, url, feed, slug, **kw):
+                self.asked.append(url)
+                raise RobotsRefused(url, feed, slug, "robots.txt disallows it", host_skipped=False)
+        r = eu.EPReader(OneRefused())
+        row = {"key": "MTG-1", "ref": "B10-0423/2026", "number": 4, "part": None, "title": LABEL}
+        r.fetch(row, r.refs(row))
+        self.assertIsNone(r._backoff)
+
     def test_candidates_from_the_store(self):
         conn = sqlite3.connect(":memory:")
         conn.execute("CREATE TABLE eu_divisions (vote_id TEXT, date TEXT, label TEXT, areas TEXT)")
