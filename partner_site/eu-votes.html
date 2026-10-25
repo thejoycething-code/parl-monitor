@@ -282,6 +282,7 @@ a.logo { color:inherit; text-decoration:none; } a.logo:hover { text-decoration:n
 .nav a.on .n { background:#ffffff33; color:#fff; }
 .nav a .soon { margin-left:auto; font-size:.6rem; font-weight:700; color:#8A9097; border:1px solid #E3E8F0; border-radius:999px; padding:0 .4rem; }
 .side .foot { margin-top:auto; padding:.8rem 1.2rem 1rem; font-size:.75rem; color:#8A9097; border-top:1px solid var(--line); }
+.side .foot .fl { display:grid; gap:.1rem; margin-top:.5rem; } .side .foot .fl a { color:inherit; text-decoration:none; padding:.1rem 0; } .side .foot .fl a:hover { color:#2F6FE0; }
 
 
 .cgo-app { display:grid; grid-template-columns:17rem minmax(0,1fr); min-height:100vh; }
@@ -317,10 +318,10 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
     <div class="menu"><h6>Full monitor</h6><a href="/" class="">🇬🇧 United Kingdom <span class="st live">LIVE</span></a><a href="/eu/" class="cur" aria-current="page">🇪🇺 European Union <span class="st live">LIVE</span></a><a href="/ie/" class="">🇮🇪 Ireland <span class="st live">LIVE</span></a><a href="/us/" class="">🇺🇸 United States <span class="st live">LIVE</span></a><a href="/au/" class="">🇦🇺 Australia <span class="st live">LIVE</span></a><a href="/ca/" class="">🇨🇦 Canada <span class="st live">LIVE</span></a><a href="/de/" class="">🇩🇪 Germany <span class="st live">LIVE</span></a><a href="/fr/" class="">🇫🇷 France <span class="st live">LIVE</span></a><a href="/es/" class="">🇪🇸 Spain <span class="st live">LIVE</span></a><a href="/it/" class="">🇮🇹 Italy <span class="st live">LIVE</span></a><a href="/pl/" class="">🇵🇱 Poland <span class="st live">LIVE</span></a><a href="/pt/" class="">🇵🇹 Portugal <span class="st live">LIVE</span></a><a href="/nl/" class="">🇳🇱 Netherlands <span class="st live">LIVE</span></a><a href="/be/" class="">🇧🇪 Belgium <span class="st live">LIVE</span></a><a href="/at/" class="">🇦🇹 Austria <span class="st live">LIVE</span></a><a href="/ch/" class="">🇨🇭 Switzerland <span class="st live">LIVE</span></a><a href="/hr/" class="">🇭🇷 Croatia <span class="st live">LIVE</span></a><a href="/hu/" class="">🇭🇺 Hungary <span class="st live">LIVE</span></a><a href="/sk/" class="">🇸🇰 Slovakia <span class="st live">LIVE</span></a><a href="/mx/" class="">🇲🇽 Mexico <span class="st live">LIVE</span></a><a href="/br/" class="">🇧🇷 Brazil <span class="st live">LIVE</span></a><a href="/ar/" class="">🇦🇷 Argentina <span class="st live">LIVE</span></a><a href="/latam/" class="">🌎 Rest of Latin America <span class="st live">LIVE</span></a><h6>Planned</h6><span class="dim">🇺🇳 United Nations <span class="st plan">PLANNED</span></span><span class="dim">🌍 Africa <span class="st plan">PLANNED</span></span></div>
   </details>
   <div class="nav">
-    <a href="/eu/" class=""><span class="nic">◉</span>Home</a><a href="/eu/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a><a href="/eu/tracker/#tracker/all" class=""><span class="nic">≡</span>Everything we track</a>
+    <a href="/eu/" class=""><span class="nic">◉</span>Home</a><a href="/eu/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a>
     <h6>Tools</h6><a href="/eu-votes.html" class="on"><span class="nic">✓</span>How did they vote?</a><a href="/eu/5ca-sheets-ep.html" class=""><span class="nic">◐</span>5CA sheets and matrix</a><a href="/eu/edition.html" class=""><span class="nic">▤</span>This week&#x27;s edition</a><a href="/eu/petitions.html" class=""><span class="nic">✎</span>Petitions</a><a href="/eu/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/eu/members/index.html" class=""><span class="nic">☺</span>Member profiles</a><a href="/votes-countries.html" class=""><span class="nic">≣</span>Votes in every country</a><a href="/bill-timelines.html#eu" class=""><span class="nic">⇢</span>Bill timelines</a><a href="/eu/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a>
   </div>
-  <div class="foot">CitizenGO staff only · <a href="/photo-credits.html" style="color:inherit">Photo credits</a></div>
+  <div class="foot">CitizenGO staff only<span class="fl"><a href="/site-index.html">Index</a><a href="/photo-credits.html">Photo credits</a></span></div>
 </nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--gbar--><style>
 .gbar { position:relative; z-index:60; display:flex; align-items:center; gap:.8rem; padding:.55rem 2rem; background:#4285f4;
   font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
@@ -401,7 +402,7 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
     <div><label for="fgr">PARTY OR GROUP</label><select id="fgr"><option value="">All</option></select></div>
     <div id="fre-box" hidden><label for="fre" id="fre-label">REGION</label><select id="fre"><option value="">All</option></select></div>
     <div id="fvk-box" hidden><label for="fvk" id="fvk-label">KIND OF VOTE</label><select id="fvk"><option value="">All</option></select></div>
-    <div class="check"><input type="checkbox" id="fw"><label for="fw" style="letter-spacing:0;font-size:14px;color:var(--ink);font-weight:400">Watched only</label></div>
+    <div class="check" hidden><input type="checkbox" id="fw"><label for="fw" style="letter-spacing:0;font-size:14px;color:var(--ink);font-weight:400">Watched only</label></div>
   </div>
 
   <div id="main"></div>
@@ -568,7 +569,7 @@ function memberLists(d) {
 
 function card(d, hl) {
   const chips = d.a.map(a => `<span class="chip">${esc(areaName(a))}</span>`).join("") +
-    (d.w ? `<span class="chip w">WATCHED</span>` : "") + (d.tier ? `<span class="chip">TIER ${d.tier}</span>` : "") +
+    (d.tier ? `<span class="chip">TIER ${d.tier}</span>` : "") +
     (d.xc || []).map(c => `<span class="chip">${esc(c)}</span>`).join("");
   const title = d.u ? `<a href="${esc(d.u)}"><i>${esc(d.t)}</i></a>` : `<i>${esc(d.t)}</i>`;
   const rb = d.rb.length
