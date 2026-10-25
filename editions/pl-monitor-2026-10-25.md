@@ -12,9 +12,7 @@ _Sejm. Edition 4, covering 22 October 2026 to 25 October 2026. Weekly, to Chris 
 
 | When | Where | What | Issue |
 |---|---|---|---|
-| Thu 5 Nov | SEJM | [Sprawozdanie Komisji do Spraw Deregulacji oraz Komisji Edukacji i Nauki o rządowym projekcie ustawy o zmianie ustawy - Prawo o szkolnictwie wyższym i nauce oraz niektórych innych ustaw (druki nr 3231 i )](https://www.sejm.gov.pl/sejm10.nsf/porzadek.xsp?posiedzenie=68), Plenary, sitting 68 (2 days, to 6 Nov) | marriage and family |
 | Sat 7 Nov | GOVT | Sejm, [Poselski projekt ustawy o zmianie ustawy - Kodeks karny](https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3268), consultation closes. *Consultation closes on 7 November on a bill amending the Criminal Code to widen liability for using digital techniques, including artificial intelligence, to make pornographic content or harm people shown in intimate situations.* | free speech and civil liberties |
-| Sat 21 Nov | GOVT | Sejm, [Komisyjny projekt ustawy o zmianie ustawy o referendum ogólnokrajowym](https://api.sejm.gov.pl/sejm/term10/bills/RPW%2F35344%2F2026), consultation closes | assisted dying |
 
 ## Key questions
 
@@ -26,8 +24,11 @@ _Sejm. Edition 4, covering 22 October 2026 to 25 October 2026. Weekly, to Chris 
 
 ## Consultations
 
-*Open government consultations on our issues; 2 closing inside the 8 weeks are rows of the tables above.*
+*Open government consultations on our issues; 1 closing inside the 8 weeks is one of the rows of the tables above.*
 
+| Consultation | Body | Closes | Issue |
+|---|---|---|---|
+| [Komisyjny projekt ustawy o zmianie ustawy o referendum ogólnokrajowym](https://api.sejm.gov.pl/sejm/term10/bills/RPW%2F35344%2F2026) | Sejm | Sat 21 Nov | assisted dying |
 
 ## Government publications
 
@@ -96,14 +97,11 @@ _Sejm. Edition 4, covering 22 October 2026 to 25 October 2026. Weekly, to Chris 
 | sk/XXVII/369/20 | - | none set | sex-based rights | Świętokrzyskie, December 2020: petition to repeal the position adopted by X/125/19. | no change |
 | sk/XXXV/486/21 | - | none set | sex-based rights | Świętokrzyskie, 22 September 2021: the position 'w sprawie poszanowania wielowiekowej tradycji i kultury Rzeczypospolitej Polskiej oraz równouprawnienia i sprawiedliwego traktowania', adopted when th… | no change |
 
-> **How to read this edition.** Items come from the Poland store, classified by taxonomy-pl v0.3 (approved without a native read, X4) and config/watchlist-pl.yaml. 2 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Polish, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every deputy's position on every vote is stored, with the club at the vote. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-pl.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Poland store, classified by taxonomy-pl v0.3 (approved without a native read, X4) and config/watchlist-pl.yaml. 11 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Polish, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every deputy's position on every vote is stored, with the club at the vote. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-pl.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
-**12 item(s) on our ground**: 7 recorded votes, 3 stage moves, 2 petitions and consultations; none watched.
-
-Leading:
-- Recorded vote: *Pkt. 4 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanyc…* (organ donation)
+**11 item(s) on our ground**: 7 recorded votes, 3 stage moves, 1 petition or consultation; none watched.
 
 ### Recorded votes
 
@@ -111,6 +109,7 @@ Leading:
   *poprawka 15*
   On: *Pkt. 4 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz niektórych innych ustaw (druki nr 3157, 3193 i 3193-A)*
   Sejm vote 136 at sitting 67, on process 10/3157. Its areas come from the bill or dossier it belongs to, not its own words.
+  _Judge 1/3: A near-unanimous amendment vote on a general health funding bill. Transplant link is only through the dossier, so this is background with no organ donation trigger._
   Meaning: **Za** = to adopt amendment 15 to the text “Pkt. 4 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o świadczeniach…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
   Tally: 413 for, 5 against, 18 abstaining (electronic vote)
   By club (for-against, then abstaining where any): KO 145-1, PiS 139-0, RozwojPlus 38-1, PSL-TD 30-1, Lewica 21-0, Konfederacja 0-1-15, Centrum 14-0, Polska2050 14-0, niez. 5-0-1, Demokracja 3-1, Razem 4-0, Konfederacja_KP 0-0-2
@@ -118,6 +117,7 @@ Leading:
   [Source](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=136)
 - **6 recorded votes on one item** · 22 Oct to 22 Oct · parental rights and education
   *Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)*
+  _Judge 1/3: The Sejm rejected a Senate amendment, 394 to 3, on the patriotic education bill. Near-unanimous and procedural, but it moves the bill towards final passage, so background for the education watch._
   - **Latest vote** (22 Oct): *poprawka 7*
     Sejm vote 241 at sitting 67, on process 10/671
     Tally: 6 for, 429 against (electronic vote)
@@ -137,18 +137,20 @@ Leading:
 
 ### Stage moves
 
+- **Stage move** · 10/3267 · 23 Oct · marriage and family · tier 2
+  *Rządowy projekt ustawy o zmianie ustawy o pomocy państwa w wychowywaniu dzieci*
+  Legislative process 10/3267, projekt ustawy; latest stage on 23 October 2026. Status: “Skierowano do I czytania w komisjach”.
+  _Judge 2/3: A government bill amending the 800+ child benefit law goes to first reading in committee. Any change to family support payments belongs in the Polish edition._
+  [Source](https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3267)
 - **Stage move** · 10/671 · 23 Oct · parental rights and education · tier 2
   *Poselski projekt ustawy o wychowaniu patriotycznym zmieniająca niektóre ustawy*
   Legislative process 10/671, projekt ustawy; passed; latest stage on 23 October 2026. Status: “Ustawę przekazano Prezydentowi do podpisu”.
   _Judge 2/3: The Sejm has passed a patriotic education bill and it now goes through the Senate committees. It shapes school curricula, so it belongs in the edition as an education and parental role story._
   [Source](https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=671)
-- **Stage move** · 10/3267 · 23 Oct · marriage and family · tier 2
-  *Rządowy projekt ustawy o zmianie ustawy o pomocy państwa w wychowywaniu dzieci*
-  Legislative process 10/3267, projekt ustawy; latest stage on 23 October 2026. Status: “Skierowano do I czytania w komisjach”.
-  [Source](https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3267)
 - **Stage move** · 10/3206 · 22 Oct · parental rights and education · tier 2
   *Poselski projekt ustawy o zmianie ustawy o finansach publicznych oraz ustawy - Prawo oświatowe*
   Legislative process 10/3206, projekt ustawy; latest stage on 22 October 2026. Status: “Skierowano do I czytania w komisjach”.
+  _Judge 1/3: An MPs' bill amending public finance and education law goes to committee. The title signals funding mechanics, not curriculum or parental rights, so it is background until the content is checked._
   [Source](https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3206)
 
 ### Petitions and consultations
@@ -161,13 +163,6 @@ Leading:
   In its own words: “rozszerzenia i doprecyzowania zakresu odpowiedzialności karnej za nadużycia związane z wykorzystaniem technik cyfrowych, w szczególności sztucznej inteligencji do produkcji treści o charakterze pornograficznym, a także używanych w celu pokrzywdzenia indywidua…”
   For campaigns: open, on our ground, closes in 13 days, still taking responses.
   [Source](https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3268)
-- **Petition or consultation** · konsultacje:RPW/35344/2026 · 22 Oct · assisted dying · tier 2
-  *Komisyjny projekt ustawy o zmianie ustawy o referendum ogólnokrajowym*
-  Consultation (Sejm): new in this edition. Status: “konsultacje publiczne (ACTIVE)”.
-  Dates: opened 22 October 2026, closes 21 November 2026.
-  In its own words: “dostosowania terminologii stosowanej w zmienianej ustawie do terminologii występującej w polskim systemie prawnym, zastępując termin: "zakład pomocy społecznej" prawidłowym terminem "dom pomocy społecznej" oraz termin "szpital" prawidłowym terminem "zakład le…”
-  For campaigns: open, on our ground, still taking responses.
-  [Source](https://api.sejm.gov.pl/sejm/term10/bills/RPW%2F35344%2F2026)
 
 ### Regional assemblies
 
@@ -185,9 +180,10 @@ None of the 46 watched item(s) moved in this edition's period.
 
 ### Coverage
 
-- Countdown: the tables read the latest agenda run (country_agenda), 3 row(s) on our ground or watched to Sun 27 Dec; the collector reads 63 days ahead where the source publishes that far.
+- Countdown: the tables read the latest agenda run (country_agenda), 1 row(s) on our ground or watched to Sun 27 Dec; the collector reads 63 days ahead where the source publishes that far.
 - Secondary legislation: Dziennik Ustaw rozporządzenia and the government's draft regulations (mirrored from gov docs): read 2026-10-25, 1 in the window, 1 on our ground.
-- Big dates are rows the free session judge scored 3 (1 of 3 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Left out of the tables: 2 items the judge scored 0.
+- Big dates are rows the free session judge scored 3 (1 of 1 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - Store last read 25 October 2026.
 - The Senate is not collected (PL2: the gap is accepted).
 - The week ahead is the Sejm's agenda for its next sittings: a point is dated to its sitting's first day, and points the Marshal may add are marked.
@@ -195,6 +191,6 @@ None of the 46 watched item(s) moved in this edition's period.
 - Questions: 3 batch(es) read in the window, 24754 questions in them, 1165 on our ground.
 - Petitions and consultations: Sejm public consultations on bills: read 25 October 2026, 29 listed, 5 on our ground (from 1352 bills in the term); citizens' bills (Sejm): read 25 October 2026, 2 listed, 0 on our ground (from 1352 bills in the term).
 - Week ahead (the Sejm API's proceedings, with planned sittings): read 25 October 2026, 31 point(s), 1 on our ground or watched; the agenda reaches 6 November 2026; next sitting 5 November 2026.
-- **Left out by the noise filters** (config/edition-noise-pl.yaml, config/edition-mute-pl.yaml; never a watched item): 1 procedural vote, 1 item the judge scored 0.
+- **Left out by the noise filters** (config/edition-noise-pl.yaml, config/edition-mute-pl.yaml; never a watched item): 2 items the judge scored 0, 1 procedural vote.
 - Decisions: [docs/country-decisions-2026-10-10.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md).
 

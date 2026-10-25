@@ -12,6 +12,12 @@ _Nationalrat and Ständerat. Edition 6, covering 22 October 2026 to 24 October 2
 >
 > *Why it matters:* The Zurich cantonal parliament holds a reduced debate on a cantonal initiative to ban conversion practices effectively, which concerns how the law treats conversion practices.
 
+> **BIG DATE** · **Monday 30 November** · CANTON SG · assisted dying
+>
+> **[Gesetzliche Grundlagen für die Zulassung des assistierten Suizids schaffen](https://www.ratsinfo.sg.ch/sessionen/110)**, bill stage, Kantonsrat.
+>
+> *Why it matters:* The St Gallen cantonal parliament takes a bill stage on creating a legal basis for permitting assisted suicide, which goes to the question of whether and how assisted dying is regulated.
+
 ## This week · Sat 24 October to Sun 1 November
 
 | When | Where | What | Issue |
@@ -31,11 +37,11 @@ _Nationalrat and Ständerat. Edition 6, covering 22 October 2026 to 24 October 2
 |---|---|---|---|
 | Tue 3 Nov | CANTON SO | [Interpellation André Wyss (EVP, Rohr): Ausstieg aus der Prostitution/Sexarbeit und berufliche Neuorientierung](https://ratsinfo.so.ch/sessionen/2), questions, Kantonsrat | prostitution and trafficking |
 | Tue 3 Nov | CANTON SO | [Petition «Aufforderung zur gesetzlichen Verankerung der vollständigen Freiwilligkeit, Gleichbehandlung und Kostenfreiheit der E-ID»](https://ratsinfo.so.ch/sessionen/2), petition, Kantonsrat | free speech and civil liberties |
-| Thu 5 Nov | CANTON BL | [Perspektive Berufsbildung: Geschlechtergerechte MINT-Förderung ab Kindergartenbeginn](https://baselland.talus.ch/de/politik/cdws/sitzung.php?gid=9f426350842b4bd4a7b1b097bebc88a7), chamber business, Landrat; also on the agenda: Verbindlicher Deutscherwerb für Eltern schulpflichtiger Kinder und Einschränkung des. *The cantonal parliament takes an item on promoting science and technology subjects in a way that is fair to both sexes from the start of kindergarten, which touches on sex-based rights and schooling.* | sex-based rights · parental rights and education |
+| Thu 5 Nov | CANTON BL | [Perspektive Berufsbildung: Geschlechtergerechte MINT-Förderung ab Kindergartenbeginn](https://baselland.talus.ch/de/politik/cdws/sitzung.php?gid=9f426350842b4bd4a7b1b097bebc88a7), chamber business, Landrat; also on the agenda: Verbindlicher Deutscherwerb für Eltern schulpflichtiger Kinder und Einschränkung des | sex-based rights · parental rights and education |
 | Wed 11 Nov | CANTON VS | [Interpellation Rahel Zimmermann, PS, Lisa Salamin, PS, und Noémie Constantin, PS: Deepfakes, pornografische Inhalte und digitale sexualisierte Gewalt im Kanton Wallis 2026.05.137](https://parlement.vs.ch/app/de/search/parl_session/280737), questions, Grand Conseil. *The Valais Grand Council hears an interpellation from three Socialist members on deepfakes, pornographic content and digital sexualised violence in the canton, which bears on online content and sexual exploitation.* | free speech and civil liberties · prostitution and trafficking |
 | Thu 12 Nov | CANTON VS | [Motion Marie-Claude Schöpfer-Pfaffen, neo - Die sozialliberale Mitte, Caroline Kreuzer-Pfammatter, neo - Die sozialliberale Mitte, Philipp Loretan, neo - Die sozialliberale Mitte, und Marco Wenger, neo](https://parlement.vs.ch/app/de/search/parl_session/280737), motion, Grand Conseil; also on the agenda: Motion Sarah Constantin, PS, Françoise Métrailler, Le Centre, und Urs Juon. *The Valais Grand Council takes a motion from four members of the neo group to introduce individual taxation in the canton, which bears on how couples and families are taxed.* | sex-based rights · marriage and family |
 | Mon 23 Nov | CANTON BE | [Lernen aus Femiziden: standardisiertes, indikatorengestütztes Monitoring und interdisziplinäre Reviews](https://www.gr.be.ch/de/start/sessionen/sessionen-auswahl/sessionsdetail.html?guid=c65135376a4343ff9cc3deef915ba552), chamber business, Grosser Rat; also on the agenda: Restkostenfinanzierung der spezialisierten Palliativpflege: Abbildung; «Deepfakes im Klassenzimmer?» - Umgang mit digitaler und KI-generierter sexualisierter | assisted dying · sex-based rights · free speech and civil liberties |
-| Mon 30 Nov | CANTON SG | [Gesetzliche Grundlagen für die Zulassung des assistierten Suizids schaffen](https://www.ratsinfo.sg.ch/sessionen/110), bill stage, Kantonsrat. *The St Gallen cantonal parliament takes a bill stage on creating a legal basis for permitting assisted suicide, which goes to the question of whether and how assisted dying is regulated.* | assisted dying |
+| **Mon 30 Nov · BIG DATE** | CANTON SG | **[Gesetzliche Grundlagen für die Zulassung des assistierten Suizids schaffen](https://www.ratsinfo.sg.ch/sessionen/110)**, bill stage, Kantonsrat. *The St Gallen cantonal parliament takes a bill stage on creating a legal basis for permitting assisted suicide, which goes to the question of whether and how assisted dying is regulated.* | assisted dying |
 | Mon 30 Nov | CANTON SG | [Kostenexplosion bei schulergänzender Kinderbetreuung - Überforderung kleiner Schulgemeinden?](https://www.ratsinfo.sg.ch/sessionen/110), chamber business, Kantonsrat | marriage and family |
 
 ## Petitions
@@ -106,7 +112,7 @@ The cantonal parliaments' own business on our ground: Zürich, Bern, Geneva, Vau
 - Cantonal agendas marked be, bl, sg, so: Source: OpenParlData.ch (https://openparldata.ch), CC BY 4.0.
 - Secondary legislation: Bundesrat and departmental ordinances (AS) and draft ordinances in Vernehmlassung (mirrored from gov docs): read 2026-10-24, 0 in the window, 0 on our ground (gov docs last read 2026-10-24: as 111 listed, 1 on our ground; nsb 499 listed, 2 on our ground; vl 36 listed, 0 on our ground).
 - Left out of the tables: 1 item the judge scored 0.
-- Big dates are rows the free session judge scored 3 (12 of 16 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Big dates are rows the free session judge scored 3 (16 of 16 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - Key questions: none on our ground scored 2 or 3 (or tier 1 while unread) in the last three weeks.
 - Store last read 24 October 2026.
 - Businesses and Nationalrat votes come from the Parliament's OData service; Ständerat votes from its session spreadsheets.

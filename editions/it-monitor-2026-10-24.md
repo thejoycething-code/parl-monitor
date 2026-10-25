@@ -85,7 +85,7 @@ _Senato and Camera dei Deputati. Edition 6, covering 22 October 2026 to 24 Octob
 
 ### In brief
 
-**3 item(s) on our ground**: 1 stage move, 1 court ruling, 1 question; none watched.
+**2 item(s) on our ground**: 1 stage move, 1 question; none watched.
 
 Leading:
 - Stage move: *Modifiche alla legge 4 maggio 1983, n. 184, in materia di adozione dei minori da parte di coppie conviventi e di person…* (marriage and family)
@@ -97,13 +97,6 @@ Leading:
   Ordinary bill 19/C.2381 in the Camera; presented by Dep. Marrocco Patrizia ed altri; status changed on 22 October 2026. Status: “assegnato (no esame)”.
   _Judge 3/3: A bill opening adoption to cohabiting couples and single people would redefine the family basis of Italian adoption law, and while it is unexamined the window to lobby committee members is open._
   [Source](https://www.camera.it/leg19/126?leg=19&idDocumento=2381)
-
-### Court rulings
-
-- **Court ruling** · it:172/2026 · 8 Jul · marriage and family · tier 2
-  *Sentenza n. 172/2026 (8 luglio - 20 ottobre 2026): Gioco e scommesse - Divieto di pubblicita' relativa a giochi o scommesse con vincite in denaro nonche' al gioco d'azzardo - Inosservanza - Applicazione di una sanzione amministrativa pecuniaria di ...*
-  Ruling of the Corte costituzionale, case Sentenza n. 172/2026.
-  [Source](https://www.gazzettaufficiale.it/atto/corte_costituzionale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-10-21&atto.codiceRedazionale=T-260172)
 
 ### Questions
 
@@ -137,6 +130,6 @@ None of the 28 watched item(s) moved in this edition's period.
 - Questions: 1 batch(es) read in the window, 957 questions in them, 88 on our ground.
 - Petitions and consultations: popular initiatives and referendums (firmereferendum): read 24 October 2026, 58 listed, 12 on our ground (87 initiatives on the platform, 58 collecting or just closed); government consultations (ParteciPa): read 24 October 2026, 2 listed, 0 on our ground (open consultations).
 - Week ahead (the Camera's calendar of the Assembly's work): read 24 October 2026, 175 point(s), 4 on our ground or watched; the agenda reaches 30 October 2026; next sitting 26 October 2026. From Aggiornamento del Calendario n. 43 ottobre (22 ottobre 2026); 159 committee business item(s) convened.
-- **Left out by the noise filters** (config/edition-noise-it.yaml, config/edition-mute-it.yaml; never a watched item): 3 items the judge scored 0.
+- **Left out by the noise filters** (config/edition-noise-it.yaml, config/edition-mute-it.yaml; never a watched item): 4 items the judge scored 0.
 - Decisions: [docs/country-decisions-2026-10-10.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md).
 

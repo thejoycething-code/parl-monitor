@@ -984,6 +984,14 @@
    "sha256": "9e52a486c35e029b006376ed1c496ce0606f4a751908860e032fbfaaca1e22f9",
    "bytes": 3182
   },
+  "10/215": {
+   "file": "e2984d26b7d3ea69.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/215/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=215&type=A",
+   "fetched": "2026-10-25",
+   "sha256": "9ccc87976a4a56495673af10b109a56c8e31c91c3159cb453fe2733d5ffb94ee",
+   "bytes": 3386
+  },
   "10/216": {
    "file": "4b7028de43259915.jpg",
    "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/216/photo",
@@ -1247,6 +1255,14 @@
    "fetched": "2026-10-23",
    "sha256": "1b3e4d7152519efce4794fd7835c9f677fe1c29b8e326ae27ee75b5aad7842ef",
    "bytes": 3196
+  },
+  "10/25": {
+   "file": "3c78a1c42f1b1328.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/25/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=025&type=A",
+   "fetched": "2026-10-25",
+   "sha256": "d67da0e87a1965b40bf92d003b700bf5bbb0c8e0cb150c3e0710f92033aab0cd",
+   "bytes": 3358
   },
   "10/250": {
    "file": "0617598c3195ca8e.jpg",
@@ -1640,6 +1656,14 @@
    "sha256": "f89cb372c4f4a4cf1c365ca3b5da79f961773616f967f2835047f7dd5b7d69ba",
    "bytes": 3421
   },
+  "10/3": {
+   "file": "9aa9a2e90626d345.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/3/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=003&type=A",
+   "fetched": "2026-10-25",
+   "sha256": "988468248709d8d38f87f73c198c691d63f70ec10254f6d439c1f1c499f67bff",
+   "bytes": 3214
+  },
   "10/30": {
    "file": "90ca93705aa9ebb5.jpg",
    "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/30/photo",
@@ -1679,6 +1703,14 @@
    "fetched": "2026-10-23",
    "sha256": "30aa39d14a6b2c517bf1955fbbfcbbd09917d08ad5336ce3e469d3c4b39afac0",
    "bytes": 3318
+  },
+  "10/305": {
+   "file": "3453de76e0936f2a.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/305/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=305&type=A",
+   "fetched": "2026-10-25",
+   "sha256": "45adb6af7d3f637840652508448c6e4ec33e9324ed3e0a64e20f3915b78aeae6",
+   "bytes": 3560
   },
   "10/306": {
    "file": "a336be14dfc6aeb4.jpg",
@@ -2159,6 +2191,14 @@
    "fetched": "2026-10-23",
    "sha256": "5cb6c5586437ea7d05167fe8228cfbe570457e1e5500dd9202b289825cc6bc36",
    "bytes": 3203
+  },
+  "10/368": {
+   "file": "522ed6b2be2009fc.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/368/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=368&type=A",
+   "fetched": "2026-10-25",
+   "sha256": "b124ebb7d0bb581d1a961f20eca8d7f77c60e51bbdb879b72744904cb1668cf2",
+   "bytes": 3527
   },
   "10/369": {
    "file": "d981c2131b69fca9.jpg",
@@ -3599,6 +3639,86 @@
    "fetched": "2026-10-24",
    "sha256": "4fc62cb50686c6d59622589e1eaf8e3a878f23411dc5aa7684bcdc3a28b9662b",
    "bytes": 3376
+  },
+  "10/90": {
+   "file": "5ba6b3a5c748023c.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/90/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=090&type=A",
+   "fetched": "2026-10-25",
+   "sha256": "310f606573afd2d652cc93675f30d75f75ec59a608eb66b4f830265b64c2c0c6",
+   "bytes": 3315
+  },
+  "10/91": {
+   "file": "21d15012b994ae12.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/91/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=091&type=A",
+   "fetched": "2026-10-25",
+   "sha256": "5404398e149a8c6059057a1c132bfff8e873fbce5c1d322035e24d578faff66f",
+   "bytes": 3409
+  },
+  "10/92": {
+   "file": "9627faffc3704d03.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/92/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=092&type=A",
+   "fetched": "2026-10-25",
+   "sha256": "c3d258d559b135c3dbdca25963887a22668b598eea9ac7869de13c70944c75ea",
+   "bytes": 3443
+  },
+  "10/93": {
+   "file": "937feabafc415a73.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/93/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=093&type=A",
+   "fetched": "2026-10-25",
+   "sha256": "ba8be3e19118a8de23eb07708cb04fcdb9fe3d1056f069e3256cb003eca1b1eb",
+   "bytes": 3479
+  },
+  "10/94": {
+   "file": "30c39e974dcc12d4.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/94/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=094&type=A",
+   "fetched": "2026-10-25",
+   "sha256": "fb4172cb1f7e92c52cdc2a7e2ee50795827190a203c85dd94f27e19287e8e390",
+   "bytes": 3434
+  },
+  "10/95": {
+   "file": "c8538a0e9fe97ce7.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/95/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=095&type=A",
+   "fetched": "2026-10-25",
+   "sha256": "8fe37506eff4d46f1e790d789bfc24437e27ba1c506e5ba8e946bc20387ad2b0",
+   "bytes": 3212
+  },
+  "10/96": {
+   "file": "17fa553fdc94c0f0.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/96/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=096&type=A",
+   "fetched": "2026-10-25",
+   "sha256": "3d1bb67145546300d48b1eed24c5020371fbb908f1e2caf9008f08e4326df9a6",
+   "bytes": 3126
+  },
+  "10/97": {
+   "file": "d165e69161c281c6.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/97/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=097&type=A",
+   "fetched": "2026-10-25",
+   "sha256": "dc2cab6b943d7143220bd4e663926606bcc278a48147c24bfed67f061cc56ba9",
+   "bytes": 6494
+  },
+  "10/98": {
+   "file": "34cee05ccf9e45af.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/98/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=098&type=A",
+   "fetched": "2026-10-25",
+   "sha256": "df049447a66bea14667b9e7a9e561a37daaa7ffcb84a267a0c7bc412cc3892f2",
+   "bytes": 3274
+  },
+  "10/99": {
+   "file": "7ba126e1990066c3.jpg",
+   "image_url": "https://api.sejm.gov.pl/sejm/term10/MP/99/photo",
+   "page_url": "https://www.sejm.gov.pl/Sejm10.nsf/posel.xsp?id=099&type=A",
+   "fetched": "2026-10-25",
+   "sha256": "147c0d591722f2449070f2971291599356acc635b1995fb70489d6867b429e41",
+   "bytes": 3276
   }
  },
  "missing": {},

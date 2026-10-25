@@ -126,6 +126,8 @@
 |---|---|---|---|---|
 | [S-252](https://www.parl.ca/legisinfo/en/bill/45-1/s-252) An Act to amend the Criminal Code (consent to pornographic material) | Free speech, privacy and civil liberties | Senate Public Bill | At second reading in the Senate (last stage: First reading in the Senate, 2026-10-19) | ? |
 
+- *S-252, judge 2/3: A Senate bill on consent for pornographic material is at second reading. It touches online safety and the line between protecting victims and expanding speech controls, so the edition should track it.*
+
 ### Live bills (10)
 
 *Bills of the 45th Parliament, 1st session, on our ground, without Royal Assent and not defeated. Ordered by how far through, then by date. 'Outside the Order of Precedence' is a private member's bill not yet drawn for debate.*
@@ -157,12 +159,15 @@
 *One line per debate and day, with a link to the day's record; never the text. A speech is activity, not a stance: who speaks on these issues, for or against. Scored by the free session judge where it has read the debate; one it scored 0 is held back and counted. Under a debate, one line per member says what they argued, where the free session judge has read the speech.*
 
 - **House**, [2026-10-20](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-151/hansard): Privilege - Freedom of Speech in Members' Parliamentary Work. 2 speech(es) by Matt Strauss, Hon. Kevin Lamoureux (CPC 1, Lib 1). *Areas: Assisted dying, Free speech, privacy and civil liberties.*
+  - *Judge 2/3: An MP says professional discipline threatens their parliamentary speech, with assisted dying among the matched terms. A free speech test case for professionals who speak out, so it belongs in the edition.*
   - *Source: openparliament.ca (republishing House of Commons data).*
   - Matt Strauss (CPC): Matt Strauss argued that a member facing professional disciplinary proceedings over a committee opinion on medical assistance in dying offends the constitutionally guaranteed freedom of speech in Parliament.
   - Hon. Kevin Lamoureux (Lib): Kevin Lamoureux said the question of privilege had been presented well and reserved the opportunity for a member of the government caucus to respond.
 - **Senate**, [2026-10-20](https://sencanada.ca/en/content/sen/chamber/451/debates/093db_2026-10-20-e): Criminal Code - Bill to Amend-Second Reading-Debate Continued (S-231). 1 speech(es) by Hon. Yonah Martin. *Areas: Assisted dying.*
+  - *Judge 2/3: Senate second reading debate continues on a bill amending the Criminal Code on medical assistance in dying. Live assisted dying legislation, though only one speech so far.*
   - Hon. Yonah Martin: Yonah Martin asked leave, on behalf of Senator Housakos, to adjourn debate on Bill S-231, which amends the Criminal Code, for the balance of the senator's time.
 - **Senate**, [2026-10-21](https://sencanada.ca/en/content/sen/chamber/451/debates/094db_2026-10-21-e): Lawful Access Bill, 2026 - Second Reading-Debate Continued (C-22). 1 speech(es) by Hon. Danièle Henkel. *Areas: Free speech, privacy and civil liberties.*
+  - *Judge 2/3: The Senate is debating a lawful access bill that widens state reach into digital communications. It is a live privacy and online safety overreach file worth tracking in the edition.*
   - Hon. Danièle Henkel: Danièle Henkel, speaking on Bill C-22 as a victim of identity theft, said victims of fraud, sextortion and online threats expect police to identify those responsible.
 - **House**, [2026-10-21](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-152/hansard): Safe Social Media Act (C-34). 7 speech(es) by Hon. Marc Miller, Hon. Rachel Bendayan, Rachael Thomas, Martin Champoux, Sameer Zuberi and 1 more (Lib 3, CPC 1). *Areas: Parental rights education, Free speech, privacy and civil liberties.*
   - *Judge 3/3: Canada's online harms bill passed to second reading debate with a new Digital Safety Commission and age verification duties. This is a live free speech and parental rights fight, so prepare to lobby at committee.*
@@ -220,7 +225,7 @@
 
 *Questions on the Order Paper, in the member's own words; the government has 45 days to respond. The response's text is on the House's Written Questions site.*
 
-- [Q-1571](https://www.ourcommons.ca/written-questions/45-1/q-1571) **Alex Ruff** (Conservative), 2026-10-19: With regard to documents and forms received and sent by the government, its departments and agencies, and physical and digital access to government services *No answer yet.* *Areas: Freedom of religion.*
+- *1 question(s) held back: scored 0 by the judge.*
 
 ### Coverage
 

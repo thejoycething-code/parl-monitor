@@ -4363,3 +4363,19 @@ divisions:
     read_first: "An amendment, an article or one point ('poprawka 2'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
     reasoning: "Area 1 (abortion). The bill's direction (10/223: against) does not settle an amendment's."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  # --- drafted 2026-10-25 by tools/country_5ca.py (rules, no AI) ---
+  - key: "pl-10-67-136"
+    status: needs_reading
+    title: "poprawka 15"
+    "on": "Pkt. 4 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych oraz niektórych innych ustaw (druki nr 3157, 3193 i 3193"
+    dated: "2026-10-22"
+    chamber: "sejm"
+    areas: [13]
+    tier: 1
+    result: "Za 413, Przeciw 5, Abstain 18"
+    lobbies: "Za: KO 145, PiS 139, RozwojPlus 38, PSL-TD 30, Lewica 21, Polska2050 14, Centrum 14, niez. 5, Razem 4, Demokracja 3. Przeciw: RozwojPlus 1, Konfederacja 1, PSL-TD 1, Demokracja 1, KO 1. Abstain: Konfederacja 15, Konfederacja_KP 2, niez. 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 15'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 13 (organ donation)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-25"

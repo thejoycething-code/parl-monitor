@@ -64,7 +64,7 @@ _Cámara de Diputados. Edition 4, covering 22 October 2026 to 24 October 2026. F
 - Countdown: the tables read the latest agenda run (country_agenda), 2 row(s) on our ground or watched to Sun 27 Dec; the collector reads 63 days ahead where the source publishes that far.
 - Government publications (gov_docs): nothing on our ground in the window.
 - Secondary legislation: Diario Oficial de la Federación acuerdos, reglamentos and NOMs, and draft NOMs out for comment (mirrored from gov docs): read 2026-10-24, 1 in the window, 1 on our ground.
-- Big dates are rows the free session judge scored 3 (0 of 2 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Big dates are rows the free session judge scored 3 (2 of 2 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 
 ### State congresses
 

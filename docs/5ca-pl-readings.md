@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc pl --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/pl_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 3 proposed, 62 procedural (evidence only), 16 need reading, 115 confirmed (105 automatically). 9 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 3 proposed, 62 procedural (evidence only), 16 need reading, 115 confirmed (105 automatically). 10 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Proposed readings
 
@@ -1034,6 +1034,7 @@ Counts: 3 proposed, 62 procedural (evidence only), 16 need reading, 115 confirme
 
 ## Collated only (an area excluded from the 5CA; places nobody, needs no one)
 
+- `pl-10-67-136` 2026-10-22 poprawka 15
 - `pl-10-63-44` 2026-07-31 wniosek o odrzucenie projektu w pierwszym czytaniu.
 - `pl-10-39-155` 2025-08-05 wniosek mniejszości 6
 - `pl-10-38-40` 2025-07-09 głosowanie nad całością projektu.

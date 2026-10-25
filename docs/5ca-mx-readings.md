@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc mx --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/mx_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 1 proposed, 0 procedural (evidence only), 4 need reading, 0 confirmed (0 automatically). 3 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 1 proposed, 0 procedural (evidence only), 5 need reading, 0 confirmed (0 automatically). 3 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Proposed readings
 
@@ -21,6 +21,8 @@ Counts: 1 proposed, 0 procedural (evidence only), 4 need reading, 0 confirmed (0
 
 ## Needs reading (no box: write the values first)
 
+- `dip-66-316` 2026-10-20 DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA PREVENIR, SANCIONAR Y [final]: A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA PREVENIR, S
+  - Meaning: **A favor** = to approve the text “DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA…” in general and in its articles, in one vote; **En contra** = against approving it. _(by rule, from the vote's wording and the bill)_
 - `dip-66-283` 2026-04-29 DECRETO POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 199 OCTIES Y 199 NONIES DEL CÓDIGO PENAL FEDERAL Y 16 [final]: A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'DECRETO POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 199 OCTIES Y 199 NONIES DEL CÓDIGO PENAL FE
   - Meaning: **A favor** = to approve the text “DECRETO POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 199 OCTIES Y 199 NONIES DEL…” in general (its broad terms, before the articles); **En contra** = against approving it in general. _(by rule, from the vote's wording and the bill)_
 - `dip-66-280` 2026-04-29 DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE LOS DERECHOS DE NIÑAS,  [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 66/1483, 66/2154, 66/2201, 66/2325, 66/2373, 66/2374, 66/2480, 66/2854, 66/3023, 66/3324, 66/4155, 66/4421, 66/4448, 66/4555, 66/4668, 6

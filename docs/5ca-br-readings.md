@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc br --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/br_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 0 proposed, 11 procedural (evidence only), 24 need reading, 5 confirmed (5 automatically).
+Counts: 0 proposed, 11 procedural (evidence only), 25 need reading, 5 confirmed (5 automatically).
 
 ## Procedural (evidence only once confirmed)
 
@@ -112,6 +112,8 @@ Counts: 0 proposed, 11 procedural (evidence only), 24 need reading, 5 confirmed 
   - Meaning: **Sim** = to adopt the amendment or part put to the vote (“Rejeitada a Emenda de Plenário n° 11. Sim: 42; não: 231; abstenção…”) on PL 1338/2022 (Home education (educação domiciliar)); **Não** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `camara-534328-167` 2022-05-18 Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 3.179, de 2012, adotada pela Relatora da Comissã [amendment]: An amendment, an article or one point ('Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 3.179, de 2012, adotada pela Relatora da Comissão Especial'): which side is ours depends on its text, which the store 
   - Meaning: **Sim** = to adopt the amendment or part put to the vote (“Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 3.179…”) on PL 1338/2022 (Home education (educação domiciliar)); **Não** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camara-15460-176` 2022-02-24 Rejeitada a Emenda de Plenário nº 6. Sim: 129; não: 265; abstenção: 7; total: 401. [amendment]: An amendment, an article or one point ('Rejeitada a Emenda de Plenário nº 6. Sim: 129; não: 265; abstenção: 7; total: 401.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea
+  - Meaning: **Sim** = to adopt the amendment or part put to the vote (“Rejeitada a Emenda de Plenário nº 6. Sim: 129; não: 265; abstenção…”) on the text “Revoga os dispositivos legais que menciona , referentes à prática do " jogo do bicho "…”; **Não** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `senado-6149` 2020-06-30 Votação do Art. 10 do Substitutivo ao Projeto de Lei nº 2.630, de 2020, destacado. [amendment]: An amendment, an article or one point ('Votação do Art. 10 do Substitutivo ao Projeto de Lei nº 2.630, de 2020, destacado.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea
   - Meaning: **Sim** = to adopt the amendment or part put to the vote (“Votação do Art. 10 do Substitutivo ao Projeto de Lei nº 2.630, de…”) on PL 2630/2020 (platform regulation); **Não** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `senado-6148` 2020-06-30 Votação da Emenda nº 142 - PLEN ao Projeto de Lei nº 2.630, de 2020, destacada. [amendment]: An amendment, an article or one point ('Votação da Emenda nº 142 - PLEN ao Projeto de Lei nº 2.630, de 2020, destacada.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/na
