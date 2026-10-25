@@ -5,16 +5,17 @@ El Salvador. From the parliamentary monitor's store; positions are as the record
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (13)
+## Votes on our ground (14)
 
-Recorded positions (13): “SI” 13.
-By area (every vote): abortion: “SI” 1; assisted dying: “SI” 2; free speech and civil liberties: “SI” 8; religious freedom: “SI” 1; marriage and family: “SI” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 13 vote(s): with their party's majority 13, against it 0.
+Recorded positions (14): “SI” 14.
+By area (every vote): abortion: “SI” 2; assisted dying: “SI” 2; free speech and civil liberties: “SI” 8; religious freedom: “SI” 1; marriage and family: “SI” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 14 vote(s): with their party's majority 14, against it 0.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 14 Oct 2026 | SI | NUEVAS IDEAS (at the vote) | [COMISION DE HACIENDA Y ESPECIAL DEL PRESUPUESTO DICTAMEN #269 FAVORABLE: a la solicitud del ministro de Hacienda, en el sentido se apruebe…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/2A187655-09C6-481D-A56C-40343FBE9B3E.pdf) | abortion, tier 2 |
 | 9 Sep 2026 | SI | NUEVAS IDEAS (at the vote) | [COMISION DE HACIENDA Y ESPECIAL DEL PRESUPUESTO DICTAMEN #256 FAVORABLE: a la iniciativa del presidente de la República por medio del minis…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/DA184906-F98B-4B28-80FF-0C7E00269FD5.pdf) | abortion, tier 2 |
 | 26 Aug 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/CD11AFD8-7EB3-479C-90D9-B3BD832FB026.pdf) | free speech and civil liberties, tier 2 |
 | 26 Aug 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/B729159B-6CAE-4E42-B7F7-AED2853433FE.pdf) | free speech and civil liberties, tier 2 |

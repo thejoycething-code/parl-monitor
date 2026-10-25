@@ -9,17 +9,18 @@ El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; posit
 
 ## Party history
 
-- Recorded at votes in the store: VAMOS (first 9 May 2024, last 22 January 2025); VAMOS (first 31 July 2025, last 14 October 2026).
+- Recorded at votes in the store: VAMOS (first 9 May 2024, last 22 January 2025); VAMOS (first 31 July 2025, last 21 October 2026).
 
-## Votes on our ground (30)
+## Votes on our ground (31)
 
-Recorded positions (30): “No Votado” 14, “NO” 12, “SI” 4.
-By area (every vote): abortion: “No Votado” 1; assisted dying: “SI” 2; sex-based rights: “No Votado” 3; free speech and civil liberties: “NO” 12, “No Votado” 8; marriage and family: “No Votado” 2, “SI” 2.
+Recorded positions (31): “No Votado” 15, “NO” 12, “SI” 4.
+By area (every vote): abortion: “No Votado” 2; assisted dying: “SI” 2; sex-based rights: “No Votado” 3; free speech and civil liberties: “NO” 12, “No Votado” 8; marriage and family: “No Votado” 2, “SI” 2.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 14 Oct 2026 | No Votado | VAMOS (at the vote) | [COMISION DE HACIENDA Y ESPECIAL DEL PRESUPUESTO DICTAMEN #269 FAVORABLE: a la solicitud del ministro de Hacienda, en el sentido se apruebe…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/2A187655-09C6-481D-A56C-40343FBE9B3E.pdf) | abortion, tier 2 |
 | 9 Sep 2026 | No Votado | VAMOS (at the vote) | [COMISION DE HACIENDA Y ESPECIAL DEL PRESUPUESTO DICTAMEN #256 FAVORABLE: a la iniciativa del presidente de la República por medio del minis…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/DA184906-F98B-4B28-80FF-0C7E00269FD5.pdf) | abortion, tier 2 |
 | 26 Aug 2026 | NO | VAMOS (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/CD11AFD8-7EB3-479C-90D9-B3BD832FB026.pdf) | free speech and civil liberties, tier 2 |
 | 26 Aug 2026 | No Votado | VAMOS (at the vote) | [PIEZA 1A DT REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/B729159B-6CAE-4E42-B7F7-AED2853433FE.pdf) | free speech and civil liberties, tier 2 |
@@ -39,9 +40,8 @@ The latest 20:
 | 23 Dec 2025 | NO | VAMOS (at the vote) | [PIEZA 4A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/137FD4A8-5475-497F-B000-BC7907F2EB83.pdf) | free speech and civil liberties, tier 2 |
 | 25 Nov 2025 | No Votado | VAMOS (at the vote) | [PIEZA 4A DT: Solicitud de la diputada Suecy Callejas, en el sentido se emita pronunciamiento público por conmemorarse el 25 de noviembre de…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/5B1CCF7B-E9CA-42D3-9924-138890DB3067.pdf) | sex-based rights, tier 2 |
 | 25 Nov 2025 | NO | VAMOS (at the vote) | [PIEZA 1A DT REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/3B47C23A-2903-4B9C-8239-9AEFCA04ECB7.pdf) | free speech and civil liberties, tier 2 |
-| 25 Nov 2025 | NO | VAMOS (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/32017779-0600-4A3A-BA84-98E69CF5CB20.pdf) | free speech and civil liberties, tier 2 |
 
-10 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+11 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

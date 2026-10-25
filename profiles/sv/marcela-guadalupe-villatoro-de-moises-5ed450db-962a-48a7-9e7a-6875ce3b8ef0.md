@@ -9,17 +9,18 @@ El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; posit
 
 ## Party history
 
-- Recorded at votes in the store: ARENA (first 9 May 2024, last 22 January 2025); ARENA (first 23 July 2025, last 14 October 2026).
+- Recorded at votes in the store: ARENA (first 9 May 2024, last 22 January 2025); ARENA (first 23 July 2025, last 21 October 2026).
 
-## Votes on our ground (14)
+## Votes on our ground (15)
 
-Recorded positions (14): “No Votado” 8, “SI” 6.
-By area (every vote): abortion: “No Votado” 1; assisted dying: “SI” 2; sex-based rights: “No Votado” 2, “SI” 1; free speech and civil liberties: “No Votado” 4; religious freedom: “SI” 1; marriage and family: “SI” 2, “No Votado” 1.
+Recorded positions (15): “No Votado” 9, “SI” 6.
+By area (every vote): abortion: “No Votado” 2; assisted dying: “SI” 2; sex-based rights: “No Votado” 2, “SI” 1; free speech and civil liberties: “No Votado” 4; religious freedom: “SI” 1; marriage and family: “SI” 2, “No Votado” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 14 Oct 2026 | No Votado | ARENA (at the vote) | [COMISION DE HACIENDA Y ESPECIAL DEL PRESUPUESTO DICTAMEN #269 FAVORABLE: a la solicitud del ministro de Hacienda, en el sentido se apruebe…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/2A187655-09C6-481D-A56C-40343FBE9B3E.pdf) | abortion, tier 2 |
 | 9 Sep 2026 | No Votado | ARENA (at the vote) | [COMISION DE HACIENDA Y ESPECIAL DEL PRESUPUESTO DICTAMEN #256 FAVORABLE: a la iniciativa del presidente de la República por medio del minis…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/DA184906-F98B-4B28-80FF-0C7E00269FD5.pdf) | abortion, tier 2 |
 | 7 May 2026 | No Votado | ARENA (at the vote) | [COMISION DE NIÑEZ E INTEGRACION SOCIAL DICTAMEN #34 FAVORABLE: a la iniciativa del presidente de la República por medio del ministro de Sal…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/852EC018-B0F9-4E59-9040-645A3F846ABC.pdf) | marriage and family, tier 2 |
 | 26 Mar 2026 | SI | ARENA (at the vote) | [COMISION POLITICA DICTAMEN #15 FAVORABLE: a la iniciativa del presidente de la República por medio del ministro de Seguridad Pública y Just…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/15D3A87B-7DDF-4890-9052-F8AE9ADCCD0A.pdf) | sex-based rights, tier 2 |

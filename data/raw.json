@@ -2028,7 +2028,7 @@
       "sha256": "eb8e38e3df3e0402bc8272c0f5039136b1ba8b64550265469e8f3ed19b07cb64"
     },
     "2026-10-25": {
-      "bytes": 172736501,
+      "bytes": 175733845,
       "feeds": [
         "attendance",
         "bills",
@@ -2063,16 +2063,17 @@
         "pq",
         "si",
         "stats",
+        "sv-rollcalls",
         "uk",
         "uy-rollcalls",
         "uy-secleg",
         "whatson",
         "wms"
       ],
-      "files": 2951,
+      "files": 3121,
       "published_by": "local",
-      "published_utc": "2026-10-25T09:25:34Z",
-      "sha256": "73abd63705fc8e31b7ae407dc73d6423d59c76a74b90874599aae3d4262ec27d"
+      "published_utc": "2026-10-25T10:18:22Z",
+      "sha256": "da2f2d5900cba257ba6edee4edb0b5ac577a326b4dba45653449ec940a900186"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
