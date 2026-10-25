@@ -698,6 +698,26 @@ CREATE TABLE IF NOT EXISTS pq_awaiting (
   department TEXT, tabled TEXT, due TEXT, areas TEXT, url TEXT,
   seen TEXT NOT NULL
 );
+-- Westminster general election results by seat (tools/pull_seat_results.py,
+-- 25 October 2026): Parliament's results site for 2010 onwards (with its
+-- notional results on new boundaries), and each current seat's Wikipedia
+-- article for earlier elections. One row per candidate. seat is the name as
+-- the source gives it; current is the 2024 seat (ONS code) it is history for.
+CREATE TABLE IF NOT EXISTS seat_results (
+  current TEXT NOT NULL,          -- 2024 seat code, e.g. E14001105
+  election TEXT NOT NULL,         -- '2024', 'Oct 1974', '2019 notional'
+  poll_date TEXT,
+  seat TEXT,                      -- the seat's name at that election
+  candidate TEXT NOT NULL,
+  party TEXT,
+  votes INTEGER, share REAL, change REAL,
+  position INTEGER,
+  elected INTEGER,                -- 1 for each winner (two-member boroughs elected two)
+  electorate INTEGER, turnout INTEGER, majority INTEGER,
+  source TEXT NOT NULL,           -- 'parliament' | 'wikipedia'
+  url TEXT,
+  PRIMARY KEY (current, election, position)   -- two "Greg Smith"s stood in Mid Bucks in 2024
+);
 CREATE TABLE IF NOT EXISTS ni_committees (
   committee_id TEXT PRIMARY KEY,  -- OrganisationId from organisations.asmx
   name TEXT NOT NULL,
@@ -2487,6 +2507,7 @@ TABLES = (
     "dv_contact",
     "dv_post",
     "pq_awaiting",
+    "seat_results",
     "ni_committees",
     "ni_sittings",
     "ni_votes",
