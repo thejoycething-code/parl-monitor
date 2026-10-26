@@ -368,7 +368,7 @@ JS = r"""
     if (nw) bits.push(nw + (nw === 1 ? ' witness' : ' witnesses'));
     if (reps.length) bits.push('report ' + day(reps[0].d));
     if (resp.length) bits.push('response ' + day(resp[0].d));
-    return '<div class="cm-row"><span class="cm-s">' + esc(c.c) + '</span>' + (c.h ? '<span class="cm-tag ' + esc(c.h) + '">' + esc(c.h) + '</span>' : '') + '</div>' +
+    return '<div class="cm-row"><span class="cm-s">' + esc(c.c || 'Committee not named by the API') + '</span>' + (c.h ? '<span class="cm-tag ' + esc(c.h) + '">' + esc(c.h) + '</span>' : '') + '</div>' +
       '<b class="t">' + esc(c.t) + '</b>' +
       (ev.length ? '<div><span class="cm-tag ev">Written evidence closes ' + day(ev[0].e) + (hm(ev[0].e) ? ', ' + hm(ev[0].e) : '') + '</span> <a class="cm-s" href="/consultations.html">Consultations →</a></div>' : '') +
       '<div class="cm-row"><span class="cm-s">' + bits.join(' · ') + '</span><span class="cm-tag ' + (c.st === 'open' ? 'open' : '') + '">' +

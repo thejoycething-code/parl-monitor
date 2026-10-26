@@ -76,6 +76,21 @@ class Collector(unittest.TestCase):
                          [(1, "Feryal Clark MP", 4822, "Commons"), (2, "Jane Roe", None, None),
                           (3, "The Baroness Gustafsson CBE", 5373, "Lords")])
 
+    def test_a_bill_committee_is_named_from_its_sessions(self):
+        class Fake:
+            def get_json(self, url, feed, slug):
+                if "/Committees?" in url:
+                    return {"items": [], "totalResults": 0}
+                if "Events/Activities" in url:
+                    ev = dict(EVENTS[0], committees=[{"id": 818, "name": "Terminally Ill Adults (End of Life) Bill Committee",
+                                                      "house": "Lords"}])
+                    return {"items": [ev], "totalResults": 1}
+                return {"items": [], "totalResults": 0}
+
+        committee, sess, wit, pubs = pc.read_business(Fake(), 9376, True)
+        self.assertEqual(committee, (818, "Terminally Ill Adults (End of Life) Bill Committee", "Lords"))
+        self.assertEqual(len(sess), 1)
+
     def test_publication_link_falls_back_to_parliaments_url(self):
         rows = pc.publications_of(PUBS, 9955)
         self.assertEqual(rows[0][7], PUBS[0]["additionalContentUrl"])

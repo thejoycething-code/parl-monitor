@@ -227,6 +227,14 @@ def read_business(client, bid, need_committee):
     oral = paged(client, "OralEvidence?CommitteeBusinessId={0}".format(bid), "oral-{0}".format(bid))
     transcripts = {str(o.get("activityId")): TRANSCRIPT.format(o.get("id")) for o in oral if o.get("activityId")}
     pubs = paged(client, "Publications?CommitteeBusinessId={0}".format(bid), "pubs-{0}".format(bid))
+    if need_committee and not committee:
+        # A bill's own committee (the Lords' Terminally Ill Adults (End of Life)
+        # Bill Committee) is not found by CommitteeBusinessId; its sessions and
+        # publications name it.
+        named = [c for ev in events for c in ev.get("committees") or []] + [p.get("committee") or {} for p in pubs]
+        named = [c for c in named if c.get("name")]
+        if named:
+            committee = (named[0].get("id"), named[0].get("name"), named[0].get("house"))
     sess, wit = sessions_of(events, bid, transcripts)
     return committee, sess, wit, publications_of(pubs, bid)
 
