@@ -63,11 +63,25 @@ TOOLS = (
     # the profile (src/politicians.py); the vote pages stay, linked from there.
     ("✓", "Politician Profiles", "/politicians.html", None, False),
     ("⌂", "Constituencies & Councils", "/constituencies.html", None, False),     # councils added 25 Oct 2026
+    ("☑", "Elections", "/elections.html", None, False),                       # src/elections_page.py (26 Oct 2026)
     ("◐", "5CA", "/5ca.html", None, False),      # By issue and Matrix, MPs and peers: the page's own toolbar
     ("✎", "Petitions", "/petitions.html", "petitions", False),
     ("?", "Questions and answers", "/questions.html", None, False),
     ("⚑", "Vote briefs", "/vote-briefs.html", None, False),        # the division briefs (src/vote_brief_pages.py, 22 October 2026)
     ("✦", "Debate packs", "/debate-packs.html", None, False),     # UK library (src/debate_packs.py, 20 October 2026)
+)
+
+# The UK edition's second group (Christopher, 26 October 2026: "Suggest a sidebar
+# category to house all of these"): Parliament's and government's business.
+# Bills joins it once its mock-ups are agreed; SIs live inside Bills.
+GOVERNMENT = (
+    ("▤", "Committees", "/committees.html", None, False),
+    ("✉", "Consultations", "/consultations.html", None, False),
+    ("✍", "Early day motions", "/edms.html", None, False),
+    ("❝", "Statements & publications", "/statements.html", None, False),
+    ("♔", "Ministers & departments", "/ministers.html", None, False),
+    ("⚖", "Courts & judgments", "/courts.html", None, False),
+    ("▥", "Sitting calendar", "/sittings.html", None, False),
 )
 
 
@@ -255,7 +269,7 @@ def shell(active, counts=None, built=None, edition=None):
 ACTIVE = (
     (r"^5ca(-.*)?\.html$", "/5ca.html"),
     (r"^(home|index)\.html$", "home"), (r"^politicians(/.*)?\.html$", "/politicians.html"),
-    (r"^(uk|sp|sd|ni)-votes\.html$", "/politicians.html"), (r"^(constituencies|councils)(/.*)?\.html$", "/constituencies.html"), (r"^petitions\.html$", "/petitions.html"), (r"^debate-packs(/.*)?\.html$", "/debate-packs.html"), (r"^questions\.html$", "/questions.html"),
+    (r"^(uk|sp|sd|ni)-votes\.html$", "/politicians.html"), (r"^(constituencies|councils)(/.*)?\.html$", "/constituencies.html"), (r"^elections\.html$", "/elections.html"), (r"^committees\.html$", "/committees.html"), (r"^consultations\.html$", "/consultations.html"), (r"^edms\.html$", "/edms.html"), (r"^statements\.html$", "/statements.html"), (r"^ministers\.html$", "/ministers.html"), (r"^courts\.html$", "/courts.html"), (r"^sittings\.html$", "/sittings.html"), (r"^petitions\.html$", "/petitions.html"), (r"^debate-packs(/.*)?\.html$", "/debate-packs.html"), (r"^questions\.html$", "/questions.html"),
     (r"^vote-briefs(/.*)?\.html$", "/vote-briefs.html"),
 
 )
@@ -543,6 +557,9 @@ def sidebar(active="home", counts=None, built=None, edition=None):
             icon, e(label), tail)
     tools = "".join(nav(i, label, href, counts.get(key) if key else None, soon=soon)
                     for i, label, href, key, soon in (edition["tools"] if edition else TOOLS))
+    if not edition:
+        tools += "<h6>Parliament &amp; Government</h6>" + "".join(
+            nav(i, label, href, counts.get(key) if key else None, soon=soon) for i, label, href, key, soon in GOVERNMENT)
     return """<nav class="side" id="side" aria-label="Main">
   {head}
   <div class="nav">
