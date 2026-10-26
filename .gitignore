@@ -86,3 +86,6 @@ partner_site/debate-packs/prep/
 partner_site/debate-packs/*.jpg
 partner_site/geo/
 partner_site/councils/
+# The Bills section (src/bills_page.py, 26 October 2026), built in every deploy.
+partner_site/bills.html
+partner_site/bills/

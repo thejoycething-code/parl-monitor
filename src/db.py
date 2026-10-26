@@ -698,6 +698,45 @@ CREATE TABLE IF NOT EXISTS pq_awaiting (
   department TEXT, tabled TEXT, due TEXT, areas TEXT, url TEXT,
   seen TEXT NOT NULL
 );
+-- The Bills section (src/bills_page.py, 26 October 2026). Each Westminster bill
+-- on the bills board as the Bills API holds it (tools/pull_bill_stages.py):
+-- its type, sponsors and current stage, and every stage with its sitting dates
+-- (id is the API's bill-stage id, the stage_id bill_amendments carries).
+CREATE TABLE IF NOT EXISTS uk_bill_details (
+  bill_id INTEGER PRIMARY KEY,
+  short_title TEXT, long_title TEXT, bill_type TEXT,
+  sponsors TEXT,                  -- json [{name, member_id, party, house, organisation}]
+  originating_house TEXT, current_house TEXT,
+  current_stage TEXT, current_stage_id INTEGER,
+  is_act INTEGER, is_defeated INTEGER, withdrawn TEXT,
+  session_ids TEXT, last_update TEXT,
+  seen TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS uk_bill_stages (
+  id INTEGER PRIMARY KEY,         -- the API's bill-stage id
+  bill_id INTEGER NOT NULL,
+  stage_type INTEGER, description TEXT, abbreviation TEXT, house TEXT,
+  sort_order INTEGER, session_id INTEGER,
+  sittings TEXT,                  -- json list of ISO dates
+  seen TEXT NOT NULL
+);
+-- Statutory instruments laid in this Parliament on our issues, or made under an
+-- Act on the bills board (tools/pull_sis.py, from the Statutory Instruments
+-- API). deadline is the end of the objection (or approval/scrutiny) period as
+-- Parliament's own procedure record dates it; NULL when it records none.
+CREATE TABLE IF NOT EXISTS uk_sis (
+  id TEXT PRIMARY KEY,            -- the API's instrument id
+  name TEXT, procedure TEXT, paper TEXT,
+  laid TEXT, made TEXT,
+  acts TEXT,                      -- json list of enabling Act names
+  bill_id INTEGER,                -- the bills-board bill that became the parent Act
+  reason TEXT,                    -- taxonomy | act | both
+  areas TEXT, matched TEXT,
+  deadline TEXT, deadline_kind TEXT,
+  status TEXT, in_force TEXT,
+  text_link TEXT, url TEXT,
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+);
 -- Westminster general election results by seat (tools/pull_seat_results.py,
 -- 25 October 2026): Parliament's results site for 2010 onwards (with its
 -- notional results on new boundaries), and each current seat's Wikipedia
@@ -2541,6 +2580,9 @@ TABLES = (
     "dv_contact",
     "dv_post",
     "pq_awaiting",
+    "uk_bill_details",
+    "uk_bill_stages",
+    "uk_sis",
     "seat_results",
     "seat_info",
     "council",

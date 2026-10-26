@@ -169,6 +169,16 @@ jobs:
         if: always() && steps.fetch.outcome == 'success'
           && env.SKIP != '1'
         run: python3 tools/pull_seat_results.py
+      - name: Bill stages and statutory instruments
+        # tools/pull_bill_stages.py and tools/pull_sis.py (26 October 2026):
+        # every bills-board bill's stages and sittings from the Bills API, and
+        # the SIs laid this Parliament on our issues or made under a board
+        # Act, from the Statutory Instruments API, for the Bills section.
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: |
+          python3 tools/pull_bill_stages.py
+          python3 tools/pull_sis.py
       - name: Councils, councillors and local results
         # tools/pull_councils.py (25 October 2026): Open Council Data UK's
         # councillors and compositions, ONS ward lookups, each council's
