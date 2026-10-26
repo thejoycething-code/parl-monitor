@@ -2081,17 +2081,20 @@
       "sha256": "528b5340ae44281cfd9d23c271f6ba6b7d69fe652cc4cd716e113ad1955b1c9d"
     },
     "2026-10-26": {
-      "bytes": 259534,
+      "bytes": 1385167,
       "feeds": [
         "bills",
+        "igov",
         "members",
+        "pga",
         "scotland",
+        "uncal",
         "whatson"
       ],
-      "files": 106,
+      "files": 148,
       "published_by": "local",
-      "published_utc": "2026-10-26T06:58:34Z",
-      "sha256": "94d14997e41ffb2f708dfe901b8cf18871474434fa7080f812f20a1800bdc04a"
+      "published_utc": "2026-10-26T08:33:21Z",
+      "sha256": "1213e741e2e2f21f0319d3263a7acfeb95c2a3f7455870955affe84ba9e07efb"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
