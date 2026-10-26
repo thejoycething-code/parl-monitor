@@ -35,6 +35,7 @@ python3 tools/pull_ministers.py || rc=1          # ministers, responsibilities, 
 python3 tools/pull_bill_stages.py || rc=1       # every board bill's stages for the Bills section (26 Oct 2026)
 python3 tools/pull_sis.py || rc=1               # SIs on our issues or under a board Act (26 Oct 2026)
 python3 tools/pull_statements.py || rc=1         # statements to Parliament for the statements archive (26 Oct 2026)
+python3 tools/pull_judgments.py || rc=1          # Supreme Court cases on our issues for the courts page (26 Oct 2026)
 python3 tools/pull_councils.py || rc=1           # councils, councillors and local results (25 Oct 2026)
 python3 tools/pull_elections.py || rc=1          # elections to come and council by-elections (26 Oct 2026)
 python3 tools/pull_pbc_attendance.py || rc=1
