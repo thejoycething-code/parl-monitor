@@ -1286,7 +1286,7 @@ def _statements_and_publications(pubs, statements, extra, year, shown=2, words=N
         parts.append('<div class="grp">{0}</div>'.format(e(words["group"])) + "".join(row(r) for r in pub_rows[:shown]) + (
             '<details class="more"><summary>{0} more publication{1}</summary>{2}</details>'.format(
                 len(rest), "" if len(rest) == 1 else "s", "".join(row(r) for r in rest)) if rest else ""))
-    return ('<div class="card"><h2>Statements and publications <a href="/tracker/#tracker/statement">All →</a></h2>'
+    return ('<div class="card"><h2>Statements and publications <a href="/statements.html">All →</a></h2>'
             '<p class="sub">{1}</p>{0}</div>').format("".join(parts), e(words["sub"]))
 
 

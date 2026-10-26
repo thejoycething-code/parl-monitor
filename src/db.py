@@ -698,6 +698,24 @@ CREATE TABLE IF NOT EXISTS pq_awaiting (
   department TEXT, tabled TEXT, due TEXT, areas TEXT, url TEXT,
   seen TEXT NOT NULL
 );
+-- Statements to Parliament on our issues since July 2024 (tools/pull_statements.py,
+-- 26 October 2026): written ministerial statements (Written Statements API) and
+-- oral statements and urgent questions (Hansard API), kept when the taxonomy
+-- matches. id is the items table's own ('wms:<id>', 'oral:<ext id>').
+CREATE TABLE IF NOT EXISTS statements (
+  id TEXT PRIMARY KEY,
+  kind TEXT NOT NULL,             -- 'written' | 'oral' | 'urgent'
+  house TEXT,                     -- Commons | Lords
+  made TEXT NOT NULL,             -- YYYY-MM-DD
+  title TEXT NOT NULL,
+  department TEXT,                -- answering body (written statements)
+  minister TEXT,                  -- member role or name as the source gives it
+  uin TEXT, url TEXT,
+  excerpt TEXT,                   -- the passage that matched, or the opening
+  areas TEXT, matched_terms TEXT, tier INTEGER,
+  linked TEXT,                    -- json list of linked statement ids (the other House's copy)
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+);
 -- Westminster general election results by seat (tools/pull_seat_results.py,
 -- 25 October 2026): Parliament's results site for 2010 onwards (with its
 -- notional results on new boundaries), and each current seat's Wikipedia
@@ -2541,6 +2559,7 @@ TABLES = (
     "dv_contact",
     "dv_post",
     "pq_awaiting",
+    "statements",
     "seat_results",
     "seat_info",
     "council",
