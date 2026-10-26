@@ -1624,6 +1624,9 @@ def render(doc, counts=None, built=None, extra=None):
         for prefix, fn, colname in LAYOUT:
             if low.startswith(prefix):
                 html_ = fn(sec, named.get("key questions")) if fn is _ministers else fn(sec)
+                if prefix == "courts" and not extra.get("uk_layout") and html_.startswith('<div class="card"><h2>'):
+                    # The UK's courts page (src/courts_page.py, 26 October 2026); a country home keeps its card as it was.
+                    html_ = html_.replace("</h2>", ' <a href="/courts.html">All →</a></h2>', 1)
                 (main if colname == "main" else side).append((prefix, html_))
                 break
         else:

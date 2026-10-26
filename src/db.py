@@ -698,6 +698,27 @@ CREATE TABLE IF NOT EXISTS pq_awaiting (
   department TEXT, tabled TEXT, due TEXT, areas TEXT, url TEXT,
   seen TEXT NOT NULL
 );
+-- UK Supreme Court cases (tools/pull_judgments.py, 26 October 2026): the
+-- Court's own case pages (supremecourt.uk, Open Government Licence), reached
+-- from its hearing list, future judgments and monthly permission-to-appeal
+-- decisions. One row per case the collector has read, on our ground or not
+-- (areas '[]'), so a decided case is not fetched again; the courts page shows
+-- only those with areas. issue is the Court's own "Issue" text, verbatim.
+CREATE TABLE IF NOT EXISTS uksc_cases (
+  case_id TEXT PRIMARY KEY,       -- 'UKSC/2025/0194'
+  title TEXT, status TEXT,        -- the Court's own status: 'Awaiting judgment', 'Judgment given', ...
+  area_of_law TEXT, issue TEXT,
+  date_of_issue TEXT,
+  pta_decision TEXT, pta_date TEXT, pta_reasons TEXT,
+  hearing_start TEXT, hearing_end TEXT,
+  judgment_due TEXT,              -- from the Court's future judgments page
+  judgment_date TEXT, ncn TEXT,   -- '[2026] UKSC 18'
+  appealed TEXT,                  -- the judgment appealed, as the Court cites it
+  restrictions INTEGER DEFAULT 0, -- 1 when the page says reporting restrictions apply
+  url TEXT,
+  areas TEXT, matched_terms TEXT, tier INTEGER,
+  first_seen TEXT NOT NULL, seen TEXT NOT NULL
+);
 -- Westminster general election results by seat (tools/pull_seat_results.py,
 -- 25 October 2026): Parliament's results site for 2010 onwards (with its
 -- notional results on new boundaries), and each current seat's Wikipedia
@@ -2541,6 +2562,7 @@ TABLES = (
     "dv_contact",
     "dv_post",
     "pq_awaiting",
+    "uksc_cases",
     "seat_results",
     "seat_info",
     "council",

@@ -169,6 +169,16 @@ jobs:
         if: always() && steps.fetch.outcome == 'success'
           && env.SKIP != '1'
         run: python3 tools/pull_seat_results.py
+      - name: Supreme Court cases on our issues
+        # tools/pull_judgments.py (26 October 2026): the Court's hearing list,
+        # future judgments, recent cases and three months of permission-to-
+        # appeal decisions, each case's own page classified by its title and
+        # Issue, into uksc_cases for the courts page. A few minutes at one
+        # request a second. Find Case Law is not read (its licence excludes
+        # computational analysis without a separate licence).
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/pull_judgments.py
       - name: Councils, councillors and local results
         # tools/pull_councils.py (25 October 2026): Open Council Data UK's
         # councillors and compositions, ONS ward lookups, each council's
