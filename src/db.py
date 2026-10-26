@@ -746,6 +746,31 @@ CREATE TABLE IF NOT EXISTS council_elections_due (
   cycle TEXT, seats_up INTEGER, total INTEGER, control TEXT, note TEXT,
   url TEXT, seen TEXT NOT NULL,
   PRIMARY KEY (year, council, model)
+-- Commons early day motions on our issues over the current session, and who
+-- signed them (tools/pull_edms.py, 26 October 2026): the Oral Questions and
+-- Motions API's list and detail. signatures counts live (unwithdrawn) names.
+CREATE TABLE IF NOT EXISTS edms (
+  id INTEGER PRIMARY KEY,         -- the API's EDM id (edm.parliament.uk/early-day-motion/<id>)
+  uin TEXT, title TEXT, motion_text TEXT,
+  status TEXT,                    -- 'Published' | 'Withdrawn'
+  status_date TEXT, date_tabled TEXT,
+  member_id INTEGER, sponsor TEXT, party TEXT, seat TEXT,
+  signatures INTEGER,
+  prayer_si TEXT,                 -- the negative SI prayed against, NULL if not a prayer
+  amendment_to INTEGER,           -- the motion an amendment amends, NULL for a motion
+  areas TEXT, matched_terms TEXT, -- json lists from src/filter.py
+  tier INTEGER,                   -- src/filter.py: 1 a tier-1 term, 2 tier 2 or the watchlist only
+  url TEXT, session_start TEXT,
+  seen TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS edm_signatories (
+  edm_id INTEGER NOT NULL,
+  member_id INTEGER NOT NULL,
+  name TEXT, party TEXT, seat TEXT,
+  sponsoring_order INTEGER,       -- 1 = primary sponsor, 2-6 the other sponsors
+  signed TEXT,                    -- CreatedWhen, YYYY-MM-DDTHH:MM:SS
+  withdrawn INTEGER DEFAULT 0, withdrawn_date TEXT,
+  PRIMARY KEY (edm_id, member_id)
 );
 -- Westminster general election results by seat (tools/pull_seat_results.py,
 -- 25 October 2026): Parliament's results site for 2010 onwards (with its
@@ -2604,6 +2629,8 @@ TABLES = (
     "ni_committees",
     "ni_sittings",
     "ni_votes",
+    "edms",
+    "edm_signatories",
 )
 
 
