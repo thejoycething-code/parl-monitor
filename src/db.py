@@ -698,6 +698,43 @@ CREATE TABLE IF NOT EXISTS pq_awaiting (
   department TEXT, tabled TEXT, due TEXT, areas TEXT, url TEXT,
   seen TEXT NOT NULL
 );
+-- UK Government departments, ministerial posts and responsibilities
+-- (tools/pull_ministers.py, 26 October 2026) for the ministers page:
+-- departments and posts from the Members API (one row per post holder;
+-- gone_seen = the first pull that no longer listed them), responsibilities
+-- from GOV.UK's Content API (OGL), and who answered each of our written
+-- questions from the Written Questions API.
+CREATE TABLE IF NOT EXISTS gov_departments (
+  id INTEGER PRIMARY KEY,         -- the Members API's department id
+  name TEXT NOT NULL, url TEXT,
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS gov_posts (
+  post_id INTEGER NOT NULL, department_id INTEGER NOT NULL,
+  post TEXT NOT NULL, hansard_name TEXT,
+  member_id INTEGER NOT NULL, member TEXT, party TEXT, house TEXT,
+  started TEXT, ended TEXT, paid INTEGER,
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL, gone_seen TEXT,
+  PRIMARY KEY (post_id, department_id, member_id, started)
+);
+CREATE TABLE IF NOT EXISTS gov_responsibilities (
+  department TEXT NOT NULL,       -- GOV.UK's organisation title
+  person TEXT NOT NULL,           -- as GOV.UK names them
+  member_id INTEGER,              -- matched by name to a gov_posts holder, else NULL
+  role TEXT NOT NULL, role_url TEXT NOT NULL,
+  body TEXT,                      -- the role page's responsibilities, plain text
+  started TEXT,
+  seen TEXT NOT NULL,
+  PRIMARY KEY (department, role_url, person)
+);
+CREATE TABLE IF NOT EXISTS pq_answerer (
+  item_id TEXT PRIMARY KEY,       -- items.id, 'pq:<id>'
+  answering_member_id INTEGER, answering_member TEXT,
+  answering_party TEXT, answering_house TEXT,
+  answering_body_id INTEGER, answering_body TEXT,
+  date_answered TEXT,
+  seen TEXT NOT NULL
+);
 -- Westminster general election results by seat (tools/pull_seat_results.py,
 -- 25 October 2026): Parliament's results site for 2010 onwards (with its
 -- notional results on new boundaries), and each current seat's Wikipedia
@@ -2541,6 +2578,10 @@ TABLES = (
     "dv_contact",
     "dv_post",
     "pq_awaiting",
+    "gov_departments",
+    "gov_posts",
+    "gov_responsibilities",
+    "pq_answerer",
     "seat_results",
     "seat_info",
     "council",

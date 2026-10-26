@@ -81,6 +81,7 @@ partner_site/photo-credits.html
 # Built every deploy (25 Oct 2026): seat pages, prep sheets, pack thumbnails copied from data/packs
 partner_site/constituencies/
 partner_site/constituencies.html
+partner_site/ministers.html
 partner_site/site-index.html
 partner_site/debate-packs/prep/
 partner_site/debate-packs/*.jpg
