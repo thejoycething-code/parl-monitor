@@ -169,6 +169,70 @@ jobs:
         if: always() && steps.fetch.outcome == 'success'
           && env.SKIP != '1'
         run: python3 tools/pull_seat_results.py
+      - name: Select committees' calls for evidence
+        # tools/pull_calls_for_evidence.py (26 October 2026): the Committees
+        # API's business currently accepting evidence, filtered by the
+        # taxonomy, into committee_calls for the consultations page. A few
+        # seconds; a call no longer listed keeps its row (last_seen trails).
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/pull_calls_for_evidence.py
+      - name: Early day motions and signatories
+        # tools/pull_edms.py (26 October 2026): every Commons EDM of the
+        # session from the Oral Questions and Motions API, filtered by the
+        # taxonomy, with each signatory and the day they signed, into edms
+        # and edm_signatories for the early day motions page. About five minutes.
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/pull_edms.py
+      - name: Ministers and departments
+        # tools/pull_ministers.py (26 October 2026): government posts from the
+        # Members API, responsibilities from GOV.UK's Content API (OGL), and
+        # the answering minister of each of our written questions, for the
+        # ministers page. Under a minute; only new questions are asked.
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/pull_ministers.py
+      - name: Bill stages and statutory instruments
+        # tools/pull_bill_stages.py and tools/pull_sis.py (26 October 2026):
+        # every bills-board bill's stages and sittings from the Bills API, and
+        # the SIs laid this Parliament on our issues or made under a board
+        # Act, from the Statutory Instruments API, for the Bills section.
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: |
+          python3 tools/pull_bill_stages.py
+          python3 tools/pull_sis.py
+      - name: Statements to Parliament
+        # tools/pull_statements.py (26 October 2026): written ministerial
+        # statements (Written Statements API) and oral statements and urgent
+        # questions (Hansard API) since the newest stored less three weeks,
+        # filtered by the taxonomy, into statements for the statements archive.
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/pull_statements.py
+      - name: Supreme Court cases on our issues
+        # tools/pull_judgments.py (26 October 2026): the Court's hearing list,
+        # future judgments, recent cases and three months of permission-to-
+        # appeal decisions, each case's own page classified by its title and
+        # Issue, into uksc_cases for the courts page. A few minutes at one
+        # request a second. Find Case Law is not read (its licence excludes
+        # computational analysis without a separate licence).
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/pull_judgments.py
+      - name: Committee scrutiny
+        # tools/pull_committees.py (26 October 2026): Westminster committee
+        # business of this Parliament from the Committees API, matched by the
+        # taxonomy on title and terms of reference, with its evidence
+        # sessions, witnesses and publications, for the Committees page.
+        # The API is slow on business: the first run lists every page (about
+        # 15 minutes); each run reads terms of reference for up to 30 minutes
+        # until the backlog clears, then only new business and what is open.
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        timeout-minutes: 20       # inside the job's 75: a short scope budget here, 30 minutes on the Mini
+        run: python3 tools/pull_committees.py --detail-minutes 5
       - name: Councils, councillors and local results
         # tools/pull_councils.py (25 October 2026): Open Council Data UK's
         # councillors and compositions, ONS ward lookups, each council's
@@ -176,6 +240,15 @@ jobs:
         if: always() && steps.fetch.outcome == 'success'
           && env.SKIP != '1'
         run: python3 tools/pull_councils.py
+      - name: Elections to come and council by-elections
+        # tools/pull_elections.py (26 October 2026): Democracy Club's Every
+        # Election API (future polls, ballot by ballot) and Open Council Data
+        # UK's by-elections (to come, with the defending party, and results
+        # since 2024) and next May's councils, for the Elections page. Under
+        # a minute; each table is replaced as the source now stands.
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/pull_elections.py
       - name: Record bill committee attendance
         # Rosters from the PBC transcripts of the bills named in
         # config/vote_tracker.yaml (pbc_attendance). Idempotent: sittings

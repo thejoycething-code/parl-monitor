@@ -40,6 +40,8 @@ class Collector(unittest.TestCase):
         self.assertEqual(pc.council_key("Blackburn with Darwen Borough Council"), pc.council_key("Blackburn with Darwen"))
         self.assertEqual(pc.council_key("Kingston upon Thames London Borough Council"), "kingston upon thames")
         self.assertEqual(pc.council_key("City of London"), "city of london")
+        self.assertEqual(pc.council_key("City of York Council"), pc.council_key("York"))
+        self.assertNotEqual(pc.council_key("New York City Council"), pc.council_key("York"))
 
     def test_ward_results(self):
         text = ("{{Election box begin |title=Audley & Queen's Park (3 seats)}}"

@@ -29,7 +29,16 @@ TRIAGE=auto python3 run_weekly.py --pull "$WEEK" || rc=1
 python3 tools/backfill_pq_text.py --limit 400 || rc=1
 python3 tools/pull_pq_awaiting.py || rc=1        # questions still awaiting an answer (24 Oct 2026)
 python3 tools/pull_seat_results.py || rc=1       # seat results history for the constituency pages (25 Oct 2026)
+python3 tools/pull_calls_for_evidence.py || rc=1 # select committees' calls for evidence for the consultations page (26 Oct 2026)
+python3 tools/pull_edms.py || rc=1               # early day motions on our issues and who signed them (26 Oct 2026)
+python3 tools/pull_ministers.py || rc=1          # ministers, responsibilities, who answered our questions (26 Oct 2026)
+python3 tools/pull_bill_stages.py || rc=1       # every board bill's stages for the Bills section (26 Oct 2026)
+python3 tools/pull_sis.py || rc=1               # SIs on our issues or under a board Act (26 Oct 2026)
+python3 tools/pull_statements.py || rc=1         # statements to Parliament for the statements archive (26 Oct 2026)
+python3 tools/pull_judgments.py || rc=1          # Supreme Court cases on our issues for the courts page (26 Oct 2026)
+python3 tools/pull_committees.py --detail-minutes 30 || rc=1         # Westminster committee business, sessions, publications (26 Oct 2026)
 python3 tools/pull_councils.py || rc=1           # councils, councillors and local results (25 Oct 2026)
+python3 tools/pull_elections.py || rc=1          # elections to come and council by-elections (26 Oct 2026)
 python3 tools/pull_pbc_attendance.py || rc=1
 python3 tools/load_appgs.py || rc=1
 python3 tools/pull_interests.py || rc=1

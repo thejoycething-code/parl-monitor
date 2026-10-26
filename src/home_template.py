@@ -104,8 +104,9 @@ LINKS = {
     "calendar": ("/tracker/#calendar", "Full calendar →"),
     "ministers": ("/questions.html", "All questions →"),
     "parliamentarians": ("/5ca.html", "5CA →"),
-    "statements": ("/tracker/#tracker/statement", "All →"),
-    "bills": ("/tracker/#tracker/bill", "Tracker →"),
+    "statements": ("/statements.html", "All →"),
+    "courts": ("/courts.html", "All →"),
+    "bills": ("/bills.html", "All bills →"),
 }
 
 

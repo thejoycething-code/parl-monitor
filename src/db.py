@@ -698,6 +698,244 @@ CREATE TABLE IF NOT EXISTS pq_awaiting (
   department TEXT, tabled TEXT, due TEXT, areas TEXT, url TEXT,
   seen TEXT NOT NULL
 );
+-- Westminster select committees' calls for evidence on our issues
+-- (tools/pull_calls_for_evidence.py, 26 October 2026, the Committees API).
+-- A call no longer listed keeps its row; last_seen then trails the run.
+CREATE TABLE IF NOT EXISTS committee_calls (
+  id INTEGER PRIMARY KEY,         -- CommitteeBusiness id
+  title TEXT, business_type TEXT,
+  committees TEXT, house TEXT,    -- '; '-joined
+  opened TEXT, closes TEXT,       -- closes NULL = no end date given
+  scope TEXT, areas TEXT, matched_terms TEXT, tier INTEGER, url TEXT,
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+);
+-- Elections to come (tools/pull_elections.py, 26 October 2026): Democracy
+-- Club's Every Election API, ballots and organisation groups with a future
+-- poll date. A snapshot: replaced on each run.
+CREATE TABLE IF NOT EXISTS upcoming_elections (
+  election_id TEXT PRIMARY KEY,   -- 'local.reading.caversham-heights.by.2026-11-26'
+  poll_date TEXT NOT NULL,
+  kind TEXT,                      -- 'local' | 'parl' | 'sp' | 'senedd' | 'nia' | 'mayor' | 'pcc' | 'gla' ...
+  level TEXT,                     -- 'ballot' | 'organisation'
+  title TEXT, organisation TEXT, org_slug TEXT, org_type TEXT,
+  division TEXT, division_code TEXT,                -- an ONS ward (gss:) where given
+  seats INTEGER, seats_total INTEGER,
+  by_election INTEGER, cancelled INTEGER, reason TEXT,
+  url TEXT, seen TEXT NOT NULL
+);
+-- Council by-elections from Open Council Data UK (tools/pull_elections.py, 26
+-- October 2026; CC BY-SA 4.0): its archive of results (from and to party) and
+-- its list of vacancies to come (defending party; poll_date NULL until set).
+CREATE TABLE IF NOT EXISTS council_byelections (
+  status TEXT NOT NULL,           -- 'result' | 'upcoming'
+  poll_date TEXT,                 -- ISO; NULL for a vacancy with no date yet
+  council TEXT NOT NULL, ward TEXT NOT NULL,
+  defending TEXT,                 -- the party that held the seat ('From')
+  winner TEXT,                    -- 'To'; NULL until the result
+  result TEXT,                    -- 'gain' | 'hold'; NULL until the result
+  control TEXT,                   -- the council's control, as Open Council Data gives it (upcoming only)
+  url TEXT, seen TEXT NOT NULL
+);
+-- Councils with scheduled elections (Open Council Data UK's elections page,
+-- tools/pull_elections.py, 26 October 2026): seats ending that year, cycle and
+-- its notes (new authorities, paused elections, re-warding). model 'Mayor' is a
+-- single-authority mayor the page names; council '' with model 'Note' is the
+-- page's own note above its table.
+CREATE TABLE IF NOT EXISTS council_elections_due (
+  year INTEGER NOT NULL, council TEXT NOT NULL,
+  model TEXT NOT NULL DEFAULT '', -- 'District', 'Unitary', ... | 'Mayor' | 'Note'
+  cycle TEXT, seats_up INTEGER, total INTEGER, control TEXT, note TEXT,
+  url TEXT, seen TEXT NOT NULL,
+  PRIMARY KEY (year, council, model)
+);
+-- Commons early day motions on our issues over the current session, and who
+-- signed them (tools/pull_edms.py, 26 October 2026): the Oral Questions and
+-- Motions API's list and detail. signatures counts live (unwithdrawn) names.
+CREATE TABLE IF NOT EXISTS edms (
+  id INTEGER PRIMARY KEY,         -- the API's EDM id (edm.parliament.uk/early-day-motion/<id>)
+  uin TEXT, title TEXT, motion_text TEXT,
+  status TEXT,                    -- 'Published' | 'Withdrawn'
+  status_date TEXT, date_tabled TEXT,
+  member_id INTEGER, sponsor TEXT, party TEXT, seat TEXT,
+  signatures INTEGER,
+  prayer_si TEXT,                 -- the negative SI prayed against, NULL if not a prayer
+  amendment_to INTEGER,           -- the motion an amendment amends, NULL for a motion
+  areas TEXT, matched_terms TEXT, -- json lists from src/filter.py
+  tier INTEGER,                   -- src/filter.py: 1 a tier-1 term, 2 tier 2 or the watchlist only
+  url TEXT, session_start TEXT,
+  seen TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS edm_signatories (
+  edm_id INTEGER NOT NULL,
+  member_id INTEGER NOT NULL,
+  name TEXT, party TEXT, seat TEXT,
+  sponsoring_order INTEGER,       -- 1 = primary sponsor, 2-6 the other sponsors
+  signed TEXT,                    -- CreatedWhen, YYYY-MM-DDTHH:MM:SS
+  withdrawn INTEGER DEFAULT 0, withdrawn_date TEXT,
+  PRIMARY KEY (edm_id, member_id)
+);
+-- UK Government departments, ministerial posts and responsibilities
+-- (tools/pull_ministers.py, 26 October 2026) for the ministers page:
+-- departments and posts from the Members API (one row per post holder;
+-- gone_seen = the first pull that no longer listed them), responsibilities
+-- from GOV.UK's Content API (OGL), and who answered each of our written
+-- questions from the Written Questions API.
+CREATE TABLE IF NOT EXISTS gov_departments (
+  id INTEGER PRIMARY KEY,         -- the Members API's department id
+  name TEXT NOT NULL, url TEXT,
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS gov_posts (
+  post_id INTEGER NOT NULL, department_id INTEGER NOT NULL,
+  post TEXT NOT NULL, hansard_name TEXT,
+  member_id INTEGER NOT NULL, member TEXT, party TEXT, house TEXT,
+  started TEXT, ended TEXT, paid INTEGER,
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL, gone_seen TEXT,
+  PRIMARY KEY (post_id, department_id, member_id, started)
+);
+CREATE TABLE IF NOT EXISTS gov_responsibilities (
+  department TEXT NOT NULL,       -- GOV.UK's organisation title
+  person TEXT NOT NULL,           -- as GOV.UK names them
+  member_id INTEGER,              -- matched by name to a gov_posts holder, else NULL
+  role TEXT NOT NULL, role_url TEXT NOT NULL,
+  body TEXT,                      -- the role page's responsibilities, plain text
+  started TEXT,
+  seen TEXT NOT NULL,
+  PRIMARY KEY (department, role_url, person)
+);
+CREATE TABLE IF NOT EXISTS pq_answerer (
+  item_id TEXT PRIMARY KEY,       -- items.id, 'pq:<id>'
+  answering_member_id INTEGER, answering_member TEXT,
+  answering_party TEXT, answering_house TEXT,
+  answering_body_id INTEGER, answering_body TEXT,
+  date_answered TEXT,
+  seen TEXT NOT NULL
+);
+-- The Bills section (src/bills_page.py, 26 October 2026). Each Westminster bill
+-- on the bills board as the Bills API holds it (tools/pull_bill_stages.py):
+-- its type, sponsors and current stage, and every stage with its sitting dates
+-- (id is the API's bill-stage id, the stage_id bill_amendments carries).
+CREATE TABLE IF NOT EXISTS uk_bill_details (
+  bill_id INTEGER PRIMARY KEY,
+  short_title TEXT, long_title TEXT, bill_type TEXT,
+  sponsors TEXT,                  -- json [{name, member_id, party, house, organisation}]
+  originating_house TEXT, current_house TEXT,
+  current_stage TEXT, current_stage_id INTEGER,
+  is_act INTEGER, is_defeated INTEGER, withdrawn TEXT,
+  session_ids TEXT, last_update TEXT,
+  seen TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS uk_bill_stages (
+  id INTEGER PRIMARY KEY,         -- the API's bill-stage id
+  bill_id INTEGER NOT NULL,
+  stage_type INTEGER, description TEXT, abbreviation TEXT, house TEXT,
+  sort_order INTEGER, session_id INTEGER,
+  sittings TEXT,                  -- json list of ISO dates
+  seen TEXT NOT NULL
+);
+-- Statutory instruments laid in this Parliament on our issues, or made under an
+-- Act on the bills board (tools/pull_sis.py, from the Statutory Instruments
+-- API). deadline is the end of the objection (or approval/scrutiny) period as
+-- Parliament's own procedure record dates it; NULL when it records none.
+CREATE TABLE IF NOT EXISTS uk_sis (
+  id TEXT PRIMARY KEY,            -- the API's instrument id
+  name TEXT, procedure TEXT, paper TEXT,
+  laid TEXT, made TEXT,
+  acts TEXT,                      -- json list of enabling Act names
+  bill_id INTEGER,                -- the bills-board bill that became the parent Act
+  reason TEXT,                    -- taxonomy | act | both
+  areas TEXT, matched TEXT,
+  deadline TEXT, deadline_kind TEXT,
+  status TEXT, in_force TEXT,
+  text_link TEXT, url TEXT,
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+);
+-- Statements to Parliament on our issues since July 2024 (tools/pull_statements.py,
+-- 26 October 2026): written ministerial statements (Written Statements API) and
+-- oral statements and urgent questions (Hansard API), kept when the taxonomy
+-- matches. id is the items table's own ('wms:<id>', 'oral:<ext id>').
+CREATE TABLE IF NOT EXISTS statements (
+  id TEXT PRIMARY KEY,
+  kind TEXT NOT NULL,             -- 'written' | 'oral' | 'urgent'
+  house TEXT,                     -- Commons | Lords
+  made TEXT NOT NULL,             -- YYYY-MM-DD
+  title TEXT NOT NULL,
+  department TEXT,                -- answering body (written statements)
+  minister TEXT,                  -- member role or name as the source gives it
+  uin TEXT, url TEXT,
+  excerpt TEXT,                   -- the passage that matched, or the opening
+  areas TEXT, matched_terms TEXT, tier INTEGER,
+  linked TEXT,                    -- json list of linked statement ids (the other House's copy)
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+);
+-- UK Supreme Court cases (tools/pull_judgments.py, 26 October 2026): the
+-- Court's own case pages (supremecourt.uk, Open Government Licence), reached
+-- from its hearing list, future judgments and monthly permission-to-appeal
+-- decisions. One row per case the collector has read, on our ground or not
+-- (areas '[]'), so a decided case is not fetched again; the courts page shows
+-- only those with areas. issue is the Court's own "Issue" text, verbatim.
+CREATE TABLE IF NOT EXISTS uksc_cases (
+  case_id TEXT PRIMARY KEY,       -- 'UKSC/2025/0194'
+  title TEXT, status TEXT,        -- the Court's own status: 'Awaiting judgment', 'Judgment given', ...
+  area_of_law TEXT, issue TEXT,
+  date_of_issue TEXT,
+  pta_decision TEXT, pta_date TEXT, pta_reasons TEXT,
+  hearing_start TEXT, hearing_end TEXT,
+  judgment_due TEXT,              -- from the Court's future judgments page
+  judgment_date TEXT, ncn TEXT,   -- '[2026] UKSC 18'
+  appealed TEXT,                  -- the judgment appealed, as the Court cites it
+  restrictions INTEGER DEFAULT 0, -- 1 when the page says reporting restrictions apply
+  url TEXT,
+  areas TEXT, matched_terms TEXT, tier INTEGER,
+  first_seen TEXT NOT NULL, seen TEXT NOT NULL
+);
+-- Westminster committee scrutiny on our issues (tools/pull_committees.py,
+-- 26 October 2026): committee business of this Parliament (inquiries,
+-- non-inquiry sessions, legislative scrutiny) from the Committees API, its
+-- public evidence sessions and witnesses, and its publications. Every business
+-- the API lists is a row (scope NULL until its detail is read, kept 1 when the
+-- taxonomy matches its title and terms of reference); sessions, witnesses and
+-- publications are kept for kept business only.
+CREATE TABLE IF NOT EXISTS committee_business (
+  id INTEGER PRIMARY KEY,         -- CommitteeBusiness id (committees.parliament.uk/work/<id>/)
+  title TEXT NOT NULL, type TEXT,
+  committee_id INTEGER, committee TEXT, house TEXT,   -- Commons | Lords | Joint
+  open_date TEXT, close_date TEXT,                     -- close_date NULL = still open
+  scope TEXT,                     -- terms of reference as plain text, the source's own
+  evidence_periods TEXT,          -- json [{start, end, type, open}] written submission periods
+  areas TEXT, matched_terms TEXT, tier INTEGER,
+  kept INTEGER NOT NULL DEFAULT 0,
+  detail_read TEXT,               -- date the scope was read; NULL = title only so far
+  fetched TEXT,                   -- date sessions and publications were last read
+  url TEXT,
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS committee_sessions (
+  activity_id INTEGER PRIMARY KEY,
+  business_id INTEGER NOT NULL,
+  event_id INTEGER, start TEXT, end TEXT, location TEXT,
+  activity_type TEXT,             -- 'Oral evidence' | 'Debate' ...
+  event_type TEXT,
+  transcript_url TEXT             -- the oral evidence transcript, once published
+);
+CREATE INDEX IF NOT EXISTS committee_sessions_business ON committee_sessions (business_id);
+CREATE TABLE IF NOT EXISTS committee_witnesses (
+  activity_id INTEGER NOT NULL,
+  position INTEGER NOT NULL,
+  name TEXT NOT NULL,
+  organisations TEXT,             -- json [{name, role}]
+  member_id INTEGER,              -- MNIS id when the witness is an MP or peer
+  member_house TEXT,              -- Commons | Lords
+  PRIMARY KEY (activity_id, position)
+);
+CREATE TABLE IF NOT EXISTS committee_publications (
+  id INTEGER PRIMARY KEY,
+  business_id INTEGER NOT NULL,
+  type TEXT, description TEXT, published TEXT,
+  response_to INTEGER, responding_department TEXT,
+  url TEXT
+);
+CREATE INDEX IF NOT EXISTS committee_publications_business ON committee_publications (business_id);
 -- Westminster general election results by seat (tools/pull_seat_results.py,
 -- 25 October 2026): Parliament's results site for 2010 onwards (with its
 -- notional results on new boundaries), and each current seat's Wikipedia
@@ -2541,6 +2779,23 @@ TABLES = (
     "dv_contact",
     "dv_post",
     "pq_awaiting",
+    "committee_calls",
+    "upcoming_elections",
+    "council_byelections",
+    "council_elections_due",
+    "gov_departments",
+    "gov_posts",
+    "gov_responsibilities",
+    "pq_answerer",
+    "uk_bill_details",
+    "uk_bill_stages",
+    "uk_sis",
+    "statements",
+    "uksc_cases",
+    "committee_business",
+    "committee_sessions",
+    "committee_witnesses",
+    "committee_publications",
     "seat_results",
     "seat_info",
     "council",
@@ -2551,6 +2806,8 @@ TABLES = (
     "ni_committees",
     "ni_sittings",
     "ni_votes",
+    "edms",
+    "edm_signatories",
 )
 
 

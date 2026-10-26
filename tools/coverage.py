@@ -1183,6 +1183,22 @@ AWAITING_FIRST_RUN.update({
 # is exactly how EU weekly stayed off the failure alert from the day it
 # was written, and how Member profiles was missing from this file.
 EXEMPT = {
+    # 26 October 2026, the Parliament & Government pages: reference sets the
+    # Sunday pull refreshes whole each week; a quiet week adds no rows, so a
+    # sighting gap is not a failure. Each run's gaps are recorded, and the
+    # Data health page (src/coverage_page.py) shows each table's newest date.
+    "committee_business": "Westminster committee business, refreshed whole by tools/pull_committees.py each Sunday; "
+                          "a week with no new inquiry adds nothing",
+    "committee_calls": "Select committees' open calls for evidence (tools/pull_calls_for_evidence.py); weeks with "
+                       "no call on our issues are normal",
+    "gov_departments": "UK Government departments from the Members API (tools/pull_ministers.py); changes only at "
+                       "a machinery-of-government change",
+    "gov_posts": "Ministerial posts from the Members API (tools/pull_ministers.py); changes only at a reshuffle, "
+                 "and gone_seen records departures",
+    "statements": "Ministerial statements on our issues (tools/pull_statements.py); a recess week brings none, "
+                  "so no new rows is not a fault",
+    "uk_sis": "Statutory instruments on our issues or under a board Act (tools/pull_sis.py); weeks with none "
+              "laid are common",
     # 23 October 2026 (Chris, 'Try everything here now'): Mexico's seat changes
     # from the Gaceta's actas (tools/mx_gaceta.py). An oath, a leave or a
     # return comes every month or two (30 from October 2024 to October 2026),

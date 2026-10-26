@@ -63,11 +63,26 @@ TOOLS = (
     # the profile (src/politicians.py); the vote pages stay, linked from there.
     ("✓", "Politician Profiles", "/politicians.html", None, False),
     ("⌂", "Constituencies & Councils", "/constituencies.html", None, False),     # councils added 25 Oct 2026
+    ("☑", "Elections", "/elections.html", None, False),                       # src/elections_page.py (26 Oct 2026)
     ("◐", "5CA", "/5ca.html", None, False),      # By issue and Matrix, MPs and peers: the page's own toolbar
     ("✎", "Petitions", "/petitions.html", "petitions", False),
     ("?", "Questions and answers", "/questions.html", None, False),
     ("⚑", "Vote briefs", "/vote-briefs.html", None, False),        # the division briefs (src/vote_brief_pages.py, 22 October 2026)
     ("✦", "Debate packs", "/debate-packs.html", None, False),     # UK library (src/debate_packs.py, 20 October 2026)
+)
+
+# The UK edition's second group (Christopher, 26 October 2026: "Suggest a sidebar
+# category to house all of these"): Parliament's and government's business.
+# Bills leads it; Acts and SIs live inside Bills.
+GOVERNMENT = (
+    ("§", "Bills", "/bills.html", None, False),           # Acts and SIs inside it (src/bills_page.py)
+    ("▤", "Committees", "/committees.html", None, False),
+    ("✉", "Consultations", "/consultations.html", None, False),
+    ("✍", "Early day motions", "/edms.html", None, False),
+    ("❝", "Statements & publications", "/statements.html", None, False),
+    ("♔", "Ministers & departments", "/ministers.html", None, False),
+    ("⚖", "Courts & judgments", "/courts.html", None, False),
+    ("▥", "Sitting calendar", "/sittings.html", None, False),
 )
 
 
@@ -255,7 +270,7 @@ def shell(active, counts=None, built=None, edition=None):
 ACTIVE = (
     (r"^5ca(-.*)?\.html$", "/5ca.html"),
     (r"^(home|index)\.html$", "home"), (r"^politicians(/.*)?\.html$", "/politicians.html"),
-    (r"^(uk|sp|sd|ni)-votes\.html$", "/politicians.html"), (r"^(constituencies|councils)(/.*)?\.html$", "/constituencies.html"), (r"^petitions\.html$", "/petitions.html"), (r"^debate-packs(/.*)?\.html$", "/debate-packs.html"), (r"^questions\.html$", "/questions.html"),
+    (r"^(uk|sp|sd|ni)-votes\.html$", "/politicians.html"), (r"^(constituencies|councils)(/.*)?\.html$", "/constituencies.html"), (r"^bills(/.*)?\.html$", "/bills.html"), (r"^elections\.html$", "/elections.html"), (r"^committees\.html$", "/committees.html"), (r"^consultations\.html$", "/consultations.html"), (r"^edms\.html$", "/edms.html"), (r"^statements\.html$", "/statements.html"), (r"^ministers\.html$", "/ministers.html"), (r"^courts\.html$", "/courts.html"), (r"^sittings\.html$", "/sittings.html"), (r"^petitions\.html$", "/petitions.html"), (r"^debate-packs(/.*)?\.html$", "/debate-packs.html"), (r"^questions\.html$", "/questions.html"),
     (r"^vote-briefs(/.*)?\.html$", "/vote-briefs.html"),
 
 )
@@ -543,13 +558,16 @@ def sidebar(active="home", counts=None, built=None, edition=None):
             icon, e(label), tail)
     tools = "".join(nav(i, label, href, counts.get(key) if key else None, soon=soon)
                     for i, label, href, key, soon in (edition["tools"] if edition else TOOLS))
+    if not edition:
+        tools += "<h6>Parliament &amp; Government</h6>" + "".join(
+            nav(i, label, href, counts.get(key) if key else None, soon=soon) for i, label, href, key, soon in GOVERNMENT)
     return """<nav class="side" id="side" aria-label="Main">
   {head}
   <div class="nav">
     {home}{cal}
     <h6>Tools</h6>{tools}
   </div>
-  <div class="foot"><a href="/site-index.html">Index</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>{today}
+  <div class="foot"><a href="/site-index.html">Index</a> · <a href="/coverage.html">Data health</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>{today}
 </nav>""".format(
         head=side_head(edition),
         home=nav("◉", "Home", base, None, active == "home"),
@@ -813,7 +831,7 @@ def _track_html(track, houses):
         "".join("<span>{0}</span>".format(e(x)) for x in houses))
 
 
-def _bills(sec):
+def _bills(sec, uk=True):
     t = sec["tables"][0] if sec["tables"] else None
     if not t or "bill" not in t["head"][0].lower():
         return _generic(sec)
@@ -841,10 +859,18 @@ def _bills(sec):
         nxt = md(r[n]) if n is not None and n < len(r) else ""
         rows.append('<tr><td data-l="Bill"><b>{0}</b>{1}<span class="lg">{2}</span></td>'
                     '<td data-l="Stage" class="stg">{3}{4}</td><td data-l="Next">{5}</td></tr>'.format(
-                        md(r[0]), " " + chip if chip else "", e(sub), md(r[s]) if s is not None else "",
+                        _bill_link(r[0]) if uk else md(r[0]), " " + chip if chip else "", e(sub), md(r[s]) if s is not None else "",
                         _track_html(track, labels), "" if strip_md(nxt) == "none set" else nxt))
     return _card(sec["name"], '<table class="bills cardable"><tr><th>Bill</th><th>Progress</th><th>Next</th></tr>{0}</table>'.format(
-        "".join(rows)), link=("/tracker/#tracker/bill", "Tracker →"))
+        "".join(rows)), link=("/bills.html", "All bills →") if uk else None)       # the Bills section is the UK edition's
+
+
+def _bill_link(cell):
+    """A Bills card row's name, linked to its page in the Bills section
+    (bills/<slug>.html, src/bills_page.py; 26 October 2026)."""
+    from src import bills_page
+    name = strip_md(cell)
+    return '<a href="/bills/{0}.html">{1}</a>'.format(e(bills_page.slug(name)), e(name)) if name else md(cell)
 
 
 # "tabled" (19 October 2026): a country question the store holds no answer for yet
@@ -1286,7 +1312,7 @@ def _statements_and_publications(pubs, statements, extra, year, shown=2, words=N
         parts.append('<div class="grp">{0}</div>'.format(e(words["group"])) + "".join(row(r) for r in pub_rows[:shown]) + (
             '<details class="more"><summary>{0} more publication{1}</summary>{2}</details>'.format(
                 len(rest), "" if len(rest) == 1 else "s", "".join(row(r) for r in rest)) if rest else ""))
-    return ('<div class="card"><h2>Statements and publications <a href="/tracker/#tracker/statement">All →</a></h2>'
+    return ('<div class="card"><h2>Statements and publications <a href="/statements.html">All →</a></h2>'
             '<p class="sub">{1}</p>{0}</div>').format("".join(parts), e(words["sub"]))
 
 
@@ -1624,6 +1650,9 @@ def render(doc, counts=None, built=None, extra=None):
         for prefix, fn, colname in LAYOUT:
             if low.startswith(prefix):
                 html_ = fn(sec, named.get("key questions")) if fn is _ministers else fn(sec)
+                if prefix == "courts" and not extra.get("uk_layout") and html_.startswith('<div class="card"><h2>'):
+                    # The UK's courts page (src/courts_page.py, 26 October 2026); a country home keeps its card as it was.
+                    html_ = html_.replace("</h2>", ' <a href="/courts.html">All →</a></h2>', 1)
                 (main if colname == "main" else side).append((prefix, html_))
                 break
         else:
@@ -1737,7 +1766,7 @@ def render(doc, counts=None, built=None, extra=None):
         "THIS_WEEK": "",
         "MAIN": week + "".join(h for _, h in main),
         "SIDE": cal + changed + "".join(h for _, h in side),
-        "BOTTOM": home_template.tag(_bills(bills), "bills") if bills else empty_card("bills", gap("bills")),
+        "BOTTOM": home_template.tag(_bills(bills, uk=ed.get("code") == home_template.UK), "bills") if bills else empty_card("bills", gap("bills")),
         "COVERAGE": '<ul class="cov"><li><b>Coverage notes:</b> {0}</li></ul>'.format(
             "; ".join(md(c) for c in coverage)) if coverage else "",
     }

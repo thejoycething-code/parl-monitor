@@ -16,15 +16,25 @@ PAGES = (
     ("Calendar", "/tracker/#calendar", "Every dated item: sittings, Bill stages, deadlines, petition debates; four parliaments."),
     ("Politician Profiles", "/politicians.html", "Every MP, peer, MSP, MS and MLA: card, votes, debates, questions, biography."),
     ("Constituencies & Councils", "/constituencies.html", "Every seat and council on one map: MPs, MSPs, MSs, MLAs and councillors, results history and local elections; search by postcode."),
+    ("Elections", "/elections.html", "Elections coming up, recent results, and the councils voting next May."),
     ("5CA", "/5ca.html", "Where each member stands, issue by issue, in five columns."),
     ("Petitions", "/petitions.html", "E-petitions on our issues at Westminster, the Senedd and Holyrood."),
     ("Questions and answers", "/questions.html", "Written questions on our issues and what the answers revealed."),
     ("Vote briefs", "/vote-briefs.html", "One brief per division on our issues, with how members voted."),
     ("Debate packs", "/debate-packs.html", "Video, transcript, quotes and quote cards for every key debate."),
+    ("Bills", "/bills.html", "Every bill we track, its stage, our amendments and what comes next; Acts and the regulations made under them."),
+    ("Committees", "/committees.html", "Committee inquiries, evidence sessions, witnesses and reports on our issues, in all five legislatures."),
+    ("Consultations", "/consultations.html", "Open consultations and calls for evidence on our issues, closing soonest first."),
+    ("Early day motions", "/edms.html", "Commons EDMs on our issues: who tabled them, who signed, how fast they grow."),
+    ("Statements & publications", "/statements.html", "Ministerial statements and government publications on our issues, searchable."),
+    ("Ministers & departments", "/ministers.html", "Who in government answers for each of our issues, across the UK and devolved governments."),
+    ("Courts & judgments", "/courts.html", "Judgments and cases on our issues, with the courts' own summaries."),
+    ("Sitting calendar", "/sittings.html", "When each legislature sits, months ahead: confirmed days, expected days and recesses."),
 )
 ALSO = (
     ("Prep sheets", "/debate-packs.html#coming", "Before each announced debate: what's at stake, who's likely to speak, our lines."),
     ("Country editions", None, "The other parliaments' editions: choose one from the country menu at the top of the sidebar."),
+    ("Data health", "/coverage.html", "When each source last ran, what it could not read, and how much the store holds."),
     ("Photo credits", "/photo-credits.html", "Where the members' portraits come from, and their licences."),
 )
 

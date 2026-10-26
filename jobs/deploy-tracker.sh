@@ -127,6 +127,7 @@ python3 tools/raw_state.py --pull ${RAW_PULL_ARGS:-} || exit 1
 # are built by make_country_votes on the shared template.
 python3 tools/make_tracker.py --no-snapshot || exit 1      # the UK tracker and its Calendar, every deploy (25 Oct 2026; was Monday only)
 python3 tools/pull_sittings.py || echo "sittings not refreshed; the last good calendar stands"   # devolved sitting days for the live Home (26 Oct 2026)
+python3 tools/make_sittings_page.py partner_site || exit 1   # the sitting calendar, five legislatures side by side (26 Oct 2026)
 python3 tools/make_home.py partner_site || echo "home page not rebuilt; Monday's stands"   # Home live every weekday (25 Oct 2026)
 python3 -c "from src import site_search; site_search.write('partner_site', 'data/parl-monitor.db')" || exit 1   # search follows the rebuilt tracker
 python3 tools/make_country_tracker.py --no-snapshot || exit 1
@@ -182,6 +183,35 @@ python3 tools/make_vote_briefs.py partner_site || exit 1
 # 23 October 2026), from the vote pages' own data, the 5CA and the tracker built above.
 python3 tools/make_politicians.py partner_site || exit 1
 python3 tools/make_petitions_page.py partner_site || exit 1
+# Consultations and calls for evidence (26 October 2026): the Sunday pull keeps
+# the committees' calls; until the store first has them, fetch them here.
+python3 tools/pull_calls_for_evidence.py --if-empty || echo "calls for evidence not pulled; the consultations page shows no committee calls"
+python3 tools/make_consultations_page.py partner_site || exit 1
+# Early day motions (26 October 2026): the Sunday pull keeps them; until the store first has them, fetch them here (about five minutes).
+python3 tools/pull_edms.py --if-empty || echo "early day motions not pulled; the EDM page shows what the store has"
+python3 tools/make_edms_page.py partner_site || exit 1
+# Ministers and departments (26 October 2026): the Sunday pull keeps the posts;
+# until the store first has them, fetch them here (under a minute).
+python3 tools/pull_ministers.py --if-empty || echo "ministers not pulled; the ministers page shows what the store has"
+python3 tools/make_ministers_page.py partner_site || exit 1
+# The Bills section (src/bills_page.py, 26 October 2026): the Sunday pull keeps the
+# stages and SIs; until the store first has them, fetch them here (about a minute).
+python3 tools/pull_bill_stages.py --if-empty || echo "bill stages not pulled; bill pages show the board's stage only"
+python3 tools/pull_sis.py --if-empty || echo "SIs not pulled; Acts show no regulations yet"
+python3 tools/make_bills_page.py partner_site || exit 1
+# Statements and publications archive (26 October 2026): the Sunday pull keeps the
+# statements table; until the store first has it, fetch the history here (about 25 minutes).
+# Statements: the last 90 days here (a few minutes); the Sunday pull reads back to July 2024.
+python3 tools/pull_statements.py --if-empty --since "$(python3 -c 'import datetime; print(datetime.date.today() - datetime.timedelta(days=90))')" || echo "statements not pulled; the archive shows the weekly statements and GOV.UK only"
+python3 tools/make_statements_page.py partner_site || exit 1
+# Courts and judgments (26 October 2026): the Sunday pull keeps the Supreme Court's cases;
+# until the store first has them, fetch them here (a few minutes, one request a second).
+python3 tools/pull_judgments.py --if-empty || echo "Supreme Court cases not pulled; the courts page shows stored judgments only"
+python3 tools/make_courts_page.py partner_site || exit 1
+# Committees (26 October 2026): the Sunday pull keeps the Committees API's business,
+# sessions and publications; until the store first has them, a quick title-only read here.
+python3 tools/pull_committees.py --if-empty || echo "committees not pulled; the Committees page shows what the store holds"
+python3 tools/make_committees_page.py partner_site || exit 1
 python3 tools/make_questions_page.py partner_site || exit 1
 python3 tools/make_site_index.py partner_site || exit 1
 # Seat results history (25 October 2026): the Sunday pull keeps it; until the
@@ -189,6 +219,11 @@ python3 tools/make_site_index.py partner_site || exit 1
 python3 tools/pull_seat_results.py --if-empty || echo "seat results not pulled; seat pages show the 2024 result only"
 python3 tools/pull_councils.py --if-empty || echo "councils not pulled; the map shows councils without control"   # until the Sunday pull fills the store (25 Oct 2026)
 python3 tools/make_constituencies.py partner_site || exit 1
+# Elections page (26 October 2026): Democracy Club's Every Election and Open Council
+# Data's by-elections; the Sunday pull keeps them, this fills an empty store once.
+python3 tools/pull_elections.py --if-empty || echo "elections not pulled; the elections page shows the store's results only"
+python3 tools/make_elections_page.py partner_site || exit 1
+python3 tools/make_coverage_page.py partner_site || echo "data health page not built"   # Data health, beside Index (26 Oct 2026)
 python3 tools/member_photos.py pack partner_site || echo "member photos not packed; cards show initials"
 python3 tools/wrap_site.py partner_site || exit 1
 

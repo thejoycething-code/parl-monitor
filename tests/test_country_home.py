@@ -212,7 +212,7 @@ class Sections(unittest.TestCase):
         t = board["tables"][0]
         self.assertEqual(t["head"][:3], ["Bill or item", "Where", "Stage"])
         self.assertEqual(t["rows"][1][1:3], ["Andalucía", "en tramitación"])
-        page = home_page._bills(board)
+        page = home_page._bills(board, uk=False)        # a country edition: the dossier keeps its own link
         self.assertIn("Proposición de Ley de acoso escolar", page)
         self.assertNotIn("Proyecto cerrado", page)
 
@@ -261,7 +261,7 @@ class ThinHomes(unittest.TestCase):
         self.assertEqual(n, 0)
         self.assertEqual(board["name"], "Bills we track, all legislatures")
         self.assertEqual(board["tables"][0]["head"][:2], ["Bill or dossier", "Where"])
-        page = home_page._bills(board)
+        page = home_page._bills(board, uk=False)        # a country edition: the dossier keeps its own link
         self.assertIn("reference=2022/0155%28COD%29", page)
         self.assertIn("CSA Regulation", page)
 
