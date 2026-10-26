@@ -1,0 +1,116 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CitizenGO//Parliamentary Monitor//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Parliamentary Monitor
+BEGIN:VEVENT
+UID:be-56-1520-20261104@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Commissie voor Grondwet en Institutionele Vernieuwing: Voors: Proposition de révision de la Constitution afin d'y consacrer la liberté académique en tant que droit fondamental\, par l'insertion d'un article 25bis.
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:PENDANT CHAMBRE
+URL:https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1520
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-9a4a7d21c4-20261027@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:Date: Vraag om uitleg van Jeremie Vaneeckhout aan Caroline Gennez\, Vlaams minister van Welzijn en Armoedebestrijding\, Cultuur en Gelijke Kansen
+CATEGORIES:Marriage family
+DESCRIPTION:A Flemish question on the timing of a decree amending youth care and intercountry adoption. It is a procedural point on family policy\, so background only.
+URL:https://www.vlaamsparlement.be/nl/parlementair-werk/commissies/commissievergaderingen/2082485
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-2d5faf0785-20261028@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:Date: Verzoekschrift over kinderbijslag
+CATEGORIES:Marriage family
+DESCRIPTION:A citizen petition on child benefit reaches the family committee\, which is background on Belgian family support with no stated position or change proposed.
+URL:https://www.vlaamsparlement.be/nl/parlementair-werk/commissies/commissievergaderingen/2082495
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-d1943fc218-20261029@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:Date: Vraag om uitleg van Gilles Bultinck aan Cieltje Van Achter\, Vlaams minister van Brussel en Media\, over de invloed van sociale media op de meningsvorming en het maatschappelijk engagement van jongeren
+CATEGORIES:Parental rights education
+DESCRIPTION:In the Flemish parliament's culture\, youth\, sport and media committee\, Gilles Bultinck questions media minister Cieltje Van Achter about social media's influence on young people's opinions and civic engagement\, which concerns children's upbringing.
+URL:https://www.vlaamsparlement.be/nl/parlementair-werk/commissies/commissievergaderingen/2080156
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-fb47000e17-20261029@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:Date: Vraag om uitleg van Nawal Maghroud aan Zuhal Demir\, Vlaams minister van Onderwijs\, Justitie en Werk\, over gender- en seksuele diversiteit op school
+CATEGORIES:Parental rights education
+DESCRIPTION:In the Flemish parliament's education committee\, Nawal Maghroud questions education minister Zuhal Demir about gender and sexual diversity in schools\, a matter of what schools teach.
+URL:https://www.vlaamsparlement.be/nl/parlementair-werk/commissies/commissievergaderingen/2077942
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-2b0c63138a-20261103@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:Date: Vraag van Anja Vanrobaeys (Vooruit) over "De gevolgen van de hervorming van de gezinsbijslag voor de IGO" (56020306C)
+CATEGORIES:Marriage family
+DESCRIPTION:The social affairs committee takes a question from Anja Vanrobaeys (Vooruit) on the effects of the family allowance reform on the IGO benefit\, which concerns financial support for families.
+URL:https://www.lachambre.be/emeeting/?organ=comm_K219&status=final&number=1&date=2026-11-03
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-6d23f1233f-20261103@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:Date: Wetsvoorstel tot wijziging van de wet van 24 juni 2013 betreffende de gemeentelijke administratieve sancties\, teneinde de wetgeving in de strijd tegen seksisme in de openbare ruimte aan te scherpen\, nrs. 403/1 en 2.
+CATEGORIES:Sex based rights
+DESCRIPTION:The home affairs committee considers a bill\, with amendments\, to change the law on municipal administrative sanctions so as to tighten the rules against sexism in public space\, a matter of sex-based rights.
+URL:https://www.lachambre.be/emeeting/?organ=comm_K221&status=final&number=1&date=2026-11-03
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-02b18e0901-20261103@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:Date: Vraag van François De Smet (DéFI) over "Het inzetten van wijkagenten voor de controle op de inachtneming van de leerplicht" (56018552C)
+CATEGORIES:Parental rights education\,Free speech\, privacy and civil liberties\,Freedom of religion
+DESCRIPTION:The home affairs committee takes a question from François De Smet (DéFI) on using neighbourhood police officers to check compliance with compulsory schooling\, which bears on parents' rights and education.
+URL:https://www.lachambre.be/emeeting/?organ=comm_K221&status=final&number=2&date=2026-11-03
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-a146a70132-20261104@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Date: Wetsvoorstel tot wijziging van diverse bepalingen voor wat betreft het opheffen van de machtigingen van schenkingen aan VZW's\, IVZW's\, stichtingen\, congregaties\, huizen van ziekenverplegende vrouwen\, seminaries
+CATEGORIES:Freedom of religion
+DESCRIPTION:The economy committee holds a second reading and votes on a bill to end the authorisations required for donations to non-profits\, congregations\, seminaries and church schools\, among others\, which affects how religious bodies receive gifts.
+URL:https://www.lachambre.be/emeeting/?organ=comm_K222&status=final&number=1&date=2026-11-04
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-a7608d9abe-20261104@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Date: Voorstel (François De Smet) tot herziening van de Grondwet\, teneinde er de academische vrijheid als grondrecht in te verankeren via de invoeging van een artikel 25bis\, nr. 1520/1.
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:The constitution committee begins work on François De Smet's proposal to add an article to the Constitution making academic freedom a fundamental right\, which bears on freedom of expression.
+URL:https://www.lachambre.be/emeeting/?organ=comm_K220&status=final&number=1&date=2026-11-04
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-77bb81686d-20261104@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Big date: Vraag van Irina De Knop (Anders.) over "Het voorontwerp van wet inzake euthanasie bij verworven wilsonbekwaamheid" (56019750C)
+CATEGORIES:Abortion\,Assisted dying\,Sex based rights\,Surrogacy embryology
+DESCRIPTION:In the Chamber's health committee\, Irina De Knop asks about the draft law on euthanasia for people who have lost the capacity to express their wishes\, which bears on assisted dying rules.
+URL:https://www.lachambre.be/emeeting/?organ=comm_K224&status=final&number=2&date=2026-11-04
+END:VEVENT
+END:VCALENDAR

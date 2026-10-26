@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CitizenGO//Parliamentary Monitor//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Parliamentary Monitor
+BEGIN:VEVENT
+UID:fr-row-dedcb7f084-20261028@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:Date: Examen du texte
+CATEGORIES:Parental rights education\,Free speech\, privacy and civil liberties
+DESCRIPTION:A possible European affairs committee text review with no subject given. The match comes only through a dossier\, so this is background until the text is identified.
+URL:https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461417
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-row-f2c856af2f-20261118@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Date: Proposition de résolution européenne de Mme Constance Le Grip et plusieurs de ses collègues sur la nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des
+CATEGORIES:Freedom of religion
+DESCRIPTION:A non-binding European resolution on Islamist entryism\, provisionally scheduled. It concerns security and community cohesion more than religious freedom\, so it is background unless the text targets worship generally.
+URL:https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461513
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-row-cc206f34bc-20261125@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Date: Examen du texte
+CATEGORIES:Parental rights education\,Free speech\, privacy and civil liberties
+DESCRIPTION:Commission des affaires européennes
+URL:https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461514
+END:VEVENT
+END:VCALENDAR

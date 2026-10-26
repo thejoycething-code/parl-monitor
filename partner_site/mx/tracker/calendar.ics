@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CitizenGO//Parliamentary Monitor//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Parliamentary Monitor
+BEGIN:VEVENT
+UID:mx-row-cccab3007d-20261027@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:Date: De la Comisión de Igualdad de Género\, a la vigésima cuarta reunión ordinaria\, que se realizará el martes 27 de octubre\, a las 10:00 horas
+CATEGORIES:Sex based rights
+DESCRIPTION:A routine committee meeting notice with no named bill. Gender equality terms matched\, but nothing shows a gender identity or single-sex measure\, so watch the agenda only.
+URL:https://gaceta.diputados.gob.mx/Gaceta/66/2026/oct/20261022.html#Convocatoria6
+END:VEVENT
+BEGIN:VEVENT
+UID:mx-row-65665aaa9d-20261027@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:Date: LECTURA\, DISCUSIÓN Y APROBACIÓN EN SU CASO DEL DICTAMEN CON PROYECTO DE DECRETO QUE PRESENTA LA COMISIÓN PERMANENTE DE IGUALDAD DE GÉNERO
+CATEGORIES:Sex based rights
+DESCRIPTION:A Baja California Sur plenary vote on gender training and violence prevention law. State-level and likely mandatory gender training\, so check the text\, but background for now.
+URL:https://www.cbcs.gob.mx/index.php/xvii-legislatura/xvii-leg-tercer-ano/xvii-leg-tercer-ano-primer-periodo/orden-del-dia/9434-sesion-publica-ordinaria-del-martes-27-de-octubre-de-2026
+END:VEVENT
+END:VCALENDAR

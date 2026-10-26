@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CitizenGO//Parliamentary Monitor//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Parliamentary Monitor
+BEGIN:VEVENT
+UID:de-row-6b8370a118-20261029@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:Date: a) Opfer von Kindesmissbrauch besser schützen - kinderpornografisches Bild- und Videomaterial im Internet umfassend löschen Antrag der Fraktion der CDU - Drs. 19/6527
+CATEGORIES:Prostitution\, trafficking and sexual exploitation
+DESCRIPTION:Motion\, ausschuss für inneres und sport
+URL:https://www.landtag-niedersachsen.de/parlamentsdokumente/tagesordnungen_ausschuesse/19_wp/afiusp/Einl-118-Si-We_29.10.2026_Internet.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:de-row-5fcfa3aab5-20261029@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:Date: Antrag der Abgeordneten Katharina Schulze\, Johannes Becher\, Ludwig Hartmann u.a. und Fraktion Bayerischen Sonderweg beim Elterngeld beenden - Anschluss an "ElterngeldDigital" jetzt umsetzen! (Drs. 19/13815
+CATEGORIES:Marriage family
+DESCRIPTION:Motion\, ausschuss für arbeit und soziales\, jugend und familie
+URL:https://www.bayern.landtag.de/webangebot3/views/tagesordnungdirektanzeige/tagesordnungdirektanzeige.xhtml?gremium=SO&sitzungsdatum=29.10.2026&sitzungsnr=50&nachtragsnr=0&typ=pdf&wp=19
+END:VEVENT
+BEGIN:VEVENT
+UID:de-row-17a02ba1be-20261029@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:Date: Würde am Lebensende darf nicht vom Wohnort abhängen - Palliativ- und Hospizversorgung in Niedersachsen transparent\, bedarfsgerecht und krisenfest sichern Antrag der Fraktion der AfD - Drs. 19/11721
+CATEGORIES:Assisted dying
+DESCRIPTION:Motion\, ausschuss für soziales\, arbeit\, gesundheit und gleichstellung
+URL:https://www.landtag-niedersachsen.de/parlamentsdokumente/tagesordnungen_ausschuesse/19_wp/afsffgui/Einl-097-Si-Wa_am_29.10.2026_Internet.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:de-row-1c24f7759f-20261104@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Date: Gesundheit: 63. Sitzung des Ausschusses für Gesundheit am Mittwoch\, dem 4. November 2026\, 18:00 Uhr - öffentliche Anhörung
+CATEGORIES:Organ donation and transplant ethics
+DESCRIPTION:The Bundestag health committee holds a public hearing at 18:00 on 4 November\, which is listed under the organ donation issue\, though the record does not give the topic.
+URL:https://www.bundestag.de/resource/blob/1225748/to_063.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:de-row-848eeb58fc-20261105@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:Date: TOP 14: Beratung der Beschlussempfehlung und des Berichts des Ausschusses für Bildung\, Familie\, Senioren\, Frauen und Jugend zu dem Antrag der Abgeordneten Kerstin Przygodda\, Martin Reichardt\, Sebastian Maack
+CATEGORIES:Freedom of religion\,Marriage family\,Prostitution\, trafficking and sexual exploitation
+DESCRIPTION:The Bundestag debates a committee recommendation on an AfD motion to prevent forced marriages and child marriages in Germany\, and the same sitting lists an AfD motion on crimes against churches.
+URL:https://www.bundestag.de/resource/blob/473452/Tagesordnung-komplett.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:de-row-90dd215010-20261110@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Date: Drs. 23/3039 Bürgerschaftliches Ersuchen vom 15. Januar 2025: „Für eine Entkriminalisierung von Schwangerschaftsabbrüchen“ - Drs. 22/17542 (Unterrichtung durch die Präsidentin der Bürgerschaft)
+CATEGORIES:Abortion
+DESCRIPTION:A Hamburg Landtag committee on equality and anti-discrimination takes up a parliamentary request of 15 January 2025 calling for abortion to be decriminalised\, together with a report from the Bürgerschaft president on it.
+URL:https://www.hamburgische-buergerschaft.de/resource/blob/1102804/012b3f34b3e5b61ae8c97e5ace1564de/261110-dl-data.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:de-row-ea99d24fc9-20261110@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Date: Drs. 23/3811 Gleichstellungsbeauftragte - ihre Aufgaben und Ressourcen. Wie läuft es in den Dienststellen? (Große Anfrage SPD\, GRÜNE)
+CATEGORIES:Sex based rights
+DESCRIPTION:A Hamburg Landtag committee on equality and anti-discrimination takes a major inquiry from the SPD and Greens on the tasks and resources of equality officers in public offices.
+URL:https://www.hamburgische-buergerschaft.de/resource/blob/1102804/012b3f34b3e5b61ae8c97e5ace1564de/261110-dl-data.pdf
+END:VEVENT
+END:VCALENDAR

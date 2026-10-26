@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CitizenGO//Parliamentary Monitor//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Parliamentary Monitor
+BEGIN:VEVENT
+UID:eu-row-ecea2b3c04-20261104@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Date: Exchange of views with relevant experts on an evidence-based assessment of the events in Ceuta\, including the role of social media platforms and disinformation.
+CATEGORIES:Parental rights education\,Free speech\, privacy and civil liberties
+DESCRIPTION:The EU civil liberties committee will examine social media and disinformation over events in Ceuta. This feeds the case for platform controls on speech\, so expect it to be cited in online safety debates.
+URL:https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/LIBE(2026)1104_1
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-row-e6d6aa487d-20261104@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Date: Public hearing addressing human rights in the Horn of Africa with a focus on gender-based violence(see separate draft programme)
+CATEGORIES:Sex based rights
+DESCRIPTION:A human rights hearing on the Horn of Africa touches gender-based violence. Foreign policy background only\, with no direct bearing on sex-based rights or any CitizenGO campaign area.
+URL:https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/DROI(2026)1104_1
+END:VEVENT
+END:VCALENDAR

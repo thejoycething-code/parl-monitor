@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CitizenGO//Parliamentary Monitor//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Parliamentary Monitor
+BEGIN:VEVENT
+UID:br-row-43811b57a5-20261028@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:Date: Dispõe sobre medidas de prevenção\, combate e responsabilização relacionadas à criação e disseminação de manipulação digital de conteúdo sexual
+CATEGORIES:Prostitution\, trafficking and sexual exploitation
+DESCRIPTION:The Chamber's education committee considers the rapporteur's opinion\, recommending approval with amendments\, of a bill on preventing and penalising sexual deepfakes and other technology misuse against the sexual dignity of children and adolescents.
+URL:https://www.camara.leg.br/evento-legislativo/83091
+END:VEVENT
+END:VCALENDAR

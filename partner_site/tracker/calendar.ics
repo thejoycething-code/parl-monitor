@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
 UID:bill-4083-20261027@parl-monitor
-DTSTAMP:20261019T060000Z
+DTSTAMP:20261026T060000Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:Next stage: Courts and Tribunals Bill
@@ -15,7 +15,7 @@ URL:https://bills.parliament.uk/bills/4083
 END:VEVENT
 BEGIN:VEVENT
 UID:bill-4124-20261028@parl-monitor
-DTSTAMP:20261019T060000Z
+DTSTAMP:20261026T060000Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:Next stage: Health Bill
@@ -25,7 +25,7 @@ URL:https://bills.parliament.uk/bills/4124
 END:VEVENT
 BEGIN:VEVENT
 UID:bill-4171-20261204@parl-monitor
-DTSTAMP:20261019T060000Z
+DTSTAMP:20261026T060000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Next stage: Relationships and Sex Education (Further Education Sector) Bill
@@ -34,18 +34,18 @@ DESCRIPTION:2nd reading
 URL:https://bills.parliament.uk/bills/4171
 END:VEVENT
 BEGIN:VEVENT
-UID:bill-4176-20261021@parl-monitor
-DTSTAMP:20261019T060000Z
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
+UID:bill-4176-20270205@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
 SUMMARY:Next stage: Child-like Sexual Abuse Dolls (Offences) Bill
 CATEGORIES:Parental rights education
-DESCRIPTION:Committee stage
+DESCRIPTION:Report stage
 URL:https://bills.parliament.uk/bills/4176
 END:VEVENT
 BEGIN:VEVENT
 UID:bill-4178-20261127@parl-monitor
-DTSTAMP:20261019T060000Z
+DTSTAMP:20261026T060000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Next stage: Hospice Funding Bill
@@ -54,28 +54,18 @@ DESCRIPTION:2nd reading
 URL:https://bills.parliament.uk/bills/4178
 END:VEVENT
 BEGIN:VEVENT
-UID:bill-4254-20261020@parl-monitor
-DTSTAMP:20261019T060000Z
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
+UID:bill-4254-20261027@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
 SUMMARY:Next stage: Immigration and Asylum Bill
 CATEGORIES:Migration
 DESCRIPTION:Committee stage
 URL:https://bills.parliament.uk/bills/4254
 END:VEVENT
 BEGIN:VEVENT
-UID:whatson-2026-10-19-56542-20261019@parl-monitor
-DTSTAMP:20261019T060000Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-SUMMARY:Date: Provision for the teaching of citizenship (dinner break business)
-CATEGORIES:Migration
-DESCRIPTION:Citizenship teaching debate touches curriculum content parents may contest\, linked to national identity and cohesion.
-URL:https://whatson.parliament.uk/event/cal56542
-END:VEVENT
-BEGIN:VEVENT
 UID:whatson-2026-11-27-55903-20261127@parl-monitor
-DTSTAMP:20261019T060000Z
+DTSTAMP:20261026T060000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Date: Hospice Funding Bill: Second Reading
@@ -85,7 +75,7 @@ URL:https://whatson.parliament.uk/event/cal55903
 END:VEVENT
 BEGIN:VEVENT
 UID:whatson-2026-10-29-56733-20261029@parl-monitor
-DTSTAMP:20261019T060000Z
+DTSTAMP:20261026T060000Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:Date: Ofcom's register of categorised services and the Online Safety Act
@@ -95,7 +85,7 @@ URL:https://whatson.parliament.uk/event/cal56733
 END:VEVENT
 BEGIN:VEVENT
 UID:whatson-2026-12-04-55905-20261204@parl-monitor
-DTSTAMP:20261019T060000Z
+DTSTAMP:20261026T060000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Date: Relationships and Sex Education (Further Education Sector) Bill: Second Reading
@@ -104,78 +94,8 @@ DESCRIPTION:Extending RSE regulation into further education could shape how sexu
 URL:https://whatson.parliament.uk/event/cal55905
 END:VEVENT
 BEGIN:VEVENT
-UID:whatson-2026-10-22-56747-20261022@parl-monitor
-DTSTAMP:20261019T060000Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-SUMMARY:Date: Age it would be considered appropriate for an individual to be able to consent to the administration of puberty blockers and cross-sex hormones
-CATEGORIES:Gender medicine children
-DESCRIPTION:Lords debate on consent age for puberty blockers and cross-sex hormones goes to the heart of paediatric transition safeguards.
-URL:https://whatson.parliament.uk/event/cal56747
-END:VEVENT
-BEGIN:VEVENT
-UID:whatson-2026-10-22-28233-20261022@parl-monitor
-DTSTAMP:20261019T060000Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-SUMMARY:Date: 11.30am\, Commons Debate. Immigration and Asylum Bill
-CATEGORIES:Migration
-DESCRIPTION:Late morning committee sitting on the Immigration and Asylum Bill. Amendments touching family life and religious conversion claims may be debated\, so we should monitor the outcome.
-URL:https://whatson.parliament.uk/event/cal28233
-END:VEVENT
-BEGIN:VEVENT
-UID:whatson-2026-10-22-28234-20261022@parl-monitor
-DTSTAMP:20261019T060000Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-SUMMARY:Date: 2.00pm\, Commons Debate. Immigration and Asylum Bill
-CATEGORIES:Migration
-DESCRIPTION:Afternoon committee sitting on the Immigration and Asylum Bill. Border control and family life amendments may be decided\, so this sitting belongs in the weekly edition.
-URL:https://whatson.parliament.uk/event/cal28234
-END:VEVENT
-BEGIN:VEVENT
-UID:whatson-2026-10-21-28403-20261021@parl-monitor
-DTSTAMP:20261019T060000Z
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
-SUMMARY:Date: 9.25am\, Commons Debate. Child-like Sexual Abuse Dolls (Offences) Bill
-CATEGORIES:Parental rights education
-DESCRIPTION:Commons debate on criminalising child-like sex dolls. This is child protection background\, outside our core campaign areas\, and unlikely to need action unless the bill is widened.
-URL:https://whatson.parliament.uk/event/cal28403
-END:VEVENT
-BEGIN:VEVENT
-UID:whatson-2026-10-20-28231-20261020@parl-monitor
-DTSTAMP:20261019T060000Z
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
-SUMMARY:Date: 9.25am\, Commons Debate. Immigration and Asylum Bill
-CATEGORIES:Migration
-DESCRIPTION:Morning committee sitting on the Immigration and Asylum Bill. Amendments on family life\, religious conversion claims and free speech may be reached\, so we should monitor what changes.
-URL:https://whatson.parliament.uk/event/cal28231
-END:VEVENT
-BEGIN:VEVENT
-UID:whatson-2026-10-20-28232-20261020@parl-monitor
-DTSTAMP:20261019T060000Z
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
-SUMMARY:Date: 2.00pm\, Commons Debate. Immigration and Asylum Bill
-CATEGORIES:Migration
-DESCRIPTION:Afternoon committee sitting on the Immigration and Asylum Bill. Border integrity and family life amendments may be decided\, so this belongs in the weekly edition.
-URL:https://whatson.parliament.uk/event/cal28232
-END:VEVENT
-BEGIN:VEVENT
-UID:whatson-2026-10-19-28398-20261019@parl-monitor
-DTSTAMP:20261019T060000Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-SUMMARY:Date: 4.00pm\, Joint Private Meeting. Draft Conversion Practices Bill (Joint Committee)
-CATEGORIES:Conversion practices
-DESCRIPTION:Private meeting of the Joint Committee scrutinising the draft Conversion Practices Bill. It sets the committee's direction on therapy\, parental and religious freedom\, so we should watch for its evidence calls and report.
-URL:https://whatson.parliament.uk/event/cal28398
-END:VEVENT
-BEGIN:VEVENT
 UID:whatson-2026-11-03-28461-20261103@parl-monitor
-DTSTAMP:20261019T060000Z
+DTSTAMP:20261026T060000Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:Date: 9.25am\, Commons Debate. Immigration and Asylum Bill
@@ -185,7 +105,7 @@ URL:https://whatson.parliament.uk/event/cal28461
 END:VEVENT
 BEGIN:VEVENT
 UID:whatson-2026-11-03-28462-20261103@parl-monitor
-DTSTAMP:20261019T060000Z
+DTSTAMP:20261026T060000Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:Date: 2.00pm\, Commons Debate. Immigration and Asylum Bill
@@ -195,7 +115,7 @@ URL:https://whatson.parliament.uk/event/cal28462
 END:VEVENT
 BEGIN:VEVENT
 UID:whatson-2026-10-29-28459-20261029@parl-monitor
-DTSTAMP:20261019T060000Z
+DTSTAMP:20261026T060000Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:Date: 11.30am\, Commons Debate. Immigration and Asylum Bill
@@ -205,7 +125,7 @@ URL:https://whatson.parliament.uk/event/cal28459
 END:VEVENT
 BEGIN:VEVENT
 UID:whatson-2026-10-29-28460-20261029@parl-monitor
-DTSTAMP:20261019T060000Z
+DTSTAMP:20261026T060000Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:Date: 2.00pm\, Commons Debate. Immigration and Asylum Bill
@@ -215,7 +135,7 @@ URL:https://whatson.parliament.uk/event/cal28460
 END:VEVENT
 BEGIN:VEVENT
 UID:whatson-2026-10-27-28457-20261027@parl-monitor
-DTSTAMP:20261019T060000Z
+DTSTAMP:20261026T060000Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:Date: 9.25am\, Commons Debate. Immigration and Asylum Bill
@@ -225,7 +145,7 @@ URL:https://whatson.parliament.uk/event/cal28457
 END:VEVENT
 BEGIN:VEVENT
 UID:whatson-2026-10-27-28458-20261027@parl-monitor
-DTSTAMP:20261019T060000Z
+DTSTAMP:20261026T060000Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:Date: 2.00pm\, Commons Debate. Immigration and Asylum Bill
@@ -235,7 +155,7 @@ URL:https://whatson.parliament.uk/event/cal28458
 END:VEVENT
 BEGIN:VEVENT
 UID:whatson-2026-11-17-56810-20261117@parl-monitor
-DTSTAMP:20261019T060000Z
+DTSTAMP:20261026T060000Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:Date: Health Bill - committee stage (day 5)
@@ -245,7 +165,7 @@ URL:https://whatson.parliament.uk/event/cal56810
 END:VEVENT
 BEGIN:VEVENT
 UID:whatson-2026-11-11-56809-20261111@parl-monitor
-DTSTAMP:20261019T060000Z
+DTSTAMP:20261026T060000Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:Date: Health Bill - committee stage (day 4)
@@ -255,7 +175,7 @@ URL:https://whatson.parliament.uk/event/cal56809
 END:VEVENT
 BEGIN:VEVENT
 UID:whatson-2026-11-09-56808-20261109@parl-monitor
-DTSTAMP:20261019T060000Z
+DTSTAMP:20261026T060000Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:Date: Health Bill - committee stage (day 3)
@@ -265,7 +185,7 @@ URL:https://whatson.parliament.uk/event/cal56808
 END:VEVENT
 BEGIN:VEVENT
 UID:whatson-2026-11-03-56798-20261103@parl-monitor
-DTSTAMP:20261019T060000Z
+DTSTAMP:20261026T060000Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:Date: Health Bill - committee stage (day 2)
@@ -275,7 +195,7 @@ URL:https://whatson.parliament.uk/event/cal56798
 END:VEVENT
 BEGIN:VEVENT
 UID:whatson-2026-10-28-56696-20261028@parl-monitor
-DTSTAMP:20261019T060000Z
+DTSTAMP:20261026T060000Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:Date: Health Bill - committee stage (day 1)
@@ -285,7 +205,7 @@ URL:https://whatson.parliament.uk/event/cal56696
 END:VEVENT
 BEGIN:VEVENT
 UID:whatson-2026-10-27-56695-20261027@parl-monitor
-DTSTAMP:20261019T060000Z
+DTSTAMP:20261026T060000Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:Date: Courts and Tribunals Bill - second reading
@@ -295,7 +215,7 @@ URL:https://whatson.parliament.uk/event/cal56695
 END:VEVENT
 BEGIN:VEVENT
 UID:whatson-2026-11-25-56812-20261125@parl-monitor
-DTSTAMP:20261019T060000Z
+DTSTAMP:20261026T060000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Date: Health Bill - committee stage (day 7)
@@ -305,7 +225,7 @@ URL:https://whatson.parliament.uk/event/cal56812
 END:VEVENT
 BEGIN:VEVENT
 UID:whatson-2026-11-23-56811-20261123@parl-monitor
-DTSTAMP:20261019T060000Z
+DTSTAMP:20261026T060000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Date: Health Bill - committee stage (day 6)
@@ -314,128 +234,98 @@ DESCRIPTION:Day 6 of Lords committee on the Health Bill. Youth gender medicine a
 URL:https://whatson.parliament.uk/event/cal56811
 END:VEVENT
 BEGIN:VEVENT
-UID:pet-781598-20270407@parl-monitor
-DTSTAMP:20261019T060000Z
-DTSTART;VALUE=DATE:20270407
-DTEND;VALUE=DATE:20270408
-SUMMARY:Closes: Ban children & their likeness being used to promote pornography or adult-content
+UID:whatson-2026-10-29-28523-20261029@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:Date: 12.00pm\, Joint Oral evidence. Draft Conversion Practices Bill (Joint Committee)
+CATEGORIES:Conversion practices
+DESCRIPTION:Witnesses shape the Joint Committee's report due 22 January. This is the place to press for protections for counselling\, parents and faith leaders. Check who is giving evidence.
+URL:https://whatson.parliament.uk/event/cal28523
+END:VEVENT
+BEGIN:VEVENT
+UID:whatson-2026-10-26-28517-20261026@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:Date: 4.00pm\, Joint Private Meeting. Draft Conversion Practices Bill (Joint Committee)
+CATEGORIES:Conversion practices
+DESCRIPTION:The committee meets in private\, so no evidence is public. It signals the scrutiny timetable is moving\, and it is worth noting in the edition alongside the oral evidence session.
+URL:https://whatson.parliament.uk/event/cal28517
+END:VEVENT
+BEGIN:VEVENT
+UID:whatson-2026-10-29-56944-20261029@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:Date: The role and effectiveness of Ofcom
 CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:43\,514 signatures (+3\,214)
-URL:https://petition.parliament.uk/petitions/781598
+DESCRIPTION:MPs will test how far Ofcom's online safety powers reach. This is the moment to press for free speech safeguards before regulatory overreach hardens.
+URL:https://whatson.parliament.uk/event/cal56944
 END:VEVENT
 BEGIN:VEVENT
-UID:pet-776894-20270217@parl-monitor
-DTSTAMP:20261019T060000Z
-DTSTART;VALUE=DATE:20270217
-DTEND;VALUE=DATE:20270218
-SUMMARY:Closes: Do not require tech manufacturers to detect nudity content on devices
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:3\,053 signatures (+467)
-URL:https://petition.parliament.uk/petitions/776894
+UID:whatson-2026-10-29-56898-20261029@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:Date: The number of refugees that will be settled annually through community sponsorship
+CATEGORIES:Migration
+DESCRIPTION:Peers will debate annual refugee numbers under community sponsorship. Expect pressure for higher intake\, so watch for the effect on local cohesion and on border control priorities.
+URL:https://whatson.parliament.uk/event/cal56898
 END:VEVENT
 BEGIN:VEVENT
-UID:pet-767033-20261113@parl-monitor
-DTSTAMP:20261019T060000Z
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261114
-SUMMARY:Closes: Add specific content on men’s mental health to RSE & health guidance for schools
-CATEGORIES:Parental rights education
-DESCRIPTION:3\,234 signatures (+116)
-URL:https://petition.parliament.uk/petitions/767033
+UID:whatson-2026-10-28-56892-20261028@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:Date: Border Security\, Asylum and Immigration Act 2025 (Specified Purposes Related to Policing) Regulations 2026
+CATEGORIES:Migration
+DESCRIPTION:Secondary legislation implementing the 2025 border security Act. Technical policing powers\, so background only unless the debate exposes gaps in enforcement against illegal entry.
+URL:https://whatson.parliament.uk/event/cal56892
 END:VEVENT
 BEGIN:VEVENT
-UID:pet-761652-20261113@parl-monitor
-DTSTAMP:20261019T060000Z
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261114
-SUMMARY:Closes: Mandatory 15-year minimum sentence for all child sexual offences
-CATEGORIES:Parental rights education
-DESCRIPTION:11\,755 signatures (+81)
-URL:https://petition.parliament.uk/petitions/761652
+UID:whatson-2026-10-27-56900-20261027@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:Date: Statement of Changes in Immigration Rules (HC259) in light of the 10th Report of the Secondary Legislation Scrutiny Committee (HL Paper 42)
+CATEGORIES:Migration
+DESCRIPTION:Lords scrutiny of the new Immigration Rules changes. The outcome shapes how tough the rules stay on illegal migration\, so it belongs in this week's edition.
+URL:https://whatson.parliament.uk/event/cal56900
 END:VEVENT
 BEGIN:VEVENT
-UID:pet-766482-20261101@parl-monitor
-DTSTAMP:20261019T060000Z
-DTSTART;VALUE=DATE:20261101
-DTEND;VALUE=DATE:20261102
-SUMMARY:Closes: Require tracking of companion animal euthanasia to prevent unnecessary deaths
-CATEGORIES:Assisted dying
-DESCRIPTION:10\,342 signatures (+44)
-URL:https://petition.parliament.uk/petitions/766482
+UID:whatson-2026-11-18-56911-20261118@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Date: The deportation of Shabir Ahmed and the use of visa penalties and withdrawal of foreign aid
+CATEGORIES:Migration
+DESCRIPTION:A Lords oral question on deportation and leverage over countries that refuse returns. Ministers must answer on record about enforcement\, which makes it worth a place in the edition.
+URL:https://whatson.parliament.uk/event/cal56911
 END:VEVENT
 BEGIN:VEVENT
-UID:pet-770527-20261219@parl-monitor
-DTSTAMP:20261019T060000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Closes: Disapprove the draft Equality Act 2010 guidance laid on 21 May 2026
-CATEGORIES:Sex based rights
-DESCRIPTION:27\,685 signatures (+41)
-URL:https://petition.parliament.uk/petitions/770527
+UID:whatson-2026-11-10-56913-20261110@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Date: Courts and Tribunals Bill – committee stage (day one) - part one
+CATEGORIES:Parental rights education\,Marriage family
+DESCRIPTION:Lords committee stage is the moment to challenge Clause 17\, which removes the presumption that both parents' involvement serves the child. Peers need briefing before 10 November.
+URL:https://whatson.parliament.uk/event/cal56913
 END:VEVENT
 BEGIN:VEVENT
-UID:pet-777901-20270221@parl-monitor
-DTSTAMP:20261019T060000Z
-DTSTART;VALUE=DATE:20270221
-DTEND;VALUE=DATE:20270222
-SUMMARY:Closes: Fund free lifelong NHS prescriptions for organ transplant recipients
-CATEGORIES:Organ donation and transplant ethics
-DESCRIPTION:2\,414 signatures (+39)
-URL:https://petition.parliament.uk/petitions/777901
-END:VEVENT
-BEGIN:VEVENT
-UID:pet-764510-20261022@parl-monitor
-DTSTAMP:20261019T060000Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-SUMMARY:Closes: Hold a public inquiry to review the use of dopamine agonists
-CATEGORIES:Marriage family
-DESCRIPTION:10\,878 signatures (+17)
-URL:https://petition.parliament.uk/petitions/764510
-END:VEVENT
-BEGIN:VEVENT
-UID:pet-767079-20261108@parl-monitor
-DTSTAMP:20261019T060000Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:Closes: Hold a national referendum on introducing Digital ID
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:5\,752 signatures (+17)
-URL:https://petition.parliament.uk/petitions/767079
-END:VEVENT
-BEGIN:VEVENT
-UID:pet-767779-20261121@parl-monitor
-DTSTAMP:20261019T060000Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
-SUMMARY:Closes: Commit to Protect Rights to EOTAS/EOTISC for Children & Young People with SEND
-CATEGORIES:Parental rights education
-DESCRIPTION:1\,701 signatures (+4)
-URL:https://petition.parliament.uk/petitions/767779
-END:VEVENT
-BEGIN:VEVENT
-UID:pet-768297-20261127@parl-monitor
-DTSTAMP:20261019T060000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Closes: Make organ donation consent made prior to someone’s death binding
-CATEGORIES:Organ donation and transplant ethics
-DESCRIPTION:1\,384 signatures (+4)
-URL:https://petition.parliament.uk/petitions/768297
-END:VEVENT
-BEGIN:VEVENT
-UID:pet-769402-20261209@parl-monitor
-DTSTAMP:20261019T060000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Closes: Regulate Social Media Platforms as News Publishers to Prevent Misinformation
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:1\,500 signatures (+2)
-URL:https://petition.parliament.uk/petitions/769402
+UID:whatson-2026-11-10-56915-20261110@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Date: Courts and Tribunals Bill – committee stage (day one) - part two
+CATEGORIES:Parental rights education\,Marriage family
+DESCRIPTION:The second sitting of committee day one may reach Clause 17 and the parental presumption. Monitor both parts and be ready to brief peers on amendments.
+URL:https://whatson.parliament.uk/event/cal56915
 END:VEVENT
 BEGIN:VEVENT
 UID:pet-757233-20261102@parl-monitor
-DTSTAMP:20261019T060000Z
+DTSTAMP:20261026T060000Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:Debate: Do not ban social media for under 16s

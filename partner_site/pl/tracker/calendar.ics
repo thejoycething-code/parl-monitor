@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CitizenGO//Parliamentary Monitor//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Parliamentary Monitor
+BEGIN:VEVENT
+UID:pl-row-7f268a4dc1-20261107@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:Closes: Poselski projekt ustawy o zmianie ustawy - Kodeks karny
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:Consultation closes on 7 November on a bill amending the Criminal Code to widen liability for using digital techniques\, including artificial intelligence\, to make pornographic content or harm people shown in intimate situations.
+URL:https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3268
+END:VEVENT
+END:VCALENDAR

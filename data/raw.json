@@ -2081,14 +2081,17 @@
       "sha256": "528b5340ae44281cfd9d23c271f6ba6b7d69fe652cc4cd716e113ad1955b1c9d"
     },
     "2026-10-26": {
-      "bytes": 514,
+      "bytes": 259534,
       "feeds": [
+        "bills",
+        "members",
+        "scotland",
         "whatson"
       ],
-      "files": 1,
-      "published_by": "run 40249624808",
-      "published_utc": "2026-10-26T01:06:36Z",
-      "sha256": "e0e134b914b478753b36d4785cfd0bd6d5b23b63be45ed7d194569e2c7a9876d"
+      "files": 106,
+      "published_by": "local",
+      "published_utc": "2026-10-26T04:05:15Z",
+      "sha256": "7c12613cc9cfe84a2fca004ddd297990bef1c1b7f72135671d072e3692bd5456"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

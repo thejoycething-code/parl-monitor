@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CitizenGO//Parliamentary Monitor//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Parliamentary Monitor
+BEGIN:VEVENT
+UID:au-row-b3f6147044-20261027@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:Big date: Conversion Practices Prohibition Bill 2026 (No. 45): Second reading.
+CATEGORIES:Conversion practices
+DESCRIPTION:The Tasmanian House of Assembly holds the second reading of the Conversion Practices Prohibition Bill 2026\, the stage at which members debate the bill's principles on conversion practices.
+URL:https://search.parliament.tas.gov.au/search/isysquery/10b37add-2360-4a28-bba1-983fab4af330/3/doc/NP5227102026.docx
+END:VEVENT
+BEGIN:VEVENT
+UID:au-row-11218eed16-20261028@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:Big date: Adjourned debate on motion of the Hon. S. L. Game - I. That a Select Committee be established to inquire into and report on young people seeking assistance for gender dysphoria in South Australia and related matters
+CATEGORIES:Gender medicine children
+DESCRIPTION:The Legislative Council resumes debate on a motion by the Hon. S. L. Game to set up a select committee on young people seeking help for gender dysphoria in South Australia\, including health care services.
+URL:https://www.parliament.sa.gov.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:au-row-c508d488b5-20261028@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:Date: The Minister for Child Protection to move - That this House - recognises National Child Protection Week 2026\; expresses its commitment to ensuring every child's physical\, cultural\, social
+CATEGORIES:Parental rights education
+DESCRIPTION:The South Australian House of Assembly takes a motion from the Minister for Child Protection recognising National Child Protection Week 2026 and stating that children thrive in safe\, loving homes connected to family and community.
+URL:https://www.parliament.sa.gov.au/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CitizenGO//Parliamentary Monitor//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Parliamentary Monitor
+BEGIN:VEVENT
+UID:it-row-5f4ad013a3-20261027@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:Date: Seguito dell’esame della proposta di legge n. 218 e abbinate - Interventi per la prevenzione e la lotta contro il virus dell’immunodeficienza umana\, la sindrome da immunodeficienza acquisita
+CATEGORIES:Sex based rights
+DESCRIPTION:A public health bill on HIV and sexually transmitted infections. It touches none of our campaign areas directly\, so it is background only unless amendments on sex education appear.
+URL:https://www.camera.it/leg19/proxy19/calendari_assemblea?file=lavori.vigente.20261022
+END:VEVENT
+BEGIN:VEVENT
+UID:it-row-7c5c98c320-20261030@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:Date: Discussione sulle linee generali della proposta di legge n. 2562 e abbinate - Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso
+CATEGORIES:Freedom of religion
+DESCRIPTION:The Chamber of Deputies opens its general debate on bill 2562 and related bills amending the penal code to counter religious fundamentalism\, which bears on how the law treats religious groups.
+URL:https://www.camera.it/leg19/proxy19/calendari_assemblea?file=lavori.vigente.20261022
+END:VEVENT
+BEGIN:VEVENT
+UID:it-row-350ed9890d-20261208@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Closes: PMA PER TUTTE PIÙ DIRITTI PIÙ MAMME
+CATEGORIES:Marriage family\,Surrogacy embryology
+DESCRIPTION:The popular-initiative proposal "PMA per tutte" closes on 8 December\; it would amend Law 40/2004 to open medically assisted procreation\, now reserved for heterosexual couples\, to single women\, female couples and others.
+URL:https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/6800002
+END:VEVENT
+BEGIN:VEVENT
+UID:it-row-0d48cfcb61-20261212@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Closes: Disposizioni per l’introduzione del congedo paritario obbligatorio tra madre e padre: Per il superamento delle disuguaglianze di genere\, la redistribuzione del lavoro di cura
+CATEGORIES:Marriage family
+DESCRIPTION:A signature drive for mandatory equal parental leave\, framed around birth rates and family. It touches family policy but not our core areas\, and is still collecting signatures.
+URL:https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/6900002
+END:VEVENT
+END:VCALENDAR

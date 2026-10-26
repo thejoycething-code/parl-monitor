@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CitizenGO//Parliamentary Monitor//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Parliamentary Monitor
+BEGIN:VEVENT
+UID:es-row-043b396b36-20261026@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:Date: Pregunta al Govern a respondre oralment en comissió sobre la previsió del Departament d'Igualtat i Feminismes de revisar les subvencions i els ajuts públics destinats a entitats vinculades a l'activisme LGBTI i
+CATEGORIES:Sex based rights
+DESCRIPTION:The Catalan parliament's equality committee hears an oral question to the government on whether its equality department plans to review public grants to LGBTI activist groups and prioritise other areas\, a matter of public funding.
+URL:https://www.parlament.cat/web/actualitat/ordre-dia/index.html?p_od0=0131415032
+END:VEVENT
+BEGIN:VEVENT
+UID:es-row-d7d08aa628-20261028@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:Date: Compareixença d'Oriol Bartomeus\, expert en comportament electoral i opinió pública\, davant la Comissió d'Estudi sobre el Feixisme\, el Racisme i els Discursos d'Odi
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:The Catalan parliament's study commission on fascism\, racism and hate speech hears Oriol Bartomeus\, an expert on electoral behaviour and public opinion\, in a commission whose subject touches on rules on speech.
+URL:https://www.parlament.cat/web/actualitat/ordre-dia/index.html?p_od0=0138915004
+END:VEVENT
+BEGIN:VEVENT
+UID:es-row-6832a59ef7-20261028@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:Date: Pla de treball de la Comissió d'Estudi sobre el Feixisme\, el Racisme i els Discursos d'Odi
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:The Catalan parliament's study commission on fascism\, racism and hate speech takes its work plan\, which sets out how it will examine hate speech\, a subject linked to free expression.
+URL:https://www.parlament.cat/web/actualitat/ordre-dia/index.html?p_od0=0138915004
+END:VEVENT
+BEGIN:VEVENT
+UID:es-row-dd1738f399-20261029@parl-monitor
+DTSTAMP:20261026T060000Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:Date: Proposta de resolució sobre la protecció de les persones sol·licitants d'asil LGBTI i la garantia de llurs drets fonamentals en el marc de la Unió Europea
+CATEGORIES:Sex based rights
+DESCRIPTION:On 29 October the Catalan Parliament's European Union and External Action Committee takes a motion on protecting LGBTI asylum seekers and guaranteeing their fundamental rights within the European Union.
+URL:https://www.parlament.cat/web/actualitat/ordre-dia/index.html?p_od0=0131515038
+END:VEVENT
+END:VCALENDAR

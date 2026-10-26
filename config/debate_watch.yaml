@@ -97,6 +97,12 @@ watches:
   source: auto
 - date: '2026-10-28'
   house: Lords
+  term: 'Border Security, Asylum and Immigration Act 2025 (Specified '
+  area: 11
+  note: 'auto: Orders and regulations; border security; immigration'
+  source: auto
+- date: '2026-10-28'
+  house: Lords
   term: Health Bill
   area: 3
   note: 'gender medicine and single-sex: Committee stage (bill 4124)'
@@ -111,6 +117,12 @@ watches:
   source: bill
   bill: 4254
   min_speakers: 8
+- date: '2026-10-29'
+  house: Joint
+  term: Draft Conversion Practices Bill (Joint Committee)
+  area: 4
+  note: 'auto: Oral evidence; conversion practices; Conversion Practices Bill'
+  source: auto
 - date: '2026-11-03'
   house: Commons
   term: Immigration and Asylum Bill
