@@ -1,0 +1,13 @@
+{"totalResults": 3, "results": [
+ {"value": {"id": 101, "memberRole": "Minister of State for Care", "uin": "HCWS10", "dateMade": "2026-10-13T00:00:00",
+  "answeringBodyName": "Department of Health and Social Care", "title": "Assisted dying: implementation update",
+  "text": "I wish to update the House on implementation...", "house": "Commons",
+  "linkedStatements": [{"linkedStatementId": 102, "linkType": "JointStatement"}]}},
+ {"value": {"id": 102, "memberRole": "Parliamentary Under-Secretary of State", "uin": "HLWS9", "dateMade": "2026-10-14T00:00:00",
+  "answeringBodyName": "Department of Health and Social Care", "title": "Assisted dying: implementation update",
+  "text": "My Honourable Friend has made the following statement...", "house": "Lords",
+  "linkedStatements": [{"linkedStatementId": 101, "linkType": "JointStatement"}]}},
+ {"value": {"id": 103, "memberRole": "Minister for Roads", "uin": "HCWS11", "dateMade": "2026-10-13T00:00:00",
+  "answeringBodyName": "Department for Transport", "title": "Road maintenance funding",
+  "text": "Local highway authorities will receive...", "house": "Commons", "linkedStatements": null}}
+]}

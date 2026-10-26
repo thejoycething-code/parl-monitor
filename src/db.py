@@ -848,6 +848,22 @@ CREATE TABLE IF NOT EXISTS uk_sis (
   deadline TEXT, deadline_kind TEXT,
   status TEXT, in_force TEXT,
   text_link TEXT, url TEXT,
+-- Statements to Parliament on our issues since July 2024 (tools/pull_statements.py,
+-- 26 October 2026): written ministerial statements (Written Statements API) and
+-- oral statements and urgent questions (Hansard API), kept when the taxonomy
+-- matches. id is the items table's own ('wms:<id>', 'oral:<ext id>').
+CREATE TABLE IF NOT EXISTS statements (
+  id TEXT PRIMARY KEY,
+  kind TEXT NOT NULL,             -- 'written' | 'oral' | 'urgent'
+  house TEXT,                     -- Commons | Lords
+  made TEXT NOT NULL,             -- YYYY-MM-DD
+  title TEXT NOT NULL,
+  department TEXT,                -- answering body (written statements)
+  minister TEXT,                  -- member role or name as the source gives it
+  uin TEXT, url TEXT,
+  excerpt TEXT,                   -- the passage that matched, or the opening
+  areas TEXT, matched_terms TEXT, tier INTEGER,
+  linked TEXT,                    -- json list of linked statement ids (the other House's copy)
   first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
 );
 -- Westminster general election results by seat (tools/pull_seat_results.py,
@@ -2704,6 +2720,7 @@ TABLES = (
     "uk_bill_details",
     "uk_bill_stages",
     "uk_sis",
+    "statements",
     "seat_results",
     "seat_info",
     "council",

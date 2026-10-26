@@ -203,6 +203,14 @@ jobs:
         run: |
           python3 tools/pull_bill_stages.py
           python3 tools/pull_sis.py
+      - name: Statements to Parliament
+        # tools/pull_statements.py (26 October 2026): written ministerial
+        # statements (Written Statements API) and oral statements and urgent
+        # questions (Hansard API) since the newest stored less three weeks,
+        # filtered by the taxonomy, into statements for the statements archive.
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/pull_statements.py
       - name: Councils, councillors and local results
         # tools/pull_councils.py (25 October 2026): Open Council Data UK's
         # councillors and compositions, ONS ward lookups, each council's

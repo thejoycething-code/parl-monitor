@@ -199,6 +199,10 @@ python3 tools/make_ministers_page.py partner_site || exit 1
 python3 tools/pull_bill_stages.py --if-empty || echo "bill stages not pulled; bill pages show the board's stage only"
 python3 tools/pull_sis.py --if-empty || echo "SIs not pulled; Acts show no regulations yet"
 python3 tools/make_bills_page.py partner_site || exit 1
+# Statements and publications archive (26 October 2026): the Sunday pull keeps the
+# statements table; until the store first has it, fetch the history here (about 25 minutes).
+python3 tools/pull_statements.py --if-empty || echo "statements not pulled; the archive shows the weekly statements and GOV.UK only"
+python3 tools/make_statements_page.py partner_site || exit 1
 python3 tools/make_questions_page.py partner_site || exit 1
 python3 tools/make_site_index.py partner_site || exit 1
 # Seat results history (25 October 2026): the Sunday pull keeps it; until the

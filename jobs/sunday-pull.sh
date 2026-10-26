@@ -34,6 +34,7 @@ python3 tools/pull_edms.py || rc=1               # early day motions on our issu
 python3 tools/pull_ministers.py || rc=1          # ministers, responsibilities, who answered our questions (26 Oct 2026)
 python3 tools/pull_bill_stages.py || rc=1       # every board bill's stages for the Bills section (26 Oct 2026)
 python3 tools/pull_sis.py || rc=1               # SIs on our issues or under a board Act (26 Oct 2026)
+python3 tools/pull_statements.py || rc=1         # statements to Parliament for the statements archive (26 Oct 2026)
 python3 tools/pull_councils.py || rc=1           # councils, councillors and local results (25 Oct 2026)
 python3 tools/pull_elections.py || rc=1          # elections to come and council by-elections (26 Oct 2026)
 python3 tools/pull_pbc_attendance.py || rc=1
