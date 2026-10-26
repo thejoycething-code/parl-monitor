@@ -221,6 +221,18 @@ jobs:
         if: always() && steps.fetch.outcome == 'success'
           && env.SKIP != '1'
         run: python3 tools/pull_judgments.py
+      - name: Committee scrutiny
+        # tools/pull_committees.py (26 October 2026): Westminster committee
+        # business of this Parliament from the Committees API, matched by the
+        # taxonomy on title and terms of reference, with its evidence
+        # sessions, witnesses and publications, for the Committees page.
+        # The API is slow on business: the first run lists every page (about
+        # 15 minutes); each run reads terms of reference for up to 30 minutes
+        # until the backlog clears, then only new business and what is open.
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        timeout-minutes: 20       # inside the job's 75: a short scope budget here, 30 minutes on the Mini
+        run: python3 tools/pull_committees.py --detail-minutes 5
       - name: Councils, councillors and local results
         # tools/pull_councils.py (25 October 2026): Open Council Data UK's
         # councillors and compositions, ONS ward lookups, each council's

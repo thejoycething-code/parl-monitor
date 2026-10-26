@@ -100,3 +100,5 @@ partner_site/bills.html
 partner_site/bills/
 partner_site/statements.html
 partner_site/courts.html
+# The Committees page (src/committees_page.py, 26 Oct 2026): built every deploy
+partner_site/committees.html
