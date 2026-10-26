@@ -30,6 +30,7 @@ python3 tools/backfill_pq_text.py --limit 400 || rc=1
 python3 tools/pull_pq_awaiting.py || rc=1        # questions still awaiting an answer (24 Oct 2026)
 python3 tools/pull_seat_results.py || rc=1       # seat results history for the constituency pages (25 Oct 2026)
 python3 tools/pull_councils.py || rc=1           # councils, councillors and local results (25 Oct 2026)
+python3 tools/pull_elections.py || rc=1          # elections to come and council by-elections (26 Oct 2026)
 python3 tools/pull_pbc_attendance.py || rc=1
 python3 tools/load_appgs.py || rc=1
 python3 tools/pull_interests.py || rc=1

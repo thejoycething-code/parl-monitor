@@ -86,3 +86,6 @@ partner_site/debate-packs/prep/
 partner_site/debate-packs/*.jpg
 partner_site/geo/
 partner_site/councils/
+
+# Built every deploy (26 Oct 2026): the Elections page (tools/make_elections_page.py)
+partner_site/elections.html

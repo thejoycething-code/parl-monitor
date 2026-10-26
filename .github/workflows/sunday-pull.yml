@@ -176,6 +176,15 @@ jobs:
         if: always() && steps.fetch.outcome == 'success'
           && env.SKIP != '1'
         run: python3 tools/pull_councils.py
+      - name: Elections to come and council by-elections
+        # tools/pull_elections.py (26 October 2026): Democracy Club's Every
+        # Election API (future polls, ballot by ballot) and Open Council Data
+        # UK's by-elections (to come, with the defending party, and results
+        # since 2024) and next May's councils, for the Elections page. Under
+        # a minute; each table is replaced as the source now stands.
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/pull_elections.py
       - name: Record bill committee attendance
         # Rosters from the PBC transcripts of the bills named in
         # config/vote_tracker.yaml (pbc_attendance). Idempotent: sittings
