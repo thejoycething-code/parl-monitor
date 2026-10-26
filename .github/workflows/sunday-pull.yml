@@ -169,6 +169,14 @@ jobs:
         if: always() && steps.fetch.outcome == 'success'
           && env.SKIP != '1'
         run: python3 tools/pull_seat_results.py
+      - name: Early day motions and signatories
+        # tools/pull_edms.py (26 October 2026): every Commons EDM of the
+        # session from the Oral Questions and Motions API, filtered by the
+        # taxonomy, with each signatory and the day they signed, into edms
+        # and edm_signatories for the early day motions page. About five minutes.
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/pull_edms.py
       - name: Councils, councillors and local results
         # tools/pull_councils.py (25 October 2026): Open Council Data UK's
         # councillors and compositions, ONS ward lookups, each council's
