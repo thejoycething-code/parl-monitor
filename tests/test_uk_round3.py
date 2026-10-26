@@ -108,7 +108,9 @@ class SittingDaysTests(unittest.TestCase):
     def test_the_line_for_the_week_of_19_october(self):
         conn = store()
         got = sd.collect(FakeClient(), conn, datetime.date(2026, 10, 16), log=lambda *_: None)
-        self.assertTrue(all(got.values()))
+        # the recess and plenary sources; the Chamber days and NI plenaries (26 October
+        # 2026) have their own tests in tests/test_devolved_sittings.py
+        self.assertTrue(all(got[k] for k in ("Westminster", "Holyrood", "Senedd", "NI Assembly")))
         line, missing = sd.sitting_line(conn, WEEK)
         self.assertEqual(line, "Commons and Lords sitting · Holyrood in recess until Sun 25 Oct · "
                                "Senedd sitting (Plenary Tue 20 and Wed 21 Oct) · "
