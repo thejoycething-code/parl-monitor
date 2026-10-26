@@ -185,6 +185,14 @@ jobs:
         if: always() && steps.fetch.outcome == 'success'
           && env.SKIP != '1'
         run: python3 tools/pull_edms.py
+      - name: Ministers and departments
+        # tools/pull_ministers.py (26 October 2026): government posts from the
+        # Members API, responsibilities from GOV.UK's Content API (OGL), and
+        # the answering minister of each of our written questions, for the
+        # ministers page. Under a minute; only new questions are asked.
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/pull_ministers.py
       - name: Councils, councillors and local results
         # tools/pull_councils.py (25 October 2026): Open Council Data UK's
         # councillors and compositions, ONS ward lookups, each council's
