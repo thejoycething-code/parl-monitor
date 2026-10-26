@@ -127,6 +127,7 @@ python3 tools/raw_state.py --pull ${RAW_PULL_ARGS:-} || exit 1
 # are built by make_country_votes on the shared template.
 python3 tools/make_tracker.py --no-snapshot || exit 1      # the UK tracker and its Calendar, every deploy (25 Oct 2026; was Monday only)
 python3 tools/pull_sittings.py || echo "sittings not refreshed; the last good calendar stands"   # devolved sitting days for the live Home (26 Oct 2026)
+python3 tools/make_sittings_page.py partner_site || exit 1   # the sitting calendar, five legislatures side by side (26 Oct 2026)
 python3 tools/make_home.py partner_site || echo "home page not rebuilt; Monday's stands"   # Home live every weekday (25 Oct 2026)
 python3 -c "from src import site_search; site_search.write('partner_site', 'data/parl-monitor.db')" || exit 1   # search follows the rebuilt tracker
 python3 tools/make_country_tracker.py --no-snapshot || exit 1
