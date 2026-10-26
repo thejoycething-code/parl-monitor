@@ -698,6 +698,53 @@ CREATE TABLE IF NOT EXISTS pq_awaiting (
   department TEXT, tabled TEXT, due TEXT, areas TEXT, url TEXT,
   seen TEXT NOT NULL
 );
+-- Westminster committee scrutiny on our issues (tools/pull_committees.py,
+-- 26 October 2026): committee business of this Parliament (inquiries,
+-- non-inquiry sessions, legislative scrutiny) from the Committees API, its
+-- public evidence sessions and witnesses, and its publications. Every business
+-- the API lists is a row (scope NULL until its detail is read, kept 1 when the
+-- taxonomy matches its title and terms of reference); sessions, witnesses and
+-- publications are kept for kept business only.
+CREATE TABLE IF NOT EXISTS committee_business (
+  id INTEGER PRIMARY KEY,         -- CommitteeBusiness id (committees.parliament.uk/work/<id>/)
+  title TEXT NOT NULL, type TEXT,
+  committee_id INTEGER, committee TEXT, house TEXT,   -- Commons | Lords | Joint
+  open_date TEXT, close_date TEXT,                     -- close_date NULL = still open
+  scope TEXT,                     -- terms of reference as plain text, the source's own
+  evidence_periods TEXT,          -- json [{start, end, type, open}] written submission periods
+  areas TEXT, matched_terms TEXT, tier INTEGER,
+  kept INTEGER NOT NULL DEFAULT 0,
+  detail_read TEXT,               -- date the scope was read; NULL = title only so far
+  fetched TEXT,                   -- date sessions and publications were last read
+  url TEXT,
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS committee_sessions (
+  activity_id INTEGER PRIMARY KEY,
+  business_id INTEGER NOT NULL,
+  event_id INTEGER, start TEXT, end TEXT, location TEXT,
+  activity_type TEXT,             -- 'Oral evidence' | 'Debate' ...
+  event_type TEXT,
+  transcript_url TEXT             -- the oral evidence transcript, once published
+);
+CREATE INDEX IF NOT EXISTS committee_sessions_business ON committee_sessions (business_id);
+CREATE TABLE IF NOT EXISTS committee_witnesses (
+  activity_id INTEGER NOT NULL,
+  position INTEGER NOT NULL,
+  name TEXT NOT NULL,
+  organisations TEXT,             -- json [{name, role}]
+  member_id INTEGER,              -- MNIS id when the witness is an MP or peer
+  member_house TEXT,              -- Commons | Lords
+  PRIMARY KEY (activity_id, position)
+);
+CREATE TABLE IF NOT EXISTS committee_publications (
+  id INTEGER PRIMARY KEY,
+  business_id INTEGER NOT NULL,
+  type TEXT, description TEXT, published TEXT,
+  response_to INTEGER, responding_department TEXT,
+  url TEXT
+);
+CREATE INDEX IF NOT EXISTS committee_publications_business ON committee_publications (business_id);
 -- Westminster general election results by seat (tools/pull_seat_results.py,
 -- 25 October 2026): Parliament's results site for 2010 onwards (with its
 -- notional results on new boundaries), and each current seat's Wikipedia
@@ -2541,6 +2588,10 @@ TABLES = (
     "dv_contact",
     "dv_post",
     "pq_awaiting",
+    "committee_business",
+    "committee_sessions",
+    "committee_witnesses",
+    "committee_publications",
     "seat_results",
     "seat_info",
     "council",
