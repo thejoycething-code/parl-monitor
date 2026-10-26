@@ -25,6 +25,7 @@ PAGES = (
 ALSO = (
     ("Prep sheets", "/debate-packs.html#coming", "Before each announced debate: what's at stake, who's likely to speak, our lines."),
     ("Country editions", None, "The other parliaments' editions: choose one from the country menu at the top of the sidebar."),
+    ("Data health", "/coverage.html", "When each source last ran, what it could not read, and how much the store holds."),
     ("Photo credits", "/photo-credits.html", "Where the members' portraits come from, and their licences."),
 )
 

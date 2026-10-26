@@ -184,6 +184,7 @@ python3 tools/make_politicians.py partner_site || exit 1
 python3 tools/make_petitions_page.py partner_site || exit 1
 python3 tools/make_questions_page.py partner_site || exit 1
 python3 tools/make_site_index.py partner_site || exit 1
+python3 tools/make_coverage_page.py partner_site || echo "data health page not built"   # Data health, beside Index (26 Oct 2026)
 # Seat results history (25 October 2026): the Sunday pull keeps it; until the
 # store first has it, fetch it here (about a minute). The map's shapes are data/geo.
 python3 tools/pull_seat_results.py --if-empty || echo "seat results not pulled; seat pages show the 2024 result only"

@@ -549,7 +549,7 @@ def sidebar(active="home", counts=None, built=None, edition=None):
     {home}{cal}
     <h6>Tools</h6>{tools}
   </div>
-  <div class="foot"><a href="/site-index.html">Index</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>{today}
+  <div class="foot"><a href="/site-index.html">Index</a> · <a href="/coverage.html">Data health</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>{today}
 </nav>""".format(
         head=side_head(edition),
         home=nav("◉", "Home", base, None, active == "home"),
