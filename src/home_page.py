@@ -831,7 +831,7 @@ def _track_html(track, houses):
         "".join("<span>{0}</span>".format(e(x)) for x in houses))
 
 
-def _bills(sec):
+def _bills(sec, uk=True):
     t = sec["tables"][0] if sec["tables"] else None
     if not t or "bill" not in t["head"][0].lower():
         return _generic(sec)
@@ -859,10 +859,10 @@ def _bills(sec):
         nxt = md(r[n]) if n is not None and n < len(r) else ""
         rows.append('<tr><td data-l="Bill"><b>{0}</b>{1}<span class="lg">{2}</span></td>'
                     '<td data-l="Stage" class="stg">{3}{4}</td><td data-l="Next">{5}</td></tr>'.format(
-                        _bill_link(r[0]), " " + chip if chip else "", e(sub), md(r[s]) if s is not None else "",
+                        _bill_link(r[0]) if uk else md(r[0]), " " + chip if chip else "", e(sub), md(r[s]) if s is not None else "",
                         _track_html(track, labels), "" if strip_md(nxt) == "none set" else nxt))
     return _card(sec["name"], '<table class="bills cardable"><tr><th>Bill</th><th>Progress</th><th>Next</th></tr>{0}</table>'.format(
-        "".join(rows)), link=("/bills.html", "All bills →"))
+        "".join(rows)), link=("/bills.html", "All bills →") if uk else None)       # the Bills section is the UK edition's
 
 
 def _bill_link(cell):
@@ -1763,7 +1763,7 @@ def render(doc, counts=None, built=None, extra=None):
         "THIS_WEEK": "",
         "MAIN": week + "".join(h for _, h in main),
         "SIDE": cal + changed + "".join(h for _, h in side),
-        "BOTTOM": home_template.tag(_bills(bills), "bills") if bills else empty_card("bills", gap("bills")),
+        "BOTTOM": home_template.tag(_bills(bills, uk=ed.get("code") == home_template.UK), "bills") if bills else empty_card("bills", gap("bills")),
         "COVERAGE": '<ul class="cov"><li><b>Coverage notes:</b> {0}</li></ul>'.format(
             "; ".join(md(c) for c in coverage)) if coverage else "",
     }

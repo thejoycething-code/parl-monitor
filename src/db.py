@@ -708,6 +708,7 @@ CREATE TABLE IF NOT EXISTS committee_calls (
   opened TEXT, closes TEXT,       -- closes NULL = no end date given
   scope TEXT, areas TEXT, matched_terms TEXT, tier INTEGER, url TEXT,
   first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+);
 -- Elections to come (tools/pull_elections.py, 26 October 2026): Democracy
 -- Club's Every Election API, ballots and organisation groups with a future
 -- poll date. A snapshot: replaced on each run.
@@ -746,6 +747,7 @@ CREATE TABLE IF NOT EXISTS council_elections_due (
   cycle TEXT, seats_up INTEGER, total INTEGER, control TEXT, note TEXT,
   url TEXT, seen TEXT NOT NULL,
   PRIMARY KEY (year, council, model)
+);
 -- Commons early day motions on our issues over the current session, and who
 -- signed them (tools/pull_edms.py, 26 October 2026): the Oral Questions and
 -- Motions API's list and detail. signatures counts live (unwithdrawn) names.
