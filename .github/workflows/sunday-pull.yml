@@ -169,6 +169,14 @@ jobs:
         if: always() && steps.fetch.outcome == 'success'
           && env.SKIP != '1'
         run: python3 tools/pull_seat_results.py
+      - name: Select committees' calls for evidence
+        # tools/pull_calls_for_evidence.py (26 October 2026): the Committees
+        # API's business currently accepting evidence, filtered by the
+        # taxonomy, into committee_calls for the consultations page. A few
+        # seconds; a call no longer listed keeps its row (last_seen trails).
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/pull_calls_for_evidence.py
       - name: Councils, councillors and local results
         # tools/pull_councils.py (25 October 2026): Open Council Data UK's
         # councillors and compositions, ONS ward lookups, each council's

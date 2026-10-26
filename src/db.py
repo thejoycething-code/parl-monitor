@@ -698,6 +698,17 @@ CREATE TABLE IF NOT EXISTS pq_awaiting (
   department TEXT, tabled TEXT, due TEXT, areas TEXT, url TEXT,
   seen TEXT NOT NULL
 );
+-- Westminster select committees' calls for evidence on our issues
+-- (tools/pull_calls_for_evidence.py, 26 October 2026, the Committees API).
+-- A call no longer listed keeps its row; last_seen then trails the run.
+CREATE TABLE IF NOT EXISTS committee_calls (
+  id INTEGER PRIMARY KEY,         -- CommitteeBusiness id
+  title TEXT, business_type TEXT,
+  committees TEXT, house TEXT,    -- '; '-joined
+  opened TEXT, closes TEXT,       -- closes NULL = no end date given
+  scope TEXT, areas TEXT, matched_terms TEXT, tier INTEGER, url TEXT,
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+);
 -- Westminster general election results by seat (tools/pull_seat_results.py,
 -- 25 October 2026): Parliament's results site for 2010 onwards (with its
 -- notional results on new boundaries), and each current seat's Wikipedia
@@ -2541,6 +2552,7 @@ TABLES = (
     "dv_contact",
     "dv_post",
     "pq_awaiting",
+    "committee_calls",
     "seat_results",
     "seat_info",
     "council",

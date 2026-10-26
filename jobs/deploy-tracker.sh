@@ -182,6 +182,10 @@ python3 tools/make_vote_briefs.py partner_site || exit 1
 # 23 October 2026), from the vote pages' own data, the 5CA and the tracker built above.
 python3 tools/make_politicians.py partner_site || exit 1
 python3 tools/make_petitions_page.py partner_site || exit 1
+# Consultations and calls for evidence (26 October 2026): the Sunday pull keeps
+# the committees' calls; until the store first has them, fetch them here.
+python3 tools/pull_calls_for_evidence.py --if-empty || echo "calls for evidence not pulled; the consultations page shows no committee calls"
+python3 tools/make_consultations_page.py partner_site || exit 1
 python3 tools/make_questions_page.py partner_site || exit 1
 python3 tools/make_site_index.py partner_site || exit 1
 # Seat results history (25 October 2026): the Sunday pull keeps it; until the
