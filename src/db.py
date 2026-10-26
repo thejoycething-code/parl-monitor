@@ -848,6 +848,8 @@ CREATE TABLE IF NOT EXISTS uk_sis (
   deadline TEXT, deadline_kind TEXT,
   status TEXT, in_force TEXT,
   text_link TEXT, url TEXT,
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+);
 -- Statements to Parliament on our issues since July 2024 (tools/pull_statements.py,
 -- 26 October 2026): written ministerial statements (Written Statements API) and
 -- oral statements and urgent questions (Hansard API), kept when the taxonomy
