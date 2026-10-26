@@ -123,6 +123,8 @@ def council_key(name):
         words.pop()
     while len(words) > 1 and words[0] in ("royal", "borough", "of", "city", "county") and " ".join(words[:2]) != "city of":
         words.pop(0)
+    if words[:2] == ["city", "of"] and words[2:] != ["london"]:      # "City of York Council" is York's council
+        words = words[2:]
     return " ".join(words)
 
 
