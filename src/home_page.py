@@ -73,8 +73,9 @@ TOOLS = (
 
 # The UK edition's second group (Christopher, 26 October 2026: "Suggest a sidebar
 # category to house all of these"): Parliament's and government's business.
-# Bills joins it once its mock-ups are agreed; SIs live inside Bills.
+# Bills leads it; Acts and SIs live inside Bills.
 GOVERNMENT = (
+    ("§", "Bills", "/bills.html", None, False),           # Acts and SIs inside it (src/bills_page.py)
     ("▤", "Committees", "/committees.html", None, False),
     ("✉", "Consultations", "/consultations.html", None, False),
     ("✍", "Early day motions", "/edms.html", None, False),
@@ -269,7 +270,7 @@ def shell(active, counts=None, built=None, edition=None):
 ACTIVE = (
     (r"^5ca(-.*)?\.html$", "/5ca.html"),
     (r"^(home|index)\.html$", "home"), (r"^politicians(/.*)?\.html$", "/politicians.html"),
-    (r"^(uk|sp|sd|ni)-votes\.html$", "/politicians.html"), (r"^(constituencies|councils)(/.*)?\.html$", "/constituencies.html"), (r"^elections\.html$", "/elections.html"), (r"^committees\.html$", "/committees.html"), (r"^consultations\.html$", "/consultations.html"), (r"^edms\.html$", "/edms.html"), (r"^statements\.html$", "/statements.html"), (r"^ministers\.html$", "/ministers.html"), (r"^courts\.html$", "/courts.html"), (r"^sittings\.html$", "/sittings.html"), (r"^petitions\.html$", "/petitions.html"), (r"^debate-packs(/.*)?\.html$", "/debate-packs.html"), (r"^questions\.html$", "/questions.html"),
+    (r"^(uk|sp|sd|ni)-votes\.html$", "/politicians.html"), (r"^(constituencies|councils)(/.*)?\.html$", "/constituencies.html"), (r"^bills(/.*)?\.html$", "/bills.html"), (r"^elections\.html$", "/elections.html"), (r"^committees\.html$", "/committees.html"), (r"^consultations\.html$", "/consultations.html"), (r"^edms\.html$", "/edms.html"), (r"^statements\.html$", "/statements.html"), (r"^ministers\.html$", "/ministers.html"), (r"^courts\.html$", "/courts.html"), (r"^sittings\.html$", "/sittings.html"), (r"^petitions\.html$", "/petitions.html"), (r"^debate-packs(/.*)?\.html$", "/debate-packs.html"), (r"^questions\.html$", "/questions.html"),
     (r"^vote-briefs(/.*)?\.html$", "/vote-briefs.html"),
 
 )

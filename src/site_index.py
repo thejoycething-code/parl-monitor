@@ -22,6 +22,7 @@ PAGES = (
     ("Questions and answers", "/questions.html", "Written questions on our issues and what the answers revealed."),
     ("Vote briefs", "/vote-briefs.html", "One brief per division on our issues, with how members voted."),
     ("Debate packs", "/debate-packs.html", "Video, transcript, quotes and quote cards for every key debate."),
+    ("Bills", "/bills.html", "Every bill we track, its stage, our amendments and what comes next; Acts and the regulations made under them."),
     ("Committees", "/committees.html", "Committee inquiries, evidence sessions, witnesses and reports on our issues, in all five legislatures."),
     ("Consultations", "/consultations.html", "Open consultations and calls for evidence on our issues, closing soonest first."),
     ("Early day motions", "/edms.html", "Commons EDMs on our issues: who tabled them, who signed, how fast they grow."),
