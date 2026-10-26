@@ -2081,21 +2081,27 @@
       "sha256": "528b5340ae44281cfd9d23c271f6ba6b7d69fe652cc4cd716e113ad1955b1c9d"
     },
     "2026-10-26": {
-      "bytes": 1390599,
+      "bytes": 2347029,
       "feeds": [
         "bills",
+        "committee",
+        "committees",
         "division",
+        "edm",
+        "hansard",
         "igov",
         "members",
         "pga",
         "scotland",
+        "si",
         "uncal",
-        "whatson"
+        "whatson",
+        "wms"
       ],
-      "files": 150,
+      "files": 534,
       "published_by": "local",
-      "published_utc": "2026-10-26T19:00:07Z",
-      "sha256": "95e587ef42ddc918f90dc7363b4ac113f3cb0e80c2a134b543f85150b44283ad"
+      "published_utc": "2026-10-26T20:54:52Z",
+      "sha256": "a6153c2567a4041b0dcf97407933dd542c8adb99d21ef33d31b4a8110a7c886b"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
