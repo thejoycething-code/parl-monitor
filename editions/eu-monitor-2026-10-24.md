@@ -12,7 +12,7 @@
 
 | When | Where | What | Issue |
 |---|---|---|---|
-| Wed 4 Nov | EP COMMITTEE | [Exchange of views with relevant experts on an evidence-based assessment of the events in Ceuta, including the role of social media platforms and disinformation.](https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/LIBE(2026)1104_1), Committee LIBE; also on the agenda: The Commission’s Rule of Law report - annual report 2026; Combating the sexual abuse and sexual exploitation of children | parental rights and education · free speech and civil liberties |
+| Wed 4 Nov | EP COMMITTEE | [Exchange of views with relevant experts on an evidence-based assessment of the events in Ceuta, including the role of social media platforms and disinformation.](https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/LIBE(2026)1104_1), Committee LIBE; also on the agenda: Combating the sexual abuse and sexual exploitation of children; The Commission’s Rule of Law report - annual report 2026. *The EU civil liberties committee will examine social media and disinformation over events in Ceuta. This feeds the case for platform controls on speech, so expect it to be cited in online safety debates.* | parental rights and education · free speech and civil liberties |
 | Wed 4 Nov | EP COMMITTEE | [Public hearing addressing human rights in the Horn of Africa with a focus on gender-based violence(see separate draft programme)](https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/DROI(2026)1104_1), Committee DROI | sex-based rights |
 
 ## Key questions · Written questions on our ground
@@ -27,8 +27,6 @@
 
 *Other recent questions on our ground:*
 
-- **2026-10-14** Written question from Eric SARGIACOMO: *Using interest paid by the ECB at deposit facility rates to support the green and social transition* https://www.europarl.europa.eu/doceo/document/E-10-2026-004167_EN.html
-  - No answer yet.
 - **2026-10-06** Written question from Sigrid FRIIS: *Detention of LGBTIQ+ human rights defenders in Türkiye* https://www.europarl.europa.eu/doceo/document/E-10-2026-004024_EN.html
   - No answer yet.
 - **2026-10-01** Written question from Stanisław TYSZKA: *European Democracy Shield and free speech* https://www.europarl.europa.eu/doceo/document/E-10-2026-003976_EN.html
@@ -42,6 +40,8 @@
 - **2026-09-28** Priority question from Anouk VAN BRUG: *Legislative proposal to combat hate speech and hate offences against the LGBTI community* https://www.europarl.europa.eu/doceo/document/P-10-2026-003877_EN.html
   - No answer yet.
 - **2026-09-23** Written question from Virginie JORON: *Prostitution of minors online from Switzerland: what are Brussels and Paris doing about it?* https://www.europarl.europa.eu/doceo/document/E-10-2026-003821_EN.html
+  - No answer yet.
+- **2026-09-23** Written question from Adam BIELAN: *Risk of extraterritorial application of the Digital Services Act because of VPN use* https://www.europarl.europa.eu/doceo/document/E-10-2026-003800_EN.html
   - No answer yet.
 
 ## Petitions · Citizens' initiatives on our ground
@@ -72,10 +72,6 @@ Nothing this week matched the taxonomy. The full watching list below is the proo
 
 ### Plenary divisions on our ground (last 60 days)
 
-- **2026-10-22** - Cohesion policy in the EU’s eastern border regions: strengthening territorial resilience and cross-border cooperation — A10-0264/2026 - Jacek Protas - Proposition de résolution - 414-79-90 (583 recorded positions) - Surrogacy embryology
-- **2026-10-20** - Transport: enforcement of passenger rights in the Union ***I — A10-0136/2025 - Matteo Ricci - Accord provisoire - Am 172 - 652-2-8 (662 recorded positions) - Free speech, privacy and civil liberties
-- **2026-10-20** - Public interface connected to the Internal Market Information System for the declaration of posting of workers ***I — A10-0162/2025 - Johan Danielsson, Andreas Schwab - Accord provisoire - Am 65 - 558-93-18 (669 recorded positions) - Free speech, privacy and civil liberties
-- **2026-10-20** - Protection of adults: jurisdiction, applicable law, recognition and enforcement of measures and cooperation ***I — A10-0128/2025 - Jana Toom - Accord provisoire - Am 140 - 531-93-41 (665 recorded positions) - Free speech, privacy and civil liberties
 - **2026-10-08** - The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network — B10-0424/2026 - Après le § 6 - Am 95 - 188-392-5 (585 recorded positions) - Free speech, privacy and civil liberties - **Why it matters:** Vote record on amendment to the Islamist entryism resolution shows which MEPs back or resist scrutiny of religious extremism and cohesion risks. (score 2)
 - **2026-10-08** - The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network — B10-0424/2026 - § 6 - Am 10 - 184-384-11 (579 recorded positions) - Free speech, privacy and civil liberties - **Why it matters:** EU strategy on Islamist entryism touches religious freedom and community cohesion debates central to migration integration concerns. (score 2)
 - **2026-10-08** - The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network — B10-0424/2026 - § 3 - Am 128 - 186-381-12 (579 recorded positions) - Free speech, privacy and civil liberties - **Why it matters:** Vote shapes EU response to religious extremism infiltration, relevant to monitoring religious freedom and cohesion impacts. (score 2)
@@ -561,17 +557,13 @@ Nothing this week matched the taxonomy. The full watching list below is the proo
 - **2026-05-21** - Advancing towards a care society: addressing the gender care gap — A10-0083/2026 – Eleonora Meleti, Rosa Estaràs Ferragut – § 22 - 321-118-102 (541 recorded positions) - Abortion - **Why it matters:** EU report frames abortion access as a care-gap and family planning solution, normalising abortion within gender equality policy across member states. (score 2)
 - **2026-05-21** - Advancing towards a care society: addressing the gender care gap — A10-0083/2026 – Eleonora Meleti, Rosa Estaràs Ferragut – § 58 - 507-3-16 (526 recorded positions) - Abortion - **Why it matters:** EU report frames abortion access as a care-gap and family planning solution, normalising abortion within gender equality policy across member states. (score 2)
 
-Tallies are favor-against-abstention. 488 of 912 stored divisions shown (signed, or judge score 2+ or not yet scored).
+Tallies are favor-against-abstention. 484 of 912 stored divisions shown (signed, or judge score 2+ or not yet scored).
 
-**476 division(s) await a verdict.** Until a meaning is signed off they render on the MEP page without judgement, so the 5CA cannot use them: Cohesion policy in the EU’: A10-0264/2026 - Jacek Protas - Propositi; Transport: enforcement of: A10-0136/2025 - Matteo Ricci - Accord pr; Public interface connected: A10-0162/2025 - Johan Danielsson, Andrea; Protection of adults: juri: A10-0128/2025 - Jana Toom - Accord provi; The need for an EU strateg: B10-0424/2026 - Après le § 6 - Am 95; The need for an EU strateg: B10-0424/2026 - § 6 - Am 10
+**472 division(s) await a verdict.** Until a meaning is signed off they render on the MEP page without judgement, so the 5CA cannot use them: The need for an EU strateg: B10-0424/2026 - Après le § 6 - Am 95; The need for an EU strateg: B10-0424/2026 - § 6 - Am 10; The need for an EU strateg: B10-0424/2026 - § 3 - Am 128; The need for an EU strateg: B10-0424/2026 - Considérant H; The need for an EU strateg: B10-0424/2026 - § 2 - Am 127; The need for an EU strateg: B10-0424/2026 - Visa 3 - Am 113
 
 ### Adopted by the Parliament (last 60 days)
 
-- **2026-10-22** - Cohesion policy in the EU’s eastern border regions: strengthening territorial resilience and cross-border cooperation (TA-10-2026-0364) - Surrogacy embryology
-- **2026-10-21** - Amendments to the draft general budget of the European Union for the financial year 2027 (TA-10-2026-10-21-ANN01) - Free speech, privacy and civil liberties
-- **2026-10-20** - Transport: enforcement of passenger rights in the Union (TA-10-2026-0347) - Free speech, privacy and civil liberties
-- **2026-10-20** - Public interface connected to the Internal Market Information System for the declaration of posting of workers (TA-10-2026-0346) - Free speech, privacy and civil liberties
-- **2026-10-20** - Protection of adults: jurisdiction, applicable law, recognition and enforcement of measures and cooperation (TA-10-2026-0348) - Free speech, privacy and civil liberties
+- **2026-10-21** - Amendments to the draft general budget of the European Union for the financial year 2027 (TA-10-2026-10-21-ANN01) - Free speech, privacy and civil liberties - **Why it matters:** A 2027 budget amendment frames user-controlled moderation as the answer to free speech tensions. Worth tracking as EU money could shape online moderation rules. (score 2)
 - **2026-10-08** - The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network (TA-10-2026-0342) - Abortion, Sex based rights, Free speech, privacy and civil liberties, Freedom of religion - **Why it matters:** Parliament names Islamist entryism a threat to democratic institutions, touching religious freedom, migration integrity and community cohesion directly. (score 3)
 - **2026-10-07** - Recommendation on EU-China political relations (TA-10-2026-0334) - Free speech, privacy and civil liberties, Freedom of religion - **Why it matters:** Parliament condemning China's repression of religious minorities and forced labour engages freedom of religion and organ trafficking concerns CitizenGO monitors. (score 2)
 - **2026-09-17** - Impact of social media and the online environment on young people (TA-10-2026-0313) - Abortion, Sex based rights, Parental rights education, Free speech, privacy and civil liberties - **Why it matters:** Age verification rules for minors online could expand into broader speech and platform controls, affecting parental rights and free expression frameworks CitizenGO monitors closely. (score 2)
@@ -593,7 +585,7 @@ Tallies are favor-against-abstention. 488 of 912 stored divisions shown (signed,
 - **2026-05-21** - Repression and execution of protesters, dissidents, political prisoners and religious minorities in Iran (TA-10-2026-0185) - Freedom of religion - **Why it matters:** Parliament condemns Iran's persecution of religious minorities and dissidents, reinforcing the case for robust international protection of religious freedom. (score 2)
 - **2026-05-21** - Advancing towards a care society: addressing the gender care gap (TA-10-2026-0190) - Abortion - **Why it matters:** EU report frames abortion access as a care-gap and family planning solution, normalising abortion within gender equality policy across member states. (score 2)
 
-54 of 195 adopted texts in the window matched the taxonomy; 25 shown (judge score 2+ or not yet scored).
+54 of 195 adopted texts in the window matched the taxonomy; 21 shown (judge score 2+ or not yet scored).
 
 ### Court judgments on our ground (Court of Justice, General Court, ECtHR; last 90 days)
 
@@ -710,4 +702,4 @@ Secondary legislation: Delegated acts and RPS measures: the EP's procedures and 
 ### Coverage notes
 
 - Countdown: the tables read the shared agenda (country_agenda, src/agendas/eu.py: the European Parliament's foreseen plenary activities (Open Data API) and its committees' meetings (eMeeting), read by tools/eu_agenda.py and tools/eu_committees.py), 2 row(s) on our ground or watched to Sun 27 Dec; agenda read Sat 24 Oct (agenda run 2026-10-24), 86 point(s), 4 on our ground or watched.
-- Big dates are rows the free session judge scored 3 (0 of 2 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Big dates are rows the free session judge scored 3 (2 of 2 row(s) read so far); a row it has not read shows on its tier and is never a big date.
