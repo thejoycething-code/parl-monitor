@@ -31,6 +31,7 @@ python3 tools/pull_pq_awaiting.py || rc=1        # questions still awaiting an a
 python3 tools/pull_seat_results.py || rc=1       # seat results history for the constituency pages (25 Oct 2026)
 python3 tools/pull_calls_for_evidence.py || rc=1 # select committees' calls for evidence for the consultations page (26 Oct 2026)
 python3 tools/pull_councils.py || rc=1           # councils, councillors and local results (25 Oct 2026)
+python3 tools/pull_elections.py || rc=1          # elections to come and council by-elections (26 Oct 2026)
 python3 tools/pull_pbc_attendance.py || rc=1
 python3 tools/load_appgs.py || rc=1
 python3 tools/pull_interests.py || rc=1

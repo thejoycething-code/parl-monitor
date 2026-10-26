@@ -708,6 +708,44 @@ CREATE TABLE IF NOT EXISTS committee_calls (
   opened TEXT, closes TEXT,       -- closes NULL = no end date given
   scope TEXT, areas TEXT, matched_terms TEXT, tier INTEGER, url TEXT,
   first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+-- Elections to come (tools/pull_elections.py, 26 October 2026): Democracy
+-- Club's Every Election API, ballots and organisation groups with a future
+-- poll date. A snapshot: replaced on each run.
+CREATE TABLE IF NOT EXISTS upcoming_elections (
+  election_id TEXT PRIMARY KEY,   -- 'local.reading.caversham-heights.by.2026-11-26'
+  poll_date TEXT NOT NULL,
+  kind TEXT,                      -- 'local' | 'parl' | 'sp' | 'senedd' | 'nia' | 'mayor' | 'pcc' | 'gla' ...
+  level TEXT,                     -- 'ballot' | 'organisation'
+  title TEXT, organisation TEXT, org_slug TEXT, org_type TEXT,
+  division TEXT, division_code TEXT,                -- an ONS ward (gss:) where given
+  seats INTEGER, seats_total INTEGER,
+  by_election INTEGER, cancelled INTEGER, reason TEXT,
+  url TEXT, seen TEXT NOT NULL
+);
+-- Council by-elections from Open Council Data UK (tools/pull_elections.py, 26
+-- October 2026; CC BY-SA 4.0): its archive of results (from and to party) and
+-- its list of vacancies to come (defending party; poll_date NULL until set).
+CREATE TABLE IF NOT EXISTS council_byelections (
+  status TEXT NOT NULL,           -- 'result' | 'upcoming'
+  poll_date TEXT,                 -- ISO; NULL for a vacancy with no date yet
+  council TEXT NOT NULL, ward TEXT NOT NULL,
+  defending TEXT,                 -- the party that held the seat ('From')
+  winner TEXT,                    -- 'To'; NULL until the result
+  result TEXT,                    -- 'gain' | 'hold'; NULL until the result
+  control TEXT,                   -- the council's control, as Open Council Data gives it (upcoming only)
+  url TEXT, seen TEXT NOT NULL
+);
+-- Councils with scheduled elections (Open Council Data UK's elections page,
+-- tools/pull_elections.py, 26 October 2026): seats ending that year, cycle and
+-- its notes (new authorities, paused elections, re-warding). model 'Mayor' is a
+-- single-authority mayor the page names; council '' with model 'Note' is the
+-- page's own note above its table.
+CREATE TABLE IF NOT EXISTS council_elections_due (
+  year INTEGER NOT NULL, council TEXT NOT NULL,
+  model TEXT NOT NULL DEFAULT '', -- 'District', 'Unitary', ... | 'Mayor' | 'Note'
+  cycle TEXT, seats_up INTEGER, total INTEGER, control TEXT, note TEXT,
+  url TEXT, seen TEXT NOT NULL,
+  PRIMARY KEY (year, council, model)
 );
 -- Westminster general election results by seat (tools/pull_seat_results.py,
 -- 25 October 2026): Parliament's results site for 2010 onwards (with its
@@ -2553,6 +2591,9 @@ TABLES = (
     "dv_post",
     "pq_awaiting",
     "committee_calls",
+    "upcoming_elections",
+    "council_byelections",
+    "council_elections_due",
     "seat_results",
     "seat_info",
     "council",
