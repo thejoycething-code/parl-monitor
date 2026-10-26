@@ -1455,6 +1455,8 @@ LIVE_JS = r"""<style>
   var now = new Date(), T = new Date(now.getFullYear(), now.getMonth(), now.getDate()), today = iso(T);
 
   // ---- the sitting calendar ----
+  // the last day each published sitting list reaches: beyond it, the usual pattern, marked "expected"
+  var upto = {}; SIT.forEach(function(r){ if (r[1] === 'chamber' || r[1] === 'plenary') upto[r[0]] = upto[r[0]] && upto[r[0]] > r[3] ? upto[r[0]] : r[3]; });
   function period(leg, day, kinds){ for (var i = 0; i < SIT.length; i++) { var r = SIT[i];
     if (r[0] === leg && kinds.indexOf(r[1]) >= 0 && r[2] <= day && day <= r[3]) return r; } return null; }
   var LEGS = {
@@ -1462,11 +1464,17 @@ LIVE_JS = r"""<style>
       var c = period('Commons', s, ['recess', 'non-sitting']), l = period('Lords', s, ['recess', 'non-sitting']);
       if (c && l) return {on:false, why:c[1] === 'recess' ? 'recess' : 'not sitting', p:c};
       return {on:true, who:(c ? 'Lords' : l ? 'Commons' : 'Commons and Lords')}; },
-    Holyrood: function(d){ var s = iso(d), w = d.getDay(), r = period('Holyrood', s, ['recess']);
-      if (r) return {on:false, why:'recess', p:r}; if (w < 2 || w > 4) return {on:false, why:w === 0 || w === 6 ? 'weekend' : 'no chamber business'}; return {on:true}; },
-    Senedd: function(d){ var s = iso(d), p = period('Senedd', s, ['plenary']); return p ? {on:true} : {on:false, why:'no plenary'}; },
-    'NI Assembly': function(d){ var s = iso(d), w = d.getDay(), r = period('NI Assembly', s, ['recess']);
-      if (r) return {on:false, why:'recess', p:r}; if (w < 1 || w > 2) return {on:false, why:w === 0 || w === 6 ? 'weekend' : 'no plenary'}; return {on:true}; }
+    Holyrood: function(d){ var s = iso(d), w = d.getDay(), r = period('Holyrood', s, ['recess']), c = period('Holyrood', s, ['chamber']);
+      if (c) return {on:true, at:c[4]};
+      if (r) return {on:false, why:'recess', p:r};
+      if (upto.Holyrood && s <= upto.Holyrood) return {on:false, why:w === 0 || w === 6 ? 'weekend' : 'no chamber business'};
+      if (w < 2 || w > 4) return {on:false, why:w === 0 || w === 6 ? 'weekend' : 'no chamber business'}; return {on:true, expected:true}; },
+    Senedd: function(d){ var s = iso(d), p = period('Senedd', s, ['plenary']); return p ? {on:true, at:p[4] && /\d[:.]\d/.test(p[4]) ? p[4] : ''} : {on:false, why:'no plenary'}; },
+    'NI Assembly': function(d){ var s = iso(d), w = d.getDay(), r = period('NI Assembly', s, ['recess']), p = period('NI Assembly', s, ['plenary']);
+      if (p) return {on:true, at:p[4]};
+      if (r) return {on:false, why:'recess', p:r};
+      if (upto['NI Assembly'] && s <= upto['NI Assembly']) return {on:false, why:w === 0 || w === 6 ? 'weekend' : 'no plenary'};
+      if (w < 1 || w > 2) return {on:false, why:w === 0 || w === 6 ? 'weekend' : 'no plenary'}; return {on:true, expected:true}; }
   };
   function next(leg, from){ for (var i = 1; i <= 130; i++) { var d = add(from, i); if (LEGS[leg](d).on) return d; } return null; }
   function whyEmpty(d){
@@ -1475,7 +1483,7 @@ LIVE_JS = r"""<style>
     if (w === 0 || w === 6) return 'Weekend: nothing sits.';
     var on = [], off = [];
     Object.keys(LEGS).forEach(function(k){ var st = LEGS[k](d);
-      if (st.on) on.push(k === 'Westminster' ? st.who : k);
+      if (st.on) on.push((k === 'Westminster' ? st.who : k) + (st.expected ? ' (expected)' : ''));
       else if (st.why === 'recess') off.push(k === 'Westminster' ? 'Commons and Lords in recess' : k + ' in recess');
       else if (k === 'Westminster' && st.why === 'not sitting') off.push('Commons and Lords not sitting'); });
     if (!on.length) return 'Nothing sits' + (off.length ? ': ' + off.join(', ') + '.' : '.');
@@ -1559,11 +1567,11 @@ LIVE_JS = r"""<style>
   if (hero && SIT.length) {
     var tiles = Object.keys(LEGS).map(function(k){
       var st = LEGS[k](T), nx = st.on ? null : next(k, T), line = '', label;
-      if (st.on) label = k === 'Senedd' ? 'Plenary today' : 'Sitting today';
+      if (st.on) label = (k === 'Senedd' || k === 'NI Assembly' ? 'Plenary today' : k === 'Holyrood' ? 'Chamber today' : 'Sitting today') + (st.at ? ' · ' + st.at : '') + (st.expected ? ' (expected)' : '');
       else if (st.why === 'recess') label = (st.p && st.p[3] === today ? 'Recess ends today' : 'Recess' + (st.p && st.p[3] ? ' until ' + short(parse(st.p[3])) : ''));
       else label = 'Not sitting today';
-      if (nx) line = (k === 'Senedd' ? 'Next plenary ' : k === 'Holyrood' ? 'Chamber back ' : 'Back ') + short(nx);
-      else if (st.on) { var after = next(k, T); line = after ? 'Next ' + short(after) : ''; }
+      if (nx) { var ns = LEGS[k](nx); line = (ns.expected ? 'Expected ' : '') + (k === 'Senedd' || k === 'NI Assembly' ? (ns.expected ? 'plenary ' : 'Next plenary ') : k === 'Holyrood' ? (ns.expected ? 'chamber ' : 'Chamber back ') : 'Back ') + short(nx) + (ns.at ? ', ' + ns.at : ''); }
+      else if (st.on) { var after = next(k, T), as = after ? LEGS[k](after) : null; line = after ? 'Next ' + short(after) + (as.at ? ', ' + as.at : '') + (as.expected ? ' (expected)' : '') : ''; }
       if (k === 'Westminster') { for (var z = 1; z <= 21; z++) { var rz = period('Commons', iso(add(T, z)), ['recess']); if (rz && rz[2] > today) { line += (line ? ' · ' : '') + 'recess ' + short(parse(rz[2])); break; } } }
       return '<div class="st-tile"><b>' + k + '</b><span class="st ' + (st.on ? 'on' : 'off') + '">' + label + '</span><br><span>' + line + '</span></div>';
     });

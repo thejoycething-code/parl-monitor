@@ -21,7 +21,17 @@ never guessed:
     sd_agenda already reads) lists: the Plenary meetings booked this week,
     or that none is, with the next one.
   * NI Assembly: the Assembly's "Recess Dates" page (niassembly.gov.uk,
-    robots.txt allows it): the Business Committee's agreed recesses.
+    robots.txt allows it): the Business Committee's agreed recesses; and its
+    Business Diary (data.niassembly.gov.uk plenary.asmx GetBusinessDiary, the
+    open-data service ni_pull already reads): each "Sitting of the Assembly"
+    with its times, about a fortnight ahead (26 October 2026).
+  * Holyrood's Chamber days: the Bureau's Business Programme motions
+    (data.parliament.scot, motionfilter=programme, read by src/ingest/
+    holyrood_agenda.parse_programme): each programmed day and the time its
+    business starts, about a fortnight ahead (26 October 2026).
+
+Beyond what is published the live Home falls back to each legislature's
+usual pattern outside recess and says "expected"; nothing here guesses.
 
 Stored in sitting_calendar (one row per published period or Plenary day,
 replaced per source on each successful read; a failed read keeps the last
@@ -46,6 +56,7 @@ SENEDD_MEETINGS = ("https://business.senedd.wales/mgWebService.asmx/GetMeetings"
                    "?lCommitteeId={0}&sFromDate={1}&sToDate={2}")
 SENEDD_PLENARY_ID = 908          # "Plenary", the Seventh Senedd (GetCommittees, 16 October 2026)
 NI_URL = "https://www.niassembly.gov.uk/about-the-assembly/general-information/"
+NI_DIARY = "https://data.niassembly.gov.uk/plenary.asmx/GetBusinessDiary?startDate={0}&endDate={1}"
 
 COMMONS, LORDS, HOLYROOD, SENEDD, NI = "Commons", "Lords", "Holyrood", "Senedd", "NI Assembly"
 ORDER = (COMMONS, LORDS, HOLYROOD, SENEDD, NI)
@@ -142,6 +153,30 @@ def parse_senedd_meetings(xml_text):
             continue
         day = "{0}-{1}-{2}".format(date.group(3), date.group(2), date.group(1))
         out.append((SENEDD, "plenary", day, day, mid.group(1) if mid else ""))
+    return out
+
+
+def parse_ni_diary(xml_text):
+    """GetBusinessDiary XML -> [(NI, 'plenary', day, day, 'HH:MM-HH:MM')] for each Sitting of the Assembly."""
+    out = []
+    for block in re.findall(r"<DiaryItem>(.*?)</DiaryItem>", xml_text or "", re.S):
+        if "<EventType>Sitting of the Assembly</EventType>" not in block:
+            continue
+        day = re.search(r"<EventDate>(\d{4}-\d{2}-\d{2})", block)
+        st = re.search(r"<StartTime>[^T<]*T(\d{2}:\d{2})", block)
+        en = re.search(r"<EndTime>[^T<]*T(\d{2}:\d{2})", block)
+        if day:
+            out.append((NI, "plenary", day.group(1), day.group(1),
+                        "{0}-{1}".format(st.group(1), en.group(1)) if st and en else ""))
+    return out
+
+
+def holyrood_chamber(programme):
+    """parse_programme's {date: [(time, business)]} -> [(HOLYROOD, 'chamber', day, day, first time)]."""
+    out = []
+    for day, items in sorted((programme or {}).items()):
+        first = next((t for t, _b in items if t), "")
+        out.append((HOLYROOD, "chamber", day, day, first))
     return out
 
 
@@ -243,7 +278,43 @@ def collect(client, conn, today, horizon_days=70, log=print, gap=None):
         _store(conn, NI, rows, stamp, ("recess",))
         return len(rows)
 
-    for label, fn in (("Westminster", westminster), (HOLYROOD, holyrood), (SENEDD, senedd), (NI, ni)):
+    def ni_plenary():
+        xml = client.get_text(NI_DIARY.format(today.isoformat(), end.isoformat()), "niassembly", "business-diary", archive=False)
+        if "<BusinessDiary" not in xml:
+            raise ValueError("the Business Diary answered in a shape this reader does not know")
+        rows = parse_ni_diary(xml)
+        _store(conn, NI, rows, stamp, ("plenary",))
+        return len(rows)
+
+    def holyrood_programme():
+        # The Chamber days tools/sp_agenda.py read from parliament.scot's What's on
+        # pages (stored in sp_agenda), then the Business Programme motions for any
+        # day those pages do not show yet. (On 26 October 2026 the open-data
+        # motions API answered [] for every filter; What's on still worked.)
+        days = {}
+        try:
+            for day, first in conn.execute("SELECT dated, MIN(NULLIF(item_time, '')) FROM sp_agenda WHERE body = 'Chamber' "
+                                           "AND dated >= ? GROUP BY dated", (today.isoformat(),)):
+                days[day] = first or ""
+        except Exception:                                   # noqa: BLE001
+            pass
+        try:
+            from src.ingest import holyrood_agenda as ha
+            programme, _refs = ha.parse_programme(client.get_json(ha.PROGRAMME_URL, "holyrood", "business-programme",
+                                                                   timeout=120, archive=False))
+            for r in holyrood_chamber(programme):
+                if r[2] >= today.isoformat():
+                    days.setdefault(r[2], r[4])
+        except Exception as exc:                              # noqa: BLE001
+            gap("Holyrood Business Programme: {0}".format(str(getattr(exc, "cause", exc))[:120]))
+        if not days:
+            raise ValueError("no Chamber day in sp_agenda or the Business Programme")
+        rows = [(HOLYROOD, "chamber", d, d, t) for d, t in sorted(days.items())]
+        _store(conn, HOLYROOD, rows, stamp, ("chamber",))
+        return len(rows)
+
+    for label, fn in (("Westminster", westminster), (HOLYROOD, holyrood), (SENEDD, senedd), (NI, ni),
+                      ("NI plenaries", ni_plenary), ("Holyrood chamber", holyrood_programme)):
         attempt(label, fn)
     conn.commit()
     return got
