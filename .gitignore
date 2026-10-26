@@ -95,3 +95,6 @@ partner_site/sittings.html
 partner_site/elections.html
 # Early day motions page (src/edms_page.py, 26 Oct 2026): built every deploy
 partner_site/edms.html
+# The Bills section (src/bills_page.py, 26 October 2026), built in every deploy.
+partner_site/bills.html
+partner_site/bills/

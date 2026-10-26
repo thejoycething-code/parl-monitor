@@ -194,6 +194,11 @@ python3 tools/make_edms_page.py partner_site || exit 1
 # until the store first has them, fetch them here (under a minute).
 python3 tools/pull_ministers.py --if-empty || echo "ministers not pulled; the ministers page shows what the store has"
 python3 tools/make_ministers_page.py partner_site || exit 1
+# The Bills section (src/bills_page.py, 26 October 2026): the Sunday pull keeps the
+# stages and SIs; until the store first has them, fetch them here (about a minute).
+python3 tools/pull_bill_stages.py --if-empty || echo "bill stages not pulled; bill pages show the board's stage only"
+python3 tools/pull_sis.py --if-empty || echo "SIs not pulled; Acts show no regulations yet"
+python3 tools/make_bills_page.py partner_site || exit 1
 python3 tools/make_questions_page.py partner_site || exit 1
 python3 tools/make_site_index.py partner_site || exit 1
 python3 tools/make_coverage_page.py partner_site || echo "data health page not built"   # Data health, beside Index (26 Oct 2026)

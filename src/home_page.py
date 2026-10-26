@@ -859,10 +859,18 @@ def _bills(sec):
         nxt = md(r[n]) if n is not None and n < len(r) else ""
         rows.append('<tr><td data-l="Bill"><b>{0}</b>{1}<span class="lg">{2}</span></td>'
                     '<td data-l="Stage" class="stg">{3}{4}</td><td data-l="Next">{5}</td></tr>'.format(
-                        md(r[0]), " " + chip if chip else "", e(sub), md(r[s]) if s is not None else "",
+                        _bill_link(r[0]), " " + chip if chip else "", e(sub), md(r[s]) if s is not None else "",
                         _track_html(track, labels), "" if strip_md(nxt) == "none set" else nxt))
     return _card(sec["name"], '<table class="bills cardable"><tr><th>Bill</th><th>Progress</th><th>Next</th></tr>{0}</table>'.format(
-        "".join(rows)), link=("/tracker/#tracker/bill", "Tracker →"))
+        "".join(rows)), link=("/bills.html", "All bills →"))
+
+
+def _bill_link(cell):
+    """A Bills card row's name, linked to its page in the Bills section
+    (bills/<slug>.html, src/bills_page.py; 26 October 2026)."""
+    from src import bills_page
+    name = strip_md(cell)
+    return '<a href="/bills/{0}.html">{1}</a>'.format(e(bills_page.slug(name)), e(name)) if name else md(cell)
 
 
 # "tabled" (19 October 2026): a country question the store holds no answer for yet
