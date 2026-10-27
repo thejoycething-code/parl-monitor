@@ -110,6 +110,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import ca_store, db, intel, stance  # noqa: E402
+from src import core_votes as cv  # noqa: E402
 from src import readings5ca as r5  # noqa: E402
 
 sys.path.insert(0, os.path.join(ROOT, "tools"))
@@ -395,6 +396,9 @@ def build_rows(conn, area, chamber, entries, bill_entries, today=None, automatic
             if s is not None:
                 r["scored"].append((s, d["date"] or "", label, kind))
                 r["lines"].append("{0} [{1:+d}: {2}]".format(label, s, " ".join((why or "").split())[:120]))
+                rule = cv.match(cv.load(), "ca", area, key=d["division_key"]) if s < 0 else None
+                if rule:
+                    cv.hit(r.setdefault("core", {}), rule, label)
             else:
                 r["lines"].append("{0} [{1}]".format(label, not_placed(entry)))
         # A Commons division lists only those who voted or paired, so a member
@@ -502,6 +506,12 @@ def build_rows(conn, area, chamber, entries, bill_entries, today=None, automatic
                                    "({0}, {1}). ++ means 'will vote with us'; a member who "
                                    "missed it is the contact list.".format(
                                        (latest["date"] or "")[:10], (latest["subject"] or "")[:50]))
+        # Chris's disqualifying votes (src/core_votes.py, 27 October 2026): a
+        # vote for MAID (C-14, C-7) caps the member at +.
+        column, note = cv.apply(column, r.get("core"))
+        if note:
+            capped = True
+            comments.insert(0, note)
         if conflict:
             comments.insert(0, "MIXED RECORD: directional evidence on both sides -- read the "
                                "acts, not the column")

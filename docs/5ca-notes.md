@@ -615,3 +615,36 @@ and the Latam monitor, through ONE module with an adapter per store
 * Backlog on store 075b376e48c1 (23 October 2026): 4,870 items (Ireland
   3,247, of them 2,502 questions; Australia 785; the rest 838): about 49
   judge-days at 100 a day, 17 with JUDGE_WORKERS=3.
+
+### Disqualifying votes in every parliament (27 October 2026, `src/core_votes.py`)
+
+Chris, 27 October 2026: "Comb all of our documentation for our view and 5CA
+logic and apply the learnings." Two of his UK rules are stated about any
+member, not one bill, but until now only the UK sheets applied them
+(`config/stance_overrides.yaml` `floors:` and `caps:`):
+
+- "If any MP voted for abortion decrim they are -- regardless of other
+  votes." (22 October 2026): a floor at -- on abortion.
+- "no one who previously voted in favour of assisted suicide can be a ++"
+  (12 September 2026): a cap at + on assisted dying.
+
+`config/core_votes.yaml` lists the votes they apply to in the other
+parliaments, by bill (the stance files' own bill keys, whole-text, final,
+reject and inverted votes only) or by division key (Canada, the provinces,
+Germany). Each bill is one a stance file already records as decriminalising
+abortion or legalising, extending or bringing into force assisted suicide or
+euthanasia. A hit is the member's own vote in the lobby scored against us
+(signed or automatic); a group vote derived for X5 never hits. The sheets
+apply them after placement and say so at the head of Comments ("FIXED at
+--: ..." or "CAPPED at +: ..."): `src/country5ca.py` (the newer countries),
+`tools/ca_5ca.py` (C-14 and C-7), `tools/prov_5ca.py` (Quebec's Bill 52) and
+`tools/de_5ca.py` (the 2023 liberal assisted-suicide bill). The US, Irish
+and Australian files list no such vote yet.
+
+Settled positions version 3 (`config/settled_positions.yaml`, same day)
+adds Chris's general rulings of 11 and 12 October (religious-symbol bans,
+smacking bans, measures that weaken marriage in law, a referendum on
+euthanasia) as positions, so the free judge offers its UNCLEAR answers on
+areas 2, 6, 8 and 9 again. "Children online: against" was left out: it
+points the other way from the signed UK issue on children's social media,
+and is on the decisions page for Chris.

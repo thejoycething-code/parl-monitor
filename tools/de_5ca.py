@@ -84,6 +84,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import db, de_names, intel  # noqa: E402
+from src import core_votes as cv  # noqa: E402
 from src import readings5ca as r5  # noqa: E402
 
 STANCE_PATH = os.path.join(ROOT, "config", "de_stance.yaml")
@@ -252,6 +253,8 @@ def gather(conn, area, sitting, stance_cfg, land_cfg, preview, automatic=None):
                     div["date"], where or "Bundestag", side.capitalize(),
                     (div["label"] or "").strip(), tag), earlier=earlier,
                 free=bool(dd.get("free_vote"))))
+            if value is not None and value < 0:
+                ev[pid][-1]["core"] = cv.match(cv.load(), "de", area, key=key)
             counts["votes"] += 1
 
     # Speeches: model-scored, as at Westminster.
@@ -428,6 +431,13 @@ def build_rows(sitting, ev, today):
                 best, col, conf = None, None, (
                     "earlier-parliament evidence against the party line "
                     "(coalition discipline likely): check by hand")
+        # Chris's disqualifying votes (src/core_votes.py, 27 October 2026):
+        # a vote for the liberal 2023 assisted-suicide bill caps at +.
+        hits = {}
+        for e in items:
+            if e.get("core"):
+                cv.hit(hits, e["core"], e["line"])
+        col, note = cv.apply(col, hits)
         party = (r["party"] or "").replace("\xad", "")
         seat = seat_of(r)
         auto = best is not None and best["kind"] == r5.AUTO_KIND
@@ -438,7 +448,7 @@ def build_rows(sitting, ev, today):
             "based_on": based_on(best["kind"], best["date"], today) if best
                         else ("no placement" if items else "no evidence"),
             "profile": r["profile_url"] or "", "party": party, "seat": seat,
-            "comments": " | ".join(e["line"] for e in items[:COMMENT_ITEMS]),
+            "comments": " | ".join(([note] if note else []) + [e["line"] for e in items[:COMMENT_ITEMS]]),
         })
     order = {c: i for i, c in enumerate(COLUMNS)}
     rows.sort(key=lambda x: (order.get(x["column"], 5), -x["n"], x["name"]))
