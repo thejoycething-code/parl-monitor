@@ -395,7 +395,7 @@ class Round2Tests(unittest.TestCase):
                      "'[\"Health Bill\"]', ?)", (json.dumps({"bill_id": 4124, "description": "Health Bill"}),))
         wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
         item = triage.pending_items(conn, wl)[0]
-        self.assertIn("watched bill, why we track it: Health Bill: Carried NC142", item.text)
+        self.assertIn("watched bill, why we track it: Health Bill: NC142 (puberty blockers) and NC143", item.text)
 
 
 class KeyQuestionsTests(unittest.TestCase):

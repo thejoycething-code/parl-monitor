@@ -293,6 +293,24 @@ def _is_for(title, bill_title):
     return bool(b) and (t == b or t.startswith(b + " ") or t.startswith(b + ":") or t.startswith(b + " ("))
 
 
+def watch_whys(path=None):
+    """{bill id: why} from config/watchlist.yaml's bills and fallen_bills: the
+    note as it stands now, so a correction shows before the next edition
+    (27 October 2026: the Health Bill's said "Carried" for clauses voted down)."""
+    try:
+        import yaml
+        with open(path or os.path.join(ROOT, "config", "watchlist.yaml"), encoding="utf-8") as handle:
+            wl = yaml.safe_load(handle) or {}
+    except (OSError, ValueError, ImportError):
+        return {}
+    out = {}
+    for key in ("bills", "fallen_bills"):
+        for bid, v in (wl.get(key) or {}).items():
+            if isinstance(v, dict) and v.get("why"):
+                out[int(bid)] = v["why"]
+    return out
+
+
 def gather(conn, markdown=None, area_labels=None, edition_date=None, site_dir=None):
     """Every bill the section shows, as dicts (see build_bill); newest board first."""
     labels = area_labels or {}
@@ -308,9 +326,20 @@ def gather(conn, markdown=None, area_labels=None, edition_date=None, site_dir=No
         amends.setdefault(r["bill_id"], []).append(r)
     sp = {norm(r["name"]): r for r in _q(conn, "SELECT bill_id, reference, name, latest_stage, latest_stage_date FROM sp_bills")}
     divisions = _q(conn, "SELECT id, title, url, event_date, legislature FROM items WHERE item_type = 'division'")
+    # Every Commons division on a board bill (uk_bill_divisions, 27 October 2026),
+    # in the items' own shape; a division already in items is not counted twice.
+    known = {str(dv["id"]).split(":")[-1] for dv in divisions}
+    bill_divs = {}
+    for r in _q(conn, "SELECT * FROM uk_bill_divisions ORDER BY date"):
+        bill_divs.setdefault(r["bill_id"], []).append(r)
+        if str(r["division_id"]) not in known:
+            divisions.append({"id": "cv:{0}".format(r["division_id"]), "url": r["url"], "event_date": r["date"],
+                              "legislature": "Westminster",
+                              "title": "Division #{0} ({1}-{2}): {3}".format(r["division_id"], r["ayes"], r["noes"], r["title"])})
     sis_rows = _q(conn, "SELECT * FROM uk_sis ORDER BY laid DESC")
     people = _members(conn)
     packs, briefs, preps = pack_rows(), brief_rows(), prep_pages(site_dir)
+    whys = watch_whys()
 
     rows, seen = [], set()
     for er in edition_rows(markdown):
@@ -378,10 +407,20 @@ def gather(conn, markdown=None, area_labels=None, edition_date=None, site_dir=No
                 uniq.append([dt, lab])
         url = (er or {}).get("url") or ("https://bills.parliament.uk/bills/{0}".format(bid) if bid and bid > 0 else None)
         spr = sp.get(norm(title)) if leg == "holyrood" else None
+        closed_note = b.get("closed_note")
+        if status == "live" and bid and bid > 0:
+            # A lost second or third reading closes the bill here before the board
+            # does (src/board.lost_reading; 27 October 2026, bill 4157).
+            from src import board as _board
+            first_day = min((d for s in st for d in s["sittings"]), default=None)
+            lost = _board.lost_reading(bill_divs.get(bid), first_day)
+            if lost:
+                status = "closed"
+                closed_note = _board.defeat_note(lost)
         out.append({
             "id": bid, "title": title, "slug": slug(title), "leg": leg, "where": where, "stage": stage_text,
-            "track": track, "first": first, "is_act": is_act, "status": status, "closed_note": b.get("closed_note"),
-            "areas": area_names, "area_nums": areas_n, "why": (er or {}).get("why") or "", "next_text": (er or {}).get("next") or "",
+            "track": track, "first": first, "is_act": is_act, "status": status, "closed_note": closed_note,
+            "areas": area_names, "area_nums": areas_n, "why": whys.get(bid) or (er or {}).get("why") or "", "next_text": (er or {}).get("next") or "",
             "dates": uniq, "url": url, "house_tag": now_house, "type": d.get("bill_type"),
             "sponsors": _json(d.get("sponsors"), []) or ([{"name": b["sponsor"]}] if b.get("sponsor") else []),
             "long_title": d.get("long_title"), "stages": st, "cur_pos": cur_pos, "reference": (spr or {}).get("reference"),
@@ -449,8 +488,24 @@ def attach(b, divisions, packs, briefs, preps, people):
         p = pos_of[s["id"]]
         if p is not None:
             by_pos.setdefault(p, s)
+    # An amendment the Bills API leaves undecided but the Commons divided on:
+    # the division's own result ("Health Bill: Report Stage: New Clause 142").
+    voted = {}
+    for v in b["votes"]:
+        m = re.search(r"(Report Stage|Committee|Consideration of Lords Amendments)[^:]*:\s*(New Clause|Amendment)\s+(\d+)\b",
+                      v.get("what") or "", re.I)
+        if m and v.get("ayes") is not None:
+            stage = "report" if "report" in m.group(1).lower() else "committee" if "committee" in m.group(1).lower() else "lords"
+            mark = ("NC" if m.group(2).lower().startswith("new") else "") + m.group(3)
+            voted[(stage, mark)] = v
     rows = []
     for a in b["amendments"]:
+        if (a.get("decision") or "NoDecision") == "NoDecision" and (a.get("house") or "") == "Commons":
+            st = (a.get("stage") or "").lower()
+            v = voted.get(("report" if "report" in st else "committee" if "committee" in st else st, a.get("marshalled") or ""))
+            if v:
+                a = dict(a, decision="AgreedOnDivision" if int(v["ayes"]) > int(v["noes"]) else "NegativedOnDivision",
+                         tally="{0}–{1}".format(v["ayes"], v["noes"]))
         pos = pos_of.get(a.get("stage_id"))
         if pos is None:
             pos = track_pos(a.get("house"), a.get("stage"), b["first"])
@@ -464,7 +519,7 @@ def attach(b, divisions, packs, briefs, preps, people):
                      "sp": ", ".join(member_link(s, people) for s in sponsors if s != lead),
                      "nsp": len([s for s in sponsors if s != lead]),
                      "sk": str(a.get("stage_id") or ""), "sg": "{0} {1}".format(a.get("house") or "", (a.get("stage") or "").lower()).strip(),
-                     "oc": label, "ok": cls, "nx": nxt, "nd": nd, "our": a.get("tier") is not None, "pos": pos})
+                     "oc": label, "tl": a.get("tally") or "", "ok": cls, "nx": nxt, "nd": nd, "our": a.get("tier") is not None, "pos": pos})
     b["arows"] = rows
 
 
@@ -664,7 +719,7 @@ BILL_JS = r"""
     var rows = A.filter(function(a){ return (all || a.our) && (!stage || a.sk === stage) && (!oc || a.oc === oc); });
     body.innerHTML = rows.map(function(a, i){
       return '<tr class="am" data-i="' + i + '"><td><span class="num">' + esc(a.n) + '</span> ' + esc(a.h) + '</td><td>' + a.ld + (a.nsp ? '<br><span class="bl-s">+ ' + a.nsp + ' supporter' + (a.nsp === 1 ? '' : 's') + '</span>' : '') +
-        '</td><td>' + esc(a.sg) + '</td><td><span class="dec ' + esc(a.ok) + '">' + esc(a.oc) + '</span></td><td>' + esc(a.nx) +
+        '</td><td>' + esc(a.sg) + '</td><td><span class="dec ' + esc(a.ok) + '">' + esc(a.oc) + (a.tl ? ', ' + esc(a.tl) : '') + '</span></td><td>' + esc(a.nx) +
         (a.nd && a.nd.length ? '<br><span class="bl-cd" data-m="short" data-d="' + esc(JSON.stringify(a.nd.map(function(d){ return [d, '']; }))) + '" data-none="no date set"></span>' : '') + '</td></tr>' +
         '<tr class="tx" hidden><td colspan="5">' + esc(a.tx) + (a.ex ? '\n\nExplanatory statement: ' + esc(a.ex) : '') + (a.sp ? '<br><br>Supporters: ' + a.sp : '') + '</td></tr>';
     }).join('') || '<tr><td colspan="5" class="bl-empty">' + (A.length ? 'No amendment matches.' : 'No amendment recorded for this bill.') + '</td></tr>';
@@ -787,7 +842,7 @@ def _journey(b):
                 "see ours" if ours else "see all"))
             if ours:
                 lines.append("<ul>" + "".join('<li><span class="num">{0}</span> {1} · {2} <span class="dec {3}">{4}</span></li>'.format(
-                    e(a["n"]), e(a["h"]), a["ld"], e(a["ok"]), e(a["oc"])) for a in ours[:4]) +
+                    e(a["n"]), e(a["h"]), a["ld"], e(a["ok"]), e(a["oc"] + (", " + a["tl"] if a.get("tl") else ""))) for a in ours[:4]) +
                     ('<li><a href="#amendments" data-stage="{0}">+ {1} more</a></li>'.format(e(str(s["id"])), len(ours) - 4) if len(ours) > 4 else "") + "</ul>")
         for v in [v for v in b["votes"] if v["stage"] == s["id"]]:
             lines.append('<div class="ln"><b>Vote</b> · {0}{1} · <a href="{2}" target="_blank" rel="noopener">division ↗</a>{3}</div>'.format(

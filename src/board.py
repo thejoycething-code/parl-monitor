@@ -31,6 +31,7 @@ MOVED = "MOVED"          # stage advanced or next key date changed since last ed
 UNCHANGED = "UNCHANGED"  # no change since last edition
 ROYAL_ASSENT = "ROYAL_ASSENT"  # terminal: Act
 FALLEN = "FALLEN"        # terminal: fell at prorogation
+DEFEATED = "DEFEATED"    # terminal: lost a second or third reading (27 October 2026)
 
 # Movement markers rendered in the board (handoff digest-template section 2).
 # Words, not bare symbols: readers should not need the codebase to decode the
@@ -88,11 +89,41 @@ def _date_str(d):
     return d.isoformat() if d is not None else TBA
 
 
-def build_row(bill, session_id, run_date, prior_snapshot=None):
+def defeat_note(lost):
+    """'Defeated at second reading, 270 to 286 (11 Sep 2026)'."""
+    import datetime as _dt
+    try:
+        when = _dt.date.fromisoformat(lost["date"]).strftime("%d %b %Y").lstrip("0")
+    except (TypeError, ValueError):
+        when = lost.get("date") or ""
+    return "Defeated at {0} reading, {1} to {2} ({3})".format(lost["reading"], lost["ayes"], lost["noes"], when)
+
+
+def lost_reading(divisions, since=None):
+    """The first reading division a bill lost, from Commons divisions
+    [{date, title, ayes, noes}] (Commons Votes API titles: "<Bill>: Second
+    Reading"), on or after `since` (the bill's first sitting, so a namesake
+    from an earlier session never counts). None when it lost none.
+
+    The Bills API's isDefeated can lag: the Terminally Ill Adults (End of Life)
+    Bill (4157) lost its second reading 270 to 286 on 11 September 2026 and was
+    still not flagged on 27 October."""
+    import re as _re
+    for d in sorted(divisions or [], key=lambda x: x.get("date") or ""):
+        if since and (d.get("date") or "") < str(since):
+            continue
+        m = _re.search(r":\s*(Second|Third) Reading\s*$", d.get("title") or "", _re.I)
+        if m and d.get("ayes") is not None and d.get("noes") is not None and int(d["noes"]) > int(d["ayes"]):
+            return dict(d, reading=m.group(1).lower())
+    return None
+
+
+def build_row(bill, session_id, run_date, prior_snapshot=None, lost=None):
     """Compute this edition's board row for a bill.
 
     prior_snapshot is the stored snapshot dict from the previous edition (or
-    None if the bill has never been on the board). Returns a BoardRow.
+    None if the bill has never been on the board). lost is lost_reading()'s
+    result for the bill, when known. Returns a BoardRow.
     """
     # -- terminal transitions first ---------------------------------------
     if bill.is_act:
@@ -104,6 +135,16 @@ def build_row(bill, session_id, run_date, prior_snapshot=None):
             closed_note="Royal Assent {0}".format(_date_str(ra)),
             closed_date=ra.isoformat() if ra else None,
             triggers=["acts_watch", "legislation_check"],
+        )
+
+    if lost or bill.is_defeated:
+        when = (lost or {}).get("date")
+        note = defeat_note(lost) if lost else "Defeated"
+        return BoardRow(
+            bill_id=bill.bill_id, title=bill.short_title, sponsor=bill.sponsor_name,
+            house=bill.current_house, stage=bill.current_stage,
+            next_key_date=TBA, status="closed", transition=DEFEATED,
+            closed_note=note, closed_date=when,
         )
 
     if has_fallen(bill, session_id):

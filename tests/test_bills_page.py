@@ -175,7 +175,7 @@ class PageTests(unittest.TestCase):
         self.assertIn('class="trk"', health["tr"])                    # Home's track markup
         self.assertIn(["2026-10-28", "Lords committee stage (day 1)"], health["d"])   # the browser picks the next
         self.assertEqual(health["d"], sorted(health["d"]))
-        self.assertEqual(health["am"], "3 of our amendments · 1 withdrawn · 2 no decision")
+        self.assertEqual(health["am"], "3 of our amendments · 1 negatived on division · 1 withdrawn · 1 no decision")
         act = next(b for b in d["bills"] if b["act"])
         self.assertEqual(act["t"], "Children’s Wellbeing and Schools Act 2026")
         self.assertEqual([s["t"] for s in d["sis"]], ["Schools Regulations 2026"])   # migration-only SI hidden
@@ -188,7 +188,8 @@ class PageTests(unittest.TestCase):
         self.assertIn("Ayes 200, Noes 300", page)                     # the vote hangs on its stage
         self.assertIn("Lords report", page)                           # steps still to come
         rows = {a["i"]: a for a in self.data(page, "BA")}
-        self.assertEqual(rows["a1"]["oc"], "No decision")
+        # The Bills API says NoDecision, but the Commons divided on New Clause 142 (27 October 2026)
+        self.assertEqual((rows["a1"]["oc"], rows["a1"]["tl"]), ("Negatived on division", "200–300"))
         self.assertEqual(rows["a1"]["nx"], "Lords committee")         # next chance after Commons report
         self.assertEqual(rows["a1"]["nd"], ["2026-10-28", "2026-11-03"])
         self.assertEqual(rows["a2"]["oc"], "Withdrawn")

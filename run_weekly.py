@@ -65,7 +65,21 @@ def build_board_rows(client, run_date, closed_bill_ids=None, wl=None):
     live_bills = [bills.load_bill(client, bid) for bid in live_specs]
     candidates = [bills.load_bill(client, bid) for bid in candidate_specs]
     session = board.current_session_id(live_bills + candidates)
-    rows = [decorate(board.build_row(b, session, run_date, prior_snapshot=None),
+
+    def lost(b):
+        # A lost second or third reading closes the bill even while the Bills
+        # API's isDefeated lags (27 October 2026); a failed lookup changes nothing.
+        try:
+            import importlib.util
+            spec = importlib.util.spec_from_file_location("pull_bill_stages", os.path.join(ROOT, "tools", "pull_bill_stages.py"))
+            pbs = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(pbs)
+            first = b.all_sittings()[0] if b.all_sittings() else None
+            return board.lost_reading(pbs.bill_divisions(client, b.short_title), first)
+        except Exception:                                   # noqa: BLE001
+            return None
+
+    rows = [decorate(board.build_row(b, session, run_date, prior_snapshot=None, lost=lost(b)),
                      live_specs[b.bill_id]) for b in live_bills]
     closures = board.discover_closures(candidates, session, run_date,
                                        closed_bill_ids=closed_bill_ids or set())

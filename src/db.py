@@ -825,6 +825,16 @@ CREATE TABLE IF NOT EXISTS uk_bill_details (
   session_ids TEXT, last_update TEXT,
   seen TEXT NOT NULL
 );
+-- Commons divisions on each board bill (tools/pull_bill_stages.py, 27 October
+-- 2026, the Commons Votes API): the Bills API can leave an amendment voted down
+-- on division as "NoDecision" (Health Bill NC142 and NC143, 8 September 2026),
+-- so the Bills section reads the outcome from the division itself.
+CREATE TABLE IF NOT EXISTS uk_bill_divisions (
+  division_id INTEGER PRIMARY KEY,
+  bill_id INTEGER NOT NULL,
+  date TEXT, title TEXT, ayes INTEGER, noes INTEGER, url TEXT,
+  seen TEXT NOT NULL
+);
 CREATE TABLE IF NOT EXISTS uk_bill_stages (
   id INTEGER PRIMARY KEY,         -- the API's bill-stage id
   bill_id INTEGER NOT NULL,
@@ -2789,6 +2799,7 @@ TABLES = (
     "pq_answerer",
     "uk_bill_details",
     "uk_bill_stages",
+    "uk_bill_divisions",
     "uk_sis",
     "statements",
     "uksc_cases",
