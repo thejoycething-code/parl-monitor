@@ -328,7 +328,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307749",
    "fetched": "2026-10-22",
    "bytes": 5088,
-   "sitting": true
+   "sitting": false
   },
   "C:225": {
    "name": "Roberto Bagnasco",
@@ -568,7 +568,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=302824",
    "fetched": "2026-10-22",
    "bytes": 7594,
-   "sitting": true
+   "sitting": false
   },
   "C:249": {
    "name": "Gianangelo Bof",
@@ -668,7 +668,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=32460",
    "fetched": "2026-10-22",
    "bytes": 5008,
-   "sitting": true
+   "sitting": false
   },
   "C:259": {
    "name": "Chiara Braga",
@@ -888,7 +888,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308763",
    "fetched": "2026-10-22",
    "bytes": 5374,
-   "sitting": true
+   "sitting": false
   },
   "C:281": {
    "name": "Ida Carmina",
@@ -1588,7 +1588,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307804",
    "fetched": "2026-10-22",
    "bytes": 7781,
-   "sitting": true
+   "sitting": false
   },
   "C:351": {
    "name": "Tullio Ferrante",
@@ -1638,7 +1638,7 @@
    "page_url": "https://commons.wikimedia.org/wiki/File:Raffaele_Fitto_2024_(cropped).jpg",
    "fetched": "2026-10-23",
    "bytes": 5739,
-   "sitting": true,
+   "sitting": false,
    "credit": "European Commission Audiovisual Service, CC BY 4.0, via Wikimedia Commons",
    "licence": "CC BY 4.0",
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
@@ -2200,7 +2200,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308883",
    "fetched": "2026-10-22",
    "bytes": 5029,
-   "sitting": true
+   "sitting": false
   },
   "C:411": {
    "name": "Giandonato La Salandra",
@@ -2260,7 +2260,7 @@
    "page_url": "https://commons.wikimedia.org/wiki/File:Former_Prime_Minister_of_Italy_Enrico_Letta_in_2024_(cropped).jpg",
    "fetched": "2026-10-23",
    "bytes": 5144,
-   "sitting": true,
+   "sitting": false,
    "credit": "FinnishGovernment, CC BY 2.0, via Wikimedia Commons",
    "licence": "CC BY 2.0",
    "licence_url": "https://creativecommons.org/licenses/by/2.0",
@@ -2936,7 +2936,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307304",
    "fetched": "2026-10-22",
    "bytes": 5177,
-   "sitting": true
+   "sitting": false
   },
   "C:485": {
    "name": "Alessandro Palombi",
@@ -3616,7 +3616,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307722",
    "fetched": "2026-10-22",
    "bytes": 7911,
-   "sitting": true
+   "sitting": false
   },
   "C:553": {
    "name": "Martina Semenzato",
@@ -3756,7 +3756,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307571",
    "fetched": "2026-10-22",
    "bytes": 5768,
-   "sitting": true
+   "sitting": false
   },
   "C:567": {
    "name": "Dieter Steger",
@@ -3866,7 +3866,7 @@
    "page_url": "https://commons.wikimedia.org/wiki/File:Alessandra_Todde_daticamera.jpg",
    "fetched": "2026-10-23",
    "bytes": 6008,
-   "sitting": true,
+   "sitting": false,
    "credit": "Camera dei deputati, CC BY-SA 4.0, via Wikimedia Commons",
    "licence": "CC BY-SA 4.0",
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -3892,7 +3892,7 @@
    "page_url": "https://commons.wikimedia.org/wiki/File:1720689518169_20240711_TOSI_Flavio_IT_013.jpg",
    "fetched": "2026-10-23",
    "bytes": 4198,
-   "sitting": true,
+   "sitting": false,
    "credit": "European Union 2024 - Source : EP, European Parliament, via Wikimedia Commons",
    "licence": "European Parliament",
    "licence_url": "https://www.europarl.europa.eu/legal-notice/",
@@ -4018,7 +4018,7 @@
    "page_url": "https://commons.wikimedia.org/wiki/File:MEP_Alessandro_Zan.jpg",
    "fetched": "2026-10-23",
    "bytes": 4586,
-   "sitting": true,
+   "sitting": false,
    "credit": "European Union, European Parliament, via Wikimedia Commons",
    "licence": "European Parliament",
    "licence_url": "https://www.europarl.europa.eu/legal-notice/",
@@ -4064,7 +4064,7 @@
    "page_url": "https://commons.wikimedia.org/wiki/File:MEP_Nicola_Zingaretti.jpg",
    "fetched": "2026-10-23",
    "bytes": 4588,
-   "sitting": true,
+   "sitting": false,
    "credit": "European Union, European Parliament, via Wikimedia Commons",
    "licence": "European Parliament",
    "licence_url": "https://www.europarl.europa.eu/legal-notice/",
@@ -4120,7 +4120,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307568",
    "fetched": "2026-10-22",
    "bytes": 7719,
-   "sitting": true
+   "sitting": false
   },
   "C:601": {
    "name": "Piero De Luca",
@@ -7353,7 +7353,9 @@
    }
   },
   "S:22966": {
-   "why": "no freely licensed Wikimedia Commons photo",
+   "checked": "2026-10-27",
+   "image_url": "https://www.senato.it/leg/19/Immagini/Senatori/00022966.jpg",
+   "why": "not an image",
    "checked_by": {
     "senato-della-repubblica-wikimedia-commons": "2026-10-23"
    }
