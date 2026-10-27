@@ -24,14 +24,18 @@ class SpeechPlanTests(unittest.TestCase):
         self.assertIn(br_chamber._br("2012-12-31"), url)
         self.assertNotIn(br_chamber._br("2026-10-23"), url)
 
-    def test_slovak_speeches_read_slopal_never_nrsr(self):
+    def test_slovak_speeches_read_the_corpora_never_the_nrsr_record(self):
         # 23 October 2026: Chris, 'Try everything here now'. The NR SR's own
         # record stays unasked (OWNER_SCOPES); SloPal is read from Hugging Face.
+        # 27 October 2026 ("build the Zenodo readers"): SVKCorp from Zenodo
+        # first, a term a period; www.nrsr.sk only for the term's roster in
+        # its open data (tests/test_sk_svkcorp.py checks the URLs).
         plans = history_plans.all_plans()
         plan = plans[("sk", "speeches")]
         self.assertEqual(plan.status, "ready")
-        self.assertFalse(any("nrsr" in h for h in plan.hosts))
-        self.assertEqual(plan.periods[0].argv[0], "tools/sk_slopal.py")
+        self.assertEqual([h for h in plan.hosts if "nrsr" in h], ["www.nrsr.sk"])
+        self.assertEqual([p.argv[0] for p in plan.periods],
+                         ["tools/sk_svkcorp.py"] * 5 + ["tools/sk_slopal.py"])
         self.assertEqual(plans[("ar", "speeches")].blocked, (".hcdn.gob.ar",))
 
     def test_australia_debates_take_a_parliament(self):

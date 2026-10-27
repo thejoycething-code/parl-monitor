@@ -48,6 +48,11 @@ speaker is matched to the Slovak roster (sk_members, PoslanecID) on
 surname and first name, and their club in that term comes from the
 length-of-service rows (ms_periods, 'sk-terms'); a minister or guest who
 never sat keeps no id.
+
+ONE SPEECH, TWO CORPORA (27 October 2026). SVKCorp (tools/sk_svkcorp.py,
+Zenodo, CC BY 4.0) holds most of the same speeches of 2010 to 2023; a
+speech whose SVKCorp copy is already stored (src/sk_store.stored_copy: same
+day, same words) is not stored again, and SVKCorp asks the same of SloPal.
 """
 
 from __future__ import annotations
@@ -64,6 +69,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import chamber_store as cs  # noqa: E402
+from src import sk_store  # noqa: E402
 from src.http import FetchError  # noqa: E402
 
 CC = "sk"
@@ -236,6 +242,9 @@ def run_pages(run, since, until, max_pages=None, total=None, sha=None):
             if not m:
                 continue
             matched += 1
+            if sk_store.stored_copy(run.conn, row["date"], row["text"], "svkcorp/"):
+                # The same speech from SVKCorp (tools/sk_svkcorp.py) is stored.
+                continue
             run.speech(record(row, names, clubs, title.areas), m)
         run.read("slopal/{0}".format(offset), "slopal", None, sha, len(rows), matched, chars)
         if not rows:

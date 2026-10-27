@@ -67,6 +67,27 @@ def once(label, start, argv, est=0):
 
 # --- VOTES (divisions with every member's position) and their rosters -----------------
 
+# Slovakia (27 October 2026: Chris, "build the Zenodo readers"): each term's
+# open-data votes, then that term's positions from the Zenodo voting dataset
+# (tools/sk_zenodo_votes.py needs the open data's rows to check against), and
+# the 9th term's still-owed positions up to the dataset's end (December 2024).
+SK_TERMS = ((8, "2020-03-20", "2023-10-24", 300), (7, "2016-03-23", "2020-03-19", 300),
+            (6, "2012-04-04", "2016-03-22", 300), (5, "2010-07-08", "2012-04-03", 200),
+            (4, "2006-07-04", "2010-07-07", 300))
+
+
+def sk_zenodo_votes(term, start, end, since="2010-01-01"):
+    return Period("zenodo-{0}".format(term), start, end,
+                  ("tools/sk_zenodo_votes.py", "--term", str(term), "--since", since,
+                   "--until", end, "--budget-seconds", B), 6)
+
+
+SK_VOTE_PERIODS = (sk_zenodo_votes(9, "2023-10-25", "2024-12-31", since="2023-10-25"),) + tuple(
+    p for term, start, end, est in SK_TERMS
+    for p in terms("sk_rollcalls.py", "--term", [(term, start, end, est)],
+                   extra=("--positions", "none", "--no-documents"))
+    + (sk_zenodo_votes(term, start, end),))
+
 VOTES = [
     # United Kingdom. Before the Commons Votes API (9 March 2016) the
     # divisions come from Hansard (title-matched to the ledger, the rest to
@@ -210,16 +231,21 @@ VOTES = [
          hosts=("dati.senato.it", "dati.camera.it", "service.opdm.openpolis.io"),
          refusals_to_close=1),
     Plan("sk", "votes", "ready",
-         "NR SR open data (/opendata/ only): votes, prints and members by term",
+         "NR SR open data (/opendata/ only): votes, prints and members by term; members' "
+         "positions from Müller's voting dataset (Zenodo 18818472, CC BY 4.0)",
          "1994",
-         "Vote totals only: positions are on /web/ pages the owner does not let programs read "
-         "(OWNER_SCOPES), so --positions none and --no-documents.",
-         periods=terms("sk_rollcalls.py", "--term",
-                       [(8, "2020-03-20", "2023-10-24", 300), (7, "2016-03-23", "2020-03-19", 300),
-                        (6, "2012-04-04", "2016-03-22", 300), (5, "2010-07-08", "2012-04-03", 200),
-                        (4, "2006-07-04", "2010-07-07", 300)],
-                       extra=("--positions", "none", "--no-documents")),
-         hosts=("www.nrsr.sk",), refusals_to_close=1),
+         "The open data gives each vote and its totals (--positions none and --no-documents: "
+         "positions are on /web/ pages the owner does not let programs read, OWNER_SCOPES). "
+         "Each term's zenodo-<t> period then fills the positions from 2010 from Vladimír "
+         "Müller's NR SR Parliamentary Voting Dataset (doi:10.5281/zenodo.18818472, CC BY 4.0; "
+         "tools/sk_zenodo_votes.py): members matched by name in the term's open-data roster, "
+         "each vote stored only when its four totals agree with the open data, never over "
+         "positions already stored (the 9th term's from nrsr.sk or the Žltá Stopa mirror). "
+         "Measured on a scratch store, 27 October 2026: every member name matched in terms 4 "
+         "to 9; 20,119 of the 20,203 open votes of 2010 to 2023 filled.",
+         periods=SK_VOTE_PERIODS,
+         hosts=("www.nrsr.sk", "zenodo.org"), slow_hosts={"zenodo.org": 10.0},
+         refusals_to_close=1),
     Plan("us", "votes", "ready",
          "House Clerk roll calls by Congress, with GovInfo BILLSTATUS and the legislators files",
          "1990",
@@ -865,20 +891,34 @@ SPEECHES.append(
 # after 2010 back to nrsr.sk. SloPal, a CC BY 4.0 corpus of the NR SR's
 # plenary transcripts 2001-2024 published on Hugging Face, is read instead,
 # from Hugging Face's dataset-viewer API: never from nrsr.sk.
+# SVKCorp (27 October 2026: Chris, "build the Zenodo readers"): Michal
+# Mochtak's corpus of the NR SR's debates on Zenodo (CC BY 4.0), one file a
+# term with each speaker's PoslanecID, read first, a term a period; SloPal
+# then adds what SVKCorp lacks (2024, and the few speeches only it has),
+# each reader skipping a speech the other already stored (src/sk_store.
+# stored_copy).
 SPEECHES.append(
     Plan("sk", "speeches", "ready",
-         "SloPal corpus (NaiveNeuron, CC BY 4.0) via Hugging Face's dataset-viewer API",
-         "2001",
-         "tools/sk_slopal.py: 330,183 speeches of 2001-2024 in 3,302 pages of 100, read in the "
-         "corpus's own order (not by date), the 2010-2024 speeches on our ground kept in "
-         "sk_speeches (speech_id slopal/<id>), resumable by page. Asked live on 23 October 2026: "
-         "3 pages, 146 speeches dated 2010-2024, 6 on our ground, about 5 s a page at the 3 s "
-         "pace. The current (9th) term is not in the corpus after 2024 and has no other route.",
-         periods=once("2010-2024", "2010-01-01",
-                      ["tools/sk_slopal.py", "--since", "2010-01-01", "--until", "2024-12-31",
-                       "--budget-seconds", B], 3302),
-         hosts=("datasets-server.huggingface.co", "huggingface.co"),
-         slow_hosts={"datasets-server.huggingface.co": 3.0}))
+         "SVKCorp (Mochtak, Zenodo 7020474, CC BY 4.0) by term, then the SloPal corpus "
+         "(NaiveNeuron, CC BY 4.0) via Hugging Face's dataset-viewer API",
+         "1994",
+         "tools/sk_svkcorp.py: SVKCorp v2.0.1 (doi:10.5281/zenodo.18543598), one TSV a term "
+         "(67-256 MB, downloaded once, md5-checked, archived), speakers by their PoslanecID; "
+         "the speeches dated 2010-2023 on our ground kept in sk_speeches (speech_id "
+         "svkcorp/<term>/<row>), resumable by row. Then tools/sk_slopal.py: 330,183 speeches of "
+         "2001-2024 in 3,302 pages of 100, read in the corpus's own order (not by date), "
+         "resumable by page; 95% of SloPal's 2010-2023 speeches are SVKCorp's too (measured on "
+         "225, 27 October 2026) and are not stored twice. The current (9th) term is in neither "
+         "after 2024 and has no other route.",
+         periods=tuple(Period("svkcorp-{0}".format(term), start, end,
+                              ("tools/sk_svkcorp.py", "--term", str(term), "--since",
+                               "2010-01-01", "--until", end, "--budget-seconds", B), 6)
+                       for term, start, end, _est in SK_TERMS)
+         + once("2010-2024", "2010-01-01",
+                ["tools/sk_slopal.py", "--since", "2010-01-01", "--until", "2024-12-31",
+                 "--budget-seconds", B], 3302),
+         hosts=("zenodo.org", "www.nrsr.sk", "datasets-server.huggingface.co", "huggingface.co"),
+         slow_hosts={"zenodo.org": 10.0, "datasets-server.huggingface.co": 3.0}))
 # --- BILLS, COMMITTEES, SECONDARY LEGISLATION, PETITIONS, REGISTERS --------------------
 # Part (d). Most bills come with the votes: the collector reads the term's
 # bills (or items, dossiers, processes) beside its divisions. A register of
