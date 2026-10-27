@@ -1783,7 +1783,8 @@ def build_rows(conn, cc, chamber, area, entries, today=None, automatic=None):
                 r["auto"] = True
                 r["scored"].append((s, e.get("dated") or "", label, kind))
                 r["lines"].append("{0} [{1:+d}: {2}]".format(label, s, r5.clip(why, 160)))
-                _core_hit(r, cc, area, key, e, s, label)
+                if not p["derived"]:
+                    _core_hit(r, cc, area, key, e, s, label)
                 continue
             if s is not None:
                 kind = "derived" if p["derived"] else "vote"
