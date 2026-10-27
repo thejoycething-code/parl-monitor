@@ -15,7 +15,8 @@ legislature, a session, a year), newest first, and remembers what finished:
 
 A period is DONE only when its collector exited 0 and did not say it stopped
 early (UNFINISHED: "time budget ... reached", "the rest drains on later
-runs", "next run" ...). A rerun skips done periods and carries on with the
+runs", "next run" ...), or exited 3 having read its period whole with
+PERMANENT gaps only (PERMANENT_MARK below: done with its gaps on record). A rerun skips done periods and carries on with the
 rest; the run prints what is left. Exit 0: nothing went wrong (periods may
 be left for the next run); 3: a period ended with gaps, a refusal or a
 failure (the job still publishes what was stored); 1: nothing could run.
@@ -105,6 +106,31 @@ UNFINISHED = re.compile(
     r"time budget \(|the rest drains|rest next run|; next run|next run again|left for later|"
     r"wait(?:s)? for next|did not finish|stopped by the time budget|stopped by the budget|"
     r"budget (?:spent|reached|exhausted)", re.I)
+# PERMANENT GAPS (27 October 2026: Chris approved the Slovak/Austrian
+# follow-up to #486/#487). A period that exits 3 used to stay 'partial' and
+# re-run every night, even when its gaps are the source's own and a rerun
+# reads the same files and records the same gaps: SVKCorp's term 7 has two
+# speaker ids that no NR SR roster holds; the Zenodo voting dataset has
+# votes the open data never listed, or whose positions disagree with its
+# totals. So a collector that read its period WHOLE and whose every gap this
+# run is permanent prints permanent_line() (PERMANENT_MARK) as its last line;
+# outcome() then marks the period done (exit 3 still, so the run reports the
+# gaps; they stay in the gaps table and the progress note). A transient gap
+# (a fetch failure, a refusal, a roster not read, the budget) never carries
+# the mark, so its period stays partial and is retried. The collector, not
+# this module, decides which gaps are permanent: only it knows why.
+PERMANENT_MARK = "[gaps permanent]"
+PERMANENT = re.compile(re.escape(PERMANENT_MARK))
+
+
+def permanent_line(gaps, what):
+    """The line a collector prints last when all `gaps` it recorded this run
+    are permanent (`what`: the source's, in a few words)."""
+    return ("{0} all {1} gap(s) of this read are the source's own ({2}); rereading the same "
+            "files would record them again, so the period is done with them on record".format(
+                PERMANENT_MARK, gaps, what))
+
+
 # The breaker's line: a host refused us. The run stops there.
 HOST_CLOSED = re.compile(r"\[breaker\]|closed for this run|request cap \d+ reached")
 
@@ -294,11 +320,14 @@ def last_line(out):
 def outcome(rc, out):
     """(status, stop_run) for one period from its collector's exit and words."""
     closed = bool(HOST_CLOSED.search(out or ""))
-    if rc == 0 and not UNFINISHED.search(out or "") and not closed:
+    unfinished = bool(UNFINISHED.search(out or ""))
+    if rc == 0 and not unfinished and not closed:
         return "done", False
     if rc == 0:
         return "partial", closed
     if rc == 3:
+        if PERMANENT.search(out or "") and not unfinished and not closed:
+            return "done", False                       # done with permanent gaps on record
         return "partial", True if closed else False
     return "failed", True
 

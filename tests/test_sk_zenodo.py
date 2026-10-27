@@ -226,6 +226,62 @@ class VotesTests(unittest.TestCase):
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM sk_votes").fetchone()[0], 0)
 
 
+class PermanentGapTests(unittest.TestCase):
+    """27 October 2026 (Chris approved the follow-up to #486): the dataset's
+    own gaps mark the period done; a vote the open data has not listed is
+    permanent only once the term's open-data period is done."""
+
+    def run_main(self, dbp, tmp):
+        import contextlib
+        import io
+        files = {zv.DOCS.format(8): (fixture("SK_8parl_voted_docs.csv.gz"), "aa" * 16),
+                 zv.VOTINGS.format(8): (fixture("SK_8parl_scraped_votings.csv.gz"), "bb" * 16)}
+        rec = mock.Mock(doi=zv.DOI, record_id=zv.RECORD, version="1", published="2026-02-28")
+        buf = io.StringIO()
+        with mock.patch.object(zv, "read_dataset", return_value=(rec, files)), \
+                mock.patch.object(zv.skr, "_od", return_value=load_gz_json("members-8.json.gz")), \
+                mock.patch.object(zv, "guard", return_value=mock.Mock()), \
+                contextlib.redirect_stdout(buf):
+            rc = zv.main(["--term", "8", "--db", dbp, "--raw-dir", tmp])
+        return rc, buf.getvalue()
+
+    def scratch(self, term8_done):
+        from src import db, history_backfill as hb
+        tmp = tempfile.mkdtemp()
+        dbp = os.path.join(tmp, "s.db")
+        conn = db.init_db(db.connect(dbp))
+        mem = store()
+        sk_store.ensure_schema(conn)
+        cols = [c[1] for c in mem.execute("PRAGMA table_info(sk_divisions)")]
+        for row in mem.execute("SELECT {0} FROM sk_divisions".format(", ".join(cols))):
+            conn.execute("INSERT INTO sk_divisions ({0}) VALUES ({1})".format(
+                ", ".join(cols), ", ".join("?" * len(cols))), row)
+        if term8_done is not None:
+            hb.ensure_schema(conn)
+            conn.execute("INSERT INTO history_backfill_progress (cc, kind, period, status) "
+                         "VALUES ('sk', 'votes', 'term-8', ?)", (term8_done,))
+        conn.commit()
+        conn.close()
+        return dbp, tmp
+
+    def test_transient_until_the_open_data_term_is_done(self):
+        from src import history_backfill as hb
+        for status, permanent in ((None, False), ("partial", False), ("done", True)):
+            dbp, tmp = self.scratch(status)
+            rc, out = self.run_main(dbp, tmp)
+            self.assertEqual(rc, 3, out)
+            self.assertEqual(hb.PERMANENT_MARK in out, permanent, (status, out))
+            self.assertEqual(hb.outcome(rc, out)[0], "done" if permanent else "partial")
+
+    def test_dataset_reasons_are_permanent(self):
+        conn = store()
+        s = {"rejected": {"positions disagree with the open data's totals": [1],
+                          "no positions in the dataset": [2]}}
+        self.assertEqual(zv.transient_reasons(conn, 8, s), [])
+        s["rejected"][zv.NOT_IN_OPEN_DATA] = [3]
+        self.assertEqual(zv.transient_reasons(conn, 8, s), [zv.NOT_IN_OPEN_DATA])
+
+
 class PlanTests(unittest.TestCase):
     def test_each_terms_positions_follow_its_open_data(self):
         plan = history_plans.all_plans()[("sk", "votes")]
