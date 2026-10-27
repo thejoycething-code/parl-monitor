@@ -2141,7 +2141,7 @@
       "sha256": "a3430207275bfc04342b1bc1c069c40913cebd50c9fc19952041ca59978cf675"
     },
     "2026-10-27": {
-      "bytes": 4101663,
+      "bytes": 5071761,
       "feeds": [
         "ar-agenda",
         "ar-rollcalls",
@@ -2150,6 +2150,7 @@
         "au-agenda",
         "au-rollcalls",
         "be-rollcalls",
+        "bills",
         "bo-rollcalls",
         "br-agenda",
         "br-chamber",
@@ -2158,10 +2159,14 @@
         "ch-agenda",
         "ch-rollcalls",
         "cl-rollcalls",
+        "committee",
+        "committees",
         "de-agenda",
         "do-rollcalls",
         "ec-rollcalls",
+        "edm",
         "fr-rollcalls",
+        "hansard",
         "hn-rollcalls",
         "hr-rollcalls",
         "it-agenda",
@@ -2176,6 +2181,7 @@
         "pl-rollcalls",
         "pt-govdocs",
         "pt-rollcalls",
+        "si",
         "sk-agenda",
         "sk-govdocs",
         "sk-petitions",
@@ -2184,12 +2190,14 @@
         "sk-slovlex",
         "us-division-brief",
         "us-schedule",
-        "uy-rollcalls"
+        "uy-rollcalls",
+        "whatson",
+        "wms"
       ],
-      "files": 349,
+      "files": 747,
       "published_by": "local",
-      "published_utc": "2026-10-27T06:46:43Z",
-      "sha256": "6a243b5a93f7723b1e93710f89b6ea669534d4c555b39ca080960c63d1e9c115"
+      "published_utc": "2026-10-27T07:17:53Z",
+      "sha256": "076b046a27d83ed183a4441e15cd6264a7572d969bfa09ccb7987bd42d92f2be"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
