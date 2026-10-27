@@ -35,6 +35,9 @@ from src import db  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
 
 BILLS_API = "https://bills-api.parliament.uk/api/v1"
+VOTES_API = ("https://commonsvotes-api.parliament.uk/data/divisions.json/search"
+             "?queryParameters.searchTerm={0}&queryParameters.skip={1}&queryParameters.take=25")
+DIVISION_URL = "https://votes.parliament.uk/votes/commons/division/{0}"
 # /api/v1/BillTypes, 26 October 2026 (stable ids; the name is the API's own).
 BILL_TYPES = {1: "Government Bill", 2: "Private Members' Bill (Starting in the House of Lords)",
               3: "Consolidation Bill", 4: "Hybrid Bill", 5: "Private Members' Bill (Ten Minute Rule)",
@@ -92,6 +95,24 @@ def store(conn, bill, stages, today):
              s["sort_order"], s["session_id"], json.dumps(s["sittings"]), today))
 
 
+def bill_divisions(client, title):
+    """The Commons divisions whose title starts with the bill's short title
+    ("Health Bill: Report Stage: New Clause 142"), newest first."""
+    from urllib.parse import quote
+    out, skip, want = [], 0, (title or "").strip().lower()
+    while want and skip < 500:
+        page = client.get_json(VOTES_API.format(quote(title), skip), "commons-votes", "bill-divisions", archive=False) or []
+        for d in page:
+            t = (d.get("Title") or "").strip()
+            if t.lower().startswith(want + ":") or t.lower().startswith(want + " "):
+                out.append({"id": d.get("DivisionId"), "date": (d.get("Date") or "")[:10], "title": t,
+                            "ayes": d.get("AyeCount"), "noes": d.get("NoCount")})
+        if len(page) < 25:
+            break
+        skip += 25
+    return out
+
+
 def pull(conn, client, bill_ids, today=None, log=print):
     """Fetch and store each bill; returns (stored, failed)."""
     today = today or datetime.date.today().isoformat()
@@ -110,6 +131,13 @@ def pull(conn, client, bill_ids, today=None, log=print):
             failed += 1
             continue
         store(conn, bill, stages, today)
+        try:
+            for d in bill_divisions(client, bill["short_title"]):
+                conn.execute("INSERT OR REPLACE INTO uk_bill_divisions (division_id, bill_id, date, title, ayes, noes, url, seen) "
+                             "VALUES (?, ?, ?, ?, ?, ?, ?, ?)", (d["id"], bill["bill_id"], d["date"], d["title"], d["ayes"],
+                                                                d["noes"], DIVISION_URL.format(d["id"]), today))
+        except (FetchError, ValueError) as exc:
+            log("  [gap] bill {0} divisions: {1}".format(bid, exc))
         stored += 1
         log("  {0}: {1} stage(s), now {2}, {3}".format(bill["short_title"], len(stages), bill["current_house"],
                                                      bill["current_stage"]))
