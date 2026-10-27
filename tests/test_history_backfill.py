@@ -260,6 +260,26 @@ class RunTests(unittest.TestCase):
         self.assertEqual(hb.outcome(3, "[gap] x\n"), ("partial", False))
         self.assertEqual(hb.outcome(2, ""), ("failed", True))
 
+    def test_permanent_gaps_only_mark_the_period_done(self):
+        # 27 October 2026 (Chris approved the follow-up to #486/#487).
+        perm = "[gap] x\nsk: 1 gap(s)\n" + hb.permanent_line(1, "ids no roster holds") + "\n"
+        self.assertEqual(hb.outcome(3, perm), ("done", False))
+        # Never when the collector also stopped early or a host refused us.
+        self.assertEqual(hb.outcome(3, "stopped by the time budget, the rest next run\n" + perm),
+                         ("partial", False))
+        self.assertEqual(hb.outcome(3, "[breaker] h: refused\n" + perm), ("partial", True))
+        self.assertNotRegex(hb.permanent_line(2, "x"), hb.UNFINISHED)
+
+    def test_a_done_with_gaps_period_is_not_run_again(self):
+        perm = (3, "[gap] x\n" + hb.permanent_line(1, "x") + "\n")
+        rc = self.run_(Runner([perm, (3, "[gap] fetch failed\n")]), minutes=60)
+        self.assertEqual(rc, hb.EXIT_GAPS)
+        rows = hb.progress(self.conn, "pl", "votes")
+        self.assertEqual(rows[("pl", "votes", "t9")]["status"], "done")
+        self.assertIn(hb.PERMANENT_MARK, rows[("pl", "votes", "t9")]["note"])
+        self.assertEqual(rows[("pl", "votes", "t8")]["status"], "partial")
+        self.assertNotIn("t9", [p.label for p in hb.due(self.p, "2010-01-01", rows)])
+
     def test_estimate(self):
         p = plan([(9, "2019-11-12", "2023-11-12")])
         p.periods[0].est_requests = 7200

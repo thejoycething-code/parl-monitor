@@ -56,6 +56,16 @@ RESUMABLE. One sk_record_reads row a term file (feed 'svkcorp', doc_id
 and the next carries on from that row; a file read whole with the same md5
 and window is not read again.
 
+PERMANENT GAPS (27 October 2026: Chris approved the follow-up to #486). A
+speaker id that the term's roster, read from the open data, does not hold
+is the corpus's own (term 7 has two): rereading the same file records it
+again, so that gap is permanent, and a read whose every gap is permanent
+ends on src/history_backfill.permanent_line(): the history backfill marks
+the term done with its gaps on record. The roster not read is transient
+(and so are the unknown ids it leaves): the file's read is then kept
+'partial' at row 0, so the next run reads the term again whole, ids and
+all, instead of "already read whole".
+
 Exit 0 when the term's window was read whole, 3 when it was cut short or
 recorded gaps, 1 when nothing could be read.
 """
@@ -74,6 +84,7 @@ sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 from src import chamber_store as cs  # noqa: E402
+from src import history_backfill as hb  # noqa: E402
 from src import sk_store, zenodo  # noqa: E402
 from src.http import FetchError  # noqa: E402
 
@@ -263,12 +274,13 @@ def main(argv=None):
         conn.commit()
         print("sk-svkcorp: term {0}: nothing read; 1 gap.".format(args.term))
         return 1
+    roster_read = True
     try:
         roster = skr.parse_members(skr._od(client, "MP/MembersOfParliament?termNr={0}".format(
             args.term), "members-{0}".format(args.term)))
     except FetchError as exc:
         # The ids are still matched, against the members already stored.
-        roster = []
+        roster, roster_read = [], False
         run.gap("SVKCorp term {0}: the open data's roster not read ({1}); speaker ids matched "
                 "against sk_members as stored".format(args.term, str(exc)[:120]))
     if not args.dry_run:
@@ -280,11 +292,15 @@ def main(argv=None):
         s = read_term(run, fh, args.term, args.since, args.until, skip=skip, ids=ids)
     if s["unknown_ids"]:
         shown = sorted(s["unknown_ids"].items())[:SHOW]
+        # Permanent when the term's roster was read: the corpus's own ids.
         run.gap("SVKCorp term {0}: {1} speaker id(s) not in the NR SR roster, kept without a "
                 "member id: {2}".format(args.term, len(s["unknown_ids"]), "; ".join(
-                    "{0} ({1})".format(k, v) for k, v in shown)))
-    run.read(doc_id, READ_FEED, None, version, s["rows"], s["matched"], s["chars"],
-             status="partial" if s["cut"] else "read")
+                    "{0} ({1})".format(k, v) for k, v in shown)), permanent=roster_read)
+    transient = run.gaps > run.permanent_gaps
+    # A read with a transient gap is read again whole next run (row 0).
+    run.read(doc_id, READ_FEED, None, version,
+             0 if transient and not s["cut"] else s["rows"], s["matched"], s["chars"],
+             status="partial" if s["cut"] or transient else "read")
     if not args.dry_run:
         conn.commit()
     print("sk-svkcorp: term {0} ({1} {2}, record {3} v{4}, {5}): {6} speech(es) dated {7} to "
@@ -295,6 +311,8 @@ def main(argv=None):
                   s["stored"], "would be stored (dry run)" if args.dry_run else "stored",
                   json.dumps(dict(sorted(s["by_year"].items()))), s["dupes"], run.gaps,
                   "; stopped by the time budget, the rest next run" if s["cut"] else ""))
+    if not s["cut"] and run.only_permanent_gaps():
+        print(hb.permanent_line(run.gaps, "speaker ids no NR SR roster holds"))
     conn.close()
     if s["cut"] or run.gaps:
         return 3

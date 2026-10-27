@@ -720,11 +720,23 @@ class Run:
         self.term = None
         self.dry_run, self.log = dry_run, log
         self.docs = self.segments = self.speeches = self.questions = self.gaps = 0
+        # Gaps the source itself holds (27 October 2026, Chris approved): a
+        # rerun would record them again (src/history_backfill.PERMANENT_MARK).
+        self.permanent_gaps = 0
         self.stopped = False
 
-    def gap(self, detail):
+    def gap(self, detail, permanent=False):
+        """Record a gap. permanent=True: the source's own, a rerun of the same
+        files would record it again (a speaker id no roster has, a cell the
+        source truncates); anything else (a fetch failure, a refusal, a
+        roster not read) is transient and the period is retried."""
         self.gaps += 1
+        self.permanent_gaps += bool(permanent)
         gap(self.conn, "{0}-chamber".format(self.cc), detail, self.log)
+
+    def only_permanent_gaps(self):
+        """True when this run recorded gaps and every one was permanent."""
+        return bool(self.gaps) and self.gaps == self.permanent_gaps
 
     def speech(self, rec, match):
         self.speeches += 1

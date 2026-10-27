@@ -51,8 +51,12 @@ through returned ContentUrls; attribution, CC BY 4.0):
 Each reader's first run (no ok run of its own on record) searches the
 window by date; every later run asks the History query for what changed
 since its last ok run (a day's overlap), as RIS-IT Support asked. A run
-outside the window records a gap and asks nothing; the next run in the
-window picks up from the last ok run, so a skipped week costs nothing.
+outside the window (or on GitHub's runners) asks nothing and is a skip, not
+a gap (27 October 2026, Chris approved; as the secondary-legislation source
+src/secondary_leg_sources/at.py): a [skip] line, no gov_doc_runs row, so the
+next run in the window picks up from the last ok run and a skipped week
+costs nothing. In the history backfill tools/country_gov_docs.py says the
+period waits for the next run, so the year is retried, not marked done.
 The weekly runs on Saturdays at 04:00 Vienna (ops/launchd), inside the
 window either way. The website (www.ris.bka.gv.at) is still never fetched:
 its ELI links are stored for readers.
@@ -387,8 +391,12 @@ def parse_begut(doc):
 
 def _ris_read(client, today, log, conn, window_days, source, application, search_params, parse):
     """One RIS reader: the gate, then History (or the first run's search),
-    page by page. Returns fetched(...)."""
+    page by page. Returns fetched(...): skipped (nothing asked) outside RIS's
+    hours or on GitHub's runners; a gap if RIS refuses for any other reason."""
     rc = R.wrap(client)
+    closed = rc.closed()
+    if closed:
+        return G.fetched([], note=closed, skipped=True), set()
     why = rc.refusal()
     if why:
         return G.fetched([], gaps=[why]), set()

@@ -5,6 +5,7 @@ a published corpus (23 October 2026: Chris, 'Try everything here now').
     python3 tools/sk_slopal.py --since 2010-01-01 --budget-seconds 3000
     python3 tools/sk_slopal.py --dry-run --pages 5        # count, store nothing
     python3 tools/sk_slopal.py --status                   # pages read, offline
+    python3 tools/sk_slopal.py --full                     # read every page again
 
 WHY A CORPUS. The NR SR's own debate record (tools/sk_chamber.py) is under
 www.nrsr.sk/web/, which the Kancelária NR SR does not let programs read
@@ -49,6 +50,29 @@ surname and first name, and their club in that term comes from the
 length-of-service rows (ms_periods, 'sk-terms'); a minister or guest who
 never sat keeps no id.
 
+ONLY NEW PAGES (27 October 2026: Chris approved the follow-up to #486). The
+corpus has no date order and the dataset-viewer's /rows cannot sort, so
+the reader keeps a cursor instead: the pages already read (one
+sk_record_reads row each, as before) and an END MARK, doc_id 'slopal/end',
+version the dataset revision read to its end, segments its row count. A
+run first asks the dataset card for the revision (and the licence); when
+the end mark has that revision and every page below it is read, the run
+asks for no page at all ("nothing new"). A new revision is read on from the
+first page not read (rows a revision adds come at the end); an empty page
+past the end is never recorded as read, so the end of one revision is not
+mistaken for a read page of the next. To read every page again (a revision
+that reorders the corpus, a taxonomy change best taken from the source):
+--full, or SK_SLOPAL_FULL=1 in the environment (the history backfill's
+period passes the environment through); stored speeches are refreshed in
+place (same speech_id) and pages re-marked.
+
+PERMANENT GAPS (27 October 2026, the same follow-up). A speech whose
+transcript the dataset-viewer API sends truncated is the source's own gap
+(the same revision sends it truncated again): permanent. A page that could
+not be fetched is transient. A run that reached the corpus's end with only
+permanent gaps ends on src/history_backfill.permanent_line(), so the
+backfill marks the period done with the gaps on record.
+
 ONE SPEECH, TWO CORPORA (27 October 2026). SVKCorp (tools/sk_svkcorp.py,
 Zenodo, CC BY 4.0) holds most of the same speeches of 2010 to 2023; a
 speech whose SVKCorp copy is already stored (src/sk_store.stored_copy: same
@@ -69,6 +93,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import chamber_store as cs  # noqa: E402
+from src import history_backfill as hb  # noqa: E402
 from src import sk_store  # noqa: E402
 from src.http import FetchError  # noqa: E402
 
@@ -88,6 +113,8 @@ PROCEDURAL_CHARS = 600
 TERMS = ((9, "2023-10-25"), (8, "2020-03-20"), (7, "2016-03-23"), (6, "2012-04-04"),
          (5, "2010-07-08"), (4, "2006-07-04"), (3, "2002-10-15"), (2, "1998-10-29"),
          (1, "1994-11-23"))
+END = "slopal/end"
+FULL_ENV = "SK_SLOPAL_FULL"
 CHAIR = re.compile(r"^(pod)?predsed(a|níčka)\s+(NR|N|Národnej rady)\s*S", re.I)
 
 
@@ -187,11 +214,46 @@ def record(row, names, clubs, title_areas):
 
 
 def done_offsets(conn):
+    """The offsets of the pages read: rows with speeches in them (an empty
+    page past the corpus's end, as runs before 27 October 2026 recorded it,
+    does not count: a later revision may fill it)."""
+    out = set()
     try:
-        return {int(r[0].split("/", 1)[1]) for r in conn.execute(
-            "SELECT doc_id FROM sk_record_reads WHERE feed = 'slopal' AND status = 'read'")}
+        rows = conn.execute("SELECT doc_id FROM sk_record_reads WHERE feed = 'slopal' AND "
+                            "status = 'read' AND segments > 0").fetchall()
     except Exception:                               # noqa: BLE001
-        return set()
+        return out
+    for (doc_id,) in rows:
+        tail = doc_id.split("/", 1)[1]
+        if tail.isdigit():
+            out.add(int(tail))
+    return out
+
+
+def end_mark(conn):
+    """(revision, rows) the corpus was last read to its end at, or None."""
+    try:
+        row = conn.execute("SELECT version, segments FROM sk_record_reads WHERE doc_id = ?",
+                           (END,)).fetchone()
+    except Exception:                               # noqa: BLE001
+        return None
+    return (row[0], row[1]) if row else None
+
+
+def full_reread(flag=False, env=None):
+    """--full, or SK_SLOPAL_FULL=1: read every page again."""
+    env = os.environ if env is None else env
+    return bool(flag) or env.get(FULL_ENV, "").strip().lower() in ("1", "true", "yes")
+
+
+def nothing_new(conn, sha, done=None):
+    """True when the corpus was read to its end at revision `sha` and every
+    page below that end is read: no page needs asking."""
+    mark = end_mark(conn)
+    if not sha or not mark or mark[0] != sha or mark[1] is None:
+        return False
+    done = done_offsets(conn) if done is None else done
+    return all(o in done for o in range(0, mark[1], PAGE))
 
 
 def revision(client):
@@ -205,14 +267,22 @@ def revision(client):
                          "dataset card unreadable: {0}".format(str(exc)[:100]))
 
 
-def run_pages(run, since, until, max_pages=None, total=None, sha=None):
-    """Read the pages not read yet, in offset order, until the budget, the
-    page cap or the corpus's end. Returns (pages read, rows kept in window)."""
+def run_pages(run, since, until, max_pages=None, total=None, sha=None, full=False):
+    """Read the pages not read yet (every page with full=True), in offset
+    order, until the budget, the page cap or the corpus's end. Returns
+    (pages read, rows kept in window, the corpus's rows, at_end): at_end
+    when the corpus was read to its end (recorded as the END mark), or had
+    been at this revision already (nothing asked)."""
+    done = set() if full else done_offsets(run.conn)
+    if not full and nothing_new(run.conn, sha, done):
+        return 0, 0, end_mark(run.conn)[1], True
     names, clubs = roster(run.conn)
-    done = done_offsets(run.conn)
     title = cs.classify_title(run.taxes, "")
-    offset, pages, kept = 0, 0, 0
-    while total is None or offset < total:
+    offset, pages, kept, at_end = 0, 0, 0, False
+    while True:
+        if total is not None and offset >= total:
+            at_end = True
+            break
         if offset in done:
             offset += PAGE
             continue
@@ -228,11 +298,16 @@ def run_pages(run, since, until, max_pages=None, total=None, sha=None):
             break
         rows, n_total = parse_rows(payload)
         total = total or n_total
+        if not rows:
+            at_end = True                           # past the end: not a page read
+            break
         pages += 1
         matched = chars = 0
         for row in rows:
             if row["truncated"]:
-                run.gap("SloPal speech {0} came truncated; not classified".format(row["id"]))
+                # The API sends this cell truncated every time: the source's own.
+                run.gap("SloPal speech {0} came truncated; not classified".format(row["id"]),
+                        permanent=True)
                 continue
             if not (since <= row["date"] <= until) or is_chair(row) or not row["text"]:
                 continue
@@ -247,21 +322,26 @@ def run_pages(run, since, until, max_pages=None, total=None, sha=None):
                 continue
             run.speech(record(row, names, clubs, title.areas), m)
         run.read("slopal/{0}".format(offset), "slopal", None, sha, len(rows), matched, chars)
-        if not rows:
-            break
         offset += PAGE
-    return pages, kept, total
+    if at_end and not run.dry_run:
+        cs.mark_read(run.conn, CC, END, "slopal", None, sha, total if total is not None
+                     else offset, 0, 0, run.today, status="end")
+        run.conn.commit()
+    return pages, kept, total, at_end
 
 
 def status(conn, log=print):
     n, rows, matched = conn.execute(
         "SELECT COUNT(*), COALESCE(SUM(segments), 0), COALESCE(SUM(matched), 0) "
-        "FROM sk_record_reads WHERE feed = 'slopal'").fetchone()
+        "FROM sk_record_reads WHERE feed = 'slopal' AND doc_id != ?", (END,)).fetchone()
     stored = conn.execute("SELECT COUNT(*), MIN(date), MAX(date) FROM sk_speeches "
                           "WHERE speech_id LIKE 'slopal/%'").fetchone()
     log("sk-slopal: {0} page(s) read ({1} speeches in them, {2} on our ground when read); "
         "{3} stored, {4} to {5}".format(n, rows, matched, stored[0], stored[1] or "-",
                                         stored[2] or "-"))
+    mark = end_mark(conn)
+    log("sk-slopal: " + ("read to its end ({1} rows) at revision {0}".format(*mark) if mark
+                         else "not yet read to its end"))
 
 
 def main(argv=None):
@@ -278,6 +358,8 @@ def main(argv=None):
     ap.add_argument("--budget-seconds", type=float, default=1800.0)
     ap.add_argument("--dry-run", action="store_true", help="fetch and count; store nothing")
     ap.add_argument("--status", action="store_true", help="what has been read, offline")
+    ap.add_argument("--full", action="store_true",
+                    help="read every page again, not only the new ones (or {0}=1)".format(FULL_ENV))
     args = ap.parse_args(argv)
     conn = db.init_db(db.connect(args.db))
     cs.ensure_schema(conn, ("sk",))
@@ -301,18 +383,28 @@ def main(argv=None):
         run.gap("SloPal's card no longer says CC BY 4.0; not read")
         print("sk-slopal: the dataset's licence changed; nothing read.")
         return 1
-    pages, kept, total = run_pages(run, args.since, args.until, args.pages, sha=sha)
+    full = full_reread(args.full)
+    pages, kept, total, at_end = run_pages(run, args.since, args.until, args.pages, sha=sha,
+                                           full=full)
     if not args.dry_run:
         conn.commit()
+    if not pages and at_end and not run.gaps:
+        print("sk-slopal: read to its end at revision {0} ({1} rows); no new page. --full or "
+              "{2}=1 reads every page again.".format(sha, total, FULL_ENV))
+        conn.close()
+        return 0
     left = None
-    if total:
-        left = (total + PAGE - 1) // PAGE - len(done_offsets(conn)) if not args.dry_run else None
+    if total and not at_end:
+        left = max(0, (total + PAGE - 1) // PAGE - len(done_offsets(conn))) \
+            if not args.dry_run else None
     print("sk-slopal: {0} page(s) read (revision {1}), {2} speech(es) dated {3} to {4}, {5} on "
           "our ground{6}; {7} gap(s){8}{9}.".format(
               pages, sha, kept, args.since, args.until, run.speeches,
               " (dry run, nothing stored)" if args.dry_run else "", run.gaps,
               "; {0} page(s) left: the rest next run".format(left) if left else "",
               "; stopped by the time budget, the rest next run" if run.stopped else ""))
+    if at_end and run.only_permanent_gaps():
+        print(hb.permanent_line(run.gaps, "speeches the dataset-viewer API sends truncated"))
     conn.close()
     if run.gaps:
         return 3 if pages else 1

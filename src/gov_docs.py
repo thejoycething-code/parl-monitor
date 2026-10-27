@@ -113,7 +113,14 @@ EXCERPT_CAP = 300
 # `answered` (20 October 2026): the source answered and parsed, but nothing in
 # it is a document (Ireland's AHRRA: both posts staff recruitment). Without
 # it an empty reply reads as a layout change.
-Fetched = collections.namedtuple("Fetched", "entries note gaps answered", defaults=(False,))
+# `skipped` (27 October 2026: Chris approved the Slovak/Austrian follow-up):
+# a source that may not ask its host now (Austria's RIS readers 'bgbl' and
+# 'begut' outside RIS-IT Support's hours or on GitHub's runners,
+# src/ris_ogd.refusal) says why in `note` and is logged as a skip: no run
+# row (its next run in the window reads on from its last ok run), no gap,
+# as src/secondary_leg.Got's `skipped`.
+Fetched = collections.namedtuple("Fetched", "entries note gaps answered skipped",
+                                 defaults=(False, False))
 
 
 # CATCH-UP (21 October 2026, the parity audit's package 3). The gazette
@@ -179,8 +186,8 @@ class Source:
     wants_conn: bool = False
 
 
-def fetched(entries, note=None, gaps=(), answered=False):
-    return Fetched(list(entries), note, list(gaps), answered)
+def fetched(entries, note=None, gaps=(), answered=False, skipped=False):
+    return Fetched(list(entries), note, list(gaps), answered, skipped)
 
 
 _TAG = re.compile(r"<[^>]+>")
@@ -498,11 +505,14 @@ def feed_name(cc, code):
 
 
 def collect(conn, cc, client, today, config_dir=None, log=print, mod=None, window_days=WINDOW_DAYS,
-            read_text=True, only=None):
+            read_text=True, only=None, skips=None):
     """One country's gov docs: fetch (or mirror), classify, read the text of
     what title and summary missed (read_text; off in the readers' own tests,
     whose fixture clients serve listings, not documents), keep what is on our
-    ground, store. Returns (listed, kept, gaps)."""
+    ground, store. Returns (listed, kept, gaps). A source that skipped
+    (Fetched.skipped) is logged '[skip]' and, when `skips` is a list, its
+    code is appended to it (tools/country_gov_docs.py says so to the history
+    backfill, which then retries the period)."""
     global CATCH_UP_DAYS
     from src import db
     mod = mod or module(cc)
@@ -534,6 +544,11 @@ def collect(conn, cc, client, today, config_dir=None, log=print, mod=None, windo
                 type(exc).__name__, str(exc)[:200])])
         finally:
             CATCH_UP_DAYS = None
+        if result.skipped:
+            log("  [skip] {0}: {1}".format(feed, result.note or "not read this run"))
+            if skips is not None:
+                skips.append(src.code)
+            continue
         if catching:
             result = result._replace(note="{0}{1} run: read back {2} days".format(
                 (result.note + "; ") if result.note else "", CATCH_UP_MARK, window_days))

@@ -136,39 +136,60 @@ class SameSpeechTests(unittest.TestCase):
         self.assertTrue(callable(sp.run_pages))
 
 
+def fake_client(asked, roster_error=None):
+    with gzip.open(TSV, "rb") as fh:
+        blob = fh.read()
+    md5 = hashlib.md5(blob).hexdigest()
+    with open(os.path.join(FIX, "record-7020474.html"), encoding="utf-8") as fh:
+        page = fh.read()
+    client = mock.Mock()
+
+    def get_text(url, *a, **k):
+        asked.append(url)
+        return page
+
+    def get_json(url, *a, **k):
+        asked.append(url)
+        if "zenodo" in url:
+            return {"entries": [{"key": "SK_term_5.tsv", "size": len(blob),
+                                 "checksum": "md5:" + md5}]}
+        if roster_error is not None:
+            raise roster_error
+        return ROSTER
+
+    def get_bytes(url, *a, **k):
+        asked.append(url)
+        return blob
+
+    client.get_text.side_effect, client.get_json.side_effect = get_text, get_json
+    client.get_bytes.side_effect = get_bytes
+    return client, md5
+
+
+def main_out(argv):
+    import contextlib
+    import io
+    buf = io.StringIO()
+    with contextlib.redirect_stdout(buf):
+        rc = sv.main(argv)
+    return rc, buf.getvalue()
+
+
 class MainTests(unittest.TestCase):
     def test_reads_zenodo_and_only_the_open_data_roster(self):
-        with gzip.open(TSV, "rb") as fh:
-            blob = fh.read()
-        md5 = hashlib.md5(blob).hexdigest()
-        with open(os.path.join(FIX, "record-7020474.html"), encoding="utf-8") as fh:
-            page = fh.read()
+        from src import history_backfill as hb
         asked = []
-        client = mock.Mock()
-
-        def get_text(url, *a, **k):
-            asked.append(url)
-            return page
-
-        def get_json(url, *a, **k):
-            asked.append(url)
-            if "zenodo" in url:
-                return {"entries": [{"key": "SK_term_5.tsv", "size": len(blob),
-                                     "checksum": "md5:" + md5}]}
-            return ROSTER
-
-        def get_bytes(url, *a, **k):
-            asked.append(url)
-            return blob
-
-        client.get_text.side_effect, client.get_json.side_effect = get_text, get_json
-        client.get_bytes.side_effect = get_bytes
+        client, md5 = fake_client(asked)
         tmp = tempfile.mkdtemp()
         dbp = os.path.join(tmp, "s.db")
         argv = ["--term", "5", "--db", dbp, "--raw-dir", tmp]
         with mock.patch("src.robots_guard.guard", return_value=client):
-            rc = sv.main(argv)
+            rc, out = main_out(argv)
             self.assertEqual(rc, 3)                   # the unknown id is a gap
+            # 27 October 2026 (Chris approved): the roster was read, so the
+            # unknown id is the corpus's own: the period is done with it.
+            self.assertTrue(out.strip().splitlines()[-1].startswith(hb.PERMANENT_MARK), out)
+            self.assertEqual(hb.outcome(rc, out), ("done", False))
             asked_first = list(asked)
             self.assertEqual(sv.main(argv), 0)        # read whole: nothing to do
         self.assertTrue(all(u.startswith("https://zenodo.org/") or
@@ -182,6 +203,27 @@ class MainTests(unittest.TestCase):
         self.assertEqual(conn.execute("SELECT version, status FROM sk_record_reads WHERE "
                                       "doc_id = 'svkcorp/18543598/term-5'").fetchone(),
                          (md5[:12] + " 2010-01-01..2023-12-31", "read"))
+
+    def test_roster_not_read_is_transient_and_the_term_is_read_again(self):
+        from src import history_backfill as hb
+        asked = []
+        client, md5 = fake_client(asked, roster_error=sv.FetchError("u", "f", "s", 1, "down"))
+        tmp = tempfile.mkdtemp()
+        dbp = os.path.join(tmp, "s.db")
+        argv = ["--term", "5", "--db", dbp, "--raw-dir", tmp]
+        with mock.patch("src.robots_guard.guard", return_value=client):
+            rc, out = main_out(argv)
+            self.assertEqual(rc, 3)
+            self.assertNotIn(hb.PERMANENT_MARK, out)
+            self.assertEqual(hb.outcome(rc, out), ("partial", False))
+            conn = sqlite3.connect(dbp)
+            self.assertEqual(conn.execute("SELECT status, segments FROM sk_record_reads WHERE "
+                                          "doc_id = 'svkcorp/18543598/term-5'").fetchone(),
+                             ("partial", 0))
+            conn.close()
+            rc, out = main_out(argv)                  # not "already read whole"
+            self.assertEqual(rc, 3)
+            self.assertIn("speech(es) dated", out)
 
 
 if __name__ == "__main__":

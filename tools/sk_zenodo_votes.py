@@ -61,6 +61,20 @@ Classification is the open data's: tools/sk_rollcalls.py classified each
 division (its label and its print, taxonomy-sk) when it stored it; this
 reader adds positions only, so the "on our ground" counts stand as they are.
 
+PERMANENT GAPS (27 October 2026: Chris approved the follow-up to #486).
+Every gap line above is the dataset's own (src/history_backfill.
+PERMANENT_MARK): a name the term's roster lacks or holds twice, a vote whose
+positions disagree with the open data's totals or carry a code or club not
+understood, and so on; rereading the same files records the same lines. One
+exception: a vote "not in the open data's votes of the term" is permanent
+only once the term's open-data period (history backfill 'sk votes term-<t>')
+is done, since until then the open data may simply not have been read whole
+(the 9th term's open data is the weekly's, so for it this stays transient).
+A run that read the window whole with only permanent gap lines ends on
+src/history_backfill.permanent_line(): the backfill marks the period done
+with its gaps on record instead of rerunning it every night. Secret votes
+are counted, not gaps.
+
 Exit 0 when every vote in the window was filled or already had positions,
 3 when it stored what it could and recorded gaps, 1 when nothing could be
 read. ONE WRITER AT A TIME.
@@ -81,6 +95,7 @@ sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 from src import db, drain, sk_store, zenodo  # noqa: E402
+from src import history_backfill as hb  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
 from src.robots_guard import guard  # noqa: E402
 import sk_rollcalls as skr  # noqa: E402
@@ -97,6 +112,7 @@ NOT_MEMBER = ("NA", "-", "")
 NO_CLUB = skr.NO_CLUB
 CODES = frozenset(sk_store.POSITIONS)
 SHOW_IDS = 8
+NOT_IN_OPEN_DATA = "not in the open data's votes of the term (sk_divisions)"
 
 
 def name_key(name):
@@ -259,7 +275,7 @@ def fill(conn, term, docs, names, by_vote, roster, today, src, since, until, dry
             break
         div = have.get(vid)
         if div is None:
-            reject("not in the open data's votes of the term (sk_divisions)", vid)
+            reject(NOT_IN_OPEN_DATA, vid)
             continue
         if (doc["meeting"] is not None and div["meeting"] is not None
                 and doc["meeting"] != div["meeting"]) or \
@@ -309,6 +325,25 @@ def gap_lines(term, s):
         out.append("term {0}: {1} vote(s) not stored, {2} (e.g. {3})".format(
             term, len(vids), why, ", ".join(str(v) for v in sorted(vids)[:SHOW_IDS])))
     return out
+
+
+def open_data_done(conn, term):
+    """True when the history backfill's open-data period for the term
+    ('sk votes term-<t>') is done: every vote the open data lists is in
+    sk_divisions."""
+    try:
+        row = conn.execute("SELECT status FROM history_backfill_progress WHERE cc = 'sk' AND "
+                           "kind = 'votes' AND period = ?", ("term-{0}".format(term),)).fetchone()
+    except Exception:                                   # noqa: BLE001 (no table: no backfill)
+        return False
+    return bool(row) and row[0] == "done"
+
+
+def transient_reasons(conn, term, s):
+    """The rejection reasons of this run that a rerun could clear (see
+    PERMANENT GAPS above); every other gap line is the dataset's own."""
+    return [why for why in s["rejected"]
+            if why == NOT_IN_OPEN_DATA and not open_data_done(conn, term)]
 
 
 def _gap(conn, today, detail, dry_run, log):
@@ -393,6 +428,9 @@ def main(argv=None):
               json.dumps(dict(sorted(s["by_year"].items()))), s["already"], s["secret"],
               sum(len(v) for v in s["rejected"].values()), len(lines),
               "; stopped by the time budget, the rest next run" if s["cut"] else ""))
+    if lines and not s["cut"] and not transient_reasons(conn, args.term, s):
+        print(hb.permanent_line(len(lines), "names the term's roster lacks or holds twice, "
+                                            "votes the dataset and the open data disagree on"))
     conn.close()
     if s["cut"] or lines:
         return 3

@@ -907,7 +907,8 @@ SPEECHES.append(
          "the speeches dated 2010-2023 on our ground kept in sk_speeches (speech_id "
          "svkcorp/<term>/<row>), resumable by row. Then tools/sk_slopal.py: 330,183 speeches of "
          "2001-2024 in 3,302 pages of 100, read in the corpus's own order (not by date), "
-         "resumable by page; 95% of SloPal's 2010-2023 speeches are SVKCorp's too (measured on "
+         "resumable by page, and once read to its end no page is asked again until the "
+         "dataset's revision changes (--full or SK_SLOPAL_FULL=1 rereads all); 95% of SloPal's 2010-2023 speeches are SVKCorp's too (measured on "
          "225, 27 October 2026) and are not stored twice. The current (9th) term is in neither "
          "after 2024 and has no other route.",
          periods=tuple(Period("svkcorp-{0}".format(term), start, end,
