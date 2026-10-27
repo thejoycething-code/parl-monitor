@@ -12,6 +12,11 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 - **Terms in the source:** term 9, SNS (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** which electoral terms each member sat in (terms 1 to 9; the source gives no seat dates). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- marriage and family (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 weeks ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/sk-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: SNS (first 15 September 2026, last 15 October 2026).

@@ -12,6 +12,15 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 - **Terms in the source:** term 9, Slovenská národná strana (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** which electoral terms each member sat in (terms 1 to 9; the source gives no seat dates). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- abortion (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 16 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
+- sex-based rights (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/sk-5ca-*.csv).
+
 ## Votes on our ground (210)
 
 Recorded positions (210): “Z (za)” 124, “P (proti)” 62, “? (zdržal sa)” 15, “0 (neprítomný)” 7, “N (nehlasoval)” 2.

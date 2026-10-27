@@ -33,13 +33,13 @@ Family & Education
 
 ### 🔒 Background / Context
 
-What: Návrh poslancov Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ, Ľubice LAŠŠÁKOVEJ, Aleny NOVÁKOVEJ, Jozefa CECHA a Zdenky MAČICOVEJ na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine a o zmene a doplnení niektorých zákonov v znení neskorších predpisov. Who: [CAMPAIGNER: who brought it]. The decision lies with the Národná rada. Where it stands: [CAMPAIGNER: the current stage] (last recorded event: 2026-03-27). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Návrh poslancov Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ, Ľubice LAŠŠÁKOVEJ, Aleny NOVÁKOVEJ, Jozefa CECHA a Zdenky MAČICOVEJ na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine a o zmene a doplnení niektorých zákonov v znení neskorších predpisov. Who: [CAMPAIGNER: who brought it]. The decision lies with the Národná rada. Where it stands: Government's opinion: Proces ukončený (last recorded event: 2026-09-21). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: 121 with us, 35 against, 38 undecided or with no record (Národná rada). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Návrh poslancov Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ, Ľubice LAŠŠÁKOVEJ, Aleny NOVÁKOVEJ, Jozefa CECHA a Zdenky MAČICOVEJ na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (9/1252)
 - Who: [CAMPAIGNER: who brought it]; Národná rada
-- Stage: ? (2026-03-27)
+- Stage: Government's opinion: Proces ukončený (2026-09-21)
 - Next date: none published
 - 5CA summary: 121 with us, 35 against, 38 undecided or with no record (Národná rada).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
@@ -98,7 +98,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 47; all
 
 ### 🔒 What is happening that we are responding to?
 
-2026-09-15: the Národná rada voted on 'Návrh poslancov Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ, Ľubice LAŠŠÁKOVEJ, Aleny NOVÁKOVEJ, Jozefa CECHA...' (Za 78, Proti 0, Abst. 59).
+2026-09-21: Návrh poslancov Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ, Ľubice LAŠŠÁKOVEJ, Aleny NOVÁKOVEJ, Jozefa CECHA..., stage 'Government's opinion: Proces ukončený'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -129,7 +129,7 @@ N/A: AA emails carry the generic monthly-donation footer only.
 
 ### 🔒 Which sources do you want to include? Please provide the titles plus URLs:
 
-- Návrh poslancov Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ, Ľubice LAŠŠÁKOVEJ, Aleny NOVÁKOVEJ, Jozefa CECHA a Zdenky MAČICOVEJ na vydanie zákona, k... [Národná rada Slovenskej republiky]: https://www.nrsr.sk/web/Default.aspx?sid=zakony/cpt&ZakZborID=13&CisObdobia=9&ID=1252
+- Návrh poslancov Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ, Ľubice LAŠŠÁKOVEJ, Aleny NOVÁKOVEJ, Jozefa CECHA a Zdenky MAČICOVEJ na vydanie zákona, k... [Národná rada Slovenskej republiky]: https://www.slov-lex.sk/elegislativa/legislativne-procesy/SK/LP/2026/261
 - [CAMPAIGNER: a news report, in the list's language]
 - [CAMPAIGNER: the study or report behind the strongest argument]
 
@@ -162,9 +162,9 @@ Left blank at build time (rulebook cell 35).
 ## Builder tab
 
 - Tier: B (open parliamentary data, the SK store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
-- Subject: tier 1 `9/1252`, https://www.nrsr.sk/web/Default.aspx?sid=zakony/cpt&ZakZborID=13&CisObdobia=9&ID=1252, areas 9 (marriage and family).
-- Store takeaway: Bill, print (tlač) 1252, delivered to the House
-- Key dates: introduced 2026-03-27; last recorded event 2026-03-27; next none in the store (no Urgent proposed: news-only dates never trigger it).
+- Subject: tier 1 `9/1252`, https://www.slov-lex.sk/elegislativa/legislativne-procesy/SK/LP/2026/261, areas 9 (marriage and family).
+- Store takeaway: The government's opinion on print (tlač) 1252 (§ 70(2) of the Rules of Procedure): this step began on 21 September 2026 (the opinion round is over), as Slov-Lex records it; the bill's own stage at the Národná rada is not read.
+- Key dates: introduced 2026-09-21; last recorded event 2026-09-21; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-15; delivery 2026-11-05 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `9/1252`. Add a `bill_directions` line (direction with/against, why) to config/sk_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc sk --confirm-direction 9/1252 --by NAME`.
 - Readings of this bill's watched or tier-1 votes: 5 on file, 2 confirmed, 3 waiting.
@@ -172,7 +172,7 @@ Left blank at build time (rulebook cell 35).
   - `58250` 2026-09-15 Návrh poslancov Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ, Ľubice L...: draft
   - `58251` 2026-09-15 Návrh poslancov Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ, Ľubice L...: draft
 - Confirm in docs/5ca-sk-readings.md (tick, then `python3 tools/country_5ca.py --cc sk --sign-from-doc --by NAME`).
-- 5CA: nrsr marriage and family, from CONFIRMED readings only. Readings for area 9: 13 signed, 20 unsigned. Only signed readings place anyone; unsigned divisions appear in Comments as evidence.
+- 5CA: nrsr marriage and family, from CONFIRMED readings only. Readings for area 9: 13 signed, 20 unsigned; 2 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Recorded votes on the bill (5), newest last:
   - 2026-05-05 nrsr 'Návrh poslancov Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ, Ľubice LAŠŠÁKOVEJ,...' Za 144, Proti 0 Návrh prešiel
   - 2026-05-05 nrsr 'Návrh poslancov Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ, Ľubice LAŠŠÁKOVEJ,...' Za 145, Proti 0 Návrh prešiel
@@ -188,3 +188,4 @@ Changelog:
 - 2026-10-12 tools/country_briefs.py drafted every cell
 - 2026-10-13 tools/country_briefs.py refreshed by the builder
 - 2026-10-20 tools/country_briefs.py refreshed by the builder
+- 2026-10-27 tools/country_briefs.py refreshed by the builder

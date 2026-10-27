@@ -12,6 +12,10 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 - **Terms in the source:** term 6, SMER – SD; term 7, SMER - SD; term 8, SMER - SD; term 9, SMER – sociálna demokracia (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** which electoral terms each member sat in (terms 1 to 9; the source gives no seat dates). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: SMER - SD (first 8 December 2023, last 27 June 2024).

@@ -2141,15 +2141,21 @@
       "sha256": "a3430207275bfc04342b1bc1c069c40913cebd50c9fc19952041ca59978cf675"
     },
     "2026-10-27": {
-      "bytes": 297340,
+      "bytes": 1037805,
       "feeds": [
         "au-rollcalls",
+        "sk-agenda",
+        "sk-govdocs",
+        "sk-petitions",
+        "sk-pq-answers",
+        "sk-rollcalls",
+        "sk-slovlex",
         "us-division-brief"
       ],
-      "files": 2,
+      "files": 184,
       "published_by": "local",
-      "published_utc": "2026-10-27T01:40:11Z",
-      "sha256": "400d691ea0adb85f8b10e9d52b47926f2ac23da5eac5501fa76af34cea91fef4"
+      "published_utc": "2026-10-27T02:06:53Z",
+      "sha256": "eb276370590bef47fe56e267c14b80dbb9242f56e4882add6240480aa15b49cd"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
