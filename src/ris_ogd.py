@@ -31,9 +31,12 @@ WHAT THIS MODULE ENFORCES, for every RIS request any collector makes
     follow on their own) 20:00 to 05:00, or a Saturday or Sunday, or an
     Austrian public holiday (HOLIDAYS: the 13 statutory days of the
     Feiertagsruhegesetz, Easter computed). Outside it a request is never
-    sent: RisClosed is raised, which the readers record as a gap and skip.
-    The window is asked again before EVERY request, so a run that crosses
-    05:00 on a weekday stops there.
+    sent: RisClosed is raised. A reader asks the window first
+    (RisClient.closed) and, outside it, skips cleanly: a [skip] line, no gap,
+    no failed run (src/secondary_leg_sources/at.py; gov docs 'bgbl' and
+    'begut' since 27 October 2026, Chris approved). The window is asked
+    again before EVERY request, so a run that crosses 05:00 on a weekday
+    stops there, with a gap for what was left unread.
   * THE ADDRESS: only the Mac Mini's address was given to RIS-IT Support, so
     a run on GitHub's runners (GITHUB_ACTIONS=true) never asks RIS.
   * THE PACE: at least GAP_S (2.0 s) between the end of one RIS request and
@@ -236,8 +239,14 @@ class RisClient:
     def __getattr__(self, name):
         return getattr(self._client, name)
 
+    def closed(self):
+        """Why RIS may not be asked at all now (outside the window, or on
+        GitHub's runners), or None: a reason to skip, not a gap. The cap and
+        the URL checks are refusal()'s."""
+        return refusal(self._now() if self._now else None, self._env)
+
     def refusal(self, url=None):
-        why = refusal(self._now() if self._now else None, self._env)
+        why = self.closed()
         if why:
             return why
         if url is not None:

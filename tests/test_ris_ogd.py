@@ -340,12 +340,29 @@ class ReaderTests(unittest.TestCase):
             at.fetch_bgbl(ris(served), "2014-12-31", conn=conn, window_days=366)
         self.assertIn("Kundmachung.Von=2013-12-30&Kundmachung.Bis=2014-12-31", served.asked[0])
 
-    def test_outside_the_window_a_gap_and_nothing_asked(self):
+    def test_outside_the_window_a_skip_and_nothing_asked(self):
+        # 27 October 2026 (Chris approved): a skip, not a gap, as the
+        # secondary-legislation source does.
+        served = Served([("Bundesrecht", fx("bgbl-search.json")), ("Begut", fx("begut-search.json"))])
+        for fetch in (at.fetch_bgbl, at.fetch_begut):
+            res = fetch(ris(served, now=at_utc(2026, 10, 23, 16, 29)), TODAY, conn=store_with_runs())
+            self.assertEqual(served.asked, [])
+            self.assertEqual((res.entries, res.gaps, res.skipped), ([], [], True))
+            self.assertIn("outside the RIS window", res.note)
+
+    def test_on_githubs_runners_a_skip_and_nothing_asked(self):
         served = Served([("Bundesrecht", fx("bgbl-search.json"))])
-        res = at.fetch_bgbl(ris(served, now=at_utc(2026, 10, 23, 16, 29)), TODAY, conn=store_with_runs())
+        res = at.fetch_bgbl(ris(served, env={"GITHUB_ACTIONS": "true"}), TODAY, conn=store_with_runs())
         self.assertEqual(served.asked, [])
-        self.assertEqual(res.entries, [])
-        self.assertIn("outside the RIS window", res.gaps[0])
+        self.assertEqual((res.gaps, res.skipped), ([], True))
+        self.assertIn("Mac Mini only", res.note)
+
+    def test_over_the_cap_is_still_a_gap(self):
+        served = Served([("Bundesrecht", fx("bgbl-search.json"))])
+        res = at.fetch_bgbl(ris(served, max_requests=0), TODAY, conn=store_with_runs())
+        self.assertEqual(served.asked, [])
+        self.assertFalse(res.skipped)
+        self.assertIn("no bulk downloads", res.gaps[0])
 
     def test_paging_stops_at_the_hits(self):
         big = fx("bgbl-search.json")
@@ -410,6 +427,27 @@ class CollectTests(unittest.TestCase):
         runs = {r[0]: r[1] for r in self.conn.execute("SELECT source, ok FROM gov_doc_runs WHERE cc='at'")}
         self.assertEqual(runs, {"bgbl": 1, "begut": 1})
         self.assertEqual(len(self.served.asked), 2)
+
+    def test_outside_the_window_no_gap_no_run_row_and_the_backfill_retries(self):
+        # 27 October 2026 (Chris approved): skipped sources leave no gap and no
+        # gov_doc_runs row; tools/country_gov_docs.py's line keeps the history
+        # backfill's period open (src/history_backfill.outcome: 'partial').
+        from src import history_backfill as hb
+        R.reset()
+        conn = store_with_runs()
+        served = Served([("Applikation=BgblAuth", fx("bgbl-search.json"))])
+        skips, logged = [], []
+        listed, kept, gaps = G.collect(
+            conn, "at", ris(served, now=at_utc(2026, 10, 23, 16, 29)), TODAY, read_text=False,
+            log=logged.append, only={"bgbl", "begut"}, skips=skips)
+        self.assertEqual((listed, kept, gaps, served.asked), (0, 0, 0, []))
+        self.assertEqual(skips, ["bgbl", "begut"])
+        self.assertTrue(any(l.startswith("  [skip] at-govdocs-bgbl: outside the RIS window")
+                            for l in logged))
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM gov_doc_runs").fetchone()[0], 0)
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM gaps").fetchone()[0], 0)
+        line = "at-govdocs: 2 source(s) skipped, not asked now (bgbl, begut); they wait for next run"
+        self.assertEqual(hb.outcome(0, line), ("partial", False))
 
     def test_the_draft_deadline_is_a_countdown_row(self):
         got = G.deadline_rows(self.conn, "at", TODAY, "2027-01-31")
