@@ -756,12 +756,18 @@ def _track(b):
     return home_page._track_html(b["track"], track_labels(b["track"]))
 
 
-def visible_sis(sis_rows, bills_by_id, labels):
+def visible_sis(sis_rows, bills_by_id, labels, found=None, hidden=None):
+    """The SIs tab's rows. An SI kept on a term alone (reason "taxonomy") that
+    the session judge scored 0 (src/loose.py) goes to `hidden`; one made
+    under an Act on the board stays, whatever its title."""
+    from src import loose
     out = []
     for s in sis_rows:
         areas = _json(s.get("areas"), []) or []
         if s.get("reason") == "taxonomy" and areas and all(a in HIDDEN for a in areas):
             continue                         # migration only: shown nowhere
+        if s.get("reason") == "taxonomy" and loose.set_aside(found or {}, "uk_sis", s.get("id"), hidden, s.get("name"), s.get("url")):
+            continue
         acts = _json(s.get("acts"), []) or []
         parent = bills_by_id.get(s.get("bill_id"))
         out.append({"t": s.get("name"), "u": s.get("url"), "p": s.get("paper") or "", "pr": s.get("procedure"),
@@ -771,7 +777,8 @@ def visible_sis(sis_rows, bills_by_id, labels):
     return out
 
 
-def index_html(bills, sis_rows, labels, built=None):
+def index_html(bills, sis_rows, labels, built=None, verdicts=None):
+    from src import loose
     by_id = {b["id"]: b for b in bills if b["id"] is not None}
     data = []
     for b in bills:
@@ -779,7 +786,8 @@ def index_html(bills, sis_rows, labels, built=None):
         data.append({"s": b["slug"], "t": b["title"], "l": b["leg"], "tag": b["house_tag"], "ar": b["areas"], "w": b["why"],
                      "tr": _track(b), "st": b["stage"], "d": b["dates"], "nx": b["next_text"], "live": b["status"] == "live",
                      "act": b["is_act"], "cn": b["closed_note"] or "", "am": line})
-    sis = visible_sis(sis_rows, by_id, labels)
+    hidden = []
+    sis = visible_sis(sis_rows, by_id, labels, verdicts, hidden)
     notes = {"senedd": "No Senedd bill on our issues in the store: the Senedd's bills (sd_bills) match none of our terms yet.",
              "stormont": "No Stormont bill on the board.", "holyrood": "No Holyrood bill on the board."}
     issues = sorted({a for b in bills for a in b["areas"]} | {a for s in sis for a in s["ar"]})
@@ -797,7 +805,8 @@ def index_html(bills, sis_rows, labels, built=None):
             '<p class="bl-foot">The board is the week\'s edition (Home\'s Bills card) with the bills that have closed. Stages, sponsors and '
             'sitting dates are the Bills API\'s; amendments are those the weekly sweep stored, "ours" being the ones on our issues. '
             'Acts are the bills that received Royal Assent. SIs are the statutory instruments laid in this Parliament on our issues, or made '
-            'under an Act on the board, with the end of the objection period as Parliament\'s procedure record dates it.</p>')
+            'under an Act on the board, with the end of the objection period as Parliament\'s procedure record dates it.</p>' +
+            loose.hidden_html(hidden, "SI", "SIs"))
     return _page("Bills", body, _data("BL", {"bills": data, "sis": sis, "notes": notes}), INDEX_JS)
 
 
@@ -980,7 +989,7 @@ def bill_html(b):
 
 def write(site_dir, conn, areas=None, markdown=None, edition_date=None, built=None):
     """Write site_dir/bills.html and site_dir/bills/<slug>.html; returns the paths."""
-    from src import brand, home_page
+    from src import brand, home_page, loose
     bills, sis_rows = gather(conn, markdown, areas, edition_date, site_dir)
     out_dir = os.path.join(site_dir, "bills")
     os.makedirs(out_dir, exist_ok=True)
@@ -989,7 +998,7 @@ def write(site_dir, conn, areas=None, markdown=None, edition_date=None, built=No
     paths = []
     path = os.path.join(site_dir, "bills.html")
     with open(path, "w", encoding="utf-8") as handle:
-        handle.write(home_page.wrap(brand.inject(index_html(bills, sis_rows, areas or {}, built)), "bills.html"))
+        handle.write(home_page.wrap(brand.inject(index_html(bills, sis_rows, areas or {}, built, loose.verdicts(conn))), "bills.html"))
     paths.append(path)
     for b in bills:
         rel = "bills/{0}.html".format(b["slug"])
