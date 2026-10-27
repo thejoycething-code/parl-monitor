@@ -1091,7 +1091,16 @@ SPECS = {
         position_words={"Z": "za", "P": "proti", "?": "zdržal sa", "N": "nehlasoval",
                         "0": "neprítomný"},
         party_note="The club the vote page groups each member under (no club: independent). "
-                   "Positions are the Národná rada's codes, with its word beside each."),
+                   "Positions are the Národná rada's codes, with its word beside each.",
+        # 27 October 2026: Chris, "build the Zenodo readers". CC BY 4.0 asks
+        # for the credit wherever the rows appear (sk_divisions.positions_src
+        # 'zenodo:...'; sk_speeches 'svkcorp/...').
+        notes=("Positions on votes from 2010 to 2024 that the Národná rada's own pages were not "
+               "read for: Vladimír Müller, National Council of Slovak Republic Parliamentary "
+               "Voting Dataset (2002 - 2024), Zenodo, doi:10.5281/zenodo.18818472, CC BY 4.0, "
+               "each vote stored only where its totals agree with the Národná rada's open data. "
+               "Speeches of 2010 to 2023: SVKCorp, Michal Mochtak, Zenodo "
+               "doi:10.5281/zenodo.7020474, CC BY 4.0, and SloPal (NaiveNeuron), CC BY 4.0.",)),
     "hr": Spec(
         "hr", "SELECT slug, name, party, 'Hrvatski sabor', constituency, "
               "mandate = 'Aktivan' FROM hr_members",

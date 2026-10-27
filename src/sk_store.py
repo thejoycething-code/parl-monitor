@@ -45,6 +45,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 
 SCHEMA = (
     """CREATE TABLE IF NOT EXISTS sk_members (
@@ -385,3 +386,52 @@ def slovlex_by_bill(conn):
         if r["bill_key"]:
             out.setdefault(r["bill_key"], r)
     return out
+
+
+# --- one speech, two corpora (27 October 2026: Chris, "build the Zenodo readers") ---
+#
+# The NR SR's plenary speeches of 2010 to 2023 come from two published
+# corpora built from the same transcripts: SloPal (tools/sk_slopal.py,
+# speech_id 'slopal/...') and SVKCorp (tools/sk_svkcorp.py, 'svkcorp/...').
+# Measured on 27 October 2026: of 225 SloPal speeches dated 2010-2023 (three
+# pages of its corpus), 156 have a SVKCorp speech of the same day with the
+# same words and 58 more one that starts with them; 11 have none. So each
+# reader asks, before it stores a speech, whether the other corpus's copy is
+# already stored: the same sitting day, and the same words (letters and
+# digits only, case folded) or, for a speech of 200 characters or more, the
+# one's first 200 inside the other. Only rows on our ground are stored, so a
+# day holds a handful to compare.
+
+SAME_SPEECH_PREFIX = 200
+_NOT_WORD = re.compile(r"[^\w]+")
+
+
+def speech_words(text):
+    return " ".join(_NOT_WORD.sub(" ", text or "").split()).casefold()
+
+
+def same_speech(a, b):
+    """Two speeches' words (speech_words) are the same speech."""
+    if not a or not b:
+        return False
+    if a == b:
+        return True
+    if min(len(a), len(b)) < SAME_SPEECH_PREFIX:
+        return False
+    return a[:SAME_SPEECH_PREFIX] in b or b[:SAME_SPEECH_PREFIX] in a
+
+
+def stored_copy(conn, date, text, other_prefix):
+    """The speech_id of another corpus's stored copy of this speech (rows
+    whose speech_id starts with other_prefix, 'slopal/' or 'svkcorp/', on the
+    same date), or None."""
+    words = speech_words(text)
+    try:
+        rows = conn.execute("SELECT speech_id, text FROM sk_speeches WHERE date = ? AND "
+                            "speech_id LIKE ?", (date, other_prefix + "%")).fetchall()
+    except Exception:                                   # noqa: BLE001 (no table yet)
+        return None
+    for sid, other in rows:
+        if same_speech(words, speech_words(other)):
+            return sid
+    return None
