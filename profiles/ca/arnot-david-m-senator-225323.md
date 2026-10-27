@@ -13,7 +13,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-- Free speech, privacy and civil liberties (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
+- Free speech, privacy and civil liberties (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
 
 ## Party history
@@ -73,7 +73,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 ## Attendance
 
 - **Plenary**: present at 80 of 86 sitting(s) (5 excused or with a reason given), 2025-05-26 to 2026-06-18.
-- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 49 of 54 sitting(s), 2025-09-24 to 2026-10-08.
+- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 49 of 56 sitting(s), 2025-09-24 to 2026-10-22.
 - **The Standing Senate Committee on Human Rights**: attended 15 of 22 sitting(s), 2025-10-20 to 2026-10-05.
 - **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 2 sitting(s) as a member (absences not recorded), 2025-11-17 to 2025-11-18.
 

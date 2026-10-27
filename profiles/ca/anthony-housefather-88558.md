@@ -62,6 +62,12 @@ The latest 20:
 
 61 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+|  | [An Act to amend the Assisted Human Reproduction Act](https://www.parl.ca/legisinfo/en/bill/42-1/c-404) | 42-1/C-404 | sponsor | surrogacy and embryology |
+
 ## Debates on our ground they spoke in (62)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.

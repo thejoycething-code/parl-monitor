@@ -47,12 +47,13 @@ Every vote:
 | 14 Dec 2022 | Did not vote | Non-affiliated (at the vote) | [Online Streaming Act - C-11 - TRCM No. 3 - Report on bill with amendments and observations - Adoption of Committee Report; on: An Act to am…](https://sencanada.ca/en/in-the-chamber/votes/details/597012/44-1) · **watched** | free speech and civil liberties, tier 2 |
 | 25 Oct 2022 | Did not vote | Non-affiliated (at the vote) | [Online Streaming Act - C-11 - Second Reading; on: An Act to amend the Broadcasting Act and to make related and consequential amendments to…](https://sencanada.ca/en/in-the-chamber/votes/details/590158/44-1) · **watched** | free speech and civil liberties, tier 2 |
 
-## Debates on our ground they spoke in (11)
+## Debates on our ground they spoke in (12)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 22 Oct 2026 | [Hon. Pamela Wallin, O.C.](https://sencanada.ca/en/content/sen/chamber/451/debates/095db_2026-10-22-e) | Senate | 1 | assisted dying |
 | 10 Jun 2026 | [Tributes - The Honourable Marilou McPhedran, C.M.](https://sencanada.ca/en/content/sen/chamber/451/debates/081db_2026-06-10-e) | Senate | 1 | abortion |
 | 1 Jun 2026 | [Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural places)](https://sencanada.ca/en/content/sen/committee/451/ridr/22ev-57737-e) | Senate committee RIDR | 5 | free speech and civil liberties, religious freedom |
 | 7 May 2026 | [The Senate - Motion to Refer Subject Matter of Bills C-20, C-25 and C-30 to Certain Committees - Debate](https://sencanada.ca/en/content/sen/chamber/451/debates/073db_2026-05-07-e) | Senate | 1 | assisted dying |

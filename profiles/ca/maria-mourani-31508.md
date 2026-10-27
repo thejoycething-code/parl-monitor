@@ -56,6 +56,15 @@ Every vote:
 | 16 Nov 2010 | Nay | Bloc Québécois (at the vote) | [Bill C-22, An Act respecting the mandatory reporting of Internet child pornography by persons who provide an Internet service (report stage…](https://www.ourcommons.ca/members/en/votes/40/3/128) | free speech and civil liberties, tier 2 |
 | 21 Apr 2010 | Yea | Bloc Québécois (at the vote) | [2nd reading of Bill C-384, An Act to amend the Criminal Code (right to die with dignity); on: An Act to amend the Criminal Code (right to d…](https://www.ourcommons.ca/members/en/votes/40/3/34) · **against us** (confirmed reading) | assisted dying, tier 2 |
 
+## Bills and items on our ground they authored or introduced (4)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+|  | [An Act to amend the Criminal Code (exploitation and trafficking in persons)](https://www.parl.ca/legisinfo/en/bill/41-2/c-452) | 41-2/C-452 | sponsor | prostitution and trafficking |
+|  | [An Act to amend the Criminal Code (exploitation and trafficking in persons)](https://www.parl.ca/legisinfo/en/bill/41-1/c-452) | 41-1/C-452 | sponsor | prostitution and trafficking, **watched** |
+|  | [An Act to amend the Criminal Code (trafficking in persons)](https://www.parl.ca/legisinfo/en/bill/40-3/c-612) | 40-3/C-612 | sponsor | prostitution and trafficking |
+|  | [An Act to amend the Criminal Code (trafficking in persons)](https://www.parl.ca/legisinfo/en/bill/40-3/c-602) | 40-3/C-602 | sponsor | prostitution and trafficking |
+
 ## Debates on our ground they spoke in (12)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.

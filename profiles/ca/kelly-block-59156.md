@@ -62,11 +62,15 @@ The latest 20:
 
 86 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (5)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 6 Nov 2025 | [An Act to amend the Criminal Code (mischief - religious property)](https://www.parl.ca/legisinfo/en/bill/45-1/c-255) | 45-1/C-255 | sponsor | religious freedom, **watched** |
+|  | [Protection of Freedom of Conscience Act](https://www.parl.ca/legisinfo/en/bill/44-1/c-230) | 44-1/C-230 | sponsor | assisted dying, religious freedom, **watched** |
+|  | [Protection of Freedom of Conscience Act](https://www.parl.ca/legisinfo/en/bill/43-2/c-268) | 43-2/C-268 | sponsor | assisted dying, religious freedom |
+|  | [An Act to amend the Criminal Code (trafficking in persons)](https://www.parl.ca/legisinfo/en/bill/41-2/c-517) | 41-2/C-517 | sponsor | prostitution and trafficking |
+|  | [An Act to amend the Criminal Code (trafficking in persons)](https://www.parl.ca/legisinfo/en/bill/41-1/c-517) | 41-1/C-517 | sponsor | prostitution and trafficking |
 
 ## Debates on our ground they spoke in (54)
 

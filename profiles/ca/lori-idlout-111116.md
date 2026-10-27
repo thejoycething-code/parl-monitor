@@ -80,7 +80,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 13 Jun 2022 | [Government Business No. 16 - Proceedings on Bill C-11 (Bill C-11)](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-87/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 11 May 2022 | [Online Streaming Act (Bill C-11)](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-69/hansard) | House of Commons | 3 | free speech and civil liberties |
 
-## Declared interests (12)
+## Declared interests (13)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
@@ -94,6 +94,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | Liabilities | Line of credit with the Royal Bank of Canada |  |  |  |
 | Liabilities | Mortgage with the Royal Bank of Canada |  |  |  |
 | Other Sources of Income (Last and Next 12 months) | Rental income |  |  |  |
+| Sponsored travel | London, United Kingdom: Liberal International ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=96037811-38d1-f111-81b4-001dd8b72449), made public 23 October 2026) | Invited speaker at the London Security Conference |  | 2026-09-06 to 2026-09-09 |
 | Sponsored travel | Taipei Taiwan: Taipei Economic and Cultural Office in Canada ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=e0901f77-dd71-ef11-818d-001dd8b72449), made public 10 September 2024) | Promote exchange and cooperation on Indigenous affairs between Canada and Taiwan. |  | 2024-07-15 to 2024-07-20 |
 | Trusts | The trust was established as authorized by the Conflict of Interest and Ethics Commissioner, under section 19 of the Code, to entrust my interest in a private corporation that is a party to contracts with the Government of Canada. The trust was not established for political reasons and I am ordered by the Conflict of Interest and Ethics Commissioner, as required by paragraph 41.3 (1) b) of the Parliament of Canada Act, not to derive any income from it, including the distribution of assets on its termination, for the purpose of financing a nomination contest, a leadership contest or an electoral campaign. |  |  |  |
 

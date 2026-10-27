@@ -61,12 +61,13 @@ The latest 20:
 
 36 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (54)
+## Debates on our ground they spoke in (55)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 22 Oct 2026 | [Business of Supply - Opposition Motion - Funding of the Cultural Sector](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-153/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 24 Sep 2026 | [Protecting Young Persons from Exposure to Pornography Act (Bill S-209)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-143/hansard) | House of Commons | 3 | free speech and civil liberties |
 | 16 Jun 2026 | [Combatting Hate Act (Bill C-9)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-137/hansard) | House of Commons | 1 | free speech and civil liberties, religious freedom |
 | 15 Jun 2026 | [Combatting Hate Act - Bill C-9 - Time Allocation Motion](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-136/hansard) | House of Commons | 1 | free speech and civil liberties, religious freedom |
@@ -86,9 +87,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 24 Sep 2024 | [Business of Supply - Opposition Motion - Confidence in the Prime Minister and the Government](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-342/hansard) | House of Commons | 1 | assisted dying |
 | 7 Jun 2024 | [Online Harms Act (Bill C-63)](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-327/hansard) | House of Commons | 4 | parental rights and education, free speech and civil liberties |
 | 7 May 2024 | [Stopping Internet Sexual Exploitation Act (Bill C-270)](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-310/hansard) | House of Commons | 1 | parental rights and education, free speech and civil liberties, prostitution and trafficking |
-| 15 Feb 2024 | [Women’s Economic Empowerment; Human Trafficking of Women, Girls and Gender Diverse People; Committee Business](https://www.ourcommons.ca/DocumentViewer/en/44-1/FEWO/meeting-97/evidence) | House of Commons committee FEWO | 1 | free speech and civil liberties |
 
-34 earlier debate(s) are in the store.
+35 earlier debate(s) are in the store.
 
 ## Committees and groups (2)
 

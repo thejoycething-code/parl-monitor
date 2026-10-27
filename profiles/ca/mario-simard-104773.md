@@ -61,12 +61,13 @@ The latest 20:
 
 36 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (32)
+## Debates on our ground they spoke in (33)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 22 Oct 2026 | [Business of Supply - Opposition Motion - Funding of the Cultural Sector](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-153/hansard) | House of Commons | 1 | assisted dying |
 | 16 Jun 2026 | [Combatting Hate Act (Bill C-9)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-137/hansard) | House of Commons | 1 | free speech and civil liberties, religious freedom |
 | 10 Mar 2026 | [Government Business No. 6 - Proceedings on Bill C-9 - Motion That Debate Be Not Further Adjourned (Bill C-9)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-93/hansard) | House of Commons | 1 | free speech and civil liberties, religious freedom |
 | 10 Feb 2026 | [Business of Supply - Opposition Motion - Serious crimes and refugee claims](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-83/hansard) | House of Commons | 1 | assisted dying |
@@ -86,9 +87,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 28 Sep 2023 | [Business of Supply - Opposition Motion - Carbon Taxes](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-226/hansard) | House of Commons | 1 | assisted dying |
 | 14 Jun 2023 | [Canada Early Learning and Child Care Act (Bill C-35)](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-213/hansard) | House of Commons | 2 | assisted dying |
 | 1 Jun 2023 | [Business of Supply - Opposition Motion - Carbon Tax](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-204/hansard) | House of Commons | 1 | assisted dying |
-| 24 Oct 2022 | [Committees of the House - Citizenship and Immigration](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-116/hansard) | House of Commons | 1 | organ donation |
 
-12 earlier debate(s) are in the store.
+13 earlier debate(s) are in the store.
 
 ## Notes
 

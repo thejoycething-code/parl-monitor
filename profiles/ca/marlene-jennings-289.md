@@ -36,6 +36,12 @@ Every vote:
 | 8 Dec 2010 | Yea | Liberal (at the vote) | [Concurrence at report stage of Bill C-389, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender…](https://www.ourcommons.ca/members/en/votes/40/3/141) · **watched** · **against us** (confirmed reading) · their vote meant: to approve Bill C-389 (gender identity and gender expression) at report stage, as amended so far, so it goes to third reading (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 | 16 Nov 2010 | Nay | Liberal (at the vote) | [Bill C-22, An Act respecting the mandatory reporting of Internet child pornography by persons who provide an Internet service (report stage…](https://www.ourcommons.ca/members/en/votes/40/3/128) | free speech and civil liberties, tier 2 |
 
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+|  | [An Act to amend the Immigration and Refugee Protection Act (victim - trafficking in persons)](https://www.parl.ca/legisinfo/en/bill/40-3/c-269) | 40-3/C-269 | sponsor | prostitution and trafficking |
+
 ## Debates on our ground they spoke in (5)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.

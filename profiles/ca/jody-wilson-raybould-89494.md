@@ -60,10 +60,12 @@ The latest 20:
 
 17 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (3)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+|  | [An Act to amend An Act to amend the Criminal Code (exploitation and trafficking in persons)](https://www.parl.ca/legisinfo/en/bill/42-1/c-38) | 42-1/C-38 | sponsor | prostitution and trafficking |
+|  | [An Act to amend the Canadian Human Rights Act and the Criminal Code](https://www.parl.ca/legisinfo/en/bill/42-1/c-16) | 42-1/C-16 | sponsor | sex-based rights, **watched** |
 |  | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying)](https://www.parl.ca/legisinfo/en/bill/42-1/c-14) | 42-1/C-14 | sponsor | assisted dying |
 
 ## Debates on our ground they spoke in (33)

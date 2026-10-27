@@ -61,12 +61,13 @@ The latest 20:
 
 34 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (25)
+## Debates on our ground they spoke in (26)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 22 Oct 2026 | [Business of Supply - Opposition Motion - Funding of the Cultural Sector](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-153/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 2 Jun 2026 | [Arab Heritage Month Act (Bill S-227)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-127/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 12 Jun 2025 | [Business of Supply - Main Estimates and Supplementary Estimates (A), 2025-26](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-14/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 5 Dec 2024 | [Committees of the House - Foreign Affairs and International Development](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-383/hansard) | House of Commons | 3 | abortion, assisted dying, free speech and civil liberties |
@@ -86,9 +87,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 7 Jun 2021 | [Bill C-10, An Act to Amend the Broadcasting Act](https://www.ourcommons.ca/DocumentViewer/en/43-2/CHPC/meeting-40/evidence) | House of Commons committee CHPC | 1 | free speech and civil liberties |
 | 18 May 2021 | [Bill C-10, An Act to Amend the Broadcasting Act](https://www.ourcommons.ca/DocumentViewer/en/43-2/CHPC/meeting-35/evidence) | House of Commons committee CHPC | 1 | free speech and civil liberties |
 | 17 May 2021 | [Bill C-10, An Act to Amend the Broadcasting Act](https://www.ourcommons.ca/DocumentViewer/en/43-2/CHPC/meeting-34/evidence) | House of Commons committee CHPC | 4 | free speech and civil liberties |
-| 14 May 2021 | [Bill C-10, An Act to Amend the Broadcasting Act](https://www.ourcommons.ca/DocumentViewer/en/43-2/CHPC/meeting-33/evidence) | House of Commons committee CHPC | 2 | free speech and civil liberties |
 
-5 earlier debate(s) are in the store.
+6 earlier debate(s) are in the store.
 
 ## Declared interests (9)
 

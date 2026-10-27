@@ -37,12 +37,13 @@ Every vote:
 | 4 Jun 2026 | Nay | Government Representative Office (at the vote) | [Combatting Hate Act - C-9 - Third Reading - Amendment (Sen. Martin); on: An Act to amend the Criminal Code (hate propaganda, hate crime and…](https://sencanada.ca/en/in-the-chamber/votes/details/700344/45-1) · **watched** · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 | 3 Jun 2026 | Nay | Government Representative Office (at the vote) | [Combatting Hate Act - C-9 - RIDR No. 3 - Report on bill with amendments and observations - Adoption of Committee Report; on: An Act to amen…](https://sencanada.ca/en/in-the-chamber/votes/details/699935/45-1) · **watched** · their vote meant: against adopting the report (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 
-## Debates on our ground they spoke in (10)
+## Debates on our ground they spoke in (11)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 22 Oct 2026 | [Canadian Heritage - Protection of Minors in Pornographic Industry](https://sencanada.ca/en/content/sen/chamber/451/debates/095db_2026-10-22-e) | Senate | 2 | free speech and civil liberties |
 | 10 Jun 2026 | [Canadian Heritage - News Media](https://sencanada.ca/en/content/sen/chamber/451/debates/081db_2026-06-10-e) | Senate | 1 | free speech and civil liberties |
 | 4 Jun 2026 | [Canadian Heritage - Canadian Content](https://sencanada.ca/en/content/sen/chamber/451/debates/079db_2026-06-04-e) | Senate | 1 | free speech and civil liberties |
 | 4 Jun 2026 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-9)](https://sencanada.ca/en/content/sen/chamber/451/debates/079db_2026-06-04-e) | Senate | 23 | free speech and civil liberties, religious freedom |

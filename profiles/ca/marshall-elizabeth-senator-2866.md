@@ -14,7 +14,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 ## 5CA placement
 
 - Assisted dying (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
-- Free speech, privacy and civil liberties (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
+- Free speech, privacy and civil liberties (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
 - Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
 
@@ -67,6 +67,12 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 9 Jun 2016 | [Criminal Code - Bill to Amend - Third Reading - Debate Continued (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/046db_2016-06-09-e) | Senate | 3 | assisted dying |
 | 2 Jun 2016 | [Criminal Code - Bill to Amend - Second Reading - Debate Adjourned (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/042db_2016-06-02-e) | Senate | 1 | abortion, assisted dying |
 | 25 Oct 2012 | [Question of Privilege - Speaker's Ruling Reserved](https://sencanada.ca/en/content/sen/chamber/411/debates/112db_2012-10-25-e) | Senate | 1 | free speech and civil liberties |
+
+## Attendance
+
+- **Plenary**: present at 45 of 58 sitting(s) (11 excused or with a reason given), 2025-05-26 to 2026-03-12.
+
+Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 
 ## Notes
 

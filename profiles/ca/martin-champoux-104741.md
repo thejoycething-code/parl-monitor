@@ -61,12 +61,14 @@ The latest 20:
 
 36 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (82)
+## Debates on our ground they spoke in (84)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 22 Oct 2026 | [Canadian Identity and Culture](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-153/hansard) | House of Commons | 1 | free speech and civil liberties |
+| 22 Oct 2026 | [Business of Supply - Opposition Motion - Funding of the Cultural Sector](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-153/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 21 Oct 2026 | [Safe Social Media Act (Bill C-34)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-152/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 8 Oct 2026 | [Anne-Claire Poirier](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-148/hansard) | House of Commons | 1 | abortion, prostitution and trafficking |
 | 16 Jun 2026 | [Combatting Hate Act (Bill C-9)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-137/hansard) | House of Commons | 2 | free speech and civil liberties, religious freedom |
@@ -85,10 +87,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 10 Jun 2025 | [Business of Supply - Opposition Motion - Canada Carbon Rebate and Payment to Quebec](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-12/hansard) | House of Commons | 1 | assisted dying |
 | 5 Dec 2024 | [Justice](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-383/hansard) | House of Commons | 1 | conversion practices, free speech and civil liberties, religious freedom |
 | 5 Dec 2024 | [Committees of the House - Resumption of Debate on the Motion for Concurrence](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-383/hansard) | House of Commons | 1 | abortion |
-| 4 Dec 2024 | [Protection of Freedom of Expression](https://www.ourcommons.ca/DocumentViewer/en/44-1/CHPC/meeting-145/evidence) | House of Commons committee CHPC | 16 | free speech and civil liberties |
-| 2 Dec 2024 | [Protection of Freedom of Expression](https://www.ourcommons.ca/DocumentViewer/en/44-1/CHPC/meeting-144/evidence) | House of Commons committee CHPC | 8 | free speech and civil liberties |
 
-62 earlier debate(s) are in the store.
+64 earlier debate(s) are in the store.
 
 ## Declared interests (2)
 

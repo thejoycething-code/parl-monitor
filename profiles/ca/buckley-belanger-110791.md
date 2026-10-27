@@ -49,10 +49,11 @@ Every vote:
 | 10 Mar 2026 | Yea | Liberal (at the vote) | [Government Business No. 6 (Proceedings on Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious…](https://www.ourcommons.ca/members/en/votes/45/1/84) | free speech and civil liberties, religious freedom, tier 2 |
 | 24 Sep 2025 | Nay | Liberal (at the vote) | [Opposition Motion (Constitutional powers of Quebec and the provinces)](https://www.ourcommons.ca/members/en/votes/45/1/38) · bill's areas · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 
-## Declared interests (2)
+## Declared interests (3)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
+| Gift or other benefit | Travel aboard a private aircraft for same-day round-trip flights from Saskatoon to La Ronge, Saskatchewan (including stops in Prince Albert).: Rise Air ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=c4cf3fad-bbc8-f111-81b2-001dd8b72449), made public 22 October 2026) | Flights accepted to attend the 30th Anniversary of Rise Air's Medevac Services in La Ronge. This travel was required as part of my official duties as Secretary of State (Rural Development), as well as Member of Desnethé-Missinippi-Churchill River, Saskatchewan. |  | 2026-08-26 to now |
 | Liabilities | Mortgage with National Bank |  |  |  |
 | Other Sources of Income (Past 12 months) | Income from Ile-à-la-Crosse |  |  |  |
 

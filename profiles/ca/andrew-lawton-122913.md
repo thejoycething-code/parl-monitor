@@ -17,7 +17,8 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 - Assisted dying (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 weeks ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
-- From the sheets (data/5ca/ca-5ca-*.csv).
+- Sex based rights (House of Commons): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, not signed off), 3 weeks ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 

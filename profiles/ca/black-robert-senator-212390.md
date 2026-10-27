@@ -56,12 +56,13 @@ The latest 20:
 
 6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (3)
+## Debates on our ground they spoke in (4)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 22 Oct 2026 | [Criminal Code - Bill to Amend - Second Reading - Debate Continued (Bill S-231)](https://sencanada.ca/en/content/sen/chamber/451/debates/095db_2026-10-22-e) | Senate | 1 | assisted dying |
 | 5 Feb 2026 | [Vote 16 Bill - Bill to Amend - Second Reading - Debate Continued (Bill S-222)](https://sencanada.ca/en/content/sen/chamber/451/debates/048db_2026-02-05-e) | Senate | 1 | parental rights and education |
 | 7 Dec 2022 | [Human Rights - Business of the Committee](https://sencanada.ca/en/content/sen/chamber/441/debates/089db_2022-12-07-e) | Senate | 1 | free speech and civil liberties |
 | 15 Dec 2020 | [Criminal Code - Bill to Amend - Second Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/021db_2020-12-15-e) | Senate | 2 | assisted dying |

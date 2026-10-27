@@ -70,7 +70,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 |---|---|---|---|---|
 | 29 Mar 2022 | [Online Streaming Act (Bill C-11)](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-48/hansard) | House of Commons | 1 | free speech and civil liberties |
 
-## Declared interests (9)
+## Declared interests (10)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
@@ -81,6 +81,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | Assets (Shares of) | CVS Health Corporation |  |  |  |
 | Assets (Shares of) | Microsoft Corp |  |  |  |
 | Liabilities | Mortgage with CIBC |  |  |  |
+| Sponsored travel | Taipei, Taiwan: Taipei Economic and Cultural Office in Canada ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=a1007468-2cce-f111-81b2-001dd8b72449), made public 22 October 2026) | Nonpartisan delegation of Canadian parliamentarians to Taiwan to strengthen the longstanding friendship between Canada and Taiwan |  | 2026-10-11 to 2026-10-17 |
 | Sponsored travel | Taipei, Taiwan: Taipei Economic and Cultural Office in Canada ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=b53e23bd-f7a6-ed11-8162-001dd8b7242d), made public 6 February 2023) | Fact finding mission |  | 2022-10-09 to 2022-10-14 |
 | Sponsored travel | Taiwan: Chinese International Economic Corporation Association ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=7244f85c-ff25-e811-ba18-000e1e07bde8), made public 1 March 2018) | Fact Finding |  | 2018-01-08 to 2018-01-14 |
 

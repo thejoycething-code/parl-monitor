@@ -14,7 +14,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 ## 5CA placement
 
 - Assisted dying (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
-- Free speech, privacy and civil liberties (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
+- Free speech, privacy and civil liberties (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
 
 ## Party history
@@ -55,12 +55,13 @@ The latest 20:
 
 6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (60)
+## Debates on our ground they spoke in (61)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 22 Oct 2026 | [Canadian Heritage - Protection of Minors in Pornographic Industry](https://sencanada.ca/en/content/sen/chamber/451/debates/095db_2026-10-22-e) | Senate | 2 | free speech and civil liberties |
 | 11 Jun 2026 | [Canadian Heritage - Protecting Youth from Exposure to Online Pornography](https://sencanada.ca/en/content/sen/chamber/451/debates/082db_2026-06-11-e) | Senate | 1 | free speech and civil liberties |
 | 14 Apr 2026 | [Protecting Young Persons from Exposure to Pornography Bill - Bill to Amend - Third Reading - Debate Adjourned (Bill S-209)](https://sencanada.ca/en/content/sen/chamber/451/debates/062db_2026-04-14-e) | Senate | 1 | free speech and civil liberties |
 | 5 Feb 2026 | [Bill S-209, An Act to restrict young persons’ online access to pornographic material](https://sencanada.ca/en/content/sen/committee/451/lcjc/23ev-57476-e) | Senate committee LCJC | 5 | free speech and civil liberties |
@@ -80,9 +81,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 27 May 2024 | [Committee Business; Bill S-210](https://www.ourcommons.ca/DocumentViewer/en/44-1/SECU/meeting-108/evidence) | Senate committee SECU | 20 | free speech and civil liberties |
 | 1 May 2024 | [Rules, Procedures and the Rights of Parliament - Motion to Amend the Rules of the Senate - Debate](https://sencanada.ca/en/content/sen/chamber/441/debates/196db_2024-05-01-e) | Senate | 1 | assisted dying |
 | 29 Feb 2024 | [Justice - Online Harms Bill](https://sencanada.ca/en/content/sen/chamber/441/debates/184db_2024-02-29-e) | Senate | 2 | free speech and civil liberties |
-| 26 Feb 2024 | [Justice - Online Harm](https://sencanada.ca/en/content/sen/chamber/441/debates/181db_2024-02-26-e) | Senate | 2 | free speech and civil liberties |
 
-40 earlier debate(s) are in the store.
+41 earlier debate(s) are in the store.
 
 ## Committees and groups (4)
 
@@ -110,7 +110,7 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 52 of 54 sitting(s), 2025-09-24 to 2026-10-08.
+- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 54 of 56 sitting(s), 2025-09-24 to 2026-10-22.
 - **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 2 sitting(s) (not a member), 2025-11-17 to 2026-02-10.
 - **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 1 sitting(s) (not a member), 2026-02-23 to 2026-02-23.
 

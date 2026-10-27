@@ -61,9 +61,9 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 8 Oct 2025 | [Bill S-209, An Act to restrict young persons’ online access to pornographic material](https://sencanada.ca/en/content/sen/committee/451/lcjc/06ev-57246-e) | Senate committee LCJC | 1 | free speech and civil liberties |
 | 2 Oct 2025 | [Bill S-209, An Act to restrict young persons’ online access to pornographic material](https://sencanada.ca/en/content/sen/committee/451/lcjc/05ev-57230-e) | Senate committee LCJC | 1 | free speech and civil liberties |
 
-## Committees and groups (3)
+## Committees and groups (4)
 
-- **Committees:** Special Senate Committee on the Building Canada Strong Act (Member); Standing Senate Committee on Indigenous Peoples (Member); Standing Senate Committee on Legal and Constitutional Affairs (Member).
+- **Committees:** Special Senate Committee on the Building Canada Strong Act (Member); Standing Senate Committee on Energy, the Environment and Natural Resources (Member); Standing Senate Committee on Indigenous Peoples (Member); Standing Senate Committee on Legal and Constitutional Affairs (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -89,7 +89,7 @@ The register's own words; nothing here is a judgment of the interest.
 ## Attendance
 
 - **Plenary**: present at 84 of 86 sitting(s) (2 excused or with a reason given), 2025-05-26 to 2026-06-18.
-- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 53 of 54 sitting(s), 2025-09-24 to 2026-10-08.
+- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 55 of 56 sitting(s), 2025-09-24 to 2026-10-22.
 - **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 1 sitting(s) (not a member), 2026-02-23 to 2026-02-23.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.

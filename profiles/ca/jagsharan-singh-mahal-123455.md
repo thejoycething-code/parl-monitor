@@ -55,6 +55,20 @@ Every vote:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (5)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Liabilities | Credit Card with Scotia Bank |  |  |  |
+| Liabilities | Guarantor of loan with BDC Bank |  |  |  |
+| Liabilities | Guarantor of loan with TD Bank |  |  |  |
+| Liabilities | Vehicle loan with Honda Finance |  |  |  |
+| Liabilities | Vehicle loan with Lexus/Toyota |  |  |  |
+
+From the disclosure summary the Conflict of Interest and Ethics Commissioner made public on 19 October 2026 (Conflict of Interest Code for Members of the House of Commons); spouses' and dependants' sections never stored; [the source's page](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=ce2692ea-0e2d-f111-81a7-001dd8b72449).
+
+The register's own words; nothing here is a judgment of the interest.
+
 ## Notes
 
 - Party: The caucus the House of Commons prints for each member on the recorded division itself, and for senators the affiliation the Senate's vote page names (its recognized group by its full name): party at the vote. Paired members place nobody.

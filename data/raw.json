@@ -2141,7 +2141,7 @@
       "sha256": "a3430207275bfc04342b1bc1c069c40913cebd50c9fc19952041ca59978cf675"
     },
     "2026-10-27": {
-      "bytes": 6199498,
+      "bytes": 6741210,
       "feeds": [
         "ar-agenda",
         "ar-rollcalls",
@@ -2156,6 +2156,9 @@
         "br-chamber",
         "br-rollcalls",
         "ca-agenda",
+        "ca-courts",
+        "ca-govdocs",
+        "ca-openparliament",
         "ch-agenda",
         "ch-rollcalls",
         "cl-rollcalls",
@@ -2197,10 +2200,10 @@
         "whatson",
         "wms"
       ],
-      "files": 787,
+      "files": 816,
       "published_by": "local",
-      "published_utc": "2026-10-27T08:33:35Z",
-      "sha256": "275e42006365cecd21b30cd13753016ce31b9d6eca53039f18c699efdcb9ed03"
+      "published_utc": "2026-10-27T11:12:55Z",
+      "sha256": "407b2d4b7f5a0b32bc89cb367acc2bbd6e08a65a8e349fef13dd3c8f072a28fc"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

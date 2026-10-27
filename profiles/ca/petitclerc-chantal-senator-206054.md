@@ -86,9 +86,9 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 2 earlier debate(s) are in the store.
 
-## Committees and groups (3)
+## Committees and groups (4)
 
-- **Committees:** Committee of Selection (Deputy Chair); Standing Committee on Rules, Procedures and the Rights of Parliament (Member); Standing Senate Committee on Social Affairs, Science and Technology (Member).
+- **Committees:** Committee of Selection (Deputy Chair); Standing Committee on Rules, Procedures and the Rights of Parliament (Member); Standing Senate Committee on Energy, the Environment and Natural Resources (Member); Standing Senate Committee on Social Affairs, Science and Technology (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

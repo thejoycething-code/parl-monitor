@@ -3,13 +3,14 @@
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell",
    "2026-10-22 tools/country_briefs.py refreshed by the builder",
-   "2026-10-23 tools/country_briefs.py refreshed by the builder"
+   "2026-10-23 tools/country_briefs.py refreshed by the builder",
+   "2026-10-27 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "6c3293ec067fa78448272a9b27d26732e1973ec9a93f2ee81ed2ff3cb741fac8",
+  "content": "659af6ab14268fdc17544101f19e9b7e06d36b3f8ee0066abb9b75617157078a",
   "generated": "2026-10-21",
   "key": "45-1/S-240",
   "ready": false,
-  "sha": "dcbc281bc4a69df8b090f401ba348eb51b84a813cf3a43c7ca4e6c3987da6661",
+  "sha": "0e7ca5aa8be4e808dff9b5bc3b52d04d2b04ee4d6846aeddfe5489dbcf71552a",
   "title": "An Act to amend the Criminal Code (declaration of exception pursuant to subsection 33(1) of the Charter for mandatory minimum sentences for child sexual abuse and exploitation material offences)"
  },
  "ca-an-act-to-amend-the-criminal-code-medical-assist-45-1-c-218": {
@@ -29,13 +30,14 @@
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell",
    "2026-10-22 tools/country_briefs.py refreshed by the builder",
-   "2026-10-23 tools/country_briefs.py refreshed by the builder"
+   "2026-10-23 tools/country_briefs.py refreshed by the builder",
+   "2026-10-27 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "7357ebc924bad214219ac480f11a64a25c260eafd7b679c330fbd2516fad1e95",
+  "content": "69777c45b81a1264c0d8c70ef22d68f2c49ab2bd966de8389daad1b7acf30829",
   "generated": "2026-10-21",
   "key": "45-1/S-231",
   "ready": false,
-  "sha": "7173c034826ab46a3d3f223dff8d70bdfd8a7f4fc90771880286fc89f67a178c",
+  "sha": "e20eda55be974fcdd9ec35b5ec553ff6063b5c70937576d80c06de4ceb15b560",
   "title": "An Act to amend the Criminal Code (medical assistance in dying)"
  }
 }

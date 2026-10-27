@@ -105,7 +105,7 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 54 of 54 sitting(s), 2025-09-24 to 2026-10-08.
+- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 56 of 56 sitting(s), 2025-09-24 to 2026-10-22.
 - **The Standing Senate Committee on Human Rights**: attended 3 sitting(s) (not a member), 2026-05-25 to 2026-06-01.
 - **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 1 sitting(s) (not a member), 2026-02-23 to 2026-02-23.
 

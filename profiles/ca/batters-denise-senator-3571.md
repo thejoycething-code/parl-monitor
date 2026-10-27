@@ -57,12 +57,13 @@ The latest 20:
 
 24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (60)
+## Debates on our ground they spoke in (61)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 22 Oct 2026 | [Lawful Access Bill, 2026 - Second Reading (Bill C-22)](https://sencanada.ca/en/content/sen/chamber/451/debates/095db_2026-10-22-e) | Senate | 1 | abortion, assisted dying, free speech and civil liberties |
 | 8 Oct 2026 | [Lawful Access Bill, 2026 - Second Reading - Debate Adjourned (Bill C-22)](https://sencanada.ca/en/content/sen/chamber/451/debates/092db_2026-10-08-e) | Senate | 1 | assisted dying |
 | 16 Jun 2026 | [Bill C-16, An Act to amend certain Acts in relation to criminal and correctional matters (child protection, gender-based violence, delays a…](https://sencanada.ca/en/content/sen/committee/451/lcjc/50ev-57800-e) | Senate committee LCJC | 1 | free speech and civil liberties |
 | 4 Jun 2026 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-9)](https://sencanada.ca/en/content/sen/chamber/451/debates/079db_2026-06-04-e) | Senate | 1 | free speech and civil liberties, religious freedom |
@@ -82,9 +83,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 25 Sep 2025 | [Ukrainian Heritage Month Bill - Second Reading (Bill S-210)](https://sencanada.ca/en/content/sen/chamber/451/debates/019db_2025-09-25-e) | Senate | 1 | religious freedom |
 | 25 Sep 2025 | [Bill S-228, An Act to amend the Criminal Code (sterilization procedures)](https://sencanada.ca/en/content/sen/committee/451/lcjc/03ev-57213-e) | Senate committee LCJC | 1 | abortion |
 | 16 Jun 2025 | [Criminal Code - Bill to Amend - Second Reading - Debate Adjourned (Bill S-231)](https://sencanada.ca/en/content/sen/chamber/451/debates/011db_2025-06-16-e) | Senate | 1 | assisted dying |
-| 3 Jun 2025 | [Ukrainian Heritage Month Bill - Second Reading - Debate Adjourned (Bill S-210)](https://sencanada.ca/en/content/sen/chamber/451/debates/005db_2025-06-03-e) | Senate | 1 | religious freedom |
 
-40 earlier debate(s) are in the store.
+41 earlier debate(s) are in the store.
 
 ## Committees and groups (3)
 
@@ -95,7 +95,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 ## Attendance
 
 - **Plenary**: present at 86 of 86 sitting(s), 2025-05-26 to 2026-06-18.
-- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 54 of 54 sitting(s), 2025-09-24 to 2026-10-08.
+- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 56 of 56 sitting(s), 2025-09-24 to 2026-10-22.
 - **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 1 sitting(s) as a member (absences not recorded), 2026-05-04 to 2026-05-04.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.

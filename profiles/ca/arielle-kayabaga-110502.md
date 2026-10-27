@@ -60,12 +60,13 @@ The latest 20:
 
 24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (9)
+## Debates on our ground they spoke in (10)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 22 Oct 2026 | [Business of the House](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-153/hansard) | House of Commons | 1 | parental rights and education, free speech and civil liberties |
 | 10 Jun 2026 | [Strong and Free Elections Act (Bill C-25)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-133/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 8 Jun 2026 | [Islamophobia](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-131/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 1 Oct 2025 | [Combatting Hate Act (Bill C-9)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-31/hansard) | House of Commons | 1 | free speech and civil liberties, religious freedom |

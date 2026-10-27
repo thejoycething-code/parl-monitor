@@ -40,11 +40,12 @@ Every vote:
 | 16 Nov 2010 | Nay | NDP (at the vote) | [Bill C-22, An Act respecting the mandatory reporting of Internet child pornography by persons who provide an Internet service (report stage…](https://www.ourcommons.ca/members/en/votes/40/3/128) | free speech and civil liberties, tier 2 |
 | 21 Apr 2010 | Yea | NDP (at the vote) | [2nd reading of Bill C-384, An Act to amend the Criminal Code (right to die with dignity); on: An Act to amend the Criminal Code (right to d…](https://www.ourcommons.ca/members/en/votes/40/3/34) · **against their party's majority** (derived from the roll call) · **against us** (confirmed reading) | assisted dying, tier 2 |
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 |  | [Conscientious Objection Act](https://www.parl.ca/legisinfo/en/bill/40-3/c-390) | 40-3/C-390 | sponsor | abortion |
+|  | [An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender expression)](https://www.parl.ca/legisinfo/en/bill/40-3/c-389) | 40-3/C-389 | sponsor | sex-based rights, **watched** |
 
 ## Debates on our ground they spoke in (8)
 

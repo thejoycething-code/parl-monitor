@@ -1,6 +1,6 @@
 # Debate pack: Resuming debate on the motion of the Honourable Senator Wallin, seconded by the Honourable Senator Quinn, for the secon...
 
-*Built on 2026-10-23 from the store; nothing was fetched.*
+*Built on 2026-10-27 from the store; nothing was fetched.*
 
 **Debate date:** 2026-10-27  
 **Canada**

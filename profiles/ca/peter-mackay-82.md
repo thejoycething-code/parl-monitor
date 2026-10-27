@@ -59,6 +59,12 @@ The latest 20:
 
 4 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+|  | [Protection of Communities and Exploited Persons Act](https://www.parl.ca/legisinfo/en/bill/41-2/c-36) | 41-2/C-36 | sponsor | prostitution and trafficking, **watched** |
+
 ## Debates on our ground they spoke in (5)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.

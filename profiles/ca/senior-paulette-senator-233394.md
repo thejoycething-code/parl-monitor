@@ -37,12 +37,13 @@ Every vote:
 | 4 Jun 2026 | Nay | Independent Senators Group (at the vote) | [Combatting Hate Act - C-9 - Third Reading - Amendment (Sen. Martin); on: An Act to amend the Criminal Code (hate propaganda, hate crime and…](https://sencanada.ca/en/in-the-chamber/votes/details/700344/45-1) · **watched** · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 | 3 Jun 2026 | Yea | Independent Senators Group (at the vote) | [Combatting Hate Act - C-9 - RIDR No. 3 - Report on bill with amendments and observations - Adoption of Committee Report; on: An Act to amen…](https://sencanada.ca/en/in-the-chamber/votes/details/699935/45-1) · **watched** · their vote meant: to adopt the Senate committee's report on Bill C-9 (Combatting Hate Act), with its amendments (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 
-## Debates on our ground they spoke in (4)
+## Debates on our ground they spoke in (5)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 22 Oct 2026 | [Global Affairs - Health and Rights of Women and Children](https://sencanada.ca/en/content/sen/chamber/451/debates/095db_2026-10-22-e) | Senate | 1 | abortion, sex-based rights, parental rights and education |
 | 3 Jun 2026 | [Criminal Code - Bill to Amend - Third Report of Human Rights Committee - Debate (Bill C-9)](https://sencanada.ca/en/content/sen/chamber/451/debates/078db_2026-06-03-e) | Senate | 1 | free speech and civil liberties, religious freedom |
 | 2 Jun 2026 | [Criminal Code - Bill to Amend - Third Report of Human Rights Committee Presented](https://sencanada.ca/en/content/sen/chamber/451/debates/077db_2026-06-02-e) | Senate | 1 | free speech and civil liberties, religious freedom |
 | 1 Jun 2026 | [Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural places)](https://sencanada.ca/en/content/sen/committee/451/ridr/22ev-57737-e) | Senate committee RIDR | 9 | free speech and civil liberties, religious freedom |

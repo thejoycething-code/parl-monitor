@@ -62,13 +62,14 @@ The latest 20:
 
 63 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (3)
+## Bills and items on our ground they authored or introduced (4)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 |  | [Violence Against Pregnant Women Act](https://www.parl.ca/legisinfo/en/bill/44-1/c-311) | 44-1/C-311 | sponsor | abortion, **watched** |
 |  | [Sex-selective Abortion Act](https://www.parl.ca/legisinfo/en/bill/43-2/c-233) | 43-2/C-233 | sponsor | abortion |
 |  | [Sex-selective Abortion Act](https://www.parl.ca/legisinfo/en/bill/43-1/c-233) | 43-1/C-233 | sponsor | abortion |
+|  | [Protection of Pregnant Women and Their Preborn Children Act (Cassie and Molly's Law)](https://www.parl.ca/legisinfo/en/bill/42-1/c-225) | 42-1/C-225 | sponsor | abortion, **watched** |
 
 ## Debates on our ground they spoke in (121)
 

@@ -13,7 +13,8 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ca-5ca-*.csv).
+- Free speech, privacy and civil liberties (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, not signed off), this week; neutral (spoke, no stance)).
+- From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 1 rest on speech readings.
 
 ## Party history
 

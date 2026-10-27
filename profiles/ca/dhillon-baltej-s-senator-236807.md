@@ -33,12 +33,13 @@ Every vote:
 | 4 Jun 2026 | Did not vote | Independent Senators Group (at the vote) | [Combatting Hate Act - C-9 - Third Reading - Amendment (Sen. Martin); on: An Act to amend the Criminal Code (hate propaganda, hate crime and…](https://sencanada.ca/en/in-the-chamber/votes/details/700344/45-1) · **watched** | free speech and civil liberties, religious freedom, tier 2 |
 | 3 Jun 2026 | Did not vote | Independent Senators Group (at the vote) | [Combatting Hate Act - C-9 - RIDR No. 3 - Report on bill with amendments and observations - Adoption of Committee Report; on: An Act to amen…](https://sencanada.ca/en/in-the-chamber/votes/details/699935/45-1) · **watched** | free speech and civil liberties, religious freedom, tier 2 |
 
-## Debates on our ground they spoke in (4)
+## Debates on our ground they spoke in (5)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 22 Oct 2026 | [Lawful Access Bill, 2026 - Second Reading (Bill C-22)](https://sencanada.ca/en/content/sen/chamber/451/debates/095db_2026-10-22-e) | Senate | 1 | free speech and civil liberties |
 | 22 Apr 2026 | [Criminal Code - Bill to Amend - Second Reading - Debate Continued (Bill C-9)](https://sencanada.ca/en/content/sen/chamber/451/debates/066db_2026-04-22-e) | Senate | 8 | free speech and civil liberties, religious freedom |
 | 23 Oct 2025 | [Bill S-209, An Act to restrict young persons’ online access to pornographic material](https://sencanada.ca/en/content/sen/committee/451/lcjc/09ev-57284-e) | Senate committee LCJC | 2 | free speech and civil liberties |
 | 8 Oct 2025 | [Bill S-209, An Act to restrict young persons’ online access to pornographic material](https://sencanada.ca/en/content/sen/committee/451/lcjc/06ev-57246-e) | Senate committee LCJC | 1 | free speech and civil liberties |
@@ -53,7 +54,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 ## Attendance
 
 - **Plenary**: present at 71 of 86 sitting(s) (11 excused or with a reason given), 2025-05-26 to 2026-06-18.
-- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 36 of 54 sitting(s), 2025-09-24 to 2026-10-08.
+- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 38 of 56 sitting(s), 2025-09-24 to 2026-10-22.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 

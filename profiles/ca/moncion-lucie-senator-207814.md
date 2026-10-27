@@ -84,9 +84,9 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 6 Dec 2018 | [Export and Import Permits Act Criminal Code - Bill to Amend - Third Reading (Bill C-47)](https://sencanada.ca/en/content/sen/chamber/421/debates/258db_2018-12-06-e) | Senate | 1 | sex-based rights, free speech and civil liberties |
 | 28 Nov 2017 | [Framework on Palliative Care in Canada Bill - Third Reading - Debate (Bill C-277)](https://sencanada.ca/en/content/sen/chamber/421/debates/162db_2017-11-28-e) | Senate | 1 | assisted dying |
 
-## Committees and groups (3)
+## Committees and groups (5)
 
-- **Committees:** Committee of Selection (Member); Standing Senate Committee on Official Languages (Member); Subcommittee on Human Resources (Member).
+- **Committees:** Committee of Selection (Member); Standing Committee on Internal Economy, Budgets and Administration (Member); Standing Senate Committee on Energy, the Environment and Natural Resources (Member); Standing Senate Committee on Official Languages (Member); Subcommittee on Human Resources (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

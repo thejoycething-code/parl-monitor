@@ -49,12 +49,13 @@ Every vote:
 | 10 Mar 2026 | Yea | Liberal (at the vote) | [Government Business No. 6 (Proceedings on Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious…](https://www.ourcommons.ca/members/en/votes/45/1/84) | free speech and civil liberties, religious freedom, tier 2 |
 | 24 Sep 2025 | Nay | Liberal (at the vote) | [Opposition Motion (Constitutional powers of Quebec and the provinces)](https://www.ourcommons.ca/members/en/votes/45/1/38) · bill's areas · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 
-## Debates on our ground they spoke in (4)
+## Debates on our ground they spoke in (5)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 22 Oct 2026 | [Business of Supply - Opposition Motion - Funding of the Cultural Sector](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-153/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 10 Jun 2026 | [Protecting Victims Act (Bill C-16)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-133/hansard) | House of Commons | 1 | sex-based rights, free speech and civil liberties |
 | 5 Dec 2025 | [Criminal Code](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-68/hansard) | House of Commons | 1 | assisted dying |
 | 3 Dec 2025 | [Antifeminist Ideology](https://www.ourcommons.ca/DocumentViewer/en/45-1/FEWO/meeting-18/evidence) | House of Commons committee FEWO | 1 | free speech and civil liberties |
