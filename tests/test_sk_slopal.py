@@ -67,7 +67,7 @@ class ParseTests(unittest.TestCase):
         self.assertNotIn("nrsr", url)
 
 
-class RunTests(unittest.TestCase):
+class StoreCase(unittest.TestCase):
     def setUp(self):
         self.conn = sqlite3.connect(":memory:")
         cs.ensure_schema(self.conn, ("sk",))
@@ -78,21 +78,24 @@ class RunTests(unittest.TestCase):
         self.conn.execute("INSERT INTO ms_periods VALUES ('sk', '761', '6', 'OĽaNO')")
         self.taxes = cs.load_taxonomies("sk")
 
-    def run_on(self, pages, until="2024-12-31", max_pages=None):
+    def run_on(self, pages, until="2024-12-31", max_pages=None, total=200, sha="a9de157b6386",
+               full=False):
         client = mock.Mock()
         client.get_json.side_effect = pages
         run = cs.Run("sk", self.conn, client, "2026-10-23", "2010-01-01",
                      mock.Mock(exhausted=lambda: False), self.taxes, log=lambda *a: None)
-        got = sp.run_pages(run, "2010-01-01", until, max_pages, total=200, sha="a9de157b6386")
+        got = sp.run_pages(run, "2010-01-01", until, max_pages, total=total, sha=sha, full=full)
         return run, got, client
 
+
+class RunTests(StoreCase):
     def test_stores_only_on_ground_in_window_with_roster_and_credit(self):
         extra = {"session_num": 23, "snapshot": "2013-09-24", "session_name": "Autorizovaná rozprava",
                  "segment_num": 5, "speaker": "Kuffa, Štefan, poslanec NR SR", "first_name": "Štefan",
                  "last_name": "Kuffa", "role": "poslanec NR SR", "transcript": ON_GROUND,
                  "transcriber_notes": [], "id": 4000001}
         empty = {"rows": [], "num_rows_total": 200}
-        run, (pages, kept, total), client = self.run_on([page_with(extra), empty])
+        run, (pages, kept, total, _end), client = self.run_on([page_with(extra), empty])
         rows = self.conn.execute("SELECT speech_id, speaker, party, person_id, role, debate, url, "
                                  "date FROM sk_speeches").fetchall()
         self.assertEqual(len(rows), 1, rows)
@@ -110,7 +113,7 @@ class RunTests(unittest.TestCase):
     def test_resumes_after_the_pages_already_read(self):
         empty = {"rows": [], "num_rows_total": 200}
         self.run_on([payload(), empty], max_pages=1)
-        run, (pages, _k, _t), client = self.run_on([empty])
+        run, (pages, _k, _t, _e), client = self.run_on([empty])
         self.assertIn("offset=100", client.get_json.call_args[0][0])
 
     def test_a_truncated_speech_is_a_gap_not_a_guess(self):
@@ -120,6 +123,96 @@ class RunTests(unittest.TestCase):
             run, _got, _c = self.run_on([p, {"rows": [], "num_rows_total": 200}])
         self.assertEqual(run.gaps, 1)
         self.assertIn("truncated", gap.call_args[0][2])
+
+
+class OnlyNewPagesTests(StoreCase):
+    """27 October 2026 (Chris approved the follow-up to #486): once the corpus
+    was read to its end at a revision, no page is asked again; a new
+    revision is read on from the first page not read; --full or
+    SK_SLOPAL_FULL=1 reads every page again."""
+
+    def read_whole(self):
+        p0, p1 = payload(), payload()
+        run, got, client = self.run_on([p0, p1])        # total 200: two pages, then the end
+        self.assertEqual(got[0], 2)
+        self.assertTrue(got[3])
+        self.assertEqual(sp.end_mark(self.conn), ("a9de157b6386", 200))
+        return run
+
+    def test_the_same_revision_asks_no_page(self):
+        self.read_whole()
+        run, got, client = self.run_on([])
+        self.assertEqual(client.get_json.call_count, 0)
+        self.assertEqual(got, (0, 0, 200, True))
+
+    def test_a_new_revision_reads_on_from_the_end(self):
+        self.read_whole()
+        more = payload()
+        more["num_rows_total"] = 300
+        run, got, client = self.run_on([more], total=None, sha="b1b1b1b1b1b1")
+        self.assertEqual(client.get_json.call_count, 1)
+        self.assertIn("offset=200", client.get_json.call_args[0][0])
+        self.assertEqual(sp.end_mark(self.conn), ("b1b1b1b1b1b1", 300))
+
+    def test_an_empty_page_past_the_end_is_not_a_page_read(self):
+        empty = {"rows": [], "num_rows_total": None}
+        run, got, client = self.run_on([payload(), empty], total=None)
+        self.assertTrue(got[3])
+        self.assertEqual(sp.done_offsets(self.conn), {0})
+        # An empty page recorded by a run before 27 October 2026 does not count either.
+        cs.mark_read(self.conn, "sk", "slopal/100", "slopal", None, "a9de157b6386", 0, 0, 0,
+                     "2026-10-24")
+        self.assertEqual(sp.done_offsets(self.conn), {0})
+
+    def test_full_reads_every_page_again(self):
+        self.read_whole()
+        run, got, client = self.run_on([payload(), payload()], full=True)
+        self.assertEqual(client.get_json.call_count, 2)
+        self.assertIn("offset=0", client.get_json.call_args_list[0][0][0])
+        self.assertTrue(sp.full_reread(env={"SK_SLOPAL_FULL": "1"}))
+        self.assertTrue(sp.full_reread(True, env={}))
+        self.assertFalse(sp.full_reread(env={}))
+
+    def test_truncated_speeches_are_permanent_gaps(self):
+        p = payload()
+        p["rows"][1]["truncated_cells"] = ["transcript"]
+        with mock.patch.object(cs, "gap"):
+            run, got, _c = self.run_on([p, payload()])
+        self.assertTrue(got[3])
+        self.assertTrue(run.only_permanent_gaps())
+        with mock.patch.object(cs, "gap"):
+            run, got, _c = self.run_on([sp.FetchError("u", "f", "s", 1, "down")], full=True)
+        self.assertFalse(run.only_permanent_gaps())
+
+
+class MainTests(unittest.TestCase):
+    def test_main_marks_the_end_and_the_next_run_asks_no_page(self):
+        import contextlib
+        import io
+        import tempfile
+        from src import history_backfill as hb
+        p = payload()
+        p["num_rows_total"] = 100
+        p["rows"][1]["truncated_cells"] = ["transcript"]
+        client = mock.Mock()
+        card = {"sha": "a9de157b6386256e", "tags": ["license:cc-by-4.0"]}
+        client.get_json.side_effect = lambda url, *a, **k: card if "api/datasets" in url else p
+        tmp = tempfile.mkdtemp()
+        argv = ["--db", os.path.join(tmp, "s.db"), "--raw-dir", tmp]
+        with mock.patch("src.robots_guard.guard", return_value=client), \
+                mock.patch.dict(os.environ, {"SK_SLOPAL_FULL": ""}):
+            buf = io.StringIO()
+            with contextlib.redirect_stdout(buf):
+                rc = sp.main(argv)
+            out = buf.getvalue()
+            self.assertEqual(rc, 3, out)
+            self.assertEqual(hb.outcome(rc, out), ("done", False))
+            asked = client.get_json.call_count
+            buf = io.StringIO()
+            with contextlib.redirect_stdout(buf):
+                self.assertEqual(sp.main(argv), 0)
+            self.assertIn("no new page", buf.getvalue())
+            self.assertEqual(client.get_json.call_count, asked + 1)     # the card only
 
 
 class LicenceTests(unittest.TestCase):
