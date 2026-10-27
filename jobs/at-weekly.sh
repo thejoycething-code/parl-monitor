@@ -116,7 +116,13 @@ bash tools/gov_docs_step.sh at
 # Secondary legislation (tools/secondary_leg_step.sh, src/secondary_leg.py,
 # 19 October 2026): regulations on our ground and their stages, after
 # gov docs (which it mirrors), so comment and disallowance deadlines are
-# this week's countdown rows. Never fatal.
+# this week's countdown rows. Never fatal. Since 27 October 2026 it also
+# reads BGBl Teil II's Verordnungen and their texts from RIS itself
+# (src/secondary_leg_sources/at.py): at most about 45 requests, 2 s apart,
+# well inside the step's five minutes. This job's slot (Saturdays 03:00
+# London, 04:00 Vienna, ops/launchd) is inside RIS-IT Support's hours (a
+# weekend); a run outside them (a manual weekday run, GitHub's backup) skips
+# the RIS read, logged, and the next run in the window catches up.
 bash tools/secondary_leg_step.sh at
 # The edition, from the store just collected (not when the collector failed
 # outright: a half-read week is not worth a DM).

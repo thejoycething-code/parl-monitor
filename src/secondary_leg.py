@@ -194,7 +194,11 @@ GAPS = {
 # of every Verordnung) says how many it read, so the coverage line counts
 # what was read in the window, not only what was kept. None: the instruments
 # returned in the window, as before.
-Got = collections.namedtuple("Got", "instruments note gaps listed", defaults=(None,))
+# `skipped` (27 October 2026: Chris, "Austria build"): a source that may not
+# ask its host now (Austria's RIS outside RIS-IT Support's hours,
+# src/secondary_leg_sources/at.py) says why in `note` and is logged as a
+# skip: no run row (the coverage line keeps its last real read) and no gap.
+Got = collections.namedtuple("Got", "instruments note gaps listed skipped", defaults=(None, False))
 
 
 @dataclasses.dataclass
@@ -210,8 +214,8 @@ class Source:
     window_days: Optional[int] = None
 
 
-def got(instruments, note=None, gaps=(), listed=None):
-    return Got(list(instruments), note, list(gaps), listed)
+def got(instruments, note=None, gaps=(), listed=None, skipped=False):
+    return Got(list(instruments), note, list(gaps), listed, skipped)
 
 
 def one_line(value):
@@ -410,6 +414,9 @@ def collect(conn, cc, client, today, log=print, mod=None, window_days=WINDOW_DAY
             result = src.read(conn, client, today, log)
         except Exception as exc:                        # noqa: BLE001
             result = got([], gaps=["read failed: {0}: {1}".format(type(exc).__name__, str(exc)[:200])])
+        if result.skipped:
+            log("  [skip] {0}: {1}".format(feed, result.note or "not read this run"))
+            continue
         for g in result.gaps:
             db.record_gap(conn, feed, g, today)
         gaps_total += len(result.gaps)

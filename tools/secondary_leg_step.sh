@@ -13,8 +13,11 @@
 # October 2026 Italy's reads the Camera's list of atti del Governo and the
 # Senato's open data (seconds), Argentina's the Diputados' open data (two
 # requests, twenty seconds apart) and Uruguay's walks IMPO's decrees at its
-# Crawl-delay of ten seconds, so the Uruguay weekly passes a cap of 600. The
-# rest mirror tables already stored and take seconds.
+# Crawl-delay of ten seconds, so the Uruguay weekly passes a cap of 600; since
+# 27 October 2026 Austria's reads BGBl II Verordnungen and their texts from
+# RIS (about 45 requests 2 s apart, only inside RIS-IT Support's hours, a
+# logged skip outside them). The rest mirror tables already stored and take
+# seconds.
 #
 # FAILING LOUD, NEVER FATAL. A source that failed is a [gap] line and a gaps
 # row ('<cc>-secleg-<source>'), and its sec_leg_runs row says ok=0 (the
