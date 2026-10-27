@@ -103,9 +103,13 @@ def member_link(member_id, house):
     return ""
 
 
-def westminster(conn, labels, today):
+def westminster(conn, labels, today, hidden=None):
+    """Inquiries on our issues; one the session judge scored 0 (src/loose.py)
+    goes to `hidden`."""
+    from src import loose
     if not _table(conn, "committee_business"):
         return []
+    found = loose.verdicts(conn)
     item_areas = {}
     if _table(conn, "items"):
         for iid, areas in conn.execute("SELECT id, issue_areas FROM items WHERE item_type = 'inquiry'"):
@@ -116,7 +120,7 @@ def westminster(conn, labels, today):
     for b in conn.execute("SELECT * FROM committee_business WHERE kept = 1 ORDER BY id DESC").fetchall():
         b = dict(b)
         areas = _shown(_areas(b["areas"]) or item_areas.get(b["id"], []))
-        if not areas:
+        if not areas or loose.set_aside(found, "committee_business", b["id"], hidden, b["title"], b["url"]):
             continue
         sessions = []
         for s in conn.execute("SELECT * FROM committee_sessions WHERE business_id = ? ORDER BY start", (b["id"],)).fetchall():
@@ -213,11 +217,12 @@ def devolved(conn, table, body_skip, committees_sql, labels, today, name):
 
 
 def build(site_dir, conn, area_labels=None, today=None):
-    from src import brand, home_page
+    from src import brand, home_page, loose
     today = today or datetime.date.today()
     labels = {int(k): v for k, v in (area_labels or {}).items() if str(k).isdigit()}
     legs = {}
-    west = westminster(conn, labels, today)
+    hidden = []
+    west = westminster(conn, labels, today, hidden)
     have_west = _table(conn, "committee_business") and conn.execute("SELECT 1 FROM committee_business LIMIT 1").fetchone()
     legs["westminster"] = {
         "label": "Westminster", "cards": west, "committees": [],
@@ -283,7 +288,8 @@ def build(site_dir, conn, area_labels=None, today=None):
             '<span class="cm-s" id="cm-count"></span></div>'
             '<p class="cm-about" id="cm-about"></p>'
             '<div class="cm-list" id="cm-list"></div>'
-            '<div class="cm-panel" id="cm-comm-p"><h3>Committees</h3><div class="cm-comm" id="cm-comm"></div></div>'
+            '<div class="cm-panel" id="cm-comm-p"><h3>Committees</h3><div class="cm-comm" id="cm-comm"></div></div>' +
+            loose.hidden_html(hidden, "Westminster inquiry", "Westminster inquiries") +
             '<p class="cm-foot">Every date, witness and publication is the legislature\'s own, as the monitor last collected it. '
             'Open calls for evidence, with their deadlines, are on <a href="/consultations.html">Consultations</a>. '
             'Links to committees.parliament.uk are Parliament\'s canonical addresses.</p>'

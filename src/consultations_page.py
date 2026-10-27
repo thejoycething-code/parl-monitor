@@ -100,15 +100,17 @@ def _entry(key, t, u, who, group, kind, areas, opened, closes, desc, tier, sourc
             "cl": _iso(closes), "d": desc, "tr": tier, "s": source, "x": bool(closed), "ls": _iso(seen)}
 
 
-def committee_rows(conn):
+def committee_rows(conn, hidden=None):
+    from src import loose
     if not _has(conn, "committee_calls"):
         return []
+    found = loose.verdicts(conn)
     latest = (conn.execute("SELECT MAX(last_seen) FROM committee_calls").fetchone() or [None])[0]
     out = []
     for r in conn.execute("SELECT id, title, business_type, committees, opened, closes, scope, areas, tier, url, last_seen "
                           "FROM committee_calls"):
         areas = _areas(r[7])
-        if not areas:
+        if not areas or loose.set_aside(found, "committee_calls", r[0], hidden, r[1], r[9]):
             continue
         out.append(_entry(_key(r[9]), r[1], r[9], r[3] or "Committee not named by the API", "parliament", "Call for evidence",
                           areas, r[4], r[5], _plain(r[6]), r[8], "Committees API",
@@ -116,17 +118,19 @@ def committee_rows(conn):
     return out
 
 
-def govuk_rows(conn):
+def govuk_rows(conn, hidden=None):
+    from src import loose
     if not _has(conn, "govuk_docs"):
         return []
+    found = loose.verdicts(conn)
     out = []
     cols = {c[1] for c in conn.execute("PRAGMA table_info(govuk_docs)")}
     excerpt = "excerpt" if "excerpt" in cols else "NULL"
     for r in conn.execute(
-            "SELECT title, doc_type, organisation, closing_date, opening_date, url, areas, description, {0}, source, tier, last_seen "
+            "SELECT title, doc_type, organisation, closing_date, opening_date, url, areas, description, {0}, source, tier, last_seen, base_path "
             "FROM govuk_docs WHERE doc_type IN ({1})".format(excerpt, ",".join("?" * len(GOVUK_TYPES))), GOVUK_TYPES):
         areas = _areas(r[6])
-        if not areas:
+        if not areas or loose.set_aside(found, "govuk_docs", r[12], hidden, r[0], r[5]):
             continue
         org, source = r[2] or "", r[9] or "govuk"
         group = "regulators" if source not in ("govuk",) or any(x in org for x in REGULATORS) else "government"
@@ -186,12 +190,12 @@ def item_rows(conn):
     return out
 
 
-def entries(conn, labels=None):
+def entries(conn, labels=None, hidden=None):
     """Every entry, one per link: committee calls first, then GOV.UK, the
     devolved governments and the weekly's items."""
     labels = labels or {}
     seen, out = set(), []
-    for row in committee_rows(conn) + govuk_rows(conn) + devolved_rows(conn) + item_rows(conn):
+    for row in committee_rows(conn, hidden) + govuk_rows(conn, hidden) + devolved_rows(conn) + item_rows(conn):
         if row["key"] in seen:
             continue
         seen.add(row["key"])
@@ -289,9 +293,10 @@ JS = r"""
 
 
 def build(site_dir, conn, area_labels=None, today=None):
-    from src import brand, home_page
+    from src import brand, home_page, loose
     today = today or datetime.date.today()
-    rows = entries(conn, area_labels)
+    hidden = []
+    rows = entries(conn, area_labels, hidden)
     asof = max([r["ls"] for r in rows if r["ls"]] or [today.isoformat()])
     issues = sorted({a for r in rows for a in r["a"]})
     kpis = (("", "all", "open on our issues"), ("soon", "soon", "close within 7 days"), ("month", "month", "close within 30 days"),
@@ -310,7 +315,8 @@ def build(site_dir, conn, area_labels=None, today=None):
                 '<option>{0}</option>'.format(e(a)) for a in issues) + '</select>'
             '<input id="cs-q" type="search" placeholder="Find a consultation" aria-label="Find a consultation"><span class="cs-s" id="cs-count"></span></div>'
             '<div class="cs-list" id="cs-list"></div>'
-            '<details class="cs-closed"><summary>Closed recently (<span id="cs-n-closed">0</span>)</summary><div class="cs-list" id="cs-closed-list"></div></details>'
+            '<details class="cs-closed"><summary>Closed recently (<span id="cs-n-closed">0</span>)</summary><div class="cs-list" id="cs-closed-list"></div></details>' +
+            loose.hidden_html(hidden, "consultation or call", "consultations or calls") +
             '<p class="cs-foot">Open consultations and calls for evidence on our issues from GOV.UK, Ofcom, the Scottish and Welsh '
             'Governments, the Northern Ireland departments and Westminster select committees, closing soonest first. Countdowns are '
             'worked out from today\'s date; under 7 days is red. Where a source gives no closing date the card says so. Closed recently '
