@@ -107,7 +107,7 @@ class ForwardLookFailsLoudTests(unittest.TestCase):
 
     def test_every_source_is_could_not_read(self):
         statuses = {c.source: c.status for c in self.got.checks.checks}
-        for source in ("HRC sessions (OHCHR)", "CSW sessions (UN Women)",
+        for source in (un_forward.HRC_SOURCE, "CSW sessions (UN Women)",
                        "UN Journal: Third Committee", "UN Journal: GA plenaries",
                        "PGA letters (un.org/pga)", "docs.un.org GA plenary drafts",
                        "docs.un.org Third Committee drafts", "UPR sessions (UPR Info)",

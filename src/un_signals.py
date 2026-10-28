@@ -334,9 +334,14 @@ def _day(d):
     return d.strftime("%a %d %b %Y") if d else "undated"
 
 
-def render_top(due, first, today):
+def render_top(due, first, today, unread=()):
     """The lines that go first in the forward look and the DM. Plain text,
-    British spelling, no em dashes."""
+    British spelling, no em dashes.
+
+    `unread` (28 October 2026) names the first-sign sources that could not be
+    read this run. With any, an empty list is "none found in what was read",
+    never a bare "none": the DM had said "FIRST SIGNS (0): none" while the
+    draft texts were unread, which reads as a finding of nothing."""
     lines = []
     lines.append("ON OUR GROUND, DUE WITHIN {0} DAYS ({1}):".format(DUE_SOON_DAYS, len(due)))
     if not due:
@@ -346,9 +351,16 @@ def render_top(due, first, today):
             _day(s.due), (s.due - today).days, s.kind, shorten(s.title, 90)))
         lines.append("      areas {0}; {1}".format(",".join(str(a) for a in s.areas), shorten(s.detail, 160)))
         lines.append("      {0}".format(s.url))
-    lines.append("FIRST SIGNS ON OUR GROUND ({0}):".format(len(first)))
+    unread = list(unread or ())
+    if unread:
+        lines.append("FIRST SIGNS ON OUR GROUND ({0} found; {1} source{2} not read):".format(
+            len(first), len(unread), "" if len(unread) == 1 else "s"))
+        lines.append("  could not read {0}, so first signs there are unknown, not zero".format(
+            "; ".join(unread)))
+    else:
+        lines.append("FIRST SIGNS ON OUR GROUND ({0}):".format(len(first)))
     if not first:
-        lines.append("  none")
+        lines.append("  none found in what was read" if unread else "  none")
     for s in first:
         when = "tabled/announced {0}".format(_day(s.sign_date)) if s.sign_date else "listed"
         lines.append("  {0:<7}  {1}  {2}".format(s.kind, when, shorten(s.title, 90)))
