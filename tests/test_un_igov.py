@@ -234,7 +234,25 @@ class DmTests(unittest.TestCase):
                       "titles come from iGov's list (6 GA plenary and Third Committee drafts)",
                       text)
         self.assertIn("(2 sources, 1 could not be read)", text)
+        self.assertIn("the access request is in docs/un-access-requests.md", text)
         self.assertNotIn("—", text)
+
+    def test_unread_calls_name_the_challenge_and_the_request(self):
+        import post_un_calls
+        tax, wl = un_filter()
+        checks = un_checks.CheckLog()
+        checks.failed("OHCHR calls for input", "HTTP 403 from www.ohchr.org")
+        text = post_un_calls.build_message([], tax, wl, checks=checks)
+        self.assertIn("open calls are unknown, not zero", text)
+        self.assertIn("Cloudflare challenge stands; the access request is in "
+                      "docs/un-access-requests.md", text)
+
+    def test_first_sign_gaps_are_the_sources_that_feed_them(self):
+        checks = un_checks.CheckLog()
+        checks.failed(un_forward.DOCS_SOURCE, "robots.txt disallows (documents.un.org)")
+        checks.failed("OHCHR calls for input", "HTTP 403")
+        checks.read("PGA letters (un.org/pga)", [1])
+        self.assertEqual(un_forward.first_sign_gaps(checks), [un_forward.DOCS_SOURCE])
 
 
 if __name__ == "__main__":

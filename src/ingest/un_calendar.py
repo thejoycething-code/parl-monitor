@@ -97,6 +97,9 @@ is covered, because it is the only body whose calendar could be read:
       it. It lists sessions once the Council has fixed them, so the 64th
       (February 2027) appears there when it is announced, not before. The
       www.ohchr.org page stays as a fallback only, should the portal fail.
+      28 OCTOBER 2026: the portal is challenged too. Sessions now come from
+      Indico.UN's HRC category (885) first, a year ahead; the portal and
+      www.ohchr.org are the fallbacks (see parse_indico_hrc_sessions).
     - OHCHR calls for input: NO legitimate route found. Tried:
       www.ohchr.org/en/rss.xml (200, not challenged, but it is the front-page
       node feed: ten topic pages, no calls); /en/calls-for-input,
@@ -993,14 +996,78 @@ def fetch_sessions(client):
     return fetch_sessions_routed(client)[0]
 
 
-def fetch_sessions_routed(client):
+# ---------------------------------------------------------------------------
+# HRC regular sessions from Indico.UN (28 October 2026).
+#
+# By 28 October hrcportal.ohchr.org, the route used since 13 October, answered
+# 403 with cf-mitigated: challenge ("Just a moment...") like www.ohchr.org, and
+# its robots.txt had become Cloudflare's managed file (User-agent: * Allow: /,
+# with a content signal and AI training crawlers named). Not bypassed. The
+# Council's sessions are also filed on Indico.UN, the same UNOG registration
+# system the treaty body sessions come from: category 885 ("HUMAN RIGHTS
+# COUNCIL", under OHCHR 800). Its calendar export lists the regular sessions
+# a year ahead (64th 22 Feb-2 Apr 2027, 65th 14 Jun-9 Jul, 66th 6 Sep-8 Oct
+# on 28 October 2026), where the portal listed a session only once fixed.
+#
+# The export includes every sub-category (UPR working group, Advisory
+# Committee, forums, side events), whose events are also called "Nth session"
+# and share the numbers ("64th session", 26-28 April 2027, is not the
+# Council). Sub-category 869 "Human Rights Council Sessions" is no help: it
+# holds a stray 5-day "63rd session" and not the 64th. A regular session runs
+# three to six weeks and nothing else in the tree runs past two, so a session
+# is kept when its title is exactly "Nth session", it is not CANCELLED, and it
+# spans at least HRC_MIN_DAYS. Where two still share a number the longer wins.
+# One request per run, through the robots guard (indico.un.org/robots.txt
+# answers 404).
+# ---------------------------------------------------------------------------
+HRC_INDICO_CATEGORY = 885
+HRC_INDICO_ICS = INDICO + "/category/{0}/events.ics".format(HRC_INDICO_CATEGORY)
+HRC_MIN_DAYS = 18
+_HRC_TITLE = re.compile(r"^(\d{1,3})(?:st|nd|rd|th)\s+(?:regular\s+)?session$", re.I)
+
+
+def parse_indico_hrc_sessions(text):
+    """HRC regular sessions from Indico.UN's category 885 export, earliest
+    first. Past sessions are returned too (the export keeps the last few
+    weeks), so an empty result means the export changed; callers filter."""
+    best = {}
+    for ev in _ics_events(text):
+        title = _HRC_TITLE.match(ev.get("SUMMARY", "").strip())
+        starts, ends = _ics_date(ev.get("DTSTART")), _ics_date(ev.get("DTEND"))
+        if not title or not starts or not ends:
+            continue
+        span = (ends - starts).days + 1
+        if span < HRC_MIN_DAYS:
+            continue
+        n = int(title.group(1))
+        held = best.get(n)
+        if held is None or span > (held.ends - held.starts).days + 1:
+            best[n] = Session(body="Human Rights Council", number=n, starts=starts, ends=ends,
+                              url=(ev.get("URL") or "").strip() or INDICO)
+    return sorted(best.values(), key=lambda s: s.starts)
+
+
+def fetch_sessions_routed(client, indico_client=None):
     """(sessions, route) with route naming the host that answered.
 
-    hrcportal.ohchr.org first (not challenged), www.ohchr.org only when the
-    portal fails or parses to nothing. Raises FetchError naming both when
-    neither can be read.
+    `indico_client` is the robots-guarded client for Indico.UN (the treaty
+    body one, so robots.txt is read once a run); built over `client` when not
+    passed.
+
+    Indico.UN first (28 October 2026: both OHCHR hosts are challenged), then
+    hrcportal.ohchr.org, then www.ohchr.org, each only when the one before
+    fails or parses to nothing. Raises FetchError naming all three when none
+    can be read.
     """
     why = []
+    try:
+        got = parse_indico_hrc_sessions(
+            guarded(indico_client or client).get_text(HRC_INDICO_ICS, "uncal", "hrc-indico"))
+        if got:
+            return got, "indico.un.org"
+        why.append("indico.un.org parsed to nothing (layout change?)")
+    except FetchError as exc:
+        why.append("indico.un.org: {0}".format(getattr(exc, "cause", None) or exc))
     try:
         got = parse_hrcportal_sessions(
             client.get_text(HRC_PORTAL_SESSIONS, "uncal", "hrcportal-sessions"))
@@ -1016,7 +1083,7 @@ def fetch_sessions_routed(client):
         why.append("www.ohchr.org parsed to nothing")
     except FetchError as exc:
         why.append("www.ohchr.org: {0}".format(getattr(exc, "cause", None) or exc))
-    raise FetchError(HRC_PORTAL_SESSIONS, "uncal", "hrcportal-sessions", 1, "; ".join(why))
+    raise FetchError(HRC_INDICO_ICS, "uncal", "hrc-indico", 1, "; ".join(why))
 
 
 # One session on hrcportal.ohchr.org/hrc-sessions-all (13 October 2026):
