@@ -277,6 +277,18 @@ class ClassifyTests(unittest.TestCase):
         miss = pc.classify_text(self.tax, wl, body="A pronoun is a word that replaces a noun.")
         self.assertEqual(miss.areas, [])
 
+    def test_notwithstanding_clause_a_is_a_cross_reference_not_section_33(self):
+        """SK Bill 44 (Co-operatives Act, 2025): "notwithstanding clause (a)"."""
+        wl = pc.load_watchlist("sk")
+        miss = pc.classify_text(self.tax, wl, body=(
+            "(b) notwithstanding clause (a), the rights of the members of the co-operative "
+            "arising from the contract are preserved."))
+        self.assertNotIn("notwithstanding clause", miss.terms)
+        hit = pc.classify_text(self.tax, wl, body=(
+            "The government will invoke the notwithstanding clause (section 33) to protect "
+            "the Act from challenge."))
+        self.assertIn("notwithstanding clause", hit.terms)
+
     def test_the_watchlist_parses_and_every_entry_says_why(self):
         import yaml
         with open(pc.WATCHLIST, encoding="utf-8") as fh:
