@@ -127,6 +127,104 @@ class WesternProvincesTest(unittest.TestCase):
         self.assertIn("dissolved on September 22, 2026", note)
         self.assertTrue(any("Throne" in t for _, t in days))
 
+    def test_bc_session_and_listing(self):
+        nodes = json.loads(fx("bc_sessions.json"))["data"]["allSessions"]["nodes"]
+        self.assertEqual(ca.bc_session_code(nodes), "43rd2nd")
+        # The 44th Parliament's first session is taken up once LIMS lists it.
+        new = dict(nodes[-1], id=999, number=1, annotation="st", startDate=None, endDate=None,
+                   parliamentByParliamentId={"id": 44, "number": 44, "annotation": "th"})
+        self.assertEqual(ca.bc_session_code(nodes + [new]), "44th1st")
+        listing = json.loads(fx("bc_ood_43rd2nd.json"))
+        papers = ca.bc_papers(listing, "2026-05-26", "2026-05-27")
+        self.assertEqual([(d, p, n) for d, p, n, _u in papers],
+                         [("2026-05-26", "a", 68), ("2026-05-26", "p", 69), ("2026-05-27", "p", 70)])
+        self.assertEqual(papers[1][3], "https://lims.leg.bc.ca/pdms/ldp/43rd2nd/orders/o260526p.html")
+        # A new session with no paper yet answers an empty listing: normal.
+        self.assertEqual(ca.bc_papers({"allParliamentaryFileAttributes": {"nodes": []}},
+                                      "2026-10-28", "2026-12-23"), [])
+
+    def test_bc_orders_of_the_day(self):
+        url = "https://lims.leg.bc.ca/pdms/ldp/43rd2nd/orders/o260526p.html"
+        page = fx("bc_o260526p.html")
+        when, items = ca.parse_bc_orders(page, "2026-05-26", url, "p")
+        self.assertEqual(when, "1.30 p.m.")
+        self.assertEqual(len(items), 12)
+        self.assertEqual(items[0]["business"], "Introduction of Bills: Municipal Share of Economic Growth Act")
+        self.assertEqual(items[0]["detail"], "Gavin Dew to introduce.")
+        self.assertEqual(items[5]["reference"], "Bill 9")
+        self.assertEqual(items[5]["business"],
+                         "Committee: Bill 9, Freedom of Information and Protection of Privacy Amendment Act, 2026")
+        self.assertEqual(items[5]["detail"],
+                         "Hon. Minister of Citizens’ Services. Clause 13 stood down. On clause 15.")
+        self.assertEqual(items[7]["business"], "Adjourned Debate on Second Reading: Bill 17, Housing and "
+                                               "Municipal Affairs Statutes (Codes of Conduct) Amendment Act, 2026")
+        self.assertEqual([i["reference"] for i in items[8:11]], ["Bill 1", "Bill 18", "Bill 21"])
+        self.assertEqual(items[8]["business"], "Second Reading: Bill 1, An Act to Ensure the Supremacy of Parliament")
+        self.assertTrue(items[11]["business"].startswith("Deferred division, committee: Bill 9,"))
+        self.assertTrue(all(i["meeting_id"] == "bc-od-2026-05-26-p" and i["item_time"] == "1.30 p.m."
+                            for i in items))
+        # The proposed amendment on notice (before the Orders proper) is not an item.
+        self.assertFalse(any("Diana Gibson" in (i["detail"] or "") for i in items))
+        when, morning = ca.parse_bc_orders(fx("bc_o260526a.html"), "2026-05-26", None, "a")
+        self.assertEqual((when, len(morning)), ("10 a.m.", 12))
+        self.assertEqual(ca.bc_schedule_links(page, url),
+                         [url.replace("p.html", "pA.html"), url.replace("p.html", "pD.html")])
+
+    def test_bc_schedules(self):
+        a = ca.parse_bc_schedule(fx("bc_o260526pA.html"), "2026-05-26", None, "1.30 p.m.")
+        self.assertEqual(len(a), 1)
+        self.assertEqual(a[0]["reference"], "Motion 17")
+        self.assertTrue(a[0]["business"].startswith("Government motion 17: That Standing Order 2 (1)"))
+        self.assertTrue(a[0]["detail"].startswith("The Hon. Mike Farnworth to move: "))
+        d = ca.parse_bc_schedule(fx("bc_o260526pD.html"), "2026-05-26")
+        self.assertEqual(len(d), 25)
+        by_ref = {i["reference"]: i for i in d}
+        self.assertEqual(by_ref["Bill M 240"]["business"],
+                         "Private members' business: Second Reading: Bill M 240, Transparency of Advocacy "
+                         "Organizations Act")
+        self.assertEqual(by_ref["Bill M 240"]["detail"], "Tara Armstrong.")
+        self.assertEqual(by_ref["Bill M 247"]["detail"], "Lorne Doerkson. Not printed.")
+        self.assertTrue(by_ref["Bill M 226"]["business"].startswith(
+            "Private members' business: Committed to the Select Standing Committee on Private Bills"))
+        self.assertEqual(by_ref["Motion M 208"]["detail"][:30], "Harwinder Sandhu moved: That t")
+        self.assertIn("Bailey’s Law", by_ref["Motion M 214"]["detail"])
+        # The list of precedence and its members' names are not items.
+        self.assertFalse(any("Korky Neufeld" in (i["detail"] or "") for i in d))
+
+    def test_bc_reader(self):
+        base = "https://lims.leg.bc.ca/pdms/ldp/43rd2nd/orders/"
+        pages = {ca.BC_CAL: fx("bc_calendar.html.gz"),
+                 "https://api.lims.leg.bc.ca/graphql": json.loads(fx("bc_sessions.json")),
+                 ca.BC_OOD_LIST.format("43rd2nd"): json.loads(fx("bc_ood_43rd2nd.json")),
+                 base + "o260526a.html": fx("bc_o260526a.html"),
+                 base + "o260526p.html": fx("bc_o260526p.html"),
+                 base + "o260526pA.html": fx("bc_o260526pA.html"),
+                 base + "o260526pD.html": fx("bc_o260526pD.html")}
+        # 26 to 28 May: two papers on the 26th; the 27th's and 28th's are
+        # listed but not served here (partial gaps), so those sittings stay
+        # to be announced.
+        conn = store()
+        s = ra.collect(conn, "ca", FakeClient(pages), "2026-05-26", days=2, regions=["bc"], log=quiet)
+        self.assertEqual(s["read"], ["bc"])
+        rows = [dict(r) for r in conn.execute("SELECT * FROM regional_agenda")]
+        on26 = [r for r in rows if r["dated"] == "2026-05-26"]
+        self.assertEqual(len(on26), 12 + 12 + 1 + 25)    # morning, afternoon, Schedules A and D
+        self.assertFalse([r for r in on26 if r["item_type"] == ra.TBA])
+        tba = sorted(r["dated"] for r in rows if r["item_type"] == ra.TBA)
+        self.assertEqual(tba, ["2026-05-27", "2026-05-28"])
+        gaps = [r[0] for r in conn.execute("SELECT detail FROM gaps WHERE feed='ca-regional-agenda'")]
+        self.assertTrue(any("o260527p.html" in g for g in gaps))
+        self.assertTrue(any("o260528a.html" in g for g in gaps))
+        run = conn.execute("SELECT status FROM regional_agenda_runs WHERE region='bc'").fetchone()
+        self.assertEqual(run["status"], "read")
+        # LIMS down: the calendar's sittings still stand, as to be announced.
+        conn = store()
+        s = ra.collect(conn, "ca", FakeClient({ca.BC_CAL: fx("bc_calendar.html.gz")}), "2026-05-26",
+                       days=2, regions=["bc"], log=quiet)
+        self.assertEqual(s["read"], ["bc"])
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM regional_agenda WHERE item_type=?",
+                                      (ra.TBA,)).fetchone()[0], 3)
+
     def test_ab_order_paper_and_committees(self):
         self.assertEqual(ca.ab_order_papers(fx("ab_order_papers.html"), "2026-10-16", "2026-12-11"),
                          [("2026-10-27", "https://docs.assembly.ab.ca/LADDAR_files/docs/houserecords/op/"
