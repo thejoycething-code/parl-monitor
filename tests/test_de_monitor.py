@@ -743,6 +743,15 @@ class WatchedRowsWithoutAreasTests(unittest.TestCase):
         self.assertIn("Rückbesinnung auf biologische Geschlechter", text)
         self.assertNotIn("Ein Gesetz ohne Bereich", text)
 
+    def test_a_watched_bundestag_vote_with_no_stored_area_is_read(self):
+        conn = _conn()
+        _division(conn, "6315", "Internationale Gesundheitsvorschriften", areas="[]")
+        _division(conn, "6316", "Ein Wahlrechtsantrag", areas="[]")
+        got = {str(r["vote_id"]): r for r in dm.divisions(conn)}
+        self.assertEqual(got["6315"]["areas"], "[7]")
+        self.assertNotIn("6316", got)
+        self.assertEqual(dm.divisions(conn, bundestag=False), [])
+
     def test_a_watched_row_below_the_bar_stays_out(self):
         conn = _conn()
         _vorgang(conn, "340008", "Rückbesinnung", areas="[]", score=0, why="Not ours.")

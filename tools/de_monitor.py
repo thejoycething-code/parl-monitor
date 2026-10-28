@@ -350,14 +350,19 @@ def divisions(conn, bundestag=True):
     """
     test = "=" if bundestag else "!="
     try:
-        return reviewed("de_divisions", conn.execute(
+        rows = conn.execute(
             "SELECT * FROM de_divisions WHERE parliament {0} ? AND areas "
             "IS NOT NULL AND areas != '[]' AND {1} ORDER BY date DESC".format(
-                test, degate.SHOWN_SQL), (BUNDESTAG,)).fetchall())
+                test, degate.SHOWN_SQL), (BUNDESTAG,)).fetchall()
     except sqlite3.OperationalError as exc:
         if "no such table" not in str(exc):
             raise           # see ours(): a swallowed query bug reads as calm
         return []
+    got = [r for r in watched(conn, "de_divisions")
+           if (str(r["parliament"]) == BUNDESTAG) == bundestag]
+    if got:
+        rows = sorted(list(rows) + got, key=lambda r: r["date"] or "", reverse=True)
+    return reviewed("de_divisions", rows)
 
 
 # WHERE A VORGANG HAS GOT TO, and therefore whether it is still worth a
