@@ -23,6 +23,7 @@ number, never a title:
     sbg/17/362-BEA         Salzburg, Nr. 362-BEA der Beilagen, 17. GP
     vbg/<unid>             Vorarlberg, the Landtag's Domino document ID
     bgld/XXIII/2100-0603   Burgenland, Zahl 2100-0603
+    tir-beg/2026/734       Tirol, a draft law in consultation, Landtag Zl. 734/2026
     ris/<RIS ID>           an adopted Land law in RIS Landesrecht
 
 WIEN IS A LAND AND A CITY (12 October 2026): the same people sit as the
@@ -41,7 +42,8 @@ Kärnten and Tirol have no rows: their Landtag systems are closed to robots
 DATES. `date` is the source's own date and `date_basis` says which:
 'introduced' (eingebracht, Eingang), 'sitting' (the sitting it was dealt
 with at: Wien), 'reported' (Salzburg's "Meldung vom"), 'decided' (the sitting that took a
-Landtagsbeschluss: Steiermark), 'published'
+Landtagsbeschluss: Steiermark), 'consultation' (the draft's Fassung date:
+Tirol), 'published'
 (Kundmachung, RIS). Three systems print no date in their lists
 (Steiermark, Vorarlberg, Burgenland): the collector reads the document's
 own page for the rows on our ground; a row with no date at all falls back
@@ -71,7 +73,7 @@ SCHEMA = (
     """CREATE TABLE IF NOT EXISTS atl_items (
         item_key     TEXT PRIMARY KEY,   -- 'noe/XX/1095' (see the docstring)
         land         TEXT NOT NULL,      -- 'noe','stmk','ooe','wien','wien-gr','sbg','vbg','bgld', or a RIS law's Land
-        source       TEXT NOT NULL,      -- 'landtag' / 'ris'
+        source       TEXT NOT NULL,      -- 'landtag' / 'ris' / 'begutachtung' (Tirol's drafts)
         period       TEXT,               -- the Gesetzgebungsperiode as the Land writes it: 'XX', '17', '32'
         number       TEXT,               -- as printed: 'Ltg.-1095/XX-2026', '1713/1', 'LGBl. Nr. 37/2026'
         doc_type     TEXT,               -- the source's own type: 'Antrag', 'IA', 'Selbstständiger Antrag'
@@ -142,11 +144,15 @@ LANDTAGE = (
 # (the city council, same INFODAT platform), shown under Wien.
 OTHER_BODIES = (
     ("wien-gr", "Wien Gemeinderat", "Wien, Gemeinderat"),
+    # Tirol (28 October 2026, Chris: "build it"): its Landtag's system bars
+    # robots, but the Landesregierung's page of draft laws in consultation is
+    # open. Source 'begutachtung'; the Landtag ('tir') stays BLOCKED.
+    ("tir-beg", "Tirol Begutachtung", "Tirol, Landesregierung (Begutachtung)"),
 )
 NAMES = {code: name for code, name, _ in LANDTAGE + OTHER_BODIES}
 LANDTAG = {code: house for code, _, house in LANDTAGE + OTHER_BODIES}
 # Read by tools/at_landtage.py; Kärnten and Tirol are closed to robots.
-READ = ("wien", "wien-gr", "noe", "ooe", "stmk", "sbg", "vbg", "bgld")
+READ = ("wien", "wien-gr", "noe", "ooe", "stmk", "tir-beg", "sbg", "vbg", "bgld")
 # Phase 2 (28 October 2026): the Länder whose decisions are read as votes,
 # every one, not only those on our ground. The two that print the Klubs for
 # and against on a decision; the others print no decision line at all.

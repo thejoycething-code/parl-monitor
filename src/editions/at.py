@@ -205,7 +205,8 @@ KIND_WORDS = {"bill": "bill", "motion": "motion", "question": "question", "answe
               "consultation": "draft law in consultation (Begutachtung)", "other": "document"}
 BASIS_WORDS = {"introduced": "introduced", "sitting": "dealt with at the sitting of",
                "reported": "reported", "decided": "decided at the sitting of",
-               "published": "published in the Landesgesetzblatt", "first_seen": "first seen by us"}
+               "published": "published in the Landesgesetzblatt",
+               "consultation": "put out for consultation", "first_seen": "first seen by us"}
 
 
 def landtag_items(conn, since, until, wl):
@@ -313,7 +314,8 @@ def landtag_coverage(conn):
 
 def landtage(conn, since, until, wl):
     intro = ["The Land parliaments' own documents on our ground: seven of the nine Landtage, "
-             "each from its own system, and Vienna's Gemeinderat (the city council); titles "
+             "each from its own system, Vienna's Gemeinderat (the city council) and Tirol's "
+             "draft laws in consultation (its Landtag is closed to robots); titles "
              "verbatim in German. Decisions are shown in the Landtag's words, with the Klubs "
              "where it names them (Oberösterreich, Steiermark)."]
     return [("Landtage", intro, landtag_items(conn, since, until, wl)

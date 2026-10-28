@@ -45,6 +45,12 @@ number measured on 12 October 2026), so each Land has its own reader here:
         page needs a postback, so a week with more than 30 new Vorlagen is
         a gap, never a silent cut.
 
+  tir-beg  Tirol's Landesregierung, its drafts in consultation
+        (Begutachtung), www.tirol.gv.at: one TYPO3 page listing every
+        current draft with its Fassung date and Begutachtungsfrist, keyed on
+        the Landtag's Geschäftszahl (gn/gj). Built 28 October 2026 (Chris:
+        "build it"); the Tiroler Landtag itself stays unread.
+
 NOT READ: Kärnten (www.ktn.gv.at disallows every robot but Google's and
 Bing's) and Tirol (lte.tirol.gv.at disallows every robot). RIS Landesrecht,
 the adopted Land laws of all nine, is read only with --ris: RIS-IT Support's
@@ -125,6 +131,12 @@ SBG = "https://service.salzburg.gv.at/lpi/"
 VBG = "https://suche.vorarlberg.at/VLR/vlr_gov.nsf/"
 VBG_VIEW = VBG + "8327314e714a8813c1257cb3004d46bb"
 BGLD = "https://ltmobil.bgld-landtag.at/vorlagen.nsf/VorlZahl_GP{0}.xsp".format(BGLD_GP)
+TIR_BEG = ("https://www.tirol.gv.at/buergerservice/landesgesetze-verordnungen-und-richtlinien/"
+           "gesetzentwuerfe-in-begutachtung/")
+DE_MONTHS = {m: i for i, m in enumerate(
+    ("Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September",
+     "Oktober", "November", "Dezember"), 1)}
+DE_MONTHS["Jänner"] = 1
 RIS = ("https://data.bka.gv.at/ris/api/v2.6/Landesrecht?Applikation=LgblAuth"
        "&Kundmachungsdatum.Periode=ZweiWochen&DokumenteProSeite=OneHundred"
        + "".join("&Bundesland.SucheIn{0}=true".format(b) for b in (
@@ -525,6 +537,59 @@ def parse_bgld_list(page):
     return out
 
 
+def de_long_date(text):
+    """'8. Oktober 2026' (or 'Jänner') -> '2026-10-08'; None when there is none."""
+    m = re.search(r"\b(\d{1,2})\.\s*([A-Za-zÄÖÜäöü]+)\s+(\d{4})\b", text or "")
+    if not m or m.group(2) not in DE_MONTHS:
+        return None
+    try:
+        return datetime.date(int(m.group(3)), DE_MONTHS[m.group(2)], int(m.group(1))).isoformat()
+    except ValueError:
+        return None
+
+
+def parse_tir_begutachtung(page):
+    """Tirol's 'Laufende Begutachtungsverfahren' (www.tirol.gv.at, TYPO3) -> rows,
+    one per draft law the Landesregierung has put out for consultation. Each is
+    an <h3> with the title and 'Fassung: 8. Oktober 2026 - Begutachtungsfrist:
+    5. November 2026', both linking to the Landtag's lte.tirol.gv.at (never
+    fetched: its robots.txt bars every robot); a draft sent on to the Landtag is
+    followed by '(in parlamentarischer Behandlung, ...)'. Keyed on the lte
+    Geschäftszahl and year (gn, gj), never the title."""
+    out = []
+    blocks = re.split(r'<ul class="item-listing[^"]*">', page or "")[1:]
+    for block in blocks:
+        h3 = re.search(r"<h3[^>]*>(.*?)</h3>", block, re.S)
+        if not h3:
+            continue
+        links = re.findall(r'<a href="([^"]*risLink\.xhtml\?gn=(\d+)&(?:amp;)?gj=(\d{4})[^"]*)"'
+                           r'[^>]*>(.*?)</a>', h3.group(1), re.S)
+        if not links:
+            continue
+        href, gn, gj, _ = links[0]
+        texts = [text_of(t) for *_x, t in links]
+        dates = next((t for t in texts if t.startswith("Fassung")), "")
+        title = next((t for t in texts if not t.startswith("Fassung")), None)
+        fassung = de_long_date(dates.split("Begutachtungsfrist", 1)[0])
+        frist = de_long_date(dates.split("Begutachtungsfrist", 1)[-1]) if "Begutachtungsfrist" \
+            in dates else None
+        # The status line sits after this draft's list, before the next draft.
+        after = text_of(block.split("</ul>", 1)[-1])
+        landtag = re.search(r"\((in parlamentarischer Behandlung[^)]*)\)", after)
+        if landtag:
+            status = landtag.group(1)
+        elif frist:
+            status = "Begutachtungsfrist: " + dates.split("Begutachtungsfrist:", 1)[-1].strip()
+        else:
+            status = None
+        out.append(row("tir-beg", "tir-beg/{0}/{1}".format(gj, gn), title,
+                       doc_type="Begutachtungsentwurf", kind="consultation",
+                       number="Zl. {0}/{1}".format(gn, gj), period=gj, date=fassung,
+                       date_basis="consultation", by_whom="Tiroler Landesregierung",
+                       status=status, url=html.unescape(href), source="begutachtung"))
+    return out
+
+
 def parse_ris(reply):
     """RIS Landesrecht (LgblAuth) JSON -> rows, one per Landesgesetzblatt."""
     res = ((reply or {}).get("OgdSearchResult") or {}).get("OgdDocumentResults") or {}
@@ -686,6 +751,15 @@ def read_bgld(ctx, st):
     return rows
 
 
+def read_tir_beg(ctx, st):
+    """Tirol: the Landesregierung's drafts in consultation, one page, every
+    draft still listed (those gone to the Landtag stay on it, marked)."""
+    rows = parse_tir_begutachtung(ctx.text(TIR_BEG, "tir-beg-list", archive=True))
+    if not rows:
+        ctx.gap("tir-beg: the consultation-drafts page listed no draft")
+    return rows
+
+
 def read_ris(ctx, st):
     # RIS-IT Support's conditions (23 October 2026: RIS-IT Support / Cámara Unidad de
     # Informática replies), enforced by src/ris_ogd: Vienna 20:00 to 05:00,
@@ -715,7 +789,8 @@ def read_ris(ctx, st):
 
 
 READERS = {"wien": read_wien, "wien-gr": read_wien_gr, "noe": read_noe, "ooe": read_ooe, "stmk": read_stmk,
-           "sbg": read_sbg, "vbg": read_vbg, "bgld": read_bgld, "ris": read_ris}
+           "sbg": read_sbg, "vbg": read_vbg, "bgld": read_bgld, "tir-beg": read_tir_beg,
+           "ris": read_ris}
 DETAILS = {"noe": parse_noe_detail, "stmk": parse_stmk_detail, "ooe": parse_ooe_detail,
            "vbg": parse_vbg_detail}
 # Phase 2: the decision lines on a document's own page, for atl_store.VOTES_READ.

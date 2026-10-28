@@ -74,6 +74,7 @@ class FakeClient:
         ("ReadViewEntries&RestrictToCategory", "vbg-period.xml"),
         ("?OpenDocument", "vbg-detail.html"),
         ("VorlZahl_GPXXIII.xsp", "bgld-list.html"),
+        ("gesetzentwuerfe-in-begutachtung/", "tir-begutachtung.html"),
         ("data.bka.gv.at/ris", "ris-landesrecht.json"),
     )
 
@@ -423,7 +424,7 @@ class Pull(unittest.TestCase):
     def test_watchlist_file_section_is_well_formed(self):
         wl = atl_store.watchlist()
         for key, (areas, why) in wl.items():
-            self.assertRegex(key, r"^(wien|wien-gr|noe|ooe|stmk|sbg|vbg|bgld|ris)/")
+            self.assertRegex(key, r"^(wien|wien-gr|noe|ooe|stmk|tir-beg|sbg|vbg|bgld|ris)/")
             self.assertTrue(areas and why)
 
 
@@ -445,7 +446,7 @@ class Schema(unittest.TestCase):
         self.assertEqual(set(atl_store.READ) | set(atl_store.BLOCKED),
                          {c for c, _, _ in atl_store.LANDTAGE + atl_store.OTHER_BODIES})
         self.assertEqual(set(atl_store.READ) - {c for c, _, _ in atl_store.LANDTAGE},
-                         {"wien-gr"})
+                         {"wien-gr", "tir-beg"})
         self.assertEqual(atl_store.LANDTAG["wien-gr"], "Wien, Gemeinderat")
         self.assertEqual(set(atl_store.READ), set(atl.READERS) - {"ris"})
 
@@ -661,6 +662,67 @@ class LandVotes(unittest.TestCase):
                             k.startswith("landtag-vote/stmk/") for k in by))
         cover = " ".join(at_ed.landtag_coverage(conn))
         self.assertIn("Land votes (by Klub, every decision read): Oberösterreich 1, Steiermark", cover)
+
+
+class TirolDrafts(unittest.TestCase):
+    """Tirol (28 October 2026, Chris: "build it"): the Landesregierung's draft
+    laws in consultation, from www.tirol.gv.at (read live that day from Chris's
+    Mac; robots.txt allows the page). The Landtag's lte.tirol.gv.at is never
+    fetched."""
+
+    def test_parse(self):
+        rows = atl.parse_tir_begutachtung(fx("tir-begutachtung.html"))
+        self.assertEqual(len(rows), 10)
+        first = rows[0]
+        self.assertEqual(first["item_key"], "tir-beg/2026/734")
+        self.assertEqual(first["title"],
+                         "Gesetz, mit dem das Tiroler Pflanzenschutzmittelgesetz 2012 geändert wird")
+        self.assertEqual((first["date"], first["date_basis"]), ("2026-10-08", "consultation"))
+        self.assertEqual(first["status"], "Begutachtungsfrist: 5. November 2026")
+        self.assertEqual((first["kind"], first["source"], first["land"]),
+                         ("consultation", "begutachtung", "tir-beg"))
+        self.assertEqual(first["url"],
+                         "https://lte.tirol.gv.at/public/ggs/risLink.xhtml?gn=734&gj=2026")
+        sent = [r for r in rows if r["status"].startswith("in parlamentarischer Behandlung")]
+        self.assertEqual([r["item_key"] for r in sent],
+                         ["tir-beg/2026/576", "tir-beg/2026/575", "tir-beg/2026/573"])
+        # Keys are unique: a later 'aktuelle Fassung' link to lte is not a draft.
+        self.assertEqual(len({r["item_key"] for r in rows}), 10)
+
+    def test_long_dates(self):
+        self.assertEqual(atl.de_long_date("Fassung: 8. Oktober 2026"), "2026-10-08")
+        self.assertEqual(atl.de_long_date("3. Jänner 2027"), "2027-01-03")
+        self.assertEqual(atl.de_long_date("1. März 2026"), "2026-03-01")
+        self.assertIsNone(atl.de_long_date("31. Februar 2026"))
+
+    def test_read_never_touches_the_landtag_host(self):
+        conn = fresh_db()
+        client = FakeClient()
+        seen, _ours, gaps = atl.run_land(conn, client, "tir-beg", TODAY, "2026-09-01", TODAY,
+                                         TAX, WL, log=quiet)
+        self.assertEqual((seen, gaps), (10, []))
+        self.assertEqual(client.fetched, [atl.TIR_BEG])
+        self.assertFalse(any("lte.tirol" in u for u in client.fetched))
+        # Dated by the Fassung, so the first read is not a baseline.
+        self.assertEqual(conn.execute("SELECT SUM(baseline) FROM atl_items WHERE "
+                                      "land='tir-beg'").fetchone()[0], 0)
+        # The Landtag itself stays recorded as not read.
+        atl.note_blocked(conn, TODAY)
+        self.assertIn("lte.tirol.gv.at", atl_store.reads(conn)["tir"][5])
+
+    def test_shown_in_the_landtage_section(self):
+        conn = fresh_db()
+        conn.row_factory = sqlite3.Row
+        atl.run_land(conn, FakeClient(), "tir-beg", TODAY, "2026-09-01", TODAY, TAX, WL,
+                     log=quiet)
+        conn.execute("UPDATE atl_items SET areas='[9]' WHERE item_key='tir-beg/2026/573'")
+        from src.editions import at as at_ed
+        got = {it["key"]: it for it in at_ed.landtag_items(conn, "2026-08-01", TODAY, {})}
+        it = got["tir-beg/2026/573"]
+        self.assertIn("Tirol, Landesregierung (Begutachtung): draft law in consultation",
+                      it["takeaway"])
+        self.assertIn("put out for consultation 24 August 2026", it["takeaway"])
+        self.assertIn("Tirol Begutachtung 12 Oct", " ".join(at_ed.landtag_coverage(conn)))
 
 
 if __name__ == "__main__":
