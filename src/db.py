@@ -2338,6 +2338,7 @@ TABLES = (
     # Ireland phase 2 (tools/ie_questions.py, ie_debates.py, ie_schedule.py).
     "ie_questions",
     "ie_speeches",
+    "ie_testimony",
     "ie_windows",
     "ie_schedule",
     "ie_schedule_days",

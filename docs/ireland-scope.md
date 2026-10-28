@@ -542,7 +542,7 @@ speaker's memberCode, so no XML is read. A **speech** is all one member said
 in one debate section. Oral PQ sections (debateType `question`) are skipped:
 `ie_questions` holds them. Leaders' Questions, Questions on Policy or
 Legislation, Topical Issues and Commencement Matters are read. Committee
-witnesses carry no memberCode and are not stored.
+witnesses carry no memberCode and are never a member's speech (see below).
 
 **The rule** (copied from the US Congressional Record, `tools/us_record.py`,
 and made narrower; documented in the module): areas come from the member's
@@ -573,6 +573,27 @@ Online Safety (Recommender Algorithms) Bill (22), the Three Day Wait Bill
 (18, and 13 at the Health committee). **16.7 minutes** for the whole
 backfill, almost all of it CPU (the passage matcher), not the network.
 Excerpts are at most 400 characters, cut around the term that matched.
+
+### Committee witnesses (`tools/ie_debates.py`, 28 October 2026)
+
+Decided 28 October 2026: **collect, internal use only**, as for Canada's
+committees (2 October). The same committee read serves them: in a committee
+record an utterance with no memberCode and a person's name for its label is
+a witness (the clerk, the chair and collective labels are not). All one
+witness said in one section is one row in `ie_testimony`, classified by the
+member rule above (own words first; a watchlist bill, a bill's short title
+or a motion's heading lends only to 150 words or more). The record prints
+the name only ('Dr. Andrew O'Regan'), never the organisation, so none is
+stored. Excerpts are at most 400 characters, never the evidence.
+
+A witness is **never** a member: never in `ie_speeches`, never judged,
+never scored, never on a member's record, an edition, the DM or the staff
+site. The table is reachable only by staff, through the store and the
+internal MCP server. The witnesses have their own week feed in `ie_windows`
+(`testimony-committee`), so the committee weeks read before 28 October are
+read again for them, newest first, within the step's budget, and drain over
+runs. In the fixture week (the Health committee's Three Day Wait hearing,
+30 September 2026) four witnesses spoke and two are on our ground.
 
 ### The week ahead (`tools/ie_schedule.py`)
 
@@ -721,9 +742,9 @@ vocabulary (adopted at taxonomy v1.20, narrowed or rejected term by term).
 3. **Iris Oifigiúil** forbids robots. Ask them, read it by hand, or leave it?
 4. ~~**gov.ie**: may a one-off probe workflow test it from GitHub's runners?~~
    Approved and run 16 October 2026: blocked there too (CloudFront 403).
-5. **Committee hearings**: committee divisions are kept (61, 48 on bills)
-   and members' words in committee are read (98 speeches on our ground);
-   witnesses' evidence (as in Canada's committees) is not. Collect it?
+5. ~~**Committee hearings**: witnesses' evidence (as in Canada's
+   committees) is not collected. Collect it?~~ Decided 28 October 2026:
+   collect, internal use only (`ie_testimony`, above).
 
 ## Government consultations and publications (gov_docs, 16 October 2026)
 
