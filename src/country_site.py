@@ -245,6 +245,8 @@ def edition(code):
         if sheets:
             tools.append(("◐", "5CA sheets and matrix", sheets, None, False))
     tools.append(("▤", "This week's edition", base + "edition.html", None, False))
+    if _has(code, "bills.html"):                 # 28 October 2026 (src/country_bills_page.py)
+        tools.append(("§", "Bills", base + "bills.html", None, False))
     if _has(code, "petitions.html"):
         tools.append(("✎", "Petitions", base + "petitions.html", None, False))
     if _has(code, "questions.html"):
@@ -279,6 +281,8 @@ def country_active(ed, rest):
         return ed["base"] + "edition.html"
     if rest == "petitions.html":
         return _tool(ed, "Petitions")
+    if rest == "bills.html" or rest.startswith("bills/"):
+        return _tool(ed, "Bills")
     if rest == "questions.html":
         return _tool(ed, "Questions and answers")
     if rest.startswith("5ca-") or rest == "5ca.html":
@@ -590,6 +594,12 @@ def _cc_name(cc):
 def bill_items(conn, code, today, labels, sidecar, gaps):
     """Watched bills with their dated events: the sidecar, else the store."""
     from src import tracker_app
+    return tracker_app.country_items(bill_timelines(conn, code, today, sidecar, gaps), today, labels)
+
+
+def bill_timelines(conn, code, today, sidecar, gaps):
+    """[(cc, name, bills)] for the edition: each member's timelines from the
+    sidecar, else the store. Shared by the tracker and the Bills pages."""
     per = []
     for cc in members(code):
         if cc in sidecar:
@@ -607,7 +617,7 @@ def bill_items(conn, code, today, labels, sidecar, gaps):
         except Exception:                                   # noqa: BLE001
             conn.row_factory = sqlite3.Row
             gaps.append("{0}: watched bills not read from the store ({1})".format(cc, traceback.format_exc(limit=1).strip().splitlines()[-1]))
-    return tracker_app.country_items(per, today, labels)
+    return per
 
 
 def countdown_items(conn, code, today, labels, gaps):
@@ -1049,6 +1059,16 @@ def build_edition(site_dir, conn, code, today, labels, sidecar=None, snap_dir=No
     from src import country_pages
     use_site(site_dir)
     country_pages.clear(site_dir, code)
+    # The Bills pages (28 October 2026, src/country_bills_page.py) before the
+    # reference pages, so every sidebar below links them.
+    try:
+        from src import country_bills_page
+        files_bills = country_bills_page.write(site_dir, code, name_of(code), bill_timelines(conn, code, today, sidecar, gaps),
+                                               labels, today, built)
+    except Exception:                                       # noqa: BLE001
+        traceback.print_exc()
+        files_bills = []
+        gaps.append("{0}: bills pages failed".format(code))
     try:
         ref = country_pages.build(site_dir, conn, code, today, labels, items,
                                   gathered(conn, code, today, gaps, cache), editions_dir)
@@ -1082,7 +1102,7 @@ def build_edition(site_dir, conn, code, today, labels, sidecar=None, snap_dir=No
     old = sorted(n for n in os.listdir(snap_dir) if re.match(r"items-\d{4}-\d{2}-\d{2}\.json$", n))
     for name in old[:-tracker_app.KEEP_SNAPSHOTS]:
         os.remove(os.path.join(snap_dir, name))
-    return {"code": code, "files": sorted(set(files) | set(ref["files"])), "items": len(items),
+    return {"code": code, "files": sorted(set(files) | set(ref["files"]) | set(files_bills)), "items": len(items),
             "changes": len(change_list), "gaps": gaps, "edition": date, "home": report, "pages": ref["pages"]}
 
 
