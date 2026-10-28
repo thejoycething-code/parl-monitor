@@ -292,36 +292,45 @@ JS = r"""
 """
 
 
+def page_html(rows, asof, groups=GROUPS, extra="", foot="", eyebrow="Consultations"):
+    """The page itself, for any list of entries (_entry): the UK's below, and
+    each country edition's (src/country_consultations_page.py, 28 October 2026)."""
+    from src import brand
+    issues = sorted({a for r in rows for a in r["a"]})
+    kpis = (("", "all", "open on our issues"), ("soon", "soon", "close within 7 days"), ("month", "month", "close within 30 days"),
+            ("nodate", "nodate", "no closing date given"))
+    used = {r["g"] for r in rows}
+    groups = [(g, l) for g, l in groups if g in used]
+    return ("<!doctype html><html lang=\"en-GB\"><head><meta charset=\"utf-8\">"
+            "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Consultations and calls for evidence · CitizenGO staff</title>"
+            "<link href=\"https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap\" rel=\"stylesheet\">"
+            "<style>body{font-family:Roboto,-apple-system,'Segoe UI',sans-serif;color:#20242a;margin:0}/*__BRAND_CSS__*/" + CSS + "</style></head><body>" +
+            brand.header(e(eyebrow) + " · as of " + e(_day(asof)), "Consultations and calls for evidence") +
+            '<div class="cs-kpis" id="cs-kpis">' + "".join(
+                '<button data-k="{0}" class="{3}"><b id="cs-n-{1}"{4}>0</b><span>{2}</span></button>'.format(
+                    k, n, e(t), "on" if not k else "", ' class="red"' if k == "soon" else "") for k, n, t in kpis) + '</div>'
+            '<div class="cs-bar"><div class="cs-seg" id="cs-grp"><button data-v="" class="on">All</button>' + "".join(
+                '<button data-v="{0}">{1}</button>'.format(g, e(l)) for g, l in groups) + '</div>'
+            '<select id="cs-area" aria-label="Issue"><option value="">All issues</option>' + "".join(
+                '<option>{0}</option>'.format(e(a)) for a in issues) + '</select>'
+            '<input id="cs-q" type="search" placeholder="Find a consultation" aria-label="Find a consultation"><span class="cs-s" id="cs-count"></span></div>'
+            '<div class="cs-list" id="cs-list"></div>'
+            '<details class="cs-closed"><summary>Closed recently (<span id="cs-n-closed">0</span>)</summary><div class="cs-list" id="cs-closed-list"></div></details>' +
+            extra + '<p class="cs-foot">' + foot + '</p>' +
+            "<script>window.CS = " + json.dumps({"rows": rows, "recent": RECENT_DAYS}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + ";\n" + JS + "</script></body></html>")
+
+
 def build(site_dir, conn, area_labels=None, today=None):
     from src import brand, home_page, loose
     today = today or datetime.date.today()
     hidden = []
     rows = entries(conn, area_labels, hidden)
     asof = max([r["ls"] for r in rows if r["ls"]] or [today.isoformat()])
-    issues = sorted({a for r in rows for a in r["a"]})
-    kpis = (("", "all", "open on our issues"), ("soon", "soon", "close within 7 days"), ("month", "month", "close within 30 days"),
-            ("nodate", "nodate", "no closing date given"))
-    page = ("<!doctype html><html lang=\"en-GB\"><head><meta charset=\"utf-8\">"
-            "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Consultations and calls for evidence · CitizenGO staff</title>"
-            "<link href=\"https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap\" rel=\"stylesheet\">"
-            "<style>body{font-family:Roboto,-apple-system,'Segoe UI',sans-serif;color:#20242a;margin:0}/*__BRAND_CSS__*/" + CSS + "</style></head><body>" +
-            brand.header("Consultations · as of " + e(_day(asof)), "Consultations and calls for evidence") +
-            '<div class="cs-kpis" id="cs-kpis">' + "".join(
-                '<button data-k="{0}" class="{3}"><b id="cs-n-{1}"{4}>0</b><span>{2}</span></button>'.format(
-                    k, n, e(t), "on" if not k else "", ' class="red"' if k == "soon" else "") for k, n, t in kpis) + '</div>'
-            '<div class="cs-bar"><div class="cs-seg" id="cs-grp"><button data-v="" class="on">All</button>' + "".join(
-                '<button data-v="{0}">{1}</button>'.format(g, e(l)) for g, l in GROUPS) + '</div>'
-            '<select id="cs-area" aria-label="Issue"><option value="">All issues</option>' + "".join(
-                '<option>{0}</option>'.format(e(a)) for a in issues) + '</select>'
-            '<input id="cs-q" type="search" placeholder="Find a consultation" aria-label="Find a consultation"><span class="cs-s" id="cs-count"></span></div>'
-            '<div class="cs-list" id="cs-list"></div>'
-            '<details class="cs-closed"><summary>Closed recently (<span id="cs-n-closed">0</span>)</summary><div class="cs-list" id="cs-closed-list"></div></details>' +
-            loose.hidden_html(hidden, "consultation or call", "consultations or calls") +
-            '<p class="cs-foot">Open consultations and calls for evidence on our issues from GOV.UK, Ofcom, the Scottish and Welsh '
-            'Governments, the Northern Ireland departments and Westminster select committees, closing soonest first. Countdowns are '
-            'worked out from today\'s date; under 7 days is red. Where a source gives no closing date the card says so. Closed recently '
-            'covers the last {0} days. Migration-only entries are left out, as across the site.</p>'.format(RECENT_DAYS) +
-            "<script>window.CS = " + json.dumps({"rows": rows, "recent": RECENT_DAYS}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + ";\n" + JS + "</script></body></html>")
+    page = page_html(rows, asof, GROUPS, loose.hidden_html(hidden, "consultation or call", "consultations or calls"),
+                     'Open consultations and calls for evidence on our issues from GOV.UK, Ofcom, the Scottish and Welsh '
+                     'Governments, the Northern Ireland departments and Westminster select committees, closing soonest first. Countdowns are '
+                     'worked out from today\'s date; under 7 days is red. Where a source gives no closing date the card says so. Closed recently '
+                     'covers the last {0} days. Migration-only entries are left out, as across the site.'.format(RECENT_DAYS))
     path = os.path.join(site_dir, "consultations.html")
     with open(path, "w", encoding="utf-8") as handle:
         handle.write(home_page.wrap(brand.inject(page), "consultations.html"))
