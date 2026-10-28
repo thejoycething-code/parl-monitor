@@ -143,7 +143,12 @@ class TheRealFileTests(unittest.TestCase):
                 ("Estate Administration Act", [10], ["surrogate"]),
                 ("Safe Night Out Act, 2023", [5], ["gender expression"]),
                 ("Appropriation Act No. 1, 2026-2027", [8], ["laïcité"]),
-                ("Burden Reduction Act, 2016", [7], ["Article 7"])):
+                ("Burden Reduction Act, 2016", [7], ["Article 7"]),
+                # Saskatchewan 30-2, read in full text since #511 (28 Oct 2026)
+                ("The Miscellaneous Statutes Repeal Act, 2025", [6], ["religious education"]),
+                ("The Defamation Act", [8], ["blasphem*"]),
+                ("The Animal Protection Amendment Act, 2025", [2], ["euthanasia"]),
+                ("The Co-operatives Act, 2025", [7], ["Article 7", "notwithstanding clause"])):
             self.assertEqual(self.shown("bill", heading, areas, terms), [], heading)
         self.assertEqual(self.shown("speech", "Matter of Privilege", [7], ["freedom of speech"]), [])
 
@@ -156,7 +161,9 @@ class TheRealFileTests(unittest.TestCase):
                 ("The Family Maintenance Amendment Act", [10], ["surrogate"]),
                 ("Toby's Act (Right to be Free from Discrimination and Harassment Because of Gender "
                  "Identity or Gender Expression), 2012", [5], ["gender expression"]),
-                ("Protection of Public Participation Act, 2015", [7], ["freedom of speech"])):
+                ("Protection of Public Participation Act, 2015", [7], ["freedom of speech"]),
+                ("Parents' Bill of Rights", [6, 7], ["religious education", "notwithstanding clause"]),
+                ("Blasphemous Libel Repeal Act", [8], ["blasphem*"])):
             self.assertEqual(self.shown("bill", heading, areas, terms), areas, heading)
 
 
