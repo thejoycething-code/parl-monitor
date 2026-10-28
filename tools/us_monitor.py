@@ -944,10 +944,28 @@ def states_week(conn, since, today):
                  (since, since))
     out = []
     for r in rows:
+        # Off our ground once narrowed (a v1.32 guard, a migration-only
+        # match): the store keeps the bill, the edition does not print it.
+        if not visible(r["areas"]):
+            continue
         ev = state_event(r, since, today)
         if ev:
             out.append((r, ev))
     return out
+
+
+def state_salience(items):
+    """Sort key for a state's place in the section (Chris, 28 October 2026:
+    "by salience", live fights first). A state ranks by its strongest bill:
+    one the judge did not discard (unscored counts as kept), then the
+    furthest step it took (signed, vetoed, passed, introduced), then the
+    judge's score, then tier 1; then by how many kept bills moved."""
+    def weight(r, ev):
+        score = r["triage_score"]
+        return (score != 0, -ev[0], score if score is not None else 1, r["tier"] == 1)
+    kept = sum(r["triage_score"] != 0 for r, _ in items)
+    best = max(weight(r, ev) for r, ev in items)
+    return tuple(-int(x) for x in best) + (-kept,)
 
 
 def other_sources(conn, since, today):
@@ -983,7 +1001,9 @@ def states_section(conn, since, today, names):
                    for s, n in sorted(others.items()))))
     out = ["## The states", "",
            "*The fifty state legislatures, through Open States: bills on our ground that were "
-           "signed, vetoed, passed a chamber or were introduced this week, by state. Matched on "
+           "signed, vetoed, passed a chamber or were introduced this week, by state, the live "
+           "fights first: a state ranks by its strongest bill (the furthest step, then the "
+           "judge's score). Matched on "
            "the title, the state's subject terms and its abstract, where the state gives them "
            "(many give neither).{0}*".format(via), ""]
     if not read and not others:
@@ -998,7 +1018,8 @@ def states_section(conn, since, today, names):
     out.append("**{0} signed into law, {1} passed a chamber, {2} introduced**, in {3} "
                "state(s).".format(signed, passed, new, len(by_state)))
     out.append("")
-    for st in sorted(by_state, key=lambda s: us_states_store.STATES.get(s, s)):
+    for st in sorted(by_state, key=lambda s: state_salience(by_state[s]) + (
+            us_states_store.STATES.get(s, s),)):
         out += ["### {0}".format(us_states_store.STATES.get(st, st.upper())), ""]
         # Furthest step first; then the judge's score, then tier 1 before
         # tier 2 (a 'kinship care' match is tier 2 and usually noise).

@@ -40,7 +40,7 @@ def store():
     return conn
 
 
-TAX = filt.load_taxonomy(ust.TAXONOMY)
+TAX = ust.load_taxonomy()
 WL = ust.empty_watchlist()
 
 
@@ -612,6 +612,92 @@ class EditionTests(unittest.TestCase):
     def test_never_read(self):
         text = "\n".join(us_monitor.states_section(store(), "2026-10-02", TODAY, {}))
         self.assertIn("Not read yet", text)
+
+
+def put_bill(conn, bill_id, state, ident, areas, introduced, score=None, tier=2, law=None):
+    conn.execute("INSERT INTO uss_bills (bill_id, bill_key, state, session, identifier, title, "
+                 "areas, tier, introduced_at, latest_action_at, law_at, triage_score) VALUES "
+                 "(?,?,?,?,?,?,?,?,?,?,?,?)",
+                 (bill_id, "{0}/2026/{1}".format(state.upper(), ident.replace(" ", "")), state,
+                  "2026", ident, "A bill " + ident, areas, tier, introduced, law or introduced,
+                  law, score))
+
+
+class SalienceTests(unittest.TestCase):
+    """Chris, 28 October 2026: states by salience, live fights first."""
+
+    def section(self, conn):
+        conn.execute("INSERT OR IGNORE INTO uss_sessions (state, session, read_at) "
+                     "VALUES ('al','2026','2026-10-09')")
+        conn.row_factory = sqlite3.Row
+        return "\n".join(us_monitor.states_section(conn, "2026-10-01", "2026-10-09",
+                                                    us_monitor.area_names()))
+
+    def test_states_ordered_by_their_strongest_bill(self):
+        conn = store()
+        put_bill(conn, "b1", "al", "HB 1", "[1]", "2026-10-03", score=1)        # introduced
+        put_bill(conn, "b2", "wy", "HB 2", "[1]", "2026-09-01", score=1,
+                 law="2026-10-05")                                              # a law
+        put_bill(conn, "b3", "ca", "AB 3", "[1]", "2026-10-03", score=3)        # introduced, 3
+        put_bill(conn, "b4", "ak", "HB 4", "[1]", "2026-09-01", score=0,
+                 law="2026-10-05")                                              # discarded law
+        text = self.section(conn)
+        order = [line[4:] for line in text.splitlines() if line.startswith("### ")]
+        self.assertEqual(order, ["Wyoming", "California", "Alabama", "Alaska"])
+        self.assertIn("the live fights first", text)
+
+    def test_ties_fall_back_to_the_name(self):
+        conn = store()
+        put_bill(conn, "b1", "wy", "HB 1", "[1]", "2026-10-03")
+        put_bill(conn, "b2", "al", "HB 2", "[1]", "2026-10-03")
+        order = [line[4:] for line in self.section(conn).splitlines() if line.startswith("### ")]
+        self.assertEqual(order, ["Alabama", "Wyoming"])
+
+    def test_a_bill_narrowed_off_our_ground_is_not_printed(self):
+        conn = store()
+        put_bill(conn, "b1", "nj", "A 1", "[]", "2026-10-03")
+        put_bill(conn, "b2", "nj", "A 2", "[11]", "2026-10-03")
+        put_bill(conn, "b3", "pa", "HB 3", "[6]", "2026-10-03")
+        text = self.section(conn)
+        self.assertNotIn("New Jersey", text)
+        self.assertIn("### Pennsylvania", text)
+        self.assertIn("**0 signed into law, 0 passed a chamber, 1 introduced**, in 1 state(s).", text)
+
+
+class StateGuardTests(unittest.TestCase):
+    """v1.32 (Chris, 28 October 2026: "guard them for the states")."""
+
+    def areas(self, title, tax=TAX, subjects=()):
+        b = {"state": "nj", "session": "2026", "identifier": "A 1", "title": title,
+             "other_titles": [], "subjects": list(subjects), "abstracts": []}
+        return ust.classify(tax, WL, b).issue_areas
+
+    def test_child_welfare_noise_leaves_our_ground(self):
+        self.assertEqual(self.areas('Designates May of each year as "Foster Care Month".'), [])
+        self.assertEqual(self.areas("Requires Division of Child Protection and Permanency to "
+                                    "develop training for caseworkers."), [])
+        self.assertEqual(self.areas("Requires hotels to post the Human Trafficking Hotline."), [])
+        self.assertEqual(self.areas("Adult foster care facility licensing fees.",
+                                    subjects=["Human services: adult foster care"]), [])
+
+    def test_guarded_terms_keep_their_company(self):
+        self.assertEqual(self.areas("Requires child's religion not be changed due to foster care "
+                                    "or adoption."), [6])
+        self.assertEqual(self.areas("Task Force on Child Protection in the Digital Age."), [6])
+        self.assertIn(12, self.areas("Upgrades offense of prostitution as patron; Human "
+                                     "Trafficking Survivor's Assistance Fund."))
+        self.assertEqual(self.areas("Study of human trafficking and illicit massage parlors."), [12])
+
+    def test_the_border_vetoes_still_apply(self):
+        self.assertNotIn(12, self.areas("Human trafficking and sex trafficking at the border; "
+                                        "illegal immigration."))
+
+    def test_other_collectors_keep_the_bare_terms(self):
+        from src import filter as filt
+        plain = filt.load_taxonomy(ust.TAXONOMY)
+        self.assertEqual(self.areas('Designates May as "Foster Care Month".', tax=plain), [6])
+        self.assertEqual(self.areas("Requires hotels to post the Human Trafficking Hotline.",
+                                    tax=plain), [12])
 
 
 class JudgeTests(unittest.TestCase):
