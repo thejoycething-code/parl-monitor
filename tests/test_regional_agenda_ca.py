@@ -293,6 +293,93 @@ class EasternAndNorthTest(unittest.TestCase):
                        "https://www.legnb.ca/en/calendar/events/673"), ev)
         self.assertEqual(ev[0][1:3], ("committee", "Standing Committee on Public Accounts"))
 
+    def test_nb_order_paper_listing(self):
+        listing = fx("nb_order_papers.html")
+        op = "https://www.legnb.ca/content/house_business/61/3/order_papers/o2610{0}e.pdf"
+        self.assertEqual(ca.nb_order_papers(listing, "2026-10-28", "2026-12-23"),
+                         [("2026-10-28", op.format("28"))])         # backslashes normalised
+        # No paper for the 29th yet: the 28th's is read for motions set down ahead.
+        self.assertEqual(ca.nb_order_papers(listing, "2026-10-29", "2026-12-23"),
+                         [("2026-10-28", op.format("28"))])
+        self.assertEqual(ca.nb_order_papers(listing, "2026-11-20", "2026-12-23"), [])
+
+    def test_nb_order_paper(self):
+        items = ca.parse_nb_order_paper(fx("nb_op_o261028e.txt"), "2026-10-28", "u")
+        refs = [i["reference"] for i in items]
+        self.assertEqual(refs, [None, "Bill 4", "Bill 5", "Bill 6", "Bill 7", "Bill 8", "Bill 9", "Bill 2",
+                                "Bill 3", "Motion 2", "Motion 3", "Motion 4"])
+        self.assertTrue(items[0]["business"].startswith("Government Bills and Orders: Resuming the "
+                                                        "adjourned debate on the motion for an Address"))
+        self.assertEqual(items[1]["business"], "Bills Ordered for Second Reading: Bill 4, "
+                                               "An Act to Amend the Provincial Court Act")
+        self.assertIn("Hon. Mr. McKee, K.C.", items[1]["detail"])
+        bill3 = items[8]                     # its sponsor wraps to the next line
+        self.assertEqual(bill3["business"], "Standing Committee on Economic Policy: Bill 3, "
+                                            "An Act Respecting the Child, Youth, Senior and Mental Health Advocate")
+        self.assertTrue(bill3["detail"].endswith("– Hon. Mr. McKee, K.C."))
+        m2 = items[9]
+        self.assertEqual(m2["dated"], "2026-10-29")                 # set down for Thursday
+        self.assertEqual(m2["meeting_id"], "nb-op-2026-10-29")
+        self.assertEqual(m2["business"], "Opposition Members’ Motions: Motion 2: the Legislative Assembly "
+                                         "urge the government to eliminate mortgage discharge fees charged by lenders")
+        self.assertIn("Mr. Savoie, seconded by Mr. Hogan", m2["detail"])
+        self.assertIn("Ms. Scott-Wallace", items[10]["detail"])      # 'M s.' of the PDF text mended
+        # Concluded government motions (1 and 5) and the filed report are left out.
+        self.assertFalse(any("carried" in (i["detail"] or "") for i in items))
+        self.assertFalse(any("Annual Report" in (i["detail"] or "") for i in items))
+
+    def test_nb_order_paper_full_session(self):
+        items = ca.parse_nb_order_paper(fx("nb_op_o260527e.txt.gz"), "2026-05-27")
+        self.assertEqual(len(items), 51)     # 67 entries less 16 concluded motions
+        by_ref = {i["reference"]: i for i in items}
+        self.assertEqual(by_ref["Bill 42"]["business"], "Bills Ordered for Second Reading: Bill 42, An Act "
+                         "Respecting the Disclosure of Information to Professional Regulatory Bodies")
+        self.assertTrue(by_ref["Bill 41"]["business"].startswith(
+            "Government Bills for Second Reading – Adjourned Debates: Bill 41,"))
+        self.assertTrue(by_ref["Bill 24"]["business"].startswith("Bills Awaiting Royal Assent: Bill 24,"))
+        self.assertEqual(by_ref["Motion 5"]["dated"], "2026-05-27")  # set down for 2025: the paper's day
+        self.assertEqual(by_ref["Motion 38"]["dated"], "2026-05-28")
+        self.assertTrue(by_ref["Motion 38"]["business"].startswith(
+            "Opposition Members’ Motions – Motions for Returns: Motion 38: an address be presented"))
+        self.assertNotIn("Motion 15", by_ref)                        # concluded
+        self.assertFalse(any(i["business"].startswith(("Petitions", "Committee Reports")) or
+                             "First Report" in (i["detail"] or "") for i in items))
+
+    def test_nb_reader(self):
+        papers = {"https://www.legnb.ca/content/house_business/61/3/order_papers/o261028e.pdf":
+                  fx("nb_op_o261028e.txt")}
+        pages = {ca.NB_OPS: fx("nb_order_papers.html"),
+                 ca.NB_CAL.format(2026, 10): fx("nb_calendar_2026-10.html")}
+        real = ca._pdf
+        ca._pdf = lambda client, url, slug: papers[url]
+        try:
+            conn = store()
+            s = ra.collect(conn, "ca", FakeClient(pages), "2026-10-28", days=3, regions=["nb"], log=quiet)
+            self.assertEqual(s["read"], ["nb"])
+            rows = {}
+            for r in conn.execute("SELECT * FROM regional_agenda"):
+                rows.setdefault(r["dated"], []).append(dict(r))
+            # The 28th and 29th have paper items, so no placeholder; the 30th has none.
+            self.assertEqual(len(rows["2026-10-28"]), 9)                # the Address in Reply and 8 bills
+            self.assertEqual(sorted(r["reference"] for r in rows["2026-10-29"]),
+                             ["Motion 2", "Motion 3", "Motion 4"])
+            self.assertEqual({r["item_time"] for r in rows["2026-10-29"]}, {"1:00 PM"})   # the calendar's
+            self.assertEqual([r["item_type"] for r in rows["2026-10-30"]], [ra.TBA])
+            first = {r["key"]: r["first_seen"] for r in conn.execute("SELECT key, first_seen FROM regional_agenda")}
+            # Next day, no paper for the 29th yet: the motions are kept (the 28th's paper is read).
+            ra.collect(conn, "ca", FakeClient(pages), "2026-10-29", days=3, regions=["nb"], log=quiet)
+            later = {r["key"]: r["first_seen"] for r in conn.execute(
+                "SELECT key, first_seen FROM regional_agenda WHERE dated = '2026-10-29'")}
+            self.assertEqual(len(later), 3)
+            self.assertTrue(all(first[k] == "2026-10-28" == v for k, v in later.items()))
+            # A dead listing: a partial gap, nothing pruned, the calendar still read.
+            pages.pop(ca.NB_OPS)
+            s = ra.collect(conn, "ca", FakeClient(pages), "2026-10-29", days=3, regions=["nb"], log=quiet)
+            self.assertEqual(conn.execute("SELECT COUNT(*) FROM regional_agenda WHERE dated = '2026-10-29' "
+                                          "AND reference LIKE 'Motion %'").fetchone()[0], 3)
+        finally:
+            ca._pdf = real
+
     def test_ns_feeds(self):
         cm = ca.parse_ns(fx("ns_committee.ics"), False)
         last = [i for i in cm if i["dated"] == "2026-10-20"][0]
