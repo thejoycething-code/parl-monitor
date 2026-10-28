@@ -534,6 +534,14 @@ class PublicationsTests(unittest.TestCase):
         ch = {p["number"]: p for p in sk.parse_products(fxjson("sk_pub_products_6825.json"))}
         self.assertEqual((ch["15"]["kind"], ch["15"]["title_en"]), ("Chapter", "The Defamation Act"))
 
+    def test_an_en_dash_after_the_number(self):
+        """The private members' bills of 2026 are listed 'Bill 612 \u2013 The
+        Lower Power Bills and Car Insurance Act' (measured 28 October 2026)."""
+        got = sk.parse_products([{"productId": 128948, "name": "Bill 612 \u2013 The Lower Power Bills "
+                                                               "and Car Insurance Act"}])
+        self.assertEqual([(p["number"], p["title_en"]) for p in got],
+                         [("612", "The Lower Power Bills and Car Insurance Act")])
+
     def test_the_pdf_format(self):
         self.assertEqual(sk.pdf_format_url(fxjson("sk_pub_product_128925.json")),
                          "https://publications.saskatchewan.ca/api/v1/products/128925/formats/154709/download")

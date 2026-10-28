@@ -868,7 +868,10 @@ def year_nodes(tree, year):
     return [c for c in out if c.get("active", True)]
 
 
-_PRODUCT = re.compile(r"^\s*(Bill|Chapter)\s+(\d+)\s*-\s*(.+?)\s*$")
+# "Bill 49 - The Income Tax..." (government bills) but "Bill 612 \u2013 The
+# Lower Power Bills..." with an en dash (private members' bills, 2026):
+# measured 28 October 2026, when the hyphen alone missed all 24 30-2 PMBs.
+_PRODUCT = re.compile(r"^\s*(Bill|Chapter)\s+(\d+)\s*[-\u2013\u2014]\s*(.+?)\s*$")
 
 
 def parse_products(items):
