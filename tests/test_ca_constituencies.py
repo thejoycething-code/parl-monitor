@@ -364,3 +364,94 @@ class HoleTests(unittest.TestCase):
         self.assertEqual(st["chart"]["el"][0], "1993")
         self.assertTrue(st["hole"])
         self.assertEqual(st["runs"][0][1], "2015")
+
+
+T12_2004 = ("Province,Electoral District/Circonscription,Candidate/Candidat,Candidate Residence/Résidence du candidat,"
+            "Candidate Occupation/Profession du candidat,Votes Obtained/Votes obtenus,Percentage of Votes Obtained /Pourcentage des votes obtenus,"
+            "Majority/Majorité,Majority Percentage/Pourcentage de majorité\n"
+            'Newfoundland and Labrador/Terre-Neuve-et-Labrador,Avalon,R. John Efford ** Liberal/Libéral,"Bareneed",x,18335,58.34,9124,29\n'
+            'Newfoundland and Labrador/Terre-Neuve-et-Labrador,Avalon,Rick Dalton Conservative/conservateur,"Harbour Main",x,9211,29.31,,\n'
+            'Newfoundland and Labrador/Terre-Neuve-et-Labrador,Bonavista--Exploits,Scott Simms Liberal/Libéral,x,x,15000,50,1000,3\n'
+            'Newfoundland and Labrador/Terre-Neuve-et-Labrador,Bonavista--Exploits,A Tory Conservative/conservateur,x,x,14000,47,,\n'
+            'Nova Scotia/Nouvelle-Écosse,Halifax,Alexa McDonough ** N.D.P./N.P.D.,x,x,20000,47,5000,12\n')
+T11_2004 = ("Province,Electoral District/Circonscription,Population,Electors/Électeurs,Polling Stations/Bureaux de scrutin,"
+            "Valid Ballots/Bulletins valides\n"
+            "Newfoundland and Labrador/Terre-Neuve-et-Labrador,Avalon,79548,63745,264,31426\n")
+T12_2011 = HEAD12 + (
+    '"Newfoundland and Labrador/Terre-Neuve-et-Labrador","Avalon","10001","Scott Andrews ** Liberal/Libéral","x","x",16008,44,1259,3.5\n'
+    '"Newfoundland and Labrador/Terre-Neuve-et-Labrador","Bonavista--Gander--Grand Falls--Windsor","10002","Scott Simms ** Liberal/Libéral","x","x",17000,57,9000,30\n'
+    '"Nova Scotia/Nouvelle-Écosse","Halifax","12006","Megan Leslie ** NDP-New Democratic Party/NPD-Nouveau Parti démocratique","x","x",23746,51.7,8000,17\n')
+SYNOPSIS = """<table><caption>Table 5. List of candidates and individual results</caption><tbody>
+<tr><th id="cr1">Electoral district</th><th id="cc1">Candidate and affiliation</th><th id="cc2">Place</th><th id="cc3">Occupation</th>
+<th id="cc4">Votes obtained</th><th id="cc5">Percentage</th></tr>
+<tr><th rowspan="2" id="cr2" headers="cr1">London North Centre</th><th headers="cr1 cr2 cc1" id="cr3">Glen Pearson (Liberal)</th>
+<td>London</td><td>Firefighter</td><td><div>13,285</div></td><td><div>34.87</div></td></tr>
+<tr><th headers="cr1 cr2 cc1" id="cr4">Megan Walker (N.D.P.)</th><td>London</td><td>x</td><td><div>5,365</div></td><td><div>14.08</div></td></tr>
+</tbody></table>"""
+POLL = """<title>June 30, 2014, By-elections &ndash; Poll-by-poll results</title><div>June 30, 2014, By-elections</div>
+<div>Poll-by-poll results</div><div>Ontario</div><div>Scarborough&mdash;Agincourt</div>
+<table><tr><th>Electors on lists</th></tr><tr><td>Arnold Chan</td><td>Liberal</td><td>Trevor Ellis</td><td>Conservative</td></tr>
+<tr><td>Totals</td><td>12,868</td><td>6,344</td><td>121</td><td>19,333</td><td>74,062</td></tr></table>
+<p>Difference between the valid votes received by the first and second candidates (majority): 6,524 (30.1%)</p>"""
+
+
+class OlderResultsTests(unittest.TestCase):
+    def test_a_file_without_numbers_is_numbered_by_name_then_by_place(self):
+        by = pr.parse_table12(T12_2004)
+        self.assertIn("p:10:avalon", by)
+        ref = pr.parse_table12(T12_2011)
+        got = pr.resolve_numbers(by, ref, "2004")
+        self.assertEqual(got["10001"][0]["candidate"], "R. John Efford")
+        self.assertEqual(got["10002"][0]["seat"], "Bonavista—Exploits")        # renamed in 2004: numbered by its place
+        self.assertEqual(got["12006"][0]["party"], "NDP")
+        self.assertEqual(pr.parse_table11(T11_2004)["p:10:avalon"], (63745, 31426))
+
+    def test_a_by_election_candidates_table(self):
+        got = pr.parse_candidates_table(SYNOPSIS)
+        self.assertEqual([(r["candidate"], r["party"], r["votes"]) for r in got["London North Centre"]],
+                         [("Glen Pearson", "Liberal", 13285), ("Megan Walker", "NDP", 5365)])
+
+    def test_a_poll_by_poll_page_totals(self):
+        district, rows, electors, majority = pr.parse_poll_page(POLL)
+        self.assertEqual(district, "Scarborough—Agincourt")
+        self.assertEqual([(r["candidate"], r["party"], r["votes"]) for r in rows], [("Arnold Chan", "Liberal", 12868),
+                                                                                    ("Trevor Ellis", "Conservative", 6344)])
+        self.assertEqual((electors, majority), (74062, 6524))
+
+    def test_change_stays_within_one_representation_order(self):
+        ge = {"2025": pr.parse_table12(GE25), "2021": pr.parse_table12(GE21), "2011": pr.parse_table12(T12_2011)}
+        names = pr.current_names(ge["2025"], [])
+        rows, _u = pr.build(ge, {}, {}, [], names)
+        hal21 = next(r for r in rows if r["current"] == "12006" and r["election"] == "2021" and r["position"] == 1)
+        self.assertIsNone(hal21.get("change"))          # 2011 was on the 2003 boundaries
+        self.assertTrue(any(r["current"] == "12006" and r["election"] == "2011" for r in rows))
+
+
+class OlderByElectionVariantsTests(unittest.TestCase):
+    def test_the_2007_table_has_the_district_in_its_first_cell(self):
+        page = ('<caption>Table 5. List of candidates and individual results</caption><tr><th>Electoral district</th>'
+                '<th>Candidate and affiliation</th><th>P</th><th>O</th><th>V</th><th>%</th></tr>'
+                '<tr><td><span class="bold">Outremont</span></td><td>Thomas Mulcair<br />(New Democratic Party)</td>'
+                '<td>B</td><td>L</td><td>11,374</td><td>47.50</td></tr>'
+                '<tr><td>&nbsp;</td><td>Jocelyn Coulon<br />(Liberal Party of Canada)</td><td>M</td><td>P</td><td>6,933</td><td>28.95</td></tr></table>')
+        got = pr.parse_candidates_table(page)["Outremont"]
+        self.assertEqual([(r["candidate"], r["party"], r["votes"]) for r in got],
+                         [("Thomas Mulcair", "NDP", 11374), ("Jocelyn Coulon", "Liberal", 6933)])
+
+    def test_the_2012_poll_page_puts_the_party_in_brackets(self):
+        page = ('<div>Poll-by-poll results</div><div>Ontario</div><div>Durham</div><th>Number of</th><th>ballots for</th>'
+                '<th>Grant Humes</th><th>(Liberal)</th><th>ballots for</th><th>Erin O\'Toole</th><th>(Conservative)</th>'
+                '<td>Totals</td><td>5,887</td><td>17,280</td><td>115</td><td>34,183</td><td>95,710</td><p>(majority): 11,393 (33.6%)</p>')
+        district, rows, electors, majority = pr.parse_poll_page(page)
+        self.assertEqual((district, rows[0]["candidate"], rows[0]["party"], rows[0]["votes"], electors, majority),
+                         ("Durham", "Erin O'Toole", "Conservative", 17280, 95710, 11393))
+
+    def test_the_november_2014_poll_page_and_its_twice_escaped_names(self):
+        page = ('<div>Poll-by-poll results</div><div>ONTARIO</div><div>Whitby&amp;ndash;Oshawa</div>'
+                '<td>Totals</td><td>&nbsp;</td><td>Number of</td><td>ballots for</td><td>Celina Caesar-Chavannes</td><td>Liberal</td>'
+                '<td>Number of</td><td>ballots for</td><td>Pat Perkins</td><td>Conservative</td><td>Rejected ballots</td><td>Total votes</td>'
+                '<td>Electors on lists</td><td>Totals</td><td>14,083</td><td>17,082</td><td>102</td><td>31,267</td><td>109,327</td>'
+                '<p>(majority): 2,999 (8.7%)</p>')
+        district, rows, electors, majority = pr.parse_poll_page(page)
+        self.assertEqual((district, rows[0]["candidate"], rows[0]["votes"], electors, majority),
+                         ("Whitby–Oshawa", "Pat Perkins", 17082, 109327, 2999))

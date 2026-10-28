@@ -1498,9 +1498,46 @@ could not read (Saint-Maurice—Champlain 2015). Halifax now runs from 1867:
 two members each until 1968 (McCleave and Morris, PC, 1962), the chart from
 1968.
 
-**Not yet.** General elections 2004-2011 (Elections Canada's older files are
-in another format: next step; Wikipedia's are not stored for them, official
-data being the rule from 2004).
+**General elections 2004-2011 and by-elections 2005-2014** (28 October 2026,
+branch `ca-results-0411`; `tools/pull_ca_seat_results.py`). Elections
+Canada's official results again, from the 38th-41st general elections' "raw
+data" pages: Table 12 and Table 11 under `/scripts/OVR2004/23/data/`,
+`/scripts/OVR2006/25/data_donnees/`, `/scripts/OVR2008/31/data/` and
+`/scripts/OVR2011/34/data_donnees/` (Latin-1; read by header, not position).
+All four were fought on the 2003 Representation Order (308 districts). The
+2004 and 2006 files carry no district number: each district is numbered by
+its name and province in the 2008/2011 files, else by its place among its
+province's districts (the files run in number order; the 36 ridings the
+2004 Act renamed, e.g. Bonavista—Exploits is 10002). Checked: of the
+linked ridings, every 2004 winner who stood again is the 2006 file's
+sitting member under the same number (8 differ only in spelling, and
+Labrador's 2005 by-election). By-elections 2005-2014: each report's "List
+of candidates and individual results" (2005-2012, three page layouts), else
+its poll-by-poll pages' Totals with each candidate's party (2012-2014, three
+layouts). The May 2013 Labrador by-election is published only as a
+poll-by-poll CSV without parties: a gap, not read. Elections Canada
+publishes no transposition of 2004-2011 to later boundaries, so they link to
+2023 districts by the same name in the same province (as 2015-2021 do), and
+`change` is computed within one representation order only.
+
+The pull reads everything again when a store lacks any of 2004, 2006, 2008
+or 2011, and otherwise reads only the index weekly, as before. The pages'
+chart, "held since" and gains now run continuously from 2004 wherever the
+chain links; the 2004-2011 caveat shows only for a store without them.
+
+Scratch run on the Mini, 28 October 2026: 12,205 official rows for 343
+ridings. Linked rows: 2004 743 (131 ridings), 2006 769 (142), 2008 750
+(142), 2011 744 (142); by-elections May 2005 to June 2014, 10 read, 18
+ridings linked; 997 older results (all orders) name no 2023 riding and are
+left out. 127 ridings have an unbroken general-election chain 2004-2025.
+Halifax: McDonough (NDP) 2004 18,341, 2006; Leslie (NDP) 2008, 2011 23,746.
+Malpeque: Wayne Easter (Liberal) 2004-2011, held by the Liberals since 1988.
+North York (York Centre at the 2025 election): Dryden 2004-2008, Adler
+(Conservative) 2011, Levitt 2015-2019, Saks 2020-2021, Baber 2025.
+The Wikipedia pass run again on the same store: still no Wikipedia row
+from 2004 on; its 2004-2011 figures, now comparable with official ones, add
+10 disagreement gaps (a few votes each, e.g. Rob Moore, Fundy Royal 2008:
+17,220 against Elections Canada's 17,211).
 
 Contains information licensed under the Open Government Licence – Canada
 (said on both pages).
