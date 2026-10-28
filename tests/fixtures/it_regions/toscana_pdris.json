@@ -1,0 +1,86 @@
+[
+ {
+  "id": "6ac4f397089b3fcd7cbc8760",
+  "legislatura": 12,
+  "tipoAtto": "PDRIS",
+  "numeroAtto": "0023",
+  "anno": 2026,
+  "dataProtocollo": "2026-10-06",
+  "titolo": "Proposta di Risoluzione n. 23 -  collegata alla Comunicazione della Giunta regionale n. 2 -Richiesta di approfondimento e verifica urgente in Commissione consiliare competente sullo stato di attuazione del Piano Regionale dell'Economia Circolare (PREC), con audizione del Presidente della Giunta, dell'Assessore regionale all'Ambiente, dei Direttori delle ATO Rifiuti e delle direzioni regionali competenti",
+  "titoloModificato": null,
+  "tipoProponente": "CR",
+  "decaduto": false,
+  "numeroLegge": null,
+  "dataPromulgazione": null,
+  "proponenti": [
+   {
+    "name": "LA PORTA Chiara",
+    "role": "Consigliere XII",
+    "group": "FDI",
+    "person": true
+   },
+   {
+    "name": "GEMELLI Claudio",
+    "role": "Consigliere XII",
+    "group": "FDI",
+    "person": true
+   },
+   {
+    "name": "MINUCCI Luca",
+    "role": "Consigliere XII",
+    "group": "FDI",
+    "person": true
+   },
+   {
+    "name": "CAPECCHI Alessandro",
+    "role": "Consigliere XII",
+    "group": "FDI",
+    "person": true
+   },
+   {
+    "name": "ZOPPINI Matteo",
+    "role": "Consigliere XII",
+    "group": "FDI",
+    "person": true
+   },
+   {
+    "name": "BULLERI Serena",
+    "role": "Consigliere XII",
+    "group": "FDI",
+    "person": true
+   },
+   {
+    "name": "AMADIO Marcella",
+    "role": "Consigliere XII",
+    "group": "FDI",
+    "person": true
+   },
+   {
+    "name": "TUCCI Enrico",
+    "role": "Consigliere XII",
+    "group": "FDI",
+    "person": true
+   },
+   {
+    "name": "CELLAI Jacopo",
+    "role": "Consigliere XII",
+    "group": "FDI",
+    "person": true
+   }
+  ],
+  "statoCorrente": {
+   "name": "RESPINTO",
+   "date": "2026-10-08"
+  },
+  "storico": [
+   {
+    "name": "AULA",
+    "date": "2026-10-08"
+   },
+   {
+    "name": "RESPINTO",
+    "date": "2026-10-08"
+   }
+  ]
+ }
+]

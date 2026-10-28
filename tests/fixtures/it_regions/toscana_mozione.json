@@ -1,0 +1,62 @@
+[
+ {
+  "id": "6ae0c3b6089b3fcd7cbe284d",
+  "legislatura": 12,
+  "tipoAtto": "MOZIONE",
+  "numeroAtto": "0246",
+  "anno": 2026,
+  "dataProtocollo": "2026-10-27",
+  "titolo": "Mozione n. 246 -  In merito alle dichiarazioni esternate sui social dal Segretario del circolo PD - Filippo Frizzi - e del Presidente del Q5 - Filippo Ferraro",
+  "titoloModificato": null,
+  "tipoProponente": "CR",
+  "decaduto": false,
+  "numeroLegge": null,
+  "dataPromulgazione": null,
+  "proponenti": [
+   {
+    "name": "STELLA Marco",
+    "role": "Consigliere XII",
+    "group": "FI",
+    "person": true
+   },
+   {
+    "name": "FERRI Jacopo Maria",
+    "role": "Consigliere XII",
+    "group": "FI",
+    "person": true
+   }
+  ],
+  "statoCorrente": {
+   "name": "PRESENTATO",
+   "date": "2026-10-27"
+  },
+  "storico": []
+ },
+ {
+  "id": "6ad733aa089b3fcd7cbd9916",
+  "legislatura": 12,
+  "tipoAtto": "MOZIONE",
+  "numeroAtto": "0243",
+  "anno": 2026,
+  "dataProtocollo": "2026-10-16",
+  "titolo": "Mozione n. 243 - Istituzione della \"Culla per la Vita\" e contrasto al fenomeno dell'abbandono di infanti",
+  "titoloModificato": null,
+  "tipoProponente": "CR",
+  "decaduto": false,
+  "numeroLegge": null,
+  "dataPromulgazione": null,
+  "proponenti": [
+   {
+    "name": "MINUCCI Luca",
+    "role": "Consigliere XII",
+    "group": "FDI",
+    "person": true
+   }
+  ],
+  "statoCorrente": {
+   "name": "PRESENTATO",
+   "date": "2026-10-16"
+  },
+  "storico": []
+ }
+]

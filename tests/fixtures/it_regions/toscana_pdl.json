@@ -1,0 +1,268 @@
+[
+ {
+  "id": "6ad89fe1089b3fcd7cbdafb2",
+  "legislatura": 12,
+  "tipoAtto": "PDL",
+  "numeroAtto": "0055",
+  "anno": 2026,
+  "dataProtocollo": "2026-10-21",
+  "titolo": "Proposta di Legge n. 55 - Disposizioni organizzative sulle procedure di gara. Modifiche alle leggi regionali 23/2007 e15/2024.",
+  "titoloModificato": null,
+  "tipoProponente": "GR",
+  "decaduto": false,
+  "numeroLegge": null,
+  "dataPromulgazione": null,
+  "proponenti": [
+   {
+    "name": "GIANI Eugenio",
+    "role": "Presidente Giunta Regionale Toscana XII",
+    "group": "PD",
+    "person": true
+   },
+   {
+    "name": "LENZI Alberto",
+    "role": "Assessore XII",
+    "group": null,
+    "person": true
+   },
+   {
+    "name": "Direzione Generale della Giunta regionale",
+    "role": "Direzione Giunta regionale",
+    "group": null,
+    "person": false
+   }
+  ],
+  "statoCorrente": {
+   "name": "COMMISSIONE",
+   "date": "2026-10-22"
+  },
+  "storico": [
+   {
+    "name": "COMMISSIONE",
+    "date": "2026-10-22"
+   }
+  ]
+ },
+ {
+  "id": "6ad09163089b3fcd7cbd3591",
+  "legislatura": 12,
+  "tipoAtto": "PDL",
+  "numeroAtto": "0054",
+  "anno": 2026,
+  "dataProtocollo": "2026-10-15",
+  "titolo": "Proposta di Legge n. 54 - Attuazione degli impegni assunti con il Governo in applicazione del principio di lealecollaborazione. Modifiche alla legge regionale 22 giugno 2009, n. 30 - Toscana Nuovadisciplina dell’Agenzia regionale per la protezione ambientale della Toscana (ARPAT)",
+  "titoloModificato": null,
+  "tipoProponente": "GR",
+  "decaduto": false,
+  "numeroLegge": null,
+  "dataPromulgazione": null,
+  "proponenti": [
+   {
+    "name": "GIANI Eugenio",
+    "role": "Presidente Giunta Regionale Toscana XI",
+    "group": "PD",
+    "person": true
+   },
+   {
+    "name": "Direzione Generale della Giunta regionale",
+    "role": "Direzione Giunta regionale",
+    "group": null,
+    "person": false
+   }
+  ],
+  "statoCorrente": {
+   "name": "AULA",
+   "date": "2026-10-20"
+  },
+  "storico": [
+   {
+    "name": "COMMISSIONE",
+    "date": "2026-10-15"
+   },
+   {
+    "name": "AULA",
+    "date": "2026-10-20"
+   }
+  ]
+ },
+ {
+  "id": "6a82c308089b3f9fe9593f14",
+  "legislatura": 12,
+  "tipoAtto": "PDL",
+  "numeroAtto": "0048",
+  "anno": 2026,
+  "dataProtocollo": "2026-08-17",
+  "titolo": "Proposta di legge n. 48 -  Disposizioni sui territori montani. Modifiche alla legge regionale 68/2011",
+  "titoloModificato": null,
+  "tipoProponente": "GR",
+  "decaduto": false,
+  "numeroLegge": "23",
+  "dataPromulgazione": "2026-09-25",
+  "proponenti": [
+   {
+    "name": "GIANI Eugenio",
+    "role": "Presidente Giunta regionale Toscana  XII",
+    "group": null,
+    "person": true
+   },
+   {
+    "name": "Direzione Generale della Giunta regionale",
+    "role": "Direzione Giunta regionale",
+    "group": null,
+    "person": false
+   }
+  ],
+  "statoCorrente": {
+   "name": "APPROVATO",
+   "date": "2026-09-25"
+  },
+  "storico": [
+   {
+    "name": "COMMISSIONE",
+    "date": "2026-08-18"
+   },
+   {
+    "name": "AULA",
+    "date": "2026-09-16"
+   },
+   {
+    "name": "APPROVATO",
+    "date": "2026-09-25"
+   }
+  ]
+ },
+ {
+  "id": "6a5e253c089b3f5ff78003eb",
+  "legislatura": 12,
+  "tipoAtto": "PDL",
+  "numeroAtto": "0045",
+  "anno": 2026,
+  "dataProtocollo": "2026-07-20",
+  "titolo": "Proposta di Legge n. 45 - Disposizioni per la promozione dell'educazione sessuo-affettiva e relazionale in favore di minori e giovani",
+  "titoloModificato": null,
+  "tipoProponente": "CR",
+  "decaduto": false,
+  "numeroLegge": null,
+  "dataPromulgazione": null,
+  "proponenti": [
+   {
+    "name": "MELIO Iacopo",
+    "role": "Consigliere XII",
+    "group": "PD",
+    "person": true
+   },
+   {
+    "name": "BEZZINI Simone",
+    "role": "Consigliere XII",
+    "group": "PD",
+    "person": true
+   },
+   {
+    "name": "VANNUCCI Andrea",
+    "role": "Consigliere XII",
+    "group": "PD",
+    "person": true
+   },
+   {
+    "name": "LOGLI Marta",
+    "role": "Consigliere XII",
+    "group": "PD",
+    "person": true
+   },
+   {
+    "name": "QUERCI Simona",
+    "role": "Consigliere XII",
+    "group": "PD",
+    "person": true
+   },
+   {
+    "name": "MAZZEO Antonio",
+    "role": "Consigliere XII",
+    "group": "PD",
+    "person": true
+   },
+   {
+    "name": "FRANCHI Alessandro",
+    "role": "Consigliere XII",
+    "group": "PD",
+    "person": true
+   },
+   {
+    "name": "PUPPA Mario",
+    "role": "Consigliere XII",
+    "group": "PD",
+    "person": true
+   },
+   {
+    "name": "LORENZETTI Gianni",
+    "role": "Consigliere XII",
+    "group": "PD",
+    "person": true
+   },
+   {
+    "name": "SPINELLI Serena",
+    "role": "Consigliere XII",
+    "group": "PD",
+    "person": true
+   },
+   {
+    "name": "BARNINI Brenda",
+    "role": "Consigliere XII",
+    "group": "PD",
+    "person": true
+   },
+   {
+    "name": "BAI Lidia",
+    "role": "Consigliere XII",
+    "group": "PD",
+    "person": true
+   },
+   {
+    "name": "DIKA Bernard",
+    "role": "Consigliere XII",
+    "group": "PD",
+    "person": true
+   },
+   {
+    "name": "ROSSI ROMANELLI Luca",
+    "role": "Consigliere XII",
+    "group": "M5S",
+    "person": true
+   },
+   {
+    "name": "FALCHI Lorenzo",
+    "role": "Consigliere XII",
+    "group": "AVS",
+    "person": true
+   },
+   {
+    "name": "GALLETTI Irene",
+    "role": "Consigliere XII",
+    "group": "M5S",
+    "person": true
+   },
+   {
+    "name": "ELIGI Federico",
+    "role": "Consigliere XII",
+    "group": "CR",
+    "person": true
+   },
+   {
+    "name": "CASINI Roberta",
+    "role": "Consigliere XII",
+    "group": "PD",
+    "person": true
+   }
+  ],
+  "statoCorrente": {
+   "name": "COMMISSIONE",
+   "date": "2026-07-22"
+  },
+  "storico": [
+   {
+    "name": "COMMISSIONE",
+    "date": "2026-07-22"
+   }
+  ]
+ }
+]
