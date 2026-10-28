@@ -5,16 +5,23 @@
     python3 tools/make_eu_5ca.py --signoff-doc       # write docs/5ca-eu-readings.md
     python3 tools/make_eu_5ca.py --sign-from-doc     # apply its ticked boxes
 
-Westminster's 5CA grid built from EP data. Placement is tally-based over
-SIGNED-OFF divisions only -- with none signed, the tool says so and
-produces nothing, because a grid built on unsigned meanings is the Lords
-inversion with a spreadsheet. Columns are the house vocabulary:
+Westminster's 5CA grid built from EP data. Placement is over SIGNED-OFF
+divisions only -- with none signed, the tool says so and produces nothing,
+because a grid built on unsigned meanings is the Lords inversion with a
+spreadsheet. Since 28 October 2026 it places as Westminster's sheet does
+(readings5ca.place(); Chris, "move first, then sign"), no longer by tally:
 
-  ++  voted our side in every signed division they attended (2+ votes)
-  +   voted our side in every signed division attended (1 vote)
+  ++  every signed vote they cast was with us (every signed EU reading is
+      decisive, so one is enough), capped at + by the absence rule
+  +   a mixed record whose most recent signed vote was with us
   0   no signed division attended, or abstained throughout
-  -   voted against us in some attended division (mixed record)
-  --  voted against us in every signed division attended
+  -   a mixed record whose most recent signed vote was against us
+  --  every signed vote they cast was against us
+  Automatic verdicts and speech readings (below) place only at + or -.
+
+A record with votes on both sides is flagged "MIXED RECORD" at the head of
+Comments, with the votes each way: read the acts, not the column
+(MIXED_AT_ONE below).
 
 Group cohesion rides in the Comments column: the EP has no whip, so "one
 of 41 EPP voting against the group's 140" is the pressure-map fact a
@@ -111,6 +118,27 @@ def present_on(conn, date):
         "ON d.vote_id = v.vote_id WHERE d.date = ?", (date,))}
 
 
+# THE PLACEMENT (28 October 2026; Chris, "move first, then sign",
+# config/decisions-eu.yaml grid-placement). The grid was a tally: one signed
+# vote against us anywhere made an MEP "-", so with the drafts signed almost
+# every MEP would be mixed. It now places as Westminster's sheet does, through
+# readings5ca.place(): the most directional signed act, then the most recent,
+# never averaged, with a mixed record flagged in Comments. Every signed EU
+# reading is decisive (+2 or -2: the file has no weaker scale), so one signed
+# vote with us is ++ and one against is --, as a signed decisive division is
+# in every other sheet. The absence rule caps ++ as before.
+#
+# A MIXED RECORD STOPS AT + OR - (28 October 2026, Claude's recommendation,
+# awaiting Chris). The grid crosses every issue, so "most recent" can be any
+# issue: on the store of 27 October it put 140 MEPs with a vote against us at
+# ++. With this on, the most recent signed act still gives the direction, but
+# ++ and -- mean every signed vote went that way. False is the plain
+# Westminster rule.
+SIGNED_VALUE = 2
+WEIGHTS = {"vote": 2}
+MIXED_AT_ONE = True
+
+
 def placements(conn, divisions, automatic=(), reads=None):
     """`reads` (23 October 2026: Chris, "Do whatever else is possible for
     parity"; src/stance_pass.py): {MEP id: [(stance, date, line, kind)]},
@@ -137,11 +165,14 @@ def placements(conn, divisions, automatic=(), reads=None):
     for pid, m in meps.items():
         withs = againsts = 0
         notes = []
+        scored = []                     # (value, date, line, kind) for readings5ca.place()
         for d in divisions:
             pos = (votes.get(pid) or {}).get(d["vote_id"])
             if pos in (None, "abstention"):
                 continue
             with_us = (pos == "favor") == (d["our_side"] == "favor")
+            scored.append((SIGNED_VALUE if with_us else -SIGNED_VALUE, d["date"] or "",
+                           d["short"], "vote"))
             g = m.get("group_label") or "Unknown"
             split = group_split.get((d["vote_id"], g),
                                     {"favor": 0, "against": 0})
@@ -158,21 +189,23 @@ def placements(conn, divisions, automatic=(), reads=None):
                 if mine < other:
                     notes.append("against us, defying their group, on {0}"
                                  .format(d["short"]))
-        if withs and not againsts:
-            col = "++" if withs >= 2 else "+"
+        col, conflict, decided = r5.place(scored, WEIGHTS)
+        if conflict and MIXED_AT_ONE:
+            col = {"++": "+", "--": "-"}.get(col, col)
+        if col == "++":
             got = (votes.get(pid) or {}).get(latest["vote_id"]) if latest else None
-            if col == "++" and pid in present and got in (None, "abstention"):
+            if pid in present and got in (None, "abstention"):
                 col = "+"
                 notes.insert(0, "CAPPED at +: in the chamber on {0} but {1} on the "
                                 "latest signed division ({2}, {3})".format(
                                     latest["date"], "abstained" if got else "cast no vote",
                                     latest["short"], latest["vote_id"]))
-        elif againsts and not withs:
-            col = "--"
-        elif withs and againsts:
-            col = "-"
-        else:
-            col = "0"
+        if conflict:
+            notes.insert(0, "MIXED RECORD: with us on {0}; against us on {1}. Placed on the most "
+                            "recent, {2} ({3}): read the acts, not the column".format(
+                                ", ".join(s[2] for s in scored if s[0] > 0),
+                                ", ".join(s[2] for s in scored if s[0] < 0),
+                                decided[2], decided[1]))
         name = m.get("name")
         read = reads.get(pid) or []
         rcol = None

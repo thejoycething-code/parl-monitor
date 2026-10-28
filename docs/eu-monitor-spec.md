@@ -457,3 +457,10 @@ tally-based, so a single vote against us anywhere makes an MEP "-". With more
 signed readings almost everyone has one. Westminster's sheet places on the
 strongest act and flags conflicts instead; the EU grid should move to
 `readings5ca.place()` before the backlog is signed in bulk.
+**Moved 28 October 2026** (Chris: "move first, then sign"): `make_eu_5ca.py`
+places through `readings5ca.place()`, the most recent signed act giving the
+direction, and a mixed record flagged with the votes each way. A mixed record
+stops at + or - (`MIXED_AT_ONE`): the grid crosses every issue, and on the
+store of 27 October the plain rule put 140 MEPs with a vote against us at ++.
+On that store's 12 signed readings: ++ 80, + 140, - 458, -- 37 (the tally gave
+++ 74, + 6, - 598, -- 37), before the absence cap.
