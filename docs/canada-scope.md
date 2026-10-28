@@ -1574,15 +1574,44 @@ the vacancy. Where `ca_members` (the House's own record, caucus as of the
 member's last vote) has the departed member in another caucus, the card says
 so ("sat as Independent in the House's last record of them (17 Jun 2026)").
 
-**Agency checks (28 October 2026)**: confirmed on the agency's page: Alberta
-(18 Oct 2027), Saskatchewan (30 Oct 2028), Northwest Territories (5 Oct 2027,
-which corrected our first entry of 4 Oct). Not printed on the page read
-(statutory date, check by hand): Manitoba, Ontario, Quebec, Nova Scotia,
-Newfoundland and Labrador, Nunavut. Never asked: British Columbia (robots.txt
-Disallow /), New Brunswick and Yukon (403 to our honest User-Agent), Prince
-Edward Island (a perfdrive bot check). The statute section numbers in the
-config were written by hand and need a hand check before being quoted
-outside staff. Wikidata was too patchy to use.
+**Rules verified, 28 October 2026** (each read from the Mac Mini, robots.txt
+obeyed, two seconds a host at least; config/ca_elections.yaml carries the
+URLs, `statute_note` where a statute could not be read and `shift` where the
+statute moves the date). Every jurisdiction keeps the Crown's power to
+dissolve early, so every date is "on or before".
+
+| Jurisdiction | Act and section | Rule | Last GE | Next GE | Verified from | Status |
+|---|---|---|---|---|---|---|
+| Canada | Canada Elections Act s. 56.1(2); s. 56.2 alternate day | 3rd Monday of October, 4th calendar year | 2025-04-28 | 2029-10-15 | laws-lois.justice.gc.ca/eng/acts/E-2.01/section-56.1.html | statute read |
+| Alberta | Election Act s. 38.1(2) | 3rd Monday in October, 4th calendar year | 2023-05-29 | 2027-10-18 | elections.ab.ca/elections/albertas-next-election/ (quotes s. 38.1) | statute (as quoted) + agency |
+| Saskatchewan | Legislative Assembly Act, 2007 s. 8.1(2); 8.1(3) federal clash -> 1st Monday of April next year | last Monday of October, 4th calendar year | 2024-10-28 | 2028-10-30 | publications.saskatchewan.ca (L-11.3 PDF); elections.sk.ca maps page | statute + agency |
+| Manitoba | Elections Act s. 49.1(2)(b); 49.1(3) federal clash -> 3rd Tuesday of April next year | 1st Tuesday in October, 4th calendar year | 2023-10-03 | 2027-10-05 | web2.gov.mb.ca/laws/statutes/ccsm/e030.php | statute read |
+| Newfoundland and Labrador | House of Assembly Act s. 3(2); 3(4)-(5) federal overlap -> last Monday in November; 3.1 new Premier | 2nd Tuesday in October, 4th calendar year | 2025-10-14 | 2029-10-09 (or 2029-11-26: the federal date is 2029-10-15) | assembly.nl.ca/legislation/sr/statutes/h10.htm | statute read |
+| Northwest Territories | Elections and Plebiscites Act | 1st Tuesday in October (2027-10-05) | 2023-11-14 | 2027-10-05 | electionsnwt.ca (countdown "October 5th, 2027") | agency only; statute not reached (justice.gov.nt.ca robots.txt 504, Act not in its search) |
+| British Columbia | Election Act s. 23 | 3rd Saturday in October, 4th calendar year (not read) | **2026-10-24** (snap: dissolved 22 Sep 2026) | 2030-10-19 | leg.bc.ca (the dissolution and polling day) | check by hand: BC Laws and Elections BC disallow all crawling |
+| Ontario | Election Act s. 9 | 1st Thursday in June (not read) | 2025-02-27 | 2029-06-07 | none | check by hand: e-Laws is a JavaScript app; Elections Ontario prints no next date |
+| Quebec | Election Act s. 129 | 1st Monday of October (not read) | 2026-10-05 | 2030-10-07 | electionsquebec.qc.ca (2026 results news, 6 Oct 2026) for the last GE | check by hand: LégisQuébec answers 403 |
+| New Brunswick | Legislative Assembly Act s. 2 | 3rd Monday in October (not read) | 2024-10-21 | 2028-10-16 | none | check by hand: laws.gnb.ca and electionsnb.ca answer 403 |
+| Nova Scotia | Elections Act | 3rd Tuesday in July (not read) | 2024-11-26 | 2028-07-18 | none | check by hand: nslegislature.ca robots.txt timed out three times |
+| Prince Edward Island | Election Act | 1st Monday in October (not read) | 2023-04-03 | 2027-10-04 | none | check by hand: bot checks on princeedwardisland.ca and electionspei.ca |
+| Yukon | Elections Act | 1st Monday in November (not read) | 2025-11-03 | 2029-11-05 | none | check by hand: Cloudflare on laws.yukon.ca, 403 elsewhere |
+| Nunavut | Nunavut Elections Act | last Monday in October (not read) | 2025-10-27 | 2029-10-29 | none | check by hand: nunavutlegislation.ca answers 403 |
+
+Changed by the check: British Columbia's last general election is 24 October
+2026, not 19 October 2024, so its next is 2030-10-19 (was 2028-10-21); the
+Northwest Territories' next is 5 October 2027 (was 4 October); section numbers
+not read are dropped from the Nova Scotia, PEI, Yukon, NWT and Nunavut
+citations. Wikidata agrees with every last-election date it holds; it has no
+2026 British Columbia or 2025 Nunavut election. The British Columbia result is
+not published by any source we may read yet (certified results 18 November
+2026, per the Legislative Assembly).
+
+**Provincial by-elections, 28 October 2026**: only the Northwest Territories'
+Inuvik Twin Lakes (24 November 2026, Elections NWT's notice) is to come on
+the pages we may read. Past: Manitoba's The Pas-Kameesak (21 July), Ontario's
+of 3 September, Nunavut's Hudson Bay (28 September). Elections Alberta's menu
+links a "2026 By-election" page that answers 404. Not readable: New
+Brunswick, PEI, Yukon, BC.
 
 Tests: tests/test_ca_elections.py, tests/test_country_elections_page.py
 (fixtures in tests/fixtures/ca_elections/, read on the Mini on 28 October 2026).

@@ -147,8 +147,9 @@ def coming_up(conn, today):
             kind = "Federal general election" if fed else ("Territorial" if r["jurisdiction"] in TERRITORIES else "Provincial") + " general election"
             out.append({"d": r["poll_date"], "sort": r["poll_date"], "kind": kind, "slug": "general" if fed else "prov",
                         "area": "House of Commons, 343 seats" if fed else r["district"], "sub": None,
-                        "line": "On or before {0}, fixed by the {1}; an early dissolution can bring it forward.".format(
-                            _when(r["poll_date"]), re.sub(r"^The ", "", r["statute"] or "statute")),
+                        "line": "On or before {0}, fixed by the {1}; an early dissolution can bring it forward.{2}".format(
+                            _when(r["poll_date"]), re.sub(r"^The ", "", r["statute"] or "statute"),
+                            " The date moves under {0}".format(r["shift"]) if r.get("shift") else ""),
                         "defending": None, "colour": None, "note": None, "src": r["verified"], "url": r["url"], "status": "scheduled",
                         "on_or_before": True})
         elif k == "prov-by" and (r["poll_date"] or "9999") >= t:
@@ -290,12 +291,13 @@ def page_html(conn, name, today):
         rows = "".join(
             '<tr><td><b>{0}</b></td><td>{1}</td><td>{2}</td><td>{3}</td><td>{4}</td><td class="el-mu">{5}</td></tr>'.format(
                 e("Canada (federal)" if g["kind"] == "fed-ge" else g["district"]), e(_when(g["last_date"])),
-                '<span class="el-mu">on or before</span> ' + e(_when(g["poll_date"])) if g["poll_date"] else "",
+                ('<span class="el-mu">on or before</span> ' + e(_when(g["poll_date"])) if g["poll_date"] else "") +
+                ('<br><span class="el-mu" style="font-size:.76rem">Moves under {0}</span>'.format(e(g["shift"])) if g.get("shift") else ""),
                 e(g["statute"] or ""), e(g["source"] or ""), e(g["verified"] or "")) for g in gens)
         sec3 = ('<section class="el-sec" id="glance"><h2>Provinces and territories at a glance</h2><p class="el-lede">Each general '
                 'election\'s fixed date, from its statute (kept by hand in config/ca_elections.yaml), and whether the date was found on '
-                'the agency\'s own page when it was last read. A date not found there is still the statute\'s rule: check it by hand '
-                'before quoting it.</p><div class="el-wrap"><table class="el"><tr><th>Jurisdiction</th><th>Last general election</th>'
+                'the agency\'s own page when it was last read. Each rule was read in the official consolidated statute on 28 October 2026 '
+                'where the statute site could be read; "check by hand" marks a date neither the statute nor the agency could confirm, and why.</p><div class="el-wrap"><table class="el"><tr><th>Jurisdiction</th><th>Last general election</th>'
                 '<th>Next</th><th>Statute</th><th>Agency</th><th>Checked</th></tr>' + rows + '</table></div></section>')
     else:
         sec3 = ""

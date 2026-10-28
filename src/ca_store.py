@@ -572,6 +572,7 @@ SCHEMA = (
         last_date    TEXT,               -- a general election's previous polling day
         vacancy_date TEXT, call_from TEXT, call_by TEXT, earliest_poll TEXT,
         statute      TEXT,
+        shift        TEXT,               -- what the statute says moves a fixed date (a federal clash)
         verified     TEXT,               -- how the date was confirmed, or why it was not
         source       TEXT, url TEXT,
         last_seen    TEXT NOT NULL       -- the run that last read it

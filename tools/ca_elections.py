@@ -334,19 +334,30 @@ def config_rows(cfg, seen, pages=None, read_on=None):
     pages = pages or {}
     out = []
 
-    def verified(entry, iso):
+    def agency(entry, iso):
+        """(confirmed?, what the agency's page said)."""
         url = entry.get("check")
         if not url:
-            return "not checked by machine: " + (entry.get("why") or "no agency page to check")
+            return False, entry.get("why") or "no agency page to check"
         got = pages.get(url)
         if got is None:
-            return "not checked this run"
+            return False, "{0}'s page not checked this run".format(entry.get("agency"))
         if isinstance(got, Exception):
-            return "not checked: {0}'s page did not answer ({1})".format(entry.get("agency"), str(got)[:80])
+            return False, "{0}'s page did not answer ({1})".format(entry.get("agency"), str(got)[:80])
         hit = found_on(got, iso)
         if hit:
-            return "confirmed on {0}'s page ('{1}'), read {2}".format(entry.get("agency"), hit, read_on or seen[:10])
-        return "statutory date, not printed on {0}'s page (read {1}): check by hand".format(entry.get("agency"), read_on or seen[:10])
+            return True, "confirmed on {0}'s page ('{1}'), read {2}".format(entry.get("agency"), hit, read_on or seen[:10])
+        return False, "not printed on {0}'s page (read {1})".format(entry.get("agency"), read_on or seen[:10])
+
+    def verified(entry, iso):
+        """Statute read (config statute_url, 28 October 2026) and/or the date on the
+        agency's page; "check by hand" only where neither could be read."""
+        ok, said = agency(entry, iso)
+        if entry.get("statute_url"):
+            return ("rule read in the statute; " + said) if ok else "rule read in the statute; date worked out from it"
+        if ok:
+            return said
+        return "check by hand: statute not readable ({0}); {1}".format(entry.get("statute_note") or "no source", said)
 
     fed = cfg.get("federal") or {}
     if fed.get("next"):
@@ -354,7 +365,7 @@ def config_rows(cfg, seen, pages=None, read_on=None):
         out.append({"election_key": "fed-ge", "kind": "fed-ge", "jurisdiction": "ca", "district_number": None,
                     "district": fed.get("name") or "Canada", "province": None, "status": "scheduled", "poll_date": nxt,
                     "date_rule": "on or before", "last_date": _iso(fed.get("last")), "vacancy_date": None, "call_from": None,
-                    "call_by": None, "earliest_poll": None, "statute": fed.get("statute"), "verified": verified(fed, nxt),
+                    "call_by": None, "earliest_poll": None, "statute": fed.get("statute"), "verified": verified(fed, nxt), "shift": fed.get("shift"),
                     "source": fed.get("agency"), "url": fed.get("check"), "last_seen": seen})
     for p in cfg.get("provinces") or []:
         nxt = _iso(p.get("next"))
@@ -363,7 +374,7 @@ def config_rows(cfg, seen, pages=None, read_on=None):
         out.append({"election_key": "prov-ge-" + p["code"], "kind": "prov-ge", "jurisdiction": p["code"], "district_number": None,
                     "district": p["name"], "province": p["name"], "status": "scheduled", "poll_date": nxt, "date_rule": "on or before",
                     "last_date": _iso(p.get("last")), "vacancy_date": None, "call_from": None, "call_by": None, "earliest_poll": None,
-                    "statute": p.get("statute"), "verified": verified(p, nxt), "source": p.get("agency"), "url": p.get("check"),
+                    "statute": p.get("statute"), "verified": verified(p, nxt), "shift": p.get("shift"), "source": p.get("agency"), "url": p.get("check"),
                     "last_seen": seen})
     names = {p["code"]: p for p in cfg.get("provinces") or []}
     for b in cfg.get("by_elections") or []:
@@ -373,7 +384,7 @@ def config_rows(cfg, seen, pages=None, read_on=None):
                     "kind": "prov-by", "jurisdiction": b.get("code"), "district_number": None, "district": b.get("district"),
                     "province": prov.get("name"), "status": "called" if d else "vacant", "poll_date": d, "date_rule": None,
                     "last_date": None, "vacancy_date": None, "call_from": None, "call_by": None, "earliest_poll": None,
-                    "statute": None, "verified": "the agency's notice (by hand)", "source": prov.get("agency"), "url": b.get("url"),
+                    "statute": None, "verified": "the agency's notice (by hand)", "shift": None, "source": prov.get("agency"), "url": b.get("url"),
                     "last_seen": seen})
     return out
 
@@ -429,7 +440,7 @@ def merge_byelections(vacancies, called, results, today, seen):
                      "kind": "fed-by", "jurisdiction": "ca", "district_number": num, "district": v["district"],
                      "province": v.get("province"), "status": status, "poll_date": poll, "date_rule": None, "last_date": None,
                      "vacancy_date": v["vacancy_date"], "call_from": v.get("call_from"), "call_by": v.get("call_by"),
-                     "earliest_poll": v.get("earliest_poll"), "statute": "Canada Elections Act, s. 57",
+                     "earliest_poll": v.get("earliest_poll"), "statute": "Canada Elections Act, s. 57", "shift": None,
                      "verified": "Elections Canada news release" + ("; polling day from its elections index" if c else ""),
                      "source": "Elections Canada", "url": v.get("url"), "last_seen": seen})
     for num, polls in by_seat.items():
@@ -440,13 +451,13 @@ def merge_byelections(vacancies, called, results, today, seen):
                          "district_number": num, "district": c["district"], "province": c.get("province"),
                          "status": "called" if poll >= t else "held", "poll_date": poll, "date_rule": None, "last_date": None,
                          "vacancy_date": None, "call_from": None, "call_by": None, "earliest_poll": None,
-                         "statute": "Canada Elections Act, s. 57", "verified": "Elections Canada elections index",
+                         "statute": "Canada Elections Act, s. 57", "shift": None, "verified": "Elections Canada elections index",
                          "source": "Elections Canada", "url": c.get("url"), "last_seen": seen})
     return rows
 
 
 COLS = ("election_key", "kind", "jurisdiction", "district_number", "district", "province", "status", "poll_date",
-        "date_rule", "last_date", "vacancy_date", "call_from", "call_by", "earliest_poll", "statute", "verified",
+        "date_rule", "last_date", "vacancy_date", "call_from", "call_by", "earliest_poll", "statute", "shift", "verified",
         "source", "url", "last_seen")
 RCOLS = ("election", "poll_date", "district_number", "district", "province", "candidate", "party", "votes", "share",
          "majority", "elected", "incumbent", "url", "last_seen")
@@ -611,7 +622,7 @@ class Run:
         self.log("ca_elections: {0} general elections and {1} provincial by-elections from config/ca_elections.yaml; "
                  "{2} dates confirmed on the agency's page".format(
                      sum(r["kind"] != "prov-by" for r in rows), sum(r["kind"] == "prov-by" for r in rows),
-                     sum(1 for r in rows if (r["verified"] or "").startswith("confirmed"))))
+                     sum(1 for r in rows if "confirmed on" in (r["verified"] or ""))))
 
 
 def main(argv=None):

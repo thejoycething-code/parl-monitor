@@ -139,7 +139,13 @@ class Config(unittest.TestCase):
         self.assertTrue(rows["prov-ge-qc"]["verified"].startswith("confirmed on Élections Québec's page ('7 octobre 2030')"))
         self.assertIn("check by hand", rows["prov-ge-on"]["verified"])
         self.assertIn("robots.txt disallows", rows["prov-ge-bc"]["verified"])
-        self.assertEqual(rows["prov-ge-ab"]["verified"], "not checked this run")
+        # a statute read on 28 October 2026 settles the date without the agency
+        self.assertEqual(rows["prov-ge-ab"]["verified"], "rule read in the statute; date worked out from it")
+        self.assertIn("rule read in the statute", rows["fed-ge"]["verified"])
+        self.assertIn("e-Laws", rows["prov-ge-on"]["verified"])
+        self.assertIn("last Monday in November", rows["prov-ge-nl"]["shift"])
+        self.assertEqual(rows["prov-ge-bc"]["last_date"], "2026-10-24")      # the snap election (leg.bc.ca)
+        self.assertEqual(rows["prov-ge-bc"]["poll_date"], "2030-10-19")
         self.assertEqual(rows["prov-ge-nt"]["poll_date"], "2027-10-05")
         by = [r for r in rows.values() if r["kind"] == "prov-by"]
         self.assertEqual([(r["district"], r["poll_date"], r["province"]) for r in by],
