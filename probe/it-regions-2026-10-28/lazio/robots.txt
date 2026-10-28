@@ -1,6 +1,0 @@
-User-agent: * 
-Disallow: /binary/consiglio_regionale/tbl_lavori_aula_odg2/
-Disallow: /binary/consiglio_regionale/tbl_lavori_aula_resoconti2/
-Disallow: /binary/consiglio_regionale/tbl_lavoriAula2/
-Disallow: /?vw=elencolavoriaula
-Disallow: /precedenti-legislature/
