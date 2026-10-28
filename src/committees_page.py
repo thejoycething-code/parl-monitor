@@ -216,6 +216,41 @@ def devolved(conn, table, body_skip, committees_sql, labels, today, name):
     return cards, held, span, committees
 
 
+def page_html(legs, kpis, today, extra, foot, legislatures=LEGISLATURES, eyebrow="Committees", first="westminster"):
+    """The page for any set of legs (each {label, cards, committees, note,
+    about}): the UK's, and each country edition's (src/country_committees_page.py,
+    28 October 2026). `foot` is HTML; `first` is the tab shown first."""
+    from src import brand
+    js = JS if first == "westminster" else JS.replace("'westminster'", json.dumps(first).replace('"', "'"))
+    issues = sorted({a for leg in legs.values() for c in leg["cards"] for a in c["ar"]})
+    data = {"legs": legs}
+    return ("<!doctype html><html lang=\"en-GB\"><head><meta charset=\"utf-8\">"
+            "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Committees on our issues · CitizenGO staff</title>"
+            "<link href=\"https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap\" rel=\"stylesheet\">"
+            "<style>body{font-family:Roboto,-apple-system,'Segoe UI',sans-serif;color:#20242a;margin:0}/*__BRAND_CSS__*/" + CSS + "</style></head><body>" +
+            brand.header(eyebrow + " · built " + e(_day(today)), "Committee scrutiny on our issues") +
+            '<div class="cm-kpis" id="cm-kpis">' + "".join(
+                '<button data-k="{0}"><b>{1}</b><span>{2}</span></button>'.format(k, n, e(t)) for k, n, t in kpis) + '</div>'
+            '<div class="cm-panel cm-up"><h3>Coming up</h3><div class="cm-strip" id="cm-up"></div></div>'
+            '<div class="cm-bar"><div class="cm-seg" id="cm-leg">' + "".join(
+                '<button data-v="{0}" class="{1}">{2} <small>{3}</small></button>'.format(
+                    s, "on" if s == first else "", e(l), len(legs[s]["cards"])) for s, l in legislatures) + '</div>'
+            '<div class="cm-seg" id="cm-house"><button data-v="" class="on">All</button><button data-v="Commons">Commons</button>'
+            '<button data-v="Lords">Lords</button><button data-v="Joint">Joint</button></div>' +
+            '<div class="cm-seg" id="cm-st"><button data-v="" class="on">All</button><button data-v="open">Open</button>'
+            '<button data-v="closed">Closed</button></div>'
+            '<select id="cm-area" aria-label="Issue"><option value="">All issues</option>' + "".join(
+                '<option>{0}</option>'.format(e(a)) for a in issues) + '</select>'
+            '<input id="cm-q" type="search" placeholder="Find an inquiry, witness or organisation" aria-label="Find">'
+            '<span class="cm-s" id="cm-count"></span></div>'
+            '<p class="cm-about" id="cm-about"></p>'
+            '<div class="cm-list" id="cm-list"></div>'
+            '<div class="cm-panel" id="cm-comm-p"><h3>Committees</h3><div class="cm-comm" id="cm-comm"></div></div>' +
+            extra + '<p class="cm-foot">' + foot + '</p>' +
+            "<script>window.CM = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") +
+            ";\n" + js + "</script></body></html>")
+
+
 def build(site_dir, conn, area_labels=None, today=None):
     from src import brand, home_page, loose
     today = today or datetime.date.today()
@@ -265,36 +300,10 @@ def build(site_dir, conn, area_labels=None, today=None):
     kpis = [("", len(west), "Westminster business on our issues"), ("open", n_open, "still open"),
             ("evidence", n_ev, "taking written evidence"), ("report", n_rep, "reports published") if not n_unans else
             ("noresp", n_unans, "reports with no Government response listed")]
-    issues = sorted({a for leg in legs.values() for c in leg["cards"] for a in c["ar"]})
-    data = {"legs": legs}
-    page = ("<!doctype html><html lang=\"en-GB\"><head><meta charset=\"utf-8\">"
-            "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Committees on our issues · CitizenGO staff</title>"
-            "<link href=\"https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap\" rel=\"stylesheet\">"
-            "<style>body{font-family:Roboto,-apple-system,'Segoe UI',sans-serif;color:#20242a;margin:0}/*__BRAND_CSS__*/" + CSS + "</style></head><body>" +
-            brand.header("Committees · built " + e(_day(today)), "Committee scrutiny on our issues") +
-            '<div class="cm-kpis" id="cm-kpis">' + "".join(
-                '<button data-k="{0}"><b>{1}</b><span>{2}</span></button>'.format(k, n, e(t)) for k, n, t in kpis) + '</div>'
-            '<div class="cm-panel cm-up"><h3>Coming up</h3><div class="cm-strip" id="cm-up"></div></div>'
-            '<div class="cm-bar"><div class="cm-seg" id="cm-leg">' + "".join(
-                '<button data-v="{0}" class="{1}">{2} <small>{3}</small></button>'.format(
-                    s, "on" if s == "westminster" else "", e(l), len(legs[s]["cards"])) for s, l in LEGISLATURES) + '</div>'
-            '<div class="cm-seg" id="cm-house"><button data-v="" class="on">All</button><button data-v="Commons">Commons</button>'
-            '<button data-v="Lords">Lords</button><button data-v="Joint">Joint</button></div>'
-            '<div class="cm-seg" id="cm-st"><button data-v="" class="on">All</button><button data-v="open">Open</button>'
-            '<button data-v="closed">Closed</button></div>'
-            '<select id="cm-area" aria-label="Issue"><option value="">All issues</option>' + "".join(
-                '<option>{0}</option>'.format(e(a)) for a in issues) + '</select>'
-            '<input id="cm-q" type="search" placeholder="Find an inquiry, witness or organisation" aria-label="Find">'
-            '<span class="cm-s" id="cm-count"></span></div>'
-            '<p class="cm-about" id="cm-about"></p>'
-            '<div class="cm-list" id="cm-list"></div>'
-            '<div class="cm-panel" id="cm-comm-p"><h3>Committees</h3><div class="cm-comm" id="cm-comm"></div></div>' +
-            loose.hidden_html(hidden, "Westminster inquiry", "Westminster inquiries") +
-            '<p class="cm-foot">Every date, witness and publication is the legislature\'s own, as the monitor last collected it. '
-            'Open calls for evidence, with their deadlines, are on <a href="/consultations.html">Consultations</a>. '
-            'Links to committees.parliament.uk are Parliament\'s canonical addresses.</p>'
-            "<script>window.CM = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") +
-            ";\n" + JS + "</script></body></html>")
+    page = page_html(legs, kpis, today, loose.hidden_html(hidden, "Westminster inquiry", "Westminster inquiries"),
+                     'Every date, witness and publication is the legislature\'s own, as the monitor last collected it. '
+                     'Open calls for evidence, with their deadlines, are on <a href="/consultations.html">Consultations</a>. '
+                     'Links to committees.parliament.uk are Parliament\'s canonical addresses.')
     path = os.path.join(site_dir, "committees.html")
     with open(path, "w", encoding="utf-8") as handle:
         handle.write(home_page.wrap(brand.inject(page), "committees.html"))
