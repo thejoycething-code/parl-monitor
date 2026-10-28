@@ -1539,3 +1539,50 @@ Chris, 23 October 2026: bring Canada to the UK's "Written questions and governme
 - **The Scrutiny of Regulations committee: never asked.** `src/secondary_leg_sources/ca.py` read the REGS meetings and minutes from www.parl.ca; with `REGS_BLOCKED` set it no longer asks at all and records the missing committee steps as a gap in so many words. The procedure now names the permanent referral itself (Statutory Instruments Act, s. 19). The Gazette prints no committee step and Part II's text (registration date, coming into force) is kept only for the PDF-era issues (799 of 6,535 Part II items), so nothing more can come from it.
 - **The questions page.** `src/country_pages.questions_page` adds "Answered earlier": the 100 most recent answered questions on our ground before the six months (`earlier_rows`), so Canada's page shows the earlier Parliaments' answers read from openparliament.ca's Hansard (PRs #374/#376) under the 45th Parliament's four unanswered questions. Every country with older answers gets the same section (Germany 100, the Netherlands 5).
 - **Still a gap: the 45th Parliament's answers.** Since the 45th Parliament the Hansard prints no written questions or answers ("see Written Questions website"), and that site is the House's own (refused). openparliament.ca republishes the Hansard, so it has none either; the Parliamentary Secretary's lists can only mark a stored question answered. No other official route publishes them (the sessional papers are listed on the same refused hosts). Recorded, not worked round.
+
+## The Elections page, 28 October 2026 (branch `ca-elections`)
+
+`/ca/elections.html` (src/country_elections_page.py), in the UK Elections
+page's layout and CSS (src/elections_page.py, unchanged). Canada has no
+council layer, so the three sections are **Coming up** (federal vacancies and
+by-elections, the federal and every provincial and territorial general
+election, provincial by-elections), **Recent results** (federal by-elections
+since the 28 April 2025 general election, with hold or gain; provincial
+general elections of the last 12 months, dates only) and **Provinces and
+territories at a glance** (last and next general election, statute, whether
+the date was found on the agency's page). Sidebar: "Elections", in the UK's
+place before 5CA (src/country_site.edition).
+
+**Collector**: tools/ca_elections.py, a step of the Canada weekly (Mini job and
+workflow), into `ca_elections` and `ca_election_results` (src/ca_store.py).
+About 13 requests a week once the first run has read the results:
+
+| Source | What | Read |
+|---|---|---|
+| elections.ca news releases index (+ last year's archive January to June) | "A federal seat is vacant in X" (seat, notice date, call window, earliest polling day); "by-elections now under way" (polling day) | each vacancy release once; under-way releases of the last 120 days |
+| elections.ca elections index (`section=ele`) | by-elections called or just held, by district number | weekly |
+| elections.ca Official Voting Results index, results home pages, table 12 CSV | every candidate's votes: the 45th general election (each seat's last result, the defending party) and each by-election day since | each table once |
+| config/ca_elections.yaml (by hand) | federal and provincial fixed dates with rule and statute; provincial by-elections | weekly, each date looked for on its agency's page |
+
+robots.txt is asked at run time (elections.ca disallows only
+/pol/can/sof/efr/); Crawl-delay is honoured (Élections Québec and Elections
+NWT ask 10 s); two seconds a host at least. Results are Open Government
+Licence - Canada, credited on the page. parl.ca and lop.parl.ca are not used.
+
+**Defending party**: the seat's last winner in `ca_election_results` before
+the vacancy. Where `ca_members` (the House's own record, caucus as of the
+member's last vote) has the departed member in another caucus, the card says
+so ("sat as Independent in the House's last record of them (17 Jun 2026)").
+
+**Agency checks (28 October 2026)**: confirmed on the agency's page: Alberta
+(18 Oct 2027), Saskatchewan (30 Oct 2028), Northwest Territories (5 Oct 2027,
+which corrected our first entry of 4 Oct). Not printed on the page read
+(statutory date, check by hand): Manitoba, Ontario, Quebec, Nova Scotia,
+Newfoundland and Labrador, Nunavut. Never asked: British Columbia (robots.txt
+Disallow /), New Brunswick and Yukon (403 to our honest User-Agent), Prince
+Edward Island (a perfdrive bot check). The statute section numbers in the
+config were written by hand and need a hand check before being quoted
+outside staff. Wikidata was too patchy to use.
+
+Tests: tests/test_ca_elections.py, tests/test_country_elections_page.py
+(fixtures in tests/fixtures/ca_elections/, read on the Mini on 28 October 2026).

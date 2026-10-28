@@ -552,6 +552,50 @@ SCHEMA = (
         sittings     INTEGER,
         listed_at    TEXT
     )""",
+    # The Elections page (28 October 2026, tools/ca_elections.py,
+    # src/country_elections_page.py): every election to come or just held,
+    # federal and provincial. Federal vacancies and by-elections from
+    # Elections Canada's news releases and elections index; general elections
+    # from config/ca_elections.yaml (fixed-date statutes), each date checked
+    # against its agency's page where robots.txt allows. poll_date is NULL for
+    # a vacancy whose by-election is not called yet.
+    """CREATE TABLE IF NOT EXISTS ca_elections (
+        election_key TEXT PRIMARY KEY,   -- 'fed-by-35015-2026-09-21', 'fed-ge', 'prov-ge-qc'
+        kind         TEXT NOT NULL,      -- 'fed-ge' | 'fed-by' | 'prov-ge' | 'prov-by'
+        jurisdiction TEXT NOT NULL,      -- 'ca' (federal) or a province/territory code ('qc')
+        district_number TEXT,            -- Elections Canada's five-digit code (federal seats)
+        district     TEXT,               -- the riding; the province or territory for a general election
+        province     TEXT,
+        status       TEXT NOT NULL,      -- 'scheduled' | 'vacant' | 'called' | 'held'
+        poll_date    TEXT,               -- ISO; NULL until a by-election is called
+        date_rule    TEXT,               -- 'on or before' for a fixed date a dissolution can bring forward
+        last_date    TEXT,               -- a general election's previous polling day
+        vacancy_date TEXT, call_from TEXT, call_by TEXT, earliest_poll TEXT,
+        statute      TEXT,
+        verified     TEXT,               -- how the date was confirmed, or why it was not
+        source       TEXT, url TEXT,
+        last_seen    TEXT NOT NULL       -- the run that last read it
+    )""",
+    # Official results (Elections Canada's Official Voting Results, table 12,
+    # Open Government Licence - Canada): the 45th general election, for each
+    # seat's last result, and every by-election since. One row a candidate.
+    """CREATE TABLE IF NOT EXISTS ca_election_results (
+        election     TEXT NOT NULL,      -- 'ge45' | 'by-2026-04-13'
+        poll_date    TEXT,
+        district_number TEXT NOT NULL,
+        district     TEXT,
+        province     TEXT,
+        candidate    TEXT NOT NULL,
+        party        TEXT,               -- Elections Canada's English label ('NDP-New Democratic Party')
+        votes        INTEGER,
+        share        REAL,
+        majority     INTEGER,            -- the winner's row only
+        elected      INTEGER,            -- 1 for the most votes
+        incumbent    INTEGER,            -- '**' in the table
+        url          TEXT,
+        last_seen    TEXT,
+        PRIMARY KEY (election, district_number, candidate)
+    )""",
 )
 
 # Provenance (22 October 2026: Chris, openparliament.ca fallback while the

@@ -252,6 +252,9 @@ def edition(code):
     # edition has it. The edition's own extras sit beside their UK neighbours.
     if _has(code, os.path.join("members", "index.html")):
         tools.insert(1, ("☺", "Member profiles", base + "members/index.html", None, False))
+    if _has(code, "elections.html"):             # 28 October 2026 (src/country_elections_page.py): the UK's place, before 5CA
+        at = next((i for i, t in enumerate(tools) if t[1].startswith("5CA")), len(tools))
+        tools.insert(at, ("☑", "Elections", base + "elections.html", None, False))
     if _has(code, "petitions.html"):
         tools.append(("✎", "Petitions", base + "petitions.html", None, False))
     if _has(code, "questions.html"):
@@ -309,6 +312,8 @@ def country_active(ed, rest):
         return _tool(ed, "Consultations")
     if rest == "sittings.html":
         return _tool(ed, "Sitting calendar")
+    if rest == "elections.html":
+        return _tool(ed, "Elections")
     if rest == "courts.html":
         return _tool(ed, "Courts & judgments")
     if rest == "statements.html":
@@ -1145,6 +1150,12 @@ def build_edition(site_dir, conn, code, today, labels, sidecar=None, snap_dir=No
     except Exception:                                       # noqa: BLE001
         traceback.print_exc()
         gaps.append("{0}: ministers page failed".format(code))
+    try:
+        from src import country_elections_page       # 28 October 2026: Canada only
+        files_bills += country_elections_page.write(site_dir, code, name_of(code), conn, today)
+    except Exception:                                       # noqa: BLE001
+        traceback.print_exc()
+        gaps.append("{0}: elections page failed".format(code))
     try:
         ref = country_pages.build(site_dir, conn, code, today, labels, items,
                                   gathered(conn, code, today, gaps, cache), editions_dir)

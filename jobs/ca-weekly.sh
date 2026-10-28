@@ -134,6 +134,12 @@ collect python3 tools/ca_gazette.py
 # robots.txt asked at run time. A House list refused (the breaker, a 403, a
 # challenge) is a [gap] that keeps the stored rows and marks nobody gone.
 collect python3 tools/pull_ca_ministers.py
+# Elections (tools/ca_elections.py, 28 October 2026; the edition's Elections
+# page): Elections Canada's vacancy and by-election releases, its elections
+# index and official results (each release and results table read once), and
+# the provincial fixed dates in config/ca_elections.yaml, each looked for on
+# its agency's page where robots.txt allows. About 10 requests a week.
+collect python3 tools/ca_elections.py
 # What a vote is ON, not just its subject (19 October 2026, tools/amendment_text.py,
 # src/amendtext_ca.py): for Commons divisions on a motion or amendment (an
 # opposition motion, a report stage motion, a reasoned amendment ...) the

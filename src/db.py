@@ -2254,6 +2254,8 @@ TABLES = (
     "ca_house_business",
     "ca_house_business_read",
     "ca_parlinfo_ids",
+    "ca_elections",                   # the Elections page (28 October 2026, tools/ca_elections.py)
+    "ca_election_results",
     "ca_petitions",
     "ca_senators",
     "ca_gazette_issues",
