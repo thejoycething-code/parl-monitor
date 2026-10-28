@@ -347,6 +347,9 @@ FEEDS = [
     ("ie_schedule", "last_seen", 31, 31, "Dail, Seanad and committee business scheduled (Ireland weekly)"),
     ("ie_questions", "last_seen", 31, 31, "parliamentary questions on our ground (Ireland weekly)"),
     ("ie_speeches", "last_seen", 31, 31, "Oireachtas debate speeches on our ground (Ireland weekly)"),
+    # Committee witnesses (28 October 2026): re-stamped as ie_speeches are,
+    # while their week is re-read; quiet in recess, as the speeches are.
+    ("ie_testimony", "last_seen", 31, 31, "Oireachtas committee witnesses on our ground, internal only (Ireland weekly)"),
     # Austria (9 October 2026). MEASURED which re-stamp: both chambers' item
     # lists and both member lists are re-read whole every run, so items and
     # members move every week, recess included. A division is re-stamped only
@@ -1672,6 +1675,10 @@ def table_exists(conn, table):
 # first heartbeat can excuse it: excused while empty until a date, then
 # OVERDUE like any other. table -> (until, why). Additive, 10 October 2026.
 AWAITING_STEP_UNTIL = {
+    # Irish committee witnesses join the debates step on merge, 28 October
+    # 2026; "IE debates" stamped long ago, so only a date can excuse them.
+    "ie_testimony": ("2026-11-15", "committee witnesses (tools/ie_debates.py) join the "
+                     "Ireland weekly's debates step on merge; they fill as it reads committee weeks"),
     # Forward agendas join the Holyrood (Fridays) and Senedd (Thursdays)
     # weeklies on merge, 15 October 2026: empty until their first Mini run.
     "sp_agenda": ("2026-10-31", "the forward-agenda step (tools/sp_agenda.py) joins the "

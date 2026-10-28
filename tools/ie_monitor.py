@@ -756,8 +756,9 @@ def render_classic(conn, today):
             "backfill to the Dáil's first sitting drains over runs.".format(
                 coverage_line(conn, "questions", "question(s)"),
                 coverage_line(conn, "debates-", "member speech(es)")),
-            "- **Not yet collected:** committee hearings' witnesses (members' words in committee "
-            "are read), bill text (PDF only), gov.ie consultations (refused from the laptop), "
+            "- **Committee witnesses** are collected for internal use only and never shown in "
+            "an edition; members' words in committee are read as debate above.",
+            "- **Not yet collected:** bill text (PDF only), gov.ie consultations (refused from the laptop), "
             "Iris Oifigiúil (its robots.txt forbids collection); statutory instruments are in the "
             "secondary legislation line above, without their laying or annulment (the "
             "Oireachtas laid-documents list is refused by robots.txt).",

@@ -206,8 +206,36 @@ SCHEMA = (
         first_seen   TEXT,
         last_seen    TEXT
     )""",
+    # Committee witnesses (tools/ie_debates.py, 28 October 2026; Chris:
+    # "collect, internal use only"). A witness has no memberCode: never a
+    # member, never in ie_speeches, never judged, never scored, never on a
+    # member's record, an edition or the staff site. What they said on our
+    # ground is kept here as a witness index -- who testified, at which
+    # hearing, on which bill.
+    """CREATE TABLE IF NOT EXISTS ie_testimony (
+        testimony_key TEXT PRIMARY KEY,  -- '<record>/<dbsect_N>/witness/<name>': all one witness said in one section
+        date         TEXT,
+        committee    TEXT,               -- 'Joint Committee on Health'
+        debate_uri   TEXT,
+        debate_section TEXT,
+        section_title TEXT,              -- 'Health (Abolition of Three Day Wait Rule) (Amendment) Bill 2026: Discussion (Resumed)'
+        debate_type  TEXT,
+        witness      TEXT,               -- the name as printed: 'Dr. Andrew O'Regan' (no organisation: the record prints none)
+        words        INTEGER,
+        turns        INTEGER,
+        bill_key     TEXT,               -- the section's bill, by ID, as for ie_speeches
+        own_areas    TEXT,               -- JSON: the witness's OWN WORDS
+        areas        TEXT,               -- JSON: own, or what was lent (areas_from), the ie_speeches rule
+        areas_from   TEXT,
+        matched_terms TEXT,
+        tier         INTEGER,
+        excerpt      TEXT,               -- <= 400 chars; never the evidence
+        url          TEXT,
+        first_seen   TEXT,
+        last_seen    TEXT
+    )""",
     """CREATE TABLE IF NOT EXISTS ie_windows (
-        feed         TEXT NOT NULL,      -- 'questions' / 'debates-house' / 'debates-committee'
+        feed         TEXT NOT NULL,      -- 'questions' / 'debates-house' / 'debates-committee' / 'testimony-committee'
         week_of      TEXT NOT NULL,      -- the Monday
         status       TEXT,               -- 'read' / 'gap' / 'partial'
         records      INTEGER,            -- questions, or debate records, read
@@ -247,6 +275,7 @@ SCHEMA = (
     "CREATE INDEX IF NOT EXISTS ie_questions_date ON ie_questions (date)",
     "CREATE INDEX IF NOT EXISTS ie_speeches_date ON ie_speeches (date)",
     "CREATE INDEX IF NOT EXISTS ie_speeches_bill ON ie_speeches (bill_key)",
+    "CREATE INDEX IF NOT EXISTS ie_testimony_date ON ie_testimony (date)",
     "CREATE INDEX IF NOT EXISTS ie_schedule_bill ON ie_schedule (bill_key)",
     "CREATE INDEX IF NOT EXISTS ie_divisions_bill ON ie_divisions (bill_key)",
     "CREATE INDEX IF NOT EXISTS ie_votes_member ON ie_votes (member_code)",
@@ -262,7 +291,7 @@ SCHEMA = SCHEMA + _courts.schema("ie")
 
 TABLES = ("ie_members", "ie_member_parties", "ie_bills", "ie_sponsors",
           "ie_bill_debates", "ie_divisions", "ie_votes",
-          "ie_questions", "ie_speeches", "ie_windows", "ie_schedule", "ie_schedule_days",
+          "ie_questions", "ie_speeches", "ie_testimony", "ie_windows", "ie_schedule", "ie_schedule_days",
           "ie_rulings")
 
 
