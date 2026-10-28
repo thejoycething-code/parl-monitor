@@ -8,8 +8,8 @@
 Westminster's 5CA grid built from EP data. Placement is over SIGNED-OFF
 divisions only -- with none signed, the tool says so and produces nothing,
 because a grid built on unsigned meanings is the Lords inversion with a
-spreadsheet. Since 28 October 2026 it places as Westminster's sheet does
-(readings5ca.place(); Chris, "move first, then sign"), no longer by tally:
+spreadsheet. Since 28 October 2026 it places through readings5ca.place()
+(Chris, "move first, then sign"), no longer by tally:
 
   ++  every signed vote they cast was with us (every signed EU reading is
       decisive, so one is enough), capped at + by the absence rule
@@ -20,8 +20,7 @@ spreadsheet. Since 28 October 2026 it places as Westminster's sheet does
   Automatic verdicts and speech readings (below) place only at + or -.
 
 A record with votes on both sides is flagged "MIXED RECORD" at the head of
-Comments, with the votes each way: read the acts, not the column
-(MIXED_AT_ONE below).
+Comments, with the votes each way: read the acts, not the column.
 
 Group cohesion rides in the Comments column: the EP has no whip, so "one
 of 41 EPP voting against the group's 140" is the pressure-map fact a
@@ -121,22 +120,20 @@ def present_on(conn, date):
 # THE PLACEMENT (28 October 2026; Chris, "move first, then sign",
 # config/decisions-eu.yaml grid-placement). The grid was a tally: one signed
 # vote against us anywhere made an MEP "-", so with the drafts signed almost
-# every MEP would be mixed. It now places as Westminster's sheet does, through
-# readings5ca.place(): the most directional signed act, then the most recent,
-# never averaged, with a mixed record flagged in Comments. Every signed EU
-# reading is decisive (+2 or -2: the file has no weaker scale), so one signed
-# vote with us is ++ and one against is --, as a signed decisive division is
-# in every other sheet. The absence rule caps ++ as before.
+# every MEP would be mixed. It now places through readings5ca.place(): the
+# most directional signed act, then the most recent, never averaged. Every
+# signed EU reading is decisive (+2 or -2: the file has no weaker scale), so
+# one signed vote with us is ++ and one against is --. The absence rule caps
+# ++ as before.
 #
-# A MIXED RECORD STOPS AT + OR - (28 October 2026, Claude's recommendation,
-# awaiting Chris). The grid crosses every issue, so "most recent" can be any
-# issue: on the store of 27 October it put 140 MEPs with a vote against us at
-# ++. With this on, the most recent signed act still gives the direction, but
-# ++ and -- mean every signed vote went that way. False is the plain
-# Westminster rule.
+# A MIXED RECORD IS + OR -, NEVER ++ OR -- (Chris, 28 October 2026: "Mixed
+# records + or -. Also I don't like the Westminster rule remove it."). The
+# most recent signed vote gives the direction; ++ and -- mean every signed
+# vote went that way. The plain rule, where the most recent vote decides
+# outright, put 140 MEPs with a vote against us at ++ on the store of 27
+# October, and is not used.
 SIGNED_VALUE = 2
 WEIGHTS = {"vote": 2}
-MIXED_AT_ONE = True
 
 
 def placements(conn, divisions, automatic=(), reads=None):
@@ -193,7 +190,7 @@ def placements(conn, divisions, automatic=(), reads=None):
                     notes.append("against us, defying their group, on {0}"
                                  .format(d["short"]))
         col, conflict, decided = r5.place(scored, WEIGHTS)
-        if conflict and MIXED_AT_ONE:
+        if conflict:
             col = {"++": "+", "--": "-"}.get(col, col)
         if col == "++":
             got = (votes.get(pid) or {}).get(latest["vote_id"]) if latest else None

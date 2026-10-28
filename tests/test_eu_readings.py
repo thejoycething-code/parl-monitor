@@ -211,7 +211,7 @@ class AbsenceRuleTests(unittest.TestCase):
                      {"vote_id": "C", "short": "c", "our_side": "favor", "date": "2026-09-17"}]
         rows = {r["name"]: r for r in fca.placements(self.store(), divisions)}
         mixed = rows["Sat, skipped"]
-        self.assertEqual(mixed["column"], "-", "a mixed record stops at - (MIXED_AT_ONE)")
+        self.assertEqual(mixed["column"], "-", "a mixed record is + or -, never -- (Chris, 28 October 2026)")
         self.assertTrue(mixed["comments"].startswith("MIXED RECORD: with us on a, d; against us on c"))
         self.assertIn("most recent, c (2026-09-17)", mixed["comments"])
         one = [{"vote_id": "A", "short": "a", "our_side": "favor", "date": "2026-07-09"}]
@@ -227,12 +227,6 @@ class AbsenceRuleTests(unittest.TestCase):
         rows = {r["name"]: r for r in fca.placements(self.store(), same_day)}
         self.assertEqual(rows["Sat, skipped"]["column"], "+")
         self.assertIn("most recent, c (2026-09-17)", rows["Sat, skipped"]["comments"])
-        try:
-            fca.MIXED_AT_ONE = False            # the plain Westminster rule
-            rows = {r["name"]: r for r in fca.placements(self.store(), divisions)}
-            self.assertEqual(rows["Sat, skipped"]["column"], "--")
-        finally:
-            fca.MIXED_AT_ONE = True
 
 
 if __name__ == "__main__":
