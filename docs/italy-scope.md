@@ -473,6 +473,8 @@ own way; no aggregator was probed.
 and the Provincia autonoma di Trento are read weekly (`tools/it_regions.py`,
 `it_reg_acts`) into a "Regional councils" section of the Italian edition;
 the other sixteen councils are listed there with the reason each is not.
+Lazio and Toscana added 28 October 2026 (their councils' public JSON APIs),
+so six councils are read and fourteen are not.
 
 ### Chamber layer: debates, speeches and questions (parity layer 5, 10 October 2026)
 
