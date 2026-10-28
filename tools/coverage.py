@@ -480,7 +480,7 @@ FEEDS = [
     # legislature and Trento's four open-data files are re-read whole every
     # run, and Campania's and Marche's lists to the legislature's first act,
     # so the table moves every week, recess included.
-    ("it_reg_acts", "last_seen", 7, 4, "Regional councils' bills and motions: Lombardia, Campania, Marche, Trento (Italy weekly)"),
+    ("it_reg_acts", "last_seen", 7, 4, "Regional councils' bills and motions: Lombardia, Lazio, Campania, Toscana, Marche, Trento (Italy weekly)"),
     # The Senate's amendment texts (12 October 2026, tools/it_senato_amendments.py).
     # MEASURED which re-stamp: an act's folder is read when it has a vote on our
     # ground in the last 90 days or its last read is 28 days old, and every read

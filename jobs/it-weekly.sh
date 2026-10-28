@@ -52,9 +52,9 @@ rc=0
 # amendment texts' 5 minutes (below) out of it.
 python3 tools/it_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 1500)" || rc=$?
 # The regional councils (IT3, tools/it_regions.py, docs/italy-regions-scope.md):
-# Lombardia, Campania, Marche and the Provincia autonoma di Trento into
-# it_reg_acts, before the edition, which shows them in a section of their own.
-# About twenty requests. Its failure (exit other than 0 or 3) is a [gap] line,
+# Lombardia, Lazio, Campania, Toscana, Marche and the Provincia autonoma di
+# Trento into it_reg_acts, before the edition, which shows them in a section of
+# their own. About sixty requests. Its failure (exit other than 0 or 3) is a [gap] line,
 # never the run's.
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   r=0

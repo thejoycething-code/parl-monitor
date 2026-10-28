@@ -1,0 +1,80 @@
+[
+ {
+  "id": 14106,
+  "numero": 407,
+  "data": "2026-09-22",
+  "dataEsito": null,
+  "sedutaCR": null,
+  "oggetto": "PRESIDIO SANITARIO VALMONTONE HOSPITAL S.P.A. – AVVIO DI NUOVE FORME DI SPERIMENTAZIONE AI SENSI DELL’ART. 9-BIS DEL D.LGS. 30 DICEMBRE 1992, N. 502, A TUTELA DEI LIVELLI ESSENZIALI DI ASSISTENZA E DELLA NATURA PUBBLICA DEL PRESIDIO OSPEDALIERO DI VALMONTONE.",
+  "proponenti": "SABATINI DANIELE, SIMEONI GIORGIO, CARTAGINESE LAURA, CREA MARIO LUCIANO, NERI NAZZARENO, CORROTTI LAURA",
+  "note": null,
+  "proponentiMoziones": [],
+  "proponentis": [],
+  "testoProposto": {
+   "id": 14113,
+   "origNomeFile": null,
+   "nomeFile": null,
+   "url": null,
+   "tipoFile": null,
+   "dimensioniFile": null,
+   "posizioneFile": null,
+   "allegato": null,
+   "allegatoContentType": null,
+   "mozioni": null
+  },
+  "testoApprovato": null,
+  "stato": {
+   "id": 1,
+   "stato": "In corso"
+  },
+  "statoAtto": {
+   "id": 1,
+   "stato": "PUBBLICATO"
+  },
+  "esito": null,
+  "legislatura": {
+   "id": 5,
+   "numero": 12,
+   "inCorso": null
+  }
+ },
+ {
+  "id": 13882,
+  "numero": 402,
+  "data": "2026-08-25",
+  "dataEsito": null,
+  "sedutaCR": null,
+  "oggetto": "TEMPESTIVITÀ DELL’EROGAZIONE DEL CONTRIBUTO PER GLI ORFANI DI FEMMINICIDIO RISPETTO AL VERIFICARSI DELLE NECESSITÀ",
+  "proponenti": "MATTIA ELEONORA",
+  "note": null,
+  "proponentiMoziones": [],
+  "proponentis": [],
+  "testoProposto": {
+   "id": 13884,
+   "origNomeFile": null,
+   "nomeFile": null,
+   "url": null,
+   "tipoFile": null,
+   "dimensioniFile": null,
+   "posizioneFile": null,
+   "allegato": null,
+   "allegatoContentType": null,
+   "mozioni": null
+  },
+  "testoApprovato": null,
+  "stato": {
+   "id": 1,
+   "stato": "In corso"
+  },
+  "statoAtto": {
+   "id": 1,
+   "stato": "PUBBLICATO"
+  },
+  "esito": null,
+  "legislatura": {
+   "id": 5,
+   "numero": 12,
+   "inCorso": null
+  }
+ }
+]
