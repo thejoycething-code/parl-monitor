@@ -9,7 +9,17 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (hu-karzat, 21 October 2026: the current term's mandate only, from karzat (CC BY 4.0) and the W-API's member list, for members whose own record is not read yet): nothing is said about this member's service.
+- **Serving since:** 19 October 2026 (Országgyűlés; term 43; Fidesz; the current unbroken run of periods, as the source dates them)
+- **First elected:** 2026 (the first mandate in the record, from 19 October 2026; term 43)
+- **Terms served:** 1 (term 43)
+- **Years of service:** 0 (the days of every mandate added up, to 28 October 2026)
+- **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 2 May 1990), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
+
+Group spells, as the source dates them: Fidesz (19 October 2026 to now).
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/hu-5ca-*.csv).
 
 ## Party history
 
