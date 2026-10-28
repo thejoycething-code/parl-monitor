@@ -646,6 +646,16 @@ class SalienceTests(unittest.TestCase):
         self.assertEqual(order, ["Wyoming", "California", "Alabama", "Alaska"])
         self.assertIn("the live fights first", text)
 
+    def test_either_chambers_passage_is_the_same_step(self):
+        conn = store()
+        conn.execute("INSERT INTO uss_bills (bill_id, bill_key, state, session, identifier, "
+                     "title, areas, tier, latest_action_at, passed_upper_at, passed_lower_at, "
+                     "triage_score) VALUES ('s','AL/2026/SB1','al','2026','SB 1','A bill','[1]',2,"
+                     "'2026-10-05','2026-10-05',NULL,1), ('h','WY/2026/HB1','wy','2026','HB 1',"
+                     "'A bill','[1]',2,'2026-10-05',NULL,'2026-10-05',3)")
+        order = [line[4:] for line in self.section(conn).splitlines() if line.startswith("### ")]
+        self.assertEqual(order, ["Wyoming", "Alabama"])
+
     def test_ties_fall_back_to_the_name(self):
         conn = store()
         put_bill(conn, "b1", "wy", "HB 1", "[1]", "2026-10-03")
