@@ -1,0 +1,87 @@
+{
+"categoryId": 1560,
+"parentCategoryId": null,
+"nameEnglish": "First Reading Bills",
+"nameFrench": null,
+"productSortOrder": "NAME_AZ",
+"categorySortOrder": "NAME_ZA",
+"agencyId": 47,
+"childCategories": [
+{
+"categoryId": 6767,
+"parentCategoryId": 1560,
+"nameEnglish": "2026",
+"nameFrench": null,
+"productSortOrder": "NAME_AZ",
+"categorySortOrder": "NAME_AZ",
+"agencyId": 47,
+"childCategories": [
+{
+"categoryId": 6768,
+"parentCategoryId": 6767,
+"nameEnglish": "Government Bills 2026",
+"nameFrench": null,
+"productSortOrder": "NAME_AZ",
+"categorySortOrder": "NAME_AZ",
+"agencyId": 47,
+"childCategories": [],
+"active": true,
+"productCount": 12
+},
+{
+"categoryId": 6769,
+"parentCategoryId": 6767,
+"nameEnglish": "Private Members' Public Bills 2026",
+"nameFrench": null,
+"productSortOrder": "NAME_AZ",
+"categorySortOrder": "NAME_AZ",
+"agencyId": 47,
+"childCategories": [],
+"active": true,
+"productCount": 17
+}
+],
+"active": true,
+"productCount": 29
+},
+{
+"categoryId": 6463,
+"parentCategoryId": 1560,
+"nameEnglish": "2025",
+"nameFrench": null,
+"productSortOrder": "NAME_AZ",
+"categorySortOrder": "NAME_AZ",
+"agencyId": 47,
+"childCategories": [
+{
+"categoryId": 6464,
+"parentCategoryId": 6463,
+"nameEnglish": "Government Bills 2025",
+"nameFrench": null,
+"productSortOrder": "SKU_AZ",
+"categorySortOrder": "NAME_AZ",
+"agencyId": 47,
+"childCategories": [],
+"active": true,
+"productCount": 36
+},
+{
+"categoryId": 6465,
+"parentCategoryId": 6463,
+"nameEnglish": "Private Members' Public Bills 2025",
+"nameFrench": null,
+"productSortOrder": "SKU_AZ",
+"categorySortOrder": "NAME_AZ",
+"agencyId": 47,
+"childCategories": [],
+"active": true,
+"productCount": 11
+}
+],
+"active": true,
+"productCount": 47
+}
+],
+"active": true,
+"productCount": 2091
+}
