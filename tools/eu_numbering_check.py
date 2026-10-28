@@ -159,10 +159,6 @@ def compare(motion_paras, adopted_paras, number, point=None):
     if here and similarity(mot, here) >= SAME:
         return {"outcome": "same", "motion": mot, "adopted": here, "at": (number, point),
                 "score": similarity(mot, here)}
-    if here and similarity(mot, here) >= NEAR:
-        # The same number, reworded: never certified, whatever the share changed.
-        return {"outcome": "amended", "motion": mot, "adopted": here, "at": (number, point),
-                "score": similarity(mot, here), "was": here}
     # Where the motion's words went: the best adopted paragraph of the same kind.
     best, best_at, best_score = None, None, 0.0
     candidates = []
@@ -180,6 +176,11 @@ def compare(motion_paras, adopted_paras, number, point=None):
     if best_score >= SAME:
         return {"outcome": "renumbered", "motion": mot, "adopted": best, "at": best_at,
                 "score": best_score, "was": here}
+    if here and similarity(mot, here) >= NEAR:
+        # The same number, reworded, and the words found unchanged nowhere
+        # else: never certified, whatever the share changed.
+        return {"outcome": "amended", "motion": mot, "adopted": here, "at": (number, point),
+                "score": similarity(mot, here), "was": here}
     if best_score >= NEAR:
         return {"outcome": "amended", "motion": mot, "adopted": best, "at": best_at,
                 "score": best_score, "was": here}

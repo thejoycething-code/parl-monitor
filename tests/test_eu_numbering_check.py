@@ -84,6 +84,14 @@ class Compare(unittest.TestCase):
         self.assertEqual((r["outcome"], r["at"]), ("amended", ("1", None)))
         self.assertIn("reworded", nc.new_text_voted(dict(r, voted=("1", None)), "2026-10-28"))
 
+    def test_unchanged_words_elsewhere_outrank_a_reworded_twin_at_the_number(self):
+        adopted = ADOPTED[:3] + ["2. Calls on the Member States to protect journalists targeted from "
+                                 "abroad by hostile foreign states;",
+                                 "3. Calls on the Member States to protect journalists targeted from "
+                                 "abroad by foreign states;"]
+        r = nc.compare(MOTION, adopted, "2")
+        self.assertEqual((r["outcome"], r["at"]), ("renumbered", ("3", None)))
+
     def test_amended(self):
         r = nc.compare(MOTION, ADOPTED, "4")
         self.assertEqual((r["outcome"], r["at"]), ("amended", ("5", None)))
