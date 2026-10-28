@@ -242,3 +242,125 @@ class PageTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+import pull_ca_wiki_history as wk  # noqa: E402
+
+ARTICLE = """{{Infobox Canada electoral district
+| name = Halifax
+| province = Nova Scotia
+}}
+==Election results==
+===Halifax===
+====2019====
+{{2019 Canadian federal election/Halifax}}
+====1997====
+{{Canadian election result/top|CA|1997|percent=yes|change=yes}}
+{{CANelec|CA|NDP|[[Alexa McDonough]]|21,837|49.02|+36.80}}
+{{CANelec|CA|PC|[[Terry Donahoe]]|10,361|23.26|+1.63}}
+{{Canadian election result/total|Total valid votes|44,544|99.44}}
+{{CANelec/total|Eligible voters|65,061}}
+{{end}}
+{{1962 Canadian federal election/Halifax}}
+{{Canadian election result/top|CA|19 June 1950|percent=yes|by=yes}}
+{{CANelec|CA|Liberal|[[Samuel Rosborough Balcom]]|24,665|57.07|-0.04|elected=yes}}
+{{CANelec|CA|PC|Lloyd Allen|13,696|31.69|-0.85|&nbsp;}}
+{{end}}
+{{CANelec/top|CA|October 27, 1911|Halifax (federal electoral district)|Halifax|elected=yes|by=yes}}
+{{CANelec|CA|Conservative (historical)|[[Robert Borden]]|acclaimed|elected=yes}}
+{{end}}
+===Halifax East===
+{{Canadian election result/top|CA|1980}}
+{{CANelec|CA|Liberal|Someone Else|9|90}}
+{{end}}
+== Student vote results ==
+== 2019 ==
+{{Canadian election result/top|CA|2019|percent=yes}}
+{{CANelec|CA|NDP|Kid Vote|500|60}}
+{{Canadian election result/source|Source: Student Vote Canada}}
+{{end}}
+"""
+TWO_MEMBER = """{{Canadian election result/top|CA|1962|Halifax (federal electoral district)|Halifax|percent=yes}}
+{{CANelec|CA|PC|[[Robert McCleave]]|40,000|27}}
+{{CANelec|CA|PC|[[Edmund Morris]]|39,000|26}}
+{{CANelec|CA|Liberal|A Liberal|35,000|24}}
+{{CANelec|CA|Liberal|B Liberal|34,000|23}}
+{{end}}"""
+
+
+class WikipediaTests(unittest.TestCase):
+    def test_a_predecessor_section_and_a_student_vote_are_not_the_ridings(self):
+        mine = wk.own_text(ARTICLE, "Halifax")
+        got = {r["label"]: r for r in wk.results(mine, "Halifax")}
+        self.assertEqual(sorted(got), ["1997", "Jun 1950 by-election", "Oct 1911 by-election"])
+        self.assertEqual(wk.TRANSCLUDED.findall(mine), ["2019 Canadian federal election/Halifax", "1962 Canadian federal election/Halifax"])
+        self.assertEqual(got["1997"]["electorate"], 65061)
+        self.assertTrue(got["Oct 1911 by-election"]["rows"][0]["acclaimed"])
+
+    def test_a_template_naming_another_riding_is_left_out(self):
+        self.assertEqual(wk.results(TWO_MEMBER, "Dartmouth"), [])
+        self.assertEqual(len(wk.results(TWO_MEMBER, "Halifax")), 1)
+
+    def test_rows_before_2004_with_winners_and_two_member_ridings(self):
+        got = [(r, "u", 1) for r in wk.results(wk.own_text(ARTICLE, "Halifax"), "Halifax") + wk.results(TWO_MEMBER, "Halifax")]
+        got.append(({"label": "2019", "day": None, "by": False, "rows": [{"candidate": "X", "party": "Liberal", "votes": 1, "share": 1,
+                                                                          "change": None, "elected": False, "acclaimed": False}],
+                     "valid": None, "electorate": None}, "u", 1))
+        rows = wk.rows_for("12006", "Halifax", got)
+        self.assertNotIn("2019", {r["election"] for r in rows})
+        y97 = [r for r in rows if r["election"] == "1997"]
+        self.assertEqual((y97[0]["candidate"], y97[0]["elected"], y97[0]["majority"]), ("Alexa McDonough", 1, 11476))
+        y62 = [r for r in rows if r["election"] == "1962"]
+        self.assertEqual([r["candidate"] for r in y62 if r["elected"]], ["Robert McCleave", "Edmund Morris"])
+        self.assertTrue(all(r["source"] == "wikipedia" and r["rev"] == "1" for r in rows))
+
+    def test_an_official_row_is_never_overwritten_and_a_disagreement_is_a_gap(self):
+        conn = sqlite3.connect(":memory:")
+        ca_store.ensure_schema(conn)
+        rows, _u = ResultsTests().build()
+        pr.store(conn, rows, "2026-10-28")
+        clash = dict(rows[0], source="wikipedia", candidate="Someone Else")
+        wk.store(conn, rows[0]["current"], [clash], "2026-10-28")
+        self.assertEqual(conn.execute("SELECT candidate, source FROM ca_seat_results WHERE current = ? AND election = ? AND position = 1",
+                                      (rows[0]["current"], rows[0]["election"])).fetchone(), (rows[0]["candidate"], "elections-canada"))
+        res = {"label": "2025", "rows": [{"candidate": "Shannon Miedema", "votes": 30000}]}
+        gaps = wk.disagreements(conn, "12006", [(res, "u", 1)])
+        self.assertEqual(len(gaps), 1)
+        res["rows"][0]["votes"] = 32886
+        self.assertEqual(wk.disagreements(conn, "12006", [(res, "u", 1)]), [])
+
+    def test_the_page_credits_wikipedia_only_where_it_is_used(self):
+        by = {"1997": [{"cand": "Alexa McDonough", "p": "NDP", "v": 21837, "s": 49.0, "ch": None, "pos": 1, "won": 1, "inc": 0,
+                        "el": None, "to": 44544, "mj": 11476, "src": "wikipedia", "url": "https://en.wikipedia.org/x", "day": None,
+                        "seat": "Halifax", "link": "same name"}]}
+        s = {"n": "Halifax", "nf": "", "pv": "Nova Scotia", "top": [], "lab": "1997", "c": "#ccc", "pt": "Vacant"}
+        page = cc.seat_page("12006", s, by, [], "28 October 2026")
+        self.assertIn("Results before 2004: Wikipedia, CC BY-SA 4.0.", page)
+        self.assertNotIn("CC BY-SA", cc.seat_page("12006", s, {}, [], "28 October 2026"))
+
+    def test_party_families_take_in_the_old_parties(self):
+        self.assertEqual(cc.family("Progressive Conservative"), "Conservative")
+        self.assertEqual(cc.family("CCF"), "NDP")
+        self.assertEqual(cc.family("Canadian Alliance"), "Reform / Alliance")
+        self.assertEqual(cc.family("Social Credit"), "Social Credit")
+
+
+class TwoMemberRuleTests(unittest.TestCase):
+    def test_two_independents_do_not_make_a_two_member_riding(self):
+        res = {"label": "1993", "rows": [{"party": p, "votes": v, "elected": False, "acclaimed": False}
+                                         for p, v in (("Liberal", 5), ("PC", 4), ("Independent", 2), ("Independent", 1))]}
+        wk.winners(res)
+        self.assertEqual([r["elected"] for r in res["rows"]], [True, False, False, False])
+
+
+class HoleTests(unittest.TestCase):
+    def test_a_run_never_crosses_the_elections_not_yet_held(self):
+        def won(p):
+            return [{"cand": "A", "p": p, "v": 10, "s": 60.0, "ch": None, "pos": 1, "won": 1, "to": 15, "mj": 5},
+                    {"cand": "B", "p": "NDP", "v": 5, "s": 30.0, "ch": None, "pos": 2, "won": 0, "to": 15, "mj": None}]
+        by = {k: won("Liberal") for k in ("1993", "1997", "2000", "2015", "2019", "2021", "2025")}
+        lad = {k: i for i, k in enumerate(("1993", "1997", "2000", "2015", "2019", "2021", "2025"))}
+        st = cc.story(by, lad)
+        self.assertEqual(st["chart"]["el"][0], "1993")
+        self.assertTrue(st["hole"])
+        self.assertEqual(st["runs"][0][1], "2015")
