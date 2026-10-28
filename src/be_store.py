@@ -112,6 +112,25 @@ SCHEMA = (
         group_seen   TEXT,               -- the member's group WHEN STORED, not at the vote
         PRIMARY KEY (division_key, member_name)
     ) WITHOUT ROWID""",
+    # The Senate's sitting members (28 October 2026: Chris, "Store senators,
+    # cards and portraits"; tools/be_senators.py). www.senate.be answers every
+    # program with a Cloudflare challenge, so the roster is the Dutch
+    # Wikipedia's list of the 2024-2029 Senate, each name resolved to its
+    # Wikidata item: the item is the key. Never a title or a name.
+    """CREATE TABLE IF NOT EXISTS be_senators (
+        senator_key  TEXT PRIMARY KEY,   -- the Wikidata item: 'Q2709142'
+        name         TEXT,               -- 'Katrien Partyka'
+        party        TEXT,               -- as the list prints it: 'CD&V'
+        language_group TEXT,             -- 'Nederlands' / 'Frans' / 'Duits'
+        designation  TEXT,               -- 'Gecoöpteerd' or 'Door en uit het Vlaams Parlement'
+        coopted      INTEGER,            -- 1 for a coopted senator, 0 for a community senator
+        notes        TEXT,               -- the list's own remarks (offices, whom they replaced)
+        senate_id    TEXT,               -- the Senate's own person ID (Wikidata P3298), if recorded
+        legislature  INTEGER,            -- the Senate's legislature: 8 (2024-2029)
+        current      INTEGER,            -- 1 when on the list now
+        first_seen   TEXT,
+        last_seen    TEXT
+    )""",
     "CREATE INDEX IF NOT EXISTS be_divisions_dossier ON be_divisions (dossier_key)",
     "CREATE INDEX IF NOT EXISTS be_votes_member ON be_votes (member_key)",
 )
@@ -122,7 +141,7 @@ from src import courts as _courts  # noqa: E402
 
 SCHEMA = SCHEMA + _courts.schema("be")
 
-TABLES = ("be_members", "be_dossiers", "be_sittings", "be_divisions", "be_votes", "be_rulings")
+TABLES = ("be_members", "be_senators", "be_dossiers", "be_sittings", "be_divisions", "be_votes", "be_rulings")
 
 
 def ensure_schema(conn):
