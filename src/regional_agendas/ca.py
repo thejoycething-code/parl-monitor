@@ -35,7 +35,9 @@ robots.txt allows (docs/canada-provinces-scope.md, "Forward agenda"):
       Order (dated business for the rest of the sitting) and the committee
       meeting notices (a calendar page; each notice PDF lists the bills).
   nb  legnb.ca: the legislative calendar by month (House sittings and
-      committee meetings); robots.txt asks a 10-second crawl-delay.
+      committee meetings) and the current session's Order and Notice
+      Papers (PDF, one per sitting day: each bill and motion standing in
+      the Orders of the Day); robots.txt asks a 10-second crawl-delay.
   ns  nslegislature.ca: the Legislature's own iCal feeds (House sittings,
       committee meetings with their topic); crawl-delay 10.
   nl  assembly.nl.ca: the newest session's Order Papers dated today or later.
@@ -1087,8 +1089,11 @@ def read_mb(client, ctx):
 
 # --- New Brunswick -----------------------------------------------------------------
 
-NB_CAL = "https://www.legnb.ca/en/calendar/{0}-{1}"
+NB_BASE = "https://www.legnb.ca"
+NB_CAL = NB_BASE + "/en/calendar/{0}-{1}"
+NB_OPS = NB_BASE + "/en/house-business/order-papers"
 NB_BODY = "Legislative Assembly"
+NB_OP_LINK = re.compile(r'href="(/content/house_business[\\/][^"]*?order_papers[\\/]o(\d{6})e\.pdf)"')
 
 
 def parse_nb_month(page):
@@ -1117,22 +1122,193 @@ def months_between(start, end):
         d = (d + datetime.timedelta(days=32)).replace(day=1)
 
 
+def nb_order_papers(listing, today, until):
+    """[(date, url)] of the English Order and Notice Papers the listing links
+    (the file name carries the sitting date: o<yymmdd>e.pdf; the links use
+    backslashes) dated today..until, plus the newest one of the past week
+    when none is dated today: its motions may be set down for a coming day."""
+    papers = {}
+    for href, ymd in NB_OP_LINK.findall(listing or ""):
+        d = "20{0}-{1}-{2}".format(ymd[:2], ymd[2:4], ymd[4:])
+        papers[d] = urljoin(NB_BASE, href.replace("\\", "/"))
+    out = [(d, u) for d, u in sorted(papers.items()) if today <= d <= until]
+    week_ago = (datetime.date.fromisoformat(today) - datetime.timedelta(days=7)).isoformat()
+    earlier = [d for d in papers if week_ago <= d < today]
+    if earlier and today not in papers:
+        out.insert(0, (max(earlier), papers[max(earlier)]))
+    return out
+
+
+NB_SKIP = ("PETITIONS", "COMMITTEE REPORTS", "REPORTS/DOCUMENTS", "CONCLUDED")
+NB_SMALL = {"and", "of", "on", "for", "the", "to", "in", "by", "a"}
+NB_BILL = re.compile(r"^Bill (\d+), (.+?)\s+[–—-]\s+(.+)$")
+NB_MOTION = re.compile(r"^Motion (\d+) by\b")
+NB_DONE = re.compile(r"^Motion \d+ by [^,]+?\.\s+(?:Debated\b.*?\s)?(?:and )?(?:carried|defeated|negatived|"
+                     r"withdrawn|Carried|Defeated|Negatived|Withdrawn)\b")
+
+
+def _nb_heading(line):
+    words = line.lower().split()
+    return " ".join(w if i and w in NB_SMALL else w[:1].upper() + w[1:] for i, w in enumerate(words))
+
+
+def _nb_upper(line):
+    return len(line) < 90 and bool(re.match(r"^[A-Z][A-Z’'/&,() -]+$", line)) and any(
+        c.isalpha() for c in line)
+
+
+def _nb_sub(line):
+    """A title-case sub-heading ('Bills Ordered for Second Reading',
+    'Debatable Motions', 'Motions for Returns')."""
+    if len(line) > 60 or re.search(r"[\d.,;:–—]$|[\d–—]", line) or not re.match(r"^[A-Z]", line):
+        return False
+    words = line.split()
+    return len(words) <= 7 and all(w[:1].isupper() or w.lower() in NB_SMALL for w in words)
+
+
+def parse_nb_order_paper(text, dated, url=None):
+    """Orders of the Day of a New Brunswick Order and Notice Paper: each bill
+    ('Bill 4, An Act to Amend the Provincial Court Act – Hon. Mr. McKee,
+    K.C.', wrapped lines joined) and each motion standing (its paragraph
+    gathered whole; dated the day it is set down for when that is later than
+    the paper) under its heading. Concluded motions, petitions, committee
+    reports and filed documents are left out."""
+    t = (text or "").replace("M s.", "Ms.").replace("M r.", "Mr.")
+    i = t.find("ORDERS OF THE DAY")
+    if i < 0:
+        return []
+    raw = []
+    for x in t[i + len("ORDERS OF THE DAY"):].splitlines():
+        x = ra.one_line(x)
+        if not x or x == "=====PAGE" or re.match(r"^\d{1,3}$", x):
+            continue
+        if x.startswith("Clerk of the Legislative Assembly"):
+            break
+        raw.append(x)
+    # Join wrapped lines: a bill line without its ' – Sponsor' yet, a line
+    # ending in a dash, or one that starts with one.
+    lines = []
+    for x in raw:
+        prev = lines[-1] if lines else ""
+        if prev and not _nb_upper(x) and (
+                re.match(r"^[–—-]\s", x) or re.search(r"[–—]$", prev)
+                or (prev.startswith("Bill ") and not NB_BILL.match(prev) and not x.startswith("Bill "))):
+            lines[-1] = prev + " " + x
+        else:
+            lines.append(x)
+    found, heading, sub, cur, skip, joinable = [], "", "", None, False, False
+
+    def flush():
+        if cur:
+            found.append(cur)
+
+    for line in lines:
+        if _nb_upper(line):
+            flush()
+            cur = None
+            if joinable and re.search(r"\b(?:ON|AND|OF|FOR|THE)$", heading.upper()):
+                heading += " " + _nb_heading(line)      # a heading wrapped over two lines
+            else:
+                heading, sub = _nb_heading(line), ""
+            skip, joinable = line in NB_SKIP, True
+            continue
+        joinable = False
+        if skip:
+            continue
+        if _nb_sub(line) and (cur is None or re.search(r"[.;:]$", cur["text"])):
+            flush()
+            cur, sub = None, line
+            continue
+        mb = NB_BILL.match(line)
+        if mb:
+            flush()
+            cur = None
+            found.append({"kind": "bill", "no": mb.group(1), "title": mb.group(2).strip(),
+                          "text": line, "heading": heading, "sub": sub})
+            continue
+        if NB_MOTION.match(line):
+            flush()
+            cur = None if NB_DONE.match(line) else {
+                "kind": "motion", "no": NB_MOTION.match(line).group(1), "text": line,
+                "heading": heading, "sub": sub}
+            continue
+        if cur is not None:
+            cur["text"] += " " + line
+        elif line.startswith("Resuming"):
+            cur = {"kind": "order", "no": None, "text": line, "heading": heading, "sub": sub}
+    flush()
+    out, seen = [], set()
+    for c in found:
+        label = c["sub"] or c["heading"] or "Orders of the Day"
+        if c["heading"] and (c["sub"] == "Adjourned Debates" or c["kind"] == "motion"):
+            label = " – ".join(x for x in (c["heading"], c["sub"]) if x and x != "Debatable Motions")
+        text = ra.one_line(c["text"])
+        day = dated
+        if c["kind"] == "bill":
+            ref = "Bill {0}".format(c["no"])
+            business = "{0}: Bill {1}, {2}".format(label, c["no"], c["title"])
+        elif c["kind"] == "motion":
+            ref = "Motion {0}".format(c["no"])
+            head = re.split(r"\b(?:WHEREAS|BE IT|THAT)\b", text, 1)[0]
+            set_for = en_date(head) if "resolution on" in head else None
+            day = max(dated, set_for or dated)
+            res = re.search(r"BE IT (?:THEREFORE |FURTHER )?RESOLVED that (.+?)(?=\s*BE IT |$)", text)
+            that = re.search(r"\bTHAT (.+)$", text)
+            gist = res.group(1) if res else that.group(1) if that else text
+            business = "{0}: Motion {1}: {2}".format(label, c["no"], gist.rstrip(" ;."))
+        else:
+            ref = None
+            business = "{0}: {1}".format(label, re.split(r"(?<=\.)\s", text, 1)[0])
+        if (label, ref or business) in seen:
+            continue
+        seen.add((label, ref or business))
+        out.append(ra.item(day, cut(business), NB_BODY, order=len(out) + 1, meeting_id="nb-op-" + day,
+                           detail=text, reference=ref, url=url))
+    return out
+
+
 def read_nb(client, ctx):
-    items, seen = [], set()
+    items, gaps, papers, read_days = [], [], [], set()
+    try:
+        papers = nb_order_papers(_text(client, NB_OPS, "nb-order-papers"), ctx.today, ctx.until)
+    except Exception as exc:                      # noqa: BLE001 - the calendar still reads
+        gaps.append("New Brunswick Order and Notice Papers listing: {0}".format(str(exc)[:160]))
+    seen_refs = set()
+    for d, url in sorted(papers, reverse=True):   # newest first: its version of a motion wins
+        try:
+            got = parse_nb_order_paper(_pdf(client, url, "nb-op-" + d), d, url)
+        except Exception as exc:                  # noqa: BLE001 - one paper: a partial gap
+            gaps.append("New Brunswick Order and Notice Paper {0}: {1}".format(d, str(exc)[:160]))
+            continue
+        read_days.add(d)
+        for it in got:
+            k = (it["dated"], it["reference"] or it["business"])
+            if ctx.in_window(it["dated"]) and k not in seen_refs:
+                seen_refs.add(k)
+                items.append(it)
+    on_paper = {it["dated"] for it in items}
+    seen, events = set(), []
     for y, m in months_between(ctx.today, ctx.until):
-        for d, kind, title, t, url in parse_nb_month(_text(client, NB_CAL.format(y, m),
-                                                           "nb-cal-{0}-{1}".format(y, m))):
-            if not ctx.in_window(d) or (d, title, t) in seen:
-                continue
-            seen.add((d, title, t))
-            mid = "nb-event-" + url.rstrip("/").rsplit("/", 1)[-1]
-            if kind == "house":
+        events += parse_nb_month(_text(client, NB_CAL.format(y, m), "nb-cal-{0}-{1}".format(y, m)))
+    sitting_time = {d: t for d, kind, _title, t, _url in events if kind == "house" and t}
+    for it in items:
+        it["item_time"] = it["item_time"] or sitting_time.get(it["dated"])
+    for d, kind, title, t, url in events:
+        if not ctx.in_window(d) or (d, title, t) in seen:
+            continue
+        seen.add((d, title, t))
+        mid = "nb-event-" + url.rstrip("/").rsplit("/", 1)[-1]
+        if kind == "house":
+            if d not in on_paper:                 # no paper for this sitting yet: to be announced
                 items.append(ra.item(d, "", NB_BODY, item_time=t, meeting_id=mid, url=url,
                                      detail=title))
-            else:
-                items.append(ra.item(d, "", title, item_time=t, meeting_id=mid, url=url))
-    return ra.RegionRead(items, [ra.window(ctx.today, ctx.until)],
-                         source="legnb.ca legislative calendar")
+        else:
+            items.append(ra.item(d, "", title, item_time=t, meeting_id=mid, url=url))
+    units = [] if gaps else [ra.window(ctx.today, ctx.until)]
+    note = ("Order and Notice Paper for {0}".format(", ".join(sorted(read_days))) if read_days
+            else "no Order and Notice Paper for a coming sitting day yet")
+    return ra.RegionRead(items, units, source="legnb.ca legislative calendar and Order and Notice Papers",
+                         note=note, gaps=gaps)
 
 
 # --- Nova Scotia -------------------------------------------------------------------
