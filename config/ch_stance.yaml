@@ -445,12 +445,11 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "nr-33377"
-    status: draft
-    placeable: false
-    reason: "Not scored (amendment reading, 2026-10-12): Competing minority proposals on the federal income-tax tariff table in article 36 of the individual taxation law; rate detail with no direct CitizenGO stake."
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     amendment_why: "Competing minority proposals on the federal income-tax tariff table in article 36 of the individual taxation law; rate detail with no direct CitizenGO stake."
     amendment_source: "https://www.parlament.ch/centers/eparl/curia/2024/20240026/N2-33%20D.pdf"
-    amendment_flag: "bill itself is against; tariff detail only"
     title: "Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel)"
     "on": "«Für eine zivilstandsunabhängige Individualbesteuerung (Steuergerechtigkeits-Initiative)». Volksinitiative und indirekter Gegenvorschlag (Bundesgesetz über die Individualbesteuerung)"
     dated: "2024-09-25"
@@ -461,12 +460,15 @@ divisions:
     result: "Ja 52, Nein 140"
     lobbies: "Ja: S 30, G 22. Nein: V 63, M-E 31, RL 28, GL 9, S 9"
     vote_kind: "amendment"
-    reasoning: "Area 9 (marriage and family). Amendment read and not scored: it places nobody."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+    placeable: false
+    reason: "Not placeable: the vote cut across the bill's camps (144 of 190 members voted here as they did on the bill as a whole), so neither side is the bill's."
+    reasoning: "Area 9. Chris, decisions page, 28 October 2026: \"score them as the bill (against)\". The side that is the bill's is read from the store. Not placeable: the vote cut across the bill's camps (144 of 190 members voted here as they did on the bill as a whole), so neither side is the bill's."
 
   - key: "nr-33378"
-    status: needs_reading
-    amendment_flag: "Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call."
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     amendment_why: "Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call."
     title: "Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel)"
     "on": "«Für eine zivilstandsunabhängige Individualbesteuerung (Steuergerechtigkeits-Initiative)». Volksinitiative und indirekter Gegenvorschlag (Bundesgesetz über die Individualbesteuerung)"
@@ -478,13 +480,15 @@ divisions:
     result: "Ja 154, Nein 39"
     lobbies: "Ja: V 64, M-E 31, RL 28, G 22, GL 9. Nein: S 39"
     vote_kind: "amendment"
-    read_first: "An amendment, an article or one point ('Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
-    reasoning: "Area 9 (marriage and family). Amendment read; which side is ours is unclear: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+    placeable: false
+    reason: "Not placeable: the vote cut across the bill's camps (59 of 191 members voted here as they did on the bill as a whole), so neither side is the bill's."
+    reasoning: "Area 9. Chris, decisions page, 28 October 2026: \"score them as the bill (against)\". The side that is the bill's is read from the store. Not placeable: the vote cut across the bill's camps (59 of 191 members voted here as they did on the bill as a whole), so neither side is the bill's."
 
   - key: "nr-33379"
-    status: needs_reading
-    amendment_flag: "Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call."
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     amendment_why: "Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call."
     title: "Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel)"
     "on": "«Für eine zivilstandsunabhängige Individualbesteuerung (Steuergerechtigkeits-Initiative)». Volksinitiative und indirekter Gegenvorschlag (Bundesgesetz über die Individualbesteuerung)"
@@ -496,13 +500,15 @@ divisions:
     result: "Ja 122, Nein 70"
     lobbies: "Ja: V 64, M-E 30, RL 28. Nein: S 39, G 22, GL 9"
     vote_kind: "amendment"
-    read_first: "An amendment, an article or one point ('Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
-    reasoning: "Area 9 (marriage and family). Amendment read; which side is ours is unclear: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+    placeable: false
+    reason: "Not placeable: the vote cut across the bill's camps (28 of 190 members voted here as they did on the bill as a whole), so neither side is the bill's."
+    reasoning: "Area 9. Chris, decisions page, 28 October 2026: \"score them as the bill (against)\". The side that is the bill's is read from the store. Not placeable: the vote cut across the bill's camps (28 of 190 members voted here as they did on the bill as a whole), so neither side is the bill's."
 
   - key: "nr-33380"
-    status: needs_reading
-    amendment_flag: "Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call."
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     amendment_why: "Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call."
     title: "Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel)"
     "on": "«Für eine zivilstandsunabhängige Individualbesteuerung (Steuergerechtigkeits-Initiative)». Volksinitiative und indirekter Gegenvorschlag (Bundesgesetz über die Individualbesteuerung)"
@@ -514,13 +520,15 @@ divisions:
     result: "Ja 153, Nein 40"
     lobbies: "Ja: V 64, S 39, G 22, M-E 19, GL 9. Nein: RL 28, M-E 12"
     vote_kind: "amendment"
-    read_first: "An amendment, an article or one point ('Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
-    reasoning: "Area 9 (marriage and family). Amendment read; which side is ours is unclear: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+    placeable: false
+    reason: "Not placeable: the vote cut across the bill's camps (82 of 191 members voted here as they did on the bill as a whole), so neither side is the bill's."
+    reasoning: "Area 9. Chris, decisions page, 28 October 2026: \"score them as the bill (against)\". The side that is the bill's is read from the store. Not placeable: the vote cut across the bill's camps (82 of 191 members voted here as they did on the bill as a whole), so neither side is the bill's."
 
   - key: "nr-33381"
-    status: needs_reading
-    amendment_flag: "Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call."
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     amendment_why: "Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call."
     title: "Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel)"
     "on": "«Für eine zivilstandsunabhängige Individualbesteuerung (Steuergerechtigkeits-Initiative)». Volksinitiative und indirekter Gegenvorschlag (Bundesgesetz über die Individualbesteuerung)"
@@ -532,9 +540,12 @@ divisions:
     result: "Ja 98, Nein 95"
     lobbies: "Ja: S 39, RL 28, G 22, GL 9. Nein: V 64, M-E 31"
     vote_kind: "amendment"
-    read_first: "An amendment, an article or one point ('Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
-    reasoning: "Area 9 (marriage and family). Amendment read; which side is ours is unclear: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+    yea: -2
+    why_yea: "Voted Ja on an article vote of individual taxation (24.026) on the side of the bill: against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Nein on an article vote of individual taxation (24.026) against the bill's side: with CitizenGO's position."
+    reasoning: "Area 9. Chris, decisions page, 28 October 2026: \"score them as the bill (against)\". The side that is the bill's is read from the store: 191 of 191 members voted the same way here as on the bill in the overall vote (nr-33383), so Ja is the bill's side."
 
   - key: "nr-33382"
     status: confirmed
@@ -786,8 +797,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "sr-7254"
-    status: needs_reading
-    amendment_flag: "Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call."
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     amendment_why: "Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call."
     title: "Art. 33 Abs. 3bis DBG"
     "on": "«Für eine zivilstandsunabhängige Individualbesteuerung (Steuergerechtigkeits-Initiative)». Volksinitiative und indirekter Gegenvorschlag (Bundesgesetz über die Individualbesteuerung)"
@@ -799,13 +811,17 @@ divisions:
     result: "Ja; Ja 23, Nein 21, Abstain 1"
     lobbies: "Ja: RL 10, S 9, G 3, GL 1. Nein: M-E 14, V 7. Abstain: M-E 1"
     vote_kind: "amendment"
-    read_first: "An amendment, an article or one point ('Art. 33 Abs. 3bis DBG'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
-    reasoning: "Area 9 (marriage and family). Amendment read; which side is ours is unclear: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+    yea: -2
+    why_yea: "Voted Ja on an article vote of individual taxation (24.026) on the side of the bill: against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Nein on an article vote of individual taxation (24.026) against the bill's side: with CitizenGO's position."
+    reasoning: "Area 9. Chris, decisions page, 28 October 2026: \"score them as the bill (against)\". The side that is the bill's is read from the store: 43 of 43 members voted the same way here as on the bill in the overall vote (sr-7283), so Ja is the bill's side."
 
   - key: "sr-7255"
-    status: needs_reading
-    amendment_flag: "Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call."
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     amendment_why: "Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call."
     title: "Art. 33b Abs. 1 + 2 DBG"
     "on": "«Für eine zivilstandsunabhängige Individualbesteuerung (Steuergerechtigkeits-Initiative)». Volksinitiative und indirekter Gegenvorschlag (Bundesgesetz über die Individualbesteuerung)"
@@ -817,13 +833,15 @@ divisions:
     result: "Ja; Ja 32, Nein 13"
     lobbies: "Ja: M-E 15, RL 10, V 7. Nein: S 9, G 3, GL 1"
     vote_kind: "amendment"
-    read_first: "An amendment, an article or one point ('Art. 33b Abs. 1 + 2 DBG'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
-    reasoning: "Area 9 (marriage and family). Amendment read; which side is ours is unclear: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+    placeable: false
+    reason: "Not placeable: the vote cut across the bill's camps (10 of 44 members voted here as they did on the bill as a whole), so neither side is the bill's."
+    reasoning: "Area 9. Chris, decisions page, 28 October 2026: \"score them as the bill (against)\". The side that is the bill's is read from the store. Not placeable: the vote cut across the bill's camps (10 of 44 members voted here as they did on the bill as a whole), so neither side is the bill's."
 
   - key: "sr-7279"
-    status: needs_reading
-    amendment_flag: "Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call."
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     amendment_why: "Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call."
     title: "Art. 36 Abs. 1 DBG"
     "on": "«Für eine zivilstandsunabhängige Individualbesteuerung (Steuergerechtigkeits-Initiative)». Volksinitiative und indirekter Gegenvorschlag (Bundesgesetz über die Individualbesteuerung)"
@@ -835,13 +853,17 @@ divisions:
     result: "Nein; Ja 22, Nein 23"
     lobbies: "Ja: M-E 15, V 7. Nein: RL 11, S 8, G 3, GL 1"
     vote_kind: "amendment"
-    read_first: "An amendment, an article or one point ('Art. 36 Abs. 1 DBG'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
-    reasoning: "Area 9 (marriage and family). Amendment read; which side is ours is unclear: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+    yea: 2
+    why_yea: "Voted Ja on an article vote of individual taxation (24.026) against the bill's side: with CitizenGO's position."
+    nay: -2
+    why_nay: "Voted Nein on an article vote of individual taxation (24.026) on the side of the bill: against CitizenGO's position."
+    reasoning: "Area 9. Chris, decisions page, 28 October 2026: \"score them as the bill (against)\". The side that is the bill's is read from the store: 43 of 43 members voted the opposite way here to their vote on the bill (sr-7283), so Nein is the bill's side."
 
   - key: "sr-7280"
-    status: needs_reading
-    amendment_flag: "Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call."
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     amendment_why: "Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call."
     title: "Art. 36 Abs. 1 DBG"
     "on": "«Für eine zivilstandsunabhängige Individualbesteuerung (Steuergerechtigkeits-Initiative)». Volksinitiative und indirekter Gegenvorschlag (Bundesgesetz über die Individualbesteuerung)"
@@ -853,13 +875,15 @@ divisions:
     result: "Nein; Ja 15, Nein 29"
     lobbies: "Ja: RL 10, M-E 4, V 1. Nein: M-E 11, S 8, V 6, G 3, GL 1"
     vote_kind: "amendment"
-    read_first: "An amendment, an article or one point ('Art. 36 Abs. 1 DBG'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
-    reasoning: "Area 9 (marriage and family). Amendment read; which side is ours is unclear: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+    placeable: false
+    reason: "Not placeable: the vote cut across the bill's camps (26 of 43 members voted here as they did on the bill as a whole), so neither side is the bill's."
+    reasoning: "Area 9. Chris, decisions page, 28 October 2026: \"score them as the bill (against)\". The side that is the bill's is read from the store. Not placeable: the vote cut across the bill's camps (26 of 43 members voted here as they did on the bill as a whole), so neither side is the bill's."
 
   - key: "sr-7281"
-    status: needs_reading
-    amendment_flag: "Concept motion on tax procedure (joint filing and assessment) under the individual taxation bill; effect on married couples unclear and full text not read."
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     amendment_why: "Concept motion on tax procedure (joint filing and assessment) under the individual taxation bill; effect on married couples unclear and full text not read."
     title: "Konzeptantrag Würth. DBG: Art. 110 Abs. 2, Art. 114 Abs. 1, Art. 132a (neu), Art. 140a (neu), Art. 147 Abs. 1 Bst. d (neu), Art. 151 Abs. 3 (neu). StHG: Art. 39 Abs. 1, Art. 48 Abs. 1, Art. 50 Abs. 1, Art. 51 Abs. 1 Bst. d (neu), Art. 53 Ab"
     "on": "«Für eine zivilstandsunabhängige Individualbesteuerung (Steuergerechtigkeits-Initiative)». Volksinitiative und indirekter Gegenvorschlag (Bundesgesetz über die Individualbesteuerung)"
@@ -871,13 +895,15 @@ divisions:
     result: "Ja; Ja 32, Nein 12"
     lobbies: "Ja: M-E 14, RL 10, V 7, G 1. Nein: S 9, G 2, GL 1"
     vote_kind: "amendment"
-    read_first: "An amendment, an article or one point ('Konzeptantrag Würth. DBG: Art. 110 Abs. 2, Art. 114 Abs. 1, Art. 132a (neu), Art. 140a (neu), Art. 147 Abs. 1 Bst. d (ne'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
-    reasoning: "Area 9 (marriage and family). Amendment read; which side is ours is unclear: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+    placeable: false
+    reason: "Not placeable: the vote cut across the bill's camps (11 of 44 members voted here as they did on the bill as a whole), so neither side is the bill's."
+    reasoning: "Area 9. Chris, decisions page, 28 October 2026: \"score them as the bill (against)\". The side that is the bill's is read from the store. Not placeable: the vote cut across the bill's camps (11 of 44 members voted here as they did on the bill as a whole), so neither side is the bill's."
 
   - key: "sr-7282"
-    status: needs_reading
-    amendment_flag: "Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call."
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     amendment_why: "Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call."
     title: "Art. 124 Abs. 1bis DBG"
     "on": "«Für eine zivilstandsunabhängige Individualbesteuerung (Steuergerechtigkeits-Initiative)». Volksinitiative und indirekter Gegenvorschlag (Bundesgesetz über die Individualbesteuerung)"
@@ -889,9 +915,10 @@ divisions:
     result: "Nein; Ja 12, Nein 32"
     lobbies: "Ja: RL 9, M-E 3. Nein: M-E 11, S 9, V 7, G 3, GL 1, RL 1"
     vote_kind: "amendment"
-    read_first: "An amendment, an article or one point ('Art. 124 Abs. 1bis DBG'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
-    reasoning: "Area 9 (marriage and family). Amendment read; which side is ours is unclear: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+    placeable: false
+    reason: "Not placeable: the vote cut across the bill's camps (27 of 44 members voted here as they did on the bill as a whole), so neither side is the bill's."
+    reasoning: "Area 9. Chris, decisions page, 28 October 2026: \"score them as the bill (against)\". The side that is the bill's is read from the store. Not placeable: the vote cut across the bill's camps (27 of 44 members voted here as they did on the bill as a whole), so neither side is the bill's."
 
   - key: "sr-7283"
     status: confirmed
@@ -983,8 +1010,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "nr-34359"
-    status: needs_reading
-    amendment_flag: "Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call."
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     amendment_why: "Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call."
     title: "Art. 33b (gilt auch für 35 Abs. 1 Bst. a und b, Art. 36 Abs. 2bis DBG sowie Art. 9a StHG"
     "on": "«Für eine zivilstandsunabhängige Individualbesteuerung (Steuergerechtigkeits-Initiative)». Volksinitiative und indirekter Gegenvorschlag (Bundesgesetz über die Individualbesteuerung)"
@@ -996,13 +1024,15 @@ divisions:
     result: "Ja 130, Nein 66"
     lobbies: "Ja: S 41, M-E 29, RL 26, G 23, GL 11. Nein: V 66"
     vote_kind: "amendment"
-    read_first: "An amendment, an article or one point ('Art. 33b (gilt auch für 35 Abs. 1 Bst. a und b, Art. 36 Abs. 2bis DBG sowie Art. 9a StHG'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
-    reasoning: "Area 9 (marriage and family). Amendment read; which side is ours is unclear: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+    placeable: false
+    reason: "Not placeable: the vote cut across the bill's camps (156 of 184 members voted here as they did on the bill as a whole), so neither side is the bill's."
+    reasoning: "Area 9. Chris, decisions page, 28 October 2026: \"score them as the bill (against)\". The side that is the bill's is read from the store. Not placeable: the vote cut across the bill's camps (156 of 184 members voted here as they did on the bill as a whole), so neither side is the bill's."
 
   - key: "nr-34360"
-    status: needs_reading
-    amendment_flag: "Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call."
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     amendment_why: "Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call."
     title: "Art. 110 Abs. 2 und 3 (gilt auch für Art. 114 Abs. 1, Art. 132a, Art. 140a, Art. 147 Abs 1 Einleitungssatz, Bst. d, Abs. 2 und Art. 151 Abs. 3 DBG sowie Art. 39 Abs. 1 und 1bis, Art. 48 Abs. 1, Art. 50 Abs. 1, Art. 51 Abs. 1 Bst. d und Abs."
     "on": "«Für eine zivilstandsunabhängige Individualbesteuerung (Steuergerechtigkeits-Initiative)». Volksinitiative und indirekter Gegenvorschlag (Bundesgesetz über die Individualbesteuerung)"
@@ -1014,13 +1044,15 @@ divisions:
     result: "Ja 130, Nein 66"
     lobbies: "Ja: S 41, M-E 29, RL 26, G 23, GL 11. Nein: V 66"
     vote_kind: "amendment"
-    read_first: "An amendment, an article or one point ('Art. 110 Abs. 2 und 3 (gilt auch für Art. 114 Abs. 1, Art. 132a, Art. 140a, Art. 147 Abs 1 Einleitungssatz, Bst. d, Abs.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
-    reasoning: "Area 9 (marriage and family). Amendment read; which side is ours is unclear: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+    placeable: false
+    reason: "Not placeable: the vote cut across the bill's camps (156 of 184 members voted here as they did on the bill as a whole), so neither side is the bill's."
+    reasoning: "Area 9. Chris, decisions page, 28 October 2026: \"score them as the bill (against)\". The side that is the bill's is read from the store. Not placeable: the vote cut across the bill's camps (156 of 184 members voted here as they did on the bill as a whole), so neither side is the bill's."
 
   - key: "nr-34361"
-    status: needs_reading
-    amendment_flag: "Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call."
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     amendment_why: "Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call."
     title: "Art. 36 Abs. 1 (gilt auch für Art. 205g Abs. 3)"
     "on": "«Für eine zivilstandsunabhängige Individualbesteuerung (Steuergerechtigkeits-Initiative)». Volksinitiative und indirekter Gegenvorschlag (Bundesgesetz über die Individualbesteuerung)"
@@ -1032,9 +1064,12 @@ divisions:
     result: "Ja 101, Nein 95"
     lobbies: "Ja: S 41, RL 26, G 23, GL 11. Nein: V 66, M-E 29"
     vote_kind: "amendment"
-    read_first: "An amendment, an article or one point ('Art. 36 Abs. 1 (gilt auch für Art. 205g Abs. 3)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
-    reasoning: "Area 9 (marriage and family). Amendment read; which side is ours is unclear: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+    yea: -2
+    why_yea: "Voted Ja on an article vote of individual taxation (24.026) on the side of the bill: against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Nein on an article vote of individual taxation (24.026) against the bill's side: with CitizenGO's position."
+    reasoning: "Area 9. Chris, decisions page, 28 October 2026: \"score them as the bill (against)\". The side that is the bill's is read from the store: 184 of 184 members voted the same way here as on the bill in the overall vote (nr-33383), so Ja is the bill's side."
 
   - key: "nr-34363"
     status: confirmed
@@ -1063,8 +1098,9 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Recommendation vote; direction inferred from the bill-level call and the Curia Vista summary, text of the decree not read in full.)"
 
   - key: "sr-7403"
-    status: needs_reading
-    amendment_flag: "Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call."
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     amendment_why: "Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call."
     title: "Art. 33b DBG (ebenso Art. 35 Abs. 1 Bst. a und b, Abs. 4, Art. 36 Abs. 2bis DBG sowie Art. 9a StHG)"
     "on": "«Für eine zivilstandsunabhängige Individualbesteuerung (Steuergerechtigkeits-Initiative)». Volksinitiative und indirekter Gegenvorschlag (Bundesgesetz über die Individualbesteuerung)"
@@ -1076,13 +1112,17 @@ divisions:
     result: "Nein; Ja 22, Nein 23"
     lobbies: "Ja: M-E 15, V 7. Nein: RL 11, S 8, G 3, GL 1"
     vote_kind: "amendment"
-    read_first: "An amendment, an article or one point ('Art. 33b DBG (ebenso Art. 35 Abs. 1 Bst. a und b, Abs. 4, Art. 36 Abs. 2bis DBG sowie Art. 9a StHG)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
-    reasoning: "Area 9 (marriage and family). Amendment read; which side is ours is unclear: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+    yea: 2
+    why_yea: "Voted Ja on an article vote of individual taxation (24.026) against the bill's side: with CitizenGO's position."
+    nay: -2
+    why_nay: "Voted Nein on an article vote of individual taxation (24.026) on the side of the bill: against CitizenGO's position."
+    reasoning: "Area 9. Chris, decisions page, 28 October 2026: \"score them as the bill (against)\". The side that is the bill's is read from the store: 42 of 42 members voted the opposite way here to their vote on the bill (sr-7283), so Nein is the bill's side."
 
   - key: "sr-7404"
-    status: needs_reading
-    amendment_flag: "Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call."
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     amendment_why: "Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call."
     title: "Art. 36 Abs. 1 DBG (ebenso Art. 205g Abs. 3)"
     "on": "«Für eine zivilstandsunabhängige Individualbesteuerung (Steuergerechtigkeits-Initiative)». Volksinitiative und indirekter Gegenvorschlag (Bundesgesetz über die Individualbesteuerung)"
@@ -1094,13 +1134,17 @@ divisions:
     result: "Ja; Ja 23, Nein 22"
     lobbies: "Ja: RL 11, S 8, G 3, GL 1. Nein: M-E 15, V 7"
     vote_kind: "amendment"
-    read_first: "An amendment, an article or one point ('Art. 36 Abs. 1 DBG (ebenso Art. 205g Abs. 3)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
-    reasoning: "Area 9 (marriage and family). Amendment read; which side is ours is unclear: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+    yea: -2
+    why_yea: "Voted Ja on an article vote of individual taxation (24.026) on the side of the bill: against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Nein on an article vote of individual taxation (24.026) against the bill's side: with CitizenGO's position."
+    reasoning: "Area 9. Chris, decisions page, 28 October 2026: \"score them as the bill (against)\". The side that is the bill's is read from the store: 42 of 42 members voted the same way here as on the bill in the overall vote (sr-7283), so Ja is the bill's side."
 
   - key: "sr-7405"
-    status: needs_reading
-    amendment_flag: "Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call."
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     amendment_why: "Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call."
     title: "Art. 110 Abs. 2 und 3 DGB (gilt auch für Art. 114 Abs. 1, 132a, 140a, 147 Abs. 1 Einleitungssatz, Bst. d, Abs. 2 zweiter Satz, 151 Abs. 3 DBG sowie Art. 39 Abs. 1 und 1bis, 48 Abs. 1, 50 Abs. 1, 51 Abs. 1 Bst. d und Abs. 2, 53 Abs. 1 und 1b"
     "on": "«Für eine zivilstandsunabhängige Individualbesteuerung (Steuergerechtigkeits-Initiative)». Volksinitiative und indirekter Gegenvorschlag (Bundesgesetz über die Individualbesteuerung)"
@@ -1112,9 +1156,12 @@ divisions:
     result: "Nein; Ja 22, Nein 23"
     lobbies: "Ja: M-E 15, V 7. Nein: RL 11, S 8, G 3, GL 1"
     vote_kind: "amendment"
-    read_first: "An amendment, an article or one point ('Art. 110 Abs. 2 und 3 DGB (gilt auch für Art. 114 Abs. 1, 132a, 140a, 147 Abs. 1 Einleitungssatz, Bst. d, Abs. 2 zweiter'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
-    reasoning: "Area 9 (marriage and family). Amendment read; which side is ours is unclear: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+    yea: 2
+    why_yea: "Voted Ja on an article vote of individual taxation (24.026) against the bill's side: with CitizenGO's position."
+    nay: -2
+    why_nay: "Voted Nein on an article vote of individual taxation (24.026) on the side of the bill: against CitizenGO's position."
+    reasoning: "Area 9. Chris, decisions page, 28 October 2026: \"score them as the bill (against)\". The side that is the bill's is read from the store: 42 of 42 members voted the opposite way here to their vote on the bill (sr-7283), so Nein is the bill's side."
 
   - key: "sr-7406"
     status: confirmed

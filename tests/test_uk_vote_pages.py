@@ -104,6 +104,15 @@ class WestminsterTests(unittest.TestCase):
         self.assertTrue(data["bases"][bob[3]].startswith("on the day"))
 
 
+class UkReadingTests(unittest.TestCase):
+
+    def test_an_unscored_signed_division_is_evidence_only(self):
+        # Chris, 28 October 2026: phones in schools are followed but not scored.
+        self.assertEqual(uvp._uk_reading({"signed_off": True, "our_side": "unscored"})["state"],
+                         cv.EVIDENCE_ONLY)
+        self.assertEqual(uvp._uk_reading({"signed_off": True, "our_side": "aye"})["yea"], 2)
+
+
 class DevolvedTests(unittest.TestCase):
     def test_the_senedd_page_drops_a_struck_division_and_keeps_the_rest(self):
         conn = store()

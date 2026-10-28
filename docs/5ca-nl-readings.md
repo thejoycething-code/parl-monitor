@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc nl --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/nl_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 0 proposed, 9 procedural (evidence only), 279 need reading, 78 confirmed (63 automatically). 514 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 0 proposed, 9 procedural (evidence only), 275 need reading, 82 confirmed (63 automatically). 514 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Procedural (evidence only once confirmed)
 
@@ -99,14 +99,6 @@ Counts: 0 proposed, 9 procedural (evidence only), 279 need reading, 78 confirmed
   - Meaning: **Voor** = to adopt the motion “Motie: Motie van de leden Ceulemans en Clemminck over op geen enkele wijze medewerking…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
 - `55a453b5-f39e-4f45-8a8f-38f93cbec206` 2026-02-04 Motie: Motie van het lid Ceder over uiterlijk per 24 april niet meer spreken van "de kwestie van de Armeense g [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 2026Z01724, 36800-V: CitizenGO's position on '["Vaststelling van de begrotingsstaat van het Ministerie van Buitenlandse Zaken (V) voor h
   - Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Ceder over uiterlijk per 24 april niet meer spreken van "de…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
-- `ee2bfbb5-52f5-4f28-96f6-955d65c0edbe` 2025-12-09 Motie: Motie van de leden Bikker en Diederik van Dijk over in evaluaties van de Embryowet expliciet aandacht b [final]: A motion tabled in the dossier of 36416 (against): its own text decides which side is ours, not the bill's direction. Read it, then write yea/nay.
-  - Meaning: **Voor** = to adopt the motion 36416 (Initiative bill (Paternotte, Bevers) lifting the temporary ban on creating embryos for research); **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
-- `450c9b10-7f4f-45a0-80b2-23889bdffe3a` 2025-12-09 Motie: Motie van het lid Krul c.s. over onderzoek naar alternatieven van onderzoek met speciaal daarvoor gekwe [final]: A motion tabled in the dossier of 36416 (against): its own text decides which side is ours, not the bill's direction. Read it, then write yea/nay.
-  - Meaning: **Voor** = to adopt the motion 36416 (Initiative bill (Paternotte, Bevers) lifting the temporary ban on creating embryos for research); **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
-- `308c6fcb-4a64-424f-9e9f-eb6f13eae1d5` 2025-12-09 Motie: Motie van het lid Diederik van Dijk over de maatschappelijke dialoog over (on)vruchtbaarheid bevorderen [final]: A motion tabled in the dossier of 36416 (against): its own text decides which side is ours, not the bill's direction. Read it, then write yea/nay.
-  - Meaning: **Voor** = to adopt the motion 36416 (Initiative bill (Paternotte, Bevers) lifting the temporary ban on creating embryos for research); **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
-- `1f870bad-d142-455d-8fb2-7e99a5db09e3` 2025-12-09 Motie: Motie van de leden Bikker en Diederik van Dijk over voorkomen dat Nederlandse kennis en technologie ove [final]: A motion tabled in the dossier of 36416 (against): its own text decides which side is ours, not the bill's direction. Read it, then write yea/nay.
-  - Meaning: **Voor** = to adopt the motion 36416 (Initiative bill (Paternotte, Bevers) lifting the temporary ban on creating embryos for research); **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
 - `e9b935ec-c7d6-4125-b9ef-2351559e21cd` 2025-10-02 Motie: Motie van het lid Ceder over landen met de doodstraf voor godslastering of afvalligheid weren uit de VN [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 2025Z18122, 32735: CitizenGO's position on '["Mensenrechten in het buitenlands beleid"]' needs a human reading. Add a `bill_directions` 
   - Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Ceder over landen met de doodstraf voor godslastering of…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
 - `e67c369a-2bf2-45ac-94d5-8bc8be169b95` 2025-10-02 Motie: Motie van de leden Buijsse en Rajkowski over sociale media aan de Digital Services Act houden [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 2025Z18557, 30950: CitizenGO's position on '["Racisme en Discriminatie"]' needs a human reading. Add a `bill_directions` line or write y
@@ -985,6 +977,11 @@ Counts: 0 proposed, 9 procedural (evidence only), 279 need reading, 78 confirmed
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Voor** = to adopt the amendment or part put to the vote (“Amendement: Amendement van het lid Hertzberger over…”) on 36416 (Initiative bill (Paternotte, Bevers) lifting the temporary ban on creating embryos for research); **Tegen** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
+### [x] `ee2bfbb5-52f5-4f28-96f6-955d65c0edbe` Motie: Motie van de leden Bikker en Diederik van Dijk over in evaluaties van de Embryowet expliciet aandacht besteden aan de maatschappelijke opinie
+
+- Voor +1 / Tegen -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Voor** = to adopt the motion 36416 (Initiative bill (Paternotte, Bevers) lifting the temporary ban on creating embryos for research); **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+
 ### [x] `da0e0fbd-9963-4501-ba2b-4ad52c4afe76` Amendement: Gewijzigd amendement van het lid Hertzberger ter vervanging van nr. 11 over aanvullende CCMO toetsingscriteria
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
@@ -994,6 +991,11 @@ Counts: 0 proposed, 9 procedural (evidence only), 279 need reading, 78 confirmed
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Voor** = to adopt amendment 24 to 36416 (Initiative bill (Paternotte, Bevers) lifting the temporary ban on creating embryos for research); **Tegen** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `450c9b10-7f4f-45a0-80b2-23889bdffe3a` Motie: Motie van het lid Krul c.s. over onderzoek naar alternatieven van onderzoek met speciaal daarvoor gekweekte embryo's langjarig door laten gaan
+
+- Voor +1 / Tegen -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Voor** = to adopt the motion 36416 (Initiative bill (Paternotte, Bevers) lifting the temporary ban on creating embryos for research); **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `3bb6432b-6612-45b2-9958-8b967faa1e59` Amendement: Gewijzigd amendement van het lid Ergin ter vervanging van nr. 19 over expliciteren dat de kerndoelen in overeenstemming met artikel 23 Grondwet word
 
@@ -1005,10 +1007,20 @@ Counts: 0 proposed, 9 procedural (evidence only), 279 need reading, 78 confirmed
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Voor** = to adopt the amendment or part put to the vote (“Amendement: Amendement van het lid Hertzberger over een verbod op met…”) on 36416 (Initiative bill (Paternotte, Bevers) lifting the temporary ban on creating embryos for research); **Tegen** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
+### [x] `308c6fcb-4a64-424f-9e9f-eb6f13eae1d5` Motie: Motie van het lid Diederik van Dijk over de maatschappelijke dialoog over (on)vruchtbaarheid bevorderen
+
+- Voor +1 / Tegen -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Voor** = to adopt the motion 36416 (Initiative bill (Paternotte, Bevers) lifting the temporary ban on creating embryos for research); **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+
 ### [x] `20eb0979-56ef-4e39-a448-fa60a64939b8` Amendement: Amendement van het lid Krul over een grondslag om bij algemene maatregel van bestuur regels te stellen over de CCMO-rapportages
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Voor** = to adopt the amendment or part put to the vote (“Amendement: Amendement van het lid Krul over een grondslag om bij…”) on 36416 (Initiative bill (Paternotte, Bevers) lifting the temporary ban on creating embryos for research); **Tegen** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `1f870bad-d142-455d-8fb2-7e99a5db09e3` Motie: Motie van de leden Bikker en Diederik van Dijk over voorkomen dat Nederlandse kennis en technologie over kiembaanmodificatie worden ingezet in het buiten
+
+- Voor +2 / Tegen -2; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Voor** = to adopt the motion 36416 (Initiative bill (Paternotte, Bevers) lifting the temporary ban on creating embryos for research); **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `26fd772c-d75c-43dd-ae98-4259a4d09396` Initiatiefwetgeving: Voorstel van wet van de leden Paulusma, Becker, Westerveld, Dobbe en Kostić tot wijziging van het Wetboek van Strafrecht en enige andere we
 
@@ -1542,7 +1554,7 @@ Counts: 0 proposed, 9 procedural (evidence only), 279 need reading, 78 confirmed
 - `37027` against: Wet Abortus is zorg (Vliegenthart, initiative bill, 28 September 2026): removes abortion from the Criminal Code, amending the Wet afbreking zwangerschap. (draft)
 - `35737` against: Initiative bill abolishing the compulsory minimum reflection period (beraadtermijn) for abortion. Afgedaan; kept for its record of votes. (draft)
 - `36390` against: Wet kind, draagmoederschap en afstamming: a legal regime for surrogacy and the child's right to know its origins. Pending. (draft)
-- `36416` against: Initiative bill (Paternotte, Bevers) lifting the temporary ban on creating embryos for research. (draft)
+- `36416` against: Initiative bill (Paternotte, Bevers) lifting the temporary ban on creating embryos for research. (confirmed)
 - `36417` against: Initiative bill (Paternotte, Bevers) allowing pre-implantation genetic testing for carrier status. (draft)
 - `35534` against: Wet toetsing levenseindebegeleiding van ouderen op verzoek: the 'voltooid leven' initiative bill (Podt). Pending. (draft)
 - `36178` against: Wet strafbaarstelling conversiehandelingen: criminalises conversion practices, explicitly including gender identity and expression. Passed; royal assent letter 2026Z19828. (draft)

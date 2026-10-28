@@ -56,7 +56,9 @@ bill_directions:
     drafted: "Claude, 10 October 2026, from config/watchlist-nl.yaml"
   - key: "36416"
     direction: against
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     areas: [10]
     why: "Initiative bill (Paternotte, Bevers) lifting the temporary ban on creating embryos for research."
     drafted: "Claude, 10 October 2026, from config/watchlist-nl.yaml"
@@ -513,7 +515,9 @@ divisions:
 
   # --- drafted 2026-10-10 by tools/country_5ca.py (rules, no AI) ---
   - key: "1f870bad-d142-455d-8fb2-7e99a5db09e3"
-    status: needs_reading
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     title: "Motie: Motie van de leden Bikker en Diederik van Dijk over voorkomen dat Nederlandse kennis en technologie over kiembaanmodificatie worden ingezet in het buitenland"
     "on": "[\"Voorstel van wet van de leden Paternotte en Bevers tot wijziging van de Embryowet in verband met de afschaffing van het tijdelijk verbod op het doen ontstaan van embryo’s voor wetenschappelijk onder"
     dated: "2025-12-09"
@@ -524,9 +528,12 @@ divisions:
     result: "Aangenomen. (72-70); Voor 72, Tegen 70"
     lobbies: "Voor: PVV 25, CDA 17, JA21 9, FVD 7, BBB 4, ChristenUnie 3, DENK 3, 50PLUS 2, SGP 2. Tegen: D66 25, VVD 20, GroenLinks-PvdA 19, SP 3, PvdD 2, Volt 1"
     vote_kind: "final"
-    read_first: "A motion tabled in the dossier of 36416 (against): its own text decides which side is ours, not the bill's direction. Read it, then write yea/nay."
-    reasoning: "Area 10 (surrogacy and embryology). The bill's direction does not carry to a motion."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+    yea: 2
+    why_yea: "Voted Voor the Bikker and Van Dijk motion to stop Dutch germline-modification knowledge and technology being used abroad: with CitizenGO's position."
+    nay: -2
+    why_nay: "Voted Tegen the motion to stop Dutch germline-modification knowledge being used abroad: against CitizenGO's position."
+    reasoning: "Area 10 (embryology). The motion restricts germline modification of embryos, so Voor is with us. Chris, 20 October 2026: \"we're against embryology and IVF\"; on 28 October he chose to score the Embryowet motions by that line."
 
   - key: "20eb0979-56ef-4e39-a448-fa60a64939b8"
     status: confirmed
@@ -555,7 +562,9 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Medium confidence: transparency measure that tightens oversight but does not restrict the research itself.)"
 
   - key: "308c6fcb-4a64-424f-9e9f-eb6f13eae1d5"
-    status: needs_reading
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     title: "Motie: Motie van het lid Diederik van Dijk over de maatschappelijke dialoog over (on)vruchtbaarheid bevorderen"
     "on": "[\"Voorstel van wet van de leden Paternotte en Bevers tot wijziging van de Embryowet in verband met de afschaffing van het tijdelijk verbod op het doen ontstaan van embryo’s voor wetenschappelijk onder"
     dated: "2025-12-09"
@@ -566,9 +575,12 @@ divisions:
     result: "Verworpen.; Voor 43, Tegen 107"
     lobbies: "Voor: PVV 19, FVD 10, BBB 3, ChristenUnie 3, SGP 3. Tegen: VVD 31, D66 29, CDA 20, JA21 9, DENK 3, PvdD 3, SP 3, 50PLUS 2, GroenLinks-PvdA 1, Volt 1 (counts include members DERIVED from their group's vote, X5)"
     vote_kind: "final"
-    read_first: "A motion tabled in the dossier of 36416 (against): its own text decides which side is ours, not the bill's direction. Read it, then write yea/nay."
-    reasoning: "Area 10 (surrogacy and embryology). The bill's direction does not carry to a motion."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+    yea: 1
+    why_yea: "Voted Voor Van Dijk's motion to promote public dialogue on (in)fertility, an alternative to embryo-creating techniques: with CitizenGO's position."
+    nay: -1
+    why_nay: "Voted Tegen Van Dijk's motion to promote public dialogue on (in)fertility."
+    reasoning: "Area 10 (embryology). A soft motion (dialogue on preventing infertility), so +/-1. Chris, 20 October 2026: \"we're against embryology and IVF\"; on 28 October he chose to score the Embryowet motions by that line."
 
   - key: "396dc9cd-a32a-4910-b636-71ce268ada79"
     status: confirmed
@@ -620,7 +632,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "450c9b10-7f4f-45a0-80b2-23889bdffe3a"
-    status: needs_reading
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     title: "Motie: Motie van het lid Krul c.s. over onderzoek naar alternatieven van onderzoek met speciaal daarvoor gekweekte embryo's langjarig door laten gaan"
     "on": "[\"Voorstel van wet van de leden Paternotte en Bevers tot wijziging van de Embryowet in verband met de afschaffing van het tijdelijk verbod op het doen ontstaan van embryo’s voor wetenschappelijk onder"
     dated: "2025-12-09"
@@ -631,9 +645,12 @@ divisions:
     result: "Aangenomen.; Voor 127, Tegen 23"
     lobbies: "Voor: VVD 31, D66 29, CDA 20, PVV 19, FVD 10, JA21 9, BBB 3, ChristenUnie 3, DENK 3, SGP 3, SP 3, 50PLUS 2, Volt 1. Tegen: PvdD 3, GroenLinks-PvdA 1 (counts include members DERIVED from their group's vote, X5)"
     vote_kind: "final"
-    read_first: "A motion tabled in the dossier of 36416 (against): its own text decides which side is ours, not the bill's direction. Read it, then write yea/nay."
-    reasoning: "Area 10 (surrogacy and embryology). The bill's direction does not carry to a motion."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+    yea: 1
+    why_yea: "Voted Voor Krul's motion to keep funding research into alternatives to research on embryos created for the purpose: with CitizenGO's position."
+    nay: -1
+    why_nay: "Voted Tegen keeping research into alternatives to embryos created for research."
+    reasoning: "Area 10 (embryology). Alternatives to creating embryos for research, so Voor is with us; a near-consensus motion (127-23), so +/-1. Chris, 20 October 2026: \"we're against embryology and IVF\"; on 28 October he chose to score the Embryowet motions by that line."
 
   - key: "51531803-37ed-4021-90e1-929e8a2a752b"
     status: draft
@@ -706,7 +723,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "ee2bfbb5-52f5-4f28-96f6-955d65c0edbe"
-    status: needs_reading
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     title: "Motie: Motie van de leden Bikker en Diederik van Dijk over in evaluaties van de Embryowet expliciet aandacht besteden aan de maatschappelijke opinie"
     "on": "[\"Voorstel van wet van de leden Paternotte en Bevers tot wijziging van de Embryowet in verband met de afschaffing van het tijdelijk verbod op het doen ontstaan van embryo’s voor wetenschappelijk onder"
     dated: "2025-12-09"
@@ -717,9 +736,12 @@ divisions:
     result: "Aangenomen.; Voor 146, Tegen 4"
     lobbies: "Voor: VVD 31, D66 29, CDA 20, PVV 19, FVD 10, JA21 9, BBB 3, ChristenUnie 3, DENK 3, SGP 3, SP 3, 50PLUS 2, GroenLinks-PvdA 1. Tegen: PvdD 3, Volt 1 (counts include members DERIVED from their group's vote, X5)"
     vote_kind: "final"
-    read_first: "A motion tabled in the dossier of 36416 (against): its own text decides which side is ours, not the bill's direction. Read it, then write yea/nay."
-    reasoning: "Area 10 (surrogacy and embryology). The bill's direction does not carry to a motion."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+    yea: 1
+    why_yea: "Voted Voor the Bikker and Van Dijk motion to weigh public opinion explicitly in evaluations of the Embryo Act: with CitizenGO's position."
+    nay: -1
+    why_nay: "Voted Tegen weighing public opinion in evaluations of the Embryo Act."
+    reasoning: "Area 10 (embryology). A check on loosening the Embryo Act, so Voor is with us; adopted 146-4, so +/-1. Chris, 20 October 2026: \"we're against embryology and IVF\"; on 28 October he chose to score the Embryowet motions by that line."
 
   - key: "f021ab1c-04f9-4756-857a-81dea3193cdb"
     status: confirmed

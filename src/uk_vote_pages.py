@@ -246,6 +246,8 @@ def _uk_reading(entry):
     if entry.get("signed_off") and side in ("aye", "no"):
         return {"state": "confirmed", "by": "the sign-off in config/vote_tracker.yaml", "on": None,
                 "yea": 2 if side == "aye" else -2, "nay": -2 if side == "aye" else 2}
+    if entry.get("signed_off") and side == "unscored":      # followed, never scored
+        return {"state": cv.EVIDENCE_ONLY}
     return {"state": cv.AWAITING}
 
 

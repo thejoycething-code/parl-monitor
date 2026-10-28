@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc br --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/br_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 0 proposed, 11 procedural (evidence only), 25 need reading, 5 confirmed (5 automatically).
+Counts: 0 proposed, 11 procedural (evidence only), 24 need reading, 6 confirmed (5 automatically).
 
 ## Procedural (evidence only once confirmed)
 
@@ -55,7 +55,7 @@ Counts: 0 proposed, 11 procedural (evidence only), 25 need reading, 5 confirmed 
 ### [ ] `camara-2310837-8` Aprovado o Requerimento de Urgência (Art. 154 do RICD). Sim: 238; não: 192; total: 430.
 
 - 2023-04-25; Not scored (amendment reading, 2026-10-12): Vote is an urgency request for the internet regulation bill, not an amendment.
-- Meaning: **Sim** = to grant urgency procedure to the bill regulating internet platforms and online disinformation (the "fake news" bill), so it could be taken up faster; **Não** = against granting urgency, so the bill would follow the normal, slower timetable. _(read by the free session judge)_
+- Meaning: **Sim** = to adopt the amendment or part put to the vote (“Aprovado o Requerimento de Urgência (Art. 154 do RICD). Sim: 238…”) on PL 2630/2020 (platform regulation); **Não** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `camara-534328-174` Rejeitado o Requerimento. Sim: 29; não: 228; abstenção: 1; total: 258.
@@ -82,14 +82,11 @@ Counts: 0 proposed, 11 procedural (evidence only), 25 need reading, 5 confirmed 
   - Meaning: **Sim** = to adopt the amendment or part put to the vote (“Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313…”) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape); **Não** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `camara-2482078-57` 2025-11-05 Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429. [final]: A vote on the whole text or the motion itself, but no bill direction is on file for PDL 3/2025, PDL 3/2025: CitizenGO's position on 'Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024, do Conselho Nacional d
   - Meaning: **Sim** = to pass PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) as a whole; **Não** = against passing it. _(by rule, from the vote's wording and the bill)_
-- `camara-543252-60` 2024-11-27 Aprovado o Parecer com o seguinte resultado: 35 votos "Sim", 15 votos "Não". Quórum de votação: 50 votos, apre [other]: The kind of vote could not be read from its wording ('Aprovado o Parecer com o seguinte resultado: 35 votos "Sim", 15 votos "Não". Quórum de votação: 50 votos, apresentou vot'): read the question put, then write yea/nay.
-  - Meaning: **Sim** = to approve the committee's opinion on a constitutional amendment rewording the opening paragraph of article 5, which concerns protecting the right to life from conception; **Não** = to reject that committee opinion on the constitutional amendment, so the committee would not adopt the opinion as its position. _(read by the free session judge)_
 - `senado-6798` 2023-12-12 Votação nominal da Emenda nº 147 ao Projeto de Lei nº 3.626, de 2023, destacada. [amendment]: An amendment, an article or one point ('Votação nominal da Emenda nº 147 ao Projeto de Lei nº 3.626, de 2023, destacada.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
   - Meaning: **Sim** = to adopt amendment 147 to the text “Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 2001, a Lei nº 5.768, de 20 de…”; **Não** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `senado-6797` 2023-12-12 Votação nominal da Emenda nº 139 ao Projeto de Lei nº 3.626, de 2023, destacada. [amendment]: An amendment, an article or one point ('Votação nominal da Emenda nº 139 ao Projeto de Lei nº 3.626, de 2023, destacada.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
   - Meaning: **Sim** = to adopt amendment 139 to the text “Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 2001, a Lei nº 5.768, de 20 de…”; **Não** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `camara-346155-112` 2023-10-10 Aprovado o Parecer com Complementação de Voto, com Substitutivo, com o seguinte resultado: 12 votos "Sim", 5 v [other]: The kind of vote could not be read from its wording ('Aprovado o Parecer com Complementação de Voto, com Substitutivo, com o seguinte resultado: 12 votos "Sim", 5 votos "Não"'): read the question put, then write yea/nay.
-  - Meaning: **Sim** = to approve the committee's opinion, with a substitute text, on a bill amending the Civil Code to provide for a civil contract of same-sex union; **Não** = to reject that committee opinion and substitute text on the bill creating a civil contract of same-sex union. _(read by the free session judge)_
 - `camara-2374400-58` 2023-09-13 Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367. [amendment]: An amendment, an article or one point ('Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - Meaning: **Sim** = to adopt the amendment or part put to the vote (“Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367.”) on the text “Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 2001, a Lei nº 5.768, de 20 de…”; **Não** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `camara-534328-203` 2022-05-19 Rejeitada a Emenda de Plenário n° 5. Sim: 99; não: 229; total: 328. [amendment]: An amendment, an article or one point ('Rejeitada a Emenda de Plenário n° 5. Sim: 99; não: 229; total: 328.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
@@ -153,6 +150,10 @@ Counts: 0 proposed, 11 procedural (evidence only), 25 need reading, 5 confirmed 
 
 - Sim +2 / Não -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Sim** = to approve PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)) in the first round; **Não** = against approving it in the first round. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camara-543252-60` Aprovado o Parecer com o seguinte resultado: 35 votos "Sim", 15 votos "Não". Quórum de votação: 50 votos, apresentou voto em separado o Deputado Bacelar.
+
+- Sim +2 / Não -2; confirmed by Christopher Joyce on 2026-10-28
 
 ## Bill directions on file (inputs to the drafts; they place nobody)
 

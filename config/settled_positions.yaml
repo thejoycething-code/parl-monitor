@@ -56,8 +56,12 @@
 # page: "We're against age-gating the internet as it brings in Digital ID
 # through the backdoor and there are other less draconian means of keeping
 # children off the internet." It is a position on area 7 (`changed_in: 4`),
-# beside his 20 October line against Digital ID. The UK precedent on area 6
-# stands until he says how it applies to the UK's own divisions.
+# beside his 20 October line against Digital ID. He then ruled on the UK's
+# own divisions the same day: "On UK under 16s, we are not in favour of a
+# social media ban. On phones in schools, we are interested but we won't
+# score the vote." So the UK precedent "to protect children from social media
+# and smartphones in schools" leaves area 6 (`changed_in: 4`), and the
+# tracker's new phrase, against the under-16 ban, is a precedent on area 7.
 #
 # VERSIONED PER AREA (version 2, 20 October 2026). Every verdict records the
 # version it was made under. An area's `changed_in` (1 when absent) is the
@@ -156,7 +160,7 @@ areas:
   6:
     name: Parental rights and education
     settled: full
-    changed_in: 3
+    changed_in: 4
     positions:
       - text: "parental rights in education (supports)"
         source: "src/stance.py:32"
@@ -169,9 +173,6 @@ areas:
       - text: "for parental rights in education (UK tracker stance phrase)"
         source: "config/vote_tracker.yaml:269"
         signed: "Christopher, 2026-08-31"
-      - text: "to protect children from social media and smartphones in schools (UK tracker stance phrase)"
-        source: "config/vote_tracker.yaml:374"
-        signed: "agreed 2026-09-10; divisions signed off 2026-09-11"
 
   7:
     name: Free speech, privacy and civil liberties
@@ -195,6 +196,9 @@ areas:
       - text: "Restrictions on campaigning groups (2013): the Lobbying Act's tighter rules on campaigning by charities and other non-party groups before elections; our_side no on the Bill"
         source: "config/vote_tracker.yaml (third-party-campaigning-2013, divisions 1144, 2194)"
         signed: "Christopher, 2026-09-29"
+      - text: "against an under-16 social media ban and the age checks it needs (UK tracker stance phrase)"
+        source: "config/vote_tracker.yaml:382"
+        signed: "Chris, 28 October 2026"
       - text: "Hungary, abolishing the Sovereignty Protection Office (T/123): with"
         source: "docs/country-decisions-2026-10-12.md"
         signed: "Chris, 12 October 2026"

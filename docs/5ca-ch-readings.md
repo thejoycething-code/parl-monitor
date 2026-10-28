@@ -6,15 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc ch --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/ch_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 0 proposed, 1 procedural (evidence only), 51 need reading, 52 confirmed (14 automatically). 46 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
-
-## Procedural (evidence only once confirmed)
-
-### [ ] `nr-33377` Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel)
-
-- 2024-09-25; Not scored (amendment reading, 2026-10-12): Competing minority proposals on the federal income-tax tariff table in article 36 of the individual taxation law; rate detail with no direct CitizenGO stake.
-- Meaning: **Ja** = to adopt article 36 of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+Counts: 0 proposed, 0 procedural (evidence only), 35 need reading, 69 confirmed (14 automatically). 46 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Needs reading (no box: write the values first)
 
@@ -37,55 +29,7 @@ Counts: 0 proposed, 1 procedural (evidence only), 51 need reading, 52 confirmed 
 - `nr-34993` 2025-09-24 Art. 22ter (gilt auch für Art. 33bis Abs. 5, Art. 35ter, Art. 37bis, Art. 40 Abs. 3, Art. 41 Abs. 1, Art. 43 A [amendment]: An amendment, an article or one point ('Art. 22ter (gilt auch für Art. 33bis Abs. 5, Art. 35ter, Art. 37bis, Art. 40 Abs. 3, Art. 41 Abs. 1, Art. 43 Abs. 3, Zif'): which side is ours depends on its text, which the store 
   - **Read, side unclear:** Detail of survivors' pension reform under the AHV (widows and widowers, benefits for children); a family-policy question, but direction pulls both ways and text not read, so no safe call.
   - Meaning: **Ja** = to adopt article 22ter of the text “Änderung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (Anpassung…”; **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `sr-7405` 2025-06-03 Art. 110 Abs. 2 und 3 DGB (gilt auch für Art. 114 Abs. 1, 132a, 140a, 147 Abs. 1 Einleitungssatz, Bst. d, Abs. [amendment]: An amendment, an article or one point ('Art. 110 Abs. 2 und 3 DGB (gilt auch für Art. 114 Abs. 1, 132a, 140a, 147 Abs. 1 Einleitungssatz, Bst. d, Abs. 2 zweiter'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call.
-  - Meaning: **Ja** = to adopt article 110 of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `sr-7404` 2025-06-03 Art. 36 Abs. 1 DBG (ebenso Art. 205g Abs. 3) [amendment]: An amendment, an article or one point ('Art. 36 Abs. 1 DBG (ebenso Art. 205g Abs. 3)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - **Read, side unclear:** Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call.
-  - Meaning: **Ja** = to adopt article 36 of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `sr-7403` 2025-06-03 Art. 33b DBG (ebenso Art. 35 Abs. 1 Bst. a und b, Abs. 4, Art. 36 Abs. 2bis DBG sowie Art. 9a StHG) [amendment]: An amendment, an article or one point ('Art. 33b DBG (ebenso Art. 35 Abs. 1 Bst. a und b, Abs. 4, Art. 36 Abs. 2bis DBG sowie Art. 9a StHG)'): which side is ours depends on its text, which the store does not hold. Read i
-  - **Read, side unclear:** Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call.
-  - Meaning: **Ja** = to adopt article 33b of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `nr-34361` 2025-05-07 Art. 36 Abs. 1 (gilt auch für Art. 205g Abs. 3) [amendment]: An amendment, an article or one point ('Art. 36 Abs. 1 (gilt auch für Art. 205g Abs. 3)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - **Read, side unclear:** Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call.
-  - Meaning: **Ja** = to adopt article 36 of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `nr-34360` 2025-05-07 Art. 110 Abs. 2 und 3 (gilt auch für Art. 114 Abs. 1, Art. 132a, Art. 140a, Art. 147 Abs 1 Einleitungssatz, Bs [amendment]: An amendment, an article or one point ('Art. 110 Abs. 2 und 3 (gilt auch für Art. 114 Abs. 1, Art. 132a, Art. 140a, Art. 147 Abs 1 Einleitungssatz, Bst. d, Abs.'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call.
-  - Meaning: **Ja** = to adopt article 110 of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `nr-34359` 2025-05-07 Art. 33b (gilt auch für 35 Abs. 1 Bst. a und b, Art. 36 Abs. 2bis DBG sowie Art. 9a StHG [amendment]: An amendment, an article or one point ('Art. 33b (gilt auch für 35 Abs. 1 Bst. a und b, Art. 36 Abs. 2bis DBG sowie Art. 9a StHG'): which side is ours depends on its text, which the store does not hold. Read it, then wri
-  - **Read, side unclear:** Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call.
-  - Meaning: **Ja** = to adopt article 33b of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `sr-7282` 2025-03-10 Art. 124 Abs. 1bis DBG [amendment]: An amendment, an article or one point ('Art. 124 Abs. 1bis DBG'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - **Read, side unclear:** Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call.
-  - Meaning: **Ja** = to adopt article 124 of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `sr-7281` 2025-03-10 Konzeptantrag Würth. DBG: Art. 110 Abs. 2, Art. 114 Abs. 1, Art. 132a (neu), Art. 140a (neu), Art. 147 Abs. 1  [amendment]: An amendment, an article or one point ('Konzeptantrag Würth. DBG: Art. 110 Abs. 2, Art. 114 Abs. 1, Art. 132a (neu), Art. 140a (neu), Art. 147 Abs. 1 Bst. d (ne'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Concept motion on tax procedure (joint filing and assessment) under the individual taxation bill; effect on married couples unclear and full text not read.
-  - Meaning: **Ja** = to adopt the amendment or part put to the vote (“Konzeptantrag Würth. DBG: Art. 110 Abs. 2, Art. 114 Abs. 1, Art. 132a…”) on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual…; **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `sr-7280` 2025-03-10 Art. 36 Abs. 1 DBG [amendment]: An amendment, an article or one point ('Art. 36 Abs. 1 DBG'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - **Read, side unclear:** Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call.
-  - Meaning: **Ja** = to adopt article 36 of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `sr-7279` 2025-03-10 Art. 36 Abs. 1 DBG [amendment]: An amendment, an article or one point ('Art. 36 Abs. 1 DBG'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - **Read, side unclear:** Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call.
-  - Meaning: **Ja** = to adopt article 36 of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `sr-7255` 2025-03-04 Art. 33b Abs. 1 + 2 DBG [amendment]: An amendment, an article or one point ('Art. 33b Abs. 1 + 2 DBG'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - **Read, side unclear:** Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call.
-  - Meaning: **Ja** = to adopt article 33b of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `sr-7254` 2025-03-04 Art. 33 Abs. 3bis DBG [amendment]: An amendment, an article or one point ('Art. 33 Abs. 3bis DBG'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - **Read, side unclear:** Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call.
-  - Meaning: **Ja** = to adopt article 33 of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `sr-7179` 2024-12-18 Abstimmung über die pa. Iv. 21.513, 21.514, 21.515, 21.516, 21.522 und 21.527 [other]: The kind of vote could not be read from its wording ('Abstimmung über die pa. Iv. 21.513, 21.514, 21.515, 21.516, 21.522 und 21.527'): read the question put, then write yea/nay.
-- `nr-33381` 2024-09-25 Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel) [amendment]: An amendment, an article or one point ('Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - **Read, side unclear:** Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call.
-  - Meaning: **Ja** = to adopt article 36 of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `nr-33380` 2024-09-25 Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel) [amendment]: An amendment, an article or one point ('Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - **Read, side unclear:** Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call.
-  - Meaning: **Ja** = to adopt article 36 of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `nr-33379` 2024-09-25 Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel) [amendment]: An amendment, an article or one point ('Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - **Read, side unclear:** Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call.
-  - Meaning: **Ja** = to adopt article 36 of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `nr-33378` 2024-09-25 Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel) [amendment]: An amendment, an article or one point ('Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - **Read, side unclear:** Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call.
-  - Meaning: **Ja** = to adopt article 36 of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `nr-33335` 2024-09-24 Antrag der Mehrheit (Abschreibung) [other]: The kind of vote could not be read from its wording ('Antrag der Mehrheit (Abschreibung)'): read the question put, then write yea/nay.
 - `sr-6450` 2024-05-27 Art. 8 Ziff. 47quinquies [amendment]: An amendment, an article or one point ('Art. 8 Ziff. 47quinquies'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - Meaning: **Ja** = to adopt article 8 of the text “Art. 8 Ziff. 47quinquies”; **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
@@ -243,10 +187,40 @@ Counts: 0 proposed, 1 procedural (evidence only), 51 need reading, 52 confirmed 
 - Ja -2 / Nein +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Ja** = to adopt article 2 of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
+### [x] `sr-7405` Art. 110 Abs. 2 und 3 DGB (gilt auch für Art. 114 Abs. 1, 132a, 140a, 147 Abs. 1 Einleitungssatz, Bst. d, Abs. 2 zweiter Satz, 151 Abs. 3 DBG sowie Art. 39 Abs.
+
+- Ja +2 / Nein -2; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = to adopt article 110 of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `sr-7404` Art. 36 Abs. 1 DBG (ebenso Art. 205g Abs. 3)
+
+- Ja -2 / Nein +2; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = to adopt article 36 of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `sr-7403` Art. 33b DBG (ebenso Art. 35 Abs. 1 Bst. a und b, Abs. 4, Art. 36 Abs. 2bis DBG sowie Art. 9a StHG)
+
+- Ja +2 / Nein -2; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = to adopt article 33b of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
 ### [x] `nr-34363` Art. 2
 
 - Ja -2 / Nein +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Ja** = to adopt article 2 of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `nr-34361` Art. 36 Abs. 1 (gilt auch für Art. 205g Abs. 3)
+
+- Ja -2 / Nein +2; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = to adopt article 36 of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `nr-34360` Art. 110 Abs. 2 und 3 (gilt auch für Art. 114 Abs. 1, Art. 132a, Art. 140a, Art. 147 Abs 1 Einleitungssatz, Bst. d, Abs. 2 und Art. 151 Abs. 3 DBG sowie Art. 39
+
+- out of play: Not placeable: the vote cut across the bill's camps (156 of 184 members voted here as they did on the bill as a whole), so neither side is the bill's.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = to adopt article 110 of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `nr-34359` Art. 33b (gilt auch für 35 Abs. 1 Bst. a und b, Art. 36 Abs. 2bis DBG sowie Art. 9a StHG
+
+- out of play: Not placeable: the vote cut across the bill's camps (156 of 184 members voted here as they did on the bill as a whole), so neither side is the bill's.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = to adopt article 33b of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `sr-7374` Schlussabstimmung
 
@@ -267,6 +241,36 @@ Counts: 0 proposed, 1 procedural (evidence only), 51 need reading, 52 confirmed 
 
 - Ja -2 / Nein +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Ja** = to pass 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…) as a whole; **Nein** = against passing it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `sr-7282` Art. 124 Abs. 1bis DBG
+
+- out of play: Not placeable: the vote cut across the bill's camps (27 of 44 members voted here as they did on the bill as a whole), so neither side is the bill's.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = to adopt article 124 of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `sr-7281` Konzeptantrag Würth. DBG: Art. 110 Abs. 2, Art. 114 Abs. 1, Art. 132a (neu), Art. 140a (neu), Art. 147 Abs. 1 Bst. d (neu), Art. 151 Abs. 3 (neu). StHG: Art. 39
+
+- out of play: Not placeable: the vote cut across the bill's camps (11 of 44 members voted here as they did on the bill as a whole), so neither side is the bill's.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = to adopt the amendment or part put to the vote (“Konzeptantrag Würth. DBG: Art. 110 Abs. 2, Art. 114 Abs. 1, Art. 132a…”) on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual…; **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `sr-7280` Art. 36 Abs. 1 DBG
+
+- out of play: Not placeable: the vote cut across the bill's camps (26 of 43 members voted here as they did on the bill as a whole), so neither side is the bill's.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = to adopt article 36 of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `sr-7279` Art. 36 Abs. 1 DBG
+
+- Ja +2 / Nein -2; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = to adopt article 36 of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `sr-7255` Art. 33b Abs. 1 + 2 DBG
+
+- out of play: Not placeable: the vote cut across the bill's camps (10 of 44 members voted here as they did on the bill as a whole), so neither side is the bill's.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = to adopt article 33b of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `sr-7254` Art. 33 Abs. 3bis DBG
+
+- Ja -2 / Nein +2; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = to adopt article 33 of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `sr-7253` Abstimmung über das Eintreten
 
@@ -322,6 +326,31 @@ Counts: 0 proposed, 1 procedural (evidence only), 51 need reading, 52 confirmed 
 
 - out of play: Not scored (amendment reading, 2026-10-12): Concerns the entry-into-force and transitional paragraphs of the individual taxation bill; a drafting and timing matter with no direct CitizenGO stake.; confirmed by Christopher Joyce on 2026-10-28
 - Meaning: **Ja** = to adopt the amendment or part put to the vote (“Ziffer römisch II Abs. 1 bis 3”) on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `nr-33381` Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel)
+
+- Ja -2 / Nein +2; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = to adopt article 36 of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `nr-33380` Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel)
+
+- out of play: Not placeable: the vote cut across the bill's camps (82 of 191 members voted here as they did on the bill as a whole), so neither side is the bill's.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = to adopt article 36 of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `nr-33379` Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel)
+
+- out of play: Not placeable: the vote cut across the bill's camps (28 of 190 members voted here as they did on the bill as a whole), so neither side is the bill's.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = to adopt article 36 of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `nr-33378` Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel)
+
+- out of play: Not placeable: the vote cut across the bill's camps (59 of 191 members voted here as they did on the bill as a whole), so neither side is the bill's.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = to adopt article 36 of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `nr-33377` Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel)
+
+- out of play: Not placeable: the vote cut across the bill's camps (144 of 190 members voted here as they did on the bill as a whole), so neither side is the bill's.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Ja** = to adopt article 36 of 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `nr-33375` Eintreten
 

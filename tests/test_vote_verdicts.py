@@ -103,8 +103,9 @@ class PositionsTests(unittest.TestCase):
         v3 = {a: [p["text"] for p in ar["positions"] if "country-decisions-2026-10-1" in p["source"]]
               for a, ar in self.pos["areas"].items()}
         self.assertEqual(sorted(a for a, t in v3.items() if t), [2, 6, 8, 9])
+        # Area 6 changed again in version 4, when the UK precedent left it.
         self.assertEqual({a for a, ar in self.pos["areas"].items() if ar["changed_in"] == 3},
-                         {2, 6, 8, 9})
+                         {2, 8, 9})
         self.assertIn("Religious-symbol bans are all with us, veils included.", v3[8])
         self.assertIn("Smacking bans: against", v3[6])
         every = " ".join(p["text"] for ar in self.pos["areas"].values() for p in ar["positions"])
@@ -117,7 +118,12 @@ class PositionsTests(unittest.TestCase):
         self.assertEqual(a7["changed_in"], 4)
         self.assertTrue(any(p["text"].startswith("We're against age-gating the internet")
                             and p["signed"] == "Chris, 28 October 2026" for p in a7["positions"]))
-        self.assertEqual(vv.changed_since(self.pos, [6, 7], "3 (27 October 2026)"), [7])
+        self.assertEqual(vv.changed_since(self.pos, [6, 7], "3 (27 October 2026)"), [6, 7])
+        # His UK ruling the same night: the under-16 ban precedent is now
+        # against the ban, on area 7, and area 6 no longer carries one.
+        self.assertTrue(any(p["text"].startswith("against an under-16 social media ban")
+                            for p in a7["precedents"]))
+        self.assertFalse(any("social media" in p["text"] for p in self.pos["areas"][6]["precedents"]))
 
     def test_changed_since(self):
         self.assertEqual(vv.version_number("1 (20 October 2026)"), 1)
