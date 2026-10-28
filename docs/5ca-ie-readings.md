@@ -69,7 +69,7 @@ so they cannot be read here.
 - **Proposed direction:** evidence only, never places -- A Government-versus-opposition division: the Government's text against the opposition's, whipped on both sides. Same lobbies as the amendment before it (Aontu in the Nil lobby).
 - **Signed:** 2026-10-28, Chris on the decisions page (amend the flagged ones, then sign)
 
-### [ ] `dail/34/2026-07-08/vote_177` Civil Liability (Child Sexual Abuse Proceedings Against Unincorporated Bodies of Persons) Bill 2025: Second Stage (Resumed) [Private Members]: Amendment put:
+### [x] `dail/34/2026-07-08/vote_177` Civil Liability (Child Sexual Abuse Proceedings Against Unincorporated Bodies of Persons) Bill 2025: Second Stage (Resumed) [Private Members]: Amendment put:
 
 - **When / result:** 2026-07-08; Carried (Tá 80, Níl 65, Staon 0)
 - **Motion:** Government amendment to the Second Stage of the Civil Liability (Child Sexual Abuse Proceedings Against Unincorporated Bodies of Persons) Bill 2025 (Ivana Bacik, Labour): read the Bill a second time 'this day six months' to consider its legal and policy implications. The Bill lets abuse survivors sue unincorporated bodies (religious congregations among them) and reach associated trusts' assets.
@@ -77,7 +77,7 @@ so they cannot be read here.
 - **Lobbies:** Tá: Fianna Fáil 42, Fine Gael 32, Independent 6. Níl: Sinn Féin 37, Social Democrats 10, Labour Party 9, Independent 3, People Before Profit-Solidarity 2, Independent Ireland 2, Aontú 2.
 - **Tellers:** Tá, Deputies Mary Butler and John Clendennen; Níl, Deputies Ivana Bacik and Duncan Smith.
 - **Proposed direction:** evidence only, never places -- A Government-versus-opposition division: the Government's text against the opposition's, whipped on both sides. A timed amendment on a redress bill; abuse redress is not a CitizenGO position either way, and the vote tells no member's stance on our ground apart.
-- **Flag for you:** If the reach into religious congregations' trust assets is a freedom-of-religion concern for CitizenGO, say so and it can be read again.
+- **Signed:** 2026-10-28, Chris in the thread ('Sign Ireland for me'; signed as drafted, not placeable)
 
 ### [x] `seanad/27/2025-11-05/vote_3` Child Trafficking and Child Sexual Exploitation Material (Amendment) Bill 2022: Report Stage: Question put: "That the Bill be received for final consideration."
 
