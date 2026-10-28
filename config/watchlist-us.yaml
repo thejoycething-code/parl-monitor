@@ -9,7 +9,8 @@
 # Act" as a title term would also match the Refund Equality Act and the
 # TRICARE Equality Act. Keys are '<congress>/<type>/<number>'. Bills die at
 # the end of each Congress and come back under new numbers, so every entry
-# must be re-keyed when the 120th Congress convenes on 3 January 2027.
+# must be re-keyed when the 120th Congress convenes on 3 January 2027:
+# Claude does it on a dated task (28 October 2026), docs/watchlist-rekey-2026-27.md.
 bills:
   "119/hr/15": {areas: [5, 8],
                 why: "Equality Act (218 cosponsors). Adds sexual orientation and gender identity to the Civil Rights Act and bars RFRA as a defence. The taxonomy term is 'Equality Act 2010', so the US bill matched nothing."}
