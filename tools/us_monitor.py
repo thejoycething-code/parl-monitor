@@ -962,7 +962,7 @@ def state_salience(items):
     judge's score, then tier 1; then by how many kept bills moved."""
     def weight(r, ev):
         score = r["triage_score"]
-        step = min(ev[0], 2)            # either chamber's passage is one step
+        step = 2 if ev[0] == 3 else ev[0]   # either chamber's passage is one step
         return (score != 0, -step, score if score is not None else 1, r["tier"] == 1)
     kept = sum(r["triage_score"] != 0 for r, _ in items)
     best = max(weight(r, ev) for r, ev in items)

@@ -653,8 +653,9 @@ class SalienceTests(unittest.TestCase):
                      "triage_score) VALUES ('s','AL/2026/SB1','al','2026','SB 1','A bill','[1]',2,"
                      "'2026-10-05','2026-10-05',NULL,1), ('h','WY/2026/HB1','wy','2026','HB 1',"
                      "'A bill','[1]',2,'2026-10-05',NULL,'2026-10-05',3)")
+        put_bill(conn, "i", "ak", "HB 9", "[1]", "2026-10-03", score=3)   # introduced only
         order = [line[4:] for line in self.section(conn).splitlines() if line.startswith("### ")]
-        self.assertEqual(order, ["Wyoming", "Alabama"])
+        self.assertEqual(order, ["Wyoming", "Alabama", "Alaska"])
 
     def test_ties_fall_back_to_the_name(self):
         conn = store()
