@@ -26,7 +26,7 @@ drafted: 2026-10-23
 decisions:
 
   # ======================================================================
-  # OPEN: AWAITING CHRIS (draft)
+  # ANSWERED BY CHRIS ON THE DECISIONS PAGE, 28 OCTOBER 2026
   # ======================================================================
 
   - id: edition-readers
@@ -35,7 +35,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Yes, DM to me alone for all" on the decisions page,
+      28 October 2026.
     options:
       - "stay a DM to Chris alone"
       - "add a named campaigner"
@@ -50,7 +55,13 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-20
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "send it with the ELI line" on the decisions page,
+      28 October 2026. His note: "Send it with the ELI line if it
+      hasn't gone already."
     options:
       - "send it with the ELI line"
       - "send it without"
@@ -65,7 +76,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-10
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "against us, sign the vote" on the decisions page,
+      28 October 2026. His note: "A little mixed so only a - not a --"
     options:
       - "against us, sign the vote"
       - "mark the vote not placeable (near-unanimous)"
@@ -77,10 +93,14 @@ decisions:
   - id: clip-agreement
     decision: "The Chamber has not answered the request for short credited clips: chase pri@dekamer.be, wait, or drop clips?"
     about: "lachambre"
-    owner: null
+    owner: Christopher
     decide_by: null
     opened: 2026-10-12
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "wait" on the decisions page, 28 October 2026.
     options:
       - "chase once"
       - "wait"
@@ -92,10 +112,15 @@ decisions:
   - id: german-community
     decision: "Does CitizenGO write to the German-speaking Community's parliament, which sits wholly behind a Cloudflare challenge?"
     about: "Deutschsprachigen"
-    owner: null
+    owner: Christopher
     decide_by: null
     opened: 2026-10-13
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "write asking to be allowlisted" on the decisions
+      page, 28 October 2026.
     options:
       - "write asking to be allowlisted"
       - "leave it as a gap"
@@ -109,7 +134,11 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-12
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "yes" on the decisions page, 28 October 2026.
     options:
       - "yes"
       - "leave"
@@ -120,10 +149,15 @@ decisions:
   - id: taxonomy-native-read
     decision: "Who reads the Belgian (Dutch and French) term list as a native speaker, using the review pack of 20 October?"
     about: "euthanasie"
-    owner: null
+    owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Leave the lists as approved" on the decisions page,
+      28 October 2026.
     options:
       - "send the review pack to the country's campaign lead"
       - "Chris reads it himself"

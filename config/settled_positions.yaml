@@ -52,6 +52,13 @@
 # signed UK issue "to protect children from social media and smartphones in
 # schools" (area 6): that is a question for Chris, not a position.
 #
+# VERSION 4 (28 October 2026). Chris answered that question on the decisions
+# page: "We're against age-gating the internet as it brings in Digital ID
+# through the backdoor and there are other less draconian means of keeping
+# children off the internet." It is a position on area 7 (`changed_in: 4`),
+# beside his 20 October line against Digital ID. The UK precedent on area 6
+# stands until he says how it applies to the UK's own divisions.
+#
 # VERSIONED PER AREA (version 2, 20 October 2026). Every verdict records the
 # version it was made under. An area's `changed_in` (1 when absent) is the
 # version its position last changed in. A judge answer made under an older
@@ -61,7 +68,7 @@
 # (src/vote_verdicts.py, POSITIONS VERSIONED PER AREA). So a version bump no
 # longer re-judges everything.
 
-version: "3 (27 October 2026)"
+version: "4 (28 October 2026)"
 
 areas:
   1:
@@ -169,7 +176,7 @@ areas:
   7:
     name: Free speech, privacy and civil liberties
     settled: partial
-    changed_in: 2
+    changed_in: 4
     positions:
       - text: "free speech (defends; wary of online safety overreach)"
         source: "src/stance.py:32-33; src/debatereport.py"
@@ -177,6 +184,10 @@ areas:
       - text: "in favour of privacy and against Digital ID, pandemic treaty measures on freedom grounds and chat control"
         source: "docs/positions-2026-10-20.md (Chris's message, quoted verbatim)"
         signed: "Christopher, 20 October 2026"
+      - text: "We're against age-gating the internet as it brings in Digital ID through the backdoor and there are other less draconian means of keeping children off the internet."
+        source: "docs/decisions-2026-10-28.md (children online; Chris on the decisions page, quoted verbatim)"
+        signed: "Chris, 28 October 2026"
+        note: "Age verification, age assurance or ID checks to use the internet or social media, for children or adults, are against us: a vote to bring them in is against us."
     precedents:
       - text: "to abolish non-crime hate incidents (UK tracker stance phrase)"
         source: "config/vote_tracker.yaml:235"

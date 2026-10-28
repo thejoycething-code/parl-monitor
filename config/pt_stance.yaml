@@ -723,7 +723,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "XVII/171782"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     title: "Votação do recurso da decisão do PAR:"
     "on": "Altera a Lei n.º 38/2018, de 7 de agosto e estabelece o quadro jurídico da sua implementação"
     dated: "2026-03-20"
@@ -774,7 +776,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "XVII/172100"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     title: "Requerimento Baixa Comissão sem Votação (Generalidade): Requerimento, apresentado pelo CH, solicitando a baixa à Comissão de Assuntos Constitucionais, Direitos, Liberdade e Garantias, sem votação, por 60 dias, do Projeto de Lei n.º 630/XVII"
     "on": "Altera o Código Penal balizando os limites da ação penal no respeito pela liberdade de expressão"
     dated: "2026-06-12"

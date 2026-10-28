@@ -43,7 +43,7 @@
 decisions:
 
   # ======================================================================
-  # OPEN: AWAITING CHRIS
+  # DECISIONS (the open ones answered 28 October 2026)
   # ======================================================================
 
   - id: edition-readers
@@ -67,8 +67,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-09-26
-    status: open
-    # AWAITING CHRIS. Source: docs/canada-scope.md, "Open questions for
+    status: decided
+    decided_on: 2026-10-28
+    outcome: >-
+      Yes: the Canadian watchlist is confirmed as drafted, C-9 as area
+      8 included (Chris, decisions page, 28 October 2026).
+    # Answered 28 October 2026. Source: docs/canada-scope.md, "Open questions for
     # Christopher" 3 ("Someone who campaigns in Canada should confirm the
     # areas, especially C-9 as area 8 and whether S-228 (sterilization
     # procedures) belongs to us. S-228 was left out."), and the header of
@@ -84,8 +88,13 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-09-26
-    status: open
-    # AWAITING CHRIS. Source: docs/canada-scope.md, "What Christopher
+    status: decided
+    decided_on: 2026-10-28
+    outcome: >-
+      Yes: the line against a "denialism" speech offence is settled,
+      so the RIDR report vote on C-9 can be scored (Chris, decisions
+      page, 28 October 2026).
+    # Answered 28 October 2026. Source: docs/canada-scope.md, "What Christopher
     # decides" 2 ("Is CitizenGO's line against a residential-school
     # 'denialism' offence settled?"), and config/ca_stance.yaml,
     # senate-45-1-699935: "confirm it only if CitizenGO's line on denialism
@@ -99,8 +108,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-09-26
-    status: open
-    # AWAITING CHRIS. Source: docs/canada-scope.md, "What Christopher
+    status: decided
+    decided_on: 2026-10-28
+    outcome: >-
+      No: the Canadian 5CA sheets stay with Chris and the staff site
+      (Chris, decisions page, 28 October 2026).
+    # Answered 28 October 2026. Source: docs/canada-scope.md, "What Christopher
     # decides" 4: "Say whether the sheets go anywhere. They are written
     # locally and posted nowhere, like every other 5CA." Since PR #297 (20
     # October 2026) the country pages on the staff site carry each country's
@@ -113,8 +126,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-20
-    status: open
-    # AWAITING CHRIS. Source: PR #293 (ca-retag-gate, merged 20 October
+    status: decided
+    decided_on: 2026-10-28
+    outcome: >-
+      Yes: CA_RECLASSIFY is run once on the Mac Mini (Chris, decisions
+      page, 28 October 2026).
+    # Answered 28 October 2026. Source: PR #293 (ca-retag-gate, merged 20 October
     # 2026) and jobs/ca-weekly.sh: "Hand-only, after a taxonomy or gate
     # change." The gated retag itself (CA_RETAG, additive) was unblocked by
     # #293; the reclassify is a separate, subtractive switch, and nothing in
@@ -146,8 +163,13 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-02
-    status: open
-    # AWAITING CHRIS. Source: docs/canada-provinces-scope.md, Yukon ("it is
+    status: decided
+    decided_on: 2026-10-28
+    outcome: >-
+      Yes: CitizenGO writes to the Clerk of the Yukon Legislative
+      Assembly asking to be allowlisted or for a data export (Chris,
+      decisions page, 28 October 2026).
+    # Answered 28 October 2026. Source: docs/canada-provinces-scope.md, Yukon ("it is
     # worth asking (yla@gov.yk.ca)"); no request to Yukon is recorded.
     # Prince Edward Island WAS asked on 7 October 2026
     # (assembly@assembly.pe.ca, Gmail thread 1a1147dc08496e71, per the
@@ -157,10 +179,15 @@ decisions:
   - id: charitable-status-check
     decision: Who verifies the reported Finance Committee recommendation (December 2025) to end "advancement of religion" as a charitable purpose, before anyone campaigns on it?
     about: "charitable"
-    owner: null
+    owner: Christopher
     decide_by: null
     opened: 2026-09-26
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    outcome: >-
+      Yes: it is verified before anyone campaigns on it; Chris
+      answered "Yes" without naming a person, so Claude checks the
+      record (decisions page, 28 October 2026).
     # UNASSIGNED. Source: docs/canada-scope.md, "Dates that matter": "It has
     # been reported, and not verified here ... Verify against the committee
     # report before anyone campaigns on it." Not addressed to Chris in the

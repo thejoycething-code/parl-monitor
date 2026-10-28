@@ -47,7 +47,9 @@ bill_directions:
     drafted: "Claude, 10 October 2026, from config/watchlist-hu.yaml"
   - key: "T/294"
     direction: with
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     areas: [5, 7]
     why: "Bans symbols 'referring to sexual and gender orientations' (the rainbow-flag ban). Not in the gazette by 9 October 2026."
     drafted: "Claude, 10 October 2026, from config/watchlist-hu.yaml"

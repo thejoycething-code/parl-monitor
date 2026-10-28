@@ -93,7 +93,9 @@ divisions:
 
   # --- drafted 2026-10-10 by tools/country_5ca.py (rules, no AI) ---
   - key: "sen-acta-2480"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     amendment_direction: "with"
     amendment_why: "Bill raises penalties for receiving, handing over, facilitating or brokering the sale or trafficking of minors, with aggravation for officials; anti-trafficking and child protection."
     amendment_source: "https://aldiaargentina.microjuris.com/wp-content/uploads/2024/07/proyecto-sustraccion-comercializacion-menores.pdf"
@@ -115,7 +117,9 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Read the original bill S-0284/2024; the voted committee text differed in details.)"
 
   - key: "sen-acta-2486"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     yea: 2
     nay: -2
     why_yea: "Voted Afirmativo on sen-acta-2486 (Amends Argentina's Penal Code on the abduction and sale of minors, strengthening child pro): for passing it, with CitizenGO's position."

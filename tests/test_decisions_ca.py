@@ -98,7 +98,7 @@ class SchemaTests(unittest.TestCase):
                 self.assertNotIn("outcome", d, d["id"])
 
     def test_nothing_is_dated_after_the_draft(self):
-        cut = datetime.date(2026, 10, 22)
+        cut = datetime.date(2026, 10, 28)   # Chris answered the open ones on 28 October
         for d in self.log:
             for k in ("opened", "decided_on", "decide_by"):
                 if d.get(k) is not None and k != "decide_by":
@@ -109,7 +109,7 @@ class SchemaTests(unittest.TestCase):
         blocks = _blocks(self.text)
         self.assertEqual(set(blocks), {d["id"] for d in self.log})
         for i, block in blocks.items():
-            self.assertRegex(block, r"Source:|# AWAITING CHRIS\. Source:", i)
+            self.assertRegex(block, r"Source:|# AWAITING CHRIS\. Source:|# Answered 28 October 2026\. Source:", i)
 
     def test_open_entries_say_who_they_await(self):
         blocks = _blocks(self.text)
@@ -174,7 +174,7 @@ class EditionTests(unittest.TestCase):
         self.assertLess(text.index("## Reference"), text.index("### Top lines"))
         self.assertEqual(text.count("## Decisions needed"), 1)
         self.assertIn("Is CitizenGO's line against a residential-school", text)
-        self.assertIn("| Christopher | *none* | no date set |", text)
+        self.assertIn("so the RIDR report vote on C-9 can be scored (Chris, decisions page", text)
 
     def test_the_classic_edition_puts_it_under_top_lines(self):
         text = cam.render_classic(_store(), TODAY)
@@ -237,9 +237,9 @@ class StaffHomeTests(unittest.TestCase):
         self.assertIsNone(note)
         page = home_page._decisions(sec)
         self.assertIn("From config/decisions-ca.yaml: who decides, and by when", page)
-        self.assertIn("Owner: Christopher; no decide-by date set.", page)
-        self.assertIn("Owner: unassigned; no decide-by date set.", page)
+        self.assertNotIn("no decide-by date set", page)     # every entry answered, 28 October
         self.assertIn("Decided 20 Oct", page)
+        self.assertIn("Decided 28 Oct", page)
         self.assertNotIn("no date set; no date set", page)
 
     def test_a_dated_entry_still_counts_down(self):

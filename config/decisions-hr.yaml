@@ -26,7 +26,7 @@ drafted: 2026-10-23
 decisions:
 
   # ======================================================================
-  # OPEN: AWAITING CHRIS (draft)
+  # ANSWERED BY CHRIS ON THE DECISIONS PAGE, 28 OCTOBER 2026
   # ======================================================================
 
   - id: edition-readers
@@ -35,7 +35,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Yes, DM to me alone for all" on the decisions page,
+      28 October 2026.
     options:
       - "stay a DM to Chris alone"
       - "add a named campaigner"
@@ -50,7 +55,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-10
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "check the transcript and sign" on the decisions
+      page, 28 October 2026.
     options:
       - "check the transcript and sign"
       - "flip the sides"
@@ -65,7 +75,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-10
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "not placeable" on the decisions page, 28 October
+      2026.
     options:
       - "with us"
       - "against us"
@@ -80,7 +95,11 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-16
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "skip it" on the decisions page, 28 October 2026.
     options:
       - "run it"
       - "skip it"
@@ -91,10 +110,15 @@ decisions:
   - id: taxonomy-native-read
     decision: "Who reads the Croatian term list as a native speaker, using the review pack of 20 October?"
     about: "pravobranitelj"
-    owner: null
+    owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Leave the lists as approved" on the decisions page,
+      28 October 2026.
     options:
       - "send the review pack to the country's campaign lead"
       - "Chris reads it himself"

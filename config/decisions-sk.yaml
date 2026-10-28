@@ -26,7 +26,7 @@ drafted: 2026-10-23
 decisions:
 
   # ======================================================================
-  # OPEN: AWAITING CHRIS (draft)
+  # ANSWERED BY CHRIS ON THE DECISIONS PAGE, 28 OCTOBER 2026
   # ======================================================================
 
   - id: edition-readers
@@ -35,7 +35,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Yes, DM to me alone for all" on the decisions page,
+      28 October 2026.
     options:
       - "stay a DM to Chris alone"
       - "add a named campaigner"
@@ -50,7 +55,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-22
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "run it once now" on the decisions page, 28 October
+      2026.
     options:
       - "ask Žltá stopa for a licence, then run"
       - "run it once now"
@@ -65,7 +75,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-10
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "read each and write yea/nay" on the decisions page,
+      28 October 2026.
     options:
       - "read each and write yea/nay"
       - "mark them not placeable"
@@ -77,10 +92,15 @@ decisions:
   - id: vlada-petitions
     decision: "Is www.vlada.gov.sk retried once from the Mini, and the Úrad vlády written to if it still refuses?"
     about: "Úrad vlády"
-    owner: null
+    owner: Christopher
     decide_by: null
     opened: 2026-10-21
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "retry once, then write" on the decisions page, 28
+      October 2026.
     options:
       - "retry once, then write"
       - "leave the gap"
@@ -94,7 +114,11 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-20
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "drop it" on the decisions page, 28 October 2026.
     options:
       - "install it"
       - "drop it"
@@ -105,10 +129,15 @@ decisions:
   - id: taxonomy-native-read
     decision: "Who reads the Slovak term list as a native speaker, using the review pack of 20 October?"
     about: "36/2005"
-    owner: null
+    owner: Christopher
     decide_by: null
     opened: 2026-10-20
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Leave the lists as approved" on the decisions page,
+      28 October 2026.
     options:
       - "send the review pack to the country's campaign lead"
       - "Chris reads it himself"

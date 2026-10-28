@@ -26,7 +26,7 @@ drafted: 2026-10-23
 decisions:
 
   # ======================================================================
-  # OPEN: AWAITING CHRIS (draft)
+  # ANSWERED BY CHRIS ON THE DECISIONS PAGE, 28 OCTOBER 2026
   # ======================================================================
 
   - id: edition-readers
@@ -35,7 +35,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Yes, DM to me alone for all" on the decisions page,
+      28 October 2026.
     options:
       - "stay a DM to Chris alone"
       - "add a named campaigner"
@@ -50,7 +55,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-10
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "score them as the bill (against)" on the decisions
+      page, 28 October 2026.
     options:
       - "score them as the bill (against)"
       - "read each"
@@ -65,7 +75,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-18
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "confirm after a skim" on the decisions page, 28
+      October 2026.
     options:
       - "confirm after a skim"
       - "read each first"
@@ -79,7 +94,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-13
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "chase parlamentsdienst@ag.ch" on the decisions
+      page, 28 October 2026.
     options:
       - "chase parlamentsdienst@ag.ch"
       - "read adopted acts only"
@@ -90,10 +110,15 @@ decisions:
   - id: st-gallen
     decision: "St. Gallen has not answered the open-data permission email: chase it, or keep reading ratsinfo.sg.ch?"
     about: "St. Gallen"
-    owner: null
+    owner: Christopher
     decide_by: null
     opened: 2026-10-13
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "keep the alternative route" on the decisions page,
+      28 October 2026.
     options:
       - "chase"
       - "keep the alternative route"
@@ -104,10 +129,15 @@ decisions:
   - id: taxonomy-native-read
     decision: "Who reads the Swiss (German, French, Italian) term list as a native speaker, using the review pack of 20 October?"
     about: "E-ID"
-    owner: null
+    owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Leave the lists as approved" on the decisions page,
+      28 October 2026.
     options:
       - "send the review pack to the country's campaign lead"
       - "Chris reads it himself"

@@ -224,7 +224,11 @@ divisions:
     note: "watch: wider Media Agency ownership powers"
 
   - key: "hr-11-214240"
-    status: needs_reading
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
+    placeable: false
+    reason: "An inquiry into institutional failures on femicide: no CitizenGO stake. Not placeable (Chris, decisions page, 28 October 2026)."
     title: "PRIJEDLOG ODLUKE O OSNIVANJU ISTRAŽNOG POVJERENSTVA ZA UTVRĐIVANJE INSTITUCIONALNIH PROPUSTA U SUSTAVU ZAŠTITE OD NASILJA NAD ŽENAMA KOJI REZULTIRAJU VELIKIM BROJEM FEMICIDA - predlagatelji: 16 zastupnika u Hrvatskome saboru"
     dated: "2026-03-27"
     chamber: "sabor"
@@ -234,7 +238,6 @@ divisions:
     result: "Odluka nije donesena na 9. sjednici, 27. ožujka 2026. (44 glasa \"za\", 81 \"protiv\").; Za 44, Protiv 81"
     lobbies: "Za: SDP 28, Možemo! 10, Centar 1, NPS 1, GLAS 1, DO i SIP 1, IDS 1, SDSS 1. Protiv: HDZ 55, NZ 8, DP 7, DOMINO 3, HSLS 2, HSU 1, Hrvatski suverenisti 1, stranka Nezavisni 1, HNS 1, HDS 1, Dario Zurovec - NL 1"
     vote_kind: "other"
-    read_first: "The kind of vote could not be read from its wording ('PRIJEDLOG ODLUKE O OSNIVANJU ISTRAŽNOG POVJERENSTVA ZA UTVRĐIVANJE INSTITUCIONALNIH PROPUSTA U SUSTAVU ZAŠTITE OD NASILJ'): read the question put, then write yea/nay."
     reasoning: "Area 5 (sex-based rights). Nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 

@@ -26,7 +26,7 @@ drafted: 2026-10-23
 decisions:
 
   # ======================================================================
-  # OPEN: AWAITING CHRIS (draft)
+  # ANSWERED BY CHRIS ON THE DECISIONS PAGE, 28 OCTOBER 2026
   # ======================================================================
 
   - id: edition-readers
@@ -35,7 +35,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Yes, DM to me alone for all" on the decisions page,
+      28 October 2026.
     options:
       - "stay a DM to Chris alone"
       - "add a named campaigner"
@@ -50,7 +55,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-12
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Chris confirms "with" himself" on the decisions
+      page, 28 October 2026.
     options:
       - "the HazteOir team confirms \"with\""
       - "Chris confirms \"with\" himself"
@@ -66,7 +76,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "a per-host user-agent exception" on the decisions
+      page, 28 October 2026.
     options:
       - "keep waiting"
       - "a per-host user-agent exception"
@@ -81,7 +96,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-12
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Madrid first" on the decisions page, 28 October
+      2026.
     options:
       - "email all"
       - "Madrid first"
@@ -93,10 +113,15 @@ decisions:
   - id: xvi-watchlist
     decision: "Who re-keys config/watchlist-es.yaml for the XVI legislature (convenes 23 December), since every XV key lapsed at the dissolution?"
     about: "XVI legislatura"
-    owner: null
+    owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Claude seeds it from the first XVI initiatives,
+      Chris accepts" on the decisions page, 28 October 2026.
     options:
       - "Claude seeds it from the first XVI initiatives, Chris accepts"
       - "the Spanish team picks them"
@@ -107,10 +132,15 @@ decisions:
   - id: taxonomy-native-read
     decision: "Who reads the Spanish and Catalan/Valencian term list as a native speaker, using the review pack of 20 October?"
     about: "taxonomía"
-    owner: null
+    owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Leave the lists as approved" on the decisions page,
+      28 October 2026.
     options:
       - "send the review pack to the country's campaign lead"
       - "Chris reads it himself"

@@ -134,7 +134,9 @@ bill_directions:
     drafted: "Claude, 10 October 2026, from config/watchlist-be.yaml"
   - key: "56/1338"
     direction: against
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     areas: [2]
     why: "Bereavement leave around 'planned euthanasia' (and palliative leave). Adopted 8 October 2026, 134-0-1 (division 56/143/5): it treats euthanasia as a scheduled event in employment law."
     flag: "Adopted 134-0-1: a near-unanimous vote tells few members apart."
@@ -272,7 +274,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "56/143/5"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     title: "Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van palliatief verlof (nieuw opschrift) (1338/6)"
     "on": "Wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van palliatief verlof."
     dated: "2026-10-08"
@@ -282,9 +286,10 @@ divisions:
     result: "adopted; Ja / Oui 134, Nee / Non 0, Abstain 1"
     lobbies: "Ja / Oui: N-VA 22, VB 18, PS 14, MR 14, PVDA-PTB 14, Les Engagés 13, Vooruit 12, Ecolo-Groen 9, cd&v 9, Anders. 7, DéFI 1, INDEP 1. Abstain: PS 1"
     vote_kind: "final"
-    yea: -2
+    # -1 not -2: Chris, decisions page, 28 October 2026: "A little mixed so only a - not a --".
+    yea: -1
     why_yea: "Voted Ja / Oui on 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)): for passing it, against CitizenGO's position."
-    nay: 2
+    nay: 1
     why_nay: "Voted Nee / Non on 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)): against passing it, with CitizenGO's position."
     reasoning: "Area 2 (assisted dying). Bill direction on file for 56/1338 (a draft): passing it is AGAINST us -- Bereavement leave around 'planned euthanasia' (and palliative leave). Adopted 8 October 2026, 134-0-1 (division 56/143/5): it treats euthanasia as a scheduled event in employment law. This vote is a vote on the whole text or the motion itself, so Ja / Oui is against us."
     flag: "On the bill's direction: Adopted 134-0-1: a near-unanimous vote tells few members apart."

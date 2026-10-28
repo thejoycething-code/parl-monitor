@@ -2895,7 +2895,9 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Medium confidence: the amendment deletes parts of the bill and the effect is read from its explanation.)"
 
   - key: "6635723a-e3cc-4550-a6b8-6b46bff4d84d"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     yea: 2
     nay: -2
     why_yea: "Voted Voor on 2026Z10359 (Asks the government to monitor international developments in embryo research in the EU, a ): for passing it, with CitizenGO's position."
@@ -2998,7 +3000,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "ba6e2dfc-ab90-47d3-b071-a2238a16ea94"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     yea: 2
     nay: -2
     why_yea: "Voted Voor on 2026Z10356 (Asks the Health Council for an ethical reflection on new techniques for creating embryos, ): for passing it, with CitizenGO's position."
@@ -3644,7 +3648,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "714640ac-f7b8-4297-8f79-6d1c16cf5b93"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     yea: 2
     nay: -2
     why_yea: "Voted Voor on 2026Z18345 (Asks for a new action day this year using decoy profiles on online platforms to detect tra): for passing it, with CitizenGO's position."
@@ -3918,7 +3924,9 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Medium confidence: broad facilitation offence could catch humanitarian actors.)"
 
   - key: "2d5c9c42-272a-4de5-b34d-81ca4306fd86"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     yea: 2
     nay: -2
     why_yea: "Voted Voor on 2025Z18907 (Implements EU Directive 2024/1712 strengthening prevention of trafficking and protection o): for passing it, with CitizenGO's position."
@@ -3975,7 +3983,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "5416a403-cc30-48f3-a092-b9781ce6b303"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     yea: 2
     nay: -2
     why_yea: "Voted Voor on 2026Z20238 (Asks that reducing demand for services of trafficking victims be a theme in the Together a): for passing it, with CitizenGO's position."

@@ -514,11 +514,11 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "XXVIII/I/525@BR/BRSITZ/993#22"
-    status: draft
-    yea: -2
-    nay: 2
-    why_yea: "Voted Dafür on XXVIII/I/525 (Lets assisted-suicide declarations be renewed for five years by a simplified doctor's conf): for passing it, against CitizenGO's position."
-    why_nay: "Voted Dagegen on XXVIII/I/525 (Lets assisted-suicide declarations be renewed for five years by a simplified doctor's conf): against passing it, with CitizenGO's position."
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
+    placeable: false
+    reason: "Unanimous (56-0) no-objection vote in the Bundesrat: it tells no member apart. Not placeable (Chris, decisions page, 28 October 2026)."
     title: "Antrag, keinen Einspruch zu erheben,"
     "on": "Sterbeverfügungsgesetz-Novelle 2026 – StVfG-Nov 2026"
     dated: "2026-07-15"

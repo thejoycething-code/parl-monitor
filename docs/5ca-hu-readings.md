@@ -43,19 +43,16 @@ Counts: 0 proposed, 0 procedural (evidence only), 20 need reading, 12 confirmed 
   - Meaning: **Igen** = to adopt a minority amendment (rejected in committee, kept to a vote by its author) to T/122 (Hate-inciting political advertising; enacted as Act XX of 2026); **Nem** = against adopting it. _(by rule, from the vote's wording and the bill)_
 - `2026.06.23.10:40:39` 2026-06-23 túlterjeszkedő módosító javaslat elfogadva [amendment]: An amendment, an article or one point ('túlterjeszkedő módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - **Read, side unclear:** Official motion text on parlament.hu could not be read because the site showed a bot check, so the amendment content is unknown.
-  - Meaning: **Igen** = to adopt the amendment, going beyond the scope of the bill, to the bill on curbing hate-inciting political advertising; **Nem** = to reject that amendment, leaving the bill on hate-inciting political advertising as it stood without it. _(read by the free session judge)_
+  - Meaning: **Igen** = to adopt the amendment or part put to the vote (“túlterjeszkedő módosító javaslat elfogadva”) on T/122 (Hate-inciting political advertising; enacted as Act XX of 2026); **Nem** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `2026.06.23.10:40:01` 2026-06-23 bizottsági javaslat túlterjeszkedő módosító javaslat tárgyalására elfogadva [amendment]: An amendment, an article or one point ('bizottsági javaslat túlterjeszkedő módosító javaslat tárgyalására elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - **Read, side unclear:** Official motion text on parlament.hu could not be read because the site showed a bot check, so the amendment content is unknown.
-  - Meaning: **Igen** = to accept the committee's proposal to debate an amendment that goes beyond the scope of the bill on curbing hate-inciting political advertising; **Nem** = to reject the committee's proposal to debate the amendment that goes beyond the scope of the political advertising bill. _(read by the free session judge)_
+  - Meaning: **Igen** = to adopt the amendment or part put to the vote (“bizottsági javaslat túlterjeszkedő módosító javaslat tárgyalására…”) on T/122 (Hate-inciting political advertising; enacted as Act XX of 2026); **Nem** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `2026.06.23.10:39:06` 2026-06-23 túlterjeszkedő módosító javaslat szabályszerű [amendment]: An amendment, an article or one point ('túlterjeszkedő módosító javaslat szabályszerű'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - **Read, side unclear:** Official motion text on parlament.hu could not be read because the site showed a bot check, so the amendment content is unknown.
-  - Meaning: **Igen** = to rule that an amendment going beyond the scope of the bill on curbing hate-inciting political advertising was in order under parliamentary procedure; **Nem** = to rule that the amendment going beyond the scope of the political advertising bill was not in order under parliamentary procedure. _(read by the free session judge)_
+  - Meaning: **Igen** = to adopt the amendment or part put to the vote (“túlterjeszkedő módosító javaslat szabályszerű”) on T/122 (Hate-inciting political advertising; enacted as Act XX of 2026); **Nem** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `2026.06.22.16:07:12` 2026-06-22 Országgyűlés az interpellációs választ elfogadta [other]: The kind of vote could not be read from its wording ('Országgyűlés az interpellációs választ elfogadta'): read the question put, then write yea/nay.
-  - Meaning: **Igen** = to accept the government's answer to a parliamentary question asking whether it will make the abortion pill accessible; **Nem** = to reject the government's answer to the parliamentary question on making the abortion pill accessible. _(read by the free session judge)_
 - `2026.06.08.16:04:34` 2026-06-08 Országgyűlés az interpellációs választ elfogadta [other]: The kind of vote could not be read from its wording ('Országgyűlés az interpellációs választ elfogadta'): read the question put, then write yea/nay.
-  - Meaning: **Igen** = to accept the government's answer to a parliamentary question asking what the Tisza government thinks about same-sex marriage; **Nem** = to reject the government's answer to the parliamentary question on its view of same-sex marriage. _(read by the free session judge)_
 - `2026.06.01.16:02:22` 2026-06-01 Országgyűlés az interpellációs választ elfogadta [other]: The kind of vote could not be read from its wording ('Országgyűlés az interpellációs választ elfogadta'): read the question put, then write yea/nay.
-  - Meaning: **Igen** = to accept the government's answer to a parliamentary question asking who will protect parents' rights in their children's sex education; **Nem** = to reject the government's answer to the parliamentary question on protecting parents' rights in children's sex education. _(read by the free session judge)_
 
 ## Confirmed
 
@@ -127,6 +124,6 @@ Counts: 0 proposed, 0 procedural (evidence only), 20 need reading, 12 confirmed 
 ## Bill directions on file (inputs to the drafts; they place nobody)
 
 - `T/122` against: Hate-inciting political advertising; enacted as Act XX of 2026. (confirmed)
-- `T/294` with: Bans symbols 'referring to sexual and gender orientations' (the rainbow-flag ban). Not in the gazette by 9 October 2026. (draft)
+- `T/294` with: Bans symbols 'referring to sexual and gender orientations' (the rainbow-flag ban). Not in the gazette by 9 October 2026. (confirmed)
 - `T/123` with: Abolishes the Sovereignty Protection Office set up in 2023 to investigate foreign-funded NGOs and media; passing it removes a tool for surveilling civil society and campaigners. (confirmed)
 
