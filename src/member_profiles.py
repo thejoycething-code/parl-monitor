@@ -1012,14 +1012,18 @@ SPECS = {
                    "member and are shown as recorded."),
     "be": Spec(
         "be", "SELECT member_key, name, party_group, 'Chambre / Kamer', NULL, current "
-              "FROM be_members",
+              "FROM be_members UNION ALL SELECT senator_key, name, party, 'Sénat / Senaat', "
+              "designation, current FROM be_senators",
         sql_positions("SELECT member_key, member_name, group_seen, position FROM be_votes "
                       "WHERE division_key = ?"),
         basis="as_listed",
         listed_label="the member's group when the vote was stored, not party at the vote, X6",
         authored=_be_authored,
         party_note="The Chamber's vote lists print names only; the group shown is the "
-                   "member's group when the vote was stored."),
+                   "member's group when the vote was stored. Senators (stored since 28 "
+                   "October 2026) carry the party the Dutch Wikipedia's list of the 2024-2029 "
+                   "Senate prints, as listed; the Senate's own site refuses programs, and its "
+                   "rare votes are not read."),
     # Germany (16 October 2026, branch de-ca-gaps): the Bundestag's current
     # members, every recorded position on a vote on our ground through the
     # reader adapter src/editions/de.py. abgeordnetenwatch names the Fraktion

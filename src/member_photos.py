@@ -589,6 +589,51 @@ def _commons_index(cc, chamber, cfg):
     return index
 
 
+# Belgium, Senate (28 October 2026: Chris, "Store senators, cards and
+# portraits"). The Senate's own portraits ("Copyright : Guy Goossens - Sénat de
+# Belgique", internal use signed by Chris on 28 October 2026) sit on
+# www.senate.be, which answers every program with a Cloudflare challenge (our
+# user agent and a browser one alike), and a challenge is never passed. So
+# each sitting senator's Wikidata item (be_senators.senator_key, from
+# tools/be_senators.py) names its P18 image on Wikimedia Commons, read with
+# the same free-licence rule and per-photo credit as the other Commons routes.
+# The key is the item itself, so nothing is matched by name: one SPARQL
+# request for the items' images, one Commons request per 50 files.
+BE_SENATE_IMAGES = ("SELECT ?item ?image WHERE {{\n  VALUES ?item {{ {0} }}\n"
+                    "  ?item wdt:P18 ?image .\n}}")
+
+
+def be_senate_images_url(qids):
+    q = BE_SENATE_IMAGES.format(" ".join("wd:" + k for k in sorted(qids)))
+    return "https://query.wikidata.org/sparql?format=json&query=" + quote(q, safe="")
+
+
+def parse_item_images(reply):
+    """{QID: Commons file name} from a SPARQL reply; the first image per item."""
+    from src import wikidata_members as wm
+    out = {}
+    for b in ((reply or {}).get("results") or {}).get("bindings") or []:
+        qid = ((b.get("item") or {}).get("value") or "").rsplit("/", 1)[-1]
+        f = wm.file_name((b.get("image") or {}).get("value"))
+        if re.fullmatch(r"Q\d+", qid) and f:
+            out.setdefault(qid, f)
+    return out
+
+
+def _be_senate_index(client, members, log):
+    _wikimedia_pace(client)
+    qids = [k for k in members if re.fullmatch(r"Q\d+", str(k))]
+    if not qids:
+        return {}
+    images = parse_item_images(client.get_json(be_senate_images_url(qids), FEED,
+                                               "wikidata-be-senate", archive=False))
+    info = commons_files(client, sorted(set(images.values())), "commons-be-senate")
+    out = {k: dict(info[f], qid=k) for k, f in images.items() if f in info}
+    log("  member-photos be Senate: {0} sitting senator(s), {1} with an image on Wikidata, "
+        "{2} freely licensed".format(len(qids), len(images), len(out)))
+    return out
+
+
 # Italy, Senate: dati.senato.it names each senator's portrait (foaf:depiction,
 # read 22 October 2026: senatore/28543 -> www.senato.it/leg/19/Immagini/
 # Senatori/00028543.jpg), so the URL is built from the store's key 'S:<id>'.
@@ -931,6 +976,14 @@ ROUTES = {
                            "https://www.lachambre.be/kvvcr/showpage.cfm?section=/depute&"
                            "language=fr&cfm=cvview54.cfm?key={k}&lactivity=" + BE_LEG,
                            r"[0-9A-Za-z]{3,8}")),
+        _r("be", "Sénat / Senaat", "8e législature (2024-2029)", "attribution",
+           "free licences only (CC0, public domain, CC BY, CC BY-SA), each photo's own, "
+           "from Wikimedia Commons via Wikidata",
+           COMMONS_TERMS,
+           "Wikimedia Commons (each photo's author and licence on its card and the photo "
+           "credits page)",
+           "SELECT senator_key, name, NULL FROM be_senators WHERE current = 1",
+           photo=_commons_photo, index=_be_senate_index, per_photo=True),
     ],
     "at": [
         _r("at", "Nationalrat and Bundesrat", "XXVIII. GP", "internal", _P["at"].licence,
