@@ -205,7 +205,7 @@ def join_members(members, names):
     return out
 
 
-HOLE = (2004, 2011)          # general elections not yet held: Elections Canada's older files are another format
+HOLE = (2004, 2011)          # the general elections a store may not hold yet (read since 28 October 2026)
 
 
 def _year(label):
@@ -259,9 +259,11 @@ def story(by, ladder=None):
     shown = [f for f in fc if any(series[x].get(f, 0) >= 5 for x in elections)]
     runs = []
     oldest = next((k for k in elections if k != NOTIONAL), None) or (every[-1] if every else None)
-    # The 2004-2011 general elections are not held yet (HOLE): a run never
+    # Where the store does not hold the 2004-2011 general elections (HOLE: a
+    # store from before they were read), a run never
     # crosses them, so "held since" claims nothing the record does not show.
-    hole = bool(oldest) and _year(oldest) < HOLE[0] and any(_year(k) > HOLE[1] for k in elections)
+    hole = bool(oldest) and _year(oldest) < HOLE[0] and any(_year(k) > HOLE[1] for k in elections) \
+        and not any(HOLE[0] <= _year(k) <= HOLE[1] for k in (ladder or {}))
     if hole:
         oldest = next(k for k in elections if _year(k) > HOLE[1])
     for label in reversed(every):
@@ -512,7 +514,8 @@ def _results_table(rows, fc):
     if w.get("src") == WIKIPEDIA:
         return t + ('</table><span class="cs-note">Source: <a href="{0}">Wikipedia</a> (CC BY-SA 4.0), the article on the riding of '
                     'this name</span>').format(e(w["url"] or "#"))
-    how = {"same name": " · the riding of the same name on the 2013 boundaries ({0})".format(e(w.get("seat") or "")),
+    order = "2003" if (w.get("day") or "9") < "2015-10-19" else "2013"
+    how = {"same name": " · the riding of the same name on the {0} boundaries ({1})".format(order, e(w.get("seat") or "")),
            "transposition": " · Elections Canada's transposition of the 2021 vote to today's boundaries"}.get(w.get("link"), "")
     return t + '</table><span class="cs-note">Source: <a href="{0}">Elections Canada</a>{1}</span>'.format(e(w["url"] or "#"), how)
 
@@ -585,7 +588,7 @@ def seat_page(code, s, by, past, built, ladder=None):
                 if k == "2025" and NOTIONAL in by:
                     nxt = NOTIONAL
                 won = [x for x in by[k] if x["won"]] or by[k][:1]
-                gain = nxt and winners[k] != winners[nxt] and not (_year(nxt) < HOLE[0] and _year(k) > HOLE[1])
+                gain = nxt and winners[k] != winners[nxt] and not (st and st["hole"] and _year(nxt) < HOLE[0] and _year(k) > HOLE[1])
                 summary = "<b>{0}</b> · {1} <span class=\"cs-mu\">({2})</span>{3}".format(
                     e(uk.title_of(k)), e(" and ".join(x["cand"] for x in won)), e(won[0]["p"]),
                     ' <span class="sp-gain">gain</span>' if gain else "")
@@ -616,7 +619,7 @@ def seat_page(code, s, by, past, built, ladder=None):
         chart_card = ('<div class="sp-card"><h3>Vote share since {0} <span class="cs-seg" id="sp-pick"><button data-k="A" class="on">Lines</button>'
                       '<button data-k="C">Majority</button><button data-k="T">Table</button></span></h3><div class="sp-chart" id="sp-chart"></div>'
                       '<div class="cs-leg" id="sp-leg"></div><span class="cs-note">Our chart of general elections: Elections Canada\'s official results '
-                      'from 2015{1}. Before 2025 the riding is the one of the same name, or, where the name changed, the 2021 result transposed '
+                      'from 2004{1}. Before 2025 the riding is the one of the same name (on the 2003 boundaries to 2011, the 2013 ones from 2015), or, where the name changed, the 2021 result transposed '
                       'to today\'s boundaries ("2021 notional"). Conservative includes the Progressive Conservatives and the historical Conservatives; '
                       'NDP includes the CCF; Reform / Alliance is the Reform Party and the Canadian Alliance. The larger point is the winner. '
                       'By-elections are in the results below.{2}</span></div>').format(
