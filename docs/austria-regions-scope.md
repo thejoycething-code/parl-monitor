@@ -214,7 +214,7 @@ data beyond the introducers' names the Landtage print on each document.
    user-agent exceptions in `src/http.py` are). The parser and test are
    ready.
 2. **Kärnten and Tirol** stay out unless their Landtage open their
-   robots.txt. Tirol's consultation-drafts page is open: worth a reader?
+   robots.txt. Tirol's consultation-drafts page: read since 28 October 2026 (below).
 3. **Salzburg's robots.txt answered 503** (12 October 2026). Changed the
    same day: `src/prov_fetch.py` now reads a 5xx or unreachable robots.txt
    as Disallow: / (RFC 9309 2.3.1), so Salzburg is skipped, with a gap line,
@@ -261,12 +261,33 @@ against as printed, and the Landtag's own words verbatim.
 ## Tirol (28 October 2026)
 
 Chris chose "build it" for a reader of Tirol's open consultation-drafts page
-(`tirol-reader`). The Tiroler Landtag's own system stays closed
-(`lte.tirol.gv.at`, Disallow: /). The reader waits on one probe of
-`www.tirol.gv.at/buergerservice/landesgesetze-verordnungen-und-richtlinien/
-gesetzentwuerfe-in-begutachtung/` from a machine that can reach it (the
-cloud session's network refuses Austrian government hosts), to save the
-page as a fixture and parse it.
+(`tirol-reader`). Probed the same day from Chris's Mac through the
+collector's own client (robots.txt first, the honest user agent, three
+requests): `www.tirol.gv.at/robots.txt` allows
+`/buergerservice/landesgesetze-verordnungen-und-richtlinien/gesetzentwuerfe-
+in-begutachtung/` (it bars `/*.html`, `/index.php*`, `/?id=*` and a list of
+newsletters, none used).
+
+- **What the page gives**: one TYPO3 block, "Laufende Begutachtungsverfahren",
+  ten drafts on 28 October 2026, newest first. Each is an `<h3>` with the
+  title and "Fassung: 8. Oktober 2026 - Begutachtungsfrist: 5. November
+  2026"; both link to the Landtag's `lte.tirol.gv.at/public/ggs/
+  risLink.xhtml?gn=<Zl.>&gj=<year>`. A draft sent on to the Landtag stays
+  listed, followed by "(in parlamentarischer Behandlung,
+  Regierungsvorlage dem Landtag zugeleitet)". No department, no PDFs, no
+  archive, no detail page on www.tirol.gv.at: the texts are all on lte,
+  which is never fetched (robots.txt Disallow: /).
+- **Built**: `read_tir_beg` and `parse_tir_begutachtung` in
+  tools/at_landtage.py, stored as the pseudo-Land `tir-beg` (source
+  `begutachtung`, kind `consultation`, key `tir-beg/<gj>/<gn>`, dated by the
+  Fassung, `date_basis` 'consultation'), the status the Begutachtungsfrist
+  or the Landtag line. One request a run. The Tiroler Landtag (`tir`) stays
+  in `BLOCKED`, and Coverage still says so.
+- **Edition**: a draft on our ground or watched is shown in the Landtage
+  section as "Tirol, Landesregierung (Begutachtung): draft law in
+  consultation", dated "put out for consultation". On 28 October none of
+  the ten was on our ground (the nearest, a change to the Kinderbildungs-
+  und Kinderbetreuungsgesetz, already sent to the Landtag).
 
 No new Mini job: the step runs inside `jobs/at-weekly.sh` (Mini first,
 `.github/workflows/at-weekly.yml` as the backup), so nothing to install.
