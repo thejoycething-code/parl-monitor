@@ -100,7 +100,7 @@ SCHEMA = (
     # publishes a member's own vote, so no row here becomes a member
     # position or a score (a rule uses only a member's own vote).
     """CREATE TABLE IF NOT EXISTS atl_votes (
-        vote_key     TEXT PRIMARY KEY,   -- '<item_key>@<ISO date>', e.g. 'ooe/XXIX/1393/2026@2026-07-09'
+        vote_key     TEXT PRIMARY KEY,   -- '<item_key>@<ISO date>' ('ooe/XXIX/1393/2026@2026-07-09'); a second decision that day '...#2'
         item_key     TEXT NOT NULL,      -- atl_items.item_key the decision is printed on
         land         TEXT NOT NULL,      -- 'ooe', 'stmk'
         date         TEXT,               -- ISO: the sitting that decided

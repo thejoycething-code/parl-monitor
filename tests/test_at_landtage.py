@@ -542,6 +542,58 @@ class LandVotes(unittest.TestCase):
     """Phase 2 (28 October 2026): every Oberösterreich and Steiermark decision,
     by Klub, into atl_votes; never a member position."""
 
+    def setUp(self):
+        # The fixtures' runs are dated 12 October, before phase 2 began; the
+        # one-off catch-up of pages read before then is tested on its own.
+        self._since = atl.VOTES_SINCE
+        atl.VOTES_SINCE = "2026-01-01"
+
+    def tearDown(self):
+        atl.VOTES_SINCE = self._since
+
+    def test_two_decisions_at_one_sitting_keep_two_rows(self):
+        conn = fresh_db()
+        page = ("<p>09.07.2026 Antrag abgelehnt - mehrstimmig - Dafür: GRÜNE / Dagegen: ÖVP, FPÖ "
+                "09.07.2026 Antrag angenommen - einstimmig Impressum</p>")
+        atl.store_votes(conn, "ooe", "ooe/XXIX/1/2026", "u", atl.parse_ooe_votes(page), TODAY)
+        got = [tuple(r) for r in conn.execute("SELECT vote_key, result FROM atl_votes "
+                                              "ORDER BY vote_key")]
+        self.assertEqual(got, [("ooe/XXIX/1/2026@2026-07-09", "rejected"),
+                               ("ooe/XXIX/1/2026@2026-07-09#2", "adopted")])
+
+    def test_a_store_read_before_phase_2_catches_up_once(self):
+        atl.VOTES_SINCE = self._since
+        conn = fresh_db()
+        ins = ("INSERT INTO atl_items (item_key, land, source, kind, status, url, first_seen, "
+               "detail_read, areas) VALUES (?, 'stmk', 'landtag', 'decision', ?, ?, ?, ?, '[2]')")
+        conn.execute(ins, ("stmk/XIX/1/6", "Landtagsbeschluss Nr. 1", "https://x/1", "2025-01-01",
+                           "2026-10-12"))
+        conn.execute(ins, ("stmk/XIX/2/6", "Landtagsbeschluss Nr. 2", "https://x/2", "2025-01-01",
+                           "2026-10-29"))
+        due = atl.due_details(conn, "stmk", [], "2026-11-02")
+        self.assertEqual(due, [("stmk/XIX/1/6", "https://x/1")])
+        # Once it has a vote, it is not read again.
+        atl.store_votes(conn, "stmk", "stmk/XIX/1/6", "https://x/1",
+                        [{"date": "2026-01-01", "result": "adopted", "unanimous": 1, "for": [],
+                          "against": [], "recorded": "x"}], "2026-11-02")
+        self.assertEqual(atl.due_details(conn, "stmk", [], "2026-11-02"), [])
+
+    def test_a_backlog_past_the_cap_rotates(self):
+        conn = fresh_db()
+        n = atl.MAX_VOTE_DETAILS + 10
+        for i in range(n):
+            conn.execute("INSERT INTO atl_items (item_key, land, source, kind, url, first_seen, "
+                         "detail_read, areas) VALUES (?, 'ooe', 'landtag', 'motion', ?, ?, ?, '[]')",
+                         ("ooe/XXIX/{0}/2026".format(100 + i), "https://x/{0}".format(i),
+                          "2026-10-01", "2026-10-05"))
+        first = atl.due_details(conn, "ooe", [], TODAY)
+        for key, _ in first:
+            conn.execute("UPDATE atl_items SET detail_read=? WHERE item_key=?", (TODAY, key))
+        later = atl.due_details(conn, "ooe", [], "2026-10-19")
+        self.assertEqual(len(first), atl.MAX_VOTE_DETAILS)
+        self.assertEqual({k for k, _ in later[:10]}, {"ooe/XXIX/{0}/2026".format(100 + i)
+                                                     for i in range(atl.MAX_VOTE_DETAILS, n)})
+
     def test_ooe_decision_lines(self):
         got = atl.parse_ooe_votes(fx("ooe-detail-law.html"))
         self.assertEqual(len(got), 1)

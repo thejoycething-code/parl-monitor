@@ -111,6 +111,7 @@ DETAIL_REFRESH_DAYS = 7     # an open item on our ground has its page re-read we
 DETAIL_MAX_AGE_DAYS = 120   # ...while it was listed in the last four months
 MAX_DETAILS = 60            # per Land per run; the clock is the real bound
 MAX_VOTE_DETAILS = 40       # phase 2: pages read for decisions off our ground, per Land per run
+VOTES_SINCE = "2026-10-28"  # phase 2 began: a page read before it is read once more for its votes
 WIEN_MAX_PAGES = {"wien": 25, "wien-gr": 40}    # INFODAT's 20-row pages per run
 WIEN_COMMITTEE = {"wien": "L", "wien-gr": "G"}  # Landtag, Gemeinderat
 
@@ -859,23 +860,34 @@ def due_details(conn, land, rows, today):
     day = datetime.date.fromisoformat(today)
     week = (day - datetime.timedelta(days=DETAIL_REFRESH_DAYS)).isoformat()
     recent = (day - datetime.timedelta(days=DETAIL_MAX_AGE_DAYS)).isoformat()
+    voted = {k for (k,) in conn.execute("SELECT DISTINCT item_key FROM atl_votes WHERE land=?",
+                                        (land,))} if votes else set()
     ours, rest = [], []
     for key, areas, read, kind, status, url, first in conn.execute(
             "SELECT item_key, areas, detail_read, kind, status, url, first_seen FROM atl_items "
             "WHERE land=? AND source='landtag' ORDER BY item_key", (land,)):
         mine = on_our_ground(json.loads(areas or "[]")) or key in atl_store.watchlist()
+        bears = votes and kind in VOTE_KINDS[land]
+        # A page read before phase 2 began, with no vote stored: read once more
+        # for its decision, however old or closed (an existing store's upgrade).
+        catch_up = bears and key not in voted and bool(url) and (read or "") < VOTES_SINCE
         if key in detail_url:
             url = detail_url[key]
-        elif not (votes and kind in VOTE_KINDS[land] and (first or "") >= recent and url):
+        elif not (catch_up or (bears and (first or "") >= recent and url)):
             continue
-        if not (mine or (votes and kind in VOTE_KINDS[land])):
+        if not (mine or bears):
             continue
         # Only bills and motions move; a question, an answer, a report or a
         # decision is read once. An item the source calls done is not re-read.
         closed = kind not in ("bill", "motion") or bool(re.search(
             r"abgeschlossen|erledigt|100%|Landtagsbeschluss|dealt with", status or "", re.I))
-        if read is None or (not closed and read <= week):
-            (ours if mine else rest).append((key, url))
+        if read is None or catch_up or (not closed and read <= week):
+            (ours if mine else rest).append((read or "", key, url))
+    # Least lately read first, so a backlog past the cap rotates, never starves.
+    ours.sort()
+    rest.sort()
+    ours = [(k, u) for _r, k, u in ours]
+    rest = [(k, u) for _r, k, u in rest]
     return ours[:MAX_DETAILS] + rest[:MAX_VOTE_DETAILS]
 
 
@@ -887,9 +899,14 @@ def store_votes(conn, land, key, url, votes, today):
     """Upsert a page's decisions into atl_votes; returns how many."""
     d = atl_store.dumps
     n = 0
+    per_day = {}
     for v in votes:
         if not v.get("date"):
             continue
+        # Two decisions at one sitting (a motion and its amendment) keep two
+        # rows: the second is '<key>@<date>#2', in the page's order.
+        per_day[v["date"]] = per_day.get(v["date"], 0) + 1
+        nth = per_day[v["date"]]
         conn.execute(
             "INSERT INTO atl_votes (vote_key, item_key, land, date, result, unanimous, "
             "klubs_for, klubs_against, recorded, url, first_seen, last_seen) VALUES "
@@ -897,8 +914,8 @@ def store_votes(conn, land, key, url, votes, today):
             "result=excluded.result, unanimous=excluded.unanimous, "
             "klubs_for=excluded.klubs_for, klubs_against=excluded.klubs_against, "
             "recorded=excluded.recorded, url=excluded.url, last_seen=excluded.last_seen",
-            ("{0}@{1}".format(key, v["date"]), key, land, v["date"], v["result"],
-             v["unanimous"], d(v["for"]), d(v["against"]), v["recorded"], url, today, today))
+            ("{0}@{1}{2}".format(key, v["date"], "" if nth == 1 else "#{0}".format(nth)),
+             key, land, v["date"], v["result"], v["unanimous"], d(v["for"]), d(v["against"]), v["recorded"], url, today, today))
         n += 1
     return n
 
