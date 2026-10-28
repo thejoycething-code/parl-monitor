@@ -12,17 +12,47 @@ change only at a review, so re-run by hand when one lands).
   context.geojson      Natural Earth admin-0 (public domain): Ireland and the
                        Isle of Man, drawn grey around the UK, {n}
 
+    python3 tools/fetch_boundaries.py --ca [--ca-zip FederalElectoralDistricts_SHP.zip]
+
+  ca-fed.geojson       Elections Canada, Federal Electoral Districts, 2023
+                       Representation Order (open.canada.ca dataset 18bf3ea7,
+                       Open Government Licence - Canada), 343 districts,
+                       {cd: district number, n, nf: French name, x, y: label point}
+                       (28 October 2026, the Canada edition's Constituencies page).
+
 ONS Open Geography is Open Government Licence; the map credits both. Shapes
 are the ONS's own generalised versions, coordinates rounded to 4 places
 (about 10 m), which keeps the five files under 2 MB together.
+
+CANADA (--ca). Elections Canada publishes the districts only as a 10 MB
+shapefile in Statistics Canada's Lambert projection (NAD83), and the Mini
+has no GDAL, pyproj or shapely, so this reads it in pure Python: the .dbf
+and .shp records, the projection inverted from the .prj's own parameters
+(Lambert conformal conic, Snyder 1987; NAD83 is WGS84 at map scale), holes
+given to the outer ring holding them. Simplification is TOPOLOGY-AWARE:
+the rings are cut into arcs at every vertex where more than two edges meet,
+each arc is simplified once (Douglas-Peucker, CA_TOLERANCE metres, ends
+kept) and both neighbours reuse that one result, so no slivers or gaps
+open between districts. Islands smaller than CA_MIN_AREA go (a district's
+largest ring always stays). Six multi-part districts repeat their name
+comma-joined in the .dbf ("Halifax,Halifax"): the first is the name. The
+zip is not kept (data/raw would grow by 10 MB a review); www12.statcan.gc.ca
+is not used (Cloudflare challenge). Boundaries change only at a
+redistribution, so this is run by hand when one lands.
 """
 
 from __future__ import annotations
 
+import io
 import json
+import math
 import os
+import re
+import struct
 import sys
+import time
 import urllib.request
+import zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "data", "geo")
@@ -65,6 +95,318 @@ def write(name, features):
     print("%-18s %4d features  %7d bytes" % (name, len(features), os.path.getsize(path)))
 
 
+# -- Canada: Elections Canada's shapefile, read in pure Python ------------------
+
+CA_SHP = "https://www.elections.ca/res/cir/mapsCorner/edb/FederalElectoralDistricts_SHP.zip"
+CA_UA = "CitizenGO-ParlMonitor/1.0 (contact: cjoyce@citizengo.net)"
+CA_TOLERANCE = 350.0         # metres, Douglas-Peucker, per shared arc
+CA_MIN_AREA = 4e6            # m2: smaller islands are dropped (never a district's largest ring)
+CA_PLACES = 4                # decimal places of a degree, about 10 m
+CA_MAX_LAT = 84.0            # Nunavut's district runs to the Pole, which Web Mercator cannot draw: cut at 84 N, all sea
+# NAD83 / Statistics Canada Lambert, used when a .prj does not say otherwise
+LCC_DEFAULT = {"a": 6378137.0, "invf": 298.257222101, "lat1": 49.0, "lat2": 77.0, "lat0": 63.390675,
+               "lon0": -91.8666666666667, "fe": 6200000.0, "fn": 3000000.0}
+
+
+def prj_params(text):
+    """Lambert conformal conic parameters from an ESRI .prj (LCC_DEFAULT where absent)."""
+    out = dict(LCC_DEFAULT)
+    if not text:
+        return out
+    m = re.search(r'SPHEROID\["[^"]*",\s*([\d.]+),\s*([\d.]+)', text)
+    if m:
+        out["a"], out["invf"] = float(m.group(1)), float(m.group(2))
+    names = {"False_Easting": "fe", "False_Northing": "fn", "Central_Meridian": "lon0",
+             "Standard_Parallel_1": "lat1", "Standard_Parallel_2": "lat2", "Latitude_Of_Origin": "lat0"}
+    for name, value in re.findall(r'PARAMETER\["([^"]+)",\s*(-?[\d.]+)\]', text):
+        if name in names:
+            out[names[name]] = float(value)
+    return out
+
+
+def lcc_inverse(params):
+    """(x, y) metres -> (lon, lat) degrees for a two-parallel Lambert conformal conic."""
+    a = params["a"]
+    f = 1 / params["invf"]
+    e = math.sqrt(2 * f - f * f)
+    lat1, lat2, lat0, lon0 = (math.radians(params[k]) for k in ("lat1", "lat2", "lat0", "lon0"))
+
+    def m(p):
+        return math.cos(p) / math.sqrt(1 - e * e * math.sin(p) ** 2)
+
+    def t(p):
+        return math.tan(math.pi / 4 - p / 2) / ((1 - e * math.sin(p)) / (1 + e * math.sin(p))) ** (e / 2)
+    n = (math.log(m(lat1)) - math.log(m(lat2))) / (math.log(t(lat1)) - math.log(t(lat2))) if lat1 != lat2 else math.sin(lat1)
+    F = m(lat1) / (n * t(lat1) ** n)
+    r0 = a * F * t(lat0) ** n
+    fe, fn = params["fe"], params["fn"]
+
+    def inv(x, y):
+        x, y = x - fe, r0 - (y - fn)
+        r = math.copysign(math.hypot(x, y), n)
+        theta = math.atan2(x, y) if n > 0 else math.atan2(-x, -y)
+        tt = (r / (a * F)) ** (1 / n)
+        p = math.pi / 2 - 2 * math.atan(tt)
+        for _ in range(10):
+            es = e * math.sin(p)
+            p = math.pi / 2 - 2 * math.atan(tt * ((1 - es) / (1 + es)) ** (e / 2))
+        return math.degrees(theta / n + lon0), math.degrees(p)
+    return inv
+
+
+def read_dbf(data):
+    """[{field: text}] from a dBASE III table (the .dbf beside a shapefile)."""
+    nrec, hlen, rlen = struct.unpack("<IHH", data[4:12])
+    fields = [(data[i:i + 11].split(b"\0")[0].decode("latin-1"), data[i + 16]) for i in range(32, hlen - 1, 32)]
+    out = []
+    for r in range(nrec):
+        off = hlen + r * rlen + 1
+        rec = {}
+        for name, size in fields:
+            rec[name] = data[off:off + size].decode("utf-8", "replace").strip()
+            off += size
+        out.append(rec)
+    return out
+
+
+def read_shp(data):
+    """[[ring, ...] per record] of a polygon shapefile, each ring a list of (x, y)."""
+    out, pos = [], 100
+    while pos + 8 <= len(data):
+        _num, words = struct.unpack(">II", data[pos:pos + 8])
+        body = data[pos + 8:pos + 8 + words * 2]
+        pos += 8 + words * 2
+        if len(body) < 44 or struct.unpack("<i", body[:4])[0] == 0:
+            out.append([])
+            continue
+        nparts, npoints = struct.unpack("<ii", body[36:44])
+        parts = list(struct.unpack("<%di" % nparts, body[44:44 + 4 * nparts])) + [npoints]
+        xy = struct.unpack("<%dd" % (2 * npoints), body[44 + 4 * nparts:44 + 4 * nparts + 16 * npoints])
+        out.append([[(xy[2 * k], xy[2 * k + 1]) for k in range(parts[i], parts[i + 1])] for i in range(nparts)])
+    return out
+
+
+def signed_area(ring):
+    return sum(ring[i][0] * ring[i + 1][1] - ring[i + 1][0] * ring[i][1] for i in range(len(ring) - 1)) / 2.0
+
+
+def douglas_peucker(pts, tol):
+    """pts with its ends kept and every point within tol of the kept line dropped."""
+    if len(pts) < 3:
+        return list(pts)
+    keep = [False] * len(pts)
+    keep[0] = keep[-1] = True
+    stack = [(0, len(pts) - 1)]
+    while stack:
+        i, j = stack.pop()
+        (x1, y1), (x2, y2) = pts[i], pts[j]
+        dx, dy = x2 - x1, y2 - y1
+        length = math.hypot(dx, dy)
+        best, at = 0.0, None
+        for k in range(i + 1, j):
+            px, py = pts[k]
+            d = abs(dy * (px - x1) - dx * (py - y1)) / length if length > 1e-9 else math.hypot(px - x1, py - y1)
+            if d > best:
+                best, at = d, k
+        if at is not None and best > tol:
+            keep[at] = True
+            stack += [(i, at), (at, j)]
+    return [p for p, k in zip(pts, keep) if k]
+
+
+def _clean(ring):
+    pts = [(round(x, 3), round(y, 3)) for x, y in ring]       # a shared vertex is the same millimetre on both sides
+    out = [pts[0]]
+    for p in pts[1:]:
+        if p != out[-1]:
+            out.append(p)
+    if out[0] != out[-1]:
+        out.append(out[0])
+    return out
+
+
+def topo_simplify(shapes, tol):
+    """Simplify every ring of every shape so that a border two shapes share is
+    simplified once, the same for both: rings are cut into arcs at their
+    nodes (a vertex with more than two distinct neighbours over all rings),
+    each arc is simplified with its ends kept, and the result is cached
+    under the arc's canonical direction. A ring with no node (an island, or
+    an enclave whose border is one other shape's hole) is one closed arc,
+    canonicalised by its smallest point and direction."""
+    rings = [[_clean(r) for r in shape] for shape in shapes]
+    nb, nodes = {}, set()
+    for shape in rings:
+        for ring in shape:
+            for i in range(len(ring) - 1):
+                for p, q in ((ring[i], ring[i + 1]), (ring[i + 1], ring[i])):
+                    if p in nodes:
+                        continue
+                    cur = nb.get(p)
+                    if cur is None:
+                        nb[p] = (q,)
+                    elif q in cur:
+                        continue
+                    elif len(cur) == 1:
+                        nb[p] = cur + (q,)
+                    else:
+                        nodes.add(p)
+                        del nb[p]
+    nodes |= {p for p, cur in nb.items() if len(cur) == 1}
+    cache = {}
+
+    def arc(seq):
+        seq = tuple(seq)
+        rev = seq[::-1]
+        key, flip = (seq, False) if seq <= rev else (rev, True)
+        got = cache.get(key)
+        if got is None:
+            got = cache[key] = douglas_peucker(list(key), tol)
+        return got[::-1] if flip else got
+
+    def ring_out(ring):
+        body = ring[:-1]
+        cut = [i for i, p in enumerate(body) if p in nodes]
+        if not cut:                     # a closed arc: start at its smallest point, in its smaller direction
+            k = body.index(min(body))
+            fwd = body[k:] + body[:k]
+            back = [fwd[0]] + fwd[1:][::-1]
+            canon = min(fwd, back)
+            got = cache.get(("ring", tuple(canon)))
+            if got is None:
+                got = cache[("ring", tuple(canon))] = douglas_peucker(canon + [canon[0]], tol)
+            # the canonical direction may be the other way round: keep the ring's
+            # own winding, which says whether it is an outer ring or a hole
+            return got if (signed_area(got) > 0) == (signed_area(ring) > 0) else got[::-1]
+        start = cut[0]
+        rot = body[start:] + body[:start] + [body[start]]
+        idx = [i for i, p in enumerate(rot) if p in nodes]
+        if idx[-1] != len(rot) - 1:
+            idx.append(len(rot) - 1)
+        out = [rot[0]]
+        for a, b in zip(idx, idx[1:]):
+            out += arc(rot[a:b + 1])[1:]
+        return out
+    return [[ring_out(r) for r in shape] for shape in rings]
+
+
+def _inside(pt, ring):
+    x, y = pt
+    hit, j = False, len(ring) - 1
+    for i in range(len(ring)):
+        xi, yi = ring[i]
+        xj, yj = ring[j]
+        if (yi > y) != (yj > y) and x < (xj - xi) * (y - yi) / (yj - yi) + xi:
+            hit = not hit
+        j = i
+    return hit
+
+
+def label_point(ring):
+    """A point for the district's label: the centroid of its largest ring, or,
+    where that falls outside (a crescent), the middle of the widest span of
+    the ring along the centroid's line of latitude."""
+    a = signed_area(ring)
+    if abs(a) < 1e-9:
+        return ring[0]
+    cx = sum((ring[i][0] + ring[i + 1][0]) * (ring[i][0] * ring[i + 1][1] - ring[i + 1][0] * ring[i][1])
+             for i in range(len(ring) - 1)) / (6 * a)
+    cy = sum((ring[i][1] + ring[i + 1][1]) * (ring[i][0] * ring[i + 1][1] - ring[i + 1][0] * ring[i][1])
+             for i in range(len(ring) - 1)) / (6 * a)
+    if _inside((cx, cy), ring):
+        return cx, cy
+    xs = sorted((ring[i][0] + (cy - ring[i][1]) * (ring[i + 1][0] - ring[i][0]) / (ring[i + 1][1] - ring[i][1]))
+                for i in range(len(ring) - 1) if (ring[i][1] > cy) != (ring[i + 1][1] > cy))
+    spans = [(xs[k + 1] - xs[k], (xs[k] + xs[k + 1]) / 2) for k in range(0, len(xs) - 1, 2)]
+    return (max(spans)[1], cy) if spans else (cx, cy)
+
+
+def polygons(rings, min_area):
+    """[[outer, hole, ...], ...] from a shape's simplified rings: shapefile
+    outers run clockwise, holes anticlockwise; each hole goes to the
+    smallest outer holding it. Rings under min_area go, except the largest.
+    Returns (polygons, the ring to label): the outer with the most vertices,
+    not the largest, because the districts run out over the water and a
+    bare offshore box (Sable Island in Halifax) can outsize the land."""
+    rings = [r for r in rings if len(r) >= 4]
+    if not rings:
+        return [], None
+    largest = max(rings, key=lambda r: abs(signed_area(r)))
+    outers = [r for r in rings if signed_area(r) <= 0 and (abs(signed_area(r)) >= min_area or r is largest)]
+    if not outers:
+        outers = [largest]
+    polys = [[o] for o in outers]
+    for r in rings:
+        if signed_area(r) > 0 and r is not largest and abs(signed_area(r)) >= min_area:
+            holders = [p for p in polys if _inside(r[0], p[0])]
+            if holders:
+                min(holders, key=lambda p: abs(signed_area(p[0]))).append(r)
+    return polys, max((p[0] for p in polys), key=len)
+
+
+def ca_features(dbf, shp, prj="", tol=CA_TOLERANCE, min_area=CA_MIN_AREA, places=CA_PLACES):
+    """GeoJSON features {cd, n, nf, x, y} from the district file's three parts (bytes / text)."""
+    attrs, shapes = read_dbf(dbf), read_shp(shp)
+    inv = lcc_inverse(prj_params(prj))
+    simple = topo_simplify(shapes, tol)
+
+    def lonlat(ring):
+        out = []
+        for x, y in ring:
+            lon, lat = inv(x, y)
+            p = [round(lon, places), round(min(lat, CA_MAX_LAT), places)]
+            if not out or p != out[-1]:
+                out.append(p)
+        if out[0] != out[-1]:
+            out.append(out[0])
+        return out
+    feats = []
+    for rec, rings in zip(attrs, simple):
+        polys, main = polygons(rings, min_area)
+        if not polys:
+            continue
+        lx, ly = inv(*label_point(main))
+        coords = [[lonlat(r) for r in poly] for poly in polys]
+        coords = [[r for r in poly if len(r) >= 4] for poly in coords]
+        coords = [poly for poly in coords if poly]
+        feats.append({"type": "Feature",
+                      "properties": {"cd": rec.get("ED_CF_NUM") or rec.get("FED_NUM"),
+                                     "n": (rec.get("ED_NAMEE") or "").split(",")[0].strip(),
+                                     "nf": (rec.get("CF_NOMF") or "").split(",")[0].strip(),
+                                     "x": round(lx, places), "y": round(ly, places)},
+                      "geometry": {"type": "MultiPolygon", "coordinates": coords} if len(coords) > 1
+                      else {"type": "Polygon", "coordinates": coords[0]}})
+    feats.sort(key=lambda f: f["properties"]["cd"])
+    return feats
+
+
+def ca_from_zip(raw):
+    """The three parts of the district shapefile inside Elections Canada's zip."""
+    with zipfile.ZipFile(io.BytesIO(raw)) as z:
+        names = z.namelist()
+
+        def part(ext):
+            hit = [n for n in names if n.lower().endswith(ext)]
+            return z.read(hit[0]) if hit else b""
+        return part(".dbf"), part(".shp"), part(".prj").decode("latin-1")
+
+
+def fetch_ca(path=None):
+    if path:
+        with open(path, "rb") as handle:
+            return handle.read()
+    time.sleep(2.0)
+    req = urllib.request.Request(CA_SHP, headers={"User-Agent": CA_UA})
+    with urllib.request.urlopen(req, timeout=300) as resp:
+        return resp.read()
+
+
+def main_ca(zip_path=None):
+    os.makedirs(OUT, exist_ok=True)
+    dbf, shp, prj = ca_from_zip(fetch_ca(zip_path))
+    write("ca-fed", ca_features(dbf, shp, prj))
+    return 0
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     for name, service, extra, keep in LAYERS:
@@ -79,4 +421,7 @@ def main():
 
 
 if __name__ == "__main__":
+    if "--ca" in sys.argv:
+        zp = sys.argv[sys.argv.index("--ca-zip") + 1] if "--ca-zip" in sys.argv else None
+        sys.exit(main_ca(zp))
     sys.exit(main())

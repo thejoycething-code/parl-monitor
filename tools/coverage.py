@@ -1573,6 +1573,10 @@ ONCE_EVER = {
     "ca_leave": "one row per leave-to-appeal decision, written once",
     "ca_election_results": "official results, one table per general election or by-election day, read once "
                            "when Elections Canada publishes it (tools/ca_elections.py)",
+    # The Constituencies page (28 October 2026, tools/pull_ca_seat_results.py):
+    # Elections Canada's official results, read whole once and again only when
+    # its index lists a new by-election; quiet between elections.
+    "ca_seat_results": "official riding results, read again only when a by-election is added; quiet between elections",
     # One row per Supreme Court order PDF read; an order list is final, so
     # it is read once and never re-stamped.
     "us_court_orders": "one row per Supreme Court order PDF read, stored once",

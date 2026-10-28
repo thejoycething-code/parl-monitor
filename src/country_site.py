@@ -252,6 +252,8 @@ def edition(code):
     # edition has it. The edition's own extras sit beside their UK neighbours.
     if _has(code, os.path.join("members", "index.html")):
         tools.insert(1, ("☺", "Member profiles", base + "members/index.html", None, False))
+    if _has(code, "constituencies.html"):        # 28 October 2026 (src/ca_constituencies.py), after profiles as the UK's
+        tools.insert(2 if tools[1][1] == "Member profiles" else 1, ("⌂", "Constituencies", base + "constituencies.html", None, False))
     if _has(code, "elections.html"):             # 28 October 2026 (src/country_elections_page.py): the UK's place, before 5CA
         at = next((i for i, t in enumerate(tools) if t[1].startswith("5CA")), len(tools))
         tools.insert(at, ("☑", "Elections", base + "elections.html", None, False))
@@ -308,6 +310,8 @@ def country_active(ed, rest):
         return _tool(ed, "Petitions")
     if rest == "bills.html" or rest.startswith("bills/"):
         return _tool(ed, "Bills")
+    if rest == "constituencies.html" or rest.startswith("constituencies/"):
+        return _tool(ed, "Constituencies")
     if rest == "consultations.html":
         return _tool(ed, "Consultations")
     if rest == "sittings.html":
@@ -1138,6 +1142,12 @@ def build_edition(site_dir, conn, code, today, labels, sidecar=None, snap_dir=No
     except Exception:                                       # noqa: BLE001
         traceback.print_exc()
         gaps.append("{0}: statements page failed".format(code))
+    try:                                         # Canada's ridings (28 October 2026, src/ca_constituencies.py)
+        from src import ca_constituencies
+        files_bills += ca_constituencies.write(site_dir, code, conn, today)
+    except Exception:                                       # noqa: BLE001
+        traceback.print_exc()
+        gaps.append("{0}: constituencies pages failed".format(code))
     try:
         from src import country_committees_page
         files_bills += country_committees_page.write(site_dir, code, name_of(code), conn, labels, today)

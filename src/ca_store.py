@@ -597,6 +597,40 @@ SCHEMA = (
         last_seen    TEXT,
         PRIMARY KEY (election, district_number, candidate)
     )""",
+    # The Constituencies page (28 October 2026, tools/pull_ca_seat_results.py):
+    # every candidate's result at each election we hold for a riding, keyed on
+    # the riding of the 2023 Representation Order it is history for (its
+    # five-digit district number, never its name: 17 ridings were renamed
+    # after April 2025). One row per candidate; a notional result has one row
+    # per party. `link` says how an older riding reached today's:
+    # 'code' (the same 2023 district), 'transposition' (Elections Canada's
+    # 2021 result on the 2023 lines) or 'same name' (a riding of the 2013
+    # order with the same name in the same province). Official rows are
+    # source 'elections-canada'; nothing else may overwrite them.
+    """CREATE TABLE IF NOT EXISTS ca_seat_results (
+        current      TEXT NOT NULL,      -- 2023 district number, '12006'
+        election     TEXT NOT NULL,      -- '2025', '2021 notional', '2021', 'Apr 2026 by-election'
+        poll_date    TEXT,
+        seat         TEXT,               -- the riding's name at that election
+        seat_code    TEXT,               -- its district number at that election
+        candidate    TEXT NOT NULL,      -- the party's name for a notional row
+        party        TEXT,
+        votes        INTEGER,
+        share        REAL,
+        change       REAL,               -- points on the same party at the previous general election
+        position     INTEGER,
+        elected      INTEGER,
+        incumbent    INTEGER,            -- Elections Canada's ** mark
+        electorate   INTEGER,
+        turnout      INTEGER,            -- valid votes
+        majority     INTEGER,            -- on the winner's row
+        link         TEXT,
+        source       TEXT NOT NULL,      -- 'elections-canada'
+        url          TEXT,
+        rev          TEXT,               -- a source revision, where it has one
+        last_seen    TEXT,
+        PRIMARY KEY (current, election, position)
+    )""",
 )
 
 # Provenance (22 October 2026: Chris, openparliament.ca fallback while the
