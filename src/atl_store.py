@@ -112,7 +112,7 @@ SCHEMA = (
         url          TEXT,
         first_seen   TEXT,
         last_seen    TEXT
-    )""",
+    ) WITHOUT ROWID""",
     "CREATE INDEX IF NOT EXISTS atl_votes_item ON atl_votes (item_key)",
     "CREATE INDEX IF NOT EXISTS atl_votes_land ON atl_votes (land, date)",
     # One row per Land (and 'ris'): when it was last read and what came back.
