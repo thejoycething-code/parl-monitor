@@ -58,13 +58,14 @@ TAXONOMY = os.path.join(ROOT, "config", "taxonomy-de.yaml")
 
 # Kept in one place so the edition, the DM and any later surface cannot
 # drift: the version the note names must be the version the file carries.
-TAXONOMY_VERSION = "v0.6"
+TAXONOMY_VERSION = "v0.7"
 
 # Who has checked the taxonomy. One string, shared by the edition, the DM and
 # the canvas lead, because the DM is the surface most likely to be forwarded
 # on its own.
-TAXONOMY_STATUS = ("signed off by Christopher on 29 September 2026; the "
-                   "German team may still refine it")
+TAXONOMY_STATUS = ("signed off by Christopher on 29 September 2026 and "
+                   "read as German by Claude at his instruction on 28 "
+                   "October 2026; the German team may still refine it")
 
 HONESTY = (
     "> **How to read the areas.** Every area on this page comes from "

@@ -168,7 +168,7 @@ def render(rows):
     if rows["decided"]:
         out.append("*Decided since last edition:*")
         for r in rows["decided"]:
-            out.append("- {0} — **{1}** ({2}{3})".format(
+            out.append("- {0}: **{1}** ({2}{3})".format(
                 r["decision"], r.get("outcome") or "decided", r["decided_on"],
                 ", " + r["owner"] if r.get("owner") else ""))
         out.append("")

@@ -1,6 +1,6 @@
 # Parliamentary Monitor: German keyword taxonomy
 
-**Version 0.6 | 3 October 2026 | Owner: Christopher | Status: AI DRAFT, MEASURED AGAINST DIP, NOT YET VERIFIED BY A GERMAN READER**
+**Version 0.7 | 28 October 2026 | Owner: Christopher | Status: MEASURED AGAINST DIP AND READ AS GERMAN (Claude, at Chris's instruction "No one. Verify them.", 28 October 2026)**
 
 ## Purpose
 
@@ -36,6 +36,41 @@ joined. See `reviews/de-taxonomy-scan-2026-09-26.md`, including what was
 REJECTED and why.
 
 What neither test can do is read the terms as German. That is still owed.
+
+**v0.7 (28 October 2026): read as German.** Chris named no German reader
+("No one. Verify them.", decisions page, 28 October 2026), so Claude read
+every tier-1 term as German and checked the doubtful ones against the
+German store's speeches since 2020. Changes:
+
+- `Selbstbestimmungsstärkungsgesetz` REMOVED: no such law exists and it
+  matched nothing (0 speeches). The conversion law is the
+  `Gesetz zum Schutz vor Konversionsbehandlungen`, abbreviated `KonvBehSchG`,
+  which joins at tier 1 with `Homoheilung` and `Reparativtherapie`, the
+  words the 2020 debate actually used ("Konversionsbehandlung,
+  Reparativtherapie, Umpolungsversuch und Homoheilung", 6 March 2020).
+  `Umpolung` stays: both its hits are on point.
+- `Sterbebegleitung` MOVED to tier 2: it means accompanying the dying (hospice
+  and palliative care, family visits in care homes during the pandemic), the
+  positive flank, not assisted suicide. Of 6 speeches, 1 was on our ground.
+- `Euthanasie` MOVED to tier 2 and GUARDED to the assisted-dying context: the
+  measured 83% of DIP hits were Nazi-era commemoration. The German team's
+  reserved keep-or-remove call is made by that guard.
+- `Hilfe zur Selbsttötung` joins tier 1 (the phrase speakers use; 3 speeches).
+- `geschlechtsangleichende Maßnahmen` joins tier 1 (4 speeches; the
+  Bundestag's general phrase beside Operation and Behandlung).
+- `SBGG` joins tier 1: the Self-Determination Act's abbreviation, used on its
+  own in 15 speeches.
+- `Personenstandsgesetz` MOVED to tier 2: most civil-status law amendments are
+  registry administration (as Austria's 2013 and 2023 changes were); triage
+  reads it, and `Geschlechtseintrag` and `SBGG` still catch the sex-entry fight.
+- `Hausunterricht` MOVED to tier 2 with `Homeschooling`: in 2020-21 both meant
+  pandemic distance learning ("Ausfallstunden, Hausunterricht und ständiges
+  Maskentragen"), and in school law `Hausunterricht` is tuition for sick
+  pupils. `häuslicher Unterricht` stays at tier 1.
+
+Read and kept: every other tier-1 term is the word the Bundestag uses.
+Section numbers (`§ 166`, `§ 188`, `§ 217`, `§ 218`) can name other codes'
+sections; no false hit was found in the store, so they stay unguarded.
 
 The paragraph below describes v0.1 and is kept for the record.
 
@@ -109,32 +144,32 @@ These shaped every choice below and matter more here than in English.
 
 ### 2. Assisted dying and end of life {#2_assisted_dying}
 
-- **Tier 1:** Sterbehilfe*; "assistierter Suizid"; "assistierte* Selbsttötung"; Suizidassistenz*; Suizidbeihilfe*; Suizidhilfe*; "geschäftsmäßige Förderung der Selbsttötung"; "§ 217"; "§217"; Sterbebegleitung*; Tötung auf Verlangen; Euthanasie*
-- **Tier 2:** Palliativmedizin*; Palliativversorgung*; Hospiz*; "Hospizarbeit*"; Patientenverfügung*; "Selbstbestimmung am Lebensende"; Suizidprävention*; "würdevolles Sterben"; Sterbewunsch*
+- **Tier 1:** Sterbehilfe*; "assistierter Suizid"; "assistierte* Selbsttötung"; Suizidassistenz*; Suizidbeihilfe*; Suizidhilfe*; "geschäftsmäßige Förderung der Selbsttötung"; "§ 217"; "§217"; Tötung auf Verlangen; "Hilfe zur Selbsttötung"
+- **Tier 2:** Palliativmedizin*; Palliativversorgung*; Hospiz*; "Hospizarbeit*"; Patientenverfügung*; "Selbstbestimmung am Lebensende"; Suizidprävention*; "würdevolles Sterben"; Sterbewunsch*; Sterbebegleitung*; Euthanasie* [with: Sterbehilfe, Suizid, "Tötung auf Verlangen", Niederlande, Belgien, Kanada]
 - **Notes:** Organ donation was filed here for one day (26 September 2026) and MOVED to its own area 13 the same evening: see there. `Suizidhilfe` joined at v0.2 (22 September 2026), caught by the regression test: the 2021-2025 Bundestag voted on a bill actually titled `Suizidhilfegesetz`, and the draft carried `Suizidassistenz` and `Suizidbeihilfe` but not the plainest compound of the three. `§ 217 StGB` was the ban on organised assisted suicide struck down by the Constitutional Court in February 2020; every subsequent Bundestag bill is framed against that judgment, so the section number is tier 1. `geschäftsmäßige Förderung der Selbsttötung` is the exact statutory phrase and worth carrying verbatim. `Euthanasie` is included but is historically loaded in German -- it names the Nazi killing programme, and contemporary debate avoids it -- so expect it to fire mostly on historical and commemorative items; the German team should say whether to keep it. MEASURED at v0.5: 23 Vorgänge in DIP carry it, and 19 of them are Nazi-era commemoration or compensation ("Opfer von NS-Euthanasie und Zwangssterilisation") -- an 83% false-positive rate on a tier-1 term that drives the document sweep. It has NOT been moved, because the keep-or-remove call was reserved to the German team; this is the measurement they asked for. `Tötung auf Verlangen` (§ 216, killing on request) is the separate offence that stays in force. Palliative and hospice vocabulary is the positive flank, tier 2, as in English.
 
 ### 3. Gender medicine and children {#3_gender_medicine_children}
 
-- **Tier 1:** Pubertätsblocker*; "pubertätsblockierend*"; Pubertätsblockade*; "gegengeschlechtliche Hormone"; "geschlechtsangleichende Operation*"; "geschlechtsangleichende Behandlung*"; Geschlechtsdysphorie*; "Geschlechtsinkongruenz*"; Transsexuellengesetz*; "Transition* bei Kindern"; "Transidentität* bei Kindern"; "Trans-Kinder*"; Detransition*
+- **Tier 1:** Pubertätsblocker*; "pubertätsblockierend*"; Pubertätsblockade*; "gegengeschlechtliche Hormone"; "geschlechtsangleichende Operation*"; "geschlechtsangleichende Behandlung*"; "geschlechtsangleichende Maßnahme*"; Geschlechtsdysphorie*; "Geschlechtsinkongruenz*"; Transsexuellengesetz*; "Transition* bei Kindern"; "Transidentität* bei Kindern"; "Trans-Kinder*"; Detransition*
 - **Tier 2:** "geschlechtliche Identität" [with: Kind, Kinder, Jugendliche, Minderjährige, Schule, Behandlung]; "Hormonbehandlung" [with: Kind, Kinder, Jugendliche, Minderjährige, Geschlecht]; "Trans-Jugendliche"; "geschlechtsspezifisch*" [with: Kind, Jugendliche, Behandlung, Medizin]; "Indikationsstellung*"; "S3-Leitlinie"
 - **Notes:** `Trans* bei Kindern` was REPLACED at v0.5 (26 September 2026) by `Transition bei Kindern`, `Transidentität bei Kindern` and `Trans-Kinder`. Until that day it matched nothing at all: the filter treated a `*` inside a phrase as a literal asterisk, so the term was dead from the day it was written. Fixing the filter made it live AND over-broad -- `Trans\w* bei Kindern` tagged `Transferleistungen bei Kindern` (child benefit), `Transport bei Kindern` and `Transparenz bei Kindern` into this area at tier 1. It may also have been meant as the Gendersternchen, the literal `Trans*` of German activist writing; either reading was a problem as written. Having never matched, the replacement loses nothing that ever worked. The German team should say whether these are the Bundestag's words. `Pubertätsblocker` is the exact German term and unambiguous, tier 1. The German debate runs through the `S3-Leitlinie` (the medical guideline on gender incongruence in minors), which is the nearest equivalent to the Cass Review as a named object, so it is included at tier 2 -- guidelines are numbered this way across all of medicine, so it needs triage. `Transsexuellengesetz` is the old law replaced by the Selbstbestimmungsgesetz in 2024; kept because repeal debates and transitional provisions still name it. `Geschlechtsdysphorie` and `Geschlechtsinkongruenz` are the two competing clinical framings and both appear. The guarded terms exist because `geschlechtliche Identität` and `geschlechtsspezifisch` are everywhere in German equality boilerplate; without the child guard they would tag every gender-mainstreaming item.
 
 ### 4. Conversion practices {#4_conversion_practices}
 
-- **Tier 1:** Konversionstherapie*; "Konversionsbehandlung*"; "Umpolung*"; Selbstbestimmungsstärkungsgesetz*; "Gesetz zum Schutz vor Konversionsbehandlungen"; Konversionsmaßnahme*
+- **Tier 1:** Konversionstherapie*; "Konversionsbehandlung*"; "Umpolung*"; Homoheilung*; Reparativtherapie*; KonvBehSchG; "Gesetz zum Schutz vor Konversionsbehandlungen"; Konversionsmaßnahme*
 - **Tier 2:** "seelsorgerisch*" [with: Konversion, Verbot, Therapie, Behandlung, Identität]; Seelsorge [with: Konversion, Verbot, Therapie, Behandlung]; "geistlicher Beistand" [with: Konversion, Verbot, Therapie]; "Elterngespräch*" [with: Konversion, Verbot, Identität]; "religiöse Beratung" [with: Konversion, Verbot, Therapie]
 - **Notes:** Germany banned conversion treatment for minors in 2020 (`Gesetz zum Schutz vor Konversionsbehandlungen`), earlier than the UK, so the live German question is the scope of the existing ban rather than whether to legislate. `Umpolung` is the older colloquial term and still appears in debate. The guarded pastoral vocabulary mirrors the English area-4 carve-out list and exists for the same reason: whether ordinary pastoral conversation and a parent's advice fall inside the ban is the contested ground, and `Seelsorge` unguarded would tag every church-funding item. Every guard here needs a German reader's eye: these are the terms most likely to be the wrong words.
 
 ### 5. Sex-based rights and single-sex spaces {#5_sex_based_rights}
 
-- **Tier 1:** Geschlechtsausdruck*; Selbstbestimmungsgesetz*; "Geschlechtseintrag*"; "Personenstandsgesetz*"; "Personenstandsänderung*"; "drittes Geschlecht"; Frauenschutzraum*; "Schutzräume für Frauen"; "biologisches Geschlecht"; "Istanbul-Konvention"; Istanbulkonvention*; Femizid*; Gewaltschutzgesetz*; transgeschlechtlich*; Transperson*; nichtbinär*
-- **Tier 2:** "geschlechtergerecht*"; Gendern; "geschlechtergerechte Sprache"; Frauenquote*; "Frauenhaus" [with: Geschlecht, Selbstbestimmung, Schutz, trans]; Umkleide [with: Geschlecht, Schule, Schwimmbad, trans]; Frauensport*; "Gleichstellungsgesetz*"; "geschlechtsspezifische Gewalt"; Gleichstellungsbeauftragte*; LSBTIQ*; LSBTTIQ*; "sexuelle* Identität"
+- **Tier 1:** Geschlechtsausdruck*; Selbstbestimmungsgesetz*; SBGG; "Geschlechtseintrag*"; "Personenstandsänderung*"; "drittes Geschlecht"; Frauenschutzraum*; "Schutzräume für Frauen"; "biologisches Geschlecht"; "Istanbul-Konvention"; Istanbulkonvention*; Femizid*; Gewaltschutzgesetz*; transgeschlechtlich*; Transperson*; nichtbinär*
+- **Tier 2:** "geschlechtergerecht*"; Gendern; "geschlechtergerechte Sprache"; Frauenquote*; "Frauenhaus" [with: Geschlecht, Selbstbestimmung, Schutz, trans]; Umkleide [with: Geschlecht, Schule, Schwimmbad, trans]; Frauensport*; "Gleichstellungsgesetz*"; "geschlechtsspezifische Gewalt"; Gleichstellungsbeauftragte*; "Personenstandsgesetz*"; LSBTIQ*; LSBTTIQ*; "sexuelle* Identität"
 - **Notes:** `transgeschlechtlich` (17 Vorgänge, 14 missed), `Transperson` (6, 5) and `nichtbinär` (4, 4) joined at v0.5 (26 September 2026), found by the descriptor scan (reviews/de-taxonomy-scan-2026-09-26.md) and measured against DIP across all time, at TIER 1. They are how the Bundestag actually writes about trans people -- "Versorgung von transgeschlechtlichen und nichtbinären Menschen", "Täterschaft von Transpersonen bei Tötungsdelikten" -- and the file carried only the NAMES OF LAWS (`Selbstbestimmungsgesetz`, `Transsexuellengesetz`), so any item about trans people that did not cite a statute was invisible. `LSBTIQ` (21, 18) and `sexuelle Identität` (12, 11) joined at TIER 2: the first covers queer-policy items that triage must weigh (hate-crime law, anti-discrimination), the second is the proposed insertion of "sexuelle Identität" into Article 3 of the Basic Law, a constitutional change our German audience reads as touching speech, religion and parental rights -- WHICH AREA IT BELONGS TO is a question for the German team. The acronym is ALL CAPS on purpose: it is only ever written that way, so case-sensitive is correct. `Femizid` (8 Vorgänge, all missed) and `Gewaltschutzgesetz` (9, all missed) joined at v0.4, measured against DIP. `Frauenrechte` was probed and REJECTED: 8 hits, but the evidence was foreign-aid projects in southern Africa, not the sex-based-rights fight. `Quotenregelung` was rejected the same way -- its hits were defence-spending quotas. The `Selbstbestimmungsgesetz` (Self-Determination Act, in force November 2024) is the German self-ID law and the single most important term in this file. `Geschlechtseintrag` and `Personenstandsänderung` are how a change of registered sex is named administratively. The Istanbul Convention appears in both German spellings. `Gendern` (the verb for using gender-inclusive language) names a live and specifically German culture-war fight that has no English equivalent term; at tier 2 because it is also just a linguistic topic. `Frauenhaus` (women's refuge) is guarded: unguarded it tags every refuge-funding item, which is not our ground unless the admission question is at stake.
 
 ### 6. Parental rights and education {#6_parental_rights_education}
 
-- **Tier 1:** Elternrecht*; "elterliches Erziehungsrecht"; "Erziehungsrecht der Eltern"; Sexualkundeunterricht*; Sexualerziehung*; Sexualpädagogik*; "sexuelle Bildung"; Aufklärungsunterricht*; Hausunterricht*; "häuslicher Unterricht"; Bildungsplan [with: Sexual, Vielfalt, Gender, Elternrecht]; "Queer-Beauftragte*"; Regenbogenportal*; "Aktionsplan Queer"
-- **Tier 2:** "Vielfalt" [with: Schule, Unterricht, Lehrplan, sexuell, Bildungsplan]; "sexuelle Vielfalt"; Elternbeirat*; Erziehungsauftrag*; "Mediennutzung" [with: Kinder, Jugendliche, Schule, Verbot]; "soziale Medien" [with: Jugendliche, Kinder, Minderjährige, "unter 16", "unter 18", Schule, Smartphone]; Smartphoneverbot*; Handyverbot [with: Schule, Unterricht]; Jugendmedienschutz*; Schulpflicht*; Schulverweigerung*
+- **Tier 1:** Elternrecht*; "elterliches Erziehungsrecht"; "Erziehungsrecht der Eltern"; Sexualkundeunterricht*; Sexualerziehung*; Sexualpädagogik*; "sexuelle Bildung"; Aufklärungsunterricht*; "häuslicher Unterricht"; Bildungsplan [with: Sexual, Vielfalt, Gender, Elternrecht]; "Queer-Beauftragte*"; Regenbogenportal*; "Aktionsplan Queer"
+- **Tier 2:** "Vielfalt" [with: Schule, Unterricht, Lehrplan, sexuell, Bildungsplan]; "sexuelle Vielfalt"; Elternbeirat*; Erziehungsauftrag*; "Mediennutzung" [with: Kinder, Jugendliche, Schule, Verbot]; "soziale Medien" [with: Jugendliche, Kinder, Minderjährige, "unter 16", "unter 18", Schule, Smartphone]; Smartphoneverbot*; Handyverbot [with: Schule, Unterricht]; Jugendmedienschutz*; Schulpflicht*; Schulverweigerung*; Hausunterricht*; Homeschooling
 - **Notes:** `Sexualerziehung` joined at v0.5 (26 September 2026), found by the descriptor scan (reviews/de-taxonomy-scan-2026-09-26.md) and measured against DIP across all time: 6 Vorgänge, 4 missed. It is the Bundestag's OWN descriptor for this ground, and the file had `Sexualkundeunterricht`, `Sexualpädagogik` and `sexuelle Bildung` but not the ordinary word ("Medienpaket zur Sexualerziehung für Kinder im Vorschulalter"). `Schulpflicht` MOVED from guarded tier 1 to unguarded tier 2 at v0.5: its guard never fired on a single title -- 16 Vorgänge in DIP, all 16 missed -- while the live question, "Zeitgemäßheit der Schulpflicht", is precisely the home-education fight. At 16 items across all time, triage reading every one costs nothing. The federal queer-policy apparatus joined at v0.4, measured against DIP and all missed by the taxonomy: `Queer-Beauftragte` (2), `Regenbogenportal` (1, on the closure of the portal itself) and `Aktionsplan Queer` (4). This is the machinery our German audience argues with, and none of it was catchable. `Elternrecht` is constitutional in Germany -- Article 6 of the Basic Law -- which makes it a stronger and more frequently used term than its English counterpart, so it is tier 1 unguarded. `Schulpflicht` (compulsory schooling) is guarded because it is also routine truancy administration; Germany effectively prohibits home education, so `Hausunterricht` items are about the prohibition itself. `Bildungsplan` is guarded after the Baden-Württemberg curriculum fight, which is the German precedent for the sexual-diversity-in-curriculum dispute. The guarded `soziale Medien` line mirrors English v1.8 exactly, including the under-16 guards, and for the same measured reason: unguarded it is press-office traffic. `Handyverbot` and `Smartphoneverbot` name the school phone-ban debate now live in several Länder.
 
 ### 7. Free speech, privacy and civil liberties {#7_free_speech_online_safety}
