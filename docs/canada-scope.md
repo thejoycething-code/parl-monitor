@@ -1452,10 +1452,44 @@ link; 6 shown Vacant because `ca_members` has nobody sitting for them
 Brantford—Brant South, Scarborough North, Yorkton—Melville): worth checking
 against the roster.
 
+**Results before 2004 from Wikipedia** (approved by Chris on 28 October
+2026; branch `ca-constituencies-wiki`). `tools/pull_ca_wiki_history.py`
+reads each 2023 riding's English article through the MediaWiki Action API
+only (action=query, prop=revisions: wikitext and revision ids; maxlag=5,
+waiting and asking again when lagged; the project's User-Agent; one request
+at a time, 2 s apart; `en.wikipedia.org/w/api.php` joins the documented APIs
+in `src/robots_guard.py`, as the Dutch Wikipedia's and Commons' did).
+Found under "<name> (federal electoral district)", then "<name> (electoral
+district)", then the bare name, and used only when its Canada electoral
+district infobox names the riding's province and its short description says
+federal (a provincial riding of the same name is not taken). Most general elections sit in transcluded templates
+(`{{1997 Canadian federal election/Halifax}}`), read 50 to a request.
+Parsed: `{{Canadian election result/top}}` / `{{CANelec/top}}` (year or
+polling day; `by=yes`), `{{CANelec|CA|party|candidate|votes|%|change}}`
+("acclaimed"), the valid-votes and eligible-voters totals. The same-name
+rule of the official linking: a section headed by another riding's name (a
+predecessor's results, "Grand Falls—White Bay—Labrador" in Labrador's
+article), a top template naming another riding, and Student Vote Canada's
+mock results (by section or by their source line) are left out. A general
+election's templates rarely mark winners: the most votes won, or, before
+1968, the top two where two parties each ran two candidates (the two-member
+ridings, Halifax until 1968). Stored: elections before 2004 only, source `wikipedia`, `rev` the
+revision id, `url` the page at that revision, `INSERT OR IGNORE` so an
+official row is never overwritten. Where the article also gives 2015-2025
+results we hold officially, winner and votes are compared; a disagreement
+is a gap (feed `ca-seat-wiki`). A riding with no federal article under its
+name is listed and one gap row records them; it has no earlier history.
+Run once (`--if-empty`) by the Canada weekly. The chart now runs back
+through the riding's unbroken run of single-member general elections (the
+ladder of every general election held, as the UK's); Conservative includes
+the Progressive Conservatives and the historical Conservatives, NDP the
+CCF, Reform / Alliance its own family. Pages with these rows say "Results
+before 2004: Wikipedia, CC BY-SA 4.0." and link each result to its page and
+revision.
+
 **Not yet.** General elections 2004-2011 (Elections Canada's older files are
-in another format: next step), and results before 2004 from Wikipedia
-(approved by Chris on 28 October 2026; a second PR, source `wikipedia`,
-never overwriting an official row).
+in another format: next step; Wikipedia's are not stored for them, official
+data being the rule from 2004).
 
 Contains information licensed under the Open Government Licence – Canada
 (said on both pages).

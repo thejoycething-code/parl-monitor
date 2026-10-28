@@ -47,6 +47,8 @@ REGIONS = (("all", "All Canada", ()), ("atl", "Atlantic", ("10", "11", "12", "13
 GENERAL_2025 = "2025"
 NOTIONAL = "2021 notional"
 LICENCE = "Contains information licensed under the Open Government Licence – Canada."
+WIKIPEDIA = "wikipedia"
+WIKI_CREDIT = "Results before 2004: Wikipedia, CC BY-SA 4.0."
 OTHER, IND = "#BFC4CA", "#6E7378"
 SHORT = {"Conservative": "CPC", "Liberal": "LPC", "NDP": "NDP", "Bloc Québécois": "BQ", "Green Party": "GPC",
          "People's Party": "PPC", "Independent": "Ind"}
@@ -60,7 +62,8 @@ def colours():
     except Exception:                                       # noqa: BLE001
         out = {"Conservative": "#1A4782", "Liberal": "#D71920", "NDP": "#F37021", "Bloc Québécois": "#33B2CC",
                "Green Party": "#3D9B35"}
-    out.update({"People's Party": "#4E2A84", "Independent": IND, "Others": OTHER})
+    out.update({"People's Party": "#4E2A84", "Reform / Alliance": "#3CB371", "Social Credit": "#90C060",
+                "Independent": IND, "Others": OTHER})
     return out
 
 
@@ -72,16 +75,21 @@ def family(party):
         return "Independent"
     if "green" in low:
         return "Green Party"
-    if low.startswith("ndp") or "new democratic" in low:
-        return "NDP"
+    if low.startswith("ndp") or "new democratic" in low or low == "ccf" or "co-operative commonwealth" in low:
+        return "NDP"                        # the CCF before 1961
+    if low.startswith("reform") or "alliance" in low and "canadian" in low:
+        return "Reform / Alliance"
+    if "social credit" in low or "créditiste" in low or "creditiste" in low:
+        return "Social Credit"
     if low.startswith("bloc"):
         return "Bloc Québécois"
     if low.startswith("people's party"):
         return "People's Party"
     if low.startswith("liberal"):
         return "Liberal"
-    if low.startswith("conservative"):
-        return "Conservative"
+    if low.startswith("conservative") or low.startswith("progressive conservative") or low.startswith("liberal-conservative") \
+            or low in ("pc", "unionist"):
+        return "Conservative"               # the Progressive Conservatives and the historical Conservatives
     return "Others"
 
 
@@ -197,20 +205,44 @@ def join_members(members, names):
     return out
 
 
-def chart_labels(by):
-    """General elections for the chart, oldest first: 2015 to 2025 where the
-    riding's name carried them, the 2021 notional result where it did not."""
+HOLE = (2004, 2011)          # general elections not yet held: Elections Canada's older files are another format
+
+
+def _year(label):
+    return int(re.search(r"\d{4}", label).group(0))
+
+
+def chart_labels(by, ladder=None):
+    """General elections for the chart, oldest first: the riding's unbroken
+    run of single-member general elections back from 2025 (a gap in the
+    ladder of every general election we hold, or a two-member result, ends
+    it), with the 2021 notional result where the 2021 riding of its name is
+    not on record."""
     gens = sorted((k for k in by if uk.is_general(k)), key=uk.order_key)
     if "2021" not in gens and NOTIONAL in by:
         gens = sorted(gens + [NOTIONAL], key=uk.order_key)
-    return [k for k in gens if sum(1 for r in by[k] if r["won"]) == 1]
+    ladder = dict(ladder or {})
+    if NOTIONAL in gens:
+        ladder[NOTIONAL] = ladder.get("2021", ladder.get(NOTIONAL))
+    out = []
+    for label in uk.unbroken(gens, ladder):
+        if sum(1 for r in by[label] if r["won"]) != 1:
+            break
+        out.insert(0, label)
+    return out
 
 
-def story(by):
+def ladder_of(hist):
+    labels = {k for by in hist.values() for k in by if uk.is_general(k) or k == NOTIONAL}
+    labels.discard(NOTIONAL)
+    return {k: i for i, k in enumerate(sorted(labels, key=uk.order_key))}
+
+
+def story(by, ladder=None):
     """The UK seat_story's shape: chart series, winners, runs held by one party, the strip."""
     fc = colours()
     every = sorted((k for k in by if k != NOTIONAL), key=uk.order_key)
-    elections = chart_labels(by)
+    elections = chart_labels(by, ladder)
     series, winners, names, majs = {}, {}, {}, {}
     for label in elections:
         rows = by[label]
@@ -226,7 +258,15 @@ def story(by):
         majs[label] = [w["mj"], round(100.0 * w["mj"] / w["to"], 1) if w["mj"] and w["to"] else None]
     shown = [f for f in fc if any(series[x].get(f, 0) >= 5 for x in elections)]
     runs = []
+    oldest = next((k for k in elections if k != NOTIONAL), None) or (every[-1] if every else None)
+    # The 2004-2011 general elections are not held yet (HOLE): a run never
+    # crosses them, so "held since" claims nothing the record does not show.
+    hole = bool(oldest) and _year(oldest) < HOLE[0] and any(_year(k) > HOLE[1] for k in elections)
+    if hole:
+        oldest = next(k for k in elections if _year(k) > HOLE[1])
     for label in reversed(every):
+        if oldest is None or uk.order_key(label) < uk.order_key(oldest):
+            break                           # a run is told back to the riding's unbroken single-member record only
         won = [r for r in by[label] if r["won"]] or by[label][:1]
         f = family(won[0]["p"])
         if runs and runs[-1][0] == f:
@@ -236,16 +276,17 @@ def story(by):
     strip = [[x, fc.get(family(by[x][0]["p"]), OTHER)] for x in every[-10:]]
     return {"every": every, "chart": {"el": elections, "fam": shown, "col": {f: fc[f] for f in shown}, "sh": series,
                                       "win": winners, "wname": names, "maj": majs},
-            "runs": runs, "strip": strip}
+            "runs": runs, "strip": strip, "hole": hole}
 
 
-def seats_data(conn, feats=None, hist=None, prof=None):
+def seats_data(conn, feats=None, hist=None, prof=None, ladder=None):
     """{2023 number: the map's and panel's facts} for every district in the boundary file
     (or, without it, every district the 2025 results hold)."""
     feats = features() if feats is None else feats
     hist = history(conn) if hist is None else hist
     prof = profiles() if prof is None else prof
     names = names_by_code(feats, hist)
+    lad = ladder_of(hist)
     mps = join_members(sitting(conn), names)
     fc = colours()
     by_code = {f["properties"]["cd"]: f["properties"] for f in feats}
@@ -254,7 +295,7 @@ def seats_data(conn, feats=None, hist=None, prof=None):
     for code in codes:
         p = by_code.get(code, {})
         by = hist.get(code, {})
-        st = story(by) if by else None
+        st = story(by, ladder if ladder is not None else lad) if by else None
         g25 = by.get(GENERAL_2025, [])
         name = p.get("n") or (g25[0]["seat"] if g25 else code)
         latest = st["every"][-1] if st and st["every"] else GENERAL_2025
@@ -275,6 +316,7 @@ def seats_data(conn, feats=None, hist=None, prof=None):
                      "el": win.get("el"), "tv": win.get("to"),
                      "top": top, "strip": st["strip"] if st else [], "lab": uk.title_of(latest) if rl else "2025 general election",
                      "since": st["runs"][0][1] if st and st["runs"] else None, "first": st["every"][0] if st and st["every"] else None,
+                     "hole": bool(st and st["hole"]),
                      "gain": f21 if f21 and f25 and f21 != f25 else None,
                      "by": [win.get("day"), latest] if latest and "by-election" in latest and (win.get("day") or "") >= "2025-04-28" else None,
                      "won": winner["cand"] if winner else None}
@@ -327,7 +369,7 @@ INDEX_JS = r"""
     else h += '<span class="cs-mu">No sitting MP in the House roster' + (s.won ? ' · last elected: <b style="color:#20242a">' + esc(s.won) + '</b>' : '') + '</span>';
     if (s.by) h += '<span><span class="cs-badge">By-election ' + esc(new Date(s.by[0]).toLocaleDateString('en-CA', {day:'numeric', month:'long', year:'numeric'})) + '</span></span>';
     else if (s.gain) h += '<span><span class="cs-badge">Gained from ' + esc(s.gain) + ' in 2025 (on the 2021 notional result)</span></span>';
-    else if (s.since) h += '<span class="cs-mu">Held by the same party since ' + esc(s.since) + (s.since === s.first && s.first !== '2025' ? ' (our records begin then)' : '') + '</span>';
+    else if (s.since) h += '<span class="cs-mu">Held by the same party since ' + esc(s.since) + (s.hole && s.since === '2015' ? ' (2004–2011 not yet in our records)' : s.since === s.first && s.first !== '2025' ? ' (our records begin then)' : '') + '</span>';
     if (top.length) {
       h += '<div class="cs-lvl">' + esc(s.lab) + '</div><div class="cs-bar2">' + top.map(function(t){ return '<i title="' + esc(t[1]) + ' ' + t[2] + '%" style="width:' + t[2] + '%;background:' + t[0] + '"></i>'; }).join('') + '<i style="flex:1;background:#EEF1F6"></i></div>';
       h += top.slice(0, 3).map(function(t){ return '<div class="cs-rp"><i style="background:' + t[0] + '"></i><span style="display:flex;justify-content:space-between;gap:.4rem"><span>' + esc(t[1]) + ' <small class="cs-mu">' + esc(t[3]) + '</small></span><b>' + t[2] + '%</b></span></div>'; }).join('');
@@ -428,7 +470,7 @@ def _head(title):
     return uk._head(title).replace('lang="en-GB"', 'lang="en-CA"')
 
 
-def index_page(seats, built):
+def index_page(seats, built, wiki=False):
     from src import brand
     region_codes = {k: list(v) for k, _n, v in REGIONS}
     data = {"seats": seats, "regions": region_codes, "regionNames": {k: n for k, n, _v in REGIONS}}
@@ -446,6 +488,7 @@ def index_page(seats, built):
             'MPs: the sitting House, from the House of Commons roster we keep. Majorities and turnout: the latest election in each riding (the 2025 general election, or a '
             'by-election since); majorities under 1,000 in red; turnout is valid votes as a share of electors. Results: Elections Canada\'s official voting results; '
             'the 2021 result on today\'s lines is Elections Canada\'s transposition of the vote. The districts reach out over the water, as Elections Canada draws them. '
+            + (e(WIKI_CREDIT) + ' (from each riding\'s article, for the riding of its name). ' if wiki else '') +
             'Boundaries: Elections Canada, Federal Electoral Districts (2023). ' + e(LICENCE) +
             ' Photos: Wikimedia Commons, credited on the <a href="/photo-credits.html">photo credits</a> page. Built ' + e(built) + '.</p>'
             "<script>" + uk.COMMON_JS + "window.CS = " + uk._data(data) + ";" + INDEX_JS + "</script></body></html>")
@@ -460,21 +503,24 @@ def _results_table(rows, fc):
             "{0:,}".format(r["v"]) if r["v"] is not None else "", "{0:.1f}".format(r["s"]) if r["s"] is not None else "",
             "{0:+.1f}".format(r["ch"]) if r["ch"] is not None else "")
     w = rows[0]
-    if w["mj"] is not None and w["to"]:
+    if w["mj"] is not None and w["to"] and sum(1 for r in rows if r["won"]) == 1:
         t += '<tr class="sum"><td></td><td colspan="2">Majority</td><td class="n">{0:,}</td><td class="n">{1:.1f}</td><td></td></tr>'.format(
             w["mj"], 100.0 * w["mj"] / w["to"])
     if w["to"]:
         t += '<tr class="sum"><td></td><td colspan="2">Valid votes</td><td class="n">{0:,}</td><td class="n">{1}</td><td></td></tr>'.format(
             w["to"], "{0:.1f}".format(100.0 * w["to"] / w["el"]) if w["el"] else "")
+    if w.get("src") == WIKIPEDIA:
+        return t + ('</table><span class="cs-note">Source: <a href="{0}">Wikipedia</a> (CC BY-SA 4.0), the article on the riding of '
+                    'this name</span>').format(e(w["url"] or "#"))
     how = {"same name": " · the riding of the same name on the 2013 boundaries ({0})".format(e(w.get("seat") or "")),
            "transposition": " · Elections Canada's transposition of the 2021 vote to today's boundaries"}.get(w.get("link"), "")
     return t + '</table><span class="cs-note">Source: <a href="{0}">Elections Canada</a>{1}</span>'.format(e(w["url"] or "#"), how)
 
 
-def seat_page(code, s, by, past, built):
+def seat_page(code, s, by, past, built, ladder=None):
     from src import brand
     fc = colours()
-    st = story(by) if by else None
+    st = story(by, ladder) if by else None
     every = st["every"] if st else []
     glance = [("Province or territory", s["pv"]), ("District number", code)]
     if s.get("nf") and s["nf"] != s["n"]:
@@ -493,7 +539,9 @@ def seat_page(code, s, by, past, built):
     if st and st["runs"]:
         runs = st["runs"]
         held = "{0} since {1}".format(runs[0][3], runs[0][1])
-        if runs[0][1] == every[0] and every[0] != "2025":
+        if st["hole"] and runs[0][1] == "2015":
+            held += " (the 2004–2011 elections are not yet in our records)"
+        elif runs[0][1] == every[0] and every[0] != "2025":
             held += " (our records begin then)"
         if len(runs) > 1:
             held += "; " + uk.span(runs[1])
@@ -536,10 +584,11 @@ def seat_page(code, s, by, past, built):
                 nxt = next((x for x in real if uk.order_key(x) < uk.order_key(k)), None)
                 if k == "2025" and NOTIONAL in by:
                     nxt = NOTIONAL
-                won = by[k][0]
-                gain = nxt and winners[k] != winners[nxt]
+                won = [x for x in by[k] if x["won"]] or by[k][:1]
+                gain = nxt and winners[k] != winners[nxt] and not (_year(nxt) < HOLE[0] and _year(k) > HOLE[1])
                 summary = "<b>{0}</b> · {1} <span class=\"cs-mu\">({2})</span>{3}".format(
-                    e(uk.title_of(k)), e(won["cand"]), e(won["p"]), ' <span class="sp-gain">gain</span>' if gain else "")
+                    e(uk.title_of(k)), e(" and ".join(x["cand"] for x in won)), e(won[0]["p"]),
+                    ' <span class="sp-gain">gain</span>' if gain else "")
             dec = "{0}0s".format(re.search(r"\d{4}", k).group(0)[:3])
             if dec != decade:
                 parts.append('<div class="cs-lvl" style="margin-top:.6rem">Elections in the {0}</div>'.format(dec))
@@ -549,31 +598,38 @@ def seat_page(code, s, by, past, built):
         results = "<h3>Election results</h3>" + "".join(parts)
         held, sitting_ = [], set()
         for k in every:
-            w = by[k][0]
-            if w["cand"] not in sitting_:
-                held.append([uk.title_of(k).replace(" general election", ""), w["cand"], w["p"]])
-            sitting_ = sitting_ | {w["cand"]} if not uk.is_general(k) else {w["cand"]}
+            won = [x for x in by[k] if x["won"]] or by[k][:1]
+            for w in won:
+                if w["cand"] not in sitting_:
+                    held.append([uk.title_of(k).replace(" general election", ""), w["cand"], w["p"]])
+            names_ = {w["cand"] for w in won}
+            sitting_ = sitting_ | names_ if not uk.is_general(k) else names_
         mps = '<div class="sp-tw"><table class="cs"><tr><th>Elected</th><th>MP</th><th>Party</th></tr>' + "".join(
             '<tr><td>{0}</td><td><b>{1}</b></td><td><i class="cs-sw" style="background:{2}"></i>{3}</td></tr>'.format(
                 e(k), e(n), fc.get(family(p), OTHER), e(p)) for k, n, p in reversed(held)) + "</table></div>"
     else:
         results = '<h3>Election results</h3><p class="cs-note">No results stored for this riding yet.</p>'
     chart = st["chart"] if st else {"el": []}
+    wiki = any(r.get("src") == WIKIPEDIA for rows in by.values() for r in rows)
     chart_card = ""
     if len(chart["el"]) > 1:
         chart_card = ('<div class="sp-card"><h3>Vote share since {0} <span class="cs-seg" id="sp-pick"><button data-k="A" class="on">Lines</button>'
                       '<button data-k="C">Majority</button><button data-k="T">Table</button></span></h3><div class="sp-chart" id="sp-chart"></div>'
-                      '<div class="cs-leg" id="sp-leg"></div><span class="cs-note">Our chart of general elections, from Elections Canada\'s official results. '
-                      'Before 2025 the riding is the one of the same name on the 2013 boundaries, or, where the name changed, the 2021 result transposed '
-                      'to today\'s boundaries ("2021 notional"). The larger point is the winner. By-elections are in the results below.</span></div>').format(
-            e(chart["el"][0].replace(" notional", "")))
+                      '<div class="cs-leg" id="sp-leg"></div><span class="cs-note">Our chart of general elections: Elections Canada\'s official results '
+                      'from 2015{1}. Before 2025 the riding is the one of the same name, or, where the name changed, the 2021 result transposed '
+                      'to today\'s boundaries ("2021 notional"). Conservative includes the Progressive Conservatives and the historical Conservatives; '
+                      'NDP includes the CCF; Reform / Alliance is the Reform Party and the Canadian Alliance. The larger point is the winner. '
+                      'By-elections are in the results below.{2}</span></div>').format(
+            e(chart["el"][0].replace(" notional", "")), ", the riding\'s Wikipedia article before 2004 (CC BY-SA 4.0)" if wiki else "",
+            " The general elections of 2004 to 2011 are not yet in our records: the chart steps from 2000 to 2015." if st and st["hole"] else "")
     body = (brand.header("Riding · " + e(s["pv"]), e(s["n"])) + chart_card +
             '<div class="sp-row3"><div class="sp-card"><h3>At a glance</h3>{0}</div><div class="sp-card"><h3>Where it is</h3><div id="sp-mini"></div></div>'
             '<div class="sp-card"><h3>Who represents it</h3>{1}</div></div>'
             '<div class="sp-two"><div class="sp-card">{2}</div><div class="sp-card"><h3>MPs</h3>{3}</div></div>'
             '<p class="cs-foot"><a href="/ca/constituencies.html">← All ridings</a> · Results: Elections Canada\'s official voting results. '
-            'Boundaries: Elections Canada (2023). {4} Built {5}.</p>').format(
-        glance_html, who, results, mps or '<p class="cs-note">No results stored yet.</p>', e(LICENCE), e(built))
+            '{6}Boundaries: Elections Canada (2023). {4} Built {5}.</p>').format(
+        glance_html, who, results, mps or '<p class="cs-note">No results stored yet.</p>', e(LICENCE), e(built),
+        e(WIKI_CREDIT) + " " if wiki else "")
     sp = {"chart": chart if len(chart["el"]) > 1 else {"el": []}, "cd": code, "la": None}
     face = ("getJSON('/member-photos/ca.json').then(function(j){ var f = document.getElementById('sp-face'); var src = f && j && j.photos && j.photos[f.dataset.pid];"
             " if (src) f.innerHTML = '<img src=\"' + esc(src) + '\" alt=\"\">'; }).catch(function(){});")
@@ -592,7 +648,8 @@ def write(site_dir, code, conn, today=None, prof=None):
         return []
     today = today or datetime.date.today()
     built = today.strftime("%-d %B %Y") if hasattr(today, "strftime") else str(today)
-    seats = seats_data(conn, feats, hist, prof)
+    lad = ladder_of(hist)
+    seats = seats_data(conn, feats, hist, prof, lad)
     base = os.path.join(site_dir, code)
     out_dir = os.path.join(base, "constituencies")
     shutil.rmtree(out_dir, ignore_errors=True)
@@ -606,13 +663,14 @@ def write(site_dir, code, conn, today=None, prof=None):
         written.append(dst)
     path = os.path.join(base, "constituencies.html")
     with open(path, "w", encoding="utf-8") as handle:
-        handle.write(home_page.wrap(brand.inject(index_page(seats, built)), "ca/constituencies.html"))
+        wiki = any(r.get("src") == WIKIPEDIA for by in hist.values() for rows in by.values() for r in rows)
+        handle.write(home_page.wrap(brand.inject(index_page(seats, built, wiki)), "ca/constituencies.html"))
     written.append(path)
     past = past_members(conn)
     for cd, s in seats.items():
         rel = "ca/constituencies/{0}.html".format(s["s"])
         mine = [p for p in past.get((cd[:2], fold(s["n"])), []) if p[0] != s.get("mp")]
         with open(os.path.join(site_dir, rel), "w", encoding="utf-8") as handle:
-            handle.write(home_page.wrap(brand.inject(seat_page(cd, s, hist.get(cd, {}), mine, built)), rel))
+            handle.write(home_page.wrap(brand.inject(seat_page(cd, s, hist.get(cd, {}), mine, built, lad)), rel))
         written.append(os.path.join(site_dir, rel))
     return written
