@@ -83,6 +83,13 @@ class StoreTests(unittest.TestCase):
         got = SL.deadline_rows(conn, "au", TODAY, "2026-12-31")
         self.assertEqual([r["what"] for r in got], ["House disallowance period closes"])
         self.assertEqual(SL.deadline_words("comment_closes"), "comment period closes")
+        # The EU's end date is counted, never printed (Chris, 28 October 2026).
+        self.assertEqual(SL.deadline_words("scrutiny_deadline", "European Parliament", "eu"),
+                         "European Parliament objection period (counted) closes")
+        self.assertTrue(SL.deadline_words("scrutiny_deadline", cc="eu").endswith("closes"))
+        self.assertEqual(SL.status_line([{"step": "scrutiny_deadline", "date": "2026-11-02",
+                                          "house": "Council"}], "2026-10-28", cc="eu"),
+                         "Objection period (counted) closes (Council) 2026-11-02")
 
     def test_a_failed_source_is_a_gap(self):
         conn = store()

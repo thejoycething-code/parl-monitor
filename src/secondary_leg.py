@@ -449,8 +449,13 @@ DEADLINE_WORDS = {"comment_closes": "comment period closes",
                   "scrutiny_deadline": "disallowance period closes"}
 # A country whose scrutiny deadline is not a disallowance period (20 October
 # 2026): Italy's is the last day for the committees' opinion on an atto del
-# Governo (src/secondary_leg_sources/it.py).
-SCRUTINY_WORDS = {"it": "opinion period closes"}
+# Governo (src/secondary_leg_sources/it.py). The EU's is a delegated act's
+# objection period, and its end is COUNTED (Reg. 1182/71), never printed by
+# any source: Chris, 28 October 2026, "show them labelled "counted""
+# (config/decisions-eu.yaml, delegated-deadline-counted). The label sits
+# inside the words, so every place that shows the deadline carries it, and
+# the words still end in "closes" (src/countdown._closing).
+SCRUTINY_WORDS = {"it": "opinion period closes", "eu": "objection period (counted) closes"}
 
 
 def no_dash(text):
