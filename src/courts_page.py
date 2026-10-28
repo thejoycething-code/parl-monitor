@@ -121,17 +121,20 @@ def stored_judgments(conn):
     return out
 
 
-def supreme_court(conn):
-    """The Supreme Court's own case pages (uksc_cases) on our issues."""
+def supreme_court(conn, hidden=None):
+    """The Supreme Court's own case pages (uksc_cases) on our issues; one the
+    session judge scored 0 (src/loose.py) goes to `hidden`."""
+    from src import loose
     if not _table(conn, "uksc_cases"):
         return []
+    found = loose.verdicts(conn)
     cols = ("case_id", "title", "status", "issue", "date_of_issue", "pta_decision", "pta_date", "pta_reasons",
             "hearing_start", "hearing_end", "judgment_due", "judgment_date", "ncn", "appealed", "restrictions", "url", "areas")
     out = []
     for r in conn.execute("SELECT " + ", ".join(cols) + " FROM uksc_cases"):
         r = dict(zip(cols, r))
         ar = _areas(r["areas"])
-        if not ar:
+        if not ar or loose.set_aside(found, "uksc_cases", r["case_id"], hidden, r["title"] or r["case_id"], r["url"]):
             continue
         status = (r["status"] or "").strip()
         low = status.lower()
@@ -163,11 +166,11 @@ def supreme_court(conn):
     return out
 
 
-def rows(conn):
+def rows(conn, hidden=None):
     """Every row for the page, newest first; a Supreme Court judgment the sweep
     also stored is one row, the Court's Issue as its summary and both links."""
     sc, by_ncn = [], {}
-    for r in supreme_court(conn):
+    for r in supreme_court(conn, hidden):
         key = r["n"].replace(" ", "") if r["k"] == "judgment" and r["n"] else None
         if key and key in by_ncn:              # linked cases decided in one judgment: one row
             first = by_ncn[key]
@@ -275,10 +278,11 @@ JS = r"""
 
 
 def build(site_dir, conn, area_labels=None, today=None):
-    from src import brand, home_page
+    from src import brand, home_page, loose
     today = today or datetime.date.today()
     labels = area_labels or {}
-    data = rows(conn)
+    hidden = []
+    data = rows(conn, hidden)
     for r in data:
         r["ar"] = ", ".join(str(labels.get(a, a)) for a in r.pop("a"))
     t = today.isoformat()
@@ -312,9 +316,10 @@ def build(site_dir, conn, area_labels=None, today=None):
             '<b>Judgments</b>: judgments on our issues the weekly sweep has stored, from the Supreme Court, the Court of Appeal and the High Court '
             '(Administrative Court, Family Division, King\'s Bench). <b>Pending</b>: Supreme Court appeals granted permission, listed, heard or '
             'awaiting judgment. <b>Permission to appeal</b>: applications to the Supreme Court lodged or refused. Tribunals and the Scottish and '
-            'Northern Ireland courts have no source collected yet, so their filters show nothing until one is.</p></div></div></div>'
+            'Northern Ireland courts have no source collected yet, so their filters show nothing until one is.</p></div></div></div>' +
+            loose.hidden_html(hidden, "Supreme Court case") +
             '<p class="ct-foot">Every summary is the source\'s own words: for a Supreme Court case, the Court\'s statement of the issue; for other '
-            'judgments, the passage of the judgment that matched our issues (the store keeps no headnote). Nothing is summarised or scored by AI. '
+            'judgments, the passage of the judgment that matched our issues (the store keeps no headnote). Nothing is summarised by AI; the weekly judge only reads each Supreme Court case once to set aside any that is not, in fact, on our issues. '
             'Judgments from <a href="https://caselaw.nationalarchives.gov.uk/" target="_blank" rel="noopener">Find Case Law</a>, The National Archives. '
             'Contains information licensed under the <a href="' + OJL + '" target="_blank" rel="noopener">Open Justice Licence v2.0</a>. '
             'Supreme Court cases from <a href="https://www.supremecourt.uk/" target="_blank" rel="noopener">supremecourt.uk</a>: contains public sector '

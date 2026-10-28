@@ -884,6 +884,22 @@ CREATE TABLE IF NOT EXISTS statements (
 -- decisions. One row per case the collector has read, on our ground or not
 -- (areas '[]'), so a decided case is not fetched again; the courts page shows
 -- only those with areas. issue is the Court's own "Issue" text, verbatim.
+-- LOOSE-MATCH VERDICTS (27 October 2026, Chris: "Opt for 4 and build this
+-- across the monitoring stack"). The tables below match our issues on a
+-- term in a title or passage, which lets in near misses (a "foster care"
+-- motion about tax, a statement naming "abortion" in a list). The Mini's
+-- session judge (tools/loose_judge.py through tools/session_judge.sh, on the
+-- plan, never the API) scores each matched row once, 0-3, and the pages hide
+-- a 0 by default. A table of its own, not columns on the source tables:
+-- three of them are rewritten with INSERT OR REPLACE on every pull, which
+-- would wipe a score kept beside the row.
+CREATE TABLE IF NOT EXISTS loose_verdicts (
+  item TEXT PRIMARY KEY,          -- '<table>:<key>', e.g. 'edms:66123', 'uksc_cases:UKSC/2025/0194'
+  score INTEGER NOT NULL,         -- 0 = off our issues (hidden by default) .. 3 = campaign trigger
+  why TEXT,                       -- the judge's one sentence
+  judged_at TEXT NOT NULL
+);
+
 CREATE TABLE IF NOT EXISTS uksc_cases (
   case_id TEXT PRIMARY KEY,       -- 'UKSC/2025/0194'
   title TEXT, status TEXT,        -- the Court's own status: 'Awaiting judgment', 'Judgment given', ...
@@ -2803,6 +2819,7 @@ TABLES = (
     "uk_sis",
     "statements",
     "uksc_cases",
+    "loose_verdicts",
     "committee_business",
     "committee_sessions",
     "committee_witnesses",

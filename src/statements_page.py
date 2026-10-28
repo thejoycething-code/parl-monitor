@@ -78,8 +78,12 @@ def _norm(title):
     return re.sub(r"[^a-z0-9]+", " ", (title or "").lower()).strip()
 
 
-def parliament_rows(conn):
-    """Statements to Parliament, both Houses' copies merged into one entry."""
+def parliament_rows(conn, hidden=None):
+    """Statements to Parliament, both Houses' copies merged into one entry.
+    One the session judge scored 0 (src/loose.py) goes to `hidden`; its
+    why-line fills "why it matters" where the weekly review wrote none."""
+    from src import loose
+    found = loose.verdicts(conn)
     why = {}
     weekly = []
     if _table(conn, "items"):
@@ -93,9 +97,11 @@ def parliament_rows(conn):
         for (sid, kind, house, made, title, dept, minister, url, excerpt, areas, tier, linked) in conn.execute(
                 "SELECT id, kind, house, made, title, department, minister, url, excerpt, areas, tier, linked FROM statements"):
             have.add(sid)
+            if loose.set_aside(found, "statements", sid, hidden, title, url):
+                continue
             raw.append({"id": sid, "k": kind, "house": house, "d": made, "t": (title or "").strip(), "dp": dept or "",
                         "w": minister or "", "u": url or "", "x": excerpt or "", "a": _areas(areas), "tier": tier,
-                        "why": why.get(sid, ""), "linked": json.loads(linked or "[]")})
+                        "why": why.get(sid) or found.get(loose.item_id("statements", sid), (0, ""))[1], "linked": json.loads(linked or "[]")})
     for iid, title, url, day, w, areas, tier in weekly:
         if iid in have or not day:
             continue
@@ -132,25 +138,31 @@ def parliament_rows(conn):
     return out
 
 
-def govuk_rows(conn):
+def govuk_rows(conn, hidden=None):
+    from src import loose
     if not _table(conn, "govuk_docs"):
         return []
+    found = loose.verdicts(conn)
     out = []
     for path, title, doc_type, org, day, url, areas, desc, tier, source in conn.execute(
             "SELECT base_path, title, doc_type, organisation, public_updated_at, url, areas, description, tier, source "
             "FROM govuk_docs WHERE public_updated_at IS NOT NULL"):
+        link = url or ("https://www.gov.uk" + path if (path or "").startswith("/") else "")
+        if loose.set_aside(found, "govuk_docs", path, hidden, title, link):
+            continue
         out.append({"id": "govuk:" + (path or url or title), "k": DOC_KINDS.get(doc_type or "", "other"),
                     "dt": (doc_type or "").replace("_", " "), "d": day[:10], "t": title or "",
                     "dp": "; ".join(x.strip() for x in (org or "").split(";") if x.strip()), "w": "",
                     "u": url or ("https://www.gov.uk" + path if (path or "").startswith("/") else ""),
-                    "x": desc or "", "a": _areas(areas), "tier": tier, "why": "", "hs": [],
+                    "x": desc or "", "a": _areas(areas), "tier": tier,
+                    "why": found.get(loose.item_id("govuk_docs", path), (0, ""))[1], "hs": [],
                     "src": {"ofcom": "Ofcom", "nhs-england": "NHS England"}.get(source or "", "GOV.UK")})
     return out
 
 
-def entries(conn, labels):
+def entries(conn, labels, hidden=None):
     """[{...}] for the page, newest first, in the JSON's short keys."""
-    rows = parliament_rows(conn) + govuk_rows(conn)
+    rows = parliament_rows(conn, hidden) + govuk_rows(conn, hidden)
     rows.sort(key=lambda r: (r["d"], r["t"]), reverse=True)
     data = []
     for r in rows:
@@ -256,10 +268,11 @@ JS = r"""
 
 
 def build(site_dir, conn, area_labels=None, today=None):
-    from src import brand, home_page
+    from src import brand, home_page, loose
     today = today or datetime.date.today()
     labels = area_labels or {}
-    data = entries(conn, labels)
+    hidden = []
+    data = entries(conn, labels, hidden)
     months = sorted({r["d"][:7] for r in data}, reverse=True)
     # Issue order as the taxonomy numbers them, Migration last (as the Breakfast Briefing).
     order = [str(labels[k]) for k in sorted(labels, key=lambda k: (k == 11, k))]
@@ -301,7 +314,8 @@ def build(site_dir, conn, area_labels=None, today=None):
             '</select><input id="st-q" type="search" placeholder="Search titles, excerpts, ministers" aria-label="Search">'
             '<label><input id="st-strong" type="checkbox"> Strong matches only</label><span class="st-s" id="st-count"></span></div>'
             '<div class="st-months" id="st-months"></div>'
-            '<div class="st-list" id="st-list"></div><button class="st-more" id="st-more" type="button">Show more</button>'
+            '<div class="st-list" id="st-list"></div><button class="st-more" id="st-more" type="button">Show more</button>' +
+            loose.hidden_html(hidden, "statement or publication", "statements or publications") +
             '<p class="st-foot">' + e(
                 "Statements to Parliament ({0}): written ministerial statements from the UK Parliament Written Statements API, "
                 "and oral statements and urgent questions from Hansard, both Houses, since {1}. The same statement made in "
@@ -311,7 +325,7 @@ def build(site_dir, conn, area_labels=None, today=None):
                 "Devolved government statements (Scottish Government, Welsh Government, Northern Ireland Executive) are not "
                 "collected yet. Every entry is kept because it matched the monitor's issue taxonomy; \"broader match\" marks "
                 "one that matched only a broader term or a watched name. The excerpt is the passage that matched; \"why it "
-                "matters\" appears where the weekly review wrote one.").format(
+                "matters\" appears where the weekly review or the weekly judge wrote one.").format(
                     "{0:,}".format(n_parl), _long(first) if first else "July 2024", "{0:,}".format(len(data) - n_parl),
                     "{0:,}".format(reads)) + '</p>'
             "<script>window.ST = " + payload + ";\n" + JS + "</script></body></html>")

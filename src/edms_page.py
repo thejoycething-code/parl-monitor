@@ -60,8 +60,11 @@ def _rows(conn, sql, args=()):
     return [dict(zip(cols, r)) for r in cur.fetchall()]
 
 
-def motions(conn, labels):
-    """The page's rows: one per motion on our issues, signatories oldest first."""
+def motions(conn, labels, hidden=None):
+    """The page's rows: one per motion on our issues, signatories oldest first.
+    A motion the session judge scored 0 (src/loose.py) goes to `hidden`."""
+    from src import loose
+    found = loose.verdicts(conn)
     signed = {}
     for s in _rows(conn, "SELECT edm_id, member_id, name, party, sponsoring_order, signed FROM edm_signatories "
                          "WHERE COALESCE(withdrawn, 0) = 0 ORDER BY signed, sponsoring_order"):
@@ -71,6 +74,8 @@ def motions(conn, labels):
     for m in _rows(conn, "SELECT * FROM edms ORDER BY date_tabled DESC, id DESC"):
         areas = _areas(m["areas"])
         if not [a for a in areas if a not in HIDDEN]:
+            continue
+        if loose.set_aside(found, "edms", m["id"], hidden, m["title"], m["url"]):
             continue
         s = signed.get(m["id"], [])
         out.append({
@@ -179,9 +184,10 @@ JS = r"""
 
 
 def build(site_dir, conn, area_labels=None):
-    from src import brand, home_page, parties
+    from src import brand, home_page, loose, parties
     labels = area_labels or {}
-    rows = motions(conn, labels)
+    hidden = []
+    rows = motions(conn, labels, hidden)
     seen = (conn.execute("SELECT MAX(seen), MIN(session_start) FROM edms").fetchone() or (None, None))
     since = seen[1]
     signers = {s[0] for m in rows for s in m["s"]}
@@ -207,7 +213,8 @@ def build(site_dir, conn, area_labels=None):
             "".join('<option>{0}</option>'.format(e(p)) for p in sponsor_parties) + '</select>'
             '<input id="ed-q" type="search" placeholder="Find a motion, sponsor or signatory" aria-label="Find a motion">'
             '<span class="ed-s" id="ed-count"></span></div>'
-            '<div class="ed-list" id="ed-list">' + ('' if rows else '<p class="ed-empty">No early day motion on our issues collected yet.</p>') + '</div>'
+            '<div class="ed-list" id="ed-list">' + ('' if rows else '<p class="ed-empty">No early day motion on our issues collected yet.</p>') + '</div>' +
+            loose.hidden_html(hidden, "motion") +
             '<p class="ed-foot">Every Commons early day motion of the session whose title, text or prayed-against instrument matches our '
             'issue taxonomy, from UK Parliament\'s Oral Questions and Motions API. Signatures count every name not withdrawn, sponsors included; '
             'the line shows them building week by week from the day the motion was tabled, and "the last 7 days" counts from today. '
