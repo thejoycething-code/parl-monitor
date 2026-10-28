@@ -1,0 +1,67 @@
+{
+  "id" : 14162,
+  "tipoProposta" : null,
+  "numeroAtto" : 303,
+  "data" : "2026-09-25",
+  "oggetto" : "RICONOSCIMENTO DELLA LEGITTIMITÀ DEI DEBITI FUORI BILANCIO AI SENSI DELL'ARTICOLO 73, COMMA 1, LETT. A), DEL DECRETO LEGISLATIVO 23 GIUGNO 2011, N. 118 (DISPOSIZIONI IN MATERIA DI ARMONIZZAZIONE DEI SISTEMI CONTABILI E DEGLI SCHEMI DI BILANCIO DELLE REGIONI, DEGLI ENTI LOCALI E DEI LORO ORGANISMI, A NORMA DEGLI ARTICOLI 1 E 2 DELLA LEGGE 5 MAGGIO 2009, N. 42) E SUCCESSIVE MODIFICHE. PROCEDURA SPECIALE PER DEBITI FUORI BILANCIO DERIVANTI DA SENTENZE DELLE COMMISSIONI TRIBUTARIE, DA SENTENZE DELLA CORTE DI GIUSTIZIA TRIBUTARIA E DA CARTELLE ESATTORIALI",
+  "statoEsameAbbinato" : false,
+  "altriSoggetti" : null,
+  "numeroDeliberazioneGiunta" : 855,
+  "dataDeliberazioneGiunta" : "2026-09-24",
+  "dataEsito" : "2026-10-21",
+  "dataRitiro" : null,
+  "numeroSedutaEsito" : 81,
+  "dataLeggeRegionale" : null,
+  "numeroLeggeRegionale" : null,
+  "dataPubblicazioneBUR" : null,
+  "numeroPubblicazioneBUR" : null,
+  "pubblicazioneBURSO" : null,
+  "note" : null,
+  "proponentiPropostes" : null,
+  "esameAbbinatoPropostaBases" : null,
+  "assegnazionis" : null,
+  "odggrs" : [ ],
+  "proponentis" : [ ],
+  "testoProposto" : {
+    "id" : 14165,
+    "origNomeFile" : "PL 303.pdf",
+    "nomeFile" : "14162_14165_PL 303.pdf",
+    "url" : "/uploads/atticrl/12/proposta_di_legge/testoproposto/14162_14165_PL 303.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "1 751 684 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/proposta_di_legge/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : null,
+  "primoFirmatario" : {
+    "id" : 655,
+    "nome" : "GIUNTA",
+    "cognome" : "REGIONALE",
+    "nominativo" : "GIUNTA REGIONALE",
+    "statob" : null
+  },
+  "tipoAtto" : {
+    "id" : 1,
+    "tipoAtto" : "proposta_di_legge",
+    "descTipoAtto" : "proposta di legge regionale"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "esameAbbinato" : null,
+  "stato" : {
+    "id" : 2,
+    "stato" : "Concluso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : {
+    "id" : 1,
+    "esito" : "Approvata"
+  },
+  "proposteEsameAbbinatoes" : [ ]
+}

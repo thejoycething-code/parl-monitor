@@ -1,0 +1,64 @@
+{
+  "id" : 14060,
+  "tipoProposta" : null,
+  "numeroAtto" : 302,
+  "data" : "2026-09-16",
+  "oggetto" : "DISPOSIZIONI PER IL TRASPORTO CON NAVETTA TURISTICA NEI CENTRI STORICI",
+  "statoEsameAbbinato" : false,
+  "altriSoggetti" : null,
+  "numeroDeliberazioneGiunta" : null,
+  "dataDeliberazioneGiunta" : null,
+  "dataEsito" : null,
+  "dataRitiro" : null,
+  "numeroSedutaEsito" : null,
+  "dataLeggeRegionale" : null,
+  "numeroLeggeRegionale" : null,
+  "dataPubblicazioneBUR" : null,
+  "numeroPubblicazioneBUR" : null,
+  "pubblicazioneBURSO" : null,
+  "note" : null,
+  "proponentiPropostes" : null,
+  "esameAbbinatoPropostaBases" : null,
+  "assegnazionis" : null,
+  "odggrs" : [ ],
+  "proponentis" : [ ],
+  "testoProposto" : {
+    "id" : 14071,
+    "origNomeFile" : "PL 302.pdf",
+    "nomeFile" : "14060_14071_PL 302.pdf",
+    "url" : "/uploads/atticrl/12/proposta_di_legge/testoproposto/14060_14071_PL 302.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "1 223 817 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/proposta_di_legge/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : null,
+  "primoFirmatario" : {
+    "id" : 533,
+    "nome" : "MARCO",
+    "cognome" : "BERTUCCI",
+    "nominativo" : "BERTUCCI MARCO",
+    "statob" : null
+  },
+  "tipoAtto" : {
+    "id" : 1,
+    "tipoAtto" : "proposta_di_legge",
+    "descTipoAtto" : "proposta di legge regionale"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "esameAbbinato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "proposteEsameAbbinatoes" : [ ]
+}

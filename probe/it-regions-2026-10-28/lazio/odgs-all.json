@@ -1,0 +1,1424 @@
+[ {
+  "id" : 13126,
+  "numero" : 11,
+  "data" : "2026-05-19",
+  "dataEsito" : "2026-05-19",
+  "sedutaCR" : 73,
+  "oggetto" : "CRISI DELLO STABILIMENTO STELLANTIS DI CASSINO",
+  "nomiProponenti" : "BATTISTI SARA, MAURA DANIELE",
+  "note" : "SOTTOSCRITTO DA: CREA, CARTAGINESE, NERI, DELLA CASA, MAROTTA, BONAFONI, LA PENNA, CALIFANO, CIARLA, NOVELLI, DROGHEI, SAVO, CERA, PALAZZI, SAMBUCCI, MENEGALI ZELLI IACOBUZI E ZUCCALA' (19/05/2026)",
+  "proponentiOdgs" : [ {
+    "id" : 13147,
+    "ordinamento" : 1,
+    "odg" : {
+      "id" : 13126,
+      "numero" : 11,
+      "data" : "2026-05-19",
+      "dataEsito" : "2026-05-19",
+      "sedutaCR" : 73,
+      "oggetto" : "CRISI DELLO STABILIMENTO STELLANTIS DI CASSINO",
+      "nomiProponenti" : "BATTISTI SARA, MAURA DANIELE",
+      "note" : "SOTTOSCRITTO DA: CREA, CARTAGINESE, NERI, DELLA CASA, MAROTTA, BONAFONI, LA PENNA, CALIFANO, CIARLA, NOVELLI, DROGHEI, SAVO, CERA, PALAZZI, SAMBUCCI, MENEGALI ZELLI IACOBUZI E ZUCCALA' (19/05/2026)"
+    },
+    "proponente" : {
+      "id" : 531,
+      "nome" : "SARA",
+      "cognome" : "BATTISTI",
+      "nominativo" : "BATTISTI SARA",
+      "statob" : null
+    }
+  }, {
+    "id" : 13149,
+    "ordinamento" : 2,
+    "odg" : {
+      "id" : 13126,
+      "numero" : 11,
+      "data" : "2026-05-19",
+      "dataEsito" : "2026-05-19",
+      "sedutaCR" : 73,
+      "oggetto" : "CRISI DELLO STABILIMENTO STELLANTIS DI CASSINO",
+      "nomiProponenti" : "BATTISTI SARA, MAURA DANIELE",
+      "note" : "SOTTOSCRITTO DA: CREA, CARTAGINESE, NERI, DELLA CASA, MAROTTA, BONAFONI, LA PENNA, CALIFANO, CIARLA, NOVELLI, DROGHEI, SAVO, CERA, PALAZZI, SAMBUCCI, MENEGALI ZELLI IACOBUZI E ZUCCALA' (19/05/2026)"
+    },
+    "proponente" : {
+      "id" : 558,
+      "nome" : "DANIELE",
+      "cognome" : "MAURA",
+      "nominativo" : "MAURA DANIELE",
+      "statob" : null
+    }
+  } ],
+  "proponentis" : [ ],
+  "stato" : {
+    "id" : 2,
+    "stato" : "Concluso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : {
+    "id" : 1,
+    "esito" : "Approvata"
+  },
+  "testoProposto" : {
+    "id" : 13146,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "odg" : null
+  },
+  "testoApprovato" : {
+    "id" : 13258,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "odg" : null
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : null
+  }
+}, {
+  "id" : 12808,
+  "numero" : 10,
+  "data" : "2026-04-09",
+  "dataEsito" : null,
+  "sedutaCR" : null,
+  "oggetto" : "SOSTEGNO ALLE ATTIVITÀ DI CONTRASTO ALLA PEDOFILIA, ALLA PEDOPORNOGRAFIA ONLINE E AL CYBERBULLISMO, A TUTELA DEI MINORI",
+  "nomiProponenti" : "IANNARELLI MARIA CHIARA",
+  "note" : null,
+  "proponentiOdgs" : [ {
+    "id" : 12809,
+    "ordinamento" : 1,
+    "odg" : {
+      "id" : 12808,
+      "numero" : 10,
+      "data" : "2026-04-09",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "SOSTEGNO ALLE ATTIVITÀ DI CONTRASTO ALLA PEDOFILIA, ALLA PEDOPORNOGRAFIA ONLINE E AL CYBERBULLISMO, A TUTELA DEI MINORI",
+      "nomiProponenti" : "IANNARELLI MARIA CHIARA",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 550,
+      "nome" : "MARIA CHIARA",
+      "cognome" : "IANNARELLI",
+      "nominativo" : "IANNARELLI MARIA CHIARA",
+      "statob" : null
+    }
+  } ],
+  "proponentis" : [ ],
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "testoProposto" : {
+    "id" : 12810,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "odg" : null
+  },
+  "testoApprovato" : null,
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : null
+  }
+}, {
+  "id" : 11827,
+  "numero" : 9,
+  "data" : "2026-01-13",
+  "dataEsito" : null,
+  "sedutaCR" : null,
+  "oggetto" : "CONTINUITÀ E DIGNITÀ LAVORATIVA DEI LAVORATORI E LAVORATRICI DELLA RSA VILLA TUSCOLANA",
+  "nomiProponenti" : "ZEPPIERI ALESSANDRA",
+  "note" : null,
+  "proponentiOdgs" : [ {
+    "id" : 11828,
+    "ordinamento" : 1,
+    "odg" : {
+      "id" : 11827,
+      "numero" : 9,
+      "data" : "2026-01-13",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "CONTINUITÀ E DIGNITÀ LAVORATIVA DEI LAVORATORI E LAVORATRICI DELLA RSA VILLA TUSCOLANA",
+      "nomiProponenti" : "ZEPPIERI ALESSANDRA",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 579,
+      "nome" : "ALESSANDRA",
+      "cognome" : "ZEPPIERI",
+      "nominativo" : "ZEPPIERI ALESSANDRA",
+      "statob" : null
+    }
+  } ],
+  "proponentis" : [ ],
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "testoProposto" : {
+    "id" : 11829,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "odg" : null
+  },
+  "testoApprovato" : null,
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : null
+  }
+}, {
+  "id" : 10340,
+  "numero" : 8,
+  "data" : "2025-06-25",
+  "dataEsito" : null,
+  "sedutaCR" : null,
+  "oggetto" : "POTENZIAMENTO STAZIONE MINTURNO – SCAURI – PIENA FUNZIONALITÀ COME TERMINAL DELLA LINEA FL7 (ROMA – MINTURNO E VICEVERSA)",
+  "nomiProponenti" : "MITRANO COSMO, TRIPODI ORLANDO, DELLA CASA ROBERTA, CAPOLEI FABIO, SIMEONI GIORGIO, COLAROSSI MARCO, CANGEMI GIUSEPPE EMANUELE",
+  "note" : null,
+  "proponentiOdgs" : [ {
+    "id" : 10347,
+    "ordinamento" : 7,
+    "odg" : {
+      "id" : 10340,
+      "numero" : 8,
+      "data" : "2025-06-25",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "POTENZIAMENTO STAZIONE MINTURNO – SCAURI – PIENA FUNZIONALITÀ COME TERMINAL DELLA LINEA FL7 (ROMA – MINTURNO E VICEVERSA)",
+      "nomiProponenti" : "MITRANO COSMO, TRIPODI ORLANDO, DELLA CASA ROBERTA, CAPOLEI FABIO, SIMEONI GIORGIO, COLAROSSI MARCO, CANGEMI GIUSEPPE EMANUELE",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 536,
+      "nome" : "GIUSEPPE EMANUELE",
+      "cognome" : "CANGEMI",
+      "nominativo" : "CANGEMI GIUSEPPE EMANUELE",
+      "statob" : null
+    }
+  }, {
+    "id" : 10344,
+    "ordinamento" : 4,
+    "odg" : {
+      "id" : 10340,
+      "numero" : 8,
+      "data" : "2025-06-25",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "POTENZIAMENTO STAZIONE MINTURNO – SCAURI – PIENA FUNZIONALITÀ COME TERMINAL DELLA LINEA FL7 (ROMA – MINTURNO E VICEVERSA)",
+      "nomiProponenti" : "MITRANO COSMO, TRIPODI ORLANDO, DELLA CASA ROBERTA, CAPOLEI FABIO, SIMEONI GIORGIO, COLAROSSI MARCO, CANGEMI GIUSEPPE EMANUELE",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 537,
+      "nome" : "FABIO",
+      "cognome" : "CAPOLEI",
+      "nominativo" : "CAPOLEI FABIO",
+      "statob" : null
+    }
+  }, {
+    "id" : 10346,
+    "ordinamento" : 6,
+    "odg" : {
+      "id" : 10340,
+      "numero" : 8,
+      "data" : "2025-06-25",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "POTENZIAMENTO STAZIONE MINTURNO – SCAURI – PIENA FUNZIONALITÀ COME TERMINAL DELLA LINEA FL7 (ROMA – MINTURNO E VICEVERSA)",
+      "nomiProponenti" : "MITRANO COSMO, TRIPODI ORLANDO, DELLA CASA ROBERTA, CAPOLEI FABIO, SIMEONI GIORGIO, COLAROSSI MARCO, CANGEMI GIUSEPPE EMANUELE",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 541,
+      "nome" : "MARCO",
+      "cognome" : "COLAROSSI",
+      "nominativo" : "COLAROSSI MARCO",
+      "statob" : null
+    }
+  }, {
+    "id" : 10343,
+    "ordinamento" : 3,
+    "odg" : {
+      "id" : 10340,
+      "numero" : 8,
+      "data" : "2025-06-25",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "POTENZIAMENTO STAZIONE MINTURNO – SCAURI – PIENA FUNZIONALITÀ COME TERMINAL DELLA LINEA FL7 (ROMA – MINTURNO E VICEVERSA)",
+      "nomiProponenti" : "MITRANO COSMO, TRIPODI ORLANDO, DELLA CASA ROBERTA, CAPOLEI FABIO, SIMEONI GIORGIO, COLAROSSI MARCO, CANGEMI GIUSEPPE EMANUELE",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 545,
+      "nome" : "ROBERTA",
+      "cognome" : "DELLA CASA",
+      "nominativo" : "DELLA CASA ROBERTA",
+      "statob" : null
+    }
+  }, {
+    "id" : 10341,
+    "ordinamento" : 1,
+    "odg" : {
+      "id" : 10340,
+      "numero" : 8,
+      "data" : "2025-06-25",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "POTENZIAMENTO STAZIONE MINTURNO – SCAURI – PIENA FUNZIONALITÀ COME TERMINAL DELLA LINEA FL7 (ROMA – MINTURNO E VICEVERSA)",
+      "nomiProponenti" : "MITRANO COSMO, TRIPODI ORLANDO, DELLA CASA ROBERTA, CAPOLEI FABIO, SIMEONI GIORGIO, COLAROSSI MARCO, CANGEMI GIUSEPPE EMANUELE",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 559,
+      "nome" : "COSMO",
+      "cognome" : "MITRANO",
+      "nominativo" : "MITRANO COSMO",
+      "statob" : null
+    }
+  }, {
+    "id" : 10345,
+    "ordinamento" : 5,
+    "odg" : {
+      "id" : 10340,
+      "numero" : 8,
+      "data" : "2025-06-25",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "POTENZIAMENTO STAZIONE MINTURNO – SCAURI – PIENA FUNZIONALITÀ COME TERMINAL DELLA LINEA FL7 (ROMA – MINTURNO E VICEVERSA)",
+      "nomiProponenti" : "MITRANO COSMO, TRIPODI ORLANDO, DELLA CASA ROBERTA, CAPOLEI FABIO, SIMEONI GIORGIO, COLAROSSI MARCO, CANGEMI GIUSEPPE EMANUELE",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 574,
+      "nome" : "GIORGIO",
+      "cognome" : "SIMEONI",
+      "nominativo" : "SIMEONI GIORGIO",
+      "statob" : null
+    }
+  }, {
+    "id" : 10342,
+    "ordinamento" : 2,
+    "odg" : {
+      "id" : 10340,
+      "numero" : 8,
+      "data" : "2025-06-25",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "POTENZIAMENTO STAZIONE MINTURNO – SCAURI – PIENA FUNZIONALITÀ COME TERMINAL DELLA LINEA FL7 (ROMA – MINTURNO E VICEVERSA)",
+      "nomiProponenti" : "MITRANO COSMO, TRIPODI ORLANDO, DELLA CASA ROBERTA, CAPOLEI FABIO, SIMEONI GIORGIO, COLAROSSI MARCO, CANGEMI GIUSEPPE EMANUELE",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 577,
+      "nome" : "ORLANDO",
+      "cognome" : "TRIPODI",
+      "nominativo" : "TRIPODI ORLANDO",
+      "statob" : null
+    }
+  } ],
+  "proponentis" : [ ],
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "testoProposto" : {
+    "id" : 10348,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "odg" : null
+  },
+  "testoApprovato" : null,
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : null
+  }
+}, {
+  "id" : 9322,
+  "numero" : 7,
+  "data" : "2025-03-24",
+  "dataEsito" : "2025-05-09",
+  "sedutaCR" : null,
+  "oggetto" : "RINNOVO DEL CCNL METALMECCANICO",
+  "nomiProponenti" : "ZEPPIERI ALESSANDRA",
+  "note" : null,
+  "proponentiOdgs" : [ {
+    "id" : 9323,
+    "ordinamento" : 1,
+    "odg" : {
+      "id" : 9322,
+      "numero" : 7,
+      "data" : "2025-03-24",
+      "dataEsito" : "2025-05-09",
+      "sedutaCR" : null,
+      "oggetto" : "RINNOVO DEL CCNL METALMECCANICO",
+      "nomiProponenti" : "ZEPPIERI ALESSANDRA",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 579,
+      "nome" : "ALESSANDRA",
+      "cognome" : "ZEPPIERI",
+      "nominativo" : "ZEPPIERI ALESSANDRA",
+      "statob" : null
+    }
+  } ],
+  "proponentis" : [ ],
+  "stato" : {
+    "id" : 2,
+    "stato" : "Concluso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : {
+    "id" : 2,
+    "esito" : "Ritirata"
+  },
+  "testoProposto" : {
+    "id" : 9324,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "odg" : null
+  },
+  "testoApprovato" : null,
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : null
+  }
+}, {
+  "id" : 9006,
+  "numero" : 6,
+  "data" : "2025-02-26",
+  "dataEsito" : null,
+  "sedutaCR" : null,
+  "oggetto" : "RINNOVO CCNL AUTOFERROTRANVIERI",
+  "nomiProponenti" : "VALERIANI MASSIMILIANO",
+  "note" : null,
+  "proponentiOdgs" : [ {
+    "id" : 9007,
+    "ordinamento" : 1,
+    "odg" : {
+      "id" : 9006,
+      "numero" : 6,
+      "data" : "2025-02-26",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "RINNOVO CCNL AUTOFERROTRANVIERI",
+      "nomiProponenti" : "VALERIANI MASSIMILIANO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 578,
+      "nome" : "MASSIMILIANO",
+      "cognome" : "VALERIANI",
+      "nominativo" : "VALERIANI MASSIMILIANO",
+      "statob" : null
+    }
+  } ],
+  "proponentis" : [ ],
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "testoProposto" : {
+    "id" : 9008,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "odg" : null
+  },
+  "testoApprovato" : null,
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : null
+  }
+}, {
+  "id" : 9003,
+  "numero" : 5,
+  "data" : "2025-01-14",
+  "dataEsito" : null,
+  "sedutaCR" : null,
+  "oggetto" : "RICHIESTA STATO DI CALAMITÀ PER IL LITORALE DI OSTIA, IN SEGUITO\nALLE ULTIME MAREGGIATE",
+  "nomiProponenti" : "PALAZZI EDY",
+  "note" : null,
+  "proponentiOdgs" : [ {
+    "id" : 9004,
+    "ordinamento" : 1,
+    "odg" : {
+      "id" : 9003,
+      "numero" : 5,
+      "data" : "2025-01-14",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "RICHIESTA STATO DI CALAMITÀ PER IL LITORALE DI OSTIA, IN SEGUITO\nALLE ULTIME MAREGGIATE",
+      "nomiProponenti" : "PALAZZI EDY",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 564,
+      "nome" : "EDY",
+      "cognome" : "PALAZZI",
+      "nominativo" : "PALAZZI EDY",
+      "statob" : null
+    }
+  } ],
+  "proponentis" : [ ],
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "testoProposto" : {
+    "id" : 9005,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "odg" : null
+  },
+  "testoApprovato" : null,
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : null
+  }
+}, {
+  "id" : 7778,
+  "numero" : 4,
+  "data" : "2024-10-07",
+  "dataEsito" : null,
+  "sedutaCR" : null,
+  "oggetto" : "SALVAGUARDIA LIVELLI OCCUPAZIONALI DELLA FONDAZIONE SANTA LUCIA IRCSS",
+  "nomiProponenti" : "DROGHEI EMANUELA, LEODORI DANIELE, VALERIANI MASSIMILIANO, CIARLA MARIO, LA PENNA SALVATORE, BONAFONI MARTA, LENA RODOLFO",
+  "note" : null,
+  "proponentiOdgs" : [ {
+    "id" : 7784,
+    "ordinamento" : 6,
+    "odg" : {
+      "id" : 7778,
+      "numero" : 4,
+      "data" : "2024-10-07",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "SALVAGUARDIA LIVELLI OCCUPAZIONALI DELLA FONDAZIONE SANTA LUCIA IRCSS",
+      "nomiProponenti" : "DROGHEI EMANUELA, LEODORI DANIELE, VALERIANI MASSIMILIANO, CIARLA MARIO, LA PENNA SALVATORE, BONAFONI MARTA, LENA RODOLFO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 534,
+      "nome" : "MARTA",
+      "cognome" : "BONAFONI",
+      "nominativo" : "BONAFONI MARTA",
+      "statob" : null
+    }
+  }, {
+    "id" : 7782,
+    "ordinamento" : 4,
+    "odg" : {
+      "id" : 7778,
+      "numero" : 4,
+      "data" : "2024-10-07",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "SALVAGUARDIA LIVELLI OCCUPAZIONALI DELLA FONDAZIONE SANTA LUCIA IRCSS",
+      "nomiProponenti" : "DROGHEI EMANUELA, LEODORI DANIELE, VALERIANI MASSIMILIANO, CIARLA MARIO, LA PENNA SALVATORE, BONAFONI MARTA, LENA RODOLFO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 540,
+      "nome" : "MARIO",
+      "cognome" : "CIARLA",
+      "nominativo" : "CIARLA MARIO",
+      "statob" : null
+    }
+  }, {
+    "id" : 7779,
+    "ordinamento" : 1,
+    "odg" : {
+      "id" : 7778,
+      "numero" : 4,
+      "data" : "2024-10-07",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "SALVAGUARDIA LIVELLI OCCUPAZIONALI DELLA FONDAZIONE SANTA LUCIA IRCSS",
+      "nomiProponenti" : "DROGHEI EMANUELA, LEODORI DANIELE, VALERIANI MASSIMILIANO, CIARLA MARIO, LA PENNA SALVATORE, BONAFONI MARTA, LENA RODOLFO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 546,
+      "nome" : "EMANUELA",
+      "cognome" : "DROGHEI",
+      "nominativo" : "DROGHEI EMANUELA",
+      "statob" : null
+    }
+  }, {
+    "id" : 7783,
+    "ordinamento" : 5,
+    "odg" : {
+      "id" : 7778,
+      "numero" : 4,
+      "data" : "2024-10-07",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "SALVAGUARDIA LIVELLI OCCUPAZIONALI DELLA FONDAZIONE SANTA LUCIA IRCSS",
+      "nomiProponenti" : "DROGHEI EMANUELA, LEODORI DANIELE, VALERIANI MASSIMILIANO, CIARLA MARIO, LA PENNA SALVATORE, BONAFONI MARTA, LENA RODOLFO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 551,
+      "nome" : "SALVATORE",
+      "cognome" : "LA PENNA",
+      "nominativo" : "LA PENNA SALVATORE",
+      "statob" : null
+    }
+  }, {
+    "id" : 7785,
+    "ordinamento" : 7,
+    "odg" : {
+      "id" : 7778,
+      "numero" : 4,
+      "data" : "2024-10-07",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "SALVAGUARDIA LIVELLI OCCUPAZIONALI DELLA FONDAZIONE SANTA LUCIA IRCSS",
+      "nomiProponenti" : "DROGHEI EMANUELA, LEODORI DANIELE, VALERIANI MASSIMILIANO, CIARLA MARIO, LA PENNA SALVATORE, BONAFONI MARTA, LENA RODOLFO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 552,
+      "nome" : "RODOLFO",
+      "cognome" : "LENA",
+      "nominativo" : "LENA RODOLFO",
+      "statob" : null
+    }
+  }, {
+    "id" : 7780,
+    "ordinamento" : 2,
+    "odg" : {
+      "id" : 7778,
+      "numero" : 4,
+      "data" : "2024-10-07",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "SALVAGUARDIA LIVELLI OCCUPAZIONALI DELLA FONDAZIONE SANTA LUCIA IRCSS",
+      "nomiProponenti" : "DROGHEI EMANUELA, LEODORI DANIELE, VALERIANI MASSIMILIANO, CIARLA MARIO, LA PENNA SALVATORE, BONAFONI MARTA, LENA RODOLFO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 553,
+      "nome" : "DANIELE",
+      "cognome" : "LEODORI",
+      "nominativo" : "LEODORI DANIELE",
+      "statob" : null
+    }
+  }, {
+    "id" : 7781,
+    "ordinamento" : 3,
+    "odg" : {
+      "id" : 7778,
+      "numero" : 4,
+      "data" : "2024-10-07",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "SALVAGUARDIA LIVELLI OCCUPAZIONALI DELLA FONDAZIONE SANTA LUCIA IRCSS",
+      "nomiProponenti" : "DROGHEI EMANUELA, LEODORI DANIELE, VALERIANI MASSIMILIANO, CIARLA MARIO, LA PENNA SALVATORE, BONAFONI MARTA, LENA RODOLFO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 578,
+      "nome" : "MASSIMILIANO",
+      "cognome" : "VALERIANI",
+      "nominativo" : "VALERIANI MASSIMILIANO",
+      "statob" : null
+    }
+  } ],
+  "proponentis" : [ ],
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "testoProposto" : {
+    "id" : 7786,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "odg" : null
+  },
+  "testoApprovato" : null,
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : null
+  }
+}, {
+  "id" : 5804,
+  "numero" : 3,
+  "data" : "2024-08-01",
+  "dataEsito" : null,
+  "sedutaCR" : null,
+  "oggetto" : "IMPEGNO DEL PRESIDENTE DELLA GIUNTA REGIONALE E DELL’ASSESSORE ALLA LAVORO, SCUOLA, FORMAZIONE, RICERCA, MERITO A FARSI PARTE ATTIVA PRESSO IL GOVERNO E IL PARLAMENTO AL FINE DI OTTENERE UN’ULTERIORE PROROGA DEL TERMINE PER L'ADEGUAMENTO DEI REQUISITI RICHIESTI PER L'ESERCIZIO DELL'ATTIVITÀ DI MECCATRONICA",
+  "nomiProponenti" : "TRIPODI ORLANDO",
+  "note" : null,
+  "proponentiOdgs" : [ {
+    "id" : 5805,
+    "ordinamento" : 1,
+    "odg" : {
+      "id" : 5804,
+      "numero" : 3,
+      "data" : "2024-08-01",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "IMPEGNO DEL PRESIDENTE DELLA GIUNTA REGIONALE E DELL’ASSESSORE ALLA LAVORO, SCUOLA, FORMAZIONE, RICERCA, MERITO A FARSI PARTE ATTIVA PRESSO IL GOVERNO E IL PARLAMENTO AL FINE DI OTTENERE UN’ULTERIORE PROROGA DEL TERMINE PER L'ADEGUAMENTO DEI REQUISITI RICHIESTI PER L'ESERCIZIO DELL'ATTIVITÀ DI MECCATRONICA",
+      "nomiProponenti" : "TRIPODI ORLANDO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 577,
+      "nome" : "ORLANDO",
+      "cognome" : "TRIPODI",
+      "nominativo" : "TRIPODI ORLANDO",
+      "statob" : null
+    }
+  } ],
+  "proponentis" : [ ],
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "testoProposto" : {
+    "id" : 5806,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "odg" : null
+  },
+  "testoApprovato" : null,
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : null
+  }
+}, {
+  "id" : 5785,
+  "numero" : 2,
+  "data" : "2023-12-01",
+  "dataEsito" : "2023-12-01",
+  "sedutaCR" : 24,
+  "oggetto" : "STABILIMENTO PRODUTTIVO STELLANTIS",
+  "nomiProponenti" : "D'AMATO ALESSIO, SABATINI DANIELE, CIARLA MARIO, BATTISTI SARA, CARTAGINESE LAURA, MAROTTA CLAUDIO, TIDEI MARIETTA, CREA MARIO LUCIANO, ZEPPIERI ALESSANDRA, MAURA DANIELE, NERI NAZZARENO, AURIGEMMA ANTONIO, SAVO ALESSIA, ZUCCALA' ADRIANO, SIMEONI GIORGIO, TRIPODI ORLANDO",
+  "note" : null,
+  "proponentiOdgs" : [ {
+    "id" : 5796,
+    "ordinamento" : 9,
+    "odg" : {
+      "id" : 5785,
+      "numero" : 2,
+      "data" : "2023-12-01",
+      "dataEsito" : "2023-12-01",
+      "sedutaCR" : 24,
+      "oggetto" : "STABILIMENTO PRODUTTIVO STELLANTIS",
+      "nomiProponenti" : "D'AMATO ALESSIO, SABATINI DANIELE, CIARLA MARIO, BATTISTI SARA, CARTAGINESE LAURA, MAROTTA CLAUDIO, TIDEI MARIETTA, CREA MARIO LUCIANO, ZEPPIERI ALESSANDRA, MAURA DANIELE, NERI NAZZARENO, AURIGEMMA ANTONIO, SAVO ALESSIA, ZUCCALA' ADRIANO, SIMEONI GIORGIO, TRIPODI ORLANDO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 574,
+      "nome" : "GIORGIO",
+      "cognome" : "SIMEONI",
+      "nominativo" : "SIMEONI GIORGIO",
+      "statob" : null
+    }
+  }, {
+    "id" : 5791,
+    "ordinamento" : 6,
+    "odg" : {
+      "id" : 5785,
+      "numero" : 2,
+      "data" : "2023-12-01",
+      "dataEsito" : "2023-12-01",
+      "sedutaCR" : 24,
+      "oggetto" : "STABILIMENTO PRODUTTIVO STELLANTIS",
+      "nomiProponenti" : "D'AMATO ALESSIO, SABATINI DANIELE, CIARLA MARIO, BATTISTI SARA, CARTAGINESE LAURA, MAROTTA CLAUDIO, TIDEI MARIETTA, CREA MARIO LUCIANO, ZEPPIERI ALESSANDRA, MAURA DANIELE, NERI NAZZARENO, AURIGEMMA ANTONIO, SAVO ALESSIA, ZUCCALA' ADRIANO, SIMEONI GIORGIO, TRIPODI ORLANDO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 555,
+      "nome" : "CLAUDIO",
+      "cognome" : "MAROTTA",
+      "nominativo" : "MAROTTA CLAUDIO",
+      "statob" : null
+    }
+  }, {
+    "id" : 5798,
+    "ordinamento" : 16,
+    "odg" : {
+      "id" : 5785,
+      "numero" : 2,
+      "data" : "2023-12-01",
+      "dataEsito" : "2023-12-01",
+      "sedutaCR" : 24,
+      "oggetto" : "STABILIMENTO PRODUTTIVO STELLANTIS",
+      "nomiProponenti" : "D'AMATO ALESSIO, SABATINI DANIELE, CIARLA MARIO, BATTISTI SARA, CARTAGINESE LAURA, MAROTTA CLAUDIO, TIDEI MARIETTA, CREA MARIO LUCIANO, ZEPPIERI ALESSANDRA, MAURA DANIELE, NERI NAZZARENO, AURIGEMMA ANTONIO, SAVO ALESSIA, ZUCCALA' ADRIANO, SIMEONI GIORGIO, TRIPODI ORLANDO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 530,
+      "nome" : "ANTONIO",
+      "cognome" : "AURIGEMMA",
+      "nominativo" : "AURIGEMMA ANTONIO",
+      "statob" : null
+    }
+  }, {
+    "id" : 5789,
+    "ordinamento" : 3,
+    "odg" : {
+      "id" : 5785,
+      "numero" : 2,
+      "data" : "2023-12-01",
+      "dataEsito" : "2023-12-01",
+      "sedutaCR" : 24,
+      "oggetto" : "STABILIMENTO PRODUTTIVO STELLANTIS",
+      "nomiProponenti" : "D'AMATO ALESSIO, SABATINI DANIELE, CIARLA MARIO, BATTISTI SARA, CARTAGINESE LAURA, MAROTTA CLAUDIO, TIDEI MARIETTA, CREA MARIO LUCIANO, ZEPPIERI ALESSANDRA, MAURA DANIELE, NERI NAZZARENO, AURIGEMMA ANTONIO, SAVO ALESSIA, ZUCCALA' ADRIANO, SIMEONI GIORGIO, TRIPODI ORLANDO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 531,
+      "nome" : "SARA",
+      "cognome" : "BATTISTI",
+      "nominativo" : "BATTISTI SARA",
+      "statob" : null
+    }
+  }, {
+    "id" : 5799,
+    "ordinamento" : 10,
+    "odg" : {
+      "id" : 5785,
+      "numero" : 2,
+      "data" : "2023-12-01",
+      "dataEsito" : "2023-12-01",
+      "sedutaCR" : 24,
+      "oggetto" : "STABILIMENTO PRODUTTIVO STELLANTIS",
+      "nomiProponenti" : "D'AMATO ALESSIO, SABATINI DANIELE, CIARLA MARIO, BATTISTI SARA, CARTAGINESE LAURA, MAROTTA CLAUDIO, TIDEI MARIETTA, CREA MARIO LUCIANO, ZEPPIERI ALESSANDRA, MAURA DANIELE, NERI NAZZARENO, AURIGEMMA ANTONIO, SAVO ALESSIA, ZUCCALA' ADRIANO, SIMEONI GIORGIO, TRIPODI ORLANDO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 577,
+      "nome" : "ORLANDO",
+      "cognome" : "TRIPODI",
+      "nominativo" : "TRIPODI ORLANDO",
+      "statob" : null
+    }
+  }, {
+    "id" : 5792,
+    "ordinamento" : 7,
+    "odg" : {
+      "id" : 5785,
+      "numero" : 2,
+      "data" : "2023-12-01",
+      "dataEsito" : "2023-12-01",
+      "sedutaCR" : 24,
+      "oggetto" : "STABILIMENTO PRODUTTIVO STELLANTIS",
+      "nomiProponenti" : "D'AMATO ALESSIO, SABATINI DANIELE, CIARLA MARIO, BATTISTI SARA, CARTAGINESE LAURA, MAROTTA CLAUDIO, TIDEI MARIETTA, CREA MARIO LUCIANO, ZEPPIERI ALESSANDRA, MAURA DANIELE, NERI NAZZARENO, AURIGEMMA ANTONIO, SAVO ALESSIA, ZUCCALA' ADRIANO, SIMEONI GIORGIO, TRIPODI ORLANDO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 575,
+      "nome" : "MARIETTA",
+      "cognome" : "TIDEI",
+      "nominativo" : "TIDEI MARIETTA",
+      "statob" : null
+    }
+  }, {
+    "id" : 5790,
+    "ordinamento" : 5,
+    "odg" : {
+      "id" : 5785,
+      "numero" : 2,
+      "data" : "2023-12-01",
+      "dataEsito" : "2023-12-01",
+      "sedutaCR" : 24,
+      "oggetto" : "STABILIMENTO PRODUTTIVO STELLANTIS",
+      "nomiProponenti" : "D'AMATO ALESSIO, SABATINI DANIELE, CIARLA MARIO, BATTISTI SARA, CARTAGINESE LAURA, MAROTTA CLAUDIO, TIDEI MARIETTA, CREA MARIO LUCIANO, ZEPPIERI ALESSANDRA, MAURA DANIELE, NERI NAZZARENO, AURIGEMMA ANTONIO, SAVO ALESSIA, ZUCCALA' ADRIANO, SIMEONI GIORGIO, TRIPODI ORLANDO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 538,
+      "nome" : "LAURA",
+      "cognome" : "CARTAGINESE",
+      "nominativo" : "CARTAGINESE LAURA",
+      "statob" : null
+    }
+  }, {
+    "id" : 5788,
+    "ordinamento" : 2,
+    "odg" : {
+      "id" : 5785,
+      "numero" : 2,
+      "data" : "2023-12-01",
+      "dataEsito" : "2023-12-01",
+      "sedutaCR" : 24,
+      "oggetto" : "STABILIMENTO PRODUTTIVO STELLANTIS",
+      "nomiProponenti" : "D'AMATO ALESSIO, SABATINI DANIELE, CIARLA MARIO, BATTISTI SARA, CARTAGINESE LAURA, MAROTTA CLAUDIO, TIDEI MARIETTA, CREA MARIO LUCIANO, ZEPPIERI ALESSANDRA, MAURA DANIELE, NERI NAZZARENO, AURIGEMMA ANTONIO, SAVO ALESSIA, ZUCCALA' ADRIANO, SIMEONI GIORGIO, TRIPODI ORLANDO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 540,
+      "nome" : "MARIO",
+      "cognome" : "CIARLA",
+      "nominativo" : "CIARLA MARIO",
+      "statob" : null
+    }
+  }, {
+    "id" : 5793,
+    "ordinamento" : 13,
+    "odg" : {
+      "id" : 5785,
+      "numero" : 2,
+      "data" : "2023-12-01",
+      "dataEsito" : "2023-12-01",
+      "sedutaCR" : 24,
+      "oggetto" : "STABILIMENTO PRODUTTIVO STELLANTIS",
+      "nomiProponenti" : "D'AMATO ALESSIO, SABATINI DANIELE, CIARLA MARIO, BATTISTI SARA, CARTAGINESE LAURA, MAROTTA CLAUDIO, TIDEI MARIETTA, CREA MARIO LUCIANO, ZEPPIERI ALESSANDRA, MAURA DANIELE, NERI NAZZARENO, AURIGEMMA ANTONIO, SAVO ALESSIA, ZUCCALA' ADRIANO, SIMEONI GIORGIO, TRIPODI ORLANDO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 543,
+      "nome" : "MARIO LUCIANO",
+      "cognome" : "CREA",
+      "nominativo" : "CREA MARIO LUCIANO",
+      "statob" : null
+    }
+  }, {
+    "id" : 5786,
+    "ordinamento" : 4,
+    "odg" : {
+      "id" : 5785,
+      "numero" : 2,
+      "data" : "2023-12-01",
+      "dataEsito" : "2023-12-01",
+      "sedutaCR" : 24,
+      "oggetto" : "STABILIMENTO PRODUTTIVO STELLANTIS",
+      "nomiProponenti" : "D'AMATO ALESSIO, SABATINI DANIELE, CIARLA MARIO, BATTISTI SARA, CARTAGINESE LAURA, MAROTTA CLAUDIO, TIDEI MARIETTA, CREA MARIO LUCIANO, ZEPPIERI ALESSANDRA, MAURA DANIELE, NERI NAZZARENO, AURIGEMMA ANTONIO, SAVO ALESSIA, ZUCCALA' ADRIANO, SIMEONI GIORGIO, TRIPODI ORLANDO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 544,
+      "nome" : "ALESSIO",
+      "cognome" : "D'AMATO",
+      "nominativo" : "D'AMATO ALESSIO",
+      "statob" : null
+    }
+  }, {
+    "id" : 5797,
+    "ordinamento" : 14,
+    "odg" : {
+      "id" : 5785,
+      "numero" : 2,
+      "data" : "2023-12-01",
+      "dataEsito" : "2023-12-01",
+      "sedutaCR" : 24,
+      "oggetto" : "STABILIMENTO PRODUTTIVO STELLANTIS",
+      "nomiProponenti" : "D'AMATO ALESSIO, SABATINI DANIELE, CIARLA MARIO, BATTISTI SARA, CARTAGINESE LAURA, MAROTTA CLAUDIO, TIDEI MARIETTA, CREA MARIO LUCIANO, ZEPPIERI ALESSANDRA, MAURA DANIELE, NERI NAZZARENO, AURIGEMMA ANTONIO, SAVO ALESSIA, ZUCCALA' ADRIANO, SIMEONI GIORGIO, TRIPODI ORLANDO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 558,
+      "nome" : "DANIELE",
+      "cognome" : "MAURA",
+      "nominativo" : "MAURA DANIELE",
+      "statob" : null
+    }
+  }, {
+    "id" : 5794,
+    "ordinamento" : 12,
+    "odg" : {
+      "id" : 5785,
+      "numero" : 2,
+      "data" : "2023-12-01",
+      "dataEsito" : "2023-12-01",
+      "sedutaCR" : 24,
+      "oggetto" : "STABILIMENTO PRODUTTIVO STELLANTIS",
+      "nomiProponenti" : "D'AMATO ALESSIO, SABATINI DANIELE, CIARLA MARIO, BATTISTI SARA, CARTAGINESE LAURA, MAROTTA CLAUDIO, TIDEI MARIETTA, CREA MARIO LUCIANO, ZEPPIERI ALESSANDRA, MAURA DANIELE, NERI NAZZARENO, AURIGEMMA ANTONIO, SAVO ALESSIA, ZUCCALA' ADRIANO, SIMEONI GIORGIO, TRIPODI ORLANDO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 579,
+      "nome" : "ALESSANDRA",
+      "cognome" : "ZEPPIERI",
+      "nominativo" : "ZEPPIERI ALESSANDRA",
+      "statob" : null
+    }
+  }, {
+    "id" : 5801,
+    "ordinamento" : 11,
+    "odg" : {
+      "id" : 5785,
+      "numero" : 2,
+      "data" : "2023-12-01",
+      "dataEsito" : "2023-12-01",
+      "sedutaCR" : 24,
+      "oggetto" : "STABILIMENTO PRODUTTIVO STELLANTIS",
+      "nomiProponenti" : "D'AMATO ALESSIO, SABATINI DANIELE, CIARLA MARIO, BATTISTI SARA, CARTAGINESE LAURA, MAROTTA CLAUDIO, TIDEI MARIETTA, CREA MARIO LUCIANO, ZEPPIERI ALESSANDRA, MAURA DANIELE, NERI NAZZARENO, AURIGEMMA ANTONIO, SAVO ALESSIA, ZUCCALA' ADRIANO, SIMEONI GIORGIO, TRIPODI ORLANDO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 560,
+      "nome" : "NAZZARENO",
+      "cognome" : "NERI",
+      "nominativo" : "NERI NAZZARENO",
+      "statob" : null
+    }
+  }, {
+    "id" : 5800,
+    "ordinamento" : 15,
+    "odg" : {
+      "id" : 5785,
+      "numero" : 2,
+      "data" : "2023-12-01",
+      "dataEsito" : "2023-12-01",
+      "sedutaCR" : 24,
+      "oggetto" : "STABILIMENTO PRODUTTIVO STELLANTIS",
+      "nomiProponenti" : "D'AMATO ALESSIO, SABATINI DANIELE, CIARLA MARIO, BATTISTI SARA, CARTAGINESE LAURA, MAROTTA CLAUDIO, TIDEI MARIETTA, CREA MARIO LUCIANO, ZEPPIERI ALESSANDRA, MAURA DANIELE, NERI NAZZARENO, AURIGEMMA ANTONIO, SAVO ALESSIA, ZUCCALA' ADRIANO, SIMEONI GIORGIO, TRIPODI ORLANDO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 580,
+      "nome" : "ADRIANO",
+      "cognome" : "ZUCCALA'",
+      "nominativo" : "ZUCCALA' ADRIANO",
+      "statob" : null
+    }
+  }, {
+    "id" : 5795,
+    "ordinamento" : 8,
+    "odg" : {
+      "id" : 5785,
+      "numero" : 2,
+      "data" : "2023-12-01",
+      "dataEsito" : "2023-12-01",
+      "sedutaCR" : 24,
+      "oggetto" : "STABILIMENTO PRODUTTIVO STELLANTIS",
+      "nomiProponenti" : "D'AMATO ALESSIO, SABATINI DANIELE, CIARLA MARIO, BATTISTI SARA, CARTAGINESE LAURA, MAROTTA CLAUDIO, TIDEI MARIETTA, CREA MARIO LUCIANO, ZEPPIERI ALESSANDRA, MAURA DANIELE, NERI NAZZARENO, AURIGEMMA ANTONIO, SAVO ALESSIA, ZUCCALA' ADRIANO, SIMEONI GIORGIO, TRIPODI ORLANDO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 573,
+      "nome" : "ALESSIA",
+      "cognome" : "SAVO",
+      "nominativo" : "SAVO ALESSIA",
+      "statob" : null
+    }
+  }, {
+    "id" : 5787,
+    "ordinamento" : 1,
+    "odg" : {
+      "id" : 5785,
+      "numero" : 2,
+      "data" : "2023-12-01",
+      "dataEsito" : "2023-12-01",
+      "sedutaCR" : 24,
+      "oggetto" : "STABILIMENTO PRODUTTIVO STELLANTIS",
+      "nomiProponenti" : "D'AMATO ALESSIO, SABATINI DANIELE, CIARLA MARIO, BATTISTI SARA, CARTAGINESE LAURA, MAROTTA CLAUDIO, TIDEI MARIETTA, CREA MARIO LUCIANO, ZEPPIERI ALESSANDRA, MAURA DANIELE, NERI NAZZARENO, AURIGEMMA ANTONIO, SAVO ALESSIA, ZUCCALA' ADRIANO, SIMEONI GIORGIO, TRIPODI ORLANDO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 571,
+      "nome" : "DANIELE",
+      "cognome" : "SABATINI",
+      "nominativo" : "SABATINI DANIELE",
+      "statob" : null
+    }
+  } ],
+  "proponentis" : [ ],
+  "stato" : {
+    "id" : 2,
+    "stato" : "Concluso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : {
+    "id" : 1,
+    "esito" : "Approvata"
+  },
+  "testoProposto" : {
+    "id" : 9083,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "odg" : null
+  },
+  "testoApprovato" : {
+    "id" : 9162,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "odg" : null
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : null
+  }
+}, {
+  "id" : 5772,
+  "numero" : 1,
+  "data" : "2023-11-22",
+  "dataEsito" : "2023-11-22",
+  "sedutaCR" : 22,
+  "oggetto" : "AZIONI E IMPEGNI PER IL PNRR",
+  "nomiProponenti" : "SABATINI DANIELE, CIARLA MARIO, CARTAGINESE LAURA, SIMEONI GIORGIO, MAROTTA CLAUDIO, TIDEI MARIETTA, ZUCCALA' ADRIANO, ZEPPIERI ALESSANDRA, CREA MARIO LUCIANO, D'AMATO ALESSIO",
+  "note" : null,
+  "proponentiOdgs" : [ {
+    "id" : 5773,
+    "ordinamento" : 1,
+    "odg" : {
+      "id" : 5772,
+      "numero" : 1,
+      "data" : "2023-11-22",
+      "dataEsito" : "2023-11-22",
+      "sedutaCR" : 22,
+      "oggetto" : "AZIONI E IMPEGNI PER IL PNRR",
+      "nomiProponenti" : "SABATINI DANIELE, CIARLA MARIO, CARTAGINESE LAURA, SIMEONI GIORGIO, MAROTTA CLAUDIO, TIDEI MARIETTA, ZUCCALA' ADRIANO, ZEPPIERI ALESSANDRA, CREA MARIO LUCIANO, D'AMATO ALESSIO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 571,
+      "nome" : "DANIELE",
+      "cognome" : "SABATINI",
+      "nominativo" : "SABATINI DANIELE",
+      "statob" : null
+    }
+  }, {
+    "id" : 5775,
+    "ordinamento" : 3,
+    "odg" : {
+      "id" : 5772,
+      "numero" : 1,
+      "data" : "2023-11-22",
+      "dataEsito" : "2023-11-22",
+      "sedutaCR" : 22,
+      "oggetto" : "AZIONI E IMPEGNI PER IL PNRR",
+      "nomiProponenti" : "SABATINI DANIELE, CIARLA MARIO, CARTAGINESE LAURA, SIMEONI GIORGIO, MAROTTA CLAUDIO, TIDEI MARIETTA, ZUCCALA' ADRIANO, ZEPPIERI ALESSANDRA, CREA MARIO LUCIANO, D'AMATO ALESSIO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 538,
+      "nome" : "LAURA",
+      "cognome" : "CARTAGINESE",
+      "nominativo" : "CARTAGINESE LAURA",
+      "statob" : null
+    }
+  }, {
+    "id" : 5774,
+    "ordinamento" : 2,
+    "odg" : {
+      "id" : 5772,
+      "numero" : 1,
+      "data" : "2023-11-22",
+      "dataEsito" : "2023-11-22",
+      "sedutaCR" : 22,
+      "oggetto" : "AZIONI E IMPEGNI PER IL PNRR",
+      "nomiProponenti" : "SABATINI DANIELE, CIARLA MARIO, CARTAGINESE LAURA, SIMEONI GIORGIO, MAROTTA CLAUDIO, TIDEI MARIETTA, ZUCCALA' ADRIANO, ZEPPIERI ALESSANDRA, CREA MARIO LUCIANO, D'AMATO ALESSIO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 540,
+      "nome" : "MARIO",
+      "cognome" : "CIARLA",
+      "nominativo" : "CIARLA MARIO",
+      "statob" : null
+    }
+  }, {
+    "id" : 5781,
+    "ordinamento" : 9,
+    "odg" : {
+      "id" : 5772,
+      "numero" : 1,
+      "data" : "2023-11-22",
+      "dataEsito" : "2023-11-22",
+      "sedutaCR" : 22,
+      "oggetto" : "AZIONI E IMPEGNI PER IL PNRR",
+      "nomiProponenti" : "SABATINI DANIELE, CIARLA MARIO, CARTAGINESE LAURA, SIMEONI GIORGIO, MAROTTA CLAUDIO, TIDEI MARIETTA, ZUCCALA' ADRIANO, ZEPPIERI ALESSANDRA, CREA MARIO LUCIANO, D'AMATO ALESSIO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 543,
+      "nome" : "MARIO LUCIANO",
+      "cognome" : "CREA",
+      "nominativo" : "CREA MARIO LUCIANO",
+      "statob" : null
+    }
+  }, {
+    "id" : 5782,
+    "ordinamento" : 10,
+    "odg" : {
+      "id" : 5772,
+      "numero" : 1,
+      "data" : "2023-11-22",
+      "dataEsito" : "2023-11-22",
+      "sedutaCR" : 22,
+      "oggetto" : "AZIONI E IMPEGNI PER IL PNRR",
+      "nomiProponenti" : "SABATINI DANIELE, CIARLA MARIO, CARTAGINESE LAURA, SIMEONI GIORGIO, MAROTTA CLAUDIO, TIDEI MARIETTA, ZUCCALA' ADRIANO, ZEPPIERI ALESSANDRA, CREA MARIO LUCIANO, D'AMATO ALESSIO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 544,
+      "nome" : "ALESSIO",
+      "cognome" : "D'AMATO",
+      "nominativo" : "D'AMATO ALESSIO",
+      "statob" : null
+    }
+  }, {
+    "id" : 5777,
+    "ordinamento" : 5,
+    "odg" : {
+      "id" : 5772,
+      "numero" : 1,
+      "data" : "2023-11-22",
+      "dataEsito" : "2023-11-22",
+      "sedutaCR" : 22,
+      "oggetto" : "AZIONI E IMPEGNI PER IL PNRR",
+      "nomiProponenti" : "SABATINI DANIELE, CIARLA MARIO, CARTAGINESE LAURA, SIMEONI GIORGIO, MAROTTA CLAUDIO, TIDEI MARIETTA, ZUCCALA' ADRIANO, ZEPPIERI ALESSANDRA, CREA MARIO LUCIANO, D'AMATO ALESSIO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 555,
+      "nome" : "CLAUDIO",
+      "cognome" : "MAROTTA",
+      "nominativo" : "MAROTTA CLAUDIO",
+      "statob" : null
+    }
+  }, {
+    "id" : 5776,
+    "ordinamento" : 4,
+    "odg" : {
+      "id" : 5772,
+      "numero" : 1,
+      "data" : "2023-11-22",
+      "dataEsito" : "2023-11-22",
+      "sedutaCR" : 22,
+      "oggetto" : "AZIONI E IMPEGNI PER IL PNRR",
+      "nomiProponenti" : "SABATINI DANIELE, CIARLA MARIO, CARTAGINESE LAURA, SIMEONI GIORGIO, MAROTTA CLAUDIO, TIDEI MARIETTA, ZUCCALA' ADRIANO, ZEPPIERI ALESSANDRA, CREA MARIO LUCIANO, D'AMATO ALESSIO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 574,
+      "nome" : "GIORGIO",
+      "cognome" : "SIMEONI",
+      "nominativo" : "SIMEONI GIORGIO",
+      "statob" : null
+    }
+  }, {
+    "id" : 5778,
+    "ordinamento" : 6,
+    "odg" : {
+      "id" : 5772,
+      "numero" : 1,
+      "data" : "2023-11-22",
+      "dataEsito" : "2023-11-22",
+      "sedutaCR" : 22,
+      "oggetto" : "AZIONI E IMPEGNI PER IL PNRR",
+      "nomiProponenti" : "SABATINI DANIELE, CIARLA MARIO, CARTAGINESE LAURA, SIMEONI GIORGIO, MAROTTA CLAUDIO, TIDEI MARIETTA, ZUCCALA' ADRIANO, ZEPPIERI ALESSANDRA, CREA MARIO LUCIANO, D'AMATO ALESSIO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 575,
+      "nome" : "MARIETTA",
+      "cognome" : "TIDEI",
+      "nominativo" : "TIDEI MARIETTA",
+      "statob" : null
+    }
+  }, {
+    "id" : 5780,
+    "ordinamento" : 8,
+    "odg" : {
+      "id" : 5772,
+      "numero" : 1,
+      "data" : "2023-11-22",
+      "dataEsito" : "2023-11-22",
+      "sedutaCR" : 22,
+      "oggetto" : "AZIONI E IMPEGNI PER IL PNRR",
+      "nomiProponenti" : "SABATINI DANIELE, CIARLA MARIO, CARTAGINESE LAURA, SIMEONI GIORGIO, MAROTTA CLAUDIO, TIDEI MARIETTA, ZUCCALA' ADRIANO, ZEPPIERI ALESSANDRA, CREA MARIO LUCIANO, D'AMATO ALESSIO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 579,
+      "nome" : "ALESSANDRA",
+      "cognome" : "ZEPPIERI",
+      "nominativo" : "ZEPPIERI ALESSANDRA",
+      "statob" : null
+    }
+  }, {
+    "id" : 5779,
+    "ordinamento" : 7,
+    "odg" : {
+      "id" : 5772,
+      "numero" : 1,
+      "data" : "2023-11-22",
+      "dataEsito" : "2023-11-22",
+      "sedutaCR" : 22,
+      "oggetto" : "AZIONI E IMPEGNI PER IL PNRR",
+      "nomiProponenti" : "SABATINI DANIELE, CIARLA MARIO, CARTAGINESE LAURA, SIMEONI GIORGIO, MAROTTA CLAUDIO, TIDEI MARIETTA, ZUCCALA' ADRIANO, ZEPPIERI ALESSANDRA, CREA MARIO LUCIANO, D'AMATO ALESSIO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 580,
+      "nome" : "ADRIANO",
+      "cognome" : "ZUCCALA'",
+      "nominativo" : "ZUCCALA' ADRIANO",
+      "statob" : null
+    }
+  } ],
+  "proponentis" : [ ],
+  "stato" : {
+    "id" : 2,
+    "stato" : "Concluso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : {
+    "id" : 1,
+    "esito" : "Approvata"
+  },
+  "testoProposto" : {
+    "id" : 9233,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "odg" : null
+  },
+  "testoApprovato" : {
+    "id" : 9159,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "odg" : null
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : null
+  }
+} ]

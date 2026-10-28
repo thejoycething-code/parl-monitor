@@ -1,0 +1,1361 @@
+[ {
+  "id" : 13843,
+  "numero" : 367,
+  "data" : "2026-06-24",
+  "oggetto" : "SUPERAMENTO BLOCCO PROCEDURE ACCREDITAMENTO ADI (ASSISTENZA DOMICILIARE INTEGRATA)",
+  "proponenti" : "BONAFONI MARTA, LENA RODOLFO",
+  "dataApprovazione" : "2026-06-24",
+  "sedutaCR" : 74,
+  "note" : null,
+  "proponentiOdgGRS" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 13847,
+    "origNomeFile" : "ODG 367.pdf",
+    "nomeFile" : "13843_13847_ODG 367.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoproposto/13843_13847_ODG 367.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "489 647 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : {
+    "id" : 13846,
+    "origNomeFile" : "OdG n. 367.pdf",
+    "nomeFile" : "13843_13846_OdG n. 367.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoapprovato/13843_13846_OdG n. 367.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "168 006 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoapprovato",
+    "allegatoContentType" : "application/pdf"
+  },
+  "stato" : {
+    "id" : 2,
+    "stato" : "Concluso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : {
+    "id" : 1,
+    "esito" : "Approvata"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "propostaCollegata" : {
+    "id" : 11782,
+    "tipoProposta" : null,
+    "numeroAtto" : 245,
+    "data" : "2026-01-02",
+    "oggetto" : "DISCIPLINA DEI SERVIZI E DELLE STRUTTURE SOCIOASSISTENZIALI",
+    "statoEsameAbbinato" : false,
+    "altriSoggetti" : null,
+    "numeroDeliberazioneGiunta" : 1319,
+    "dataDeliberazioneGiunta" : "2025-12-30",
+    "dataEsito" : "2026-06-24",
+    "dataRitiro" : null,
+    "numeroSedutaEsito" : 74,
+    "dataLeggeRegionale" : "2026-07-13",
+    "numeroLeggeRegionale" : 16,
+    "dataPubblicazioneBUR" : "2026-07-14",
+    "numeroPubblicazioneBUR" : 56,
+    "pubblicazioneBURSO" : null,
+    "note" : null
+  }
+}, {
+  "id" : 13724,
+  "numero" : 366,
+  "data" : "2026-06-03",
+  "oggetto" : "ISTITUZIONE DI UN FONDO REGIONALE PER LA BONIFICA E LA RIQUALIFICAZIONE DELLE SPIAGGE ALLA FOCE DEL TEVERE",
+  "proponenti" : "CALIFANO MICHELA",
+  "dataApprovazione" : "2026-06-17",
+  "sedutaCR" : 74,
+  "note" : null,
+  "proponentiOdgGRS" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 13727,
+    "origNomeFile" : "ODG 366.pdf",
+    "nomeFile" : "13724_13727_ODG 366.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoproposto/13724_13727_ODG 366.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "1 107 207 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : {
+    "id" : 13726,
+    "origNomeFile" : "366.pdf",
+    "nomeFile" : "13724_13726_366.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoapprovato/13724_13726_366.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "164 842 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoapprovato",
+    "allegatoContentType" : "application/pdf"
+  },
+  "stato" : {
+    "id" : 2,
+    "stato" : "Concluso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : {
+    "id" : 1,
+    "esito" : "Approvata"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "propostaCollegata" : {
+    "id" : 11844,
+    "tipoProposta" : null,
+    "numeroAtto" : 247,
+    "data" : "2026-01-21",
+    "oggetto" : "DISPOSIZIONI MODIFICATIVE DI LEGGI REGIONALI",
+    "statoEsameAbbinato" : false,
+    "altriSoggetti" : null,
+    "numeroDeliberazioneGiunta" : 5,
+    "dataDeliberazioneGiunta" : "2026-01-15",
+    "dataEsito" : "2026-06-03",
+    "dataRitiro" : null,
+    "numeroSedutaEsito" : 72,
+    "dataLeggeRegionale" : "2026-06-26",
+    "numeroLeggeRegionale" : 11,
+    "dataPubblicazioneBUR" : "2026-06-30",
+    "numeroPubblicazioneBUR" : 52,
+    "pubblicazioneBURSO" : null,
+    "note" : null
+  }
+}, {
+  "id" : 13719,
+  "numero" : 365,
+  "data" : "2026-06-03",
+  "oggetto" : "STUDIO EPIDEMIOLOGICO STRAORDINARIO E APPROFONDITO SULL’AREA AEROPORTUALE DI FIUMICINO",
+  "proponenti" : "CALIFANO MICHELA",
+  "dataApprovazione" : "2026-06-17",
+  "sedutaCR" : 74,
+  "note" : null,
+  "proponentiOdgGRS" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 13722,
+    "origNomeFile" : "ODG 365.pdf",
+    "nomeFile" : "13719_13722_ODG 365.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoproposto/13719_13722_ODG 365.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "1 099 974 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : {
+    "id" : 13723,
+    "origNomeFile" : "365.pdf",
+    "nomeFile" : "13719_13723_365.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoapprovato/13719_13723_365.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "165 333 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoapprovato",
+    "allegatoContentType" : "application/pdf"
+  },
+  "stato" : {
+    "id" : 2,
+    "stato" : "Concluso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : {
+    "id" : 1,
+    "esito" : "Approvata"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "propostaCollegata" : {
+    "id" : 11844,
+    "tipoProposta" : null,
+    "numeroAtto" : 247,
+    "data" : "2026-01-21",
+    "oggetto" : "DISPOSIZIONI MODIFICATIVE DI LEGGI REGIONALI",
+    "statoEsameAbbinato" : false,
+    "altriSoggetti" : null,
+    "numeroDeliberazioneGiunta" : 5,
+    "dataDeliberazioneGiunta" : "2026-01-15",
+    "dataEsito" : "2026-06-03",
+    "dataRitiro" : null,
+    "numeroSedutaEsito" : 72,
+    "dataLeggeRegionale" : "2026-06-26",
+    "numeroLeggeRegionale" : 11,
+    "dataPubblicazioneBUR" : "2026-06-30",
+    "numeroPubblicazioneBUR" : 52,
+    "pubblicazioneBURSO" : null,
+    "note" : null
+  }
+}, {
+  "id" : 13205,
+  "numero" : 364,
+  "data" : "2026-05-19",
+  "oggetto" : "SOSTEGNO ALL’ACCESSO AGLI STRUMENTI TESI A GARANTIRE IL DIRITTO ALLO STUDIO A FAVORE DEGLI STUDENTI IRANIANI",
+  "proponenti" : "TRIPODI ORLANDO",
+  "dataApprovazione" : "2026-05-20",
+  "sedutaCR" : 72,
+  "note" : null,
+  "proponentiOdgGRS" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 13208,
+    "origNomeFile" : "364.pdf",
+    "nomeFile" : "13205_13208_364.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoproposto/13205_13208_364.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "441 527 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : {
+    "id" : 13207,
+    "origNomeFile" : "364.pdf",
+    "nomeFile" : "13205_13207_364.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoapprovato/13205_13207_364.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "168 151 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoapprovato",
+    "allegatoContentType" : "application/pdf"
+  },
+  "stato" : {
+    "id" : 2,
+    "stato" : "Concluso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : {
+    "id" : 1,
+    "esito" : "Approvata"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "propostaCollegata" : {
+    "id" : 12287,
+    "tipoProposta" : null,
+    "numeroAtto" : 259,
+    "data" : "2026-02-27",
+    "oggetto" : "VARIAZIONI AL BILANCIO DI PREVISIONE DELLA REGIONE LAZIO 2026-2028. MODIFICHE ALL’ARTICOLO 52 DELLA LEGGE REGIONALE 8 AGOSTO 2025, N. 15 (VARIAZIONI AL BILANCIO DI PREVISIONE DELLA REGIONE LAZIO 2025-2027. DISPOSIZIONI VARIE) E SUCCESSIVE MODIFICHE, RELATIVO AL FONDO REGIONALE PER LO STATO DI CALAMITÀ E DI EMERGENZA ",
+    "statoEsameAbbinato" : false,
+    "altriSoggetti" : null,
+    "numeroDeliberazioneGiunta" : 110,
+    "dataDeliberazioneGiunta" : "2026-02-26",
+    "dataEsito" : "2026-05-20",
+    "dataRitiro" : null,
+    "numeroSedutaEsito" : 72,
+    "dataLeggeRegionale" : "2026-05-27",
+    "numeroLeggeRegionale" : 10,
+    "dataPubblicazioneBUR" : "2026-05-28",
+    "numeroPubblicazioneBUR" : 43,
+    "pubblicazioneBURSO" : null,
+    "note" : null
+  }
+}, {
+  "id" : 12957,
+  "numero" : 363,
+  "data" : "2026-04-29",
+  "oggetto" : "MANCATO RINNOVO CONTRATTO SANITÀ PRIVATA",
+  "proponenti" : "SABATINI DANIELE, TIDEI MARIETTA, MAROTTA CLAUDIO, CIARLA MARIO, D'AMATO ALESSIO, SIMEONI GIORGIO, NERI NAZZARENO, CREA MARIO LUCIANO, CARTAGINESE LAURA",
+  "dataApprovazione" : "2026-04-29",
+  "sedutaCR" : 71,
+  "note" : null,
+  "proponentiOdgGRS" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 12967,
+    "origNomeFile" : "ODG 363_Redatto.pdf",
+    "nomeFile" : "12957_12967_ODG 363_Redatto.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoproposto/12957_12967_ODG 363_Redatto.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "1 275 719 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : {
+    "id" : 12998,
+    "origNomeFile" : "ODG 363.pdf",
+    "nomeFile" : "12957_12998_ODG 363.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoapprovato/12957_12998_ODG 363.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "169 026 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoapprovato",
+    "allegatoContentType" : "application/pdf"
+  },
+  "stato" : {
+    "id" : 2,
+    "stato" : "Concluso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : {
+    "id" : 1,
+    "esito" : "Approvata"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "propostaCollegata" : {
+    "id" : 12536,
+    "tipoProposta" : null,
+    "numeroAtto" : 264,
+    "data" : "2026-03-20",
+    "oggetto" : "RICONOSCIMENTO DELLA LEGITTIMITÀ DEI DEBITI FUORI BILANCIO AI SENSI DELL’ARTICOLO 73, COMMA 1, LETT. A), DEL DECRETO LEGISLATIVO 23 GIUGNO 2011, N. 118 (DISPOSIZIONI IN MATERIA DI ARMONIZZAZIONE DEI SISTEMI CONTABILI E DEGLI SCHEMI DI BILANCIO DELLE REGIONI, DEGLI ENTI LOCALI E DEI LORO ORGANISMI, A NORMA DEGLI ARTICOLI 1 E 2 DELLA LEGGE 5 MAGGIO 2009, N. 42) E SUCCESSIVE MODIFICHE ",
+    "statoEsameAbbinato" : false,
+    "altriSoggetti" : null,
+    "numeroDeliberazioneGiunta" : 149,
+    "dataDeliberazioneGiunta" : "2026-03-19",
+    "dataEsito" : "2026-04-29",
+    "dataRitiro" : null,
+    "numeroSedutaEsito" : 71,
+    "dataLeggeRegionale" : "2026-05-11",
+    "numeroLeggeRegionale" : 9,
+    "dataPubblicazioneBUR" : "2026-05-12",
+    "numeroPubblicazioneBUR" : 38,
+    "pubblicazioneBURSO" : null,
+    "note" : null
+  }
+}, {
+  "id" : 12138,
+  "numero" : 362,
+  "data" : "2026-02-18",
+  "oggetto" : "INCREMENTO DELLO STANZIAMENTO RELATIVO AI CONTRIBUTI PER SOSTENERE L’ATTIVITÀ AGRICOLA NEI TERRENI MONTANI ATTRAVERSO GLI INTERVENTI PREVISTI DALL’ARTICOLO 4 DELLA PL 193 DEL 25 FEBBRAIO 2025",
+  "proponenti" : "LA PENNA SALVATORE",
+  "dataApprovazione" : "2026-02-18",
+  "sedutaCR" : 68,
+  "note" : null,
+  "proponentiOdgGRS" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 12296,
+    "origNomeFile" : "ODG 362_Redatto.pdf",
+    "nomeFile" : "12138_12296_ODG 362_Redatto.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoproposto/12138_12296_ODG 362_Redatto.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "1 809 730 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : {
+    "id" : 12297,
+    "origNomeFile" : "ODG 362.pdf",
+    "nomeFile" : "12138_12297_ODG 362.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoapprovato/12138_12297_ODG 362.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "169 360 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoapprovato",
+    "allegatoContentType" : "application/pdf"
+  },
+  "stato" : {
+    "id" : 2,
+    "stato" : "Concluso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : {
+    "id" : 1,
+    "esito" : "Approvata"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "propostaCollegata" : {
+    "id" : 9009,
+    "tipoProposta" : null,
+    "numeroAtto" : 193,
+    "data" : "2025-02-25",
+    "oggetto" : "CONTRIBUTI PER FAVORIRE L'USO AGRICOLO DELLE ZONE MONTANE",
+    "statoEsameAbbinato" : false,
+    "altriSoggetti" : null,
+    "numeroDeliberazioneGiunta" : null,
+    "dataDeliberazioneGiunta" : null,
+    "dataEsito" : "2026-02-18",
+    "dataRitiro" : null,
+    "numeroSedutaEsito" : 68,
+    "dataLeggeRegionale" : "2026-03-02",
+    "numeroLeggeRegionale" : 6,
+    "dataPubblicazioneBUR" : "2026-03-03",
+    "numeroPubblicazioneBUR" : 18,
+    "pubblicazioneBURSO" : null,
+    "note" : "SOTTOSCRITTA DA: SABATINI (29/01/2026); SAVO (05/02/2026); NERI, SAMBUCCI, TRIPODI, PALAZZI E ZAPPONE (18/02/2026)"
+  }
+}, {
+  "id" : 12136,
+  "numero" : 361,
+  "data" : "2026-02-11",
+  "oggetto" : "ISTITUZIONE UFFICIO DI SCOPO PER LA GESTIONE DEL NUOVO MODELLO DELLE UNITÀ DI RETE (UDR) DEL TRASPORTO PUBBLICO LOCALE REGIONALE",
+  "proponenti" : "CERA FLAVIO",
+  "dataApprovazione" : "2026-02-11",
+  "sedutaCR" : 67,
+  "note" : null,
+  "proponentiOdgGRS" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 12299,
+    "origNomeFile" : "ODG 361_Redatto.pdf",
+    "nomeFile" : "12136_12299_ODG 361_Redatto.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoproposto/12136_12299_ODG 361_Redatto.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "1 130 276 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : {
+    "id" : 12298,
+    "origNomeFile" : "ODG 361.pdf",
+    "nomeFile" : "12136_12298_ODG 361.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoapprovato/12136_12298_ODG 361.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "170 374 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoapprovato",
+    "allegatoContentType" : "application/pdf"
+  },
+  "stato" : {
+    "id" : 2,
+    "stato" : "Concluso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : {
+    "id" : 1,
+    "esito" : "Approvata"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "propostaCollegata" : {
+    "id" : 11590,
+    "tipoProposta" : null,
+    "numeroAtto" : 241,
+    "data" : "2025-12-01",
+    "oggetto" : "RICONOSCIMENTO DELLA LEGITTIMITÀ DEI DEBITI FUORI BILANCIO AI SENSI DELL’ARTICOLO 73, COMMA 1, LETT. A), DEL DECRETO LEGISLATIVO 23 GIUGNO 2011, N. 118 (DISPOSIZIONI IN MATERIA DI ARMONIZZAZIONE DEI SISTEMI CONTABILI E DEGLI SCHEMI DI BILANCIO DELLE REGIONI, DEGLI ENTI LOCALI E DEI LORO ORGANISMI, A NORMA DEGLI ARTICOLI 1 E 2 DELLA LEGGE 5 MAGGIO 2009, N. 42) E SUCCESSIVE MODIFICHE. PROCEDURA SPECIALE PER DEBITI FUORI BILANCIO DERIVANTI DA SENTENZE DELLE COMMISSIONI TRIBUTARIE, DA SENTENZE DELLA CORTE DI GIUSTIZIA TRIBUTARIA E DA CARTELLE ESATTORIALI",
+    "statoEsameAbbinato" : false,
+    "altriSoggetti" : null,
+    "numeroDeliberazioneGiunta" : 1157,
+    "dataDeliberazioneGiunta" : "2025-11-28",
+    "dataEsito" : "2026-02-11",
+    "dataRitiro" : null,
+    "numeroSedutaEsito" : 67,
+    "dataLeggeRegionale" : "2026-02-26",
+    "numeroLeggeRegionale" : 5,
+    "dataPubblicazioneBUR" : "2026-03-03",
+    "numeroPubblicazioneBUR" : 18,
+    "pubblicazioneBURSO" : null,
+    "note" : null
+  }
+}, {
+  "id" : 12133,
+  "numero" : 360,
+  "data" : "2026-02-11",
+  "oggetto" : "MONITORAGGIO E CONTRASTO DEI FENOMENI DI LAVORO NERO E PRECARIATO NEL SETTORE TURISTICO",
+  "proponenti" : "CIARLA MARIO",
+  "dataApprovazione" : "2026-02-11",
+  "sedutaCR" : 67,
+  "note" : null,
+  "proponentiOdgGRS" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 12135,
+    "origNomeFile" : "ODG 360_Redatto.pdf",
+    "nomeFile" : "12133_12135_ODG 360_Redatto.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoproposto/12133_12135_ODG 360_Redatto.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "1 343 584 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : {
+    "id" : 12300,
+    "origNomeFile" : "ODG 360.pdf",
+    "nomeFile" : "12133_12300_ODG 360.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoapprovato/12133_12300_ODG 360.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "171 415 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoapprovato",
+    "allegatoContentType" : "application/pdf"
+  },
+  "stato" : {
+    "id" : 2,
+    "stato" : "Concluso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : {
+    "id" : 1,
+    "esito" : "Approvata"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "propostaCollegata" : {
+    "id" : 11590,
+    "tipoProposta" : null,
+    "numeroAtto" : 241,
+    "data" : "2025-12-01",
+    "oggetto" : "RICONOSCIMENTO DELLA LEGITTIMITÀ DEI DEBITI FUORI BILANCIO AI SENSI DELL’ARTICOLO 73, COMMA 1, LETT. A), DEL DECRETO LEGISLATIVO 23 GIUGNO 2011, N. 118 (DISPOSIZIONI IN MATERIA DI ARMONIZZAZIONE DEI SISTEMI CONTABILI E DEGLI SCHEMI DI BILANCIO DELLE REGIONI, DEGLI ENTI LOCALI E DEI LORO ORGANISMI, A NORMA DEGLI ARTICOLI 1 E 2 DELLA LEGGE 5 MAGGIO 2009, N. 42) E SUCCESSIVE MODIFICHE. PROCEDURA SPECIALE PER DEBITI FUORI BILANCIO DERIVANTI DA SENTENZE DELLE COMMISSIONI TRIBUTARIE, DA SENTENZE DELLA CORTE DI GIUSTIZIA TRIBUTARIA E DA CARTELLE ESATTORIALI",
+    "statoEsameAbbinato" : false,
+    "altriSoggetti" : null,
+    "numeroDeliberazioneGiunta" : 1157,
+    "dataDeliberazioneGiunta" : "2025-11-28",
+    "dataEsito" : "2026-02-11",
+    "dataRitiro" : null,
+    "numeroSedutaEsito" : 67,
+    "dataLeggeRegionale" : "2026-02-26",
+    "numeroLeggeRegionale" : 5,
+    "dataPubblicazioneBUR" : "2026-03-03",
+    "numeroPubblicazioneBUR" : 18,
+    "pubblicazioneBURSO" : null,
+    "note" : null
+  }
+}, {
+  "id" : 12060,
+  "numero" : 359,
+  "data" : "2026-01-28",
+  "oggetto" : "PREVENZIONE IN MATERIA DI DISAGIO PSICOLOGICO GIOVANILE",
+  "proponenti" : "NOVELLI VALERIO, ZUCCALA' ADRIANO",
+  "dataApprovazione" : "2026-01-28",
+  "sedutaCR" : 67,
+  "note" : null,
+  "proponentiOdgGRS" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 12093,
+    "origNomeFile" : "ODG 359.pdf",
+    "nomeFile" : "12060_12093_ODG 359.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoproposto/12060_12093_ODG 359.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "787 326 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : {
+    "id" : 12236,
+    "origNomeFile" : "ODG 359.pdf",
+    "nomeFile" : "12060_12236_ODG 359.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoapprovato/12060_12236_ODG 359.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "163 360 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoapprovato",
+    "allegatoContentType" : "application/pdf"
+  },
+  "stato" : {
+    "id" : 2,
+    "stato" : "Concluso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : {
+    "id" : 1,
+    "esito" : "Approvata"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "propostaCollegata" : {
+    "id" : 1555,
+    "tipoProposta" : null,
+    "numeroAtto" : 61,
+    "data" : "2023-08-03",
+    "oggetto" : "SERVIZIO DI PSICOLOGIA SCOLASTICA",
+    "statoEsameAbbinato" : false,
+    "altriSoggetti" : null,
+    "numeroDeliberazioneGiunta" : null,
+    "dataDeliberazioneGiunta" : null,
+    "dataEsito" : "2026-01-28",
+    "dataRitiro" : null,
+    "numeroSedutaEsito" : 67,
+    "dataLeggeRegionale" : "2026-02-11",
+    "numeroLeggeRegionale" : 3,
+    "dataPubblicazioneBUR" : "2026-02-12",
+    "numeroPubblicazioneBUR" : 13,
+    "pubblicazioneBURSO" : null,
+    "note" : "SOTTOSCRITTA DA: BERTUCCI, DELLA CASA, IANNARELLI E NICOLAI (28/01/2026)"
+  }
+}, {
+  "id" : 11989,
+  "numero" : 358,
+  "data" : "2025-12-23",
+  "oggetto" : "PROGRAMMA STRAORDINARIO PER LA DISSEMINAZIONE DI “TERZI LUOGHI” NELLA REGIONE LAZIO",
+  "proponenti" : "MAROTTA CLAUDIO, TIDEI MARIETTA, NOBILI LUCIANO, CIARLA MARIO, CREA MARIO LUCIANO, CARTAGINESE LAURA, SABATINI DANIELE, NERI NAZZARENO, NOVELLI VALERIO",
+  "dataApprovazione" : "2026-01-14",
+  "sedutaCR" : 66,
+  "note" : null,
+  "proponentiOdgGRS" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 11999,
+    "origNomeFile" : "ODG 358 O.pdf",
+    "nomeFile" : "11989_11999_ODG 358 O.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoproposto/11989_11999_ODG 358 O.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "2 274 036 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : {
+    "id" : 12235,
+    "origNomeFile" : "ODG 358.pdf",
+    "nomeFile" : "11989_12235_ODG 358.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoapprovato/11989_12235_ODG 358.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "170 459 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoapprovato",
+    "allegatoContentType" : "application/pdf"
+  },
+  "stato" : {
+    "id" : 2,
+    "stato" : "Concluso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : {
+    "id" : 1,
+    "esito" : "Approvata"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "propostaCollegata" : {
+    "id" : 11497,
+    "tipoProposta" : null,
+    "numeroAtto" : 237,
+    "data" : "2025-11-21",
+    "oggetto" : "LEGGE DI STABILITÀ REGIONALE 2026 ",
+    "statoEsameAbbinato" : false,
+    "altriSoggetti" : null,
+    "numeroDeliberazioneGiunta" : 1085,
+    "dataDeliberazioneGiunta" : "2025-11-20",
+    "dataEsito" : "2025-12-23",
+    "dataRitiro" : null,
+    "numeroSedutaEsito" : 65,
+    "dataLeggeRegionale" : "2025-12-31",
+    "numeroLeggeRegionale" : 20,
+    "dataPubblicazioneBUR" : "2025-12-31",
+    "numeroPubblicazioneBUR" : 108,
+    "pubblicazioneBURSO" : null,
+    "note" : null
+  }
+}, {
+  "id" : 11986,
+  "numero" : 357,
+  "data" : "2025-12-23",
+  "oggetto" : "VALUTAZIONE DELL’ACQUISIZIONE E VALORIZZAZIONE DELL’EX SEDE DELLA BANCA D’ITALIA DI VITERBO",
+  "proponenti" : "SABATINI DANIELE",
+  "dataApprovazione" : "2026-01-14",
+  "sedutaCR" : 66,
+  "note" : null,
+  "proponentiOdgGRS" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 11988,
+    "origNomeFile" : "ODG 357 O.pdf",
+    "nomeFile" : "11986_11988_ODG 357 O.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoproposto/11986_11988_ODG 357 O.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "4 328 490 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : {
+    "id" : 12234,
+    "origNomeFile" : "ODG 357.pdf",
+    "nomeFile" : "11986_12234_ODG 357.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoapprovato/11986_12234_ODG 357.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "171 833 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoapprovato",
+    "allegatoContentType" : "application/pdf"
+  },
+  "stato" : {
+    "id" : 2,
+    "stato" : "Concluso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : {
+    "id" : 1,
+    "esito" : "Approvata"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "propostaCollegata" : {
+    "id" : 11497,
+    "tipoProposta" : null,
+    "numeroAtto" : 237,
+    "data" : "2025-11-21",
+    "oggetto" : "LEGGE DI STABILITÀ REGIONALE 2026 ",
+    "statoEsameAbbinato" : false,
+    "altriSoggetti" : null,
+    "numeroDeliberazioneGiunta" : 1085,
+    "dataDeliberazioneGiunta" : "2025-11-20",
+    "dataEsito" : "2025-12-23",
+    "dataRitiro" : null,
+    "numeroSedutaEsito" : 65,
+    "dataLeggeRegionale" : "2025-12-31",
+    "numeroLeggeRegionale" : 20,
+    "dataPubblicazioneBUR" : "2025-12-31",
+    "numeroPubblicazioneBUR" : 108,
+    "pubblicazioneBURSO" : null,
+    "note" : null
+  }
+}, {
+  "id" : 11979,
+  "numero" : 356,
+  "data" : "2025-12-23",
+  "oggetto" : "SOSTEGNO ALLA DISTRIBUZIONE DELLA STAMPA A LIVELLO LOCALE",
+  "proponenti" : "MAROTTA CLAUDIO, ROTONDI MARIKA, VALERIANI MASSIMILIANO, NOBILI LUCIANO, SABATINI DANIELE",
+  "dataApprovazione" : "2026-01-14",
+  "sedutaCR" : 66,
+  "note" : null,
+  "proponentiOdgGRS" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 11985,
+    "origNomeFile" : "ODG 356 O.pdf",
+    "nomeFile" : "11979_11985_ODG 356 O.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoproposto/11979_11985_ODG 356 O.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "2 253 892 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : {
+    "id" : 12233,
+    "origNomeFile" : "ODG 356.pdf",
+    "nomeFile" : "11979_12233_ODG 356.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoapprovato/11979_12233_ODG 356.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "168 615 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoapprovato",
+    "allegatoContentType" : "application/pdf"
+  },
+  "stato" : {
+    "id" : 2,
+    "stato" : "Concluso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : {
+    "id" : 1,
+    "esito" : "Approvata"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "propostaCollegata" : {
+    "id" : 11497,
+    "tipoProposta" : null,
+    "numeroAtto" : 237,
+    "data" : "2025-11-21",
+    "oggetto" : "LEGGE DI STABILITÀ REGIONALE 2026 ",
+    "statoEsameAbbinato" : false,
+    "altriSoggetti" : null,
+    "numeroDeliberazioneGiunta" : 1085,
+    "dataDeliberazioneGiunta" : "2025-11-20",
+    "dataEsito" : "2025-12-23",
+    "dataRitiro" : null,
+    "numeroSedutaEsito" : 65,
+    "dataLeggeRegionale" : "2025-12-31",
+    "numeroLeggeRegionale" : 20,
+    "dataPubblicazioneBUR" : "2025-12-31",
+    "numeroPubblicazioneBUR" : 108,
+    "pubblicazioneBURSO" : null,
+    "note" : null
+  }
+}, {
+  "id" : 11976,
+  "numero" : 355,
+  "data" : "2025-12-23",
+  "oggetto" : "RETE PER LA CURA PAZIENTI AFFETTI DA DIASTASI DEI RETTI ADDOMINALI",
+  "proponenti" : "AURIGEMMA ANTONIO",
+  "dataApprovazione" : "2026-01-14",
+  "sedutaCR" : 66,
+  "note" : null,
+  "proponentiOdgGRS" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 11978,
+    "origNomeFile" : "ODG 355 O.pdf",
+    "nomeFile" : "11976_11978_ODG 355 O.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoproposto/11976_11978_ODG 355 O.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "629 233 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : {
+    "id" : 12232,
+    "origNomeFile" : "ODG 355.pdf",
+    "nomeFile" : "11976_12232_ODG 355.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoapprovato/11976_12232_ODG 355.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "136 931 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoapprovato",
+    "allegatoContentType" : "application/pdf"
+  },
+  "stato" : {
+    "id" : 2,
+    "stato" : "Concluso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : {
+    "id" : 1,
+    "esito" : "Approvata"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "propostaCollegata" : {
+    "id" : 11497,
+    "tipoProposta" : null,
+    "numeroAtto" : 237,
+    "data" : "2025-11-21",
+    "oggetto" : "LEGGE DI STABILITÀ REGIONALE 2026 ",
+    "statoEsameAbbinato" : false,
+    "altriSoggetti" : null,
+    "numeroDeliberazioneGiunta" : 1085,
+    "dataDeliberazioneGiunta" : "2025-11-20",
+    "dataEsito" : "2025-12-23",
+    "dataRitiro" : null,
+    "numeroSedutaEsito" : 65,
+    "dataLeggeRegionale" : "2025-12-31",
+    "numeroLeggeRegionale" : 20,
+    "dataPubblicazioneBUR" : "2025-12-31",
+    "numeroPubblicazioneBUR" : 108,
+    "pubblicazioneBURSO" : null,
+    "note" : null
+  }
+}, {
+  "id" : 11973,
+  "numero" : 354,
+  "data" : "2025-12-23",
+  "oggetto" : "ACCESSO AI SUPPLEMENTI NUTRIZIONALI ORALI (ONS) NELL’AMBITO DEGLI ALIMENTI AI FINI MEDICI SPECIALI (AFMS) PER I PAZIENTI ONCOLOGICI DEL LAZIO",
+  "proponenti" : "AURIGEMMA ANTONIO",
+  "dataApprovazione" : "2026-01-14",
+  "sedutaCR" : 66,
+  "note" : null,
+  "proponentiOdgGRS" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 11975,
+    "origNomeFile" : "ODG 354 O.pdf",
+    "nomeFile" : "11973_11975_ODG 354 O.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoproposto/11973_11975_ODG 354 O.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "811 262 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : {
+    "id" : 12231,
+    "origNomeFile" : "ODG 354.pdf",
+    "nomeFile" : "11973_12231_ODG 354.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoapprovato/11973_12231_ODG 354.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "163 758 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoapprovato",
+    "allegatoContentType" : "application/pdf"
+  },
+  "stato" : {
+    "id" : 2,
+    "stato" : "Concluso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : {
+    "id" : 1,
+    "esito" : "Approvata"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "propostaCollegata" : {
+    "id" : 11497,
+    "tipoProposta" : null,
+    "numeroAtto" : 237,
+    "data" : "2025-11-21",
+    "oggetto" : "LEGGE DI STABILITÀ REGIONALE 2026 ",
+    "statoEsameAbbinato" : false,
+    "altriSoggetti" : null,
+    "numeroDeliberazioneGiunta" : 1085,
+    "dataDeliberazioneGiunta" : "2025-11-20",
+    "dataEsito" : "2025-12-23",
+    "dataRitiro" : null,
+    "numeroSedutaEsito" : 65,
+    "dataLeggeRegionale" : "2025-12-31",
+    "numeroLeggeRegionale" : 20,
+    "dataPubblicazioneBUR" : "2025-12-31",
+    "numeroPubblicazioneBUR" : 108,
+    "pubblicazioneBURSO" : null,
+    "note" : null
+  }
+}, {
+  "id" : 11970,
+  "numero" : 353,
+  "data" : "2025-12-23",
+  "oggetto" : "ISTITUZIONE DELLA RETE EMATOLOGICA REGIONALE E POTENZIAMENTO DELL’EROGAZIONE TERRITORIALE DELLE TERAPIE EMATOLOGICHE",
+  "proponenti" : "TRIPODI ORLANDO",
+  "dataApprovazione" : "2026-01-14",
+  "sedutaCR" : 66,
+  "note" : null,
+  "proponentiOdgGRS" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 11972,
+    "origNomeFile" : "ODG 353.pdf",
+    "nomeFile" : "11970_11972_ODG 353.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoproposto/11970_11972_ODG 353.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "437 181 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : {
+    "id" : 12230,
+    "origNomeFile" : "ODG 353.pdf",
+    "nomeFile" : "11970_12230_ODG 353.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoapprovato/11970_12230_ODG 353.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "165 946 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoapprovato",
+    "allegatoContentType" : "application/pdf"
+  },
+  "stato" : {
+    "id" : 2,
+    "stato" : "Concluso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : {
+    "id" : 1,
+    "esito" : "Approvata"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "propostaCollegata" : {
+    "id" : 11497,
+    "tipoProposta" : null,
+    "numeroAtto" : 237,
+    "data" : "2025-11-21",
+    "oggetto" : "LEGGE DI STABILITÀ REGIONALE 2026 ",
+    "statoEsameAbbinato" : false,
+    "altriSoggetti" : null,
+    "numeroDeliberazioneGiunta" : 1085,
+    "dataDeliberazioneGiunta" : "2025-11-20",
+    "dataEsito" : "2025-12-23",
+    "dataRitiro" : null,
+    "numeroSedutaEsito" : 65,
+    "dataLeggeRegionale" : "2025-12-31",
+    "numeroLeggeRegionale" : 20,
+    "dataPubblicazioneBUR" : "2025-12-31",
+    "numeroPubblicazioneBUR" : 108,
+    "pubblicazioneBURSO" : null,
+    "note" : null
+  }
+}, {
+  "id" : 11967,
+  "numero" : 352,
+  "data" : "2025-12-23",
+  "oggetto" : "RIFACIMENTO E MESSA IN SICUREZZA DELLE STRADE PRESSO LA CITTÀ DI PONTINIA",
+  "proponenti" : "TRIPODI ORLANDO",
+  "dataApprovazione" : "2026-01-14",
+  "sedutaCR" : 66,
+  "note" : null,
+  "proponentiOdgGRS" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 11969,
+    "origNomeFile" : "ODG 352.pdf",
+    "nomeFile" : "11967_11969_ODG 352.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoproposto/11967_11969_ODG 352.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "11 963 068 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : {
+    "id" : 12229,
+    "origNomeFile" : "ODG 352.pdf",
+    "nomeFile" : "11967_12229_ODG 352.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoapprovato/11967_12229_ODG 352.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "137 046 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoapprovato",
+    "allegatoContentType" : "application/pdf"
+  },
+  "stato" : {
+    "id" : 2,
+    "stato" : "Concluso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : {
+    "id" : 1,
+    "esito" : "Approvata"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "propostaCollegata" : {
+    "id" : 11497,
+    "tipoProposta" : null,
+    "numeroAtto" : 237,
+    "data" : "2025-11-21",
+    "oggetto" : "LEGGE DI STABILITÀ REGIONALE 2026 ",
+    "statoEsameAbbinato" : false,
+    "altriSoggetti" : null,
+    "numeroDeliberazioneGiunta" : 1085,
+    "dataDeliberazioneGiunta" : "2025-11-20",
+    "dataEsito" : "2025-12-23",
+    "dataRitiro" : null,
+    "numeroSedutaEsito" : 65,
+    "dataLeggeRegionale" : "2025-12-31",
+    "numeroLeggeRegionale" : 20,
+    "dataPubblicazioneBUR" : "2025-12-31",
+    "numeroPubblicazioneBUR" : 108,
+    "pubblicazioneBURSO" : null,
+    "note" : null
+  }
+}, {
+  "id" : 11964,
+  "numero" : 351,
+  "data" : "2025-12-23",
+  "oggetto" : "RISORSE PER CONSENTIRE LA PRATICA SPORTIVA DA PARTE DELLE PERSONE AFFETTE DA FIBROSI CISTICA",
+  "proponenti" : "TRIPODI ORLANDO",
+  "dataApprovazione" : "2026-01-14",
+  "sedutaCR" : 66,
+  "note" : null,
+  "proponentiOdgGRS" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 11966,
+    "origNomeFile" : "ODG 351.pdf",
+    "nomeFile" : "11964_11966_ODG 351.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoproposto/11964_11966_ODG 351.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "880 023 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : {
+    "id" : 12228,
+    "origNomeFile" : "ODG 351.pdf",
+    "nomeFile" : "11964_12228_ODG 351.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoapprovato/11964_12228_ODG 351.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "162 787 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoapprovato",
+    "allegatoContentType" : "application/pdf"
+  },
+  "stato" : {
+    "id" : 2,
+    "stato" : "Concluso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : {
+    "id" : 1,
+    "esito" : "Approvata"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "propostaCollegata" : {
+    "id" : 11497,
+    "tipoProposta" : null,
+    "numeroAtto" : 237,
+    "data" : "2025-11-21",
+    "oggetto" : "LEGGE DI STABILITÀ REGIONALE 2026 ",
+    "statoEsameAbbinato" : false,
+    "altriSoggetti" : null,
+    "numeroDeliberazioneGiunta" : 1085,
+    "dataDeliberazioneGiunta" : "2025-11-20",
+    "dataEsito" : "2025-12-23",
+    "dataRitiro" : null,
+    "numeroSedutaEsito" : 65,
+    "dataLeggeRegionale" : "2025-12-31",
+    "numeroLeggeRegionale" : 20,
+    "dataPubblicazioneBUR" : "2025-12-31",
+    "numeroPubblicazioneBUR" : 108,
+    "pubblicazioneBURSO" : null,
+    "note" : null
+  }
+}, {
+  "id" : 11961,
+  "numero" : 350,
+  "data" : "2025-12-23",
+  "oggetto" : "RICONOSCIMENTO DI UN CONTRIBUTO STRAORDIANRIO IN FAVORE DEL COMUNE DI SABAUDIA FINALIZZATO ALLA RICOSTITUZIONE DI UNA PARTE DEL PARCO AUTO IN DOTAZIONE DELLA POLIZIA LOCALE",
+  "proponenti" : "TRIPODI ORLANDO",
+  "dataApprovazione" : "2026-01-14",
+  "sedutaCR" : 66,
+  "note" : null,
+  "proponentiOdgGRS" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 11962,
+    "origNomeFile" : "ODG 350.pdf",
+    "nomeFile" : "11961_11962_ODG 350.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoproposto/11961_11962_ODG 350.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "11 406 543 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : {
+    "id" : 12227,
+    "origNomeFile" : "ODG 350.pdf",
+    "nomeFile" : "11961_12227_ODG 350.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoapprovato/11961_12227_ODG 350.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "138 668 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoapprovato",
+    "allegatoContentType" : "application/pdf"
+  },
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : {
+    "id" : 1,
+    "esito" : "Approvata"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "propostaCollegata" : {
+    "id" : 11497,
+    "tipoProposta" : null,
+    "numeroAtto" : 237,
+    "data" : "2025-11-21",
+    "oggetto" : "LEGGE DI STABILITÀ REGIONALE 2026 ",
+    "statoEsameAbbinato" : false,
+    "altriSoggetti" : null,
+    "numeroDeliberazioneGiunta" : 1085,
+    "dataDeliberazioneGiunta" : "2025-11-20",
+    "dataEsito" : "2025-12-23",
+    "dataRitiro" : null,
+    "numeroSedutaEsito" : 65,
+    "dataLeggeRegionale" : "2025-12-31",
+    "numeroLeggeRegionale" : 20,
+    "dataPubblicazioneBUR" : "2025-12-31",
+    "numeroPubblicazioneBUR" : 108,
+    "pubblicazioneBURSO" : null,
+    "note" : null
+  }
+}, {
+  "id" : 11958,
+  "numero" : 349,
+  "data" : "2025-12-23",
+  "oggetto" : "SEMPLIFICAZIONE PROCEDURE RILASCIO AUTORIZZAZIONE ALL’ESERCIZIO PER AMBULATORI CHE NON EROGANO PRESTAZIONI DI CHIRURGIA AMBULATORIALE O PROCEDURE TERAPEUTICHE DI PARTICOLARE COMPLESSITÀ",
+  "proponenti" : "AURIGEMMA ANTONIO",
+  "dataApprovazione" : "2026-01-14",
+  "sedutaCR" : 66,
+  "note" : null,
+  "proponentiOdgGRS" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 11959,
+    "origNomeFile" : "ODG 349 O.pdf",
+    "nomeFile" : "11958_11959_ODG 349 O.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoproposto/11958_11959_ODG 349 O.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "952 467 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : {
+    "id" : 12226,
+    "origNomeFile" : "ODG 349.pdf",
+    "nomeFile" : "11958_12226_ODG 349.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoapprovato/11958_12226_ODG 349.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "140 240 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoapprovato",
+    "allegatoContentType" : "application/pdf"
+  },
+  "stato" : {
+    "id" : 2,
+    "stato" : "Concluso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : {
+    "id" : 1,
+    "esito" : "Approvata"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "propostaCollegata" : {
+    "id" : 11497,
+    "tipoProposta" : null,
+    "numeroAtto" : 237,
+    "data" : "2025-11-21",
+    "oggetto" : "LEGGE DI STABILITÀ REGIONALE 2026 ",
+    "statoEsameAbbinato" : false,
+    "altriSoggetti" : null,
+    "numeroDeliberazioneGiunta" : 1085,
+    "dataDeliberazioneGiunta" : "2025-11-20",
+    "dataEsito" : "2025-12-23",
+    "dataRitiro" : null,
+    "numeroSedutaEsito" : 65,
+    "dataLeggeRegionale" : "2025-12-31",
+    "numeroLeggeRegionale" : 20,
+    "dataPubblicazioneBUR" : "2025-12-31",
+    "numeroPubblicazioneBUR" : 108,
+    "pubblicazioneBURSO" : null,
+    "note" : null
+  }
+}, {
+  "id" : 11953,
+  "numero" : 348,
+  "data" : "2025-12-22",
+  "oggetto" : "INDIVIDUARE LE RISORSE PER LA RIQUALIFICAZIONE DEGLI IMMOBILI DI EDILIZIA RESIDENZIALE PUBBLICA DI PROPRIETÀ DI ATER ROMA, SITI NEL IV MUNICIPIO DI ROMA CAPITALE, IN VIA POMONA E VIA MOZART",
+  "proponenti" : "COLAROSSI MARCO",
+  "dataApprovazione" : "2026-01-14",
+  "sedutaCR" : 66,
+  "note" : null,
+  "proponentiOdgGRS" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 11954,
+    "origNomeFile" : "ODG 348.pdf",
+    "nomeFile" : "11953_11954_ODG 348.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoproposto/11953_11954_ODG 348.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "367 839 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : {
+    "id" : 12225,
+    "origNomeFile" : "ODG 348.pdf",
+    "nomeFile" : "11953_12225_ODG 348.pdf",
+    "url" : "/uploads/atticrl/12/odggr/testoapprovato/11953_12225_ODG 348.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "166 176 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/odggr/testoapprovato",
+    "allegatoContentType" : "application/pdf"
+  },
+  "stato" : {
+    "id" : 2,
+    "stato" : "Concluso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : {
+    "id" : 1,
+    "esito" : "Approvata"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "propostaCollegata" : {
+    "id" : 11497,
+    "tipoProposta" : null,
+    "numeroAtto" : 237,
+    "data" : "2025-11-21",
+    "oggetto" : "LEGGE DI STABILITÀ REGIONALE 2026 ",
+    "statoEsameAbbinato" : false,
+    "altriSoggetti" : null,
+    "numeroDeliberazioneGiunta" : 1085,
+    "dataDeliberazioneGiunta" : "2025-11-20",
+    "dataEsito" : "2025-12-23",
+    "dataRitiro" : null,
+    "numeroSedutaEsito" : 65,
+    "dataLeggeRegionale" : "2025-12-31",
+    "numeroLeggeRegionale" : 20,
+    "dataPubblicazioneBUR" : "2025-12-31",
+    "numeroPubblicazioneBUR" : 108,
+    "pubblicazioneBURSO" : null,
+    "note" : null
+  }
+} ]

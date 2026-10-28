@@ -1,0 +1,1874 @@
+[ {
+  "id" : 14106,
+  "numero" : 407,
+  "data" : "2026-09-22",
+  "dataEsito" : null,
+  "sedutaCR" : null,
+  "oggetto" : "PRESIDIO SANITARIO VALMONTONE HOSPITAL S.P.A. – AVVIO DI NUOVE FORME DI SPERIMENTAZIONE AI SENSI DELL’ART. 9-BIS DEL D.LGS. 30 DICEMBRE 1992, N. 502, A TUTELA DEI LIVELLI ESSENZIALI DI ASSISTENZA E DELLA NATURA PUBBLICA DEL PRESIDIO OSPEDALIERO DI VALMONTONE.",
+  "proponenti" : "SABATINI DANIELE, SIMEONI GIORGIO, CARTAGINESE LAURA, CREA MARIO LUCIANO, NERI NAZZARENO, CORROTTI LAURA",
+  "note" : null,
+  "proponentiMoziones" : [ {
+    "id" : 14109,
+    "ordinamento" : 3,
+    "mozione" : {
+      "id" : 14106,
+      "numero" : 407,
+      "data" : "2026-09-22",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "PRESIDIO SANITARIO VALMONTONE HOSPITAL S.P.A. – AVVIO DI NUOVE FORME DI SPERIMENTAZIONE AI SENSI DELL’ART. 9-BIS DEL D.LGS. 30 DICEMBRE 1992, N. 502, A TUTELA DEI LIVELLI ESSENZIALI DI ASSISTENZA E DELLA NATURA PUBBLICA DEL PRESIDIO OSPEDALIERO DI VALMONTONE.",
+      "proponenti" : "SABATINI DANIELE, SIMEONI GIORGIO, CARTAGINESE LAURA, CREA MARIO LUCIANO, NERI NAZZARENO, CORROTTI LAURA",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 538,
+      "nome" : "LAURA",
+      "cognome" : "CARTAGINESE",
+      "nominativo" : "CARTAGINESE LAURA",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  }, {
+    "id" : 14112,
+    "ordinamento" : 6,
+    "mozione" : {
+      "id" : 14106,
+      "numero" : 407,
+      "data" : "2026-09-22",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "PRESIDIO SANITARIO VALMONTONE HOSPITAL S.P.A. – AVVIO DI NUOVE FORME DI SPERIMENTAZIONE AI SENSI DELL’ART. 9-BIS DEL D.LGS. 30 DICEMBRE 1992, N. 502, A TUTELA DEI LIVELLI ESSENZIALI DI ASSISTENZA E DELLA NATURA PUBBLICA DEL PRESIDIO OSPEDALIERO DI VALMONTONE.",
+      "proponenti" : "SABATINI DANIELE, SIMEONI GIORGIO, CARTAGINESE LAURA, CREA MARIO LUCIANO, NERI NAZZARENO, CORROTTI LAURA",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 542,
+      "nome" : "LAURA",
+      "cognome" : "CORROTTI",
+      "nominativo" : "CORROTTI LAURA",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  }, {
+    "id" : 14110,
+    "ordinamento" : 4,
+    "mozione" : {
+      "id" : 14106,
+      "numero" : 407,
+      "data" : "2026-09-22",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "PRESIDIO SANITARIO VALMONTONE HOSPITAL S.P.A. – AVVIO DI NUOVE FORME DI SPERIMENTAZIONE AI SENSI DELL’ART. 9-BIS DEL D.LGS. 30 DICEMBRE 1992, N. 502, A TUTELA DEI LIVELLI ESSENZIALI DI ASSISTENZA E DELLA NATURA PUBBLICA DEL PRESIDIO OSPEDALIERO DI VALMONTONE.",
+      "proponenti" : "SABATINI DANIELE, SIMEONI GIORGIO, CARTAGINESE LAURA, CREA MARIO LUCIANO, NERI NAZZARENO, CORROTTI LAURA",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 543,
+      "nome" : "MARIO LUCIANO",
+      "cognome" : "CREA",
+      "nominativo" : "CREA MARIO LUCIANO",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  }, {
+    "id" : 14111,
+    "ordinamento" : 5,
+    "mozione" : {
+      "id" : 14106,
+      "numero" : 407,
+      "data" : "2026-09-22",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "PRESIDIO SANITARIO VALMONTONE HOSPITAL S.P.A. – AVVIO DI NUOVE FORME DI SPERIMENTAZIONE AI SENSI DELL’ART. 9-BIS DEL D.LGS. 30 DICEMBRE 1992, N. 502, A TUTELA DEI LIVELLI ESSENZIALI DI ASSISTENZA E DELLA NATURA PUBBLICA DEL PRESIDIO OSPEDALIERO DI VALMONTONE.",
+      "proponenti" : "SABATINI DANIELE, SIMEONI GIORGIO, CARTAGINESE LAURA, CREA MARIO LUCIANO, NERI NAZZARENO, CORROTTI LAURA",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 560,
+      "nome" : "NAZZARENO",
+      "cognome" : "NERI",
+      "nominativo" : "NERI NAZZARENO",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  }, {
+    "id" : 14107,
+    "ordinamento" : 1,
+    "mozione" : {
+      "id" : 14106,
+      "numero" : 407,
+      "data" : "2026-09-22",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "PRESIDIO SANITARIO VALMONTONE HOSPITAL S.P.A. – AVVIO DI NUOVE FORME DI SPERIMENTAZIONE AI SENSI DELL’ART. 9-BIS DEL D.LGS. 30 DICEMBRE 1992, N. 502, A TUTELA DEI LIVELLI ESSENZIALI DI ASSISTENZA E DELLA NATURA PUBBLICA DEL PRESIDIO OSPEDALIERO DI VALMONTONE.",
+      "proponenti" : "SABATINI DANIELE, SIMEONI GIORGIO, CARTAGINESE LAURA, CREA MARIO LUCIANO, NERI NAZZARENO, CORROTTI LAURA",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 571,
+      "nome" : "DANIELE",
+      "cognome" : "SABATINI",
+      "nominativo" : "SABATINI DANIELE",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  }, {
+    "id" : 14108,
+    "ordinamento" : 2,
+    "mozione" : {
+      "id" : 14106,
+      "numero" : 407,
+      "data" : "2026-09-22",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "PRESIDIO SANITARIO VALMONTONE HOSPITAL S.P.A. – AVVIO DI NUOVE FORME DI SPERIMENTAZIONE AI SENSI DELL’ART. 9-BIS DEL D.LGS. 30 DICEMBRE 1992, N. 502, A TUTELA DEI LIVELLI ESSENZIALI DI ASSISTENZA E DELLA NATURA PUBBLICA DEL PRESIDIO OSPEDALIERO DI VALMONTONE.",
+      "proponenti" : "SABATINI DANIELE, SIMEONI GIORGIO, CARTAGINESE LAURA, CREA MARIO LUCIANO, NERI NAZZARENO, CORROTTI LAURA",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 574,
+      "nome" : "GIORGIO",
+      "cognome" : "SIMEONI",
+      "nominativo" : "SIMEONI GIORGIO",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  } ],
+  "proponentis" : [ ],
+  "testoProposto" : {
+    "id" : 14113,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "mozioni" : null
+  },
+  "testoApprovato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : null
+  }
+}, {
+  "id" : 14101,
+  "numero" : 406,
+  "data" : "2026-09-14",
+  "dataEsito" : null,
+  "sedutaCR" : null,
+  "oggetto" : "MISURE URGENTI A TUTELA DEI PENDOLARI DELLA LINEA FERROVIARIA FL5 (CIVITAVECCHIA-ROMA): RIPRISTINO DELLA CARTA \"TUTTO TRENO\" A TARIFFE CALMIERATE PER FAR FRONTE AL SOVRAFFOLLAMENTO E ALL'EMERGENZA CALDO.",
+  "proponenti" : "D'ANTO' VINCENZO, ZUCCALA' ADRIANO, NOVELLI VALERIO",
+  "note" : null,
+  "proponentiMoziones" : [ {
+    "id" : 14104,
+    "ordinamento" : 3,
+    "mozione" : {
+      "id" : 14101,
+      "numero" : 406,
+      "data" : "2026-09-14",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "MISURE URGENTI A TUTELA DEI PENDOLARI DELLA LINEA FERROVIARIA FL5 (CIVITAVECCHIA-ROMA): RIPRISTINO DELLA CARTA \"TUTTO TRENO\" A TARIFFE CALMIERATE PER FAR FRONTE AL SOVRAFFOLLAMENTO E ALL'EMERGENZA CALDO.",
+      "proponenti" : "D'ANTO' VINCENZO, ZUCCALA' ADRIANO, NOVELLI VALERIO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 563,
+      "nome" : "VALERIO",
+      "cognome" : "NOVELLI",
+      "nominativo" : "NOVELLI VALERIO",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  }, {
+    "id" : 14103,
+    "ordinamento" : 2,
+    "mozione" : {
+      "id" : 14101,
+      "numero" : 406,
+      "data" : "2026-09-14",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "MISURE URGENTI A TUTELA DEI PENDOLARI DELLA LINEA FERROVIARIA FL5 (CIVITAVECCHIA-ROMA): RIPRISTINO DELLA CARTA \"TUTTO TRENO\" A TARIFFE CALMIERATE PER FAR FRONTE AL SOVRAFFOLLAMENTO E ALL'EMERGENZA CALDO.",
+      "proponenti" : "D'ANTO' VINCENZO, ZUCCALA' ADRIANO, NOVELLI VALERIO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 580,
+      "nome" : "ADRIANO",
+      "cognome" : "ZUCCALA'",
+      "nominativo" : "ZUCCALA' ADRIANO",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  }, {
+    "id" : 14102,
+    "ordinamento" : 1,
+    "mozione" : {
+      "id" : 14101,
+      "numero" : 406,
+      "data" : "2026-09-14",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "MISURE URGENTI A TUTELA DEI PENDOLARI DELLA LINEA FERROVIARIA FL5 (CIVITAVECCHIA-ROMA): RIPRISTINO DELLA CARTA \"TUTTO TRENO\" A TARIFFE CALMIERATE PER FAR FRONTE AL SOVRAFFOLLAMENTO E ALL'EMERGENZA CALDO.",
+      "proponenti" : "D'ANTO' VINCENZO, ZUCCALA' ADRIANO, NOVELLI VALERIO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 13466,
+      "nome" : "VINCENZO",
+      "cognome" : "D'ANTO'",
+      "nominativo" : "D'ANTO' VINCENZO",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  } ],
+  "proponentis" : [ ],
+  "testoProposto" : {
+    "id" : 14105,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "mozioni" : null
+  },
+  "testoApprovato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : null
+  }
+}, {
+  "id" : 13895,
+  "numero" : 405,
+  "data" : "2026-09-10",
+  "dataEsito" : null,
+  "sedutaCR" : null,
+  "oggetto" : "RAFFORZAMENTO DELLA RETE REGIONALE PER LE INTERSTIZIOPATIE POLMONARI FIBROSANTI E AGGIORNAMENTO DEL PERCORSO DIAGNOSTICO TERAPEUTICO ASSISTENZIALE PER LA FIBROSI POLMONARE IDIOPATICA E LE FORME A FENOTIPO FIBROSANTE PROGRESSIVO",
+  "proponenti" : "DELLA CASA ROBERTA, CREA MARIO LUCIANO, PALAZZI EDY, LENA RODOLFO",
+  "note" : null,
+  "proponentiMoziones" : [ {
+    "id" : 13897,
+    "ordinamento" : 2,
+    "mozione" : {
+      "id" : 13895,
+      "numero" : 405,
+      "data" : "2026-09-10",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "RAFFORZAMENTO DELLA RETE REGIONALE PER LE INTERSTIZIOPATIE POLMONARI FIBROSANTI E AGGIORNAMENTO DEL PERCORSO DIAGNOSTICO TERAPEUTICO ASSISTENZIALE PER LA FIBROSI POLMONARE IDIOPATICA E LE FORME A FENOTIPO FIBROSANTE PROGRESSIVO",
+      "proponenti" : "DELLA CASA ROBERTA, CREA MARIO LUCIANO, PALAZZI EDY, LENA RODOLFO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 543,
+      "nome" : "MARIO LUCIANO",
+      "cognome" : "CREA",
+      "nominativo" : "CREA MARIO LUCIANO",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  }, {
+    "id" : 13896,
+    "ordinamento" : 1,
+    "mozione" : {
+      "id" : 13895,
+      "numero" : 405,
+      "data" : "2026-09-10",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "RAFFORZAMENTO DELLA RETE REGIONALE PER LE INTERSTIZIOPATIE POLMONARI FIBROSANTI E AGGIORNAMENTO DEL PERCORSO DIAGNOSTICO TERAPEUTICO ASSISTENZIALE PER LA FIBROSI POLMONARE IDIOPATICA E LE FORME A FENOTIPO FIBROSANTE PROGRESSIVO",
+      "proponenti" : "DELLA CASA ROBERTA, CREA MARIO LUCIANO, PALAZZI EDY, LENA RODOLFO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 545,
+      "nome" : "ROBERTA",
+      "cognome" : "DELLA CASA",
+      "nominativo" : "DELLA CASA ROBERTA",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  }, {
+    "id" : 13899,
+    "ordinamento" : 4,
+    "mozione" : {
+      "id" : 13895,
+      "numero" : 405,
+      "data" : "2026-09-10",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "RAFFORZAMENTO DELLA RETE REGIONALE PER LE INTERSTIZIOPATIE POLMONARI FIBROSANTI E AGGIORNAMENTO DEL PERCORSO DIAGNOSTICO TERAPEUTICO ASSISTENZIALE PER LA FIBROSI POLMONARE IDIOPATICA E LE FORME A FENOTIPO FIBROSANTE PROGRESSIVO",
+      "proponenti" : "DELLA CASA ROBERTA, CREA MARIO LUCIANO, PALAZZI EDY, LENA RODOLFO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 552,
+      "nome" : "RODOLFO",
+      "cognome" : "LENA",
+      "nominativo" : "LENA RODOLFO",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  }, {
+    "id" : 13898,
+    "ordinamento" : 3,
+    "mozione" : {
+      "id" : 13895,
+      "numero" : 405,
+      "data" : "2026-09-10",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "RAFFORZAMENTO DELLA RETE REGIONALE PER LE INTERSTIZIOPATIE POLMONARI FIBROSANTI E AGGIORNAMENTO DEL PERCORSO DIAGNOSTICO TERAPEUTICO ASSISTENZIALE PER LA FIBROSI POLMONARE IDIOPATICA E LE FORME A FENOTIPO FIBROSANTE PROGRESSIVO",
+      "proponenti" : "DELLA CASA ROBERTA, CREA MARIO LUCIANO, PALAZZI EDY, LENA RODOLFO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 564,
+      "nome" : "EDY",
+      "cognome" : "PALAZZI",
+      "nominativo" : "PALAZZI EDY",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  } ],
+  "proponentis" : [ ],
+  "testoProposto" : {
+    "id" : 14056,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "mozioni" : null
+  },
+  "testoApprovato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : null
+  }
+}, {
+  "id" : 13892,
+  "numero" : 404,
+  "data" : "2026-09-07",
+  "dataEsito" : null,
+  "sedutaCR" : null,
+  "oggetto" : "ACCELERAZIONE DEL PERCORSO DI STABILIZZAZIONE DEL PERSONALE DEL CENTRO UNICO DI PRENOTAZIONE (CUP)",
+  "proponenti" : "MITRANO COSMO",
+  "note" : null,
+  "proponentiMoziones" : [ {
+    "id" : 13893,
+    "ordinamento" : 1,
+    "mozione" : {
+      "id" : 13892,
+      "numero" : 404,
+      "data" : "2026-09-07",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "ACCELERAZIONE DEL PERCORSO DI STABILIZZAZIONE DEL PERSONALE DEL CENTRO UNICO DI PRENOTAZIONE (CUP)",
+      "proponenti" : "MITRANO COSMO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 559,
+      "nome" : "COSMO",
+      "cognome" : "MITRANO",
+      "nominativo" : "MITRANO COSMO",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  } ],
+  "proponentis" : [ ],
+  "testoProposto" : {
+    "id" : 13894,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "mozioni" : null
+  },
+  "testoApprovato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : null
+  }
+}, {
+  "id" : 13885,
+  "numero" : 403,
+  "data" : "2026-09-01",
+  "dataEsito" : null,
+  "sedutaCR" : null,
+  "oggetto" : "SOSPENSIONE E REVOCA IN AUTOTUTELA DELL’ITER AUTORIZZATIVO PER LA REALIZZAZIONE DEL \"NUOVO IMPIANTO DI PRODUZIONE DI NITRO GELATINA PER LA PRODUZIONE DI POLVERI DI LANCIO\" DELLA KNDS AMMO ITALY S.P.A. NEL COMUNE DI ANAGNI",
+  "proponenti" : "MATTIA ELEONORA, BATTISTI SARA, BONAFONI MARTA, MAROTTA CLAUDIO, NOVELLI VALERIO",
+  "note" : null,
+  "proponentiMoziones" : [ {
+    "id" : 13887,
+    "ordinamento" : 2,
+    "mozione" : {
+      "id" : 13885,
+      "numero" : 403,
+      "data" : "2026-09-01",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "SOSPENSIONE E REVOCA IN AUTOTUTELA DELL’ITER AUTORIZZATIVO PER LA REALIZZAZIONE DEL \"NUOVO IMPIANTO DI PRODUZIONE DI NITRO GELATINA PER LA PRODUZIONE DI POLVERI DI LANCIO\" DELLA KNDS AMMO ITALY S.P.A. NEL COMUNE DI ANAGNI",
+      "proponenti" : "MATTIA ELEONORA, BATTISTI SARA, BONAFONI MARTA, MAROTTA CLAUDIO, NOVELLI VALERIO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 531,
+      "nome" : "SARA",
+      "cognome" : "BATTISTI",
+      "nominativo" : "BATTISTI SARA",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  }, {
+    "id" : 13888,
+    "ordinamento" : 3,
+    "mozione" : {
+      "id" : 13885,
+      "numero" : 403,
+      "data" : "2026-09-01",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "SOSPENSIONE E REVOCA IN AUTOTUTELA DELL’ITER AUTORIZZATIVO PER LA REALIZZAZIONE DEL \"NUOVO IMPIANTO DI PRODUZIONE DI NITRO GELATINA PER LA PRODUZIONE DI POLVERI DI LANCIO\" DELLA KNDS AMMO ITALY S.P.A. NEL COMUNE DI ANAGNI",
+      "proponenti" : "MATTIA ELEONORA, BATTISTI SARA, BONAFONI MARTA, MAROTTA CLAUDIO, NOVELLI VALERIO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 534,
+      "nome" : "MARTA",
+      "cognome" : "BONAFONI",
+      "nominativo" : "BONAFONI MARTA",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  }, {
+    "id" : 13889,
+    "ordinamento" : 4,
+    "mozione" : {
+      "id" : 13885,
+      "numero" : 403,
+      "data" : "2026-09-01",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "SOSPENSIONE E REVOCA IN AUTOTUTELA DELL’ITER AUTORIZZATIVO PER LA REALIZZAZIONE DEL \"NUOVO IMPIANTO DI PRODUZIONE DI NITRO GELATINA PER LA PRODUZIONE DI POLVERI DI LANCIO\" DELLA KNDS AMMO ITALY S.P.A. NEL COMUNE DI ANAGNI",
+      "proponenti" : "MATTIA ELEONORA, BATTISTI SARA, BONAFONI MARTA, MAROTTA CLAUDIO, NOVELLI VALERIO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 555,
+      "nome" : "CLAUDIO",
+      "cognome" : "MAROTTA",
+      "nominativo" : "MAROTTA CLAUDIO",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  }, {
+    "id" : 13886,
+    "ordinamento" : 1,
+    "mozione" : {
+      "id" : 13885,
+      "numero" : 403,
+      "data" : "2026-09-01",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "SOSPENSIONE E REVOCA IN AUTOTUTELA DELL’ITER AUTORIZZATIVO PER LA REALIZZAZIONE DEL \"NUOVO IMPIANTO DI PRODUZIONE DI NITRO GELATINA PER LA PRODUZIONE DI POLVERI DI LANCIO\" DELLA KNDS AMMO ITALY S.P.A. NEL COMUNE DI ANAGNI",
+      "proponenti" : "MATTIA ELEONORA, BATTISTI SARA, BONAFONI MARTA, MAROTTA CLAUDIO, NOVELLI VALERIO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 557,
+      "nome" : "ELEONORA",
+      "cognome" : "MATTIA",
+      "nominativo" : "MATTIA ELEONORA",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  }, {
+    "id" : 13890,
+    "ordinamento" : 5,
+    "mozione" : {
+      "id" : 13885,
+      "numero" : 403,
+      "data" : "2026-09-01",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "SOSPENSIONE E REVOCA IN AUTOTUTELA DELL’ITER AUTORIZZATIVO PER LA REALIZZAZIONE DEL \"NUOVO IMPIANTO DI PRODUZIONE DI NITRO GELATINA PER LA PRODUZIONE DI POLVERI DI LANCIO\" DELLA KNDS AMMO ITALY S.P.A. NEL COMUNE DI ANAGNI",
+      "proponenti" : "MATTIA ELEONORA, BATTISTI SARA, BONAFONI MARTA, MAROTTA CLAUDIO, NOVELLI VALERIO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 563,
+      "nome" : "VALERIO",
+      "cognome" : "NOVELLI",
+      "nominativo" : "NOVELLI VALERIO",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  } ],
+  "proponentis" : [ ],
+  "testoProposto" : {
+    "id" : 13891,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "mozioni" : null
+  },
+  "testoApprovato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : null
+  }
+}, {
+  "id" : 13882,
+  "numero" : 402,
+  "data" : "2026-08-25",
+  "dataEsito" : null,
+  "sedutaCR" : null,
+  "oggetto" : "TEMPESTIVITÀ DELL’EROGAZIONE DEL CONTRIBUTO PER GLI ORFANI DI FEMMINICIDIO RISPETTO AL VERIFICARSI DELLE NECESSITÀ",
+  "proponenti" : "MATTIA ELEONORA",
+  "note" : null,
+  "proponentiMoziones" : [ {
+    "id" : 13883,
+    "ordinamento" : 1,
+    "mozione" : {
+      "id" : 13882,
+      "numero" : 402,
+      "data" : "2026-08-25",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "TEMPESTIVITÀ DELL’EROGAZIONE DEL CONTRIBUTO PER GLI ORFANI DI FEMMINICIDIO RISPETTO AL VERIFICARSI DELLE NECESSITÀ",
+      "proponenti" : "MATTIA ELEONORA",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 557,
+      "nome" : "ELEONORA",
+      "cognome" : "MATTIA",
+      "nominativo" : "MATTIA ELEONORA",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  } ],
+  "proponentis" : [ ],
+  "testoProposto" : {
+    "id" : 13884,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "mozioni" : null
+  },
+  "testoApprovato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : null
+  }
+}, {
+  "id" : 13879,
+  "numero" : 401,
+  "data" : "2026-08-24",
+  "dataEsito" : null,
+  "sedutaCR" : null,
+  "oggetto" : "INIZIATIVE VOLTE ALLA CONCILIAZIONE DEI TEMPI DI VITA E DI LAVORO, AL SOSTEGNO DELLA GENITORIALITÀ E ALLA PROMOZIONE DELL’ALLATTAMENTO PRESSO LE SEDI DELLA GIUNTA REGIONALE E DEGLI ENTI DIPENDENTI O COLLEGATI DELLA REGIONE LAZIO",
+  "proponenti" : "MATTIA ELEONORA",
+  "note" : null,
+  "proponentiMoziones" : [ {
+    "id" : 13880,
+    "ordinamento" : 1,
+    "mozione" : {
+      "id" : 13879,
+      "numero" : 401,
+      "data" : "2026-08-24",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "INIZIATIVE VOLTE ALLA CONCILIAZIONE DEI TEMPI DI VITA E DI LAVORO, AL SOSTEGNO DELLA GENITORIALITÀ E ALLA PROMOZIONE DELL’ALLATTAMENTO PRESSO LE SEDI DELLA GIUNTA REGIONALE E DEGLI ENTI DIPENDENTI O COLLEGATI DELLA REGIONE LAZIO",
+      "proponenti" : "MATTIA ELEONORA",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 557,
+      "nome" : "ELEONORA",
+      "cognome" : "MATTIA",
+      "nominativo" : "MATTIA ELEONORA",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  } ],
+  "proponentis" : [ ],
+  "testoProposto" : {
+    "id" : 13881,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "mozioni" : null
+  },
+  "testoApprovato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : null
+  }
+}, {
+  "id" : 13876,
+  "numero" : 400,
+  "data" : "2026-08-05",
+  "dataEsito" : null,
+  "sedutaCR" : null,
+  "oggetto" : "RAFFORZAMENTO DELLE ATTIVITÀ DI TRACCIABILITÀ DELLE\nPROTESI MAMMARIE NEL LAZIO",
+  "proponenti" : "MATTIA ELEONORA",
+  "note" : null,
+  "proponentiMoziones" : [ {
+    "id" : 13877,
+    "ordinamento" : 1,
+    "mozione" : {
+      "id" : 13876,
+      "numero" : 400,
+      "data" : "2026-08-05",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "RAFFORZAMENTO DELLE ATTIVITÀ DI TRACCIABILITÀ DELLE\nPROTESI MAMMARIE NEL LAZIO",
+      "proponenti" : "MATTIA ELEONORA",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 557,
+      "nome" : "ELEONORA",
+      "cognome" : "MATTIA",
+      "nominativo" : "MATTIA ELEONORA",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  } ],
+  "proponentis" : [ ],
+  "testoProposto" : {
+    "id" : 13878,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "mozioni" : null
+  },
+  "testoApprovato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : null
+  }
+}, {
+  "id" : 13872,
+  "numero" : 399,
+  "data" : "2026-07-31",
+  "dataEsito" : null,
+  "sedutaCR" : null,
+  "oggetto" : "RICOMPARSA DELLA SCRITTA \"CASA DEL BALILLA\" PRESSO IL LICEO \"MARIANO BURATTI\" DI VITERBO.",
+  "proponenti" : "ZEPPIERI ALESSANDRA, ZUCCALA' ADRIANO",
+  "note" : null,
+  "proponentiMoziones" : [ {
+    "id" : 13873,
+    "ordinamento" : 1,
+    "mozione" : {
+      "id" : 13872,
+      "numero" : 399,
+      "data" : "2026-07-31",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "RICOMPARSA DELLA SCRITTA \"CASA DEL BALILLA\" PRESSO IL LICEO \"MARIANO BURATTI\" DI VITERBO.",
+      "proponenti" : "ZEPPIERI ALESSANDRA, ZUCCALA' ADRIANO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 579,
+      "nome" : "ALESSANDRA",
+      "cognome" : "ZEPPIERI",
+      "nominativo" : "ZEPPIERI ALESSANDRA",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  }, {
+    "id" : 13874,
+    "ordinamento" : 2,
+    "mozione" : {
+      "id" : 13872,
+      "numero" : 399,
+      "data" : "2026-07-31",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "RICOMPARSA DELLA SCRITTA \"CASA DEL BALILLA\" PRESSO IL LICEO \"MARIANO BURATTI\" DI VITERBO.",
+      "proponenti" : "ZEPPIERI ALESSANDRA, ZUCCALA' ADRIANO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 580,
+      "nome" : "ADRIANO",
+      "cognome" : "ZUCCALA'",
+      "nominativo" : "ZUCCALA' ADRIANO",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  } ],
+  "proponentis" : [ ],
+  "testoProposto" : {
+    "id" : 13875,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "mozioni" : null
+  },
+  "testoApprovato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : null
+  }
+}, {
+  "id" : 13865,
+  "numero" : 398,
+  "data" : "2026-07-27",
+  "dataEsito" : null,
+  "sedutaCR" : null,
+  "oggetto" : "TUTELA DELLA MEMORIA STORICA E DEI VALORI COSTITUZIONALI IN RELAZIONE ALLA RICOMPARSA DELLA SCRITTA \"CASA DEL BALILLA\" PRESSO IL LICEO \"MARIANO BURATTI\" DI VITERBO.",
+  "proponenti" : "PANUNZI ENRICO, CIARLA MARIO, MATTIA ELEONORA, LEODORI DANIELE, BONAFONI MARTA",
+  "note" : null,
+  "proponentiMoziones" : [ {
+    "id" : 13870,
+    "ordinamento" : 5,
+    "mozione" : {
+      "id" : 13865,
+      "numero" : 398,
+      "data" : "2026-07-27",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "TUTELA DELLA MEMORIA STORICA E DEI VALORI COSTITUZIONALI IN RELAZIONE ALLA RICOMPARSA DELLA SCRITTA \"CASA DEL BALILLA\" PRESSO IL LICEO \"MARIANO BURATTI\" DI VITERBO.",
+      "proponenti" : "PANUNZI ENRICO, CIARLA MARIO, MATTIA ELEONORA, LEODORI DANIELE, BONAFONI MARTA",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 534,
+      "nome" : "MARTA",
+      "cognome" : "BONAFONI",
+      "nominativo" : "BONAFONI MARTA",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  }, {
+    "id" : 13867,
+    "ordinamento" : 2,
+    "mozione" : {
+      "id" : 13865,
+      "numero" : 398,
+      "data" : "2026-07-27",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "TUTELA DELLA MEMORIA STORICA E DEI VALORI COSTITUZIONALI IN RELAZIONE ALLA RICOMPARSA DELLA SCRITTA \"CASA DEL BALILLA\" PRESSO IL LICEO \"MARIANO BURATTI\" DI VITERBO.",
+      "proponenti" : "PANUNZI ENRICO, CIARLA MARIO, MATTIA ELEONORA, LEODORI DANIELE, BONAFONI MARTA",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 540,
+      "nome" : "MARIO",
+      "cognome" : "CIARLA",
+      "nominativo" : "CIARLA MARIO",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  }, {
+    "id" : 13869,
+    "ordinamento" : 4,
+    "mozione" : {
+      "id" : 13865,
+      "numero" : 398,
+      "data" : "2026-07-27",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "TUTELA DELLA MEMORIA STORICA E DEI VALORI COSTITUZIONALI IN RELAZIONE ALLA RICOMPARSA DELLA SCRITTA \"CASA DEL BALILLA\" PRESSO IL LICEO \"MARIANO BURATTI\" DI VITERBO.",
+      "proponenti" : "PANUNZI ENRICO, CIARLA MARIO, MATTIA ELEONORA, LEODORI DANIELE, BONAFONI MARTA",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 553,
+      "nome" : "DANIELE",
+      "cognome" : "LEODORI",
+      "nominativo" : "LEODORI DANIELE",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  }, {
+    "id" : 13868,
+    "ordinamento" : 3,
+    "mozione" : {
+      "id" : 13865,
+      "numero" : 398,
+      "data" : "2026-07-27",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "TUTELA DELLA MEMORIA STORICA E DEI VALORI COSTITUZIONALI IN RELAZIONE ALLA RICOMPARSA DELLA SCRITTA \"CASA DEL BALILLA\" PRESSO IL LICEO \"MARIANO BURATTI\" DI VITERBO.",
+      "proponenti" : "PANUNZI ENRICO, CIARLA MARIO, MATTIA ELEONORA, LEODORI DANIELE, BONAFONI MARTA",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 557,
+      "nome" : "ELEONORA",
+      "cognome" : "MATTIA",
+      "nominativo" : "MATTIA ELEONORA",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  }, {
+    "id" : 13866,
+    "ordinamento" : 1,
+    "mozione" : {
+      "id" : 13865,
+      "numero" : 398,
+      "data" : "2026-07-27",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "TUTELA DELLA MEMORIA STORICA E DEI VALORI COSTITUZIONALI IN RELAZIONE ALLA RICOMPARSA DELLA SCRITTA \"CASA DEL BALILLA\" PRESSO IL LICEO \"MARIANO BURATTI\" DI VITERBO.",
+      "proponenti" : "PANUNZI ENRICO, CIARLA MARIO, MATTIA ELEONORA, LEODORI DANIELE, BONAFONI MARTA",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 566,
+      "nome" : "ENRICO",
+      "cognome" : "PANUNZI",
+      "nominativo" : "PANUNZI ENRICO",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  } ],
+  "proponentis" : [ ],
+  "testoProposto" : {
+    "id" : 13871,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "mozioni" : null
+  },
+  "testoApprovato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : null
+  }
+}, {
+  "id" : 13860,
+  "numero" : 397,
+  "data" : "2026-07-24",
+  "dataEsito" : null,
+  "sedutaCR" : null,
+  "oggetto" : "DINIEGO AUTORIZZAZIONI E IMMEDIATA MORATORIA PER TUTTI\nI PROGETTI FER RIGUARDANTI LA PROVINCIA DI VITERBO",
+  "proponenti" : "PANUNZI ENRICO, LEODORI DANIELE, CIARLA MARIO",
+  "note" : null,
+  "proponentiMoziones" : [ {
+    "id" : 13863,
+    "ordinamento" : 3,
+    "mozione" : {
+      "id" : 13860,
+      "numero" : 397,
+      "data" : "2026-07-24",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "DINIEGO AUTORIZZAZIONI E IMMEDIATA MORATORIA PER TUTTI\nI PROGETTI FER RIGUARDANTI LA PROVINCIA DI VITERBO",
+      "proponenti" : "PANUNZI ENRICO, LEODORI DANIELE, CIARLA MARIO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 540,
+      "nome" : "MARIO",
+      "cognome" : "CIARLA",
+      "nominativo" : "CIARLA MARIO",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  }, {
+    "id" : 13862,
+    "ordinamento" : 2,
+    "mozione" : {
+      "id" : 13860,
+      "numero" : 397,
+      "data" : "2026-07-24",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "DINIEGO AUTORIZZAZIONI E IMMEDIATA MORATORIA PER TUTTI\nI PROGETTI FER RIGUARDANTI LA PROVINCIA DI VITERBO",
+      "proponenti" : "PANUNZI ENRICO, LEODORI DANIELE, CIARLA MARIO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 553,
+      "nome" : "DANIELE",
+      "cognome" : "LEODORI",
+      "nominativo" : "LEODORI DANIELE",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  }, {
+    "id" : 13861,
+    "ordinamento" : 1,
+    "mozione" : {
+      "id" : 13860,
+      "numero" : 397,
+      "data" : "2026-07-24",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "DINIEGO AUTORIZZAZIONI E IMMEDIATA MORATORIA PER TUTTI\nI PROGETTI FER RIGUARDANTI LA PROVINCIA DI VITERBO",
+      "proponenti" : "PANUNZI ENRICO, LEODORI DANIELE, CIARLA MARIO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 566,
+      "nome" : "ENRICO",
+      "cognome" : "PANUNZI",
+      "nominativo" : "PANUNZI ENRICO",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  } ],
+  "proponentis" : [ ],
+  "testoProposto" : {
+    "id" : 13864,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "mozioni" : null
+  },
+  "testoApprovato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : null
+  }
+}, {
+  "id" : 13856,
+  "numero" : 396,
+  "data" : "2026-07-23",
+  "dataEsito" : null,
+  "sedutaCR" : null,
+  "oggetto" : "RICHIESTA DI ATTIVAZIONE DELLE PROCEDURE PER IL RICONOSCIMENTO DELLO STATO DI CALAMITÀ NATURALE E DI SOSTEGNO ALLE AZIENDE AGRICOLE DELLA PIANA REATINA COLPITE DALLA VIOLENTA GRANDINATA DEL 29 GIUGNO 2026.",
+  "proponenti" : "LA PENNA SALVATORE, CIARLA MARIO",
+  "note" : null,
+  "proponentiMoziones" : [ {
+    "id" : 13858,
+    "ordinamento" : 2,
+    "mozione" : {
+      "id" : 13856,
+      "numero" : 396,
+      "data" : "2026-07-23",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "RICHIESTA DI ATTIVAZIONE DELLE PROCEDURE PER IL RICONOSCIMENTO DELLO STATO DI CALAMITÀ NATURALE E DI SOSTEGNO ALLE AZIENDE AGRICOLE DELLA PIANA REATINA COLPITE DALLA VIOLENTA GRANDINATA DEL 29 GIUGNO 2026.",
+      "proponenti" : "LA PENNA SALVATORE, CIARLA MARIO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 540,
+      "nome" : "MARIO",
+      "cognome" : "CIARLA",
+      "nominativo" : "CIARLA MARIO",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  }, {
+    "id" : 13857,
+    "ordinamento" : 1,
+    "mozione" : {
+      "id" : 13856,
+      "numero" : 396,
+      "data" : "2026-07-23",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "RICHIESTA DI ATTIVAZIONE DELLE PROCEDURE PER IL RICONOSCIMENTO DELLO STATO DI CALAMITÀ NATURALE E DI SOSTEGNO ALLE AZIENDE AGRICOLE DELLA PIANA REATINA COLPITE DALLA VIOLENTA GRANDINATA DEL 29 GIUGNO 2026.",
+      "proponenti" : "LA PENNA SALVATORE, CIARLA MARIO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 551,
+      "nome" : "SALVATORE",
+      "cognome" : "LA PENNA",
+      "nominativo" : "LA PENNA SALVATORE",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  } ],
+  "proponentis" : [ ],
+  "testoProposto" : {
+    "id" : 13859,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "mozioni" : null
+  },
+  "testoApprovato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : null
+  }
+}, {
+  "id" : 13851,
+  "numero" : 395,
+  "data" : "2026-07-23",
+  "dataEsito" : null,
+  "sedutaCR" : null,
+  "oggetto" : "INIZIATIVE A TUTELA DELLA LIBERTÀ DI ESPRESSIONE, DEL PENSIERO CRITICO E DELLA SERENITÀ DELLA COMUNITÀ STUDENTESCA E DOCENTE DEL TERRITORIO LAZIALE – IL CASO DEL LICEO STATALE \"FRANCESCO VIVONA\" DI ROMA.",
+  "proponenti" : "ZUCCALA' ADRIANO, NOVELLI VALERIO, D'ANTO' VINCENZO",
+  "note" : null,
+  "proponentiMoziones" : [ {
+    "id" : 13853,
+    "ordinamento" : 2,
+    "mozione" : {
+      "id" : 13851,
+      "numero" : 395,
+      "data" : "2026-07-23",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "INIZIATIVE A TUTELA DELLA LIBERTÀ DI ESPRESSIONE, DEL PENSIERO CRITICO E DELLA SERENITÀ DELLA COMUNITÀ STUDENTESCA E DOCENTE DEL TERRITORIO LAZIALE – IL CASO DEL LICEO STATALE \"FRANCESCO VIVONA\" DI ROMA.",
+      "proponenti" : "ZUCCALA' ADRIANO, NOVELLI VALERIO, D'ANTO' VINCENZO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 563,
+      "nome" : "VALERIO",
+      "cognome" : "NOVELLI",
+      "nominativo" : "NOVELLI VALERIO",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  }, {
+    "id" : 13852,
+    "ordinamento" : 1,
+    "mozione" : {
+      "id" : 13851,
+      "numero" : 395,
+      "data" : "2026-07-23",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "INIZIATIVE A TUTELA DELLA LIBERTÀ DI ESPRESSIONE, DEL PENSIERO CRITICO E DELLA SERENITÀ DELLA COMUNITÀ STUDENTESCA E DOCENTE DEL TERRITORIO LAZIALE – IL CASO DEL LICEO STATALE \"FRANCESCO VIVONA\" DI ROMA.",
+      "proponenti" : "ZUCCALA' ADRIANO, NOVELLI VALERIO, D'ANTO' VINCENZO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 580,
+      "nome" : "ADRIANO",
+      "cognome" : "ZUCCALA'",
+      "nominativo" : "ZUCCALA' ADRIANO",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  }, {
+    "id" : 13854,
+    "ordinamento" : 3,
+    "mozione" : {
+      "id" : 13851,
+      "numero" : 395,
+      "data" : "2026-07-23",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "INIZIATIVE A TUTELA DELLA LIBERTÀ DI ESPRESSIONE, DEL PENSIERO CRITICO E DELLA SERENITÀ DELLA COMUNITÀ STUDENTESCA E DOCENTE DEL TERRITORIO LAZIALE – IL CASO DEL LICEO STATALE \"FRANCESCO VIVONA\" DI ROMA.",
+      "proponenti" : "ZUCCALA' ADRIANO, NOVELLI VALERIO, D'ANTO' VINCENZO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 13466,
+      "nome" : "VINCENZO",
+      "cognome" : "D'ANTO'",
+      "nominativo" : "D'ANTO' VINCENZO",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  } ],
+  "proponentis" : [ ],
+  "testoProposto" : {
+    "id" : 13855,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "mozioni" : null
+  },
+  "testoApprovato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : null
+  }
+}, {
+  "id" : 13676,
+  "numero" : 394,
+  "data" : "2026-07-17",
+  "dataEsito" : null,
+  "sedutaCR" : null,
+  "oggetto" : "RAFFORZAMENTO DELLA RETE DEI SERVIZI SANITARI TERRITORIALI MEDIANTE IL FINANZIAMENTO DELL'AMPLIAMENTO E DEL POTENZIAMENTO DELLA CASA DELLA SALUTE DI APRILIA.",
+  "proponenti" : "LA PENNA SALVATORE",
+  "note" : null,
+  "proponentiMoziones" : [ {
+    "id" : 13677,
+    "ordinamento" : 1,
+    "mozione" : {
+      "id" : 13676,
+      "numero" : 394,
+      "data" : "2026-07-17",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "RAFFORZAMENTO DELLA RETE DEI SERVIZI SANITARI TERRITORIALI MEDIANTE IL FINANZIAMENTO DELL'AMPLIAMENTO E DEL POTENZIAMENTO DELLA CASA DELLA SALUTE DI APRILIA.",
+      "proponenti" : "LA PENNA SALVATORE",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 551,
+      "nome" : "SALVATORE",
+      "cognome" : "LA PENNA",
+      "nominativo" : "LA PENNA SALVATORE",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  } ],
+  "proponentis" : [ ],
+  "testoProposto" : {
+    "id" : 13678,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "mozioni" : null
+  },
+  "testoApprovato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : null
+  }
+}, {
+  "id" : 13672,
+  "numero" : 393,
+  "data" : "2026-07-16",
+  "dataEsito" : null,
+  "sedutaCR" : null,
+  "oggetto" : "ISTITUZIONE DI UNA PRESTAZIONE ECONOMICA STRAORDINARIA REGIONALE A SOSTEGNO DEL SALARIO DEI LAVORATORI E DELLE LAVORATRICI INTERESSATI DALLA SOSPENSIONE DELLE ATTIVITÀ LAVORATIVE PER EFFETTO DELLE ORDINANZE EMANATE IN CASO DI SHOCK TERMICO CAUSATO DA CALDO ESTREMO.",
+  "proponenti" : "BONAFONI MARTA, MATTIA ELEONORA",
+  "note" : null,
+  "proponentiMoziones" : [ {
+    "id" : 13673,
+    "ordinamento" : 1,
+    "mozione" : {
+      "id" : 13672,
+      "numero" : 393,
+      "data" : "2026-07-16",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "ISTITUZIONE DI UNA PRESTAZIONE ECONOMICA STRAORDINARIA REGIONALE A SOSTEGNO DEL SALARIO DEI LAVORATORI E DELLE LAVORATRICI INTERESSATI DALLA SOSPENSIONE DELLE ATTIVITÀ LAVORATIVE PER EFFETTO DELLE ORDINANZE EMANATE IN CASO DI SHOCK TERMICO CAUSATO DA CALDO ESTREMO.",
+      "proponenti" : "BONAFONI MARTA, MATTIA ELEONORA",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 534,
+      "nome" : "MARTA",
+      "cognome" : "BONAFONI",
+      "nominativo" : "BONAFONI MARTA",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  }, {
+    "id" : 13674,
+    "ordinamento" : 2,
+    "mozione" : {
+      "id" : 13672,
+      "numero" : 393,
+      "data" : "2026-07-16",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "ISTITUZIONE DI UNA PRESTAZIONE ECONOMICA STRAORDINARIA REGIONALE A SOSTEGNO DEL SALARIO DEI LAVORATORI E DELLE LAVORATRICI INTERESSATI DALLA SOSPENSIONE DELLE ATTIVITÀ LAVORATIVE PER EFFETTO DELLE ORDINANZE EMANATE IN CASO DI SHOCK TERMICO CAUSATO DA CALDO ESTREMO.",
+      "proponenti" : "BONAFONI MARTA, MATTIA ELEONORA",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 557,
+      "nome" : "ELEONORA",
+      "cognome" : "MATTIA",
+      "nominativo" : "MATTIA ELEONORA",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  } ],
+  "proponentis" : [ ],
+  "testoProposto" : {
+    "id" : 13675,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "mozioni" : null
+  },
+  "testoApprovato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : null
+  }
+}, {
+  "id" : 13665,
+  "numero" : 392,
+  "data" : "2026-07-15",
+  "dataEsito" : null,
+  "sedutaCR" : null,
+  "oggetto" : "INIZIATIVE VOLTE ALLA REVISIONE, OTTIMIZZAZIONE E INTEGRAZIONE DELLA LEGGE REGIONALE 11 APRILE 2024, N. 5 (“DISPOSIZIONI PER IL RICONOSCIMENTO E IL SOSTEGNO DEL CAREGIVER FAMILIARE”), AL FINE DI SUPERARE LE ATTUALI CRITICITÀ APPLICATIVE E RECEPIRE LE ISTANZE DI TUTELA SOCIALE ED ECONOMICA ESPRESSE DAI CAREGIVER E DALLE ASSOCIAZIONI DI CATEGORIA",
+  "proponenti" : "PANUNZI ENRICO, LEODORI DANIELE, CIARLA MARIO, CALIFANO MICHELA, MATTIA ELEONORA",
+  "note" : null,
+  "proponentiMoziones" : [ {
+    "id" : 13669,
+    "ordinamento" : 4,
+    "mozione" : {
+      "id" : 13665,
+      "numero" : 392,
+      "data" : "2026-07-15",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "INIZIATIVE VOLTE ALLA REVISIONE, OTTIMIZZAZIONE E INTEGRAZIONE DELLA LEGGE REGIONALE 11 APRILE 2024, N. 5 (“DISPOSIZIONI PER IL RICONOSCIMENTO E IL SOSTEGNO DEL CAREGIVER FAMILIARE”), AL FINE DI SUPERARE LE ATTUALI CRITICITÀ APPLICATIVE E RECEPIRE LE ISTANZE DI TUTELA SOCIALE ED ECONOMICA ESPRESSE DAI CAREGIVER E DALLE ASSOCIAZIONI DI CATEGORIA",
+      "proponenti" : "PANUNZI ENRICO, LEODORI DANIELE, CIARLA MARIO, CALIFANO MICHELA, MATTIA ELEONORA",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 535,
+      "nome" : "MICHELA",
+      "cognome" : "CALIFANO",
+      "nominativo" : "CALIFANO MICHELA",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  }, {
+    "id" : 13668,
+    "ordinamento" : 3,
+    "mozione" : {
+      "id" : 13665,
+      "numero" : 392,
+      "data" : "2026-07-15",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "INIZIATIVE VOLTE ALLA REVISIONE, OTTIMIZZAZIONE E INTEGRAZIONE DELLA LEGGE REGIONALE 11 APRILE 2024, N. 5 (“DISPOSIZIONI PER IL RICONOSCIMENTO E IL SOSTEGNO DEL CAREGIVER FAMILIARE”), AL FINE DI SUPERARE LE ATTUALI CRITICITÀ APPLICATIVE E RECEPIRE LE ISTANZE DI TUTELA SOCIALE ED ECONOMICA ESPRESSE DAI CAREGIVER E DALLE ASSOCIAZIONI DI CATEGORIA",
+      "proponenti" : "PANUNZI ENRICO, LEODORI DANIELE, CIARLA MARIO, CALIFANO MICHELA, MATTIA ELEONORA",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 540,
+      "nome" : "MARIO",
+      "cognome" : "CIARLA",
+      "nominativo" : "CIARLA MARIO",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  }, {
+    "id" : 13667,
+    "ordinamento" : 2,
+    "mozione" : {
+      "id" : 13665,
+      "numero" : 392,
+      "data" : "2026-07-15",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "INIZIATIVE VOLTE ALLA REVISIONE, OTTIMIZZAZIONE E INTEGRAZIONE DELLA LEGGE REGIONALE 11 APRILE 2024, N. 5 (“DISPOSIZIONI PER IL RICONOSCIMENTO E IL SOSTEGNO DEL CAREGIVER FAMILIARE”), AL FINE DI SUPERARE LE ATTUALI CRITICITÀ APPLICATIVE E RECEPIRE LE ISTANZE DI TUTELA SOCIALE ED ECONOMICA ESPRESSE DAI CAREGIVER E DALLE ASSOCIAZIONI DI CATEGORIA",
+      "proponenti" : "PANUNZI ENRICO, LEODORI DANIELE, CIARLA MARIO, CALIFANO MICHELA, MATTIA ELEONORA",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 553,
+      "nome" : "DANIELE",
+      "cognome" : "LEODORI",
+      "nominativo" : "LEODORI DANIELE",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  }, {
+    "id" : 13670,
+    "ordinamento" : 5,
+    "mozione" : {
+      "id" : 13665,
+      "numero" : 392,
+      "data" : "2026-07-15",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "INIZIATIVE VOLTE ALLA REVISIONE, OTTIMIZZAZIONE E INTEGRAZIONE DELLA LEGGE REGIONALE 11 APRILE 2024, N. 5 (“DISPOSIZIONI PER IL RICONOSCIMENTO E IL SOSTEGNO DEL CAREGIVER FAMILIARE”), AL FINE DI SUPERARE LE ATTUALI CRITICITÀ APPLICATIVE E RECEPIRE LE ISTANZE DI TUTELA SOCIALE ED ECONOMICA ESPRESSE DAI CAREGIVER E DALLE ASSOCIAZIONI DI CATEGORIA",
+      "proponenti" : "PANUNZI ENRICO, LEODORI DANIELE, CIARLA MARIO, CALIFANO MICHELA, MATTIA ELEONORA",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 557,
+      "nome" : "ELEONORA",
+      "cognome" : "MATTIA",
+      "nominativo" : "MATTIA ELEONORA",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  }, {
+    "id" : 13666,
+    "ordinamento" : 1,
+    "mozione" : {
+      "id" : 13665,
+      "numero" : 392,
+      "data" : "2026-07-15",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "INIZIATIVE VOLTE ALLA REVISIONE, OTTIMIZZAZIONE E INTEGRAZIONE DELLA LEGGE REGIONALE 11 APRILE 2024, N. 5 (“DISPOSIZIONI PER IL RICONOSCIMENTO E IL SOSTEGNO DEL CAREGIVER FAMILIARE”), AL FINE DI SUPERARE LE ATTUALI CRITICITÀ APPLICATIVE E RECEPIRE LE ISTANZE DI TUTELA SOCIALE ED ECONOMICA ESPRESSE DAI CAREGIVER E DALLE ASSOCIAZIONI DI CATEGORIA",
+      "proponenti" : "PANUNZI ENRICO, LEODORI DANIELE, CIARLA MARIO, CALIFANO MICHELA, MATTIA ELEONORA",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 566,
+      "nome" : "ENRICO",
+      "cognome" : "PANUNZI",
+      "nominativo" : "PANUNZI ENRICO",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  } ],
+  "proponentis" : [ ],
+  "testoProposto" : {
+    "id" : 13671,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "mozioni" : null
+  },
+  "testoApprovato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : null
+  }
+}, {
+  "id" : 13662,
+  "numero" : 391,
+  "data" : "2026-07-13",
+  "dataEsito" : null,
+  "sedutaCR" : null,
+  "oggetto" : "INIZIATIVE PER IL REINSERIMENTO DELLA DISCIPLINA DEL FUOCO PRESCRITTO NELLA NORMATIVA REGIONALE QUALE STRUMENTO DI PREVENZIONE DEGLI INCENDI BOSCHIVI E DI GESTIONE ATTIVA DEL TERRITORIO",
+  "proponenti" : "LA PENNA SALVATORE",
+  "note" : null,
+  "proponentiMoziones" : [ {
+    "id" : 13663,
+    "ordinamento" : 1,
+    "mozione" : {
+      "id" : 13662,
+      "numero" : 391,
+      "data" : "2026-07-13",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "INIZIATIVE PER IL REINSERIMENTO DELLA DISCIPLINA DEL FUOCO PRESCRITTO NELLA NORMATIVA REGIONALE QUALE STRUMENTO DI PREVENZIONE DEGLI INCENDI BOSCHIVI E DI GESTIONE ATTIVA DEL TERRITORIO",
+      "proponenti" : "LA PENNA SALVATORE",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 551,
+      "nome" : "SALVATORE",
+      "cognome" : "LA PENNA",
+      "nominativo" : "LA PENNA SALVATORE",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  } ],
+  "proponentis" : [ ],
+  "testoProposto" : {
+    "id" : 13664,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "mozioni" : null
+  },
+  "testoApprovato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : null
+  }
+}, {
+  "id" : 13659,
+  "numero" : 390,
+  "data" : "2026-07-03",
+  "dataEsito" : null,
+  "sedutaCR" : null,
+  "oggetto" : "LICENZIAMENTI KOCH-GLITSCH A APRILIA",
+  "proponenti" : "ZEPPIERI ALESSANDRA",
+  "note" : null,
+  "proponentiMoziones" : [ {
+    "id" : 13660,
+    "ordinamento" : 1,
+    "mozione" : {
+      "id" : 13659,
+      "numero" : 390,
+      "data" : "2026-07-03",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "LICENZIAMENTI KOCH-GLITSCH A APRILIA",
+      "proponenti" : "ZEPPIERI ALESSANDRA",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 579,
+      "nome" : "ALESSANDRA",
+      "cognome" : "ZEPPIERI",
+      "nominativo" : "ZEPPIERI ALESSANDRA",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  } ],
+  "proponentis" : [ ],
+  "testoProposto" : {
+    "id" : 13661,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "mozioni" : null
+  },
+  "testoApprovato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : null
+  }
+}, {
+  "id" : 13656,
+  "numero" : 389,
+  "data" : "2026-07-01",
+  "dataEsito" : null,
+  "sedutaCR" : null,
+  "oggetto" : "PROMOZIONE NEL TERRITORIO DELLA REGIONE LAZIO DEL PROGETTO DI RICERCA CONTRO LE MALATTIE CRONICO-DEGENERATIVE “YOUGOODY”",
+  "proponenti" : "MATTIA ELEONORA",
+  "note" : null,
+  "proponentiMoziones" : [ {
+    "id" : 13657,
+    "ordinamento" : 1,
+    "mozione" : {
+      "id" : 13656,
+      "numero" : 389,
+      "data" : "2026-07-01",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "PROMOZIONE NEL TERRITORIO DELLA REGIONE LAZIO DEL PROGETTO DI RICERCA CONTRO LE MALATTIE CRONICO-DEGENERATIVE “YOUGOODY”",
+      "proponenti" : "MATTIA ELEONORA",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 557,
+      "nome" : "ELEONORA",
+      "cognome" : "MATTIA",
+      "nominativo" : "MATTIA ELEONORA",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  } ],
+  "proponentis" : [ ],
+  "testoProposto" : {
+    "id" : 13658,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "mozioni" : null
+  },
+  "testoApprovato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : null
+  }
+}, {
+  "id" : 13649,
+  "numero" : 388,
+  "data" : "2026-07-01",
+  "dataEsito" : null,
+  "sedutaCR" : null,
+  "oggetto" : "COLLABORAZIONE CON L’ASP ASILO SAVOIA RELATIVO AL PROGRAMMA “TALENTO & TENACIA – CRESCERE NELLA LEGALITÀ”",
+  "proponenti" : "SIMEONI GIORGIO, CIARLA MARIO, NERI NAZZARENO, CARTAGINESE LAURA, CREA MARIO LUCIANO",
+  "note" : null,
+  "proponentiMoziones" : [ {
+    "id" : 13653,
+    "ordinamento" : 4,
+    "mozione" : {
+      "id" : 13649,
+      "numero" : 388,
+      "data" : "2026-07-01",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "COLLABORAZIONE CON L’ASP ASILO SAVOIA RELATIVO AL PROGRAMMA “TALENTO & TENACIA – CRESCERE NELLA LEGALITÀ”",
+      "proponenti" : "SIMEONI GIORGIO, CIARLA MARIO, NERI NAZZARENO, CARTAGINESE LAURA, CREA MARIO LUCIANO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 538,
+      "nome" : "LAURA",
+      "cognome" : "CARTAGINESE",
+      "nominativo" : "CARTAGINESE LAURA",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  }, {
+    "id" : 13651,
+    "ordinamento" : 2,
+    "mozione" : {
+      "id" : 13649,
+      "numero" : 388,
+      "data" : "2026-07-01",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "COLLABORAZIONE CON L’ASP ASILO SAVOIA RELATIVO AL PROGRAMMA “TALENTO & TENACIA – CRESCERE NELLA LEGALITÀ”",
+      "proponenti" : "SIMEONI GIORGIO, CIARLA MARIO, NERI NAZZARENO, CARTAGINESE LAURA, CREA MARIO LUCIANO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 540,
+      "nome" : "MARIO",
+      "cognome" : "CIARLA",
+      "nominativo" : "CIARLA MARIO",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  }, {
+    "id" : 13654,
+    "ordinamento" : 5,
+    "mozione" : {
+      "id" : 13649,
+      "numero" : 388,
+      "data" : "2026-07-01",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "COLLABORAZIONE CON L’ASP ASILO SAVOIA RELATIVO AL PROGRAMMA “TALENTO & TENACIA – CRESCERE NELLA LEGALITÀ”",
+      "proponenti" : "SIMEONI GIORGIO, CIARLA MARIO, NERI NAZZARENO, CARTAGINESE LAURA, CREA MARIO LUCIANO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 543,
+      "nome" : "MARIO LUCIANO",
+      "cognome" : "CREA",
+      "nominativo" : "CREA MARIO LUCIANO",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  }, {
+    "id" : 13652,
+    "ordinamento" : 3,
+    "mozione" : {
+      "id" : 13649,
+      "numero" : 388,
+      "data" : "2026-07-01",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "COLLABORAZIONE CON L’ASP ASILO SAVOIA RELATIVO AL PROGRAMMA “TALENTO & TENACIA – CRESCERE NELLA LEGALITÀ”",
+      "proponenti" : "SIMEONI GIORGIO, CIARLA MARIO, NERI NAZZARENO, CARTAGINESE LAURA, CREA MARIO LUCIANO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 560,
+      "nome" : "NAZZARENO",
+      "cognome" : "NERI",
+      "nominativo" : "NERI NAZZARENO",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  }, {
+    "id" : 13650,
+    "ordinamento" : 1,
+    "mozione" : {
+      "id" : 13649,
+      "numero" : 388,
+      "data" : "2026-07-01",
+      "dataEsito" : null,
+      "sedutaCR" : null,
+      "oggetto" : "COLLABORAZIONE CON L’ASP ASILO SAVOIA RELATIVO AL PROGRAMMA “TALENTO & TENACIA – CRESCERE NELLA LEGALITÀ”",
+      "proponenti" : "SIMEONI GIORGIO, CIARLA MARIO, NERI NAZZARENO, CARTAGINESE LAURA, CREA MARIO LUCIANO",
+      "note" : null
+    },
+    "proponente" : {
+      "id" : 574,
+      "nome" : "GIORGIO",
+      "cognome" : "SIMEONI",
+      "nominativo" : "SIMEONI GIORGIO",
+      "statob" : null,
+      "propnentiRisoluzionis" : null
+    }
+  } ],
+  "proponentis" : [ ],
+  "testoProposto" : {
+    "id" : 13655,
+    "origNomeFile" : null,
+    "nomeFile" : null,
+    "url" : null,
+    "tipoFile" : null,
+    "dimensioniFile" : null,
+    "posizioneFile" : null,
+    "allegato" : null,
+    "allegatoContentType" : null,
+    "mozioni" : null
+  },
+  "testoApprovato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : null
+  }
+} ]
