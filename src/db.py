@@ -2360,6 +2360,7 @@ TABLES = (
     "uk_civic_runs",
     "stats_releases",       # official statistics calendar (tools/stats_watch.py, 22 October 2026)
     "atl_reads",
+    "atl_votes",            # Land votes by Klub, phase 2 (28 October 2026)
     # The Netherlands' Tweede Kamer (tools/nl_rollcalls.py), created by
     # src/nl_store.ensure_schema -- declared from day one.
     "nl_fracties",
