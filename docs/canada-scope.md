@@ -1487,6 +1487,17 @@ CCF, Reform / Alliance its own family. Pages with these rows say "Results
 before 2004: Wikipedia, CC BY-SA 4.0." and link each result to its page and
 revision.
 
+Scratch run on the Mini, 28 October 2026 (the scratch store above): 343
+ridings asked, 341 articles found (no federal article under the name:
+Carleton, a disambiguation page, and Swift Current—Grasslands—Kindersley), 70
+ridings with results before 2004 (the rest have names new since 2004), 3,391
+rows, back to 1867. 30 disagreements with Elections Canada's 2015-2025 figures
+recorded as gaps, nearly all a few votes (Wikipedia's preliminary counts:
+Housefather 2021, 23,292 against 23,284), one a candidate name the parser
+could not read (Saint-Maurice—Champlain 2015). Halifax now runs from 1867:
+two members each until 1968 (McCleave and Morris, PC, 1962), the chart from
+1968.
+
 **Not yet.** General elections 2004-2011 (Elections Canada's older files are
 in another format: next step; Wikipedia's are not stored for them, official
 data being the rule from 2004).
