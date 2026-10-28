@@ -1171,10 +1171,12 @@ REGION_NAMES = {
     "ca": {"ab": "Alberta", "bc": "British Columbia", "mb": "Manitoba", "nb": "New Brunswick",
            "nl": "Newfoundland and Labrador", "ns": "Nova Scotia", "on": "Ontario", "pe": "Prince Edward Island",
            "qc": "Quebec", "sk": "Saskatchewan"},
+    "it": {"lom": "Lombardia", "laz": "Lazio", "cam": "Campania", "tos": "Toscana", "mar": "Marche",
+           "tn": "Trento"},
 }
 _CLOSED = re.compile(r"\b(cerrad[oa]|caducad[oa]|retirad[oa]|rechazad[oa]|withdrawn|defeated|lapsed|died|"
                      r"royal assent|sanction\w*|sancionad[oa]|aprobad[oa]|promulgad[oa]|assented|enacted|"
-                     r"arquivad[oa]|archiviat[oa]|erledigt|abgeschrieben|landtagsbeschluss|aangenomen|verworpen)\b",
+                     r"arquivad[oa]|archiviat[oa]|conclus[oa]|approvat[oa]|respint[oa]|ritirat[oa]|decadut[oa]|erledigt|abgeschrieben|landtagsbeschluss|aangenomen|verworpen)\b",
                      re.I)
 
 

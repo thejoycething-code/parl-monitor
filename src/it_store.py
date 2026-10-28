@@ -54,7 +54,7 @@ a senator Openpolis names who matches no Senate key is 'SO:<Openpolis ID>'.
 
 THE REGIONAL COUNCILS (IT3, 12 October 2026). `it_reg_acts` holds the bills
 and motions of the councils with a usable source (tools/it_regions.py,
-docs/italy-regions-scope.md): Lombardia, Campania, Marche and the Provincia
+docs/italy-regions-scope.md): Lombardia, Lazio, Campania, Toscana, Marche and the Provincia
 autonoma di Trento. A council's own numbering is kept in the key, so a
 regional act never collides with a national reading. Where the source dates a
 status (Lombardia's committee and Aula votes) `status_date` is that date;
@@ -159,7 +159,7 @@ SCHEMA = (
     # 'tn/XVII/at3009929', 'cam/XII/36089', 'mar/XII/pdl-72'.
     """CREATE TABLE IF NOT EXISTS it_reg_acts (
         act_key      TEXT PRIMARY KEY,
-        region       TEXT NOT NULL,      -- 'lom' / 'cam' / 'mar' / 'tn'
+        region       TEXT NOT NULL,      -- 'lom' / 'laz' / 'cam' / 'tos' / 'mar' / 'tn'
         kind         TEXT NOT NULL,      -- the council's own type: 'Pdl', 'DDL', 'MOZ', ...
         legislature  TEXT,               -- the council's numbering: 'XII', 'XVII'
         number       TEXT,               -- '212', or NULL (a Trento motion before it is numbered)
