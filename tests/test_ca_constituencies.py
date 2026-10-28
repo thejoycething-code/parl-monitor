@@ -233,6 +233,9 @@ class PageTests(unittest.TestCase):
                 ed = country_site.edition("ca")
                 self.assertIn("Constituencies", [t[1] for t in ed["tools"]])
                 self.assertEqual(country_site.country_active(ed, "constituencies/halifax-12006.html"), "/ca/constituencies.html")
+                open(os.path.join(site, "ca", "elections.html"), "w").close()
+                labels = [t[1] for t in country_site.edition("ca")["tools"]]
+                self.assertEqual(labels.index("Elections"), labels.index("Constituencies") + 1)     # the UK's order
             finally:
                 country_site.use_site(old)
 
