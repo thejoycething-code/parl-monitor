@@ -84,7 +84,7 @@ import zipfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import db, drain, filter as filt, us_states_store as uss  # noqa: E402
+from src import db, drain, us_states_store as uss  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
 from src.robots_guard import GuardedClient  # noqa: E402
 from tools import us_states as ust  # noqa: E402
@@ -699,7 +699,7 @@ def main(argv=None):
     # No exemptions: robots.txt is asked for every host, every run, and a
     # Crawl-delay (Missouri's 20 s, palegis.us none) raises that host's throttle.
     client = GuardedClient(http, FEED, budget=budget)
-    tax = filt.load_taxonomy(ust.TAXONOMY)
+    tax = ust.load_taxonomy()
     wl = ust.empty_watchlist()
     print("us-states-routes: {0}".format(", ".join(sorted(only))))
     if "pa" in only:

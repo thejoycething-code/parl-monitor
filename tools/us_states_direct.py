@@ -70,7 +70,7 @@ from urllib.parse import quote
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import db, drain, filter as filt, us_states_store as uss  # noqa: E402
+from src import db, drain, us_states_store as uss  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
 from src.robots_guard import DOCUMENTED_APIS, GuardedClient  # noqa: E402
 from tools import us_states as ust  # noqa: E402
@@ -645,7 +645,7 @@ def main(argv=None):
     # notice names it as the channel for data users, and FTP has no
     # robots.txt to ask (asking would read as "unreachable" and refuse all).
     client = GuardedClient(http, FEED, exempt=DOCUMENTED_APIS + (TX_FTP,))
-    tax = filt.load_taxonomy(ust.TAXONOMY)
+    tax = ust.load_taxonomy()
     wl = ust.empty_watchlist()
     budget = drain.Budget(args.budget_seconds)
     print("us-states-direct: {0}".format(", ".join(sorted(only))))
