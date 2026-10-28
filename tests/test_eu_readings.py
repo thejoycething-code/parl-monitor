@@ -202,5 +202,32 @@ class AbsenceRuleTests(unittest.TestCase):
         self.assertIn("abstained", rows["Abstained"]["comments"])
 
 
+    def test_placed_on_the_strongest_most_recent_act_not_a_tally(self):
+        # 28 October 2026 (Chris, "move first, then sign"): readings5ca.place().
+        # 'Sat, skipped' voted with us on A and D, against on C: a tally made
+        # them "-"; now their most recent signed vote decides, flagged mixed.
+        divisions = [{"vote_id": "A", "short": "a", "our_side": "favor", "date": "2026-07-09"},
+                     {"vote_id": "D", "short": "d", "our_side": "favor", "date": "2026-09-16"},
+                     {"vote_id": "C", "short": "c", "our_side": "favor", "date": "2026-09-17"}]
+        rows = {r["name"]: r for r in fca.placements(self.store(), divisions)}
+        mixed = rows["Sat, skipped"]
+        self.assertEqual(mixed["column"], "-", "a mixed record is + or -, never -- (Chris, 28 October 2026)")
+        self.assertTrue(mixed["comments"].startswith("MIXED RECORD: with us on a, d; against us on c"))
+        self.assertIn("most recent, c (2026-09-17)", mixed["comments"])
+        one = [{"vote_id": "A", "short": "a", "our_side": "favor", "date": "2026-07-09"}]
+        rows = {r["name"]: r for r in fca.placements(self.store(), one)}
+        self.assertEqual(rows["Voted both"]["column"], "++", "one signed decisive vote places at ++")
+        rows = {r["name"]: r for r in fca.placements(
+            self.store(), [dict(one[0], our_side="against")])}
+        self.assertEqual(rows["Voted both"]["column"], "--")
+        self.assertNotIn("MIXED", rows["Voted both"]["comments"])
+        # Two votes on one day: the later in the sitting decides, not the first.
+        same_day = [{"vote_id": "D", "short": "d", "our_side": "against", "date": "2026-09-17"},
+                    {"vote_id": "C", "short": "c", "our_side": "against", "date": "2026-09-17"}]
+        rows = {r["name"]: r for r in fca.placements(self.store(), same_day)}
+        self.assertEqual(rows["Sat, skipped"]["column"], "+")
+        self.assertIn("most recent, c (2026-09-17)", rows["Sat, skipped"]["comments"])
+
+
 if __name__ == "__main__":
     unittest.main()

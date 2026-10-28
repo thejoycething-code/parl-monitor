@@ -264,7 +264,7 @@ class EUTests(unittest.TestCase):
         # A signed record decides, automatic verdicts aside.
         signed_ = [{"vote_id": "V1", "short": "Nigeria", "our_side": "favor", "date": "2026-07-09"}]
         rows = {r["name"].split(" [")[0]: r for r in eu5.placements(self.conn, signed_, divs)}
-        self.assertEqual(rows["Ann"]["column"], "+")
+        self.assertEqual(rows["Ann"]["column"], "++")    # one signed decisive vote (28 October 2026)
         self.assertNotIn("[AUTOMATIC]", rows["Ann"]["name"])
 
 
