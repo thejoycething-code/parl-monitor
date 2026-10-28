@@ -130,6 +130,9 @@ python3 tools/pull_sittings.py || echo "sittings not refreshed; the last good ca
 python3 tools/make_sittings_page.py partner_site || exit 1   # the sitting calendar, five legislatures side by side (26 Oct 2026)
 python3 tools/make_home.py partner_site || echo "home page not rebuilt; Monday's stands"   # Home live every weekday (25 Oct 2026)
 python3 -c "from src import site_search; site_search.write('partner_site', 'data/parl-monitor.db')" || exit 1   # search follows the rebuilt tracker
+# Canada's riding results (28 October 2026): the Canada weekly keeps them; until the
+# store first has them, read them here (about two minutes) for the Constituencies pages.
+python3 tools/pull_ca_seat_results.py --if-empty || echo "Canada riding results not pulled; the ridings show MPs only"
 python3 tools/make_country_tracker.py --no-snapshot || exit 1
 # Germany's, the US's, Ireland's and Australia's pages too, from their data
 # adapter (src/older_vote_pages.py) (23 October 2026: Chris, 'Move them onto the shared template'); their own tools are gone.

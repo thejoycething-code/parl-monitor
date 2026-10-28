@@ -273,6 +273,11 @@ jobs:
         # Elections page. Each release and results table is read once.
         if: always() && steps.fetch.outcome == 'success'
         run: python3 tools/ca_elections.py | tee /tmp/ca-elections.log
+      - name: Riding results (Elections Canada; only when a by-election is added)
+        # 28 October 2026 (tools/pull_ca_seat_results.py): the Constituencies
+        # page's history. One index read a week once the store has it.
+        if: always() && steps.fetch.outcome == 'success'
+        run: python3 tools/pull_ca_seat_results.py | tee /tmp/ca-seat-results.log
 
       # --- The backfill, only when dispatched with backfill=true -----------
       # AFTER the weekly steps, deliberately: the backfill reads what is

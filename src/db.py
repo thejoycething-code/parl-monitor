@@ -2762,6 +2762,7 @@ TABLES = (
     "country_whylines",
     "ca_judgments",
     "ca_leave",
+    "ca_seat_results",          # the Constituencies page (tools/pull_ca_seat_results.py)
     "de_members",
     # The Bundestag's own register, a different id space from
     # abgeordnetenwatch's de_members above; the two join by name, never id.

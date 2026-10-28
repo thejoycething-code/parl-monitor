@@ -140,6 +140,9 @@ collect python3 tools/pull_ca_ministers.py
 # the provincial fixed dates in config/ca_elections.yaml, each looked for on
 # its agency's page where robots.txt allows. About 10 requests a week.
 collect python3 tools/ca_elections.py
+# Riding results (28 October 2026): read whole once, then only when Elections
+# Canada lists a new by-election (one index read a week).
+collect python3 tools/pull_ca_seat_results.py
 # What a vote is ON, not just its subject (19 October 2026, tools/amendment_text.py,
 # src/amendtext_ca.py): for Commons divisions on a motion or amendment (an
 # opposition motion, a report stage motion, a reasoned amendment ...) the
