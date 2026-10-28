@@ -9,6 +9,7 @@ site's pale blue page, from this one stylesheet.
 
     brand.inject(page)   # fills /*__BRAND_CSS__*/
     brand.header(eyebrow, title_html)
+    brand.lift(page, eyebrow, title_html=None)   # a Markdown page's own title as the header
 """
 
 from __future__ import annotations
@@ -35,3 +36,19 @@ def inject(page):
     if "<body>" in page:
         page = page.replace("<body>", '<body class="brand">', 1)
     return page
+
+
+def lift(page, eyebrow, title_html=None):
+    """A page drawn from Markdown (partner.to_html) with the same header as
+    the rest of the site: its first title becomes the eyebrow and title
+    (Christopher, 28 October 2026: "The header on many pages is a mess").
+    `title_html` replaces the title's own words; None keeps them. A page with
+    no title, or one already lifted, is returned unchanged."""
+    import re
+    if 'class="b-head"' in page:
+        return page
+    m = re.search(r"<h1\b[^>]*>(.*?)</h1>", page, re.S)
+    if not m:
+        return page
+    page = page[:m.start()] + header(eyebrow, m.group(1) if title_html is None else title_html) + page[m.end():]
+    return page.replace("</head>", "<style>" + CSS + "</style>\n</head>", 1)

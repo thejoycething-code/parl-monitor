@@ -102,6 +102,8 @@ import re
 import sqlite3
 import traceback
 
+from src import brand
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EDITIONS_DIR = os.path.join(ROOT, "editions")
 SNAP_DIR = os.path.join(ROOT, "data", "tracker", "countries")
@@ -244,47 +246,52 @@ def edition(code):
             tools.append(("◐", "5CA tracker", tracker, None, False))
         if sheets:
             tools.append(("◐", "5CA sheets and matrix", sheets, None, False))
-    tools.append(("▤", "This week's edition", base + "edition.html", None, False))
-    if _has(code, "bills.html"):                 # 28 October 2026 (src/country_bills_page.py)
-        tools.append(("§", "Bills", base + "bills.html", None, False))
-    if _has(code, "consultations.html"):         # 28 October 2026 (src/country_consultations_page.py)
-        tools.append(("✉", "Consultations", base + "consultations.html", None, False))
-    if _has(code, "sittings.html"):              # 28 October 2026 (src/country_sittings_page.py)
-        tools.append(("▥", "Sitting calendar", base + "sittings.html", None, False))
-    if _has(code, "courts.html"):                # 28 October 2026 (src/country_courts_page.py)
-        tools.append(("⚖", "Courts", base + "courts.html", None, False))
-    if _has(code, "statements.html"):            # 28 October 2026 (src/country_statements_page.py)
-        tools.append(("❝", "Statements & publications", base + "statements.html", None, False))
-    if _has(code, "committees.html"):            # 28 October 2026 (src/country_committees_page.py)
-        tools.append(("▤", "Committees", base + "committees.html", None, False))
+    # The UK's two groups in the UK's order (Christopher, 28 October 2026: "the
+    # menu side bar doesn't follow the UK structure as it should"): Tools, then
+    # Parliament & Government (home_page.GOVERNMENT), each page only where the
+    # edition has it. The edition's own extras sit beside their UK neighbours.
+    if _has(code, os.path.join("members", "index.html")):
+        tools.insert(1, ("☺", "Member profiles", base + "members/index.html", None, False))
     if _has(code, "petitions.html"):
         tools.append(("✎", "Petitions", base + "petitions.html", None, False))
     if _has(code, "questions.html"):
         tools.append(("?", "Questions and answers", base + "questions.html", None, False))
     if _has(code, "vote-briefs.html"):           # 22 October 2026 (src/vote_brief_pages.py)
         tools.append(("⚑", "Vote briefs", base + "vote-briefs.html", None, False))
-    if _has(code, os.path.join("members", "index.html")):
-        tools.append(("☺", "Member profiles", base + "members/index.html", None, False))
-    tools += [("≣", "Votes in every country", "/votes-countries.html", None, False),
-              ("⇢", "Bill timelines", timelines_page(code), None, False)]
     if _has(code, "debate-packs.html"):
         tools.append(("✦", "Debate packs", base + "debate-packs.html", None, False))
     else:
         tools.append(("✦", "Debate packs (UK)", "/debate-packs.html", None, False))
+    tools += [("▤", "This week's edition", base + "edition.html", None, False),
+              ("≣", "Votes in every country", "/votes-countries.html", None, False)]
     if tools[0][2] == "/votes-countries.html":         # Latin America, Argentina: no page of their own
         tools = [t for t in tools if t[1] != "Votes in every country"]
+    government = []
+    if _has(code, "bills.html"):                 # 28 October 2026 (src/country_bills_page.py)
+        government.append(("§", "Bills", base + "bills.html", None, False))
+    government.append(("⇢", "Bill timelines", timelines_page(code), None, False))
+    if _has(code, "committees.html"):            # 28 October 2026 (src/country_committees_page.py)
+        government.append(("▤", "Committees", base + "committees.html", None, False))
+    if _has(code, "consultations.html"):         # 28 October 2026 (src/country_consultations_page.py)
+        government.append(("✉", "Consultations", base + "consultations.html", None, False))
+    if _has(code, "statements.html"):            # 28 October 2026 (src/country_statements_page.py)
+        government.append(("❝", "Statements & publications", base + "statements.html", None, False))
+    if _has(code, "courts.html"):                # 28 October 2026 (src/country_courts_page.py)
+        government.append(("⚖", "Courts & judgments", base + "courts.html", None, False))
+    if _has(code, "sittings.html"):              # 28 October 2026 (src/country_sittings_page.py)
+        government.append(("▥", "Sitting calendar", base + "sittings.html", None, False))
     # "today": the edition's key-debate-today feed is on the site (country_pages,
     # 21 October 2026), so its sidebar carries the UK's badge and This week box
     # (debate_packs.country_sidebar_script, 22 October 2026).
     # The sidebar footer's Data health goes to the edition's own page (28
     # October 2026, src/country_coverage_page.py) where it has one.
-    return {"code": code, "name": name_of(code), "base": base, "tools": tuple(tools),
+    return {"code": code, "name": name_of(code), "base": base, "tools": tuple(tools), "government": tuple(government),
             "today": _has(code, "debate-today.json"),
             "health": base + "coverage.html" if _has(code, "coverage.html") else None}
 
 
 def _tool(ed, *labels):
-    return next((t[2] for t in ed["tools"] if t[1] in labels), None)
+    return next((t[2] for t in ed["tools"] + ed.get("government", ()) if t[1] in labels), None)
 
 
 def country_active(ed, rest):
@@ -301,7 +308,7 @@ def country_active(ed, rest):
     if rest == "sittings.html":
         return _tool(ed, "Sitting calendar")
     if rest == "courts.html":
-        return _tool(ed, "Courts")
+        return _tool(ed, "Courts & judgments")
     if rest == "statements.html":
         return _tool(ed, "Statements & publications")
     if rest == "committees.html":
@@ -1040,7 +1047,7 @@ def edition_page(code, markdown, edition_date, archive=()):
     when the country has past editions (src/country_pages.py)."""
     from src import country_pages, home_page, partner
     title = "{0} Monitor - {1}".format(name_of(code), edition_date)
-    page = partner.to_html(partner.redact(markdown), title)
+    page = brand.lift(partner.to_html(partner.redact(markdown), title), "This week's edition · " + html.escape(name_of(code)))
     nav = country_pages.archive_nav(code, list(archive))
     if nav:
         page = page.replace("</h1>", "</h1>\n" + nav, 1)
