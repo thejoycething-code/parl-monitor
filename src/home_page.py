@@ -567,9 +567,10 @@ def sidebar(active="home", counts=None, built=None, edition=None):
     {home}{cal}
     <h6>Tools</h6>{tools}
   </div>
-  <div class="foot"><a href="/site-index.html">Index</a> · <a href="/coverage.html">Data health</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>{today}
+  <div class="foot"><a href="/site-index.html">Index</a> · <a href="{health}">Data health</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>{today}
 </nav>""".format(
         head=side_head(edition),
+        health=e((edition or {}).get("health") or "/coverage.html"),
         home=nav("◉", "Home", base, None, active == "home"),
         cal=nav("▦", "Calendar", base + "tracker/#calendar", None, active == "calendar"),
         tools=tools,

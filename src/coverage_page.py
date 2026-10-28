@@ -120,14 +120,16 @@ JS = r"""
 """
 
 
-def page(data):
+def page(data, eyebrow="Coverage", hint="e.g. NI, Holyrood, petitions"):
+    """The page for any collect()-shaped data: the UK's, and each country
+    edition's (src/country_coverage_page.py, 28 October 2026)."""
     from src import brand
     return ("<!doctype html><html lang=\"en-GB\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
             "<title>Data health · CitizenGO staff</title><link href=\"https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap\" rel=\"stylesheet\">"
             "<style>body{font-family:Roboto,-apple-system,'Segoe UI',sans-serif;color:#20242a;margin:0}/*__BRAND_CSS__*/" + CSS + "</style></head><body>" +
-            brand.header("Coverage", "Data health") +
+            brand.header(e(eyebrow), "Data health") +
             '<div class="cv-kpis" id="cv-k"></div>'
-            '<div class="cv-bar"><input id="cv-q" type="search" placeholder="Filter sources and gaps, e.g. NI, Holyrood, petitions" aria-label="Filter"></div>'
+            '<div class="cv-bar"><input id="cv-q" type="search" placeholder="Filter sources and gaps, ' + e(hint) + '" aria-label="Filter"></div>'
             '<div class="cv-card"><h3>Sources<span>when each job last ran; over 8 days is late</span></h3><div id="cv-runs"></div></div>'
             '<div class="cv-card"><h3>Gaps<span>what a run could not read, by feed, last {0} days</span></h3><div id="cv-gaps"></div></div>'
             '<div class="cv-card"><h3>What the store holds<span>row counts and newest dates, as built {1}</span></h3><div id="cv-tables"></div></div>'
