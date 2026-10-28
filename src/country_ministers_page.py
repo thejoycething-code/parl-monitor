@@ -1,0 +1,320 @@
+"""Ministers and departments for the country editions: /<code>/ministers.html.
+
+Christopher, 28 October 2026: a Ministers page for the Canada federal
+edition, matching the UK's (src/ministers_page.py). The UK page's shell
+(ministers_page.page_html: the tab bar, the search box, its CSS and script)
+draws it; the UK page is byte for byte unchanged. Canada only for now:
+BUILDERS names the editions that have one.
+
+CANADA (src/ca_ministers.py, tools/pull_ca_ministers.py, the Canada weekly):
+
+  * Cabinet: the Ministry in the order of precedence, each with the House's
+    title and the Prime Minister's Office's fuller one where it says more,
+    the province, the House's date of appointment, and the parliamentary
+    secretaries whose title names the minister. Who sits in Cabinet is the
+    PMO's Cabinet page where it was read, else every Ministry member whose
+    House title is not a Secretary of State's.
+  * Secretaries of State: the rest of the Ministry, the same way.
+  * Parliamentary secretaries: the House's list, with constituency and
+    whom each supports, as the House titles them.
+  * Recent changes: appointments and departures in the last RECENT_DAYS
+    days. The Ministry's carry the House's dates; the parliamentary
+    secretaries' list has none, so theirs are the day the weekly read first
+    or last listed them (the UK's gov_posts do the same), the first read
+    being the baseline, not a change.
+  * Official Opposition: the Conservative shadow cabinet from the party's
+    own page (conservative.ca; Chris approved the source on 28 October
+    2026), in the page's order, each critic matched to a sitting member by
+    riding and name (ca_shadow_posts), credited to the party. Its changes
+    join Recent changes, dated by the weekly read.
+
+A holder the PMO lists and the House does not (yet) is shown "listed by the
+Prime Minister's Office", as the UK page shows a GOV.UK role it cannot match.
+The single mandate letter (21 May 2025) and the Cabinet committees are
+linked. Photos: the member photos the profiles use (src/member_photos.py,
+Wikimedia Commons), else initials. Names link to the member's profile page
+where the edition has one.
+
+    write(site_dir, code, name, conn, labels, today) -> [paths]
+"""
+
+from __future__ import annotations
+
+import datetime
+import glob
+import os
+import re
+
+from src import ministers_page as mp
+
+RECENT_DAYS = mp.RECENT_DAYS
+
+
+
+def _rows(conn, sql, args=()):
+    try:
+        return conn.execute(sql, args).fetchall()
+    except Exception:                                       # noqa: BLE001 - a table this store lacks
+        return []
+
+
+def _party(party):
+    from src import ca_5ca_issues
+    got = ca_5ca_issues.PARTY_NAMES["commons"].get(party or "")
+    return (got[2], got[1], got[0]) if got else ("#5B6770", party or "", party or "")
+
+
+def _tag(party):
+    colour, short, full = _party(party)
+    if not short:
+        return ""
+    return '<span class="ptag" style="background:{0};color:#FFFFFF" title="{1}">{2}</span>'.format(
+        mp.e(colour), mp.e(full), mp.e(short))
+
+
+def _person(name, party, src, link, sub, extra="", q=""):
+    who = '<a href="{0}">{1}</a>'.format(mp.e(link), mp.e(name)) if link else mp.e(name)
+    return '<div class="mn-p" data-q="{0}">{1}<span><b>{2}</b> {3}<br><small>{4}</small>{5}</span></div>'.format(
+        mp.e(q.lower()), mp._face(src, name, _party(party)[0]), who, _tag(party), sub, extra)
+
+
+def profile_links(code, profiles_dir=None):
+    """{person_id: '/<code>/members/<file>.html'} for every profile the
+    edition draws (profiles/<code>/<name>-<id>.md)."""
+    from src import country_pages
+    if not country_pages.profiles_on(code):
+        return {}
+    out = {}
+    for path in glob.glob(os.path.join(profiles_dir or country_pages.PROFILES_DIR, code, "*.md")):
+        stem = os.path.basename(path)[:-3]
+        hit = re.search(r"-(\d+)$", stem)
+        if hit:
+            out[hit.group(1)] = "/{0}/members/{1}.html".format(code, stem)
+    return out
+
+
+# -- Canada ----------------------------------------------------------------------
+
+def ca_data(conn, today):
+    """{ministry: [person], secretaries: [ps], pm_only: [(page, name, role)],
+    has_pm_cabinet: bool, seen: last read}."""
+    t = today.isoformat()
+    members = {str(p): (n, party, con, prov) for p, n, party, con, prov in _rows(
+        conn, "SELECT person_id, name, party, constituency, province FROM ca_members")}
+    pm = {}
+    for page, name, role, pid in _rows(conn, "SELECT page, name, role, person_id FROM ca_gov_pm_roles "
+                                             "WHERE gone_seen IS NULL ORDER BY page, position"):
+        pm.setdefault(page, []).append((name, role, pid))
+    pm_role = {}
+    for page in ("cabinet", "secretaries-state", "parliamentary-secretaries"):
+        for _n, role, pid in pm.get(page, []):
+            if pid and pid not in pm_role:
+                pm_role[pid] = role
+    cabinet_ids = {pid for _n, _r, pid in pm.get("cabinet", []) if pid}
+    ministry = {}
+    for pid, title, name, hon, prec, prov, started in _rows(
+            conn, "SELECT person_id, title, name, honorific, precedence, province, started FROM ca_gov_posts "
+                  "WHERE kind = 'ministry' AND gone_seen IS NULL AND (ended IS NULL OR ended > ?) "
+                  "ORDER BY precedence, name", (t,)):
+        m = ministry.setdefault(pid, {"id": pid, "name": name, "honorific": hon, "precedence": prec, "titles": [],
+                                      "province": prov, "since": started})
+        m["titles"].append(title)
+        if started and (not m["since"] or started < m["since"]):
+            m["since"] = started
+    for m in ministry.values():
+        facts = members.get(m["id"])
+        m["party"] = facts[1] if facts else None
+        m["constituency"] = facts[2] if facts else None
+        m["pm_role"] = pm_role.get(m["id"])
+        m["cabinet"] = (m["id"] in cabinet_ids) if cabinet_ids else not all(
+            t.startswith("Secretary of State") for t in m["titles"])
+    secretaries = []
+    for pid, title, name, con, prov, caucus, first in _rows(
+            conn, "SELECT person_id, title, name, constituency, province, caucus, first_seen FROM ca_gov_posts "
+                  "WHERE kind = 'parliamentary_secretary' AND gone_seen IS NULL ORDER BY name"):
+        secretaries.append({"id": pid, "name": name, "title": title, "constituency": con, "province": prov,
+                            "party": caucus or (members.get(pid) or (None, None))[1], "pm_role": pm_role.get(pid)})
+    secretaries.sort(key=lambda s: (_cm().fold((s["name"] or "").split()[-1] if s["name"] else ""), s["name"] or ""))
+    house_ids = set(ministry) | {s["id"] for s in secretaries}
+    pm_only = [(page, name, role, pid) for page, rows in sorted(pm.items()) for name, role, pid in rows
+               if not pid or pid not in house_ids]
+    seen = _rows(conn, "SELECT MAX(last_seen) FROM ca_gov_posts")
+    return {"ministry": sorted(ministry.values(), key=lambda m: (m["precedence"] or 999, m["name"] or "")),
+            "secretaries": secretaries, "pm_only": pm_only, "has_pm_cabinet": bool(cabinet_ids),
+            "seen": seen[0][0] if seen else None, "members": members}
+
+
+def ca_recent(conn, today):
+    """[(date, kind, person_id, name, party, title, dated)] newest first; kind
+    'in' (appointed), 'out' (left), 'gone' (no longer listed), 'listed'
+    (first listed); dated False when the date is the read's, not the House's."""
+    cut = (today - datetime.timedelta(days=RECENT_DAYS)).isoformat()
+    t = today.isoformat()
+    party = {str(p): party for p, party in _rows(conn, "SELECT person_id, party FROM ca_members")}
+    out, seen = [], set()
+
+    def add(when, kind, pid, name, title, dated):
+        day = str(when or "")[:10]
+        key = (kind, pid, (title or "").lower())
+        if day and cut <= day <= t and key not in seen:
+            seen.add(key)
+            out.append((day, kind, pid, name, party.get(str(pid)), title, dated))
+
+    base = dict(_rows(conn, "SELECT kind, MIN(substr(first_seen, 1, 10)) FROM ca_gov_posts GROUP BY kind"))
+    for kind, pid, name, title, started, ended, first, gone in _rows(
+            conn, "SELECT kind, person_id, name, title, started, ended, first_seen, gone_seen FROM ca_gov_posts"):
+        if kind == "ministry":
+            add(started, "in", pid, name, title, True)
+            add(ended, "out", pid, name, title, True)
+        elif first and first[:10] > (base.get(kind) or ""):
+            add(first, "listed", pid, name, title, False)
+        if gone and not (ended and ended[:10] <= gone[:10]):
+            add(gone, "gone", pid, name, title, False)
+    shadow_base = (_rows(conn, "SELECT MIN(substr(first_seen, 1, 10)) FROM ca_shadow_posts") or [(None,)])[0][0] or ""
+    for pid, name, role, first, gone in _rows(
+            conn, "SELECT person_id, name, role, first_seen, gone_seen FROM ca_shadow_posts"):
+        if first and first[:10] > shadow_base:
+            add(first, "listed", pid, name, "Shadow cabinet: " + role, False)
+        if gone:
+            add(gone, "gone", pid, name, "Shadow cabinet: " + role, False)
+    return sorted(out, key=lambda r: (r[0], r[1] in ("in", "listed")), reverse=True)
+
+
+def _since(m):
+    return " · since " + mp.e(mp._day(m["since"])) if m.get("since") else ""
+
+
+def ca_sections(conn, code, today):
+    data = ca_data(conn, today)
+    links = profile_links(code)
+    photo = lambda pid: mp._dev_photo(code, pid)            # noqa: E731
+    ps_by_minister = {}
+    for s in data["secretaries"]:
+        for m in data["ministry"]:
+            if _cm().supports(s["title"], m["titles"] + [m["pm_role"]]):
+                ps_by_minister.setdefault(m["id"], []).append(s)
+
+    def minister(m):
+        house = "; ".join(m["titles"])
+        sub = mp.e(m["pm_role"]) if m["pm_role"] and m["pm_role"].lower() != house.lower() else mp.e(house)
+        if m["pm_role"] and m["pm_role"].lower() != house.lower():
+            sub += ' <em class="mn-lead" title="The House of Commons\' title">House: {0}</em>'.format(mp.e(house))
+        sub += (" · " + mp.e(m["province"]) if m["province"] else "") + _since(m)
+        ps = ps_by_minister.get(m["id"], [])
+        extra = ""
+        if ps:
+            extra = '<br><small>Parliamentary secretar{0}: {1}</small>'.format(
+                "y" if len(ps) == 1 else "ies", ", ".join(
+                    '<a href="{0}">{1}</a>'.format(mp.e(links[s["id"]]), mp.e(s["name"])) if s["id"] in links
+                    else mp.e(s["name"]) for s in ps))
+        return _person(m["name"], m["party"], photo(m["id"]), links.get(m["id"]), sub, extra,
+                       " ".join([m["name"] or "", house, m["pm_role"] or ""] + [s["name"] or "" for s in ps]))
+
+    def pm_only(pages):
+        rows = [r for r in data["pm_only"] if r[0] in pages]
+        return "".join(_person(name, (data["members"].get(pid) or (None, None))[1] if pid else None, photo(pid) if pid else None,
+                               links.get(pid), mp.e(role) + " · listed by the Prime Minister's Office; not in the House's "
+                               "list as last read", "", name + " " + role) for _p, name, role, pid in rows)
+
+    cab = [m for m in data["ministry"] if m["cabinet"]]
+    sos = [m for m in data["ministry"] if not m["cabinet"]]
+    how = ("Cabinet as the Prime Minister's Office lists it" if data["has_pm_cabinet"] else
+           "Cabinet: the Ministry's members whose House title is not a Secretary of State's (the PMO's Cabinet page "
+           "was not read)")
+    cab_html = ('<article class="mn-c mn-wide"><h3>The Cabinet <a class="mn-ext" href="https://www.pm.gc.ca/en/cabinet" '
+                'target="_blank" rel="noopener">pm.gc.ca ↗</a></h3><p class="mn-s">{0}: {1} ministers in the order of '
+                'precedence, from the House of Commons\' Ministry list. All were given one mandate letter, '
+                '<a href="{2}" target="_blank" rel="noopener">21 May 2025 ↗</a>; Cabinet\'s committees and their members: '
+                '<a href="{3}" target="_blank" rel="noopener">pm.gc.ca ↗</a>.</p><div class="mn-team">{4}{5}</div></article>').format(
+        mp.e(how), len(cab), mp.e(_cm().MANDATE_LETTER), mp.e(_cm().COMMITTEES_URL),
+        "".join(minister(m) for m in cab), pm_only(("cabinet",))) if (cab or pm_only(("cabinet",))) else \
+        '<p class="mn-empty">No Ministry posts collected yet (tools/pull_ca_ministers.py).</p>'
+    sos_html = ('<article class="mn-c mn-wide"><h3>Secretaries of State <a class="mn-ext" href="https://www.pm.gc.ca/en/'
+                'secretaries-state" target="_blank" rel="noopener">pm.gc.ca ↗</a></h3><p class="mn-s">Members of the Ministry '
+                'outside Cabinet, each supporting a Cabinet minister in a part of a portfolio.</p><div class="mn-team">{0}{1}'
+                '</div></article>').format("".join(minister(m) for m in sos), pm_only(("secretaries-state",))) if (
+        sos or pm_only(("secretaries-state",))) else '<p class="mn-empty">No Secretaries of State collected yet.</p>'
+
+    def ps_row(s):
+        sub = mp.e(s["title"]) + (" · " + mp.e(s["constituency"]) if s["constituency"] else "") + (
+            ", " + mp.e(s["province"]) if s["province"] else "")
+        return _person(s["name"], s["party"], photo(s["id"]), links.get(s["id"]), sub, "",
+                       " ".join(x or "" for x in (s["name"], s["title"], s["constituency"])))
+    ps_html = ('<article class="mn-c mn-wide"><h3>Parliamentary secretaries <a class="mn-ext" href="https://www.pm.gc.ca/en/'
+               'parliamentary-secretaries" target="_blank" rel="noopener">pm.gc.ca ↗</a></h3><p class="mn-s">{0} members '
+               'who assist a minister or Secretary of State, as the House of Commons lists them. Not members of the '
+               'Ministry.</p><div class="mn-team">{1}{2}</div></article>').format(
+        len(data["secretaries"]), "".join(ps_row(s) for s in data["secretaries"]),
+        pm_only(("parliamentary-secretaries",))) if data["secretaries"] else \
+        '<p class="mn-empty">No parliamentary secretaries collected yet.</p>'
+
+    verbs = {"in": ("Appointed", "in"), "out": ("Left", "out"), "gone": ("No longer listed", "out"),
+             "listed": ("First listed", "in")}
+    rec = "".join(
+        '<div class="mn-ch" data-q="{0}"><span class="mn-d">{1}</span><span class="mn-k {2}">{3}</span><span>{4}</span></div>'.format(
+            mp.e(((name or "") + " " + (title or "")).lower()), mp.e(mp._day(when)), verbs[kind][1], verbs[kind][0],
+            ('<a href="{0}">{1}</a>'.format(mp.e(links[pid]), mp.e(name)) if pid in links else mp.e(name or pid)) + " " +
+            _tag(party) + " · " + mp.e(title) + ("" if dated else ' <small>(the day our weekly read noticed; the House '
+                                                              'gives no date)</small>'))
+        for when, kind, pid, name, party, title, dated in ca_recent(conn, today)) or \
+        '<p class="mn-empty">No appointment or departure in the last {0} days.</p>'.format(RECENT_DAYS)
+
+    shadow = {}
+    for pid, role, name, pos in _rows(conn, "SELECT person_id, role, name, position FROM ca_shadow_posts "
+                                            "WHERE gone_seen IS NULL ORDER BY position, role"):
+        shadow.setdefault(pid, {"id": pid, "name": name, "roles": [], "pos": pos})["roles"].append(role)
+
+    def critic(c):
+        facts = data["members"].get(c["id"]) or (c["name"], "Conservative", None, None)
+        sub = mp.e("; ".join(c["roles"])) + (" · " + mp.e(facts[2]) if facts[2] else "") + (
+            ", " + mp.e(facts[3]) if facts[3] else "")
+        return _person(facts[0] or c["name"], facts[1], photo(c["id"]), links.get(c["id"]), sub, "",
+                       " ".join([facts[0] or c["name"] or "", facts[2] or ""] + c["roles"]))
+    critics = sorted(shadow.values(), key=lambda c: (c["pos"] or 999, c["name"] or ""))
+    opp_html = ('<article class="mn-c mn-wide"><h3>The Official Opposition\'s shadow cabinet <a class="mn-ext" '
+                'href="{0}" target="_blank" rel="noopener">conservative.ca ↗</a></h3><p class="mn-s">{1} Conservative '
+                'members and their critic roles, in the party\'s order, as the Conservative Party of Canada publishes '
+                'them; each matched to a sitting member by riding and name. The party gives no dates: changes are '
+                'the day our weekly read noticed them.</p><div class="mn-team">{2}</div></article>').format(
+        mp.e(_cm().SHADOW_URL), len(critics), "".join(critic(c) for c in critics)) if critics else \
+        '<p class="mn-empty">No shadow cabinet collected yet (tools/pull_ca_ministers.py).</p>'
+    sections = (("cabinet", "Cabinet", "", cab_html), ("sos", "Secretaries of State", "", sos_html),
+                ("ps", "Parliamentary secretaries", "", ps_html),
+                ("recent", "Recent changes", "", '<div class="mn-c mn-wide">' + rec + '</div>'),
+                ("opposition", "Official Opposition", "", opp_html))
+    foot = ("The Ministry and the parliamentary secretaries: the House of Commons' lists (ourcommons.ca), as last read; "
+            "dates of appointment are the House's. Fuller titles and Cabinet membership: the Prime Minister's Office "
+            "(pm.gc.ca, Crown copyright, reproduced for non-commercial use), matched to the House's members by name. "
+            "The Official Opposition's shadow cabinet: the Conservative Party of Canada (conservative.ca), matched to the "
+            "House's members by riding and name. Parliamentary secretaries' and the shadow cabinet's changes are dated "
+            "by the weekly read. Photos: Wikimedia Commons (each photo's "
+            "own licence, on the member's profile) or initials.")
+    return sections, data["seen"], foot
+
+
+def _cm():
+    from src import ca_ministers
+    return ca_ministers
+
+
+BUILDERS = {"ca": ca_sections}
+
+
+def write(site_dir, code, name, conn, labels, today):
+    from src import brand, home_page
+    path = os.path.join(site_dir, code, "ministers.html")
+    if os.path.exists(path):
+        os.remove(path)
+    build = BUILDERS.get(code)
+    if conn is None or build is None:
+        return []
+    today = today if isinstance(today, datetime.date) else datetime.date.fromisoformat(str(today)[:10])
+    sections, seen, foot = build(conn, code, today)
+    if not seen:
+        return []
+    eyebrow = "Government of " + mp.e(name) + " · as of " + mp.e(mp._day(seen))
+    page = mp.page_html(sections, eyebrow, mp.e(foot), "Find a minister, portfolio or member")
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as handle:
+        handle.write(home_page.wrap(brand.inject(page), "{0}/ministers.html".format(code)))
+    return [path]

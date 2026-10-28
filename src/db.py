@@ -2236,6 +2236,9 @@ TABLES = (
     # they were groundwork, and the "every table written is declared" test in
     # tests/test_db.py caught that they were therefore never declared at all.
     "ca_members",
+    "ca_gov_posts",          # 28 October 2026, tools/pull_ca_ministers.py
+    "ca_gov_pm_roles",
+    "ca_shadow_posts",
     "ca_divisions",
     "ca_votes",
     "ca_bills",

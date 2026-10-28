@@ -276,6 +276,8 @@ def edition(code):
         government.append(("✉", "Consultations", base + "consultations.html", None, False))
     if _has(code, "statements.html"):            # 28 October 2026 (src/country_statements_page.py)
         government.append(("❝", "Statements & publications", base + "statements.html", None, False))
+    if _has(code, "ministers.html"):             # 28 October 2026 (src/country_ministers_page.py)
+        government.append(("♔", "Ministers & departments", base + "ministers.html", None, False))
     if _has(code, "courts.html"):                # 28 October 2026 (src/country_courts_page.py)
         government.append(("⚖", "Courts & judgments", base + "courts.html", None, False))
     if _has(code, "sittings.html"):              # 28 October 2026 (src/country_sittings_page.py)
@@ -313,6 +315,8 @@ def country_active(ed, rest):
         return _tool(ed, "Statements & publications")
     if rest == "committees.html":
         return _tool(ed, "Committees")
+    if rest == "ministers.html":
+        return _tool(ed, "Ministers & departments")
     if rest == "questions.html":
         return _tool(ed, "Questions and answers")
     if rest.startswith("5ca-") or rest == "5ca.html":
@@ -1135,6 +1139,12 @@ def build_edition(site_dir, conn, code, today, labels, sidecar=None, snap_dir=No
     except Exception:                                       # noqa: BLE001
         traceback.print_exc()
         gaps.append("{0}: committees page failed".format(code))
+    try:
+        from src import country_ministers_page
+        files_bills += country_ministers_page.write(site_dir, code, name_of(code), conn, labels, today)
+    except Exception:                                       # noqa: BLE001
+        traceback.print_exc()
+        gaps.append("{0}: ministers page failed".format(code))
     try:
         ref = country_pages.build(site_dir, conn, code, today, labels, items,
                                   gathered(conn, code, today, gaps, cache), editions_dir)

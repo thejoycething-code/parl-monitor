@@ -237,6 +237,14 @@ FEEDS = [
     # The SCC feed always lists 100 items and every one is re-stamped, so
     # this moves every week, recess included (tools/ca_courts.py).
     ("ca_judgments", "last_seen", 7, 4, "Supreme Court judgments feed (Canada weekly)"),
+    # The Ministry, parliamentary secretaries and the PMO's titles (28 October
+    # 2026, tools/pull_ca_ministers.py): each list is re-read whole and
+    # re-stamped every run it answers, recess or not. A week's extra grace:
+    # the House's hosts refuse the Mini on and off (a refused week is a gap
+    # that keeps the rows), and two refused weeks in a row should say so.
+    ("ca_gov_posts", "last_seen", 7, 7, "Ministry and parliamentary secretaries (Canada weekly)"),
+    ("ca_gov_pm_roles", "last_seen", 7, 7, "Prime Minister's Office titles (Canada weekly)"),
+    ("ca_shadow_posts", "last_seen", 7, 7, "Official Opposition shadow cabinet, conservative.ca (Canada weekly)"),
     # US Congress (9 October 2026). The BILLSTATUS zips are re-read whole
     # every run and the crosswalk too, so bills and members move every week,
     # recess included. Divisions are new rows only (a vote is final), and

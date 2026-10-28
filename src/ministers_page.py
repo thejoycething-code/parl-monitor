@@ -364,6 +364,27 @@ def _resp_html(rows):
     return '<details class="mn-det"><summary>Responsibilities</summary>{0}</details>'.format("".join(parts))
 
 
+def page_html(sections, eyebrow, foot, placeholder="Find a minister, department or issue"):
+    """The page for any set of tabs, each (key, label, extra section class,
+    inner HTML), the first shown: the UK's, and each country edition's
+    (src/country_ministers_page.py, 28 October 2026). `eyebrow` and `foot`
+    are HTML."""
+    from src import brand, parties
+    first = sections[0][0]
+    return ("<!doctype html><html lang=\"en-GB\"><head><meta charset=\"utf-8\">"
+            "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Ministers and departments · CitizenGO staff</title>"
+            "<link href=\"https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap\" rel=\"stylesheet\">"
+            "<style>body{font-family:Roboto,-apple-system,'Segoe UI',sans-serif;color:#20242a;margin:0}/*__BRAND_CSS__*/" + parties.CSS + CSS + "</style></head><body>" +
+            brand.header(eyebrow, "Ministers and departments") +
+            '<div class="mn-bar0"><div class="mn-seg" id="mn-tabs">' + "".join(
+                '<button data-v="{0}" class="{1}">{2}</button>'.format(k, "on" if k == first else "", e(t)) for k, t, _c, _h in sections) + '</div>'
+            '<input id="mn-q" type="search" placeholder="' + e(placeholder) + '" aria-label="Find"></div>' + "".join(
+                '<section class="mn-sec{0}" data-t="{1}"{2}>{3}</section>'.format(c, k, "" if k == first else " hidden", h)
+                for k, _t, c, h in sections) +
+            '<p class="mn-foot">' + foot + '</p>'
+            "<script>" + JS + "</script></body></html>")
+
+
 def build(site_dir, conn, areas=None, today=None, override_path=OVERRIDES):
     from src import brand, home_page, parties
     today = today or datetime.date.today()
@@ -488,24 +509,14 @@ def build(site_dir, conn, areas=None, today=None, override_path=OVERRIDES):
         'Assembly\'s data.</p><div class="mn-team">' + ni_html + '</div>' + counts(ni_ans, "Departments that answered our Assembly questions (last six months)") + '</article>')
 
     seen = conn.execute("SELECT MAX(last_seen) FROM gov_posts").fetchone()[0] if _table(conn, "gov_posts") else None
-    tabs = (("issue", "By issue"), ("dept", "By department"), ("recent", "Recent changes"), ("devolved", "Devolved"))
-    page = ("<!doctype html><html lang=\"en-GB\"><head><meta charset=\"utf-8\">"
-            "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Ministers and departments · CitizenGO staff</title>"
-            "<link href=\"https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap\" rel=\"stylesheet\">"
-            "<style>body{font-family:Roboto,-apple-system,'Segoe UI',sans-serif;color:#20242a;margin:0}/*__BRAND_CSS__*/" + parties.CSS + CSS + "</style></head><body>" +
-            brand.header("Government" + (" · as of " + e(_day(seen)) if seen else ""), "Ministers and departments") +
-            '<div class="mn-bar0"><div class="mn-seg" id="mn-tabs">' + "".join(
-                '<button data-v="{0}" class="{1}">{2}</button>'.format(k, "on" if k == "issue" else "", e(t)) for k, t in tabs) + '</div>'
-            '<input id="mn-q" type="search" placeholder="Find a minister, department or issue" aria-label="Find"></div>'
-            '<section class="mn-sec mn-grid" data-t="issue">' + issue_html + '</section>'
-            '<section class="mn-sec" data-t="dept" hidden>' + dept_html + '</section>'
-            '<section class="mn-sec" data-t="recent" hidden><div class="mn-c mn-wide">' + rec_html + '</div></section>'
-            '<section class="mn-sec" data-t="devolved" hidden>' + dev_html + '</section>'
-            '<p class="mn-foot">Who answered and which department: Parliament\'s Written Questions API, for our written questions answered in the '
-            'last six months (migration left out). The lead department for an issue is the one that answered most of our questions on it, with any '
-            'that answered at least half as many. Teams: Parliament\'s Members API. Responsibilities: GOV.UK, under the Open Government Licence '
-            'v3.0. Devolved posts: the Scottish Parliament\'s and the Northern Ireland Assembly\'s data. Photos: Parliament (CC BY 3.0) or initials.</p>'
-            "<script>" + JS + "</script></body></html>")
+    sections = (("issue", "By issue", " mn-grid", issue_html), ("dept", "By department", "", dept_html),
+                ("recent", "Recent changes", "", '<div class="mn-c mn-wide">' + rec_html + '</div>'),
+                ("devolved", "Devolved", "", dev_html))
+    page = page_html(sections, "Government" + (" · as of " + e(_day(seen)) if seen else ""),
+                     'Who answered and which department: Parliament\'s Written Questions API, for our written questions answered in the '
+                     'last six months (migration left out). The lead department for an issue is the one that answered most of our questions on it, with any '
+                     'that answered at least half as many. Teams: Parliament\'s Members API. Responsibilities: GOV.UK, under the Open Government Licence '
+                     'v3.0. Devolved posts: the Scottish Parliament\'s and the Northern Ireland Assembly\'s data. Photos: Parliament (CC BY 3.0) or initials.')
     path = os.path.join(site_dir, "ministers.html")
     with open(path, "w", encoding="utf-8") as handle:
         handle.write(home_page.wrap(brand.inject(page), "ministers.html"))

@@ -263,6 +263,11 @@ jobs:
       - name: Canada Gazette (unread issues of the last 60 days)
         if: always() && steps.fetch.outcome == 'success'
         run: python3 tools/ca_gazette.py | tee /tmp/ca-gazette.log
+      - name: The Ministry, parliamentary secretaries, the PMO's titles and the shadow cabinet
+        # 28 October 2026 (tools/pull_ca_ministers.py): six requests, two
+        # seconds apart per host; a refused list is a gap that keeps its rows.
+        if: always() && steps.fetch.outcome == 'success'
+        run: python3 tools/pull_ca_ministers.py | tee /tmp/ca-ministers.log
 
       # --- The backfill, only when dispatched with backfill=true -----------
       # AFTER the weekly steps, deliberately: the backfill reads what is
