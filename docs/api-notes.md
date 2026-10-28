@@ -1666,3 +1666,14 @@ stores `collection_start` and `deadline` on eu_ecis.
 - Public Health Scotland's forthcoming publications page embeds its whole list in the HTML as `var data = {"records": [...]}` (fields Title, DatePublished, Synopsis, NotSet; NotSet "1" means only the month is fixed), read by /scripts/forthcoming-search.js. robots.txt disallows /media/ (the PDFs), not /publications/. Termination of pregnancy appears as "Abortions Statistics" (month only, May 2027, on 22 October 2026).
 - National Records of Scotland's upcoming publications page (/statistics-and-data/upcoming-publications/) is one HTML table, date then title, some titles linked; dates are "27&nbsp;October 2026", "November 2026" or "Winter 2026/27".
 - gov.scot answered 202 with an empty body (a bot challenge) to every request on 22 October 2026, including its feeds; not read.
+
+## www.senado.es: browser UA authorised (2026-10-28)
+
+Akamai answered 403 to every URL on www.senado.es for our honest UA and bare
+curl, from the laptop and from a GitHub runner (docs/spain-scope.md, 9
+October). The open-data office (informacion@senado.es) has not replied. Chris
+authorised the browser UA for this ONE host on 2026-10-28 (third entry in
+src/http.py's host_user_agents, same terms as business.senedd.wales and
+www.gov.wales). Whether Akamai lets the browser UA through is not yet
+observed: the cloud sandbox's proxy refuses the host, so the Mini's first
+request is the probe. Record what it answers here.
