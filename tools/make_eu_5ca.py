@@ -166,13 +166,16 @@ def placements(conn, divisions, automatic=(), reads=None):
         withs = againsts = 0
         notes = []
         scored = []                     # (value, date, line, kind) for readings5ca.place()
-        for d in divisions:
+        for i, d in enumerate(divisions):
             pos = (votes.get(pid) or {}).get(d["vote_id"])
             if pos in (None, "abstention"):
                 continue
             with_us = (pos == "favor") == (d["our_side"] == "favor")
-            scored.append((SIGNED_VALUE if with_us else -SIGNED_VALUE, d["date"] or "",
-                           d["short"], "vote"))
+            # The date carries the division's place in the sitting order
+            # (divisions are sorted by date, then vote id), so of two votes
+            # on one day the later decides, not the first.
+            scored.append((SIGNED_VALUE if with_us else -SIGNED_VALUE,
+                           "{0} {1:05d}".format(d["date"] or "", i), d["short"], "vote"))
             g = m.get("group_label") or "Unknown"
             split = group_split.get((d["vote_id"], g),
                                     {"favor": 0, "against": 0})
@@ -205,7 +208,7 @@ def placements(conn, divisions, automatic=(), reads=None):
                             "recent, {2} ({3}): read the acts, not the column".format(
                                 ", ".join(s[2] for s in scored if s[0] > 0),
                                 ", ".join(s[2] for s in scored if s[0] < 0),
-                                decided[2], decided[1]))
+                                decided[2], decided[1][:10]))
         name = m.get("name")
         read = reads.get(pid) or []
         rcol = None

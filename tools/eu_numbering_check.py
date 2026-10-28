@@ -62,7 +62,9 @@ MOTIONS = {
     "TA-10-2026-0268": "RC-B10-0345/2026",       # Nigeria: RC-B10-0345/2026/REV1
 }
 
-SAME = 0.9        # word similarity at or above which two paragraphs are the same text
+# Only identical words are the same text: an amendment that changes a few words
+# can change the meaning, so anything short of that is "amended", for a reader.
+SAME = 1.0        # word similarity at which two paragraphs are the same text
 NEAR = 0.6        # ... at or above which the nearest adopted paragraph is the passage reworded
 
 _DOC_REF = re.compile(r"\b(A|B|RC-B)(\d{2})-(\d{4})/(\d{4})\b")
@@ -157,6 +159,10 @@ def compare(motion_paras, adopted_paras, number, point=None):
     if here and similarity(mot, here) >= SAME:
         return {"outcome": "same", "motion": mot, "adopted": here, "at": (number, point),
                 "score": similarity(mot, here)}
+    if here and similarity(mot, here) >= NEAR:
+        # The same number, reworded: never certified, whatever the share changed.
+        return {"outcome": "amended", "motion": mot, "adopted": here, "at": (number, point),
+                "score": similarity(mot, here), "was": here}
     # Where the motion's words went: the best adopted paragraph of the same kind.
     best, best_at, best_score = None, None, 0.0
     candidates = []

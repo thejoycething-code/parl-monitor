@@ -77,6 +77,13 @@ class Compare(unittest.TestCase):
         self.assertEqual((r["outcome"], r["at"]), ("renumbered", ("4", None)))
         self.assertTrue(r["adopted"].startswith("4. Stresses that family reunification"))
 
+    def test_a_small_change_is_never_same(self):
+        adopted = ADOPTED[:2] + ["1. Condemns all forms of transnational repression against people "
+                                 "living outside the Union;"] + ADOPTED[3:]
+        r = nc.compare(MOTION, adopted, "1")
+        self.assertEqual((r["outcome"], r["at"]), ("amended", ("1", None)))
+        self.assertIn("reworded", nc.new_text_voted(dict(r, voted=("1", None)), "2026-10-28"))
+
     def test_amended(self):
         r = nc.compare(MOTION, ADOPTED, "4")
         self.assertEqual((r["outcome"], r["at"]), ("amended", ("5", None)))

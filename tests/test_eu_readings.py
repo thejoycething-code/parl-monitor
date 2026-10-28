@@ -221,6 +221,12 @@ class AbsenceRuleTests(unittest.TestCase):
             self.store(), [dict(one[0], our_side="against")])}
         self.assertEqual(rows["Voted both"]["column"], "--")
         self.assertNotIn("MIXED", rows["Voted both"]["comments"])
+        # Two votes on one day: the later in the sitting decides, not the first.
+        same_day = [{"vote_id": "D", "short": "d", "our_side": "against", "date": "2026-09-17"},
+                    {"vote_id": "C", "short": "c", "our_side": "against", "date": "2026-09-17"}]
+        rows = {r["name"]: r for r in fca.placements(self.store(), same_day)}
+        self.assertEqual(rows["Sat, skipped"]["column"], "+")
+        self.assertIn("most recent, c (2026-09-17)", rows["Sat, skipped"]["comments"])
         try:
             fca.MIXED_AT_ONE = False            # the plain Westminster rule
             rows = {r["name"]: r for r in fca.placements(self.store(), divisions)}
