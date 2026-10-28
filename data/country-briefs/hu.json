@@ -2,13 +2,14 @@
  "hu-a-pedofil-bunelkovetok-kemia-kasztraciojanak-kul-t-573": {
   "changelog": [
    "2026-10-12 tools/country_briefs.py drafted every cell",
-   "2026-10-21 tools/country_briefs.py refreshed by the builder"
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-28 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "27cdb933e5c198f7d4e4bae3d8e6a191159805e71bb4e754e125089adaffdf36",
+  "content": "534f5b5461d7307513623720305b838a4499152ee3cc69fbc3f8fb8f9aa5a1d3",
   "generated": "2026-10-12",
   "key": "T/573",
   "ready": false,
-  "sha": "1e414adaaf4360f84cd277feb67a27568eda269baca2199880ebf84eace8539e",
+  "sha": "96681e6fe769dc255f76f8d8db60a0b2534f42722f60b1b0652f6c6a083d20da",
   "title": "A pedofil bűnelkövetők kémia kasztrációjának külföldi példákra történő bevezetése érdekében egyes büntetőjogi jogszabályok megalkotásáról és módosításáról"
  }
 }

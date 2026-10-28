@@ -9,8 +9,18 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- **Serving since:** at least 9 May 2026 (Országgyűlés; KDNP; the current unbroken run of periods, as the source dates them)
-- **What the source covers:** the current term's mandate only, from karzat (CC BY 4.0) and the W-API's member list, for members whose own record is not read yet. Service outside it is not in it, and nothing here says whether this is a first term.
+- **Serving since:** 14 May 2010 (Országgyűlés; term 39, 40, 41, 42, 43; KDNP; the current unbroken run of periods, as the source dates them)
+- **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
+- **Terms served:** 5 (term 39, 40, 41, 42, 43)
+- **Years of service:** 16.5 (the days of every mandate added up, to 28 October 2026)
+- **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 2 May 1990), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
+
+Group spells, as the source dates them: KDNP (14 May 2010 to now).
+
+## 5CA placement
+
+- free speech and civil liberties (Országgyűlés): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/hu-5ca-*.csv).
 
 ## Party history
 

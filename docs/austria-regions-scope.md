@@ -214,7 +214,7 @@ data beyond the introducers' names the Landtage print on each document.
    user-agent exceptions in `src/http.py` are). The parser and test are
    ready.
 2. **Kärnten and Tirol** stay out unless their Landtage open their
-   robots.txt. Tirol's consultation-drafts page is open: worth a reader?
+   robots.txt. Tirol's consultation-drafts page: read since 28 October 2026 (below).
 3. **Salzburg's robots.txt answered 503** (12 October 2026). Changed the
    same day: `src/prov_fetch.py` now reads a 5xx or unreachable robots.txt
    as Disallow: / (RFC 9309 2.3.1), so Salzburg is skipped, with a gap line,
@@ -224,9 +224,70 @@ data beyond the introducers' names the Landtage print on each document.
    October 2026, PR #152); nothing left proposed after the 13 October round.
 5. **Watchlist**: the `landtage` section is empty; keys are listed in
    `config/watchlist-at.yaml`.
-6. **Votes**: Oberösterreich's search can list every decision with its
-   Klub line and Steiermark's decisions are already read for items on our
-   ground; reading all decisions is phase 2 if you want Land votes as votes.
+6. **Votes**: built as phase 2, 28 October 2026 (below).
+
+## Land votes, phase 2 (28 October 2026)
+
+Chris chose "build phase 2" on the decisions page (28 October 2026,
+`land-votes` in config/decisions-at.yaml). Every decision Oberösterreich and
+Steiermark record is now read as a vote, on our ground or not, into
+`atl_votes` (src/atl_store.py): one row per decision on an item
+(`<item_key>@<date>`), the result, einstimmig or not, the Klubs for and
+against as printed, and the Landtag's own words verbatim.
+
+- **Oberösterreich**: the decision line is on the bill's or motion's own
+  Beilage page ("09.07.2026 Antrag angenommen - mehrstimmig - Dafür: ÖVP,
+  FPÖ, SPÖ / Dagegen: GRÜNE, MFG, NEOS"). The page of every bill and motion
+  in the window is read, and every open one stored in the last four months
+  is re-read weekly until LIS calls it 100% abgeschlossen, since a decision
+  comes weeks after the Eingang the search is keyed on.
+- **Steiermark**: each Landtagsbeschluss is a document of its own; every
+  one's page is read once. Only the Klubs PALLAST names are stored:
+  "einstimmig (mit den Stimmen von FPÖ und ÖVP)" is kept as two Klubs for
+  and none against, never filled in with the Klubs it leaves out.
+- **Pace**: rows on our ground first (up to 60 pages a Land a run, as
+  before), then up to 40 more decision pages a Land a run
+  (`MAX_VOTE_DETAILS`); a backlog drains over the following weeks inside
+  the step's existing five minutes. No new host, no new job.
+- **Klub-level only.** No Landtag publishes a member's own vote, and the
+  rules that place a member use only that member's own vote, so no Land
+  vote becomes a member position or a score.
+- **Edition**: a Land vote on an item on our ground or watched is shown in
+  the Landtage section as a recorded vote, by Klub, with "Member positions:
+  none"; a Landtagsbeschluss shown as a vote is not repeated as a document.
+  Coverage counts the Land votes stored per Land.
+- The other five Landtage print no decision with Klubs and are unchanged.
+
+## Tirol (28 October 2026)
+
+Chris chose "build it" for a reader of Tirol's open consultation-drafts page
+(`tirol-reader`). Probed the same day from Chris's Mac through the
+collector's own client (robots.txt first, the honest user agent, three
+requests): `www.tirol.gv.at/robots.txt` allows
+`/buergerservice/landesgesetze-verordnungen-und-richtlinien/gesetzentwuerfe-
+in-begutachtung/` (it bars `/*.html`, `/index.php*`, `/?id=*` and a list of
+newsletters, none used).
+
+- **What the page gives**: one TYPO3 block, "Laufende Begutachtungsverfahren",
+  ten drafts on 28 October 2026, newest first. Each is an `<h3>` with the
+  title and "Fassung: 8. Oktober 2026 - Begutachtungsfrist: 5. November
+  2026"; both link to the Landtag's `lte.tirol.gv.at/public/ggs/
+  risLink.xhtml?gn=<Zl.>&gj=<year>`. A draft sent on to the Landtag stays
+  listed, followed by "(in parlamentarischer Behandlung,
+  Regierungsvorlage dem Landtag zugeleitet)". No department, no PDFs, no
+  archive, no detail page on www.tirol.gv.at: the texts are all on lte,
+  which is never fetched (robots.txt Disallow: /).
+- **Built**: `read_tir_beg` and `parse_tir_begutachtung` in
+  tools/at_landtage.py, stored as the pseudo-Land `tir-beg` (source
+  `begutachtung`, kind `consultation`, key `tir-beg/<gj>/<gn>`, dated by the
+  Fassung, `date_basis` 'consultation'), the status the Begutachtungsfrist
+  or the Landtag line. One request a run. The Tiroler Landtag (`tir`) stays
+  in `BLOCKED`, and Coverage still says so.
+- **Edition**: a draft on our ground or watched is shown in the Landtage
+  section as "Tirol, Landesregierung (Begutachtung): draft law in
+  consultation", dated "put out for consultation". On 28 October none of
+  the ten was on our ground (the nearest, a change to the Kinderbildungs-
+  und Kinderbetreuungsgesetz, already sent to the Landtag).
 
 No new Mini job: the step runs inside `jobs/at-weekly.sh` (Mini first,
 `.github/workflows/at-weekly.yml` as the backup), so nothing to install.

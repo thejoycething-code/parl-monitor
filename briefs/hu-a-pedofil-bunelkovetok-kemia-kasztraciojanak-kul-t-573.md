@@ -163,7 +163,7 @@ Left blank at build time (rulebook cell 35).
 - Subject: WATCHED `T/573`, https://www.parlament.hu/irom43/00573/00573.pdf, areas 6 (parental rights and education), 12 (prostitution and trafficking).
 - Topic runner-up: Other.
 - Watchlist note: Chemical castration for paedophile offenders. Not in the gazette by 9 October 2026.
-- Store takeaway: Bill T/573, submitted 2 September 2026 by Novák Előd (Mi Hazánk). Status on 21 October 2026, as recorded: “Országgyűlés nem tárgyalja”
+- Store takeaway: Bill T/573, submitted 2 September 2026 by Novák Előd (Mi Hazánk). Status on 24 October 2026, as recorded: “Országgyűlés nem tárgyalja”
 - Key dates: introduced 2026-09-02; last recorded event 2026-09-02; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-15; delivery 2026-11-05 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `T/573`. Add a `bill_directions` line (direction with/against, why) to config/hu_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc hu --confirm-direction T/573 --by NAME`.
@@ -176,3 +176,4 @@ Changelog:
 
 - 2026-10-12 tools/country_briefs.py drafted every cell
 - 2026-10-21 tools/country_briefs.py refreshed by the builder
+- 2026-10-28 tools/country_briefs.py refreshed by the builder

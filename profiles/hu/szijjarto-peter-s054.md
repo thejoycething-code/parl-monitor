@@ -9,8 +9,18 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 ## Length of service
 
 - **Last period ended:** 15 July 2026
-- **Periods:** at least from 9 May 2026 to 15 July 2026 (Országgyűlés; Fidesz)
-- **What the source covers:** the current term's mandate only, from karzat (CC BY 4.0) and the W-API's member list, for members whose own record is not read yet. Service outside it is not in it, and nothing here says whether this is a first term.
+- **First elected:** 2002 (the first mandate in the record, from 15 May 2002; term 37)
+- **Terms served:** 7 (term 37, 38, 39, 40, 41, 42, 43)
+- **Years of service:** 24.2 (the days of every mandate added up, to 28 October 2026)
+- **Periods:** 15 May 2002 to 15 July 2026 (Országgyűlés; term 37, 38, 39, 40, 41, 42, 43; Fidesz)
+- **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 2 May 1990), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
+
+Group spells, as the source dates them: Fidesz (15 May 2002 to 15 July 2026).
+
+## 5CA placement
+
+- free speech and civil liberties (Országgyűlés): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/hu-5ca-*.csv).
 
 ## Party history
 
