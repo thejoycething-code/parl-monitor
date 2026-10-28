@@ -56,6 +56,14 @@ POLITENESS: the honest CitizenGO UA, at least 1.1 s between requests to a
 host (src/prov_fetch.Context), robots.txt read once per host and honoured
 (a disallowed URL is a gap, never fetched), lists archived to data/raw.
 
+LAND VOTES (phase 2, 28 October 2026, Chris: "build phase 2"): Oberösterreich
+and Steiermark print each decision with the Klubs for and against. Every
+decision is read, on our ground or not: Oberösterreich's from the page of
+every bill and motion (and of every open one stored in the last four months,
+until its decision appears), Steiermark's from every Landtagsbeschluss. Each
+is a row of atl_votes, the Landtag's words kept verbatim. Klub-level only: no
+Landtag publishes a member's own vote, so none becomes a member position.
+
 CLASSIFICATION: titles only, with config/taxonomy-atch.yaml for 'at' (the
 same list as the national edition), plus the `landtage` section of
 config/watchlist-at.yaml by key. Every row is stored (the areas can be
@@ -96,6 +104,7 @@ LOOKBACK_DAYS = 21          # the dated searches re-read three weeks: upserts ar
 DETAIL_REFRESH_DAYS = 7     # an open item on our ground has its page re-read weekly
 DETAIL_MAX_AGE_DAYS = 120   # ...while it was listed in the last four months
 MAX_DETAILS = 60            # per Land per run; the clock is the real bound
+MAX_VOTE_DETAILS = 40       # phase 2: pages read for decisions off our ground, per Land per run
 WIEN_MAX_PAGES = {"wien": 25, "wien-gr": 40}    # INFODAT's 20-row pages per run
 WIEN_COMMITTEE = {"wien": "L", "wien-gr": "G"}  # Landtag, Gemeinderat
 
@@ -349,6 +358,56 @@ def parse_ooe_detail(page):
     if m:
         out["outcome"] = m.group(1).strip()
     return out
+
+
+# -- phase 2: decisions read as votes, by Klub (28 October 2026) ----------------
+
+def klub_list(text):
+    """'ÖVP, FPÖ und SPÖ' -> ['ÖVP', 'FPÖ', 'SPÖ'], as printed."""
+    return [k.strip(" .") for k in re.split(r",\s*|\s+und\s+|\s+sowie\s+", text or "")
+            if k.strip(" .")]
+
+
+def parse_ooe_votes(page):
+    """Every decision line on a Beilage's page -> [{date, result, unanimous,
+    for, against, recorded}]. LIS prints a decision as '09.07.2026 Antrag
+    angenommen - mehrstimmig - Dafür: ÖVP, FPÖ, SPÖ / Dagegen: GRÜNE, MFG,
+    NEOS'; one page can carry more than one (a motion and its amendment)."""
+    out = []
+    for m in re.finditer(r"(\d{2}\.\d{2}\.\d{4}) (Antrag (angenommen|abgelehnt)[^\d]*?)"
+                         r"(?= \d{2}\.\d{2}\.\d{4}| Impressum|$)", page_text(page)):
+        date, recorded, verdict = m.groups()
+        recorded = recorded.strip(" -")
+        parts = [p.strip() for p in re.split(r" - | / ", recorded)]
+        unanimous = (1 if "einstimmig" in parts else 0 if "mehrstimmig" in parts else None)
+        sides = {"Dafür": [], "Dagegen": []}
+        for p in parts:
+            side = re.match(r"(Dafür|Dagegen):\s*(.*)", p)
+            if side:
+                sides[side.group(1)] = klub_list(side.group(2))
+        out.append({"date": de_date(date), "recorded": recorded,
+                    "result": "adopted" if verdict == "angenommen" else "rejected",
+                    "unanimous": unanimous, "for": sides["Dafür"], "against": sides["Dagegen"]})
+    return out
+
+
+def parse_stmk_votes(page):
+    """A Landtagsbeschluss's page -> [the decision] or []. PALLAST prints 'Der
+    Beschluss wurde einstimmig (mit den Stimmen von FPÖ und ÖVP) angenommen.'
+    Only the Klubs it names are stored: 'einstimmig' with two Klubs named is
+    kept as printed, never filled in with the Klubs it leaves out."""
+    got = parse_stmk_detail(page)
+    if not got.get("outcome") or got.get("basis") != "decided":
+        return []
+    rec = got["outcome"]
+    m = re.search(r"mit den Stimmen (?:von |der )?(.*?)(?=\s*\)|\s+gegen die Stimmen|$)", rec)
+    against = re.search(r"gegen die Stimmen (?:von |der )?(.*?)(?=\s*\)|$)", rec)
+    unanimous = (1 if "einstimmig" in rec else
+                 0 if re.search(r"mehrheitlich|mehrstimmig|mit Mehrheit", rec) else None)
+    return [{"date": got["date"], "recorded": rec,
+             "result": "rejected" if rec.endswith("abgelehnt") else "adopted",
+             "unanimous": unanimous, "for": klub_list(m.group(1)) if m else [],
+             "against": klub_list(against.group(1)) if against else []}]
 
 
 def parse_wien_list(page, land="wien"):
@@ -659,6 +718,12 @@ READERS = {"wien": read_wien, "wien-gr": read_wien_gr, "noe": read_noe, "ooe": r
            "sbg": read_sbg, "vbg": read_vbg, "bgld": read_bgld, "ris": read_ris}
 DETAILS = {"noe": parse_noe_detail, "stmk": parse_stmk_detail, "ooe": parse_ooe_detail,
            "vbg": parse_vbg_detail}
+# Phase 2: the decision lines on a document's own page, for atl_store.VOTES_READ.
+VOTES = {"ooe": parse_ooe_votes, "stmk": parse_stmk_votes}
+# The kinds whose page carries a decision: Oberösterreich prints it on the
+# bill's or motion's own Beilage; Steiermark makes each Landtagsbeschluss a
+# document of its own.
+VOTE_KINDS = {"ooe": ("bill", "motion"), "stmk": ("decision",)}
 
 
 # -- the store ---------------------------------------------------------------------
@@ -706,27 +771,61 @@ def store_rows(conn, rows, tax, wl, today, first_read, wl_path=None):
 
 
 def due_details(conn, land, rows, today):
-    """Rows on our ground whose own page is due: never read, or open and
-    listed lately and last read a week ago or more."""
+    """Rows whose own page is due: never read, or open and listed lately and
+    last read a week ago or more. Rows on our ground (or watched) first, up
+    to MAX_DETAILS; then, for a Land whose decisions are read as votes
+    (atl_store.VOTES_READ, phase 2), every other row whose page carries a
+    decision, and every open bill or motion stored in the last four months
+    whose decision may have come since (its stored url), up to MAX_VOTE_DETAILS."""
     detail_url = {r["item_key"]: r.get("detail") for r in rows if r.get("detail")}
-    if not detail_url:
+    votes = land in atl_store.VOTES_READ
+    if not detail_url and not votes:
         return []
-    week = (datetime.date.fromisoformat(today) - datetime.timedelta(days=DETAIL_REFRESH_DAYS)).isoformat()
-    out = []
-    for key, areas, read, kind, status in conn.execute(
-            "SELECT item_key, areas, detail_read, kind, status FROM atl_items WHERE land=? "
-            "AND source='landtag'", (land,)):
-        if key not in detail_url:
+    day = datetime.date.fromisoformat(today)
+    week = (day - datetime.timedelta(days=DETAIL_REFRESH_DAYS)).isoformat()
+    recent = (day - datetime.timedelta(days=DETAIL_MAX_AGE_DAYS)).isoformat()
+    ours, rest = [], []
+    for key, areas, read, kind, status, url, first in conn.execute(
+            "SELECT item_key, areas, detail_read, kind, status, url, first_seen FROM atl_items "
+            "WHERE land=? AND source='landtag' ORDER BY item_key", (land,)):
+        mine = on_our_ground(json.loads(areas or "[]")) or key in atl_store.watchlist()
+        if key in detail_url:
+            url = detail_url[key]
+        elif not (votes and kind in VOTE_KINDS[land] and (first or "") >= recent and url):
             continue
-        if not (on_our_ground(json.loads(areas or "[]")) or key in atl_store.watchlist()):
+        if not (mine or (votes and kind in VOTE_KINDS[land])):
             continue
         # Only bills and motions move; a question, an answer, a report or a
         # decision is read once. An item the source calls done is not re-read.
         closed = kind not in ("bill", "motion") or bool(re.search(
             r"abgeschlossen|erledigt|100%|Landtagsbeschluss|dealt with", status or "", re.I))
         if read is None or (not closed and read <= week):
-            out.append((key, detail_url[key]))
-    return out[:MAX_DETAILS]
+            (ours if mine else rest).append((key, url))
+    return ours[:MAX_DETAILS] + rest[:MAX_VOTE_DETAILS]
+
+
+def vote_count(conn, land):
+    return conn.execute("SELECT COUNT(*) FROM atl_votes WHERE land=?", (land,)).fetchone()[0]
+
+
+def store_votes(conn, land, key, url, votes, today):
+    """Upsert a page's decisions into atl_votes; returns how many."""
+    d = atl_store.dumps
+    n = 0
+    for v in votes:
+        if not v.get("date"):
+            continue
+        conn.execute(
+            "INSERT INTO atl_votes (vote_key, item_key, land, date, result, unanimous, "
+            "klubs_for, klubs_against, recorded, url, first_seen, last_seen) VALUES "
+            "(?,?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(vote_key) DO UPDATE SET "
+            "result=excluded.result, unanimous=excluded.unanimous, "
+            "klubs_for=excluded.klubs_for, klubs_against=excluded.klubs_against, "
+            "recorded=excluded.recorded, url=excluded.url, last_seen=excluded.last_seen",
+            ("{0}@{1}".format(key, v["date"]), key, land, v["date"], v["result"],
+             v["unanimous"], d(v["for"]), d(v["against"]), v["recorded"], url, today, today))
+        n += 1
+    return n
 
 
 def read_details(ctx, conn, land, rows, today):
@@ -738,6 +837,8 @@ def read_details(ctx, conn, land, rows, today):
         if page is None:
             continue
         got = DETAILS[land](page)
+        if land in VOTES:
+            store_votes(conn, land, key, url, VOTES[land](page), today)
         conn.execute(
             "UPDATE atl_items SET date=COALESCE(?, date), "
             "date_basis=CASE WHEN ? IS NOT NULL THEN ? ELSE date_basis END, "
@@ -771,6 +872,7 @@ def run_land(conn, client, land, today, since, until, tax, wl, budget=None, log=
     """Read one Land (or 'ris'): list, store, own pages. Returns (seen, ours, gaps)."""
     ctx = Context(conn, client, land, feed=FEED, budget=budget, log=log)
     known = known_keys(conn, land)
+    n_votes = vote_count(conn, land)
     st = {"since": since, "until": until, "known": known}
     rows = READERS[land](ctx, st)
     ours = store_rows(conn, rows, tax, wl, today, first_read=not known, wl_path=wl_path)
@@ -784,6 +886,9 @@ def run_land(conn, client, land, today, since, until, tax, wl, budget=None, log=
         "own read; {5} gap(s)".format(land, len(rows),
                                       sum(1 for r in rows if r["item_key"] not in known), ours,
                                       details, len(ctx.gaps)))
+    if land in atl_store.VOTES_READ:
+        log("at-landtage: {0}: {1} new decision(s) by Klub, {2} stored".format(
+            land, vote_count(conn, land) - n_votes, vote_count(conn, land)))
     return len(rows), ours, ctx.gaps
 
 

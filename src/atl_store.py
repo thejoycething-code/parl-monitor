@@ -53,6 +53,13 @@ the Klubs for and against ('Antrag angenommen - mehrstimmig - Dafür: ÖVP,
 FPÖ, SPÖ / Dagegen: GRÜNE, MFG, NEOS'); it is stored verbatim in `outcome`
 and never turned into member positions here (X5's derived records stay in
 the national edition until a Landtag's members are read).
+
+LAND VOTES, PHASE 2 (28 October 2026, Chris chose "build phase 2"): every
+decision Oberösterreich and Steiermark record is also a row of atl_votes,
+on our ground or not, with the Klubs for and against parsed from the
+Landtag's own words (kept verbatim in `recorded`). They stay Klub-level:
+the rules that place a member use only that member's own vote, and no
+Landtag publishes one.
 """
 
 from __future__ import annotations
@@ -85,6 +92,27 @@ SCHEMA = (
         last_seen    TEXT
     )""",
     "CREATE INDEX IF NOT EXISTS atl_items_land ON atl_items (land, date)",
+    # Phase 2 (28 October 2026, Chris: "build phase 2"): every recorded
+    # Landtag decision with its Klub line, one row per decision on an item,
+    # whether or not the item is on our ground. KLUB-LEVEL ONLY: no Landtag
+    # publishes a member's own vote, so no row here becomes a member
+    # position or a score (a rule uses only a member's own vote).
+    """CREATE TABLE IF NOT EXISTS atl_votes (
+        vote_key     TEXT PRIMARY KEY,   -- '<item_key>@<ISO date>', e.g. 'ooe/XXIX/1393/2026@2026-07-09'
+        item_key     TEXT NOT NULL,      -- atl_items.item_key the decision is printed on
+        land         TEXT NOT NULL,      -- 'ooe', 'stmk'
+        date         TEXT,               -- ISO: the sitting that decided
+        result       TEXT,               -- 'adopted' / 'rejected' / 'noted'
+        unanimous    INTEGER,            -- 1 einstimmig, 0 mehrstimmig/mehrheitlich, NULL not said
+        klubs_for    TEXT,               -- JSON list, as printed ('ÖVP', 'FPÖ')
+        klubs_against TEXT,              -- JSON list, as printed; [] when none is named
+        recorded     TEXT,               -- the Landtag's own words, verbatim
+        url          TEXT,
+        first_seen   TEXT,
+        last_seen    TEXT
+    )""",
+    "CREATE INDEX IF NOT EXISTS atl_votes_item ON atl_votes (item_key)",
+    "CREATE INDEX IF NOT EXISTS atl_votes_land ON atl_votes (land, date)",
     # One row per Land (and 'ris'): when it was last read and what came back.
     """CREATE TABLE IF NOT EXISTS atl_reads (
         land         TEXT PRIMARY KEY,
@@ -96,7 +124,7 @@ SCHEMA = (
     )""",
 )
 
-TABLES = ("atl_items", "atl_reads")
+TABLES = ("atl_items", "atl_reads", "atl_votes")
 
 # The Länder, in the order the edition lists them, with the Landtag's name.
 LANDTAGE = (
@@ -119,6 +147,10 @@ NAMES = {code: name for code, name, _ in LANDTAGE + OTHER_BODIES}
 LANDTAG = {code: house for code, _, house in LANDTAGE + OTHER_BODIES}
 # Read by tools/at_landtage.py; Kärnten and Tirol are closed to robots.
 READ = ("wien", "wien-gr", "noe", "ooe", "stmk", "sbg", "vbg", "bgld")
+# Phase 2 (28 October 2026): the Länder whose decisions are read as votes,
+# every one, not only those on our ground. The two that print the Klubs for
+# and against on a decision; the others print no decision line at all.
+VOTES_READ = ("ooe", "stmk")
 # A first read stores every row as baseline, dated or not.
 BASELINE_ALL = ("wien-gr",)
 BLOCKED = {
