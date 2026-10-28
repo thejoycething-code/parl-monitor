@@ -267,12 +267,12 @@ JS = r"""
 """
 
 
-def build(site_dir, conn, area_labels=None, today=None):
-    from src import brand, home_page, loose
-    today = today or datetime.date.today()
-    labels = area_labels or {}
-    hidden = []
-    data = entries(conn, labels, hidden)
+def page_html(data, today, eyebrow, title, foot, kinds=KINDS, extra="", labels=None):
+    """The page for any entries()-shaped data: the UK's, and each country
+    edition's (src/country_statements_page.py, 28 October 2026). `foot` is
+    HTML."""
+    from src import brand
+    labels = labels or {}
     months = sorted({r["d"][:7] for r in data}, reverse=True)
     # Issue order as the taxonomy numbers them, Migration last (as the Breakfast Briefing).
     order = [str(labels[k]) for k in sorted(labels, key=lambda k: (k == 11, k))]
@@ -284,28 +284,20 @@ def build(site_dir, conn, area_labels=None, today=None):
             depts[dp] = depts.get(dp, 0) + 1
     kinds_used = {r["k"] for r in data}
     groups = []
-    for key, label, group in KINDS:
+    for key, label, group in kinds:
         if key in kinds_used:
             if not groups or groups[-1][0] != group:
                 groups.append((group, []))
             groups[-1][1].append((key, label))
     kind_opts = "".join('<optgroup label="{0}"><option value="@{0}">All {1}</option>{2}</optgroup>'.format(
         e(g), e(g if g.startswith("GOV") else g[0].lower() + g[1:]), "".join('<option value="{0}">{1}</option>'.format(k, e(l)) for k, l in ks)) for g, ks in groups)
-    n_parl = sum(1 for r in data if r["src"] == "Parliament")
-    reads = 0
-    try:
-        reads = conn.execute("SELECT COUNT(*) FROM govuk_text_reads").fetchone()[0]
-    except Exception:                                       # noqa: BLE001
-        reads = 0
-    first = min((r["d"] for r in data if r["src"] == "Parliament"), default="")
-    payload = json.dumps({"rows": data, "months": months, "kinds": [list(k) for k in KINDS]},
+    payload = json.dumps({"rows": data, "months": months, "kinds": [list(k) for k in kinds]},
                          ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    page = ("<!doctype html><html lang=\"en-GB\"><head><meta charset=\"utf-8\">"
+    return ("<!doctype html><html lang=\"en-GB\"><head><meta charset=\"utf-8\">"
             "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Statements and publications · CitizenGO staff</title>"
             "<link href=\"https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap\" rel=\"stylesheet\">"
             "<style>body{font-family:Roboto,-apple-system,'Segoe UI',sans-serif;color:#20242a;margin:0}/*__BRAND_CSS__*/" + CSS + "</style></head><body>" +
-            brand.header("Statements and publications · as of " + e(today.strftime("%-d %B %Y")),
-                         "What government and Parliament have said on our issues") +
+            brand.header(eyebrow + " · as of " + e(today.strftime("%-d %B %Y")), title) +
             '<div class="st-bar"><select id="st-area" aria-label="Issue"><option value="">All issues</option>' +
             "".join('<option>{0}</option>'.format(e(a)) for a in issues) + '</select>'
             '<select id="st-kind" aria-label="Kind"><option value="">All kinds</option>' + kind_opts + '</select>'
@@ -315,8 +307,25 @@ def build(site_dir, conn, area_labels=None, today=None):
             '<label><input id="st-strong" type="checkbox"> Strong matches only</label><span class="st-s" id="st-count"></span></div>'
             '<div class="st-months" id="st-months"></div>'
             '<div class="st-list" id="st-list"></div><button class="st-more" id="st-more" type="button">Show more</button>' +
-            loose.hidden_html(hidden, "statement or publication", "statements or publications") +
-            '<p class="st-foot">' + e(
+            extra + '<p class="st-foot">' + foot + '</p>' +
+            "<script>window.ST = " + payload + ";\n" + JS + "</script></body></html>")
+
+
+def build(site_dir, conn, area_labels=None, today=None):
+    from src import brand, home_page, loose
+    today = today or datetime.date.today()
+    labels = area_labels or {}
+    hidden = []
+    data = entries(conn, labels, hidden)
+    n_parl = sum(1 for r in data if r["src"] == "Parliament")
+    reads = 0
+    try:
+        reads = conn.execute("SELECT COUNT(*) FROM govuk_text_reads").fetchone()[0]
+    except Exception:                                       # noqa: BLE001
+        reads = 0
+    first = min((r["d"] for r in data if r["src"] == "Parliament"), default="")
+    page = page_html(data, today, "Statements and publications", "What government and Parliament have said on our issues",
+                     e(
                 "Statements to Parliament ({0}): written ministerial statements from the UK Parliament Written Statements API, "
                 "and oral statements and urgent questions from Hansard, both Houses, since {1}. The same statement made in "
                 "both Houses is shown once, with a link for each. Lords oral statements are read when their title matches our "
@@ -327,8 +336,8 @@ def build(site_dir, conn, area_labels=None, today=None):
                 "one that matched only a broader term or a watched name. The excerpt is the passage that matched; \"why it "
                 "matters\" appears where the weekly review or the weekly judge wrote one.").format(
                     "{0:,}".format(n_parl), _long(first) if first else "July 2024", "{0:,}".format(len(data) - n_parl),
-                    "{0:,}".format(reads)) + '</p>'
-            "<script>window.ST = " + payload + ";\n" + JS + "</script></body></html>")
+                    "{0:,}".format(reads)),
+                     extra=loose.hidden_html(hidden, "statement or publication", "statements or publications"), labels=labels)
     path = os.path.join(site_dir, "statements.html")
     with open(path, "w", encoding="utf-8") as handle:
         handle.write(home_page.wrap(brand.inject(page), "statements.html"))
