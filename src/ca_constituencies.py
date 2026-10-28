@@ -519,9 +519,9 @@ def seat_page(code, s, by, past, built):
             "; the last elected was " + e(s["won"]) if s.get("won") else "")
     if past:
         who += '<div class="cs-lvl">Earlier MPs for a riding of this name in our records</div>' + "".join(
-            '<div class="cs-rp"><i style="background:{0}"></i><span>{1} <small class="cs-mu">{2} · {3}</small></span></div>'.format(
-                e(colour(p)), e(n), e(p or ""), e("{0} to {1}".format((first or "")[:4], (last or "")[:4]) if first else ""))
-            for n, p, first, last, _pid in sorted(past, key=lambda x: x[3] or "", reverse=True))
+            '<div class="cs-rp"><i style="background:{0}"></i><span>{1} <small class="cs-mu">{2}</small></span></div>'.format(
+                e(colour(p)), e(n), e(p or ""))         # no dates: the roster's are when we first and last saw a row, not service
+            for n, p, _first, _last, _pid in sorted(past, key=lambda x: x[0] or ""))
         who += '<span class="cs-note">From the House divisions and debates we hold, since 2010; not the House\'s own record of service.</span>'
     results, mps = "", ""
     if by:
