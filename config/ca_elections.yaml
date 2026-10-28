@@ -1,0 +1,192 @@
+# Canada's general elections: the fixed-date rules, by hand (28 October 2026,
+# the Canada Elections page; tools/ca_elections.py reads this file,
+# src/country_elections_page.py draws it).
+#
+# Every Canadian fixed-date law leaves the Governor General or the Lieutenant
+# Governor free to dissolve early, so each `next` date is shown "on or
+# before". `next` is the statute's rule applied to `last`; nothing here is
+# computed at run time. When an election is held, move its date to `last`
+# and work out `next` from the rule.
+#
+# VERIFIED 28 OCTOBER 2026 (fetched from the Mac Mini, robots.txt obeyed,
+# two seconds a host at least; docs/canada-scope.md has the table):
+#   statute_url  the official consolidated text the rule was read in (or the
+#                agency page that quotes the section word for word);
+#   statute_note why the statute could not be read, where it could not;
+#   shift        what the statute says moves the date (a federal clash);
+#   check        the agency page each run looks for the date on;
+#   why          why the agency is never asked.
+# An entry with neither a statute read nor the date on its agency's page is
+# shown "check by hand", with the reason. Wikidata was used as a cross-check
+# of the last election dates only (it has no 2026 British Columbia or 2025
+# Nunavut election); CanLII disallows us in robots.txt and was not used.
+#
+# Provincial by-elections: `by_elections`, hand-kept, each from its agency's
+# own notice. Canada has no council layer on the page.
+
+federal:
+  name: Canada
+  agency: Elections Canada
+  rule: third Monday of October in the fourth calendar year following polling day for the last general election
+  statute: Canada Elections Act, s. 56.1(2)
+  statute_url: https://laws-lois.justice.gc.ca/eng/acts/E-2.01/section-56.1.html
+  shift: "s. 56.2: the Chief Electoral Officer may recommend the Tuesday after or the following Monday (a day of cultural or religious significance, a provincial or municipal election); no order after 1 August of the election year"
+  last: 2025-04-28
+  next: 2029-10-15
+  check: null
+  why: Elections Canada publishes no page for the date until the writs
+
+provinces:
+  - code: bc
+    name: British Columbia
+    agency: Elections BC
+    rule: third Saturday in October in the fourth calendar year after the last general election (not read; see statute_note)
+    statute: Election Act (RSBC 1996, c. 106), s. 23
+    statute_url: null
+    statute_note: BC Laws (bclaws.gov.bc.ca) and Elections BC both disallow all crawling in robots.txt
+    # The Legislative Assembly was dissolved on 22 September 2026 and a general
+    # election held on 24 October 2026; certified results due 18 November 2026
+    # (www.leg.bc.ca, read 28 October 2026). No source we may read publishes
+    # the result yet.
+    last_source: https://www.leg.bc.ca/
+    last: 2026-10-24
+    next: 2030-10-19
+    check: null
+    why: elections.bc.ca's robots.txt disallows all crawling (Disallow /), so it is never asked
+  - code: ab
+    name: Alberta
+    agency: Elections Alberta
+    rule: third Monday in October in the 4th calendar year following the election day of the most recent general election
+    statute: Election Act (RSA 2000, c. E-1), s. 38.1(2)
+    statute_url: https://www.elections.ab.ca/elections/albertas-next-election/
+    statute_note: s. 38.1 as quoted word for word by Elections Alberta; the King's Printer (kings-printer.alberta.ca) disallows all crawling
+    last: 2023-05-29
+    next: 2027-10-18
+    check: https://www.elections.ab.ca/elections/albertas-next-election/
+  - code: sk
+    name: Saskatchewan
+    agency: Elections Saskatchewan
+    rule: last Monday of October in the fourth calendar year after the last general election
+    statute: The Legislative Assembly Act, 2007 (S.S. 2007, c. L-11.3), s. 8.1(2)
+    statute_url: https://publications.saskatchewan.ca/api/v1/products/23281/formats/29906/download
+    shift: "s. 8.1(3): if its writ period overlaps a federal general election's, the first Monday of April of the next year"
+    last: 2024-10-28
+    next: 2028-10-30
+    check: https://www.elections.sk.ca/candidates-political-parties/maps/
+  - code: mb
+    name: Manitoba
+    agency: Elections Manitoba
+    rule: first Tuesday in October in the fourth calendar year after election day for the last general election
+    statute: The Elections Act (C.C.S.M. c. E30), s. 49.1(2)(b)
+    statute_url: https://web2.gov.mb.ca/laws/statutes/ccsm/e030.php
+    shift: "s. 49.1(3): if, on 1 January of the election year, its election period overlaps a federal general election's, the third Tuesday of April of the next year"
+    last: 2023-10-03
+    next: 2027-10-05
+    check: https://www.electionsmanitoba.ca/
+  - code: "on"
+    name: Ontario
+    agency: Elections Ontario
+    rule: first Thursday in June in the fourth calendar year after the last general election (not read; see statute_note)
+    statute: Election Act (R.S.O. 1990, c. E.6), s. 9
+    statute_url: null
+    statute_note: Ontario e-Laws (ontario.ca/laws) is a JavaScript application with no readable text, and Elections Ontario does not print the next date
+    last: 2025-02-27
+    next: 2029-06-07
+    check: https://www.elections.on.ca/
+  - code: qc
+    name: Quebec
+    agency: Élections Québec
+    rule: first Monday of October in the fourth calendar year after the last general election (not read; see statute_note)
+    statute: Election Act (CQLR c. E-3.3), s. 129
+    statute_url: null
+    statute_note: LégisQuébec (legisquebec.gouv.qc.ca) answers 403 to our honest User-Agent, and Élections Québec does not print the next date
+    last_source: https://www.electionsquebec.qc.ca/actualites/decouvrez-les-resultats-des-elections-provinciales-2026-et-les-etapes-a-venir/
+    last: 2026-10-05
+    next: 2030-10-07
+    check: https://www.electionsquebec.qc.ca/en/
+  - code: nb
+    name: New Brunswick
+    agency: Elections New Brunswick
+    rule: third Monday in October in the fourth calendar year after the last general election (not read; see statute_note)
+    statute: Legislative Assembly Act (RSNB 2014, c. 116), s. 2
+    statute_url: null
+    statute_note: laws.gnb.ca and www.electionsnb.ca both answer 403 to our honest User-Agent; the Legislative Assembly's site (legnb.ca) does not state the date
+    last: 2024-10-21
+    next: 2028-10-16
+    check: null
+    why: www.electionsnb.ca answers 403 to our honest User-Agent (28 October 2026); never worked round
+  - code: ns
+    name: Nova Scotia
+    agency: Elections Nova Scotia
+    rule: third Tuesday in July in the fourth calendar year after the last general election (not read; see statute_note)
+    statute: Elections Act (S.N.S. 2011, c. 5)
+    statute_url: null
+    statute_note: nslegislature.ca's robots.txt did not answer on three tries (28 October 2026), so its statute PDF was not asked; Elections Nova Scotia does not print the date
+    last: 2024-11-26
+    next: 2028-07-18
+    check: https://electionsnovascotia.ca/
+  - code: pe
+    name: Prince Edward Island
+    agency: Elections PEI
+    rule: first Monday in October in the fourth calendar year after the last general election (not read; see statute_note)
+    statute: Election Act (R.S.P.E.I. 1988, c. E-1.1)
+    statute_url: null
+    statute_note: princeedwardisland.ca (the statutes) and electionspei.ca answer bot checks; the Legislative Assembly's site does not state the date
+    last: 2023-04-03
+    next: 2027-10-04
+    check: null
+    why: www.electionspei.ca answers a bot check (perfdrive) instead of its pages (28 October 2026); never worked round
+  - code: nl
+    name: Newfoundland and Labrador
+    agency: Elections Newfoundland and Labrador
+    rule: second Tuesday in October in the fourth calendar year following the polling day at the most recently held general election
+    statute: House of Assembly Act (RSNL 1990, c. H-10), s. 3(2)
+    statute_url: https://www.assembly.nl.ca/legislation/sr/statutes/h10.htm
+    shift: "s. 3(4)-(5): if on 1 April of the election year the Premier is of the opinion that the day overlaps a federal election, the last Monday in November instead (26 November 2029). The federal date is 15 October 2029, so this is likely to apply. s. 3.1: a new Premier must call an election within 12 months"
+    last: 2025-10-14
+    next: 2029-10-09
+    check: https://www.elections.gov.nl.ca/
+  - code: yt
+    name: Yukon
+    agency: Elections Yukon
+    rule: first Monday in November in the fourth calendar year after the last general election (not read; see statute_note)
+    statute: Elections Act (RSY 2002, c. 63)
+    statute_url: null
+    statute_note: laws.yukon.ca sits behind a Cloudflare challenge; electionsyukon.ca, yukonassembly.ca and yukon.ca answer 403 to our honest User-Agent
+    last: 2025-11-03
+    next: 2029-11-05
+    check: null
+    why: electionsyukon.ca answers 403 to our honest User-Agent (28 October 2026); never worked round
+  - code: nt
+    name: Northwest Territories
+    agency: Elections NWT
+    rule: first Tuesday in October in the fourth calendar year after the last general election (2023's, set for 3 October, was put back by the wildfires)
+    statute: Elections and Plebiscites Act (S.N.W.T. 2006, c. 15)
+    statute_url: null
+    statute_note: justice.gov.nt.ca's robots.txt answered 504, then its legislation search did not list the Act; Elections NWT's own page prints the date (5 October 2027)
+    last: 2023-11-14
+    next: 2027-10-05
+    check: https://www.electionsnwt.ca/
+  - code: nu
+    name: Nunavut
+    agency: Elections Nunavut
+    rule: last Monday in October in the fourth calendar year after the last general election (not read; see statute_note)
+    statute: Nunavut Elections Act (S.Nu. 2002, c. 17)
+    statute_url: null
+    statute_note: nunavutlegislation.ca answers 403 to our honest User-Agent, and Elections Nunavut does not print the next date
+    last: 2025-10-27
+    next: 2029-10-29
+    check: https://www.elections.nu.ca/
+
+# Provincial and territorial by-elections, hand-kept: {code, district, date,
+# url (the agency's notice)}. Past ones drop off the page by themselves.
+# Looked for 28 October 2026 on every agency page we may read: only NWT's is
+# to come (Manitoba's The Pas-Kameesak, 21 July 2026; Ontario's of 3 September
+# 2026; Nunavut's Hudson Bay, 28 September 2026 are past). Elections Alberta's
+# menu links a "2026 By-election" page that answers 404. New Brunswick, PEI,
+# Yukon and BC agencies cannot be read.
+by_elections:
+  - code: nt
+    district: Inuvik Twin Lakes
+    date: 2026-11-24
+    url: https://www.electionsnwt.ca/en/inuvik-twin-lakes-election-set-november-24-2026

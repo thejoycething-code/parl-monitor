@@ -1539,3 +1539,79 @@ Chris, 23 October 2026: bring Canada to the UK's "Written questions and governme
 - **The Scrutiny of Regulations committee: never asked.** `src/secondary_leg_sources/ca.py` read the REGS meetings and minutes from www.parl.ca; with `REGS_BLOCKED` set it no longer asks at all and records the missing committee steps as a gap in so many words. The procedure now names the permanent referral itself (Statutory Instruments Act, s. 19). The Gazette prints no committee step and Part II's text (registration date, coming into force) is kept only for the PDF-era issues (799 of 6,535 Part II items), so nothing more can come from it.
 - **The questions page.** `src/country_pages.questions_page` adds "Answered earlier": the 100 most recent answered questions on our ground before the six months (`earlier_rows`), so Canada's page shows the earlier Parliaments' answers read from openparliament.ca's Hansard (PRs #374/#376) under the 45th Parliament's four unanswered questions. Every country with older answers gets the same section (Germany 100, the Netherlands 5).
 - **Still a gap: the 45th Parliament's answers.** Since the 45th Parliament the Hansard prints no written questions or answers ("see Written Questions website"), and that site is the House's own (refused). openparliament.ca republishes the Hansard, so it has none either; the Parliamentary Secretary's lists can only mark a stored question answered. No other official route publishes them (the sessional papers are listed on the same refused hosts). Recorded, not worked round.
+
+## The Elections page, 28 October 2026 (branch `ca-elections`)
+
+`/ca/elections.html` (src/country_elections_page.py), in the UK Elections
+page's layout and CSS (src/elections_page.py, unchanged). Canada has no
+council layer, so the three sections are **Coming up** (federal vacancies and
+by-elections, the federal and every provincial and territorial general
+election, provincial by-elections), **Recent results** (federal by-elections
+since the 28 April 2025 general election, with hold or gain; provincial
+general elections of the last 12 months, dates only) and **Provinces and
+territories at a glance** (last and next general election, statute, whether
+the date was found on the agency's page). Sidebar: "Elections", in the UK's
+place before 5CA (src/country_site.edition).
+
+**Collector**: tools/ca_elections.py, a step of the Canada weekly (Mini job and
+workflow), into `ca_elections` and `ca_election_results` (src/ca_store.py).
+About 13 requests a week once the first run has read the results:
+
+| Source | What | Read |
+|---|---|---|
+| elections.ca news releases index (+ last year's archive January to June) | "A federal seat is vacant in X" (seat, notice date, call window, earliest polling day); "by-elections now under way" (polling day) | each vacancy release once; under-way releases of the last 120 days |
+| elections.ca elections index (`section=ele`) | by-elections called or just held, by district number | weekly |
+| elections.ca Official Voting Results index, results home pages, table 12 CSV | every candidate's votes: the 45th general election (each seat's last result, the defending party) and each by-election day since | each table once |
+| config/ca_elections.yaml (by hand) | federal and provincial fixed dates with rule and statute; provincial by-elections | weekly, each date looked for on its agency's page |
+
+robots.txt is asked at run time (elections.ca disallows only
+/pol/can/sof/efr/); Crawl-delay is honoured (Élections Québec and Elections
+NWT ask 10 s); two seconds a host at least. Results are Open Government
+Licence - Canada, credited on the page. parl.ca and lop.parl.ca are not used.
+
+**Defending party**: the seat's last winner in `ca_election_results` before
+the vacancy. Where `ca_members` (the House's own record, caucus as of the
+member's last vote) has the departed member in another caucus, the card says
+so ("sat as Independent in the House's last record of them (17 Jun 2026)").
+
+**Rules verified, 28 October 2026** (each read from the Mac Mini, robots.txt
+obeyed, two seconds a host at least; config/ca_elections.yaml carries the
+URLs, `statute_note` where a statute could not be read and `shift` where the
+statute moves the date). Every jurisdiction keeps the Crown's power to
+dissolve early, so every date is "on or before".
+
+| Jurisdiction | Act and section | Rule | Last GE | Next GE | Verified from | Status |
+|---|---|---|---|---|---|---|
+| Canada | Canada Elections Act s. 56.1(2); s. 56.2 alternate day | 3rd Monday of October, 4th calendar year | 2025-04-28 | 2029-10-15 | laws-lois.justice.gc.ca/eng/acts/E-2.01/section-56.1.html | statute read |
+| Alberta | Election Act s. 38.1(2) | 3rd Monday in October, 4th calendar year | 2023-05-29 | 2027-10-18 | elections.ab.ca/elections/albertas-next-election/ (quotes s. 38.1) | statute (as quoted) + agency |
+| Saskatchewan | Legislative Assembly Act, 2007 s. 8.1(2); 8.1(3) federal clash -> 1st Monday of April next year | last Monday of October, 4th calendar year | 2024-10-28 | 2028-10-30 | publications.saskatchewan.ca (L-11.3 PDF); elections.sk.ca maps page | statute + agency |
+| Manitoba | Elections Act s. 49.1(2)(b); 49.1(3) federal clash -> 3rd Tuesday of April next year | 1st Tuesday in October, 4th calendar year | 2023-10-03 | 2027-10-05 | web2.gov.mb.ca/laws/statutes/ccsm/e030.php | statute read |
+| Newfoundland and Labrador | House of Assembly Act s. 3(2); 3(4)-(5) federal overlap -> last Monday in November; 3.1 new Premier | 2nd Tuesday in October, 4th calendar year | 2025-10-14 | 2029-10-09 (or 2029-11-26: the federal date is 2029-10-15) | assembly.nl.ca/legislation/sr/statutes/h10.htm | statute read |
+| Northwest Territories | Elections and Plebiscites Act | 1st Tuesday in October (2027-10-05) | 2023-11-14 | 2027-10-05 | electionsnwt.ca (countdown "October 5th, 2027") | agency only; statute not reached (justice.gov.nt.ca robots.txt 504, Act not in its search) |
+| British Columbia | Election Act s. 23 | 3rd Saturday in October, 4th calendar year (not read) | **2026-10-24** (snap: dissolved 22 Sep 2026) | 2030-10-19 | leg.bc.ca (the dissolution and polling day) | check by hand: BC Laws and Elections BC disallow all crawling |
+| Ontario | Election Act s. 9 | 1st Thursday in June (not read) | 2025-02-27 | 2029-06-07 | none | check by hand: e-Laws is a JavaScript app; Elections Ontario prints no next date |
+| Quebec | Election Act s. 129 | 1st Monday of October (not read) | 2026-10-05 | 2030-10-07 | electionsquebec.qc.ca (2026 results news, 6 Oct 2026) for the last GE | check by hand: LégisQuébec answers 403 |
+| New Brunswick | Legislative Assembly Act s. 2 | 3rd Monday in October (not read) | 2024-10-21 | 2028-10-16 | none | check by hand: laws.gnb.ca and electionsnb.ca answer 403 |
+| Nova Scotia | Elections Act | 3rd Tuesday in July (not read) | 2024-11-26 | 2028-07-18 | none | check by hand: nslegislature.ca robots.txt timed out three times |
+| Prince Edward Island | Election Act | 1st Monday in October (not read) | 2023-04-03 | 2027-10-04 | none | check by hand: bot checks on princeedwardisland.ca and electionspei.ca |
+| Yukon | Elections Act | 1st Monday in November (not read) | 2025-11-03 | 2029-11-05 | none | check by hand: Cloudflare on laws.yukon.ca, 403 elsewhere |
+| Nunavut | Nunavut Elections Act | last Monday in October (not read) | 2025-10-27 | 2029-10-29 | none | check by hand: nunavutlegislation.ca answers 403 |
+
+Changed by the check: British Columbia's last general election is 24 October
+2026, not 19 October 2024, so its next is 2030-10-19 (was 2028-10-21); the
+Northwest Territories' next is 5 October 2027 (was 4 October); section numbers
+not read are dropped from the Nova Scotia, PEI, Yukon, NWT and Nunavut
+citations. Wikidata agrees with every last-election date it holds; it has no
+2026 British Columbia or 2025 Nunavut election. The British Columbia result is
+not published by any source we may read yet (certified results 18 November
+2026, per the Legislative Assembly).
+
+**Provincial by-elections, 28 October 2026**: only the Northwest Territories'
+Inuvik Twin Lakes (24 November 2026, Elections NWT's notice) is to come on
+the pages we may read. Past: Manitoba's The Pas-Kameesak (21 July), Ontario's
+of 3 September, Nunavut's Hudson Bay (28 September). Elections Alberta's menu
+links a "2026 By-election" page that answers 404. Not readable: New
+Brunswick, PEI, Yukon, BC.
+
+Tests: tests/test_ca_elections.py, tests/test_country_elections_page.py
+(fixtures in tests/fixtures/ca_elections/, read on the Mini on 28 October 2026).

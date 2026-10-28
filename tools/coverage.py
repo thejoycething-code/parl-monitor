@@ -245,6 +245,9 @@ FEEDS = [
     ("ca_gov_posts", "last_seen", 7, 7, "Ministry and parliamentary secretaries (Canada weekly)"),
     ("ca_gov_pm_roles", "last_seen", 7, 7, "Prime Minister's Office titles (Canada weekly)"),
     ("ca_shadow_posts", "last_seen", 7, 7, "Official Opposition shadow cabinet, conservative.ca (Canada weekly)"),
+    # Every general-election row is re-stamped each run (tools/ca_elections.py,
+    # 28 October 2026), so this moves weekly whatever Elections Canada says.
+    ("ca_elections", "last_seen", 7, 4, "Elections: federal vacancies and by-elections, fixed dates (Canada weekly)"),
     # US Congress (9 October 2026). The BILLSTATUS zips are re-read whole
     # every run and the crosswalk too, so bills and members move every week,
     # recess included. Divisions are new rows only (a vote is final), and
@@ -1568,6 +1571,8 @@ ONCE_EVER = {
     "ca_committee_reports": "one row per committee report read; quiet until a session's "
                             "first report",
     "ca_leave": "one row per leave-to-appeal decision, written once",
+    "ca_election_results": "official results, one table per general election or by-election day, read once "
+                           "when Elections Canada publishes it (tools/ca_elections.py)",
     # One row per Supreme Court order PDF read; an order list is final, so
     # it is read once and never re-stamped.
     "us_court_orders": "one row per Supreme Court order PDF read, stored once",
