@@ -1,0 +1,227 @@
+[
+{
+"productId": 129788,
+"name": "Chapter 5 - The Appropriation Act, 2026 (No.1)",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>2026&nbsp;CHAPTER 5 An Act granting to His Majesty certain sums of Money for the Public Service for the Fiscal Year ending respectively on March 31, 2026 and March 31, 2027</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 19,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "Separate Chapters",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2026-09-03T20:50:34Z",
+"inactiveTimestamp": "9999-12-31T06:00:00Z",
+"author": null,
+"customIdentifier": "CH05-2026"
+},
+{
+"productId": 129789,
+"name": "Chapter 6 - The Building Schools Faster Act",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>2026&nbsp;CHAPTER 6 An Act respecting Land Acquisition for New Schools&nbsp;and making related amendments to&nbsp;The Planning and Development Act, 2007</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 19,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "Separate Chapters",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2026-09-03T20:55:56Z",
+"inactiveTimestamp": null,
+"author": null,
+"customIdentifier": "CH06-2026"
+},
+{
+"productId": 129796,
+"name": "Chapter 9 - The Compassionate Intervention Act",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>2026&nbsp;CHAPTER 9 An Act respecting Compassionate Intervention&nbsp;for Substance Use Disorders and&nbsp;making consequential amendments to certain Acts</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 19,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "Separate Chapters",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2026-09-04T18:14:45Z",
+"inactiveTimestamp": "9999-12-31T06:00:00Z",
+"author": null,
+"customIdentifier": "CH09-2026"
+},
+{
+"productId": 129797,
+"name": "Chapter 10 - The Co-operatives Act, 2026/Loi de 2026 sur les coopératives",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>2026&nbsp;CHAPTER 10 An Act respecting Co‑operatives, repealing certain Acts and making consequential amendments to other Acts/2026&nbsp;CHAPITRE 10 Loi concernant les coop&eacute;ratives, abrogeant certaines lois et apportant des modif ications corr&eacute;latives &agrave; d&rsquo;autres lois</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 19,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "Separate Chapters",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2026-09-04T18:31:47Z",
+"inactiveTimestamp": null,
+"author": null,
+"customIdentifier": "CH10-2026"
+},
+{
+"productId": 129803,
+"name": "Chapter 15 - The Defamation Act",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>2026&nbsp;CHAPTER 15 An Act respecting Defamation&nbsp;and making consequential amendments to other Acts</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 19,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "Separate Chapters",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2026-09-08T17:44:31Z",
+"inactiveTimestamp": "9999-12-31T06:00:00Z",
+"author": null,
+"customIdentifier": "CH15-2026"
+},
+{
+"productId": 129807,
+"name": "Chapter 19 - The Heritage Recognition (From Many Peoples, Strength) Act/Loi sur la reconnaissance du patrimoine (Nos origines multiples, notre force)",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>2026&nbsp;CHAPTER 19 An Act recognizing the Heritages of Saskatchewan People/2026&nbsp;CHAPITRE 19 Loi reconnaissant les patrimoines des gens de la Saskatchewan</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 19,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "Separate Chapters",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2026-09-08T18:42:42Z",
+"inactiveTimestamp": null,
+"author": null,
+"customIdentifier": "CH19-2026"
+},
+{
+"productId": 129818,
+"name": "Chapter 26 - The Response to Illicit Drugs Act",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>2026&nbsp;CHAPTER 26 An Act respecting Responses to and&nbsp;Remedies for Illicit Drug-Related Wrongs</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 19,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "Separate Chapters",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2026-09-08T20:54:59Z",
+"inactiveTimestamp": "9999-12-31T06:00:00Z",
+"author": null,
+"customIdentifier": "CH26-2026"
+},
+{
+"productId": 129820,
+"name": "Chapter 28 - The Saskatchewan Internal Trade Promotion Act",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>2026&nbsp;CHAPTER 28 An Act respecting the Removal of Trade Barriers to Goods and Services&nbsp;between Saskatchewan and other Jurisdictions within Canada</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 19,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "Separate Chapters",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2026-09-08T20:58:37Z",
+"inactiveTimestamp": "9999-12-31T06:00:00Z",
+"author": null,
+"customIdentifier": "CH28-2026"
+},
+{
+"productId": 129821,
+"name": "Chapter 29 - The Time Act, 2026",
+"nameFrench": null,
+"shortDescriptionEnglish": "<p>2026&nbsp;CHAPTER 29 An Act respecting Time and making a&nbsp;consequential amendment to another Act</p>",
+"shortDescriptionFrench": null,
+"agencyId": null,
+"agencyName": "Office of the King's Printer",
+"productSubTypeId": null,
+"productSubType": {
+"productSubTypeId": 19,
+"productTypeId": 5,
+"productType": {
+"productTypeId": 5,
+"description": "Legislation"
+},
+"description": "Separate Chapters",
+"active": true
+},
+"productStatusType": "ACTIVE",
+"activeTimestamp": "2026-09-08T21:02:26Z",
+"inactiveTimestamp": "9999-12-31T06:00:00Z",
+"author": null,
+"customIdentifier": "CH29-2026"
+}
+]

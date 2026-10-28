@@ -628,6 +628,7 @@ documented open-data APIs (BOE, Rechtspraak, RIS). Probed 20 and 21 October
 | Collector | Host | Kind | Wrapped | Note |
 |---|---|---|---|---|
 | au_debates | www.openaustralia.org.au | scraper | yes | allowed |
+| prov_collect sk (src/ingest/prov_sk.py, 28 October 2026) | www.legassembly.sk.ca (/legislative-business/bills/, the Progress of Bills PDF it links); publications.saskatchewan.ca/api/v1/ (categories 1560 and 1595, product lists, products, format downloads) | scraper (the public JSON API Publications Saskatchewan's own pages call, no key) | yes (prov_fetch.Context) | robots.txt 404 on both (no rules); each host spaced 2 s (prov_sk.HOSTS). Bill and chapter texts are read to classify only; the King's Printer's terms speak of "personal use" for Freelaw, flagged for Chris |
 | au_division_brief | data.openaustralia.org.au | API | no | API only (au_rollcalls.make_client) |
 | au_schedule | handbookapi.aph.gov.au, api.prod.legislation.gov.au | API | no | |
 | bo_questions | apisi.senado.gob.bo, diputados.gob.bo/wp-json | scraper | yes | allowed |

@@ -1,0 +1,61 @@
+{
+"categoryId": 1595,
+"parentCategoryId": null,
+"nameEnglish": "Acts (Separate Chapters)",
+"nameFrench": null,
+"productSortOrder": "SKU_AZ",
+"categorySortOrder": "NAME_ZA",
+"agencyId": 47,
+"childCategories": [
+{
+"categoryId": 6825,
+"parentCategoryId": 1595,
+"nameEnglish": "2026 New Public Acts",
+"nameFrench": null,
+"productSortOrder": "SKU_AZ",
+"categorySortOrder": "NAME_AZ",
+"agencyId": 47,
+"childCategories": [],
+"active": true,
+"productCount": 9
+},
+{
+"categoryId": 6826,
+"parentCategoryId": 1595,
+"nameEnglish": "2026 Amending, Repealing and Temporary Public Acts",
+"nameFrench": null,
+"productSortOrder": "SKU_AZ",
+"categorySortOrder": "NAME_AZ",
+"agencyId": 47,
+"childCategories": [],
+"active": true,
+"productCount": 22
+},
+{
+"categoryId": 6403,
+"parentCategoryId": 1595,
+"nameEnglish": "2025 New Public Acts",
+"nameFrench": null,
+"productSortOrder": "SKU_AZ",
+"categorySortOrder": "NAME_AZ",
+"agencyId": 47,
+"childCategories": [],
+"active": true,
+"productCount": 7
+},
+{
+"categoryId": 6404,
+"parentCategoryId": 1595,
+"nameEnglish": "2025 Amending, Repealing and Temporary Public Acts",
+"nameFrench": null,
+"productSortOrder": "SKU_AZ",
+"categorySortOrder": "NAME_AZ",
+"agencyId": 47,
+"childCategories": [],
+"active": true,
+"productCount": 20
+}
+],
+"active": true,
+"productCount": 3709
+}
