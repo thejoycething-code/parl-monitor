@@ -66,6 +66,12 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
     echo "  [gap] the communities and regions step failed (exit $r); last week's documents stand"
   fi
+# The Senate's sitting senators (tools/be_senators.py, 28 October 2026), for
+# the member cards and their portraits: the Dutch Wikipedia's list of the
+# 2024-2029 Senate keyed by Wikidata item (www.senate.be refuses programs).
+# Three requests. A roster not read keeps last week's senators: a [gap] line,
+# never the run's.
+  python3 tools/be_senators.py || echo "  [gap] the Senate roster step failed; last week's senators stand"
 # Forward regional agendas (tools/regional_agenda_step.sh, 16 October 2026):
 # the regional parliaments' upcoming plenary and committee agendas, orders of
 # the day and session calendars into regional_agenda, for the countdown. At

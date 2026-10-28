@@ -158,7 +158,7 @@ round only, not on a partner page.
 | France Sénat | `senat.fr/senimg/{slug}_carre.jpg` | https://www.senat.fr/mentions-legales.html | "Les autres contenus sont couverts par le droit d'auteur." | allowed | **Not allowed** | |
 | Netherlands Tweede Kamer | gegevensmagazijn OData `Persoon({Id})/resource` (some persons only); the store keys members by that Id | https://www.tweedekamer.nl/applicaties/disclaimer | "mogen worden gebruikt door derden onder de CC-BY-NC 4.0 licentie" | gegevensmagazijn robots.txt answers 500; the OData API is a documented API (`src/robots_guard.DOCUMENTED_APIS`, docs/robots-runtime.md), fetched as the collectors fetch it | OK internal-only (CC BY-NC 4.0); **enabled 12 Oct 2026** | "Tweede Kamer (CC BY-NC 4.0; non-commercial use)" |
 | Belgium Chamber | WAF refused every request | none read | none | refused | Used, licence unclear (12 Oct 2026) | |
-| Belgium Senate | senate.be | gallery credit line only | "Copyright : Guy Goossens - Sénat de Belgique" | allowed | OK internal-only (press use, credited) | as quoted |
+| Belgium Senate | senate.be | gallery credit line only | "Copyright : Guy Goossens - Sénat de Belgique" | allowed when read; since 28 Oct 2026 a Cloudflare challenge on every request | OK internal-only (press use, credited); signed by Chris 28 Oct 2026, but unreachable: Wikimedia Commons instead (below) | as quoted |
 | Austria Parlament | `parlament.gv.at/dokument/bild/{n}/{n}_384.jpg`, named on the member's page `/person/{PAD}` (checked 12 Oct 2026) | https://www.parlament.gv.at/services/hilfe/nutzungsbedingungen/ | "ausschließlich für folgende Zwecke" (reporting, political education, private use) | allowed | OK internal-only; CC BY 4.0 is the data only; **enabled 12 Oct 2026** | "Parlamentsdirektion (official portrait; non-commercial informational use)" |
 | Switzerland | `parlament.ch/SiteCollectionImages/profil/portrait-260/{PersonNumber}.jpg` (checked 12 Oct 2026) | https://www.parlament.ch/de/services/mediathek/fotos-nutzungsbedingungen | commercial use "ohne vorgängige schriftliche Genehmigung ... untersagt" | allowed | OK internal-only; **enabled 12 Oct 2026** | "Parlamentsdienste / ParlCH (official portrait; non-commercial use)" |
 | Poland Sejm | `api.sejm.gov.pl/sejm/term10/MP/{id}/photo` (checked 12 Oct 2026; https://api.sejm.gov.pl/) | none found (API docs carry no licence) | none | api: none (404); sejm.gov.pl shows a CAPTCHA | Used, licence unclear (12 Oct 2026) | |
@@ -320,8 +320,9 @@ as Spain's GP or France's EPR). A person can add one with its source.
 ## Waiting on Chris
 
 1. **Internal-only countries**: decided 12 October 2026 for Italy, the
-   Netherlands, Austria and Switzerland (above). Still open: the Belgian
-   Senate (not on a vote page) and the Canadian provinces if the CA pages
+   Netherlands, Austria and Switzerland (above). The Belgian Senate was
+   signed "yes" on 28 October 2026, but its site refuses programs (above), so
+   its senators' cards use Wikimedia Commons. Still open: the Canadian provinces if the CA pages
    ever get portraits (Alberta bans party-political use). Italy and Spain
    need the member id stored before their photos can be found.
 2. **Unclear countries**: decided 12 October 2026 ("use the photos anyway
@@ -368,6 +369,7 @@ October 2026.
 | Italy | Camera | `it_members.camera_id` (now stored) to `documenti.camera.it/_dati/leg19/.../d{id}.jpg` | https://comunicazione.camera.it/policy/avvisolegale | OK internal-only | "Fonte: Camera dei deputati" |
 | Switzerland | both councils | `portrait-260/{PersonIdCode}.jpg`: the code equals the PersonNumber only for members elected since about 2019, so src/portraits.py found 22 of 150; the documented OData gives every code | as above | OK internal-only | as above |
 | Belgium | Chamber | `lachambre.be/site/wwwroot/images/cv/PERSON_ID_56/{key}.jpg` (the Chamber now answers us; robots.txt Crawl-delay 5 honoured) | none found | Used, licence unclear (12 Oct 2026) | "Chambre des représentants / Kamer (official portrait)" |
+| Belgium | Senate (since 28 October 2026) | the senator's Wikidata item (`be_senators.senator_key`, tools/be_senators.py) names its P18 file on Wikimedia Commons; www.senate.be answers programs with a Cloudflare challenge, so the Senate's own portraits (internal use signed by Chris on 28 October 2026) are not read | https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia | OK with attribution (free licences only, each photo's own) | each photo's author and licence |
 | Argentina | Senado | `senado.gob.ar/bundles/senadosenadores/images/fsenaG/{id}.gif` | none found | Used, licence unclear (12 Oct 2026) | "Honorable Senado de la Nación (official portrait)" |
 | Peru | Diputados and Senado | the member's page (the store's link) `og:image` | as above | Used, licence unclear (12 Oct 2026) | as above |
 | Bolivia | Senado | `apisi.senado.gob.bo/page/senadores` gives `foto_perfil` by the API's id (the store's source_id) | none found | Used, licence unclear (12 Oct 2026) | "Cámara de Senadores de Bolivia (official portrait)" |
