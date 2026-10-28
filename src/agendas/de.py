@@ -71,7 +71,8 @@ Bundesrat already come from DIP (src/secondary_leg_sources/de.py).
 
 Refs are BT-Drucksache numbers ('21/8412'). No store table is keyed by them
 (de_vorgaenge is keyed by DIP's Vorgang id), so BILLS is None and a point is
-on our ground by its own words; config/watchlist-de.yaml is empty.
+on our ground by its own words; config/watchlist-de.yaml is keyed by
+Vorgang id and poll id, never by Drucksache, so it does not reach points.
 """
 
 from __future__ import annotations

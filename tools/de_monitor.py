@@ -265,8 +265,48 @@ def ours(conn, table, datecol, limit=None):
         if "no such table" not in str(exc):
             raise
         return []
+    got = watched(conn, table)
+    if got:
+        rows = sorted(list(rows) + got, reverse=True,
+                      key=lambda r: (99 if r["triage_score"] is None else r["triage_score"],
+                                     r[datecol] or ""))
     rows = reviewed(table, rows)
     return rows[:limit] if limit else rows
+
+
+WATCH_KEYS = {"de_vorgaenge": "vorgang_id", "de_divisions": "vote_id"}
+
+
+def watched(conn, table, wl=None):
+    """Watched rows the store gave no area (config/watchlist-de.yaml, keyed
+    by DIP Vorgang id and poll id, seeded 28 October 2026), as dicts carrying
+    the entry's areas, so a watched bill whose title no German term matches
+    still reaches the edition. Rows with areas of their own come through
+    ours() already, with those areas."""
+    col = WATCH_KEYS.get(table)
+    if col is None:
+        return []
+    if wl is None:
+        from src import latam
+        wl = latam.watchlist("de")
+    if not wl:
+        return []
+    keys = list(wl)
+    sql = ("SELECT * FROM {0} WHERE (areas IS NULL OR areas = '[]') AND {1} AND "
+           "CAST({2} AS TEXT) IN ({3})".format(table, degate.SHOWN_SQL, col,
+                                               ",".join("?" * len(keys))))
+    try:
+        found = conn.execute(sql, keys).fetchall()
+    except sqlite3.OperationalError as exc:
+        if "no such table" not in str(exc):
+            raise
+        return []
+    out = []
+    for r in found:
+        areas = sorted({int(a) for a in (wl[str(r[col])].get("areas") or [])})
+        if areas:
+            out.append(dict(r, areas=json.dumps(areas)))
+    return out
 
 
 def fraktion_split(conn, vote_id):
@@ -310,14 +350,19 @@ def divisions(conn, bundestag=True):
     """
     test = "=" if bundestag else "!="
     try:
-        return reviewed("de_divisions", conn.execute(
+        rows = conn.execute(
             "SELECT * FROM de_divisions WHERE parliament {0} ? AND areas "
             "IS NOT NULL AND areas != '[]' AND {1} ORDER BY date DESC".format(
-                test, degate.SHOWN_SQL), (BUNDESTAG,)).fetchall())
+                test, degate.SHOWN_SQL), (BUNDESTAG,)).fetchall()
     except sqlite3.OperationalError as exc:
         if "no such table" not in str(exc):
             raise           # see ours(): a swallowed query bug reads as calm
         return []
+    got = [r for r in watched(conn, "de_divisions")
+           if (str(r["parliament"]) == BUNDESTAG) == bundestag]
+    if got:
+        rows = sorted(list(rows) + got, key=lambda r: r["date"] or "", reverse=True)
+    return reviewed("de_divisions", rows)
 
 
 # WHERE A VORGANG HAS GOT TO, and therefore whether it is still worth a
