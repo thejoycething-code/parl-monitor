@@ -334,27 +334,36 @@ def _foot(data):
             'plenaries is simply not a sitting.</p>')
 
 
-def build(site_dir, conn, today=None):
-    from src import brand, home_page
-    data = calendar_data(conn, today)
-    key = "".join('<span><i style="{0}"></i>{1}</span>'.format(s, e(t)) for s, t in (
-        ("background:#5b3fa0", "Sits (confirmed)"), ("background:#5b3fa0;opacity:.38", "Expected to sit"),
-        ("background:#DDE2EA", "Recess"), ("background:repeating-linear-gradient(135deg,#fff 0 3px,#C9CED6 3px 5px)", "Non-sitting day"),
-        ("background:#F7F9FC;border:1px solid #E3E8F0", "Not sitting"),
-        ("background:repeating-linear-gradient(90deg,#fff 0 2px,#E3E8F0 2px 4px)", "No list published yet"),
-        ("box-shadow:inset 0 0 0 2px #d93025", "Today")))
-    page = ("<!doctype html><html lang=\"en-GB\"><head><meta charset=\"utf-8\">"
+KEY = (("background:#5b3fa0", "Sits (confirmed)"), ("background:#5b3fa0;opacity:.38", "Expected to sit"),
+       ("background:#DDE2EA", "Recess"), ("background:repeating-linear-gradient(135deg,#fff 0 3px,#C9CED6 3px 5px)", "Non-sitting day"),
+       ("background:#F7F9FC;border:1px solid #E3E8F0", "Not sitting"),
+       ("background:repeating-linear-gradient(90deg,#fff 0 2px,#E3E8F0 2px 4px)", "No list published yet"),
+       ("box-shadow:inset 0 0 0 2px #d93025", "Today"))
+
+
+def page_html(data, eyebrow, foot, key=KEY):
+    """The page for any calendar_data()-shaped data: the UK's, and each
+    country edition's (src/country_sittings_page.py, 28 October 2026)."""
+    from src import brand
+    keys = "".join('<span><i style="{0}"></i>{1}</span>'.format(s, e(t)) for s, t in key)
+    return ("<!doctype html><html lang=\"en-GB\"><head><meta charset=\"utf-8\">"
             "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Sitting calendar · CitizenGO staff</title>"
             "<link href=\"https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap\" rel=\"stylesheet\">"
             "<style>body{font-family:Roboto,-apple-system,'Segoe UI',sans-serif;color:#20242a;margin:0}/*__BRAND_CSS__*/" + CSS + "</style></head><body>" +
-            brand.header("Sitting calendar · five legislatures", "When each legislature sits") +
+            brand.header(eyebrow, "When each legislature sits") +
             '<div class="sc-legs" id="sc-legs"></div>'
             '<div class="sc-panel"><h3>The next four months <span class="sc-s" id="sc-range"></span></h3>'
-            '<div class="sc-scroll" id="sc-grid"></div><div class="sc-key">' + key + '</div><div id="sc-detail" class="sc-s">'
+            '<div class="sc-scroll" id="sc-grid"></div><div class="sc-key">' + keys + '</div><div id="sc-detail" class="sc-s">'
             'Click a day for its details.</div></div>'
-            '<div class="sc-panel"><h3>Recesses ahead</h3><div id="sc-rec"></div></div>' + _foot(data) +
+            '<div class="sc-panel"><h3>Recesses ahead</h3><div id="sc-rec"></div></div>' + foot +
             "<noscript><p class=\"sc-foot\">The calendar is drawn in the browser from today's date and needs JavaScript.</p></noscript>"
             "<script>window.SC = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + ";\n" + JS + "</script></body></html>")
+
+
+def build(site_dir, conn, today=None):
+    from src import brand, home_page
+    data = calendar_data(conn, today)
+    page = page_html(data, "Sitting calendar · five legislatures", _foot(data))
     path = os.path.join(site_dir, "sittings.html")
     with open(path, "w", encoding="utf-8") as handle:
         handle.write(home_page.wrap(brand.inject(page), "sittings.html"))
