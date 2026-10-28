@@ -178,6 +178,10 @@ DOCUMENTED_APIS = (
     # above; nl.wikipedia.org/robots.txt disallows /w/ to crawlers of rendered
     # pages. Only api.php.
     "https://nl.wikipedia.org/w/api.php",
+    # The English Wikipedia's Action API, for riding results before 2004 (28
+    # October 2026: Chris approved Wikipedia for them; tools/pull_ca_wiki_history.py).
+    # The same documented API and etiquette; only api.php.
+    "https://en.wikipedia.org/w/api.php",
     "https://api.github.com/",
     "https://raw.githubusercontent.com/",
     "https://parliamentary-monitor.vercel.app/",

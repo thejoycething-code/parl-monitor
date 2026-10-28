@@ -278,6 +278,11 @@ jobs:
         # page's history. One index read a week once the store has it.
         if: always() && steps.fetch.outcome == 'success'
         run: python3 tools/pull_ca_seat_results.py | tee /tmp/ca-seat-results.log
+      - name: Riding results before 2004 (English Wikipedia's API; once, when none is held)
+        # 28 October 2026 (tools/pull_ca_wiki_history.py): never overwrites an
+        # official row; a disagreement with one is a gap.
+        if: always() && steps.fetch.outcome == 'success'
+        run: python3 tools/pull_ca_wiki_history.py --if-empty | tee /tmp/ca-seat-wiki.log
 
       # --- The backfill, only when dispatched with backfill=true -----------
       # AFTER the weekly steps, deliberately: the backfill reads what is
