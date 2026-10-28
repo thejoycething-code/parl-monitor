@@ -213,6 +213,17 @@ exception is Christopher's decision (as for business.senedd.wales and
 www.gov.wales), and probing with one would be working around the block
 before anyone has agreed to.
 
+**28 October 2026: the exception is authorised.** Chris chose "a per-host
+user-agent exception" on the decisions page (`config/decisions-es.yaml`
+`senado-access`), and `www.senado.es` is now the third entry in
+`src/http.py`'s `host_user_agents`, on the same terms as the two Welsh hosts:
+that one host only (the Congreso keeps the honest UA), GET, public pages, no
+login, the normal throttle and the breaker. Not yet probed under the new UA:
+this sandbox's proxy refuses the host, so the first request from the Mini is
+the test. If Akamai blocks by address rather than by UA, the 403s will
+continue, the breaker will close the host after three, and option (c) is what
+remains. No Senado collector exists yet; build it for the XVI (23 December).
+
 How much it matters: the Senado's decisions reach the Congreso floor. The
 XV Congreso voted **249 times on "Enmiendas del Senado"**, and a Senate veto
 must be lifted in the Congreso, so the outcome of every bill is visible from

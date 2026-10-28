@@ -782,7 +782,13 @@ class HttpClient:
         #   * www.gov.wales (2026-08-22): CloudFront blocks every non-browser
         #     UA (our honest UA and bare curl both 403) and it is the only
         #     source for Welsh Government consultations.
-        # Data on both is public with no login; requests stay throttled at
+        #   * www.senado.es (2026-10-28): Akamai answers 403 to our honest UA
+        #     and bare curl on every URL, from the laptop and GitHub's runners
+        #     alike (docs/spain-scope.md), and the open-data office has not
+        #     replied since 9 October. Chris chose "a per-host user-agent
+        #     exception" on the 28 October decisions page (decisions-es.yaml
+        #     senado-access). It is the only source for senators' votes.
+        # Data on all three is public with no login; requests stay throttled at
         # the normal per-host rate.
         _browser_ua = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
                        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127 "
@@ -790,6 +796,7 @@ class HttpClient:
         self.host_user_agents = {
             "business.senedd.wales": _browser_ua,
             "www.gov.wales": _browser_ua,
+            "www.senado.es": _browser_ua,
         }
         self.archive_date = archive_date  # e.g. "2026-08-01"; None -> today at write time
         self.default_timeout = default_timeout
