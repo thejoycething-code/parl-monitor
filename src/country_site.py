@@ -251,6 +251,8 @@ def edition(code):
         tools.append(("✉", "Consultations", base + "consultations.html", None, False))
     if _has(code, "sittings.html"):              # 28 October 2026 (src/country_sittings_page.py)
         tools.append(("▥", "Sitting calendar", base + "sittings.html", None, False))
+    if _has(code, "courts.html"):                # 28 October 2026 (src/country_courts_page.py)
+        tools.append(("⚖", "Courts", base + "courts.html", None, False))
     if _has(code, "petitions.html"):
         tools.append(("✎", "Petitions", base + "petitions.html", None, False))
     if _has(code, "questions.html"):
@@ -294,6 +296,8 @@ def country_active(ed, rest):
         return _tool(ed, "Consultations")
     if rest == "sittings.html":
         return _tool(ed, "Sitting calendar")
+    if rest == "courts.html":
+        return _tool(ed, "Courts")
     if rest == "questions.html":
         return _tool(ed, "Questions and answers")
     if rest.startswith("5ca-") or rest == "5ca.html":
@@ -1098,6 +1102,12 @@ def build_edition(site_dir, conn, code, today, labels, sidecar=None, snap_dir=No
     except Exception:                                       # noqa: BLE001
         traceback.print_exc()
         gaps.append("{0}: sitting calendar failed".format(code))
+    try:
+        from src import country_courts_page
+        files_bills += country_courts_page.write(site_dir, code, name_of(code), conn, labels, today)
+    except Exception:                                       # noqa: BLE001
+        traceback.print_exc()
+        gaps.append("{0}: courts page failed".format(code))
     try:
         ref = country_pages.build(site_dir, conn, code, today, labels, items,
                                   gathered(conn, code, today, gaps, cache), editions_dir)

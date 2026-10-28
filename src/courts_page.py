@@ -277,6 +277,35 @@ JS = r"""
 """
 
 
+def page_html(data, eyebrow, side, groups=GROUPS, counts=None, empty="No court case on our issues is stored yet."):
+    """The page for any rows()-shaped data (r["ar"] already a string): the UK's,
+    and each country edition's (src/country_courts_page.py, 28 October 2026).
+    `side` is the right-hand panels, the closing div and the notes below."""
+    from src import brand
+    counts = counts or [("", len(data), "cases on our issues")] + [
+        (k, sum(1 for r in data if r["k"] == k), w) for k, w in (
+            ("judgment", "judgments"), ("pending", "pending in the Supreme Court"), ("pta", "permission to appeal"))]
+    issues = sorted({a.strip() for r in data for a in r["ar"].split(",") if a.strip()})
+    years = sorted({str(r["d"])[:4] for r in data}, reverse=True)
+    present = {r["c"] for r in data}
+    newest = max((r["d"] for r in data if r["k"] == "judgment"), default=None)
+    return ("<!doctype html><html lang=\"en-GB\"><head><meta charset=\"utf-8\">"
+            "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Courts and judgments · CitizenGO staff</title>"
+            "<link href=\"https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap\" rel=\"stylesheet\">"
+            "<style>body{font-family:Roboto,-apple-system,'Segoe UI',sans-serif;color:#20242a;margin:0}/*__BRAND_CSS__*/" + CSS + "</style></head><body>" +
+            brand.header(eyebrow + (" · latest judgment " + e(_day(newest)) if newest else ""), "Courts and judgments") +
+            '<div class="ct-kpis" id="ct-kpis">' + "".join('<button data-k="{0}"><b>{1}</b><span>{2}</span></button>'.format(k, n, e(w)) for k, n, w in counts) + '</div>'
+            '<div class="ct-bar"><div class="ct-seg" id="ct-court"><button data-v="" class="on">All courts</button>' + "".join(
+                '<button data-v="{0}"{1}>{2}</button>'.format(s, "" if s in present else ' title="Nothing on our issues stored yet"', e(l)) for s, l in groups) + '</div>'
+            '<select id="ct-area" aria-label="Issue"><option value="">All issues</option>' + "".join('<option>{0}</option>'.format(e(a)) for a in issues) + '</select>'
+            '<select id="ct-year" aria-label="Year"><option value="">All years</option>' + "".join('<option>{0}</option>'.format(e(y)) for y in years) + '</select>'
+            '<input id="ct-q" type="search" placeholder="Find a case, citation or word" aria-label="Find a case"><span class="ct-s" id="ct-count"></span></div>'
+            '<div class="ct-grid"><div class="ct-list" id="ct-list"></div><div class="ct-side">'
+            + side +
+            "<script>window.CT = " + json.dumps({"rows": data, "empty": empty},
+                                               ensure_ascii=False, separators=(",", ":")) + ";\n" + JS + "</script></body></html>")
+
+
 def build(site_dir, conn, area_labels=None, today=None):
     from src import brand, home_page, loose
     today = today or datetime.date.today()
@@ -286,31 +315,12 @@ def build(site_dir, conn, area_labels=None, today=None):
     for r in data:
         r["ar"] = ", ".join(str(labels.get(a, a)) for a in r.pop("a"))
     t = today.isoformat()
-    counts = [("", len(data), "cases on our issues")] + [
-        (k, sum(1 for r in data if r["k"] == k), w) for k, w in (
-            ("judgment", "judgments"), ("pending", "pending in the Supreme Court"), ("pta", "permission to appeal"))]
     coming = sorted(((r.get("due") or r.get("hs"), r) for r in data
                      if r["k"] == "pending" and max(r.get("due") or "", r.get("hs") or "") >= t), key=lambda x: x[0])
     cal = "".join('<div><span class="d">{0}</span><span><a href="{1}" target="_blank" rel="noopener">{2}</a><br><span class="ct-s">{3}</span></span></div>'.format(
         e(_day(d)[:-5]), e(r["u2"] if r.get("u2") else r["u"]), e(r["t"]), "Judgment hand-down" if r.get("due") == d else "Hearing")
         for d, r in coming[:8] if d) or '<p class="ct-empty">No Supreme Court hearing or hand-down on our issues is listed.</p>'
-    issues = sorted({a.strip() for r in data for a in r["ar"].split(",") if a.strip()})
-    years = sorted({str(r["d"])[:4] for r in data}, reverse=True)
-    present = {r["c"] for r in data}
-    newest = max((r["d"] for r in data if r["k"] == "judgment"), default=None)
-    page = ("<!doctype html><html lang=\"en-GB\"><head><meta charset=\"utf-8\">"
-            "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Courts and judgments · CitizenGO staff</title>"
-            "<link href=\"https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap\" rel=\"stylesheet\">"
-            "<style>body{font-family:Roboto,-apple-system,'Segoe UI',sans-serif;color:#20242a;margin:0}/*__BRAND_CSS__*/" + CSS + "</style></head><body>" +
-            brand.header("Courts" + (" · latest judgment " + e(_day(newest)) if newest else ""), "Courts and judgments") +
-            '<div class="ct-kpis" id="ct-kpis">' + "".join('<button data-k="{0}"><b>{1}</b><span>{2}</span></button>'.format(k, n, e(w)) for k, n, w in counts) + '</div>'
-            '<div class="ct-bar"><div class="ct-seg" id="ct-court"><button data-v="" class="on">All courts</button>' + "".join(
-                '<button data-v="{0}"{1}>{2}</button>'.format(s, "" if s in present else ' title="Nothing on our issues stored yet"', e(l)) for s, l in GROUPS) + '</div>'
-            '<select id="ct-area" aria-label="Issue"><option value="">All issues</option>' + "".join('<option>{0}</option>'.format(e(a)) for a in issues) + '</select>'
-            '<select id="ct-year" aria-label="Year"><option value="">All years</option>' + "".join('<option>{0}</option>'.format(e(y)) for y in years) + '</select>'
-            '<input id="ct-q" type="search" placeholder="Find a case, citation or word" aria-label="Find a case"><span class="ct-s" id="ct-count"></span></div>'
-            '<div class="ct-grid"><div class="ct-list" id="ct-list"></div><div class="ct-side">'
-            '<div class="ct-panel"><h3>Coming up in the Supreme Court</h3><div class="ct-cal">' + cal + '</div><p class="ct-s" style="margin:.6rem 0 0">'
+    page = page_html(data, "Courts", ('<div class="ct-panel"><h3>Coming up in the Supreme Court</h3><div class="ct-cal">' + cal + '</div><p class="ct-s" style="margin:.6rem 0 0">'
             'Hearings and hand-downs from the Court\'s hearing list and future judgments page.</p></div>'
             '<div class="ct-panel"><h3>What is here</h3><p class="ct-s" style="margin:0">'
             '<b>Judgments</b>: judgments on our issues the weekly sweep has stored, from the Supreme Court, the Court of Appeal and the High Court '
@@ -324,9 +334,7 @@ def build(site_dir, conn, area_labels=None, today=None):
             'Contains information licensed under the <a href="' + OJL + '" target="_blank" rel="noopener">Open Justice Licence v2.0</a>. '
             'Supreme Court cases from <a href="https://www.supremecourt.uk/" target="_blank" rel="noopener">supremecourt.uk</a>: contains public sector '
             'information licensed under the <a href="' + OGL + '" target="_blank" rel="noopener">Open Government Licence v3.0</a>. '
-            'Migration-only cases are left out, as everywhere on the site.</p>'
-            "<script>window.CT = " + json.dumps({"rows": data, "empty": "No court case on our issues is stored yet."},
-                                               ensure_ascii=False, separators=(",", ":")) + ";\n" + JS + "</script></body></html>")
+            'Migration-only cases are left out, as everywhere on the site.</p>'))
     path = os.path.join(site_dir, "courts.html")
     with open(path, "w", encoding="utf-8") as handle:
         handle.write(home_page.wrap(brand.inject(page), "courts.html"))
