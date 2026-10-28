@@ -26,7 +26,7 @@ drafted: 2026-10-23
 decisions:
 
   # ======================================================================
-  # OPEN: AWAITING CHRIS (draft)
+  # ANSWERED BY CHRIS ON THE DECISIONS PAGE, 28 OCTOBER 2026
   # ======================================================================
 
   - id: edition-readers
@@ -35,7 +35,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Yes, DM to me alone for all" on the decisions page,
+      28 October 2026.
     options:
       - "stay a DM to Chris alone"
       - "add a named campaigner"
@@ -50,7 +55,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-18
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Claude drafts a direction per bill for Chris" on
+      the decisions page, 28 October 2026.
     options:
       - "Claude drafts a direction per bill for Chris"
       - "mark them out of play"
@@ -65,7 +75,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "treat it as a typo" on the decisions page, 28
+      October 2026.
     options:
       - "take it as written"
       - "ask the Senate for permission"
@@ -80,7 +95,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-20
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "dispatch the probe" on the decisions page, 28
+      October 2026.
     options:
       - "dispatch the probe"
       - "leave it as a gap"
@@ -94,7 +114,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-12
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "the PNT formal route" on the decisions page, 28
+      October 2026.
     options:
       - "the PNT formal route"
       - "find an address and email"
@@ -109,7 +134,11 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-12
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "chase once" on the decisions page, 28 October 2026.
     options:
       - "chase once"
       - "wait"
@@ -124,7 +153,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-12
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "wait for the GitHub runner, then the SCJN fallback"
+      on the decisions page, 28 October 2026.
     options:
       - "wait for the GitHub runner, then the SCJN fallback"
       - "a VPN exit (paid, needs Chris)"
@@ -135,10 +169,15 @@ decisions:
   - id: taxonomy-native-read
     decision: "Who reads the Spanish (Mexico) term list as a native speaker, using the review pack of 20 October?"
     about: "términos"
-    owner: null
+    owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Leave the lists as approved" on the decisions page,
+      28 October 2026.
     options:
       - "send the review pack to the country's campaign lead"
       - "Chris reads it himself"

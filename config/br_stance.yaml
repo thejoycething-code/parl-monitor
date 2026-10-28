@@ -349,7 +349,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-11"
 
   - key: "camara-543252-60"
-    status: needs_reading
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     title: "Aprovado o Parecer com o seguinte resultado: 35 votos \"Sim\", 15 votos \"Não\". Quórum de votação: 50 votos, apresentou voto em separado o Deputado Bacelar."
     "on": "Dá nova redação ao caput do art. 5º da Constituição Federal."
     dated: "2024-11-27"
@@ -360,8 +362,11 @@ divisions:
     result: "approved; Sim 35, Não 15"
     lobbies: "Sim: PL 12, UNIÃO 8, REPUBLICANOS 4, PSD 4, MDB 3, PODE 2, NOVO 1, PT 1. Não: PT 6, PCdoB 2, PSOL 2, UNIÃO 1, PV 1, MDB 1, PSD 1, AVANTE 1"
     vote_kind: "other"
-    read_first: "The kind of vote could not be read from its wording ('Aprovado o Parecer com o seguinte resultado: 35 votos \"Sim\", 15 votos \"Não\". Quórum de votação: 50 votos, apresentou vot'): read the question put, then write yea/nay."
-    reasoning: "Area 1 (abortion). Nothing proposed."
+    yea: 2
+    why_yea: "Voted Sim in the CCJC to approve the favourable report on PEC 164/2012 (the right to life from conception in art. 5), with CitizenGO's position."
+    nay: -2
+    why_nay: "Voted Não against the favourable report on PEC 164/2012 (the right to life from conception in art. 5), against CitizenGO's position."
+    reasoning: "Area 1 (abortion). The CCJC vote of 27 November 2024 on the rapporteur's report finding PEC 164/2012 admissible (35-15): Sim approved the report and moved the amendment on, so Sim is with us. Written by Claude at Chris's request (decisions page, 28 October 2026: \"Claude writes it for me\")."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-11"
 
   # --- drafted 2026-10-23 by tools/country_5ca.py (rules, no AI) ---

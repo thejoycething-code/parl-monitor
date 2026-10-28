@@ -68,6 +68,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import db, intel, prov_names as pn, prov_store as ps, stance  # noqa: E402
+from src import core_votes as cv  # noqa: E402
 from src import readings5ca as r5  # noqa: E402
 
 STANCE_PATH = os.path.join(ROOT, "config", "prov_stance.yaml")
@@ -232,6 +233,9 @@ def build_rows(conn, prov, area, entries, bill_entries, amendments=None, party_c
             if s is not None:
                 r["scored"].append((s, d["date"], label, kind))
                 r["lines"].append("{0} [{1:+d}: {2}]".format(label, s, " ".join((why or "").split())[:120]))
+                rule = cv.match(cv.load(), "prov", area, key=d["division_key"]) if s < 0 else None
+                if rule:
+                    cv.hit(r.setdefault("core", {}), rule, label)
             else:
                 r["lines"].append("{0} [{1}]".format(label, not_placed(entry)))
         for key in members:
@@ -276,6 +280,12 @@ def build_rows(conn, prov, area, entries, bill_entries, amendments=None, party_c
                 comments.insert(0, "CAPPED at +: no Yea/Nay on the latest signed recorded division ({0}). ++ "
                                    "means 'will vote with us'; a member who missed it is the contact "
                                    "list.".format(latest["division_key"]))
+        # Chris's disqualifying votes (src/core_votes.py, 27 October 2026): a
+        # vote for Quebec's Bill 52 (medical aid in dying) caps at +.
+        column, note = cv.apply(column, r.get("core"))
+        if note:
+            capped = True
+            comments.insert(0, note)
         if conflict:
             comments.insert(0, "MIXED RECORD: directional evidence on both sides -- read the acts")
         auto = bool(decided) and decided[3] == r5.AUTO_KIND

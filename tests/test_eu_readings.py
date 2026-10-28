@@ -27,6 +27,9 @@ SIGNED_BY_CHRISTOPHER = {
     "MTG-PL-2026-07-09-DEC-195778", "MTG-PL-2026-09-17-DEC-196806",
     "MTG-PL-2026-09-17-DEC-196809", "MTG-PL-2026-07-08-DEC-195637",
     "MTG-PL-2026-07-08-DEC-195627", "MTG-PL-2026-07-08-DEC-195626",
+    # 28 October 2026, decisions page: "sign the whole-text vote only" on the
+    # Islamist entryism resolution (its 101 other roll calls are not placeable).
+    "MTG-PL-2026-10-08-DEC-198051",
 }
 
 

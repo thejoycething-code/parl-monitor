@@ -33,6 +33,7 @@ BASE = {"id", "decision", "about", "owner", "decide_by", "opened", "status"}
 KEYS = BASE | {"decided_on", "outcome"} | set(decisions.DRAFT_KEYS)
 TODAY = datetime.date(2026, 10, 26)
 REVIEW = os.path.join(ROOT, "docs", "decisions-review-2026-10-23.md")
+ANSWERED = datetime.date(2026, 10, 28)
 
 
 def _path(cc):
@@ -67,7 +68,10 @@ def _check_entry(test, cc, d):
         test.assertEqual(d["owner"], "Christopher", (cc, d["id"]))
         test.assertTrue(d.get("outcome"), (cc, d["id"]))
         test.assertGreaterEqual(_date(d["decided_on"]), opened, (cc, d["id"]))
-        test.assertLessEqual(_date(d["decided_on"]), datetime.date(2026, 10, 23), (cc, d["id"]))
+        # Drafted from the record by 23 October; answered by Chris on the
+        # decisions page on 28 October (those carry draft: false).
+        last = ANSWERED if d.get("draft") is False else datetime.date(2026, 10, 23)
+        test.assertLessEqual(_date(d["decided_on"]), last, (cc, d["id"]))
 
 
 class DraftLogTests(unittest.TestCase):
@@ -77,7 +81,8 @@ class DraftLogTests(unittest.TestCase):
             with self.subTest(cc=cc):
                 log = decisions.load(_path(cc))
                 self.assertGreater(len(log), 0)
-                self.assertTrue(any(d["status"] == "open" for d in log))
+                # Chris answered every open question on 28 October 2026.
+                self.assertFalse(any(d["status"] == "open" for d in log))
                 with open(_path(cc), encoding="utf-8") as h:
                     raw = yaml.safe_load(h)
                 for d in raw["decisions"]:
@@ -98,7 +103,12 @@ class DraftLogTests(unittest.TestCase):
                 cfg = yaml.safe_load(text)
                 self.assertIs(cfg["draft"], True)
                 self.assertTrue(decisions.meta(_path(cc))["draft"])
-                self.assertTrue(all(d.get("draft") for d in decisions.load(_path(cc))))
+                for d in decisions.load(_path(cc)):
+                    if d.get("draft") is False:      # answered by Chris, 28 October
+                        self.assertEqual(_date(d["decided_on"]), ANSWERED, d["id"])
+                        self.assertIn("decisions page, 28 October 2026", d["outcome"], d["id"])
+                    else:
+                        self.assertIs(d.get("draft"), True, d["id"])
 
     def test_a_draft_that_claims_to_be_confirmed_is_refused(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -112,8 +122,9 @@ class DraftLogTests(unittest.TestCase):
         for cc in DRAFTS + ("de",):
             with self.subTest(cc=cc):
                 d = next(x for x in decisions.load(_path(cc)) if x["id"] == "edition-readers")
-                self.assertEqual(d["status"], "open")
                 self.assertIn("DM to Chris alone", d["recommended"])
+                self.assertEqual(d["status"], "decided")            # Chris, 28 October 2026
+                self.assertIn("DM to me alone", d["outcome"])
 
     def test_live_logs_are_untouched_in_kind(self):
         """Canada stays confirmed; the UK keeps its own log; Germany's
@@ -128,7 +139,8 @@ class DraftLogTests(unittest.TestCase):
         old = {"verify-german-taxonomy", "schedule-document-window-mode", "apply-for-dip-key"}
         self.assertTrue(old <= {d["id"] for d in de})
         for d in de:
-            self.assertEqual(bool(d.get("draft")), d["id"] not in old, d["id"])
+            answered = _date(d["decided_on"]) == ANSWERED if d.get("decided_on") else False
+            self.assertEqual(bool(d.get("draft")), d["id"] not in old and not answered, d["id"])
         with open(_path("de"), encoding="utf-8") as h:
             raw = yaml.safe_load(h)
         for d in raw["decisions"]:
@@ -146,13 +158,14 @@ class RenderTests(unittest.TestCase):
                 page = home_page._decisions(sec)
                 self.assertIn("DRAFT for Chris&#x27;s review", page.replace("'", "&#x27;"))
                 self.assertIn("nothing here is confirmed", page)
-                self.assertIn("Recommended:", page)
+                self.assertIn("Decided 28 Oct", page)    # every open question answered, 28 October
                 self.assertIn("Decided ", page)        # a draft shows its decided entries at any age
 
     def test_germanys_draft_entries_are_marked_on_its_home(self):
         sec, _ = ch.decisions_section("de", TODAY, [])
         page = home_page._decisions(sec)
-        self.assertIn("Draft: Is DE_RECLASSIFY run once", page)
+        self.assertNotIn("Draft: Is DE_RECLASSIFY run once", page)      # answered 28 October
+        self.assertIn("Is DE_RECLASSIFY run once", page)
         self.assertNotIn("Draft: Who on the German team verifies", page)
         self.assertNotIn("DRAFT for Chris", page)
 
@@ -160,7 +173,7 @@ class RenderTests(unittest.TestCase):
         rows = decisions.collect(decisions.load(_path("de")), [], TODAY.isoformat())
         text = decisions.render(rows)
         self.assertIn("## Decisions needed", text)
-        self.assertNotIn("DE_RECLASSIFY", text)
+        self.assertIn("DE_RECLASSIFY", text)          # answered 28 October, no longer a draft
         self.assertIn("the German weekly also run", text)                 # a live entry stays
         self.assertRegex(text, r"\d+ draft entries await Chris's review")
         whole = decisions.render(decisions.collect(decisions.load(_path("it")), [], TODAY.isoformat()))

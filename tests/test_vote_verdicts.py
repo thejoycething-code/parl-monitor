@@ -47,8 +47,8 @@ class PositionsTests(unittest.TestCase):
     def test_every_area_is_there_and_migration_never_gets_a_verdict(self):
         self.assertEqual(sorted(self.pos["areas"]), list(range(1, 14)))
         self.assertEqual(vv.settled(self.pos, 11), "none")
-        self.assertTrue(self.pos["version"].startswith("2 "))
-        self.assertEqual(self.pos["number"], 2)
+        self.assertTrue(self.pos["version"].startswith("4 "))
+        self.assertEqual(self.pos["number"], 4)
         for a, ar in self.pos["areas"].items():
             self.assertIn(ar["settled"], ("full", "partial", "none"), a)
             self.assertTrue(ar.get("positions"), a)
@@ -75,12 +75,13 @@ class PositionsTests(unittest.TestCase):
         new = {a: [p["text"] for p in ar["positions"] if "positions-2026-10-20" in p["source"]]
                for a, ar in self.pos["areas"].items()}
         self.assertEqual(sorted(a for a, t in new.items() if t), [4, 7, 9, 10, 12])
-        for a in (4, 7, 9, 10, 12):
-            self.assertEqual(self.pos["areas"][a]["changed_in"], 2, a)
+        for a in (4, 7, 10, 12):
+            # Area 7 changed again in version 4 (age-gating, 28 October 2026).
+            self.assertEqual(self.pos["areas"][a]["changed_in"], 4 if a == 7 else 2, a)
             self.assertIn("Christopher, 20 October 2026",
                           [p["signed"] for p in self.pos["areas"][a]["positions"]], a)
-        self.assertEqual({a for a, ar in self.pos["areas"].items() if ar["changed_in"] > 1},
-                         {4, 7, 9, 10, 12})
+        self.assertEqual({a for a, ar in self.pos["areas"].items() if ar["changed_in"] == 2},
+                         {4, 10, 12})
         self.assertEqual([vv.settled(self.pos, a) for a in (4, 7, 9, 10, 12)],
                          ["full", "partial", "full", "full", "full"])
         # Every quote kept: version 1's lines are all still there.
@@ -95,11 +96,41 @@ class PositionsTests(unittest.TestCase):
             self.assertNotIn(gone, nc)
         self.assertIn("Blasphemy laws at home", " ".join(self.pos["areas"][7]["not_covered"]))
 
+    def test_version_3_is_chris_s_rulings_of_11_and_12_october(self):
+        # The general rulings he gave on the country bills, quoted from the
+        # decision files; the children-online ruling is left out (it points
+        # the other way from the signed UK issue on area 6).
+        v3 = {a: [p["text"] for p in ar["positions"] if "country-decisions-2026-10-1" in p["source"]]
+              for a, ar in self.pos["areas"].items()}
+        self.assertEqual(sorted(a for a, t in v3.items() if t), [2, 6, 8, 9])
+        # Area 6 changed again in version 4, when the UK precedent left it.
+        self.assertEqual({a for a, ar in self.pos["areas"].items() if ar["changed_in"] == 3},
+                         {2, 8, 9})
+        self.assertIn("Religious-symbol bans are all with us, veils included.", v3[8])
+        self.assertIn("Smacking bans: against", v3[6])
+        every = " ".join(p["text"] for ar in self.pos["areas"].values() for p in ar["positions"])
+        self.assertNotIn("Children online", every)
+        self.assertEqual(vv.changed_since(self.pos, [6, 7], "2 (20 October 2026)"), [6, 7])
+
+    def test_version_4_is_chris_s_line_against_age_gating(self):
+        # 28 October 2026, decisions page: his answer on children online.
+        a7 = self.pos["areas"][7]
+        self.assertEqual(a7["changed_in"], 4)
+        self.assertTrue(any(p["text"].startswith("We're against age-gating the internet")
+                            and p["signed"] == "Chris, 28 October 2026" for p in a7["positions"]))
+        self.assertEqual(vv.changed_since(self.pos, [6, 7], "3 (27 October 2026)"), [6, 7])
+        # His UK ruling the same night: the under-16 ban precedent is now
+        # against the ban, on area 7, and area 6 no longer carries one.
+        self.assertTrue(any(p["text"].startswith("against an under-16 social media ban")
+                            for p in a7["precedents"]))
+        self.assertFalse(any("social media" in p["text"] for p in self.pos["areas"][6]["precedents"]))
+
     def test_changed_since(self):
         self.assertEqual(vv.version_number("1 (20 October 2026)"), 1)
         self.assertEqual(vv.version_number("?"), 0)
         self.assertEqual(vv.changed_since(self.pos, [1, 9], "1 (20 October 2026)"), [9])
-        self.assertEqual(vv.changed_since(self.pos, [1, 2], "1 (20 October 2026)"), [])
+        self.assertEqual(vv.changed_since(self.pos, [1, 3], "1 (20 October 2026)"), [])
+        self.assertEqual(vv.changed_since(self.pos, [1, 2], "2 (20 October 2026)"), [2])
         self.assertEqual(vv.changed_since(self.pos, [10, 12], self.pos["version"]), [])
 
     def test_ground(self):

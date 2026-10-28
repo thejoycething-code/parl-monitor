@@ -45,7 +45,9 @@ bill_directions:
   # --- 12 October 2026: Chris's bill positions (docs/country-decisions-2026-10-12.md) ---
   - key: "15/122/000006"
     direction: with
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     areas: [7]
     why: "SUMAR bill reforming the Penal Code for free expression, expected to repeal offences such as offending religious sentiments; it widens speech but strips a protection Spanish Christian groups use."
     decided: "Chris, 12 Oct 2026: with us, but for the HazteOir team to confirm."

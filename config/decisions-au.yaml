@@ -26,7 +26,7 @@ drafted: 2026-10-23
 decisions:
 
   # ======================================================================
-  # OPEN: AWAITING CHRIS (draft)
+  # ANSWERED BY CHRIS ON THE DECISIONS PAGE, 28 OCTOBER 2026
   # ======================================================================
 
   - id: edition-readers
@@ -35,7 +35,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Yes, DM to me alone for all" on the decisions page,
+      28 October 2026.
     options:
       - "stay a DM to Chris alone"
       - "add a named campaigner"
@@ -50,7 +55,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "sign as drafted" on the decisions page, 28 October
+      2026.
     options:
       - "sign as drafted"
       - "amend the flagged ones, then sign"
@@ -65,7 +75,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "area 7 only" on the decisions page, 28 October
+      2026.
     options:
       - "add area 8"
       - "area 7 only"
@@ -79,7 +94,11 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "all ours" on the decisions page, 28 October 2026.
     options:
       - "all ours"
       - "children's only"
@@ -93,7 +112,11 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "keep" on the decisions page, 28 October 2026.
     options:
       - "keep"
       - "drop"
@@ -107,7 +130,11 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "accept" on the decisions page, 28 October 2026.
     options:
       - "accept"
       - "amend by Register ID"
@@ -118,10 +145,14 @@ decisions:
   - id: aph-probe-mini
     decision: "Is the aph.gov.au probe run from the Mac Mini (steps written, never run)?"
     about: "aph.gov.au"
-    owner: null
+    owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "run it" on the decisions page, 28 October 2026.
     options:
       - "run it"
       - "drop it; the APH email covers it"
@@ -135,7 +166,11 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "not now" on the decisions page, 28 October 2026.
     options:
       - "request them"
       - "not now"
@@ -149,7 +184,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-13
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "run it once" on the decisions page, 28 October
+      2026.
     options:
       - "run it once"
       - "wait"
@@ -160,10 +200,15 @@ decisions:
   - id: taxonomy-native-read
     decision: "Who reads the Australian (English) term list as a native speaker, using the review pack of 20 October?"
     about: "word list"
-    owner: null
+    owner: Christopher
     decide_by: null
     opened: 2026-10-20
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Leave the lists as approved" on the decisions page,
+      28 October 2026.
     options:
       - "send the review pack to the country's campaign lead"
       - "Chris reads it himself"

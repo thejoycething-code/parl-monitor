@@ -97,6 +97,7 @@ import os
 import re
 import sqlite3
 
+from src import core_votes as cv
 from src import readings5ca as r5
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -1711,6 +1712,15 @@ def automatic_verdicts(conn, cc, config_dir=None):
         return {}
 
 
+def _core_hit(r, cc, area, key, e, s, label):
+    """Note a member's vote that Chris's disqualifying-vote rules cover
+    (src/core_votes.py): their own vote, in the lobby scored against us."""
+    if s is not None and s < 0:
+        rule = cv.match(cv.load(), cc, area, key=key, entry=e)
+        if rule:
+            cv.hit(r.setdefault("core", {}), rule, label)
+
+
 def build_rows(conn, cc, chamber, area, entries, today=None, automatic=None):
     """(rows, divisions listed, the latest decisive division) for one chamber
     and area: src/readings5ca.py's placement over CONFIRMED readings, and
@@ -1773,11 +1783,15 @@ def build_rows(conn, cc, chamber, area, entries, today=None, automatic=None):
                 r["auto"] = True
                 r["scored"].append((s, e.get("dated") or "", label, kind))
                 r["lines"].append("{0} [{1:+d}: {2}]".format(label, s, r5.clip(why, 160)))
+                if not p["derived"]:
+                    _core_hit(r, cc, area, key, e, s, label)
                 continue
             if s is not None:
                 kind = "derived" if p["derived"] else "vote"
                 r["derived"] = r["derived"] or p["derived"]
                 r["scored"].append((s, e.get("dated") or "", label, kind))
+                if not p["derived"]:
+                    _core_hit(r, cc, area, key, e, s, label)
                 r["lines"].append("{0} [{1:+d}: {2}]".format(label, s, r5.clip(why, 120)))
             else:
                 st = r5.status(e)
@@ -1812,6 +1826,13 @@ def build_rows(conn, cc, chamber, area, entries, today=None, automatic=None):
         row = sp.finish_row(pid, r["lines"], r["scored"], WEIGHTS, m.get("name") or r["name"],
                             m.get("party") or r["party"], None, sitting, cap_note=cap, today=today,
                             read=r.get("read"))
+        # Chris's disqualifying votes (src/core_votes.py, 27 October 2026):
+        # a vote to decriminalise abortion fixes --, one for assisted suicide
+        # caps at +, whatever else the member's record holds.
+        column, note = cv.apply(row["column"], r.get("core"))
+        if note:
+            row["column"], row["capped"] = column, True
+            row["comments"].insert(0, note)
         best = None if row["speech_reading"] else r5.place(r["scored"], WEIGHTS)[2]
         if best is not None and best[3] == "automatic":
             row["based_on"] = "AUTOMATIC verdict from our settled positions, {0}".format(best[1][:10])

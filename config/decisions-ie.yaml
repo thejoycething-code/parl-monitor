@@ -26,7 +26,7 @@ drafted: 2026-10-23
 decisions:
 
   # ======================================================================
-  # OPEN: AWAITING CHRIS (draft)
+  # ANSWERED BY CHRIS ON THE DECISIONS PAGE, 28 OCTOBER 2026
   # ======================================================================
 
   - id: edition-readers
@@ -35,7 +35,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Yes, DM to me alone for all" on the decisions page,
+      28 October 2026.
     options:
       - "stay a DM to Chris alone"
       - "add a named campaigner"
@@ -50,7 +55,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "amend the flagged ones, then sign" on the decisions
+      page, 28 October 2026.
     options:
       - "sign as drafted"
       - "amend the flagged ones, then sign"
@@ -65,7 +75,11 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "accept all" on the decisions page, 28 October 2026.
     options:
       - "accept all"
       - "drop the free-speech entries"
@@ -80,7 +94,11 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-20
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "send it" on the decisions page, 28 October 2026.
     options:
       - "send it"
       - "don't send; rely on the agency readers"
@@ -94,7 +112,11 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "all in" on the decisions page, 28 October 2026.
     options:
       - "all in"
       - "baptism barrier only"
@@ -109,7 +131,11 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "ask them" on the decisions page, 28 October 2026.
     options:
       - "ask them"
       - "read it by hand"
@@ -124,7 +150,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "collect, internal use only" on the decisions page,
+      28 October 2026.
     options:
       - "collect, internal use only"
       - "don't collect"
@@ -138,7 +169,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-12
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "run it once" on the decisions page, 28 October
+      2026.
     options:
       - "run it once"
       - "wait for the next taxonomy change"
@@ -149,10 +185,15 @@ decisions:
   - id: taxonomy-native-read
     decision: "Who reads the Irish (English) term list as a native speaker, using the review pack of 20 October?"
     about: "review pack"
-    owner: null
+    owner: Christopher
     decide_by: null
     opened: 2026-10-20
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Leave the lists as approved" on the decisions page,
+      28 October 2026.
     options:
       - "send the review pack to the country's campaign lead"
       - "Chris reads it himself"

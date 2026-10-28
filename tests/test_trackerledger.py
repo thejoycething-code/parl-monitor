@@ -198,6 +198,22 @@ class SignedStanceTests(unittest.TestCase):
         self.assertTrue(any("corrected div:c2052:aye" in x for x in notes))
         self.assertEqual(tl.apply_signed_stances(conn, self.CFG, log=notes.append), 0)   # idempotent
 
+    def test_an_unscored_signed_division_holds_both_lobbies_at_zero(self):
+        # Chris, 28 October 2026, on the school phone votes: "we are interested but
+        # we won't score the vote". The old +2/-2 rows are overwritten with 0.
+        cfg = {"issues": [{"id": "x", "area": 6}],
+               "divisions": [{"id": 2275, "issue": "x", "signed_off": True, "our_side": tl.UNSCORED,
+                              "meaning_aye": "a", "meaning_no": "b"}]}
+        conn = store()
+        conn.execute("CREATE TABLE IF NOT EXISTS stance (ref TEXT PRIMARY KEY, stance INTEGER, why TEXT, model TEXT, scored_at TEXT)")
+        conn.execute("INSERT INTO stance VALUES ('div:c2275:aye', 2, 'old', ?, '2026-09-11')", (tl.SIGNED_MODEL,))
+        conn.commit()
+        tl.apply_signed_stances(conn, cfg, log=lambda *_: None)
+        rows = {r[0]: (r[1], r[2]) for r in conn.execute("SELECT ref, stance, why FROM stance")}
+        self.assertEqual(rows["div:c2275:aye"][0], 0)
+        self.assertEqual(rows["div:c2275:no"][0], 0)
+        self.assertIn("not scored", rows["div:c2275:aye"][1])
+
 
 class StoreTests(unittest.TestCase):
     """Against the real store, when it is here: no signed-off tracker division may be

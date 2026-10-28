@@ -36,6 +36,10 @@ SHOW_DECIDED_DAYS = 14
 # a draft log that also says `confirmed` is refused. Draft entries may add
 # the review keys below to the schema; the country home labels them, and an
 # edition's block leaves them out (render) until Chris confirms them.
+# An entry Chris has answered carries `draft: false` and stays out of the
+# file's draft (28 October 2026: he answered every open question on the
+# decisions page; the entries Claude drafted as already decided await his
+# review, so the files stay drafts).
 DRAFT_HEADER = "# DRAFT for Chris's review"
 DRAFT_KEYS = ("options", "recommended", "reason", "source", "draft")
 
@@ -62,7 +66,7 @@ def load(path=PATH):
     for d in cfg.get("decisions") or []:
         if not d.get("id") or not d.get("decision"):
             raise ValueError("decisions.yaml: every entry needs an id and a decision")
-        if file_draft and not d.get("draft"):
+        if file_draft and d.get("draft") is not False:
             d = dict(d, draft=True)
         out.append(d)
     return out
@@ -164,7 +168,7 @@ def render(rows):
     if rows["decided"]:
         out.append("*Decided since last edition:*")
         for r in rows["decided"]:
-            out.append("- {0} — **{1}** ({2}{3})".format(
+            out.append("- {0}: **{1}** ({2}{3})".format(
                 r["decision"], r.get("outcome") or "decided", r["decided_on"],
                 ", " + r["owner"] if r.get("owner") else ""))
         out.append("")

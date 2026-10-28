@@ -26,7 +26,7 @@ drafted: 2026-10-23
 decisions:
 
   # ======================================================================
-  # OPEN: AWAITING CHRIS (draft)
+  # ANSWERED BY CHRIS ON THE DECISIONS PAGE, 28 OCTOBER 2026
   # ======================================================================
 
   - id: edition-readers
@@ -35,7 +35,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Yes, DM to me alone for all" on the decisions page,
+      28 October 2026.
     options:
       - "stay a DM to Chris alone"
       - "add a named campaigner"
@@ -50,7 +55,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "amend the flagged ones, then sign" on the decisions
+      page, 28 October 2026.
     options:
       - "sign as drafted"
       - "amend the flagged ones, then sign"
@@ -65,7 +75,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "accept both" on the decisions page, 28 October
+      2026.
     options:
       - "accept both"
       - "accept federal only"
@@ -77,10 +92,15 @@ decisions:
   - id: rekey-120th
     decision: "Who re-keys the US watchlists when the 120th Congress convenes on 3 January 2027 and bills return under new numbers?"
     about: "120th Congress"
-    owner: null
+    owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Claude, on a dated task" on the decisions page, 28
+      October 2026.
     options:
       - "Claude, on a dated task"
       - "Chris"
@@ -95,7 +115,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-20
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "run it once" on the decisions page, 28 October
+      2026.
     options:
       - "run it once"
       - "wait"
@@ -109,7 +134,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "guard them for the states" on the decisions page,
+      28 October 2026.
     options:
       - "guard them for the states"
       - "leave them to the judge"
@@ -123,7 +153,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "free session judge" on the decisions page, 28
+      October 2026.
     options:
       - "free session judge"
       - "paid judge"
@@ -138,7 +173,11 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "keep all" on the decisions page, 28 October 2026.
     options:
       - "keep all"
       - "tier-1 bills only"
@@ -152,7 +191,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "by salience" on the decisions page, 28 October
+      2026.
     options:
       - "alphabetical"
       - "by salience"
@@ -163,10 +207,15 @@ decisions:
   - id: congress-key-mini
     decision: "Is CONGRESS_API_KEY set in ~/runner/env on the Mini, where one doc says it is there and another says it is not?"
     about: "Congress.gov"
-    owner: null
+    owner: Christopher
     decide_by: null
     opened: 2026-10-21
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "check and add it if missing" on the decisions page,
+      28 October 2026.
     options:
       - "check and add it if missing"
       - "leave"
@@ -177,10 +226,15 @@ decisions:
   - id: taxonomy-native-read
     decision: "Who reads the US (English) term list as a native speaker, using the review pack of 20 October?"
     about: "word list"
-    owner: null
+    owner: Christopher
     decide_by: null
     opened: 2026-10-20
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Leave the lists as approved" on the decisions page,
+      28 October 2026.
     options:
       - "send the review pack to the country's campaign lead"
       - "Chris reads it himself"

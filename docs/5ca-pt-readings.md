@@ -6,21 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc pt --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/pt_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 0 proposed, 2 procedural (evidence only), 1 need reading, 19 confirmed (13 automatically). 19 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
-
-## Procedural (evidence only once confirmed)
-
-### [ ] `XVII/172100` Requerimento Baixa Comissão sem Votação (Generalidade): Requerimento, apresentado pelo CH, solicitando a baixa à Comissão de Assuntos Constitucionais, Direitos,
-
-- 2026-06-12; Procedural (Requerimento Baixa Comissão sem Votação (Generalidade): Requerimento, apresentado pelo CH, solicitando a baixa à Comissã): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
-- Meaning: **A favor** = to send XVII/J/630 (Amends the Penal Code to bound prosecution by freedom of expression) back to committee; **Contra** = against sending it back. _(by rule, from the vote's wording and the bill)_
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-
-### [ ] `XVII/171782` Votação do recurso da decisão do PAR:
-
-- 2026-03-20; Procedural (Votação do recurso da decisão do PAR:): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
-- Meaning: **A favor** = to agree the procedural motion (“Votação do recurso da decisão do PAR:”) on XVII/J/493 (BE bill amending Lei 38/2018 (self-determination of gender identity) and its implementation; rejected on…): the handling, not the substance; **Contra** = against that procedural motion. _(by rule, from the vote's wording and the bill)_
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+Counts: 0 proposed, 0 procedural (evidence only), 1 need reading, 21 confirmed (13 automatically). 19 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Needs reading (no box: write the values first)
 
@@ -64,6 +50,11 @@ Counts: 0 proposed, 2 procedural (evidence only), 1 need reading, 19 confirmed (
 - A favor -2 / Contra +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **A favor** = to approve XVII/J/628 (Strengthens the criminal framework for hate crimes) on the general principle (first stage); **Contra** = against approving it in principle. _(by rule, from the vote's wording and the bill)_
 
+### [x] `XVII/172100` Requerimento Baixa Comissão sem Votação (Generalidade): Requerimento, apresentado pelo CH, solicitando a baixa à Comissão de Assuntos Constitucionais, Direitos,
+
+- out of play: Procedural (Requerimento Baixa Comissão sem Votação (Generalidade): Requerimento, apresentado pelo CH, solicitando a baixa à Comissã): it decides the timetable or the handling, not the substance, so n; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **A favor** = to send XVII/J/630 (Amends the Penal Code to bound prosecution by freedom of expression) back to committee; **Contra** = against sending it back. _(by rule, from the vote's wording and the bill)_
+
 ### [x] `XVII/172086` Votação na generalidade:
 
 - out of play: No CitizenGO stake (Chris, 12 Oct 2026): Area link incidental; confirmed by Christopher Joyce on 2026-10-12
@@ -73,6 +64,11 @@ Counts: 0 proposed, 2 procedural (evidence only), 1 need reading, 19 confirmed (
 
 - out of play: No CitizenGO stake (Chris, 12 Oct 2026): Area link incidental; confirmed by Christopher Joyce on 2026-10-12
 - Meaning: **A favor** = to approve XVII/P/74 (Government bill exempting Church abuse compensation from income tax) on the general principle (first stage); **Contra** = against approving it in principle. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XVII/171782` Votação do recurso da decisão do PAR:
+
+- out of play: Procedural (Votação do recurso da decisão do PAR:): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **A favor** = to agree the procedural motion (“Votação do recurso da decisão do PAR:”) on XVII/J/493 (BE bill amending Lei 38/2018 (self-determination of gender identity) and its implementation; rejected on…): the handling, not the substance; **Contra** = against that procedural motion. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `XVII/171125` Votação na generalidade:
 

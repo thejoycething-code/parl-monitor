@@ -1350,12 +1350,29 @@ a per-photo line; the sidebar's "Photo credits" page carries every credit.
   acts again. This is the dominant federal date on our ground for the next
   six months. C-218, C-260 and S-231 are all live MAID bills now.
 - **C-34 (Digital Safety Act)** has been at second reading since June 2026.
-- **The charitable-status question.** It has been *reported*, and not
-  verified here, that the Finance Committee's pre-budget report of December
-  2025 recommended ending "advancement of religion" as a charitable purpose
-  and denying charitable status to pro-life organisations. The watchlist
-  carries the phrase so that any division or bill using it is caught. Verify
-  against the committee report before anyone campaigns on it.
+- **The charitable-status question.** VERIFIED 28 October 2026 (Chris asked
+  that it be checked before anyone campaigns on it). The report is real but
+  the date in the record was wrong: it is the Finance Committee's *Report on
+  the Pre-Budget Consultations in Advance of the 2025 Budget*, tabled 13
+  December 2024 (44th Parliament), not December 2025. Recommendation 429:
+  "no longer provide charitable status to anti-abortion organizations".
+  Recommendation 430: amend the Income Tax Act to "remove the privileged
+  status of 'advancement of religion' as a charitable purpose". Parliament was
+  prorogued on 6 January 2025 and dissolved for the April 2025 election, so
+  the report's committee is gone. Budget 2025 (4 November 2025) left both
+  untouched, and the Department of Finance said the government was "not
+  considering amending the Income Tax Act to remove the advancement of
+  religion as a qualifying charitable purpose". Recommendation 429 has had
+  no government answer (Christian Legal Fellowship, 1 June 2026). Live
+  ground: the committee's 2026 pre-budget consultation (briefs closed 30
+  April 2026) has not reported yet, and could repeat either recommendation;
+  and Québec, where a 2025 National Assembly committee report recommended
+  dropping advancement of religion provincially. Sources: Carters
+  (carters.ca, "Pre-Budget Report Recommends Removal of Advancement of
+  Religion as a Charitable Purpose"); Diocese of Saskatoon news, 7 November
+  2025; Evangelical Fellowship of Canada, 20 October 2025; Christian Legal
+  Fellowship, 2026 charity update. The watchlist keeps the phrase so any
+  division or bill using it is caught.
 
 ## Open questions for Christopher
 

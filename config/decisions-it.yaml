@@ -26,7 +26,7 @@ drafted: 2026-10-23
 decisions:
 
   # ======================================================================
-  # OPEN: AWAITING CHRIS (draft)
+  # ANSWERED BY CHRIS ON THE DECISIONS PAGE, 28 OCTOBER 2026
   # ======================================================================
 
   - id: edition-readers
@@ -35,7 +35,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Yes, DM to me alone for all" on the decisions page,
+      28 October 2026.
     options:
       - "stay a DM to Chris alone"
       - "add a named campaigner"
@@ -50,7 +55,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "accept and prune" on the decisions page, 28 October
+      2026.
     options:
       - "accept as drafted"
       - "accept and prune"
@@ -65,7 +75,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-12
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "ask the offices" on the decisions page, 28 October
+      2026.
     options:
       - "ask the offices"
       - "accept the gap"
@@ -80,7 +95,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-12
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Lazio then Toscana" on the decisions page, 28
+      October 2026.
     options:
       - "Lazio then Toscana"
       - "by activity on our ground"
@@ -92,10 +112,15 @@ decisions:
   - id: motions-need-reading
     decision: "Who reads the 44 Italian votes marked \"need reading\", mostly Camera motion votes whose kind the drafter cannot tell?"
     about: "MOZ 1-"
-    owner: null
+    owner: Christopher
     decide_by: null
     opened: 2026-10-18
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "leave them unscored" on the decisions page, 28
+      October 2026. His note: "Have Claude score them"
     options:
       - "a person reads them"
       - "leave them unscored"
@@ -106,10 +131,15 @@ decisions:
   - id: taxonomy-native-read
     decision: "Who reads the Italian term list as a native speaker, using the review pack of 20 October?"
     about: "tassonomia"
-    owner: null
+    owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Leave the lists as approved" on the decisions page,
+      28 October 2026.
     options:
       - "send the review pack to the country's campaign lead"
       - "Chris reads it himself"

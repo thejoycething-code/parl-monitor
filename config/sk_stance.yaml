@@ -197,7 +197,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "55400"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     title: "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 370/2019 Z. z. o finančnej podpore činnosti cirkví a náboženských spoločností (tlač 511) - prvé čítanie. Hlasovanie o pridelení návrhu zákona výborom a určení lehoty na prerokovanie."
     "on": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 370/2019 Z. z. o finančnej podpore činnosti cirkví a náboženských spoločností"
     dated: "2024-10-23"
@@ -212,7 +214,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "55573"
-    status: needs_reading
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     title: "Návrh poslancov Národnej rady Slovenskej republiky Jany HANULlAKOVEJ, Veroniky VESLÁROVEJ a Richarda DUBOVICKÉHO na vydanie zákona, ktorým sa dopĺňa zákon č. 36/2005 Z. z. o rodine a o zmene a doplnení niektorých zákonov v znení neskorších"
     "on": "Návrh poslancov Národnej rady Slovenskej republiky Jany HANULlAKOVEJ, Veroniky VESLÁROVEJ a Richarda DUBOVICKÉHO na vydanie zákona, ktorým sa dopĺňa zákon č. 36/2005 Z. z. o rodine a o zmene a doplnen"
     dated: "2024-11-05"
@@ -222,12 +226,15 @@ divisions:
     result: "Návrh neprešiel; Za 47, Proti 45, Abstain 47"
     lobbies: "Za: PS 28, SaS 11, KDH 8. Proti: SMER - SD 40, SNS 5. Abstain: HLAS - SD 27, SLOVENSKO 12, ? 4, SNS 3, SMER - SD 1"
     vote_kind: "other"
-    read_first: "The kind of vote could not be read from its wording ('Návrh poslancov Národnej rady Slovenskej republiky Jany HANULlAKOVEJ, Veroniky VESLÁROVEJ a Richarda DUBOVICKÉHO na vyda'): read the question put, then write yea/nay."
-    reasoning: "Area 5 (sex-based rights), 9 (marriage and family). Nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+    placeable: false
+    reason: "The text of this PS bill supplementing the Family Act could not be read from here (the Národná rada's pages refuse us), and the lobbies do not split on our ground: KDH voted with PS and SaS, Smer against."
+    reasoning: "Not placeable until the bill's text is read; the Slovak retry on the Mini can read it."
 
   - key: "55669"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     placeable: false
     reason: "Not scored (amendment reading, 2026-10-12): Committee amendments to the church funding law fix a cross-reference and delete an obsolete annex; technical."
     amendment_why: "Committee amendments to the church funding law fix a cross-reference and delete an obsolete annex; technical."
@@ -245,7 +252,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "55670"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     title: "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 370/2019 Z. z. o finančnej podpore činnosti cirkví a náboženských spoločností (tlač 511) - druhé čítanie. Hlasovanie o pristúpení k tretiemu čítaniu ihneď."
     "on": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 370/2019 Z. z. o finančnej podpore činnosti cirkví a náboženských spoločností"
     dated: "2024-11-27"
@@ -303,7 +312,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "56255"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     title: "Vládny návrh ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov (tlač 733) - prvé čítanie. (Zlúčená rozprava o tlačiach č. 733 a č. 712.) Hlasovanie o pridelení návrhu zákona v"
     "on": "Vládny návrh ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov"
     dated: "2025-04-09"
@@ -340,7 +351,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "56534"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     yea: -2
     nay: 2
     why_yea: "Voted Za on 9/673 (PS bill replacing parents' right to use reasonable means of upbringing with a duty to rais): for passing it, against CitizenGO's position."
@@ -358,7 +371,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "56671"
-    status: needs_reading
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     title: "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k Európskej iniciatíve občanov s názvom \"My Voice, My Choice: For Safe And Accessible Abortion\" (\"Môj hlas, moja voľba: Za b"
     "on": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k Európskej iniciatíve občanov s názvom \"My Voice, My Choice: For Safe And Accessibl"
     dated: "2025-06-17"
@@ -368,9 +383,12 @@ divisions:
     result: "Návrh neprešiel; Za 24, Proti 43, Abstain 73"
     lobbies: "Za: SLOVENSKO 12, KDH 8, SaS 1, PS 1, SMER - SD 1, ? 1. Proti: PS 31, SaS 8, SMER - SD 3, ? 1. Abstain: SMER - SD 36, HLAS - SD 26, SNS 8, ? 3"
     vote_kind: "other"
-    read_first: "The kind of vote could not be read from its wording ('Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k Eu'): read the question put, then write yea/nay."
-    reasoning: "Area 1 (abortion). Nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+    yea: 2
+    why_yea: "Voted for the resolution rejecting the European citizens' initiative 'My Voice, My Choice', which seeks EU funding for abortion access."
+    nay: -2
+    why_nay: "Voted against rejecting the 'My Voice, My Choice' abortion initiative."
+    reasoning: "A group of MPs (KDH and Slovensko lead the Za lobby) moved a resolution rejecting the ECI 'My Voice, My Choice: For Safe and Accessible Abortion'; it failed 24-43 with 73 abstaining (TASR: 'Neprijali uznesenia na odmietnutie iniciatívy'). Rejecting an abortion-funding initiative is with us (area 1). The motion itself, so two steps."
 
   - key: "56672"
     status: confirmed
@@ -415,7 +433,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "56685"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     title: "Vládny návrh ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov (tlač 733) - druhé čítanie. Hlasovanie o skrátení lehoty k návrhom podaným v rozprave."
     "on": "Vládny návrh ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov"
     dated: "2025-06-17"
@@ -431,7 +451,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "56686"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     placeable: false
     reason: "Not scored (amendment reading, 2026-10-12): Amendment only sets the constitutional amendment's effective date to 5 July 2025; technical."
     amendment_why: "Amendment only sets the constitutional amendment's effective date to 5 July 2025; technical."
@@ -474,7 +496,9 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Mixed package: deletion of the parental opt-out sentence cuts against us; sex-definition and surrogacy points are with us.)"
 
   - key: "56688"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     placeable: false
     reason: "Not scored (amendment reading, 2026-10-12): Amendment only changes the effective date to 1 September 2025; technical."
     amendment_why: "Amendment only changes the effective date to 1 September 2025; technical."
@@ -492,8 +516,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "56689"
-    status: needs_reading
-    amendment_flag: "Adds that health, bodily integrity and abuse-prevention education is part of general age-appropriate schooling without parental consent; narrows the consent rule slightly but could be a loophole."
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     amendment_why: "Adds that health, bodily integrity and abuse-prevention education is part of general age-appropriate schooling without parental consent; narrows the consent rule slightly but could be a loophole."
     amendment_source: "https://www.nrsr.sk/web/Dynamic/Download.aspx?DocID=567691"
     title: "Vládny návrh ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov (tlač 733) - druhé čítanie. Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - J. Horecký , 2. návr"
@@ -505,9 +530,10 @@ divisions:
     result: "Návrh prešiel; Za 90, Proti 44"
     lobbies: "Za: SMER - SD 41, HLAS - SD 25, KDH 10, SNS 8, ? 4, SLOVENSKO 2. Proti: PS 33, SaS 10, ? 1"
     vote_kind: "amendment"
-    read_first: "An amendment, an article or one point ('Vládny návrh ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších pr'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
-    reasoning: "Area 5 (sex-based rights), 6 (parental rights and education), 9 (marriage and family), 10 (surrogacy and embryology). Amendment read; which side is ours is unclear: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+    placeable: false
+    reason: "Horecký's amendment 2 to the constitutional amendment (tlač 733): health, bodily-integrity and abuse-prevention teaching counts as general schooling without parental consent. It trims the new parental-consent rule but was part of the deal that passed an amendment with us (two sexes, surrogacy ban): it pulls both ways."
+    reasoning: "Mixed: a small carve-out from parental consent inside a constitutional amendment we support."
 
   - key: "56690"
     status: confirmed
@@ -534,7 +560,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "56691"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     placeable: false
     reason: "Not scored (amendment reading, 2026-10-12): Amendment deletes the single-electoral-district rule for parliamentary elections; unrelated to CitizenGO areas."
     amendment_why: "Amendment deletes the single-electoral-district rule for parliamentary elections; unrelated to CitizenGO areas."
@@ -552,7 +580,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "56692"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     placeable: false
     reason: "Not scored (amendment reading, 2026-10-12): Amendment only moves the effective date to 1 November 2025; technical."
     amendment_why: "Amendment only moves the effective date to 1 November 2025; technical."
@@ -609,7 +639,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "57871"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     title: "Návrh poslancov Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ, Ľubice LAŠŠÁKOVEJ, Aleny NOVÁKOVEJ, Jozefa CECHA a Zdenky MAČICOVEJ na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine a o zmene a doplnení niektor"
     "on": "Návrh poslancov Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ, Ľubice LAŠŠÁKOVEJ, Aleny NOVÁKOVEJ, Jozefa CECHA a Zdenky MAČICOVEJ na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z."
     dated: "2026-05-05"
@@ -643,7 +675,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "57918"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     title: "Návrh poslancov Národnej rady Slovenskej republiky Milana GARAJA, Dagmar KRAMPLOVEJ, Andreja DANKA a Adama LUČANSKÉHO na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine a o zmene a doplnení niektorých zákonov v znení"
     "on": "Návrh poslancov Národnej rady Slovenskej republiky Milana GARAJA, Dagmar KRAMPLOVEJ, Andreja DANKA a Adama LUČANSKÉHO na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine a o zme"
     dated: "2026-05-05"
@@ -680,7 +714,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "57920"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     title: "Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (tlač 1254) - prvé čítanie."
     "on": "Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine a o zmene a doplnení niektorých zákonov v znení neskorší"
     dated: "2026-05-06"
@@ -717,7 +753,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "58023"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     placeable: false
     reason: "Not scored (amendment reading, 2026-10-12): Committee amendment is a technical renumbering of a cross-reference in the Family Act bill."
     amendment_why: "Committee amendment is a technical renumbering of a cross-reference in the Family Act bill."
@@ -735,7 +773,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "58024"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     placeable: false
     reason: "Not scored (amendment reading, 2026-10-12): Satirical amendment having MPs and ministers give newlyweds 500 euro at weddings; no CitizenGO stake."
     amendment_why: "Satirical amendment having MPs and ministers give newlyweds 500 euro at weddings; no CitizenGO stake."
@@ -753,7 +793,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "58025"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     title: "Návrh poslancov Národnej rady Slovenskej republiky Milana GARAJA, Dagmar KRAMPLOVEJ, Andreja DANKA a Adama LUČANSKÉHO na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine a o zmene a doplnení niektorých zákonov v znení"
     "on": "Návrh poslancov Národnej rady Slovenskej republiky Milana GARAJA, Dagmar KRAMPLOVEJ, Andreja DANKA a Adama LUČANSKÉHO na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine a o zme"
     dated: "2026-06-02"
@@ -787,7 +829,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "58250"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     placeable: false
     reason: "Not scored (amendment reading, 2026-10-12): Amendment to the minimum maintenance bill (court may set lower child support for hardship, floor 50% of subsistence minimum); no CitizenGO stake."
     amendment_why: "Amendment to the minimum maintenance bill (court may set lower child support for hardship, floor 50% of subsistence minimum); no CitizenGO stake."
@@ -805,7 +849,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "58251"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     placeable: false
     reason: "Not scored (amendment reading, 2026-10-12): Amendment only moves the effective date of the maintenance bill to 1 January 2027; technical."
     amendment_why: "Amendment only moves the effective date of the maintenance bill to 1 January 2027; technical."
@@ -841,7 +887,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "58269"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     title: "Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (tlač 1254) - druhé čítanie"
     "on": "Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine a o zmene a doplnení niektorých zákonov v znení neskorší"
     dated: "2026-09-16"
@@ -857,7 +905,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "58270"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     placeable: false
     reason: "Not scored (amendment reading, 2026-10-12): Amendments to the Family Act on paternity challenges, foundling anonymity and best interests of the child, plus effective date; no clear CitizenGO stake."
     amendment_why: "Amendments to the Family Act on paternity challenges, foundling anonymity and best interests of the child, plus effective date; no clear CitizenGO stake."
@@ -875,7 +925,9 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "58271"
-    status: draft
+    status: confirmed
+    confirmed_by: "Christopher Joyce"
+    confirmed_on: "2026-10-28"
     title: "Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (tlač 1254) - druhé čítanie"
     "on": "Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine a o zmene a doplnení niektorých zákonov v znení neskorší"
     dated: "2026-09-16"

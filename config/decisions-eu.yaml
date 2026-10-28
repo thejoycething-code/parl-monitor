@@ -26,7 +26,7 @@ drafted: 2026-10-23
 decisions:
 
   # ======================================================================
-  # OPEN: AWAITING CHRIS (draft)
+  # ANSWERED BY CHRIS ON THE DECISIONS PAGE, 28 OCTOBER 2026
   # ======================================================================
 
   - id: delegated-deadline-counted
@@ -35,7 +35,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-20
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "show them labelled "counted"" on the decisions
+      page, 28 October 2026.
     options:
       - "show them labelled \"counted\""
       - "hide them"
@@ -50,7 +55,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "sign the whole-text vote only" on the decisions
+      page, 28 October 2026.
     options:
       - "sign the whole-text vote only"
       - "read each split vote"
@@ -65,7 +75,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "move first, then sign" on the decisions page, 28
+      October 2026.
     options:
       - "move first, then sign"
       - "sign as it is"
@@ -79,7 +94,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "leave them to the automatic settled-positions
+      verdicts" on the decisions page, 28 October 2026.
     options:
       - "sign the drafts with a proposed side"
       - "sign evidence-only ticks too"
@@ -91,10 +111,15 @@ decisions:
   - id: adopted-text-numbering
     decision: "Who checks that adopted-text paragraph numbers match the motion's before the 17 EU readings that quote them are signed?"
     about: "adopted text"
-    owner: null
+    owner: Christopher
     decide_by: null
     opened: 2026-10-09
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "check before signing" on the decisions page, 28
+      October 2026.
     options:
       - "check before signing"
       - "sign as drafted"
@@ -105,10 +130,15 @@ decisions:
   - id: council-gap
     decision: "The Council of the EU has no legitimate route (Cloudflare 403; SPARQL a placeholder): is it recorded as a gap, or does someone ask the Council's secretariat?"
     about: "Council of the EU"
-    owner: null
+    owner: Christopher
     decide_by: null
     opened: 2026-09-02
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "ask the Council's secretariat" on the decisions
+      page, 28 October 2026.
     options:
       - "accept the gap"
       - "ask the Council's secretariat"
@@ -122,7 +152,11 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-09-02
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "not built" on the decisions page, 28 October 2026.
     options:
       - "a section of the EU edition"
       - "a separate note"
@@ -137,7 +171,12 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-09-01
-    status: open
+    status: decided
+    decided_on: 2026-10-28
+    draft: false
+    outcome: >-
+      Chris chose "Yes, DM to me alone for all" on the decisions page,
+      28 October 2026.
     options:
       - "stay a DM to Chris alone"
       - "add a named campaigner"

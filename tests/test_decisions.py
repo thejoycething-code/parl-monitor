@@ -58,7 +58,7 @@ class RenderTests(unittest.TestCase):
         self.assertIn("## Decisions needed", md)
         self.assertIn("| Submit a SEND response? | *unassigned* | 2026-09-14 | 7 days left |", md)
         self.assertIn("| An overdue one | Christopher | 2026-09-01 | **OVERDUE by 6 days** |", md)
-        self.assertIn("- Respond to foster care standards? — **No response** (2026-09-03, Caroline)", md)
+        self.assertIn("- Respond to foster care standards?: **No response** (2026-09-03, Caroline)", md)
         self.assertIn("not yet logged in config/decisions.yaml", md)
         self.assertIn("- Improving help and child protection", md)
 

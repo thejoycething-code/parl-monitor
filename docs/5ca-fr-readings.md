@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc fr --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/fr_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confirmed (910 automatically). 3 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 12 proposed, 81 procedural (evidence only), 43 need reading, 1010 confirmed (910 automatically). 3 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Proposed readings
 
@@ -69,7 +69,7 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 - **When / result:** 2026-02-17; Assemblée nationale; adopté; Pour 188, Contre 0, Abstain 11
 - **On:** Soins palliatifs et d’accompagnement
 - **Lobbies:** Pour: RN 54, SOC 28, EPR 26, LFI-NFP 25, HOR 14, ECOS 12, DEM 10, LIOT 6, NI 4, UDDPLR 4, GDR 3, DR 2. Abstain: DR 10, DEM 1
-- Meaning: **Pour** = adopted the first article of the bill guaranteeing equal access to palliative and supportive care, at second reading; **Contre** = rejected the first article of the palliative care bill at second reading. _(read by the free session judge)_
+- Meaning: **Pour** = to adopt the amendment or part put to the vote (“l'article premier de la proposition de loi visant à garantir l'égal…”) on DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May…; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Pour +2 (Voted Pour on amendment an-17-5446 (Vote on article 1 of the palliative care bill, which defines and secures palliative care a): for adopting it, with CitizenGO's position.); Contre -2 (Voted Contre on amendment an-17-5446 (Vote on article 1 of the palliative care bill, which defines and secures palliative care a): for rejecting it, against CitizenGO's position.)
 - **Reasoning:** Area 2 (assisted dying). Amendment reading on file: adopting it is WITH us -- Vote on article 1 of the palliative care bill, which defines and secures palliative care as a right and priority; adopting it is with CitizenGO. A Pour here adopts it, so Pour is with us.
 - **Amendment reading:** adopting it is with CitizenGO (Vote on article 1 of the palliative care bill, which defines and secures palliative care as a right and priority; adopting it is with CitizenGO.); text read: https://www.assemblee-nationale.fr/dyn/17/scrutins/5446
@@ -79,7 +79,7 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 
 - **When / result:** 2025-12-18; Assemblée nationale; adopté; Pour 93, Contre 0
 - **Lobbies:** Pour: LFI-NFP 21, SOC 16, EPR 15, ECOS 11, DR 7, DEM 7, HOR 6, RN 5, UDDPLR 2, LIOT 2, NI 1
-- Meaning: **Pour** = to pass, as a whole, the bill recognising the harm done to women convicted under the old abortion ban, and to all women, before the 1975 abortion law; **Contre** = to reject that bill as a whole. _(read by the free session judge)_
+- Meaning: **Pour** = to pass the text “l'ensemble de la proposition de loi visant à reconnaître le préjudice subi par les…” as a whole; **Contre** = against passing it. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Pour -2 (Voted Pour on an-17-4839 (Officially recognises as a wrong the convictions and harm under France's pre-1975 abortion): for passing it, against CitizenGO's position.); Contre +2 (Voted Contre on an-17-4839 (Officially recognises as a wrong the convictions and harm under France's pre-1975 abortion): against passing it, with CitizenGO's position.)
 - **Reasoning:** Area 1 (abortion). Bill direction on file for an-17-4839 (CONFIRMED): passing it is AGAINST us -- Officially recognises as a wrong the convictions and harm under France's pre-1975 abortion ban, framing legal protection of the unborn as injustice; passing it is against CitizenGO. This vote is a vote on the whole text or the motion itself, so Pour is against us.
 - **Auto-check:** left for a person: not placeable (unanimous (Pour 93, Contre 0): it tells nobody apart)
@@ -88,7 +88,7 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 
 - **When / result:** 2025-12-18; Assemblée nationale; adopté; Pour 71, Contre 0
 - **Lobbies:** Pour: LFI-NFP 17, SOC 13, EPR 11, ECOS 8, DEM 7, DR 4, HOR 4, RN 2, UDDPLR 2, LIOT 2, NI 1
-- Meaning: **Pour** = adopting article 1 of the bill recognising the harm suffered by people convicted under the abortion laws, and by all women, before the 1975 law legalising abortion; **Contre** = rejecting article 1 of the bill recognising the harm suffered by people convicted under the pre-1975 abortion laws, and by all women. _(read by the free session judge)_
+- Meaning: **Pour** = to adopt the amendment or part put to the vote (“l'article premier de la proposition de loi visant à reconnaître le…”) on the text “l'article premier de la proposition de loi visant à reconnaître le préjudice subi par les…”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Pour -2 (Voted Pour on amendment an-17-4837 (Article 1 has the Nation recognise that abortion bans harmed women and those convicted): for adopting it, against CitizenGO's position.); Contre +2 (Voted Contre on amendment an-17-4837 (Article 1 has the Nation recognise that abortion bans harmed women and those convicted): for rejecting it, with CitizenGO's position.)
 - **Reasoning:** Area 1 (abortion). Amendment reading on file: adopting it is AGAINST us -- Article 1 has the Nation recognise that abortion bans harmed women and those convicted; adopting it advances an abortion-rights framing, so it is against CitizenGO. A Pour here adopts it, so Pour is against us.
 - **Amendment reading:** adopting it is against CitizenGO (Article 1 has the Nation recognise that abortion bans harmed women and those convicted; adopting it advances an abortion-rights framing, so it is against CitizenGO.); text read: https://www.assemblee-nationale.fr/dyn/17/textes/l17t0205_texte-adopte-provisoire
@@ -120,7 +120,7 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 - **When / result:** 2025-05-15; Assemblée nationale; adopté; Pour 56, Contre 0
 - **On:** Lutter contre la pédocriminalité
 - **Lobbies:** Pour: LIOT 13, RN 10, DEM 7, SOC 6, LFI-NFP 5, HOR 4, GDR 3, ECOS 3, EPR 2, PO847173 2, DR 1
-- Meaning: **Pour** = voted to pass, as a whole and at first reading, the bill to combat the sexual abuse of children; **Contre** = voted against passing that bill to combat the sexual abuse of children. _(read by the free session judge)_
+- Meaning: **Pour** = to pass the text “l'ensemble de la proposition de loi visant à lutter contre la pédocriminalité (première…” as a whole; **Contre** = against passing it. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Pour +2 (Voted Pour on DLR5L17N50627 (Strengthens criminal law against child sexual abuse and exploitation): for passing it, with CitizenGO's position.); Contre -2 (Voted Contre on DLR5L17N50627 (Strengthens criminal law against child sexual abuse and exploitation): against passing it, against CitizenGO's position.)
 - **Reasoning:** Area 12 (prostitution and trafficking). Bill direction on file for DLR5L17N50627 (CONFIRMED): passing it is WITH us -- Strengthens criminal law against child sexual abuse and exploitation; passing it protects children and fits CitizenGO's anti-exploitation stance. This vote is a vote on the whole text or the motion itself, so Pour is with us.
 - **Auto-check:** left for a person: not placeable (unanimous (Pour 56, Contre 0): it tells nobody apart)
@@ -130,7 +130,7 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 - **When / result:** 2025-03-20; Sénat; Pour 340, Contre 0, Abstain 1
 - **On:** Proposition de loi visant à reconnaître le préjudice subi par les personnes condamnées sur le fondement de la législation pénalisant l’avortement, et par toutes les femmes, avant la loi n° 75-17 du 17
 - **Lobbies:** Pour: Les Républicains 130, SER 65, UCI 58, RDPI 19, Les Indépendants 18, CRCE-K 17, RDSE 17, GEST 16. Abstain: UCI 1
-- Meaning: **Pour** = voted to pass the bill recognising the harm done to people convicted under abortion bans, and to all women, before the 1975 law legalising abortion; **Contre** = voted against passing that bill recognising the harm caused by the pre-1975 abortion bans. _(read by the free session judge)_
+- Meaning: **Pour** = to pass the text “Proposition de loi visant à reconnaître le préjudice subi par les personnes condamnées…” as a whole; **Contre** = against passing it. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Pour -2 (Voted Pour on DLR5L17N51351 (Senate version of the bill recognising as a wrong the harm suffered by women convicted und): for passing it, against CitizenGO's position.); Contre +2 (Voted Contre on DLR5L17N51351 (Senate version of the bill recognising as a wrong the harm suffered by women convicted und): against passing it, with CitizenGO's position.)
 - **Reasoning:** Area 1 (abortion). Bill direction on file for DLR5L17N51351 (CONFIRMED): passing it is AGAINST us -- Senate version of the bill recognising as a wrong the harm suffered by women convicted under France's pre-1975 abortion ban; passing it treats protection of the unborn as injustice. This vote is a vote on the whole text or the motion itself, so Pour is against us.
 - **Auto-check:** left for a person: not placeable (unanimous (Pour 340, Contre 0): it tells nobody apart)
@@ -642,211 +642,19 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 - `an-17-8542` 2026-10-06 l'amendement n° 728 de Mme de Pélichy et les amendements identiques suivants après l'article 17 de la proposit [amendment]: An amendment, an article or one point ('l'amendement n° 728 de Mme de Pélichy et les amendements identiques suivants après l'article 17 de la proposition de loi'): which side is ours depends on its text, which the store 
   - Meaning: **Pour** = to adopt amendment 728 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `senat-2025-328` 2026-07-07 sur la motion n° 2, présentée par Mme Christine Bonfanti-Dossat au nom de la commission des affaires sociales, [other]: The kind of vote could not be read from its wording ('sur la motion n° 2, présentée par Mme Christine Bonfanti-Dossat au nom de la commission des affaires sociales, tendant à'): read the question put, then write yea/nay.
-  - Meaning: **Pour** = to declare there is no need to debate the assisted dying bill at this new reading, so the Senate ends its consideration of it without examining the articles; **Contre** = to refuse that motion, so the Senate goes on to debate and vote on the assisted dying bill at its new reading. _(read by the free session judge)_
+  - Meaning: **Pour** = to reject the text “sur la motion n° 2, présentée par Mme Christine Bonfanti-Dossat au nom de la commission…” without further debate (a motion opposing the question préalable or the exception); **Contre** = against the motion, so the debate goes on. _(by rule, from the vote's wording and the bill)_
 - `an-17-7934` 2026-07-02 l'amendement n° 310 de M. Molac à l'article 3 du projet de loi sur la justice criminelle et le respect des vic [amendment]: An amendment, an article or one point ('l'amendement n° 310 de M. Molac à l'article 3 du projet de loi sur la justice criminelle et le respect des victimes (pre'): which side is ours depends on its text, which the store 
   - Meaning: **Pour** = to adopt amendment 310 to the text “Projet de loi sur la justice criminelle et le respect des victimes”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-7817` 2026-06-27 l'amendement n° 1 de M. Philippe Vigier à l'article 2 de la proposition de loi relative au droit à l'aide à mo [amendment]: An amendment, an article or one point ('l'amendement n° 1 de M. Philippe Vigier à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (seco'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Text not found.
-  - Meaning: **Pour** = to adopt amendment 1 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-7816` 2026-06-27 l'amendement n° 117 de M. Bazin au titre de la proposition de loi relative au droit à l'aide à mourir (nouvell [amendment]: An amendment, an article or one point ('l'amendement n° 117 de M. Bazin au titre de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture)'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Text not found. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2915/AN/117)
-  - Meaning: **Pour** = to adopt amendment 117 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-7815` 2026-06-27 l'article 19 bis de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture). [amendment]: An amendment, an article or one point ('l'article 19 bis de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).'): which side is ours depends on its text, which the store does not hold. Read it,
-  - **Read, side unclear:** Whole-article vote; text not read.
-  - Meaning: **Pour** = to adopt article 19 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-7811` 2026-06-27 l'amendement n° 535 de Mme Gruet à l'article 18 de la proposition de loi relative au droit à l'aide à mourir ( [amendment]: An amendment, an article or one point ('l'amendement n° 535 de Mme Gruet à l'article 18 de la proposition de loi relative au droit à l'aide à mourir (nouvelle l'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Technical but touches funding; check. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2915/AN/535)
-  - Meaning: **Pour** = to adopt amendment 535 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-7800` 2026-06-27 l'article 15 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture). [amendment]: An amendment, an article or one point ('l'article 15 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).'): which side is ours depends on its text, which the store does not hold. Read it, the
-  - **Read, side unclear:** Whole-article vote; article text not read.
-  - Meaning: **Pour** = to adopt article 15 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-7799` 2026-06-27 l'amendement n° 948 de M. Juvin à l'article 15 de la proposition de loi relative au droit à l'aide à mourir (n [amendment]: An amendment, an article or one point ('l'amendement n° 948 de M. Juvin à l'article 15 de la proposition de loi relative au droit à l'aide à mourir (nouvelle le'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Direction unclear; check. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2915/AN/948)
-  - Meaning: **Pour** = to adopt amendment 948 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-7798` 2026-06-27 l'amendement n° 1585 de M. Potier à l'article 15 de la proposition de loi relative au droit à l'aide à mourir  [amendment]: An amendment, an article or one point ('l'amendement n° 1585 de M. Potier à l'article 15 de la proposition de loi relative au droit à l'aide à mourir (nouvelle '): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Direction unclear; check. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2915/AN/1585)
-  - Meaning: **Pour** = to adopt amendment 1585 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-7773` 2026-06-27 l'amendement n° 1562 de M. Potier à l'article 10 de la proposition de loi relative au droit à l'aide à mourir  [amendment]: An amendment, an article or one point ('l'amendement n° 1562 de M. Potier à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle '): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Text not found.
-  - Meaning: **Pour** = to adopt amendment 1562 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-7770` 2026-06-27 l'amendement n° 935 de M. Juvin à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (n [amendment]: An amendment, an article or one point ('l'amendement n° 935 de M. Juvin à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle le'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Ambiguous: could widen who may administer. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2915/AN/935)
-  - Meaning: **Pour** = to adopt amendment 935 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-7765` 2026-06-27 l'amendement n° 933 de M. Juvin à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (n [amendment]: An amendment, an article or one point ('l'amendement n° 933 de M. Juvin à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle le'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Ambiguous: could widen who may administer. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2915/AN/933)
-  - Meaning: **Pour** = to adopt amendment 933 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-7741` 2026-06-27 l'amendement n° 1186 de M. Bentz à l'article 8 de la proposition de loi relative au droit à l'aide à mourir (n [amendment]: An amendment, an article or one point ('l'amendement n° 1186 de M. Bentz à l'article 8 de la proposition de loi relative au droit à l'aide à mourir (nouvelle le'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Limits a provision on establishments to public ones; the exposé cites private projects incompatible with lethal administration, but the effect on the duty to host is unclear without article context. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2915/AN/1186)
-  - Meaning: **Pour** = to adopt amendment 1186 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-7740` 2026-06-27 l'amendement n° 1477 de M. Odoul à l'article 8 de la proposition de loi relative au droit à l'aide à mourir (n [amendment]: An amendment, an article or one point ('l'amendement n° 1477 de M. Odoul à l'article 8 de la proposition de loi relative au droit à l'aide à mourir (nouvelle le'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Specifies that the lethal preparation causes death quickly and painlessly; a definitional statement that does not clearly restrict or widen the law. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2915/AN/1477)
-  - Meaning: **Pour** = to adopt amendment 1477 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-7727` 2026-06-26 l'amendement n° 463 de Mme Gruet à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (n [amendment]: An amendment, an article or one point ('l'amendement n° 463 de Mme Gruet à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (nouvelle le'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Requires age-appropriate psychological follow-up for minors present at administration but excludes it from health insurance cover; pulls both ways. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2915/AN/463)
-  - Meaning: **Pour** = to adopt amendment 463 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-7722` 2026-06-26 l'amendement n° 209 et les amendements identiques suivants de M. Hetzel à l'article 7 de la proposition de loi [amendment]: An amendment, an article or one point ('l'amendement n° 209 et les amendements identiques suivants de M. Hetzel à l'article 7 de la proposition de loi relative '): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Deletes the sentence requiring re-prescription after three months; this removes a check on a stale request, yet the exposé frames it as pressure on patients. Pulls both ways. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2915/AN/209)
-  - Meaning: **Pour** = to adopt amendment 209 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-7659` 2026-06-26 l'amendement n° 58 de M. Hetzel à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (no [amendment]: An amendment, an article or one point ('l'amendement n° 58 de M. Hetzel à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lec'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Cannot see the alineas replaced; pulls both ways. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2915/AN/58)
-  - Meaning: **Pour** = to adopt amendment 58 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-7639` 2026-06-26 l'amendement n° 428 de Mme Gruet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (n [amendment]: An amendment, an article or one point ('l'amendement n° 428 de Mme Gruet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle le'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Requires telling the person that anxiety alone does not prevent self-administration; concerns the mode of administration, with no clear effect on eligibility. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2915/AN/428)
-  - Meaning: **Pour** = to adopt amendment 428 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-7638` 2026-06-26 l'amendement n° 427 de Mme Gruet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (n [amendment]: An amendment, an article or one point ('l'amendement n° 427 de Mme Gruet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle le'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Requires telling the person that assistive technology is considered for self-administration; concerns the mode of administration, with no clear effect on whether assisted dying is available. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2915/AN/427)
-  - Meaning: **Pour** = to adopt amendment 427 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-7632` 2026-06-26 l'amendement n° 424 de Mme Gruet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (n [amendment]: An amendment, an article or one point ('l'amendement n° 424 de Mme Gruet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle le'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Limits explanation of assisted dying methods to eligible patients; reduces information to ineligible people but is mainly a procedural tightening, not clearly either way. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2915/AN/424)
-  - Meaning: **Pour** = to adopt amendment 424 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-7613` 2026-06-26 l'amendement n° 757 de Mme Blin à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (no [amendment]: An amendment, an article or one point ('l'amendement n° 757 de Mme Blin à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lec'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Check what the replaced paragraph contained (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2915/AN/757)
-  - Meaning: **Pour** = to adopt amendment 757 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-7607` 2026-06-26 l'amendement n° 45 de M. Hetzel à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (no [amendment]: An amendment, an article or one point ('l'amendement n° 45 de M. Hetzel à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lec'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Lists volunteer doctors to ease access to assisted dying but also makes participation explicitly voluntary; pulls both ways. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2915/AN/45)
-  - Meaning: **Pour** = to adopt amendment 45 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-7490` 2026-06-23 l'amendement n° 390 de Mme Gruet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (n [amendment]: An amendment, an article or one point ('l'amendement n° 390 de Mme Gruet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle le'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** pulls both ways (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2915/AN/390)
-  - Meaning: **Pour** = to adopt amendment 390 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-7489` 2026-06-23 l'amendement n° 389 de Mme Gruet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (n [amendment]: An amendment, an article or one point ('l'amendement n° 389 de Mme Gruet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle le'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** pulls both ways (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2915/AN/389)
-  - Meaning: **Pour** = to adopt amendment 389 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-7482` 2026-06-23 l'amendement n° 141 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (no [amendment]: An amendment, an article or one point ('l'amendement n° 141 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lec'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** text of alinea 7 not read (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2915/AN/141)
-  - Meaning: **Pour** = to adopt amendment 141 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-7479` 2026-06-23 l'amendement n° 27 de M. Hetzel et les amendements identiques suivants à l'article 2 de la proposition de loi  [amendment]: An amendment, an article or one point ('l'amendement n° 27 de M. Hetzel et les amendements identiques suivants à l'article 2 de la proposition de loi relative a'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** text not available (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2915/AN/27)
-  - Meaning: **Pour** = to adopt amendment 27 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-7469` 2026-06-23 l'amendement n° 677 de Mme Battistel à l'article 2 de la proposition de loi relative au droit à l'aide à mouri [amendment]: An amendment, an article or one point ('l'amendement n° 677 de Mme Battistel à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvell'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** check drafting effect (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2915/AN/677)
-  - Meaning: **Pour** = to adopt amendment 677 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-7446` 2026-06-22 l'amendement n° 219 de Mme Lorho à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (n [amendment]: An amendment, an article or one point ('l'amendement n° 219 de Mme Lorho à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle le'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Defines assisted suicide and euthanasia separately but retains euthanasia when the person cannot self-administer; a clarification that keeps the current scope. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2915/AN/219)
-  - Meaning: **Pour** = to adopt amendment 219 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-7442` 2026-06-22 l'amendement n° 1078 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (n [amendment]: An amendment, an article or one point ('l'amendement n° 1078 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle le'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Inserts 'ne pas' in alinea 3, labelled an appeal amendment; its real effect cannot be determined from the text. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2915/AN/1078)
-  - Meaning: **Pour** = to adopt amendment 1078 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `an-17-7216` 2026-06-01 l'amendement n° 117 de M. Tesson à l'article 4 de la proposition de loi visant à protéger les enfants et à lut [amendment]: An amendment, an article or one point ('l'amendement n° 117 de M. Tesson à l'article 4 de la proposition de loi visant à protéger les enfants et à lutter contre'): which side is ours depends on its text, which the store 
   - Meaning: **Pour** = to adopt amendment 117 to the text “Protéger les enfants et lutter contre les violences en milieu scolaire”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `an-17-7215` 2026-06-01 l'amendement n° 184 du Gouvernement à l'article 3 de la proposition de loi visant à protéger les enfants et à  [amendment]: An amendment, an article or one point ('l'amendement n° 184 du Gouvernement à l'article 3 de la proposition de loi visant à protéger les enfants et à lutter con'): which side is ours depends on its text, which the store 
   - Meaning: **Pour** = to adopt amendment 184 to the text “Protéger les enfants et lutter contre les violences en milieu scolaire”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senat-2025-257` 2026-05-11 sur l'amendement n° 211 rectifié, présenté par M. Olivier Henno et plusieurs de ses collègues, à l'article 2 d [amendment]: An amendment, an article or one point ('sur l'amendement n° 211 rectifié, présenté par M. Olivier Henno et plusieurs de ses collègues, à l'article 2 de la propo'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Check against the Senate commission text. (text: https://www.senat.fr/amendements/2025-2026/587/Amdt_211.html)
-  - Meaning: **Pour** = to adopt amendment 211 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senat-2025-237` 2026-05-05 sur les amendements identiques n° 7, présenté par Mme Corinne Narassiguin et les membres du groupe Socialiste, [amendment]: An amendment, an article or one point ('sur les amendements identiques n° 7, présenté par Mme Corinne Narassiguin et les membres du groupe Socialiste, Écologist'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Senate text read; judgment call. (text: https://www.senat.fr/amendements/2025-2026/576/Amdt_7.html)
-  - Meaning: **Pour** = to adopt the identical amendments that delete article 1 of the bill against Islamist entryism; **Contre** = to reject the amendments, keeping article 1 in the bill against Islamist entryism. _(read by the free session judge)_
 - `senat-2025-236` 2026-05-05 sur la motion n° 6, présentée par M. Guillaume Gontard et plusieurs de ses collègues, tendant au renvoi en com [other]: The kind of vote could not be read from its wording ('sur la motion n° 6, présentée par M. Guillaume Gontard et plusieurs de ses collègues, tendant au renvoi en commission de'): read the question put, then write yea/nay.
-  - Meaning: **Pour** = to send the bill against Islamist entryism back to committee for further work; **Contre** = to refuse to send the bill against Islamist entryism back to committee, so the Senate carries on with it. _(read by the free session judge)_
+  - Meaning: **Pour** = to send the text “Proposition de loi visant à lutter contre l’entrisme islamiste en France” back to committee; **Contre** = against sending it back. _(by rule, from the vote's wording and the bill)_
 - `senat-2025-235` 2026-05-05 sur la motion n° 1, présentée par M. Ian Brossat et les membres du groupe Communiste Républicain Citoyen et Éc [other]: The kind of vote could not be read from its wording ('sur la motion n° 1, présentée par M. Ian Brossat et les membres du groupe Communiste Républicain Citoyen et Écologiste -'): read the question put, then write yea/nay.
-  - Meaning: **Pour** = to declare there is no need to debate the bill against Islamist entryism, so the Senate ends its consideration without examining the articles; **Contre** = to refuse that motion, so the Senate goes on to debate the bill against Islamist entryism. _(read by the free session judge)_
+  - Meaning: **Pour** = to reject the text “sur la motion n° 1, présentée par M. Ian Brossat et les membres du groupe Communiste…” without further debate (a motion opposing the question préalable or the exception); **Contre** = against the motion, so the debate goes on. _(by rule, from the vote's wording and the bill)_
 - `senat-2025-234` 2026-05-05 sur la motion n° 3, présentée par M. Patrick Kanner et les membres du groupe Socialiste, Écologiste et Républi [other]: The kind of vote could not be read from its wording ('sur la motion n° 3, présentée par M. Patrick Kanner et les membres du groupe Socialiste, Écologiste et Républicain, tend'): read the question put, then write yea/nay.
-  - Meaning: **Pour** = to declare the bill against Islamist entryism inadmissible, so the Senate drops it without debating its articles; **Contre** = to refuse that motion, so the Senate goes on to debate the bill against Islamist entryism. _(read by the free session judge)_
-- `an-17-5722` 2026-02-25 l'amendement n° 8 de M. Hetzel à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (sec [amendment]: An amendment, an article or one point ('l'amendement n° 8 de M. Hetzel à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (seconde délib'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Hetzel amendment 8 to article 4 in the second deliberation: text not available, so direction cannot be judged. (text: https://www.assemblee-nationale.fr/dyn/17/scrutins/5722)
-  - Meaning: **Pour** = to adopt amendment 8 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-5719` 2026-02-25 le sous-amendement n° 6 de Mme Gruet à l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de lo [amendment]: An amendment, an article or one point ('le sous-amendement n° 6 de Mme Gruet à l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Sub-amendment 6 by Mme Gruet to Valletoux amendment 3 in the second deliberation on article 2: text not available, so direction cannot be judged. (text: https://www.assemblee-nationale.fr/dyn/17/scrutins/5719)
-  - Meaning: **Pour** = to adopt amendment 6 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-5718` 2026-02-24 l'amendement n° 273 de M. Bazin au titre de la proposition de loi relative au droit à l'aide à mourir (deuxièm [amendment]: An amendment, an article or one point ('l'amendement n° 273 de M. Bazin au titre de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture)'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Amendment 273 by M. Bazin to the title: the text retrieved was only site navigation, so its content could not be read. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2453/AN/273)
-  - Meaning: **Pour** = to adopt amendment 273 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-5717` 2026-02-24 l'article 19 bis de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture). [amendment]: An amendment, an article or one point ('l'article 19 bis de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).'): which side is ours depends on its text, which the store does not hold. Read it,
-  - **Read, side unclear:** Adopting article 19 bis: its content was not available in the text read, so the effect on the bill cannot be judged. (text: https://www.assemblee-nationale.fr/dyn/17/scrutins/5717)
-  - Meaning: **Pour** = to adopt article 19 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-5712` 2026-02-24 l'amendement n° 220 de Mme Dogor-Such et les amendements identiques suivants à l'article 18 de la proposition  [amendment]: An amendment, an article or one point ('l'amendement n° 220 de Mme Dogor-Such et les amendements identiques suivants à l'article 18 de la proposition de loi rel'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Removes the words excluding minors from an alinea of article 18, said to be for consistency with article 4; the effect on minors' access is not clear from the text read. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2453/AN/220)
-  - Meaning: **Pour** = to adopt amendment 220 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-5709` 2026-02-24 l'article 15 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture). [amendment]: An amendment, an article or one point ('l'article 15 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).'): which side is ours depends on its text, which the store does not hold. Read it, the
-  - **Read, side unclear:** Whole-article vote; check. (text: https://www.assemblee-nationale.fr/dyn/17/scrutins/5709)
-  - Meaning: **Pour** = to adopt article 15 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-5707` 2026-02-24 l'amendement n° 1710 de M. Juvin à l'article 15 de la proposition de loi relative au droit à l'aide à mourir ( [amendment]: An amendment, an article or one point ('l'amendement n° 1710 de M. Juvin à l'article 15 de la proposition de loi relative au droit à l'aide à mourir (deuxième l'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Bars from the users' representatives anyone active for or against euthanasia or assisted suicide; this excludes both advocates and opponents, so it pulls both ways. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2453/AN/1710)
-  - Meaning: **Pour** = to adopt amendment 1710 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-5674` 2026-02-23 l'amendement n° 96 de M. de Lépinau à l'article 14 de la proposition de loi relative au droit à l'aide à mouri [amendment]: An amendment, an article or one point ('l'amendement n° 96 de M. de Lépinau à l'article 14 de la proposition de loi relative au droit à l'aide à mourir (deuxièm'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** text not available (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2453/AN/96)
-  - Meaning: **Pour** = to adopt amendment 96 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-5671` 2026-02-23 l'amendement n° 210 de Mme Dogor-Such à l'article 14 de la proposition de loi relative au droit à l'aide à mou [amendment]: An amendment, an article or one point ('l'amendement n° 210 de Mme Dogor-Such à l'article 14 de la proposition de loi relative au droit à l'aide à mourir (deuxi'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** check: pulls both ways (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2453/AN/210)
-  - Meaning: **Pour** = to adopt amendment 210 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-5652` 2026-02-23 l'amendement n° 1969 de M. Bentz à l'article 10 de la proposition de loi relative au droit à l'aide à mourir ( [amendment]: An amendment, an article or one point ('l'amendement n° 1969 de M. Bentz à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (deuxième l'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Adds a ground for ending the act if the lethal substance has manifestly failed; the article's exact effect is not in the text supplied, so direction is uncertain. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2453/AN/1969)
-  - Meaning: **Pour** = to adopt amendment 1969 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-5648` 2026-02-23 l'amendement n° 1956 de M. Bentz à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (d [amendment]: An amendment, an article or one point ('l'amendement n° 1956 de M. Bentz à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (deuxième le'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Adds an explicit mention that the lethal substance may fail; it is informational and could cut either way, with no clear effect on eligibility or safeguards. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2453/AN/1956)
-  - Meaning: **Pour** = to adopt amendment 1956 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-5628` 2026-02-20 l'amendement n° 413 de Mme Gruet à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (d [amendment]: An amendment, an article or one point ('l'amendement n° 413 de Mme Gruet à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (deuxième le'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Pulls both ways; check. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2453/AN/413)
-  - Meaning: **Pour** = to adopt amendment 413 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-5594` 2026-02-20 l'amendement n° 329 de Mme Gruet et les amendements identiques suivants à l'article 5 de la proposition de loi [amendment]: An amendment, an article or one point ('l'amendement n° 329 de Mme Gruet et les amendements identiques suivants à l'article 5 de la proposition de loi relative '): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Pulls both ways; check. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2453/AN/329)
-  - Meaning: **Pour** = to adopt amendment 329 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-5588` 2026-02-20 l'amendement n° 804 de Mme Dogor-Such à l'article 5 de la proposition de loi relative au droit à l'aide à mour [amendment]: An amendment, an article or one point ('l'amendement n° 804 de Mme Dogor-Such à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (deuxiè'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Pulls both ways; check. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2453/AN/804)
-  - Meaning: **Pour** = to adopt amendment 804 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-5544` 2026-02-19 l'amendement n° 408 de Mme Gruet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (d [amendment]: An amendment, an article or one point ('l'amendement n° 408 de Mme Gruet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième le'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Check (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2453/AN/408)
-  - Meaning: **Pour** = to adopt amendment 408 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-5543` 2026-02-19 l'amendement n° 407 de Mme Gruet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (d [amendment]: An amendment, an article or one point ('l'amendement n° 407 de Mme Gruet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième le'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Check (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2453/AN/407)
-  - Meaning: **Pour** = to adopt amendment 407 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-5542` 2026-02-19 l'amendement n° 7 de M. Hetzel à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deu [amendment]: An amendment, an article or one point ('l'amendement n° 7 de M. Hetzel à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lect'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** The amendment text could not be read (page needs JavaScript and the supplied text was empty), so its direction cannot be judged. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2453/AN/7)
-  - Meaning: **Pour** = to adopt amendment 7 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-5530` 2026-02-19 l'amendement n° 466 de M. de Lépinau à l'article 2 de la proposition de loi relative au droit à l'aide à mouri [amendment]: An amendment, an article or one point ('l'amendement n° 466 de M. de Lépinau à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxièm'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Check (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2453/AN/466)
-  - Meaning: **Pour** = to adopt amendment 466 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-5502` 2026-02-18 l'article 17 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins p [amendment]: An amendment, an article or one point ('l'article 17 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs '): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Article text not read. (text: https://www.assemblee-nationale.fr/dyn/17/scrutins/5502)
-  - Meaning: **Pour** = to adopt article 17 of DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-5501` 2026-02-18 l'article 16 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins p [amendment]: An amendment, an article or one point ('l'article 16 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs '): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Article text not read. (text: https://www.assemblee-nationale.fr/dyn/17/scrutins/5501)
-  - Meaning: **Pour** = to adopt article 16 of DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-5488` 2026-02-18 l'amendement n° 81 de M. Clouet à l'article 14 de la proposition de loi visant à garantir l'égal accès de tous [amendment]: An amendment, an article or one point ('l'amendement n° 81 de M. Clouet à l'article 14 de la proposition de loi visant à garantir l'égal accès de tous à l'accom'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Check which text this amendment concerns. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2453/AN/81)
-  - Meaning: **Pour** = to adopt amendment 81 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-5447` 2026-02-17 l'article 2 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins pa [amendment]: An amendment, an article or one point ('l'article 2 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs ('): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Article vote, text not read.
-  - Meaning: **Pour** = to adopt article 2 of DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-5445` 2026-02-17 l'amendement n° 153 de M. Pilato à l'article premier de la proposition de loi visant à garantir l'égal accès d [amendment]: An amendment, an article or one point ('l'amendement n° 153 de M. Pilato à l'article premier de la proposition de loi visant à garantir l'égal accès de tous à l'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Amendment text could not be retrieved, so its effect on article 1 is unknown.
-  - Meaning: **Pour** = to adopt amendment 153 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-5444` 2026-02-17 l'amendement n° 54 de Mme Dogor-Such à l'article premier de la proposition de loi visant à garantir l'égal acc [amendment]: An amendment, an article or one point ('l'amendement n° 54 de Mme Dogor-Such à l'article premier de la proposition de loi visant à garantir l'égal accès de tous'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Check direction. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/2457/AN/54)
-  - Meaning: **Pour** = to adopt amendment 54 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senat-2025-189` 2026-02-11 sur l'amendement n° 9 rectifié, présenté par Mme Monique de Marco et les membres du groupe Écologiste - Solida [amendment]: An amendment, an article or one point ('sur l'amendement n° 9 rectifié, présenté par Mme Monique de Marco et les membres du groupe Écologiste - Solidarité et Te'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Text not fetched.
-  - Meaning: **Pour** = adopting the Ecologist group's amendment 9 to article 4 of the bill on recognising and protecting the academic freedom of university staff, teachers and researchers; **Contre** = rejecting amendment 9 to article 4 of the academic freedom bill, leaving that article as it stood. _(read by the free session judge)_
-- `senat-2025-188` 2026-02-11 sur l'amendement n° 5 rectifié quinquies, présenté par M. Max Brisson et plusieurs de ses collègues, tendant à [amendment]: An amendment, an article or one point ('sur l'amendement n° 5 rectifié quinquies, présenté par M. Max Brisson et plusieurs de ses collègues, tendant à supprimer'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Senate text read; judgment call on academic freedom. (text: https://www.senat.fr/amendements/2025-2026/343/Amdt_5.html)
-  - Meaning: **Pour** = adopting amendment 5, which deletes article 2 from the bill on recognising and protecting the academic freedom of university staff, teachers and researchers; **Contre** = rejecting amendment 5, so article 2 stays in the academic freedom bill. _(read by the free session judge)_
-- `senat-2025-187` 2026-02-11 sur l'amendement n° 8 rectifié, présenté par Mme Monique de Marco et les membres du groupe Écologiste - Solida [amendment]: An amendment, an article or one point ('sur l'amendement n° 8 rectifié, présenté par Mme Monique de Marco et les membres du groupe Écologiste - Solidarité et Te'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Text not fetched.
-  - Meaning: **Pour** = adopting the Ecologist group's amendment 8 to article 1 of the bill on recognising and protecting the academic freedom of university staff, teachers and researchers; **Contre** = rejecting amendment 8 to article 1 of the academic freedom bill, leaving that article as it stood. _(read by the free session judge)_
-- `senat-2025-168` 2026-01-26 sur les amendements identiques n° 78 rectifié, présenté par Mme Jocelyne Antoine et plusieurs de ses collègues [amendment]: An amendment, an article or one point ('sur les amendements identiques n° 78 rectifié, présenté par Mme Jocelyne Antoine et plusieurs de ses collègues, et n° 10'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Senate vote; no amendment or article text was available to read, so the direction cannot be judged.
-  - Meaning: **Pour** = to adopt amendment 78 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senat-2025-167` 2026-01-26 sur l'amendement n° 50 rectifié, présenté par Mme Annie Le Houerou et les membres du groupe Socialiste, Écolog [amendment]: An amendment, an article or one point ('sur l'amendement n° 50 rectifié, présenté par Mme Annie Le Houerou et les membres du groupe Socialiste, Écologiste et Ré'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Senate vote; no amendment or article text was available to read, so the direction cannot be judged.
-  - Meaning: **Pour** = to adopt amendment 50 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senat-2025-166` 2026-01-26 sur les amendements identiques n° 47, présenté par M. Jean-Luc Fichet et les membres du groupe Socialiste, Éco [amendment]: An amendment, an article or one point ('sur les amendements identiques n° 47, présenté par M. Jean-Luc Fichet et les membres du groupe Socialiste, Écologiste et'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Senate vote; no amendment or article text was available to read, so the direction cannot be judged.
-  - Meaning: **Pour** = to adopt amendment 47 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senat-2025-165` 2026-01-26 sur l'amendement n° 22 rectifié, présenté par Mme Guylène Pantel et plusieurs de ses collègues, tendant à réta [amendment]: An amendment, an article or one point ('sur l'amendement n° 22 rectifié, présenté par Mme Guylène Pantel et plusieurs de ses collègues, tendant à rétablir l'art'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Senate vote; no amendment or article text was available to read, so the direction cannot be judged.
-  - Meaning: **Pour** = to adopt amendment 22 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senat-2025-164` 2026-01-26 sur l'article 4 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soin [amendment]: An amendment, an article or one point ('sur l'article 4 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliati'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Senate vote; no amendment or article text was available to read, so the direction cannot be judged.
-  - Meaning: **Pour** = to adopt article 4 of DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senat-2025-163` 2026-01-26 sur les amendements identiques n° 72 rectifié, présenté par Mme Anne Souyris et plusieurs de ses collègues, et [amendment]: An amendment, an article or one point ('sur les amendements identiques n° 72 rectifié, présenté par Mme Anne Souyris et plusieurs de ses collègues, et n° 85, pr'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Sénat text not found.
-  - Meaning: **Pour** = to adopt amendment 72 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senat-2025-162` 2026-01-26 sur l'amendement n° 46 rectifié, présenté par M. Jean-Luc Fichet et les membres du groupe Socialiste, Écologis [amendment]: An amendment, an article or one point ('sur l'amendement n° 46 rectifié, présenté par M. Jean-Luc Fichet et les membres du groupe Socialiste, Écologiste et Répu'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Sénat text not found.
-  - Meaning: **Pour** = to adopt amendment 46 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senat-2025-161` 2026-01-26 sur les amendements identiques n° 37, présenté par Mme Marion Canalès et les membres du groupe Socialiste, Éco [amendment]: An amendment, an article or one point ('sur les amendements identiques n° 37, présenté par Mme Marion Canalès et les membres du groupe Socialiste, Écologiste et'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Sénat text not found.
-  - Meaning: **Pour** = to adopt amendment 37 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Pour** = to reject the text “sur la motion n° 3, présentée par M. Patrick Kanner et les membres du groupe Socialiste…” without further debate (a motion opposing the question préalable or the exception); **Contre** = against the motion, so the debate goes on. _(by rule, from the vote's wording and the bill)_
 - `an-17-5096` 2026-01-22 l'amendement n° 4 de M. Le Gall et l'amendement identique suivant à l'article unique de la proposition de réso [amendment]: An amendment, an article or one point ('l'amendement n° 4 de M. Le Gall et l'amendement identique suivant à l'article unique de la proposition de résolution eur'): which side is ours depends on its text, which the store 
   - Meaning: **Pour** = to adopt amendment 4 to the text “Inscrire la mouvance des frères musulmans sur la liste européenne des organisations…”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `an-17-5094` 2026-01-22 l'amendement n° 3 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrir [amendment]: An amendment, an article or one point ('l'amendement n° 3 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouva'): which side is ours depends on its text, which the store 
@@ -855,102 +663,12 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
   - Meaning: **Pour** = to adopt amendment 21 to the text “Inscrire la mouvance des frères musulmans sur la liste européenne des organisations…”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `an-17-5091` 2026-01-22 l'amendement n° 2 de M. Le Gall et l'amendement identique suivant à l'article unique de la proposition de réso [amendment]: An amendment, an article or one point ('l'amendement n° 2 de M. Le Gall et l'amendement identique suivant à l'article unique de la proposition de résolution eur'): which side is ours depends on its text, which the store 
   - Meaning: **Pour** = to adopt amendment 2 to the text “Inscrire la mouvance des frères musulmans sur la liste européenne des organisations…”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senat-2025-160` 2026-01-21 sur les amendements identiques n° 232 rectifié ter, présenté par Mme Annie Le Houerou et plusieurs de ses coll [amendment]: An amendment, an article or one point ('sur les amendements identiques n° 232 rectifié ter, présenté par Mme Annie Le Houerou et plusieurs de ses collègues, n° '): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Sénat text not read.
-  - Meaning: **Pour** = to adopt amendment 232 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senat-2025-159` 2026-01-21 sur l'amendement 72 rectifié quater, présenté par Mme Anne Chain-Larché et plusieurs de ses collègues, à l'art [amendment]: An amendment, an article or one point ('sur l'amendement 72 rectifié quater, présenté par Mme Anne Chain-Larché et plusieurs de ses collègues, à l'article 3 de '): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Sénat text not read.
-  - Meaning: **Pour** = to adopt amendment 72 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senat-2025-157` 2026-01-21 sur l'article 4 de la proposition de loi relative au droit à l'aide à mourir [amendment]: An amendment, an article or one point ('sur l'article 4 de la proposition de loi relative au droit à l'aide à mourir'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - **Read, side unclear:** Article vote; text not read.
-  - Meaning: **Pour** = to adopt article 4 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senat-2025-156` 2026-01-21 sur l'amendement n° 165 rectifié bis, présenté par M. Bernard Fialaire et plusieurs de ses collègues, à l'arti [amendment]: An amendment, an article or one point ('sur l'amendement n° 165 rectifié bis, présenté par M. Bernard Fialaire et plusieurs de ses collègues, à l'article 4 de l'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Sénat text not read.
-  - Meaning: **Pour** = to adopt amendment 165 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senat-2025-155` 2026-01-20 sur l'amendement n° 254 rectifié, présenté par Mme Anne Souyris et les membres du groupe Écologiste - Solidari [amendment]: An amendment, an article or one point ('sur l'amendement n° 254 rectifié, présenté par Mme Anne Souyris et les membres du groupe Écologiste - Solidarité et Terr'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Sénat text not read.
-  - Meaning: **Pour** = to adopt amendment 254 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senat-2025-154` 2026-01-20 sur les amendements identiques n° 55 rectifié, présenté par M. Olivier Henno et plusieurs de ses collègues, et [amendment]: An amendment, an article or one point ('sur les amendements identiques n° 55 rectifié, présenté par M. Olivier Henno et plusieurs de ses collègues, et n° 141 re'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Sénat text not read.
-  - Meaning: **Pour** = to adopt amendment 55 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senat-2025-153` 2026-01-20 sur l'amendement n° 283 rectifié, présenté par Mme Silvana Silvani et plusieurs de ses collègues, à l'article  [amendment]: An amendment, an article or one point ('sur l'amendement n° 283 rectifié, présenté par Mme Silvana Silvani et plusieurs de ses collègues, à l'article 4 de la pr'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Sénat text not read.
-  - Meaning: **Pour** = to adopt amendment 283 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senat-2025-152` 2026-01-20 sur l'amendement n° 253 rectifié, présenté par Mme Anne Souyris et les membres du groupe Écologiste - Solidari [amendment]: An amendment, an article or one point ('sur l'amendement n° 253 rectifié, présenté par Mme Anne Souyris et les membres du groupe Écologiste - Solidarité et Terr'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Sénat text not read.
-  - Meaning: **Pour** = to adopt amendment 253 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senat-2025-151` 2026-01-20 sur l'amendement n° 186 rectifié, présenté par Mme Véronique Guillotin et plusieurs de ses collègues, à l'arti [amendment]: An amendment, an article or one point ('sur l'amendement n° 186 rectifié, présenté par Mme Véronique Guillotin et plusieurs de ses collègues, à l'article 4 de l'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Sénat text not read.
-  - Meaning: **Pour** = to adopt amendment 186 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senat-2025-150` 2026-01-20 sur les amendements identiques n° 209 rectifié ter, présenté par Mme Marie-Pierre de la Gontrie et plusieurs d [amendment]: An amendment, an article or one point ('sur les amendements identiques n° 209 rectifié ter, présenté par Mme Marie-Pierre de la Gontrie et plusieurs de ses coll'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Sénat text not read.
-  - Meaning: **Pour** = to adopt amendment 209 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senat-2025-149` 2026-01-20 sur l'amendement n° 328 rectifié ter, présenté par M. Olivier Cadic et plusieurs de ses collègues, à l'article [amendment]: An amendment, an article or one point ('sur l'amendement n° 328 rectifié ter, présenté par M. Olivier Cadic et plusieurs de ses collègues, à l'article 4 de la p'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Sénat text not read.
-  - Meaning: **Pour** = to adopt amendment 328 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senat-2025-148` 2026-01-20 sur l'amendement n° 208 rectifié quater, présenté par Mme Marie-Pierre de la Gontrie et plusieurs de ses collè [amendment]: An amendment, an article or one point ('sur l'amendement n° 208 rectifié quater, présenté par Mme Marie-Pierre de la Gontrie et plusieurs de ses collègues, à l''): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Sénat text not read.
-  - Meaning: **Pour** = to adopt amendment 208 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `an-17-4576` 2025-12-05 l'amendement n° 525 de Mme Erodi à l'article 17 et annexe (précédemment réservé) du projet de loi de financeme [amendment]: An amendment, an article or one point ('l'amendement n° 525 de Mme Erodi à l'article 17 et annexe (précédemment réservé) du projet de loi de financement de la s'): which side is ours depends on its text, which the store 
   - Meaning: **Pour** = to adopt amendment 525 to the text “Projet de loi de financement de la sécurité sociale pour 2026”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `an-17-3656` 2025-11-09 l'amendement n° 1624 de M. Pilato après l'article 26 du projet de loi de financement de la sécurité sociale po [amendment]: An amendment, an article or one point ('l'amendement n° 1624 de M. Pilato après l'article 26 du projet de loi de financement de la sécurité sociale pour 2026 (p'): which side is ours depends on its text, which the store 
   - Meaning: **Pour** = to adopt amendment 1624 to the text “Projet de loi de financement de la sécurité sociale pour 2026”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `an-17-3623` 2025-11-09 l'amendement n° 1676 de Mme Amiot après l'article 20 du projet de loi de financement de la sécurité sociale po [amendment]: An amendment, an article or one point ('l'amendement n° 1676 de Mme Amiot après l'article 20 du projet de loi de financement de la sécurité sociale pour 2026 (p'): which side is ours depends on its text, which the store 
   - Meaning: **Pour** = to adopt amendment 1676 to the text “Projet de loi de financement de la sécurité sociale pour 2026”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-2103` 2025-05-24 l'article 19 de la proposition de loi relative au droit à l'aide à mourir (première lecture). [amendment]: An amendment, an article or one point ('l'article 19 de la proposition de loi relative au droit à l'aide à mourir (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, the
-  - **Read, side unclear:** Article vote; text not read.
-  - Meaning: **Pour** = to adopt article 19 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-2102` 2025-05-24 l'article 18 de la proposition de loi relative au droit à l'aide à mourir (première lecture). [amendment]: An amendment, an article or one point ('l'article 18 de la proposition de loi relative au droit à l'aide à mourir (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, the
-  - **Read, side unclear:** Article vote; text not read.
-  - Meaning: **Pour** = to adopt article 18 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-2087` 2025-05-24 l'amendement n° 2608 de M. Juvin à l'article 17 de la proposition de loi relative au droit à l'aide à mourir ( [amendment]: An amendment, an article or one point ('l'amendement n° 2608 de M. Juvin à l'article 17 de la proposition de loi relative au droit à l'aide à mourir (première l'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Text pulls both ways; check. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/1364/AN/2608)
-  - Meaning: **Pour** = to adopt amendment 2608 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-2066` 2025-05-23 l'article 14 de la proposition de loi relative au droit à l'aide à mourir (première lecture). [amendment]: An amendment, an article or one point ('l'article 14 de la proposition de loi relative au droit à l'aide à mourir (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, the
-  - **Read, side unclear:** pulls both ways: conscience clause plus duty to refer (text: https://www.assemblee-nationale.fr/dyn/17/amendements/1364/AN/1495)
-  - Meaning: **Pour** = to adopt article 14 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-2061` 2025-05-23 l'amendement n° 620 de Mme Dogor-Such à l'article 14 de la proposition de loi relative au droit à l'aide à mou [amendment]: An amendment, an article or one point ('l'amendement n° 620 de Mme Dogor-Such à l'article 14 de la proposition de loi relative au droit à l'aide à mourir (premi'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** pulls both ways (text: https://www.assemblee-nationale.fr/dyn/17/amendements/1364/AN/620)
-  - Meaning: **Pour** = to adopt amendment 620 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-2016` 2025-05-23 l'amendement n° 556 de Mme Vidal à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (p [amendment]: An amendment, an article or one point ('l'amendement n° 556 de Mme Vidal à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (première le'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** pulls both ways (text: https://www.assemblee-nationale.fr/dyn/17/amendements/1364/AN/556)
-  - Meaning: **Pour** = to adopt amendment 556 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-2012` 2025-05-23 l'amendement n° 698 de Mme Blin et l'amendement identique suivant à l'article 9 de la proposition de loi relat [amendment]: An amendment, an article or one point ('l'amendement n° 698 de Mme Blin et l'amendement identique suivant à l'article 9 de la proposition de loi relative au dro'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** check linked amendments (text: https://www.assemblee-nationale.fr/dyn/17/amendements/1364/AN/698)
-  - Meaning: **Pour** = to adopt amendment 698 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-2008` 2025-05-23 l'amendement de suppression n° 61 de M. Hetzel et les amendements identiques suivants à l'article 9 de la prop [amendment]: An amendment, an article or one point ('l'amendement de suppression n° 61 de M. Hetzel et les amendements identiques suivants à l'article 9 de la proposition de'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Text not found.
-  - Meaning: **Pour** = to adopt amendment 61 (to delete the provision) to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-1988` 2025-05-22 l'amendement n° 2651 du Gouvernement à l'article 6 de la proposition de loi relative au droit à l'aide à mouri [amendment]: An amendment, an article or one point ('l'amendement n° 2651 du Gouvernement à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (premièr'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Pulls both ways; check. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/1364/AN/2651)
-  - Meaning: **Pour** = to adopt amendment 2651 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-1964` 2025-05-22 le sous-amendement n° 2674 de M. Hetzel et le sous-amendement identique suivant à l'amendement n° 2657 du Gouv [amendment]: An amendment, an article or one point ('le sous-amendement n° 2674 de M. Hetzel et le sous-amendement identique suivant à l'amendement n° 2657 du Gouvernement à'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Check. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/1364/AN/2674)
-  - Meaning: **Pour** = to adopt amendment 2674 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-1960` 2025-05-22 le sous-amendement n° 2712 de M. Juvin à l'amendement n° 2657 du Gouvernement à l'article 6 de la proposition  [amendment]: An amendment, an article or one point ('le sous-amendement n° 2712 de M. Juvin à l'amendement n° 2657 du Gouvernement à l'article 6 de la proposition de loi rel'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Text is a one-line precision; check context. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/1364/AN/2712)
-  - Meaning: **Pour** = to adopt amendment 2712 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-1959` 2025-05-22 le sous-amendement n° 2711 de M. Juvin à l'amendement n° 2657 du Gouvernement à l'article 6 de la proposition  [amendment]: An amendment, an article or one point ('le sous-amendement n° 2711 de M. Juvin à l'amendement n° 2657 du Gouvernement à l'article 6 de la proposition de loi rel'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Text is a one-line precision; check context. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/1364/AN/2711)
-  - Meaning: **Pour** = to adopt amendment 2711 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-1957` 2025-05-22 l'amendement n° 1722 (rect.) de M. Valletoux et l'amendement identique suivant à l'article 6 de la proposition [amendment]: An amendment, an article or one point ('l'amendement n° 1722 (rect.) de M. Valletoux et l'amendement identique suivant à l'article 6 de la proposition de loi re'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Mixed: check against sub-amendment 2706 which restores the trusted person opinion. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/1364/AN/1722)
-  - Meaning: **Pour** = to adopt amendment 1722 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-1943` 2025-05-21 l'amendement n° 2400 de M. Bernhardt à l'article 6 de la proposition de loi relative au droit à l'aide à mouri [amendment]: An amendment, an article or one point ('l'amendement n° 2400 de M. Bernhardt à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (premièr'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Replaces 'gravely altered' discernment with 'substantially and lastingly altered'; it may tighten or loosen the exclusion, so direction is not clear. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/1364/AN/2400)
-  - Meaning: **Pour** = to adopt amendment 2400 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-1875` 2025-05-20 l'amendement n° 2580 de M. Juvin à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (p [amendment]: An amendment, an article or one point ('l'amendement n° 2580 de M. Juvin à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (première le'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Juvin amendment 2580 to article 4: the text could not be retrieved (page empty), so its effect cannot be judged.
-  - Meaning: **Pour** = to adopt amendment 2580 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-1796` 2025-05-17 l'amendement n° 1254 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (p [amendment]: An amendment, an article or one point ('l'amendement n° 1254 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (première le'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Appeal amendment, effect unclear. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/1364/AN/1254)
-  - Meaning: **Pour** = to adopt amendment 1254 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-1781` 2025-05-17 l'amendement n° 1249 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (p [amendment]: An amendment, an article or one point ('l'amendement n° 1249 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (première le'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Pulls both ways. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/1364/AN/1249)
-  - Meaning: **Pour** = to adopt amendment 1249 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `an-17-1780` 2025-05-17 l'amendement n° 1248 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (p [amendment]: An amendment, an article or one point ('l'amendement n° 1248 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (première le'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Pulls both ways. (text: https://www.assemblee-nationale.fr/dyn/17/amendements/1364/AN/1248)
-  - Meaning: **Pour** = to adopt amendment 1248 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `an-17-1769` 2025-05-16 l'amendement n° 655 de M. Clouet à l'article 19 de la proposition de loi relative à l'accompagnement et aux so [amendment]: An amendment, an article or one point ('l'amendement n° 655 de M. Clouet à l'article 19 de la proposition de loi relative à l'accompagnement et aux soins pallia'): which side is ours depends on its text, which the store 
   - Meaning: **Pour** = to adopt amendment 655 to the text “l'amendement n° 655 de M. Clouet à l'article 19 de la proposition de loi relative à…”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `an-17-1734` 2025-05-16 l'amendement n° 519 de Mme Pollet à l'article 10 de la proposition de loi relative à l'accompagnement et aux s [amendment]: An amendment, an article or one point ('l'amendement n° 519 de Mme Pollet à l'article 10 de la proposition de loi relative à l'accompagnement et aux soins palli'): which side is ours depends on its text, which the store 
@@ -979,14 +697,6 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
   - Meaning: **Pour** = to adopt amendment 17 to the text “l'amendement n° 17 de M. Bouyx à l'article unique de la proposition de résolution…”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `an-17-1156` 2025-03-24 l'amendement n° 163 de M. Gouffier Valente après l'article 13 de la proposition de loi visant à sortir la Fran [amendment]: An amendment, an article or one point ('l'amendement n° 163 de M. Gouffier Valente après l'article 13 de la proposition de loi visant à sortir la France du pièg'): which side is ours depends on its text, which the store 
   - Meaning: **Pour** = to adopt amendment 163 to the text “Proposition de loi visant à sortir la France du piège du narcotrafic”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senat-2024-198` 2025-02-18 sur l'article 1er de la proposition de loi visant à assurer le respect du principe de laïcité dans le sport [amendment]: An amendment, an article or one point ('sur l'article 1er de la proposition de loi visant à assurer le respect du principe de laïcité dans le sport'): which side is ours depends on its text, which the store does not hold
-  - **Read, side unclear:** Article text not read in full; bill direction conflicts with religious-freedom stake. (text: https://www.senat.fr/scrutin-public/2024/scr2024-198.html)
-  - Meaning: **Pour** = voted to adopt article 1 of the bill on upholding the principle of secularism in sport; **Contre** = voted against adopting article 1 of the bill on upholding the principle of secularism in sport. _(read by the free session judge)_
-- `senat-2024-197` 2025-02-18 sur les amendements identiques n° 4, présenté par Mme Sylvie Robert et les membres du groupe Socialiste, Écolo [amendment]: An amendment, an article or one point ('sur les amendements identiques n° 4, présenté par Mme Sylvie Robert et les membres du groupe Socialiste, Écologiste et R'): which side is ours depends on its text, which the store 
-  - **Read, side unclear:** Bill rated with, but the deleted ban restricts religious expression; person to decide. (text: https://www.senat.fr/amendements/2023-2024/668/Amdt_4.html)
-  - Meaning: **Pour** = voted to adopt the identical amendments deleting article 1 of the bill on upholding the principle of secularism in sport; **Contre** = voted against deleting article 1, leaving that article of the secularism in sport bill in place. _(read by the free session judge)_
-- `senat-2023-204` 2024-05-28 sur l'ensemble de la proposition de loi visant à encadrer les pratiques médicales mises en œuvre dans la prise [final]: A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'sur l'ensemble de la proposition de loi visant à encadrer les pratiques médicales mises en œuvre dan
-  - Meaning: **Pour** = to pass the text “sur l'ensemble de la proposition de loi visant à encadrer les pratiques médicales mises…” as a whole; **Contre** = against passing it. _(by rule, from the vote's wording and the bill)_
 - `senat-2023-203` 2024-05-28 sur les amendements identiques n° 4, présenté par Mme Silvana Silvani et plusieurs de ses collègues, n° 8 rect [amendment]: An amendment, an article or one point ('sur les amendements identiques n° 4, présenté par Mme Silvana Silvani et plusieurs de ses collègues, n° 8 rectifié, prés'): which side is ours depends on its text, which the store 
   - Meaning: **Pour** = to adopt amendment 4 to the text “sur les amendements identiques n° 4, présenté par Mme Silvana Silvani et plusieurs de ses…”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `senat-2023-202` 2024-05-28 sur la motion préjudicielle n° 42, présentée par Mme Anne Souyris et les membres du groupe Écologiste - Solida [other]: The kind of vote could not be read from its wording ('sur la motion préjudicielle n° 42, présentée par Mme Anne Souyris et les membres du groupe Écologiste - Solidarité et Te'): read the question put, then write yea/nay.
@@ -1028,6 +738,21 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 - Pour -2 / Contre +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt article 2 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
+### [x] `an-17-7817` l'amendement n° 1 de M. Philippe Vigier à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (nouvelle lecture).
+
+- Pour -1 / Contre +1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 1 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-7816` l'amendement n° 117 de M. Bazin au titre de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 117 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-7815` l'article 19 bis de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
+
+- Pour -1 / Contre +1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt article 19 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
 ### [x] `an-17-7814` l'article 19 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
 
 - Pour -2 / Contre +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
@@ -1042,6 +767,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 
 - Pour -2 / Contre +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt article 18 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-7811` l'amendement n° 535 de Mme Gruet à l'article 18 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 535 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `an-17-7810` l'amendement n° 1278 de M. Meurin de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
 
@@ -1092,6 +822,21 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 789 (to delete the provision) to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-7800` l'article 15 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
+
+- Pour -1 / Contre +1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt article 15 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-7799` l'amendement n° 948 de M. Juvin à l'article 15 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 948 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-7798` l'amendement n° 1585 de M. Potier à l'article 15 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 1585 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `an-17-7797` l'amendement n° 2 de M. Simion à l'article 15 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
 
@@ -1198,6 +943,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 1200 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
+### [x] `an-17-7773` l'amendement n° 1562 de M. Potier à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 1562 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
 ### [x] `an-17-7772` l'amendement n° 1048 de M. Bentz à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
@@ -1207,6 +957,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 1197 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-7770` l'amendement n° 935 de M. Juvin à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 935 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `an-17-7769` l'amendement n° 1196 de M. Bentz à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
 
@@ -1227,6 +982,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 133 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-7765` l'amendement n° 933 de M. Juvin à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 933 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `an-17-7764` l'amendement n° 11 de M. Bazin à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
 
@@ -1343,6 +1103,16 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 926 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
+### [x] `an-17-7741` l'amendement n° 1186 de M. Bentz à l'article 8 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 1186 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-7740` l'amendement n° 1477 de M. Odoul à l'article 8 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
+
+- out of play: Not placeable: A definitional line that the lethal substance acts quickly and painlessly: no side is ours.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 1477 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
 ### [x] `an-17-7739` l'amendement n° 66 de M. Hetzel à l'article 8 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
@@ -1398,6 +1168,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 462 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
+### [x] `an-17-7727` l'amendement n° 463 de Mme Gruet à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 463 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
 ### [x] `an-17-7725` l'amendement n° 211 de M. Hetzel à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
@@ -1412,6 +1187,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 923 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-7722` l'amendement n° 209 et les amendements identiques suivants de M. Hetzel à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lec
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 209 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `an-17-7721` l'amendement n° 458 de Mme Gruet à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
 
@@ -1708,6 +1488,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 905 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
+### [x] `an-17-7659` l'amendement n° 58 de M. Hetzel à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 58 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
 ### [x] `an-17-7658` l'amendement n° 1372 de M. de Lépinau à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
@@ -1798,6 +1583,16 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 901 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
+### [x] `an-17-7639` l'amendement n° 428 de Mme Gruet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 428 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-7638` l'amendement n° 427 de Mme Gruet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 427 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
 ### [x] `an-17-7637` l'amendement n° 902 de M. Juvin à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
@@ -1822,6 +1617,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 1213 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-7632` l'amendement n° 424 de Mme Gruet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 424 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `an-17-7631` l'amendement n° 1172 de M. Bentz à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
 
@@ -1913,6 +1713,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 47 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
+### [x] `an-17-7613` l'amendement n° 757 de Mme Blin à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 757 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
 ### [x] `an-17-7612` l'amendement n° 189 de M. Le Fur à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
@@ -1937,6 +1742,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 
 - Pour -2 / Contre +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 1060 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-7607` l'amendement n° 45 de M. Hetzel à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 45 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `an-17-7606` l'amendement n° 46 de M. Hetzel à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
 
@@ -2473,6 +2283,16 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 880 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
+### [x] `an-17-7490` l'amendement n° 390 de Mme Gruet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 390 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-7489` l'amendement n° 389 de Mme Gruet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 389 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
 ### [x] `an-17-7488` l'amendement n° 205 de M. Hetzel à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
@@ -2503,6 +2323,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 222 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
+### [x] `an-17-7482` l'amendement n° 141 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 141 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
 ### [x] `an-17-7481` l'amendement n° 115 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
@@ -2512,6 +2337,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 1370 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-7479` l'amendement n° 27 de M. Hetzel et les amendements identiques suivants à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lect
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 27 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `an-17-7478` l'amendement n° 320 de Mme Corneloup à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
 
@@ -2552,6 +2382,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 379 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-7469` l'amendement n° 677 de Mme Battistel à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
+
+- out of play: Not placeable: A semantic swap in the administration clause, opposed across camps: no side is ours.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 677 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `an-17-7468` l'amendement n° 641 de M. Monnet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
 
@@ -2658,6 +2493,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 1083 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
+### [x] `an-17-7446` l'amendement n° 219 de Mme Lorho à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 219 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
 ### [x] `an-17-7445` l'amendement n° 350 de Mme Mansouri à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
@@ -2672,6 +2512,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 102 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-7442` l'amendement n° 1078 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 1078 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `an-17-7441` l'amendement n° 623 de M. Sitzenstuhl à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
 
@@ -2696,7 +2541,7 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 ### [x] `an-17-7437` l'article premier de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
 
 - Pour -2 / Contre +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Pour** = adopted the first article of the assisted dying bill at new reading, which sets out the principle of a right to assisted dying; **Contre** = rejected the first article of the assisted dying bill at new reading. _(read by the free session judge)_
+- Meaning: **Pour** = to adopt the amendment or part put to the vote (“l'article premier de la proposition de loi relative au droit à l'aide…”) on DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `an-17-7436` l'amendement n° 1073 de M. Bentz à l'article premier de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
 
@@ -2726,12 +2571,12 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 ### [x] `senat-2025-313` sur l'ensemble de la proposition de loi visant à réparer les préjudices causés par la transplantation de mineurs de La Réunion en France hexagonale de 1962 à 19
 
 - out of play: No CitizenGO stake (Chris, 12 Oct 2026): taxonomy misfile: 'transplantation' of children, not organs; confirmed by Christopher Joyce on 2026-10-12
-- Meaning: **Pour** = to pass as a whole the bill providing redress for the harm caused by moving minors from La Réunion to mainland France between 1962 and 1984; **Contre** = to reject the bill providing redress for the harm caused by moving minors from La Réunion to mainland France between 1962 and 1984. _(read by the free session judge)_
+- Meaning: **Pour** = to pass the text “Réparer les préjudices causés par la transplantation de mineurs de La Réunion en France…” as a whole; **Contre** = against passing it. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `senat-2025-294` sur l'ensemble de la proposition de loi visant à garantir la neutralité financière du don d'organes et d'autres éléments et produits du corps humain par les viv
 
 - out of play: No CitizenGO stake (Chris, 12 Oct 2026): organ donation: not contested ground; no stated position on donor cost neutrality; confirmed by Christopher Joyce on 2026-10-12
-- Meaning: **Pour** = to pass as a whole the bill ensuring that living donors of organs and other body materials are not left out of pocket by donating; **Contre** = to reject the bill ensuring that living donors of organs and other body materials are not left out of pocket by donating. _(read by the free session judge)_
+- Meaning: **Pour** = to pass the text “Proposition de loi visant à garantir la neutralité financière du don d'organes par les…” as a whole; **Contre** = against passing it. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `senat-2025-265` sur l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture)
 
@@ -2773,6 +2618,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 497 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
+### [x] `senat-2025-257` sur l'amendement n° 211 rectifié, présenté par M. Olivier Henno et plusieurs de ses collègues, à l'article 2 de la proposition de loi relative au droit à l'aide
+
+- out of play: Not placeable: Recasting article 2 as assisted suicide only, opposed by both camps (21-280): no side is ours.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 211 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
 ### [x] `senat-2025-256` sur l'amendement n° 574, présenté par Mme Anne Souyris et plusieurs de ses collègues, à l'article 2 de la proposition de loi relative au droit à l'aide à mourir
 
 - Pour -2 / Contre +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
@@ -2806,7 +2656,12 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 ### [x] `senat-2025-238` sur l'ensemble de la proposition de loi visant à lutter contre l'entrisme islamiste en France
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Pour** = to pass the bill against Islamist entryism in France as a whole; **Contre** = to reject the bill against Islamist entryism in France as a whole. _(read by the free session judge)_
+- Meaning: **Pour** = to pass the text “Proposition de loi visant à lutter contre l’entrisme islamiste en France” as a whole; **Contre** = against passing it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `senat-2025-237` sur les amendements identiques n° 7, présenté par Mme Corinne Narassiguin et les membres du groupe Socialiste, Écologiste et Républicain, n° 25, présenté par Mm
+
+- Pour -1 / Contre +1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 7 to the text “Proposition de loi visant à lutter contre l’entrisme islamiste en France”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `senat-2025-219` sur l'amendement n° 32, présenté par le Gouvernement, à l'article 1er de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'u
 
@@ -2843,6 +2698,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 - Pour -2 / Contre +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt article 4 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
+### [x] `an-17-5722` l'amendement n° 8 de M. Hetzel à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 8 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
 ### [x] `an-17-5721` l'amendement n° 1 du Gouvernement et l'amendement identique suivant à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (seconde délibéra
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
@@ -2852,6 +2712,21 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 3 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-5719` le sous-amendement n° 6 de Mme Gruet à l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (seconde dél
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 6 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-5718` l'amendement n° 273 de M. Bazin au titre de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 273 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-5717` l'article 19 bis de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).
+
+- Pour -1 / Contre +1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt article 19 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `an-17-5716` l'article 19 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).
 
@@ -2873,6 +2748,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 394 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
+### [x] `an-17-5712` l'amendement n° 220 de Mme Dogor-Such et les amendements identiques suivants à l'article 18 de la proposition de loi relative au droit à l'aide à mourir (deuxiè
+
+- out of play: Not placeable: Removes words on minors for consistency with article 4; its effect on minors could not be read, so no side is ours.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 220 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
 ### [x] `an-17-5711` l'article 16 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).
 
 - Pour -2 / Contre +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
@@ -2883,10 +2763,20 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 506 (to delete the provision) to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
+### [x] `an-17-5709` l'article 15 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).
+
+- Pour -1 / Contre +1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt article 15 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
 ### [x] `an-17-5708` l'amendement n° 1890 de M. Bernhardt à l'article 15 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 1890 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-5707` l'amendement n° 1710 de M. Juvin à l'article 15 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 1710 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `an-17-5706` l'amendement n° 39 de M. Hetzel à l'article 15 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).
 
@@ -3048,6 +2938,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 374 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
+### [x] `an-17-5674` l'amendement n° 96 de M. de Lépinau à l'article 14 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 96 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
 ### [x] `an-17-5673` l'amendement n° 1788 de M. Gernigon à l'article 14 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
@@ -3057,6 +2952,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 75 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-5671` l'amendement n° 210 de Mme Dogor-Such à l'article 14 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 210 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `an-17-5670` l'amendement n° 710 de M. Trébuchet et les amendements identiques suivants à l'article 14 de la proposition de loi relative au droit à l'aide à mourir (deuxième
 
@@ -3148,6 +3048,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 - Pour -2 / Contre +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt article 10 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
+### [x] `an-17-5652` l'amendement n° 1969 de M. Bentz à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 1969 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
 ### [x] `an-17-5651` l'article 9 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).
 
 - Pour -2 / Contre +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
@@ -3162,6 +3067,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 816 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-5648` l'amendement n° 1956 de M. Bentz à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 1956 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `an-17-5647` l'amendement n° 935 de Mme Blin à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).
 
@@ -3252,6 +3162,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 352 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-5628` l'amendement n° 413 de Mme Gruet à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 413 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `an-17-5627` l'amendement n° 1938 de M. Bentz à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).
 
@@ -3418,6 +3333,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 333 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
+### [x] `an-17-5594` l'amendement n° 329 de Mme Gruet et les amendements identiques suivants à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (deuxième lec
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 329 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
 ### [x] `an-17-5593` l'amendement n° 2034 de M. Bentz à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
@@ -3442,6 +3362,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 416 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-5588` l'amendement n° 804 de Mme Dogor-Such à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).
+
+- out of play: Not placeable: Deletes a register check on legal protection, from an opponent of the bill: it weakens a safeguard, so it cuts both ways.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 804 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `an-17-5587` l'amendement n° 409 (2ème rect.) de Mme Gruet et l'amendement identique suivant à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (deux
 
@@ -3658,6 +3583,21 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 1308 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
+### [x] `an-17-5544` l'amendement n° 408 de Mme Gruet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 408 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-5543` l'amendement n° 407 de Mme Gruet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 407 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-5542` l'amendement n° 7 de M. Hetzel à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 7 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
 ### [x] `an-17-5541` l'amendement n° 6 de M. Hetzel à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
@@ -3712,6 +3652,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 1489 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-5530` l'amendement n° 466 de M. de Lépinau à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).
+
+- out of play: Not placeable: Lay volunteers to administer the lethal substance: tabled by an opponent but it widens who may administer death, so it cuts both ways.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 466 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `an-17-5529` l'amendement n° 135 de Mme Lorho à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).
 
@@ -3796,7 +3741,7 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 ### [x] `an-17-5513` l'article premier de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).
 
 - Pour -2 / Contre +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Pour** = adopted the first article of the assisted dying bill at second reading, which sets out the principle of a right to assisted dying; **Contre** = rejected the first article of the assisted dying bill at second reading. _(read by the free session judge)_
+- Meaning: **Pour** = to adopt the amendment or part put to the vote (“l'article premier de la proposition de loi relative au droit à l'aide…”) on DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `an-17-5512` l'amendement n° 511 de Mme Mansouri à l'article premier de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).
 
@@ -3817,6 +3762,16 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 64 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-5502` l'article 17 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).
+
+- out of play: Not placeable: Article 17 of the palliative care bill adopted 147-0: tells no member apart.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt article 17 of DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-5501` l'article 16 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).
+
+- out of play: Not placeable: Article 16 of the palliative care bill adopted 124-0: tells no member apart.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt article 16 of DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `an-17-5496` l'amendement n° 63 de Mme Dogor-Such et l'amendement identique suivant à l'article 14 de la proposition de loi visant à garantir l'égal accès de tous à l'accomp
 
@@ -3842,6 +3797,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 61 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-5488` l'amendement n° 81 de M. Clouet à l'article 14 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxi
+
+- out of play: Not placeable: A mismatched amendment (its text targets another bill's article): no side is ours.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 81 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `an-17-5485` l'amendement n° 60 de Mme Dogor-Such à l'article 13 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (
 
@@ -3993,6 +3953,21 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 124 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
+### [x] `an-17-5447` l'article 2 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).
+
+- out of play: Not placeable: Article 2 of the palliative care bill adopted 184-1: tells no member apart.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt article 2 of DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-5445` l'amendement n° 153 de M. Pilato à l'article premier de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs 
+
+- out of play: Not placeable: Amendment text not read (palliative care bill); no side is ours.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 153 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-5444` l'amendement n° 54 de Mme Dogor-Such à l'article premier de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliat
+
+- out of play: Not placeable: Fee excesses for palliative doctors: cuts both ways on access to palliative care.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 54 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
 ### [x] `an-17-5441` l'amendement n° 2 de Mme Dombre Coste et les amendements identiques suivants à l'article premier de la proposition de loi visant à garantir l'égal accès de tous
 
 - Pour -2 / Contre +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
@@ -4013,10 +3988,25 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 38 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
+### [x] `senat-2025-189` sur l'amendement n° 9 rectifié, présenté par Mme Monique de Marco et les membres du groupe Écologiste - Solidarité et Territoires, à l'article 4 de la propositi
+
+- out of play: Not placeable: Academic freedom bill: a group-only amendment (GEST 16) whose text was not read; no side is ours.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 9 to the text “Proposition de loi visant à mieux reconnaître et protéger la liberté académique des…”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `senat-2025-188` sur l'amendement n° 5 rectifié quinquies, présenté par M. Max Brisson et plusieurs de ses collègues, tendant à supprimer l'article 2 de la proposition de loi vi
+
+- out of play: Not placeable: Academic freedom bill: deleting article 2 as redundant; no free-speech stake either way.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 5 to the text “Proposition de loi visant à mieux reconnaître et protéger la liberté académique des…”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `senat-2025-187` sur l'amendement n° 8 rectifié, présenté par Mme Monique de Marco et les membres du groupe Écologiste - Solidarité et Territoires, à l'article 1er de la proposi
+
+- out of play: Not placeable: Academic freedom bill: a group-only amendment (GEST 16) whose text was not read; no side is ours.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 8 to the text “Proposition de loi visant à mieux reconnaître et protéger la liberté académique des…”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
 ### [x] `senat-2025-185` sur l'ensemble de la proposition de loi visant à prohiber l'achat de services sexuels virtuels personnalisés et à lutter contre le proxénétisme en ligne
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Pour** = passing the whole bill that bans buying personalised virtual sexual services and tackles online pimping; **Contre** = voting against the whole bill that bans buying personalised virtual sexual services and tackles online pimping. _(read by the free session judge)_
+- Meaning: **Pour** = to pass the text “sur l'ensemble de la proposition de loi visant à prohiber l'achat de services sexuels…” as a whole; **Contre** = against passing it. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `senat-2025-170` sur l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs
 
@@ -4031,7 +4021,47 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 ### [x] `an-17-5244` l'ensemble de la proposition de loi visant à réparer les préjudices causés par la transplantation de mineurs de La Réunion en France hexagonale de 1962 à 1984 (
 
 - out of play: No CitizenGO stake (Chris, 12 Oct 2026): taxonomy misfile: 'transplantation' of children, not organs; confirmed by Christopher Joyce on 2026-10-12
-- Meaning: **Pour** = passing at first reading the whole bill to make amends for the harm done by moving children from Réunion to mainland France between 1962 and 1984; **Contre** = voting against the whole bill to make amends for the harm done by moving children from Réunion to mainland France from 1962 to 1984. _(read by the free session judge)_
+- Meaning: **Pour** = to pass the text “Réparer les préjudices causés par la transplantation de mineurs de La Réunion en France…” as a whole; **Contre** = against passing it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `senat-2025-168` sur les amendements identiques n° 78 rectifié, présenté par Mme Jocelyne Antoine et plusieurs de ses collègues, et n° 108 rectifié bis, présenté par M. Daniel G
+
+- out of play: Not placeable: Palliative care bill (Senate): amendment text not read and the split was on the bill's detail, not assisted dying.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 78 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `senat-2025-167` sur l'amendement n° 50 rectifié, présenté par Mme Annie Le Houerou et les membres du groupe Socialiste, Écologiste et Républicain, à l'article 8 de la propositi
+
+- out of play: Not placeable: Palliative care bill (Senate): amendment text not read and the split was on the bill's detail, not assisted dying.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 50 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `senat-2025-166` sur les amendements identiques n° 47, présenté par M. Jean-Luc Fichet et les membres du groupe Socialiste, Écologiste et Républicain, et n° 86, présenté par Mme
+
+- out of play: Not placeable: Palliative care bill (Senate): amendment text not read and the split was on the bill's detail, not assisted dying.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 47 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `senat-2025-165` sur l'amendement n° 22 rectifié, présenté par Mme Guylène Pantel et plusieurs de ses collègues, tendant à rétablir l'article 5 de la proposition de loi visant à
+
+- out of play: Not placeable: Palliative care bill (Senate): amendment text not read and the split was on the bill's detail, not assisted dying.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 22 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `senat-2025-164` sur l'article 4 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs
+
+- out of play: Not placeable: Palliative care bill (Senate) article 4: text not read; the split was on the bill's detail, not assisted dying.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt article 4 of DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `senat-2025-163` sur les amendements identiques n° 72 rectifié, présenté par Mme Anne Souyris et plusieurs de ses collègues, et n° 85, présenté par Mme Silvana Silvani et les me
+
+- out of play: Not placeable: Palliative care bill (Senate): amendment text not read and the split was on the bill's detail, not assisted dying.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 72 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `senat-2025-162` sur l'amendement n° 46 rectifié, présenté par M. Jean-Luc Fichet et les membres du groupe Socialiste, Écologiste et Républicain, à l'article 4 de la proposition
+
+- out of play: Not placeable: Palliative care bill (Senate): amendment text not read and the split was on the bill's detail, not assisted dying.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 46 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `senat-2025-161` sur les amendements identiques n° 37, présenté par Mme Marion Canalès et les membres du groupe Socialiste, Écologiste et Républicain, et n° 82, présenté par Mme
+
+- out of play: Not placeable: Palliative care bill (Senate): amendment text not read and the split was on the bill's detail, not assisted dying.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 37 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `an-17-5192` l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (première lecture).
 
@@ -4041,7 +4071,7 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 ### [x] `an-17-5167` l'article premier de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (première lecture).
 
 - Pour -2 / Contre +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Pour** = adopted the first article of the bill protecting minors from social media risks (the under-15 rules), at first reading; **Contre** = rejected the first article of the bill protecting minors from social media risks. _(read by the free session judge)_
+- Meaning: **Pour** = to adopt the amendment or part put to the vote (“l'article premier de la proposition de loi visant à protéger les…”) on DLR5L17N53187 (the under-15 social media rule and age checks); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `an-17-5166` l'amendement n° 43 de M. Pérez à l'article premier de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des rése
 
@@ -4088,20 +4118,90 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to reject DLR5L17N53187 (the under-15 social media rule and age checks) outright at this stage (a motion to reject); **Contre** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
 
+### [x] `senat-2025-160` sur les amendements identiques n° 232 rectifié ter, présenté par Mme Annie Le Houerou et plusieurs de ses collègues, n° 271 rectifié, présenté par Mme Anne Souy
+
+- Pour -1 / Contre +1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 232 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `senat-2025-159` sur l'amendement 72 rectifié quater, présenté par Mme Anne Chain-Larché et plusieurs de ses collègues, à l'article 3 de la proposition de loi relative au droit 
+
+- out of play: Not placeable: Amendment text not read; the vote split across camps (123 abstentions), so no side is ours.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 72 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
 ### [x] `senat-2025-158` sur les amendements identiques n° 11 rectifié ter, présenté par M. Francis Szpiner et plusieurs de ses collègues, et n° 96 rectifié quater, présenté par M. Emma
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 11 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
+### [x] `senat-2025-157` sur l'article 4 de la proposition de loi relative au droit à l'aide à mourir
+
+- out of play: Not placeable: Article 4 as the Senate drafted it: opponents split (31 Les Republicains Contre to refuse any access, the left Contre as too narrow), so no side is ours.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt article 4 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `senat-2025-156` sur l'amendement n° 165 rectifié bis, présenté par M. Bernard Fialaire et plusieurs de ses collègues, à l'article 4 de la proposition de loi relative au droit à
+
+- Pour -1 / Contre +1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 165 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `senat-2025-155` sur l'amendement n° 254 rectifié, présenté par Mme Anne Souyris et les membres du groupe Écologiste - Solidarité et Territoires, à l'article 4 de la proposition
+
+- Pour -1 / Contre +1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 254 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `senat-2025-154` sur les amendements identiques n° 55 rectifié, présenté par M. Olivier Henno et plusieurs de ses collègues, et n° 141 rectifié, présenté par M. Bernard Jomier e
+
+- Pour -1 / Contre +1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 55 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `senat-2025-153` sur l'amendement n° 283 rectifié, présenté par Mme Silvana Silvani et plusieurs de ses collègues, à l'article 4 de la proposition de loi relative au droit à l'a
+
+- Pour -1 / Contre +1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 283 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `senat-2025-152` sur l'amendement n° 253 rectifié, présenté par Mme Anne Souyris et les membres du groupe Écologiste - Solidarité et Territoires, à l'article 4 de la proposition
+
+- Pour -1 / Contre +1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 253 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `senat-2025-151` sur l'amendement n° 186 rectifié, présenté par Mme Véronique Guillotin et plusieurs de ses collègues, à l'article 4 de la proposition de loi relative au droit à
+
+- Pour -1 / Contre +1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 186 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `senat-2025-150` sur les amendements identiques n° 209 rectifié ter, présenté par Mme Marie-Pierre de la Gontrie et plusieurs de ses collègues, n° 246 rectifié bis, présenté par
+
+- Pour -1 / Contre +1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 209 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `senat-2025-149` sur l'amendement n° 328 rectifié ter, présenté par M. Olivier Cadic et plusieurs de ses collègues, à l'article 4 de la proposition de loi relative au droit à l'
+
+- Pour -1 / Contre +1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 328 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `senat-2025-148` sur l'amendement n° 208 rectifié quater, présenté par Mme Marie-Pierre de la Gontrie et plusieurs de ses collègues, à l'article 4 de la proposition de loi relat
+
+- Pour -1 / Contre +1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 208 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
 ### [x] `an-17-4838` l'article 2 de la proposition de loi visant à reconnaître le préjudice subi par les personnes condamnées sur le fondement de la législation pénalisant l'avortem
 
 - Pour -2 / Contre +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Pour** = to adopt article 2 of the bill recognising the harm done to women convicted under the old abortion ban, and to all women, before the 1975 abortion law; **Contre** = to reject article 2 of that bill, leaving it out of the text. _(read by the free session judge)_
+- Meaning: **Pour** = to adopt article 2 of the text “l'article 2 de la proposition de loi visant à reconnaître le préjudice subi par les…”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `an-17-2107` l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).
 
 - Pour -2 / Contre +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole; **Contre** = against passing it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-2103` l'article 19 de la proposition de loi relative au droit à l'aide à mourir (première lecture).
+
+- Pour -1 / Contre +1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt article 19 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-2102` l'article 18 de la proposition de loi relative au droit à l'aide à mourir (première lecture).
+
+- out of play: Not placeable: Article 18 adopted with the opponents abstaining; its text was not read, so no side is ours.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt article 18 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `an-17-2101` l'amendement n° 862 de M. Valletoux et l'amendement identique suivant après l'article 17 de la proposition de loi relative au droit à l'aide à mourir (première 
 
@@ -4167,6 +4267,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 1955 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-2087` l'amendement n° 2608 de M. Juvin à l'article 17 de la proposition de loi relative au droit à l'aide à mourir (première lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 2608 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `an-17-2086` l'amendement n° 586 de Mme Battistel et les amendements identiques suivants à l'article 17 de la proposition de loi relative au droit à l'aide à mourir (premièr
 
@@ -4248,6 +4353,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 1204 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
+### [x] `an-17-2066` l'article 14 de la proposition de loi relative au droit à l'aide à mourir (première lecture).
+
+- out of play: Not placeable: Article 14 (a conscience clause with a duty to refer) adopted 126-10: the bill's opponents voted for it too, so it tells no member apart.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt article 14 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
 ### [x] `an-17-2065` l'amendement n° 2556 de M. Juvin à l'article 14 de la proposition de loi relative au droit à l'aide à mourir (première lecture).
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
@@ -4267,6 +4377,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 
 - Pour -2 / Contre +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 377 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-2061` l'amendement n° 620 de Mme Dogor-Such à l'article 14 de la proposition de loi relative au droit à l'aide à mourir (première lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 620 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `an-17-2060` l'amendement n° 2123 de M. Verny à l'article 14 de la proposition de loi relative au droit à l'aide à mourir (première lecture).
 
@@ -4443,6 +4558,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 1669 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
+### [x] `an-17-2016` l'amendement n° 556 de Mme Vidal à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (première lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 556 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
 ### [x] `an-17-2015` l'amendement n° 230 de Mme Lorho à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (première lecture).
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
@@ -4458,6 +4578,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 2622 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
+### [x] `an-17-2012` l'amendement n° 698 de Mme Blin et l'amendement identique suivant à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (première lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 698 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
 ### [x] `an-17-2011` l'amendement n° 2541 de M. Juvin à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (première lecture).
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
@@ -4472,6 +4597,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 1833 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-2008` l'amendement de suppression n° 61 de M. Hetzel et les amendements identiques suivants à l'article 9 de la proposition de loi relative au droit à l'aide à mourir
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 61 (to delete the provision) to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `an-17-2007` l'article 8 de la proposition de loi relative au droit à l'aide à mourir (première lecture).
 
@@ -4567,6 +4697,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 
 - Pour -2 / Contre +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 2115 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-1988` l'amendement n° 2651 du Gouvernement à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (première lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 2651 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `an-17-1987` l'amendement n° 1290 de M. Bentz à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (première lecture).
 
@@ -4678,6 +4813,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 2657 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
+### [x] `an-17-1964` le sous-amendement n° 2674 de M. Hetzel et le sous-amendement identique suivant à l'amendement n° 2657 du Gouvernement à l'article 6 de la proposition de loi re
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 2674 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
 ### [x] `an-17-1963` le sous-amendement n° 2672 de M. Hetzel à l'amendement n° 2657 du Gouvernement à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (premi
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
@@ -4693,10 +4833,25 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 2673 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
+### [x] `an-17-1960` le sous-amendement n° 2712 de M. Juvin à l'amendement n° 2657 du Gouvernement à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (premiè
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 2712 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-1959` le sous-amendement n° 2711 de M. Juvin à l'amendement n° 2657 du Gouvernement à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (premiè
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 2711 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
 ### [x] `an-17-1958` le sous-amendement n° 1057 de M. Ménagé à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (première lecture).
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 1057 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-1957` l'amendement n° 1722 (rect.) de M. Valletoux et l'amendement identique suivant à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (premi
+
+- Pour -1 / Contre +1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 1722 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `an-17-1956` le sous-amendement n° 2718 de M. Monnet et le sous-amendement identique suivant à l'amendement n° 1722 (rect.) de M. Valletoux à l'article 6 de la proposition d
 
@@ -4752,6 +4907,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 153 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-1943` l'amendement n° 2400 de M. Bernhardt à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (première lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 2400 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `an-17-1942` l'amendement n° 1730 de M. Allégret-Pilot à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (première lecture).
 
@@ -5067,6 +5227,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 
 - Pour -2 / Contre +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 2396 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-1875` l'amendement n° 2580 de M. Juvin à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (première lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 2580 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `an-17-1874` l'amendement n° 26 de M. Hetzel et l'amendement identique suivant à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (première lecture).
 
@@ -5458,6 +5623,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 2496 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
+### [x] `an-17-1796` l'amendement n° 1254 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (première lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 1254 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
 ### [x] `an-17-1795` l'amendement n° 1251 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (première lecture).
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
@@ -5528,6 +5698,16 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Pour** = to adopt amendment 752 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
+### [x] `an-17-1781` l'amendement n° 1249 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (première lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 1249 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `an-17-1780` l'amendement n° 1248 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (première lecture).
+
+- Pour +1 / Contre -1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 1248 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
 ### [x] `an-17-1779` l'amendement n° 9 de M. Hetzel et les amendements identiques suivants à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (première lectu
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
@@ -5556,7 +5736,7 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 ### [x] `an-17-1774` l'article premier de la proposition de loi relative au droit à l'aide à mourir (première lecture).
 
 - Pour -2 / Contre +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Pour** = adopted the first article of the assisted dying bill at first reading, which sets out the principle of a right to assisted dying; **Contre** = rejected the first article of the assisted dying bill at first reading. _(read by the free session judge)_
+- Meaning: **Pour** = to adopt the amendment or part put to the vote (“l'article premier de la proposition de loi relative au droit à l'aide…”) on DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `an-17-1773` l'amendement n° 3 de M. Sitzenstuhl et les amendements identiques suivants de suppression de l'article premier de la proposition de loi relative au droit à l'ai
 
@@ -5566,7 +5746,22 @@ Counts: 12 proposed, 81 procedural (evidence only), 140 need reading, 913 confir
 ### [x] `senat-2024-199` sur l'ensemble de la proposition de loi visant à assurer le respect du principe de laïcité dans le sport
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Pour** = voted to pass, as a whole, the bill on upholding the principle of secularism in sport; **Contre** = voted against passing the bill on upholding the principle of secularism in sport. _(read by the free session judge)_
+- Meaning: **Pour** = to pass the text “Proposition de loi visant à assurer le respect du principe de laïcité dans le sport” as a whole; **Contre** = against passing it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `senat-2024-198` sur l'article 1er de la proposition de loi visant à assurer le respect du principe de laïcité dans le sport
+
+- Pour +2 / Contre -2; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt article 1er of the text “Proposition de loi visant à assurer le respect du principe de laïcité dans le sport”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `senat-2024-197` sur les amendements identiques n° 4, présenté par Mme Sylvie Robert et les membres du groupe Socialiste, Écologiste et Républicain, n° 9, présenté par Mme Mathi
+
+- Pour -2 / Contre +2; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to adopt amendment 4 to the text “Proposition de loi visant à assurer le respect du principe de laïcité dans le sport”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `senat-2023-204` sur l'ensemble de la proposition de loi visant à encadrer les pratiques médicales mises en œuvre dans la prise en charge des mineurs en questionnement de genre
+
+- Pour +2 / Contre -2; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Pour** = to pass the text “sur l'ensemble de la proposition de loi visant à encadrer les pratiques médicales mises…” as a whole; **Contre** = against passing it. _(by rule, from the vote's wording and the bill)_
 
 ## Collated only (an area excluded from the 5CA; places nobody, needs no one)
 

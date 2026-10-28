@@ -135,6 +135,11 @@ def ensure(conn, client, cfg, log=print, dry_run=False):
 
 
 SIGNED_MODEL = "tracker:signed"
+# `our_side: unscored` on a signed-off division: a vote we follow but never
+# score (Chris, 28 October 2026, on the school phone votes: "we are interested
+# but we won't score the vote"). Both lobbies are held at 0 under the sign-off,
+# so no model verdict can score them either.
+UNSCORED = "unscored"
 ABSENT_MODEL = "rule:absent"
 
 
@@ -253,14 +258,16 @@ def apply_signed_stances(conn, cfg, log=print):
     n = 0
     for d in cfg.get("divisions") or []:
         side = str(d.get("our_side") or "").lower()
-        if not d.get("signed_off") or side not in ("aye", "no") or not d.get("id"):
+        if not d.get("signed_off") or side not in ("aye", "no", UNSCORED) or not d.get("id"):
             continue
         prefix = prefix_for(division_key(d))
         for lobby in ("aye", "no"):
             ref = "div:%s%s:%s" % (prefix, d["id"], lobby)
-            score = 2 if lobby == side else -2
+            score = 0 if side == UNSCORED else (2 if lobby == side else -2)
             why = (d.get("meaning_aye") if lobby == "aye" else d.get("meaning_no")) or ""
             why = " ".join(str(why).split())
+            if side == UNSCORED:
+                why = "not scored, by sign-off: " + why
             have = conn.execute("SELECT stance, model FROM stance WHERE ref=?", (ref,)).fetchone()
             if have and have[1] == SIGNED_MODEL and have[0] == score:
                 continue

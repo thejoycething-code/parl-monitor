@@ -39,6 +39,30 @@
 # position, change it at its source first and quote it here; bump `version`
 # AND set the changed area's `changed_in` to the new version number.
 #
+# VERSION 3 (27 October 2026). Chris: "Comb all of our documentation for our
+# view and 5CA logic and apply the learnings." Four general rulings Chris
+# gave while settling the country bills on 11 and 12 October 2026
+# (docs/country-decisions-2026-10-11.md and -12.md) were applied only to the
+# bills named then, through config/bill_directions.yaml `themes:`; the judge
+# never saw them. They are positions here now, quoted from those files, on
+# areas 2, 6, 8 and 9 (`changed_in: 3`), so an UNCLEAR on those areas is
+# offered again. Signed UK verdicts not quoted before are added as
+# precedents on areas 1, 2, 7 and 9. Left out on purpose: "Children online:
+# same as France, against" (12 October), which points the other way from the
+# signed UK issue "to protect children from social media and smartphones in
+# schools" (area 6): that is a question for Chris, not a position.
+#
+# VERSION 4 (28 October 2026). Chris answered that question on the decisions
+# page: "We're against age-gating the internet as it brings in Digital ID
+# through the backdoor and there are other less draconian means of keeping
+# children off the internet." It is a position on area 7 (`changed_in: 4`),
+# beside his 20 October line against Digital ID. He then ruled on the UK's
+# own divisions the same day: "On UK under 16s, we are not in favour of a
+# social media ban. On phones in schools, we are interested but we won't
+# score the vote." So the UK precedent "to protect children from social media
+# and smartphones in schools" leaves area 6 (`changed_in: 4`), and the
+# tracker's new phrase, against the under-16 ban, is a precedent on area 7.
+#
 # VERSIONED PER AREA (version 2, 20 October 2026). Every verdict records the
 # version it was made under. An area's `changed_in` (1 when absent) is the
 # version its position last changed in. A judge answer made under an older
@@ -48,7 +72,7 @@
 # (src/vote_verdicts.py, POSITIONS VERSIONED PER AREA). So a version bump no
 # longer re-judges everything.
 
-version: "2 (20 October 2026)"
+version: "4 (28 October 2026)"
 
 areas:
   1:
@@ -65,10 +89,17 @@ areas:
       - text: "Supported Nadine Dorries's amendment: women requesting an abortion should be offered counselling from a provider with no stake in abortion. (our_side: aye)"
         source: "config/vote_tracker.yaml (abortion-counselling-2011)"
         signed: "Christopher, 2026-09-29"
+      - text: "Sex-selective abortion: Fiona Bruce's proposals to state plainly in law that abortion on the grounds of the baby's sex is illegal (our_side: aye)"
+        source: "config/vote_tracker.yaml (sex-selective-abortion-2015, divisions 1403, 1491)"
+        signed: "Christopher, 2026-09-29"
+      - text: "Abortion decriminalisation (the 2017 Bill): Diana Johnson's ten minute rule Bill to repeal the criminal offences relating to abortion (our_side: no)"
+        source: "config/vote_tracker.yaml (abortion-decriminalisation-2017, division 243)"
+        signed: "Christopher, 2026-09-29"
 
   2:
     name: Assisted dying and end of life
     settled: full
+    changed_in: 3
     positions:
       - text: "assisted dying (opposed)"
         source: "src/stance.py:29; src/triage.py:22; src/debatereport.py:37; docs/claude-code-handoff-parl-monitor.md:275"
@@ -76,10 +107,16 @@ areas:
       - text: "CitizenGO opposes legalising assisted suicide"
         source: "config/holyrood_votes.yaml:16-17"
         signed: "Christopher, 2026-08-29"
+      - text: "CitizenGO likes grassroots decisions over an authoritarian state, but is against euthanasia, so a referendum on euthanasia is read as against us."
+        source: "docs/country-decisions-2026-10-11.md (Chris's decision on Portugal XV/R/62)"
+        signed: "Christopher, 11 October 2026"
     precedents:
       - text: "against assisted suicide (UK tracker stance phrase); Second Reading of the Terminally Ill Adults (End of Life) Bill, our_side: no"
         source: "config/vote_tracker.yaml:98, division 1877"
         signed: "Christopher, 2026-08-31"
+      - text: "France's palliative care law (Loi 2026-404): with us, since it does not legitimise assisted dying; if a palliative text legitimises assisted dying it is against us"
+        source: "docs/country-decisions-2026-10-12.md; docs/country-decisions-2026-10-11.md"
+        signed: "Christopher, 11 and 12 October 2026"
 
   3:
     name: Gender medicine and children
@@ -123,22 +160,24 @@ areas:
   6:
     name: Parental rights and education
     settled: full
+    changed_in: 4
     positions:
       - text: "parental rights in education (supports)"
         source: "src/stance.py:32"
         signed: "not dated"
+      - text: "Smacking bans: against"
+        source: "docs/country-decisions-2026-10-12.md (\"Smacking bans: against (parental rights): Slovakia 9/673 and 9/1218.\")"
+        signed: "Chris, 12 October 2026"
+        note: "A ban on smacking or physical punishment by parents is against us (parental rights): a vote to bring one in is against us."
     precedents:
       - text: "for parental rights in education (UK tracker stance phrase)"
         source: "config/vote_tracker.yaml:269"
         signed: "Christopher, 2026-08-31"
-      - text: "to protect children from social media and smartphones in schools (UK tracker stance phrase)"
-        source: "config/vote_tracker.yaml:374"
-        signed: "agreed 2026-09-10; divisions signed off 2026-09-11"
 
   7:
     name: Free speech, privacy and civil liberties
     settled: partial
-    changed_in: 2
+    changed_in: 4
     positions:
       - text: "free speech (defends; wary of online safety overreach)"
         source: "src/stance.py:32-33; src/debatereport.py"
@@ -146,27 +185,45 @@ areas:
       - text: "in favour of privacy and against Digital ID, pandemic treaty measures on freedom grounds and chat control"
         source: "docs/positions-2026-10-20.md (Chris's message, quoted verbatim)"
         signed: "Christopher, 20 October 2026"
+      - text: "We're against age-gating the internet as it brings in Digital ID through the backdoor and there are other less draconian means of keeping children off the internet."
+        source: "docs/decisions-2026-10-28.md (children online; Chris on the decisions page, quoted verbatim)"
+        signed: "Chris, 28 October 2026"
+        note: "Age verification, age assurance or ID checks to use the internet or social media, for children or adults, are against us: a vote to bring them in is against us."
     precedents:
       - text: "to abolish non-crime hate incidents (UK tracker stance phrase)"
         source: "config/vote_tracker.yaml:235"
         signed: "Christopher, 2026-08-31"
+      - text: "Restrictions on campaigning groups (2013): the Lobbying Act's tighter rules on campaigning by charities and other non-party groups before elections; our_side no on the Bill"
+        source: "config/vote_tracker.yaml (third-party-campaigning-2013, divisions 1144, 2194)"
+        signed: "Christopher, 2026-09-29"
+      - text: "against an under-16 social media ban and the age checks it needs (UK tracker stance phrase)"
+        source: "config/vote_tracker.yaml:382"
+        signed: "Chris, 28 October 2026"
+      - text: "Hungary, abolishing the Sovereignty Protection Office (T/123): with"
+        source: "docs/country-decisions-2026-10-12.md"
+        signed: "Chris, 12 October 2026"
     not_covered:
       - "Blasphemy laws at home: DELIBERATELY UNSIGNED, 'Two coherent readings point opposite ways' (config/nia_votes.yaml:77-83, Christopher, 2026-09-06; config/ni_stance.yaml:22-26)."
 
   8:
     name: Freedom of religion or belief
     settled: full
+    changed_in: 3
     positions:
       - text: "freedom of religion or belief (defends)"
         source: "src/stance.py:33; src/debatereport.py"
         signed: "not dated"
+      - text: "Religious-symbol bans are all with us, veils included."
+        source: "docs/country-decisions-2026-10-12.md"
+        signed: "Chris, 12 October 2026"
+        note: "A ban on religious symbols, headscarves, face veils or burqas is WITH us: a vote to bring one in is with us. It reversed his 11 October call on Belgium. Quebec's Bill 9 (2025), which goes beyond dress to ban religious practice on public premises, stays against us (config/prov_stance.yaml, \"Keep the flips, Bill 9 against\")."
     not_covered:
       - "Blasphemy offences (as area 7)."
 
   9:
     name: Marriage and family
     settled: full
-    changed_in: 2
+    changed_in: 3
     positions:
       - text: "marriage and family (supports)"
         source: "src/stance.py:33-34; src/debatereport.py"
@@ -174,10 +231,17 @@ areas:
       - text: "We are against same-sex marriage."
         source: "docs/positions-2026-10-20.md (Chris's message, quoted verbatim)"
         signed: "Christopher, 20 October 2026"
+      - text: "Swiss individual taxation (24.026) and Polish divorce without a court (10/2121): against"
+        source: "docs/country-decisions-2026-10-12.md (\"... against (they weaken marriage in law).\")"
+        signed: "Chris, 12 October 2026"
+        note: "A measure that weakens marriage in law (taxing spouses as strangers, divorce without a court) is against us; recognising marriage in the tax system is with us (the UK precedent below)."
     precedents:
       - text: "Marriage (Same Sex Couples) Bill, Second and Third Reading: our_side no; Burrowes conscience and belief protections (new clauses 3, 6, 8): our_side aye"
         source: "config/vote_tracker.yaml, divisions 1015, 2189, 2184, 2185, 2186"
         signed: "Christopher, 2026-09-29 (the pre-2016 block)"
+      - text: "Recognising marriage in the tax system: Edward Leigh's 2011 new clause and the 2014 transferable tax allowance for married couples (our_side: aye)"
+        source: "config/vote_tracker.yaml (marriage-tax-2011-14, divisions 1306, 1970)"
+        signed: "Christopher, 2026-09-29"
 
   10:
     name: Surrogacy and embryology
