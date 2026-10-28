@@ -268,8 +268,11 @@ def edition(code):
     # "today": the edition's key-debate-today feed is on the site (country_pages,
     # 21 October 2026), so its sidebar carries the UK's badge and This week box
     # (debate_packs.country_sidebar_script, 22 October 2026).
+    # The sidebar footer's Data health goes to the edition's own page (28
+    # October 2026, src/country_coverage_page.py) where it has one.
     return {"code": code, "name": name_of(code), "base": base, "tools": tuple(tools),
-            "today": _has(code, "debate-today.json")}
+            "today": _has(code, "debate-today.json"),
+            "health": base + "coverage.html" if _has(code, "coverage.html") else None}
 
 
 def _tool(ed, *labels):
@@ -1079,6 +1082,12 @@ def build_edition(site_dir, conn, code, today, labels, sidecar=None, snap_dir=No
     except Exception:                                       # noqa: BLE001
         traceback.print_exc()
         gaps.append("{0}: consultations page failed".format(code))
+    try:
+        from src import country_coverage_page
+        files_bills += country_coverage_page.write(site_dir, code, name_of(code), conn, today)
+    except Exception:                                       # noqa: BLE001
+        traceback.print_exc()
+        gaps.append("{0}: data health page failed".format(code))
     try:
         ref = country_pages.build(site_dir, conn, code, today, labels, items,
                                   gathered(conn, code, today, gaps, cache), editions_dir)
