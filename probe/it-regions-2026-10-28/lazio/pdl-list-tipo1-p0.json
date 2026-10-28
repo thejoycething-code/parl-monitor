@@ -1,0 +1,1306 @@
+[ {
+  "id" : 14202,
+  "tipoProposta" : null,
+  "numeroAtto" : 304,
+  "data" : "2026-10-02",
+  "oggetto" : "RICONOSCIMENTO DELLA LEGITTIMITÀ DEI DEBITI FUORI BILANCIO AI SENSI DELL’ARTICOLO 73, COMMA 1, LETT. A), DEL DECRETO LEGISLATIVO 23 GIUGNO 2011, N. 118 (DISPOSIZIONI IN MATERIA DI ARMONIZZAZIONE DEI SISTEMI CONTABILI E DEGLI SCHEMI DI BILANCIO DELLE REGIONI, DEGLI ENTI LOCALI E DEI LORO ORGANISMI, A NORMA DEGLI ARTICOLI 1 E 2 DELLA LEGGE 5 MAGGIO 2009, N. 42) E SUCCESSIVE MODIFICHE. VARIAZIONI AL BILANCIO DI PREVISIONE DELLA REGIONE LAZIO 2026-2028",
+  "statoEsameAbbinato" : false,
+  "altriSoggetti" : null,
+  "numeroDeliberazioneGiunta" : 895,
+  "dataDeliberazioneGiunta" : "2026-10-01",
+  "dataEsito" : null,
+  "dataRitiro" : null,
+  "numeroSedutaEsito" : null,
+  "dataLeggeRegionale" : null,
+  "numeroLeggeRegionale" : null,
+  "dataPubblicazioneBUR" : null,
+  "numeroPubblicazioneBUR" : null,
+  "pubblicazioneBURSO" : null,
+  "note" : null,
+  "proponentiPropostes" : null,
+  "esameAbbinatoPropostaBases" : null,
+  "assegnazionis" : null,
+  "odggrs" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 14205,
+    "origNomeFile" : "PL 304.pdf",
+    "nomeFile" : "14202_14205_PL 304.pdf",
+    "url" : "/uploads/atticrl/12/proposta_di_legge/testoproposto/14202_14205_PL 304.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "2 122 464 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/proposta_di_legge/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : null,
+  "primoFirmatario" : {
+    "id" : 655,
+    "nome" : "GIUNTA",
+    "cognome" : "REGIONALE",
+    "nominativo" : "GIUNTA REGIONALE",
+    "statob" : null
+  },
+  "tipoAtto" : {
+    "id" : 1,
+    "tipoAtto" : "proposta_di_legge",
+    "descTipoAtto" : "proposta di legge regionale"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "esameAbbinato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "proposteEsameAbbinatoes" : null
+}, {
+  "id" : 14162,
+  "tipoProposta" : null,
+  "numeroAtto" : 303,
+  "data" : "2026-09-25",
+  "oggetto" : "RICONOSCIMENTO DELLA LEGITTIMITÀ DEI DEBITI FUORI BILANCIO AI SENSI DELL'ARTICOLO 73, COMMA 1, LETT. A), DEL DECRETO LEGISLATIVO 23 GIUGNO 2011, N. 118 (DISPOSIZIONI IN MATERIA DI ARMONIZZAZIONE DEI SISTEMI CONTABILI E DEGLI SCHEMI DI BILANCIO DELLE REGIONI, DEGLI ENTI LOCALI E DEI LORO ORGANISMI, A NORMA DEGLI ARTICOLI 1 E 2 DELLA LEGGE 5 MAGGIO 2009, N. 42) E SUCCESSIVE MODIFICHE. PROCEDURA SPECIALE PER DEBITI FUORI BILANCIO DERIVANTI DA SENTENZE DELLE COMMISSIONI TRIBUTARIE, DA SENTENZE DELLA CORTE DI GIUSTIZIA TRIBUTARIA E DA CARTELLE ESATTORIALI",
+  "statoEsameAbbinato" : false,
+  "altriSoggetti" : null,
+  "numeroDeliberazioneGiunta" : 855,
+  "dataDeliberazioneGiunta" : "2026-09-24",
+  "dataEsito" : "2026-10-21",
+  "dataRitiro" : null,
+  "numeroSedutaEsito" : 81,
+  "dataLeggeRegionale" : null,
+  "numeroLeggeRegionale" : null,
+  "dataPubblicazioneBUR" : null,
+  "numeroPubblicazioneBUR" : null,
+  "pubblicazioneBURSO" : null,
+  "note" : null,
+  "proponentiPropostes" : null,
+  "esameAbbinatoPropostaBases" : null,
+  "assegnazionis" : null,
+  "odggrs" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 14165,
+    "origNomeFile" : "PL 303.pdf",
+    "nomeFile" : "14162_14165_PL 303.pdf",
+    "url" : "/uploads/atticrl/12/proposta_di_legge/testoproposto/14162_14165_PL 303.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "1 751 684 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/proposta_di_legge/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : null,
+  "primoFirmatario" : {
+    "id" : 655,
+    "nome" : "GIUNTA",
+    "cognome" : "REGIONALE",
+    "nominativo" : "GIUNTA REGIONALE",
+    "statob" : null
+  },
+  "tipoAtto" : {
+    "id" : 1,
+    "tipoAtto" : "proposta_di_legge",
+    "descTipoAtto" : "proposta di legge regionale"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "esameAbbinato" : null,
+  "stato" : {
+    "id" : 2,
+    "stato" : "Concluso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : {
+    "id" : 1,
+    "esito" : "Approvata"
+  },
+  "proposteEsameAbbinatoes" : null
+}, {
+  "id" : 14060,
+  "tipoProposta" : null,
+  "numeroAtto" : 302,
+  "data" : "2026-09-16",
+  "oggetto" : "DISPOSIZIONI PER IL TRASPORTO CON NAVETTA TURISTICA NEI CENTRI STORICI",
+  "statoEsameAbbinato" : false,
+  "altriSoggetti" : null,
+  "numeroDeliberazioneGiunta" : null,
+  "dataDeliberazioneGiunta" : null,
+  "dataEsito" : null,
+  "dataRitiro" : null,
+  "numeroSedutaEsito" : null,
+  "dataLeggeRegionale" : null,
+  "numeroLeggeRegionale" : null,
+  "dataPubblicazioneBUR" : null,
+  "numeroPubblicazioneBUR" : null,
+  "pubblicazioneBURSO" : null,
+  "note" : null,
+  "proponentiPropostes" : null,
+  "esameAbbinatoPropostaBases" : null,
+  "assegnazionis" : null,
+  "odggrs" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 14071,
+    "origNomeFile" : "PL 302.pdf",
+    "nomeFile" : "14060_14071_PL 302.pdf",
+    "url" : "/uploads/atticrl/12/proposta_di_legge/testoproposto/14060_14071_PL 302.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "1 223 817 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/proposta_di_legge/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : null,
+  "primoFirmatario" : {
+    "id" : 533,
+    "nome" : "MARCO",
+    "cognome" : "BERTUCCI",
+    "nominativo" : "BERTUCCI MARCO",
+    "statob" : null
+  },
+  "tipoAtto" : {
+    "id" : 1,
+    "tipoAtto" : "proposta_di_legge",
+    "descTipoAtto" : "proposta di legge regionale"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "esameAbbinato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "proposteEsameAbbinatoes" : null
+}, {
+  "id" : 13800,
+  "tipoProposta" : null,
+  "numeroAtto" : 301,
+  "data" : "2026-08-06",
+  "oggetto" : "DISPOSIZIONI PER IL POTENZIAMENTO E L’INTEGRAZIONE DEI SERVIZI TERRITORIALI DI SALUTE MENTALE",
+  "statoEsameAbbinato" : false,
+  "altriSoggetti" : null,
+  "numeroDeliberazioneGiunta" : null,
+  "dataDeliberazioneGiunta" : null,
+  "dataEsito" : null,
+  "dataRitiro" : null,
+  "numeroSedutaEsito" : null,
+  "dataLeggeRegionale" : null,
+  "numeroLeggeRegionale" : null,
+  "dataPubblicazioneBUR" : null,
+  "numeroPubblicazioneBUR" : null,
+  "pubblicazioneBURSO" : null,
+  "note" : "SOTTOSCRITTA DA: CREA (02/10/2026)",
+  "proponentiPropostes" : null,
+  "esameAbbinatoPropostaBases" : null,
+  "assegnazionis" : null,
+  "odggrs" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 13810,
+    "origNomeFile" : "PL 301.pdf",
+    "nomeFile" : "13800_13810_PL 301.pdf",
+    "url" : "/uploads/atticrl/12/proposta_di_legge/testoproposto/13800_13810_PL 301.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "2 292 197 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/proposta_di_legge/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : null,
+  "primoFirmatario" : {
+    "id" : 573,
+    "nome" : "ALESSIA",
+    "cognome" : "SAVO",
+    "nominativo" : "SAVO ALESSIA",
+    "statob" : null
+  },
+  "tipoAtto" : {
+    "id" : 1,
+    "tipoAtto" : "proposta_di_legge",
+    "descTipoAtto" : "proposta di legge regionale"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "esameAbbinato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "proposteEsameAbbinatoes" : null
+}, {
+  "id" : 13790,
+  "tipoProposta" : null,
+  "numeroAtto" : 300,
+  "data" : "2026-08-06",
+  "oggetto" : "DISPOSIZIONI PER PROMUOVERE LA SICUREZZA INTEGRATA",
+  "statoEsameAbbinato" : false,
+  "altriSoggetti" : null,
+  "numeroDeliberazioneGiunta" : null,
+  "dataDeliberazioneGiunta" : null,
+  "dataEsito" : null,
+  "dataRitiro" : null,
+  "numeroSedutaEsito" : null,
+  "dataLeggeRegionale" : null,
+  "numeroLeggeRegionale" : null,
+  "dataPubblicazioneBUR" : null,
+  "numeroPubblicazioneBUR" : null,
+  "pubblicazioneBURSO" : null,
+  "note" : null,
+  "proponentiPropostes" : null,
+  "esameAbbinatoPropostaBases" : null,
+  "assegnazionis" : null,
+  "odggrs" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 13799,
+    "origNomeFile" : "PL 300.pdf",
+    "nomeFile" : "13790_13799_PL 300.pdf",
+    "url" : "/uploads/atticrl/12/proposta_di_legge/testoproposto/13790_13799_PL 300.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "868 707 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/proposta_di_legge/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : null,
+  "primoFirmatario" : {
+    "id" : 532,
+    "nome" : "ELEONORA",
+    "cognome" : "BERNI",
+    "nominativo" : "BERNI ELEONORA",
+    "statob" : null
+  },
+  "tipoAtto" : {
+    "id" : 1,
+    "tipoAtto" : "proposta_di_legge",
+    "descTipoAtto" : "proposta di legge regionale"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "esameAbbinato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "proposteEsameAbbinatoes" : null
+}, {
+  "id" : 13784,
+  "tipoProposta" : null,
+  "numeroAtto" : 299,
+  "data" : "2026-08-06",
+  "oggetto" : "MODIFICHE ALLA LEGGE REGIONALE 2 LUGLIO 2020, N. 5 “DISPOSIZIONI IN MATERIA DI CINEMA E AUDIOVISIVO” E SUCCESSIVE MODIFICHE",
+  "statoEsameAbbinato" : false,
+  "altriSoggetti" : null,
+  "numeroDeliberazioneGiunta" : null,
+  "dataDeliberazioneGiunta" : null,
+  "dataEsito" : null,
+  "dataRitiro" : null,
+  "numeroSedutaEsito" : null,
+  "dataLeggeRegionale" : null,
+  "numeroLeggeRegionale" : null,
+  "dataPubblicazioneBUR" : null,
+  "numeroPubblicazioneBUR" : null,
+  "pubblicazioneBURSO" : null,
+  "note" : null,
+  "proponentiPropostes" : null,
+  "esameAbbinatoPropostaBases" : null,
+  "assegnazionis" : null,
+  "odggrs" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 13789,
+    "origNomeFile" : "PL 299.pdf",
+    "nomeFile" : "13784_13789_PL 299.pdf",
+    "url" : "/uploads/atticrl/12/proposta_di_legge/testoproposto/13784_13789_PL 299.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "1 108 742 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/proposta_di_legge/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : null,
+  "primoFirmatario" : {
+    "id" : 543,
+    "nome" : "MARIO LUCIANO",
+    "cognome" : "CREA",
+    "nominativo" : "CREA MARIO LUCIANO",
+    "statob" : null
+  },
+  "tipoAtto" : {
+    "id" : 1,
+    "tipoAtto" : "proposta_di_legge",
+    "descTipoAtto" : "proposta di legge regionale"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "esameAbbinato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "proposteEsameAbbinatoes" : null
+}, {
+  "id" : 13756,
+  "tipoProposta" : null,
+  "numeroAtto" : 298,
+  "data" : "2026-07-27",
+  "oggetto" : "SEMPLIFICAZIONI IN MATERIA EDILIZIA",
+  "statoEsameAbbinato" : false,
+  "altriSoggetti" : null,
+  "numeroDeliberazioneGiunta" : null,
+  "dataDeliberazioneGiunta" : null,
+  "dataEsito" : null,
+  "dataRitiro" : null,
+  "numeroSedutaEsito" : null,
+  "dataLeggeRegionale" : null,
+  "numeroLeggeRegionale" : null,
+  "dataPubblicazioneBUR" : null,
+  "numeroPubblicazioneBUR" : null,
+  "pubblicazioneBURSO" : null,
+  "note" : null,
+  "proponentiPropostes" : null,
+  "esameAbbinatoPropostaBases" : null,
+  "assegnazionis" : null,
+  "odggrs" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 13766,
+    "origNomeFile" : "PL 298.pdf",
+    "nomeFile" : "13756_13766_PL 298.pdf",
+    "url" : "/uploads/atticrl/12/proposta_di_legge/testoproposto/13756_13766_PL 298.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "2 170 898 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/proposta_di_legge/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : null,
+  "primoFirmatario" : {
+    "id" : 548,
+    "nome" : "MICOL",
+    "cognome" : "GRASSELLI",
+    "nominativo" : "GRASSELLI MICOL",
+    "statob" : null
+  },
+  "tipoAtto" : {
+    "id" : 1,
+    "tipoAtto" : "proposta_di_legge",
+    "descTipoAtto" : "proposta di legge regionale"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "esameAbbinato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "proposteEsameAbbinatoes" : null
+}, {
+  "id" : 13751,
+  "tipoProposta" : null,
+  "numeroAtto" : 297,
+  "data" : "2026-07-27",
+  "oggetto" : "INTEGRAZIONI ALLA LEGGE REGIONALE N. 27 DEL 09.07.1998, RECANTE: \"DISCIPLINA REGIONALE DELLA GESTIONE DEI RIFIUTI''\n",
+  "statoEsameAbbinato" : false,
+  "altriSoggetti" : null,
+  "numeroDeliberazioneGiunta" : null,
+  "dataDeliberazioneGiunta" : null,
+  "dataEsito" : null,
+  "dataRitiro" : null,
+  "numeroSedutaEsito" : null,
+  "dataLeggeRegionale" : null,
+  "numeroLeggeRegionale" : null,
+  "dataPubblicazioneBUR" : null,
+  "numeroPubblicazioneBUR" : null,
+  "pubblicazioneBURSO" : null,
+  "note" : "DI INIZIATIVA DEL CONSIGLIO PROVINCIALE DI FROSINONE",
+  "proponentiPropostes" : null,
+  "esameAbbinatoPropostaBases" : null,
+  "assegnazionis" : null,
+  "odggrs" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 13755,
+    "origNomeFile" : "PL 297.pdf",
+    "nomeFile" : "13751_13755_PL 297.pdf",
+    "url" : "/uploads/atticrl/12/proposta_di_legge/testoproposto/13751_13755_PL 297.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "1 506 330 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/proposta_di_legge/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : null,
+  "primoFirmatario" : {
+    "id" : 13735,
+    "nome" : "Di iniziativa degli enti locali",
+    "cognome" : "Di iniziativa degli enti locali",
+    "nominativo" : "Di iniziativa degli enti locali",
+    "statob" : null
+  },
+  "tipoAtto" : {
+    "id" : 1,
+    "tipoAtto" : "proposta_di_legge",
+    "descTipoAtto" : "proposta di legge regionale"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "esameAbbinato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "proposteEsameAbbinatoes" : null
+}, {
+  "id" : 13587,
+  "tipoProposta" : null,
+  "numeroAtto" : 296,
+  "data" : "2026-07-13",
+  "oggetto" : "RENDICONTO GENERALE DELLA REGIONE LAZIO PER L’ESERCIZIO FINANZIARIO 2025\n",
+  "statoEsameAbbinato" : false,
+  "altriSoggetti" : null,
+  "numeroDeliberazioneGiunta" : 276,
+  "dataDeliberazioneGiunta" : "2026-04-28",
+  "dataEsito" : "2026-07-28",
+  "dataRitiro" : null,
+  "numeroSedutaEsito" : 77,
+  "dataLeggeRegionale" : "2026-07-29",
+  "numeroLeggeRegionale" : 18,
+  "dataPubblicazioneBUR" : "2026-07-30",
+  "numeroPubblicazioneBUR" : 61,
+  "pubblicazioneBURSO" : "4 e 5",
+  "note" : null,
+  "proponentiPropostes" : null,
+  "esameAbbinatoPropostaBases" : null,
+  "assegnazionis" : null,
+  "odggrs" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 13602,
+    "origNomeFile" : "PL 296.pdf",
+    "nomeFile" : "13587_13602_PL 296.pdf",
+    "url" : "/uploads/atticrl/12/proposta_di_legge/testoproposto/13587_13602_PL 296.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "30 268 936 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/proposta_di_legge/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : {
+    "id" : 13778,
+    "origNomeFile" : "PL 296 compressa.pdf",
+    "nomeFile" : "13587_13778_PL 296 compressa.pdf",
+    "url" : "/uploads/atticrl/12/proposta_di_legge/testoapprovato/13587_13778_PL 296 compressa.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "37 561 903 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/proposta_di_legge/testoapprovato",
+    "allegatoContentType" : "application/pdf"
+  },
+  "primoFirmatario" : {
+    "id" : 655,
+    "nome" : "GIUNTA",
+    "cognome" : "REGIONALE",
+    "nominativo" : "GIUNTA REGIONALE",
+    "statob" : null
+  },
+  "tipoAtto" : {
+    "id" : 1,
+    "tipoAtto" : "proposta_di_legge",
+    "descTipoAtto" : "proposta di legge regionale"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "esameAbbinato" : null,
+  "stato" : {
+    "id" : 2,
+    "stato" : "Concluso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : {
+    "id" : 1,
+    "esito" : "Approvata"
+  },
+  "proposteEsameAbbinatoes" : null
+}, {
+  "id" : 13571,
+  "tipoProposta" : null,
+  "numeroAtto" : 295,
+  "data" : "2026-07-10",
+  "oggetto" : "VARIAZIONI AL BILANCIO DI PREVISIONE DELLA REGIONE LAZIO 2026-2028. DISPOSIZIONI VARIE\n",
+  "statoEsameAbbinato" : false,
+  "altriSoggetti" : null,
+  "numeroDeliberazioneGiunta" : 576,
+  "dataDeliberazioneGiunta" : "2026-07-09",
+  "dataEsito" : "2026-09-18",
+  "dataRitiro" : null,
+  "numeroSedutaEsito" : 79,
+  "dataLeggeRegionale" : "2026-09-30",
+  "numeroLeggeRegionale" : 22,
+  "dataPubblicazioneBUR" : "2026-10-01",
+  "numeroPubblicazioneBUR" : 79,
+  "pubblicazioneBURSO" : null,
+  "note" : null,
+  "proponentiPropostes" : null,
+  "esameAbbinatoPropostaBases" : null,
+  "assegnazionis" : null,
+  "odggrs" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 13586,
+    "origNomeFile" : "PL 295.pdf",
+    "nomeFile" : "13571_13586_PL 295.pdf",
+    "url" : "/uploads/atticrl/12/proposta_di_legge/testoproposto/13571_13586_PL 295.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "10 795 610 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/proposta_di_legge/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : {
+    "id" : 14167,
+    "origNomeFile" : "PL 295.pdf",
+    "nomeFile" : "13571_14167_PL 295.pdf",
+    "url" : "/uploads/atticrl/12/proposta_di_legge/testoapprovato/13571_14167_PL 295.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "10 289 260 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/proposta_di_legge/testoapprovato",
+    "allegatoContentType" : "application/pdf"
+  },
+  "primoFirmatario" : {
+    "id" : 655,
+    "nome" : "GIUNTA",
+    "cognome" : "REGIONALE",
+    "nominativo" : "GIUNTA REGIONALE",
+    "statob" : null
+  },
+  "tipoAtto" : {
+    "id" : 1,
+    "tipoAtto" : "proposta_di_legge",
+    "descTipoAtto" : "proposta di legge regionale"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "esameAbbinato" : null,
+  "stato" : {
+    "id" : 2,
+    "stato" : "Concluso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : {
+    "id" : 1,
+    "esito" : "Approvata"
+  },
+  "proposteEsameAbbinatoes" : null
+}, {
+  "id" : 13548,
+  "tipoProposta" : null,
+  "numeroAtto" : 294,
+  "data" : "2026-07-06",
+  "oggetto" : "MODIFICHE ALLA LEGGE REGIONALE 5 SETTEMBRE 1996, N. 37 (NORMATIVE URBANISTICHE PER I COMPLESSI DI SALE CINEMATOGRAFICHE)\n",
+  "statoEsameAbbinato" : false,
+  "altriSoggetti" : null,
+  "numeroDeliberazioneGiunta" : null,
+  "dataDeliberazioneGiunta" : null,
+  "dataEsito" : null,
+  "dataRitiro" : null,
+  "numeroSedutaEsito" : null,
+  "dataLeggeRegionale" : null,
+  "numeroLeggeRegionale" : null,
+  "dataPubblicazioneBUR" : null,
+  "numeroPubblicazioneBUR" : null,
+  "pubblicazioneBURSO" : null,
+  "note" : null,
+  "proponentiPropostes" : null,
+  "esameAbbinatoPropostaBases" : null,
+  "assegnazionis" : null,
+  "odggrs" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 13557,
+    "origNomeFile" : "PL 294.pdf",
+    "nomeFile" : "13548_13557_PL 294.pdf",
+    "url" : "/uploads/atticrl/12/proposta_di_legge/testoproposto/13548_13557_PL 294.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "788 187 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/proposta_di_legge/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : null,
+  "primoFirmatario" : {
+    "id" : 542,
+    "nome" : "LAURA",
+    "cognome" : "CORROTTI",
+    "nominativo" : "CORROTTI LAURA",
+    "statob" : null
+  },
+  "tipoAtto" : {
+    "id" : 1,
+    "tipoAtto" : "proposta_di_legge",
+    "descTipoAtto" : "proposta di legge regionale"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "esameAbbinato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "proposteEsameAbbinatoes" : null
+}, {
+  "id" : 13428,
+  "tipoProposta" : null,
+  "numeroAtto" : 293,
+  "data" : "2026-07-02",
+  "oggetto" : "MODIFICHE ALLA LEGGE REGIONALE 16 APRILE 2009 N. 13 \"DISPOSIZIONI PER IL RECUPERO AI FINI ABITATIVI E TURISTICO RICETTIVI DEI SOTTOTETTI ESISTENTI\" E SUCCESSIVE MODIFICHE",
+  "statoEsameAbbinato" : false,
+  "altriSoggetti" : null,
+  "numeroDeliberazioneGiunta" : null,
+  "dataDeliberazioneGiunta" : null,
+  "dataEsito" : null,
+  "dataRitiro" : null,
+  "numeroSedutaEsito" : null,
+  "dataLeggeRegionale" : null,
+  "numeroLeggeRegionale" : null,
+  "dataPubblicazioneBUR" : null,
+  "numeroPubblicazioneBUR" : null,
+  "pubblicazioneBURSO" : null,
+  "note" : "SOTTOSCRITTA DA: CARTAGINESE (10/07/2026)",
+  "proponentiPropostes" : null,
+  "esameAbbinatoPropostaBases" : null,
+  "assegnazionis" : null,
+  "odggrs" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 13432,
+    "origNomeFile" : "PL 293.pdf",
+    "nomeFile" : "13428_13432_PL 293.pdf",
+    "url" : "/uploads/atticrl/12/proposta_di_legge/testoproposto/13428_13432_PL 293.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "685 850 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/proposta_di_legge/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : null,
+  "primoFirmatario" : {
+    "id" : 574,
+    "nome" : "GIORGIO",
+    "cognome" : "SIMEONI",
+    "nominativo" : "SIMEONI GIORGIO",
+    "statob" : null
+  },
+  "tipoAtto" : {
+    "id" : 1,
+    "tipoAtto" : "proposta_di_legge",
+    "descTipoAtto" : "proposta di legge regionale"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "esameAbbinato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "proposteEsameAbbinatoes" : null
+}, {
+  "id" : 13390,
+  "tipoProposta" : null,
+  "numeroAtto" : 292,
+  "data" : "2026-06-26",
+  "oggetto" : "RICONOSCIMENTO DELLA LEGITTIMITÀ DEI DEBITI FUORI BILANCIO AI SENSI DELL'ARTICOLO 73, COMMA 1, LETT. A), DEL DECRETO LEGISLATIVO 23 GIUGNO 2011, N. 118 (DISPOSIZIONI IN MATERIA DI ARMONIZZAZIONE DEI SISTEMI CONTABILI E DEGLI SCHEMI DI BILANCIO DELLE REGIONI, DEGLI ENTI LOCALI E DEI LORO ORGANISMI, A NORMA DEGLI ARTICOLI 1 E 2 DELLA LEGGE 5 MAGGIO 2009, N. 42) E SUCCESSIVE MODIFICHE",
+  "statoEsameAbbinato" : false,
+  "altriSoggetti" : null,
+  "numeroDeliberazioneGiunta" : 500,
+  "dataDeliberazioneGiunta" : "2026-06-25",
+  "dataEsito" : "2026-07-28",
+  "dataRitiro" : null,
+  "numeroSedutaEsito" : 77,
+  "dataLeggeRegionale" : "2026-07-29",
+  "numeroLeggeRegionale" : 20,
+  "dataPubblicazioneBUR" : "2026-07-30",
+  "numeroPubblicazioneBUR" : 61,
+  "pubblicazioneBURSO" : "6",
+  "note" : null,
+  "proponentiPropostes" : null,
+  "esameAbbinatoPropostaBases" : null,
+  "assegnazionis" : null,
+  "odggrs" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 13393,
+    "origNomeFile" : "PL 292.pdf",
+    "nomeFile" : "13390_13393_PL 292.pdf",
+    "url" : "/uploads/atticrl/12/proposta_di_legge/testoproposto/13390_13393_PL 292.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "1 646 290 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/proposta_di_legge/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : {
+    "id" : 13775,
+    "origNomeFile" : "PL 292.pdf",
+    "nomeFile" : "13390_13775_PL 292.pdf",
+    "url" : "/uploads/atticrl/12/proposta_di_legge/testoapprovato/13390_13775_PL 292.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "502 557 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/proposta_di_legge/testoapprovato",
+    "allegatoContentType" : "application/pdf"
+  },
+  "primoFirmatario" : {
+    "id" : 655,
+    "nome" : "GIUNTA",
+    "cognome" : "REGIONALE",
+    "nominativo" : "GIUNTA REGIONALE",
+    "statob" : null
+  },
+  "tipoAtto" : {
+    "id" : 1,
+    "tipoAtto" : "proposta_di_legge",
+    "descTipoAtto" : "proposta di legge regionale"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "esameAbbinato" : null,
+  "stato" : {
+    "id" : 2,
+    "stato" : "Concluso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : {
+    "id" : 1,
+    "esito" : "Approvata"
+  },
+  "proposteEsameAbbinatoes" : null
+}, {
+  "id" : 13386,
+  "tipoProposta" : null,
+  "numeroAtto" : 291,
+  "data" : "2026-06-26",
+  "oggetto" : "ASSESTAMENTO DELLE PREVISIONI DI BILANCIO 2026-2028",
+  "statoEsameAbbinato" : false,
+  "altriSoggetti" : null,
+  "numeroDeliberazioneGiunta" : 499,
+  "dataDeliberazioneGiunta" : "2026-06-25",
+  "dataEsito" : "2026-07-28",
+  "dataRitiro" : null,
+  "numeroSedutaEsito" : 77,
+  "dataLeggeRegionale" : "2026-07-29",
+  "numeroLeggeRegionale" : 19,
+  "dataPubblicazioneBUR" : "2026-07-30",
+  "numeroPubblicazioneBUR" : 61,
+  "pubblicazioneBURSO" : "6",
+  "note" : null,
+  "proponentiPropostes" : null,
+  "esameAbbinatoPropostaBases" : null,
+  "assegnazionis" : null,
+  "odggrs" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 13389,
+    "origNomeFile" : "PL 291.pdf",
+    "nomeFile" : "13386_13389_PL 291.pdf",
+    "url" : "/uploads/atticrl/12/proposta_di_legge/testoproposto/13386_13389_PL 291.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "3 720 431 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/proposta_di_legge/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : {
+    "id" : 13776,
+    "origNomeFile" : "PL 291.pdf",
+    "nomeFile" : "13386_13776_PL 291.pdf",
+    "url" : "/uploads/atticrl/12/proposta_di_legge/testoapprovato/13386_13776_PL 291.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "2 998 585 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/proposta_di_legge/testoapprovato",
+    "allegatoContentType" : "application/pdf"
+  },
+  "primoFirmatario" : {
+    "id" : 655,
+    "nome" : "GIUNTA",
+    "cognome" : "REGIONALE",
+    "nominativo" : "GIUNTA REGIONALE",
+    "statob" : null
+  },
+  "tipoAtto" : {
+    "id" : 1,
+    "tipoAtto" : "proposta_di_legge",
+    "descTipoAtto" : "proposta di legge regionale"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "esameAbbinato" : null,
+  "stato" : {
+    "id" : 2,
+    "stato" : "Concluso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : {
+    "id" : 1,
+    "esito" : "Approvata"
+  },
+  "proposteEsameAbbinatoes" : null
+}, {
+  "id" : 13375,
+  "tipoProposta" : null,
+  "numeroAtto" : 290,
+  "data" : "2026-06-26",
+  "oggetto" : "ISTITUZIONE DEL SERVIZIO DI PEDAGOGIA SCOLASTICA",
+  "statoEsameAbbinato" : false,
+  "altriSoggetti" : null,
+  "numeroDeliberazioneGiunta" : null,
+  "dataDeliberazioneGiunta" : null,
+  "dataEsito" : null,
+  "dataRitiro" : null,
+  "numeroSedutaEsito" : null,
+  "dataLeggeRegionale" : null,
+  "numeroLeggeRegionale" : null,
+  "dataPubblicazioneBUR" : null,
+  "numeroPubblicazioneBUR" : null,
+  "pubblicazioneBURSO" : null,
+  "note" : "SOTTOSCRITTA DA: CORROTTI (15/09/2026); BERNI (16/09/2026)",
+  "proponentiPropostes" : null,
+  "esameAbbinatoPropostaBases" : null,
+  "assegnazionis" : null,
+  "odggrs" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 13385,
+    "origNomeFile" : "PL 290.pdf",
+    "nomeFile" : "13375_13385_PL 290.pdf",
+    "url" : "/uploads/atticrl/12/proposta_di_legge/testoproposto/13375_13385_PL 290.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "557 843 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/proposta_di_legge/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : null,
+  "primoFirmatario" : {
+    "id" : 559,
+    "nome" : "COSMO",
+    "cognome" : "MITRANO",
+    "nominativo" : "MITRANO COSMO",
+    "statob" : null
+  },
+  "tipoAtto" : {
+    "id" : 1,
+    "tipoAtto" : "proposta_di_legge",
+    "descTipoAtto" : "proposta di legge regionale"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "esameAbbinato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "proposteEsameAbbinatoes" : null
+}, {
+  "id" : 13367,
+  "tipoProposta" : null,
+  "numeroAtto" : 289,
+  "data" : "2026-06-25",
+  "oggetto" : "MODIFICHE ALLA LEGGE REGIONALE 24 MARZO 2016, N. 2 (DISCIPLINA DEGLI INTERVENTI PER LA PREVENZIONE E IL CONTRASTO DEL FENOMENO DEL BULLISMO E DEL CYBERBULLISMO)",
+  "statoEsameAbbinato" : false,
+  "altriSoggetti" : "",
+  "numeroDeliberazioneGiunta" : null,
+  "dataDeliberazioneGiunta" : null,
+  "dataEsito" : null,
+  "dataRitiro" : null,
+  "numeroSedutaEsito" : null,
+  "dataLeggeRegionale" : null,
+  "numeroLeggeRegionale" : null,
+  "dataPubblicazioneBUR" : null,
+  "numeroPubblicazioneBUR" : null,
+  "pubblicazioneBURSO" : null,
+  "note" : "SOTTOSCRITTA DA: CORROTTI (02/07/20269; BERNI (03/07/2026); TRIPODI (06/07/2026)",
+  "proponentiPropostes" : null,
+  "esameAbbinatoPropostaBases" : null,
+  "assegnazionis" : null,
+  "odggrs" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 13374,
+    "origNomeFile" : "PL 289.pdf",
+    "nomeFile" : "13367_13374_PL 289.pdf",
+    "url" : "/uploads/atticrl/12/proposta_di_legge/testoproposto/13367_13374_PL 289.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "2 634 959 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/proposta_di_legge/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : null,
+  "primoFirmatario" : {
+    "id" : 536,
+    "nome" : "GIUSEPPE EMANUELE",
+    "cognome" : "CANGEMI",
+    "nominativo" : "CANGEMI GIUSEPPE EMANUELE",
+    "statob" : null
+  },
+  "tipoAtto" : {
+    "id" : 1,
+    "tipoAtto" : "proposta_di_legge",
+    "descTipoAtto" : "proposta di legge regionale"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "esameAbbinato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "proposteEsameAbbinatoes" : null
+}, {
+  "id" : 13361,
+  "tipoProposta" : null,
+  "numeroAtto" : 288,
+  "data" : "2026-06-25",
+  "oggetto" : "ACCORDO QUADRO E UNITÀ DI CRISI PERMANENTE PER LA GESTIONE DELLE MORTALITÀ E DELLE EMERGENZE ZOOTECNICHE NELLA REGIONE LAZIO, CON SISTEMA INTEGRATO DI TRACCIABILITÀ DELLE FILIERE AGRO-ZOOTECNICHE",
+  "statoEsameAbbinato" : false,
+  "altriSoggetti" : null,
+  "numeroDeliberazioneGiunta" : null,
+  "dataDeliberazioneGiunta" : null,
+  "dataEsito" : null,
+  "dataRitiro" : null,
+  "numeroSedutaEsito" : null,
+  "dataLeggeRegionale" : null,
+  "numeroLeggeRegionale" : null,
+  "dataPubblicazioneBUR" : null,
+  "numeroPubblicazioneBUR" : null,
+  "pubblicazioneBURSO" : null,
+  "note" : null,
+  "proponentiPropostes" : null,
+  "esameAbbinatoPropostaBases" : null,
+  "assegnazionis" : null,
+  "odggrs" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 13366,
+    "origNomeFile" : "PL 288.pdf",
+    "nomeFile" : "13361_13366_PL 288.pdf",
+    "url" : "/uploads/atticrl/12/proposta_di_legge/testoproposto/13361_13366_PL 288.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "746 002 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/proposta_di_legge/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : null,
+  "primoFirmatario" : {
+    "id" : 577,
+    "nome" : "ORLANDO",
+    "cognome" : "TRIPODI",
+    "nominativo" : "TRIPODI ORLANDO",
+    "statob" : null
+  },
+  "tipoAtto" : {
+    "id" : 1,
+    "tipoAtto" : "proposta_di_legge",
+    "descTipoAtto" : "proposta di legge regionale"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "esameAbbinato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "proposteEsameAbbinatoes" : null
+}, {
+  "id" : 13353,
+  "tipoProposta" : null,
+  "numeroAtto" : 287,
+  "data" : "2026-06-24",
+  "oggetto" : "DISPOSIZIONI IN FAVORE DELLE PERSONE AFFETTE DA FIBROMIALGIA",
+  "statoEsameAbbinato" : false,
+  "altriSoggetti" : null,
+  "numeroDeliberazioneGiunta" : null,
+  "dataDeliberazioneGiunta" : null,
+  "dataEsito" : null,
+  "dataRitiro" : null,
+  "numeroSedutaEsito" : null,
+  "dataLeggeRegionale" : null,
+  "numeroLeggeRegionale" : null,
+  "dataPubblicazioneBUR" : null,
+  "numeroPubblicazioneBUR" : null,
+  "pubblicazioneBURSO" : null,
+  "note" : "SOTTOSCRITTA DA: MATTIA (28/09/2026)",
+  "proponentiPropostes" : null,
+  "esameAbbinatoPropostaBases" : null,
+  "assegnazionis" : null,
+  "odggrs" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 13359,
+    "origNomeFile" : "PL 287.pdf",
+    "nomeFile" : "13353_13359_PL 287.pdf",
+    "url" : "/uploads/atticrl/12/proposta_di_legge/testoproposto/13353_13359_PL 287.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "2 662 236 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/proposta_di_legge/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : null,
+  "primoFirmatario" : null,
+  "tipoAtto" : {
+    "id" : 1,
+    "tipoAtto" : "proposta_di_legge",
+    "descTipoAtto" : "proposta di legge regionale"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "esameAbbinato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "proposteEsameAbbinatoes" : null
+}, {
+  "id" : 13347,
+  "tipoProposta" : null,
+  "numeroAtto" : 286,
+  "data" : "2026-06-19",
+  "oggetto" : "VALORIZZAZIONE E POTENZIAMENTO DEL SOCCORSO ALPINO REGIONALE\n",
+  "statoEsameAbbinato" : false,
+  "altriSoggetti" : null,
+  "numeroDeliberazioneGiunta" : 475,
+  "dataDeliberazioneGiunta" : "2026-06-18",
+  "dataEsito" : null,
+  "dataRitiro" : null,
+  "numeroSedutaEsito" : null,
+  "dataLeggeRegionale" : null,
+  "numeroLeggeRegionale" : null,
+  "dataPubblicazioneBUR" : null,
+  "numeroPubblicazioneBUR" : null,
+  "pubblicazioneBURSO" : null,
+  "note" : null,
+  "proponentiPropostes" : null,
+  "esameAbbinatoPropostaBases" : null,
+  "assegnazionis" : null,
+  "odggrs" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 13352,
+    "origNomeFile" : "PL 286.pdf",
+    "nomeFile" : "13347_13352_PL 286.pdf",
+    "url" : "/uploads/atticrl/12/proposta_di_legge/testoproposto/13347_13352_PL 286.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "1 521 387 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/proposta_di_legge/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : null,
+  "primoFirmatario" : {
+    "id" : 655,
+    "nome" : "GIUNTA",
+    "cognome" : "REGIONALE",
+    "nominativo" : "GIUNTA REGIONALE",
+    "statob" : null
+  },
+  "tipoAtto" : {
+    "id" : 1,
+    "tipoAtto" : "proposta_di_legge",
+    "descTipoAtto" : "proposta di legge regionale"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "esameAbbinato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "proposteEsameAbbinatoes" : null
+}, {
+  "id" : 13340,
+  "tipoProposta" : null,
+  "numeroAtto" : 285,
+  "data" : "2026-06-19",
+  "oggetto" : "DISPOSIZIONI SUL CONTRIBUTO PER L’ACCOMPAGNATORE DEGLI INVALIDI DI GUERRA O PER SERVIZIO IN OCCASIONE DELLE CURE CLIMATICHE O DEI SOGGIORNI TERAPEUTICI",
+  "statoEsameAbbinato" : false,
+  "altriSoggetti" : null,
+  "numeroDeliberazioneGiunta" : null,
+  "dataDeliberazioneGiunta" : null,
+  "dataEsito" : null,
+  "dataRitiro" : null,
+  "numeroSedutaEsito" : null,
+  "dataLeggeRegionale" : null,
+  "numeroLeggeRegionale" : null,
+  "dataPubblicazioneBUR" : null,
+  "numeroPubblicazioneBUR" : null,
+  "pubblicazioneBURSO" : null,
+  "note" : null,
+  "proponentiPropostes" : null,
+  "esameAbbinatoPropostaBases" : null,
+  "assegnazionis" : null,
+  "odggrs" : null,
+  "proponentis" : null,
+  "testoProposto" : {
+    "id" : 13346,
+    "origNomeFile" : "PL 285.pdf",
+    "nomeFile" : "13340_13346_PL 285.pdf",
+    "url" : "/uploads/atticrl/12/proposta_di_legge/testoproposto/13340_13346_PL 285.pdf",
+    "tipoFile" : "application/pdf",
+    "dimensioniFile" : "1 013 949 bytes",
+    "posizioneFile" : "/uploads/atticrl/12/proposta_di_legge/testoproposto",
+    "allegatoContentType" : "application/pdf"
+  },
+  "testoApprovato" : null,
+  "primoFirmatario" : {
+    "id" : 548,
+    "nome" : "MICOL",
+    "cognome" : "GRASSELLI",
+    "nominativo" : "GRASSELLI MICOL",
+    "statob" : null
+  },
+  "tipoAtto" : {
+    "id" : 1,
+    "tipoAtto" : "proposta_di_legge",
+    "descTipoAtto" : "proposta di legge regionale"
+  },
+  "legislatura" : {
+    "id" : 5,
+    "numero" : 12,
+    "inCorso" : true
+  },
+  "esameAbbinato" : null,
+  "stato" : {
+    "id" : 1,
+    "stato" : "In corso"
+  },
+  "statoAtto" : {
+    "id" : 1,
+    "stato" : "PUBBLICATO"
+  },
+  "esito" : null,
+  "proposteEsameAbbinatoes" : null
+} ]

@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<!--[if IE 7 ]><html class="ie ie7" lang="it"><![endif]-->
+<!--[if IE 8 ]><html class="ie ie8" lang="it"><![endif]-->
+<!--[if (gte IE 9)|!(IE)]><!--><html lang="it"><!--<![endif]-->
+<head>
+
+<!-- Basic Page Needs
+================================================== -->
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+
+<title>Consiglio Regionale del Lazio - Homepage</title>
+
+<!-- Mobile Specific
+================================================== -->
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=yes">
+<!-- EXTERNALcontainerCSS -->
+<!-- CSS
+================================================== -->
+<link rel="stylesheet" type="text/css" href="https://www.consiglio.regione.lazio.it/framework/view/css/style.css">
+<link rel="stylesheet" type="text/css" href="https://www.consiglio.regione.lazio.it/framework/view/css/boxed.css" id="layout">
+<link rel="stylesheet" type="text/css" href="https://www.consiglio.regione.lazio.it/framework/view/css/colors/red.css" id="colors">
+<link rel="stylesheet" type="text/css" href="https://www.consiglio.regione.lazio.it/framework/view/css/personaliz.css">
+<link rel="stylesheet" type="text/css" href="https://www.consiglio.regione.lazio.it/framework/view/css/stampa.css" media="print" >
+<!-- Java Script
+================================================== -->
+<!--  da sostituire con le righe commentate qui sotto -->
+<script src="/teamlib/PDOFramework/viewRegioneLazio/js/jquery-1.7.2.min.js"></script>
+<script src="/teamlib/PDOFramework/viewRegioneLazio/js/jquery-ui-1.10.4.custom.min.js"></script>
+<script src="/teamlib/PDOFramework/viewRegioneLazio/js/jquery-migrate-1.2.1.min.js"></script>
+<!--
+<script src="//www.regione.lazio.it/teamlib/PDOFramework/viewRegioneLazio/js/jquery-1.7.2.min.js"></script>
+<script src="//www.regione.lazio.it/teamlib/PDOFramework/viewRegioneLazio/js/jquery-migrate-1.2.1.min.js"></script>
+ -->
+<script src="https://www.consiglio.regione.lazio.it/framework/view/js/tooltip.js"></script>
+<script src="https://www.consiglio.regione.lazio.it/framework/view/js/custom.js"></script>
+<script src="https://www.consiglio.regione.lazio.it/framework/view/js/selectnav.js"></script>
+<script src="https://www.consiglio.regione.lazio.it/framework/view/js/flexslider.js"></script>
+<script src="https://www.consiglio.regione.lazio.it/framework/view/js/twitter.js"></script>
+<script src="https://www.consiglio.regione.lazio.it/framework/view/js/effects.js"></script>
+<script src="https://www.consiglio.regione.lazio.it/framework/view/js/fancybox.js"></script>
+<script src="https://www.consiglio.regione.lazio.it/framework/view/js/carousel.js"></script>
+<script src="https://www.consiglio.regione.lazio.it/framework/view/js/isotope.js"></script>
+<script src="https://www.consiglio.regione.lazio.it/framework/view/js/jquery-easing-1.3.js"></script>
+<script src="https://www.consiglio.regione.lazio.it/framework/view/js/jquery-transit-modified.js"></script>
+<script src="https://www.consiglio.regione.lazio.it/framework/view/js/layerslider.transitions.js"></script>
+<script src="https://www.consiglio.regione.lazio.it/framework/view/js/layerslider.kreaturamedia.jquery.js"></script>
+
+
+<link rel="stylesheet" type="text/css" href="/teamlib/PDOFramework/viewRegioneLazio/js/cookie/css/cookieconsent.min.css" />
+<script>
+function getCookie(name) {
+    var v = document.cookie.match('(^|;) ?' + name + '=([^;]*)(;|$)');
+    return v ? v[2] : null;
+}
+
+window.YETT_WHITELIST = [
+  /analytics\.regione\.lazio\.it/,
+  /www\.consiglio\.regione\.lazio\.it/,
+  /consiglio\.regione\.lazio\.it/,
+]
+
+window.addEventListener("load", function(){
+	if (getCookie('cookieconsent_status') != 'allow'){
+		window['ga-disable-UA-230729-1'] = true;
+	}
+});
+
+window.addEventListener("load", function(){
+window.cookieconsent.initialise({
+  "palette": {
+    "popup": {
+      "background": "#edeff5",
+      "text": "#838391"
+    },
+    "button": {
+      "background": "#4b81e8"
+    }
+  },
+  "theme": "classic",
+  "type": "opt-in",
+  "content": {
+    "message": "Il sito non effettua profilatura degli utenti ma usa cookie tecnici e analytics (interni).",
+    "allow": "Accetta i cookie",
+    "deny": "",
+    "link": "Leggi l&apos;informativa completa",
+		"href": "//www.consiglio.regione.lazio.it/consiglio-regionale/?vw=contenutidettaglio&id=55",
+		"policy": "Cookie policy",
+	},
+	 onStatusChange: function(status) {
+	    if (this.hasAnswered() && this.hasConsented()) {
+	      window.location.reload();
+	    }
+	  },
+  })
+});
+
+</script>
+<script src="/teamlib/PDOFramework/viewRegioneLazio/js/cookie/js/cookieconsent7d.min.js"></script><script type="text/javascript" src="/teamlib/PDOFramework/viewRegioneLazio/js/cookie/js/yett.js"></script>
+
+<style>
+<!--
+
+#diretta_aula {
+	background: url(/consiglio-regionale/framework/view/img/banner-youtube-diretta-aula.jpg) no-repeat;
+}
+
+#ascolta-il-consiglio{
+	margin:10px 0;
+	padding:20px 0;
+	text-align:center;
+	background-color:#fafafa;
+}
+
+
+#ascolta-il-consiglio a{
+	color:black;
+	font-weight:bold;
+	font-size:2em;
+}
+-->
+</style>
+
+
+	<script type="text/javascript">
+
+	function isVLCInstalled() {
+		var name = "VLC";
+		if (navigator.plugins && (navigator.plugins.length > 0)) {
+			for(var i=0;i<navigator.plugins.length;++i){
+				if (navigator.plugins[i].name.indexOf(name) != -1){
+					return true;
+				}
+			}
+		}else {
+			try {
+				new ActiveXObject("VideoLAN.VLCPlugin.2");
+				return true;
+			} catch (err) {
+
+			}
+		}
+		return false;
+
+	}
+
+
+	function direttaAula(codeForVideo) {
+        if (codeForVideo!=''){
+			   document.getElementById("diretta_aula").innerHTML = (codeForVideo);
+        } else {
+    		if (navigator.appName == 'Microsoft Internet Explorer' ||  !!(navigator.userAgent.match(/Trident/) || navigator.userAgent.match(/rv 11/)) || $.browser.msie == 1)	{
+                document.getElementById("diretta_aula").innerHTML = ('<object classid="CLSID:22d6f312-b0f6-11d0-94ab-0080c74c7e95" codebase="http://activex.microsoft.com/activex/controls/mplayer/en/nsmp2inf.cab#Version=5,1,52,701" height="285" id="mediaPlayer" standby="Loading Microsoft Windows Media Player components..." type="application/x-oleobject" width="100%"><param name="fileName" value="mms://direttacrl.regione.lazio.it/aula" /><param name="animationatStart" value="true" /><param name="transparentatStart" value="true" /><param name="autoStart" value="true" /><param name="showControls" value="true" /><embed autosize="-1" autostart="true" bgcolor="darkblue" designtimesp="5311" displaysize="4" height="285" id="mediaPlayer" loop="true" name="mediaPlayer" pluginspage="http://microsoft.com/windows/mediaplayer/en/download/" showcontrols="true" showdisplay="0" showstatusbar="-1" showtracker="-1" src="mms://direttacrl.regione.lazio.it/aula" type="application/x-mplayer2" videoborder3d="-1" width="100%"></embed></object>');
+    			$('#diretta_aula').css('background','none');
+    		} else {
+    			if (isVLCInstalled()){
+    				document.getElementById("diretta_aula").innerHTML = ('<object classid="clsid:9BE31822-FDAD-461B-AD51-BE1D1C159921" codebase="http://download.videolan.org/pub/videolan/vlc/last/win32/axvlc.cab" height="285" width="100%" id="vlc"><embed autosize="-1" autostart="true" bgcolor="darkblue" designtimesp="5311" displaysize="4" height="285" id="mediaPlayer" loop="true" name="mediaPlayer" pluginspage="http://microsoft.com/windows/mediaplayer/en/download/" showcontrols="true" showdisplay="0" showstatusbar="-1" showtracker="-1" src="mms://direttacrl.regione.lazio.it/aula" type="application/x-mplayer2" videoborder3d="-1" width="100%"  src="ms://direttacrl.regione.lazio.it/aula" /></object>');
+    				$('#diretta_aula').css('background','none');
+    			}else{
+    				window.open('mms://direttacrl.regione.lazio.it/aula', '_self');
+    			}
+    		}
+        }
+	}
+	</script>    <!-- Matomo -->
+    <script>
+        var _paq = window._paq = window._paq || [];
+        /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+        _paq.push(['trackPageView']);
+        _paq.push(['enableLinkTracking']);
+        (function() {
+            var u="//analytics.regione.lazio.it/";
+            _paq.push(['setTrackerUrl', u+'matomo.php']);
+            _paq.push(['setSiteId', 'ZAG2G532vE']);
+            var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+            g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+        })();
+    </script>
+    <!-- End Matomo Code -->
+</head>
+<body>
+
+<div id="skip">
+<ul>
+<li><a href="#form_cerca_sito">Cerca</a></li>
+<li><a href="#nav">Menu principale</a></li>
+<li><a href="#layerslider">Notizie</a></li>
+<li><a href="#agenda">Agenda</a></li>
+<li><a href="#contatti">Contatti</a></li>
+</ul>
+</div>
+
+<!-- Wrapper Start -->
+<div id="wrapper">
+
+<!-- Header
+================================================== -->
+
+<!-- 960 Container -->
+<div class="container ie-dropdown-fix">
+
+	<!-- Header -->
+	<header>
+	<div id="header">
+
+		<!-- Logo -->
+		<div class="eight columns">
+			
+			<div id='logo'>
+				<a href='//www.consiglio.regione.lazio.it/' title='Vai alla pagina principale'><img src='https://www.consiglio.regione.lazio.it/framework/view/images/logo.png' alt='logo'  /></a>
+				<!-- <div id='tagline'>Consiglio Regionale del Lazio</div> -->
+				<div class='clear'></div>
+			</div>
+				</div>
+
+		<!-- Social / Contact -->
+		<div class="eight columns">
+
+			<!-- Social Icons -->
+			<ul class="social-icons">
+                <li class="facebook"><a href="https://www.facebook.com/consiglio.regione.lazio"  target='_blank' title='Collegamento al canale facebook del consiglio regionale'>Facebook</a></li>
+				<li class="twitter"><a href="https://twitter.com/consigliolazio"  target='_blank' title='Collegamento al canale twitter del consiglio regionale'>Twitter</a></li>
+				<li class="youtube"><a href="https://www.youtube.com/channel/UC-QbSH0Jlh-M7BudHt9Q2nw"  target='_blank' title='Collegamento al canale youtube del consiglio regionale'>Youtube</a></li>
+				<li class="instagram"><a href="https://www.instagram.com/consiglio_regionale_lazio/"  target='_blank' title='Collegamento al canale instagram del consiglio regionale'>Instagram</a></li>
+				<li class="telegram"><a href="https://t.me/consiglioregionalelazio"  target='_blank' title='Collegamento al canale telegram del consiglio regionale'>Telegram</a></li>
+			    <li class="threads"><a href="https://www.threads.com/@consiglio_regionale_lazio"  target='_blank' title='Collegamento al canale threads del consiglio regionale'>Threads</a></li>
+				<!--
+				<li class="youtube"><a href="https://www.youtube.com/user/consigliolaziopisana" title='Collegamento al canale YouTube del Consiglio Regionale' >YouTube</a></li>
+				 -->
+				<li class="rss"><a href="//www.consiglio.regione.lazio.it/?vw=contenutidettaglio&id=59" title='RSS'>RSS</a></li>
+			</ul>
+
+			<div class="clear"></div>
+
+			<!-- Contact Details -->
+            <!--div class="search-form">
+                <form method="get" action="//www.consiglio.regione.lazio.it/?vw=cerca" id="form_cerca_sito">
+                     <input type="text" name="q" class="search-text-box" id="testo_cerca_sito" value="Testo da cercare" onfocus="this.value='';" autocomplete="off" class="is-maxlength">
+                    <input value="cerca" name="vw" type="hidden">
+                </form>
+            </div-->
+		</div>
+
+	</div>
+	</header>
+	<!-- Header / End -->
+
+	<!-- Navigation -->
+	<nav>
+	<div class="sixteen columns">
+
+		<div id="navigation">
+			<ul id='nav'><li><a style='background-image:none;' href='//www.consiglio.regione.lazio.it/#' title=''>ASSEMBLEA</a><ul><li><a href='//www.consiglio.regione.lazio.it/?vw=contenutidettaglio&id=4' title='il presidente'>IL PRESIDENTE</a><ul><li><a href='?vw=contenutidettaglio&amp;id=5' title='uffici'>UFFICI</a></li></ul></li><li><a href='//www.consiglio.regione.lazio.it/?vw=struttura&sid=29' title='ufficio di presidenza'>UFFICIO DI PRESIDENZA</a></li><li><a href='//www.consiglio.regione.lazio.it/?vw=consiglieri' title='consiglieri regionali'>CONSIGLIERI REGIONALI</a></li><li><a href='//www.consiglio.regione.lazio.it/?vw=gruppi' title='gruppi consiliari'>GRUPPI CONSILIARI</a></li></ul></li><li><a style='background-image:none;' href='//www.consiglio.regione.lazio.it/#' title=''>ATTIVITA&#039; </a><ul><li><a href='//www.consiglio.regione.lazio.it/?vw=elencolavoriaula' title='lavori d&#039;aula'>LAVORI D&#039;AULA</a></li><li><a href='//www.consiglio.regione.lazio.it/?vw=commissioni' title='commissioni e giunte'>COMMISSIONI, GIUNTE, COMITATI</a></li><li><a href='https://atticrl.regione.lazio.it/' title='https://atticrl.regione.lazio.it/'>ATTI CONSILIARI</a></li><li><a href='//www.consiglio.regione.lazio.it/?vw=decretipresidente' title='decreti del presidente'>DECRETI DEL PRESIDENTE</a></li><li><a href='//www.consiglio.regione.lazio.it/?vw=delibereudp' title='delibere dell&#039;ufficio di presidenza'>DELIBERE UdP</a></li></ul></li><li><a style='background-image:none;' href='//www.consiglio.regione.lazio.it/#' title=''>LEGGI E BANCHE DATI</a><ul><li><a href='//www.consiglio.regione.lazio.it/?vw=contenutidettaglio&id=7' title='lo statuto della regione lazio'>STATUTO</a></li><li><a href='//www.consiglio.regione.lazio.it/?vw=leggiregionali&sv=vigente' title='baca dati delle leggi regionali'>LEGGI REGIONALI</a></li><li><a href='//www.consiglio.regione.lazio.it/?vw=regolamenti' title='regolamenti del consiglio regionali'>REGOLAMENTI</a></li><li><a href='http://www.regione.lazio.it/bur/?vw=ultimibur' title='collegamento al bur della regione lazio'>BOLLETTINO UFFICIALE</a></li><li><a href='//www.consiglio.regione.lazio.it/?vw=pubblicazionidossier' title='pubblicazioni e dossier'>PUBBLICAZIONI e DOSSIER</a></li><li><a href='//www.consiglio.regione.lazio.it/?vw=contenutidettaglio&id=67' title='biblioteca'>BIBLIOTECA</a></li><li><a href='//www.consiglio.regione.lazio.it/?vw=contenutidettaglio&id=20' title='archivio'>ARCHIVIO</a></li></ul></li><li><a style='background-image:none;' href='//www.consiglio.regione.lazio.it/#' title=''>ORGANISMI ISTITUZIONALI</a><ul><li><a href='//www.consiglio.regione.lazio.it/?vw=contenutidettaglio&id=15' title='difensore civico'>DIFENSORE CIVICO</a></li><li><a href='//www.consiglio.regione.lazio.it/?vw=contenutidettaglio&id=26' title='controllo contabile'>CONTROLLO CONTABILE</a></li><li><a href='//www.consiglio.regione.lazio.it/?vw=contenutidettaglio&id=24' title='consiglio regionale dell&#039;economia e del lavoro '>CREL (Economia e Lavoro)</a></li><li><a href='//www.consiglio.regione.lazio.it/?vw=contenutidettaglio&id=25' title='comitato Regionale per le comunicazioni '>CO.RE.COM.</a></li><li><a href='//www.consiglio.regione.lazio.it/?vw=contenutidettaglio&id=27' title='garante dell&#039;infanzia'>GARANTE INFANZIA</a></li><li><a href='//www.consiglio.regione.lazio.it/?vw=contenutidettaglio&id=28' title='garante dei detenuti'>GARANTE DETENUTI</a></li><li><a href='//www.consiglio.regione.lazio.it/?vw=consultafemminile' title='consulta femminile'>CONSULTA FEMMINILE</a></li><li><a href='//www.consiglio.regione.lazio.it/?vw=contenutidettaglio&id=42' title='istituto jemolo'>ISTITUTO JEMOLO</a></li><li><a href='//www.consiglio.regione.lazio.it/?vw=contenutidettaglio&id=57' title='consiglio autonomie locali'>CAL - AUTONOMIE LOCALI</a></li><li><a href='//www.consiglio.regione.lazio.it/?vw=contenutidettaglio&id=58' title='collegio revisori conti'>COLLEGIO DEI REVISORI DEI CONTI</a></li><li><a href='//www.consiglio.regione.lazio.it/?vw=contenutidettaglio&id=114' title='garante disabilit&agrave;'>GARANTE DISABILIT&Agrave;</a></li></ul></li><li><a style='background-image:none;' href='//www.consiglio.regione.lazio.it/#' title='bandi e avvisi pubblici'>BANDI E AVVISI</a><ul><li><a href='//www.consiglio.regione.lazio.it/?vw=bandi' title='bandi'>BANDI</a></li><li><a href='//www.consiglio.regione.lazio.it/?vw=avvisi' title='avvisi'>AVVISI</a></li></ul></li><li><a style='background-image:none;' href='//www.consiglio.regione.lazio.it/?vw=trasparenzacontenutidettaglio&id=1' title='amministrazione trasparente'>AMMINISTRAZIONE TRASPARENTE</a></li></ul>		</div>
+		<div class="clear"></div>
+
+	</div>
+	</nav>
+	<!-- Navigation / End -->
+
+</div>
+<!-- 960 Container / End -->
+
+
+<!-- Content
+================================================== -->
+<!-- EXTERNALcontainerRemove -->
+<!-- LayerSlider Container -->
+<div class="container label_primo_piano"><div class="headline no-margin"><h3>Primo piano</h3></div></div>
+<div class="layerslider-container">
+
+	<!-- LayerSlider / Start -->
+	<div id="layerslider" style="width: 940px; height: 400px; margin: 0 auto;">
+			
+
+				<!-- Slide #1 -->
+				<div class='ls-layer' style='transition2d: 3; timeshift: -500; slidedelay: 9000;'>
+
+					<!-- Background -->
+					<img class='ls-bg' src='/binary/consiglio_regionale/tbl_news/Aula_Consiglio_IMG_8518_900.jpg' alt='Presidenza aula Consiglio'  title='Presidenza aula Consiglio'><!-- aggiunto title 31 maggio -->
+
+					<div class='slide-caption alt ls-s1' style='left: 0; top: 0; height: 100%; width: 30%; slidedirection: left; slideoutdirection: left; durationin: 800; durationout: 800; delayin: 0; delayout: 0;'>
+						<h3><a href='?vw=newsDettaglio&amp;id=3697' title='Il Consiglio approva le leggi sull&#039;economia alimentare circolare e sui debiti fuori bilancio' class='link_titolo_slide'>Il Consiglio approva le leggi sull&#039;economia alimentare circolare e sui debiti fuori bilancio</a></h3>
+						<p>Via libera all&#039;unanimità alla legge per il contrasto agli sprechi alimentari (PL 233). Approvata a maggioranza la norma sui debiti fuori bilancio (PL 303), che stanzia anche 30,8 milioni di euro per famiglie e agricoltori contro il caro energia.</p>
+					</div>
+
+				</div>
+
+				
+
+				<!-- Slide #1 -->
+				<div class='ls-layer' style='transition2d: 3; timeshift: -500; slidedelay: 9000;'>
+
+					<!-- Background -->
+					<img class='ls-bg' src='/binary/consiglio_regionale/tbl_news/Aula_primopiano.jpg' alt='Una seduta del Consiglio regionale del Lazio'  title='Una seduta del Consiglio regionale del Lazio'><!-- aggiunto title 31 maggio -->
+
+					<div class='slide-caption alt ls-s1' style='left: 0; top: 0; height: 100%; width: 30%; slidedirection: left; slideoutdirection: left; durationin: 800; durationout: 800; delayin: 0; delayout: 0;'>
+						<h3><a href='?vw=newsDettaglio&amp;id=3685' title='Il Consiglio regionale ha approvato la legge sulle variazioni al bilancio di previsione della Regione Lazio 2026-2028 e disposizioni varie' class='link_titolo_slide'>Il Consiglio regionale ha approvato la legge sulle variazioni al bilancio di previsione della Regione Lazio 2026-2028 e disposizioni varie</a></h3>
+						<p>Finanziati una pluralità di interventi e attività riconducibili a diversi ambiti di competenza regionale, mantenendo gli equilibri complessivi di bilancio. Il voto finale è arrivato poco prima delle due e trenta del mattino.</p>
+					</div>
+
+				</div>
+
+				
+
+				<!-- Slide #1 -->
+				<div class='ls-layer' style='transition2d: 3; timeshift: -500; slidedelay: 9000;'>
+
+					<!-- Background -->
+					<img class='ls-bg' src='/binary/consiglio_regionale/tbl_news/Ingresso_consiglio_regionale_del_Lazio_20240430_073347_900_px_WEB.jpg' alt='Ingresso consiglio regionale del Lazio'  title='Ingresso consiglio regionale del Lazio'><!-- aggiunto title 31 maggio -->
+
+					<div class='slide-caption alt ls-s1' style='left: 0; top: 0; height: 100%; width: 30%; slidedirection: left; slideoutdirection: left; durationin: 800; durationout: 800; delayin: 0; delayout: 0;'>
+						<h3><a href='?vw=newsDettaglio&amp;id=3681' title='L&#039;Aula approva la legge sull&#039;Equo compenso. Convalidata anche l&#039;elezione di D&#039;Antò a Consigliere regionale' class='link_titolo_slide'>L&#039;Aula approva la legge sull&#039;Equo compenso. Convalidata anche l&#039;elezione di D&#039;Antò a Consigliere regionale</a></h3>
+						<p>Approvate dal Consiglio regionale del Lazio le modifiche alla legge regionale n. 6/2019 per l&#039;adeguamento alla normativa nazionale sull&#039;equo compenso, con l&#039;intesa per l&#039;estensione delle tutele al privato accreditato. Ufficializzata la convalida dell&#039;elezione di Vincenzo D&#039;Antò.</p>
+					</div>
+
+				</div>
+
+				
+
+				<!-- Slide #1 -->
+				<div class='ls-layer' style='transition2d: 3; timeshift: -500; slidedelay: 9000;'>
+
+					<!-- Background -->
+					<img class='ls-bg' src='/binary/consiglio_regionale/tbl_news/2026_07_29_Chiusura_Estate_in_Consiglio_primopiano.jpg' alt='La serata conclusiva della rassegna &quot;Estate in Consiglio 2026&quot;'  title='La serata conclusiva della rassegna &quot;Estate in Consiglio 2026&quot;'><!-- aggiunto title 31 maggio -->
+
+					<div class='slide-caption alt ls-s1' style='left: 0; top: 0; height: 100%; width: 30%; slidedirection: left; slideoutdirection: left; durationin: 800; durationout: 800; delayin: 0; delayout: 0;'>
+						<h3><a href='?vw=newsDettaglio&amp;id=3679' title='Conclusa la manifestazione &quot;Estate in Consiglio 2026&quot;, sei serate di musica al Parco della Pace' class='link_titolo_slide'>Conclusa la manifestazione &quot;Estate in Consiglio 2026&quot;, sei serate di musica al Parco della Pace</a></h3>
+						<p>Gran finale con il concerto dell’orchestra di Demo Morselli e del direttore artistico Marcello Cirillo.</p>
+					</div>
+
+				</div>
+
+				
+
+				<!-- Slide #1 -->
+				<div class='ls-layer' style='transition2d: 3; timeshift: -500; slidedelay: 9000;'>
+
+					<!-- Background -->
+					<img class='ls-bg' src='/binary/consiglio_regionale/tbl_news/2026_07_29_Seduta_straordiaria_primopiano.jpg' alt='Il presidente Francesco Rocca durante la seduta straordinaria sulla Sanità'  title='Il presidente Francesco Rocca durante la seduta straordinaria sulla Sanità'><!-- aggiunto title 31 maggio -->
+
+					<div class='slide-caption alt ls-s1' style='left: 0; top: 0; height: 100%; width: 30%; slidedirection: left; slideoutdirection: left; durationin: 800; durationout: 800; delayin: 0; delayout: 0;'>
+						<h3><a href='?vw=newsDettaglio&amp;id=3678' title='Consiglio, seduta straordinaria chiesta dalla minoranza per fare il punto sullo stato delle case e degli ospedali di comunità' class='link_titolo_slide'>Consiglio, seduta straordinaria chiesta dalla minoranza per fare il punto sullo stato delle case e degli ospedali di comunità</a></h3>
+						<p>Francesco Rocca: “Ci misureremo in autunno, in maniera costruttiva, ma non si dica che non vi sono stati dei miglioramenti enormi rispetto a quello che abbiamo trovato”.</p>
+					</div>
+
+				</div>
+
+					</div>
+	<!-- LayerSlider / End -->
+
+</div>
+<!-- LayerSlider Container / End -->
+<!-- /EXTERNALcontainerRemove -->
+
+<!-- 960 Container -->
+<!-- EXTERNALcontainer -->
+<div class="container">
+	 <div class="sixteen columns">
+	    <div class="headline no-margin"><h3 id="notizie_eventi">Notizie ed eventi</h3></div>
+	 </div>
+	 				<!-- Icon Box Start -->
+				<div class='four columns'>
+				   <div class='picture homepageNews'>
+						<a href='?vw=newsDettaglio&amp;id=comm-4213' title="IX commissione audizione 27 10 2026">
+							<img src='/binary/consiglio_regionale/tbl_commissioni_news/IX_commissione_audizione_27_10_2026_WEB.jpg' alt="IX commissione audizione 27 10 2026" title="IX commissione audizione 27 10 2026" />
+					        <div class='image-overlay-link'></div>
+				        </a>
+				   </div>
+				   <div class='item-description'>
+				      <h5><a href='?vw=newsDettaglio&amp;id=comm-4213'  title="Assistenza specialistica per gli studenti con disabilità: audizione in IX Commissione con Assessore, Consulte, Sindacati e Cooperative">Assistenza specialistica per gli studenti con disabilità: audizione in IX Commissione con Assessore, Consulte, Sindacati e Cooperative</a></h5>
+				   </div>
+				</div>
+				<!-- Icon Box End -->				<!-- Icon Box Start -->
+				<div class='four columns'>
+				   <div class='picture homepageNews'>
+						<a href='?vw=newsDettaglio&amp;id=comm-4212' title="L&#039;audizione di oggi in sala Mechelli.">
+							<img src='/binary/consiglio_regionale/tbl_commissioni_news/20261027_153517.jpg' alt="L&#039;audizione di oggi in sala Mechelli." title="L&#039;audizione di oggi in sala Mechelli." />
+					        <div class='image-overlay-link'></div>
+				        </a>
+				   </div>
+				   <div class='item-description'>
+				      <h5><a href='?vw=newsDettaglio&amp;id=comm-4212'  title="Riforma dello sport, concluse le audizioni sulla proposta di legge">Riforma dello sport, concluse le audizioni sulla proposta di legge</a></h5>
+				   </div>
+				</div>
+				<!-- Icon Box End -->				<!-- Icon Box Start -->
+				<div class='four columns'>
+				   <div class='picture homepageNews'>
+						<a href='?vw=newsDettaglio&amp;id=comm-4211' title="Una banda musicale">
+							<img src='/binary/consiglio_regionale/tbl_commissioni_news/bande_1_home.jpg' alt="Una banda musicale" title="Una banda musicale" />
+					        <div class='image-overlay-link'></div>
+				        </a>
+				   </div>
+				   <div class='item-description'>
+				      <h5><a href='?vw=newsDettaglio&amp;id=comm-4211'  title="Cultura, via libera in commissione a tre schemi di delibera su turismo, bande musicali e cinema">Cultura, via libera in commissione a tre schemi di delibera su turismo, bande musicali e cinema</a></h5>
+				   </div>
+				</div>
+				<!-- Icon Box End -->				<!-- Icon Box Start -->
+				<div class='four columns'>
+				   <div class='picture homepageNews'>
+						<a href='?vw=newsDettaglio&amp;id=comm-4210' title="XII Commissione in audizione 27 10 2026">
+							<img src='/binary/consiglio_regionale/tbl_commissioni_news/XII_Commissione_in_audizione_27_10_2026_WEB.jpg' alt="XII Commissione in audizione 27 10 2026" title="XII Commissione in audizione 27 10 2026" />
+					        <div class='image-overlay-link'></div>
+				        </a>
+				   </div>
+				   <div class='item-description'>
+				      <h5><a href='?vw=newsDettaglio&amp;id=comm-4210'  title="Danni del maltempo di gennaio 2026 nel IV Municipio di Roma, audizione in XII Commissione">Danni del maltempo di gennaio 2026 nel IV Municipio di Roma, audizione in XII Commissione</a></h5>
+				   </div>
+				</div>
+				<!-- Icon Box End -->     <div class="sixteen columns">
+	    <div  class="archivioNewsHome"><br>
+	       <a href="//www.consiglio.regione.lazio.it/?vw=newselenco" title="Vai all'archivio notizie">Archivio notizie</a>&nbsp;&nbsp;&nbsp;&nbsp;
+	       <a href="//www.consiglio.regione.lazio.it/?vw=iniziativeelenco" title="Vai all'archivio iniziative ed eventi" style="padding:4px 7px; background-color:#c62020; color:#fff;">Archivio iniziative ed eventi</a>&nbsp;&nbsp;&nbsp;&nbsp;
+	       <a href="//www.consiglio.regione.lazio.it/?vw=newsletter" title="Iscriviti alla newsletter del Consiglio regionale del Lazio" style="padding:4px 7px; background-color:#c62020; color:#fff;">Iscriviti alla newsletter</a>
+	    </div><br>
+     </div>
+</div>
+
+<!-- /EXTERNALcontainer -->
+<!-- 960 Container / End -->
+<!-- EXTERNALcontainerRemove -->
+<!-- 960 Container -->
+<div class="container">
+
+     <div class="six columns">
+	 
+	 <div style="margin-bottom: 30px">
+                <a href="https://crlstoria.regione.lazio.it/" title="Storia del Consiglio regionale"><img src="framework/view/images/banner_crl_storia.png" alt="Storia del Consiglio regionale"></a>
+     </div>
+	 
+         <!-- Headline -->
+          <h3 id="agenda">AGENDA</h3>
+          <div id="box_agenda">
+       			            <div class="item-description">
+                <h5>mercoledì 28 ottobre</h5>
+                                <p class='dettaglio_agenda_hp'><a href="?vw=lavoriaula" title="Appuntamento di mercoledì 28 ottobre alle 12:00"><strong>Alle 12:00</strong> - Seduta Consiglio</a>.</p></div>            <div class="item-description">
+                <h5>giovedì 29 ottobre</h5>
+                                <p class='dettaglio_agenda_hp'><a href="?vw=homeCommissioni&amp;cid=32" title="Appuntamento di giovedì 29 ottobre alle 11:00"><strong>Alle 11:00</strong> - XIII Commissione - Trasparenza e pubblicità</a>.</p></div>         </div>
+         <div id="video_home">
+         		<div id="diretta_aula">
+<div class="testo_diretta"><a href='https://www.youtube.com/channel/UC-QbSH0Jlh-M7BudHt9Q2nw/' style='margin-top: -80px;display:block;'>&nbsp;</a></div>
+			</div>
+			<br><br>
+<a href="https://www.digital4democracy.com/seduteonline/consiglioregionalelazio/index.php" style="color:#000;"><strong>DIRETTA AULA</strong></a>	<div id="ascolta-il-consiglio">
+        <a href='/?vw=ascoltailconsiglio' ><img src="/framework/view/images/banner_ascolta_il_consiglio.png" alt="Ascolta il Consiglio"></a>
+	</div>         </div>
+    </div>
+                <div class="five columns banner_homepage">
+                <a href='?vw=lavoriaula' title="Lavori aula"><img src="framework/view/images/banner_aula.png"  alt="Lavori aula"></a>
+            </div>
+            <div class="five columns banner_homepage">
+                <a href='https://atticrl.regione.lazio.it/legislatura/12' title="Atti del Consiglio"><img src="framework/view/images/banner_atti.png"  alt="Atti del Consiglio"> </a>
+            </div>
+            <div class="ten columns" style="margin-top:30px;">
+             <table id="tabellacomm">
+  <tbody>
+    <tr>
+      <td><div class="box_commissioni" id="commissione_1">  <h4>Commissione</h4>  <p><a href="?vw=homeCommissioni&amp;cid=1" title="home page della Commissione: I Commissione - Affari costituzionali e statutari, affari istituzionali, partecipazione, risorse umane, enti locali, sicurezza, lotta alla criminalit&agrave;, antimafia">I Commissione - Affari costituzionali e statutari, affari istituzionali, partecipazione, risorse umane, enti locali, sicurezza, lotta alla criminalit&agrave;, antimafia</a></p></div></td>
+      <td><div class="box_commissioni" id="commissione_2">  <h4>Commissione</h4>  <p><a href="?vw=homeCommissioni&amp;cid=2" title="home page della Commissione: II Commissione - Affari europei e internazionali, cooperazione tra i popoli">II Commissione - Affari europei e internazionali, cooperazione tra i popoli</a></p></div></td>
+    </tr>
+    <tr>
+      <td><div class="box_commissioni" id="commissione_3">  <h4>Commissione</h4>  <p><a href="?vw=homeCommissioni&amp;cid=3" title="home page della Commissione: III Commissione - Vigilanza sul pluralismo dell'informazione">III Commissione - Vigilanza sul pluralismo dell'informazione</a></p></div></td>
+      <td><div class="box_commissioni" id="commissione_4">  <h4>Commissione</h4>  <p><a href="?vw=homeCommissioni&amp;cid=4" title="home page della Commissione: IV Commissione - Bilancio, programmazione economico-finanziaria, partecipazioni regionali, federalismo fiscale, demanio e patrimonio">IV Commissione - Bilancio, programmazione economico-finanziaria, partecipazioni regionali, federalismo fiscale, demanio e patrimonio</a></p></div></td>
+    </tr>
+    <tr>
+      <td><div class="box_commissioni" id="commissione_5">  <h4>Commissione</h4>  <p><a href="?vw=homeCommissioni&amp;cid=5" title="home page della Commissione: V Commissione - Cultura, spettacolo, sport e turismo">V Commissione - Cultura, spettacolo, sport e turismo</a></p></div></td>
+      <td><div class="box_commissioni" id="commissione_6">  <h4>Commissione</h4>  <p><a href="?vw=homeCommissioni&amp;cid=6" title="home page della Commissione: VI Commissione - Lavori pubblici, infrastrutture, mobilit&agrave;, trasporti">VI Commissione - Lavori pubblici, infrastrutture, mobilit&agrave;, trasporti</a></p></div></td>
+    </tr>
+    <tr>
+      <td><div class="box_commissioni" id="commissione_7">  <h4>Commissione</h4>  <p><a href="?vw=homeCommissioni&amp;cid=7" title="home page della Commissione: VII Commissione - Sanit&agrave;, politiche sociali, integrazione sociosanitaria, welfare">VII Commissione - Sanit&agrave;, politiche sociali, integrazione sociosanitaria, welfare</a></p></div></td>
+      <td><div class="box_commissioni" id="commissione_8">  <h4>Commissione</h4>  <p><a href="?vw=homeCommissioni&amp;cid=8" title="home page della Commissione: VIII Commissione - Agricoltura, ambiente">VIII Commissione - Agricoltura, ambiente</a></p></div></td>
+    </tr>
+    <tr>
+      <td><div class="box_commissioni" id="commissione_9">  <h4>Commissione</h4>  <p><a href="?vw=homeCommissioni&amp;cid=25" title="home page della Commissione: IX Commissione - Lavoro, formazione, politiche giovanili, pari opportunit&agrave;, istruzione, diritto allo studio">IX Commissione - Lavoro, formazione, politiche giovanili, pari opportunit&agrave;, istruzione, diritto allo studio</a></p></div></td>
+      <td><div class="box_commissioni" id="commissione_10">  <h4>Commissione</h4>  <p><a href="?vw=homeCommissioni&amp;cid=26" title="home page della Commissione: X Commissione - Urbanistica, politiche abitative, rifiuti">X Commissione - Urbanistica, politiche abitative, rifiuti</a></p></div></td>
+    </tr>
+    <tr>
+      <td><div class="box_commissioni" id="commissione_11">  <h4>Commissione</h4>  <p><a href="?vw=homeCommissioni&amp;cid=27" title="home page della Commissione: XI Commissione - Sviluppo economico e attivit&agrave; produttive, start-up, commercio, artigianato, industria, tutela dei consumatori, ricerca e innovazione">XI Commissione - Sviluppo economico e attivit&agrave; produttive, start-up, commercio, artigianato, industria, tutela dei consumatori, ricerca e innovazione</a></p></div></td>
+      <td><div class="box_commissioni" id="commissione_12">  <h4>Commissione</h4>  <p><a href="?vw=homeCommissioni&amp;cid=28" title="home page della Commissione: XII Commissione - Tutela del territorio, erosione costiera, emergenze e grandi rischi, protezione civile, ricostruzione">XII Commissione - Tutela del territorio, erosione costiera, emergenze e grandi rischi, protezione civile, ricostruzione</a></p></div></td>
+    </tr>
+   <tr>
+      <td><div class="box_commissioni" id="commissione_13">  <h4>Commissione</h4>  <p><a href="?vw=homeCommissioni&amp;cid=32" title="home page della Commissione: XIII Commissione - Trasparenza e pubblicit&agrave">XIII Commissione - Trasparenza e pubblicit&agrave</a></p></div></td>
+      
+      
+      
+      <td><div class="box_commissioni commissioni_speciali" id="commissione_14">  <h4>Commissione speciale</h4>  <p><a href="?vw=homeCommissioni&amp;cid=31" title="home page della Commissione speciale: Piani di zona per l'edilizia economica e popolare">Commissione speciale: Piani di zona per l'edilizia economica e popolare</a></p></div></td>
+    </tr>
+    <tr>
+      <td><div class="box_commissioni commissioni_speciali" id="commissione_15">  <h4>Commissione speciale</h4>  <p><a href="?vw=homeCommissioni&amp;cid=34" title="home page della Commissione speciale: Giubileo 2025">Commissione speciale: Giubileo 2025</a></p></div></td>
+      <td><div class="box_commissioni commissioni_speciali" id="commissione_16">  <h4>Commissione speciale</h4>  <p><a href="?vw=homeCommissioni&amp;cid=35" title="home page della Commissione speciale: PNRR e grandi eventi">Commissione speciale: PNRR e grandi eventi</a></p></div></td> 
+    </tr>
+    <tr>
+      <td><div class="box_commissioni commissioni_speciali" id="commissione_17">  <h4>Commissione speciale</h4>  <p><a href="?vw=homeCommissioni&amp;cid=36" title="home page della Commissione speciale: Semplificazione amministrativa">Commissione speciale: Semplificazione amministrativa</a></p></div></td>
+      <td><div class="box_commissioni" id="comitato_1">  <h4>CO.RE.CO.CO.</h4>  <p><a href="?vw=comitatiHome&cid=13" title="Comitato Regionale di Controllo Contabile">Comitato Regionale di Controllo Contabile</a></p></div></td>
+    </tr> 
+    <tr>
+      <td>&nbsp;</td>
+      <td><div class="box_commissioni" id="comitato_1">  <h4>Comitato</h4>  <p><a href="?vw=comitatiDettaglio&amp;cid=23" title="home page del Comitato per il monitoraggio dell'attuazione delle leggi e la valutazione degli effetti delle politiche regionali">Comitato per il monitoraggio dell'attuazione delle leggi e la valutazione degli effetti delle politiche regionali</a></p></div></td>
+    </tr> 
+  </tbody>
+</table>
+           </div>
+<!-- FINE ten columns --></div>
+<!-- 960 Container / End -->
+<br><br>
+<!-- 960 Container -->
+<div class="container">
+	<div class="sixteen columns">
+
+		
+			<!-- Headline -->
+			<div class='headline no-margin'></div><ul class='client-list'><li><a href='?vw=contenutidettaglio&amp;id=60' title="Ufficio Relazioni con il Pubblico" ><img  src='/binary/consiglio_regionale/tbl_banner/banner_urp.jpg' alt='Ufficio Relazioni con il Pubblico' title='Ufficio Relazioni con il Pubblico' /><!-- aggiunto title 31 maggio--></a></li><li><a href='?vw=consiglioineuropa' title="collegamento alla pagina Il Consiglio regionale in Europa" ><img  src='/binary/consiglio_regionale/tbl_banner/banner_consiglio_in_europa.jpg' alt='collegamento alla pagina Il Consiglio regionale in Europa' title='collegamento alla pagina Il Consiglio regionale in Europa' /><!-- aggiunto title 31 maggio--></a></li><li><a href='?vw=contenutidettaglio&amp;id=30' title="info sulla fatturazione elettronica" ><img  src='/binary/consiglio_regionale/tbl_banner/banner_fatturazione_elettronica.jpg' alt='info sulla fatturazione elettronica' title='info sulla fatturazione elettronica' /><!-- aggiunto title 31 maggio--></a></li><li><a href='http://www.regione.lazio.it' title="vai al sito della giunta regionale" ><img  src='/binary/consiglio_regionale/tbl_banner/banner_giunta_regionale.jpg' alt='vai al sito della giunta regionale' title='vai al sito della giunta regionale' /><!-- aggiunto title 31 maggio--></a></li><li><a href='?vw=contenutidettaglio&amp;id=55' title="privacy" ><img  src='/binary/consiglio_regionale/tbl_banner/banner_privacy2.png' alt='privacy' title='privacy' /><!-- aggiunto title 31 maggio--></a></li></ul>	</div>
+</div>
+<!-- 960 Container / End -->
+<!-- /EXTERNALcontainerRemove -->
+</div>
+<!-- Wrapper / End -->
+
+
+<!-- Footer
+================================================== -->
+
+
+
+<!-- Footer Start -->
+<footer>
+<div id="footer">
+	<!-- 960 Container -->
+	<div class="container">
+
+        <div class="four columns">
+        	<div class="footer-headline"><img src='https://www.consiglio.regione.lazio.it/framework/view/images/logoPerFooter.png' width='250' height='80' alt='Logo Consiglio Regione Lazio'></div>
+        </div>
+		<!-- About -->
+		<div class="six columns">
+			<div class="footer-headline"><h4 id="contatti">Contatti</h4></div>
+			<p>Consiglio regionale del Lazio<br>
+			Via della Pisana, 1301 - 00163 Roma<br>
+			Tel. 06 65931 - Fax 06 65000678<br>
+			<a href="//www.consiglio.regione.lazio.it/?vw=contenutidettaglio&id=60" title='Ufficio Relazioni con il Pubblico'>Ufficio Relazioni con il Pubblico</a>
+            </p>
+            <ul class='links-list'>
+      			<li><a href="//www.consiglio.regione.lazio.it/?vw=organigramma&amp;tid=64" title='Organigramma e recapiti'>ORGANIGRAMMA, RECAPITI</a></li>
+      			<li><a href="//www.consiglio.regione.lazio.it/?vw=contenutidettaglio&amp;id=38" title='Come raggiungerci'>COME RAGGIUNGERCI</a></li>
+      			<li><a href="//www.consiglio.regione.lazio.it/?vw=contenutidettaglio&amp;id=37" title='Visita il consiglio'>VISITA IL CONSIGLIO</a></li>
+      			<li><a href="//www.consiglio.regione.lazio.it/?vw=contenutidettaglio&amp;id=39" title='PEC'>PEC</a></li>
+      			<li><a href="https://form.agid.gov.it/r_lazio/consiglio_regionale_del_lazio_-_homepage/dichiarazione" title='Dichiarazione di accessibilit&agrave;'>DICHIARAZIONE DI ACCESSIBILIT&Agrave;</a></li>
+      			<!--li><a href="//www.consiglio.regione.lazio.it/?vw=contenutidettaglio&amp;id=56" title='SITI LEGISLATURE PRECEDENTI'>SITI LEGISLATURE PRECEDENTI</a></li-->
+   			    <li><a href="//www.consiglio.regione.lazio.it/?vw=trasparenzacontenutidettaglio&id=223" title='WHISTLEBLOWING'>WHISTLEBLOWING</a></li>
+				<li><a href="//www.consiglio.regione.lazio.it/?vw=contenutidettaglio&id=111" title='WHISTLEBLOWING'>ATTIVA UNA CONVENZIONE</a></li>
+</ul>
+		</div>
+
+		<!-- Useful Links -->
+		<div class="six columns">
+			<div class='footer-headline'><h4>In un click</h4></div><ul class='links-list'><li><a href='//www.consiglio.regione.lazio.it/?vw=trasparenzacontenutidettaglio&id=1' title='visita la sezione amministrazione trasparente'>AMMINISTRAZIONE TRASPARENTE</a></li><li><a href='//www.consiglio.regione.lazio.it/?vw=contenutidettaglio&id=45' title='visita la sezione Comitato Unico di Garanzia (CUG)'>COMITATO UNICO DI GARANZIA (CUG).</a></li><li><a href='//www.consiglio.regione.lazio.it/./?vw=trasparenzacontenutidettaglio&id=90' title=''>CONCORSI</a></li><li><a href='//www.consiglio.regione.lazio.it/?vw=contenutidettaglio&id=32' title='regolamento per la concessione di Patrocini e di Contributi'>REGOLAMENTO PER LA CONCESSIONE DI PATROCINI E DI CONTRIBUTI</a></li><li><a href='//www.consiglio.regione.lazio.it/?vw=contenutidettaglio&id=98' title='info su Sale riunioni e spazi espositivi'>SALE RIUNIONI E SPAZI ESPOSITIVI</a></li><li><a href='https://www.consiglio.regione.lazio.it/binary/consiglio_regionale/tbl_pubblicazioni/Glossario_del_Consigliere_regionale_XII_legislatura.pdf' title=''>GLOSSARIO DEL CONSIGLIERE REGIONALE</a></li><li><a href='//www.consiglio.regione.lazio.it/?vw=contenutidettaglio&id=35' title='info su stage e tirocini'>STAGE E TIROCINI</a></li><li><a href='//www.consiglio.regione.lazio.it/?vw=contenutidettaglio&id=36' title='info su stage e tirocini'>PETIZIONI POPOLARI</a></li><li><a href='//www.consiglio.regione.lazio.it/?vw=contenutidettaglio&id=68' title='archivio legislature precedenti'>PRECEDENTI LEGISLATURE</a></li><li><a href='https://postoffice.regione.lazio.it/' title=''>WEBMAIL</a></li><li><a href='https://noipa.mef.gov.it/' title=''>PORTALE DIPENDENTI</a></li><li><a href='https://sosconsiglio.regione.lazio.it/' title='collegamento alla Intranet Consiglio (SOS)'>INTRANET CONSIGLIO (SOS)</a></li><li><a href='https://consiglio-regionale-lazio.acquistitelematici.it/' title='collegamento agli elenchi Informatizzati del Consiglio regionale del Lazio'>ALBO TELEMATICO FORNITORI</a></li><li><a href='//www.consiglio.regione.lazio.it/?vw=contenutidettaglio&id=95' title='collegamento alla pagina Trattamento economico Consiglieri e Organismi Consiliari'>TRATTAMENTO ECONOMICO CONSIGLIERI E ORGANISMI CONSILIARI</a></li></ul>		</div>
+
+		<!-- Footer / Bottom -->
+		<div class="sixteen columns">
+			<div id="footer-bottom" class='center'>
+				&copy; Copyright 2016 - Consiglio regionale del Lazio - <a href="//www.consiglio.regione.lazio.it/?vw=contenutidettaglio&id=55">Privacy</a><br>
+			    <div style='font-size:smaller;margin:5px auto 10px auto;'>Eccetto dove diversamente specificato, le immagini di questo sito sono rilasciate sotto <a href="//creativecommons.org/licenses/by-nc-sa/2.0/deed.it">Licenza Creative Commons 2.0</a> - Powered by <span style='font-size: larger; font-weight: bold;'>LAZIOcrea</span></div>
+				<div id="scroll-top-top"><a href="#"></a></div>
+			</div>
+		</div>
+
+	</div>
+	<!-- 960 Container / End -->
+
+</div>
+</footer>
+<!-- Footer / End -->
+
+
+</body>
+</html>
