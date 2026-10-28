@@ -19,7 +19,8 @@ _Legislative Assembly of Manitoba. 1 speaker-debate in Hansard. Latest division 
 
 **Hansard on our ground (1 speaker-debate(s); one line each, never the speech)**
 
-- **Nahanni Fontaine** (NDP) · 26 Oct · Room 255: “What's also really good is that again, you know, families-mom, dad, caregivers-they get to keep their-they retain their parental rights. And so the member shou…” (Parental rights education) [Hansard](https://www.gov.mb.ca/legislature/hansard/43rd_3rd/vol_74/h74.html)
+- **[1]** **Nahanni Fontaine** (NDP) · 26 Oct · Room 255: “What's also really good is that again, you know, families-mom, dad, caregivers-they get to keep their-they retain their parental rights. And so the member shou…” (Parental rights education) [Hansard](https://www.gov.mb.ca/legislature/hansard/43rd_3rd/vol_74/h74.html)
+  _Parental rights are mentioned in a committee-room exchange with no visible link to schools or gender policy. Likely child-welfare context, so keep it as background and check the full debate before escalating._
 
 **5CA, signed readings only:** 6 confirmed division reading(s).
 - Abortion: ++ 18 · + 0 · 0 (not placed) 8 · - 0 · -- 31 (of 57 sitting)
@@ -32,7 +33,8 @@ _Legislative Assembly of Ontario. 1 speaker-debate in Hansard. Latest division i
 
 **Hansard on our ground (1 speaker-debate(s); one line each, never the speech)**
 
-- **Aislinn Clancy** (Green) · 27 Oct · Education funding: “I challenge any MPP in this place to spend a day in their shoes. If we did that, we would fund special education, we would protect kids from online harms, we w…” (Free speech, privacy and civil liberties) [Hansard](https://www.ola.org/en/legislative-business/house-documents/parliament-44/session-1/2026-10-27/hansard)
+- **[1]** **Aislinn Clancy** (Green) · 27 Oct · Education funding: “I challenge any MPP in this place to spend a day in their shoes. If we did that, we would fund special education, we would protect kids from online harms, we w…” (Free speech, privacy and civil liberties) [Hansard](https://www.ola.org/en/legislative-business/house-documents/parliament-44/session-1/2026-10-27/hansard)
+  _A brief members' statement on school funding with a passing mention of online harms. No bill or policy is proposed, so it is background on how Ontario's opposition frames online safety._
 
 **5CA, signed readings only:** 7 confirmed division reading(s).
 - Abortion: ++ 0 · + 0 · 0 (not placed) 106 · - 1 · -- 17 (of 124 sitting)
@@ -55,7 +57,7 @@ _Legislative Assembly of Ontario. 1 speaker-debate in Hansard. Latest division i
 - **Bill stages:** Manitoba, Ontario and Saskatchewan bill pages give the store no dated stages, so their bills show here only through a division; Nova Scotia's are dated for the bills read since its build.
 - **Nova Scotia** has divisions and bills but no Hansard speeches reader.
 - **Fallen bills** are shown the week a province's next session first appears in the store; a dissolution with no new session yet (Quebec's, for the 5 October 2026 election) shows when the new legislature's first session is collected.
-- **Judge:** 379 item(s) scored so far (tools/prov_triage.py; the session judge, jobs/prov-session-judge.sh, is the free default).
+- **Judge:** 381 item(s) scored so far (tools/prov_triage.py; the session judge, jobs/prov-session-judge.sh, is the free default).
 - **Noise filter** (config/prov-noise.yaml): 2 item(s) on our ground muted from this edition (Alberta 1 bill, 1 division); 0 item(s) shown with a noise area taken off. Muted items stay in the store; a watched item, or one a signed reading covers, is never muted.
 - **5CA sheets** are rebuilt every week (data/5ca/prov-5ca-*.csv); only confirmed readings in config/prov_stance.yaml place anyone.
 - **Migration** is matched and stored but not shown, as in every edition here.
