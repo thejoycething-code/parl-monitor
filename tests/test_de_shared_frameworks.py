@@ -136,6 +136,23 @@ class AdapterTests(unittest.TestCase):
         self.assertTrue(got["1"]["url"].startswith("https://dip.bundestag.de/vorgang/"))
         self.assertTrue(got["1"]["url"].endswith("/1"))
 
+    def test_a_watched_vorgang_with_no_stored_area_takes_the_entrys_areas(self):
+        conn = _store()
+        _vorgang(conn, "340008", "Gesetzgebung",
+                 "Rückbesinnung auf biologische Geschlechter in der Kinder- und Jugendhilfe",
+                 areas="[]")
+        _vorgang(conn, "340009", "Gesetzgebung", "Unwatched, no area", areas="[]")
+        conn.commit()
+        tmp = tempfile.mkdtemp()
+        self.addCleanup(shutil.rmtree, tmp)
+        with open(os.path.join(tmp, "watchlist-de.yaml"), "w", encoding="utf-8") as fh:
+            fh.write('vorgaenge:\n  "340008": {areas: [3, 5], why: "x"}\n')
+        got = {it["key"]: it for it in ce.gather(conn, ce.adapter("de"), "2026-10-10", TODAY,
+                                                  config_dir=tmp)}
+        self.assertEqual(got["340008"]["areas"], [3, 5])
+        self.assertTrue(got["340008"]["watched"])
+        self.assertNotIn("340009", got)
+
     def test_the_older_speeches_table_is_not_read_as_the_shared_one(self):
         conn = _vote_store()
         conn.execute("INSERT INTO de_speeches (speech_id, protocol, date, speaker, excerpt, "
