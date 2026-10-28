@@ -37,6 +37,69 @@ SCHEMA = (
         first_seen   TEXT,
         last_seen    TEXT
     )""",
+    # The Ministry and the parliamentary secretaries (28 October 2026, the
+    # Canada "Ministers and departments" page; tools/pull_ca_ministers.py,
+    # src/country_ministers_page.py). ca_gov_posts is the House's own lists
+    # (ourcommons.ca /members/en/ministry/xml and /Members/en/parliamentary-secretaries/
+    # xml): one row per holder and title, keyed on the House's PersonId.
+    # started/ended are the House's dates (the Ministry only: the
+    # parliamentary secretaries' list has none, so their changes are dated by
+    # snapshot, first_seen and gone_seen, as the UK's gov_posts). Only a
+    # complete read of a list marks a holder it no longer lists gone; a
+    # refused week keeps every row as it was.
+    """CREATE TABLE IF NOT EXISTS ca_gov_posts (
+        kind         TEXT NOT NULL,      -- 'ministry' or 'parliamentary_secretary'
+        person_id    TEXT NOT NULL,      -- the House's PersonId (ca_members)
+        title        TEXT NOT NULL,      -- the House's title, verbatim
+        name         TEXT,
+        honorific    TEXT,               -- 'Hon.', 'Right Hon.'
+        precedence   INTEGER,            -- the Ministry's order of precedence
+        province     TEXT,
+        constituency TEXT,               -- parliamentary secretaries only
+        caucus       TEXT,               -- parliamentary secretaries only
+        started      TEXT,               -- FromDateTime, the House's
+        ended        TEXT,               -- ToDateTime, the House's
+        first_seen   TEXT,
+        last_seen    TEXT,
+        gone_seen    TEXT,               -- the day a complete read no longer listed it
+        PRIMARY KEY (kind, person_id, title)
+    )""",
+    # The Prime Minister's Office's own pages (pm.gc.ca /en/cabinet,
+    # /en/secretaries-state, /en/parliamentary-secretaries; Crown copyright,
+    # non-commercial reproduction allowed): the fuller titles the House
+    # shortens ('Minister of Justice and Attorney General of Canada and
+    # Minister responsible for ...'), and who sits in Cabinet. No PersonId:
+    # person_id is matched by name (src/ca_ministers.match), NULL
+    # when no one fits, never a guess.
+    """CREATE TABLE IF NOT EXISTS ca_gov_pm_roles (
+        page         TEXT NOT NULL,      -- 'cabinet', 'secretaries-state', 'parliamentary-secretaries'
+        name         TEXT NOT NULL,      -- as printed, honorific dropped
+        role         TEXT,               -- as printed
+        position     INTEGER,            -- order on the page
+        person_id    TEXT,               -- matched by name, else NULL
+        first_seen   TEXT,
+        last_seen    TEXT,
+        gone_seen    TEXT,
+        PRIMARY KEY (page, name)
+    )""",
+    # The Official Opposition's shadow cabinet (28 October 2026: Chris
+    # approved the source the same day): the Conservative Party's own page,
+    # www.conservative.ca/team/shadow-cabinet/ (tools/pull_ca_ministers.py).
+    # One row per member and critic role; the member is matched to
+    # ca_members by riding and name as src/ca_wikidata.match does, unique or
+    # nothing: an entry no sitting member fits is a gap, never stored on a
+    # guess. No dates on the page: changes are first_seen / gone_seen.
+    """CREATE TABLE IF NOT EXISTS ca_shadow_posts (
+        person_id    TEXT NOT NULL,      -- the House's PersonId (ca_members)
+        role         TEXT NOT NULL,      -- as printed: 'Shadow Minister for Finance'
+        name         TEXT,               -- as printed, honorific dropped
+        riding       TEXT,               -- as printed (in the page's commented-out markup)
+        position     INTEGER,            -- order on the page
+        first_seen   TEXT,
+        last_seen    TEXT,
+        gone_seen    TEXT,
+        PRIMARY KEY (person_id, role)
+    )""",
     """CREATE TABLE IF NOT EXISTS ca_divisions (
         division_key TEXT PRIMARY KEY,   -- '<chamber>-<parl>-<session>-<number>'
         chamber      TEXT NOT NULL,      -- 'commons' or 'senate'

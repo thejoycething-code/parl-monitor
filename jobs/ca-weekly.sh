@@ -127,6 +127,13 @@ collect python3 tools/ca_committee_reports.py --session 45-1 --budget-seconds "$
 collect python3 tools/ca_courts.py
 collect python3 tools/ca_petitions.py --limit 300
 collect python3 tools/ca_gazette.py
+# The Ministry, the parliamentary secretaries, the PMO's fuller titles and the
+# Official Opposition's shadow cabinet (conservative.ca, approved 28 October 2026)
+# (tools/pull_ca_ministers.py, 28 October 2026) for the Ministers page
+# (src/country_ministers_page.py): six requests, two seconds apart per host,
+# robots.txt asked at run time. A House list refused (the breaker, a 403, a
+# challenge) is a [gap] that keeps the stored rows and marks nobody gone.
+collect python3 tools/pull_ca_ministers.py
 # What a vote is ON, not just its subject (19 October 2026, tools/amendment_text.py,
 # src/amendtext_ca.py): for Commons divisions on a motion or amendment (an
 # opposition motion, a report stage motion, a reasoned amendment ...) the

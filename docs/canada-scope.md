@@ -1317,6 +1317,57 @@ is not ours to pass), or accept Wikidata's P39 terms as a service-history
 source instead (not built). (c) The 5CA page shows the Commons photos without
 a per-photo line; the sidebar's "Photo credits" page carries every credit.
 
+## Ministers and departments page, 28 October 2026 (branch `ca-ministers`)
+
+`/ca/ministers.html`, the UK's Ministers page (src/ministers_page.py) for the
+federal edition, linked in the sidebar's Parliament & Government group
+between Statements & publications and Courts & judgments, as in the UK.
+The UK page's shell is split out as `ministers_page.page_html` (the UK page
+is byte for byte unchanged, checked against the 27 October store).
+
+**Collector** `tools/pull_ca_ministers.py` (logic in `src/ca_ministers.py`),
+a step of the Canada weekly (`jobs/ca-weekly.sh` and its workflow, after the
+Gazette). Six requests a run, robots.txt asked at run time, the project's
+User-Agent, at least 2 s apart per host:
+
+| Source | What | Table |
+|---|---|---|
+| www.ourcommons.ca/members/en/ministry/xml | the Ministry (38: Cabinet and Secretaries of State), PersonId, precedence, title, province, the House's From/To dates | `ca_gov_posts` kind `ministry` |
+| www.ourcommons.ca/Members/en/parliamentary-secretaries/xml | 39 parliamentary secretaries, PersonId, title, riding, caucus; no dates | `ca_gov_posts` kind `parliamentary_secretary` |
+| www.pm.gc.ca/en/cabinet, /en/secretaries-state, /en/parliamentary-secretaries | fuller titles, who sits in Cabinet (Crown copyright, non-commercial reproduction); matched to PersonIds by name | `ca_gov_pm_roles` |
+| www.conservative.ca/team/shadow-cabinet/ | the Official Opposition's shadow cabinet (86 entries), approved by Chris on 28 October 2026; the riding is read from the page's commented-out markup, its doubly encoded UTF-8 undone | `ca_shadow_posts` |
+
+The Ministry XML is `/members/en/ministry/xml` (the link on the Ministries
+page), not `/ministries/xml`, which redirects to a 404 page.
+
+**Rules.** A refused, challenged or unparseable list is a `[gap]` (feed
+`ca-ministers`) that keeps its stored rows and marks nobody gone; exit 3.
+A list shorter than half of what was last listed marks nobody gone either.
+Shadow cabinet entries are matched to `ca_members` with
+`src/ca_wikidata.match` (riding and name, unique or nothing); an unmatched
+entry is a gap and is not stored. Dates: the Ministry's are the House's;
+parliamentary secretaries and the shadow cabinet have none, so their changes
+are the weekly read's first_seen / gone_seen (the first read is the
+baseline, not a change). Data health watches the three tables (7 days plus
+a week's grace).
+
+**The page.** Tabs: Cabinet (precedence order; the PMO's fuller title with
+the House's beside it where they differ; province; date of appointment; the
+parliamentary secretaries whose title names the minister), Secretaries of
+State, Parliamentary secretaries, Recent changes (120 days), Official
+Opposition (the shadow cabinet, credited to the party). The one mandate
+letter (21 May 2025) and the Cabinet committees page are linked. A holder
+only the PMO lists is shown as "listed by the Prime Minister's Office".
+
+**Scratch run on the Mini, 28 October 2026** (scratch store holding only
+`ca_members` from the laptop's 27 October store): every source answered;
+38 Ministry posts, 39 parliamentary secretaries, 77 PMO roles (all 77
+matched), 86 shadow cabinet roles (all 86 matched), exit 0.
+
+**Not built.** A "By issue" tab like the UK's: the store has no responding
+institution for Canada's written questions in the 45th Parliament
+(`pq_answers.ministry` is empty for `ca`), so there is nothing to count yet.
+
 ## Proposed phasing
 
 1. **Phase 1 (done, scheduled): House divisions, positions, bills.**
