@@ -2141,7 +2141,7 @@
       "sha256": "a3430207275bfc04342b1bc1c069c40913cebd50c9fc19952041ca59978cf675"
     },
     "2026-10-27": {
-      "bytes": 7513730,
+      "bytes": 9456120,
       "feeds": [
         "ar-agenda",
         "ar-rollcalls",
@@ -2203,10 +2203,10 @@
         "whatson",
         "wms"
       ],
-      "files": 961,
+      "files": 981,
       "published_by": "local",
-      "published_utc": "2026-10-27T22:15:45Z",
-      "sha256": "cbb8d2bc5aef503206dd9ced3dca39603017e8186055177e2083009897b1f0a5"
+      "published_utc": "2026-10-28T02:18:06Z",
+      "sha256": "17235bfef116a6c4ecb25ebffa7de9086cc2dba0045efd039bf26d3c2947eb3f"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
@@ -2301,6 +2301,17 @@
       "published_by": "local",
       "published_utc": "2026-10-27T14:14:56Z",
       "sha256": "cdbd600112a26b27fc01115eb98a976ba70e0c00e9da933563d65a3c990c206d"
+    },
+    "zenodo": {
+      "bytes": 212384839,
+      "feeds": [
+        "sk-svkcorp",
+        "sk-zenodo-votes"
+      ],
+      "files": 17,
+      "published_by": "local",
+      "published_utc": "2026-10-28T02:18:06Z",
+      "sha256": "631018b408a57e41a5f04135d7314141654490020d24846071cff2149b3bcae1"
     }
   },
   "note": "Derived state; the bytes live as release assets, one tar per day folder. See tools/raw_state.py.",
