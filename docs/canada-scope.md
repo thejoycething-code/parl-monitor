@@ -1368,6 +1368,98 @@ matched), 86 shadow cabinet roles (all 86 matched), exit 0.
 institution for Canada's written questions in the 45th Parliament
 (`pq_answers.ministry` is empty for `ca`), so there is nothing to count yet.
 
+## Constituencies: riding map and seat histories, 28 October 2026 (branch `ca-constituencies`)
+
+`/ca/constituencies.html` and `/ca/constituencies/<name>-<number>.html`, the
+UK's Constituencies page (src/constituencies.py) for the federal edition
+(`src/ca_constituencies.py`, built by `country_site.build_edition`), linked
+in the sidebar's Tools group after Member profiles, as the UK's sits after
+Politician Profiles. It reuses the UK page's styles, hemicycle, panel, table
+and seat-page chart.
+
+**The index.** Region tabs (All Canada, Atlantic, Quebec, Ontario, Prairies,
+Alberta, British Columbia, North) zoom the map and filter the table; Party
+or Majority colouring (majorities under 1,000 in red); the sitting House by
+party as dots (a riding with no sitting MP in `ca_members` is shown Vacant,
+never as its last winner's); a side panel per riding (MP and photo, the
+latest result, majority and turnout, a by-election or a 2025 gain on the
+2021 notional result, who won the last elections); search by riding (English
+or French name) or MP; the sortable table. No postal-code lookup: there is
+no free open one.
+
+**A riding's page.** The vote-share chart of general elections (2015-2025
+where the riding kept its name, else the 2021 notional result and 2025),
+At a glance (province, district number, French name, former names, electors,
+turnout, majority, held by, what is on record), Where it is (a small map),
+Who represents it (the sitting MP, profile link; earlier MPs for a riding of
+that name in `ca_members`, from 2010, labelled as our records, not the
+House's), every result by decade with each one's source and how it was
+linked, and the MPs elected.
+
+**Boundaries.** `python3 tools/fetch_boundaries.py --ca` reads Elections
+Canada's Federal Electoral Districts 2023 shapefile (open.canada.ca dataset
+18bf3ea7, OGL-Canada) in pure Python (no GDAL/pyproj/shapely on the Mini):
+the .prj's Lambert conformal conic inverted, holes assigned, a
+topology-aware simplification (arcs cut at every node and simplified once,
+so neighbours share one border and no slivers open; 350 m), rounded to 4
+places and cut at 84 N (the Nunavut district runs to the Pole, which Web
+Mercator cannot draw). `data/geo/ca-fed.geojson`: 343 districts, 777 KB
+(westminster.geojson is 759 KB), properties `cd` (district number), `n`,
+`nf`, `x`/`y` (a label point: the centroid of the district's most detailed
+ring, as an offshore box such as Sable Island in Halifax can be the largest).
+The districts reach out over the water, as Elections Canada draws them. Run
+by hand at a redistribution; the zip is not kept. www12.statcan.gc.ca is not
+used (Cloudflare challenge).
+
+**Results.** `tools/pull_ca_seat_results.py` -> `ca_seat_results` (in
+`src/ca_store.py`; one row per candidate, keyed on the 2023 district
+number). Elections Canada's Official Voting Results only: each general
+election's Table 12 (candidates) and Table 11 (electors, valid ballots) for
+2025, 2021, 2019 and 2015; the Transposition of the 44th General Election to
+the 2023 Representation Order (stored as `2021 notional`, one row per party);
+and every by-election since 2016, found on the results index
+(`content.aspx?section=res&dir=rep/off&document=index`), dated by the
+heading over its link. Linking: by number for 2025, the notional result and
+by-elections since 28 April 2025; for the 2013 order, the riding of the same
+name in the same province (today's English or French name, or the name it had
+at the 2025 election: 17 were renamed after it). An older riding whose name
+matches no district (or two) is listed by the run and left out, never
+guessed: 238 of the 338 ridings of 2015-2021 carry over; renamed and redrawn
+ones show 2021 notional and 2025 only. Party labels are read from the
+candidate cell ("Name ** Party/Parti"; `**` is the sitting member); a label
+not in `PARTY_EN` is split by word count and reported. `change` is points on
+the same party at the previous general election on the same boundaries (the
+notional result before 2025). Robots: elections.ca allows us; open.canada.ca
+asks a 20 s Crawl-delay, honoured (one request). 2.5 s between requests.
+
+**Schedule.** A Canada weekly step (`jobs/ca-weekly.sh` and its workflow,
+after the Ministers step): a full read when the table is empty (about 45
+requests, 90 s), then one index read a week, reading everything again only
+when a by-election newer than any held is listed. The deploy runs it with
+`--if-empty` before the country pages. Data health lists the table
+(`tools/coverage.py` ONCE_EVER: quiet between elections).
+
+**Scratch run on the Mini, 28 October 2026** (scratch store with only
+`ca_members` from the laptop's 27 October store): 9,094 rows for 343
+ridings: 2025 343, 2021 notional 343, 2021/2019/2015 238 each, 18
+by-elections; exit 0; the second run read the index only. Halifax: Shannon
+Miedema (Liberal) 32,886, 63.0%, majority 22,947; 2021 notional Liberal
+20,087, NDP 19,160. Malpeque: Heath MacDonald (Liberal) 15,485, 57.6%.
+Terrebonne: won by one vote in 2025, then by Tatiana Auguste (Liberal) by 668
+at the 13 April 2026 by-election. 337 ridings joined to a sitting MP, all 337 with a profile
+link; 6 shown Vacant because `ca_members` has nobody sitting for them
+(Laurier—Sainte-Marie, Rosemont—La Petite-Patrie, Saint-Hyacinthe—Bagot—Acton,
+Brantford—Brant South, Scarborough North, Yorkton—Melville): worth checking
+against the roster.
+
+**Not yet.** General elections 2004-2011 (Elections Canada's older files are
+in another format: next step), and results before 2004 from Wikipedia
+(approved by Chris on 28 October 2026; a second PR, source `wikipedia`,
+never overwriting an official row).
+
+Contains information licensed under the Open Government Licence – Canada
+(said on both pages).
+
 ## Proposed phasing
 
 1. **Phase 1 (done, scheduled): House divisions, positions, bills.**
