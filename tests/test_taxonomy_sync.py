@@ -113,7 +113,9 @@ class TaxonomySyncTests(unittest.TestCase):
         # registers' list, "parental rights" by the custody formula, and the
         # Irish agency readers' two noise rows; tests/test_v130_terms.py.
         # v1.31 (20 October 2026): "Down syndrome" and "Down's syndrome" to tier 2.
-        self.assertEqual(version, "1.31")
+        # v1.32 (28 October 2026): "foster care", "child protection" and
+        # "human trafficking" guarded for the US states alone.
+        self.assertEqual(version, "1.32")
         self.assertEqual(len(areas), 13)
         # v1.7 (17 Sept 2026): ePrivacy at tier 1. The Parliament's second
         # reading on the chat-control derogation ran to 28 roll calls on

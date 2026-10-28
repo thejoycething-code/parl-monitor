@@ -33,7 +33,7 @@ class Versions(unittest.TestCase):
     def test_versions(self):
         # English 1.25 since the same day (the "single sex" forms):
         # tests/test_v125_terms.py pins it.
-        self.assertIn(tax("en").version, ("1.24", "1.25", "1.26", "1.27", "1.28", "1.29", "1.30", "1.31"))
+        self.assertIn(tax("en").version, ("1.24", "1.25", "1.26", "1.27", "1.28", "1.29", "1.30", "1.31", "1.32"))
         self.assertIn(tax("es").version, ("0.5", "0.6"))   # 0.6: paliativ* not for Argentina (21 Oct)
         # 0.5 since 16 October 2026 (the 2SLGBTQI+ stems): tests/test_v127_terms.py.
         self.assertIn(tax("qc").version, ("0.4", "0.5", "0.6"))   # 0.6: tests/test_taxonomy_1016.py

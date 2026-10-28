@@ -96,6 +96,10 @@ HEARTBEAT = "US states"
 API = "https://v3.openstates.org"
 PEOPLE = "https://data.openstates.org/people/current/{0}.csv"
 TAXONOMY = os.path.join(ROOT, "config", "taxonomy.yaml")
+# The collector's own name in the taxonomy (v1.32, 28 October 2026): terms
+# tagged [only: us-states] or [except: us-states] are guarded for the fifty
+# states alone ("foster care", "child protection", "human trafficking").
+TAXONOMY_COUNTRY = "us-states"
 INCLUDES = ("sponsorships", "abstracts", "actions", "votes", "sources", "other_titles")
 PER_PAGE = 20                   # the API refuses more: "must be in [1, 20]"
 API_SPACING_S = 6.5             # default tier: 10 a minute
@@ -1105,6 +1109,10 @@ def order_states(conn, states):
 
 # --- offline -------------------------------------------------------------------------
 
+def load_taxonomy():
+    return filt.load_taxonomy(TAXONOMY, country=TAXONOMY_COUNTRY)
+
+
 def empty_watchlist():
     """The states watchlist is applied by KEY (us_states_store.add_watch_areas)."""
     return filt.Watchlist(entities=[], bill_titles=[], act_shorts=[])
@@ -1113,7 +1121,7 @@ def empty_watchlist():
 def reclassify(conn, tax=None, log=print):
     """Re-derive stored bills' areas, offline. It can only NARROW: a bill
     the old net missed was never stored (re-read with --full to widen)."""
-    tax = tax if tax is not None else filt.load_taxonomy(TAXONOMY)
+    tax = tax if tax is not None else load_taxonomy()
     wl = empty_watchlist()
     conn.row_factory = None
     changed = 0
@@ -1262,7 +1270,7 @@ def main(argv=None):
     missing = [st for st in states if st not in by_state]
     for st in missing:
         _gap(conn, today, "{0}: not in Open States' jurisdiction list".format(st.upper()))
-    tax = filt.load_taxonomy(TAXONOMY)
+    tax = load_taxonomy()
     wl = empty_watchlist()
     budget = drain.Budget(args.budget_seconds)
     tally = Tally()

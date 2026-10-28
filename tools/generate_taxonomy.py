@@ -30,6 +30,13 @@ Markdown conventions parsed here:
     national bodies and spelling variants that are one country's own; the
     tag keeps them out of every other country's matching. The loader drops
     a tagged term unless the collector names one of its countries.
+  * a term may be left out for some collectors:  "foster care" [except: us-states]
+    (28 October 2026, the mirror of [only:]). The loader drops it when the
+    collector names one of them, and keeps it for everyone else, a caller
+    naming no country included. Paired with a guarded copy tagged
+    [only: us-states], it guards a term for one collector alone: the fifty
+    states file every child-welfare bill under "foster care", Westminster
+    does not.
   * an addendum may extend another master:  **Extends:** qc
     on its own line near the top. The generated file is the base master's
     areas and exclusions with the addendum's terms appended, so France,
@@ -128,7 +135,7 @@ def parse_master(text):
     return version, areas, exclusions
 
 
-GUARD = re.compile(r'\s*\[(?P<kind>with|without|only):\s*(?P<terms>[^\]]+)\]\s*$')
+GUARD = re.compile(r'\s*\[(?P<kind>with|without|only|except):\s*(?P<terms>[^\]]+)\]\s*$')
 
 
 def _split_guarded(term):
@@ -143,7 +150,13 @@ def _split_guarded(term):
 
 def _split_tagged(term):
     """_split_guarded plus the [only: ...] country tag (10 October 2026)."""
-    lists = {"with": None, "without": None, "only": None}
+    bare, lists = _peel(term)
+    return bare, lists["with"], lists["without"], lists["only"]
+
+
+def _peel(term):
+    """('term', {with, without, only, except}) with every bracket peeled."""
+    lists = {"with": None, "without": None, "only": None, "except": None}
     while True:
         m = GUARD.search(term)
         if not m:
@@ -156,8 +169,9 @@ def _split_tagged(term):
         # comma split, so such a phrase could not be written at all.
         lists[kind] = [g.strip() for g in re.findall(r'(?:"[^"]*"|[^,])+', m.group("terms")) if g.strip()]
         term = term[:m.start()]
-    return (term.strip(), lists["with"] or [], lists["without"] or [],
-            [c.lower() for c in (lists["only"] or [])])
+    return term.strip(), {"with": lists["with"] or [], "without": lists["without"] or [],
+                          "only": [c.lower() for c in (lists["only"] or [])],
+                          "except": [c.lower() for c in (lists["except"] or [])]}
 
 
 def _yaml_term(term):
@@ -167,8 +181,9 @@ def _yaml_term(term):
     terms are emitted bare unless YAML would misread them. A guarded term
     becomes a mapping, which is what the filter reads to require company.
     """
-    bare, guards, vetoes, only = _split_tagged(term)
-    if guards or vetoes or only:
+    bare, lists = _peel(term)
+    guards, vetoes, only, unless = lists["with"], lists["without"], lists["only"], lists["except"]
+    if guards or vetoes or only or unless:
         parts = ["term: " + _yaml_term(bare)]
         if guards:
             parts.append("with: [%s]" % ", ".join(_yaml_term(g) for g in guards))
@@ -176,6 +191,8 @@ def _yaml_term(term):
             parts.append("without: [%s]" % ", ".join(_yaml_term(g) for g in vetoes))
         if only:
             parts.append("only: [%s]" % ", ".join(only))
+        if unless:
+            parts.append("except: [%s]" % ", ".join(unless))
         return "{%s}" % ", ".join(parts)
     term = bare
     if term.startswith('"') and term.endswith('"'):

@@ -80,7 +80,7 @@ import zipfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import db, drain, filter as filt, us_states_store as uss  # noqa: E402
+from src import db, drain, us_states_store as uss  # noqa: E402
 from src.http import FetchError, HttpClient, retry_refused  # noqa: E402
 from src.robots_guard import GuardedClient  # noqa: E402
 from tools import us_states as ust  # noqa: E402
@@ -840,7 +840,7 @@ def main(argv=None):
     budget = drain.Budget(args.budget_seconds)
     # No exemptions: robots.txt is asked for every host, every run.
     client = GuardedClient(http, FEED, budget=budget)
-    tax = filt.load_taxonomy(ust.TAXONOMY)
+    tax = ust.load_taxonomy()
     wl = ust.empty_watchlist()
     print("us-states-github: {0}".format(", ".join(sorted(only))))
     if "nj" in only:

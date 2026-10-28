@@ -26,7 +26,7 @@ def hit(text):
 
 class MaidTierOne(unittest.TestCase):
     def test_version(self):
-        self.assertIn(EN.version, ("1.29", "1.30", "1.31"))
+        self.assertIn(EN.version, ("1.29", "1.30", "1.31", "1.32"))
 
     def test_spelled_out_is_tier_one(self):
         res = hit("That Bill C-7, An Act to amend the Criminal Code (medical assistance in dying), be amended")

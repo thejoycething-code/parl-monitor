@@ -788,16 +788,30 @@ empty tables until the first run.
    and MI is built (Christopher: "Add the GitHub step, skip NY").
 3. ~~Taxonomy terms~~ for the state names above: adopted at v1.20
    (9 October 2026), above. The 46 watchlist entries stay.
-4. **Noise in area 6 and 12** from "foster care", "child protection" and
-   "human trafficking" in state subject indexes: guard them for the states,
-   or leave them to the judge?
-5. **The judge for states** (107 items, about $0.25 now; perhaps $2 to $4 a
-   week in session). Yes or no?
+4. ~~Noise in area 6 and 12~~ from "foster care", "child protection" and
+   "human trafficking": **guarded for the states** (Chris, 28 October 2026,
+   the decisions page). Taxonomy v1.32: each term is tagged
+   `[except: us-states]` for every other collector and has a guarded copy
+   tagged `[only: us-states]`, which the state collectors load
+   (tools/us_states.py `load_taxonomy`, country `us-states`). Measured on
+   the store: area 6 loses 72 state bills and area 12 loses 119, nearly all
+   of them leaving our ground; no other collector changes. The stored bills
+   narrow on the next `--reclassify`, and the edition no longer prints a
+   bill whose areas have narrowed off our ground.
+5. ~~The judge for states~~: **the free session judge** (Chris, 28 October
+   2026). State bills that moved in the last 30 days are already in the US
+   session judge's queue (tools/us_triage.py `pending`, jobs/us-session-judge.sh
+   on the Mini, Fridays 19:30 London); the paid route (US_JUDGE) stays off.
+   On 28 October 27 of the 28 such bills on our ground were scored.
 6. **Store size.** Positions for bills on our ground add about 67 MB a
    session cycle. Keep every position, or only votes on tier-1 bills?
-7. **Which states first in the edition.** All fifty are printed by state
-   alphabetically; a salience order (states with live fights first) is a
-   one-line change if wanted.
+   (Chris, 28 October 2026: keep all.)
+7. ~~Which states first in the edition~~: **by salience** (Chris, 28 October
+   2026). A state ranks by its strongest bill: one the judge kept (unscored
+   counts as kept), then the furthest step (signed, vetoed, passed,
+   introduced), then the judge's score, then tier 1; then by how many kept
+   bills moved; the name only breaks ties (tools/us_monitor.py
+   `state_salience`).
 
 ## Forward agenda (regional_agenda, 16 October 2026)
 

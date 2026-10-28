@@ -102,7 +102,7 @@ class IrishAgencyNoise(unittest.TestCase):
 
 class Version(unittest.TestCase):
     def test_version(self):
-        self.assertIn(EN.version, ("1.30", "1.31"))
+        self.assertIn(EN.version, ("1.30", "1.31", "1.32"))
 
 
 class DownSyndromeTierTwo(unittest.TestCase):

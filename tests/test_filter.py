@@ -880,3 +880,31 @@ class CountryTagTests(unittest.TestCase):
     def test_untagged_term_kept_everywhere(self):
         for c in ("es", "mx", None):
             self.assertIn('"identidad de género"', self._terms(c))
+
+
+class ExceptTagTests(unittest.TestCase):
+    """v1.32 (28 October 2026): {term, except: [...]} is dropped for the named
+    collectors only, so a pair guards a term for one collector alone."""
+
+    def setUp(self):
+        import tempfile, yaml
+        self.path = os.path.join(tempfile.mkdtemp(), "t.yaml")
+        with open(self.path, "w", encoding="utf-8") as fh:
+            yaml.safe_dump({"version": "t", "areas": {"6_parental_rights_education": {
+                "tier1": [], "tier2": [
+                    {"term": "foster care", "except": ["us-states"]},
+                    {"term": "foster care", "with": ["religio*"], "only": ["us-states"]}]}}},
+                fh, allow_unicode=True)
+        self.wl = filt.Watchlist(entities=[], bill_titles=[], act_shorts=[])
+
+    def _areas(self, text, country):
+        tax = filt.load_taxonomy(self.path, country=country)
+        return filt.filter_item(tax, self.wl, text, title=text).issue_areas
+
+    def test_named_collector_gets_the_guarded_copy(self):
+        self.assertEqual(self._areas("Foster Care Month", "us-states"), [])
+        self.assertEqual(self._areas("a foster care child's religion", "us-states"), [6])
+
+    def test_everyone_else_keeps_the_bare_term(self):
+        for c in (None, "uk", "US-STATES-X"):
+            self.assertEqual(self._areas("Foster Care Month", c), [6])
