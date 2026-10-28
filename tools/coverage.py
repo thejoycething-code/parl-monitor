@@ -948,8 +948,9 @@ PIPELINE_FEEDS = {
     # ie_windows and ie_schedule_days move every run too (see FEEDS); the
     # questions, speeches and schedule lines do not in a recess.
     "Ireland weekly": ["ie_members", "ie_bills", "ie_divisions", "ie_windows", "ie_schedule_days"],
-    # Divisions left out for the same reason: a recess week cannot move them.
-    "Austria weekly": ["at_items", "at_members", "atl_items", "atl_votes"],
+    # Divisions left out for the same reason: a recess week cannot move them
+    # (Land votes, atl_votes, too: they move only when a Landtag decides).
+    "Austria weekly": ["at_items", "at_members", "atl_items"],
     # Re-read whole every run; votes are left out for the US's reason.
     "Netherlands weekly": ["nl_members", "nl_fracties"],
     "Poland weekly": ["pl_processes", "pl_members", "plr_reads"],
