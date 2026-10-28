@@ -347,6 +347,9 @@ FEEDS = [
     ("ie_schedule", "last_seen", 31, 31, "Dail, Seanad and committee business scheduled (Ireland weekly)"),
     ("ie_questions", "last_seen", 31, 31, "parliamentary questions on our ground (Ireland weekly)"),
     ("ie_speeches", "last_seen", 31, 31, "Oireachtas debate speeches on our ground (Ireland weekly)"),
+    # Committee witnesses (28 October 2026): re-stamped as ie_speeches are,
+    # while their week is re-read; quiet in recess, as the speeches are.
+    ("ie_testimony", "last_seen", 31, 31, "Oireachtas committee witnesses on our ground, internal only (Ireland weekly)"),
     # Austria (9 October 2026). MEASURED which re-stamp: both chambers' item
     # lists and both member lists are re-read whole every run, so items and
     # members move every week, recess included. A division is re-stamped only
@@ -364,6 +367,11 @@ FEEDS = [
     # every run (Kärnten and Tirol with the reason they are not read).
     ("atl_items", "last_seen", 7, 4,
      "Landtag documents of seven Länder and Vienna's Gemeinderat (Austria weekly)"),
+    # Land votes, phase 2 (28 October 2026): re-stamped when a decision page
+    # is re-read, so they move with the sittings, not every week; a month
+    # plus a month's grace, as for at_divisions.
+    ("atl_votes", "last_seen", 31, 31,
+     "Land votes by Klub, Oberösterreich and Steiermark (Austria weekly)"),
     # Netherlands (9 October 2026). MEASURED which re-stamp: the fracties and
     # the 150 current seats are re-read whole every run, so they move every
     # week, recess included. Votes are re-stamped whenever they fall in the
@@ -943,7 +951,8 @@ PIPELINE_FEEDS = {
     # ie_windows and ie_schedule_days move every run too (see FEEDS); the
     # questions, speeches and schedule lines do not in a recess.
     "Ireland weekly": ["ie_members", "ie_bills", "ie_divisions", "ie_windows", "ie_schedule_days"],
-    # Divisions left out for the same reason: a recess week cannot move them.
+    # Divisions left out for the same reason: a recess week cannot move them
+    # (Land votes, atl_votes, too: they move only when a Landtag decides).
     "Austria weekly": ["at_items", "at_members", "atl_items"],
     # Re-read whole every run; votes are left out for the US's reason.
     "Netherlands weekly": ["nl_members", "nl_fracties"],
@@ -1666,6 +1675,10 @@ def table_exists(conn, table):
 # first heartbeat can excuse it: excused while empty until a date, then
 # OVERDUE like any other. table -> (until, why). Additive, 10 October 2026.
 AWAITING_STEP_UNTIL = {
+    # Irish committee witnesses join the debates step on merge, 28 October
+    # 2026; "IE debates" stamped long ago, so only a date can excuse them.
+    "ie_testimony": ("2026-11-15", "committee witnesses (tools/ie_debates.py) join the "
+                     "Ireland weekly's debates step on merge; they fill as it reads committee weeks"),
     # Forward agendas join the Holyrood (Fridays) and Senedd (Thursdays)
     # weeklies on merge, 15 October 2026: empty until their first Mini run.
     "sp_agenda": ("2026-10-31", "the forward-agenda step (tools/sp_agenda.py) joins the "
@@ -1684,6 +1697,8 @@ AWAITING_STEP_UNTIL = {
                  "on merge; it fills on its first Sunday run"),
     "atl_items": ("2026-10-24", "the Landtage step (tools/at_landtage.py) joins the Austria "
                   "weekly on merge; it fills on its next run"),
+    "atl_votes": ("2026-11-14", "Land votes (phase 2, tools/at_landtage.py) join the Austria "
+                  "weekly on merge; they fill as decision pages are read"),
     "regional_agenda": ("2026-10-31", "the forward regional-agenda step "
                         "(tools/regional_agenda_step.sh) joins fourteen weeklies on merge; it "
                         "fills on the first of them"),
