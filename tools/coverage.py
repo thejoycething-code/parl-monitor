@@ -514,6 +514,9 @@ FEEDS = [
     # breaks from late July to mid-September, so a month plus a month's grace,
     # as for the US. be_sittings and be_votes carry no sighting column.
     ("be_members", "last_seen", 7, 4, "Chamber members (Belgium weekly)"),
+    # The Senate's roster (28 October 2026, tools/be_senators.py, a step of
+    # the Belgium weekly): the whole list is re-read and re-stamped every run.
+    ("be_senators", "last_seen", 7, 4, "Senate roster via the Dutch Wikipedia (Belgium weekly)"),
     ("be_dossiers", "last_seen", 7, 4, "Chamber dossier index (Belgium weekly)"),
     ("be_divisions", "last_seen", 31, 31, "Chamber recorded votes (Belgium weekly)"),
     # Belgium's communities and regions (13 October 2026; tools/be_regions.py,

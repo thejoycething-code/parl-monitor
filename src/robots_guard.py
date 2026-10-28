@@ -171,6 +171,13 @@ DOCUMENTED_APIS = (
     # /w/ to crawlers of rendered pages. Only api.php: the file pages and the
     # images (upload/thumb.wikimedia.org) still ask robots.txt.
     "https://commons.wikimedia.org/w/api.php",
+    # The Dutch Wikipedia's Action API, for the Belgian Senate's roster (28
+    # October 2026: Chris, "Store senators, cards and portraits";
+    # tools/be_senators.py): www.senate.be puts every request behind a
+    # Cloudflare challenge. The same documented API and etiquette as Commons
+    # above; nl.wikipedia.org/robots.txt disallows /w/ to crawlers of rendered
+    # pages. Only api.php.
+    "https://nl.wikipedia.org/w/api.php",
     "https://api.github.com/",
     "https://raw.githubusercontent.com/",
     "https://parliamentary-monitor.vercel.app/",
