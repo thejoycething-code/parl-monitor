@@ -351,6 +351,8 @@ class ToscanaTests(unittest.TestCase):
         self.assertEqual(slim["proponenti"][0], {"name": "GIANI Eugenio",
                                                  "role": "Presidente Giunta Regionale Toscana XII",
                                                  "group": "PD", "person": True})
+        # Slimming twice changes nothing (the client may serve the archive back).
+        self.assertEqual(R.tos_slim(slim), slim)
         # The served record and its slim copy parse alike.
         self.assertEqual(R.parse_toscana(raw), R.parse_toscana([slim]))
 
@@ -557,6 +559,20 @@ class RobotsAtRunTime(unittest.TestCase):
         _, _, _, _, serving = self.run_main({"www.cr.campania.it": fixture("../robots/allow-us.txt")},
                                             regions=("cam",))
         self.assertEqual(serving.robots_asked, ["www.cr.campania.it"])
+
+
+class HomePageClosedTests(unittest.TestCase):
+    """src/country_home's regional table drops finished acts, never live ones."""
+
+    def test_finished_italian_statuses(self):
+        from src import country_home as ch
+        for st in ("Concluso; approvata", "Approvato; l.r. 23/2026", "Respinto", "Ritirato",
+                   "Decaduto", "Approvato; Aula: approvato"):
+            self.assertTrue(ch._CLOSED.search(st), st)
+        # Lombardia: approved in committee only, still in passage.
+        for st in ("Preso in carico da Commissioni; commissione: approvato", "In corso",
+                   "Commissione", "Aula"):
+            self.assertFalse(ch._CLOSED.search(st), st)
 
 
 class SchemaTests(unittest.TestCase):

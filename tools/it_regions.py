@@ -437,7 +437,11 @@ def _tos_state(st):
 
 def tos_slim(rec):
     """What is kept of one Iter legis record: never contact details, tax
-    codes or staff accounts, which the API serves alongside the names."""
+    codes or staff accounts, which the API serves alongside the names.
+    A record already slimmed (the archive, served again by the client when
+    the host refuses a same-day retry) is returned as it is."""
+    if "proponenti" in rec:
+        return rec
     people = []
     for p in (rec.get("proponente") or {}).get("proponenti") or []:
         a = p.get("anagraficaProtocollo") or {}

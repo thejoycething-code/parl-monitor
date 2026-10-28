@@ -1176,7 +1176,7 @@ REGION_NAMES = {
 }
 _CLOSED = re.compile(r"\b(cerrad[oa]|caducad[oa]|retirad[oa]|rechazad[oa]|withdrawn|defeated|lapsed|died|"
                      r"royal assent|sanction\w*|sancionad[oa]|aprobad[oa]|promulgad[oa]|assented|enacted|"
-                     r"arquivad[oa]|archiviat[oa]|conclus[oa]|approvat[oa]|respint[oa]|ritirat[oa]|decadut[oa]|erledigt|abgeschrieben|landtagsbeschluss|aangenomen|verworpen)\b",
+                     r"arquivad[oa]|archiviat[oa]|conclus[oa]|^approvat[oa]|aula: approvat[oa]|respint[oa]|ritirat[oa]|decadut[oa]|erledigt|abgeschrieben|landtagsbeschluss|aangenomen|verworpen)\b",
                      re.I)
 
 
