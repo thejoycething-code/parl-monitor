@@ -139,6 +139,8 @@ import re
 import shutil
 import sys
 
+from src import brand
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FIVECA_DIR = os.path.join(ROOT, "data", "5ca")
 PACKS_DIR = os.path.join(ROOT, "data", "packs")
@@ -883,8 +885,8 @@ def issue_html(data, name, country, today, not_collected=(), extra=""):
     """One area's page as HTML: issue_page's Markdown through
     partner.to_html, with the grouped votes put in where it marks them."""
     from src import partner
-    page = partner.to_html(issue_page(data, name, country, today, not_collected, extra),
-                           "{0} - {1} issue page".format(name, country))
+    page = brand.lift(partner.to_html(issue_page(data, name, country, today, not_collected, extra),
+                                      "{0} - {1} issue page".format(name, country)), "Issue page · " + html.escape(country))
     grouped = group_votes(data["votes"])
     if grouped:
         page = page.replace("<p>{0}</p>".format(VOTE_GROUPS_TOKEN), vote_groups_html(grouped[1]), 1)
@@ -1766,7 +1768,8 @@ def profile_pages(code, directory=None, fca=None):
         cname = country_site._cc_name(cc) if several else country
         with open(index, encoding="utf-8") as handle:
             md = profile_markdown(code, handle.read(), fca, base)
-        pages[rel_base + "index.html"] = partner.to_html(md, "Member profiles - {0}".format(cname))
+        pages[rel_base + "index.html"] = brand.lift(partner.to_html(md, "Member profiles - {0}".format(cname)),
+                                                    "Member profiles · " + html.escape(cname), "Members and their record on our issues")
         listing.append((cc, cname, base, len(files)))
         for path in files:
             with open(path, encoding="utf-8") as handle:
@@ -1785,8 +1788,9 @@ def profile_pages(code, directory=None, fca=None):
               "One profile per member with a record on our ground, country by country.", "",
               "| Country | Profiles |", "|---|---|"]
         md += ["| [{0}]({1}index.html) | {2} |".format(n, b, k) for _cc, n, b, k in listing]
-        pages["{0}/members/index.html".format(code)] = partner.to_html(
-            "\n".join(md), "Member profiles - {0}".format(country))
+        pages["{0}/members/index.html".format(code)] = brand.lift(partner.to_html(
+            "\n".join(md), "Member profiles - {0}".format(country)), "Member profiles · " + html.escape(country),
+            "Members and their record on our issues")
     return pages, search
 
 
@@ -1875,13 +1879,13 @@ def archive_pages(code, eds):
             md = country_site.no_slack(handle.read())
         rel = "{0}/archive/{1}.html".format(code, date)
         page = partner.to_html(partner.redact(md), "{0} Monitor - {1}".format(country_site.name_of(code), date))
-        out[rel] = page
+        out[rel] = brand.lift(page, "Edition archive · " + html.escape(country_site.name_of(code)))
     index = partner.to_html("# Edition archive: {0}\n\n".format(country_site.name_of(code)) + "\n".join(
         "- [Edition of {1}](/{0}/archive/{1}.html)".format(code, d) for d, _p in eds),
         "Edition archive - {0}".format(country_site.name_of(code))).replace(
         "</h1>", '</h1>\n<nav><a href="/{0}/">Home</a> | <a href="/{0}/edition.html">This week\'s edition</a></nav>'.format(code), 1)
     rel = "{0}/archive/index.html".format(code)
-    out[rel] = index
+    out[rel] = brand.lift(index, "Edition archive · " + html.escape(country_site.name_of(code)), "Every past edition")
     return out
 
 
@@ -1922,7 +1926,8 @@ def build(site_dir, conn, code, today, labels, tracker_items, gathered, editions
     pet_rows, pet_read = petition_rows(conn, code, today)
     md = petitions_page(code, pet_rows, labels)
     if md:
-        files[os.path.join(base, "petitions.html")] = partner.to_html(md, "Petitions on our ground - {0}".format(country))
+        files[os.path.join(base, "petitions.html")] = brand.lift(partner.to_html(md, "Petitions on our ground - {0}".format(country)),
+                                                                    "Petitions · " + html.escape(country), "Petitions on our issues")
         search += [{"k": "Petition", "t": r["action"], "s": " · ".join(x for x in (r["where"], r["milestone"]) if x),
                     "u": "/{0}/petitions.html".format(code)} for r in pet_rows]
     else:
@@ -1933,7 +1938,9 @@ def build(site_dir, conn, code, today, labels, tracker_items, gathered, editions
     older = earlier_rows(conn, code, today)
     md = questions_page(code, qs, labels, earlier=older)
     if md:
-        files[os.path.join(base, "questions.html")] = partner.to_html(md, "Questions and answers - {0}".format(country))
+        files[os.path.join(base, "questions.html")] = brand.lift(partner.to_html(md, "Questions and answers - {0}".format(country)),
+                                                                    "Questions and answers · " + html.escape(country),
+                                                                    "Questions to the government on our issues")
         search += [{"k": "Question", "t": q["title"] or "Question", "s": " · ".join(
             x for x in (q.get("who"), q.get("dept"), (q.get("date") or "")[:10]) if x),
             "u": "/{0}/questions.html".format(code)} for q in qs]

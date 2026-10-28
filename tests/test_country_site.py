@@ -396,8 +396,6 @@ class TemplateAnchors(unittest.TestCase):
         self.assertIn("'/tracker/#calendar'", t)
 
 
-if __name__ == "__main__":
-    unittest.main()
 
 
 class TimelinesLink(unittest.TestCase):
@@ -415,6 +413,53 @@ class TimelinesLink(unittest.TestCase):
         self.assertEqual(country_site.timelines_page("us"), "/bill-timelines.html#us")
         self.assertEqual(country_site.timelines_page("latam"), "/bill-timelines.html#cl")
         self.assertEqual(country_site.timelines_page("ar"), "/bill-timelines.html")
-        tools = dict((t[1], t[2]) for t in country_site.edition("us")["tools"])
-        self.assertEqual(tools["Bill timelines"], "/bill-timelines.html#us")
+        gov = dict((t[1], t[2]) for t in country_site.edition("us")["government"])
+        self.assertEqual(gov["Bill timelines"], "/bill-timelines.html#us")
         self.assertEqual(country_site.edition("ar")["tools"][0][2], "/ar-votes.html")
+
+
+class UkSidebarStructure(unittest.TestCase):
+    """28 October 2026: a country sidebar has the UK's two groups, in the UK's order."""
+
+    def test_groups_and_order(self):
+        import tempfile
+        from src import home_page
+        with tempfile.TemporaryDirectory() as site:
+            os.makedirs(os.path.join(site, "pl", "members"))
+            for f in ("bills.html", "courts.html", "sittings.html", "committees.html", "petitions.html",
+                      "questions.html", "members/index.html"):
+                open(os.path.join(site, "pl", f), "w").close()
+            with mock.patch.object(country_site, "_has", lambda code, f: os.path.exists(os.path.join(site, code, f))):
+                ed = country_site.edition("pl")
+        tools = [t[1] for t in ed["tools"]]
+        gov = [t[1] for t in ed["government"]]
+        self.assertEqual(tools[:2], ["How did they vote?", "Member profiles"])
+        self.assertLess(tools.index("Petitions"), tools.index("Questions and answers"))
+        self.assertEqual(gov, ["Bills", "Bill timelines", "Committees", "Courts & judgments", "Sitting calendar"])
+        self.assertNotIn("Bills", tools)
+        side = home_page.sidebar("/pl/courts.html", edition=ed)
+        self.assertLess(side.index("<h6>Tools</h6>"), side.index("<h6>Parliament &amp; Government</h6>"))
+        self.assertLess(side.index("Parliament &amp; Government"), side.index("Courts &amp; judgments"))
+        self.assertEqual(country_site.country_active(ed, "courts.html"), "/pl/courts.html")
+
+    def test_markdown_page_header(self):
+        from src import brand, partner
+        page = brand.lift(partner.to_html("# Questions and answers: Spain\n\nText.", "x"),
+                          "Questions and answers · Spain", "Questions to the government on our issues")
+        self.assertIn('<div class="b-ey">Questions and answers · Spain</div><h1 class="b-h1">Questions to the government '
+                      'on our issues</h1>', page)
+        self.assertEqual(page.count("<h1"), 1)
+        self.assertEqual(brand.lift(page, "again"), page)
+
+    def test_cards_ride_above_the_hero(self):
+        from src import home_page
+        with open(home_page.TEMPLATE, encoding="utf-8") as h:
+            css = h.read()
+        hero = next(ln for ln in css.splitlines() if ln.startswith(".hero {"))
+        wrap = next(ln for ln in css.splitlines() if ln.startswith(".wrap {"))
+        self.assertNotIn("z-index", hero)
+        self.assertIn("z-index:1", wrap)
+
+
+if __name__ == "__main__":
+    unittest.main()

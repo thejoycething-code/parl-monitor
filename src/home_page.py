@@ -558,9 +558,10 @@ def sidebar(active="home", counts=None, built=None, edition=None):
             icon, e(label), tail)
     tools = "".join(nav(i, label, href, counts.get(key) if key else None, soon=soon)
                     for i, label, href, key, soon in (edition["tools"] if edition else TOOLS))
-    if not edition:
+    government = edition.get("government", ()) if edition else GOVERNMENT    # a country edition's own (28 October 2026)
+    if government:
         tools += "<h6>Parliament &amp; Government</h6>" + "".join(
-            nav(i, label, href, counts.get(key) if key else None, soon=soon) for i, label, href, key, soon in GOVERNMENT)
+            nav(i, label, href, counts.get(key) if key else None, soon=soon) for i, label, href, key, soon in government)
     return """<nav class="side" id="side" aria-label="Main">
   {head}
   <div class="nav">
