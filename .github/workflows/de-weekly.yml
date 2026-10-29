@@ -261,6 +261,17 @@ jobs:
         run: |
           python3 tools/country_debate_packs.py --cc de | tee /tmp/de-packs.log \
             || echo "  [gap] debate packs failed for de; last week's packs stand" | tee -a /tmp/de-packs.log
+      - name: Results by Wahlkreis (the Constituencies pages)
+        # tools/pull_de_seat_results.py, as jobs/de-weekly.sh runs it (29
+        # October 2026, #551): each election read once; a refused file is a
+        # [gap] (exit 3) that keeps what is stored, never a red run.
+        if: always() && steps.fetch.outcome == 'success'
+        run: |
+          r=0
+          python3 tools/pull_de_seat_results.py || r=$?
+          if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+            echo "  [gap] de-seat-results exited $r; the Constituencies pages show the last read"
+          fi
       - name: Health summary
         if: always()
         run: |
