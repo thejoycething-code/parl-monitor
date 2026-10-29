@@ -2268,6 +2268,7 @@ TABLES = (
     # United States Congress (tools/us_rollcalls.py), created by
     # src/us_store.ensure_schema -- declared from day one.
     "us_members",
+    "us_gov_posts",          # 29 October 2026, tools/pull_us_ministers.py
     "us_bills",
     "us_cosponsors",
     "us_divisions",

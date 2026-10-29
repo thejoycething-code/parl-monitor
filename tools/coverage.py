@@ -260,6 +260,10 @@ FEEDS = [
     # month expected plus a month's grace, or every election recess cries wolf.
     ("us_bills", "last_seen", 7, 4, "Congress bills (US weekly)"),
     ("us_members", "last_seen", 7, 4, "Congress members crosswalk (US weekly)"),
+    # The US Ministers page (29 October 2026, tools/pull_us_ministers.py): the
+    # Cabinet page and congress-legislators are re-read whole and re-stamped
+    # every run they answer, recess or not.
+    ("us_gov_posts", "last_seen", 7, 7, "Cabinet and congressional party leadership (US weekly)"),
     ("us_divisions", "last_seen", 31, 31, "House and Senate roll calls (US weekly)"),
     # Australia (9 October 2026). MEASURED which re-stamp: the OpenAustralia
     # member lists are re-read whole every run, and every bill that became an

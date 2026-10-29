@@ -407,6 +407,16 @@ python3 tools/member_service.py us | tee "$LOG/us-member-service.log" \
 # Sunday editions-session-judge job. tools/make_us_votes.py and the docs/ copy
 # are gone.
 
+# The Ministers page (tools/pull_us_ministers.py, 29 October 2026;
+# src/us_ministers.py): the President and Vice President and each chamber's
+# party leadership from congress-legislators, and the White House's Cabinet
+# page (names and titles only), three requests. With CONGRESS_API_KEY the
+# Cabinet's Senate confirmation dates from Congress.gov's nominations (the
+# hook; no key yet on the Mini, 29 October 2026: one line, not a gap). A
+# refused source is a [gap] that keeps the stored rows and marks nobody gone.
+python3 tools/pull_us_ministers.py | tee "$LOG/us-ministers.log" \
+  || echo "  [gap] us-ministers: not fully read; last run's rows kept"
+
 TODAY=$(date +%Y-%m-%d)
 # Government consultations and publications (tools/gov_docs_step.sh,
 # tools/country_gov_docs.py, src/gov_docs.py, 16 October 2026): this
