@@ -1,0 +1,595 @@
+# Elections pages for the EU and 13 European editions (src/europe_elections_page.py).
+#
+# 29 October 2026, Chris: "fill all gaps we can". Kept by hand. Each edition
+# carries its last national election(s), its next one and the rules behind it.
+# NOTHING IS GUESSED: every rule and date carries `checked:` (the official text
+# or official page it was read in, and when) or `tbc:` (why it is "to be
+# confirmed": the official source could not be read from the Mac Mini, or was
+# not read yet). The page shows a "to be confirmed" badge on every `tbc:` fact.
+#
+# next.kind:
+#   called  - a decree has set polling day (`date`)
+#   fixed   - the law fixes the day (`date`)
+#   window  - the law fixes a window (`from`, `to`), worked out from checked facts
+#   due     - the latest the law allows, known only to the month or season (`by`, text)
+# Dates are ISO strings (quoted, so YAML keeps them as text); a last election whose
+# day is not confirmed and not known carries `month:` text instead of `date:`.
+#
+# Sources read 29 October 2026 from the Mac Mini (robots.txt first, >= 3 s apart):
+# gesetze-im-internet.de, bundeswahlleiterin.de, conseil-constitutionnel.fr,
+# boe.es (sumario API + consolidated texts), normattiva.it, parlamento.pt, cne.pt,
+# wetten.overheid.nl, verkiezingsuitslagen.nl, lachambre.be (the Chamber's
+# coordinated Constitution, March 2021), ris.bka.gv.at OGD API (20:00-05:00 Vienna,
+# 3 reads), bmi.gv.at, fedlex.data.admin.ch, api.sejm.gov.pl, wybory.gov.pl,
+# static.slov-lex.sk, volby.statistics.sk, zakon.hr, results.elections.europa.eu.
+# Refused or challenged us (not retried, never bypassed): eur-lex.europa.eu
+# (empty 202 challenge), legifrance.gouv.fr (403 on robots.txt),
+# resultats-elections.interieur.gouv.fr (403), elezionistorico.interno.gov.it (403 on
+# results), senato.it (202 challenge), quirinale.it (403), njt.hu (connection reset),
+# parlament.hu (challenge); valasztas.hu disallows all crawling, so not read.
+
+editions:
+
+  eu:
+    chamber: European Parliament
+    last:
+      - name: European Parliament elections
+        from: "2024-06-06"
+        to: "2024-06-09"
+        results_url: https://results.elections.europa.eu/en/
+        results_label: European Parliament, official results
+        checked: European Parliament's results site (event dates 6-9 June 2024), read 29 Oct 2026
+    next:
+      kind: due
+      name: Next European Parliament elections
+      by: May-June 2029
+      text: >-
+        A Thursday-to-Sunday period the Council fixes, normally the period corresponding
+        to the 2024 one in the last year of the five-year term: May-June 2029.
+      tbc: EUR-Lex refused our client (challenge), so the 1976 Electoral Act was not read
+    rules:
+      - topic: Term
+        text: Members are elected for five years.
+        basis: Act concerning the election of the members of the European Parliament (1976), Art. 5
+        url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:01976X1008(01)-20020923
+        tbc: EUR-Lex refused our client (challenge)
+      - topic: Polling period
+        text: >-
+          Each member state votes on a day of its own inside one common period, Thursday
+          morning to the following Sunday; the Council fixes the period.
+        basis: 1976 Electoral Act, Arts. 10-11
+        url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:01976X1008(01)-20020923
+        tbc: EUR-Lex refused our client (challenge)
+      - topic: Vacancies
+        text: A seat that falls vacant is filled under each member state's own rules; there are no EU-wide by-elections.
+        basis: 1976 Electoral Act, Art. 13
+        url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:01976X1008(01)-20020923
+        tbc: EUR-Lex refused our client (challenge)
+
+  de:
+    chamber: Bundestag
+    last:
+      - name: Bundestag election
+        date: "2025-02-23"
+        results_url: https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse.html
+        results_label: Die Bundeswahlleiterin, official results
+        checked: Die Bundeswahlleiterin's 2025 election page, read 29 Oct 2026
+      - name: First sitting of the 21st Bundestag (start of the electoral term)
+        date: "2025-03-25"
+        checked: the Bundestag's plenary protocols in the store (first of the 21st term)
+    next:
+      kind: window
+      name: Next Bundestag election
+      from: "2029-01-25"
+      to: "2029-03-25"
+      text: >-
+        No earlier than 46 and no later than 48 months after the term began with the
+        first sitting on 25 March 2025; the Federal President picks a Sunday or public
+        holiday in that window.
+      checked: GG Art. 39(1) and BWahlG § 16 on gesetze-im-internet.de, read 29 Oct 2026
+    rules:
+      - topic: Term
+        text: >-
+          Elected for four years; the term ends when a new Bundestag meets. The new
+          election is held 46-48 months after the term began.
+        basis: Grundgesetz Art. 39(1)
+        url: https://www.gesetze-im-internet.de/gg/art_39.html
+        checked: gesetze-im-internet.de, read 29 Oct 2026
+      - topic: Polling day
+        text: The Federal President sets polling day; it must be a Sunday or a public holiday.
+        basis: Bundeswahlgesetz § 16
+        url: https://www.gesetze-im-internet.de/bwahlg/__16.html
+        checked: gesetze-im-internet.de, read 29 Oct 2026
+      - topic: Early election
+        text: If the Bundestag is dissolved, the new election is held within sixty days.
+        basis: Grundgesetz Art. 39(1)
+        url: https://www.gesetze-im-internet.de/gg/art_39.html
+        checked: gesetze-im-internet.de, read 29 Oct 2026
+      - topic: By-elections
+        text: >-
+          None. A member who leaves is replaced by the next candidate on the party's
+          Land list; a seat won under § 6(2) stays empty.
+        basis: Bundeswahlgesetz § 48
+        url: https://www.gesetze-im-internet.de/bwahlg/__48.html
+        checked: gesetze-im-internet.de, read 29 Oct 2026
+
+  fr:
+    chamber: Assemblée nationale
+    last:
+      - name: Legislative elections after the dissolution (two rounds)
+        from: "2024-06-30"
+        to: "2024-07-07"
+        results_url: https://www.resultats-elections.interieur.gouv.fr/legislatives2024/
+        results_label: Ministère de l'Intérieur, official results
+        tbc: the Ministry's results site refuses our client (403), so the dates were not read there
+    next:
+      kind: due
+      name: Next legislative elections
+      by: June 2029
+      text: >-
+        At the latest by the end of the Assembly's five-year term in June 2029, unless
+        the President dissolves it first (possible again since July 2025: no dissolution
+        within a year of the elections).
+      tbc: the term rule is in the Code électoral (L.O. 121), on Légifrance, which refuses our client (403)
+    rules:
+      - topic: Term
+        text: The Assembly's powers run for five years and expire in June of the fifth year after its election.
+        basis: Code électoral, art. L.O. 121 (under Constitution art. 25)
+        url: https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070239/
+        tbc: Légifrance refuses our client (403 on robots.txt)
+      - topic: Dissolution
+        text: >-
+          The President may dissolve the Assembly after consulting the Prime Minister and the
+          presidents of the two assemblies. The general election is held 20 to 40 days after
+          the dissolution; there can be no new dissolution in the year after those elections.
+        basis: Constitution, art. 12
+        url: https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur
+        checked: Conseil constitutionnel's text of the Constitution, read 29 Oct 2026
+      - topic: Vacancies and by-elections
+        text: >-
+          An organic law sets how vacant seats are filled until the next general election:
+          usually the member's substitute, otherwise a by-election (élection partielle).
+        basis: Constitution, art. 25; Code électoral, art. L.O. 176-178
+        url: https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur
+        tbc: art. 25 read on the Conseil constitutionnel's site; the substitute and by-election rules are on Légifrance (403)
+
+  es:
+    chamber: Cortes Generales (Congreso and Senado)
+    last:
+      - name: General election
+        date: "2023-07-23"
+        results_url: https://infoelectoral.interior.gob.es/
+        results_label: Ministerio del Interior, official results
+        checked: Real Decreto 806/2026, art. 1 ("elegidos el día 23 de julio de 2023"), BOE, read 29 Oct 2026
+    next:
+      kind: called
+      name: Early general election (Congreso and Senado)
+      date: "2026-11-29"
+      text: >-
+        Called by Real Decreto 806/2026 of 5 October, which dissolved both chambers; the new
+        Cortes meet in their constituent sittings on 23 December 2026.
+      url: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20742
+      checked: Real Decreto 806/2026 (BOE-A-2026-20742, BOE of 6 October 2026), arts. 1, 2 and 5, read 29 Oct 2026
+    rules:
+      - topic: Term
+        text: The Congreso is elected for four years; its members' mandate ends four years after their election or on the day the chamber is dissolved.
+        basis: Constitución, art. 68.4
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229
+        checked: BOE consolidated text, read 29 Oct 2026
+      - topic: Early election
+        text: >-
+          When the Prime Minister dissolves the Cortes early, the decree calling the election is
+          published in the BOE the next day and sets polling day on the 54th day after the call.
+        basis: Ley Orgánica 5/1985 (LOREG), art. 42.1
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672
+        checked: BOE consolidated text, read 29 Oct 2026
+      - topic: By-elections
+        text: None for the Congreso; a vacant seat goes to the next candidate on the same list.
+        basis: LOREG, art. 164
+        url: https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672
+        tbc: art. 164 not yet read in the consolidated text
+
+  it:
+    chamber: Camera dei deputati and Senato
+    last:
+      - name: General election
+        date: "2022-09-25"
+        results_url: https://elezionistorico.interno.gov.it/
+        results_label: Ministero dell'Interno, Eligendo archive
+        tbc: Eligendo's results pages refuse our client (403), so the date was not read there
+    next:
+      kind: due
+      name: Next general election
+      by: late 2027
+      text: >-
+        Both chambers are elected for five years, counted from their first sitting
+        (October 2022); the new chambers must be elected within 70 days of the old ones'
+        end. An early dissolution is possible.
+      tbc: the first-sitting date (13 October 2022) was not read in an official source
+    rules:
+      - topic: Term
+        text: The Camera and the Senato are elected for five years; the term can be extended only by law and only in war.
+        basis: Costituzione, art. 60
+        url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:costituzione:1947-12-27~art60
+        checked: Normattiva, read 29 Oct 2026
+      - topic: Timing
+        text: >-
+          The new chambers are elected within seventy days of the end of the previous ones and
+          first meet no later than the twentieth day after the election.
+        basis: Costituzione, art. 61
+        url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:costituzione:1947-12-27~art61
+        checked: Normattiva, read 29 Oct 2026
+      - topic: Early election
+        text: The President may dissolve one or both chambers (not in the last six months of the presidential term).
+        basis: Costituzione, art. 88
+        url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:costituzione:1947-12-27~art88
+        tbc: art. 88 not yet read
+      - topic: By-elections
+        text: Elezioni suppletive fill a vacant single-member seat; list seats go to the next candidate.
+        basis: DPR 361/1957 and D.Lgs. 533/1993 as amended
+        tbc: not yet read in Normattiva
+
+  pt:
+    chamber: Assembleia da República
+    last:
+      - name: Legislative election (after the 2025 dissolution)
+        date: "2025-05-18"
+        results_url: https://www.cne.pt/content/eleicoes-para-assembleia-da-republica-2025
+        results_label: Comissão Nacional de Eleições, AR 2025
+        checked: Comissão Nacional de Eleições' AR 2025 page (polling 18 May), read 29 Oct 2026
+    next:
+      kind: due
+      name: Next legislative election
+      by: autumn 2029
+      text: >-
+        A legislature lasts four legislative sessions (each starting 15 September); one
+        elected after a dissolution also runs the rest of the session it was elected in, so
+        this one runs to September 2029. The President sets the date; an early dissolution
+        is possible.
+      tbc: that the May 2025 election followed a dissolution, and the electoral law's date rules, not yet read in an official text
+    rules:
+      - topic: Term
+        text: >-
+          The legislature lasts four legislative sessions. After a dissolution the new legislature
+          also runs the rest of the session in progress on the day of the election.
+        basis: Constituição, art. 171
+        url: https://www.parlamento.pt/Legislacao/Paginas/ConstituicaoRepublicaPortuguesa.aspx
+        checked: Assembleia da República's text of the Constitution, read 29 Oct 2026
+      - topic: Legislative session
+        text: A legislative session lasts one year and starts on 15 September.
+        basis: Constituição, art. 174(1)
+        url: https://www.parlamento.pt/Legislacao/Paginas/ConstituicaoRepublicaPortuguesa.aspx
+        checked: Assembleia da República's text of the Constitution, read 29 Oct 2026
+      - topic: Dissolution
+        text: >-
+          The Assembly cannot be dissolved in the six months after its election, in the last
+          six months of the President's term, or during a state of siege or emergency.
+        basis: Constituição, art. 172(1)
+        url: https://www.parlamento.pt/Legislacao/Paginas/ConstituicaoRepublicaPortuguesa.aspx
+        checked: Assembleia da República's text of the Constitution, read 29 Oct 2026
+      - topic: By-elections
+        text: None; a vacant seat goes to the next candidate on the same list.
+        basis: Lei Eleitoral da Assembleia da República and Estatuto dos Deputados
+        tbc: not yet read in an official text
+
+  nl:
+    chamber: Tweede Kamer
+    last:
+      - name: Tweede Kamer election
+        date: "2025-10-29"
+        results_url: https://www.verkiezingsuitslagen.nl/verkiezingen/detail/TK20251029
+        results_label: Kiesraad, Databank verkiezingsuitslagen
+        checked: Kiesraad's Databank verkiezingsuitslagen (TK20251029), read 29 Oct 2026
+    next:
+      kind: due
+      name: Next Tweede Kamer election
+      by: March 2030
+      text: >-
+        A House elected after a dissolution steps down on the Wednesday in 29 March - 4 April
+        that first follows four years from the declaration of its result (Kieswet C 2): for
+        the October 2025 House that is Wednesday 3 April 2030, so the election falls in March
+        2030. An earlier dissolution is possible at any time.
+      tbc: that the 2025 House followed a dissolution, and the date its result was declared, not yet read in an official text
+    rules:
+      - topic: Term
+        text: Both chambers sit for four years.
+        basis: Grondwet, art. 52
+        url: https://wetten.overheid.nl/BWBR0001840
+        checked: wetten.overheid.nl, read 29 Oct 2026
+      - topic: Dissolution
+        text: >-
+          Either chamber can be dissolved by royal decree, which also orders a new election and
+          the new chamber's first meeting within three months. The law sets the term of a Tweede
+          Kamer elected after a dissolution: no longer than five years.
+        basis: Grondwet, art. 64
+        url: https://wetten.overheid.nl/BWBR0001840
+        checked: wetten.overheid.nl, read 29 Oct 2026
+      - topic: Stepping down
+        text: >-
+          Members elected after a dissolution step down together on the Wednesday the Speaker
+          sets in 29 March - 4 April, the first after four years from the session of the central
+          electoral committee that declared the result (three years if those four end between
+          that window and late May).
+        basis: Kieswet, arts. C 1-C 2
+        url: https://wetten.overheid.nl/BWBR0004627
+        checked: wetten.overheid.nl, read 29 Oct 2026
+      - topic: Polling day
+        text: Voting takes place on the 44th day after candidate nomination.
+        basis: Kieswet, art. J 1
+        url: https://wetten.overheid.nl/BWBR0004627
+        checked: wetten.overheid.nl, read 29 Oct 2026
+      - topic: By-elections
+        text: None; a vacant seat goes to the next candidate on the same list.
+        basis: Kieswet, chapter W
+        url: https://wetten.overheid.nl/BWBR0004627
+        tbc: chapter W not yet read
+
+  be:
+    chamber: Chambre des représentants / Kamer van volksvertegenwoordigers
+    last:
+      - name: Federal election (same day as the European elections)
+        date: "2024-06-09"
+        results_url: https://elections2024.belgium.be/
+        results_label: SPF Intérieur, 2024 results
+        tbc: the date was not read on the Interior's site (it timed out); the European elections ran 6-9 June 2024
+    next:
+      kind: due
+      name: Next federal election
+      by: June 2029
+      text: >-
+        On the same day as the 2029 European Parliament elections. A legislature elected after
+        an early dissolution still ends at the next European elections.
+      checked: Constitution arts. 46 and 65, the Chamber's coordinated text (March 2021), read 29 Oct 2026
+    rules:
+      - topic: Term
+        text: >-
+          Members are elected for five years and the Chamber is renewed in full every five years;
+          the Chamber's elections are held on the same day as the European Parliament's.
+        basis: Constitution, art. 65
+        url: https://www.lachambre.be/kvvcr/pdf_sections/publications/constitution/GrondwetFR.pdf
+        checked: the Chamber's coordinated Constitution (March 2021), read 29 Oct 2026
+      - topic: Dissolution
+        text: >-
+          The King may dissolve the Chamber only after a rejected confidence vote or an adopted
+          no-confidence vote with no successor Prime Minister proposed, or on the government's
+          resignation with the Chamber's assent. Voters are called within forty days; the new
+          legislature cannot run beyond the next European Parliament elections.
+        basis: Constitution, art. 46
+        url: https://www.lachambre.be/kvvcr/pdf_sections/publications/constitution/GrondwetFR.pdf
+        checked: the Chamber's coordinated Constitution (March 2021), read 29 Oct 2026
+      - topic: By-elections
+        text: None; a vacant seat goes to the first substitute (suppléant) on the same list.
+        basis: Code électoral
+        tbc: not yet read in an official text (eJustice disallows our client's path)
+
+  at:
+    chamber: Nationalrat
+    last:
+      - name: Nationalrat election
+        date: "2024-09-29"
+        results_url: https://www.bmi.gv.at/412/Nationalratswahlen/Nationalratswahl_2024/
+        results_label: Bundesministerium für Inneres, official results
+        checked: Bundesministerium für Inneres' Nationalratswahl 2024 page (Wahltag 29 September 2024), read 29 Oct 2026
+    next:
+      kind: due
+      name: Next Nationalrat election
+      by: autumn 2029
+      text: >-
+        The legislative period lasts five years from the Nationalrat's first sitting after the
+        2024 election; the government orders the election so that the new Nationalrat can meet
+        the day after the fifth year ends. An early dissolution is possible.
+      checked: B-VG arts. 27 and 29 in the RIS (OGD API), read 29 Oct 2026
+    rules:
+      - topic: Term
+        text: >-
+          The legislative period lasts five years from the Nationalrat's first sitting, and in
+          any case until the new Nationalrat meets. The new Nationalrat is convened within thirty
+          days of the election.
+        basis: Bundes-Verfassungsgesetz, art. 27
+        url: https://ris.bka.gv.at/Dokumente/Bundesnormen/NOR40087977/NOR40087977.html
+        checked: RIS (OGD API), read 29 Oct 2026
+      - topic: Dissolution
+        text: >-
+          The Federal President may dissolve the Nationalrat (once for the same reason), and the
+          Nationalrat may dissolve itself by law; the new one must be able to meet no later than
+          the hundredth day after a presidential dissolution.
+        basis: Bundes-Verfassungsgesetz, art. 29
+        url: https://ris.bka.gv.at/Dokumente/Bundesnormen/NOR40045757/NOR40045757.html
+        checked: RIS (OGD API), read 29 Oct 2026
+      - topic: By-elections
+        text: None; a vacant seat goes to the next candidate on the same list.
+        basis: Nationalrats-Wahlordnung 1992
+        tbc: not yet read in the RIS
+
+  ch:
+    chamber: Nationalrat / Conseil national
+    last:
+      - name: Federal elections (Nationalrat)
+        date: "2023-10-22"
+        results_url: https://www.bfs.admin.ch/bfs/de/home/statistiken/politik/wahlen.html
+        results_label: Federal Statistical Office, elections
+        checked: BPR art. 19(1) (second-last Sunday in October) gives 22 October 2023; fedlex, read 29 Oct 2026
+    next:
+      kind: fixed
+      name: Next federal elections (Nationalrat)
+      date: "2027-10-24"
+      text: >-
+        The ordinary full renewal is held on the second-last Sunday in October every four years:
+        24 October 2027. Only a total revision of the Constitution can bring an early renewal.
+        The Council of States is elected under each canton's own law, mostly on the same day.
+      checked: BPR art. 19 and BV art. 149 on fedlex, read 29 Oct 2026
+    rules:
+      - topic: Term
+        text: The Nationalrat's 200 members are elected by the people; a full renewal takes place every four years.
+        basis: Bundesverfassung, art. 149(2)
+        url: https://www.fedlex.admin.ch/eli/cc/1999/404/de
+        checked: fedlex (consolidated 3 March 2024), read 29 Oct 2026
+      - topic: Polling day
+        text: >-
+          The ordinary full renewal is held on the second-last Sunday in October; the Federal
+          Council sets the date of an extraordinary renewal (after a vote on a total revision of
+          the Constitution).
+        basis: Bundesgesetz über die politischen Rechte (BPR), art. 19
+        url: https://www.fedlex.admin.ch/eli/cc/1978/688_688_688/de
+        checked: fedlex (consolidated 23 October 2022), read 29 Oct 2026
+      - topic: By-elections
+        text: >-
+          A member who leaves is replaced by the first substitute on the same list; only when no
+          one can take the seat is a supplementary election (Ergänzungswahl) held.
+        basis: BPR, arts. 55-56
+        url: https://www.fedlex.admin.ch/eli/cc/1978/688_688_688/de
+        checked: fedlex (consolidated 23 October 2022), read 29 Oct 2026
+
+  pl:
+    chamber: Sejm and Senat
+    last:
+      - name: Sejm and Senate elections
+        date: "2023-10-15"
+        results_url: https://wybory.gov.pl/sejmsenat2023/
+        results_label: Państwowa Komisja Wyborcza, official results
+        checked: Państwowa Komisja Wyborcza's 2023 results site, read 29 Oct 2026
+      - name: First sitting of the 10th-term Sejm (start of the term)
+        date: "2023-11-13"
+        checked: the Sejm's API (term 10 "from"), read 29 Oct 2026
+    next:
+      kind: window
+      name: Next Sejm and Senate elections
+      from: "2027-10-14"
+      to: "2027-11-12"
+      text: >-
+        On a non-working day in the 30 days before four years have passed since the term began
+        (13 November 2023), ordered by the President no later than 90 days before that. The Sejm
+        can shorten its term (two-thirds of all members), and the President can in the cases the
+        Constitution sets.
+      checked: Constitution art. 98 (Dz.U. 1997 nr 78 poz. 483, the Sejm's ELI API), read 29 Oct 2026
+    rules:
+      - topic: Term
+        text: >-
+          The Sejm and Senate are elected for four years, from the day the Sejm first sits until
+          the day before the next Sejm first sits.
+        basis: Konstytucja, art. 98(1)
+        url: https://api.sejm.gov.pl/eli/acts/DU/1997/483/text.pdf
+        checked: the Sejm's ELI API (text as published in 1997), read 29 Oct 2026
+      - topic: Polling day
+        text: >-
+          The President orders the elections no later than 90 days before four years from the
+          start of the term, on a non-working day in the 30 days before that anniversary.
+        basis: Konstytucja, art. 98(2)
+        url: https://api.sejm.gov.pl/eli/acts/DU/1997/483/text.pdf
+        checked: the Sejm's ELI API (text as published in 1997), read 29 Oct 2026
+      - topic: Early election
+        text: >-
+          The Sejm can shorten its term by a two-thirds majority of all members, or the President
+          can in the cases the Constitution sets; the elections are then held within 45 days.
+        basis: Konstytucja, art. 98(3)-(5)
+        url: https://api.sejm.gov.pl/eli/acts/DU/1997/483/text.pdf
+        checked: the Sejm's ELI API (text as published in 1997), read 29 Oct 2026
+      - topic: By-elections
+        text: >-
+          Senate seats (single-member) are filled by a by-election (wybory uzupełniające); a vacant
+          Sejm seat goes to the next candidate on the same list.
+        basis: Kodeks wyborczy (consolidated text Dz.U. 2026 poz. 1261)
+        url: https://api.sejm.gov.pl/eli/acts/DU/2026/1261
+        tbc: the Electoral Code's articles not yet read (its text is a PDF not yet parsed)
+
+  sk:
+    chamber: Národná rada
+    last:
+      - name: Národná rada election (early, after the term was shortened)
+        date: "2023-09-30"
+        results_url: https://volby.statistics.sk/nrsr/nrsr2023/sk/
+        results_label: Statistical Office, official results
+        checked: Statistical Office's NR SR 2023 site (Speaker's decision 204/2023 Z. z.), read 29 Oct 2026
+    next:
+      kind: due
+      name: Next Národná rada election
+      by: autumn 2027
+      text: >-
+        Members are elected for four years, so the next ordinary election falls by autumn 2027;
+        the Speaker calls it. The term can be shortened by a resolution of three-fifths of all
+        members, or the President can dissolve the Národná rada in the cases the Constitution sets.
+      checked: Constitution arts. 73, 84(4), 89(2) and 102(1)(e) on slov-lex (version of 1 November 2025), read 29 Oct 2026
+    rules:
+      - topic: Term
+        text: The Národná rada has 150 members elected for four years.
+        basis: Ústava, art. 73(1)
+        url: https://www.slov-lex.sk/ezbierka/pravne-predpisy/SK/ZZ/1992/460/
+        checked: slov-lex (version of 1 November 2025), read 29 Oct 2026
+      - topic: Early election
+        text: >-
+          The current term can be shortened by a resolution (proposed by at least a fifth of
+          members, passed by three-fifths of all) that sets when the election is called and held.
+        basis: Ústava, arts. 73(3) and 84(4)
+        url: https://www.slov-lex.sk/ezbierka/pravne-predpisy/SK/ZZ/1992/460/
+        checked: slov-lex (version of 1 November 2025), read 29 Oct 2026
+      - topic: Calling the election
+        text: The Speaker of the Národná rada calls the election.
+        basis: Ústava, art. 89(2)(d)
+        url: https://www.slov-lex.sk/ezbierka/pravne-predpisy/SK/ZZ/1992/460/
+        checked: slov-lex (version of 1 November 2025), read 29 Oct 2026
+      - topic: By-elections
+        text: None; a vacant seat goes to the substitute (náhradník) on the same list.
+        basis: Act 180/2014 Z. z.
+        tbc: not yet read in slov-lex
+
+  hr:
+    chamber: Hrvatski sabor
+    last:
+      - name: Parliamentary election (early)
+        date: "2024-04-17"
+        results_url: https://www.izbori.hr/site/
+        results_label: State Electoral Commission (DIP)
+        tbc: the date was not found on DIP's pages read so far
+    next:
+      kind: due
+      name: Next parliamentary election
+      by: mid-2028
+      text: >-
+        Members are elected for four years; the election must be held no later than 60 days
+        after the mandate ends (or after a dissolution), so the next ordinary election falls by
+        about mid-2028.
+      tbc: the day the current Sabor was constituted (May 2024) was not read in an official source
+    rules:
+      - topic: Term
+        text: Members are elected for four years.
+        basis: Ustav, art. 73
+        url: https://www.zakon.hr/z/94/Ustav-Republike-Hrvatske
+        checked: zakon.hr, read 29 Oct 2026
+      - topic: Timing
+        text: >-
+          Elections are held no later than 60 days after the mandate expires or the Sabor is
+          dissolved; the new Sabor first meets no later than 20 days after the election.
+        basis: Ustav, art. 74
+        url: https://www.zakon.hr/z/94/Ustav-Republike-Hrvatske
+        checked: zakon.hr, read 29 Oct 2026
+      - topic: By-elections
+        text: None; a vacant seat goes to the deputy (zamjenik) from the same list.
+        basis: Zakon o izborima zastupnika u Hrvatski sabor
+        tbc: not yet read in an official text
+
+  hu:
+    chamber: Országgyűlés
+    last:
+      - name: General election
+        month: April 2026
+        results_url: https://vtr.valasztas.hu/ogy2026
+        results_label: National Election Office (link only; valasztas.hu disallows crawling)
+        tbc: the date was not read in an official source (njt.hu reset our connection, parlament.hu challenged us, valasztas.hu disallows crawling)
+    next:
+      kind: due
+      name: Next general election
+      by: April-May 2030
+      text: >-
+        The general election is held in April or May of the fourth year after the last one,
+        unless the Országgyűlés dissolves itself or is dissolved.
+      tbc: Fundamental Law art. 2(3) not read (njt.hu reset our connection)
+    rules:
+      - topic: Polling period
+        text: The general election is held in April or May of the fourth year after the previous general election (except after a dissolution).
+        basis: Alaptörvény, art. 2(3)
+        url: https://njt.hu/jogszabaly/2011-4301-02-00
+        tbc: njt.hu reset our connection
+      - topic: By-elections
+        text: A vacant single-member constituency (OEVK) seat is filled by a by-election; a list seat by the next candidate.
+        basis: Act CCIII of 2011 and Act XXXVI of 2013
+        tbc: not yet read in an official text
