@@ -321,6 +321,9 @@ def page_html(conn, name, today):
 
 
 def write(site_dir, code, name, conn, today):
+    if code == "ie":                             # 29 October 2026: Ireland's own (src/ie_elections_page.py)
+        from src import ie_elections_page
+        return ie_elections_page.write(site_dir, code, name, conn, today)
     from src import brand, home_page
     path = os.path.join(site_dir, code, "elections.html")
     if os.path.exists(path):

@@ -2346,6 +2346,7 @@ TABLES = (
     "ie_speeches",
     "ie_testimony",
     "ie_windows",
+    "ie_elections",           # the Elections page (29 October 2026, tools/ie_elections.py)
     "ie_schedule",
     "ie_schedule_days",
     # Austria's Parliament (tools/at_rollcalls.py), created by
