@@ -569,6 +569,10 @@ FEEDS = [
     # MEASURED which re-stamp: Bern's two daily exports, Vaud's pending lists,
     # Ticino's order of the day and Geneva's searches are re-read whole every
     # run, recess included, so both tables move every week.
+    # Results by canton (29 October 2026, tools/pull_ch_seat_results.py): each
+    # file read is re-stamped every run the step completes, so this watches
+    # the step; the results themselves are a past election's (EXEMPT).
+    ("ch_seat_events", "last_seen", 7, 7, "Results by canton: the BFS's election files read (Switzerland weekly)"),
     ("ch_canton_acts", "last_seen", 7, 4, "Cantonal parliaments' business: Zürich, Bern, Geneva, Vaud, Ticino (Switzerland weekly)"),
     ("ch_canton_divisions", "last_seen", 7, 4, "Grosser Rat Bern votes with tallies (Switzerland weekly)"),
     # Belgium (9 October 2026). MEASURED which re-stamp: both member lists and
@@ -1275,6 +1279,12 @@ AWAITING_FIRST_RUN.update({
 # is exactly how EU weekly stayed off the failure alert from the day it
 # was written, and how Member profiles was missing from this file.
 EXEMPT = {
+    # 29 October 2026: the BFS's Nationalrat and Ständerat results by canton,
+    # read once per election; ch_seat_events, re-stamped weekly, is watched.
+    "ch_seat_parties": "the BFS's Nationalrat seats and party strength by canton, 1991-2023, read once per election "
+                       "(tools/pull_ch_seat_results.py); quiet between elections",
+    "ch_seat_results": "the BFS's 2023 Nationalrat members elected and Ständerat candidates by canton, read with "
+                       "ch_seat_parties; quiet between elections",
     # 29 October 2026: the TSE's results by state, re-read only until an
     # election's results settle; br_seat_events, re-stamped weekly, is watched.
     "br_seat_results": "the TSE's results by state and candidate, read once per election "

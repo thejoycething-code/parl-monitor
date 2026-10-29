@@ -142,6 +142,9 @@ python3 tools/pull_us_seat_results.py --if-empty || echo "US district results no
 # Brazil's state results (29 October 2026): the Brazil weekly keeps them; until the store
 # first has them, read them here (three years of TSE files, about 1.5 GB, some five minutes).
 python3 tools/pull_br_seat_results.py --if-empty || echo "Brazil state results not pulled; no Constituencies pages yet"
+# Switzerland's canton results (29 October 2026): the Switzerland weekly keeps them; until the store
+# first has them, read them here (five BFS files, about 105 MB, a minute).
+python3 tools/pull_ch_seat_results.py --if-empty || echo "Switzerland canton results not pulled; no Constituencies pages yet"
 python3 tools/make_country_tracker.py --no-snapshot || exit 1
 # Germany's, the US's, Ireland's and Australia's pages too, from their data
 # adapter (src/older_vote_pages.py) (23 October 2026: Chris, 'Move them onto the shared template'); their own tools are gone.

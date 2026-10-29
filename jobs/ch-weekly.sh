@@ -191,6 +191,17 @@ python3 tools/country_briefs.py --cc ch \
 # failure is a [gap] line and never costs the store.
 python3 tools/country_debate_packs.py --cc ch \
   || echo "  [gap] debate packs failed for ch; last week's packs stand"
+# Results by canton (tools/pull_ch_seat_results.py, 29 October 2026) for the
+# Constituencies page and its canton pages (src/ch_constituencies.py): the
+# BFS's election files on dam-api.bfs.admin.ch, 2.5 s apart, robots.txt asked
+# at run time. Each file is a past election's and is read once (about 105 MB
+# and a minute the first time), then only re-stamped. A refused or unreadable
+# file is a [gap] that keeps what is stored (exit 3); never the run's.
+r=0
+python3 tools/pull_ch_seat_results.py || r=$?
+if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+  echo "  [gap] ch-seat-results exited $r; the Constituencies pages show the last read"
+fi
 # The archive before the store: a store that cites payloads the archive
 # lacks is the worse of the two failures. Both merge, never clobber.
 python3 tools/raw_state.py --push

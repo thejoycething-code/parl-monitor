@@ -2509,6 +2509,10 @@ TABLES = (
     "br_election_results",
     "ie_rulings",                 # tools/country_courts.py (parity package 6)
     "ch_rulings",                 # tools/country_courts.py (parity package 6)
+    # The Constituencies page (tools/pull_ch_seat_results.py, 29 October 2026), src/ch_store.py.
+    "ch_seat_parties",
+    "ch_seat_results",
+    "ch_seat_events",
     "hr_rulings",                 # tools/country_courts.py (parity package 6)
     "sk_rulings",                 # tools/country_courts.py (parity package 6)
     "hu_rulings",                 # tools/country_courts.py (parity package 6)
