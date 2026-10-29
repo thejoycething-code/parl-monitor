@@ -59,6 +59,16 @@ change only at a review, so re-run by hand when one lands).
                        'Piemonte 1 - U03', x, y: label point}
                        (29 October 2026, the Italy edition's Constituencies page).
 
+    python3 tools/fetch_boundaries.py --ch [--ch-zip swissboundaries3d_2026-01_2056_5728.shp.zip]
+
+  ch-cantons.geojson   swisstopo, swissBOUNDARIES3D 2026-01, the KANTONSGEBIET
+                       layer (the 26 cantons), data.geo.admin.ch/
+                       ch.swisstopo.swissboundaries3d/swissboundaries3d_2026-01/
+                       swissboundaries3d_2026-01_2056_5728.shp.zip, free
+                       geodata (OGD: open use, source to be named: "© swisstopo"),
+                       {cd: the two-letter canton, n, x, y: label point}
+                       (29 October 2026, the Switzerland edition's Constituencies page).
+
 ONS Open Geography is Open Government Licence; the map credits both. Shapes
 are the ONS's own generalised versions, coordinates rounded to 4 places
 (about 10 m), which keeps the five files under 2 MB together.
@@ -135,6 +145,21 @@ Mercator below (Snyder 1987, the USGS series; well under a metre off over
 Italy, which spans zones 32 to 34 but is drawn in 32 as ISTAT does).
 www.istat.it/robots.txt has no rules. The collegi date from the 2020 redraw
 (Legislative Decree 177/2020) and change only at a new one.
+
+SWITZERLAND (--ch). swisstopo's swissBOUNDARIES3D zip (36 MB, five layers;
+the canton layer's .shp is 6 MB of PolygonZ, read by the same reader, which
+skips the heights) is in LV95 (EPSG:2056, CH1903+ on the Bessel ellipsoid,
+oblique Mercator), already metres: it is simplified there, topology-aware,
+at CH_TOLERANCE, and only then turned into WGS84 longitude and latitude with
+swisstopo's published approximate formulas ("Approximate formulas for the
+transformation between Swiss projection coordinates and WGS84", accurate to
+about a metre: far finer than the 4-decimal rounding of the map, so no
+projection library). One record per canton (KANTONSNUM, the BFS number
+1-26, as the election files key them). data.geo.admin.ch's robots.txt is a
+404 (no rules). The Nationalrat's constituencies are the cantons, so these
+26 shapes change only if a canton's border does (Moutier moved from Bern to
+Jura on 1 January 2026: the 2026 edition has it in Jura, the 2023 election
+had it in Bern).
 """
 
 from __future__ import annotations
@@ -929,7 +954,98 @@ def main_it(zip_path=None):
     return 0
 
 
+# -- Switzerland: swisstopo's swissBOUNDARIES3D canton layer, in LV95 metres ----
+
+CH_ZIP = ("https://data.geo.admin.ch/ch.swisstopo.swissboundaries3d/swissboundaries3d_2026-01/"
+          "swissboundaries3d_2026-01_2056_5728.shp.zip")
+CH_LAYER = "KANTONSGEBIET"
+CH_TOLERANCE = 180.0         # metres, Douglas-Peucker, per shared arc: Basel-Stadt and Zug still read
+CH_MIN_AREA = 1.5e5          # m2: smaller exclaves go (never a canton's largest ring)
+# the BFS canton numbers (the election files' kanton_nummer) -> the two-letter abbreviation
+CH_CANTONS = ("ZH", "BE", "LU", "UR", "SZ", "OW", "NW", "GL", "ZG", "FR", "SO", "BS", "BL", "SH", "AR", "AI",
+              "SG", "GR", "AG", "TG", "TI", "VD", "VS", "NE", "GE", "JU")
+
+
+def lv95_to_wgs84(e, n):
+    """(lon, lat) from LV95 (E, N) metres: swisstopo's approximate formulas (about 1 m)."""
+    y, x = (e - 2600000.0) / 1e6, (n - 1200000.0) / 1e6
+    lam = 2.6779094 + 4.728982 * y + 0.791484 * y * x + 0.1306 * y * x * x - 0.0436 * y ** 3
+    phi = 16.9023892 + 3.238272 * x - 0.270978 * y * y - 0.002528 * x * x - 0.0447 * y * y * x - 0.0140 * x ** 3
+    return lam * 100.0 / 36.0, phi * 100.0 / 36.0
+
+
+def ch_features(dbf, shp, tol=CH_TOLERANCE, min_area=CH_MIN_AREA, places=CA_PLACES):
+    """GeoJSON features {cd: 'ZH', n: 'Zürich', x, y} from the canton layer (bytes)."""
+    attrs = read_dbf(dbf)
+    simple = topo_simplify(read_shp(shp), tol)
+
+    def lonlat(ring):
+        out = []
+        for x, y in ring:
+            lon, lat = lv95_to_wgs84(x, y)
+            p = [round(lon, places), round(lat, places)]
+            if not out or p != out[-1]:
+                out.append(p)
+        if out and out[0] != out[-1]:
+            out.append(out[0])
+        return out
+    feats = []
+    for rec, rings in zip(attrs, simple):
+        num = int(rec.get("KANTONSNUM") or 0)
+        polys, main = polygons(rings, min_area)
+        if not polys or not 1 <= num <= len(CH_CANTONS):
+            continue
+        lx, ly = lv95_to_wgs84(*label_point(main))
+        coords = [[lonlat(r) for r in poly] for poly in polys]
+        coords = [[r for r in poly if len(r) >= 4] for poly in coords]
+        coords = [poly for poly in coords if poly]
+        feats.append({"type": "Feature",
+                      "properties": {"cd": CH_CANTONS[num - 1], "n": (rec.get("NAME") or "").strip(),
+                                     "x": round(lx, places), "y": round(ly, places)},
+                      "geometry": {"type": "MultiPolygon", "coordinates": coords} if len(coords) > 1
+                      else {"type": "Polygon", "coordinates": coords[0]}})
+    feats.sort(key=lambda f: CH_CANTONS.index(f["properties"]["cd"]))
+    return feats
+
+
+def ch_from_zip(raw, layer=CH_LAYER):
+    """The .dbf and .shp of one layer of the swissBOUNDARIES3D zip (it holds five)."""
+    with zipfile.ZipFile(io.BytesIO(raw)) as z:
+        names = [n for n in z.namelist() if layer in n.upper()]
+
+        def part(ext):
+            hit = [n for n in names if n.lower().endswith(ext)]
+            return z.read(hit[0]) if hit else b""
+        return part(".dbf"), part(".shp")
+
+
+def main_ch(zip_path=None):
+    """Run by hand from the Mac Mini (or with --ch-zip, offline): one request,
+    robots.txt asked first (src/robots_guard.probe_refusal)."""
+    os.makedirs(OUT, exist_ok=True)
+    if zip_path:
+        with open(zip_path, "rb") as handle:
+            raw = handle.read()
+    else:
+        sys.path.insert(0, ROOT)
+        from src import robots_guard
+        why = robots_guard.probe_refusal(CH_ZIP, "ch-boundaries")
+        if why:
+            print("ch boundaries: robots.txt refuses {0}: {1}".format(CH_ZIP, why))
+            return 3
+        time.sleep(2.5)
+        req = urllib.request.Request(CH_ZIP, headers={"User-Agent": CA_UA})
+        with urllib.request.urlopen(req, timeout=600) as resp:
+            raw = resp.read()
+    dbf, shp = ch_from_zip(raw)
+    write("ch-cantons", ch_features(dbf, shp))
+    return 0
+
+
 if __name__ == "__main__":
+    if "--ch" in sys.argv:
+        zp = sys.argv[sys.argv.index("--ch-zip") + 1] if "--ch-zip" in sys.argv else None
+        sys.exit(main_ch(zp))
     if "--it" in sys.argv:
         zp = sys.argv[sys.argv.index("--it-zip") + 1] if "--it-zip" in sys.argv else None
         sys.exit(main_it(zp))
