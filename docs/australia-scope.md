@@ -747,6 +747,63 @@ Still open:
    with the week ahead): groundwork, not reviewed. Add or drop Acts by their
    Register ID.
 
+## Elections page, 29 October 2026 (branch `au-elections`)
+
+`/au/elections.html`, Canada's Elections page (#513) for the federal edition,
+in the UK page's layout (`src/elections_page.py`'s CSS and script), drawn by
+`src/country_elections_page.au_page_html` and linked under Tools, before
+5CA, wherever the file exists. Chris approved the build on 29 October 2026.
+
+**Collector** `tools/pull_au_elections.py` (logic in `src/au_elections.py`),
+an Australia weekly step after the week ahead, 2.5 s apart per host, through
+`src/robots_guard`:
+
+| Source | What | Table |
+|---|---|---|
+| results.aec.gov.au/ (the Tally Room's index; robots.txt disallows only some polling-place pages) | 9 federal elections 2001-2025 and 25 House by-elections 2005-2026, each with its AEC event ID | `au_elections` |
+| handbookapi.aph.gov.au/api/parliaments | each general election's polling day (DateElection) | `au_elections.poll_date` |
+| handbookapi.aph.gov.au/api/recordsofservice, ROSTypeID 9 containing 'by-election' | each by-election's polling day: the winner's record 'Elected ... for Farrer, New South Wales at by-election 2026' and its DateStart1 (9 May 2026) | `au_elections.poll_date`, `winner` |
+| the event's downloads menu and HouseMembersElectedDownload-<event>.csv (2004-2025) | one row per division, the party that won it | `au_election_results` |
+| the by-election's division page, HouseDivisionPage-<event>-<division>.htm (2017 on) | the two-candidate-preferred votes and shares and who was elected | `au_election_results` |
+| HouseTcpByCandidateByPollingPlaceDownload-<event>.csv (2008-2015 by-elections) | who was elected, for which party (ordinary votes only, so no share kept) | `au_election_results` |
+
+Each run asks the index and the two Handbook lists (three requests); an
+event's results are read once (a final result does not move), about 70
+requests the first time, under a five-minute budget. Live, from the Mini on
+29 October 2026 into a scratch store: 34 events, 33 dated by the Handbook,
+results for 30 (1,246 rows), in 2 minutes 50 seconds.
+
+**What the AEC does not give, and how the page says so.** The Tally Room's
+pages carry no polling day, so the Handbook's are used; Lyne 2008 has no
+Handbook record and shows its year only. 2001 has no CSV downloads (its seats
+are not counted). Werriwa 2005 publishes no download at all; the downloads
+of Higgins 2009 and Lyne 2008 are their same-day twins' (Bradfield's,
+Mayo's), so their party is "not read" and the winner is the Handbook's.
+These are marked once, not asked every week.
+
+**The latest possible polling day** (`config/au_elections.yaml`, by hand; the
+rules, not a forecast): the current House's first meeting (`au_parliaments`,
+the Handbook's, read by tools/au_schedule.py) + 3 years less a day
+(Constitution s. 28) = expiry 21 July 2028; writs within 10 days (s. 32), 31
+July; nominations at most 27 days later (Commonwealth Electoral Act s. 156),
+27 August; polling at most 31 days after that and a Saturday (ss. 157-158):
+**Saturday 23 September 2028**. The same rule gives 27 September 2025 for
+the 47th Parliament, the date the AEC gave. Once the House is dissolved the
+page works from the dissolution instead. The half-Senate election is shown as
+its window (s. 13): 1 July 2027 to 30 June 2028, `senate.places_vacant` to
+move on by hand after each half-Senate election.
+
+**The page.** Coming up (the House election on or before 23 September 2028,
+step by step; the half-Senate window; a vacancy not yet called is not shown,
+the vacancy notices being on aph.gov.au, which refuses us), Recent results
+(by-elections since the last general election with TCP, runner-up and hold
+or gain against the division's winner at that general election, matched by
+division name; the 2025 seat totals), Federal elections at a glance (every
+general election's seats by party; every by-election since 2005). Results
+credited "© Commonwealth of Australia (Australian Electoral Commission)",
+CC BY 4.0. Party tags: `src/au_parties.py` (the Nick Xenophon Team counted
+as Centre Alliance, its name since April 2018).
+
 ## Government consultations and publications (gov_docs, 16 October 2026)
 
 UK parity for "government consultations and publications": the Australian
@@ -819,6 +876,54 @@ are all outside the taxonomy as it stands. As the phase 1 finding said,
 the shared taxonomy mostly misses Australian wording; the proposed
 Australian vocabulary above is the lever.
 
+## Constituencies page and seat histories, 29 October 2026 (branch `au-constituencies`)
+
+`/au/constituencies.html` (a map of the 150 House divisions with their
+members, state tabs, Party or Margin colouring, the House by party, the
+sortable table) and `/au/constituencies/<division>.html` (a page per
+division: first-preference chart since 2004, at a glance, the small map, the
+member, every result by decade, members elected), as Canada's (#514, #518),
+in `src/au_constituencies.py`, linked under Tools after Member profiles
+wherever the file exists. Chris approved the build on 29 October 2026.
+
+**Boundaries.** `data/geo/au-fed.geojson` (1.09 MB, 150 divisions) from the
+AEC's `AUS-March-2025-esri.zip` (www.aec.gov.au/Electorates/files/2025/,
+22.7 MB; robots.txt does not disallow /Electorates/files/), the boundaries of
+the 3 May 2025 election, by `tools/fetch_boundaries.py --au` in pure Python
+as Canada's: the shapefile is GDA94 degrees, simplified topology-aware at
+250 m on the sinusoidal projection (exactly invertible), islands under 2 km2
+dropped. Divisions that carry external territories (Bean: Norfolk Island;
+Lingiari: Christmas and Cocos Islands; Fenner: Jervis Bay) keep them; the
+map frames the mainland. Run by hand; downloaded once from the Mini on 29
+October 2026. **The South Australian, Tasmanian and ACT redistributions
+determined in October 2026 apply from the next general election**: not drawn;
+the index, the panel and those divisions' pages say so. Re-run with the
+AEC's next national file.
+
+**Results.** `tools/pull_au_seat_results.py` into `au_seat_results` (one row
+per candidate) and `au_seat_events` (each event read once): an Australia
+weekly step, and `--if-empty` in `jobs/deploy-tracker.sh` (as Canada's) so
+the pages appear before the next weekly. From the Tally Room's index, each
+general election 2004-2025's HouseFirstPrefsByCandidateByVoteTypeDownload
+and HouseTcpByCandidateByVoteTypeDownload (all vote types), each by-election
+from 2017's division page (its first-preference and TCP tables), and before
+2017 the TCP-by-polling-place download (who was elected and the party; its
+votes are ordinary votes only, so none kept). 2004's download leaves Elected
+blank: the TCP winner is the member elected. Werriwa 2005 publishes no
+download; Higgins 2009's and Lyne 2008's menus list only their twins' files:
+marked once. Live from the Mini into a scratch store on 29 October 2026: 30
+events read, 8,738 rows, 3 minutes; the next run read the index only.
+
+**Same-name histories (said on the pages).** A division's history is every
+result under its name, on the boundaries of each election: no notional
+results (the AEC publishes them per redistribution, not as a series), so a
+renamed division (Batman -> Cooper, 2019) starts again under its new name.
+By-elections are labelled by month where the Elections page's store
+(`au_elections`, tools/pull_au_elections.py) has the Handbook's polling day,
+else by year. Party colours and families: `src/au_parties.py` (identical in
+the Ministers and Elections branches). The pages total about 10.7 MB (the
+index 149 KB, a division page about 68 KB).
+
 ## Routes around the APH block (20 October 2026, branch `gaps-anglo`)
 
 - **The House's own calendar and business: HouseLive** (`live.reps.gov.au`,
@@ -837,3 +942,53 @@ Australian vocabulary above is the lever.
 ## The edition's secondary legislation block; questions still blocked (23 October 2026: Chris, "source the data where we are short"; branch `tier2-pq-secleg`)
 
 tools/au_monitor.py now carries the UK-style "Secondary legislation" block (`secondary_leg_blocks`). The Register's 264 instruments open for disallowance hold none on our ground (only migration), so no block this week. Questions on Notice and their answers are published only on aph.gov.au (ParlInfo included), which refuses us (403 since 21 October 2026): blocked, never worked round; no other official host republishes them. See docs/country-parity-handover.md, "Source the data where we are short".
+
+## Ministers and departments page, 29 October 2026 (branch `au-ministers`)
+
+`/au/ministers.html`, the UK's Ministers page (src/ministers_page.py) for the
+federal edition, as Canada's (#512): the same shell (`ministers_page.page_html`),
+drawn by `src/country_ministers_page.py` (`BUILDERS["au"]`), linked in the
+sidebar's Parliament & Government group wherever the file exists
+(`country_site._has`). Chris approved the build on 29 October 2026.
+
+**Collector** `tools/pull_au_ministers.py` (logic in `src/au_ministers.py`), a
+step of the Australia weekly (`jobs/au-weekly.sh`, after the week ahead). Four
+requests a run to one documented API, through `src/robots_guard` and the
+project's User-Agent, 2.5 s apart:
+
+| Request | What (measured from the Mini, 29 October 2026) | Table |
+|---|---|---|
+| handbookapi.aph.gov.au/api/ministries | 75 Ministries since 1901; the 75th, Albanese Ministry (2nd), from 13 May 2025, no end | `au_ministries` kind `ministry` |
+| /api/ministryrecords?$filter=MID eq 75 | 101 records: 23 'Cabinet Minister', 45 'Minister', 25 'Assistant Minister' and 8 named posts (Prime Minister, Treasurer ...), each with PHID, Role, Prep, Entity and its own start date; 42 people | `au_gov_posts` kind `ministry` |
+| /api/shadowministries | 48; the 48th, Taylor Shadow Ministry, from 13 February 2026 | `au_ministries` kind `shadow` |
+| /api/shadowministryrecords?$filter=SMID eq 48 | 167 records, 108 open; 53 people | `au_gov_posts` kind `shadow` |
+
+People join `au_members` by the Handbook's PHID (`au_members.phid`, kept only
+where unambiguous): 41 of the Ministry's 42 and 51 of the shadow ministry's
+53 on the 29 October laptop store. One without a match is shown under the
+Handbook's own name ('THISTLETHWAITE, the Hon. Matthew (Matt) James' ->
+Matt Thistlethwaite), unlinked, never guessed.
+
+**Rules.** Who sits in Cabinet is the 'Cabinet Minister' (or 'Shadow Cabinet
+Minister') record, plus the Prime Minister, Leader of the Opposition and their
+deputies; an assistant minister is one whose every post is an assistant
+minister's (or Assistant Treasurer). A refused or unreadable answer is a
+`[gap]` (feed `au-ministers`) that keeps the stored rows and marks nobody
+gone; exit 3, never the run's. A read shorter than half the open posts last
+listed marks nobody gone either. Data health watches `au_gov_posts` (7 days
+plus a week's grace).
+
+**Dates, as the Handbook records them (for Chris).** Every record of the 75th
+Ministry starts on or before 13 May 2025 and none has an end date, so the
+Handbook may not date a change made mid-term: the page says "as the Handbook
+records them" and a post it drops without an end date is dated by the
+weekly read ("the day our weekly read noticed"). The shadow ministry's
+records do carry mid-term dates (16 March 2026). The first read is the
+baseline, not a change.
+
+**The page.** Tabs: Cabinet (the PM and Deputy first, then by surname; every
+post, chamber and electorate, earliest start), Outer ministry, Assistant
+ministers, Recent changes (120 days), Opposition (shadow Cabinet, shadow
+ministers, shadow assistant ministers, Leader and Deputy first). Not used:
+www.aph.gov.au (403 to us), pmc.gov.au (Incapsula challenge), data.gov.au
+(robots.txt Disallow: /).

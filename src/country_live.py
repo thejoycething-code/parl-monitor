@@ -174,6 +174,19 @@ QUALIFYING = {
                     "in Canberra, before the 16:45 London read (02:45 or 03:45 there the next "
                     "morning); its exact hour is to be confirmed on the next sitting day (26 "
                     "October 2026). The Senate's record is on aph.gov.au (403): not read"},
+    # 29 October 2026 (Chris: "fill all gaps we can"): the SENATE alone, from
+    # its shorthand notes (src/br_live.py); the Câmara's speeches follow the
+    # sitting by days. Read for the PREVIOUS weekday, as Canada's Senate: the
+    # Senate sits from 14:00 or 16:00 Brasília, after the 16:45 London read.
+    "br": {"source": "Senate shorthand notes (notas taquigráficas, legis.senado.leg.br/dadosabertos)",
+           "live": False,
+           "when": "in 4-minute takes (quartos), each with its revision stage; how soon after "
+                   "the words is not yet measured",
+           "delay": "not yet measured: the Senate did not sit on 29 October 2026; 28 October's "
+                    "sitting (16:24 to 18:52 Brasília) was complete, 37 quartos all at etapa 3, "
+                    "by the next afternoon. Measure at the next sitting: read with --date during "
+                    "and after it",
+           "day": "previous"},
 }
 NOT_QUALIFYING = {
     "at": "provisional protocol speech files appear the next day or later (Nationalrat "
@@ -191,12 +204,6 @@ NOT_QUALIFYING = {
     "eu": "the EP Open Data speeches lag at least a day (19 and 20 October's there, none of "
           "21 October's by 00:47 Brussels time); the verbatim CRE pages answer an AWS WAF "
           "challenge, never worked around",
-    "br": "speeches collected (tools/br_chamber.py) from the Câmara's summaries, which follow "
-          "the sitting by days; the Senate's open data (legis.senado.leg.br/dadosabertos/"
-          "plenario/lista/discursos) lists each sitting's speeches with a summary, but carries "
-          "no publication time, and the Senate has not sat since 9 October (the election "
-          "recess, runoff 25 October): how soon a sitting's speeches appear is to be measured "
-          "on its first sitting day in November (23 October 2026)",
     # Speeches collected since 21 October 2026 (branch speeches-questions):
     "pt": "speeches collected (tools/pt_chamber.py) from the Diário da Assembleia, which "
           "follows the sitting by about three weeks (the newest on 21 October 2026 was of "
@@ -218,7 +225,8 @@ NOT_QUALIFYING = {
 COUNTRIES = tuple(QUALIFYING)
 # A qualifying country with no chamber collector, read through its own module
 # (dotted path), which offers speeches(run) like tools/<cc>_chamber.py.
-OWN_READERS = {"ie": "src.ie_live", "ca": "src.ca_live", "us": "src.us_live", "au": "src.au_live"}
+OWN_READERS = {"ie": "src.ie_live", "ca": "src.ca_live", "us": "src.us_live", "au": "src.au_live",
+               "br": "src.br_live"}
 # The live read sets words against votes through src/country5ca.py: only the
 # qualifying countries with a spec there.
 LIVE_READ = tuple(cc for cc in QUALIFYING if cc in c5.SPECS)

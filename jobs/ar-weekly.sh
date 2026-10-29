@@ -81,6 +81,11 @@ python3 tools/ar_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh
 # votes are they stored, as Senate actas are (ar_divisions/ar_votes, chamber
 # 'diputados'). Any refusal, timeout or bot page is a [gap] line and stops the
 # step for the run; it never costs the store or the edition.
+# THE COMMITTEE AGENDA (29 October 2026: Chris approved): the same step first
+# reads www.hcdn.gob.ar/comisiones/agenda/ (robots.txt first, same pacing, no
+# retry) and at most 12 meeting pages not read before, into
+# data/ar-hcdn-agenda.json; tools/country_agenda.py ar (below) adds those
+# meetings to country_agenda beside the Senate's (src/agendas/ar.py).
 if [ "${GITHUB_ACTIONS:-}" != "true" ]; then
   python3 tools/ar_hcdn_actas.py --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS" 600)" \
     || echo "  [gap] ar-hcdn-actas recorded gaps or failed; the next weekly probes once more"

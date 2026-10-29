@@ -461,6 +461,7 @@ from a source that publishes them the same day, measured on the live sources on
 | US (23 Oct 2026) | the Clerk's House Floor Proceedings, clerk.house.gov/floor/<YYYYMMDD>.xml (src/us_live.py) | kept during the sitting, each action within minutes; the record of business and movers, not the words | yes, read for the previous weekday |
 | AU (23 Oct 2026) | Votes and Proceedings proof via HouseLive, live.reps.gov.au/docs/vp/<date> (src/au_live.py) | the evening of the sitting in Canberra, before the 16:45 London read; hour to confirm on 26 Oct | yes, after the sitting; the Senate (aph.gov.au, 403) not read |
 | MX (23 Oct 2026) | none reachable | both chambers' hosts refuse the UK | no |
+| BR Senate (29 Oct 2026) | shorthand notes, legis.senado.leg.br/dadosabertos/taquigrafia/notas/sessao/<id> (and /reuniao/<id> for committees; sittings from /plenario/agenda/dia/<YYYYMMDD>.json), in 4-minute quartos with a stage (etapa) and each speaker's bloc, party and state (src/br_live.py) | **not yet measured**: 28 Oct's sitting (16:24 to 18:52 Brasília) was complete, 37 quartos all etapa 3, by the next afternoon; the Senate did not sit on 29 Oct. Measure at the next sitting | yes, read for the previous weekday; each passage carries its time and stage, and one not at etapa 3 is printed NOT YET REVISED; the Câmara (summaries days later) stays out |
 | IT, ES, HR, SK, HU, Latam | no speech collector | | no |
 
 **More countries (21 October 2026, UK-parity package 10).** Re-measured on the
