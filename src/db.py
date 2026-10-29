@@ -2243,6 +2243,7 @@ TABLES = (
     "ca_votes",
     "ca_bills",
     "ca_sittings",
+    "ca_house_calendar",     # 29 October 2026, tools/pull_ca_house_calendar.py
     "ca_speeches",
     "ca_speaker_roles",
     "ca_openparl_politicians",

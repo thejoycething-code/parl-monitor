@@ -148,6 +148,10 @@ def status(data, leg, day):
         return {"s": "off"}
     if info["listed"] and not info["pattern"]:
         return {"s": "unknown"}
+    # A pattern that holds only up to a published calendar's last day (the
+    # Canadian House, src/country_sittings_page.py); the UK's legs have none.
+    if info.get("until") and day > info["until"]:
+        return {"s": "unknown"}
     return {"s": "exp"} if w in info["pattern"] else {"s": "off"}
 
 
@@ -223,6 +227,7 @@ JS = r"""
     if ((r = find(leg, s, ['non-sitting']))) return {s:'nonsit', r:r};
     if (L.upto && s <= L.upto) return {s:'off'};
     if (L.listed && !L.pattern.length) return {s:'unknown'};
+    if (L.until && s > L.until) return {s:'unknown'};
     return {s: L.pattern.indexOf(w) >= 0 ? 'exp' : 'off'};
   }
   function sits(st){ return st.s === 'sit' || st.s === 'exp'; }

@@ -165,6 +165,16 @@ SCHEMA = (
         chars        INTEGER,
         read_at      TEXT
     )""",
+    # The House's published sitting calendar (29 October 2026; tools/
+    # pull_ca_house_calendar.py, src/ca_calendar.py): one row per day the
+    # calendar marks as a sitting, per calendar year, replaced whole on each
+    # good read of that year. The Canada edition's Sitting calendar draws
+    # these days as expected and the gaps between them as recesses.
+    """CREATE TABLE IF NOT EXISTS ca_house_calendar (
+        date         TEXT PRIMARY KEY,   -- ISO day the calendar marks 'chamber-meeting'
+        year         INTEGER NOT NULL,   -- the calendar page it came from
+        last_seen    TEXT NOT NULL      -- the read that stored it
+    )""",
     """CREATE TABLE IF NOT EXISTS ca_speeches (
         speech_id    TEXT PRIMARY KEY,   -- the Hansard Intervention id
         sitting_key  TEXT NOT NULL,
