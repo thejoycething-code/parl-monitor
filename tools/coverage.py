@@ -311,6 +311,12 @@ FEEDS = [
     # the Tally Room's index is re-stamped each run it answers, so this moves
     # weekly between elections too.
     ("au_elections", "last_seen", 7, 4, "Elections: the AEC Tally Room's federal elections and by-elections (Australia weekly)"),
+    # Australian petitions from the Hansard (tools/au_petitions.py, 29 October
+    # 2026). Every run re-stamps each day of the six-month window the listing
+    # still names; a ministerial response is written only when its House day
+    # is read (about monthly while sitting), so the speeches' month plus two.
+    ("au_petition_days", "last_seen", 7, 4, "Hansard day files read for petitions (Australia weekly)"),
+    ("au_petition_responses", "last_seen", 31, 62, "House ministerial responses to petitions (Australia weekly)"),
     # The week ahead (tools/us_schedule.py, 9 October 2026). MEASURED on the
     # live run of that day, in the election recess: us_schedule_weeks gains
     # or re-stamps a row for every week and source ASKED, 404 or not, so it

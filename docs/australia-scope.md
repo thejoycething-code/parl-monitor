@@ -996,3 +996,46 @@ ministers, Recent changes (120 days), Opposition (shadow Cabinet, shadow
 ministers, shadow assistant ministers, Leader and Deputy first). Not used:
 www.aph.gov.au (403 to us), pmc.gov.au (Incapsula challenge), data.gov.au
 (robots.txt Disallow: /).
+
+## Petitions from the Hansard, 29 October 2026 (branch `au-petitions`)
+
+Chris, 29 October 2026: "fill all gaps we can including exploring alternative
+methods". The House's e-petitions site and the Senate's petitions pages are on
+www.aph.gov.au (403, the Azure WAF): not worked around. The petitions the
+Parliament **presents** are printed in its Hansard, and the OpenAustralia
+Foundation mirrors the official Hansard XML next to the parse the divisions
+read: `data.openaustralia.org.au/origxml/<chamber>_debates/<date>.xml`. The
+parse (scrapedxml) keeps only the chair's opening sentence of the House's
+PETITIONS section; the official XML keeps every petition.
+
+**What a day gives** (measured from the Mini): the House's Petitions Committee
+presents petitions on some sitting Mondays (191 on 17 August, 82 on 14
+September, 68 on 12 October 2026), each with its number (`EN10389`; titled by
+number or by subject), its own words and "from 1,064 citizens (Petition No.
+EN10389)"; the same Mondays it presents the ministers' responses (41 on 12
+October), each a letter with its subject and minister, 39 of the 41 citing the
+petition number they answer. The Senate's PETITIONS section lists petitions
+lodged with the Clerk ("by Senator McKenzie (from 1,969 citizens)") and any a
+senator tables by leave as non-conforming ("with more than 10,500
+signatures"). The principal petitioner's name is never stored.
+
+**Collector** `tools/au_petitions.py` (parser `src/au_petitions.py`), a step of
+the Australia weekly after the debates. Sitting days are the scrapedxml
+listing's; a day fetched by `tools/au_rollcalls.py` in the same run is read
+from today's archive, and only a day with a PETITIONS heading costs an origxml
+fetch (1-2 MB, unarchived, 2.5 s apart); the backfill reads origxml directly.
+Only the last six months are read (older petitions are on no page and in no
+edition). An empty origxml body (its non-sitting-day trap) is a gap.
+
+**Stored** as `country_petitions` rows (cc `au`, source `hr` / `sen`, the shared
+shape and classification with the Australian edition's taxonomies), the
+responses in `au_petition_responses`, the days in `au_petition_days`. A House
+petition whose number a response cites says so in its status.
+
+**Shown** on `/au/petitions.html` (the shared page, `src/country_pages.py`, six
+months, with a note on what is not collected) and in the edition's
+"Petitions presented" block (the week's, else 30 days', and the responses on
+our ground). **Not collected:** petitions still open for signature, their
+running counts and closing dates, and anything else on aph.gov.au.
+
+First scratch read (Mini, 29 October 2026, a fresh store): see the PR.

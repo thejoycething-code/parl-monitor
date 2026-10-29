@@ -55,6 +55,7 @@ export SLACK_DM_USER_ID="${SLACK_DM_USER_ID:-U05LJP0BT61}"
 if [ "${AU_RECLASSIFY:-}" = "true" ]; then
   python3 tools/au_rollcalls.py --reclassify
   python3 tools/au_states.py --reclassify || echo "  [gap] the states reclassify failed"
+  python3 tools/au_petitions.py --reclassify || echo "  [gap] the petitions reclassify failed"
 fi
 rc=0
 # The collector's budget is what the job's limit leaves after the publish and
@@ -122,6 +123,19 @@ python3 tools/pull_au_elections.py --budget-seconds 300 || r=$?
 if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
   echo "  [gap] au-elections exited $r; the Elections page shows the last read"
 fi
+
+# Petitions (tools/au_petitions.py, src/au_petitions.py, 29 October 2026):
+# aph.gov.au's e-petitions refuse us, so the petitions the House presents
+# and the Senate receives are read from the official Hansard XML that
+# OpenAustralia mirrors (origxml), into country_petitions (cc au) for the
+# edition's Petitions block and the shared petitions page, with the House's
+# ministerial responses. After the collector: a day file it fetched this run
+# is read from today's archive (no second download) and only a day with a
+# PETITIONS heading costs an origxml fetch. Newest first, at most five
+# minutes; the 48th Parliament's backfill drains over a few runs. A failure
+# is a gap, never the run's.
+python3 tools/au_petitions.py --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS" 780)" \
+  || echo "  [gap] au-petitions exited non-zero; unread days wait for next week"
 
 # The states and territories (tools/au_states.py, docs/australia-states-scope.md,
 # 13 October 2026): each state's bills with their stage, Acts, and divisions
