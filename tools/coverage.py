@@ -743,6 +743,10 @@ FEEDS = [
     # Every request of the current period is re-listed and re-stamped every
     # run (tools/pe_questions.py, 20 October 2026).
     ("pe_questions", "last_seen", 7, 4, "Written requests for information, both chambers (Peru weekly)"),
+    # The Latam edition's ministers (29 October 2026, tools/pull_latam_ministers.py):
+    # Peru's from the Peru weekly, Uruguay's from the Uruguay weekly, every
+    # listed post re-stamped each read; a week's grace, as Canada's ministers.
+    ("latam_gov_posts", "last_seen", 7, 7, "Peru's and Uruguay's ministers, gob.pe and gub.uy (Peru and Uruguay weeklies)"),
     # Ecuador (9 October 2026). MEASURED which re-stamp: the register and the
     # roster are re-read whole every run, and the vote list is re-read from
     # the last stored vote's date less a fortnight, so the latest votes are

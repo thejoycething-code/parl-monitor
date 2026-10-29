@@ -73,6 +73,12 @@ linked. Photos: the member photos the profiles use (src/member_photos.py,
 Wikimedia Commons), else initials. Names link to the member's profile page
 where the edition has one.
 
+LATIN AMERICA (src/latam_ministers.py, tools/pull_latam_ministers.py, the
+Peru and Uruguay weeklies; 29 October 2026, Chris: "fill all gaps we can"):
+a tab per member country, Peru's Council of Ministers (gob.pe: start date
+and appointing resolution) and Uruguay's ministers and undersecretaries
+(gub.uy) first; each other member says why it is not collected.
+
     write(site_dir, code, name, conn, labels, today) -> [paths]
 """
 
@@ -736,6 +742,14 @@ BUILDERS = {"ca": ca_sections, "au": au_sections}
 BUILDERS["ie"] = ie_sections         # 29 October 2026
 BUILDERS["us"] = us_sections         # 29 October 2026 (src/us_ministers.py)
 BUILDERS["br"] = br_sections         # 29 October 2026
+
+
+def latam_sections(conn, code, today):
+    from src import latam_ministers                  # Peru and Uruguay, a tab per member
+    return latam_ministers.sections(conn, code, today, RECENT_DAYS)
+
+
+BUILDERS["latam"] = latam_sections   # 29 October 2026 (src/latam_ministers.py)
 
 
 def write(site_dir, code, name, conn, labels, today):

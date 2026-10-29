@@ -57,6 +57,16 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/pq_answers.py --cc uy --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
     || [ $? -eq 3 ] || echo "  [gap] uy-pq-answers failed; last week's answers stand"
 fi
+# Ministers (29 October 2026, tools/pull_latam_ministers.py) for the Latam
+# edition's Ministers page (src/country_ministers_page.py): each ministry's Estructura del Organismo on gub.uy (14 requests), at least
+# 3 s apart through src/robots_guard. Name, post, start date and appointing
+# instrument only. A refused or unreadable page is a [gap] that keeps the
+# stored rows (exit 3); never the run's.
+r=0
+python3 tools/pull_latam_ministers.py --country uy || r=$?
+if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+  echo "  [gap] latam-ministers (uy) exited $r; the Ministers page shows the last read"
+fi
 # Secondary legislation (tools/secondary_leg_step.sh, src/secondary_leg.py,
 # 20 October 2026): the Executive's decrees from IMPO's decrees base
 # (src/secondary_leg_sources/uy.py), walked at IMPO's Crawl-delay of ten
