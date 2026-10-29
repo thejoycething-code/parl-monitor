@@ -705,6 +705,10 @@ FEEDS = [
     # year read is re-stamped every run the step completes, so this watches
     # the step; the results themselves are quiet between elections (EXEMPT).
     ("br_seat_events", "last_seen", 7, 7, "Results by state: the TSE's files read (Brazil weekly)"),
+    # Results by circonscription (29 October 2026, tools/pull_fr_seat_results.py):
+    # each year read is re-stamped every run the step completes, so this
+    # watches the step; the results themselves are final (EXEMPT).
+    ("fr_seat_events", "last_seen", 7, 7, "Results by circonscription: the Ministry's files read (France weekly)"),
     # Chile (9 October 2026). MEASURED which re-stamp: the deputy and senator
     # lists are re-read whole every run, and so are the bills introduced this
     # year and last, so members and bills move every week, district week
@@ -1275,6 +1279,13 @@ AWAITING_FIRST_RUN.update({
 # is exactly how EU weekly stayed off the failure alert from the day it
 # was written, and how Member profiles was missing from this file.
 EXEMPT = {
+    # 29 October 2026: the Ministère de l'Intérieur's final results by
+    # circonscription, read once per election; fr_seat_events, re-stamped
+    # weekly, is watched.
+    "fr_seat_results": "the Ministry's results by circonscription and candidate, 2017-2024, read once per election "
+                       "(tools/pull_fr_seat_results.py); final, quiet between elections",
+    "fr_seat_totals": "the Ministry's registered, voters and votes cast by circonscription, read with "
+                      "fr_seat_results; quiet between elections",
     # 29 October 2026: the TSE's results by state, re-read only until an
     # election's results settle; br_seat_events, re-stamped weekly, is watched.
     "br_seat_results": "the TSE's results by state and candidate, read once per election "
