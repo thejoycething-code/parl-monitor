@@ -819,25 +819,6 @@ are all outside the taxonomy as it stands. As the phase 1 finding said,
 the shared taxonomy mostly misses Australian wording; the proposed
 Australian vocabulary above is the lever.
 
-## Routes around the APH block (20 October 2026, branch `gaps-anglo`)
-
-- **The House's own calendar and business: HouseLive** (`live.reps.gov.au`,
-  robots.txt a 404): the year's sitting days into `au_sitting_days`
-  (`houselive-calendar`), the Daily Program and Notice Paper into
-  `au_house_business` (`src/au_houselive.py`), read by
-  `tools/au_schedule.py` and mapped into `country_agenda` by
-  `src/agendas/au.py`. The Senate has no equivalent: its days remain the
-  disallowance clocks'.
-- **Amendments moved on another day**: joined by bill ID and the named
-  mover (`src/amendtext_au.py`): 62 of 385.
-- Not found anywhere else: the registers of interests, Questions on Notice,
-  the Senate Disallowance Alert, the Senate Notice Paper. Details:
-  docs/country-parity-handover.md, last section.
-
-## The edition's secondary legislation block; questions still blocked (23 October 2026: Chris, "source the data where we are short"; branch `tier2-pq-secleg`)
-
-tools/au_monitor.py now carries the UK-style "Secondary legislation" block (`secondary_leg_blocks`). The Register's 264 instruments open for disallowance hold none on our ground (only migration), so no block this week. Questions on Notice and their answers are published only on aph.gov.au (ParlInfo included), which refuses us (403 since 21 October 2026): blocked, never worked round; no other official host republishes them. See docs/country-parity-handover.md, "Source the data where we are short".
-
 ## Constituencies page and seat histories, 29 October 2026 (branch `au-constituencies`)
 
 `/au/constituencies.html` (a map of the 150 House divisions with their
@@ -885,3 +866,22 @@ By-elections are labelled by month where the Elections page's store
 else by year. Party colours and families: `src/au_parties.py` (identical in
 the Ministers and Elections branches). The pages total about 10.7 MB (the
 index 149 KB, a division page about 68 KB).
+
+## Routes around the APH block (20 October 2026, branch `gaps-anglo`)
+
+- **The House's own calendar and business: HouseLive** (`live.reps.gov.au`,
+  robots.txt a 404): the year's sitting days into `au_sitting_days`
+  (`houselive-calendar`), the Daily Program and Notice Paper into
+  `au_house_business` (`src/au_houselive.py`), read by
+  `tools/au_schedule.py` and mapped into `country_agenda` by
+  `src/agendas/au.py`. The Senate has no equivalent: its days remain the
+  disallowance clocks'.
+- **Amendments moved on another day**: joined by bill ID and the named
+  mover (`src/amendtext_au.py`): 62 of 385.
+- Not found anywhere else: the registers of interests, Questions on Notice,
+  the Senate Disallowance Alert, the Senate Notice Paper. Details:
+  docs/country-parity-handover.md, last section.
+
+## The edition's secondary legislation block; questions still blocked (23 October 2026: Chris, "source the data where we are short"; branch `tier2-pq-secleg`)
+
+tools/au_monitor.py now carries the UK-style "Secondary legislation" block (`secondary_leg_blocks`). The Register's 264 instruments open for disallowance hold none on our ground (only migration), so no block this week. Questions on Notice and their answers are published only on aph.gov.au (ParlInfo included), which refuses us (403 since 21 October 2026): blocked, never worked round; no other official host republishes them. See docs/country-parity-handover.md, "Source the data where we are short".
