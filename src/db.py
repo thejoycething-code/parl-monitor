@@ -2285,6 +2285,9 @@ TABLES = (
     "au_parliaments",
     # The House's business from HouseLive (tools/au_schedule.py, 20 October 2026).
     "au_house_business",
+    # The Ministry and the shadow ministry (tools/pull_au_ministers.py, 29 October 2026), same module.
+    "au_ministries",
+    "au_gov_posts",
     # Australian debates (tools/au_debates.py, 9 October 2026), same module.
     "au_speeches",
     "au_debate_days",

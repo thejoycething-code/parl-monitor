@@ -281,6 +281,12 @@ FEEDS = [
     ("au_instruments", "last_seen", 7, 4, "instruments open for disallowance (Australia week ahead)"),
     ("au_parliaments", "last_seen", 7, 4, "the Handbook's Parliaments, for a dissolution (Australia week ahead)"),
     ("au_sitting_days", "last_seen", 31, 62, "sitting days ahead, from the Register's disallowance clock (Australia week ahead)"),
+    # The Ministry and the shadow ministry (29 October 2026,
+    # tools/pull_au_ministers.py): the current one's records are re-read whole
+    # and re-stamped every run the Handbook answers, recess or not; a week's
+    # grace, as Canada's ministers.
+    ("au_gov_posts", "last_seen", 7, 7, "Ministry and shadow ministry, Parliamentary Handbook (Australia weekly)"),
+    ("au_ministries", "last_seen", 7, 7, "the Handbook's lists of Ministries and shadow ministries (Australia weekly)"),
     # Australian debates (tools/au_debates.py, 9 October 2026). Every run
     # re-stamps each day file the listing still names, so au_debate_days
     # moves weekly, recess included. A speech is written only when its day is

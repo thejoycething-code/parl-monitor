@@ -241,6 +241,44 @@ SCHEMA = (
         unresolved   INTEGER,            -- segments whose speaker resolved to no person
         last_seen    TEXT                -- re-stamped every run while the listing names it
     )""",
+    # The Ministry and the Opposition's shadow ministry (29 October 2026, the
+    # Australia "Ministers and departments" page; tools/pull_au_ministers.py,
+    # src/au_ministers.py, src/country_ministers_page.py), both from the
+    # Parliamentary Handbook API. au_ministries is every Ministry since 1901
+    # and every shadow ministry the Handbook lists; au_gov_posts the current
+    # one's records (ministryrecords / shadowministryrecords), one row per
+    # person, post and start date, keyed on the Handbook's PHID (au_members.phid
+    # where unambiguous). started/ended are the Handbook's own; a post a
+    # complete read no longer lists is gone_seen, dated by the read, as the
+    # UK's gov_posts. A refused week keeps every row as it was.
+    """CREATE TABLE IF NOT EXISTS au_ministries (
+        kind         TEXT NOT NULL,      -- 'ministry' / 'shadow'
+        mid          INTEGER NOT NULL,   -- the Handbook's MID / SMID: 75, 48
+        ordinal      TEXT,               -- '75th'
+        name         TEXT,               -- 'Albanese Ministry (2nd)', 'Taylor Shadow Ministry'
+        started      TEXT,
+        ended        TEXT,               -- NULL while it stands
+        first_seen   TEXT,
+        last_seen    TEXT,
+        PRIMARY KEY (kind, mid)
+    )""",
+    """CREATE TABLE IF NOT EXISTS au_gov_posts (
+        kind         TEXT NOT NULL,      -- 'ministry' / 'shadow'
+        mid          INTEGER NOT NULL,   -- au_ministries.mid
+        phid         TEXT NOT NULL,      -- the Handbook's PHID: 'R36'
+        title        TEXT NOT NULL,      -- Role, Prep and Entity joined: 'Minister for the Arts'
+        started      TEXT NOT NULL,      -- RDateStart, the Handbook's ('' when it gives none)
+        role         TEXT,               -- 'Minister', 'Cabinet Minister', 'Assistant Minister', ...
+        prep         TEXT,
+        entity       TEXT,               -- the portfolio, as printed
+        display_name TEXT,               -- 'BOWEN, the Hon. Christopher (Chris) Eyles'
+        chamber      TEXT,               -- 'Member' / 'Senator'
+        ended        TEXT,               -- RDateEnd, the Handbook's
+        first_seen   TEXT,
+        last_seen    TEXT,
+        gone_seen    TEXT,               -- the day a complete read no longer listed it
+        PRIMARY KEY (kind, mid, phid, title, started)
+    )""",
     "CREATE INDEX IF NOT EXISTS au_speeches_date ON au_speeches (date)",
     "CREATE INDEX IF NOT EXISTS au_votes_member ON au_votes (person_id)",
     "CREATE INDEX IF NOT EXISTS au_offices_person ON au_offices (person_id)",
@@ -248,7 +286,7 @@ SCHEMA = (
 
 TABLES = ("au_members", "au_offices", "au_bills", "au_divisions", "au_votes",
           "au_hansard_files", "au_instruments", "au_sitting_days", "au_parliaments",
-          "au_speeches", "au_debate_days", "au_house_business")
+          "au_speeches", "au_debate_days", "au_house_business", "au_ministries", "au_gov_posts")
 
 
 # The judge's score and why-line (tools/au_triage.py), added after the first

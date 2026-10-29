@@ -92,6 +92,17 @@ fi
 # when the week ahead was last read, or that it never was.
 python3 tools/au_schedule.py || echo "  [gap] au-schedule exited non-zero; Coming up shows the last read"
 
+# The Ministry and the Opposition's shadow ministry (tools/pull_au_ministers.py,
+# 29 October 2026) for the Ministers page (src/country_ministers_page.py): four
+# requests to the Parliamentary Handbook API, 2.5 s apart, through
+# src/robots_guard. A refused or unreadable answer is a [gap] that keeps the
+# stored rows and marks nobody gone (exit 3); never the run's.
+r=0
+python3 tools/pull_au_ministers.py || r=$?
+if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+  echo "  [gap] au-ministers exited $r; the Ministers page shows the last read"
+fi
+
 # Debates (tools/au_debates.py): speeches on our ground from the same day
 # files, after the collector so au_offices knows every speaker. Newest days
 # first under a 10-minute budget (the workflow allows 60 minutes in all):
