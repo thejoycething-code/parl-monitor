@@ -67,6 +67,15 @@ else
   python3 tools/latam_monitor.py --edition --dm | tee "$LOG/latam-monitor.log"
 fi
 
+# Results by electoral area for the Constituencies page
+# (tools/pull_latam_seat_results.py, 29 October 2026): Panama's circuits,
+# Uruguay's and Colombia's departments, the Dominican provinces, from
+# official open-data files, each read once and never again, through
+# src/robots_guard at each host's Crawl-delay. A refused or unreadable file
+# is a [gap] that keeps what is stored (exit 3).
+python3 tools/pull_latam_seat_results.py | tee "$LOG/latam-seat-results.log" \
+  || echo "  [gap] latam-seat-results recorded gaps or failed; the next run retries"
+
 # The raw archive before the store: a store citing payloads the archive
 # lacks is the worse failure. Both merge, never clobber.
 python3 tools/raw_state.py --push
