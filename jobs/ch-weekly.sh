@@ -112,6 +112,15 @@ fi
 # is gaps recorded. Never fatal: a failure is a [gap] line.
 python3 tools/country_courts.py ch --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
   || echo "  [gap] ch-courts recorded gaps or failed; the next run retries"
+# The committees' press releases (tools/ch_committee_releases.py, 29 October
+# 2026): committee meetings are confidential (Art. 47 ParlG), so the
+# Committees page shows each committee's published decisions. New and changed
+# releases from parlament.ch's sitemap, one request every 2.5 s, robots.txt
+# asked; the first runs drain the legislature's backfill (about 630 releases
+# found through the Wayback index, discovery only) newest first, at most ten
+# minutes a week. Exit 3 is gaps recorded. Never fatal.
+python3 tools/ch_committee_releases.py --budget-seconds "$(bash tools/collector_budget.sh 600 "$SECONDS")" \
+  || echo "  [gap] ch-committee-releases recorded gaps or failed; the next run retries"
 # Government consultations and publications (tools/gov_docs_step.sh,
 # tools/country_gov_docs.py, src/gov_docs.py, 16 October 2026): this
 # country's government consultations and publications on our ground into

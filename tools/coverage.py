@@ -1661,6 +1661,11 @@ ONCE_EVER = {
     "ca_committee_reports": "one row per committee report read; quiet until a session's "
                             "first report",
     "ca_leave": "one row per leave-to-appeal decision, written once",
+    # 29 October 2026: the Swiss committees' press releases
+    # (tools/ch_committee_releases.py), one row per release read once (again
+    # only when the sitemap's lastmod moves); quiet between sessions' meetings.
+    "ch_committee_releases": "one row per committee press release read, stored once; re-read only when "
+                             "the sitemap's lastmod moves",
     "ca_election_results": "official results, one table per general election or by-election day, read once "
                            "when Elections Canada publishes it (tools/ca_elections.py)",
     # The Constituencies page (28 October 2026, tools/pull_ca_seat_results.py):
