@@ -48,6 +48,17 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/mx_reservas.py --budget-seconds 300 \
     || echo "  [gap] mx-reservas recorded gaps or failed; the next run retries"
 fi
+# The committees (29 October 2026: Chris approved the API, "Yes";
+# tools/mx_committees.py): the committee list, each committee's meetings and,
+# every 28 days, its members, from the GraphQL API behind web.diputados.gob.mx
+# (micrositios.diputados.gob.mx:4001, robots.txt asked here). Before the Gaceta
+# walk below, whose agenda step adds the meetings ahead (src/agendas/mx.py
+# fill_from_store). One query every two seconds, five minutes at most; exit 3
+# is gaps recorded; never fatal.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/mx_committees.py --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+    || echo "  [gap] mx-committees recorded gaps or failed; the next run retries"
+fi
 # The GitHub half widened (23 October 2026: Chris, 'Try everything here now';
 # tools/mx_gaceta.py, src/agendas/mx.py): one walk of the Gaceta's day issues
 # from tomorrow back ten days for the plenary's orden del día and the

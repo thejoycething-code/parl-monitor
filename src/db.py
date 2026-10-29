@@ -2704,6 +2704,9 @@ TABLES = (
     "mx_profiles",
     "mx_questions",
     "mx_speeches",                  # tools/mx_chamber.py (29 October 2026; GitHub-side)
+    "mx_committees",                # tools/mx_committees.py (29 October 2026; GitHub-side)
+    "mx_committee_members",
+    "mx_committee_meetings",
     "mx_record_reads",
     # Mexico's 32 state congresses (tools/mxs_collect.py, 12 October 2026),
     # created by src/mxs_store.ensure_schema -- declared from day one.

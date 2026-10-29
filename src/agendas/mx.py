@@ -277,3 +277,40 @@ def fetch(client, today, days, log=print):
     future = [p["date"] for p in points if p["date"] and p["date"] >= today]
     return agenda.fetched(points, horizon=max(future) if future else None,
                           next_sitting=next_sitting, note=note, gaps=gaps)
+
+
+# --- the committees' own meetings (tools/mx_committees.py) ---------------------------
+
+def fill_from_store(conn, today, days, fetched, log=print):
+    """The committee meetings tools/mx_committees.py stored from the Chamber's
+    GraphQL API (29 October 2026, Chris approved), dated today to the window's
+    end, added to the Gaceta's points; a meeting the Gaceta's convocatorias
+    already carry (same day, the committee's name in the convocatoria's body or
+    title) is left out. No request: that step runs before this one."""
+    end = (datetime.date.fromisoformat(today) + datetime.timedelta(days=days)).isoformat()
+    try:
+        rows = conn.execute(
+            "SELECT oid, committee, name, date, time, convocatoria, orden_dia FROM mx_committee_meetings "
+            "WHERE date >= ? AND date <= ? ORDER BY date, time", (today, end)).fetchall()
+    except Exception:                                       # noqa: BLE001 - table not there yet
+        return fetched
+    have = {}
+    for p in fetched.points:
+        if p.get("kind") == "committee" and p.get("date"):
+            have.setdefault(p["date"], []).append(_fold("{0} {1}".format(p.get("body") or "", p.get("title") or "")))
+    extra = []
+    for oid, committee, name, date, hm, conv, orden_url in rows:
+        bare = re.sub(r"^comision\s+(?:de\s+|del\s+)?", "", _fold(committee or ""))
+        if bare and any(bare in t for t in have.get(date, [])):
+            continue
+        title = " ".join(x for x in (name, "({0})".format(committee) if committee else None) if x) or "Reunión"
+        extra.append(agenda.point(
+            "gql-{0}".format(oid), date, title, body=committee or "Comisión", kind="committee",
+            time=hm, url=conv or orden_url or "https://web.diputados.gob.mx/inicio/comisiones",
+            status="Convocada", text=name or None))
+    if not extra:
+        return fetched
+    log("  mx-agenda: {0} committee meeting(s) added from the committees' API".format(len(extra)))
+    pts = list(fetched.points) + extra
+    future = [p["date"] for p in pts if p.get("date") and p["date"] >= today]
+    return fetched._replace(points=pts, horizon=max(future) if future else fetched.horizon)

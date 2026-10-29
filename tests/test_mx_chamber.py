@@ -50,6 +50,13 @@ class Client:
     def allowed(self, url):
         return url not in self.refuse
 
+    def post_json(self, url, body, feed, slug, **_):
+        self.asked.append(url)
+        q = json.loads(body)["query"]
+        if "getAllComisiones" in q:
+            return {"data": {"getAllComisiones": [{"Oid": "d570e13a-5ea3-42fc-9be6-bf82acc0b638"}]}}
+        return {"data": {}}
+
 
 def store():
     conn = db.init_db(sqlite3.connect(":memory:"))
@@ -163,6 +170,44 @@ class RealPages(unittest.TestCase):
         self.assertIn("Covid-19 representa el fin de una época", alem[1]["text"])
         self.assertTrue(all(t["role"] == "chair" for t in got if t["speaker"].startswith("Laura")))
         self.assertFalse(any(t["text"].startswith("(17:") for t in got))
+
+
+class CurrentRecords(unittest.TestCase):
+    """Trimmed copies of three LXVI records of the third sample (run
+    40971710008, 29 October 2026): an evening sitting (Ve27oct2026-V), a
+    sitting with a minister's appearance (Ve28oct2026) and a comparecencia
+    before a committee (Ve29oct2026-SEP)."""
+
+    def turns(self, name):
+        return mc.speeches(mc.decode(real(name)))
+
+    def test_bold_that_closes_inside_the_name(self):
+        got = {t["speaker"]: t for t in self.turns("ve27oct2026-v") if t["role"] == "member"}
+        # '<b>La diputada Gloria Elizabeth</b> Núñez Sánchez:' is one speaker.
+        self.assertIn("Gloria Elizabeth Núñez Sánchez", got)
+        self.assertFalse(any(len(n.split()) < 3 for n in got))
+
+    def test_parties_from_the_chairs_calls_in_every_form(self):
+        got = {t["speaker"]: mc.known_party(t["called_party"]) for t in self.turns("ve27oct2026-v")
+               if t["role"] == "member"}
+        # 'Tiene la palabra la diputada Elena Segura Trejo, del Grupo Parlamentario de Morena'
+        self.assertEqual(got["Elena Edith Segura Trejo"], "Morena")
+        # 'Tiene ahora el uso de la palabra el diputado Daniel Murguía Lardizábal, de Morena'
+        self.assertEqual(got["Daniel Murguía Lardizábal"], "Morena")
+        self.assertEqual(got["Gloria Elizabeth Núñez Sánchez"], "MC")
+
+    def test_ministers_and_the_mesas_secretary_are_never_members(self):
+        for name, who in (("ve28oct2026", "Laura Itzel Castillo Juárez"),
+                          ("ve29oct2026-sep", "María Luisa Mendoza Mondragón")):
+            turns = self.turns(name)
+            mine = [t for t in turns if t["speaker"] == who]
+            self.assertTrue(mine, name)
+            self.assertTrue(all(t["role"] == "other" for t in mine), name)
+            self.assertFalse(any(t["role"] == "member" for t in turns), name)
+
+    def test_the_ve_variants_are_dated(self):
+        self.assertEqual(mc.date_of(mc.CRONICA + "Ve29oct2026-SEP.html"), "2026-10-29")
+        self.assertEqual(mc.date_of(mc.CRONICA + "Ve27oct2026-V.html"), "2026-10-27")
 
 
 class Bundle(unittest.TestCase):
@@ -279,8 +324,12 @@ class Samples(unittest.TestCase):
         self.assertIn("conyuge", kept)              # the field NAMES only, for the reader's design
         self.assertTrue(os.path.exists(os.path.join(out, "api-candidates.json")))
         # The GraphQL endpoint: robots.txt asked, the endpoint never requested.
-        self.assertNotIn("https://micrositios.diputados.gob.mx:4001/graphql", client.asked)
         self.assertTrue(any(r["slug"] == "graphql-robots" for r in index))
+        # One reply per committees query, robots.txt asked first.
+        posted = [r for r in index if r["slug"].startswith("graphql-") and r.get("query")]
+        self.assertEqual([r["slug"] for r in posted],
+                         ["graphql-committees-LXVI", "graphql-members", "graphql-meetings"])
+        self.assertIn("d570e13a-5ea3-42fc-9be6-bf82acc0b638", posted[1]["query"])
         self.assertTrue(os.path.exists(os.path.join(out, "index.json")))
 
 

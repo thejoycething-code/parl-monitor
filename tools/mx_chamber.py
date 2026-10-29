@@ -118,9 +118,9 @@ SPEAKER = re.compile(
 # The chair's call: 'Tiene la palabra la diputada María Pérez López, del Grupo
 # Parlamentario de Morena' -- the party the record gives a speaker who has none
 # in brackets.
-CALL = re.compile(r"(?i)(?:tiene|tendr[aá]|se concede|se le concede|ha pedido)\s+(?:el uso de\s+)?la\s+palabra"
-                  r"[^.;:]{0,60}?\b(?:el|la)\s+diputad[oa]\s+([^,.;]{5,80}),\s+del\s+Grupo\s+"
-                  r"Parlamentario\s+(?:de\s+|del\s+)?(?:la\s+|el\s+)?([^,.;]{2,60})")
+CALL = re.compile(r"(?i)(?:tiene|tendr[aá]|se concede|se le concede|ha pedido)\s+(?:ahora\s+|tambi[eé]n\s+)?"
+                  r"(?:el uso de\s+)?la\s+palabra[^.;:]{0,60}?\b(?:el|la)\s+diputad[oa]\s+([^,.;]{5,80}),\s+"
+                  r"(?:del\s+Grupo\s+Parlamentario\s+(?:de\s+|del\s+)?(?:la\s+|el\s+)?|de\s+|del\s+)([^,.;]{2,60})")
 NOT_PARTY = re.compile(r"(?i)desde (?:la )?curul|desde su curul|en tribuna|continúa|continua|"
                        r"interviene")
 
@@ -136,6 +136,17 @@ def _mx_gaceta():
     sys.modules[name] = mod
     spec.loader.exec_module(mod)
     return mod
+
+
+def _load_committees():
+    """tools/mx_committees.py as module 'tools_mx_committees' (its queries)."""
+    name = "tools_mx_committees"
+    if name not in sys.modules:
+        spec = importlib.util.spec_from_file_location(name, os.path.join(ROOT, "tools", "mx_committees.py"))
+        mod = importlib.util.module_from_spec(spec)
+        sys.modules[name] = mod
+        spec.loader.exec_module(mod)
+    return sys.modules[name]
 
 
 def make_client(raw_dir=None):
@@ -272,7 +283,8 @@ LEAD = re.compile(
 TIME_PAREN = re.compile(r"^\(\s*\d{1,2}:\d{2}\s*horas?\s*\)\s*")
 PARTIES = (("morena", "Morena"), ("accion nacional", "PAN"), ("revolucionario institucional", "PRI"),
            ("verde ecologista", "PVEM"), ("partido del trabajo", "PT"), ("movimiento ciudadano", "MC"),
-           ("revolucion democratica", "PRD"), ("encuentro social", "PES"))
+           ("revolucion democratica", "PRD"), ("encuentro social", "PES"),
+           ("partido verde", "PVEM"))
 PARTY_CODES = {"morena": "Morena", "pan": "PAN", "pri": "PRI", "pvem": "PVEM", "pt": "PT", "mc": "MC",
                "pmc": "MC", "prd": "PRD", "pes": "PES", "sp": "SP"}
 
@@ -323,10 +335,32 @@ def toc_of(page):
                                                 page or "") if _text(t)}
 
 
+# Any other speaker the record names by office (third sample, 29 October 2026):
+# 'La secretaria Laura Itzel Castillo Juárez:' (a minister appearing),
+# 'La secretaria María Luisa Mendoza Mondragón:' (the Mesa's secretary in a
+# comparecencia), 'El presidente:'. Never stored; it closes the turn before.
+OTHER_TURN = re.compile(
+    r"^(?:El|La)\s+(?P<office>[a-záéíóúñ]+(?:\s+(?:de|del|la|las|los|[a-záéíóúñ]+)){0,4})"
+    r"(?:\s+(?P<name>[A-ZÁÉÍÓÚÑÜ][\wÁÉÍÓÚÑÜáéíóúñü.'-]*(?:\s+(?:de\s+la\s+|de\s+los\s+|del\s+|de\s+|y\s+)?"
+    r"[A-ZÁÉÍÓÚÑÜ][\wÁÉÍÓÚÑÜáéíóúñü.'-]*){0,6}))?\s*(?:\([^)]{1,60}\))?\s*:\s*(?P<rest>.*)$", re.S)
+
+
 def _turn(par):
     """(role group, title, name, paren, words) of a paragraph that opens a turn,
-    else None: the bold lead first, then the plain-text form."""
+    else None: the bold lead first, then the plain-text form. The bold often
+    closes inside the name ('<b>La diputada Gloria Elizabeth</b> Núñez Sánchez:
+    Con su venia'; third sample), so the lead and its words are read together
+    first; a lead with no colon at all ('<b>La presidenta diputada X </b>Proceda
+    ...') is read alone."""
     if par["lead"]:
+        joined = TIME_PAREN.sub("", (par["lead"] + " " + (par["rest"] or "")).strip())
+        joined = re.sub(r"\s*\(\s*\d{1,2}:\d{2}\s*horas?\s*\)\s*", " ", joined, count=1)
+        m = SPEAKER.match(joined)
+        if m:
+            return m.group("role"), m.group("title"), m.group("name"), m.group("paren"), m.group("rest")
+        o = OTHER_TURN.match(joined)
+        if o and joined.find(":") <= 120 and not re.search(r"(?i)diputad", o.group("office") or ""):
+            return None, "other", o.group("name") or o.group("office"), None, o.group("rest")
         m = LEAD.match(par["lead"].rstrip())
         if m:
             rest = par["rest"] or ""
@@ -354,10 +388,14 @@ def speeches(page):
             title = toc.get(a)
             if not title:
                 continue
-            sm = re.match(r"(?i)^(?:diputad[oa]|senador[a]?)\s+(.+?),\s*([^,]{2,40})$", title)
-            if sm:
-                # An index entry naming a speaker and party, under the debate.
-                called.setdefault(mg.name_key(sm.group(1)), sm.group(2).strip())
+            sm = re.match(r"(?i)^(?:(?:diputad[oa]|senador[a]?)\s+)?([A-ZÁÉÍÓÚÑÜ][^,]{4,80}),\s*([^,]{2,40})$",
+                          title)
+            tail = sm.group(2).strip() if sm else ""
+            if sm and (party_of(tail) in PARTY_CODES.values() or re.fullmatch(r"[a-záéíóúñ ]{4,30}", tail)):
+                # An index entry naming a speaker ('Claudia Ruiz Massieu Salinas,
+                # PMC'; 'Merilyn Gómez Pozos, fundamentación'), under the debate.
+                if party_of(tail) in PARTY_CODES.values():
+                    called.setdefault(mg.name_key(sm.group(1)), tail)
             else:
                 debate = title[:240]
         turn = _turn(par)
@@ -367,12 +405,13 @@ def speeches(page):
             role = "chair" if role_g else ("member" if title.lower().startswith("diputad") else "other")
             cur = {"n": len(out) + 1, "speaker": name, "role": role,
                    "paren": (paren or "").strip() or None, "debate": debate,
-                   "called_party": called.get(mg.name_key(name)) if role == "member" else None,
+                   "called_party": _called(called, mg.name_key(name)) if role == "member" else None,
                    "parts": [(words or "").strip()]}
             out.append(cur)
             if role == "chair":
                 for who, party in CALL.findall(words or ""):
-                    called[mg.name_key(who)] = " ".join(party.split())
+                    if known_party(party):
+                        called[mg.name_key(who)] = known_party(party)
             continue
         if par["heading"] and not par["anchors"]:
             if not re.fullmatch(r"[-o0\s]+", par["text"]):
@@ -402,6 +441,23 @@ def _resume(turns):
             continue
         out.append(t)
     return out
+
+
+def _called(called, key):
+    """The party the chair or the index gave this speaker: the same words, or
+    the call's words all in the speaker's ('Elena Segura Trejo' called, 'Elena
+    Edith Segura Trejo' speaks), one candidate only."""
+    if key in called:
+        return called[key]
+    words = set(key.split())
+    hits = {p for k, p in called.items() if len(k.split()) >= 2 and set(k.split()) <= words}
+    return hits.pop() if len(hits) == 1 else None
+
+
+def known_party(text):
+    """party_of, but only a party the house knows (never a committee's name)."""
+    got = party_of(text)
+    return got if got in PARTY_CODES.values() else None
 
 
 def party_of(paren):
@@ -560,7 +616,7 @@ def read_sitting(run, url, date, members, parties):
                     "debate_id": cs.short_id(date, s["debate"] or ""),
                     "debate": s["debate"] or "Sesión del {0}".format(date),
                     "speaker": s["speaker"],
-                    "party": party_of(s["paren"]) or party_of(s.get("called_party")) or parties.get(key),
+                    "party": known_party(s["paren"]) or known_party(s.get("called_party")) or parties.get(key),
                     "role": "member", "person_id": key, "text": s["text"], "url": url,
                     "title_areas": title_match.areas}, match)
     if not got and len(page) > 20000:
@@ -701,6 +757,30 @@ def fetch_samples(out_dir, client, budget, log=print):
         log("mx-samples: {0} {1} ({2} characters)".format(slug, url, rec["chars"]))
         return page
 
+    def get_post(slug, query):
+        mxc = _load_committees()
+        ENDPOINT, body = mxc.ENDPOINT, mxc.body
+        if len(asked) >= SAMPLE_MAX or budget.exhausted():
+            return None
+        asked.add(ENDPOINT + "#" + slug)
+        rec = {"slug": slug, "url": ENDPOINT, "query": query, "allowed": bool(client.allowed(ENDPOINT))}
+        index.append(rec)
+        if not rec["allowed"]:
+            rec["status"] = "robots.txt refuses"
+            return None
+        try:
+            got = client.post_json(ENDPOINT, body(query), "mx-samples", slug)
+        except FetchError as exc:
+            rec["status"] = "not read: " + str(exc)[:160]
+            log("mx-samples: {0} not read ({1})".format(slug, str(exc)[:120]))
+            return None
+        name = "{0:02d}-{1}.json".format(len(index), slug)
+        with open(os.path.join(out_dir, name), "w", encoding="utf-8") as fh:
+            json.dump(got, fh, ensure_ascii=False, indent=1)
+        rec.update(status="ok", file=name)
+        log("mx-samples: {0} answered".format(slug))
+        return got
+
     pages = {slug: get(slug, url) for slug, url in SAMPLE_START}
     # The Crónica: its frames, then the index pages they link, then two of the
     # most recent sittings they list (Diario de los Debates / estenográfica).
@@ -722,21 +802,43 @@ def fetch_samples(out_dir, client, budget, log=print):
                 json.dump(cands, fh, ensure_ascii=False, indent=1)
             for slug, u in api_samples(cands):
                 get(slug, u)
-            # robots.txt's verdict on each GraphQL endpoint, asked and recorded;
-            # the endpoint itself is not requested (undocumented POST API:
-            # Chris decides whether it may be used).
             for u in cands.get("graphql") or []:
                 rec = {"slug": "graphql-robots", "url": u, "allowed": bool(client.allowed(u)),
-                       "status": "robots.txt asked only; endpoint not requested"}
+                       "status": "robots.txt asked"}
                 index.append(rec)
                 log("mx-samples: robots.txt {0} {1}".format("allows" if rec["allowed"] else "REFUSES", u))
     elif shell:
         log("mx-samples: the web shell names no main.<hash>.js bundle")
+    # One reply of each committees query (tools/mx_committees.py; Chris approved
+    # the API on 29 October 2026), robots.txt asked first, so the reader's
+    # shapes can be checked: the list, then one committee's members and meetings.
+    graphql_samples(get_post, index)
     with open(os.path.join(out_dir, "index.json"), "w", encoding="utf-8") as fh:
         json.dump(index, fh, ensure_ascii=False, indent=1)
     log("mx-samples: {0} page(s) asked, {1} read, written to {2}".format(
         len(index), sum(1 for r in index if r.get("status") == "ok"), out_dir))
     return index
+
+
+def graphql_samples(get_post, index):
+    """getAllComisiones for the first legislature that answers, then one
+    committee's getIntComision and getReunionComision (the committee the Gaceta
+    linked, d570e13a-..., else the list's first)."""
+    mxc = _load_committees()
+    first = None
+    for leg in mxc.LEGISLATURES:
+        got = get_post("graphql-committees-" + leg, mxc.Q_COMMITTEES % leg)
+        rows = ((got or {}).get("data") or {}).get("getAllComisiones") if isinstance(got, dict) else None
+        if rows:
+            oids = [r.get("Oid") for r in rows if isinstance(r, dict) and r.get("Oid")]
+            first = SAMPLE_COMMITTEE if SAMPLE_COMMITTEE in oids else (oids[0] if oids else None)
+            break
+    oid = first or SAMPLE_COMMITTEE
+    get_post("graphql-members", mxc.Q_MEMBERS % mxc._safe(oid))
+    get_post("graphql-meetings", mxc.Q_MEETINGS % mxc._safe(oid))
+
+
+SAMPLE_COMMITTEE = "d570e13a-5ea3-42fc-9be6-bf82acc0b638"
 
 
 # --- main ----------------------------------------------------------------------------
