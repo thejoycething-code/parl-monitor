@@ -24,6 +24,13 @@ The 2026 files were rewritten on 29 October 2026 and carry the second round
 of 25 October (NR_TURNO 2: the President and six governors). The 2022 and
 2018 files have the same columns, but for a few vote-count names (votes()).
 
+SUPPLEMENTARY ELECTIONS ARE NOT THE GENERAL ELECTION. A year's files also
+carry the eleições suplementares held later for an office of that cycle
+(CD_TIPO_ELEICAO 1): the 2022 files Roraima's governor on 21 June 2026
+(CD_ELEICAO 6278), the 2018 files Mato Grosso's senator on 26 April and 15
+November 2020. rows() keeps the ordinary election only (CD_TIPO_ELEICAO 2),
+so a result is always the general election's.
+
 The consulta_cand file also carries each candidate's CPF, electoral title,
 date of birth, e-mail, gender, race, marital status, education and
 occupation. NONE of that is read or stored: candidacy() keeps the name on
@@ -150,6 +157,8 @@ def rows(raw, kind, year, ufs=None):
                 raise Unreadable("{0}: not a results file (no SG_UF / NR_TURNO)".format(name))
             for values in reader:
                 row = dict(zip(head, values))
+                if (row.get("CD_TIPO_ELEICAO") or "2").strip() != "2":
+                    continue                     # an eleição suplementar, not the general election
                 if ufs and row.get("SG_UF") not in ufs:
                     continue
                 yield row
