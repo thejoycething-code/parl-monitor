@@ -2284,6 +2284,9 @@ TABLES = (
     "au_instruments",
     "au_sitting_days",
     "au_parliaments",
+    # The Constituencies page (tools/pull_au_seat_results.py, 29 October 2026), same module.
+    "au_seat_results",
+    "au_seat_events",
     # The House's business from HouseLive (tools/au_schedule.py, 20 October 2026).
     "au_house_business",
     # The Ministry and the shadow ministry (tools/pull_au_ministers.py, 29 October 2026), same module.

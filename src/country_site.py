@@ -1148,6 +1148,12 @@ def build_edition(site_dir, conn, code, today, labels, sidecar=None, snap_dir=No
     except Exception:                                       # noqa: BLE001
         traceback.print_exc()
         gaps.append("{0}: constituencies pages failed".format(code))
+    try:                                         # Australia's divisions (29 October 2026, src/au_constituencies.py)
+        from src import au_constituencies
+        files_bills += au_constituencies.write(site_dir, code, conn, today)
+    except Exception:                                       # noqa: BLE001
+        traceback.print_exc()
+        gaps.append("{0}: constituencies pages failed".format(code))
     try:
         from src import country_committees_page
         files_bills += country_committees_page.write(site_dir, code, name_of(code), conn, labels, today)

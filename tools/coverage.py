@@ -1292,6 +1292,11 @@ EXEMPT = {
     "au_house_business": "the House's Daily Program and Notice Paper, up only around a sitting "
                          "(empty in a recess); read in the same step as au_sitting_days, "
                          "which is watched",
+    # 29 October 2026: the AEC's division results, read once per event (a
+    # final result does not move), again only when the Tally Room lists a new
+    # election or by-election: quiet between elections.
+    "au_seat_results": "the AEC's division results, read once per election or by-election "
+                       "(tools/pull_au_seat_results.py); quiet between elections",
     # 13 October 2026: Belgium's regional members (tools/be_regions.py) are
     # read in the same step as ber_docs, which is watched; the member lists
     # are a side read (a failure there is a [gap] line of that step), so a

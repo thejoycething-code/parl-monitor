@@ -876,6 +876,54 @@ are all outside the taxonomy as it stands. As the phase 1 finding said,
 the shared taxonomy mostly misses Australian wording; the proposed
 Australian vocabulary above is the lever.
 
+## Constituencies page and seat histories, 29 October 2026 (branch `au-constituencies`)
+
+`/au/constituencies.html` (a map of the 150 House divisions with their
+members, state tabs, Party or Margin colouring, the House by party, the
+sortable table) and `/au/constituencies/<division>.html` (a page per
+division: first-preference chart since 2004, at a glance, the small map, the
+member, every result by decade, members elected), as Canada's (#514, #518),
+in `src/au_constituencies.py`, linked under Tools after Member profiles
+wherever the file exists. Chris approved the build on 29 October 2026.
+
+**Boundaries.** `data/geo/au-fed.geojson` (1.09 MB, 150 divisions) from the
+AEC's `AUS-March-2025-esri.zip` (www.aec.gov.au/Electorates/files/2025/,
+22.7 MB; robots.txt does not disallow /Electorates/files/), the boundaries of
+the 3 May 2025 election, by `tools/fetch_boundaries.py --au` in pure Python
+as Canada's: the shapefile is GDA94 degrees, simplified topology-aware at
+250 m on the sinusoidal projection (exactly invertible), islands under 2 km2
+dropped. Divisions that carry external territories (Bean: Norfolk Island;
+Lingiari: Christmas and Cocos Islands; Fenner: Jervis Bay) keep them; the
+map frames the mainland. Run by hand; downloaded once from the Mini on 29
+October 2026. **The South Australian, Tasmanian and ACT redistributions
+determined in October 2026 apply from the next general election**: not drawn;
+the index, the panel and those divisions' pages say so. Re-run with the
+AEC's next national file.
+
+**Results.** `tools/pull_au_seat_results.py` into `au_seat_results` (one row
+per candidate) and `au_seat_events` (each event read once): an Australia
+weekly step, and `--if-empty` in `jobs/deploy-tracker.sh` (as Canada's) so
+the pages appear before the next weekly. From the Tally Room's index, each
+general election 2004-2025's HouseFirstPrefsByCandidateByVoteTypeDownload
+and HouseTcpByCandidateByVoteTypeDownload (all vote types), each by-election
+from 2017's division page (its first-preference and TCP tables), and before
+2017 the TCP-by-polling-place download (who was elected and the party; its
+votes are ordinary votes only, so none kept). 2004's download leaves Elected
+blank: the TCP winner is the member elected. Werriwa 2005 publishes no
+download; Higgins 2009's and Lyne 2008's menus list only their twins' files:
+marked once. Live from the Mini into a scratch store on 29 October 2026: 30
+events read, 8,738 rows, 3 minutes; the next run read the index only.
+
+**Same-name histories (said on the pages).** A division's history is every
+result under its name, on the boundaries of each election: no notional
+results (the AEC publishes them per redistribution, not as a series), so a
+renamed division (Batman -> Cooper, 2019) starts again under its new name.
+By-elections are labelled by month where the Elections page's store
+(`au_elections`, tools/pull_au_elections.py) has the Handbook's polling day,
+else by year. Party colours and families: `src/au_parties.py` (identical in
+the Ministers and Elections branches). The pages total about 10.7 MB (the
+index 149 KB, a division page about 68 KB).
+
 ## Routes around the APH block (20 October 2026, branch `gaps-anglo`)
 
 - **The House's own calendar and business: HouseLive** (`live.reps.gov.au`,
