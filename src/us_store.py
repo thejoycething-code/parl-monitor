@@ -364,6 +364,66 @@ SCHEMA = (
         grants       INTEGER,            -- plenary certiorari grants found in it
         read_at      TEXT
     )""",
+    # The Constituencies pages (29 October 2026, tools/pull_us_seat_results.py,
+    # src/us_constituencies.py). Every seat is keyed on the House Clerk's
+    # statedistrict code ('FL20'; at large 'AK00'), never a name. A district
+    # number is not a place: the ground it covers changes at each
+    # redistricting, so a term or result on an older map is history for the
+    # number, which the pages say.
+    #   us_house_roll    the Clerk's MemberData.xml, replaced whole each read:
+    #                    the sitting member of each seat, or its vacancy and
+    #                    the member who left.
+    #   us_seat_terms    congress-legislators: every House term since 1789
+    #                    (current and historical files), one row per term.
+    #   us_seat_results  the FEC's "Federal Elections" spreadsheets: each
+    #                    general election's House result by candidate (2016
+    #                    to 2022, read once each; later cycles when the FEC
+    #                    publishes them).
+    """CREATE TABLE IF NOT EXISTS us_house_roll (
+        seat         TEXT PRIMARY KEY,   -- 'FL20', 'AK00'
+        bioguide     TEXT,               -- NULL when vacant
+        name         TEXT,
+        party        TEXT,               -- 'R', 'D', 'I'
+        caucus       TEXT,
+        elected_date TEXT,
+        sworn_date   TEXT,
+        vacant       INTEGER,
+        predecessor  TEXT, predecessor_id TEXT, predecessor_party TEXT,
+        vacated      TEXT,               -- the day the predecessor left
+        cause        TEXT,               -- the Clerk's footnote ('Vacancy due to the resignation of ...')
+        last_seen    TEXT
+    )""",
+    """CREATE TABLE IF NOT EXISTS us_seat_terms (
+        seat         TEXT NOT NULL,      -- the district number the term was served for
+        bioguide     TEXT NOT NULL,
+        start        TEXT NOT NULL,
+        end          TEXT,
+        name         TEXT,
+        party        TEXT,               -- 'R', 'D', 'I' or congress-legislators' word ('Whig')
+        source       TEXT,               -- 'current' | 'historical'
+        last_seen    TEXT,
+        PRIMARY KEY (seat, bioguide, start)
+    )""",
+    """CREATE TABLE IF NOT EXISTS us_seat_results (
+        seat         TEXT NOT NULL,
+        election     TEXT NOT NULL,      -- '2022'
+        poll_date    TEXT,
+        candidate    TEXT NOT NULL,      -- 'Write-ins' for the FEC's 'Scattered'
+        fec_id       TEXT,
+        party        TEXT,               -- the FEC's label ('R', 'DEM', 'LIB', 'W')
+        votes        INTEGER,            -- general election votes; the party lines combined
+        share        REAL,               -- of the district's total
+        total        INTEGER,
+        runoff_votes INTEGER,            -- a December runoff (Georgia, Louisiana)
+        elected      INTEGER,            -- the FEC's GE winner indicator
+        incumbent    INTEGER,
+        note         TEXT,
+        source       TEXT NOT NULL,      -- 'fec'
+        url          TEXT,
+        last_seen    TEXT,
+        PRIMARY KEY (seat, election, candidate)
+    )""",
+    "CREATE INDEX IF NOT EXISTS us_seat_terms_bio ON us_seat_terms (bioguide)",
 )
 
 TABLES = ("us_members", "us_bills", "us_cosponsors", "us_divisions", "us_votes",

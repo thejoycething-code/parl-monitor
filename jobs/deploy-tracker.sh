@@ -133,6 +133,9 @@ python3 -c "from src import site_search; site_search.write('partner_site', 'data
 # Canada's riding results (28 October 2026): the Canada weekly keeps them; until the
 # store first has them, read them here (about two minutes) for the Constituencies pages.
 python3 tools/pull_ca_seat_results.py --if-empty || echo "Canada riding results not pulled; the ridings show MPs only"
+# The US's districts (29 October 2026): the US weekly keeps them; until the store first has
+# them, read them here (about a minute: the FEC asks ten seconds between requests).
+python3 tools/pull_us_seat_results.py --if-empty || echo "US district results not pulled; the districts show the roll only"
 python3 tools/make_country_tracker.py --no-snapshot || exit 1
 # Germany's, the US's, Ireland's and Australia's pages too, from their data
 # adapter (src/older_vote_pages.py) (23 October 2026: Chris, 'Move them onto the shared template'); their own tools are gone.
