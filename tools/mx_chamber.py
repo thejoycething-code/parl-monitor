@@ -28,12 +28,20 @@ host, the house rule):
      (mx_record_reads, doc 'cronica/<path>'), oldest first, at most MAX_DOCS a
      run and within the time budget: incremental after the first run, and the
      raw archive keeps every page (data/raw/<date>/mx-chamber_*).
-  3. SPLITS SPEECHES. A speech is a turn that opens with its speaker as the
-     record prints it ('La diputada María Pérez López (Morena): ...',
-     'El diputado Juan Ruiz (desde la curul): ...'); the chair and the
-     secretaries ('La presidenta diputada ...', 'La secretaria diputada ...')
-     are never stored. The debate is the nearest heading above (a line in
-     capitals or a bold title). Each speech is classified on its own words,
+  3. SPLITS SPEECHES. Fitted to the second sample (run 40957297719, 29 October
+     2026): the home page is two frames, /indice.html and /hoy.html, and
+     /hoy.html lists every sitting's versión estenográfica as /Ve<dd><mon><yyyy>
+     .html ('Ve27oct2026-V.html', the evening sitting; forums and '-Movil'
+     copies left out), so the walk stops there. A turn is a paragraph opening
+     with its speaker in bold ('<p><b>La diputada María Alemán Muñoz
+     Castillo:</b> ...', the colon at times after '(17:31 horas)' or
+     missing); the presidency and the secretaries ('La presidenta diputada
+     ...', 'La secretaria diputada ...') and senators in Congreso General
+     sittings are never stored, and a deputy's speech the chair interrupts
+     briefly is kept whole. The debate is the record's own index entry the
+     paragraph's anchor points at ('<a name="ofi">' -> 'Lectura al oficio
+     ...'), else the nearest heading; an entry naming a speaker ('Diputada
+     Ana Lucia Riojas Martínez, SP') gives that speaker's party. Each speech is classified on its own words,
      passage by passage (src/chamber_store.classify_speech: tier 1 in a
      passage, or tier 2 when its debate's title is tier 1), and stored in
      mx_speeches when on our ground. The speaker is matched to mx_members on
@@ -87,6 +95,7 @@ STATE = os.path.join(ROOT, "data", "mx-chamber-state.json")
 LOOKBACK_DAYS = 21
 INDEX_PAGES = 6         # frame and index pages asked a run (besides the home page)
 MAX_DOCS = 8            # sitting documents read a run, oldest unread first
+RECENT_DAYS = 60       # a listing page with a sitting this recent ends the walk
 HOST_DELAY = 1.0        # one a second per host, as the Chamber's other readers (no 429 met)
 SAMPLE_MAX = 20
 SAMPLE_BUDGET_S = 300.0
@@ -180,6 +189,14 @@ def date_of(url, text=""):
     (…/2026/oct/20261028.html, …-20261028-I.html), '28 de octubre de 2026' in
     its text, or …/2026/oct/28… pieces. None if none."""
     path = urllib.parse.unquote(urllib.parse.urlsplit(url).path)
+    # The Crónica's own names (sample of 29 October 2026): /Ve28oct2026.html,
+    # /Ve27oct2026-V.html (the evening sitting).
+    m = re.search(r"(?i)(?<![a-z\d])Ve(\d{1,2})(ene|feb|mar|abr|may|jun|jul|ago|sep|oct|nov|dic)(20\d{2})", path)
+    if m:
+        try:
+            return datetime.date(int(m.group(3)), MON3[m.group(2).lower()], int(m.group(1))).isoformat()
+        except ValueError:
+            return None
     for m in re.finditer(r"(?<!\d)(20\d{2})(\d{2})(\d{2})(?!\d)", path):
         try:
             return datetime.date(int(m.group(1)), int(m.group(2)), int(m.group(3))).isoformat()
@@ -223,6 +240,9 @@ def document_links(page, base):
         path = urllib.parse.urlsplit(url).path.lower()
         if os.path.splitext(path)[1] in (".pdf", ".doc", ".docx", ".zip", ".jpg", ".png"):
             continue
+        # Forums ('-PARefEnerg-Foro2') are not sittings; '-Movil' is a copy.
+        if "foro" in path or "movil" in path:
+            continue
         d = date_of(url, text)
         if d:
             out[url.split("#")[0]] = d
@@ -235,63 +255,169 @@ def doc_id(url):
 
 # --- speeches ------------------------------------------------------------------------
 
+def _text(fragment):
+    return " ".join(htmllib.unescape(re.sub(r"<[^>]+>", " ", fragment or "")).replace("\xa0", " ").split())
+
+
+# The record's turn (versiones estenográficas, sample of 29 October 2026): a
+# paragraph that opens with the speaker in bold, '<p><b>La diputada Ana Lucía
+# Riojas Martínez:</b> Muchas gracias ...', the colon sometimes outside the bold
+# after the time, '<b>La presidenta diputada ... </b>(17:31 horas): Se abre ...',
+# sometimes missing, after an anchor the index links ('<a name="medi"></a>').
+LEAD = re.compile(
+    r"^(?P<art>El|La)\s+(?P<role>(?:vice)?president[ea]\s+|secretari[oa]\s+)?"
+    r"(?P<title>diputad[oa]|senador[a]?|ciudadan[oa]|licenciad[oa]|maestr[oa]|doctor[a]?)\s+"
+    r"(?P<name>[A-ZÁÉÍÓÚÑÜ][\wÁÉÍÓÚÑÜáéíóúñü.'-]*(?:\s+(?:de\s+la\s+|de\s+los\s+|del\s+|de\s+|y\s+)?"
+    r"[A-ZÁÉÍÓÚÑÜ][\wÁÉÍÓÚÑÜáéíóúñü.'-]*){1,6})\s*(?:\((?P<paren>[^)]{1,60})\))?\s*:?\s*$")
+TIME_PAREN = re.compile(r"^\(\s*\d{1,2}:\d{2}\s*horas?\s*\)\s*")
+PARTIES = (("morena", "Morena"), ("accion nacional", "PAN"), ("revolucionario institucional", "PRI"),
+           ("verde ecologista", "PVEM"), ("partido del trabajo", "PT"), ("movimiento ciudadano", "MC"),
+           ("revolucion democratica", "PRD"), ("encuentro social", "PES"))
+PARTY_CODES = {"morena": "Morena", "pan": "PAN", "pri": "PRI", "pvem": "PVEM", "pt": "PT", "mc": "MC",
+               "pmc": "MC", "prd": "PRD", "pes": "PES", "sp": "SP"}
+
+
 def paragraphs(page):
-    """[(text, is_heading)] of a record page: each <p>, heading or line, in
-    order; a heading is an <h1-6>, a centred or bold-only paragraph, or a
-    short line in capitals."""
-    body = re.sub(r"(?is)<(script|style|head)\b.*?</\1>", " ", page or "")
+    """[{text, heading, anchors, lead, rest}] of a record page, in order: each
+    <p>, heading or leaf block. `lead` is the bold opening of a paragraph (the
+    speaker, in the record's turns) and `rest` the words after it; a heading is
+    an <h1-6>, a centred or bold-only paragraph, or a short line in capitals."""
+    body = re.sub(r"(?is)<(script|style|head|title)\b.*?</\1>", " ", page or "")
     out = []
-    for m in re.finditer(r"(?is)<(h[1-6]|p|div|li|td)\b([^>]*)>(.*?)</\1>", body):
-        tag, attrs, inner = m.group(1).lower(), m.group(2), m.group(3)
-        if tag in ("div", "td") and re.search(r"(?i)<(p|div|h\d|table)\b", inner):
+    # Leaf blocks only: a <p>, heading or item, or a <div>/<td> holding no
+    # other block (a container <div> around the whole record must not swallow it).
+    found = [m for m in re.finditer(r"(?is)<(h[1-6]|p|li)\b([^>]*)>(.*?)</\1>", body)]
+    found += [m for m in re.finditer(
+        r"(?is)<(div|td)\b([^>]*)>((?:(?!<(?:p|div|h\d|li|table|td)\b).)*?)</\1>", body)]
+    found.sort(key=lambda m: m.start())
+    end = -1
+    for m in found:
+        if m.start() < end:
             continue
-        text = " ".join(htmllib.unescape(re.sub(r"<[^>]+>", " ", inner)).replace("\xa0", " ").split())
+        end = m.end()
+        tag, attrs, inner = m.group(1).lower(), m.group(2), m.group(3)
+        text = _text(inner)
         if not text:
             continue
-        bold_only = bool(re.fullmatch(r"(?is)\s*<(b|strong)\b[^>]*>.*</\1>\s*", inner)) and len(text) < 200
+        anchors = re.findall(r"""(?is)<a\b[^>]*\bname\s*=\s*["']?([^"'\s>]+)""", inner)
+        stripped = re.sub(r"(?is)^\s*(?:<a\b[^>]*>\s*</a>\s*|<span\b[^>]*>\s*)*", "", inner)
+        lead = rest = None
+        bm = re.match(r"(?is)<(b|strong)\b[^>]*>(.*?)</\1>(.*)$", stripped)
+        if bm:
+            lead, rest = _text(bm.group(2)), _text(bm.group(3))
+        bold_only = bool(bm) and not rest and len(text) < 200
         centred = "center" in attrs.lower()
         letters = [c for c in text if c.isalpha()]
         caps = len(letters) >= 8 and sum(c.isupper() for c in letters) / len(letters) > 0.85
+        is_turn = bool((lead and LEAD.match(lead.rstrip())) or SPEAKER.match(text))
         heading = tag.startswith("h") or ((bold_only or centred or caps) and len(text) <= 240
-                                          and not SPEAKER.match(text))
-        out.append((text, heading))
+                                          and not is_turn)
+        out.append({"text": text, "heading": heading, "anchors": anchors, "lead": lead, "rest": rest})
     return out
 
 
-def speeches(page):
-    """[{n, speaker, role, paren, debate, text}] of one sitting's record."""
-    mg = _mx_gaceta()
-    out, debate, cur, called = [], None, None, {}
-    for text, heading in paragraphs(page):
-        m = SPEAKER.match(text)
+def toc_of(page):
+    """{anchor: title} of the record's own index ('<a href="#ana">Diputada Ana
+    Lucia Riojas Martínez, SP</a>')."""
+    return {a: _text(t) for a, t in re.findall(r"""(?is)<a\b[^>]*href\s*=\s*["']#([^"']+)["'][^>]*>(.*?)</a>""",
+                                                page or "") if _text(t)}
+
+
+def _turn(par):
+    """(role group, title, name, paren, words) of a paragraph that opens a turn,
+    else None: the bold lead first, then the plain-text form."""
+    if par["lead"]:
+        m = LEAD.match(par["lead"].rstrip())
         if m:
-            role = "chair" if m.group("role") else "member"
-            name = " ".join(m.group("name").split())
+            rest = par["rest"] or ""
+            paren = m.group("paren")
+            rest = TIME_PAREN.sub("", rest)
+            pm = re.match(r"^\(([^)]{1,60})\)\s*", rest)
+            if pm and not paren:
+                paren, rest = pm.group(1), rest[pm.end():]
+            return m.group("role"), m.group("title"), m.group("name"), paren, rest.lstrip(" :")
+    m = SPEAKER.match(par["text"])
+    if m:
+        return m.group("role"), m.group("title"), m.group("name"), m.group("paren"), m.group("rest")
+    return None
+
+
+def speeches(page):
+    """[{n, speaker, role, paren, debate, called_party, text}] of one sitting's
+    record. role: 'chair' (the presidency and the secretaries), 'member' (a
+    deputy), 'other' (a senator or a guest in a Congreso General sitting)."""
+    mg = _mx_gaceta()
+    toc = toc_of(page)
+    out, debate, cur, called = [], None, None, {}
+    for par in paragraphs(page):
+        for a in par["anchors"]:
+            title = toc.get(a)
+            if not title:
+                continue
+            sm = re.match(r"(?i)^(?:diputad[oa]|senador[a]?)\s+(.+?),\s*([^,]{2,40})$", title)
+            if sm:
+                # An index entry naming a speaker and party, under the debate.
+                called.setdefault(mg.name_key(sm.group(1)), sm.group(2).strip())
+            else:
+                debate = title[:240]
+        turn = _turn(par)
+        if turn:
+            role_g, title, name, paren, words = turn
+            name = " ".join(name.split())
+            role = "chair" if role_g else ("member" if title.lower().startswith("diputad") else "other")
             cur = {"n": len(out) + 1, "speaker": name, "role": role,
-                   "paren": (m.group("paren") or "").strip() or None, "debate": debate,
+                   "paren": (paren or "").strip() or None, "debate": debate,
                    "called_party": called.get(mg.name_key(name)) if role == "member" else None,
-                   "parts": [m.group("rest").strip()]}
+                   "parts": [(words or "").strip()]}
             out.append(cur)
             if role == "chair":
-                for who, party in CALL.findall(m.group("rest")):
+                for who, party in CALL.findall(words or ""):
                     called[mg.name_key(who)] = " ".join(party.split())
             continue
-        if heading:
-            debate = text[:240]
+        if par["heading"] and not par["anchors"]:
+            if not re.fullmatch(r"[-o0\s]+", par["text"]):
+                debate = par["text"][:240]
             cur = None
             continue
         if cur is not None:
-            cur["parts"].append(text)
-    for s in out:
-        s["text"] = "\n".join(p for p in s.pop("parts") if p)
+            cur["parts"].append(par["text"])
+    for sp in out:
+        sp["text"] = "\n".join(p for p in sp.pop("parts") if p)
+    return _resume(out)
+
+
+RESUME_CHAIR_CHARS = 400
+
+
+def _resume(turns):
+    """A deputy's speech the chair interrupts ('Permítame, diputada ...
+    Continúe') is one speech: a member's turn that follows a short chair turn
+    following the same member's turn in the same debate joins it."""
+    out = []
+    for t in turns:
+        if (t["role"] == "member" and len(out) >= 2 and out[-1]["role"] == "chair"
+                and len(out[-1]["text"]) <= RESUME_CHAIR_CHARS and out[-2]["role"] == "member"
+                and out[-2]["speaker"] == t["speaker"] and out[-2]["debate"] == t["debate"]):
+            out[-2]["text"] = out[-2]["text"] + "\n" + t["text"]
+            continue
+        out.append(t)
     return out
 
 
 def party_of(paren):
-    """The party the record prints in brackets ('Morena', 'PAN'), never a stage
-    direction ('desde la curul')."""
-    if not paren or NOT_PARTY.search(paren):
+    """The party the record names, short: brackets ('Morena', 'PAN'), an index
+    entry's code ('SP', 'PVEM') or the chair's 'del Grupo Parlamentario del
+    Partido Verde Ecologista de México'; never a stage direction ('desde la
+    curul') or a time."""
+    if not paren or NOT_PARTY.search(paren) or re.search(r"\d{1,2}:\d{2}", paren):
         return None
+    code = PARTY_CODES.get(_fold(paren).strip(" ."))
+    if code:
+        return code
+    folded = _fold(paren)
+    for words, short in PARTIES:
+        if words in folded:
+            return short
     return paren if len(paren) <= 30 else None
 
 
@@ -348,13 +474,13 @@ def frames(page, base):
     return out
 
 
-def discover(get, home, home_url=CRONICA, limit=INDEX_PAGES):
+def discover(get, home, home_url=CRONICA, limit=INDEX_PAGES, recent=None):
     """Walk from the home page through its frames and the index links they
     carry, at most `limit` pages besides the home page, breadth first.
     `get(url, slug)` returns a page or None. Returns (indexes asked, {url: date})."""
     queue = frames(home, home_url) + index_links(home, home_url)
     docs = document_links(home, home_url)
-    asked = []
+    asked, listing = [], []
     while queue and len(asked) < limit:
         url = queue.pop(0)
         if url in asked or url.rstrip("/") == home_url.rstrip("/"):
@@ -363,11 +489,19 @@ def discover(get, home, home_url=CRONICA, limit=INDEX_PAGES):
         page = get(url, "index-{0}".format(len(asked)))
         if page is None:
             continue
-        docs.update(document_links(page, url))
+        got = document_links(page, url)
+        docs.update(got)
+        if got:
+            listing.append(url)
+        # The frame /hoy.html lists every sitting of the legislature (sample of
+        # 29 October 2026): once a page lists a sitting of the last RECENT_DAYS,
+        # the walk stops there.
+        if recent is not None and any(d >= recent for d in got.values()):
+            break
         for u in frames(page, url) + index_links(page, url):
             if u not in asked and u not in queue:
                 queue.append(u)
-    return asked, docs
+    return listing, docs
 
 
 def find_documents(run, state):
@@ -383,11 +517,11 @@ def find_documents(run, state):
         home = _get(run, CRONICA, "home", "the Crónica's home page")
         if home is None:
             return {}
-        asked, docs = discover(get, home)
+        recent = (datetime.date.fromisoformat(run.today) - datetime.timedelta(days=RECENT_DAYS)).isoformat()
+        asked, docs = discover(get, home, recent=recent)
         state["home_read"] = run.today
-        # Remember the pages that listed documents (the walk's frame and index
-        # pages), so later runs ask them only.
-        state["indexes"] = [u for u in asked] if docs else []
+        # Remember the pages that listed documents, so later runs ask them only.
+        state["indexes"] = asked if docs else []
         if not docs:
             run.gap("the Crónica's home page, its frames and index pages ({0} asked) list no dated "
                     "sitting document; layout not recognised (the pages are in the raw archive)"
@@ -426,7 +560,7 @@ def read_sitting(run, url, date, members, parties):
                     "debate_id": cs.short_id(date, s["debate"] or ""),
                     "debate": s["debate"] or "Sesión del {0}".format(date),
                     "speaker": s["speaker"],
-                    "party": party_of(s["paren"]) or s.get("called_party") or parties.get(key),
+                    "party": party_of(s["paren"]) or party_of(s.get("called_party")) or parties.get(key),
                     "role": "member", "person_id": key, "text": s["text"], "url": url,
                     "title_areas": title_match.areas}, match)
     if not got and len(page) > 20000:
@@ -496,7 +630,14 @@ def api_candidates(bundle):
         r"https?://[a-z0-9.-]*diputados\.gob\.mx(?::\d+)?/[^\s\"'`<>()\\]*", text, re.I)))
     bases = [u for u in urls if re.search(r"(?i)api|service|ws|backend", u)]
     paths = sorted(set(p for p in re.findall(r"[\"'`](/?api/[A-Za-z0-9_/.-]{2,80})[\"'`]", text)))
-    return {"bases": bases[:40], "urls": urls[:200], "paths": paths[:200]}
+    # The bundle's GraphQL endpoint (second sample, 29 October 2026: Apollo on
+    # https://micrositios.diputados.gob.mx:4001/graphql, POST, no key in the
+    # bundle) and the operations it calls (getAllComisiones, getIntComision,
+    # getReunionComision ...). Never queried here: an undocumented POST API.
+    graphql = sorted(set(u for u in urls if u.lower().endswith("graphql")))
+    operations = sorted(set(re.findall(r"\.data\.(\w+)", text)))
+    return {"bases": bases[:40], "urls": urls[:200], "paths": paths[:200],
+            "graphql": graphql, "operations": operations[:120]}
 
 
 def api_samples(cands):
@@ -549,7 +690,7 @@ def fetch_samples(out_dir, client, budget, log=print):
             if slug.startswith(PRIVATE):
                 # Links and headings only: a declaration may list relatives.
                 body = "\n".join(["<!-- links and headings only (mx_chamber.py --samples) -->"] +
-                                  ["<h>{0}</h>".format(htmllib.escape(t)) for t, h in paragraphs(page) if h][:80] +
+                                  ["<h>{0}</h>".format(htmllib.escape(q["text"])) for q in paragraphs(page) if q["heading"]][:80] +
                                   ['<a href="{0}">{1}</a>'.format(htmllib.escape(u), htmllib.escape(t))
                                    for u, t in links(page, url)][:400] +
                                   ["<!-- json keys: {0} -->".format(", ".join(sorted(set(
@@ -565,7 +706,8 @@ def fetch_samples(out_dir, client, budget, log=print):
     # most recent sittings they list (Diario de los Debates / estenográfica).
     home = pages.get("cronica-home")
     if home:
-        _asked, docs = discover(lambda u, slug: get("cronica-" + slug, u), home, limit=6)
+        recent = (datetime.date.today() - datetime.timedelta(days=RECENT_DAYS)).isoformat()
+        _asked, docs = discover(lambda u, slug: get("cronica-" + slug, u), home, limit=6, recent=recent)
         for i, (u, _d) in enumerate(sorted(docs.items(), key=lambda kv: kv[1], reverse=True)[:3]):
             get("cronica-doc-{0}".format(i), u)
     # web.diputados.gob.mx: the bundle the shell names, the API it calls, and
@@ -580,6 +722,14 @@ def fetch_samples(out_dir, client, budget, log=print):
                 json.dump(cands, fh, ensure_ascii=False, indent=1)
             for slug, u in api_samples(cands):
                 get(slug, u)
+            # robots.txt's verdict on each GraphQL endpoint, asked and recorded;
+            # the endpoint itself is not requested (undocumented POST API:
+            # Chris decides whether it may be used).
+            for u in cands.get("graphql") or []:
+                rec = {"slug": "graphql-robots", "url": u, "allowed": bool(client.allowed(u)),
+                       "status": "robots.txt asked only; endpoint not requested"}
+                index.append(rec)
+                log("mx-samples: robots.txt {0} {1}".format("allows" if rec["allowed"] else "REFUSES", u))
     elif shell:
         log("mx-samples: the web shell names no main.<hash>.js bundle")
     with open(os.path.join(out_dir, "index.json"), "w", encoding="utf-8") as fh:

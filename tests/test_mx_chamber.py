@@ -109,8 +109,60 @@ class Frames(unittest.TestCase):
                          DOC: page("doc"), DOC2: b"<html></html>"})
         state = {}
         mc.collect(make_run(conn, client), state)
-        self.assertIn(mc.CRONICA + "indice.html", state["indexes"])
+        # Only the pages that listed sittings are remembered, not the frames.
+        self.assertEqual(state["indexes"], [INDEX])
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM mx_speeches").fetchone()[0], 2)
+
+
+def real(name):
+    with gzip.open(os.path.join(FIX, "real-{0}.html.gz".format(name)), "rb") as fh:
+        return fh.read()
+
+
+class RealPages(unittest.TestCase):
+    """Trimmed copies of the sample fetch of 29 October 2026 (run 40957297719):
+    the home shell, its index frame, the /hoy.html frame (12 of its 564
+    sittings, one forum, the last entries) and the turns of two speakers of a
+    Congreso General record (Estenografia/64/2020/sep/20200901-CG.html)."""
+
+    def test_home_frames_and_the_index_frame(self):
+        self.assertEqual(mc.frames(mc.decode(real("home")), mc.CRONICA),
+                         [mc.CRONICA + "indice.html", mc.CRONICA + "hoy.html"])
+        idx = mc.index_links(mc.decode(real("indice")), mc.CRONICA + "indice.html")
+        self.assertIn(mc.CRONICA + "Estenografia/index.html", idx)
+
+    def test_hoy_lists_the_sittings_by_their_ve_names(self):
+        got = mc.document_links(mc.decode(real("hoy")), mc.CRONICA + "hoy.html")
+        self.assertEqual(got[mc.CRONICA + "Ve28oct2026.html"], "2026-10-28")
+        self.assertEqual(got[mc.CRONICA + "Ve27oct2026-V.html"], "2026-10-27")
+        self.assertFalse(any("Foro" in u for u in got))
+
+    def test_the_walk_stops_at_hoy_once_it_lists_a_recent_sitting(self):
+        pages = {mc.CRONICA + "indice.html": real("indice"), mc.CRONICA + "hoy.html": real("hoy")}
+        asked = []
+
+        def get(url, slug):
+            asked.append(url)
+            return mc.decode(pages[url]) if url in pages else None
+        listing, docs = mc.discover(get, mc.decode(real("home")), recent="2026-09-01")
+        self.assertEqual(asked, [mc.CRONICA + "indice.html", mc.CRONICA + "hoy.html"])
+        self.assertEqual(listing, [mc.CRONICA + "hoy.html"])
+        self.assertIn(mc.CRONICA + "Ve28oct2026.html", docs)
+
+    def test_turns_bold_leads_parties_and_resumed_speeches(self):
+        got = mc.speeches(mc.decode(real("doc")))
+        members = [t for t in got if t["role"] == "member"]
+        self.assertEqual([t["speaker"] for t in members][:2],
+                         ["Ana Lucia Riojas Martínez", "María Alemán Muñoz Castillo"])
+        # Party from the record's own index ('..., SP') and the chair's call (PRI).
+        self.assertEqual(mc.party_of(members[0]["called_party"]), "SP")
+        self.assertEqual(mc.party_of(members[1]["called_party"]), "PRI")
+        # The chair's 'Permítame ... Adelante' does not cut her speech in pieces.
+        alem = [t for t in members if t["speaker"].startswith("María Alemán")]
+        self.assertEqual(len(alem), 2)        # 'Con su permiso' before the chair's 'Adelante', then the speech
+        self.assertIn("Covid-19 representa el fin de una época", alem[1]["text"])
+        self.assertTrue(all(t["role"] == "chair" for t in got if t["speaker"].startswith("Laura")))
+        self.assertFalse(any(t["text"].startswith("(17:") for t in got))
 
 
 class Bundle(unittest.TestCase):
@@ -122,7 +174,9 @@ class Bundle(unittest.TestCase):
           'this.http.get("https://api.diputados.gob.mx/api/Comisiones/IntegrantesComision?id="+t);'
           'this.http.get("https://api.diputados.gob.mx/api/GruposAmistad/Listar");'
           'this.http.get("https://api.diputados.gob.mx/api/Declaraciones/Listar");'
-          'f("api/Reuniones/Convocatorias");')
+          'f("api/Reuniones/Convocatorias");'
+          'this.URI1="https://micrositios.diputados.gob.mx:4001/graphql";'
+          'return t.data.getAllComisiones;return t.data.getIntComision;')
 
     def test_bundle_named_by_the_shell(self):
         self.assertEqual(mc.bundle_url(self.SHELL), "https://web.diputados.gob.mx/main.88fd5562960cf0e75e83.js")
@@ -133,6 +187,12 @@ class Bundle(unittest.TestCase):
         self.assertEqual(got["declaraciones-api"], "https://api.diputados.gob.mx/api/Declaraciones/Listar")
         self.assertEqual(got["api-committee-agenda"], "https://api.diputados.gob.mx/api/Reuniones/Convocatorias")
         self.assertFalse(any(u.endswith("=") for u in got.values()))
+
+    def test_graphql_endpoint_and_operations_named_never_queried(self):
+        cands = mc.api_candidates(self.JS)
+        self.assertEqual(cands["graphql"], ["https://micrositios.diputados.gob.mx:4001/graphql"])
+        self.assertEqual(cands["operations"], ["getAllComisiones", "getIntComision"])
+        self.assertFalse(any("graphql" in u for _s, u in mc.api_samples(cands)))
 
 
 class Speeches(unittest.TestCase):
@@ -218,6 +278,9 @@ class Samples(unittest.TestCase):
         self.assertNotIn("Fulana", kept)
         self.assertIn("conyuge", kept)              # the field NAMES only, for the reader's design
         self.assertTrue(os.path.exists(os.path.join(out, "api-candidates.json")))
+        # The GraphQL endpoint: robots.txt asked, the endpoint never requested.
+        self.assertNotIn("https://micrositios.diputados.gob.mx:4001/graphql", client.asked)
+        self.assertTrue(any(r["slug"] == "graphql-robots" for r in index))
         self.assertTrue(os.path.exists(os.path.join(out, "index.json")))
 
 
