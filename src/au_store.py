@@ -361,6 +361,34 @@ SCHEMA = (
         gone_seen    TEXT,               -- the day a complete read no longer listed it
         PRIMARY KEY (kind, mid, phid, title, started)
     )""",
+    # Petitions as the Hansard prints them (29 October 2026, tools/au_petitions.py,
+    # src/au_petitions.py): the petitions themselves are country_petitions rows
+    # (cc 'au'); these are the days read and the House's ministerial responses.
+    """CREATE TABLE IF NOT EXISTS au_petition_days (
+        path         TEXT PRIMARY KEY,   -- 'representatives_debates/2026-10-12.xml' (the scrapedxml listing's)
+        chamber      TEXT,
+        date         TEXT,
+        listed_modified TEXT,            -- the scrapedxml listing's stamp when read
+        read_at      TEXT,
+        petitions    INTEGER,            -- petitions presented or tabled that day
+        responses    INTEGER,            -- ministerial responses presented (House)
+        ours         INTEGER,            -- petitions on our ground
+        last_seen    TEXT
+    )""",
+    """CREATE TABLE IF NOT EXISTS au_petition_responses (
+        date         TEXT NOT NULL,      -- the day the House's Petitions Committee presented it
+        seq          INTEGER NOT NULL,   -- its place in that day's list, from 1
+        subject      TEXT,               -- the Hansard's heading: 'Migration'
+        minister     TEXT,               -- 'Assistant Minister for Immigration, Mr Thistlethwaite'
+        cites        TEXT,               -- JSON: petition numbers its letter names ('EN10015')
+        excerpt      TEXT,               -- the letter, at most 600 characters
+        areas        TEXT,               -- JSON, from the subject and the excerpt
+        matched_terms TEXT,
+        tier         INTEGER,
+        first_seen   TEXT,
+        last_seen    TEXT,
+        PRIMARY KEY (date, seq)
+    )""",
     "CREATE INDEX IF NOT EXISTS au_speeches_date ON au_speeches (date)",
     "CREATE INDEX IF NOT EXISTS au_votes_member ON au_votes (person_id)",
     "CREATE INDEX IF NOT EXISTS au_offices_person ON au_offices (person_id)",
@@ -368,7 +396,8 @@ SCHEMA = (
 
 TABLES = ("au_members", "au_offices", "au_bills", "au_divisions", "au_votes", "au_elections", "au_election_results",
           "au_hansard_files", "au_instruments", "au_sitting_days", "au_parliaments",
-          "au_speeches", "au_debate_days", "au_house_business", "au_ministries", "au_gov_posts")
+          "au_speeches", "au_debate_days", "au_house_business", "au_ministries", "au_gov_posts",
+          "au_petition_days", "au_petition_responses")
 
 
 # The judge's score and why-line (tools/au_triage.py), added after the first

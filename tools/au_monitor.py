@@ -524,6 +524,91 @@ def render_debate(conn, today, since, month, names):
     return out + [""]
 
 
+PETITION_LINES = 15
+
+
+def _petition_rows(conn, since, until):
+    conn.row_factory = sqlite3.Row
+    try:
+        rows = conn.execute("SELECT * FROM country_petitions WHERE cc = 'au' AND opened > ? AND opened <= ? "
+                            "ORDER BY opened DESC, COALESCE(signatures, 0) DESC, item_id",
+                            (since, until)).fetchall()
+    except sqlite3.Error:
+        return None
+    return [r for r in rows if visible(r["areas"]) or r["watch_keys"] not in (None, "", "[]")]
+
+
+def _responses(conn, since, until):
+    conn.row_factory = sqlite3.Row
+    try:
+        rows = conn.execute("SELECT * FROM au_petition_responses WHERE date > ? AND date <= ? "
+                            "ORDER BY date DESC, seq", (since, until)).fetchall()
+    except sqlite3.Error:
+        return []
+    return [r for r in rows if visible(r["areas"])]
+
+
+def petition_line(r, names):
+    """One petition: chamber, day, its request verbatim (clipped), the count
+    the Hansard prints, who presented it, its areas."""
+    house = "House" if r["source"] == "hr" else "Senate"
+    count = "{0:,} signatures".format(r["signatures"]) if r["signatures"] is not None else \
+        "no count printed"
+    num = r["item_id"].split(":", 1)[-1]
+    label = "{0} ".format(num) if r["source"] == "hr" else ""
+    return ("- **{0}**, {1}: {2}[{3}]({4}). {5}; {6}{7}. *Areas: {8}.*".format(
+        house, r["opened"], label, clip(r["title"], 160), r["url"], count,
+        "presented by the " + r["author"] if r["author"] == "Standing Committee on Petitions" else
+        "presented by " + (r["author"] or "?"),
+        "; " + oneline(r["status"]).split("; ", 1)[1] if "; " in (r["status"] or "") else "",
+        names_of(visible(r["areas"]), names) or "watched"))
+
+
+def render_petitions(conn, today, names):
+    """The Petitions block (29 October 2026): petitions on our ground the
+    House presented or the Senate received in the edition's week (else the
+    last 30 days), and the House's ministerial responses on our ground, from
+    the Hansard (tools/au_petitions.py). Open e-petitions are on aph.gov.au,
+    which refuses us: said under the heading."""
+    since = (datetime.date.fromisoformat(today) - datetime.timedelta(days=WEEK_DAYS)).isoformat()
+    month = (datetime.date.fromisoformat(today) - datetime.timedelta(days=30)).isoformat()
+    week = _petition_rows(conn, since, today)
+    if week is None:
+        return None
+    note = ("*Petitions on our issues presented to the House by its Petitions Committee or lodged and tabled "
+            "in the Senate, from the official Hansard (the count is the one it prints). Petitions still open "
+            "for signature, their counts and closing dates are on aph.gov.au, which refuses our collectors: "
+            "not collected.*")
+    rows, head = week, "## Petitions presented this week ({0})".format(len(week))
+    if not week:
+        rows = _petition_rows(conn, month, today) or []
+        head = "## Petitions presented (none on our issues this week; last 30 days: {0})".format(len(rows))
+    out = [head, "", note, ""]
+    out += [petition_line(r, names) for r in rows[:PETITION_LINES]] or [
+        "*No petition on our issues presented in the last 30 days.*"]
+    if len(rows) > PETITION_LINES:
+        out.append("\n_...and {0} more, on the petitions page._".format(len(rows) - PETITION_LINES))
+    answered = _responses(conn, month, today)
+    if answered:
+        out += ["", "*Ministerial responses on our issues presented to the House in the last 30 days "
+                    "(the letter's own words, clipped):*", ""]
+        for r in answered[:PETITION_LINES]:
+            cites = ", ".join(petitions_loads(r["cites"]))
+            out.append("- {0}, **{1}** ({2}){3}: \"{4}\" *Areas: {5}.*".format(
+                r["date"], oneline(r["subject"]), oneline(r["minister"]),
+                ", answering " + cites if cites else "", clip(r["excerpt"], 220),
+                names_of(visible(r["areas"]), names)))
+    return "\n".join(out) + "\n"
+
+
+def petitions_loads(raw):
+    try:
+        got = json.loads(raw or "[]")
+    except (TypeError, ValueError):
+        return []
+    return [str(x) for x in got] if isinstance(got, list) else []
+
+
 # --- rendering ---------------------------------------------------------------
 
 BILL_HEAD = ("| Bill | Areas | Stage | Why it matters, or where it stands |\n"
@@ -693,12 +778,19 @@ def render_classic(conn, today):
             "sitting calendar (the Senate's days in this edition are the Federal Register of "
             "Legislation's disallowance clock), no Senate Notice Paper or Order of Business, "
             "no Senate estimates, no "
-            "committee inquiries or submissions, and no e-petitions. Divisions and bill stages come from the OpenAustralia Foundation's "
+            "committee inquiries or submissions, and no open e-petitions (petitions are collected once presented, "
+            "from the Hansard). Divisions and bill stages come from the OpenAustralia Foundation's "
             "parse of the official Hansard; Acts from the Federal Register of Legislation.",
             "- **Debates:** {0} speech(es) and motion(s) on our ground from {1} Hansard day "
             "file(s) read for debates (the speeches themselves are never stored).".format(
                 _count(conn, "SELECT COUNT(*) FROM au_speeches"),
                 _count(conn, "SELECT COUNT(*) FROM au_debate_days")),
+            "- **Petitions:** {0} petition(s) presented to the House or tabled in the Senate and {1} "
+            "ministerial response(s), from {2} Hansard day(s) read (the official Hansard XML, "
+            "tools/au_petitions.py).".format(
+                _count(conn, "SELECT COUNT(*) FROM country_petitions WHERE cc='au'"),
+                _count(conn, "SELECT COUNT(*) FROM au_petition_responses"),
+                _count(conn, "SELECT COUNT(*) FROM au_petition_days")),
             "- **States and territories:** {0} bills and motions and {1} Acts from the eight "
             "state and territory sources (tools/au_states.py); what each answered and what is "
             "blocked is under State coverage above.".format(*au_states_edition.coverage_count(conn)),
@@ -750,7 +842,7 @@ def render_edition(conn, today):
         classic = classic.replace("\n## " + old + "\n", "\n## " + new + "\n", 1)
     return mc.assemble(classic, cdn, today, au_edition.COUNTRY,
                        reference_order=REFERENCE_ORDER, dropped=DROPPED, note_lines=notes,
-                       extra=secondary_leg_blocks(conn, today))
+                       extra=[render_petitions(conn, today, area_names())] + list(secondary_leg_blocks(conn, today)))
 
 
 def secondary_leg_blocks(conn, today):

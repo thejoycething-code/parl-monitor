@@ -423,6 +423,16 @@ class WeeklySteps(unittest.TestCase):
         for cc in P.countries():
             with open(os.path.join(ROOT, "jobs", "{0}-weekly.sh".format(cc))) as fh:
                 job = fh.read()
+            own = getattr(P.module(cc), "COLLECTOR", None)
+            if own:
+                # A country whose rows its own collector writes (Australia's,
+                # from the Hansard, 29 October 2026).
+                step = job.find("python3 {0} ".format(own))
+                self.assertGreater(step, 0, cc)
+                edition = job.find("python3 tools/{0}_monitor.py".format(cc))
+                self.assertTrue(edition < 0 or step < edition, cc)
+                self.assertIn("{0} --reclassify".format(own), job)
+                continue
             step = job.find("python3 tools/country_petitions.py {0} ".format(cc))
             self.assertGreater(step, 0, cc)
             edition = job.find("python3 tools/{0}_monitor.py".format(cc))
