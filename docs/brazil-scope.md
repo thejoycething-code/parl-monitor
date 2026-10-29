@@ -770,3 +770,109 @@ profile where one sitting Câmara member of that state has the same name
 deputies take their seats on 1 February 2027. About 65 KB for the index and
 70-90 KB a state page (2 MB in all). Not used: resultados.tse.jus.br (down
 since the 24-25 October outage), the TSE portal's /api/.
+
+## Elections page, 29 October 2026 (branch `br-elections`)
+
+`/br/elections.html`, the UK's Elections page layout for the Brazil edition,
+as Canada's (#513) and Australia's (#523): drawn by
+`src/country_elections_page.py` (`br_page_html`), linked under Tools before
+5CA wherever the file exists (`country_site._has`). Chris asked on 29 October
+2026 to "fill all gaps we can".
+
+**Collector** `tools/pull_br_elections.py` (logic in `src/br_elections.py`,
+the TSE files' shape in `src/br_tse.py`), a step of the Brazil weekly
+(`jobs/br-weekly.sh`, after secondary legislation, at most five minutes).
+Three files a year from the TSE's CDN (robots.txt a 404), through
+`src/robots_guard` and the project's User-Agent, 2.5 s apart, not archived
+(the URL is the provenance; only aggregates are stored):
+
+| File (cdn.tse.jus.br/estatistica/sead/odsele/...) | 2026 size | What we keep | Table |
+|---|---|---|---|
+| consulta_cand_<year>.zip | 3 MB | each candidacy's ballot name, number, party, office, state and outcome (DS_SIT_TOT_TURNO); never CPF, title, birth date, e-mail, gender, race, education, occupation | seats counted into `br_election_results` |
+| votacao_partido_munzona_<year>.zip | 23 MB | votes per party, office, state and round, summed over municipalities and zones (the Chamber's: nominal plus list votes) | `br_election_results` |
+| detalhe_votacao_munzona_<year>.zip | 4 MB | electorate, turnout, abstentions, valid, blank and null votes per office, state and round | `br_election_totals` |
+
+Measured on the Mac Mini into a scratch store (29 October 2026): 2026, 2022
+and 2018 read in 35 s (102 MB), 5,006 result rows and 461 total rows; a
+second run reads 2026 only (30 MB, 12 s). The page is 73 KB. The 2026 files
+(rewritten 29 October) carry the second round of 25 October: the President
+and six governors (AC, AM, DF, ES, RN, TO). 513 federal deputies elected in
+each year; 54 senators in 2026, 27 in 2022, 53 in 2018 (Mato Grosso's
+second 2018 seat: Selma Arruda's mandate was annulled and the TSE's file no
+longer counts her elected).
+
+**Rules.** A past year is read once; the current cycle every run until
+`reread_until` in config/br_elections.yaml (2 January 2027: the diplomação
+plus two weeks), then once more, then never. A year's rows are replaced
+whole, only when all three files parsed and at least 400 federal deputies
+are elected in them (a truncated file is a `[gap]`, feed `br-elections`,
+and keeps the rows). Only the ordinary election is counted
+(CD_TIPO_ELEICAO 2): the 2022 files also carry a June 2026 supplementary
+election. A presidential or gubernatorial candidate's votes are their
+party's in votacao_partido (the ballot number is the party's; one candidate
+per party in a race); senators are stored by party (two seats a state in
+2026, so a party may run two). Data health watches `br_elections` (7 days,
+a week's grace); the results and totals are exempt (read once).
+
+**The page.** Coming up: the 2026 cycle's milestones still ahead (the
+diplomação, mid-December; the President on 5 January and governors on 6
+January 2027 under EC 111/2021; the 58th Legislature from 1 February 2027,
+CF art. 57), then the 2028 municipal (1 and 29 October) and 2030 general
+elections (6 and 27 October), worked out from the first-Sunday and
+last-Sunday rule (`br_tse.polling_days`). Congress has no by-elections
+(suplentes fill vacancies): the page says so. Recent results: the
+President's two rounds nationally and by state (and abroad), the Chamber's
+513 seats and the Senate's seats filled by party, each state's governor with
+the run-offs marked. At a glance: 2018, 2022, 2026.
+
+**For Chris: not read in the text this week.** www.planalto.gov.br reset
+our connection, the Câmara's LegIn answered 403, and www.tse.jus.br (with its
+2026 election calendar) answered 403 Access Denied, so the milestones are
+the rules as we know them, marked "check by hand" on the page
+(`checked: false` in the config): especially the diplomação date (not
+confirmed) and EC 111/2021's 5 and 6 January inaugurations. Not used:
+dadosabertos.tse.jus.br at run time (its dataset page was read once, by hand,
+for the file paths; /api/ and ?q= are disallowed, Crawl-delay 10),
+resultados.tse.jus.br (down, 503).
+
+## Ministers and departments page, 29 October 2026 (branch `br-ministers`)
+
+`/br/ministers.html`, the UK's Ministers page (src/ministers_page.py) for the
+federal edition, as Canada's (#512) and Australia's (#522): the same shell,
+drawn by `src/country_ministers_page.py` (`BUILDERS["br"]`), linked in the
+sidebar's Parliament & Government group wherever the file exists. Chris asked
+on 29 October 2026 to "fill all gaps we can".
+
+**Collector** `tools/pull_br_ministers.py` (logic in `src/br_ministers.py`), a
+step of the Brazil weekly (`jobs/br-weekly.sh`, after the court rulings). One
+request a run, through `src/robots_guard` and the project's User-Agent:
+
+| Request | What (measured from the Mini, 29 October 2026) | Table |
+|---|---|---|
+| www.gov.br/planalto/pt-br/conheca-a-presidencia/ministros-e-ministras/ministros-1 (robots.txt allows; 138 KB) | 38 posts, each a bold title and the holder's full civil name, in the Planalto's order: 5 ministers of the Presidency, the AGU and the CGU, 31 ministries; "Atualizado em 05/05/2026" | `br_gov_posts` |
+
+**No dates.** The page gives no date of appointment, so a holder first listed
+or no longer listed is dated by the weekly read ("the day our weekly read
+noticed"), as Canada's parliamentary secretaries; the first read is the
+baseline. The Diário Oficial da União would date them, but in.gov.br's
+robots.txt is `Disallow: /`: not used. Wikidata is not an approved source.
+
+**Members of Congress.** A minister is joined to `br_members` only when one
+person's parliamentary name fits the full civil name (its words in order,
+sharing the first or last name, Filho/Júnior/Neto aside): 'Alexandre Padilha'
+in 'Alexandre Rocha Santos Padilha'. The page then shows the party and state
+the Câmara or the Senate last listed, the profile link and photo. Two
+different names that fit are no match, never a guess.
+
+**Rules.** A refused, challenged or unreadable page (or one with under ten
+posts) is a `[gap]` (feed `br-ministers`) that keeps the stored rows and marks
+nobody gone; exit 3, never the run's. A read shorter than half the open posts
+last listed marks nobody gone either. Data health watches `br_gov_posts` (7
+days plus a week's grace).
+
+**The page.** Tabs: Presidency, Ministries (AGU and CGU first, as the Planalto
+orders them), Recent changes (120 days). Brazil has no shadow cabinet, and
+none is shown. The Câmara's and the Senate's government and opposition
+leaders are not in the store (the Câmara's `/legislaturas/{id}/lideres` would
+give them, with dates): a possible later tab, not built. The President and
+Vice-President are not on the Planalto's list and are not shown.

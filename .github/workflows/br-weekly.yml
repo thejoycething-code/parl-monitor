@@ -145,7 +145,7 @@ jobs:
           {
             echo "## Brazil weekly"
             echo '```'
-            grep -hE "br-rollcalls:|store:|renumbered|\[gap\]" /tmp/br-weekly.log 2>/dev/null | head -25 || echo "(no summary lines)"
+            grep -hE "br-rollcalls:|br-ministers:|br-elections:|br-seat-results:|store:|renumbered|\[gap\]" /tmp/br-weekly.log 2>/dev/null | head -25 || echo "(no summary lines)"
             echo '```'
             TOTAL=$({ grep -hc "\[gap\]" /tmp/br-weekly.log 2>/dev/null \
                       || true; } | awk '{s+=$1} END {print s+0}')
