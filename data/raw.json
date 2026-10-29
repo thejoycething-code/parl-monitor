@@ -2280,10 +2280,11 @@
       "sha256": "99abe19c4d03fe7fbed725fc946ec8f4370cbf0dcfec5fca923f692b26de0dc2"
     },
     "2026-10-29": {
-      "bytes": 5063976,
+      "bytes": 5064095,
       "feeds": [
         "attendance",
         "au-rollcalls",
+        "division",
         "member-intel",
         "member-service",
         "nl-agenda",
@@ -2295,10 +2296,10 @@
         "nl-rollcalls",
         "us-division-brief"
       ],
-      "files": 63,
+      "files": 65,
       "published_by": "local",
-      "published_utc": "2026-10-29T04:40:08Z",
-      "sha256": "71091380bb11d312ee962926cfaa1df0e8f0e2caf156d9df60ee07e7aa89a782"
+      "published_utc": "2026-10-29T19:00:09Z",
+      "sha256": "513bdfc9301485b4599e1250b161a88ae0330dfd8a5ea05c36df919aa8a4ecf8"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
