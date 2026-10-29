@@ -2304,6 +2304,7 @@ TABLES = (
     "us_schedule",
     "us_meetings",
     "us_schedule_weeks",
+    "us_elections",           # the Elections page (29 October 2026, tools/us_elections.py)
     # The US executive and the Supreme Court (9 October 2026):
     # tools/us_federal_register.py and tools/us_courts.py, same module.
     "us_fr_documents",

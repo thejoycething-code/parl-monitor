@@ -325,6 +325,9 @@ def write(site_dir, code, name, conn, today):
     path = os.path.join(site_dir, code, "elections.html")
     if os.path.exists(path):
         os.remove(path)
+    if conn is not None and code == "us":          # 29 October 2026: src/us_elections_page.py
+        from src import us_elections_page
+        return us_elections_page.write(site_dir, code, name, conn, today)
     if conn is None or code != "ca":
         return []
     today = today if isinstance(today, datetime.date) else datetime.date.fromisoformat(str(today)[:10])
