@@ -2293,6 +2293,11 @@ TABLES = (
     # The Ministry and the shadow ministry (tools/pull_au_ministers.py, 29 October 2026), same module.
     "au_ministries",
     "au_gov_posts",
+    # Committees: the Handbook's and the Hansard's (tools/au_committees.py, 29 October 2026), same module.
+    "au_committees",
+    "au_committee_members",
+    "au_committee_events",
+    "au_committee_days",
     # Australian debates (tools/au_debates.py, 9 October 2026), same module.
     "au_speeches",
     "au_debate_days",
