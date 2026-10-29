@@ -472,19 +472,23 @@ on main, so the same targets went through the existing read-only
 `probe-hosts.yml` (run 37887925082, same rules: robots.txt honoured, a 403 or
 challenge stops the host, nothing worked around):
 
-| Host | From a GitHub runner |
-|---|---|
-| www.aph.gov.au | robots.txt answered **403** (411 bytes): host stopped |
-| parlinfo.aph.gov.au | robots.txt answered **403** (7,963 bytes, the WAF page): host stopped |
-| www.hcourt.gov.au | robots.txt **timed out**: host stopped |
-| eresources.hcourt.gov.au | 301 to www.hcourt.gov.au, which timed out |
+| Host | From a GitHub runner | From the Mac Mini (29 October 2026) |
+|---|---|---|
+| www.aph.gov.au | robots.txt answered **403** (411 bytes): host stopped | robots.txt answered **403** (411 bytes): host stopped |
+| parlinfo.aph.gov.au | robots.txt answered **403** (7,963 bytes, the WAF page): host stopped | robots.txt answered **403** (7,868 bytes, the WAF page): host stopped |
+| www.hcourt.gov.au | robots.txt **timed out**: host stopped | robots.txt **timed out**: host stopped |
+| eresources.hcourt.gov.au | 301 to www.hcourt.gov.au, which timed out | 301 to www.hcourt.gov.au, which timed out |
+
+**APH refuses the Mini too** (`tools/au_probe.py --out /tmp/au-probe`, run by
+hand on 29 October 2026 from the Mini's development clone, 68 s; every APH
+target unasked once its host stopped). So no network we have is answered:
+send the APH draft. aph.gov.au does not become a Mini-only source.
 
 So the block is not the laptop's network: APH refuses GitHub's runners as
 well, and the High Court does not answer them. **The open route
 (OpenAustralia + the Handbook API + the Federal Register of Legislation) is
-the collector's route, not a stopgap.** Two things are in hand, neither
-done: the **Mac Mini probe** by hand (`python3 tools/au_probe.py --out
-/tmp/au-probe`; steps in docs/mac-mini.md, pending), and the **APH Web
+the collector's route, not a stopgap.** Two things were in hand: the **Mac Mini probe** by hand (`python3 tools/au_probe.py --out
+/tmp/au-probe`; run 29 October 2026, refused: the column above), and the **APH Web
 Manager was emailed on 9 October 2026** asking for access, as was done for
 PEI. Phase 1b (committee-stage amendment sheets), bill digests, the Notice
 Papers and the full sitting calendar wait on one of those. `au-probe.yml`
@@ -721,8 +725,8 @@ probed.
 Settled on 9 October 2026, kept for the record: the assumed decisions
 (confirmed); the vocabulary (adopted at taxonomy v1.20, narrowed or rejected
 term by term, above); the judge (the free session judge by default; `AU_JUDGE` the paid alternative, off, since 9 October); the
-aph.gov.au probe (GitHub's runners refused, run 37887925082; the Mini probe
-is pending in docs/mac-mini.md; the APH Web Manager was emailed asking for
+aph.gov.au probe (GitHub's runners refused, run 37887925082; the Mini
+refused too, 29 October 2026; the APH Web Manager was emailed asking for
 access). On the vocabulary, one loose end: "Human Rights Bill" was rejected
 at v1.20 for noise (Scotland's Human Rights Bill pulled in environment and
 child-poverty debates), so the federal one is ours only by key: r7488 is on
