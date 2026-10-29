@@ -883,3 +883,34 @@ Handling of Historical Child Sexual Abuse in Day and Boarding Schools
 ## The edition's secondary legislation block (23 October 2026: Chris, "source the data where we are short"; branch `tier2-pq-secleg`)
 
 tools/ie_monitor.py now carries the UK-style "Secondary legislation" block (`secondary_leg_blocks`, src/country_countdown.secondary_leg_block), as the US and Canadian editions do. Nothing on our ground in sec_leg on store 8a50c1681d20, so no block this week. Questions are at parity (375 on our ground in six months, 370 answered). Laying and annulment stay a gap (www.oireachtas.ie publications robots-disallowed). See docs/country-parity-handover.md, "Source the data where we are short".
+
+## Constituencies pages (29 October 2026, branch `ie-constituencies`)
+
+`/ie/constituencies.html` and a page per constituency (`/ie/constituencies/<slug>.html`),
+drawn by `src/ie_constituencies.py` (called from `country_site.build_edition`
+for `ie`), in Canada's and the UK's layout: the Dáil by party, the map and its
+panel, the sortable table; each constituency's first-preference chart,
+results by decade and every TD returned for it since 1919.
+
+* **Boundaries**: `data/geo/ie-dail.geojson` (454 KB, committed), from Tailte
+  Éireann's "Constituency Boundaries Ungeneralised - National Electoral
+  Boundaries - 2023" feature service (CC BY 4.0) by `tools/fetch_ie_boundaries.py`,
+  run by hand from the Mini on 29 October 2026: 1,061 parts (most of them
+  islands) grouped into the 43 constituencies (174 seats), simplified with
+  `fetch_boundaries.topo_simplify` at 100 m on a local metric plane, islands
+  under 0.5 km² dropped. **Robots**: `services-eu1.arcgis.com/robots.txt`
+  answers 403 "Invalid URL" (ArcGIS Online's answer for a path it does not
+  serve). `src/robots_guard` reads a 4xx as no rules, and Chris confirmed it
+  on 29 October 2026: "Yes, treat the ArcGIS 403 as no rules". robots.txt is
+  still asked on every run, so any rules the host publishes later apply.
+* **Seat holders** (`ie_seat_holders`): every membership of the 1st to 34th
+  Dáil from the Oireachtas members API, 5,249 rows, 2,579 under a constituency
+  of today's name. Each earlier Dáil is read once and the current one weekly.
+* **Results** (`ie_seat_results`): each of the 43 constituencies' English
+  Wikipedia article (Chris approved it on 29 October 2026), read through the
+  Action API: 6,917 candidate rows from 657 elections, every one with its
+  elected candidates marked. A weekly request checks every article's revision
+  and re-reads only the ones that changed.
+* **Linked by name**: a constituency's history is that of the constituency of
+  the same name, whatever its boundaries were then (Galway West since 1937).
+  The pages say so.

@@ -2348,6 +2348,9 @@ TABLES = (
     "ie_windows",
     "ie_schedule",
     "ie_schedule_days",
+    "ie_seat_holders",        # the Constituencies page (29 October 2026, tools/pull_ie_seat_history.py)
+    "ie_seat_results",
+    "ie_seat_articles",
     # Austria's Parliament (tools/at_rollcalls.py), created by
     # src/at_store.ensure_schema -- declared from day one.
     "at_members",
