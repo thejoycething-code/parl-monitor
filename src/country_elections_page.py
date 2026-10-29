@@ -26,6 +26,23 @@ Everything comes from ca_elections and ca_election_results
 (tools/ca_elections.py). Nothing is guessed: a seat with no stored result says
 its defending party is not recorded.
 
+BRAZIL (29 October 2026, Chris: "fill all gaps we can"; src/br_elections.py,
+tools/pull_br_elections.py, config/br_elections.yaml): the general elections
+of 2018, 2022 and 2026 from the TSE's open-data results files.
+
+  1. Coming up: the 2026 cycle's milestones still ahead (the diplomação, the
+     President's and governors' inaugurations under EC 111/2021, the new
+     legislature on 1 February), then the 2028 municipal and 2030 general
+     elections, their two polling days worked out from the constitutional
+     rule (br_tse.polling_days). Congress has no by-elections: the page says so.
+  2. Recent results: the latest general election: the President's two rounds
+     nationally and by state, the Chamber's 513 seats and the Senate's seats
+     filled by party, each state's governor (the run-offs marked).
+  3. General elections at a glance: 2018, 2022 and 2026 side by side.
+
+A milestone not read in its text this week (config `checked: false`) says
+"check by hand". Results are the TSE's (br_tse.CREDIT), credited on the page.
+
     write(site_dir, code, name, conn, today) -> [paths]
 """
 
@@ -320,17 +337,265 @@ def page_html(conn, name, today):
             "<script>" + ep.JS + "</script></body></html>")
 
 
+# -- Brazil -----------------------------------------------------------------------------
+
+_LOWER = {"de", "da", "do", "das", "dos", "e", "d"}
+
+
+def br_name(name):
+    """'FLAVIO BOLSONARO' -> 'Flavio Bolsonaro' (the TSE prints ballot names in
+    capitals); a three-letter initialism stays as it is ('JHC', 'ACM Neto')."""
+    out = []
+    for i, w in enumerate((name or "").split()):
+        low = w.lower()
+        if len(w) == 3 and w.isalpha() and sum(c in "aeiouáéíóúâêôãõ" for c in low) <= 1:
+            out.append(w)
+        else:
+            out.append(low if (low in _LOWER and i) else low[:1].upper() + low[1:])
+    return " ".join(out)
+
+
+def _br_chip(sigla, n=None):
+    from src import br_parties
+    colour, short, full = br_parties.info(sigla)
+    return '<span class="el-chip" title="{0}"><i style="background:{1}"></i>{2}{3}</span>'.format(
+        e(full), e(colour), e(short or "?"), " <b>{0}</b>".format(n) if n is not None else "")
+
+
+def _pct(v, of):
+    return "{0:.1f}%".format(100.0 * v / of) if v is not None and of else ""
+
+
+def br_coming_up(rules, today):
+    """Cards: [{d, d2, title, what, basis, checked, kind}] soonest first, past milestones dropped."""
+    from src import br_tse
+    t = today.isoformat()
+    out = []
+    for m in rules.get("milestones_2026") or []:
+        d = str(m["date"]) if m.get("date") else None
+        if (d and d < t) or (not d and today.year > int(rules.get("current") or today.year)):
+            continue                                         # past (an undated one, once its year is out)
+        out.append({"d": d, "when": m.get("when"), "title": m["title"], "what": "", "basis": m.get("basis") or "",
+                    "checked": m.get("checked"), "kind": "The 2026 cycle"})
+    for n in rules.get("next") or []:
+        first, second = br_tse.polling_days(int(n["year"]))
+        if first.isoformat() < t:
+            continue
+        out.append({"d": first.isoformat(), "d2": second.isoformat(), "title": "{0} {1}".format(n["title"], n["year"]),
+                    "what": n.get("what") or "", "basis": rules["basis"]["general"], "checked": True,
+                    "kind": "Municipal" if n["kind"] == "municipal" else "General"})
+    return sorted(out, key=lambda c: (c["d"] or "{0}-12-15".format(rules.get("current") or today.year), c["title"]))
+
+
+def _br_card(c):
+    d = c["d"]
+    if d:
+        when = '<div class="el-d">{0}<b>{1}</b>{2}</div>'.format(e(_when(d)[-8:-5]), e(d[8:10].lstrip("0")), e(d[:4]))
+        cd = '<span class="el-cd" data-cd="{0}">{1}</span>'.format(e(d), e(_when(d)))
+    else:
+        when = '<div class="el-d">Date<b>?</b>to confirm</div>'
+        cd = '<span class="el-cd past">{0}</span>'.format(e(c.get("when") or "date not confirmed"))
+    second = ('<span class="el-mu">second round, where needed: {0}</span>'.format(e(_when(c["d2"])))
+              if c.get("d2") else "")
+    check = '' if c.get("checked") else ' <span class="el-tag">check by hand</span>'
+    return ('<div class="el-c" data-k="{0}" style="border-left-color:transparent">{1}<div><div class="k">{2}</div>'
+            '<div class="t">{3}{4}</div>{5}<div class="m">{6}{7}<span class="el-mu">{8}</span></div></div></div>').format(
+        "general", when, e(c["kind"]), e(c["title"]), check,
+        '<div class="w">{0}</div>'.format(e(c["what"])) if c["what"] else "", cd, second, e(c["basis"]))
+
+
+def br_page_html(conn, name, today):
+    from src import br_elections as be, br_tse, brand
+    rules = be.load_config()
+    t = today.isoformat()
+    years = be.years(conn)
+    latest = max(years) if years else None
+    cards = br_coming_up(rules, today)
+    seen = max([r.get("last_seen") or "" for r in _rows(conn, "SELECT last_seen FROM br_elections")] or [""])
+
+    def pres(year, rnd):
+        cands = be.candidates(conn, year, rnd, "president", "BR")
+        tot = be.total(conn, year, rnd, "president")
+        return cands, sum(c["votes"] or 0 for c in cands), tot
+
+    # -- KPIs
+    k_pres = k_ch = k_turn = "–"
+    sub_pres = "President elected"
+    if latest:
+        c2, v2, tot2 = pres(latest, 2)
+        c1, v1, tot1 = pres(latest, 1)
+        win = next((c for c in c2 + c1 if c["elected"] == 1), None)
+        if win:
+            k_pres = br_name(win["candidate"])
+            sub_pres = "President elected {0} ({1}, {2} of the valid votes{3})".format(
+                latest, win["party"], _pct(win["votes"], v2 if win in c2 else v1), " in the second round" if win in c2 else "")
+        ch = be.seats_by_party(conn, latest, "federal_deputy")
+        if ch:
+            k_ch = "{0} {1}".format(ch[0][0], ch[0][1])
+        tot = tot2 or tot1
+        if tot and tot.get("electorate"):
+            k_turn = _pct(tot["turnout"], tot["electorate"])
+    nxt = next((c for c in cards if c["kind"] in ("Municipal", "General")), None)
+    kpis = ('<div class="el-kpis"><div><b>{0}</b><span>{1}</span></div><div><b>{2}</b><span>largest party in the Chamber of '
+            'Deputies elected in {3}</span></div><div><b>{4}</b><span>turnout, the {3} presidential {5}</span></div>'
+            '<div><b>{6}</b><span>{7}</span></div></div>').format(
+        e(k_pres), e(sub_pres), e(k_ch), e(str(latest or "")), e(k_turn),
+        "second round" if latest and be.total(conn, latest, 2, "president") else "first round",
+        e(_when(nxt["d"])) if nxt else "–", e("next polling day: " + nxt["title"]) if nxt else "no election in the rules")
+
+    sec1 = ('<section class="el-sec" id="coming-up"><h2>Coming up</h2><p class="el-lede">What is left of the {0} cycle, then the '
+            'next elections. Brazil\'s polling days are fixed by the Constitution: the first Sunday of October, and a second '
+            'round on the last Sunday of October where no candidate for President, governor or mayor of a large city has a '
+            'majority of the valid votes. {1}. A date marked "check by hand" is the rule as we know it: its text could not '
+            'be read from our collectors this week (the Planalto\'s and the TSE\'s sites refuse them).</p>'
+            '<div class="el-list" id="el-up">{2}</div></section>').format(
+        e(str(latest or "")), e(rules["basis"]["vacancies"]),
+        "".join(_br_card(c) for c in cards) or '<p class="el-empty">Nothing ahead in config/br_elections.yaml.</p>')
+
+    if latest:
+        y = latest
+        parts = []
+        for rnd in (1, 2):
+            cands, valid, tot = pres(y, rnd)
+            if not cands:
+                continue
+            rows = "".join('<tr><td><b>{0}</b>{1}</td><td>{2}</td><td class="n">{3:,}</td><td class="n">{4}</td></tr>'.format(
+                e(br_name(c["candidate"])), ' <span class="el-tag hold">elected</span>' if c["elected"] == 1 else
+                (' <span class="el-tag">to the second round</span>' if c["elected"] == 2 else ""),
+                _br_chip(c["party"]), c["votes"] or 0, _pct(c["votes"], valid)) for c in cands)
+            turn = (" Turnout {0} of {1:,} voters; {2:,} blank and {3:,} null votes.".format(
+                _pct(tot["turnout"], tot["electorate"]), tot["electorate"], tot["blank"] or 0, tot["null_votes"] or 0)
+                if tot and tot.get("electorate") else "")
+            day = (years.get(y, {}).get(rnd) or {}).get("poll_date")
+            parts.append('<h3>President, {0} round ({1})</h3><p class="el-lede">Share of the valid votes, in Brazil and '
+                         'abroad.{2}</p><div class="el-wrap"><table class="el" style="min-width:0"><tr><th>Candidate</th>'
+                         '<th>Party</th><th class="n">Votes</th><th class="n">Share</th></tr>{3}</table></div>'.format(
+                             "first" if rnd == 1 else "second", e(_when(day)), e(turn), rows))
+        last_rnd = 2 if be.candidates(conn, y, 2, "president", "BR") else 1
+        by_uf = []
+        for uf, uname in br_tse.UFS + (("ZZ", "Abroad"),):
+            cs = be.candidates(conn, y, last_rnd, "president", uf)
+            if not cs:
+                continue
+            tot = be.total(conn, y, last_rnd, "president", uf) or {}
+            valid = sum(c["votes"] or 0 for c in cs)
+            by_uf.append('<tr><td><b>{0}</b> <span class="el-mu">{1}</span></td><td>{2} {3}</td><td class="n">{4}</td>'
+                         '<td>{5} {6}</td><td class="n">{7}</td></tr>'.format(
+                             e(uf), e(uname), e(br_name(cs[0]["candidate"])), _br_chip(cs[0]["party"]),
+                             _pct(cs[0]["votes"], valid), e(br_name(cs[1]["candidate"])) if len(cs) > 1 else "",
+                             _br_chip(cs[1]["party"]) if len(cs) > 1 else "",
+                             _pct(tot.get("turnout"), tot.get("electorate"))))
+        if by_uf:
+            parts.append('<h3>The President by state, {0} round</h3><div class="el-wrap"><table class="el"><tr><th>State</th>'
+                         '<th>First</th><th class="n">Share</th><th>Second</th><th class="n">Turnout</th></tr>{1}</table></div>'.format(
+                             "second" if last_rnd == 2 else "first", "".join(by_uf)))
+        ch = be.seats_by_party(conn, y, "federal_deputy")
+        if ch:
+            ch_valid = sum(v for _p, _s, v in ch)
+            parts.append('<h3>Chamber of Deputies: {0} seats</h3><p class="el-lede">Seats won by party, each state electing its '
+                         'deputies by open-list proportional representation (a party or federation\'s list; the seats go to its '
+                         'most-voted candidates). Votes are nominal plus list votes; a party in a federation is counted as '
+                         'itself.</p><div class="el-fams" style="display:flex;flex-wrap:wrap;gap:.35rem .8rem">{1}</div>'
+                         '<p class="el-mu" style="font-size:.78rem">Share of the valid votes: {2}.</p>'.format(
+                             sum(s for _p, s, _v in ch), " ".join(_br_chip(p, s) for p, s, _v in ch if s),
+                             ", ".join("{0} {1}".format(e(p), _pct(v, ch_valid)) for p, s, v in ch[:8])))
+        se = be.seats_by_party(conn, y, "senator")
+        if se:
+            parts.append('<h3>Federal Senate: {0} seats filled</h3><p class="el-lede">Seats won by party, {1}, {0} of the '
+                         '81 (the Senate renews a third and two thirds of its seats in turn, every four years, by plurality in '
+                         'each state).</p><div style="display:flex;flex-wrap:wrap;gap:.35rem .8rem">{2}</div>'.format(
+                             sum(s for _p, s, _v in se), "two per state" if sum(s for _p, s, _v in se) > 27 else "one per state",
+                             " ".join(_br_chip(p, s) for p, s, _v in se if s)))
+        gov = be.governors(conn, y)
+        if gov:
+            grow = []
+            for uf, g in gov.items():
+                w = g["winner"]
+                rows = g["second"] if g["round"] == 2 else g["first"]
+                valid = sum(r["votes"] or 0 for r in rows)
+                second = next((r for r in rows if w and r is not w), None)
+                grow.append('<tr><td><b>{0}</b> <span class="el-mu">{1}</span></td><td>{2} {3}</td><td class="n">{4}</td>'
+                            '<td>{5}</td><td>{6}</td></tr>'.format(
+                                e(uf), e(br_tse.UF_NAMES.get(uf, uf)), e(br_name(w["candidate"])) if w else
+                                '<span class="el-mu">no one elected in the file</span>', _br_chip(w["party"]) if w else "",
+                                _pct(w["votes"], valid) if w else "",
+                                '<span class="el-tag">second round</span>' if g["round"] == 2 else "first round",
+                                (e(br_name(second["candidate"])) + " " + _br_chip(second["party"]) + ' <span class="el-mu">' +
+                                 _pct(second["votes"], valid) + '</span>') if second else ""))
+            n2 = sum(1 for g in gov.values() if g["round"] == 2)
+            tally = {}
+            for g in gov.values():
+                if g["winner"]:
+                    tally[g["winner"]["party"]] = tally.get(g["winner"]["party"], 0) + 1
+            parts.append('<h3>Governors</h3><p class="el-lede">{0} states and the Federal District; {1} decided in a second '
+                         'round. Governors elected by party: {2}</p><div class="el-wrap"><table class="el"><tr><th>State</th>'
+                         '<th>Elected</th><th class="n">Share</th><th>Decided in</th><th>Runner-up</th></tr>{3}</table></div>'.format(
+                             len(gov) - (1 if "DF" in gov else 0), n2,
+                             " ".join(_br_chip(p, n) for p, n in sorted(tally.items(), key=lambda kv: (-kv[1], kv[0]))),
+                             "".join(grow)))
+        sec2 = ('<section class="el-sec" id="results"><h2>Recent results: the {0} general election</h2><p class="el-lede">From '
+                'the TSE\'s results files, generated {1}. The totals are public; the elected are certified at the diplomação '
+                '(see Coming up).</p>{2}</section>').format(
+            y, e(_when((years[y].get(1) or {}).get("generated"))), "".join(parts))
+    else:
+        sec2 = ('<section class="el-sec" id="results"><h2>Recent results</h2><p class="el-empty">No results in the store yet '
+                '(tools/pull_br_elections.py).</p></section>')
+
+    glance = []
+    for y in sorted(years, reverse=True):
+        c2 = be.candidates(conn, y, 2, "president", "BR")
+        c1 = be.candidates(conn, y, 1, "president", "BR")
+        win = next((c for c in c2 + c1 if c["elected"] == 1), None)
+        valid = sum(c["votes"] or 0 for c in (c2 or c1))
+        tot1 = be.total(conn, y, 1, "president") or {}
+        ch = be.seats_by_party(conn, y, "federal_deputy")
+        se = be.seats_by_party(conn, y, "senator")
+        days = years[y]
+        glance.append('<tr><td><b>{0}</b></td><td>{1}</td><td>{2}</td><td>{3}</td><td>{4}</td><td class="n">{5}</td></tr>'.format(
+            y, e(_when((days.get(1) or {}).get("poll_date"))) + (
+                '<br><span class="el-mu">second round {0}</span>'.format(e(_when(days[2]["poll_date"]))) if days.get(2) else ""),
+            (e(br_name(win["candidate"])) + " " + _br_chip(win["party"]) + ' <span class="el-mu">' +
+             _pct(win["votes"], valid) + '</span>') if win else '<span class="el-mu">not read</span>',
+            " ".join(_br_chip(p, s) for p, s, _v in ch[:5]) + (' <span class="el-mu">… {0} parties</span>'.format(
+                sum(1 for _p, s, _v in ch if s)) if ch else ""),
+            " ".join(_br_chip(p, s) for p, s, _v in se[:4]) + (' <span class="el-mu">({0} seats)</span>'.format(
+                sum(s for _p, s, _v in se)) if se else ""),
+            _pct(tot1.get("turnout"), tot1.get("electorate"))))
+    sec3 = ('<section class="el-sec" id="glance"><h2>General elections at a glance</h2><p class="el-lede">The general elections '
+            'we hold, newest first: the President elected (share of the valid votes in the deciding round), the five largest '
+            'parties in the Chamber of Deputies by seats won, the Senate seats filled, and the first round\'s turnout. Parties '
+            'merged or renamed since keep their name of the day (PSL and DEM in 2018, before União Brasil).</p>'
+            '<div class="el-wrap"><table class="el"><tr><th>Election</th><th>Polling days</th><th>President elected</th>'
+            '<th>Chamber: largest parties</th><th>Senate: seats won</th><th class="n">Turnout</th></tr>' +
+            "".join(glance) + '</table></div></section>') if glance else ""
+
+    return ("<!doctype html><html lang=\"en-GB\"><head><meta charset=\"utf-8\">"
+            "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Elections · CitizenGO staff</title>"
+            "<link href=\"https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap\" rel=\"stylesheet\">"
+            "<style>body{font-family:Roboto,-apple-system,'Segoe UI',sans-serif;color:#20242a;margin:0}/*__BRAND_CSS__*/" + ep.CSS +
+            "</style></head><body>" +
+            brand.header("Elections · " + e(name) + " · as of " + e(_when(t)), "Elections") + kpis +
+            '<nav class="el-nav"><a href="#coming-up">Coming up</a><a href="#results">Recent results</a>'
+            '<a href="#glance">General elections at a glance</a></nav>' + sec1 + sec2 + sec3 +
+            '<p class="el-foot">Results: the {0}{1}: its candidacies (consulta_cand), votes by party (votacao_partido_munzona) '
+            'and turnout (detalhe_votacao_munzona) files, summed over municipalities and zones; the President\'s and governors\' '
+            'votes are their party\'s, whose number they carry. Polling days: the files\' own. Rules and milestones: '
+            'config/br_elections.yaml, from the Constitution and Lei 9.504/1997; not a forecast. Party colours are the '
+            'site\'s own.</p>'.format(e(br_tse.CREDIT), ", read " + e(_when(seen[:10])) if seen else "") +
+            "<script>" + ep.JS + "</script></body></html>")
+
+
 def write(site_dir, code, name, conn, today):
     from src import brand, home_page
     path = os.path.join(site_dir, code, "elections.html")
     if os.path.exists(path):
         os.remove(path)
-    if conn is None or code != "ca":
+    if conn is None or code not in ("ca", "br"):
         return []
     today = today if isinstance(today, datetime.date) else datetime.date.fromisoformat(str(today)[:10])
-    if not _rows(conn, "SELECT 1 FROM ca_elections LIMIT 1"):
+    if not _rows(conn, "SELECT 1 FROM {0}_elections LIMIT 1".format(code)):
         return []
-    page = page_html(conn, name, today)
+    page = (br_page_html if code == "br" else page_html)(conn, name, today)
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as handle:
         handle.write(home_page.wrap(brand.inject(page), "{0}/elections.html".format(code)))

@@ -2477,6 +2477,10 @@ TABLES = (
     "mx_rulings",                 # tools/country_courts.py (parity package 6)
     "ar_rulings",                 # tools/country_courts.py (parity package 6)
     "br_rulings",                 # tools/country_courts.py (parity package 6)
+    # The Elections page (tools/pull_br_elections.py, 29 October 2026), src/br_store.py.
+    "br_elections",
+    "br_election_totals",
+    "br_election_results",
     "ie_rulings",                 # tools/country_courts.py (parity package 6)
     "ch_rulings",                 # tools/country_courts.py (parity package 6)
     "hr_rulings",                 # tools/country_courts.py (parity package 6)

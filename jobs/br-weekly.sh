@@ -161,6 +161,18 @@ bash tools/gov_docs_step.sh br
 # gov docs (which it mirrors), so comment and disallowance deadlines are
 # this week's countdown rows. Never fatal.
 bash tools/secondary_leg_step.sh br
+# Elections (tools/pull_br_elections.py, 29 October 2026) for the Elections
+# page (src/country_elections_page.py): the TSE's results files for 2018,
+# 2022 and 2026 (candidacies, votes by party, turnout; about 30 MB a year)
+# from cdn.tse.jus.br, 2.5 s apart, robots.txt asked at run time. A past year
+# is read once; 2026 every run until config/br_elections.yaml's reread_until
+# (the diplomação plus two weeks), then once more. At most five minutes; a
+# refused file is a [gap] that keeps the year's rows (exit 3); never the run's.
+r=0
+python3 tools/pull_br_elections.py --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" || r=$?
+if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+  echo "  [gap] br-elections exited $r; the Elections page shows the last read"
+fi
 # The edition, from the store just collected (not when the collector failed
 # outright: a half-read week is not worth a DM).
 export SLACK_DM_USER_ID="${SLACK_DM_USER_ID:-U05LJP0BT61}"
