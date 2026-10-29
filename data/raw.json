@@ -2280,14 +2280,15 @@
       "sha256": "99abe19c4d03fe7fbed725fc946ec8f4370cbf0dcfec5fca923f692b26de0dc2"
     },
     "2026-10-29": {
-      "bytes": 845846,
+      "bytes": 854528,
       "feeds": [
-        "au-rollcalls"
+        "au-rollcalls",
+        "us-division-brief"
       ],
-      "files": 3,
+      "files": 4,
       "published_by": "local",
-      "published_utc": "2026-10-29T01:20:19Z",
-      "sha256": "1f95de1d22b5641ab059aa306e44e8658ebc1adbc8cadda637d69bf63612139f"
+      "published_utc": "2026-10-29T01:40:12Z",
+      "sha256": "1dc53d78c13751eaa63abe82326f7cbff6def8962676af7cbd5fa9090b1acaa8"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
