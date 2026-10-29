@@ -214,6 +214,14 @@ bash tools/secondary_leg_step.sh ie
 # renders from the last run.
 python3 tools/country_agenda.py ie | tee "$LOG_DIR/ie-agenda.log" \
   || echo "  [gap] the shared agenda step failed for ie"
+# The Elections page (tools/ie_elections.py, 29 October 2026;
+# src/ie_elections_page.py): the Dáil's vacancies and by-election winners from
+# the Oireachtas members API, the last general election and the latest
+# by-elections' polling day from the Electoral Commission's pages (three
+# requests, 2.5 seconds apart per host), the latest possible general election
+# from config/ie_elections.yaml. Before the edition. Never fatal.
+python3 tools/ie_elections.py | tee "$LOG_DIR/ie-elections.log" \
+  || echo "  [gap] the elections step ended with gaps; the rows stored stand"
 if git ls-files --error-unmatch "editions/ie-monitor-$TODAY.md" >/dev/null 2>&1; then
   echo "edition for $TODAY already committed: rewriting it, not resending the DM"
   python3 tools/ie_monitor.py --edition | tee "$LOG_DIR/ie-monitor.log"

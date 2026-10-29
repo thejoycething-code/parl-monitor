@@ -291,6 +291,32 @@ SCHEMA = (
         last_seen    TEXT,
         PRIMARY KEY (feed, week_of)
     )""",
+    # The Elections page (29 October 2026, tools/ie_elections.py,
+    # src/ie_elections_page.py): the next Dáil general election (its latest
+    # possible polling day, by the rules in config/ie_elections.yaml) and
+    # every by-election of this Dáil, its vacancy and winner from the
+    # Oireachtas members API, its polling day from the Electoral Commission's
+    # page where that names the constituency (else NULL, never a guess).
+    """CREATE TABLE IF NOT EXISTS ie_elections (
+        election_key TEXT PRIMARY KEY,   -- 'dail-ge', 'dail-by-galway-west-2025-10-25'
+        kind         TEXT NOT NULL,      -- 'dail-ge' | 'dail-by'
+        constituency TEXT,
+        status       TEXT NOT NULL,      -- 'scheduled' | 'vacant' | 'held'
+        poll_date    TEXT,               -- a general election's latest polling day; a by-election's polling day
+        poll_rule    TEXT,               -- 'at the latest' (a general election)
+        last_date    TEXT,               -- the last general election
+        first_meeting TEXT,              -- the Dáil's first meeting
+        latest_dissolution TEXT,
+        vacancy_date TEXT,               -- the membership's end (the API)
+        call_by      TEXT,               -- six months from the vacancy: the writ's deadline
+        vacated_by   TEXT, vacated_code TEXT, vacated_party TEXT,
+        winner       TEXT, winner_code TEXT, winner_party TEXT,
+        sworn        TEXT,               -- the winner's membership start (the API)
+        statute      TEXT,
+        verified     TEXT,               -- how the date was confirmed, or why it was not
+        source       TEXT, url TEXT,
+        last_seen    TEXT NOT NULL
+    )""",
     """CREATE TABLE IF NOT EXISTS ie_schedule (
         item_key     TEXT PRIMARY KEY,   -- '<chamber>/<date>/<HH:MM>/<n>': a slot, not a key to join on
         chamber      TEXT,               -- 'dail' / 'seanad' / 'committee'
@@ -337,6 +363,7 @@ TABLES = ("ie_members", "ie_member_parties", "ie_bills", "ie_sponsors",
           "ie_bill_debates", "ie_divisions", "ie_votes",
           "ie_gov_posts", "ie_spokespeople",                 # the Ministers page (29 October 2026)
           "ie_questions", "ie_speeches", "ie_testimony", "ie_windows", "ie_schedule", "ie_schedule_days",
+          "ie_elections",                                    # the Elections page (29 October 2026)
           "ie_rulings")
 
 

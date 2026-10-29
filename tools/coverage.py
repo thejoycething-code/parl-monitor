@@ -363,6 +363,8 @@ FEEDS = [
     ("ie_spokespeople", "last_seen", 7, 7, "Opposition spokespeople, Wikipedia front benches (Ireland weekly)"),
     ("ie_bills", "last_seen", 7, 4, "Oireachtas bills (Ireland weekly)"),
     ("ie_divisions", "last_seen", 7, 4, "Dail, Seanad and committee divisions (Ireland weekly)"),
+    # Every row is re-stamped each run (tools/ie_elections.py, 29 October 2026).
+    ("ie_elections", "last_seen", 7, 4, "Elections: the next Dáil general election and by-elections (Ireland weekly)"),
     # Ireland phase 2 (9 October 2026). MEASURED which re-stamp: questions
     # and debates are read a week at a time and the last fourteen days are
     # read again every run, so ie_windows moves every run, recess included;

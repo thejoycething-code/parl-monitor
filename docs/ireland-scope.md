@@ -777,6 +777,34 @@ vocabulary (adopted at taxonomy v1.20, narrowed or rejected term by term).
    committees) is not collected. Collect it?~~ Decided 28 October 2026:
    collect, internal use only (`ie_testimony`, above).
 
+## Elections page (29 October 2026, branch `ie-elections`)
+
+`/ie/elections.html` (src/ie_elections_page.py, dispatched from
+src/country_elections_page.write), from `tools/ie_elections.py` (a step of
+`jobs/ie-weekly.sh`, before the edition) into `ie_elections`, with the rules
+in `config/ie_elections.yaml`.
+
+* **The next general election** is shown "at the latest": 16 January 2030,
+  polling thirty days after the latest dissolution, 17 December 2029 (five
+  years from the 34th Dáil's first meeting on 18 December 2024). Read on 29
+  October 2026: Electoral Act 1992 s. 33 ("The same Dáil shall not continue
+  for a longer period than five years from the date of its first meeting.")
+  and Bunreacht na hÉireann Art. 16.3.2 and 16.5, in the Irish Statute Book
+  (its robots.txt answers 404: no rules); the 18 December 2024 first meeting
+  is the API's start date for the Ceann Comhairle's office. The two latest
+  dates are those rules applied by hand; nothing forecasts a date.
+* **By-elections**: a Dáil membership that ended inside the Dáil is a vacancy;
+  one that began after the general election, in the same constituency, fills
+  it (Oireachtas members API). On 29 October 2026: Galway West (Catherine
+  Connolly, Independent, left 25 October 2025 on becoming President; won by
+  Seán Kyne, Fine Gael) and Dublin Central (Paschal Donohoe, Fine Gael, left
+  21 November 2025; won by Daniel Ennis, Social Democrats), both polled on 22
+  May 2026 by the Electoral Commission's bye-election page. The API has no
+  polling day: a by-election whose constituency the Commission's sentence does
+  not name keeps none.
+* **Not used**: www.gov.ie (CloudFront 403 to the Mini). The Seanad,
+  presidential, local and European elections are not on the page.
+
 ## Government consultations and publications (gov_docs, 16 October 2026)
 
 UK parity for "government consultations and publications": the Irish
