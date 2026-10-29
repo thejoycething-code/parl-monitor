@@ -42,17 +42,21 @@ host, the house rule):
      the deputy's stored party.
 
 THE SAMPLE FETCH (--samples DIR). Nothing here could be read from the laptop
-or the Mini, and archive copies and mirrors are out, so the parsers above are
-written to the record's published shape, not to a measured page. --samples
-asks robots.txt and then at most SAMPLE_MAX pages (one a second per host,
-five minutes in all) on the Crónica (home, its index pages, two sitting
-documents), the committees (web.diputados.gob.mx/inicio/comisiones and one
-committee page), and the www.diputados.gob.mx pages naming the grupos de
-amistad and the declaraciones, and writes them with an index.json to DIR. It
-is the mx-weekly.yml job `samples` (input samples_only), uploaded as a
-three-day artifact; it touches no store and commits nothing. Pages that name
-declarations are kept as their links and headings only (never their body: a
-declaration may list relatives, which are never stored).
+or the Mini, and archive copies and mirrors are out. The first sample (run
+40945804392, 29 October 2026) showed the Crónica's home page is a shell of two
+iframes (/indice.html, the index; /hoy.html, the day's record), which discovery
+now follows, and that every web.diputados.gob.mx path is one Angular shell whose
+data comes from a JSON API named in its main bundle. --samples asks robots.txt
+and then at most SAMPLE_MAX pages (one a second per host, five minutes): the
+Crónica's home, its frames and the index pages they link (six at most), the
+three newest sitting documents they list; the web shell, the main.<hash>.js it
+names, the API URLs found in it (api-candidates.json) and one response each for
+committees, a committee's members, its agenda, the grupos de amistad and the
+declaraciones, each only where robots.txt allows that host and path. Written
+with an index.json to DIR: the mx-weekly.yml job `samples` (input
+samples_only), a three-day artifact; it touches no store and commits nothing.
+Declarations are kept as their links, headings and JSON field names only
+(never values: a declaration may list relatives, which are never stored).
 
 ONE WRITER AT A TIME on data/parl-monitor.db. Exit 3: stored what it could and
 recorded gaps; 1: nothing usable.
@@ -81,7 +85,7 @@ FEED = "mx-chamber"
 CRONICA = "https://cronica.diputados.gob.mx/"
 STATE = os.path.join(ROOT, "data", "mx-chamber-state.json")
 LOOKBACK_DAYS = 21
-INDEX_PAGES = 4         # index pages asked a run (besides the home page, first run only)
+INDEX_PAGES = 6         # frame and index pages asked a run (besides the home page)
 MAX_DOCS = 8            # sitting documents read a run, oldest unread first
 HOST_DELAY = 1.0        # one a second per host, as the Chamber's other readers (no 429 met)
 SAMPLE_MAX = 20
@@ -332,28 +336,70 @@ def _get(run, url, slug, what):
         return None
 
 
+def frames(page, base):
+    """The <iframe>/<frame> pages a page embeds, on the Crónica's host. The
+    Crónica's home page is a shell (sample of 29 October 2026): its index is
+    the frame /indice.html and the day's record the frame /hoy.html."""
+    out = []
+    for m in re.finditer(r"(?is)<i?frame\b[^>]*?\bsrc\s*=\s*[\"']([^\"']+)[\"']", page or ""):
+        u = urllib.parse.urljoin(base, htmllib.unescape(m.group(1)).strip())
+        if _on_cronica(u) and u not in out:
+            out.append(u)
+    return out
+
+
+def discover(get, home, home_url=CRONICA, limit=INDEX_PAGES):
+    """Walk from the home page through its frames and the index links they
+    carry, at most `limit` pages besides the home page, breadth first.
+    `get(url, slug)` returns a page or None. Returns (indexes asked, {url: date})."""
+    queue = frames(home, home_url) + index_links(home, home_url)
+    docs = document_links(home, home_url)
+    asked = []
+    while queue and len(asked) < limit:
+        url = queue.pop(0)
+        if url in asked or url.rstrip("/") == home_url.rstrip("/"):
+            continue
+        asked.append(url)
+        page = get(url, "index-{0}".format(len(asked)))
+        if page is None:
+            continue
+        docs.update(document_links(page, url))
+        for u in frames(page, url) + index_links(page, url):
+            if u not in asked and u not in queue:
+                queue.append(u)
+    return asked, docs
+
+
 def find_documents(run, state):
-    """{url: date} of the sitting documents the indexes list now."""
+    """{url: date} of the sitting documents the indexes list now. The first
+    run (or after a layout miss) walks from the home page through its frames;
+    later runs ask the remembered index pages only."""
     indexes = list(state.get("indexes") or [])
+
+    def get(url, slug):
+        return _get(run, url, slug, "a Crónica index page")
+
     if not indexes:
         home = _get(run, CRONICA, "home", "the Crónica's home page")
         if home is None:
             return {}
-        indexes = index_links(home)[:INDEX_PAGES]
-        state["indexes"] = indexes
+        asked, docs = discover(get, home)
         state["home_read"] = run.today
-        docs = document_links(home, CRONICA)
-        if not indexes and not docs:
-            run.gap("the Crónica's home page links no estenográfica or Diario index and no dated "
-                    "sitting document; layout not recognised (the page is in the raw archive)")
-            return {}
-    else:
-        docs = {}
+        # Remember the pages that listed documents (the walk's frame and index
+        # pages), so later runs ask them only.
+        state["indexes"] = [u for u in asked] if docs else []
+        if not docs:
+            run.gap("the Crónica's home page, its frames and index pages ({0} asked) list no dated "
+                    "sitting document; layout not recognised (the pages are in the raw archive)"
+                    .format(len(asked)))
+            state.pop("indexes", None)
+        return docs
+    docs = {}
     for i, url in enumerate(indexes[:INDEX_PAGES]):
-        page = _get(run, url, "index-{0}".format(i), "a Crónica index page")
+        page = get(url, "index-{0}".format(i))
         if page is not None:
             docs.update(document_links(page, url))
-    if indexes and not docs:
+    if not docs:
         run.gap("the Crónica's index pages list no dated sitting document; layout not "
                 "recognised, the indexes are asked afresh next run")
         state.pop("indexes", None)
@@ -419,16 +465,58 @@ def collect(run, state):
 
 SAMPLE_START = (
     ("cronica-home", CRONICA),
-    ("committees", "https://web.diputados.gob.mx/inicio/comisiones?Leg=LXVI&Tipo=Ordinaria"),
-    # A committee's page as the Gaceta links it (an archived day issue of 2025).
-    ("committee", "https://web.diputados.gob.mx/inicio/comision/d570e13a-5ea3-42fc-9be6-bf82acc0b638"),
-    ("www-home", "https://www.diputados.gob.mx/"),
+    # web.diputados.gob.mx is an Angular shell on every path (sample of 29
+    # October 2026): one copy, then the main bundle it names.
     ("web-home", "https://web.diputados.gob.mx/"),
 )
-SAMPLE_FOLLOW = (("amistad", re.compile(r"(?i)grupos? de amistad")),
-                 ("declaraciones", re.compile(r"(?i)declaraci[oó]n|declaranet|patrimonial")),
-                 ("comisiones", re.compile(r"(?i)^comisiones|comisiones ordinarias")))
+WEB = "https://web.diputados.gob.mx/"
+# What the bundle's API calls are looked for, one sample response each.
+API_TOPICS = (("api-committees", re.compile(r"(?i)comisi")),
+              ("api-committee-members", re.compile(r"(?i)integrante|miembro|diputadosxcomision|"
+                                                   r"comision\w*/\w*diput")),
+              ("api-committee-agenda", re.compile(r"(?i)reuni|convocatori|agenda|evento")),
+              ("api-amistad", re.compile(r"(?i)amistad")),
+              ("declaraciones-api", re.compile(r"(?i)declaraci|patrimon|declaranet")))
 PRIVATE = ("declaraciones",)
+
+
+def bundle_url(shell, base=WEB):
+    """The Angular shell's main bundle (main.<hash>.js), as it names it."""
+    m = re.search(r"""(?i)<script[^>]+src\s*=\s*["']([^"']*\bmain(?:-es\d+)?\.[0-9a-f]{8,}\.js)["']""",
+                  shell or "")
+    return urllib.parse.urljoin(base, m.group(1)) if m else None
+
+
+def api_candidates(bundle):
+    """URLs and API paths the bundle names: {'bases': [...], 'urls': [...],
+    'paths': [...]}. Full URLs on a diputados.gob.mx host; paths that look like
+    endpoints ('/api/...', 'api/Comisiones/...')."""
+    text = bundle or ""
+    urls = sorted(set(u.rstrip("/\\") for u in re.findall(
+        r"https?://[a-z0-9.-]*diputados\.gob\.mx(?::\d+)?/[^\s\"'`<>()\\]*", text, re.I)))
+    bases = [u for u in urls if re.search(r"(?i)api|service|ws|backend", u)]
+    paths = sorted(set(p for p in re.findall(r"[\"'`](/?api/[A-Za-z0-9_/.-]{2,80})[\"'`]", text)))
+    return {"bases": bases[:40], "urls": urls[:200], "paths": paths[:200]}
+
+
+def api_samples(cands):
+    """[(slug, url)]: one complete URL per topic, taken from the bundle's full
+    URLs, else a path joined to the first API base. Never a URL with a
+    template piece left in it."""
+    out, used = [], set()
+    full = [u for u in cands["urls"] if re.search(r"(?i)api", u)]
+    joined = []
+    if cands["bases"]:
+        base = cands["bases"][0].rstrip("/") + "/"
+        joined = [urllib.parse.urljoin(base, p.lstrip("/").split("api/", 1)[-1]) for p in cands["paths"]]
+    for slug, pat in API_TOPICS:
+        for u in full + joined:
+            if u in used or re.search(r"[{}$]|[+=?&/]$", u) or not pat.search(u):
+                continue
+            used.add(u)
+            out.append((slug, u))
+            break
+    return out
 
 
 def fetch_samples(out_dir, client, budget, log=print):
@@ -436,7 +524,7 @@ def fetch_samples(out_dir, client, budget, log=print):
     os.makedirs(out_dir, exist_ok=True)
     index, asked = [], set()
 
-    def get(slug, url):
+    def get(slug, url, keep=True):
         if url in asked or len(asked) >= SAMPLE_MAX or budget.exhausted():
             return None
         asked.add(url)
@@ -453,43 +541,47 @@ def fetch_samples(out_dir, client, budget, log=print):
             log("mx-samples: {0} not read ({1})".format(url, str(exc)[:120]))
             return None
         rec["status"], rec["chars"] = "ok", len(page)
-        name = "{0:02d}-{1}.html".format(len(index), slug)
-        if slug.startswith(PRIVATE):
-            # Links and headings only: a declaration may list relatives.
-            kept = "\n".join(["<!-- links and headings only (mx_chamber.py --samples) -->"] +
-                             ["<h>{0}</h>".format(htmllib.escape(t)) for t, h in paragraphs(page) if h][:80] +
-                             ['<a href="{0}">{1}</a>'.format(htmllib.escape(u), htmllib.escape(t))
-                              for u, t in links(page, url)][:400])
-            page = kept
-        with open(os.path.join(out_dir, name), "w", encoding="utf-8") as fh:
-            fh.write(page)
-        rec["file"] = name
+        if keep:
+            ext = ".js" if url.split("?")[0].endswith(".js") else (
+                ".json" if page.lstrip()[:1] in ("{", "[") else ".html")
+            name = "{0:02d}-{1}{2}".format(len(index), slug, ext)
+            body = page
+            if slug.startswith(PRIVATE):
+                # Links and headings only: a declaration may list relatives.
+                body = "\n".join(["<!-- links and headings only (mx_chamber.py --samples) -->"] +
+                                  ["<h>{0}</h>".format(htmllib.escape(t)) for t, h in paragraphs(page) if h][:80] +
+                                  ['<a href="{0}">{1}</a>'.format(htmllib.escape(u), htmllib.escape(t))
+                                   for u, t in links(page, url)][:400] +
+                                  ["<!-- json keys: {0} -->".format(", ".join(sorted(set(
+                                      re.findall(r'"([A-Za-z_][\w]{1,40})"\s*:', page)))[:120]))])
+            with open(os.path.join(out_dir, name), "w", encoding="utf-8") as fh:
+                fh.write(body)
+            rec["file"] = name
         log("mx-samples: {0} {1} ({2} characters)".format(slug, url, rec["chars"]))
         return page
 
-    pages = {}
-    for slug, url in SAMPLE_START:
-        pages[slug] = get(slug, url)
+    pages = {slug: get(slug, url) for slug, url in SAMPLE_START}
+    # The Crónica: its frames, then the index pages they link, then two of the
+    # most recent sittings they list (Diario de los Debates / estenográfica).
     home = pages.get("cronica-home")
     if home:
-        idx = index_links(home)[:3]
-        docs = document_links(home, CRONICA)
-        for i, u in enumerate(idx):
-            p = get("cronica-index-{0}".format(i), u)
-            if p:
-                docs.update(document_links(p, u))
-        for i, (u, _d) in enumerate(sorted(docs.items(), key=lambda kv: kv[1], reverse=True)[:2]):
+        _asked, docs = discover(lambda u, slug: get("cronica-" + slug, u), home, limit=6)
+        for i, (u, _d) in enumerate(sorted(docs.items(), key=lambda kv: kv[1], reverse=True)[:3]):
             get("cronica-doc-{0}".format(i), u)
-    for src in ("www-home", "web-home"):
-        page = pages.get(src)
-        if not page:
-            continue
-        base = dict(SAMPLE_START)[src]
-        for slug, pat in SAMPLE_FOLLOW:
-            hits = [u for u, t in links(page, base) if pat.search(t)
-                    and urllib.parse.urlsplit(u).netloc.endswith("diputados.gob.mx")][:1]
-            for u in hits:
-                get("{0}-{1}".format(slug, src.split("-")[0]), u)
+    # web.diputados.gob.mx: the bundle the shell names, the API it calls, and
+    # one response per topic (robots.txt asked for each API host and path).
+    shell = pages.get("web-home")
+    main_js = bundle_url(shell) if shell else None
+    if main_js:
+        bundle = get("web-main-bundle", main_js)
+        if bundle:
+            cands = api_candidates(bundle)
+            with open(os.path.join(out_dir, "api-candidates.json"), "w", encoding="utf-8") as fh:
+                json.dump(cands, fh, ensure_ascii=False, indent=1)
+            for slug, u in api_samples(cands):
+                get(slug, u)
+    elif shell:
+        log("mx-samples: the web shell names no main.<hash>.js bundle")
     with open(os.path.join(out_dir, "index.json"), "w", encoding="utf-8") as fh:
         json.dump(index, fh, ensure_ascii=False, indent=1)
     log("mx-samples: {0} page(s) asked, {1} read, written to {2}".format(

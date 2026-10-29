@@ -85,6 +85,56 @@ class Discovery(unittest.TestCase):
                                     "Sesión del 3 de noviembre de 2026"), "2026-11-03")
 
 
+class Frames(unittest.TestCase):
+    """The home page is a shell of two iframes (sample of 29 October 2026)."""
+
+    def test_frames_are_followed_to_the_indexes_and_their_documents(self):
+        pages = {mc.CRONICA + "indice.html": page("indice"), mc.CRONICA + "hoy.html": b"<html></html>",
+                 INDEX: page("index")}
+        asked = []
+
+        def get(url, slug):
+            asked.append(url)
+            return mc.decode(pages[url]) if url in pages else None
+        got_asked, docs = mc.discover(get, mc.decode(page("shell")))
+        self.assertEqual(asked[:2], [mc.CRONICA + "indice.html", mc.CRONICA + "hoy.html"])
+        self.assertIn(INDEX, got_asked)
+        self.assertEqual(docs[DOC], "2026-10-28")
+        self.assertLessEqual(len(got_asked), mc.INDEX_PAGES)
+
+    def test_collect_through_the_shell_remembers_the_frame_pages(self):
+        conn = store()
+        client = Client({mc.CRONICA: page("shell"), mc.CRONICA + "indice.html": page("indice"),
+                         mc.CRONICA + "hoy.html": b"<html></html>", INDEX: page("index"),
+                         DOC: page("doc"), DOC2: b"<html></html>"})
+        state = {}
+        mc.collect(make_run(conn, client), state)
+        self.assertIn(mc.CRONICA + "indice.html", state["indexes"])
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM mx_speeches").fetchone()[0], 2)
+
+
+class Bundle(unittest.TestCase):
+    SHELL = ('<html><head><base href="/"></head><body><app-root></app-root>'
+             '<script src="runtime.92eb11a899ba9949a313.js"></script>'
+             '<script src="main.88fd5562960cf0e75e83.js" type="module"></script></body></html>')
+    JS = ('var e={production:!0,apiUrl:"https://api.diputados.gob.mx/api",x:"https://web.diputados.gob.mx/assets/a.png"};'
+          'this.http.get(this.url+"/Comisiones/ListarComisiones");'
+          'this.http.get("https://api.diputados.gob.mx/api/Comisiones/IntegrantesComision?id="+t);'
+          'this.http.get("https://api.diputados.gob.mx/api/GruposAmistad/Listar");'
+          'this.http.get("https://api.diputados.gob.mx/api/Declaraciones/Listar");'
+          'f("api/Reuniones/Convocatorias");')
+
+    def test_bundle_named_by_the_shell(self):
+        self.assertEqual(mc.bundle_url(self.SHELL), "https://web.diputados.gob.mx/main.88fd5562960cf0e75e83.js")
+
+    def test_api_urls_one_per_topic_no_templates(self):
+        got = dict(mc.api_samples(mc.api_candidates(self.JS)))
+        self.assertEqual(got["api-amistad"], "https://api.diputados.gob.mx/api/GruposAmistad/Listar")
+        self.assertEqual(got["declaraciones-api"], "https://api.diputados.gob.mx/api/Declaraciones/Listar")
+        self.assertEqual(got["api-committee-agenda"], "https://api.diputados.gob.mx/api/Reuniones/Convocatorias")
+        self.assertFalse(any(u.endswith("=") for u in got.values()))
+
+
 class Speeches(unittest.TestCase):
     def test_turns_chair_left_out_debate_from_heading(self):
         got = mc.speeches(mc.decode(page("doc")))
@@ -145,26 +195,29 @@ class Speeches(unittest.TestCase):
 
 
 class Samples(unittest.TestCase):
-    def test_robots_first_bounded_and_declarations_kept_as_links_only(self):
-        www = (b'<html><a href="/grupos-amistad.html">Grupos de amistad</a>'
-               b'<a href="/declaraciones/index.html">Declaraciones patrimoniales</a></html>')
-        decl = "https://www.diputados.gob.mx/declaraciones/index.html"
-        client = Client({mc.CRONICA: page("home"), INDEX: page("index"), DOC: page("doc"),
-                         "https://www.diputados.gob.mx/": www,
-                         decl: "<html><h2>DECLARACIONES</h2><p>Cónyuge: Fulana</p>"
-                               "<a href='/d/1.pdf'>Diputado 1</a></html>".encode()},
-                        refuse={"https://www.diputados.gob.mx/grupos-amistad.html"})
+    def test_frames_bundle_and_api_robots_first_bounded_declarations_stripped(self):
+        decl = "https://api.diputados.gob.mx/api/Declaraciones/Listar"
+        amistad = "https://api.diputados.gob.mx/api/GruposAmistad/Listar"
+        client = Client({mc.CRONICA: page("shell"), mc.CRONICA + "indice.html": page("indice"),
+                         mc.CRONICA + "hoy.html": b"<html></html>", INDEX: page("index"),
+                         DOC: page("doc"), DOC2: page("doc"),
+                         mc.WEB: Bundle.SHELL.encode(),
+                         "https://web.diputados.gob.mx/main.88fd5562960cf0e75e83.js": Bundle.JS.encode(),
+                         decl: '[{"nombre":"Dip. Uno","conyuge":"Fulana","url":"/d/1.pdf"}]'.encode()},
+                        refuse={amistad})
         out = tempfile.mkdtemp()
         index = mc.fetch_samples(out, client, mock.Mock(exhausted=lambda: False), log=lambda *a: None)
         self.assertLessEqual(len(client.asked), mc.SAMPLE_MAX)
-        self.assertNotIn("https://www.diputados.gob.mx/grupos-amistad.html", client.asked)
-        refused = [r for r in index if r["status"] == "robots.txt refuses"]
-        self.assertEqual(len(refused), 1)
+        self.assertIn(mc.CRONICA + "indice.html", client.asked)
+        self.assertIn(DOC, client.asked)
+        self.assertNotIn(amistad, client.asked)
+        self.assertEqual([r["url"] for r in index if r["status"] == "robots.txt refuses"], [amistad])
         rec = [r for r in index if r["url"] == decl][0]
         with open(os.path.join(out, rec["file"]), encoding="utf-8") as fh:
             kept = fh.read()
-        self.assertNotIn("Cónyuge", kept)
-        self.assertIn("/d/1.pdf", kept)
+        self.assertNotIn("Fulana", kept)
+        self.assertIn("conyuge", kept)              # the field NAMES only, for the reader's design
+        self.assertTrue(os.path.exists(os.path.join(out, "api-candidates.json")))
         self.assertTrue(os.path.exists(os.path.join(out, "index.json")))
 
 
