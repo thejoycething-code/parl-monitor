@@ -2280,8 +2280,18 @@
       "sha256": "99abe19c4d03fe7fbed725fc946ec8f4370cbf0dcfec5fca923f692b26de0dc2"
     },
     "2026-10-29": {
-      "bytes": 5064095,
+      "bytes": 19335992,
       "feeds": [
+        "ar-agenda",
+        "ar-amendment-text",
+        "ar-chamber",
+        "ar-courts",
+        "ar-hcdn-actas",
+        "ar-petitions",
+        "ar-regional-agenda",
+        "ar-regions",
+        "ar-rollcalls",
+        "ar-secleg",
         "attendance",
         "au-rollcalls",
         "division",
@@ -2296,10 +2306,10 @@
         "nl-rollcalls",
         "us-division-brief"
       ],
-      "files": 65,
+      "files": 307,
       "published_by": "local",
-      "published_utc": "2026-10-29T19:00:09Z",
-      "sha256": "513bdfc9301485b4599e1250b161a88ae0330dfd8a5ea05c36df919aa8a4ecf8"
+      "published_utc": "2026-10-29T20:39:16Z",
+      "sha256": "dcf58410fe4c68bd29092ef57ef53a9d7efbdd1b4de3a29c8a66b47012efc060"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

@@ -1,29 +1,108 @@
 {
+ "ar-codigo-civil-y-comercial-de-la-nacion-ley-26994-dip-4642-d-2026": {
+  "changelog": [
+   "2026-10-29 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "54c21c5276d86dc1f00cc3b45a81ea87e0136fe983272f303351ac2b18426d2f",
+  "generated": "2026-10-29",
+  "key": "dip/4642-D-2026",
+  "ready": false,
+  "sha": "90d69d6674c728ce52d75a0b4e67b05b0200f1caabc9fea70a63ad911071d5ab",
+  "title": "CODIGO CIVIL Y COMERCIAL DE LA NACION - LEY 26994 -. MODIFICACIONES SOBRE EMANCIPACION, NULIDAD MATRIMONIAL Y RESPONSABILIDAD PARENTAL."
+ },
+ "ar-codigo-penal-de-la-nacion-modificaciones-sobre-t-dip-3943-d-2026": {
+  "changelog": [
+   "2026-10-29 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "dd478a0ea43e42b373fefe6fc4b364f60a79adb18ad5aa1f4f491602f5a83669",
+  "generated": "2026-10-29",
+  "key": "dip/3943-D-2026",
+  "ready": false,
+  "sha": "580e86f24088509adee57c0df84fde77bcea12ff172057616607b118abc1ba95",
+  "title": "CODIGO PENAL DE LA NACION. MODIFICACIONES SOBRE TIPIFICACION DE LA COMPRAVENTA DE NIÑAS Y NIÑOS COMO DELITO AUTONOMO Y COMO MODALIDAD DEL DELITO DE TRATA DE PERSONAS. MODIFICACION DE LA LEY 27146, DE ORGANIZACION Y COMPETENCIA DE LA JUSTICIA FEDERAL Y NACIONAL PENAL."
+ },
+ "ar-establecese-un-marco-normativo-nacional-que-proh-dip-4948-d-2026": {
+  "changelog": [
+   "2026-10-29 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "14ac83ad40776a43de276be8bd1e19962c78b5cc9a3b879bdd5f3789611c1bf2",
+  "generated": "2026-10-29",
+  "key": "dip/4948-D-2026",
+  "ready": false,
+  "sha": "dfa9bd21179709b2330811059b45dd5dbdec587312412f26120d781a33baebc9",
+  "title": "ESTABLECESE UN MARCO NORMATIVO NACIONAL QUE PROHIBA EN JURISDICCION FEDERAL LOS ESTABLECIMIENTOS DE EXPLOTACION SEXUAL EN TODAS SUS MODALIDADES."
+ },
  "ar-expresar-beneplacito-por-el-20-aniversario-de-la-dip-5270-d-2026": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
-   "2026-10-24 tools/country_briefs.py refreshed by the builder"
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-29 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "eb0acd1fd73e806f449b81f80a9b628a65729c9dc8f0cd05323000f99b11a7fe",
+  "content": "7ffca9cd5af0673355b72d7d33054df8a543220e085cec940be57285c4c79ce5",
   "generated": "2026-10-10",
   "key": "dip/5270-D-2026",
   "ready": false,
-  "sha": "ad48efc9c02021569bb4895b4b8769845dd965c7988f9ff12a4ecacca840ee7e",
+  "sha": "c7ac83e8d06f6ec4c03a088cd0b558ef3a733ff214b199310e427bad0dd3ee8e",
   "title": "EXPRESAR BENEPLACITO POR EL 20° ANIVERSARIO DE LA LEY 26150 DE EDUCACION SEXUAL INTEGRAL (ESI), SANCIONADA EL 4 DE OCTUBRE DE 2006."
+ },
+ "ar-expresar-beneplacito-por-el-comunicado-del-colec-dip-4772-d-2026": {
+  "changelog": [
+   "2026-10-29 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "c00e4e578661e61a91ac963bfe14c49bcdf896fb1b765869cb2fb5c288de4ea9",
+  "generated": "2026-10-29",
+  "key": "dip/4772-D-2026",
+  "ready": false,
+  "sha": "c78e43058a6bb8e3e8c114e79f5cb9c44ed9b3a25cb401d7095f5e817a58b490",
+  "title": "EXPRESAR BENEPLACITO POR EL COMUNICADO DEL COLECTIVO ECUMENICO \"SORORIDAD Y FE\" MENIFESTANDO SU RECHAZO A LAS LLAMADAS \"TERAPIAS DE CONVERSION\"."
  },
  "ar-expresar-beneplacito-por-el-vigesimo-aniversario-dip-5342-d-2026": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
-   "2026-10-24 tools/country_briefs.py refreshed by the builder"
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-29 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "9c4f5c6dc47e447d0be6f289effeed8eafe586ffa8e94b0e05c284f0c1c3ad53",
+  "content": "7783cdc1a2c28c187b4ed71325d300782d646d356958044ee956ddd4dca53cc1",
   "generated": "2026-10-10",
   "key": "dip/5342-D-2026",
   "ready": false,
-  "sha": "d59e2b2822c6e8e7eccf86b9625a61d5853a8ca41e181c90b92ea8fc555be94c",
+  "sha": "d63a048551044279b888dd62dbdea4664de941e45e6637673b711948bbab02bd",
   "title": "EXPRESAR BENEPLÁCITO POR EL VIGÉSIMO ANIVERSARIO DE LA SANCIÓN DE LA LEY 26150, DE EDUCACIÓN SEXUAL INTEGRAL, Y EXHORTAR AL PODER EJECUTIVO NACIONAL A GARANTIZAR SU EFECTIVO CUMPLIMIENTO."
+ },
+ "ar-expresar-beneplacito-por-la-adhesion-de-la-repub-dip-4139-d-2026": {
+  "changelog": [
+   "2026-10-29 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "60c0337aedb75a45f72161eae84832d0215d2542efe188fdfa15c75ec801587d",
+  "generated": "2026-10-29",
+  "key": "dip/4139-D-2026",
+  "ready": false,
+  "sha": "59f08b5f0a152c71f7cd006144f97d761ef935a8fcce0cc83a7a181e0221ab58",
+  "title": "EXPRESAR BENEPLACITO POR LA ADHESION DE LA REPUBLICA ARGENTINA A LA \"DECLARACION DEL CONSENSO DE GINEBRA SOBRE LA PROMOCION DE LA SALUD DE LA MUJER Y EL FORTALECIMIENTO DE LA FAMILIA\"."
+ },
+ "ar-pedido-de-informes-al-poder-ejecutivo-sobre-dive-dip-4645-d-2026": {
+  "changelog": [
+   "2026-10-29 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "52b1221f3951701efbeba1b51484a518b08b374df5331f373b6d7b4c11f5d027",
+  "generated": "2026-10-29",
+  "key": "dip/4645-D-2026",
+  "ready": false,
+  "sha": "e257b02bfef4f02ea9bea485d987cd320ea2998edd0ae8ce80ef106c2e4a7f37",
+  "title": "PEDIDO DE INFORMES AL PODER EJECUTIVO SOBRE DIVERSAS CUESTIONES RELACIONADAS CON LA INCORPORACION DE LA REPUBLICA ARGENTINA A LA DECLARACION DEL CONSENSO DE GINEBRA SOBRE LA PROMOCION DE LA SALUD DE LA MUJER Y EL FORTALECIMIENTO DE LA FAMILIA."
+ },
+ "ar-regulacion-del-acceso-de-los-ninos-ninas-y-adole-dip-4477-d-2026": {
+  "changelog": [
+   "2026-10-29 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "88045fe225294d23bad04d113ffa45bc7c395f9bd09bd00a9a374913f60ed6e3",
+  "generated": "2026-10-29",
+  "key": "dip/4477-D-2026",
+  "ready": false,
+  "sha": "9c632a436960ec33b8c68063097031af7bf0ee42473d803bbbb398c809d28e50",
+  "title": "REGULACION DEL ACCESO DE LOS NIÑOS, NIÑAS Y ADOLESCENTES A LAS REDES SOCIALES. ESTABLECER LA MAYORIA DIGITAL A LOS QUINCE AÑOS."
  },
  "ar-reunion-de-la-comision-de-relaciones-exteriores-34551": {
   "changelog": [
