@@ -433,8 +433,7 @@ SCHEMA = (
 
 TABLES = ("au_members", "au_offices", "au_bills", "au_divisions", "au_votes", "au_elections", "au_election_results",
           "au_hansard_files", "au_instruments", "au_sitting_days", "au_parliaments",
-          "au_speeches", "au_debate_days", "au_house_business", "au_ministries", "au_gov_posts",
-          "au_committees", "au_committee_members", "au_committee_events", "au_committee_days")
+          "au_speeches", "au_debate_days", "au_house_business", "au_ministries", "au_gov_posts")
 
 
 # The judge's score and why-line (tools/au_triage.py), added after the first
@@ -448,6 +447,8 @@ ADDED_COLUMNS = (
 
 # The Constituencies page's tables (29 October 2026, tools/pull_au_seat_results.py).
 TABLES += ("au_seat_results", "au_seat_events")
+# Committees (tools/au_committees.py, 29 October 2026).
+TABLES += ("au_committees", "au_committee_members", "au_committee_events", "au_committee_days")
 
 
 def ensure_schema(conn):
