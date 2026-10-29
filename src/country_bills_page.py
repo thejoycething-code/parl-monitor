@@ -20,10 +20,16 @@ the UK's layout, with the UK's CSS and countdowns, and nothing else:
     words, AMENDMENT), with the chamber's tally and result as stored. A
     country whose amendments are not voted by roll call shows none, and the
     page says so;
-  * no SIs tab: secondary legislation abroad is its own package (the
-    tracker's "Secondary legislation" row), not this one.
+  * an SIs tab (29 October 2026, "build the Canada pages"; the parity
+    tracker's Canada Bills cell, "no SIs tab"): every instrument of the
+    edition's on our ground or watched in sec_leg (src/secondary_leg.py,
+    the same rows as the edition's Secondary legislation block), with its
+    procedure, latest recorded step and any comment or scrutiny deadline as
+    a countdown. Shown only where the store holds instruments for the
+    edition; the UK's parent-Act column is left out, as sec_leg does not
+    record one.
 
-    write(site_dir, code, per_country, labels, today) -> [paths]
+    write(site_dir, code, per_country, labels, today, conn=conn) -> [paths]
 
 per_country is country_site.bill_items' input: [(cc, name, bills)].
 """
@@ -173,8 +179,26 @@ INDEX_JS = r"""
       (b.live ? '<div class="bl-nx"><span class="bl-cd" data-d="' + esc(JSON.stringify(b.d)) + '" data-none="Nothing scheduled"></span></div>' : '') +
       (b.am ? '<div class="bl-am">' + esc(b.am) + '</div>' : '') + '</div>';
   }
+  function siRow(s){
+    return '<tr><td>' + (D.many ? '<span class="bl-tag">' + esc(s.cc.toUpperCase()) + '</span>' : '') +
+      (s.u ? '<a href="' + esc(s.u) + '" target="_blank" rel="noopener">' + esc(s.t) + ' ↗</a>' : esc(s.t)) +
+      (s.k ? '<br><span class="bl-s">' + esc(s.k) + '</span>' : '') + (s.ar.length ? '<br><span class="bl-ar">' + esc(s.ar.join(' · ')) + '</span>' : '') +
+      '</td><td>' + esc(s.pr || 'not recorded') + '</td><td>' + esc(s.st || 'not recorded') + '</td><td>' +
+      (s.dl ? '<span class="bl-cd" data-m="end" data-d="' + esc(JSON.stringify([[s.dl, '']])) + '"></span>' + (s.dk ? ' <span class="bl-s">' + esc(s.dk) + '</span>' : '') : 'none recorded') + '</td></tr>';
+  }
   function draw(){
     var list = document.getElementById('bl-list'), n = document.getElementById('bl-n');
+    if (mode === 'sis') {
+      var sall = D.sis.filter(function(s){ return !cc || s.cc === cc; });
+      var srows = sall.filter(function(s){ return (!area || s.ar.indexOf(area) >= 0) && (!q || (s.t + ' ' + s.k + ' ' + s.st).toLowerCase().indexOf(q) >= 0); });
+      list.className = '';
+      list.innerHTML = srows.length ? '<table class="bl-tbl"><thead><tr><th>Instrument</th><th>Procedure</th><th>Latest step</th><th>Deadline</th></tr></thead><tbody>' +
+        srows.map(siRow).join('') + '</tbody></table>' : '<p class="bl-empty">No instrument matches.</p>';
+      n.textContent = srows.length + ' of ' + sall.length + ' instruments';
+      blCountdowns(list);
+      return;
+    }
+    list.className = 'bl-list';
     var all = D.bills.filter(function(b){ return (mode === 'live') === b.live && (!cc || b.cc === cc); });
     var rows = all.filter(function(b){ return (!area || b.ar.indexOf(area) >= 0) && (!q || (b.t + ' ' + b.st + ' ' + b.ar.join(' ')).toLowerCase().indexOf(q) >= 0); });
     list.innerHTML = rows.map(card).join('') || '<p class="bl-empty">' + (mode === 'live' ? 'No live bill matches.' : 'No concluded bill matches.') + '</p>';
@@ -214,19 +238,49 @@ def _link(href, text, ext=None):
     return '<a href="{0}"{1}>{2}{3}</a>'.format(e(href), ' target="_blank" rel="noopener"' if ext else "", e(text), " ↗" if ext else "")
 
 
-def index_html(code, name, bills, built=None):
-    many = len({b["cc"] for b in bills}) > 1
+def si_rows(conn, code, labels):
+    """The SIs tab: the edition's instruments on our ground or watched, the
+    latest recorded step first. [] where the store holds none."""
+    from src import country_site, latam
+    if conn is None:
+        return []
+    ccs = country_site.members(code)
+    try:
+        rows = conn.execute("SELECT cc, inst_id, title, kind, body, url, procedure, status, stage_date, deadline, deadline_kind, "
+                            "areas, watch_keys FROM sec_leg WHERE cc IN ({0})".format(",".join("?" * len(ccs))), ccs).fetchall()
+    except Exception:                                       # noqa: BLE001 - a store from before the table existed
+        return []
+    out = []
+    for cc, inst, title, kind, body, url, procedure, status, stage_date, deadline, deadline_kind, areas, watch in rows:
+        shown = latam.areas_of(areas)
+        try:
+            watched = bool(json.loads(watch or "[]"))
+        except (TypeError, ValueError):
+            watched = False
+        if not (shown or watched):
+            continue
+        out.append({"cc": cc, "t": title or inst, "u": url or "", "k": " · ".join(x for x in (kind, body) if x),
+                    "pr": procedure or "", "st": status or "", "sd": stage_date or "",
+                    "dl": deadline or "", "dk": (deadline_kind or "").replace("_", " "), "ar": _areas(shown, labels)})
+    out.sort(key=lambda r: (r["sd"], r["t"]), reverse=True)
+    return out
+
+
+def index_html(code, name, bills, built=None, sis=()):
+    many = len({b["cc"] for b in bills} | {s["cc"] for s in sis}) > 1
     data = [{"cc": b["cc"], "s": b["slug"], "t": b["title"], "ar": b["areas"], "tr": _track_html(b), "st": b["stage"],
              "sd": bp._day(b["stage_date"]) if b["stage_date"] else "", "live": b["live"], "law": b["law"], "cn": b["end_note"],
              "d": [[d, t[:90]] for d, t in b["upcoming"]], "am": _amend_line(b)} for b in bills]
-    issues = sorted({a for b in bills for a in b["areas"]})
-    ccs = sorted({(b["cc"], b["country"]) for b in bills})
+    issues = sorted({a for b in bills for a in b["areas"]} | {a for r in sis for a in r["ar"]})
+    from src import country_site
+    ccs = sorted({(b["cc"], b["country"]) for b in bills} | {(r["cc"], country_site._cc_name(r["cc"])) for r in sis})
     live = sum(1 for b in bills if b["live"])
     body = (bp._header("Bills · {0}{1}".format(e(name), " · built " + e(built) if built else ""), "Bills we track") +
             '<div class="bl-bar">' +
             ('<div class="bl-seg" id="bl-cc"><button data-v="" class="on">All</button>' +
              "".join('<button data-v="{0}">{1}</button>'.format(e(c), e(n)) for c, n in ccs) + '</div>' if many else "") +
-            '<div class="bl-seg" id="bl-mode"><button data-v="live" class="on">Live ({0})</button><button data-v="closed">Concluded ({1})</button></div>'.format(live, len(bills) - live) +
+            '<div class="bl-seg" id="bl-mode"><button data-v="live" class="on">Live ({0})</button><button data-v="closed">Concluded ({1})</button>{2}</div>'.format(
+                live, len(bills) - live, '<button data-v="sis">SIs ({0})</button>'.format(len(sis)) if sis else "") +
             '<select id="bl-area" aria-label="Issue"><option value="">All issues</option>' +
             "".join("<option>{0}</option>".format(e(a)) for a in issues) + '</select>'
             '<input id="bl-q" type="search" placeholder="Find a bill" aria-label="Find a bill">'
@@ -237,9 +291,11 @@ def index_html(code, name, bills, built=None):
             'The track\'s four steps are the ones every chamber shares; "concluded" is the store\'s own end of the bill, and LAW marks one '
             'whose recorded stage says it became law. The countdown is the next agenda listing still to come. Amendment counts are the '
             'recorded votes on amendments; a chamber that does not vote amendments by roll call shows none. Titles and stages are in '
-            'the legislature\'s own language.</p>')
+            'the legislature\'s own language.' + (
+                ' SIs are the secondary legislation on our issues the monitor follows, with the procedure as the source '
+                'describes it, the latest recorded step and any comment or scrutiny deadline.' if sis else '') + '</p>')
     return bp._page("Bills · " + name, body, "window.CB = " + json.dumps(
-        {"bills": data, "many": many, "base": "/{0}/".format(code)}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + ";", INDEX_JS)
+        {"bills": data, "sis": list(sis), "many": many, "base": "/{0}/".format(code)}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + ";", INDEX_JS)
 
 
 def _journey(b, today):
@@ -305,14 +361,16 @@ def clear(site_dir, code):
         os.remove(p)
 
 
-def write(site_dir, code, name, per_country, labels, today, built=None):
+def write(site_dir, code, name, per_country, labels, today, built=None, conn=None):
     """Write /<code>/bills.html and /<code>/bills/<slug>.html; returns the paths.
-    Nothing is written when the edition has no bill in its timelines."""
+    Nothing is written when the edition has neither a bill in its timelines
+    nor an instrument for the SIs tab."""
     from src import brand, home_page
     today = today if isinstance(today, str) else today.isoformat()
     clear(site_dir, code)
     bills = gather(per_country, labels, today)
-    if not bills:
+    sis = si_rows(conn, code, labels)
+    if not bills and not sis:
         return []
     base = os.path.join(site_dir, code)
     os.makedirs(os.path.join(base, "bills"), exist_ok=True)
@@ -325,5 +383,5 @@ def write(site_dir, code, name, per_country, labels, today, built=None):
         paths.append(path)
     for b in bills:
         put(os.path.join("bills", b["slug"] + ".html"), bill_html(code, name, b, today))
-    put("bills.html", index_html(code, name, bills, built))
+    put("bills.html", index_html(code, name, bills, built, sis))
     return paths
