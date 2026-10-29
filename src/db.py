@@ -2692,6 +2692,9 @@ TABLES = (
     "uy_diario_reads",
     "uy_diario_votes",
     "uy_decrees",
+    # The Latam edition's election results (tools/pull_latam_elections.py,
+    # 29 October 2026), created by src/latam_elections.ensure_schema.
+    "latam_election_results",
     # The Latam monitor's light checks (tools/ve_news.py, tools/nic_gaceta.py),
     # created by src/latam_store.ensure_schema -- declared from day one.
     "ve_news",
@@ -3320,6 +3323,8 @@ def init_db(conn):
     hn_store.ensure_schema(conn)
     from src import uy_store
     uy_store.ensure_schema(conn)
+    from src import latam_elections
+    latam_elections.ensure_schema(conn)
     from src import latam_store
     latam_store.ensure_schema(conn)
     from src import chamber_store
