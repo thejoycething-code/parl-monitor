@@ -394,6 +394,15 @@ US_FD_BUDGET="$(bash tools/collector_budget.sh 900 "$SECONDS")" \
   python3 tools/member_intel.py us | tee "$LOG/us-member-intel.log" \
   || echo "  [gap] member-intel: us not fully read; last run's rows kept"
 
+# Elections (tools/us_elections.py, 29 October 2026; the edition's Elections
+# page, src/us_elections_page.py): the House Clerk's vacancies page (each
+# vacancy, its special election and successor) and congress-legislators'
+# sitting members (the Senate seats up, appointees' special elections), two
+# requests, and the general-election dates in config/us_elections.yaml. A
+# refused source is a [gap] line; its stored rows stand.
+python3 tools/us_elections.py | tee "$LOG/us-elections.log" \
+  || echo "  [gap] us-elections: not fully read; last run's rows kept"
+
 # Length of service (tools/member_service.py, src/member_service.py, 21 October
 # 2026): every term in Congress of each sitting member from congress-legislators
 # (one request, weekly), before the member pages read it. A failure is a [gap]

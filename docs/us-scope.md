@@ -826,6 +826,16 @@ Parity with the UK Division watch (Christopher: "start the same-day vote briefs"
    per-member speech count 3a already keeps).
 5. **Phase 4: state legislatures, in blocks.** See below.
 
+## The Elections page (29 October 2026, branch `us-elections`)
+
+Chris, 29 October 2026: the US gets the Elections page Canada got on 28 October (PR #513), in the UK's layout (`src/us_elections_page.py`, dispatched from `src/country_elections_page.write`; the sidebar's "Elections" entry appears when the page exists). Five days before the midterms.
+
+- **Sources** (`tools/us_elections.py`, a US weekly step, two requests): the House Clerk's vacancies page (`clerk.house.gov/Members/ViewVacancies`; robots.txt answers 404, so no rules): every seat vacated in the current Congress with the reason and day, the member who left, and either the successor ("Succeeded August 25, 2026" is the special election's day; "Oath of Office on September 01, 2026") or the special election to come ("Date TBD", or its date). congress-legislators' `legislators-current.json`: every sitting member, each senator's class and term end, and appointees' `end-type: special-election` (Ohio and Florida in 2026). `config/us_elections.yaml` (by hand): the statutory rule (2 U.S.C. 7; 2 U.S.C. 1 for the Senate), 5 November 2024, 3 November 2026 and 7 November 2028, the Senate class each elects and the day each new Congress meets (the Twentieth Amendment). uscode.house.gov answered 404 to the section URLs tried from the Mini, so the statute was not re-read; the dates were checked against the rule.
+- **Stored in `us_elections`**: kind `general`, `house-vacancy`, `senate-seat`, `house-seat` (the seats replaced whole by each complete read).
+- **The page**: Coming up (the general election, the 435 House seats and the Senate seats up; each vacant House seat with its special election's day or the Clerk's "Date TBD" and the party that last held it, from `us_members`); the Senate seats up, class by class, appointees' specials marked; Recent results (the Congress's special elections, successor against predecessor, hold or gain where the store has both parties, the oath); the House and the Senate at a glance (each class's next election and seats by party now).
+- **When the polling day passes**: the general election moves to Recent results as "held", with "Results are not yet certified ... this page reports no winner" until the new Congress meets (3 January 2027); the next general election (7 November 2028) becomes the one coming up. No winner is ever stored from this step: the members elected reach the store through the Clerk's roll and congress-legislators.
+- **Measured from the Mac Mini, 29 October 2026**, into a scratch store: 13 vacancies in the 119th Congress (11 filled by special elections, 2 awaiting one: Florida's 20th and Texas's 23rd, both "Date TBD"), 100 Senate seats (35 up on 3 November 2026: class 2's 33 and the Ohio and Florida specials), 439 House seats held (433 voting and 6 non-voting), 3 general elections, no gap. The page is 52 KB.
+
 ## Dates that matter
 
 - **3 November 2026: midterm elections.** Every House seat and a third of the

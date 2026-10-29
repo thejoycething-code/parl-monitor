@@ -315,6 +315,10 @@ FEEDS = [
     # and the House posts none in recess, so a month plus a month's grace,
     # as for the roll calls.
     ("us_schedule_weeks", "last_seen", 7, 4, "the week ahead, one row per week and source asked (US weekly)"),
+    # The US Elections page (29 October 2026, tools/us_elections.py): the
+    # general-election rows are re-stamped every run and the seats replaced
+    # whole, so this moves weekly whatever the Clerk lists.
+    ("us_elections", "last_seen", 7, 4, "Elections: House vacancies, Senate seats up, the general election (US weekly)"),
     ("us_schedule", "last_seen", 7, 7, "bills scheduled for the floor or a committee (US weekly)"),
     ("us_meetings", "last_seen", 31, 31, "House and Senate committee meetings (US weekly)"),
     # The executive and the Court (9 October 2026). Each Federal Register run
