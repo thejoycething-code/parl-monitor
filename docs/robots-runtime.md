@@ -529,7 +529,7 @@ stored this week.
 | ar | datos.hcdn.gob.ar/api/ | API | API | CKAN |
 | ar | es.wikipedia.org/wiki/ | scraper | yes | the Diputados roster's fallback when datos.hcdn.gob.ar refuses it (21 Oct 2026): one page, the current Cámara's list; robots.txt allows /wiki/ |
 | ar | votaciones.hcdn.gob.ar | scraper | yes | unreachable (known; TLS handshake timeout from the laptop and the Mini, 21 Oct 2026) |
-| ar (tools/ar_hcdn_actas.py) | www.hcdn.gob.ar | scraper | yes | the Diputados actas probe (21 Oct 2026): Mac Mini only (AR4), robots.txt and Crawl-delay asked every run, no retries, at most a listing (plus the home page once) and three actas; never fetched by a Claude session, so unmeasured until its first scheduled run |
+| ar (tools/ar_hcdn_actas.py) | www.hcdn.gob.ar | scraper | yes | the Diputados actas probe (21 Oct 2026): Mac Mini only (AR4), robots.txt and Crawl-delay asked every run, no retries, at most a listing (plus the home page once) and three actas; never fetched by a Claude session, so unmeasured until its first scheduled run. Since 29 Oct 2026 also the committee agenda (/comisiones/agenda/, one page a run, plus at most 12 meeting pages not read before; src/agendas/ar_hcdn.py), same rules |
 | au | data.openaustralia.org.au, handbookapi.aph.gov.au, api.prod.legislation.gov.au | API | no | API only |
 | be | www.lachambre.be | scraper | yes | CRI, flwb pages; Crawl-delay 5 |
 | bo | diputados.gob.bo/wp-json, apisi.senado.gob.bo | scraper | yes | WordPress and SPA backends; allowed |

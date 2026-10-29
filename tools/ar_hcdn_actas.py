@@ -81,6 +81,21 @@ one of
     blocked              robots.txt refused, or the host refused, timed out or served a bot page
     not-found            no listing link on the home page, or the listing URL answered 404
 
+THE COMMITTEE AGENDA (29 October 2026: Chris, "Extend ... the Argentina
+Diputados agenda"). Before the actas, each run reads
+https://www.hcdn.gob.ar/comisiones/agenda/ (the committees' weekly agenda,
+linked from the home page as "Agenda Parlamentaria"): robots.txt asked first,
+the same 10 s floor, no retry; then at most ar_hcdn.MAX_DETAILS meeting pages
+it links that no earlier run read (their subjects are cached). The meetings
+(date, time, committee, subject and the expedientes it names) go to
+data/ar-hcdn-agenda.json; tools/country_agenda.py ar, later in the same job,
+classifies and stores them in country_agenda (cc 'ar') beside the Senate's
+(src/agendas/ar.py fill_from_store). A refusal, timeout or bot page there
+stops the whole step for the run, actas included, as any refusal does; a page
+that parses to no meeting is a gap ("agenda-unparsed") and the page stays in
+the raw archive for the parser to be fitted. Built blind (src/agendas/ar_hcdn.py);
+the first scheduled run is the first sample.
+
 MAC MINI ONLY. jobs/ar-weekly.sh runs this step only off GitHub
 (GITHUB_ACTIONS unset): AR4 is read as "the scheduled monitor script on the
 Mac Mini". The GitHub backup logs one line saying it skipped.
@@ -107,6 +122,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import ar_store, db, drain  # noqa: E402
+from src.agendas import ar_hcdn  # noqa: E402
 from src.http import FetchError, HttpClient, RobotsRefused  # noqa: E402
 from src.robots_guard import guard  # noqa: E402
 
@@ -655,7 +671,7 @@ class Probe:
                   "candidates": [], "actas_listed": 0, "newest_date": None, "formats": {},
                   "doc_hosts": {}, "documents": [], "member_by_member": None,
                   "divisions_stored": 0, "positions_stored": 0, "requests": 0,
-                  "verdict": None, "gaps": []}
+                  "verdict": None, "gaps": [], "agenda": None}
 
     # -- gaps and logging --
 
@@ -868,6 +884,79 @@ class Probe:
                 self.say("acta {0}: only {1} position(s) matched the roster (need {2}); not "
                          "stored".format(doc["url"], len(positions), MIN_POSITIONS))
 
+    def read_agenda(self, cache_path=None):
+        """The committees' weekly agenda (see the docstring). Returns False
+        when the host refused us, so the run stops there; True otherwise."""
+        a = self.r["agenda"] = {"url": ar_hcdn.AGENDA_URL, "status": None, "meetings": 0,
+                                "ahead": 0, "with_subject": 0, "details_read": 0}
+        if not self.ask_robots(ar_hcdn.AGENDA_URL):
+            a["status"] = "robots.txt refuses"
+            self.gap("committee agenda: robots.txt refuses us; not asked")
+            return False
+        gaps_before = len(self.gaps)
+        data = self.fetch(ar_hcdn.AGENDA_URL, "agenda", "committee agenda")
+        if data is None:
+            a["status"] = self.r.pop("_last_status", None) or "not read"
+            return False
+        page = data.decode("utf-8", errors="replace")
+        if looks_like_script_shell(page):
+            a["status"] = "script page"
+            self.gap("committee agenda: a JavaScript application with no meetings in its HTML; "
+                     "agenda-unparsed (the page is in the raw archive)")
+            return True
+        try:
+            meetings = ar_hcdn.parse_listing(page, self.today)
+        except ValueError as exc:
+            a["status"] = "bot page"
+            self.gap("committee agenda: {0}; the step stops for this run".format(exc))
+            return False
+        old = ar_hcdn.load_cache(cache_path)
+        details = dict(old.get("details") or {})
+        todo = [m for m in meetings if m.get("url") and m["url"] not in details
+                and m["date"] >= self.today]
+        for m in sorted(todo, key=lambda m: (m["date"], m.get("time") or ""))[:ar_hcdn.MAX_DETAILS]:
+            if self._out_of_time():
+                self.say("committee agenda: time budget spent; the other meeting pages next run")
+                break
+            if not self.ask_robots(m["url"]):
+                details[m["url"]] = {"subject": None, "room": None, "read_on": self.today,
+                                     "status": "robots.txt refuses"}
+                continue
+            got = self.fetch(m["url"], "agenda-" + m["id"].split("/")[-1], "committee meeting page")
+            if got is None:
+                if len(self.gaps) > gaps_before and self.r.pop("_last_status", None) != 404:
+                    a["status"] = "meeting page refused"
+                    break
+                continue
+            a["details_read"] += 1
+            try:
+                details[m["url"]] = dict(ar_hcdn.parse_detail(got.decode("utf-8", errors="replace")),
+                                         read_on=self.today)
+            except ValueError as exc:
+                self.gap("committee meeting page {0}: {1}; the step stops for this run".format(m["url"], exc))
+                a["status"] = "bot page"
+                break
+        for m in meetings:
+            d = details.get(m.get("url") or "")
+            if d:
+                m["subject"] = m.get("subject") or d.get("subject")
+                m["room"] = m.get("room") or d.get("room")
+        a["meetings"] = len(meetings)
+        a["ahead"] = sum(1 for m in meetings if m["date"] >= self.today)
+        a["with_subject"] = sum(1 for m in meetings if m.get("subject"))
+        if not meetings:
+            a["status"] = a["status"] or "agenda-unparsed"
+            self.gap("committee agenda: the page answered ({0} byte(s)) but no meeting was "
+                     "recognised; agenda-unparsed, the page is in the raw archive "
+                     "(ar-hcdn-actas_agenda) for the parser to be fitted".format(len(data)))
+            return a["status"] != "meeting page refused"
+        a["status"] = a["status"] or "ok"
+        ar_hcdn.save_cache(meetings, self.today, a["status"], cache_path, details)
+        self.say("committee agenda: {0} meeting(s), {1} from today on, {2} with a subject; {3} "
+                 "meeting page(s) read; cached for the agenda step".format(
+                     a["meetings"], a["ahead"], a["with_subject"], a["details_read"]))
+        return a["status"] == "ok"
+
     def verdict(self):
         r = self.r
         if r["divisions_stored"]:
@@ -888,7 +977,11 @@ class Probe:
             return "blocked"
         return "listing-unparsed"
 
-    def run(self, listing_url=None):
+    def run(self, listing_url=None, agenda=False, agenda_cache=None):
+        if agenda and not self.read_agenda(agenda_cache):
+            self.r["verdict"] = "blocked"
+            self.say("the committee agenda was refused or cut short; the actas are not asked this run")
+            return self.r
         url = self.find_listing(listing_url)
         docs = self.read_listing(url) if url else None
         if docs:
@@ -956,6 +1049,10 @@ def main(argv=None):
                     help="probe and read the documents' shape, never store an acta")
     ap.add_argument("--max-docs", type=int, default=MAX_DOCS)
     ap.add_argument("--budget-seconds", type=float, default=BUDGET_S)
+    ap.add_argument("--no-agenda", action="store_true",
+                    help="skip the committee agenda (www.hcdn.gob.ar/comisiones/agenda/)")
+    ap.add_argument("--agenda-cache", help="the parsed agenda's file (default "
+                                           "data/ar-hcdn-agenda.json)")
     args = ap.parse_args(argv)
     if os.environ.get("GITHUB_ACTIONS") == "true":
         print("{0}: not run on GitHub (AR4: www.hcdn.gob.ar is read by the scheduled monitor on "
@@ -968,7 +1065,7 @@ def main(argv=None):
     probe = Probe(conn, make_client(args.raw_dir), today, state=state,
                   budget=drain.Budget(args.budget_seconds), max_docs=min(args.max_docs, MAX_DOCS),
                   parse=not args.probe_only, tax=arr.load_terms(), wl=arr.empty_watchlist())
-    result = probe.run(args.listing_url)
+    result = probe.run(args.listing_url, agenda=not args.no_agenda, agenda_cache=args.agenda_cache)
     save_state(args.state, state, result)
     print("{0}: probe results written to {1}".format(FEED, os.path.relpath(args.state, ROOT)))
     conn.close()

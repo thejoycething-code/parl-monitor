@@ -315,6 +315,191 @@ def ca_sections(conn, code, today):
     return sections, data["seen"], foot
 
 
+# -- Ireland (29 October 2026; src/ie_ministers.py, tools/pull_ie_ministers.py) ---------
+#
+# Chris approved the build on 29 October 2026. Four tabs: the Government (the
+# Taoiseach, the Tánaiste and the Ministers, each with the Ministers of State
+# whose department they share), the Ministers of State, Recent changes (the
+# Oireachtas record's own dates; the spokespeople's by the weekly read) and the
+# opposition's spokespeople from each party's Wikipedia front-bench article.
+
+def _ie_tag(party):
+    from src import ie_parties
+    return ie_parties.tag(party, mp.e)
+
+
+def _ie_person(name, party, src, sub, extra="", q=""):
+    from src import ie_parties
+    return '<div class="mn-p" data-q="{0}">{1}<span><b>{2}</b> {3}<br><small>{4}</small>{5}</span></div>'.format(
+        mp.e(q.lower()), mp._face(src, name, ie_parties.colour(party)), mp.e(name), _ie_tag(party), sub, extra)
+
+
+def _ie_dept(office):
+    """'Minister for Health' -> 'health'; 'Minister of State at the Department of
+    Health and at the Department of Housing, ...' -> ['health', 'housing, ...']."""
+    o = re.sub(r"\s+with (special )?responsibility.*$", "", office or "", flags=re.I)
+    if o.startswith("Minister of State"):
+        parts = re.split(r"(?:,| and)? (?:at )?the Department of (?:the )?", o)
+        return [p.strip(" ,;").lower() for p in parts[1:] if p.strip(" ,;")]
+    m = re.match(r"Minister for (.+)$", o)
+    return [m.group(1).strip().lower()] if m else []
+
+
+def ie_data(conn, today):
+    """{government: [person], ministers_of_state: [person], seen}."""
+    members = {c: (n, party, rep) for c, n, party, rep in _rows(
+        conn, "SELECT member_code, name, party, represents FROM ie_members")}
+    people = {}
+    for code, office, kind, started, name, src in _rows(
+            conn, "SELECT member_code, office, kind, started, name, source FROM ie_gov_posts WHERE ended IS NULL "
+                  "AND kind IN ('taoiseach', 'tanaiste', 'minister', 'minister_of_state') ORDER BY started, office"):
+        facts = members.get(code) or (name, None, None)
+        p = people.setdefault(code, {"id": code, "name": facts[0] or name, "party": facts[1], "seat": facts[2],
+                                     "offices": [], "kinds": set(), "since": None, "wiki": False})
+        p["offices"].append((office, started, src))
+        p["kinds"].add(kind)
+        if kind != "tanaiste" and started and (not p["since"] or started < p["since"]):
+            p["since"] = started
+    rank = {"taoiseach": 0, "tanaiste": 1, "minister": 2}
+    gov = sorted((p for p in people.values() if p["kinds"] & set(rank)),
+                 key=lambda p: (min(rank[k] for k in p["kinds"] if k in rank), p["since"] or "", p["name"]))
+    mos = sorted((p for p in people.values() if not p["kinds"] & set(rank)),
+                 key=lambda p: (_cm_fold(p["name"].split()[-1]), p["name"]))
+    seen = _rows(conn, "SELECT MAX(last_seen) FROM ie_gov_posts WHERE source = 'oireachtas'")
+    return {"government": gov, "ministers_of_state": mos, "seen": seen[0][0] if seen else None}
+
+
+def _cm_fold(s):
+    from src import ie_ministers
+    return ie_ministers.fold(s)
+
+
+def ie_recent(conn, today):
+    """[(date, kind, code, name, party, title, dated)] newest first, as ca_recent."""
+    cut = (today - datetime.timedelta(days=RECENT_DAYS)).isoformat()
+    t = today.isoformat()
+    party = {c: p for c, p in _rows(conn, "SELECT member_code, party FROM ie_members")}
+    out, seen = [], set()
+
+    def add(when, kind, code, name, title, dated):
+        day = str(when or "")[:10]
+        key = (kind, code, (title or "").lower())
+        if day and cut <= day <= t and key not in seen:
+            seen.add(key)
+            out.append((day, kind, code, name, party.get(code), title, dated))
+
+    for code, name, office, started, ended in _rows(
+            conn, "SELECT member_code, name, office, started, ended FROM ie_gov_posts "
+                  "WHERE kind IN ('taoiseach', 'tanaiste', 'minister', 'minister_of_state')"):
+        add(started, "in", code, name, office, True)
+        add(ended, "out", code, name, office, True)
+    base = (_rows(conn, "SELECT MIN(substr(first_seen, 1, 10)) FROM ie_spokespeople") or [(None,)])[0][0] or ""
+    for code, name, role, party_, first, gone in _rows(
+            conn, "SELECT member_code, name, role, party, first_seen, gone_seen FROM ie_spokespeople"):
+        if first and first[:10] > base:
+            add(first, "listed", code, name, party_ + " spokesperson: " + role, False)
+        if gone:
+            add(gone, "gone", code, name, party_ + " spokesperson: " + role, False)
+    return sorted(out, key=lambda r: (r[0], r[1] in ("in", "listed")), reverse=True)
+
+
+def ie_sections(conn, code, today):
+    from src import ie_ministers
+    data = ie_data(conn, today)
+    photo = lambda c: mp._dev_photo(code, c)                # noqa: E731
+    mos_of = {}
+    for s in data["ministers_of_state"]:
+        depts = [d for o, _st, _src in s["offices"] for d in _ie_dept(o)]
+        for m in data["government"]:
+            mine = [d for o, _st, _src in m["offices"] for d in _ie_dept(o)]
+            if any(d in mine for d in depts) or ("taoiseach" in depts and "taoiseach" in m["kinds"]):
+                mos_of.setdefault(m["id"], []).append(s)
+
+    def offices(p):
+        parts = []
+        for o, started, src in p["offices"]:
+            line = mp.e(o) + (" · since " + mp.e(mp._day(started)) if started else "")
+            if src == "wikipedia":
+                line += ' <em class="mn-lead" title="Not an office in the Oireachtas record">Wikipedia</em>'
+            parts.append(line)
+        return "<br>".join(parts)
+
+    def minister(m):
+        sub = offices(m) + (" · TD for " + mp.e(m["seat"]) if m["seat"] else "")
+        ms = mos_of.get(m["id"], [])
+        extra = '<br><small>Minister{0} of State: {1}</small>'.format(
+            "" if len(ms) == 1 else "s", ", ".join(mp.e(s["name"]) for s in ms)) if ms else ""
+        return _ie_person(m["name"], m["party"], photo(m["id"]), sub, extra,
+                          " ".join([m["name"], m["seat"] or ""] + [o for o, _s, _r in m["offices"]] + [s["name"] for s in ms]))
+
+    gov, mos = data["government"], data["ministers_of_state"]
+    gov_html = ('<article class="mn-c mn-wide"><h3>The Government <a class="mn-ext" href="https://www.oireachtas.ie/en/members/" '
+                'target="_blank" rel="noopener">oireachtas.ie ↗</a></h3><p class="mn-s">The Taoiseach, the Tánaiste and the {0} '
+                'members holding a Minister\'s office, from the Oireachtas members record (dates of appointment are its own). '
+                'The Tánaiste is not an office in that record: it is English Wikipedia\'s "Tánaiste" article ({1}).</p>'
+                '<div class="mn-team">{2}</div></article>').format(
+        sum(1 for m in gov if "minister" in m["kinds"]), mp.e(ie_ministers.WIKI_CREDIT), "".join(minister(m) for m in gov)) \
+        if gov else '<p class="mn-empty">No Government offices collected yet (tools/pull_ie_ministers.py).</p>'
+    mos_html = ('<article class="mn-c mn-wide"><h3>Ministers of State</h3><p class="mn-s">{0} junior ministers, each at one or '
+                'more departments, from the Oireachtas members record. Not members of the Government.</p><div class="mn-team">{1}'
+                '</div></article>').format(len(mos), "".join(
+                    _ie_person(s["name"], s["party"], photo(s["id"]), offices(s) + (" · TD for " + mp.e(s["seat"]) if s["seat"] else ""),
+                               "", " ".join([s["name"], s["seat"] or ""] + [o for o, _s, _r in s["offices"]])) for s in mos)) \
+        if mos else '<p class="mn-empty">No Ministers of State collected yet.</p>'
+
+    verbs = {"in": ("Appointed", "in"), "out": ("Left", "out"), "gone": ("No longer listed", "out"),
+             "listed": ("First listed", "in")}
+    rec = "".join(
+        '<div class="mn-ch" data-q="{0}"><span class="mn-d">{1}</span><span class="mn-k {2}">{3}</span><span>{4}</span></div>'.format(
+            mp.e(((name or "") + " " + (title or "")).lower()), mp.e(mp._day(when)), verbs[kind][1], verbs[kind][0],
+            mp.e(name or pid) + " " + _ie_tag(party) + " · " + mp.e(title) + (
+                "" if dated else ' <small>(the day our weekly read noticed; the article gives no date)</small>'))
+        for when, kind, pid, name, party, title, dated in ie_recent(conn, today)) or \
+        '<p class="mn-empty">No appointment or departure in the last {0} days.</p>'.format(RECENT_DAYS)
+
+    members = {c: (n, party, rep) for c, n, party, rep in _rows(
+        conn, "SELECT member_code, name, party, represents FROM ie_members")}
+    benches = {}
+    for article, party, c, role, name, section, elected, pos, url in _rows(
+            conn, "SELECT article, party, member_code, role, name, section, elected, position, url FROM ie_spokespeople "
+                  "WHERE gone_seen IS NULL ORDER BY position"):
+        b = benches.setdefault(article, {"party": party, "url": url, "people": {}})
+        person = b["people"].setdefault(c, {"id": c, "name": name, "elected": elected, "section": section,
+                                            "roles": [], "pos": pos})
+        person["roles"].append(role)
+    opp = []
+    for article, _p in ie_ministers.FRONT_BENCHES:
+        b = benches.get(article)
+        if not b:
+            continue
+        sections = {}
+        for p in sorted(b["people"].values(), key=lambda p: p["pos"] or 0):
+            sections.setdefault(p["section"], []).append(p)
+        inner = "".join('<p class="mn-s"><b>{0}</b></p><div class="mn-team">{1}</div>'.format(
+            mp.e(sec), "".join(_ie_person((members.get(p["id"]) or (p["name"],))[0], b["party"], photo(p["id"]),
+                                          mp.e("; ".join(p["roles"])) + " · " + mp.e(p["elected"] or ""), "",
+                                          " ".join([p["name"], p["elected"] or ""] + p["roles"])) for p in ps))
+            for sec, ps in sections.items())
+        opp.append('<article class="mn-c mn-wide"><h3>{0} <a class="mn-ext" href="{1}" target="_blank" rel="noopener">'
+                   'Wikipedia ↗</a></h3><p class="mn-s">{2} members, from the article "{3}" on English Wikipedia ({4}), '
+                   'each matched to a sitting member by name and constituency.</p>{5}</article>'.format(
+                       mp.e(b["party"]), mp.e(b["url"] or "#"), len(b["people"]), mp.e(article),
+                       mp.e(ie_ministers.WIKI_CREDIT), inner))
+    opp_html = "".join(opp) + ('<p class="mn-s">Other opposition parties and groups (People Before Profit-Solidarity, Aontú, '
+                               'Independent Ireland, the Green Party and the independents) have no front-bench article on '
+                               'Wikipedia; their spokespeople are not shown.</p>' if opp else "") or \
+        '<p class="mn-empty">No spokespeople collected yet (tools/pull_ie_ministers.py).</p>'
+    sections = (("government", "Government", "", gov_html), ("mos", "Ministers of State", "", mos_html),
+                ("recent", "Recent changes", "", '<div class="mn-c mn-wide">' + rec + '</div>'),
+                ("opposition", "Opposition spokespeople", "", opp_html))
+    foot = ("The Government and the Ministers of State: the Houses of the Oireachtas members record (api.oireachtas.ie), "
+            "as last read; dates of appointment are its own. The Tánaiste and the opposition's spokespeople: English "
+            "Wikipedia (CC BY-SA 4.0), the \"Tánaiste\" article and each party's front-bench article, linked above at "
+            "the revision read; spokespeople are matched to the Oireachtas's members by name and constituency, and "
+            "their changes are dated by the weekly read. Photos: the Houses of the Oireachtas, or initials.")
+    return sections, data["seen"], foot
+
+
 def _cm():
     from src import ca_ministers
     return ca_ministers
@@ -436,6 +621,7 @@ def au_sections(conn, code, today):
 
 
 BUILDERS = {"ca": ca_sections, "au": au_sections}
+BUILDERS["ie"] = ie_sections         # 29 October 2026
 
 
 def write(site_dir, code, name, conn, labels, today):

@@ -2284,6 +2284,9 @@ TABLES = (
     "au_instruments",
     "au_sitting_days",
     "au_parliaments",
+    # The Constituencies page (tools/pull_au_seat_results.py, 29 October 2026), same module.
+    "au_seat_results",
+    "au_seat_events",
     # The House's business from HouseLive (tools/au_schedule.py, 20 October 2026).
     "au_house_business",
     # The Ministry and the shadow ministry (tools/pull_au_ministers.py, 29 October 2026), same module.
@@ -2292,6 +2295,9 @@ TABLES = (
     # Australian debates (tools/au_debates.py, 9 October 2026), same module.
     "au_speeches",
     "au_debate_days",
+    # The Elections page (tools/pull_au_elections.py, 29 October 2026), same module.
+    "au_elections",
+    "au_election_results",
     # Australia's states and territories (tools/au_states.py, 13 October
     # 2026): bills with their stage, Acts, NSW divisions and members, created
     # by src/au_states_store.ensure_schema.
@@ -2344,13 +2350,19 @@ TABLES = (
     "ie_bill_debates",
     "ie_divisions",
     "ie_votes",
+    "ie_gov_posts",           # the Ministers page (29 October 2026, tools/pull_ie_ministers.py)
+    "ie_spokespeople",
     # Ireland phase 2 (tools/ie_questions.py, ie_debates.py, ie_schedule.py).
     "ie_questions",
     "ie_speeches",
     "ie_testimony",
     "ie_windows",
+    "ie_elections",           # the Elections page (29 October 2026, tools/ie_elections.py)
     "ie_schedule",
     "ie_schedule_days",
+    "ie_seat_holders",        # the Constituencies page (29 October 2026, tools/pull_ie_seat_history.py)
+    "ie_seat_results",
+    "ie_seat_articles",
     # Austria's Parliament (tools/at_rollcalls.py), created by
     # src/at_store.ensure_schema -- declared from day one.
     "at_members",

@@ -92,7 +92,9 @@ fi
 # docs/mexico-regions-scope.md, 12 October 2026): what each readable state
 # lists, stored in mxs_items for the edition's "State congresses" section,
 # plus the decrees four closed congresses adopted, read from their states'
-# official gazettes (SLP, Campeche, Durango, Querétaro; same step and clock).
+# official gazettes (SLP, Campeche, Durango, Querétaro; same step and clock),
+# and, through the Supreme Court's compilation of the gazettes, Puebla and
+# (29 October 2026) the 14 states with no congress reader: adopted acts only.
 # Here, on GitHub, because several state hosts refuse UK addresses as the
 # Chamber's do. Its own clock (15 minutes); exit 3 means it stored what it
 # could and recorded gaps. Any failure is a [gap] line and never costs the
