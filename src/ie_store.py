@@ -342,6 +342,54 @@ SCHEMA = (
         last_seen    TEXT,
         PRIMARY KEY (chamber, date)
     )""",
+    # The Constituencies page (29 October 2026, tools/pull_ie_seat_history.py,
+    # src/ie_constituencies.py). Today's constituency is `current`, the slug of
+    # its name in data/geo/ie-dail.geojson ('galway-west'); history is linked
+    # to it BY NAME: the seat of that name at each election, not these lines.
+    # ie_seat_holders: every Dáil membership from the 1st Dáil, the Oireachtas
+    # members API's (`current` NULL for a constituency no longer of any
+    # current name).
+    """CREATE TABLE IF NOT EXISTS ie_seat_holders (
+        house_no     INTEGER NOT NULL,   -- 1 .. 34
+        member_code  TEXT NOT NULL,
+        seat         TEXT NOT NULL,      -- the constituency as the API prints it then
+        current      TEXT,               -- today's constituency of that name, or NULL
+        name         TEXT,
+        party        TEXT,               -- the membership's first party spell
+        party_end    TEXT,               -- its last
+        start        TEXT, end TEXT,
+        last_seen    TEXT,
+        PRIMARY KEY (house_no, member_code, seat)
+    )""",
+    # ie_seat_results: each election in the constituency's English Wikipedia
+    # article (approved 29 October 2026), one row per candidate: first
+    # preferences (count1), share, elected (bold in the article), and the
+    # count's totals on every row. source 'wikipedia', with the revision.
+    """CREATE TABLE IF NOT EXISTS ie_seat_results (
+        current      TEXT NOT NULL,
+        election     TEXT NOT NULL,      -- '2024', 'Feb 1982', '2026 by-election'
+        position     INTEGER NOT NULL,   -- the article's order (most first preferences first)
+        candidate    TEXT,
+        party        TEXT,               -- as the article prints it
+        votes        INTEGER,            -- first preferences
+        share        REAL,
+        elected      INTEGER,
+        electorate   INTEGER, valid INTEGER, quota INTEGER,
+        turnout      REAL,
+        source       TEXT NOT NULL,
+        url          TEXT,               -- the revision read
+        rev          TEXT,
+        last_seen    TEXT,
+        PRIMARY KEY (current, election, position)
+    )""",
+    """CREATE TABLE IF NOT EXISTS ie_seat_articles (
+        current      TEXT PRIMARY KEY,
+        title        TEXT,
+        rev          TEXT,               -- the revision last read; a new one is read again
+        elections    INTEGER,
+        read_at      TEXT,
+        last_seen    TEXT                -- the week's revision check
+    )""",
     "CREATE INDEX IF NOT EXISTS ie_questions_date ON ie_questions (date)",
     "CREATE INDEX IF NOT EXISTS ie_speeches_date ON ie_speeches (date)",
     "CREATE INDEX IF NOT EXISTS ie_speeches_bill ON ie_speeches (bill_key)",
@@ -365,6 +413,7 @@ TABLES = ("ie_members", "ie_member_parties", "ie_bills", "ie_sponsors",
           "ie_questions", "ie_speeches", "ie_testimony", "ie_windows", "ie_schedule", "ie_schedule_days",
           "ie_elections",                                    # the Elections page (29 October 2026)
           "ie_rulings")
+TABLES = TABLES + ("ie_seat_holders", "ie_seat_results", "ie_seat_articles")   # the Constituencies page (29 October 2026)
 
 
 # Added with the edition (9 October 2026). The judge's score and why-line

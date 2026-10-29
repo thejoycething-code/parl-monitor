@@ -1154,6 +1154,13 @@ def build_edition(site_dir, conn, code, today, labels, sidecar=None, snap_dir=No
     except Exception:                                       # noqa: BLE001
         traceback.print_exc()
         gaps.append("{0}: constituencies pages failed".format(code))
+    if code == "ie":                             # Ireland's constituencies (29 October 2026, src/ie_constituencies.py)
+        try:
+            from src import ie_constituencies
+            files_bills += ie_constituencies.write(site_dir, code, conn, today)
+        except Exception:                                   # noqa: BLE001
+            traceback.print_exc()
+            gaps.append("ie: constituencies pages failed")
     try:
         from src import country_committees_page
         files_bills += country_committees_page.write(site_dir, code, name_of(code), conn, labels, today)

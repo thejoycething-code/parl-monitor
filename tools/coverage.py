@@ -376,6 +376,11 @@ FEEDS = [
     # fortnight the re-read keeps them fresh.
     ("ie_windows", "last_seen", 7, 4, "Oireachtas question and debate weeks read (Ireland weekly)"),
     ("ie_schedule_days", "last_seen", 7, 4, "Oireachtas schedule days, as the page lists them (Ireland weekly)"),
+    # The Constituencies pages (29 October 2026, tools/pull_ie_seat_history.py):
+    # the current Dáil's memberships and every article's revision check are
+    # re-stamped each run; the results themselves only when an article changes.
+    ("ie_seat_holders", "last_seen", 7, 4, "Dáil seat holders since 1919, Oireachtas API (Ireland weekly)"),
+    ("ie_seat_articles", "last_seen", 7, 7, "Constituency results articles checked, Wikipedia (Ireland weekly)"),
     ("ie_schedule", "last_seen", 31, 31, "Dail, Seanad and committee business scheduled (Ireland weekly)"),
     ("ie_questions", "last_seen", 31, 31, "parliamentary questions on our ground (Ireland weekly)"),
     ("ie_speeches", "last_seen", 31, 31, "Oireachtas debate speeches on our ground (Ireland weekly)"),
@@ -1607,6 +1612,9 @@ ONCE_EVER = {
     # Elections Canada's official results, read whole once and again only when
     # its index lists a new by-election; quiet between elections.
     "ca_seat_results": "official riding results, read again only when a by-election is added; quiet between elections",
+    # Ireland's (29 October 2026, tools/pull_ie_seat_history.py): rewritten only
+    # when a constituency's Wikipedia article changes; quiet between elections.
+    "ie_seat_results": "constituency results from Wikipedia, rewritten only when an article's revision changes",
     # One row per Supreme Court order PDF read; an order list is final, so
     # it is read once and never re-stamped.
     "us_court_orders": "one row per Supreme Court order PDF read, stored once",

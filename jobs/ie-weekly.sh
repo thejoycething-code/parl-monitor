@@ -207,6 +207,16 @@ bash tools/gov_docs_step.sh ie
 # gov docs (which it mirrors), so comment and disallowance deadlines are
 # this week's countdown rows. Never fatal.
 bash tools/secondary_leg_step.sh ie
+# The Constituencies pages (tools/pull_ie_seat_history.py, 29 October 2026;
+# src/ie_constituencies.py): the current Dáil's members from the Oireachtas
+# members API (every earlier Dáil once, when the store lacks it: 34 requests
+# the first time) and each of the 43 constituencies' English Wikipedia
+# articles (approved 29 October 2026): one request for their revision ids, the
+# changed ones read again, ten to a request; 2.5 seconds apart per host. The
+# boundaries are data/geo/ie-dail.geojson (tools/fetch_ie_boundaries.py, by
+# hand). Never fatal: a refused source is a [gap] that keeps the stored rows.
+python3 tools/pull_ie_seat_history.py | tee "$LOG_DIR/ie-seat-history.log" \
+  || echo "  [gap] the seat history step ended with gaps; the rows stored stand"
 # The shared agenda (tools/country_agenda.py ie, src/agendas/ie.py, 19 October
 # 2026): maps what tools/ie_schedule.py stored into country_agenda, the
 # countdown layout's sitting-days line and This week / Further afield tables.
