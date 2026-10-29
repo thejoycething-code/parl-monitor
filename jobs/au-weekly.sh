@@ -92,6 +92,14 @@ fi
 # when the week ahead was last read, or that it never was.
 python3 tools/au_schedule.py || echo "  [gap] au-schedule exited non-zero; Coming up shows the last read"
 
+# Debates (tools/au_debates.py): speeches on our ground from the same day
+# files, after the collector so au_offices knows every speaker. Newest days
+# first under a 10-minute budget (the workflow allows 60 minutes in all):
+# the 48th Parliament's backfill (158 day files, about 8 s each) drains over
+# three runs, then a sitting week is about a minute. A failure is a gap: the
+# days it missed are read next run.
+python3 tools/au_debates.py --budget-seconds 600 || echo "  [gap] au-debates exited non-zero; unread days wait for next week"
+
 # Elections (tools/pull_au_elections.py, 29 October 2026) for the Elections
 # page (src/country_elections_page.py): the AEC Tally Room's index and two
 # Parliamentary Handbook lists every run (three requests), each event's
@@ -103,14 +111,6 @@ python3 tools/pull_au_elections.py --budget-seconds 300 || r=$?
 if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
   echo "  [gap] au-elections exited $r; the Elections page shows the last read"
 fi
-
-# Debates (tools/au_debates.py): speeches on our ground from the same day
-# files, after the collector so au_offices knows every speaker. Newest days
-# first under a 10-minute budget (the workflow allows 60 minutes in all):
-# the 48th Parliament's backfill (158 day files, about 8 s each) drains over
-# three runs, then a sitting week is about a minute. A failure is a gap: the
-# days it missed are read next run.
-python3 tools/au_debates.py --budget-seconds 600 || echo "  [gap] au-debates exited non-zero; unread days wait for next week"
 
 # The states and territories (tools/au_states.py, docs/australia-states-scope.md,
 # 13 October 2026): each state's bills with their stage, Acts, and divisions
