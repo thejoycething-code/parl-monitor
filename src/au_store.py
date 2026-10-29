@@ -361,6 +361,29 @@ SCHEMA = (
         gone_seen    TEXT,               -- the day a complete read no longer listed it
         PRIMARY KEY (kind, mid, phid, title, started)
     )""",
+    "CREATE INDEX IF NOT EXISTS au_speeches_date ON au_speeches (date)",
+    "CREATE INDEX IF NOT EXISTS au_votes_member ON au_votes (person_id)",
+    "CREATE INDEX IF NOT EXISTS au_offices_person ON au_offices (person_id)",
+)
+
+TABLES = ("au_members", "au_offices", "au_bills", "au_divisions", "au_votes", "au_elections", "au_election_results",
+          "au_hansard_files", "au_instruments", "au_sitting_days", "au_parliaments",
+          "au_speeches", "au_debate_days", "au_house_business", "au_ministries", "au_gov_posts")
+
+
+# The judge's score and why-line (tools/au_triage.py), added after the first
+# live run (9 October 2026). Scored once, ever, as every judge here is.
+ADDED_COLUMNS = (
+    ("au_bills", "triage_score", "INTEGER"),
+    ("au_bills", "why_it_matters", "TEXT"),
+    ("au_divisions", "triage_score", "INTEGER"),
+    ("au_divisions", "why_it_matters", "TEXT"),
+)
+
+# The Constituencies page's tables (29 October 2026, tools/pull_au_seat_results.py).
+TABLES += ("au_seat_results", "au_seat_events")
+# Committees (tools/au_committees.py, 29 October 2026), on their own lines.
+SCHEMA += (
     # Committees (29 October 2026, tools/au_committees.py, src/au_committees.py):
     # the Parliamentary Handbook's current committees and their members, and
     # the committee business the Hansard records (reports, government
@@ -426,28 +449,7 @@ SCHEMA = (
         last_seen    TEXT
     )""",
     "CREATE INDEX IF NOT EXISTS au_committee_events_date ON au_committee_events (date)",
-    "CREATE INDEX IF NOT EXISTS au_speeches_date ON au_speeches (date)",
-    "CREATE INDEX IF NOT EXISTS au_votes_member ON au_votes (person_id)",
-    "CREATE INDEX IF NOT EXISTS au_offices_person ON au_offices (person_id)",
 )
-
-TABLES = ("au_members", "au_offices", "au_bills", "au_divisions", "au_votes", "au_elections", "au_election_results",
-          "au_hansard_files", "au_instruments", "au_sitting_days", "au_parliaments",
-          "au_speeches", "au_debate_days", "au_house_business", "au_ministries", "au_gov_posts")
-
-
-# The judge's score and why-line (tools/au_triage.py), added after the first
-# live run (9 October 2026). Scored once, ever, as every judge here is.
-ADDED_COLUMNS = (
-    ("au_bills", "triage_score", "INTEGER"),
-    ("au_bills", "why_it_matters", "TEXT"),
-    ("au_divisions", "triage_score", "INTEGER"),
-    ("au_divisions", "why_it_matters", "TEXT"),
-)
-
-# The Constituencies page's tables (29 October 2026, tools/pull_au_seat_results.py).
-TABLES += ("au_seat_results", "au_seat_events")
-# Committees (tools/au_committees.py, 29 October 2026).
 TABLES += ("au_committees", "au_committee_members", "au_committee_events", "au_committee_days")
 
 
