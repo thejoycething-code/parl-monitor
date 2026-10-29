@@ -44,7 +44,7 @@ rc=0
   # Decided petitions (29 October 2026, tools/de_petition_decisions.py): the
   # Petitionsausschuss's Sammelübersichten from DIP, new and changed ones, and
   # the plenary's vote on each, for the petitions page. The first backfill
-  # (338 of WP 21) took about 28 minutes on the Mini; at most ten here,
+  # (338 of WP 21) took 15-16 minutes on the Mini; at most ten here,
   # the rest on later runs. Exit 3 (gaps recorded) is not a failure.
   python3 tools/de_petition_decisions.py --budget-seconds "$(bash tools/collector_budget.sh 600 "$SECONDS")" || [ $? -eq 3 ]
   python3 tools/de_courts.py
