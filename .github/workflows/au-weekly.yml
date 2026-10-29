@@ -127,7 +127,7 @@ jobs:
           {
             echo "## Australia weekly"
             echo '```'
-            grep -hE "au-rollcalls:|au-triage:|store:|PHID|edition:|dm:|\[gap\]" /tmp/au-weekly.log 2>/dev/null | head -25 || echo "(no summary lines)"
+            grep -hE "au-rollcalls:|au-triage:|au-seat-results:|store:|PHID|edition:|dm:|\[gap\]" /tmp/au-weekly.log 2>/dev/null | head -25 || echo "(no summary lines)"
             echo '```'
             TOTAL=$({ grep -hc "\[gap\]" /tmp/au-weekly.log 2>/dev/null \
                       || true; } | awk '{s+=$1} END {print s+0}')

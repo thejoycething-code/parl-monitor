@@ -92,6 +92,18 @@ fi
 # when the week ahead was last read, or that it never was.
 python3 tools/au_schedule.py || echo "  [gap] au-schedule exited non-zero; Coming up shows the last read"
 
+# Division results (tools/pull_au_seat_results.py, 29 October 2026) for the
+# Constituencies page and its seat pages (src/au_constituencies.py): the AEC
+# Tally Room's index every run (one request), each event's results once
+# (about 75 requests the first time, five minutes at most; the rest wait a
+# week), 2.5 s apart, robots.txt asked at run time. A refused page is a [gap]
+# that keeps what is stored (exit 3); never the run's.
+r=0
+python3 tools/pull_au_seat_results.py --budget-seconds 300 || r=$?
+if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+  echo "  [gap] au-seat-results exited $r; the Constituencies pages show the last read"
+fi
+
 # Debates (tools/au_debates.py): speeches on our ground from the same day
 # files, after the collector so au_offices knows every speaker. Newest days
 # first under a 10-minute budget (the workflow allows 60 minutes in all):

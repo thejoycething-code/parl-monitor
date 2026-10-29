@@ -241,6 +241,48 @@ SCHEMA = (
         unresolved   INTEGER,            -- segments whose speaker resolved to no person
         last_seen    TEXT                -- re-stamped every run while the listing names it
     )""",
+    # The Constituencies page (29 October 2026, tools/pull_au_seat_results.py,
+    # src/au_constituencies.py): every candidate's result in every division
+    # at each federal general election 2004-2025 and House by-election since
+    # 2005 the AEC Tally Room publishes, keyed on the division's name AT THAT
+    # ELECTION (a seat's history is its same-name record). votes are first
+    # preferences (all vote types), tcp_votes the two-candidate-preferred
+    # count; a by-election before 2017 has who was elected and for which
+    # party only. AEC data, CC BY 4.0. Read once per event.
+    """CREATE TABLE IF NOT EXISTS au_seat_results (
+        event_id     TEXT NOT NULL,      -- the AEC's: '31496' (2025)
+        kind         TEXT,               -- 'ge' / 'by'
+        year         INTEGER,
+        seat         TEXT NOT NULL,      -- the division's name at that election
+        state        TEXT,               -- 'NSW'
+        position     INTEGER NOT NULL,   -- by first preferences
+        candidate    TEXT NOT NULL,
+        party        TEXT,               -- the AEC's name, as printed
+        party_ab     TEXT,
+        votes        INTEGER,            -- first preferences
+        share        REAL,               -- per cent of the formal first preferences
+        swing        REAL,               -- the AEC's first-preference swing, points
+        elected      INTEGER,
+        tcp_votes    INTEGER,            -- the two-candidate-preferred count, the TCP pair only
+        tcp_share    REAL,
+        majority     INTEGER,            -- the winner's TCP margin, on the winner's row
+        total_votes  INTEGER,            -- formal first preferences in the division
+        source       TEXT,               -- 'aec-csv' / 'aec-division-page' / 'aec-tcp-polling-places'
+        url          TEXT,
+        last_seen    TEXT,
+        PRIMARY KEY (event_id, seat, position)
+    )""",
+    # One row per event read (or marked as publishing nothing), so each is read once.
+    """CREATE TABLE IF NOT EXISTS au_seat_events (
+        event_id     TEXT PRIMARY KEY,
+        kind         TEXT,
+        year         INTEGER,
+        division     TEXT,               -- a by-election's
+        url          TEXT,
+        source       TEXT,               -- as au_seat_results.source, or 'none: why'
+        rows         INTEGER,
+        read_at      TEXT
+    )""",
     "CREATE INDEX IF NOT EXISTS au_speeches_date ON au_speeches (date)",
     "CREATE INDEX IF NOT EXISTS au_votes_member ON au_votes (person_id)",
     "CREATE INDEX IF NOT EXISTS au_offices_person ON au_offices (person_id)",
@@ -248,7 +290,7 @@ SCHEMA = (
 
 TABLES = ("au_members", "au_offices", "au_bills", "au_divisions", "au_votes",
           "au_hansard_files", "au_instruments", "au_sitting_days", "au_parliaments",
-          "au_speeches", "au_debate_days", "au_house_business")
+          "au_speeches", "au_debate_days", "au_house_business", "au_seat_results", "au_seat_events")
 
 
 # The judge's score and why-line (tools/au_triage.py), added after the first

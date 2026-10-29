@@ -1266,6 +1266,11 @@ EXEMPT = {
     # sec_leg_runs and the eu-secleg gaps rows.
     "eu_dea_seen": "a read-once cache of the EP's delegated-act procedures; the secondary "
                    "legislation step's own runs (sec_leg_runs) say whether it read",
+    # 29 October 2026: the AEC's division results, read once per event (a
+    # final result does not move), again only when the Tally Room lists a new
+    # election or by-election: quiet between elections.
+    "au_seat_results": "the AEC's division results, read once per election or by-election "
+                       "(tools/pull_au_seat_results.py); quiet between elections",
     # 20 October 2026: the House's Daily Program and Notice Paper lines
     # (tools/au_schedule.py from HouseLive) exist only from the afternoon
     # before a sitting to the sitting: empty for weeks in a recess. Read in
