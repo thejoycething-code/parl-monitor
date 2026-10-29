@@ -281,6 +281,10 @@ FEEDS = [
     ("au_instruments", "last_seen", 7, 4, "instruments open for disallowance (Australia week ahead)"),
     ("au_parliaments", "last_seen", 7, 4, "the Handbook's Parliaments, for a dissolution (Australia week ahead)"),
     ("au_sitting_days", "last_seen", 31, 62, "sitting days ahead, from the Register's disallowance clock (Australia week ahead)"),
+    # Elections (29 October 2026, tools/pull_au_elections.py): every event in
+    # the Tally Room's index is re-stamped each run it answers, so this moves
+    # weekly between elections too.
+    ("au_elections", "last_seen", 7, 4, "Elections: the AEC Tally Room's federal elections and by-elections (Australia weekly)"),
     # Australian debates (tools/au_debates.py, 9 October 2026). Every run
     # re-stamps each day file the listing still names, so au_debate_days
     # moves weekly, recess included. A speech is written only when its day is
@@ -1266,6 +1270,10 @@ EXEMPT = {
     # sec_leg_runs and the eu-secleg gaps rows.
     "eu_dea_seen": "a read-once cache of the EP's delegated-act procedures; the secondary "
                    "legislation step's own runs (sec_leg_runs) say whether it read",
+    # 29 October 2026: the AEC's results, read once per event (a final
+    # result does not move); au_elections, re-stamped weekly, is watched.
+    "au_election_results": "the AEC's results for each election and by-election, read once when the Tally Room "
+                           "lists the event (tools/pull_au_elections.py); quiet between elections",
     # 20 October 2026: the House's Daily Program and Notice Paper lines
     # (tools/au_schedule.py from HouseLive) exist only from the afternoon
     # before a sitting to the sitting: empty for weeks in a recess. Read in

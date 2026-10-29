@@ -1161,7 +1161,7 @@ def build_edition(site_dir, conn, code, today, labels, sidecar=None, snap_dir=No
         traceback.print_exc()
         gaps.append("{0}: ministers page failed".format(code))
     try:
-        from src import country_elections_page       # 28 October 2026: Canada only
+        from src import country_elections_page       # 28 October 2026: Canada; Australia 29 October 2026
         files_bills += country_elections_page.write(site_dir, code, name_of(code), conn, today)
     except Exception:                                       # noqa: BLE001
         traceback.print_exc()

@@ -92,6 +92,18 @@ fi
 # when the week ahead was last read, or that it never was.
 python3 tools/au_schedule.py || echo "  [gap] au-schedule exited non-zero; Coming up shows the last read"
 
+# Elections (tools/pull_au_elections.py, 29 October 2026) for the Elections
+# page (src/country_elections_page.py): the AEC Tally Room's index and two
+# Parliamentary Handbook lists every run (three requests), each event's
+# results once (about 70 requests the first run, five minutes at most; the
+# rest wait a week), 2.5 s apart per host, robots.txt asked at run time. A
+# refused page is a [gap] that keeps what is stored (exit 3); never the run's.
+r=0
+python3 tools/pull_au_elections.py --budget-seconds 300 || r=$?
+if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+  echo "  [gap] au-elections exited $r; the Elections page shows the last read"
+fi
+
 # Debates (tools/au_debates.py): speeches on our ground from the same day
 # files, after the collector so au_offices knows every speaker. Newest days
 # first under a 10-minute budget (the workflow allows 60 minutes in all):
