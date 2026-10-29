@@ -837,3 +837,53 @@ Australian vocabulary above is the lever.
 ## The edition's secondary legislation block; questions still blocked (23 October 2026: Chris, "source the data where we are short"; branch `tier2-pq-secleg`)
 
 tools/au_monitor.py now carries the UK-style "Secondary legislation" block (`secondary_leg_blocks`). The Register's 264 instruments open for disallowance hold none on our ground (only migration), so no block this week. Questions on Notice and their answers are published only on aph.gov.au (ParlInfo included), which refuses us (403 since 21 October 2026): blocked, never worked round; no other official host republishes them. See docs/country-parity-handover.md, "Source the data where we are short".
+
+## Ministers and departments page, 29 October 2026 (branch `au-ministers`)
+
+`/au/ministers.html`, the UK's Ministers page (src/ministers_page.py) for the
+federal edition, as Canada's (#512): the same shell (`ministers_page.page_html`),
+drawn by `src/country_ministers_page.py` (`BUILDERS["au"]`), linked in the
+sidebar's Parliament & Government group wherever the file exists
+(`country_site._has`). Chris approved the build on 29 October 2026.
+
+**Collector** `tools/pull_au_ministers.py` (logic in `src/au_ministers.py`), a
+step of the Australia weekly (`jobs/au-weekly.sh`, after the week ahead). Four
+requests a run to one documented API, through `src/robots_guard` and the
+project's User-Agent, 2.5 s apart:
+
+| Request | What (measured from the Mini, 29 October 2026) | Table |
+|---|---|---|
+| handbookapi.aph.gov.au/api/ministries | 75 Ministries since 1901; the 75th, Albanese Ministry (2nd), from 13 May 2025, no end | `au_ministries` kind `ministry` |
+| /api/ministryrecords?$filter=MID eq 75 | 101 records: 23 'Cabinet Minister', 45 'Minister', 25 'Assistant Minister' and 8 named posts (Prime Minister, Treasurer ...), each with PHID, Role, Prep, Entity and its own start date; 42 people | `au_gov_posts` kind `ministry` |
+| /api/shadowministries | 48; the 48th, Taylor Shadow Ministry, from 13 February 2026 | `au_ministries` kind `shadow` |
+| /api/shadowministryrecords?$filter=SMID eq 48 | 167 records, 108 open; 53 people | `au_gov_posts` kind `shadow` |
+
+People join `au_members` by the Handbook's PHID (`au_members.phid`, kept only
+where unambiguous): 41 of the Ministry's 42 and 51 of the shadow ministry's
+53 on the 29 October laptop store. One without a match is shown under the
+Handbook's own name ('THISTLETHWAITE, the Hon. Matthew (Matt) James' ->
+Matt Thistlethwaite), unlinked, never guessed.
+
+**Rules.** Who sits in Cabinet is the 'Cabinet Minister' (or 'Shadow Cabinet
+Minister') record, plus the Prime Minister, Leader of the Opposition and their
+deputies; an assistant minister is one whose every post is an assistant
+minister's (or Assistant Treasurer). A refused or unreadable answer is a
+`[gap]` (feed `au-ministers`) that keeps the stored rows and marks nobody
+gone; exit 3, never the run's. A read shorter than half the open posts last
+listed marks nobody gone either. Data health watches `au_gov_posts` (7 days
+plus a week's grace).
+
+**Dates, as the Handbook records them (for Chris).** Every record of the 75th
+Ministry starts on or before 13 May 2025 and none has an end date, so the
+Handbook may not date a change made mid-term: the page says "as the Handbook
+records them" and a post it drops without an end date is dated by the
+weekly read ("the day our weekly read noticed"). The shadow ministry's
+records do carry mid-term dates (16 March 2026). The first read is the
+baseline, not a change.
+
+**The page.** Tabs: Cabinet (the PM and Deputy first, then by surname; every
+post, chamber and electorate, earliest start), Outer ministry, Assistant
+ministers, Recent changes (120 days), Opposition (shadow Cabinet, shadow
+ministers, shadow assistant ministers, Leader and Deputy first). Not used:
+www.aph.gov.au (403 to us), pmc.gov.au (Incapsula challenge), data.gov.au
+(robots.txt Disallow: /).
