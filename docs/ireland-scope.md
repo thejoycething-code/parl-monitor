@@ -726,6 +726,37 @@ Parity with the UK Division watch (Christopher: "start the same-day vote briefs"
   from its first meeting, so it must be dissolved by December 2029 (law, not
   measured). Every bill lapses then; restoration motions follow.
 
+## Ministers and departments page (29 October 2026, branch `ie-ministers`)
+
+Chris approved the build on 29 October 2026 ("Wikipedia is fine for Ireland").
+`/ie/ministers.html`, drawn by `src/country_ministers_page.ie_sections` in the
+UK page's shell, from `tools/pull_ie_ministers.py` (a step of
+`jobs/ie-weekly.sh`, after the collector) into `ie_gov_posts` and
+`ie_spokespeople`.
+
+| What | Source | How it is keyed |
+|---|---|---|
+| Taoiseach, Ministers, Ministers of State (with history) | Oireachtas members API, `memberships[].offices[]`, Dáil 34 and Seanad 27 | memberCode; the API's own dates |
+| Tánaiste | English Wikipedia, "Tánaiste" infobox (`incumbent`, `incumbent_since`) | name, unique among sitting TDs |
+| Opposition spokespeople | English Wikipedia: Sinn Féin, Labour and Social Democrats front-bench articles | name + constituency (TDs), name (Senators); unique or nothing |
+
+Measured from the Mini on 29 October 2026 (a scratch store, never the
+runner's): 77 Dáil offices, 43 open (the Taoiseach, 17 Minister offices held
+by 15 people, 23 Ministers of State, the Ceann Comhairle and her deputy),
+plus the Cathaoirleach in the Seanad; the Tánaiste Simon Harris (Wikipedia
+revision 1379876096, since 23 January 2025); spokespeople 33 Sinn Féin
+entries (41 portfolios), 14 Labour (22) and 13 Social Democrats (23), every
+TD and Senator matched; Labour's MEP Aodhán Ó Ríordáin is left out (not an
+Oireachtas member).
+
+Not used: www.gov.ie answers the Mini 403 from CloudFront, robots.txt
+included, so the Government's own list of ministers is not read. People
+Before Profit-Solidarity, Aontú, Independent Ireland, the Green Party and the
+independents have no front-bench article; the page says so. Wikipedia is
+read through its Action API only, each row keeping the article's revision id;
+the page credits Wikipedia, CC BY-SA 4.0, and links each article at the
+revision read.
+
 ## Open questions for Christopher
 
 Settled: the assumed decisions (confirmed 9 October 2026); the judge
@@ -745,6 +776,34 @@ vocabulary (adopted at taxonomy v1.20, narrowed or rejected term by term).
 5. ~~**Committee hearings**: witnesses' evidence (as in Canada's
    committees) is not collected. Collect it?~~ Decided 28 October 2026:
    collect, internal use only (`ie_testimony`, above).
+
+## Elections page (29 October 2026, branch `ie-elections`)
+
+`/ie/elections.html` (src/ie_elections_page.py, dispatched from
+src/country_elections_page.write), from `tools/ie_elections.py` (a step of
+`jobs/ie-weekly.sh`, before the edition) into `ie_elections`, with the rules
+in `config/ie_elections.yaml`.
+
+* **The next general election** is shown "at the latest": 16 January 2030,
+  polling thirty days after the latest dissolution, 17 December 2029 (five
+  years from the 34th Dáil's first meeting on 18 December 2024). Read on 29
+  October 2026: Electoral Act 1992 s. 33 ("The same Dáil shall not continue
+  for a longer period than five years from the date of its first meeting.")
+  and Bunreacht na hÉireann Art. 16.3.2 and 16.5, in the Irish Statute Book
+  (its robots.txt answers 404: no rules); the 18 December 2024 first meeting
+  is the API's start date for the Ceann Comhairle's office. The two latest
+  dates are those rules applied by hand; nothing forecasts a date.
+* **By-elections**: a Dáil membership that ended inside the Dáil is a vacancy;
+  one that began after the general election, in the same constituency, fills
+  it (Oireachtas members API). On 29 October 2026: Galway West (Catherine
+  Connolly, Independent, left 25 October 2025 on becoming President; won by
+  Seán Kyne, Fine Gael) and Dublin Central (Paschal Donohoe, Fine Gael, left
+  21 November 2025; won by Daniel Ennis, Social Democrats), both polled on 22
+  May 2026 by the Electoral Commission's bye-election page. The API has no
+  polling day: a by-election whose constituency the Commission's sentence does
+  not name keeps none.
+* **Not used**: www.gov.ie (CloudFront 403 to the Mini). The Seanad,
+  presidential, local and European elections are not on the page.
 
 ## Government consultations and publications (gov_docs, 16 October 2026)
 
@@ -883,3 +942,34 @@ Handling of Historical Child Sexual Abuse in Day and Boarding Schools
 ## The edition's secondary legislation block (23 October 2026: Chris, "source the data where we are short"; branch `tier2-pq-secleg`)
 
 tools/ie_monitor.py now carries the UK-style "Secondary legislation" block (`secondary_leg_blocks`, src/country_countdown.secondary_leg_block), as the US and Canadian editions do. Nothing on our ground in sec_leg on store 8a50c1681d20, so no block this week. Questions are at parity (375 on our ground in six months, 370 answered). Laying and annulment stay a gap (www.oireachtas.ie publications robots-disallowed). See docs/country-parity-handover.md, "Source the data where we are short".
+
+## Constituencies pages (29 October 2026, branch `ie-constituencies`)
+
+`/ie/constituencies.html` and a page per constituency (`/ie/constituencies/<slug>.html`),
+drawn by `src/ie_constituencies.py` (called from `country_site.build_edition`
+for `ie`), in Canada's and the UK's layout: the Dáil by party, the map and its
+panel, the sortable table; each constituency's first-preference chart,
+results by decade and every TD returned for it since 1919.
+
+* **Boundaries**: `data/geo/ie-dail.geojson` (454 KB, committed), from Tailte
+  Éireann's "Constituency Boundaries Ungeneralised - National Electoral
+  Boundaries - 2023" feature service (CC BY 4.0) by `tools/fetch_ie_boundaries.py`,
+  run by hand from the Mini on 29 October 2026: 1,061 parts (most of them
+  islands) grouped into the 43 constituencies (174 seats), simplified with
+  `fetch_boundaries.topo_simplify` at 100 m on a local metric plane, islands
+  under 0.5 km² dropped. **Robots**: `services-eu1.arcgis.com/robots.txt`
+  answers 403 "Invalid URL" (ArcGIS Online's answer for a path it does not
+  serve). `src/robots_guard` reads a 4xx as no rules, and Chris confirmed it
+  on 29 October 2026: "Yes, treat the ArcGIS 403 as no rules". robots.txt is
+  still asked on every run, so any rules the host publishes later apply.
+* **Seat holders** (`ie_seat_holders`): every membership of the 1st to 34th
+  Dáil from the Oireachtas members API, 5,249 rows, 2,579 under a constituency
+  of today's name. Each earlier Dáil is read once and the current one weekly.
+* **Results** (`ie_seat_results`): each of the 43 constituencies' English
+  Wikipedia article (Chris approved it on 29 October 2026), read through the
+  Action API: 6,917 candidate rows from 657 elections, every one with its
+  elected candidates marked. A weekly request checks every article's revision
+  and re-reads only the ones that changed.
+* **Linked by name**: a constituency's history is that of the constituency of
+  the same name, whatever its boundaries were then (Galway West since 1937).
+  The pages say so.

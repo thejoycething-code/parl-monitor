@@ -4,6 +4,8 @@ No network. The payloads are REAL, recorded on 9 October 2026:
 tests/fixtures/us_division_brief (two Clerk roll calls, the Clerk's error page
 for a roll that does not exist, two BILLSTATUS files), tests/fixtures/us_senate,
 tests/fixtures/ie and tests/fixtures/au (the collectors' own fixtures).
+tests/fixtures/vote_briefs holds the draft 5CA readings the briefs report on,
+so a signing in the live config/<cc>_stance.yaml does not move these tests.
 """
 
 import datetime as dt
@@ -28,6 +30,17 @@ import ie_division_brief as ieb  # noqa: E402
 import us_division_brief as usb  # noqa: E402
 
 FIX = os.path.join(ROOT, "tests", "fixtures")
+# Draft readings as the live config/<cc>_stance.yaml held them before they were
+# signed (28 October 2026, #491): the live files move on, these stay drafts.
+STANCE = os.path.join(FIX, "vote_briefs")
+
+
+def stance_path(cc):
+    return os.path.join(STANCE, "{0}_stance.yaml".format(cc))
+
+
+def stance_status(cc, key):
+    return vote_brief.stance_status(cc, key, path=stance_path(cc))
 
 
 def _read(path):
@@ -114,9 +127,9 @@ class UsHouseTests(unittest.TestCase):
         self.assertFalse(votes["house-119-2-285"]["on_ground"])   # the quorum call
 
     def test_the_stance_status_is_read_never_the_direction(self):
-        self.assertEqual(vote_brief.stance_status("us", "house-119-2-266"),
-                         "reading awaiting sign-off (a draft in config/us_stance.yaml).")
-        self.assertIn("no 5CA reading", vote_brief.stance_status("us", "house-119-2-286"))
+        self.assertEqual(stance_status("us", "house-119-2-266"),
+                         "reading awaiting sign-off (a draft in tests/fixtures/vote_briefs/us_stance.yaml).")
+        self.assertIn("no 5CA reading", stance_status("us", "house-119-2-286"))
 
 
 class UsSenateTests(unittest.TestCase):
@@ -133,7 +146,7 @@ class UsSenateTests(unittest.TestCase):
         self.assertTrue(v["on_ground"])
         self.assertEqual(v["matched"], "own text")
         self.assertIn("senate.gov", v["url"])
-        self.assertIn("awaiting sign-off", vote_brief.stance_status("us", v["key"]))
+        self.assertIn("awaiting sign-off", stance_status("us", v["key"]))
 
 
 # --- Ireland -----------------------------------------------------------------
@@ -181,7 +194,7 @@ class IrelandTests(unittest.TestCase):
         # config/ie_stance.yaml's lobbies line, counted from the store: FF 12 Tá, 30 Níl.
         self.assertEqual((parties["Fianna Fáil"]["Tá (Yes)"], parties["Fianna Fáil"]["Níl (No)"]), (12, 30))
         self.assertTrue(any("joined by its debate section" in n for n in v["notes"]))
-        self.assertIn("awaiting sign-off", vote_brief.stance_status("ie", v["key"]))
+        self.assertIn("awaiting sign-off", stance_status("ie", v["key"]))
         self.assertEqual(v["file_key"], "dail-34-2026-06-17-vote_149")
 
     def test_the_window_is_kept(self):
@@ -225,7 +238,7 @@ class AustraliaTests(unittest.TestCase):
         parties = dict(v["parties"])
         self.assertEqual(parties["Liberal Party"]["Aye"], 14)
         self.assertEqual(parties["Australian Labor Party"]["No"], 19)
-        self.assertIn("awaiting sign-off", vote_brief.stance_status("au", v["key"]))
+        self.assertIn("awaiting sign-off", stance_status("au", v["key"]))
 
     def test_nothing_posted_reads_nothing(self):
         fake = FakeOpenAustralia()
@@ -289,7 +302,7 @@ class NoVerdictTests(unittest.TestCase):
                              usr.empty_watchlist(), log=lambda *_: None)
         ie = ieb.collect(FakeOireachtas(), "2026-06-15", "2026-06-18", log=lambda *_: None)
         for v in [x for x in us + ie + au_votes() if x["on_ground"]]:
-            stance = vote_brief.stance_status(v["cc"], v["key"])
+            stance = stance_status(v["cc"], v["key"])
             yield v, (vote_brief.brief_markdown(v, names, stance, generated="now"),
                       vote_brief.dm_text(v, names, stance, "https://example/brief.md"))
 
@@ -307,7 +320,7 @@ class NoVerdictTests(unittest.TestCase):
         +/- values; none of it may reach a brief before a human signs."""
         from src import readings5ca as r5
         for v, texts in self._all():
-            entry = r5.load_stance(os.path.join(ROOT, "config", "{0}_stance.yaml".format(v["cc"]))).get(v["key"])
+            entry = r5.load_stance(stance_path(v["cc"])).get(v["key"])
             if not entry:
                 continue
             for text in texts:

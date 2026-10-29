@@ -20,6 +20,15 @@ change only at a review, so re-run by hand when one lands).
                        {cd: district number, n, nf: French name, x, y: label point}
                        (28 October 2026, the Canada edition's Constituencies page).
 
+    python3 tools/fetch_boundaries.py --au [--au-zip AUS-March-2025-esri.zip]
+
+  au-fed.geojson       Australian Electoral Commission, federal electoral
+                       divisions as at March 2025 (the boundaries of the 3 May
+                       2025 election), www.aec.gov.au/Electorates/files/2025/
+                       AUS-March-2025-esri.zip, CC BY 4.0, 150 divisions,
+                       {cd: slug of the name, n, x, y: label point}
+                       (29 October 2026, the Australia edition's Constituencies page).
+
     python3 tools/fetch_boundaries.py --br [--br-zip BR_UF_2024.zip]
 
   br-uf.geojson        IBGE, Malha Municipal 2024, the 27 federative units
@@ -48,6 +57,19 @@ comma-joined in the .dbf ("Halifax,Halifax"): the first is the name. The
 zip is not kept (data/raw would grow by 10 MB a review); www12.statcan.gc.ca
 is not used (Cloudflare challenge). Boundaries change only at a
 redistribution, so this is run by hand when one lands.
+
+AUSTRALIA (--au). The AEC's shapefile (22.7 MB zipped, 69 MB of .shp) is in
+GDA94 longitude and latitude (EPSG:4283; GDA94 is WGS84 at map scale). It is
+read with the same pure-Python reader and simplified the same topology-aware
+way, in metres: each point is put on the sinusoidal projection (x = R lon
+cos lat, y = R lat; equal-area, exactly invertible), simplified at
+AU_TOLERANCE, and put back. The .dbf has the division's name (Elect_div) but
+not its state: the page takes the state from the AEC's results. The South
+Australian, Tasmanian and ACT redistributions determined in October 2026
+apply from the next general election; they are not these boundaries, and
+this file is re-made from the AEC's new national file when that election's
+boundaries are published. www.aec.gov.au/robots.txt does not disallow
+/Electorates/files/.
 
 BRAZIL (--br). The IBGE's state file (14.7 MB zipped, 20 MB of .shp) is in
 SIRGAS 2000 longitude and latitude (SIRGAS 2000 is WGS84 at map scale). It
@@ -439,6 +461,84 @@ def main():
     return 0
 
 
+# -- Australia: the AEC's shapefile, in GDA94 degrees --------------------------
+
+AU_ZIP = "https://www.aec.gov.au/Electorates/files/2025/AUS-March-2025-esri.zip"
+AU_TOLERANCE = 250.0         # metres, Douglas-Peucker, per shared arc
+AU_MIN_AREA = 2e6            # m2: smaller islands are dropped (never a division's largest ring)
+EARTH_R = 6371008.8
+
+
+def _sinu(ring):
+    out = []
+    for lon, lat in ring:
+        out.append((EARTH_R * math.radians(lon) * math.cos(math.radians(lat)), EARTH_R * math.radians(lat)))
+    return out
+
+
+def _unsinu(x, y):
+    lat = math.degrees(y / EARTH_R)
+    return math.degrees(x / (EARTH_R * math.cos(math.radians(lat)))), lat
+
+
+def au_features(dbf, shp, tol=AU_TOLERANCE, min_area=AU_MIN_AREA, places=CA_PLACES):
+    """GeoJSON features {cd, n, x, y} from the AEC's division file (bytes)."""
+    attrs = read_dbf(dbf)
+    shapes = [[_sinu(r) for r in rings] for rings in read_shp(shp)]
+    simple = topo_simplify(shapes, tol)
+
+    def lonlat(ring):
+        out = []
+        for x, y in ring:
+            lon, lat = _unsinu(x, y)
+            p = [round(lon, places), round(lat, places)]
+            if not out or p != out[-1]:
+                out.append(p)
+        if out[0] != out[-1]:
+            out.append(out[0])
+        return out
+    feats = []
+    for rec, rings in zip(attrs, simple):
+        polys, main = polygons(rings, min_area)
+        if not polys:
+            continue
+        lx, ly = _unsinu(*label_point(main))
+        coords = [[lonlat(r) for r in poly] for poly in polys]
+        coords = [[r for r in poly if len(r) >= 4] for poly in coords]
+        coords = [poly for poly in coords if poly]
+        name = (rec.get("Elect_div") or "").strip()
+        feats.append({"type": "Feature",
+                      "properties": {"cd": re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-"), "n": name,
+                                     "x": round(lx, places), "y": round(ly, places)},
+                      "geometry": {"type": "MultiPolygon", "coordinates": coords} if len(coords) > 1
+                      else {"type": "Polygon", "coordinates": coords[0]}})
+    feats.sort(key=lambda f: f["properties"]["cd"])
+    return feats
+
+
+def main_au(zip_path=None):
+    """Run by hand from the Mac Mini (or with --au-zip, offline): one request,
+    robots.txt asked first (src/robots_guard.probe_refusal)."""
+    os.makedirs(OUT, exist_ok=True)
+    if zip_path:
+        with open(zip_path, "rb") as handle:
+            raw = handle.read()
+    else:
+        sys.path.insert(0, ROOT)
+        from src import robots_guard
+        why = robots_guard.probe_refusal(AU_ZIP, "au-boundaries")
+        if why:
+            print("au boundaries: robots.txt refuses {0}: {1}".format(AU_ZIP, why))
+            return 3
+        time.sleep(2.5)
+        req = urllib.request.Request(AU_ZIP, headers={"User-Agent": CA_UA})
+        with urllib.request.urlopen(req, timeout=600) as resp:
+            raw = resp.read()
+    dbf, shp, _prj = ca_from_zip(raw)
+    write("au-fed", au_features(dbf, shp))
+    return 0
+
+
 # -- Brazil: the IBGE's state file, in SIRGAS 2000 degrees ----------------------
 
 BR_ZIP = ("https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/"
@@ -519,6 +619,9 @@ if __name__ == "__main__":
     if "--br" in sys.argv:
         zp = sys.argv[sys.argv.index("--br-zip") + 1] if "--br-zip" in sys.argv else None
         sys.exit(main_br(zp))
+    if "--au" in sys.argv:
+        zp = sys.argv[sys.argv.index("--au-zip") + 1] if "--au-zip" in sys.argv else None
+        sys.exit(main_au(zp))
     if "--ca" in sys.argv:
         zp = sys.argv[sys.argv.index("--ca-zip") + 1] if "--ca-zip" in sys.argv else None
         sys.exit(main_ca(zp))
