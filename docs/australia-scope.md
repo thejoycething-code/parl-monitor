@@ -747,6 +747,63 @@ Still open:
    with the week ahead): groundwork, not reviewed. Add or drop Acts by their
    Register ID.
 
+## Elections page, 29 October 2026 (branch `au-elections`)
+
+`/au/elections.html`, Canada's Elections page (#513) for the federal edition,
+in the UK page's layout (`src/elections_page.py`'s CSS and script), drawn by
+`src/country_elections_page.au_page_html` and linked under Tools, before
+5CA, wherever the file exists. Chris approved the build on 29 October 2026.
+
+**Collector** `tools/pull_au_elections.py` (logic in `src/au_elections.py`),
+an Australia weekly step after the week ahead, 2.5 s apart per host, through
+`src/robots_guard`:
+
+| Source | What | Table |
+|---|---|---|
+| results.aec.gov.au/ (the Tally Room's index; robots.txt disallows only some polling-place pages) | 9 federal elections 2001-2025 and 25 House by-elections 2005-2026, each with its AEC event ID | `au_elections` |
+| handbookapi.aph.gov.au/api/parliaments | each general election's polling day (DateElection) | `au_elections.poll_date` |
+| handbookapi.aph.gov.au/api/recordsofservice, ROSTypeID 9 containing 'by-election' | each by-election's polling day: the winner's record 'Elected ... for Farrer, New South Wales at by-election 2026' and its DateStart1 (9 May 2026) | `au_elections.poll_date`, `winner` |
+| the event's downloads menu and HouseMembersElectedDownload-<event>.csv (2004-2025) | one row per division, the party that won it | `au_election_results` |
+| the by-election's division page, HouseDivisionPage-<event>-<division>.htm (2017 on) | the two-candidate-preferred votes and shares and who was elected | `au_election_results` |
+| HouseTcpByCandidateByPollingPlaceDownload-<event>.csv (2008-2015 by-elections) | who was elected, for which party (ordinary votes only, so no share kept) | `au_election_results` |
+
+Each run asks the index and the two Handbook lists (three requests); an
+event's results are read once (a final result does not move), about 70
+requests the first time, under a five-minute budget. Live, from the Mini on
+29 October 2026 into a scratch store: 34 events, 33 dated by the Handbook,
+results for 30 (1,246 rows), in 2 minutes 50 seconds.
+
+**What the AEC does not give, and how the page says so.** The Tally Room's
+pages carry no polling day, so the Handbook's are used; Lyne 2008 has no
+Handbook record and shows its year only. 2001 has no CSV downloads (its seats
+are not counted). Werriwa 2005 publishes no download at all; the downloads
+of Higgins 2009 and Lyne 2008 are their same-day twins' (Bradfield's,
+Mayo's), so their party is "not read" and the winner is the Handbook's.
+These are marked once, not asked every week.
+
+**The latest possible polling day** (`config/au_elections.yaml`, by hand; the
+rules, not a forecast): the current House's first meeting (`au_parliaments`,
+the Handbook's, read by tools/au_schedule.py) + 3 years less a day
+(Constitution s. 28) = expiry 21 July 2028; writs within 10 days (s. 32), 31
+July; nominations at most 27 days later (Commonwealth Electoral Act s. 156),
+27 August; polling at most 31 days after that and a Saturday (ss. 157-158):
+**Saturday 23 September 2028**. The same rule gives 27 September 2025 for
+the 47th Parliament, the date the AEC gave. Once the House is dissolved the
+page works from the dissolution instead. The half-Senate election is shown as
+its window (s. 13): 1 July 2027 to 30 June 2028, `senate.places_vacant` to
+move on by hand after each half-Senate election.
+
+**The page.** Coming up (the House election on or before 23 September 2028,
+step by step; the half-Senate window; a vacancy not yet called is not shown,
+the vacancy notices being on aph.gov.au, which refuses us), Recent results
+(by-elections since the last general election with TCP, runner-up and hold
+or gain against the division's winner at that general election, matched by
+division name; the 2025 seat totals), Federal elections at a glance (every
+general election's seats by party; every by-election since 2005). Results
+credited "© Commonwealth of Australia (Australian Electoral Commission)",
+CC BY 4.0. Party tags: `src/au_parties.py` (the Nick Xenophon Team counted
+as Centre Alliance, its name since April 2018).
+
 ## Government consultations and publications (gov_docs, 16 October 2026)
 
 UK parity for "government consultations and publications": the Australian

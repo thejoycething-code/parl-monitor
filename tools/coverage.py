@@ -298,6 +298,10 @@ FEEDS = [
     # December to early February: a month plus two months' recess grace.
     ("au_debate_days", "last_seen", 7, 4, "Hansard day files read for debates (Australia debates)"),
     ("au_speeches", "last_seen", 31, 62, "House and Senate speeches and motions on our ground (Australia debates)"),
+    # Elections (29 October 2026, tools/pull_au_elections.py): every event in
+    # the Tally Room's index is re-stamped each run it answers, so this moves
+    # weekly between elections too.
+    ("au_elections", "last_seen", 7, 4, "Elections: the AEC Tally Room's federal elections and by-elections (Australia weekly)"),
     # The week ahead (tools/us_schedule.py, 9 October 2026). MEASURED on the
     # live run of that day, in the election recess: us_schedule_weeks gains
     # or re-stamps a row for every week and source ASKED, 404 or not, so it
@@ -1276,6 +1280,10 @@ EXEMPT = {
     # sec_leg_runs and the eu-secleg gaps rows.
     "eu_dea_seen": "a read-once cache of the EP's delegated-act procedures; the secondary "
                    "legislation step's own runs (sec_leg_runs) say whether it read",
+    # 29 October 2026: the AEC's results, read once per event (a final
+    # result does not move); au_elections, re-stamped weekly, is watched.
+    "au_election_results": "the AEC's results for each election and by-election, read once when the Tally Room "
+                           "lists the event (tools/pull_au_elections.py); quiet between elections",
     # 20 October 2026: the House's Daily Program and Notice Paper lines
     # (tools/au_schedule.py from HouseLive) exist only from the afternoon
     # before a sitting to the sitting: empty for weeks in a recess. Read in

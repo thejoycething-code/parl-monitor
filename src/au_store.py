@@ -192,6 +192,46 @@ SCHEMA = (
         first_seen   TEXT,
         last_seen    TEXT
     )""",
+    # The Elections page (29 October 2026, tools/pull_au_elections.py,
+    # src/au_elections.py, src/country_elections_page.py): every federal
+    # general election since 2001 and House by-election since 2005 the AEC
+    # Tally Room lists, keyed on the AEC's event ID. poll_date is the
+    # Handbook's (a Parliament's DateElection, or the by-election winner's
+    # service record), NULL when neither dates it, never guessed.
+    """CREATE TABLE IF NOT EXISTS au_elections (
+        event_id     TEXT PRIMARY KEY,   -- the AEC's: '31496' (2025), '31633' (Farrer 2026)
+        kind         TEXT NOT NULL,      -- 'ge' / 'by'
+        year         INTEGER,
+        name         TEXT,               -- the index's: '2026 Farrer by-election'
+        division     TEXT,               -- a by-election's division
+        poll_date    TEXT,
+        date_source  TEXT,               -- 'handbook-parliaments' / 'handbook-service'
+        winner       TEXT,               -- a by-election's, as the Handbook names them
+        url          TEXT,               -- the event's Tally Room page
+        results_source TEXT,             -- 'members-elected' / 'tcp-page' / 'tcp-polling-places' / 'none: ...'
+        results_read TEXT,               -- when; NULL until read (read once)
+        first_seen   TEXT,
+        last_seen    TEXT
+    )""",
+    # The AEC's results for each event, read once: a general election's
+    # members elected (one row per division, no votes), a by-election's TCP
+    # candidates (votes and share from the division page from 2017; before,
+    # who was elected only). AEC data, CC BY 4.0.
+    """CREATE TABLE IF NOT EXISTS au_election_results (
+        event_id     TEXT NOT NULL,
+        division     TEXT NOT NULL,
+        state        TEXT,
+        candidate    TEXT NOT NULL,
+        party        TEXT,               -- the AEC's name, as printed ('Liberal', 'One Nation')
+        party_ab     TEXT,
+        votes        INTEGER,            -- TCP votes, where the division page gives them
+        share        REAL,               -- TCP per cent
+        elected      INTEGER,
+        source       TEXT,
+        url          TEXT,
+        last_seen    TEXT,
+        PRIMARY KEY (event_id, division, candidate)
+    )""",
     # --- debates (tools/au_debates.py, 9 October 2026) ------------------------
     # Speeches on our ground from the same OpenAustralia day files the
     # divisions come from. Only speeches on our ground are stored, with an
@@ -284,7 +324,7 @@ SCHEMA = (
     "CREATE INDEX IF NOT EXISTS au_offices_person ON au_offices (person_id)",
 )
 
-TABLES = ("au_members", "au_offices", "au_bills", "au_divisions", "au_votes",
+TABLES = ("au_members", "au_offices", "au_bills", "au_divisions", "au_votes", "au_elections", "au_election_results",
           "au_hansard_files", "au_instruments", "au_sitting_days", "au_parliaments",
           "au_speeches", "au_debate_days", "au_house_business", "au_ministries", "au_gov_posts")
 

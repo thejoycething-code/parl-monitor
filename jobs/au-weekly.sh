@@ -111,6 +111,18 @@ fi
 # days it missed are read next run.
 python3 tools/au_debates.py --budget-seconds 600 || echo "  [gap] au-debates exited non-zero; unread days wait for next week"
 
+# Elections (tools/pull_au_elections.py, 29 October 2026) for the Elections
+# page (src/country_elections_page.py): the AEC Tally Room's index and two
+# Parliamentary Handbook lists every run (three requests), each event's
+# results once (about 70 requests the first run, five minutes at most; the
+# rest wait a week), 2.5 s apart per host, robots.txt asked at run time. A
+# refused page is a [gap] that keeps what is stored (exit 3); never the run's.
+r=0
+python3 tools/pull_au_elections.py --budget-seconds 300 || r=$?
+if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+  echo "  [gap] au-elections exited $r; the Elections page shows the last read"
+fi
+
 # The states and territories (tools/au_states.py, docs/australia-states-scope.md,
 # 13 October 2026): each state's bills with their stage, Acts, and divisions
 # with every member's vote (New South Wales from its Hansard API; Victoria,

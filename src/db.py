@@ -2292,6 +2292,9 @@ TABLES = (
     # Australian debates (tools/au_debates.py, 9 October 2026), same module.
     "au_speeches",
     "au_debate_days",
+    # The Elections page (tools/pull_au_elections.py, 29 October 2026), same module.
+    "au_elections",
+    "au_election_results",
     # Australia's states and territories (tools/au_states.py, 13 October
     # 2026): bills with their stage, Acts, NSW divisions and members, created
     # by src/au_states_store.ensure_schema.
