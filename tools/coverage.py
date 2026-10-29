@@ -291,6 +291,10 @@ FEEDS = [
     # grace, as Canada's ministers.
     ("au_gov_posts", "last_seen", 7, 7, "Ministry and shadow ministry, Parliamentary Handbook (Australia weekly)"),
     ("au_ministries", "last_seen", 7, 7, "the Handbook's lists of Ministries and shadow ministries (Australia weekly)"),
+    # Ministers of the EU and the European editions (29 October 2026,
+    # tools/pull_intl_ministers.py, one shared table): every list is re-read
+    # whole each weekly; a week's grace, as Canada's and Australia's.
+    ("gov_posts_intl", "last_seen", 7, 7, "Ministers of the EU and European editions, the governments' own lists (weeklies)"),
     # Australian debates (tools/au_debates.py, 9 October 2026). Every run
     # re-stamps each day file the listing still names, so au_debate_days
     # moves weekly, recess included. A speech is written only when its day is

@@ -438,6 +438,16 @@ def au_sections(conn, code, today):
 BUILDERS = {"ca": ca_sections, "au": au_sections}
 
 
+def _intl_sections(conn, code, today):
+    from src import intl_ministers_page
+    return intl_ministers_page.sections(conn, code, today)
+
+
+# The EU and the European editions (29 October 2026): one shared table,
+# gov_posts_intl (src/intl_ministers.py), drawn by src/intl_ministers_page.py.
+BUILDERS.update(dict.fromkeys(("eu", "it", "es", "pt", "nl", "be", "at", "ch", "pl", "hr", "hu", "de"), _intl_sections))
+
+
 def write(site_dir, code, name, conn, labels, today):
     from src import brand, home_page
     path = os.path.join(site_dir, code, "ministers.html")

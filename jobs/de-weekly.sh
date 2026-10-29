@@ -96,6 +96,13 @@ bash tools/regional_agenda_step.sh de "$SECONDS"
 python3 tools/de_5ca.py --all \
   || echo "  [gap] de-5ca: the 5CA sheets failed; last week's stand"
 
+# Ministers and departments (tools/pull_intl_ministers.py, src/intl_ministers.py,
+# 29 October 2026): who holds each government post, for /de/ministers.html.
+# robots.txt asked for every request, 2.5 s apart; a refused or unreadable
+# list is a [gap] that keeps the stored rows and marks nobody gone (exit 3).
+# At most five minutes of what the hour leaves; never fatal.
+python3 tools/pull_intl_ministers.py de --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+  || echo "  [gap] de-ministers recorded gaps or failed; the Ministers page shows the last read"
 # THE SHARED COUNTRY FRAMEWORKS (16 October 2026, branch de-ca-gaps), read
 # through the reader adapter src/editions/de.py; each failure is a [gap]
 # line, never the run's, and none of them touches the German edition above.

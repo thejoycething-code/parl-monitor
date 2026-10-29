@@ -2289,6 +2289,10 @@ TABLES = (
     # The Ministry and the shadow ministry (tools/pull_au_ministers.py, 29 October 2026), same module.
     "au_ministries",
     "au_gov_posts",
+    # Ministers of the EU and the European editions (tools/pull_intl_ministers.py,
+    # 29 October 2026), created by src/intl_ministers.ensure_schema.
+    "gov_posts_intl",
+    "gov_posts_intl_reads",
     # Australian debates (tools/au_debates.py, 9 October 2026), same module.
     "au_speeches",
     "au_debate_days",
@@ -3283,6 +3287,9 @@ def init_db(conn):
     latam_store.ensure_schema(conn)
     from src import chamber_store
     chamber_store.ensure_schema(conn)
+    # Ministers of the EU and the European editions (29 October 2026), one shared table.
+    from src import intl_ministers
+    intl_ministers.ensure_schema(conn)
     # ca_questions (chamber_store's) carries ca_store's provenance column
     # (22 October 2026): added now that the table exists.
     ca_store.add_columns(conn)

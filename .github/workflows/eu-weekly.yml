@@ -186,6 +186,13 @@ jobs:
         run: python3 tools/eu_monitor.py --edition --dm | tee /tmp/eu-monitor.log
       - name: Refresh the EU 5CA (signed divisions only)
         run: python3 tools/make_eu_5ca.py | tee /tmp/eu-5ca.log
+      - name: Ministers (the College of Commissioners)
+        # tools/pull_intl_ministers.py eu, as jobs/eu-weekly.sh runs it (29
+        # October 2026): EU Whoiswho's SPARQL, one request. A [gap] on
+        # failure, never a red run.
+        run: |
+          python3 tools/pull_intl_ministers.py eu | tee /tmp/eu-ministers.log \
+            || echo "  [gap] eu-ministers recorded gaps or failed" | tee -a /tmp/eu-ministers.log
       - name: Length of service (EP terms and groups)
         # tools/member_service.py eu, as jobs/eu-weekly.sh runs it (21 October
         # 2026): the EP's open data, one request an MEP, every four weeks,
