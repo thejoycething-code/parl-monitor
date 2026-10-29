@@ -877,6 +877,15 @@ Chris, 29 October 2026: the US gets the Elections page Canada got on 28 October 
   and no longer counts as pending either (740 pending on 9 October became
   727 that can actually fall).
 
+## The Constituencies pages (29 October 2026, branch `us-constituencies`)
+
+Chris, 29 October 2026: the US gets the Constituencies pages Canada got on 28 October (PRs #514, #518): `/us/constituencies.html` (map, hemicycle, panel, table; Party or Margin colouring; the Census regions as tabs) and a page per district (`/us/constituencies/florida-20.html`), built by `src/us_constituencies.py` from the UK page's parts.
+
+- **Boundaries**: the Census Bureau's cartographic boundary file of the 119th Congress's districts, 1:500,000 (`cb_2024_us_cd119_500k.zip`, public domain, fetched from the Mini), read in pure Python by `tools/fetch_boundaries.py --us` (already longitude and latitude; simplified topology-aware as Canada's, about 1 km; the Aleutians moved west of -180) into `data/geo/us-cd.geojson`: 441 areas (435 districts and the six delegates), 1.06 MB. The 1:20,000,000 file was too coarse for city districts.
+- **Sources** (`tools/pull_us_seat_results.py`, a US weekly step, and once at deploy while the store has none): the House Clerk's `MemberData.xml` (each seat's member or vacancy; the Clerk codes American Samoa AQ, stored as AS) into `us_house_roll`; congress-legislators' current (weekly) and historical (once) files, every House term since 1789 by state and district number, into `us_seat_terms`; the FEC's "Federal Elections" spreadsheets into `us_seat_results`, read once per cycle (2016, 2018, 2020, 2022 have an .xlsx; 2024 has only a candidate list on 29 October 2026, so the step looks for it on the FEC's index each run; older cycles are .xls or print layouts and are not read). www.fec.gov's Crawl-delay 10 is honoured. MIT Election Lab (WAF challenge) and Wikipedia are not used. A candidate on several party lines is one row (the FEC's combined total, under the major party).
+- **A district number is not a place**: every page says the results and members for a number are for the ground it covered then (the 2010s lines to 2020, the 2020s lines from 2022, some redrawn since).
+- **Measured from the Mac Mini, 29 October 2026**, into a scratch store: 441 seats on the roll (2 vacant), 41,545 House terms (2,523 current, 39,022 historical), 5,332 FEC results (2016: 1,359; 2018: 1,343; 2020: 1,351; 2022: 1,279), no gap, 75 seconds. Pages: the index 328 KB, a district page about 56 KB (441 pages, 24 MB in all), plus the 1.06 MB boundary file.
+
 ## State legislatures: all 50 (decided 9 October 2026, built the same day)
 
 **Built: see docs/us-states-scope.md** for the measured numbers (the key's

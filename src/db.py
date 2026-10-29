@@ -2329,6 +2329,10 @@ TABLES = (
     # October 2026: Chris, parity for the leaders), same module.
     "us_cra_receipts",
     "us_cra_days",
+    # The Constituencies pages (29 October 2026, tools/pull_us_seat_results.py), same module.
+    "us_house_roll",
+    "us_seat_terms",
+    "us_seat_results",
     # The fifty state legislatures (tools/us_states.py, 9 October 2026),
     # created by src/us_states_store.ensure_schema.
     "uss_sessions",

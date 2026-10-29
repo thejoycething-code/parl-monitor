@@ -374,6 +374,16 @@ if [ "$JUDGE" = "on" ]; then
     || echo "  [gap] the judge left items unscored; they are retried next run"
 fi
 
+# The districts (tools/pull_us_seat_results.py, 29 October 2026; the
+# Constituencies pages, src/us_constituencies.py): the House Clerk's member
+# file and congress-legislators' current terms (two requests; the historical
+# file only while the store has none of it), and each FEC "Federal Elections"
+# cycle once, when the FEC publishes it (one index read a run while a cycle is
+# missing; www.fec.gov's Crawl-delay of 10 is honoured). A refused source is a
+# [gap]; stored rows stand.
+python3 tools/pull_us_seat_results.py | tee "$LOG/us-seats.log" \
+  || echo "  [gap] us-seats: not fully read; last run's rows kept"
+
 # The 5CA sheets (tools/us_5ca.py, data/5ca/us-5ca-*.csv): offline, from the
 # store just collected, seconds to run, as prov_5ca.py runs in the provinces
 # weekly. They place members only from SIGNED readings in config/us_stance.yaml;

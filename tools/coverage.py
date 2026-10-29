@@ -265,6 +265,11 @@ FEEDS = [
     # every run they answer, recess or not.
     ("us_gov_posts", "last_seen", 7, 7, "Cabinet and congressional party leadership (US weekly)"),
     ("us_divisions", "last_seen", 31, 31, "House and Senate roll calls (US weekly)"),
+    # The Constituencies pages (29 October 2026, tools/pull_us_seat_results.py):
+    # the Clerk's roll is replaced whole and congress-legislators' current
+    # terms re-stamped every run they answer.
+    ("us_house_roll", "last_seen", 7, 4, "the House Clerk's roll of districts (US weekly)"),
+    ("us_seat_terms", "last_seen", 7, 4, "House terms by district number, congress-legislators (US weekly)"),
     # Australia (9 October 2026). MEASURED which re-stamp: the OpenAustralia
     # member lists are re-read whole every run, and every bill that became an
     # Act is re-stamped from the Federal Register's listing every run, so
@@ -1623,6 +1628,10 @@ ONCE_EVER = {
     # Ireland's (29 October 2026, tools/pull_ie_seat_history.py): rewritten only
     # when a constituency's Wikipedia article changes; quiet between elections.
     "ie_seat_results": "constituency results from Wikipedia, rewritten only when an article's revision changes",
+    # The US Constituencies pages (29 October 2026, tools/pull_us_seat_results.py):
+    # each FEC cycle's House results are read once; quiet until the FEC
+    # publishes the next cycle's spreadsheet.
+    "us_seat_results": "FEC House results, one cycle read once when the FEC publishes it; quiet between",
     # One row per Supreme Court order PDF read; an order list is final, so
     # it is read once and never re-stamped.
     "us_court_orders": "one row per Supreme Court order PDF read, stored once",
