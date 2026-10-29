@@ -76,6 +76,15 @@ python3 tools/amendment_text.py --cc ie --budget-seconds "$(bash tools/collector
 if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
   echo "  [gap] the amendment text step failed (exit $r); last week's reads stand"
 fi
+# The Ministers page (tools/pull_ie_ministers.py, 29 October 2026;
+# src/country_ministers_page.py): the Government and the Ministers of State
+# from the Oireachtas members API (two requests), the Tánaiste and the
+# Sinn Féin, Labour and Social Democrats front benches from English Wikipedia's
+# Action API (four requests; approved 29 October 2026), 2.5 seconds apart per
+# host. After the collector, whose ie_members the spokespeople are matched to.
+# A refused source is a [gap] that keeps the stored rows; never fatal.
+python3 tools/pull_ie_ministers.py | tee "$LOG_DIR/ie-ministers.log" \
+  || echo "  [gap] the ministers step ended with gaps; the rows stored stand"
 
 # Phase 2 (9 October 2026): the week ahead, parliamentary questions and debate
 # speeches, before the judge (which scores questions and speeches) and the
@@ -198,6 +207,16 @@ bash tools/gov_docs_step.sh ie
 # gov docs (which it mirrors), so comment and disallowance deadlines are
 # this week's countdown rows. Never fatal.
 bash tools/secondary_leg_step.sh ie
+# The Constituencies pages (tools/pull_ie_seat_history.py, 29 October 2026;
+# src/ie_constituencies.py): the current Dáil's members from the Oireachtas
+# members API (every earlier Dáil once, when the store lacks it: 34 requests
+# the first time) and each of the 43 constituencies' English Wikipedia
+# articles (approved 29 October 2026): one request for their revision ids, the
+# changed ones read again, ten to a request; 2.5 seconds apart per host. The
+# boundaries are data/geo/ie-dail.geojson (tools/fetch_ie_boundaries.py, by
+# hand). Never fatal: a refused source is a [gap] that keeps the stored rows.
+python3 tools/pull_ie_seat_history.py | tee "$LOG_DIR/ie-seat-history.log" \
+  || echo "  [gap] the seat history step ended with gaps; the rows stored stand"
 # The shared agenda (tools/country_agenda.py ie, src/agendas/ie.py, 19 October
 # 2026): maps what tools/ie_schedule.py stored into country_agenda, the
 # countdown layout's sitting-days line and This week / Further afield tables.
@@ -205,6 +224,14 @@ bash tools/secondary_leg_step.sh ie
 # renders from the last run.
 python3 tools/country_agenda.py ie | tee "$LOG_DIR/ie-agenda.log" \
   || echo "  [gap] the shared agenda step failed for ie"
+# The Elections page (tools/ie_elections.py, 29 October 2026;
+# src/ie_elections_page.py): the Dáil's vacancies and by-election winners from
+# the Oireachtas members API, the last general election and the latest
+# by-elections' polling day from the Electoral Commission's pages (three
+# requests, 2.5 seconds apart per host), the latest possible general election
+# from config/ie_elections.yaml. Before the edition. Never fatal.
+python3 tools/ie_elections.py | tee "$LOG_DIR/ie-elections.log" \
+  || echo "  [gap] the elections step ended with gaps; the rows stored stand"
 if git ls-files --error-unmatch "editions/ie-monitor-$TODAY.md" >/dev/null 2>&1; then
   echo "edition for $TODAY already committed: rewriting it, not resending the DM"
   python3 tools/ie_monitor.py --edition | tee "$LOG_DIR/ie-monitor.log"

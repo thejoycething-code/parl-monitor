@@ -939,3 +939,32 @@ Built: `tools/ar_chamber.py` (tables `ar_speeches`, `ar_questions`, `ar_record_r
 ## The Jefe de Gabinete's written answers: blocked by robots.txt (23 October 2026, branch `tier2-pq-secleg`)
 
 The closest analogue of the UK's written answers is the Jefatura de Gabinete's Informe de Gestión to each House (Constitución art. 101: the members' written questions and the Government's answers). It is published as PDFs on www.argentina.gob.ar, whose robots.txt (asked 23 October 2026) says `Disallow: /*.pdf$` with Crawl-delay 10. Not read: a gap until the Jefatura gives permission or publishes them as data. The Senate's pedidos de informes (tools/ar_chamber.py) await their first Mini run. See docs/country-parity-handover.md, "Source the data where we are short".
+
+## Diputados committee agenda (29 October 2026: Chris, "Extend ... the Argentina Diputados agenda")
+
+The week ahead, the sittings page and the forward agenda showed the Senate only.
+`tools/ar_hcdn_actas.py`, the scheduled Mac Mini monitor (AR4), now reads
+`https://www.hcdn.gob.ar/comisiones/agenda/` ("Agenda Parlamentaria", linked from the
+home page the monitor read on 24 October) before the actas: robots.txt first (the
+24 October read allows `/comisiones/`), the 10 s floor or Crawl-delay, no retry; then
+at most 12 meeting pages it links that no earlier run read (their subjects are cached).
+Each meeting: date, time, committee, room, subject and the expedientes it names
+(`1234-D-2026` -> `dip/1234-D-2026`, as the Senate agenda's). Written to
+`data/ar-hcdn-agenda.json` (committed with data/); `tools/country_agenda.py ar`, later
+in the same job, adds the meetings dated from today to the window's end to the Senate's
+points (`src/agendas/ar.py` `fill_from_store`), so both chambers are classified (a
+committee on its subject, never its name) and stored under cc `ar` in one step. A cache
+older than 8 days is not shown. The GitHub backup never asks the host; it shows the
+Mini's last read.
+
+**Built blind** (`src/agendas/ar_hcdn.py`, hand-written fixtures
+`tests/fixtures/ar/hcdn/agenda-fixture-*.html.gz`): no Claude session may fetch the
+host, and no copy of the agenda page was in the Mini's raw archive. The parser reads the
+page's text (day headings, a committee line, a time, the lines after it), blocks or table
+rows alike. The first scheduled run is the sample: its log line `ar-hcdn-actas: committee
+agenda: N meeting(s) ...` and the probe file's `agenda` entry say what was read, and the
+page itself is in the Mini's raw archive (`data/raw/<date>/ar-hcdn-actas_agenda.json.gz`).
+A page that parses to nothing is a gap (`agenda-unparsed`), never a crash; fit the parser
+on that copy. Cost: 2 to 14 requests a week on the Mini, about 20 s to 2.5 minutes at the
+10 s floor; no Actions minutes.
+

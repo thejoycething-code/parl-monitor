@@ -3,6 +3,18 @@
  "history": [
   {
    "actas_listed": 0,
+   "date": "2026-10-29",
+   "divisions_stored": 0,
+   "formats": {},
+   "listing_status": "no listing link",
+   "member_by_member": null,
+   "newest_date": null,
+   "requests": 2,
+   "run_at": "2026-10-29T20:15Z",
+   "verdict": "not-found"
+  },
+  {
+   "actas_listed": 0,
    "date": "2026-10-24",
    "divisions_stored": 0,
    "formats": {},
@@ -28,13 +40,23 @@
  ],
  "latest": {
   "actas_listed": 0,
+  "agenda": {
+   "ahead": 0,
+   "details_read": 0,
+   "meetings": 0,
+   "status": "agenda-unparsed",
+   "url": "https://www.hcdn.gob.ar/comisiones/agenda/",
+   "with_subject": 0
+  },
   "candidates": [],
-  "date": "2026-10-24",
+  "date": "2026-10-29",
   "divisions_stored": 0,
   "doc_hosts": {},
   "documents": [],
   "formats": {},
-  "gaps": [],
+  "gaps": [
+   "committee agenda: the page answered (29273 byte(s)) but no meeting was recognised; agenda-unparsed, the page is in the raw archive (ar-hcdn-actas_agenda) for the parser to be fitted"
+  ],
   "home_status": "ok",
   "host": "www.hcdn.gob.ar",
   "listing_source": null,
@@ -44,10 +66,14 @@
   "newest_date": null,
   "positions_stored": 0,
   "reader": "built blind on 21 October 2026 from hand-written fixtures; unmeasured until a run stores an acta",
-  "requests": 1,
+  "requests": 2,
   "robots": {
    "www.hcdn.gob.ar": {
     "asked": [
+     {
+      "allowed": true,
+      "url": "https://www.hcdn.gob.ar/comisiones/agenda/"
+     },
      {
       "allowed": true,
       "url": "https://www.hcdn.gob.ar/"
@@ -64,7 +90,7 @@
     ]
    }
   },
-  "run_at": "2026-10-24T18:21Z",
+  "run_at": "2026-10-29T20:15Z",
   "verdict": "not-found"
  }
 }

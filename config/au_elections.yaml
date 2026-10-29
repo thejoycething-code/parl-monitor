@@ -1,0 +1,47 @@
+# Australia's federal elections: the statutory basis, by hand (29 October
+# 2026, the Australia Elections page; tools/pull_au_elections.py reads the
+# AEC and the Handbook, src/au_elections.py works out the latest possible
+# polling day from these rules, src/country_elections_page.py draws them).
+#
+# Nothing here is a forecast. Australia has no fixed election date: the
+# Governor-General may dissolve the House early (Constitution s. 5 and
+# s. 28), so the page gives the LATEST date the law allows, step by step
+# from the current House's first meeting (the Handbook's DateOpening, in
+# au_parliaments) or, once it is dissolved, from the dissolution:
+#
+#   expiry      = first meeting + 3 years, less a day           (Constitution s. 28)
+#   writs by    = expiry (or dissolution) + 10 days             (Constitution s. 32)
+#   nominations = writs + at most 27 days                       (Commonwealth Electoral Act 1918 s. 156(1))
+#   polling day = nominations + at most 31 days, a Saturday     (ss. 157 and 158)
+#
+# The half-Senate election has its own window (s. 13): within the year
+# before the state senators' places become vacant. It is shown as that
+# window, never as a computed day: the law fixes the window, not the day.
+#
+# When the House is dissolved, au_schedule.py's next read of the Handbook's
+# Parliaments stores the dissolution date and the page works from it.
+
+agency: Australian Electoral Commission
+licence: Creative Commons Attribution 4.0 International (www.aec.gov.au/footer/Copyright.htm)
+credit: "© Commonwealth of Australia (Australian Electoral Commission)"
+results_url: https://results.aec.gov.au/
+
+house:
+  term_years: 3
+  term_basis: "Constitution s. 28: every House of Representatives continues for three years from its first meeting, and no longer, unless sooner dissolved"
+  writs_days: 10
+  writs_basis: "Constitution s. 32: the writs are issued within ten days after the House expires or is dissolved"
+  nomination_max_days: 27
+  nomination_basis: "Commonwealth Electoral Act 1918 s. 156(1): nominations close at least 10 and at most 27 days after the writ"
+  polling_max_days: 31
+  polling_basis: "Commonwealth Electoral Act 1918 s. 157: polling day is at least 23 and at most 31 days after nominations close; s. 158: it is a Saturday"
+  statute_url: https://www.legislation.gov.au/C1918A00027/latest/text
+  constitution_url: https://www.legislation.gov.au/C2004Q00685/latest/text
+
+senate:
+  # The state senators elected in May 2022 took their places on 1 July 2022
+  # for six years (s. 13): theirs are the next places to fall vacant, on
+  # 1 July 2028. Kept by hand: move it on three years after each half-Senate
+  # election (a double dissolution resets the terms; see s. 13 and s. 57).
+  places_vacant: 2028-07-01
+  basis: "Constitution s. 13: the election to fill the places of the senators whose terms expire is held within one year before the places become vacant"
