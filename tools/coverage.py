@@ -167,6 +167,10 @@ FEEDS = [
     # All four re-stamp on every sweep, so each is a real heartbeat.
     ("de_petitions", "last_seen", 7, 4, "Bundestag e-petitions open for co-signature (Germany weekly)"),
     ("de_petition_snapshots", "captured_at", 7, 4, "German petition signature snapshots"),
+    # The Petitionsausschuss's Sammelübersichten from DIP (29 October 2026,
+    # tools/de_petition_decisions.py): the whole list is re-read and every
+    # row re-stamped each run, recess or not; a week's grace for a DIP outage.
+    ("de_petition_lists", "last_seen", 7, 7, "Bundestag petitions decided, the Sammelübersichten (Germany weekly)"),
     ("de_judgments", "last_seen", 7, 4, "Bundesverfassungsgericht cases listed for decision"),
     ("de_amendments", "last_seen", 7, 4, "Änderungsanträge to bills (Germany weekly)"),
     ("de_committee_reports", "last_seen", 7, 4, "Bundestag committee reports and laid papers (Germany weekly)"),
@@ -300,6 +304,10 @@ FEEDS = [
     # grace, as Canada's ministers.
     ("au_gov_posts", "last_seen", 7, 7, "Ministry and shadow ministry, Parliamentary Handbook (Australia weekly)"),
     ("au_ministries", "last_seen", 7, 7, "the Handbook's lists of Ministries and shadow ministries (Australia weekly)"),
+    # Ministers of the EU and the European editions (29 October 2026,
+    # tools/pull_intl_ministers.py, one shared table): every list is re-read
+    # whole each weekly; a week's grace, as Canada's and Australia's.
+    ("gov_posts_intl", "last_seen", 7, 7, "Ministers of the EU and European editions, the governments' own lists (weeklies)"),
     # Committees (tools/au_committees.py, 29 October 2026): the Handbook's
     # committees every run; members up to the step's budget, longest-read
     # first, so a week's grace more; the Hansard's days re-stamped every run,
@@ -1016,7 +1024,7 @@ PIPELINE_FEEDS = {
     # legitimately never move -- the Bundestag takes recorded votes in
     # bursts, so listing them here would cry clobber every quiet month.
     "Germany weekly": ["de_vorgaenge", "de_agenda", "de_petitions",
-                       "de_petition_snapshots", "de_judgments",
+                       "de_petition_snapshots", "de_petition_lists", "de_judgments",
                        "de_amendments", "de_committee_reports"],
     "UPR monthly": ["upr_recommendations"],
     # "EU day sweep" is deliberately absent. PIPELINE_FEEDS drives the clobber

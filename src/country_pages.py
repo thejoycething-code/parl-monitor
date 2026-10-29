@@ -457,10 +457,37 @@ Every petition, citizens' initiative and consultation on our campaign areas that
 """
 
 
-def petitions_page(code, rows, labels):
+def decided_block(decided, labels):
+    """Germany's decided petitions (src/de_petition_decisions.py): the
+    Petitions Committee's recommendation and the plenary's vote, one row per
+    recommendation and subject in a Sammelübersicht."""
+    from src import de_petition_decisions as dpd
+    decided = [g for g in decided or () if _labels_visible(g["areas"], labels)]   # migration alone: not shown
+    if not decided:
+        return []
+    out = ["## Decided by the Bundestag ({0})\n".format(len(decided)),
+           "The Petitions Committee's recommendations on petitions on our ground and the plenary's vote on them, "
+           "from the committee's Sammelübersichten in DIP, newest first. One row per recommendation and subject; "
+           "petitions are listed by the committee's Aktenzeichen only (the Sammelübersichten print no petitioner's "
+           "name, and the place they print is not shown).\n",
+           "| Subject | Petitions | Committee's recommendation | Outcome | Plenary | Decided | Areas |",
+           "|---|---|---|---|---|---|---|"]
+    for g in decided:
+        pets = g["pets"]
+        shown = ", ".join(pets[:3]) + (" and {0} more".format(len(pets) - 3) if len(pets) > 3 else "")
+        out.append("| {0} | {1}: {2} | {3} | {4} | {5} | {6} | {7} |".format(
+            _x(g["subject"]), len(pets), _x(shown), _x(_clip(g["recommendation"], 240)) or "-",
+            _x(dpd.gloss(g["outcome"])), _x(g["plenary"]),
+            _link("{0}, {1}".format(g["decided"] or "", g["list"]), g["list_url"]),
+            ", ".join(_labels_visible(g["areas"], labels))))
+    out.append("")
+    return out
+
+
+def petitions_page(code, rows, labels, decided=None):
     """The UK petitions page's Markdown for a country, or None with no rows."""
     from src import country_site
-    if not rows:
+    if not rows and not decided_block(decided, labels):
         return None
 
     def cell(r):
@@ -487,6 +514,7 @@ def petitions_page(code, rows, labels):
             cell(r), sig(r), _movement(r), _x(r["milestone"]), ", ".join(_labels_visible(r["areas"], labels)),
             r["first_seen"] or "") for r in rs]
         blocks.append("")
+    blocks += decided_block(decided, labels)
     notes = "".join("*{0}*\n\n".format(n) for n in _page_notes(code))
     return PETITIONS_PAGE.format(country=country_site.name_of(code), tables=notes + "\n".join(blocks))
 
@@ -1959,7 +1987,11 @@ def build(site_dir, conn, code, today, labels, tracker_items, gathered, editions
 
     # Petitions and questions first: the issue pages use them.
     pet_rows, pet_read = petition_rows(conn, code, today)
-    md = petitions_page(code, pet_rows, labels)
+    decided = []
+    if conn is not None and "de" in country_site.members(code):
+        from src import de_petition_decisions
+        decided = de_petition_decisions.decided_rows(conn)
+    md = petitions_page(code, pet_rows, labels, decided=decided)
     if md:
         files[os.path.join(base, "petitions.html")] = brand.lift(partner.to_html(md, "Petitions on our ground - {0}".format(country)),
                                                                     "Petitions · " + html.escape(country), "Petitions on our issues")

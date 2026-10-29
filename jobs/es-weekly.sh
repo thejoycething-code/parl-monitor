@@ -106,6 +106,13 @@ if [ "$rc" -ne 0 ] && [ "$rc" -ne 3 ]; then
   exit "$rc"
 fi
 [ "$rc" -eq 3 ] && echo "es-rollcalls recorded gaps; publishing what it stored"
+# Ministers and departments (tools/pull_intl_ministers.py, src/intl_ministers.py,
+# 29 October 2026): who holds each government post, for /es/ministers.html.
+# robots.txt asked for every request, 2.5 s apart; a refused or unreadable
+# list is a [gap] that keeps the stored rows and marks nobody gone (exit 3).
+# At most five minutes of what the hour leaves; never fatal.
+python3 tools/pull_intl_ministers.py es --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+  || echo "  [gap] es-ministers recorded gaps or failed; the Ministers page shows the last read"
 # Court rulings (tools/country_courts.py, src/court_sources/es.py; parity
 # package 6, 21 October 2026): the constitutional or supreme court's new
 # decisions into es_rulings, before the edition, which shows those on our
