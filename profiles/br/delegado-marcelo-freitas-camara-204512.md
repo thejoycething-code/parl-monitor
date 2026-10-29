@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSL (first 9 October 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 14 October 2026).
+- Recorded at votes in the store: PSL (first 12 February 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 14 October 2026).
 
-## Votes on our ground (125)
+## Votes on our ground (130)
 
-Recorded positions (125): “Sim” 67, “Não” 58.
-By area (every vote): abortion: “Sim” 17, “Não” 13; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Não” 12, “Sim” 8; free speech and civil liberties: “Não” 4, “Sim” 3; religious freedom: “Sim” 20, “Não” 10; marriage and family: “Não” 12, “Sim” 11; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 7, “Sim” 7; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 82 vote(s): followed 79, differed 2, free vote 1.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (130): “Sim” 69, “Não” 61.
+By area (every vote): abortion: “Sim” 17, “Não” 13; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Não” 12, “Sim” 8; free speech and civil liberties: “Não” 4, “Sim” 3; religious freedom: “Sim” 22, “Não” 13; marriage and family: “Não” 12, “Sim” 11; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 7, “Sim” 7; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 86 vote(s): followed 83, differed 2, free vote 1.
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 12, against us 1 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,22 +55,35 @@ The latest 20:
 | 5 Nov 2025 | Não | UNIÃO (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 4 Nov 2025 | Sim | UNIÃO (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
 
-105 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+110 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (32)
+## Committees and groups (50)
 
 - **Committees:** Comissão de Constituição e Justiça e de Cidadania (Suplente, since 1 September 2026); Comissão de Integração Nacional e Desenvolvimento Regional (Suplente, since 3 February 2026); Comissão de Meio Ambiente e Desenvolvimento Sustentável (Suplente, since 18 August 2026); Comissão de Saúde (Suplente, since 3 February 2026); Comissão de Turismo (Suplente, since 3 February 2026); Conselho de Ética e Decoro Parlamentar (1º Vice-Presidente, since 5 August 2025); Conselho de Ética e Decoro Parlamentar (Titular, since 30 June 2025).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Apoio aos Consórcios Públicos (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Coordenador); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro).
 - **Other bodies:** Bancada do Partido União Brasil (Titular, since 16 December 2024); Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (4)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Caderneta de poupança | SALDO |  | R$ 55,25 |  |
+| Dinheiro em espécie - moeda nacional | SALDO |  | R$ 290.000,00 |  |
+| Outros bens imóveis | CHÁCARA |  | R$ 60.000,00 |  |
+| Terreno | LOTE |  | R$ 136.620,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 72 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Saúde**: attended 20 of 41 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-08-12.
-- **Comissão de Turismo**: attended 14 of 30 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-08-12.
-- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 12 of 26 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-08-12.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Saúde**: attended 21 of 43 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
+- **Comissão de Turismo**: attended 15 of 31 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
+- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 13 of 27 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
 - **Conselho de Ética e Decoro Parlamentar**: attended 12 of 14 sitting(s), 2026-02-03 to 2026-08-11.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 0 of 2 sitting(s) as a substitute (Suplente), 2026-09-01 to 2026-09-01.
 - **Comissão Mista de Orçamento**: attended 1 sitting(s) (not a member), 2026-07-08 to 2026-07-08.

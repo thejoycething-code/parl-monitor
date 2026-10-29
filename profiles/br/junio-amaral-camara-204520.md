@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSL (first 9 October 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 16 March 2022); PL (first 22 March 2022, last 14 October 2026).
+- Recorded at votes in the store: PSL (first 12 February 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 16 March 2022); PL (first 22 March 2022, last 14 October 2026).
 
-## Votes on our ground (118)
+## Votes on our ground (123)
 
-Recorded positions (118): “Não” 65, “Sim” 53.
-By area (every vote): abortion: “Não” 18, “Sim” 12; sex-based rights: “Não” 3; parental rights and education: “Não” 10, “Sim” 8; free speech and civil liberties: “Não” 3, “Sim” 1; religious freedom: “Sim” 19, “Não” 11; marriage and family: “Não” 14, “Sim” 8; gambling and betting: “Não” 8, “Sim” 6; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 113 vote(s): followed 100, differed 8, free vote 5.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (123): “Não” 68, “Sim” 54, “Abstenção” 1.
+By area (every vote): abortion: “Não” 18, “Sim” 12; sex-based rights: “Não” 3; parental rights and education: “Não” 10, “Sim” 8; free speech and civil liberties: “Não” 3, “Sim” 1; religious freedom: “Sim” 20, “Não” 14, “Abstenção” 1; marriage and family: “Não” 14, “Sim” 8; gambling and betting: “Não” 8, “Sim” 6; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 117 vote(s): followed 104, differed 8, free vote 5.
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 14, against us 0 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,20 +56,33 @@ The latest 20:
 | 27 Oct 2025 | Não | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 8 Oct 2025 | Sim | PL (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 
-98 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+103 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (21)
+## Committees and groups (32)
 
 - **Committees:** Comissão de Fiscalização Financeira e Controle (Titular, since 10 February 2026); Comissão de Minas e Energia (Suplente, since 23 February 2026); Comissão de Segurança Pública e Combate ao Crime Organizado (Suplente, since 3 February 2026); Comissão Especial da Imunidade sobre IPVA de Veículos Específicos (PEC 072/23) (Titular, since 21 October 2025); Comissão Especial sobre Maioridade Penal (PEC 032/15) (Suplente, since 11 August 2026); Comissão Externa sobre o deslizamento de rejeitos de minério em Conceição do Par (Titular, since 20 December 2024).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (4)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Ações (inclusive as provenientes de linha telefônica) | Ações |  | R$ 59.180,00 |  |
+| Apartamento | APARTAMENTO EM CONTAGEM/MG |  | R$ 500.000,00 |  |
+| Depósito bancário em conta corrente no país | Saldo em conta corrente Banco do Brasil |  | R$ 9.520,00 |  |
+| Depósito bancário em conta corrente no país | Saldo em conta corrente Caixa Econômica Federal |  | R$ 13.033,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 72 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 23 of 28 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-09-01.
-- **Comissão de Minas e Energia**: attended 24 of 27 sitting(s) as a substitute (Suplente), 2026-02-25 to 2026-07-15.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 24 of 29 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-10-27.
+- **Comissão de Minas e Energia**: attended 25 of 28 sitting(s) as a substitute (Suplente), 2026-02-25 to 2026-10-28.
 - **Comissão de Fiscalização Financeira e Controle**: attended 18 of 24 sitting(s), 2026-02-11 to 2026-09-02.
 - **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 2 of 2 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-09-01.
 - **Comissão de Defesa do Consumidor**: attended 2 sitting(s) (not a member), 2026-04-07 to 2026-06-30.

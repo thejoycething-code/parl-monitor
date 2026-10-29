@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 29 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PT (first 2 April 2019, last 14 October 2026).
 
-## Votes on our ground (112)
+## Votes on our ground (114)
 
-Recorded positions (112): “Sim” 67, “Não” 43, “Abstenção” 1, “Obstrução” 1.
-By area (every vote): abortion: “Sim” 21, “Não” 9; sex-based rights: “Sim” 3; parental rights and education: “Sim” 10, “Não” 9, “Obstrução” 1; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 17, “Não” 12, “Abstenção” 1; marriage and family: “Sim” 8, “Não” 5; surrogacy and embryology: “Não” 1, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 6, “Não” 5; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 106 vote(s): followed 99, differed 4, free vote 3.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 0, against us 7 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (114): “Sim” 67, “Não” 43, “Obstrução” 3, “Abstenção” 1.
+By area (every vote): abortion: “Sim” 21, “Não” 9; sex-based rights: “Sim” 3; parental rights and education: “Sim” 10, “Não” 9, “Obstrução” 1; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 17, “Não” 12, “Obstrução” 2, “Abstenção” 1; marriage and family: “Sim” 8, “Não” 5; surrogacy and embryology: “Não” 1, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 6, “Não” 5; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 108 vote(s): followed 101, differed 4, free vote 3.
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 0, against us 13 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,19 +56,37 @@ The latest 20:
 | 4 Nov 2025 | Sim | PT (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · party line (Fdr PT-PCdoB-PV): Sim | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | PT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas · party line (Fdr PT-PCdoB-PV): Sim | abortion, tier 2 |
 
-92 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+94 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (21)
+## Committees and groups (35)
 
 - **Committees:** Comissão de Finanças e Tributação (Presidente, since 19 March 2026); Comissão de Finanças e Tributação (Titular, since 18 March 2026); Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19) (Suplente, since 4 November 2025); Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde (Suplente, since 7 February 2024).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (9)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Caderneta de poupança | SALDO POUPANÇA NA CAIXA ECONOMICA FEDERAL AG. 06416 |  | R$ 1.825,52 |  |
+| Caderneta de poupança | SALDO POUPANÇA OURO - BANCO DO BRASIL AG. 3178-X, CONTA CORRENTE 2022-2. |  | R$ 107,81 |  |
+| Casa | AQUISIÇÃO DE IMOVEL RESIDENCIAL NO MUNICIPIO DE LUIS CORREIA, ESTADO DO PIAUI |  | R$ 150.000,00 |  |
+| Casa | CASA NA RUA TOMAZ DE AREA LEAO, 1722, EM TERESINA |  | R$ 317.776,97 |  |
+| Depósito bancário em conta corrente no país | CONTA CORRENTE ESTILO |  | R$ 6.275,20 |  |
+| Depósito bancário em conta corrente no país | CONTA CORRENTE NA CEF AG. 0641, CONTA CORRENTE 00000662-2. |  | R$ 1.810,95 |  |
+| Outros bens e direitos | BRASILPREV VGBL BANCO DO BRASIL CNPJ 27.665.207/0001-31 |  | R$ 1.526,94 |  |
+| Quotas ou quinhões de capital | OUROCAP MENSAL |  | R$ 100,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | COMPRA DE VEICULO YARIS, S A NEWLAND VEICULOS LTDA NO ANO 2020 |  | R$ 93.780,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Finanças e Tributação**: attended 17 of 27 sitting(s), 2026-03-19 to 2026-10-14.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Finanças e Tributação**: attended 18 of 28 sitting(s), 2026-03-19 to 2026-10-28.
 - **Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19)**: attended 1 of 6 sitting(s) as a substitute (Suplente), 2026-03-03 to 2026-07-02.
 - **Comissão de Fiscalização Financeira e Controle**: attended 3 sitting(s) (not a member), 2026-04-15 to 2026-09-02.
 - **Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde**: attended 0 of 2 sitting(s) as a substitute (Suplente), 2026-02-25 to 2026-09-02.

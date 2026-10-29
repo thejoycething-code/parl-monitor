@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 9 October 2019, last 5 April 2022); PV (first 6 April 2022, last 14 October 2026).
+- Recorded at votes in the store: REDE (first 8 November 2016, last 28 February 2018); PSB (first 13 March 2018, last 5 April 2022); PV (first 6 April 2022, last 14 October 2026).
 
-## Votes on our ground (66)
+## Votes on our ground (70)
 
-Recorded positions (66): “Sim” 46, “Não” 19, “Obstrução” 1.
-By area (every vote): abortion: “Sim” 17, “Não” 4; sex-based rights: “Sim” 1; parental rights and education: “Sim” 5, “Não” 4, “Obstrução” 1; free speech and civil liberties: “Sim” 4; religious freedom: “Sim” 14, “Não” 4; marriage and family: “Sim” 3, “Não” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 6, “Não” 5.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 57 vote(s): followed 48, differed 7, free vote 2.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (70): “Sim” 48, “Não” 19, “Obstrução” 3.
+By area (every vote): abortion: “Sim” 17, “Não” 4; sex-based rights: “Sim” 1; parental rights and education: “Sim” 6, “Não” 4, “Obstrução” 1; free speech and civil liberties: “Sim” 4; religious freedom: “Sim” 15, “Não” 4, “Obstrução” 2; marriage and family: “Sim” 3, “Não” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 6, “Não” 5.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 60 vote(s): followed 50, differed 7, free vote 3.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 4, against us 4 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,19 +55,31 @@ The latest 20:
 | 21 Dec 2023 | Sim | PV (at the vote) | [Aprovadas as Emendas do Senado Federal nº 1 (na parte em que altera os arts. 1º e 14 do PL 3.626, de 2023); e das Emendas nºs 2, 4 a 7, 10…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · party line (Fdr PT-PCdoB-PV): Sim | gambling and betting, tier 2 |
 | 21 Dec 2023 | Não | PV (at the vote) | [Rejeitado o Requerimento. Sim: 100; não: 275; total: 375.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · party line (Fdr PT-PCdoB-PV): Não | gambling and betting, tier 2 |
 
-46 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+50 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (6)
+## Committees and groups (17)
 
 - **Committees:** Comissão de Indústria, Comércio e Serviços (Titular, since 14 April 2026); Comissão Especial sobre Direito Digital (Titular, since 7 February 2024).
-- **Cross-party groups:** Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
+- **Cross-party groups:** Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Coordenador); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (3)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Depósito bancário em conta corrente no país | CAIXA ECONOMICA FEDERAL |  | R$ 2.000,00 |  |
+| Terreno | TERRENO URBANO |  | R$ 65.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | I/NISSAN SENTRA 20SV CVT, ANO 2014, MOD 2015 |  | R$ 51.489,60 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 59 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Indústria, Comércio e Serviços**: attended 3 of 13 sitting(s), 2026-04-14 to 2026-10-13.
+- **Plenary**: present at 61 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Indústria, Comércio e Serviços**: attended 3 of 14 sitting(s), 2026-04-14 to 2026-10-27.
 - **Comissão de Desenvolvimento Urbano**: attended 1 sitting(s) (not a member), 2026-10-14 to 2026-10-14.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

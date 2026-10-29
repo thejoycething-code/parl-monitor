@@ -20,14 +20,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: MDB (first 12 February 2019, last 14 October 2026).
 
-## Votes on our ground (63)
+## Votes on our ground (66)
 
-Recorded positions (63): “Não” 32, “Sim” 31.
-By area (every vote): abortion: “Sim” 5, “Não” 3; sex-based rights: “Não” 1; parental rights and education: “Não” 6; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 10, “Não” 2; marriage and family: “Não” 12, “Sim” 6; gambling and betting: “Não” 8, “Sim” 7; drug decriminalisation: “Sim” 1.
+Recorded positions (66): “Não” 34, “Sim” 32.
+By area (every vote): abortion: “Sim” 5, “Não” 3; sex-based rights: “Não” 1; parental rights and education: “Não” 6; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 11, “Não” 4; marriage and family: “Não” 12, “Sim” 6; gambling and betting: “Não” 8, “Sim” 7; drug decriminalisation: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 46 vote(s): followed 40, free vote 6.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 3, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,19 +54,19 @@ The latest 20:
 | 19 May 2022 | Não | MDB (at the vote) | [Rejeitada a Emenda de Plenário n° 3. Sim: 47; não: 283; total: 330.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 19 May 2022 | Não | MDB (at the vote) | [Rejeitada a Emenda de Plenário n° 14. Sim: 123; não: 220; total: 343.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 
-43 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+46 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (7)
+## Committees and groups (9)
 
 - **Committees:** Comissão de Constituição e Justiça e de Cidadania (Suplente, since 22 April 2026); Comissão de Saúde (Suplente, since 4 March 2026); Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14) (Titular, since 28 August 2026); Comissão Externa sobre o Colapso do Solo em Bairros de Maceió-AL (Titular, since 31 March 2023).
-- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 33 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Saúde**: attended 0 of 39 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-08-12.
+- **Plenary**: present at 34 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Saúde**: attended 0 of 41 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 0 of 26 sitting(s) as a substitute (Suplente), 2026-04-22 to 2026-09-01.
 - **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 0 of 1 sitting(s), 2026-09-02 to 2026-09-02.
 

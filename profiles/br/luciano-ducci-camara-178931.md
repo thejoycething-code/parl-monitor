@@ -20,14 +20,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 15 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PSB (first 25 October 2016, last 14 October 2026).
 
-## Votes on our ground (104)
+## Votes on our ground (109)
 
-Recorded positions (104): “Sim” 68, “Não” 36.
-By area (every vote): abortion: “Sim” 14, “Não” 8; sex-based rights: “Sim” 3; parental rights and education: “Sim” 7, “Não” 3; free speech and civil liberties: “Sim” 5; religious freedom: “Sim” 20, “Não” 4; marriage and family: “Sim” 10, “Não” 9; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 12, “Sim” 7; drug decriminalisation: “Sim” 4, “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 65 vote(s): followed 43, differed 17, free vote 5.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 5, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (109): “Sim” 70, “Não” 39.
+By area (every vote): abortion: “Sim” 14, “Não” 8; sex-based rights: “Sim” 3; parental rights and education: “Sim” 8, “Não” 3; free speech and civil liberties: “Sim” 5; religious freedom: “Sim” 21, “Não” 7; marriage and family: “Sim” 10, “Não” 9; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 12, “Sim” 7; drug decriminalisation: “Sim” 4, “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 70 vote(s): followed 44, differed 20, free vote 6.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,20 +54,37 @@ The latest 20:
 | 28 May 2025 | Não | PSB (at the vote) | [Rejeitado o Requerimento. Sim: 64; Não: 197; Abstenção: 1; Total: 262.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consci…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 26 Nov 2024 | Sim | PSB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 357; Não: 56; Abstenção: 1; Total: 414.; on: PL 3821/2024: Altera o Decreto-Le…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2461213) · bill's areas | free speech and civil liberties, prostitution and trafficking, tier 2 |
 
-84 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+89 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (34)
+## Committees and groups (59)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Titular, since 3 February 2026); Comissão de Saúde (Suplente, since 3 February 2026); Comissão Especial sobre Agentes de Saúde e de Combate às Endemias (PEC 014/21) (Titular, since 21 May 2025); Comissão Mista de Orçamento (Suplente, since 15 June 2026); Subcomissão Especial Direito de Propriedade (CAPADR/SUBPROP) (Suplente, since 24 March 2026).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Apoio aos Consórcios Públicos (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar para o Fomento da Qualificação, Inclusão e Subsistência das Mulheres na Construção Civil (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (8)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aplicação de renda fixa (cdb, rdb e outros) | BB |  | R$ 49.815,15 |  |
+| Consórcio não contemplado | VEICULO |  | R$ 17.887,42 |  |
+| Depósito bancário em conta corrente no país | SALDO C/C |  | R$ 8.222,84 |  |
+| Dinheiro em espécie - moeda nacional | DINHEIRO EM MÃOS |  | R$ 53.000,00 |  |
+| Outras aplicações e investimentos | FUNDO CX. ECONOMICA |  | R$ 0,01 |  |
+| Outros bens imóveis | FLAT |  | R$ 314.794,13 |  |
+| Outros bens imóveis | PARTE DE UM PRÉDIO |  | R$ 69.397,27 |  |
+| Sala ou conjunto | CJ. COMERCIAL |  | R$ 30.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 72 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 9 of 54 sitting(s), 2026-02-04 to 2026-09-02.
-- **Comissão de Saúde**: attended 8 of 41 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-08-12.
+- **Comissão de Saúde**: attended 9 of 43 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
 - **Comissão Mista de Orçamento**: attended 5 of 8 sitting(s) as a substitute (Suplente), 2026-06-16 to 2026-08-18.
 - **Subcomissão Especial Direito de Propriedade (CAPADR/SUBPROP)**: attended 1 of 1 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-04-08.
 

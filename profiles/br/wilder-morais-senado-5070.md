@@ -41,6 +41,40 @@ Every vote:
 | 19 Apr 2017 | Sim | PP (at the vote) | [Votação que torna inelegível agente público denunciado por envolvimento com prostituição infantil.; on: SF PLS 209/2008: Altera a Lei nº 64…](https://www25.senado.leg.br/web/atividade/materias/-/materia/85326) | prostitution and trafficking, tier 1 |
 | 3 Jun 2014 | Sim | DEM (at the vote) | [Votação do Projeto de Lei da Câmara de 62, de 2009 (Complentar) que estende a estabilidade provisória prevista na alínea "B" do inciso II d…](https://www25.senado.leg.br/web/atividade/materias/-/materia/90932) | abortion, tier 2 |
 
+## Declared interests (25)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aeronave | AERONAVE RAYTHEON AIRCRAFT - Mod. BAE125-800A Prefixo Brasileiro PR-WSW com Manutenções feitas em 2020 |  | R$ 3.500.000,00 |  |
+| Aeronave | HELICÓPTERO - Eurocopter Esquilo AS350 Prefixo PR YSW com Reforma no ano de 2020 - Registro Aeronave 389635 |  | R$ 1.650.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | 033 SANTANDER - CNPJ 90400888000142 - (situação em 31/12/2021) |  | R$ 42.469,33 |  |
+| Caderneta de poupança | 033 SANTANDER - CNPJ 90400888000142 - Agencia 3444 Conta 60001313-1 (situação em 31/12/2021) |  | R$ 110.883,17 |  |
+| Casa | SOBRADO RESIDENCIAL - Rua 1131 Qd 235-A Lt 03 St Marista Goiânia-Go. Com Benfeitorias feitas no ano 2020 |  | R$ 7.452.158,00 |  |
+| Depósito bancário em conta corrente no país | 104 CAIXA ECONOMICA FEDERAL - CNPJ 00360305000104 - Depósito/Saldo (situação em 31/12/2021) |  | R$ 1.505,10 |  |
+| Embarcação | EMBARCAÇÃO MEU JOVEM Registro 3826690869 |  | R$ 83.200,00 |  |
+| Embarcação | LANCHA com Propulsão de Recreio - com 01 Motor Casco 911-APPEE 6,3M comprimento em Fibra de Vidro |  | R$ 35.000,00 |  |
+| Fundo de curto prazo | 104 CAIXA ECONOMICA FEDERAL - CNPJ 00360305000104 - CEF FI 6800 (situação em 31/12/2021) |  | R$ 1.767.104,98 |  |
+| Outras aplicações e investimentos | 033 SANTANDER - CNPJ 90400888000142 - TITULO DE CAPITALIZAÇÃO (situação em 31/12/2021) |  | R$ 7.043,44 |  |
+| Outros bens e direitos | A.F.A.C. WPM EMPREENDIMENTOS E PARTICIPAÇÕES LTDA (situação em 31/12/2021) |  | R$ 800.000,00 |  |
+| Quotas ou quinhões de capital | 0,02% do CAPITAL SOCIAL da Empresa BRASIL PARK PARTICIPAÇÕES E INVESTIMENTOS LTDA - CNPJ 08580662000190 |  | R$ 50,00 |  |
+| Quotas ou quinhões de capital | 0,69% do CAPITAL SOCIAL da Empresa 3WS EMPREENDIMENTOS E PARTICIPAÇÕES LTDA - CNPJ 10744087000165 |  | R$ 20.112,00 |  |
+| Quotas ou quinhões de capital | 100% do CAPITAL SOCIAL da Empresa WPM EMPREENDIMENTOS E PARTICIPAÇÕES LTDA - CNPJ 10657767000141 |  | R$ 3.000.000,00 |  |
+| Quotas ou quinhões de capital | 48% do CAPITAL SOCIAL da Empresa AURORA PARTICIPAÇÕES E INVESTIMENTOS LTDA - CNPJ 08754719000120 |  | R$ 2.400,00 |  |
+| Quotas ou quinhões de capital | 48% do CAPITAL SOCIAL da Empresa CENTRALMIX CONCRETOS E ARTEFATOS LTDA - CNPJ 09117351000151 |  | R$ 24.000,00 |  |
+| Quotas ou quinhões de capital | 48% do CAPITAL SOCIAL da Empresa MPA3 EMPREENDIMENTOS E PATICIPAÇÕES LTDA - CNPJ 08077217000101 |  | R$ 4.800,00 |  |
+| Quotas ou quinhões de capital | 48% do CAPITAL SOCIAL da Empresa ORCA CONSTRUTORA E CONCRETOS LTDA - CNPJ 05852586000136 |  | R$ 1.440.000,00 |  |
+| Quotas ou quinhões de capital | 48% do CAPITAL SOCIAL da Empresa ORCA INCORPORADORA LTDA - CNPJ 03898630000113 |  | R$ 1.440.000,00 |  |
+| Quotas ou quinhões de capital | 48% do CAPITAL SOCIAL da empresa PEDREIRA CALDAS LTDA - CNPJ 02914648000107 |  | R$ 48.000,00 |  |
+| Quotas ou quinhões de capital | 48% do CAPITAL SOCIAL da Empresa PETRUS PARTICIPAÇÕES E INVESTIMENTOS LTDA - CNPJ 10673778000115 |  | R$ 2.650,00 |  |
+| Quotas ou quinhões de capital | 49% do CAPITAL SOCIAL da Empresa ORCA CONSTRUÇÕES E EMPREENDIMENTOS LTDA - CNPJ 29005627000117 |  | R$ 2.450.000,00 |  |
+| Quotas ou quinhões de capital | 49% do CAPITAL SOCIAL da Empresa ORCA ENGENHARIA LTDA - CNPJ 32968526000156 |  | R$ 1.470.000,00 |  |
+| Quotas ou quinhões de capital | 68,57% do CAPITAL SOCIAL da Empresa ORCA CONSTRUTORA LTDA - CNPJ 02425116000106 |  | R$ 15.839.670,00 |  |
+| Quotas ou quinhões de capital | 98% do CAPITAL SOCIAL da Empresa MINERAL EMPREENDIMENTOS LTDA - CNPJ 06938408000195 |  | R$ 294.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Notes
 
 - Party: The party the vote record names at each vote. Beside each Câmara position, the orientation the party (or its federation) gave for that vote, as the Câmara publishes it (orientação de bancada): the only whip line any of these parliaments publishes.

@@ -22,12 +22,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PODE (first 20 November 2019, last 3 June 2026).
+- Recorded at votes in the store: PTN (first 25 October 2016, last 16 May 2017); PODE (first 23 May 2017, last 3 June 2026).
 
-## Votes on our ground (96)
+## Votes on our ground (100)
 
-Recorded positions (96): “Sim” 53, “Não” 43.
-By area (every vote): abortion: “Não” 12, “Sim” 12; sex-based rights: “Sim” 2; parental rights and education: “Sim” 4, “Não” 2; free speech and civil liberties: “Sim” 3, “Não” 2; religious freedom: “Sim” 20, “Não” 5; marriage and family: “Não” 13, “Sim” 9; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 9, “Sim” 4.
+Recorded positions (100): “Sim” 56, “Não” 44.
+By area (every vote): abortion: “Não” 12, “Sim” 12; sex-based rights: “Sim” 2; parental rights and education: “Sim” 5, “Não” 2; free speech and civil liberties: “Sim” 3, “Não” 2; religious freedom: “Sim” 22, “Não” 6; marriage and family: “Não” 13, “Sim” 9; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 9, “Sim” 4.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 21 vote(s): followed 20, differed 1.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -56,18 +56,36 @@ The latest 20:
 | 26 Nov 2024 | Sim | PODE (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 357; Não: 56; Abstenção: 1; Total: 414.; on: PL 3821/2024: Altera o Decreto-Le…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2461213) · bill's areas | free speech and civil liberties, prostitution and trafficking, tier 2 |
 | 16 Oct 2024 | Sim | PODE (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 149; Não: 204; Total: 353.; on: PL 5010/2013: Dispõe sobre o controle de material genético animal…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=565397) · bill's areas | surrogacy and embryology, tier 2 |
 
-76 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+80 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (23)
+## Committees and groups (36)
 
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Apoio aos Consórcios Públicos (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 - **Other bodies:** SECRETARIA DA MULHER (Titular, since 15 October 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (9)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Caderneta de poupança | POUPANÇA NO BANCO ITAU AGENCIA 7048 - CONTA 03819-9 |  | R$ 0,50 |  |
+| Depósito bancário em conta corrente no país | CONTA CORRENTE BANCO DO BRASIL |  | R$ 1.879,97 |  |
+| Depósito bancário em conta corrente no país | CONTA CORRENTE BANCO ITAU |  | R$ 21.719,73 |  |
+| Dinheiro em espécie - moeda nacional | DINHEIRO EM ESPECIE |  | R$ 400.000,00 |  |
+| Jóia, quadro, objeto de arte, de coleção, antiguidade, etc. | JOIAS E OBRAS DE ARTE |  | R$ 40.000,00 |  |
+| Outros bens e direitos | EMPRESTIMO FEITO AO SOGRO JOSE CARLOS OLIVEIRA MELO |  | R$ 50.000,00 |  |
+| Quotas ou quinhões de capital | 150.000 QUOTAS DA FIRMA RG EMPREENCIMENTOS, CONSULTORIA E EVENTOS LTDA - CNPJ 15.016.226/0001-49 |  | R$ 150.000,00 |  |
+| Quotas ou quinhões de capital | 50% DAS QUOTAS DE CAPITAL DA EMPRESA APOLLO EMPREENDIMENTOS E PARTICIPAÇÕES LTDA - CNPJ 07.089.526/0001-39 |  | R$ 238.000,00 |  |
+| Quotas ou quinhões de capital | 50% DAS QUOTAS DE CAPITAL DA EMPRESA APOLOSAT EDITORA, GRAVADORA E PRODUÇÕES MULTIMIDIA LTDA. |  | R$ 5.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 47 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 49 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Desenvolvimento Urbano**: attended 4 sitting(s) (not a member), 2026-02-04 to 2026-04-29.
 - **Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20)**: attended 3 sitting(s) (not a member), 2026-03-03 to 2026-04-07.
 - **Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração**: attended 2 sitting(s) (not a member), 2026-03-05 to 2026-05-26.

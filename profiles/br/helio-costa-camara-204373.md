@@ -17,13 +17,14 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: REPUBLICANOS (first 9 October 2019, last 29 March 2022); PSD (first 30 March 2022, last 21 December 2022).
+- Recorded at votes in the store: PRB (first 12 February 2019, last 14 August 2019); REPUBLICANOS (first 20 August 2019, last 29 March 2022); PSD (first 30 March 2022, last 21 December 2022).
 
-## Votes on our ground (72)
+## Votes on our ground (77)
 
-Recorded positions (72): “Não” 38, “Sim” 34.
-By area (every vote): abortion: “Não” 12, “Sim” 8; parental rights and education: “Sim” 3; religious freedom: “Sim” 13, “Não” 6; marriage and family: “Não” 14, “Sim” 8; gambling and betting: “Não” 6, “Sim” 4.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 24 vote(s): followed 22, differed 2.
+Recorded positions (77): “Não” 41, “Sim” 36.
+By area (every vote): abortion: “Não” 12, “Sim” 8; parental rights and education: “Sim” 3; religious freedom: “Sim” 15, “Não” 9; marriage and family: “Não” 14, “Sim” 8; gambling and betting: “Não” 6, “Sim” 4.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 29 vote(s): followed 27, differed 2.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,7 +51,7 @@ The latest 20:
 | 16 Feb 2022 | Não | REPUBLICANOS (at the vote) | [Rejeitada a Emenda do Senado Federal ao Projeto de Lei nº 2.058, de 2021. Sim: 121; não: 235; abstenção: 2; total: 358.; on: PL 2058/2021:…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas | abortion, tier 2 |
 | 16 Feb 2022 | Não | REPUBLICANOS (at the vote) | [Rejeitado o Requerimento. Sim: 106; não: 267; abstenção: 1; total: 374.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, p…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas | abortion, tier 2 |
 
-52 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+57 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

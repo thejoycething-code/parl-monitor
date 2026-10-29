@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 9 October 2019, last 5 April 2022); PSDB (first 6 April 2022, last 8 April 2026); PP (first 15 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PDT (first 25 October 2016, last 5 April 2022); PSDB (first 6 April 2022, last 8 April 2026); PP (first 15 April 2026, last 14 October 2026).
 
-## Votes on our ground (115)
+## Votes on our ground (120)
 
-Recorded positions (115): “Sim” 72, “Não” 43.
-By area (every vote): abortion: “Sim” 18, “Não” 10; sex-based rights: “Sim” 5; parental rights and education: “Sim” 13, “Não” 9; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 18, “Não” 9; marriage and family: “Sim” 9, “Não” 3; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 10, “Não” 8; drug decriminalisation: “Não” 2.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 63 vote(s): followed 52, differed 10, free vote 1.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 0, against us 7 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (120): “Sim” 75, “Não” 43, “Obstrução” 2.
+By area (every vote): abortion: “Sim” 18, “Não” 10; sex-based rights: “Sim” 5; parental rights and education: “Sim” 14, “Não” 9; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 20, “Não” 9, “Obstrução” 2; marriage and family: “Sim” 9, “Não” 3; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 10, “Não” 8; drug decriminalisation: “Não” 2.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 67 vote(s): followed 56, differed 10, free vote 1.
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 2, against us 13 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,22 +56,22 @@ The latest 20:
 | 4 Nov 2025 | Sim | PSDB (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | PSDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 
-95 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+100 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (21)
+## Committees and groups (33)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Suplente, since 17 April 2026); Comissão de Educação (Titular, since 17 April 2026); Comissão de Minas e Energia (Suplente, since 17 April 2026); Comissão Especial sobre Agentes de Saúde e de Combate às Endemias (PEC 014/21) (Suplente, since 21 May 2025); Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14) (Titular, since 27 February 2026); Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25) (Titular, since 9 September 2025); Comissão Especial sobre o Fundo Nacional da Igualdade Racial (PEC 027/24) (Suplente, since 10 September 2025); Comissão Especial sobre o Plano Nacional de Educação 2024-2034 (PL 2614/24) (Titular, since 25 April 2025).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar para o Fomento da Qualificação, Inclusão e Subsistência das Mulheres na Construção Civil (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 70 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 72 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 8 of 45 sitting(s) as a substitute (Suplente), 2026-04-25 to 2026-09-02.
-- **Comissão de Educação**: attended 16 of 43 sitting(s), 2026-04-29 to 2026-09-01.
+- **Comissão de Educação**: attended 16 of 45 sitting(s), 2026-04-29 to 2026-10-28.
 - **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 9 of 21 sitting(s), 2026-03-04 to 2026-09-02.
-- **Comissão de Minas e Energia**: attended 7 of 17 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-07-15.
+- **Comissão de Minas e Energia**: attended 7 of 18 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-10-28.
 - **Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25)**: attended 0 of 1 sitting(s), 2026-03-04 to 2026-03-04.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 1 sitting(s) (not a member), 2026-06-17 to 2026-06-17.
 - **Comissão de Finanças e Tributação**: attended 1 sitting(s) (not a member), 2026-06-10 to 2026-06-10.

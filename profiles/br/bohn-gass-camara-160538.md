@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PT (first 25 October 2016, last 14 October 2026).
 
-## Votes on our ground (104)
+## Votes on our ground (108)
 
-Recorded positions (104): “Sim” 59, “Não” 42, “Obstrução” 3.
-By area (every vote): abortion: “Sim” 16, “Não” 7; sex-based rights: “Sim” 2; parental rights and education: “Sim” 10, “Não” 9, “Obstrução” 3; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 14, “Não” 11; marriage and family: “Sim” 7, “Não” 5; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 8, “Sim” 7; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 99 vote(s): followed 94, differed 2, free vote 3.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 0, against us 7 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (108): “Sim” 61, “Não” 42, “Obstrução” 5.
+By area (every vote): abortion: “Sim” 16, “Não” 7; sex-based rights: “Sim” 2; parental rights and education: “Sim” 11, “Não” 9, “Obstrução” 3; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 15, “Não” 11, “Obstrução” 2; marriage and family: “Sim” 7, “Não” 5; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 8, “Sim” 7; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 103 vote(s): followed 97, differed 2, free vote 4.
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 2, against us 12 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,19 +55,33 @@ The latest 20:
 | 4 Nov 2025 | Sim | PT (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · party line (Fdr PT-PCdoB-PV): Sim | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | PT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas · party line (Fdr PT-PCdoB-PV): Sim | abortion, tier 2 |
 
-84 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+88 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (26)
+## Committees and groups (36)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Suplente, since 3 February 2026); Comissão de Meio Ambiente e Desenvolvimento Sustentável (Suplente, since 17 April 2026); Comissão de Trabalho (1º Vice-Presidente, since 25 February 2026); Comissão de Trabalho (Titular, since 3 February 2026); Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais (2º Vice-Presidente, since 25 October 2023); Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais (Titular, since 7 February 2024); Comissão Externa sobre Danos Causados pelas Enchentes no Rio Grande do Sul (Titular, since 28 November 2023).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
 - **Other bodies:** Representação Brasileira no Parlamento do Mercosul (Titular, since 5 June 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (5)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | MATRÍCULA 34843 - SANTA ROSA/RS |  | R$ 327.000,00 |  |
+| Apartamento | matrícula 68606 - PORTO ALEGRE/RS |  | R$ 99.000,00 |  |
+| Casa | MATRÍCULA 9702 - SANTO CRISTO/RS |  | R$ 101.260,81 |  |
+| Outros bens imóveis | FRAÇÃO IDEAL DE 0,01% DO TERRENO DO IMÓVEL MATRÍCULA R 1-34.843 COM UNIDADE DE DEPÓSITO - SANTA ROSA/RS |  | R$ 6.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | PALIO FIRE, 2015 |  | R$ 20.140,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 3 of 54 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-09-02.
 - **Comissão de Trabalho**: attended 18 of 35 sitting(s), 2026-02-03 to 2026-09-01.
 - **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 0 of 17 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-08-12.

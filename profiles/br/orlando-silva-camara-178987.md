@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PCdoB (first 15 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PCdoB (first 25 October 2016, last 14 October 2026).
 
-## Votes on our ground (93)
+## Votes on our ground (95)
 
-Recorded positions (93): “Sim” 53, “Não” 37, “Abstenção” 2, “Obstrução” 1.
-By area (every vote): abortion: “Sim” 17, “Não” 10; sex-based rights: “Sim” 4, “Não” 1; parental rights and education: “Não” 6, “Sim” 4, “Obstrução” 1; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 16, “Não” 9, “Abstenção” 2; marriage and family: “Não” 5, “Sim” 5; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 7, “Não” 4; drug decriminalisation: “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 80 vote(s): followed 72, differed 7, free vote 1.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 0, against us 6 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (95): “Sim” 54, “Não” 37, “Abstenção” 2, “Obstrução” 2.
+By area (every vote): abortion: “Sim” 17, “Não” 10; sex-based rights: “Sim” 4, “Não” 1; parental rights and education: “Não” 6, “Sim” 4, “Obstrução” 1; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 17, “Não” 9, “Abstenção” 2, “Obstrução” 1; marriage and family: “Não” 5, “Sim” 5; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 7, “Não” 4; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 82 vote(s): followed 74, differed 7, free vote 1.
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 2, against us 8 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,20 +56,31 @@ The latest 20:
 | 12 Aug 2025 | Sim | PCdoB (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 | 28 May 2025 | Sim | PCdoB (at the vote) | [Suprimido o texto. Sim: 152; Não: 220; Abstenção: 1; Total: 373.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-73 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+75 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (32)
+## Committees and groups (43)
 
 - **Committees:** **Comissão de Direitos Humanos, Minorias e Igualdade Racial (Suplente, since 23 February 2026)** (on our ground: the human rights committee); Comissão de Comunicação (Suplente, since 3 February 2026); Comissão de Constituição e Justiça e de Cidadania (Titular, since 9 February 2026); Comissão Especial da Lei de Incentivo ao Esporte (PLP 234/24) (Relator, since 20 May 2025); Comissão Especial da Lei de Incentivo ao Esporte (PLP 234/24) (Titular, since 8 May 2025); Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20) (Suplente, since 27 October 2025); Comissão Especial sobre Inteligência Artificial (PL 2338/23) (Suplente, since 29 April 2025); Comissão Especial sobre Maioridade Penal (PEC 032/15) (Titular, since 13 August 2026); Comissão Especial sobre o Fundo Nacional da Igualdade Racial (PEC 027/24) (Relator, since 16 September 2025); Comissão Especial sobre o Fundo Nacional da Igualdade Racial (PEC 027/24) (Titular, since 10 September 2025); Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25) (Suplente, since 14 August 2025).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (1º Vice-Coordenador, since 22 December 2025); Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 3 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (2)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Depósito bancário em conta corrente no país | VALORES EM CONTA BANCÁRIA |  | R$ 25.000,00 |  |
+| Outros bens imóveis | FRAÇÃO DE BENS IMÓVEIS |  | R$ 429.611,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 72 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 14 of 50 sitting(s) as a substitute (Suplente), 2026-02-25 to 2026-09-02.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 14 of 51 sitting(s) as a substitute (Suplente), 2026-02-25 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 30 of 43 sitting(s), 2026-02-10 to 2026-09-01.
 - **Comissão de Comunicação**: attended 5 of 20 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-08-12.
 - **Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20)**: attended 7 of 13 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-08-11.

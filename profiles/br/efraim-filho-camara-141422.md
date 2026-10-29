@@ -17,15 +17,16 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 9 October 2019, last 17 February 2022); UNIÃO (first 23 February 2022, last 21 December 2022).
+- Recorded at votes in the store: DEM (first 25 October 2016, last 17 February 2022); UNIÃO (first 23 February 2022, last 21 December 2022).
 
-## Votes on our ground (20)
+## Votes on our ground (23)
 
-Recorded positions (20): “Sim” 11, “Não” 9.
-By area (every vote): abortion: “Não” 2; parental rights and education: “Sim” 3, “Não” 1; religious freedom: “Sim” 5, “Não” 1; marriage and family: “Não” 5, “Sim” 2; gambling and betting: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 20 vote(s): followed 20.
+Recorded positions (23): “Sim” 13, “Não” 10.
+By area (every vote): abortion: “Não” 2; parental rights and education: “Sim” 4, “Não” 1; religious freedom: “Sim” 6, “Não” 2; marriage and family: “Não” 5, “Sim” 2; gambling and betting: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 23 vote(s): followed 23.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -36,8 +37,8 @@ Every vote:
 | 17 Feb 2022 | Sim | DEM (at the vote) | [Mantido o texto. Sim: 291; não: 134; abstenção: 1; total: 426.; on: PL 9432/2017: Altera dispositivos do Decreto-lei nº 1.001, de 21 de out…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2166877) · bill's areas · party line: Sim | parental rights and education, tier 2 |
 | 16 Feb 2022 | Não | DEM (at the vote) | [Rejeitado o destaque. Sim: 116; não: 258; abstenção: 1; total: 375.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 | 16 Dec 2021 | Sim | DEM (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 293; não: 138; abstenção: 11; total: 442.; on: PL 2234/2022: Revoga os disposi…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
-| 16 Dec 2021 | Sim | DEM (at the vote) | [Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 200, de 2016. Sim: 376; não: 30; abstenção: 5; total: 411.; on: PEC 200/…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · party line: Sim | religious freedom, tier 2 |
-| 16 Dec 2021 | Sim | DEM (at the vote) | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 200, de 2016. Sim: 393; não: 37; abstenção: 4; total: 434.; on: PEC 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · party line: Sim | religious freedom, tier 2 |
+| 16 Dec 2021 | Sim | DEM (at the vote) | [Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 200, de 2016. Sim: 376; não: 30; abstenção: 5; total: 411.; on: PEC 200/…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
+| 16 Dec 2021 | Sim | DEM (at the vote) | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 200, de 2016. Sim: 393; não: 37; abstenção: 4; total: 434.; on: PEC 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
 | 24 Nov 2021 | Não | DEM (at the vote) | [Rejeitada a Emenda do Senado Federal nº 1. Sim: 181; não: 258; total: 439.; on: PLP 134/2019: Estabelece as condições legais requeridas pel…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas · party line: Não | religious freedom, tier 2 |
 | 6 Oct 2021 | Não | DEM (at the vote) | [Rejeitado o Requerimento. Sim: 107; não: 300; total: 407.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para disciplina…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 | 21 Sep 2021 | Sim | DEM (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 413; não: 6; total: 419.; on: PLP 134/2019: Estabelece as condições legais req…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas · party line: Sim | religious freedom, tier 2 |
@@ -49,6 +50,8 @@ Every vote:
 | 3 Dec 2020 | Não | DEM (at the vote) | [Rejeitada a Emenda de Comissão nº 150. Sim: 118; não: 285; abstenção: 1; total: 404.; on: MPV 996/2020: Institui o Programa Casa Verde e Am…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
 | 3 Dec 2020 | Não | DEM (at the vote) | [Rejeitada a Emenda de Comissão nº 50. Sim: 96; não: 222; total: 318.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENT…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
 | 3 Dec 2020 | Não | DEM (at the vote) | [Rejeitada a Emenda de Comissão nº 137. Sim: 115; não: 242; abstenção: 1; total: 358.; on: MPV 996/2020: Institui o Programa Casa Verde e Am…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
+
+3 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -56,20 +56,41 @@ The latest 20:
 
 12 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (31)
+## Committees and groups (49)
 
 - **Committees:** Comissão de Ciência, Tecnologia e Inovação (Suplente, since 22 April 2026); Comissão de Defesa dos Direitos das Pessoas com Deficiência (Suplente, since 3 February 2026); Comissão de Integração Nacional e Desenvolvimento Regional (Titular, since 22 April 2026); Comissão de Meio Ambiente e Desenvolvimento Sustentável (Suplente, since 22 April 2026); Comissão de Saúde (Suplente, since 22 April 2026); Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20) (Suplente, since 23 October 2025); Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde (Suplente, since 7 February 2024); Comissão Externa sobre Obras Públicas Paralisadas e Inacabadas no País (Titular, since 15 March 2023).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Apoio aos Consórcios Públicos (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar para o Fomento da Qualificação, Inclusão e Subsistência das Mulheres na Construção Civil (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 - **Other bodies:** CENTRO DE ESTUDOS E DEBATES ESTRATÉGICOS (Suplente, since 7 February 2024); Grupo de Trabalho para Consolidação da Legislação Brasileira (Titular, since 30 April 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (12)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Depósito bancário em conta corrente no país | banco Nubank AG: 0001 C/C: 9136037-7 |  | R$ 5.000,00 |  |
+| Dinheiro em espécie - moeda nacional | Valor em dinheiro |  | R$ 3.000,00 |  |
+| Quotas ou quinhões de capital | 1,1735 ações fracionarias se MSFT adquiridas em 2020atraves da corretora Avenue Securites LLC |  | R$ 1.107,23 |  |
+| Quotas ou quinhões de capital | 100 açoes de ABCN4 |  | R$ 1.355,00 |  |
+| Quotas ou quinhões de capital | 2 Cotas de BBSD11 |  | R$ 135,76 |  |
+| Quotas ou quinhões de capital | 20 Cotas de SMAL11 |  | R$ 1.725,39 |  |
+| Quotas ou quinhões de capital | 200 Ações de BBAS3 |  | R$ 5.888,11 |  |
+| Quotas ou quinhões de capital | 210 Ações de ITSA4 |  | R$ 1.992,51 |  |
+| Quotas ou quinhões de capital | 23 Ações de TAEE11 |  | R$ 632,93 |  |
+| Quotas ou quinhões de capital | Participação societaria em empresa de serviços limitada |  | R$ 1.400,00 |  |
+| Quotas ou quinhões de capital | Paticipação societaria em empresa de serviços limitada Unipessoal |  | R$ 10.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Veiculo da marca Honda, modelo WR-V financiado atraves do Banco Honda totalizando R$ 55.780,00 reais de patrimonio capitalizado ate o momento. |  | R$ 55.780,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 71 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 73 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 9 of 25 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-09-01.
-- **Comissão de Saúde**: attended 5 of 22 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-08-12.
-- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 16 of 18 sitting(s), 2026-04-29 to 2026-08-12.
+- **Comissão de Saúde**: attended 6 of 24 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-10-28.
+- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 17 of 19 sitting(s), 2026-04-29 to 2026-10-28.
 - **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 6 of 17 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-08-12.
 - **Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20)**: attended 5 of 13 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-08-11.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 3 of 9 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-08-12.

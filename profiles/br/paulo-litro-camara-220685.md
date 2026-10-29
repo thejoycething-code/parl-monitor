@@ -56,18 +56,39 @@ The latest 20:
 
 20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (13)
+## Committees and groups (20)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Titular, since 17 April 2026); Comissão de Comunicação (Suplente, since 17 April 2026); Comissão de Constituição e Justiça e de Cidadania (Suplente, since 20 May 2026); Comissão de Turismo (Suplente, since 17 April 2026); Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21) (Titular, since 28 April 2026); Comissão Externa sobre a situação dos municípios que perderam recursos do FPM (Titular, since 31 August 2023).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (12)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aplicação de renda fixa (cdb, rdb e outros) | Aplicações |  | R$ 17.632,84 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | RDB |  | R$ 9.223,19 |  |
+| Consórcio não contemplado | Consórcio |  | R$ 2.475,22 |  |
+| Construção | Construção |  | R$ 553.642,21 |  |
+| Depósito bancário em conta corrente no país | Conta |  | R$ 3.350,53 |  |
+| Depósito bancário em conta corrente no país | Conta corrente |  | R$ 10,00 |  |
+| Depósito bancário em conta corrente no país | Depósito judicial |  | R$ 90.338,17 |  |
+| Depósito bancário em conta corrente no país | Saldo conta |  | R$ 10.660,00 |  |
+| Dinheiro em espécie - moeda nacional | Saldo dispon´ível |  | R$ 179.800,00 |  |
+| Quotas ou quinhões de capital | Quotas |  | R$ 78.800,00 |  |
+| Terreno | Terreno |  | R$ 225.000,00 |  |
+| Terreno | Terreno rural |  | R$ 635.234,50 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 70 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 72 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 10 of 45 sitting(s), 2026-04-25 to 2026-09-02.
-- **Comissão de Turismo**: attended 12 of 23 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-08-12.
+- **Comissão de Turismo**: attended 13 of 24 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 6 of 14 sitting(s) as a substitute (Suplente), 2026-05-27 to 2026-09-01.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 3 of 12 sitting(s), 2026-04-29 to 2026-07-08.
 - **Comissão de Comunicação**: attended 4 of 12 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-08-12.

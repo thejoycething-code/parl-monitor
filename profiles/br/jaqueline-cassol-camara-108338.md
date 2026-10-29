@@ -17,13 +17,14 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 9 October 2019, last 21 December 2022).
+- Recorded at votes in the store: PP (first 12 February 2019, last 21 December 2022).
 
-## Votes on our ground (68)
+## Votes on our ground (72)
 
-Recorded positions (68): “Não” 34, “Sim” 34.
-By area (every vote): abortion: “Não” 10, “Sim” 8; sex-based rights: “Sim” 1; parental rights and education: “Sim” 4, “Não” 2; religious freedom: “Sim” 10, “Não” 4; marriage and family: “Não” 13, “Sim” 9; gambling and betting: “Não” 5, “Sim” 5.
+Recorded positions (72): “Não” 36, “Sim” 36.
+By area (every vote): abortion: “Não” 10, “Sim” 8; sex-based rights: “Sim” 1; parental rights and education: “Sim” 4, “Não” 2; religious freedom: “Sim” 12, “Não” 6; marriage and family: “Não” 13, “Sim” 9; gambling and betting: “Não” 5, “Sim” 5.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 65 vote(s): followed 63, differed 1, free vote 1.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,7 +51,7 @@ The latest 20:
 | 16 Feb 2022 | Não | PP (at the vote) | [Rejeitado o destaque. Sim: 115; não: 244; abstenção: 1; total: 360.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 | 16 Feb 2022 | Não | PP (at the vote) | [Rejeitado o destaque. Sim: 116; não: 258; abstenção: 1; total: 375.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 
-48 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+52 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

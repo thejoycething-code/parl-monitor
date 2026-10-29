@@ -56,22 +56,36 @@ The latest 20:
 
 18 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (22)
+## Committees and groups (31)
 
 - **Committees:** **Comissão de Defesa dos Direitos da Mulher (Suplente, since 7 April 2026)** (on our ground: the women's rights committee, where abortion bills are read); Comissão da Amazônia e dos Povos Originários e Tradicionais (Presidente, since 4 February 2026); Comissão de Cultura (Suplente, since 7 April 2026); Comissão de Defesa dos Direitos das Pessoas com Deficiência (Suplente, since 17 April 2026); Comissão de Finanças e Tributação (Suplente, since 17 April 2026); Comissão de Saúde (Titular, since 3 February 2026); Comissão Especial sobre Maioridade Penal (PEC 032/15) (Titular, since 12 August 2026); Comissão Especial sobre Violência Obstétrica e Morte Materna (Suplente, since 10 October 2024).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
 - **Other bodies:** SECRETARIA DA MULHER (Titular, since 4 May 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (5)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | Apartamento em São Paulo |  | R$ 275.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | Aplicação em RF Santander |  | R$ 9.172,37 |  |
+| Casa | Casa em São Paulo |  | R$ 300.000,00 |  |
+| Depósito bancário em conta corrente no país | Conta corrente BB |  | R$ 5.524,55 |  |
+| Outras aplicações e investimentos | T´ítulo de capitalização Santander |  | R$ 3.572,30 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 72 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Saúde**: attended 36 of 41 sitting(s), 2026-02-04 to 2026-08-12.
-- **Comissão de Cultura**: attended 17 of 27 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-08-12.
-- **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 25 of 26 sitting(s), 2026-02-04 to 2026-09-01.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Saúde**: attended 37 of 43 sitting(s), 2026-02-04 to 2026-10-28.
+- **Comissão de Cultura**: attended 18 of 28 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-10-28.
+- **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 26 of 27 sitting(s), 2026-02-04 to 2026-10-27.
 - **Comissão de Defesa dos Direitos da Mulher**: attended 15 of 24 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-08-12.
-- **Comissão de Finanças e Tributação**: attended 8 of 21 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-10-14.
+- **Comissão de Finanças e Tributação**: attended 9 of 22 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-10-28.
 - **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 9 of 15 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-09-01.
 - **Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20)**: attended 2 sitting(s) (not a member), 2026-05-13 to 2026-05-19.
 - **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 2 of 2 sitting(s), 2026-08-12 to 2026-09-01.

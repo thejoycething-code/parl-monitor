@@ -55,20 +55,48 @@ The latest 20:
 
 5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (10)
+## Committees and groups (13)
 
 - **Committees:** Comissão de Constituição e Justiça e de Cidadania (2º Vice-Presidente, since 17 March 2026); Comissão de Constituição e Justiça e de Cidadania (Titular, since 9 February 2026); Comissão de Desenvolvimento Urbano (Suplente, since 19 March 2026); Comissão de Fiscalização Financeira e Controle (Suplente, since 7 April 2026); Comissão de Turismo (Suplente, since 5 February 2026); Conselho de Ética e Decoro Parlamentar (Titular, since 5 February 2026).
-- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 4 February 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (19)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Ações (inclusive as provenientes de linha telefônica) | 1/3 DAS ACOES DA CSA MATER |  | R$ 69,38 |  |
+| Ações (inclusive as provenientes de linha telefônica) | 1/3 DAS ACOES DA TV RADIO CLUBE |  | R$ 69,38 |  |
+| Ações (inclusive as provenientes de linha telefônica) | 1/3 DAS ACOES DO BANCO DO NORDESTE |  | R$ 69,38 |  |
+| Ações (inclusive as provenientes de linha telefônica) | 1/3 PARTE DAS ACOES PREFERENCIAIS DAS CENTRAIS ELETRICAS DE SAO PAULO |  | R$ 69,38 |  |
+| Apartamento | APARTAMENTO ED. SAO LUCAS NA RUA COELHO RODRIGUES |  | R$ 21.213,46 |  |
+| Apartamento | APARTAMENTO FINANCIADO ATRAVES DE EMPRESTIMO JUNTO A CN AGROPECUARIA E IMOVEIS |  | R$ 1.150.000,00 |  |
+| Apartamento | APARTAMENTO NA RUA TORRE, IPANEMA/RJ |  | R$ 69.390,34 |  |
+| Depósito bancário em conta corrente no país | CONTA CORRENTE BANCO DO BRASIL |  | R$ 59.149,08 |  |
+| Depósito bancário em conta corrente no país | CONTA CORRENTE CAIXA ECONOMICA |  | R$ 7.481,62 |  |
+| Depósito bancário em conta corrente no país | SALDO EM CARTAO PRE-PAGO |  | R$ 4,52 |  |
+| Depósito bancário em conta corrente no país | SALDO M CARTAO PRE-PAGO |  | R$ 27,22 |  |
+| Fundo de investimento imobiliário | FUNDO DE INVESTIMENTO CEF |  | R$ 550,11 |  |
+| Linha telefônica | LINHA TELEFONICA |  | R$ 500,00 |  |
+| Quotas ou quinhões de capital | CAPITAL SOCIAL DA EMPRESA JJE |  | R$ 5.000,00 |  |
+| Quotas ou quinhões de capital | CAPITAL SOCIAL DA EMPRESA TREVO LOCADORA |  | R$ 15.000,00 |  |
+| Quotas ou quinhões de capital | JULIO ARCOVERDE ADMINISTRADORA |  | R$ 9.900,00 |  |
+| Quotas ou quinhões de capital | MULTISERV LTDA |  | R$ 71.000,00 |  |
+| Quotas ou quinhões de capital | QUOTAS DA EMPRESA ANTIQUE |  | R$ 2.500,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEICULO MERCEDEZ |  | R$ 330.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 63 of 71 sitting(s), 2026-02-09 to 2026-10-15.
+- **Plenary**: present at 65 of 73 sitting(s), 2026-02-09 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 42 of 43 sitting(s), 2026-02-10 to 2026-09-01.
-- **Comissão de Turismo**: attended 13 of 29 sitting(s) as a substitute (Suplente), 2026-02-25 to 2026-08-12.
-- **Comissão de Desenvolvimento Urbano**: attended 1 of 18 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-10-14.
+- **Comissão de Turismo**: attended 13 of 30 sitting(s) as a substitute (Suplente), 2026-02-25 to 2026-10-28.
+- **Comissão de Desenvolvimento Urbano**: attended 1 of 19 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-10-28.
 - **Comissão de Fiscalização Financeira e Controle**: attended 0 of 18 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-09-02.
 - **Conselho de Ética e Decoro Parlamentar**: attended 12 of 12 sitting(s), 2026-02-10 to 2026-08-11.
 

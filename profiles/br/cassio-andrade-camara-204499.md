@@ -17,13 +17,14 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 15 October 2019, last 21 December 2022).
+- Recorded at votes in the store: PSB (first 12 February 2019, last 21 December 2022).
 
-## Votes on our ground (32)
+## Votes on our ground (35)
 
-Recorded positions (32): “Sim” 25, “Não” 7.
-By area (every vote): abortion: “Sim” 9, “Não” 1; sex-based rights: “Sim” 1; parental rights and education: “Não” 1, “Sim” 1; religious freedom: “Sim” 10, “Não” 3; marriage and family: “Sim” 4, “Não” 1; gambling and betting: “Sim” 2, “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 28 vote(s): followed 24, differed 3, free vote 1.
+Recorded positions (35): “Sim” 27, “Não” 8.
+By area (every vote): abortion: “Sim” 9, “Não” 1; sex-based rights: “Sim” 1; parental rights and education: “Não” 1, “Sim” 1; religious freedom: “Sim” 12, “Não” 4; marriage and family: “Sim” 4, “Não” 1; gambling and betting: “Sim” 2, “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 31 vote(s): followed 24, differed 4, free vote 3.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -40,7 +41,7 @@ The latest 20:
 | 16 Feb 2022 | Sim | PSB (at the vote) | [Rejeitado o Requerimento. Sim: 106; não: 267; abstenção: 1; total: 374.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, p…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Sim | abortion, tier 2 |
 | 16 Feb 2022 | Sim | PSB (at the vote) | [Rejeitado o Requerimento. Sim: 115; não: 286; abstenção: 1; total: 402.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, p…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Sim | abortion, tier 2 |
 | 16 Dec 2021 | Sim | PSB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 293; não: 138; abstenção: 11; total: 442.; on: PL 2234/2022: Revoga os disposi…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
-| 16 Dec 2021 | Sim | PSB (at the vote) | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 200, de 2016. Sim: 393; não: 37; abstenção: 4; total: 434.; on: PEC 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · party line: Sim | religious freedom, tier 2 |
+| 16 Dec 2021 | Sim | PSB (at the vote) | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 200, de 2016. Sim: 393; não: 37; abstenção: 4; total: 434.; on: PEC 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
 | 24 Nov 2021 | Sim | PSB (at the vote) | [Aprovada Emenda do Senado Federal nº 5. Sim: 408; não: 21; abstenção: 1; total: 430.; on: PLP 134/2019: Estabelece as condições legais requ…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 24 Nov 2021 | Sim | PSB (at the vote) | [Rejeitada a Emenda do Senado Federal nº 3. Sim: 178; não: 234; total: 412.; on: PLP 134/2019: Estabelece as condições legais requeridas pel…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 24 Nov 2021 | Não | PSB (at the vote) | [Rejeitada a Emenda do Senado Federal nº 2. Sim: 58; não: 269; total: 327.; on: PLP 134/2019: Estabelece as condições legais requeridas pelo…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas · party line: Não | religious freedom, tier 2 |
@@ -50,7 +51,7 @@ The latest 20:
 | 28 Oct 2021 | Sim | PSB (at the vote) | [Aprovada a Submenda Substitutiva Global ao Projeto de Lei Complementar nº 134, de 2019, adotado pelo relator da Comissão de Seguridade Soci…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 6 Oct 2021 | Não | PSB (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 2.058, de 2021, adotada pela relatora da Comissão de Defesa dos Direitos da M…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 
-12 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

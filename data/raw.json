@@ -2280,7 +2280,7 @@
       "sha256": "99abe19c4d03fe7fbed725fc946ec8f4370cbf0dcfec5fca923f692b26de0dc2"
     },
     "2026-10-29": {
-      "bytes": 22411576,
+      "bytes": 37847901,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -2302,6 +2302,15 @@
         "au-schedule",
         "au-seat-results",
         "au-states",
+        "br-agenda",
+        "br-chamber",
+        "br-govdocs",
+        "br-ministers",
+        "br-petitions",
+        "br-pq-answers",
+        "br-regional-agenda",
+        "br-rollcalls",
+        "br-states",
         "division",
         "member-intel",
         "member-service",
@@ -2315,10 +2324,10 @@
         "nl-rollcalls",
         "us-division-brief"
       ],
-      "files": 520,
+      "files": 806,
       "published_by": "local",
-      "published_utc": "2026-10-29T21:07:49Z",
-      "sha256": "e733a740ac4f3530e631a8d0d93278f98e72a6146f780b1cf1c3281cbf2a3fa8"
+      "published_utc": "2026-10-29T22:30:20Z",
+      "sha256": "961f879f7f377de0bfc8d65ab44404c47d299c6c5300fefaa6ec601aa3f163c3"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

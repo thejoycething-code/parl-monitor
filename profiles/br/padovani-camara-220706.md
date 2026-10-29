@@ -57,16 +57,42 @@ The latest 20:
 
 6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (12)
+## Committees and groups (26)
 
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Apoio aos Consórcios Públicos (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (17)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | Apartamento Cascavel/PR |  | R$ 550.175,64 |  |
+| Caderneta de poupança | Poupança Banco do Brasil |  | R$ 1.718,79 |  |
+| Caderneta de poupança | Poupança Santander |  | R$ 63,03 |  |
+| Outros créditos e poupança vinculados | Crédito de aportes realizado à empresa NELSON F. PADOVANI CIA. LTDA. |  | R$ 70.000,00 |  |
+| Quotas ou quinhões de capital | Quotas CENTRAIS ELETRICAS PADOVANI LTDA |  | R$ 1.900.000,00 |  |
+| Quotas ou quinhões de capital | Quotas NELSON F. PADOVANI CIA. LTDA |  | R$ 90.000,00 |  |
+| Terra nua | Fazenda Coroa Florida |  | R$ 2.620.000,00 |  |
+| Terra nua | Imóvel Rural Juara/MT |  | R$ 500.000,00 |  |
+| Terra nua | Lote de terras rurais Paranatinga/MT |  | R$ 2.000.000,00 |  |
+| Terra nua | Lote rural Braganey/PR |  | R$ 8.275,50 |  |
+| Terra nua | Lote Rural São Pedro/PR |  | R$ 200.000,00 |  |
+| Terra nua | Terras rurais Cocos/BA |  | R$ 600.000,00 |  |
+| Terreno | Lote Condomínio Boa Vista da Aparecida/PR |  | R$ 18.000,00 |  |
+| Terreno | Lote Jardim Social Americado |  | R$ 1.100.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Colheitadeira New Holand |  | R$ 220.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Pulverizador New Holland |  | R$ 550.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Trator New Holland |  | R$ 103.827,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 44 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Relações Exteriores e de Defesa Nacional**: attended 9 sitting(s) (not a member), 2026-02-03 to 2026-04-28.
+- **Plenary**: present at 46 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Relações Exteriores e de Defesa Nacional**: attended 11 sitting(s) (not a member), 2026-02-03 to 2026-05-13.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 3 sitting(s) (not a member), 2026-02-04 to 2026-05-11.
 - **Comissão de Desenvolvimento Econômico**: attended 1 sitting(s) (not a member), 2026-02-04 to 2026-02-04.
 

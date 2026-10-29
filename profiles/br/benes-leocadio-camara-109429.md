@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: REPUBLICANOS (first 9 October 2019, last 5 April 2022); UNIÃO (first 6 April 2022, last 14 October 2026).
+- Recorded at votes in the store: PTC (first 12 February 2019, last 21 February 2019); PRB (first 12 March 2019, last 14 August 2019); REPUBLICANOS (first 20 August 2019, last 5 April 2022); UNIÃO (first 6 April 2022, last 14 October 2026).
 
-## Votes on our ground (110)
+## Votes on our ground (115)
 
-Recorded positions (110): “Sim” 62, “Não” 48.
-By area (every vote): abortion: “Sim” 16, “Não” 7; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Não” 13, “Sim” 8; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 20, “Não” 8; marriage and family: “Não” 6, “Sim” 6; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 10, “Sim” 8; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 27 vote(s): followed 23, differed 3, free vote 1.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (115): “Sim” 64, “Não” 51.
+By area (every vote): abortion: “Sim” 16, “Não” 7; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Não” 13, “Sim” 8; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 22, “Não” 11; marriage and family: “Não” 6, “Sim” 6; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 10, “Sim” 8; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 32 vote(s): followed 28, differed 3, free vote 1.
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 13, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,22 +55,45 @@ The latest 20:
 | 4 Nov 2025 | Sim | UNIÃO (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | UNIÃO (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 
-90 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+95 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (20)
+## Committees and groups (29)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Suplente, since 3 February 2026); Comissão de Educação (Presidente, since 18 March 2026); Comissão de Educação (Titular, since 10 March 2026); Comissão de Integração Nacional e Desenvolvimento Regional (Titular, since 3 February 2026); Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25) (Suplente, since 3 September 2025); Comissão Especial sobre Maioridade Penal (PEC 032/15) (2º Vice-Presidente, since 12 August 2026); Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19) (Titular, since 3 November 2025); Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração (Suplente, since 7 February 2024); Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde (Suplente, since 7 February 2024); Comissão Externa sobre a situação dos municípios que perderam recursos do FPM (Titular, since 10 August 2023); Subcomissão Especial para debater e acompanhar a tramitação do Projeto de Lei nº 657, de 2025, que altera que altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial (Presidente, since 23 July 2026).
-- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
 - **Other bodies:** Bancada do Partido União Brasil (Titular, since 16 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (14)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Caderneta de poupança | SALDO EM CONTAS POUPANÇA |  | R$ 734,89 |  |
+| Casa | CASA RESIDENCIAL DA PRACA DA MATRIZ, 130, LAJES/RN |  | R$ 400.000,00 |  |
+| Depósito bancário em conta corrente no exterior | SALDO EM CONTAS CORRENTES |  | R$ 46.103,97 |  |
+| Dinheiro em espécie - moeda nacional | DINHEIRO EM ESPÉCIE |  | R$ 20.000,00 |  |
+| Outras aplicações e investimentos | SALDO EM CONTAS INVESTIMENTO |  | R$ 8.095,58 |  |
+| Outros bens móveis | 260 CABECAS DE OVINO |  | R$ 30.000,00 |  |
+| Outros bens móveis | 69 CABECAS DE GADO SINDI |  | R$ 357.500,00 |  |
+| Terra nua | PARTE DE TERRA DENOMINADA CACHOEIRA, MUNICIPIO DE ANGICOS/RN |  | R$ 120.000,00 |  |
+| Terra nua | PARTE DE TERRA NO MUNICIPIO DE ANGICOS/RN |  | R$ 100.000,00 |  |
+| Terreno | 01 TERRENO NA PRACA MONSENHOR VICENTE DE PAULA, 102, CENTRO, LAGES/RN |  | R$ 50.000,00 |  |
+| Terreno | AQUISICAO DE 01 TERRENO SITUADO NA RUA PROJETADA, NO PARQUE DAS ARVORES, NO MUNICIPIO DE PARNAMIRIM/RN |  | R$ 100.000,00 |  |
+| Terreno | LOTE DE TERRENO, LOTE 354, QUADRA 28 NO LOTEAMENTO NOVA LAJES, NO MUNICIPIO DE LAJES/RN, |  | R$ 13.129,72 |  |
+| Terreno | PROPRIEDADE RURAL DENOMINADA FAZENDA SANTA LUZIA II |  | R$ 120.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | TRX 420 FOURTRAX MARCA HONDA |  | R$ 27.999,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 0 of 54 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-09-02.
-- **Comissão de Educação**: attended 26 of 48 sitting(s), 2026-03-18 to 2026-09-01.
-- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 16 of 26 sitting(s), 2026-02-04 to 2026-08-12.
+- **Comissão de Educação**: attended 27 of 50 sitting(s), 2026-03-18 to 2026-10-28.
+- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 17 of 27 sitting(s), 2026-02-04 to 2026-10-28.
 - **Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19)**: attended 3 of 6 sitting(s), 2026-03-03 to 2026-07-02.
 - **Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração**: attended 0 of 5 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-05-26.
 - **Comissão de Minas e Energia**: attended 3 sitting(s) (not a member), 2026-02-03 to 2026-02-11.

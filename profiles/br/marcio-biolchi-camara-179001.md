@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PMDB (first 10 April 2018, last 16 May 2018); MDB (first 22 May 2018, last 14 October 2026).
 
-## Votes on our ground (96)
+## Votes on our ground (97)
 
-Recorded positions (96): “Sim” 54, “Não” 42.
-By area (every vote): abortion: “Sim” 15, “Não” 9; sex-based rights: “Sim” 4, “Não” 1; parental rights and education: “Não” 9, “Sim” 9; free speech and civil liberties: “Sim” 3; religious freedom: “Sim” 10, “Não” 6; marriage and family: “Não” 10, “Sim” 6; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 7, “Não” 6; drug decriminalisation: “Não” 1, “Sim” 1.
+Recorded positions (97): “Sim” 55, “Não” 42.
+By area (every vote): abortion: “Sim” 15, “Não” 9; sex-based rights: “Sim” 4, “Não” 1; parental rights and education: “Não” 9, “Sim” 9; free speech and civil liberties: “Sim” 3; religious freedom: “Sim” 11, “Não” 6; marriage and family: “Não” 10, “Sim” 6; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 7, “Não” 6; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 58 vote(s): followed 53, differed 2, free vote 3.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 2, against us 3 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 9, against us 3 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,18 +56,32 @@ The latest 20:
 | 28 May 2025 | Não | MDB (at the vote) | [Rejeitado o Requerimento. Sim: 64; Não: 197; Abstenção: 1; Total: 262.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consci…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 26 Nov 2024 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 357; Não: 56; Abstenção: 1; Total: 414.; on: PL 3821/2024: Altera o Decreto-Le…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2461213) · bill's areas | free speech and civil liberties, prostitution and trafficking, tier 2 |
 
-76 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+77 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (5)
+## Committees and groups (8)
 
 - **Committees:** Comissão Externa sobre Danos Causados pelas Enchentes no Rio Grande do Sul (Titular, since 28 November 2023).
-- **Cross-party groups:** Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (5)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | APARTAMENTO EM PORTO ALEGRE |  | R$ 1.091.601,13 |  |
+| Casa | CASA EM PORTO ALEGRE |  | R$ 771.900,00 |  |
+| Depósito bancário em conta corrente no país | SALDO BANCÁRIO-BANCO DO BRASIL |  | R$ 6.181,93 |  |
+| Outros bens imóveis | BOX DE GARAGEM EM PORTO ALEGRE |  | R$ 17.500,00 |  |
+| Quotas ou quinhões de capital | QUOTA CAPITAL NA EMPRESA BIOLCHI EMPRESARIAL SS - 12% |  | R$ 180.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 70 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 72 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão Externa sobre Danos Causados pelas Enchentes no Rio Grande do Sul**: attended 0 of 6 sitting(s), 2026-06-01 to 2026-08-03.
 - **Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19)**: attended 1 sitting(s) (not a member), 2026-07-02 to 2026-07-02.
 

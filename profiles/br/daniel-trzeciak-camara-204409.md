@@ -20,14 +20,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PSDB (first 12 February 2019, last 14 October 2026).
 
-## Votes on our ground (119)
+## Votes on our ground (124)
 
-Recorded positions (119): “Sim” 60, “Não” 58, “Obstrução” 1.
-By area (every vote): abortion: “Não” 12, “Sim” 12; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Não” 11, “Sim” 10; free speech and civil liberties: “Sim” 4, “Não” 1, “Obstrução” 1; religious freedom: “Sim” 19, “Não” 9; marriage and family: “Não” 14, “Sim” 9; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 9, “Sim” 8; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 64 vote(s): followed 57, differed 7.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (124): “Sim” 62, “Não” 61, “Obstrução” 1.
+By area (every vote): abortion: “Não” 12, “Sim” 12; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Não” 11, “Sim” 10; free speech and civil liberties: “Sim” 4, “Não” 1, “Obstrução” 1; religious freedom: “Sim” 21, “Não” 12; marriage and family: “Não” 14, “Sim” 9; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 9, “Sim” 8; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 68 vote(s): followed 61, differed 7.
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 10, against us 2 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,19 +54,19 @@ The latest 20:
 | 27 Oct 2025 | Não | PSDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 8 Oct 2025 | Sim | PSDB (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 
-99 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+104 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (16)
+## Committees and groups (24)
 
 - **Committees:** Comissão de Defesa dos Direitos das Pessoas com Deficiência (Suplente, since 3 February 2026); Comissão de Fiscalização Financeira e Controle (Titular, since 10 February 2026); Comissão de Turismo (Suplente, since 3 February 2026); Comissão do Esporte (Titular, since 3 February 2026); Comissão Externa sobre Danos Causados pelas Enchentes no Rio Grande do Sul (Titular, since 28 November 2023).
-- **Cross-party groups:** **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 69 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Turismo**: attended 9 of 30 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-08-12.
+- **Plenary**: present at 71 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Turismo**: attended 9 of 31 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
 - **Comissão do Esporte**: attended 6 of 28 sitting(s), 2026-02-04 to 2026-10-14.
 - **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 4 of 25 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-09-01.
 - **Comissão de Fiscalização Financeira e Controle**: attended 4 of 24 sitting(s), 2026-02-11 to 2026-09-02.

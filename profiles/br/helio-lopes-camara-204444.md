@@ -20,14 +20,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSL (first 9 October 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 6 April 2022); PL (first 7 April 2022, last 14 October 2026).
+- Recorded at votes in the store: PSL (first 12 February 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 6 April 2022); PL (first 7 April 2022, last 14 October 2026).
 
-## Votes on our ground (110)
+## Votes on our ground (115)
 
-Recorded positions (110): “Sim” 56, “Não” 54.
-By area (every vote): abortion: “Sim” 14, “Não” 13; conversion practices: “Sim” 1; sex-based rights: “Não” 3; parental rights and education: “Não” 12, “Sim” 6; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 16, “Não” 9; marriage and family: “Não” 13, “Sim” 9; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 8, “Não” 4; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 102 vote(s): followed 90, differed 9, free vote 3.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (115): “Sim” 58, “Não” 57.
+By area (every vote): abortion: “Sim” 14, “Não” 13; conversion practices: “Sim” 1; sex-based rights: “Não” 3; parental rights and education: “Não” 12, “Sim” 6; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 18, “Não” 12; marriage and family: “Não” 13, “Sim” 9; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 8, “Não” 4; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 106 vote(s): followed 94, differed 9, free vote 3.
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 10, against us 0 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,22 +54,22 @@ The latest 20:
 | 28 May 2025 | Não | PL (at the vote) | [Suprimido o texto. Sim: 152; Não: 220; Abstenção: 1; Total: 373.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Não | PL (at the vote) | [Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-90 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+95 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (24)
+## Committees and groups (31)
 
 - **Committees:** **Comissão de Direitos Humanos, Minorias e Igualdade Racial (Titular, since 4 February 2026)** (on our ground: the human rights committee); Comissão de Comunicação (Suplente, since 3 February 2026); Comissão de Desenvolvimento Urbano (Suplente, since 4 February 2026); Comissão de Relações Exteriores e de Defesa Nacional (Suplente, since 3 February 2026); Comissão Especial da Lei de Incentivo ao Esporte (PLP 234/24) (Titular, since 19 May 2025); Comissão Especial sobre Direito Digital (Titular, since 7 February 2024); Comissão Especial sobre Inteligência Artificial (PL 2338/23) (Suplente, since 29 April 2025); Comissão Especial sobre o Fundo Nacional da Igualdade Racial (PEC 027/24) (Titular, since 10 September 2025); Comissão Especial sobre o Plano Nacional de Educação 2024-2034 (PL 2614/24) (Suplente, since 25 November 2025); Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25) (Suplente, since 20 August 2025).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023); CENTRO DE ESTUDOS E DEBATES ESTRATÉGICOS (Titular, since 7 February 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 64 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 6 of 51 sitting(s), 2026-02-04 to 2026-09-02.
+- **Plenary**: present at 66 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 6 of 52 sitting(s), 2026-02-04 to 2026-10-28.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 7 of 28 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-08-12.
-- **Comissão de Desenvolvimento Urbano**: attended 1 of 25 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-14.
+- **Comissão de Desenvolvimento Urbano**: attended 1 of 26 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
 - **Comissão de Comunicação**: attended 1 of 20 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-08-12.
 - **CENTRO DE ESTUDOS E DEBATES ESTRATÉGICOS**: attended 3 sitting(s) (not a member), 2026-03-26 to 2026-08-06.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 2 sitting(s) (not a member), 2026-09-01 to 2026-09-01.

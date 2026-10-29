@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 9 October 2019, last 6 April 2022); UNIÃO (first 11 April 2022, last 14 October 2026).
+- Recorded at votes in the store: PDT (first 25 October 2016, last 6 April 2022); UNIÃO (first 11 April 2022, last 14 October 2026).
 
-## Votes on our ground (81)
+## Votes on our ground (82)
 
-Recorded positions (81): “Sim” 54, “Não” 27.
-By area (every vote): abortion: “Sim” 25, “Não” 4; sex-based rights: “Sim” 3; parental rights and education: “Não” 7, “Sim” 4; free speech and civil liberties: “Sim” 2; religious freedom: “Sim” 11, “Não” 3; marriage and family: “Não” 5, “Sim” 5; surrogacy and embryology: “Sim” 1; gambling and betting: “Não” 8, “Sim” 7; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 57 vote(s): followed 48, differed 9.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (82): “Sim” 55, “Não” 27.
+By area (every vote): abortion: “Sim” 25, “Não” 4; sex-based rights: “Sim” 3; parental rights and education: “Não” 7, “Sim” 4; free speech and civil liberties: “Sim” 2; religious freedom: “Sim” 12, “Não” 3; marriage and family: “Não” 5, “Sim” 5; surrogacy and embryology: “Sim” 1; gambling and betting: “Não” 8, “Sim” 7; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 58 vote(s): followed 49, differed 9.
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 5, against us 4 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,21 +55,21 @@ The latest 20:
 | 30 Oct 2023 | Sim | UNIÃO (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; não: 55; total: 413.; on: PL 4968/2020: Altera a Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2305739) · bill's areas | abortion, tier 2 |
 | 13 Sep 2023 | Não | UNIÃO (at the vote) | [Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de ag…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
 
-61 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+62 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (13)
+## Committees and groups (17)
 
 - **Committees:** Comissão de Educação (Titular, since 10 March 2026); Comissão de Turismo (Titular, since 3 February 2026); Comissão Especial sobre o Fundo Nacional da Igualdade Racial (PEC 027/24) (Titular, since 10 September 2025); Comissão Especial sobre o Plano Nacional de Educação 2024-2034 (PL 2614/24) (Suplente, since 8 May 2025).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro).
 - **Other bodies:** Bancada do Partido União Brasil (Titular, since 16 December 2024); Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 72 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Educação**: attended 15 of 48 sitting(s), 2026-03-18 to 2026-09-01.
-- **Comissão de Turismo**: attended 22 of 30 sitting(s), 2026-02-04 to 2026-08-12.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Educação**: attended 16 of 50 sitting(s), 2026-03-18 to 2026-10-28.
+- **Comissão de Turismo**: attended 22 of 31 sitting(s), 2026-02-04 to 2026-10-28.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

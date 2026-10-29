@@ -56,17 +56,41 @@ The latest 20:
 
 25 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (6)
+## Committees and groups (13)
 
 - **Committees:** Comissão de Segurança Pública e Combate ao Crime Organizado (Suplente, since 27 April 2026).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (15)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | Apartamento - Ribeirão Preto |  | R$ 181.780,01 |  |
+| Apartamento | Apartamento - São Paulo |  | R$ 225.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | Renda Fixa Banco Santander |  | R$ 34.647,88 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | Saldo Aplicação Banco do Brasil BB Ref Do Private CTA |  | R$ 123.377,88 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | Saldo Aplicação Bando do Brasil Bb Ref Cash PVT CTA |  | R$ 96.038,11 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | Titulo de Caoitalização Santander |  | R$ 1.118,20 |  |
+| Caderneta de poupança | Poupança Banco do Brasil |  | R$ 4.110,57 |  |
+| Depósito bancário em conta corrente no país | Saldo Conta Corrente Banco do Brasil |  | R$ 3.742,12 |  |
+| Dinheiro em espécie - moeda nacional | Dinheiro em poder |  | R$ 20.000,00 |  |
+| Quotas ou quinhões de capital | 23.040 quota de capital da Empresa PR Administradora de Beneficios Ltda |  | R$ 23.040,00 |  |
+| Quotas ou quinhões de capital | 800 quotas da Empresa Palumbo Representações, Administração e Venda Planos de Saude Ltda |  | R$ 800,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Automovel BMW XS Ano 2016 -Modelo 2017 |  | R$ 405.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Automovel Peugeot 207 - Ano 2010 - Modelo 2011 |  | R$ 22.980,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Automovel VW Fusca, Ano e Modelo 1974 |  | R$ 25.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VW Kombi ano e modelo 2013 |  | R$ 35.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 15 of 15 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-09-01.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 15 of 16 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-10-27.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 3 sitting(s) (not a member), 2026-05-13 to 2026-06-10.
 - **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 1 sitting(s) (not a member), 2026-08-12 to 2026-08-12.
 - **Subcomissão Especial das Leis Orgânicas dos Policiais e Bombeiros (CSPCCO/SUBLOR)**: attended 1 sitting(s) (not a member), 2026-04-29 to 2026-04-29.

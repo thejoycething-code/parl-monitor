@@ -57,18 +57,52 @@ The latest 20:
 
 12 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (11)
+## Committees and groups (18)
 
 - **Committees:** Comissão de Constituição e Justiça e de Cidadania (Suplente, since 3 March 2026); Comissão de Educação (3º Vice-Presidente, since 18 March 2026); Comissão de Educação (Titular, since 10 March 2026); Comissão Especial sobre o Plano Nacional de Educação 2024-2034 (PL 2614/24) (Titular, since 25 April 2025); Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25) (Titular, since 13 August 2025); Subcomissão Especial para debater e acompanhar a tramitação do Projeto de Lei nº 657, de 2025, que altera que altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial (Suplente, since 23 July 2026).
-- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
 - **Other bodies:** Bancada do Partido União Brasil (Titular, since 16 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (25)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aeronave | 50% DA AERONAVE PIPER AERONAVE AIRCRAFT, MODELO PA-34 220T, MARCA SENECA V, N SERIE 34-49361, ANO FABIBRICACAO 2007 ADIQUIRIDA EM 16/03/2018 R$ 185.000,00 |  | R$ 450.000,00 |  |
+| Apartamento | 50% DE 1/3 DO APTO 102 DO 10 ANDAR DO EDIFICIO MESSINA SITO A RUA SAO CARLOS DO PINHAL, NO 582 NO 170 SUB-DISTRITO BELA VISTA COM AREA UTIL 128,78M2, AREA COMUM 17,48M2 AREA TOTAL 146,26M2, MATRICULA |  | R$ 64.389,24 |  |
+| Apartamento | 50% DE 1/3 DO APTO 214 LOCALIZADO NO 11. ANDAR DO EDIFICIO THE LANDMARK RESIDENCE HOTEL SITUADO NA ALEMEDA JAU NO 34 SUB DISTRITO CERQUEIRA CESAR DE SAO PAULO-SP COM AREA PRIVATIVA 39,42M2 AREA COMUM |  | R$ 32.227,68 |  |
+| Apartamento | 50% DE 1/3 DO APTO 251 APARTAMENTO LOCALIZADO NO 15o ANDAR DO EDIFICIO PARK AVENUE RESIDENCE SERVICE SITO A ALAMEDA JAU, NO 358 NO 280 SUB-DISTRITO - JARDIM PAULISTA COM AREA PRIVATIVA 42,03M2, AREA C |  | R$ 41.883,91 |  |
+| Apartamento | 50% IMOVEL RESIDENCIAL APTO 501 EDIFICIO BEETHOVAN C/ VAGA GARAGEM SITO A RUA DR. NILO PECANHA, No 125 NA CIDADE DE NITEROI RIO DE JANEIRO MATRICULA 14.752, ADQ EM 06/01/1988 DE MELCHIADES GONÇALVES D |  | R$ 175.000,00 |  |
+| Caderneta de poupança | POUPANÇA OURO BB |  | R$ 2.090,10 |  |
+| Casa | 50% DO IMOVEL RESIDENCIAL IMOVEL LT 185 QD 13 CADASTRO 000.013.185 AREA 367.500M2 COM EDIFICACAO EM ALVENARIA SITO A RUA RAFAEL JAIME CASTIEL CONJ. HABITACIONAL SANTO ANTONIO BAIRRO DA LIBERDADE PORTO |  | R$ 35.394,92 |  |
+| Casa | 50% DO IMOVEL RESIDENCIAL IMOVEL LT 276 QD 36 SETOR 05 AREA 1.171,340M2 MATRICULA 34.159 INSCRICAO IMOBILIARIA 02.05.036.0276.001 SITO A AV. PINHEIRO MACHADO ,3227, BAIRRO: EMBRATEL, PORTO VELHO-RO RE |  | R$ 135.000,00 |  |
+| Casa | 50% DO IMOVEL URBANO LOTE I IMOVEL 143 QD 13 INSC IMOBILIARIA No 03090130331.001 COM360,00 M2 COM EDIFICACO IMOVEL CONSTRUIDO EM ALVENARIA MATRICULA R-6 1.555 SITUADO NO CONJ. HABITACIONAL SANTO ANTO |  | R$ 19.226,78 |  |
+| Casa | 50% DO IMOVEL URBANO LT IMOVEL 120 QD 36 SETOR 05 AREA 457, 78 M2 MATRICULA 46.922 SITO A RUA BUENOS AIRES BAIRRO EMBRATEL, PORTO VELHO - RO RECEBIDO EM DOACOA CFE ESCRITURA PUBLICA DE INSTITUICAO DO |  | R$ 38.189,36 |  |
+| Outras participações societárias | 33,33% da Empresa Aparício Carvalho Participações Societárias S/A, com capital de 15.000,00, portanto o valor da cota é de R$ 5.000,00 |  | R$ 5.000,00 |  |
+| Outros bens e direitos | AÇOES (BB) |  | R$ 9.888,00 |  |
+| Outros bens e direitos | APLICAÇÃO CDB RDB CAIXA |  | R$ 66.830,77 |  |
+| Outros bens e direitos | APLICAÇÃO EM FI - CAIXA ECONOMICA FEDERAL |  | R$ 76.332,42 |  |
+| Outros bens e direitos | APLICAÇÃO EM RENDA FIXA (CDB) BANCO DO BRADESCO |  | R$ 540.657,33 |  |
+| Outros bens e direitos | BB CDB DI |  | R$ 10.133,65 |  |
+| Outros bens e direitos | FUNDO DE INVESTIMENTO BB MM JUROS E MOEDAS |  | R$ 966.832,00 |  |
+| Outros bens e direitos | PREVIDENCIA PRIVADA CAIXA ECONOMICA |  | R$ 75.502,82 |  |
+| Outros bens e direitos | SALDO EM CONTA CORRENTE BB |  | R$ 9.608,20 |  |
+| Outros bens e direitos | XP INVESTIMENTOS CCTVM SA |  | R$ 170.282,82 |  |
+| Terreno | LOTE DE TERRA UBRANO NO 29 LOTE/TERRAS ISTO NA QD 4 NO CONDOMINIO RESIDENCIAL SANT PAUL DE VENCE ADQUIRIDO EM 02/01/2020 |  | R$ 185.000,00 |  |
+| Terreno | LOTE DE TERRAS URBANO NO LOTE/TERRAS 28, QD N 4 COND, RESIDENCIAL SANT PAUL DE VENCE AREA 681,06M2, SITUADO EM PORTO VELHO. DEVIDAMENTE CADASTRADO NA PMPV SOB NO 01.19.071.1705.08, RESGISTRO NA COMARC |  | R$ 185.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Carro ¿ Amarok V6 Extra AC4, ano 2019/2020 |  | R$ 180.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Carro ¿ Toyota Hillux , ano 2018/2019 |  | R$ 180.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | CHEV/TRAILBLAZER LTZ D4A AUTOMOVEL ANO 2019 MOD 2019 TIPO MST/UTILITARIO/JIPE, DIESEL, PRETA PLACA QTD4130. ADIQUIRIDO EM 30/12/2020 |  | R$ 165.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 70 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Educação**: attended 16 of 48 sitting(s), 2026-03-18 to 2026-09-01.
+- **Plenary**: present at 72 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Educação**: attended 17 of 50 sitting(s), 2026-03-18 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 17 of 40 sitting(s) as a substitute (Suplente), 2026-03-03 to 2026-09-01.
 - **Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25)**: attended 0 of 1 sitting(s), 2026-02-24 to 2026-02-24.
 - **Subcomissão Especial para debater e acompanhar a tramitação do Projeto de Lei nº 657, de 2025, que altera que altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial**: attended 1 of 1 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-08-12.

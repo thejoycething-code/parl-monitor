@@ -28,7 +28,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (45): “Sim” 23, “Não” 22.
 By area (every vote): abortion: “Sim” 7, “Não” 6; conversion practices: “Não” 1; sex-based rights: “Não” 4; parental rights and education: “Não” 1; free speech and civil liberties: “Não” 4, “Sim” 3; religious freedom: “Sim” 7, “Não” 4; marriage and family: “Não” 1; prostitution and trafficking: “Não” 1; gambling and betting: “Sim” 5, “Não” 4; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 41 vote(s): followed 34, differed 3, free vote 4.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 8, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,21 +57,37 @@ The latest 20:
 
 25 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (25)
+## Committees and groups (33)
 
 - **Committees:** **Comissão de Defesa dos Direitos da Mulher (Titular, since 23 April 2026)** (on our ground: the women's rights committee, where abortion bills are read); **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família (Suplente, since 19 February 2026)** (on our ground: the Câmara's family committee (CPASF)); Comissão de Constituição e Justiça e de Cidadania (Suplente, since 9 February 2026); Comissão de Defesa do Consumidor (Suplente, since 4 February 2026); Comissão de Saúde (Suplente, since 23 April 2026); Comissão Especial sobre Direito Digital (Titular, since 26 November 2024); Comissão Especial sobre Maioridade Penal (PEC 032/15) (Titular, since 11 August 2026); Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19) (Titular, since 29 April 2026).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
 - **Other bodies:** SECRETARIA DA MULHER (Titular, since 4 May 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (7)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | Apto situado em Florianópolis/SC |  | R$ 600.000,00 |  |
+| Apartamento | Apto situado no Campeche, Florianópolis/SC |  | R$ 450.000,00 |  |
+| Caderneta de poupança | Saldo Poupança Ouro Banco do Brasil S/A |  | R$ 45.000,00 |  |
+| Dinheiro em espécie - moeda nacional | Moeda em espécie |  | R$ 85.000,00 |  |
+| Terreno | Terreno situado na cidade de Morro da Fumaça/SC |  | R$ 800.000,00 |  |
+| Terreno | Terreno situado na cidade do Morro da Funmaça/SC |  | R$ 500.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Veículo automotor Honda Fit EX CVT, ano/modelo 2014/2015, cor prata. |  | R$ 45.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 28 of 43 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-09-01.
 - **Comissão de Defesa do Consumidor**: attended 1 of 25 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-09-02.
-- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 2 of 23 sitting(s) as a substitute (Suplente), 2026-02-25 to 2026-10-14.
-- **Comissão de Saúde**: attended 1 of 22 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-08-12.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 2 of 24 sitting(s) as a substitute (Suplente), 2026-02-25 to 2026-10-28.
+- **Comissão de Saúde**: attended 1 of 24 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-10-28.
 - **Comissão de Defesa dos Direitos da Mulher**: attended 14 of 20 sitting(s), 2026-04-29 to 2026-08-12.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 12 of 15 sitting(s), 2026-04-29 to 2026-05-27.
 - **Grupo de Trabalho sobre Crimes Praticados em Razão de Misoginia**: attended 7 sitting(s) (not a member), 2026-05-05 to 2026-06-16.

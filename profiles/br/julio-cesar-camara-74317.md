@@ -19,14 +19,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PSD (first 25 October 2016, last 14 October 2026).
 
-## Votes on our ground (83)
+## Votes on our ground (87)
 
-Recorded positions (83): “Sim” 53, “Não” 30.
-By area (every vote): abortion: “Sim” 13, “Não” 4; sex-based rights: “Sim” 1; parental rights and education: “Não” 10, “Sim” 8; free speech and civil liberties: “Sim” 4; religious freedom: “Sim” 16, “Não” 4; marriage and family: “Sim” 9, “Não” 4; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 6, “Sim” 6; drug decriminalisation: “Não” 2.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 52 vote(s): followed 51, free vote 1.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (87): “Sim” 55, “Não” 32.
+By area (every vote): abortion: “Sim” 13, “Não” 4; sex-based rights: “Sim” 1; parental rights and education: “Não” 10, “Sim” 8; free speech and civil liberties: “Sim” 4; religious freedom: “Sim” 18, “Não” 6; marriage and family: “Sim” 9, “Não” 4; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 6, “Sim” 6; drug decriminalisation: “Não” 2.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 55 vote(s): followed 54, free vote 1.
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -53,21 +53,53 @@ The latest 20:
 | 28 May 2025 | Sim | PSD (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 3.224, de 2024, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Não | PSD (at the vote) | [Rejeitado o Requerimento. Sim: 64; Não: 197; Abstenção: 1; Total: 262.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consci…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-63 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+67 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (22)
+## Committees and groups (37)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Suplente, since 3 February 2026); Comissão de Finanças e Tributação (Titular, since 18 March 2026); Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19) (Suplente, since 5 November 2025).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Apoio aos Consórcios Públicos (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar para o Fomento da Qualificação, Inclusão e Subsistência das Mulheres na Construção Civil (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 - **Other bodies:** CENTRO DE ESTUDOS E DEBATES ESTRATÉGICOS (Titular, since 28 May 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (23)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Ações (inclusive as provenientes de linha telefônica) | 12.000 ACOES ORDINARIAS DA AGROLUPE AGROP.GUADALUPE SA CF. RCA DE 31.03.89. |  | R$ 297,25 |  |
+| Ações (inclusive as provenientes de linha telefônica) | 140.000 ACOES ORDINARIAS INTEGRALIZADAS DA AGROLUPEAGROP. GUADALUPE SA,RCA DE 31.03.89. |  | R$ 269.202,20 |  |
+| Ações (inclusive as provenientes de linha telefônica) | 2.380.000 ACOES ORDINARIAS DA EMPRESA AGROLUPEAGROPECUARIA GUADALUPE S A CF.RCA DE 30.03.87 |  | R$ 155,76 |  |
+| Ações (inclusive as provenientes de linha telefônica) | 220.805.256 ACOES ORDINARIAS INTEGRALIZADAS DAAROLUPE AGROP. GUADALUPE SA CF RCA DE 30.06.92 |  | R$ 194.720,26 |  |
+| Ações (inclusive as provenientes de linha telefônica) | 3.000.000 ACOES ORDINARIAS INTEGRALIZADAS DA AGROLUPE AGROP. GUADALUPE SA. |  | R$ 116,56 |  |
+| Ações (inclusive as provenientes de linha telefônica) | 339.000 ACOES ORDINARIAS INTEGRALIZADAS DA AGROLUPEAGROP. GUADALUPE SA,CF.RCA DE 31.07.90. |  | R$ 95.716,50 |  |
+| Ações (inclusive as provenientes de linha telefônica) | 60.000 ACOES ORDINARIAS DA AGROLUPE AGROP.GUADALUPE SA CF. RCA DE 30.06.89. |  | R$ 89.524,04 |  |
+| Ações (inclusive as provenientes de linha telefônica) | 61.084.000 ACOES ORDINARIAS INTEGRALIZADAS DAAGROLUPE AGROP. GUADALUPE SA CF.RCA DE 31.07.90 |  | R$ 544.972,56 |  |
+| Ações (inclusive as provenientes de linha telefônica) | 928.283 ACOES ORDINARIAS DA AGROLUPE AGROP.GUADALUPE SA. |  | R$ 173,63 |  |
+| Ações (inclusive as provenientes de linha telefônica) | UMA ACAO DO IATE CLUB DE TERESINA, ADQUIRIDA EM 1991 |  | R$ 1.598,50 |  |
+| Depósito bancário em conta corrente no país | CTA 268.759-3 AG. 4884-4 BCO DO BRASIL SA |  | R$ 3.181,14 |  |
+| Depósito bancário em conta corrente no país | CTA 37289-7 AG.3178-X BCO DO BRASIL SA |  | R$ 24.278,51 |  |
+| Dinheiro em espécie - moeda nacional | DINHEIRO EM ESPECIE |  | R$ 85.000,00 |  |
+| Quotas ou quinhões de capital | 48.000 QUOTAS DE CAPITAL DA EMPRESA TROPICAL FRUTOSCANAA LTDA |  | R$ 48.000,00 |  |
+| Quotas ou quinhões de capital | 794.250 QUOTAS ADQUIRIDAS DO FISET NO LEILAO DA BOLSADE VALORES DO EXTREMO SUL EM 05.08.92. |  | R$ 5.060,74 |  |
+| Quotas ou quinhões de capital | PARTICIPACAO NO CAPITAL DA FIRMA AGROLUPE FLORESTALLTDA |  | R$ 133,80 |  |
+| Terreno | UM TERRENO RURAL DENOMINADO CANAA COM 50HAADQUIRIDO DE VICENTE DE PAULA S. RIBEIRO. |  | R$ 3.849,66 |  |
+| Terreno | UMA GLEBA BOM JESUS C/198 HA EM UNIAO PI ADQUIRIDA EM 1985. |  | R$ 8.202,72 |  |
+| Terreno | UMA PROPRIEDADE CANAA C/95,5 HA, ADQUIRIDA DEDIVERSOS COMO SEGUE: GLEBA COM 40HA DE 28.06.79,GLEBACOM 18HA DE 11.04.83,GLEBA COM 12,5HA DE 30.08.76,GLEBACOM 25 HA DE 21.12.79 TODOS EM TERESINA. |  | R$ 181.450,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | ADQUIRIDO DA EMPRESA IMOBILIARIA CONSTRUTORACANAA LTDA EPP UM VEICULO UTILITARIO GM/CHEVROLET1200 ANO 1990. |  | R$ 40.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | AQUISICAO DE UMA VEICULO MERCEDES BENZ/710 ANO 2001DA IMOBILIARIA CONSTRUTORA CANAA LTDA EPP (CNPJ)01.399.568/0001-90. |  | R$ 30.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | UM TRICICLO USADO DE MARCA KASINSKI/MOTOKAR FURGAOANO 2003, ADQUIRIDO DA EMPRESA PRIMO ROSSI CNPJ:60.957.438/0001-94 CONF. NOTA FISCAL 199776 |  | R$ 4.500,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | UM TRICICLO USADO DE MARCA KASINSKI/MOTOKAR FURGAOANO 2003, ADQUIRIDO DA EMPRESA PRIMO ROSSICNPJ:60.957.438/0001-94 CONF.NOTA FISCAL 199776. |  | R$ 4.500,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 70 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 72 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 10 of 54 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-09-02.
-- **Comissão de Finanças e Tributação**: attended 14 of 27 sitting(s), 2026-03-19 to 2026-10-14.
+- **Comissão de Finanças e Tributação**: attended 15 of 28 sitting(s), 2026-03-19 to 2026-10-28.
 - **Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19)**: attended 2 of 6 sitting(s) as a substitute (Suplente), 2026-03-03 to 2026-07-02.
 - **Subcomissão Especial Direito de Propriedade (CAPADR/SUBPROP)**: attended 1 sitting(s) (not a member), 2026-04-08 to 2026-04-08.
 

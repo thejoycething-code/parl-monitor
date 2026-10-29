@@ -55,19 +55,36 @@ The latest 20:
 
 2 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (8)
+## Committees and groups (10)
 
 - **Committees:** Comissão da Amazônia e dos Povos Originários e Tradicionais (Suplente, since 12 May 2026); Comissão de Ciência, Tecnologia e Inovação (Titular, since 3 February 2026); Comissão de Defesa dos Direitos das Pessoas com Deficiência (Presidente, since 4 February 2026); Comissão de Defesa dos Direitos das Pessoas com Deficiência (Titular, since 3 February 2026); Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde (Titular, since 6 August 2025).
-- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (8)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aplicação de renda fixa (cdb, rdb e outros) | Aplicação |  | R$ 6.000,00 |  |
+| Crédito decorrente de empréstimo | Empre´stimo |  | R$ 18.629,15 |  |
+| Outros bens imóveis | Gleba de terra |  | R$ 1.425.000,00 |  |
+| Outros créditos e poupança vinculados | Conta |  | R$ 6.896,10 |  |
+| Outros créditos e poupança vinculados | Poupança |  | R$ 10,32 |  |
+| Terreno | Gleba de terra |  | R$ 120.000,00 |  |
+| Terreno | Lote |  | R$ 30.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Carro |  | R$ 134.696,70 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 73 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 21 of 25 sitting(s), 2026-02-04 to 2026-09-01.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 10 of 15 sitting(s), 2026-02-03 to 2026-08-12.
-- **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 4 of 12 sitting(s) as a substitute (Suplente), 2026-05-12 to 2026-09-01.
+- **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 4 of 13 sitting(s) as a substitute (Suplente), 2026-05-12 to 2026-10-27.
 - **Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde**: attended 1 of 2 sitting(s), 2026-02-25 to 2026-09-02.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 1 sitting(s) (not a member), 2026-05-27 to 2026-05-27.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 1 sitting(s) (not a member), 2026-07-01 to 2026-07-01.

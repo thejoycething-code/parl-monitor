@@ -4,6 +4,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** PP; latest seen in the member list
 - **Constituency or region:** PR
+- **Status:** not on the source's current list
 - **Source id:** `camara-204399`
 
 ## Length of service
@@ -16,15 +17,15 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 9 October 2019, last 25 February 2021).
+- Recorded at votes in the store: PP (first 12 February 2019, last 25 February 2021).
 
-## Votes on our ground (19)
+## Votes on our ground (22)
 
-Recorded positions (19): “Não” 12, “Sim” 7.
-By area (every vote): sex-based rights: “Não” 1; religious freedom: “Não” 1; marriage and family: “Não” 11, “Sim” 7.
+Recorded positions (22): “Não” 13, “Sim” 9.
+By area (every vote): sex-based rights: “Não” 1; religious freedom: “Não” 2, “Sim” 2; marriage and family: “Não” 11, “Sim” 7.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 19 vote(s): followed 17, differed 1, free vote 1.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -47,6 +48,9 @@ Every vote:
 | 3 Dec 2020 | Sim | PP (at the vote) | [Mantido o texto. Sim: 291; não: 111; total: 402.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENTA: Institui o Progra…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Sim | marriage and family, tier 2 |
 | 3 Dec 2020 | Não | PP (at the vote) | [Rejeitada a Emenda de Comissão nº 137. Sim: 115; não: 242; abstenção: 1; total: 358.; on: MPV 996/2020: Institui o Programa Casa Verde e Am…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
 | 3 Dec 2020 | Sim | PP (at the vote) | [Mantido o texto. Sim: 224; não: 93; total: 317.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENTA: Institui o Program…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
+| 8 May 2019 | Sim | PP (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei Complementar nº 55, de 2019, adotado pelo Relator da Comissão de Finanças e Tributação. Sim: 382;…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · bill's areas | religious freedom, tier 2 |
+
+2 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

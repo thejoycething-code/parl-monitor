@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 9 October 2019, last 7 April 2026); PSD (first 8 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PSDB (first 12 February 2019, last 7 April 2026); PSD (first 8 April 2026, last 14 October 2026).
 
-## Votes on our ground (114)
+## Votes on our ground (119)
 
-Recorded positions (114): “Sim” 64, “Não” 50.
-By area (every vote): abortion: “Sim” 13, “Não” 10; sex-based rights: “Sim” 3, “Não” 2; parental rights and education: “Sim” 7, “Não” 6; free speech and civil liberties: “Sim” 6, “Não” 2; religious freedom: “Sim” 20, “Não” 5; marriage and family: “Não” 14, “Sim” 10; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Não” 1; gambling and betting: “Não” 10, “Sim” 9; drug decriminalisation: “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 61 vote(s): followed 57, differed 4.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (119): “Sim” 66, “Não” 53.
+By area (every vote): abortion: “Sim” 13, “Não” 10; sex-based rights: “Sim” 3, “Não” 2; parental rights and education: “Sim” 7, “Não” 6; free speech and civil liberties: “Sim” 6, “Não” 2; religious freedom: “Sim” 22, “Não” 8; marriage and family: “Não” 14, “Sim” 10; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Não” 1; gambling and betting: “Não” 10, “Sim” 9; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 65 vote(s): followed 61, differed 4.
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 10, against us 0 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,18 +55,43 @@ The latest 20:
 | 5 Nov 2025 | Não | PSDB (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 4 Nov 2025 | Não | PSDB (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
 
-94 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+99 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (34)
+## Committees and groups (61)
 
 - **Committees:** Comissão de Constituição e Justiça e de Cidadania (Titular, since 17 April 2026); Comissão de Relações Exteriores e de Defesa Nacional (Suplente, since 3 February 2026); Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19) (Titular, since 28 April 2026); Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19) (Suplente, since 3 November 2025); Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais (Titular, since 7 February 2024); Comissão Externa sobre Danos Causados pelas Enchentes no Rio Grande do Sul (Titular, since 28 November 2023).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Coordenador); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Apoio aos Consórcios Públicos (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Coordenador); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar para o Fomento da Qualificação, Inclusão e Subsistência das Mulheres na Construção Civil (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (16)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | APARTAMENTO 201 E BOX 06, 07, 08 E 09. |  | R$ 2.201.742,68 |  |
+| Outros bens e direitos | BB COB DI PARCERIA APLICAÇÃO BANCO DO BRASIL |  | R$ 10.500,00 |  |
+| Outros bens e direitos | BCO DO BRASIL CONTA CORRENTE EM 31/12/2021 |  | R$ 18.836,07 |  |
+| Outros bens e direitos | BCO DO BRASIL POUPANÇA EM 31/12/2021 |  | R$ 13,15 |  |
+| Outros bens e direitos | COBBLER SERV EM IMPORTAÇÃO E EXPORTAÇÃO LTDA EM 31/12/2021 |  | R$ 10.500,00 |  |
+| Outros bens e direitos | CONSUMO AMERICANO FIC BANCO SAFRA |  | R$ 35.000,00 |  |
+| Outros bens e direitos | CONTA CORRENTE XP INVESTIMENTOS |  | R$ 17.444,47 |  |
+| Outros bens e direitos | DEBENTURES INCENTIVADOS BANCO SAFRA |  | R$ 49.837,23 |  |
+| Outros bens e direitos | LETRA DE CRÉDITO AGROPECUARIO BANCO SAFRA |  | R$ 52.000,00 |  |
+| Outros bens e direitos | MAN ACE CAPITAL BANCO SAFRA |  | R$ 40.000,00 |  |
+| Outros bens e direitos | MAN GIANT ZARATHUSTRA FIC BANCO SAFRA |  | R$ 40.000,00 |  |
+| Outros bens e direitos | MANAGER IBIUNA HEDG BANCO SAFRA |  | R$ 40.000,00 |  |
+| Outros bens e direitos | VALOR A RECEBER EMPRÉSTIMO PARA MF CONSULTORIA E INTERMEDIAÇÃO FINANCEIRA SA |  | R$ 120.000,00 |  |
+| Outros bens imóveis | 50% DE UMA FRAÇÃO IDEAL DE 29,09% DE GLEBA DE TERRA EM SANTO ANTONIO DA PATRULHA |  | R$ 135.250,00 |  |
+| Outros bens imóveis | 8,333% DO PRÉDIO DE ALVENARIA LOCALIZADO EM TAQUARI, RECEBIDO DE HERANÇA DE FRITHOLDO E 16% DOS 50% DO IMOVEL RECEBIDO DE HERANÇA DE VERA |  | R$ 166.448,28 |  |
+| Outros bens imóveis | MÓVEIS PARA APARTAMENTO ADQUIRIDOS DE MMEGA INDUSTRIA DE MOVEIS LTDA |  | R$ 122.118,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 71 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 73 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 25 of 28 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-08-12.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 23 of 26 sitting(s), 2026-04-22 to 2026-09-01.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 9 of 15 sitting(s), 2026-04-29 to 2026-05-27.

@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PR (first 25 October 2016, last 21 May 2019); PL (first 22 May 2019, last 14 October 2026).
 
-## Votes on our ground (116)
+## Votes on our ground (121)
 
-Recorded positions (116): “Sim” 61, “Não” 55.
-By area (every vote): abortion: “Sim” 14, “Não” 12; sex-based rights: “Não” 1; parental rights and education: “Não” 14, “Sim” 7; free speech and civil liberties: “Não” 3, “Sim” 3; religious freedom: “Sim” 19, “Não” 8; marriage and family: “Não” 13, “Sim” 8; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 12, “Não” 5; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 110 vote(s): followed 95, differed 4, free vote 11.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (121): “Sim” 64, “Não” 57.
+By area (every vote): abortion: “Sim” 14, “Não” 12; sex-based rights: “Não” 1; parental rights and education: “Não” 14, “Sim” 8; free speech and civil liberties: “Não” 3, “Sim” 3; religious freedom: “Sim” 21, “Não” 10; marriage and family: “Não” 13, “Sim” 8; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 12, “Não” 5; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 114 vote(s): followed 99, differed 4, free vote 11.
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 11, against us 1 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,23 +55,39 @@ The latest 20:
 | 12 Aug 2025 | Sim | PL (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 | 28 May 2025 | Não | PL (at the vote) | [Suprimido o texto. Sim: 152; Não: 220; Abstenção: 1; Total: 373.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-96 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+101 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (22)
+## Committees and groups (30)
 
 - **Committees:** Comissão de Defesa dos Direitos da Pessoa Idosa (Titular, since 10 February 2026); Comissão de Defesa dos Direitos das Pessoas com Deficiência (Suplente, since 3 February 2026); Comissão de Minas e Energia (Suplente, since 4 February 2026); Comissão de Saúde (Suplente, since 3 February 2026); Comissão de Viação e Transportes (Suplente, since 4 February 2026).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (7)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Outros bens imóveis | BARRACÃO EM LIMEIRA/SP |  | R$ 225.000,00 |  |
+| Outros créditos e poupança vinculados | LCI Caixa Economica Federal |  | R$ 205.078,65 |  |
+| Outros créditos e poupança vinculados | LETRA HIPOTECÁRIA-CAIXA ECONOMICA FEDERAL |  | R$ 196.000,00 |  |
+| Prédio residencial | PRÉDIO RESIDENCIAL EM LIMEIRA/SP |  | R$ 120.000,00 |  |
+| Terreno | TERRENO EM LIMEIRA |  | R$ 280.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | FIAT YORK 1999 |  | R$ 11.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | HYUNDAI HILUX 2007 |  | R$ 50.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Viação e Transportes**: attended 6 of 43 sitting(s) as a substitute (Suplente), 2026-02-25 to 2026-09-02.
-- **Comissão de Saúde**: attended 4 of 41 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-08-12.
-- **Comissão de Minas e Energia**: attended 7 of 29 sitting(s) as a substitute (Suplente), 2026-02-11 to 2026-07-15.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Viação e Transportes**: attended 6 of 44 sitting(s) as a substitute (Suplente), 2026-02-25 to 2026-10-28.
+- **Comissão de Saúde**: attended 4 of 43 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
+- **Comissão de Minas e Energia**: attended 7 of 30 sitting(s) as a substitute (Suplente), 2026-02-11 to 2026-10-28.
 - **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 4 of 25 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-09-01.
-- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 17 of 19 sitting(s), 2026-02-10 to 2026-08-12.
+- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 18 of 20 sitting(s), 2026-02-10 to 2026-10-28.
 - **Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração**: attended 1 sitting(s) (not a member), 2026-05-26 to 2026-05-26.
 - **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 1 sitting(s) (not a member), 2026-05-20 to 2026-05-20.
 

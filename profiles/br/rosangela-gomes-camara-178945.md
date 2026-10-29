@@ -20,14 +20,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: REPUBLICANOS (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PRB (first 25 October 2016, last 14 August 2019); REPUBLICANOS (first 20 August 2019, last 14 October 2026).
 
-## Votes on our ground (58)
+## Votes on our ground (64)
 
-Recorded positions (58): “Sim” 30, “Não” 23, “Artigo 17” 5.
-By area (every vote): abortion: “Não” 8, “Sim” 6; sex-based rights: “Não” 1; parental rights and education: “Sim” 4, “Artigo 17” 2, “Não” 2; free speech and civil liberties: “Não” 1; religious freedom: “Sim” 14, “Não” 8, “Artigo 17” 3; marriage and family: “Sim” 1; gambling and betting: “Não” 5, “Sim” 5.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 1 vote(s): followed 1.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0.
+Recorded positions (64): “Sim” 33, “Não” 26, “Artigo 17” 5.
+By area (every vote): abortion: “Não” 8, “Sim” 6; sex-based rights: “Não” 1; parental rights and education: “Sim” 5, “Artigo 17” 2, “Não” 2; free speech and civil liberties: “Não” 1; religious freedom: “Sim” 16, “Não” 11, “Artigo 17” 3; marriage and family: “Sim” 1; gambling and betting: “Não” 5, “Sim” 5.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 7 vote(s): followed 7.
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 8, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -45,8 +45,8 @@ The latest 20:
 | 5 Nov 2025 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Não | REPUBLICANOS (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 4 Nov 2025 | Sim | REPUBLICANOS (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
-| 19 May 2022 | Não | REPUBLICANOS (at the vote) | [Rejeitada a Emenda de Plenário n° 4. Sim: 54; não: 271; total: 325.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
-| 19 May 2022 | Sim | REPUBLICANOS (at the vote) | [Mantido o texto. Sim: 227; não: 105; total: 332.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · their vote meant: to keep the challenged part of PL 1338/2022 (Home education (educação domiciliar)) as drafted (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
+| 19 May 2022 | Não | REPUBLICANOS (at the vote) | [Rejeitada a Emenda de Plenário n° 4. Sim: 54; não: 271; total: 325.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 19 May 2022 | Sim | REPUBLICANOS (at the vote) | [Mantido o texto. Sim: 227; não: 105; total: 332.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to keep the challenged part of PL 1338/2022 (Home education (educação domiciliar)) as drafted (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 19 May 2022 | Não | REPUBLICANOS (at the vote) | [Rejeitada a Emenda de Plenário n° 11. Sim: 42; não: 231; abstenção: 2; total: 275.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Le…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 18 May 2022 | Sim | REPUBLICANOS (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 3.179, de 2012, adotada pela Relatora da Comissão Especial, ressalvados os de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · their vote meant: to adopt the amendment or part put to the vote (“Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 3.179…”) on PL 1338/2022 (Home education (educação domiciliar)) (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 18 May 2022 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento. Sim: 290; não: 144; abstenção: 1; total: 435.; on: PL 2401/2019: Dispõe sobre o exercício do direito à educação do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2198615) · bill's areas | parental rights and education, tier 2 |
@@ -54,7 +54,7 @@ The latest 20:
 | 24 Feb 2022 | Não | REPUBLICANOS (at the vote) | [Mantido o texto. Sim: 327; não: 48; abstenção: 6; total: 377.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 | 24 Feb 2022 | Não | REPUBLICANOS (at the vote) | [Rejeitada a Emenda de Plenário nº 11. Sim: 166; não: 240; abstenção: 6; total: 412.; on: PL 2234/2022: Revoga os dispositivos legais que me…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 
-38 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+44 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (5)
 
@@ -63,11 +63,24 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (4)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Caderneta de poupança | POUPANÇA |  | R$ 323,12 |  |
+| Casa | RUA MAURO DE ALMEIDA FLORES S/N CENTRO NOVA IGUAÇU |  | R$ 57.931,38 |  |
+| Depósito bancário em conta corrente no país | CAIXA ECONOMICA FEDERAL CC 001 27248-2 AG 3024-4 |  | R$ 50,09 |  |
+| Vgbl - vida gerador de benefício livre | BRASILPREV |  | R$ 3.684,32 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 54 of 54 sitting(s), 2026-03-25 to 2026-10-15.
-- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 4 of 16 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-10-14.
-- **Comissão de Saúde**: attended 1 of 9 sitting(s) as a substitute (Suplente), 2026-06-10 to 2026-08-12.
+- **Plenary**: present at 56 of 56 sitting(s), 2026-03-25 to 2026-10-28.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 4 of 17 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-10-28.
+- **Comissão de Saúde**: attended 1 of 11 sitting(s) as a substitute (Suplente), 2026-06-10 to 2026-10-28.
 - **Comissão Mista de Orçamento**: attended 3 of 8 sitting(s), 2026-06-16 to 2026-08-18.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

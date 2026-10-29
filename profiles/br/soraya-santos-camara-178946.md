@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PMDB (first 25 October 2016, last 28 February 2018); PR (first 10 April 2018, last 26 March 2019); PL (first 17 June 2019, last 14 October 2026).
 
 ## Votes on our ground (78)
 
 Recorded positions (78): “Sim” 44, “Não” 34.
 By area (every vote): abortion: “Sim” 10, “Não” 4; sex-based rights: “Sim” 1; parental rights and education: “Não” 12, “Sim” 4; free speech and civil liberties: “Sim” 5, “Não” 1; religious freedom: “Sim” 14, “Não” 7; marriage and family: “Sim” 5, “Não” 4; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 6, “Não” 4; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 73 vote(s): followed 67, free vote 6.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 8, against us 1 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,19 +57,31 @@ The latest 20:
 
 58 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (22)
+## Committees and groups (29)
 
 - **Committees:** Comissão de Constituição e Justiça e de Cidadania (Suplente, since 22 April 2026); Comissão de Defesa dos Direitos das Pessoas com Deficiência (Titular, since 3 February 2026); Comissão de Educação (Titular, since 27 May 2026); Comissão de Trabalho (Suplente, since 11 February 2026); Comissão Especial sobre Inteligência Artificial (PL 2338/23) (Suplente, since 29 April 2025); Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19) (Suplente, since 29 April 2026); Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21) (Suplente, since 20 May 2026); Comissão Especial sobre o Plano Nacional de Educação 2024-2034 (PL 2614/24) (Titular, since 28 April 2025); Comissão Especial sobre Violência Obstétrica e Morte Materna (Presidente, since 29 March 2023); Comissão Especial sobre Violência Obstétrica e Morte Materna (Titular, since 7 February 2024); Subcomissão Especial para debater e acompanhar a tramitação do Projeto de Lei nº 657, de 2025, que altera que altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial (Relator, since 23 July 2026); Subcomissão Especial sobre o Setor de Estética (CTRAB/SUBESTET) (Relator, since 4 March 2026); Subcomissão Especial sobre o Setor de Estética (CTRAB/SUBESTET) (Titular, since 6 March 2026).
-- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro).
+- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar para o Fomento da Qualificação, Inclusão e Subsistência das Mulheres na Construção Civil (Membro).
 - **Other bodies:** SECRETARIA DA MULHER (Titular, since 4 May 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (3)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Caderneta de poupança | POUPANÇA OURO NO BANCO DO BRASIL S.A. |  | R$ 103.732,89 |  |
+| Consórcio não contemplado | BB CONSÓRCIO DE AUTOMÓVEIS EM 100 PARCELAS INICIADAS |  | R$ 15.193,09 |  |
+| Depósito bancário em conta corrente no país | CONTA ESTILO NO BANCO DO BRASIL S.A. |  | R$ 572,84 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 67 of 70 sitting(s), 2026-02-10 to 2026-10-15.
+- **Plenary**: present at 69 of 72 sitting(s), 2026-02-10 to 2026-10-28.
+- **Comissão de Educação**: attended 9 of 35 sitting(s), 2026-05-27 to 2026-10-28.
 - **Comissão de Trabalho**: attended 11 of 34 sitting(s) as a substitute (Suplente), 2026-02-11 to 2026-09-01.
-- **Comissão de Educação**: attended 8 of 33 sitting(s), 2026-05-27 to 2026-09-01.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 21 of 26 sitting(s) as a substitute (Suplente), 2026-04-22 to 2026-09-01.
 - **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 20 of 25 sitting(s), 2026-02-04 to 2026-09-01.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 2 of 15 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-05-27.

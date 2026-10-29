@@ -47,12 +47,12 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 10 of 11 sitting(s), 2026-08-11 to 2026-10-15.
-- **Comissão de Educação**: attended 0 of 7 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-09-01.
-- **Comissão de Finanças e Tributação**: attended 0 of 4 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-10-14.
-- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 0 of 2 sitting(s) as a substitute (Suplente), 2026-09-02 to 2026-10-14.
+- **Plenary**: present at 12 of 13 sitting(s), 2026-08-11 to 2026-10-28.
+- **Comissão de Educação**: attended 0 of 9 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-10-28.
+- **Comissão de Finanças e Tributação**: attended 0 of 5 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-10-28.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 0 of 3 sitting(s) as a substitute (Suplente), 2026-09-02 to 2026-10-28.
+- **Comissão de Saúde**: attended 0 of 3 sitting(s), 2026-08-12 to 2026-10-28.
 - **Comissão de Defesa dos Direitos da Mulher**: attended 0 of 1 sitting(s), 2026-08-12 to 2026-08-12.
-- **Comissão de Saúde**: attended 0 of 1 sitting(s), 2026-08-12 to 2026-08-12.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

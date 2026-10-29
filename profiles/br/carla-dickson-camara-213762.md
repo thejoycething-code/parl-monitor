@@ -15,9 +15,11 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
-- abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
+- abortion (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), last week; thin (only 1 evidence item on record)).
+- drug decriminalisation (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), last week; thin (only 1 evidence item on record)).
 - religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/br-5ca-*.csv).
+- sex-based rights (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), last week; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/br-5ca-*.csv): 3 of these 4 rest on speech readings.
 
 ## Party history
 
@@ -28,7 +30,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (110): “Sim” 57, “Não” 53.
 By area (every vote): abortion: “Não” 13, “Sim” 13; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 10, “Sim” 10; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 19, “Não” 11; marriage and family: “Não” 11, “Sim” 9; gambling and betting: “Não” 6, “Sim” 5; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 76 vote(s): followed 66, differed 8, free vote 2.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 13, against us 0 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,29 +59,42 @@ The latest 20:
 
 90 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (15)
+## Committees and groups (17)
 
 - **Committees:** **Comissão de Defesa dos Direitos da Mulher (Titular, since 10 March 2026)** (on our ground: the women's rights committee, where abortion bills are read); Comissão de Relações Exteriores e de Defesa Nacional (Suplente, since 3 February 2026); Comissão de Saúde (Titular, since 2 September 2026); Comissão de Turismo (2º Vice-Presidente, since 4 March 2026); Comissão de Turismo (Titular, since 25 February 2026); Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20) (Suplente, since 28 October 2025); Comissão Especial sobre o Plano Nacional de Educação 2024-2034 (PL 2614/24) (Suplente, since 22 October 2025); Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração (Suplente, since 28 October 2025); Comissão Externa sobre Prevenção e Enfrentamento da Violência Sexual Infantojuvenil (Titular, since 11 May 2026).
-- **Cross-party groups:** Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
 - **Other bodies:** Grupo de Trabalho para analisar a questão do tráfico internacional de seres humanos e seus desdobramentos. (Coordenador, since 29 April 2026); PROCURADORIA DA MULHER (1º Procurador Adjunto, since 21 May 2025); SECRETARIA DA MULHER (Titular, since 1 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (4)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Depósito bancário em conta corrente no país | SALDO EM CONTAS CORRENTES |  | R$ 26.826,82 |  |
+| Quotas ou quinhões de capital | COTAS DE CAPITAL SOCIAL DA EMPRESA - INSTITUTO DA VISAO DO RN LTDA |  | R$ 5.000,00 |  |
+| Terreno | 50% de LOTE NO CONDOMÍNIO JARDIM DAS AGUAS CONDOMINIO CLUBE, BONFIM, NISIA FLORESTA/RN |  | R$ 107.121,03 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | FIAT DOBLO 2010/2021 |  | R$ 30.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 71 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Turismo**: attended 22 of 29 sitting(s), 2026-02-25 to 2026-08-12.
+- **Plenary**: present at 73 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Turismo**: attended 23 of 30 sitting(s), 2026-02-25 to 2026-10-28.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 28 of 28 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-08-12.
 - **Comissão de Defesa dos Direitos da Mulher**: attended 18 of 26 sitting(s), 2026-03-11 to 2026-08-12.
 - **Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20)**: attended 11 of 13 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-08-11.
 - **Comissão Externa sobre Prevenção e Enfrentamento da Violência Sexual Infantojuvenil**: attended 6 of 6 sitting(s), 2026-05-12 to 2026-10-21.
 - **Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração**: attended 3 of 5 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-05-26.
 - **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 2 sitting(s) (not a member), 2026-09-02 to 2026-10-14.
+- **Comissão de Saúde**: attended 2 of 2 sitting(s), 2026-10-27 to 2026-10-28.
 - **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 1 sitting(s) (not a member), 2026-05-20 to 2026-05-20.
 - **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 1 sitting(s) (not a member), 2026-06-16 to 2026-06-16.
 - **Comissão de Educação**: attended 1 sitting(s) (not a member), 2026-07-08 to 2026-07-08.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 1 sitting(s) (not a member), 2026-02-03 to 2026-02-03.
-- 1 more body(ies) in the store.
+- 2 more body(ies) in the store.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -46,6 +46,28 @@ Every vote:
 | 4 Dec 2019 | Sim | PSD (at the vote) | [Permite a prorrogação, por até 15 anos, das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais vinculados ao ICMS e de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · their vote meant: to extend a deadline (on the text “Altera a Lei Complementar 160 de 07 de agosto de 2017 permitindo que convênios…”) (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 19 Apr 2017 | Sim | PSD (at the vote) | [Votação que torna inelegível agente público denunciado por envolvimento com prostituição infantil.; on: SF PLS 209/2008: Altera a Lei nº 64…](https://www25.senado.leg.br/web/atividade/materias/-/materia/85326) | prostitution and trafficking, tier 1 |
 
+## Declared interests (13)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | ¿ 50% DO AP. 401 DO EDIFICIO MANSAO LEV SMARCEVSCKI , A RUA WALDEMAR FALCAO, HORTO FLORESTAL |  | R$ 436.747,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | APLICAÇÃO BANCO DO BRADESCO |  | R$ 737.820,05 |  |
+| Casa | CASA CONSTRUIDA NO LOTE 18, RUA DO ANGU, ETAPA DAS PISCINAS, CONDOMINIO ALDEIA DOS COQUEIROS, MATA DE SAO JOAO-BA |  | R$ 328.000,00 |  |
+| Depósito bancário em conta corrente no país | BANCO DO BRASIL |  | R$ 11.420,74 |  |
+| Depósito bancário em conta corrente no país | CONTA BANCO BRADESCO |  | R$ 1,00 |  |
+| Depósito bancário em conta corrente no país | CONTA BANCO DO BRASIL |  | R$ 2.899,81 |  |
+| Linha telefônica | LINHA TELEFONICA |  | R$ 3.314,74 |  |
+| Outras aplicações e investimentos | - APLICACAO FINANCEIRA BANCO DO BRASIL, AGENCIA 5687-1 |  | R$ 6,74 |  |
+| Outros bens imóveis | AREA DE TERRA COM 576,72 HA, DENOMINADA FAZENDA AMPARO, NO MUNICIPIO DE RUY BARBOSA - BA. VENDIDOS 291.8 HA A JOELY LIMA NASCIMENTO, |  | R$ 50.309,00 |  |
+| Outros bens imóveis | FAZENDA LAGOA BONITA II, AREA DE 64,51 HA, MUNICIPIO DE LAJEDINHO-BA. |  | R$ 130.000,00 |  |
+| Outros bens imóveis | Fazenda Lagoa Bonita, DENOMINADAS LAGOA GRANDE, ARACAS I, ARACAS II, LAGOA GRANDE II, MEL E TRES TANQUES, MUNICIPIO DE LAJEDINHOBA. COM AREA TOTAL DE 2.164,45 HA, |  | R$ 494.680,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | TRATOR AGRICOLA MF , MARCA MASSEY FERGUSON, ANO 2015/2015, |  | R$ 100.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEICULO RAV 4 AWD SX HYBRID ANO 2019/2020 |  | R$ 181.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Notes
 
 - Party: The party the vote record names at each vote. Beside each Câmara position, the orientation the party (or its federation) gave for that vote, as the Câmara publishes it (orientação de bancada): the only whip line any of these parliaments publishes.

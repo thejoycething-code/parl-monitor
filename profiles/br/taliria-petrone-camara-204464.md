@@ -20,14 +20,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSOL (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PSOL (first 12 February 2019, last 14 October 2026).
 
-## Votes on our ground (87)
+## Votes on our ground (91)
 
-Recorded positions (87): “Sim” 51, “Não” 36.
-By area (every vote): abortion: “Sim” 16, “Não” 9; conversion practices: “Sim” 2; sex-based rights: “Sim” 5; parental rights and education: “Sim” 4, “Não” 3; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Não” 14, “Sim” 10; marriage and family: “Não” 6, “Sim” 5; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Não” 1, “Sim” 1; gambling and betting: “Sim” 9, “Não” 3; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 79 vote(s): followed 78, free vote 1.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 0, against us 6 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (91): “Sim” 51, “Não” 37, “Obstrução” 3.
+By area (every vote): abortion: “Sim” 16, “Não” 9; conversion practices: “Sim” 2; sex-based rights: “Sim” 5; parental rights and education: “Sim” 4, “Não” 3; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Não” 15, “Sim” 10, “Obstrução” 3; marriage and family: “Não” 6, “Sim” 5; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Não” 1, “Sim” 1; gambling and betting: “Sim” 9, “Não” 3; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 83 vote(s): followed 82, free vote 1.
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 0, against us 7 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,30 +54,41 @@ The latest 20:
 | 27 Oct 2025 | Sim | PSOL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas · party line (Fdr PSOL-REDE): Sim | abortion, tier 2 |
 | 8 Oct 2025 | Não | PSOL (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas · party line (Fdr PSOL-REDE): Não | gambling and betting, tier 2 |
 
-67 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+71 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (33)
+## Committees and groups (47)
 
 - **Committees:** **Comissão de Defesa dos Direitos da Mulher (Suplente, since 14 May 2026)** (on our ground: the women's rights committee, where abortion bills are read); **Comissão de Direitos Humanos, Minorias e Igualdade Racial (Titular, since 28 April 2026)** (on our ground: the human rights committee); Comissão de Constituição e Justiça e de Cidadania (Suplente, since 12 August 2026); Comissão de Desenvolvimento Urbano (Suplente, since 4 February 2026); Comissão de Educação (Suplente, since 28 April 2026); Comissão de Legislação Participativa (Suplente, since 4 February 2026); Comissão de Segurança Pública e Combate ao Crime Organizado (Suplente, since 1 September 2026); Comissão Especial da Lei de Incentivo ao Esporte (PLP 234/24) (Titular, since 20 May 2025); Comissão Especial sobre a 1ª Infância Direitos Garantias Constitucionais (PEC 034/24) (Suplente, since 2 October 2025); Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25) (Suplente, since 8 September 2025); Comissão Especial sobre Maioridade Penal (PEC 032/15) (Titular, since 12 August 2026); Comissão Especial sobre o Fundo Nacional da Igualdade Racial (PEC 027/24) (Titular, since 10 September 2025); Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25) (Titular, since 10 December 2025); Comissão Especial sobre Violência Obstétrica e Morte Materna (Titular, since 28 March 2023).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista em Apoio aos Consórcios Públicos (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (3º Vice-Coordenador, since 22 December 2025); Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023); COORDENADORIA DOS DIREITOS DA MULHER (2º Coordenador Adjunto, since 21 May 2025); Grupo de Trabalho para Consolidação da Legislação Brasileira (Titular, since 30 April 2025); SECRETARIA DA MULHER (Titular, since 4 May 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (2)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Depósito bancário em conta corrente no país | CEF |  | R$ 2.424,41 |  |
+| Depósito bancário em conta corrente no país | Itaú |  | R$ 17.073,95 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 66 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Educação**: attended 2 of 43 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-09-01.
-- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 12 of 34 sitting(s), 2026-04-28 to 2026-09-02.
-- **Comissão de Desenvolvimento Urbano**: attended 6 of 25 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-14.
+- **Plenary**: present at 68 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Educação**: attended 2 of 45 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-10-28.
+- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 12 of 35 sitting(s), 2026-04-28 to 2026-10-28.
+- **Comissão de Desenvolvimento Urbano**: attended 6 of 26 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
 - **Comissão de Legislação Participativa**: attended 8 of 21 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-09-02.
 - **Comissão de Defesa dos Direitos da Mulher**: attended 1 of 15 sitting(s) as a substitute (Suplente), 2026-05-20 to 2026-08-12.
 - **Grupo de Trabalho sobre Crimes Praticados em Razão de Misoginia**: attended 5 sitting(s) (not a member), 2026-05-05 to 2026-06-16.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 0 of 3 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-09-01.
 - **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 1 of 2 sitting(s), 2026-08-12 to 2026-09-01.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 0 of 2 sitting(s) as a substitute (Suplente), 2026-09-01 to 2026-10-27.
 - **Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25)**: attended 0 of 1 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-03-04.
 - **Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25)**: attended 1 of 1 sitting(s), 2026-02-24 to 2026-02-24.
-- **Comissão Especial sobre a 1ª Infância Direitos Garantias Constitucionais (PEC 034/24)**: attended 1 of 1 sitting(s) as a substitute (Suplente), 2026-06-17 to 2026-06-17.
 - 3 more body(ies) in the store.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

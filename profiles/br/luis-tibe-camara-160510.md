@@ -19,13 +19,14 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: AVANTE (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PTdoB (first 25 October 2016, last 20 September 2017); AVANTE (first 26 September 2017, last 14 October 2026).
 
-## Votes on our ground (56)
+## Votes on our ground (58)
 
-Recorded positions (56): “Sim” 32, “Não” 24.
-By area (every vote): abortion: “Sim” 6, “Não” 2; sex-based rights: “Sim” 2; parental rights and education: “Não” 9, “Sim” 7; free speech and civil liberties: “Sim” 3; religious freedom: “Sim” 7, “Não” 4; marriage and family: “Sim” 4, “Não” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 7, “Sim” 3; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 25 vote(s): followed 23, free vote 2.
+Recorded positions (58): “Sim” 33, “Não” 25.
+By area (every vote): abortion: “Sim” 6, “Não” 2; sex-based rights: “Sim” 2; parental rights and education: “Não” 9, “Sim” 7; free speech and civil liberties: “Sim” 3; religious freedom: “Sim” 8, “Não” 5; marriage and family: “Sim” 4, “Não” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 7, “Sim” 3; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 27 vote(s): followed 25, free vote 2.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -49,21 +50,47 @@ The latest 20:
 | 13 Sep 2023 | Não | AVANTE (at the vote) | [Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de ag…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
 | 13 Sep 2023 | Não | AVANTE (at the vote) | [Rejeitada a Emenda de Plenário nº 26. Sim: 82; não: 342; abstenção: 8; total: 432.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-3…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 | 8 Aug 2023 | Sim | AVANTE (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 287; não: 95; abstenção: 1; total: 383.; on: PL 1246/2021: Dispõe sobre a cria…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2277019) · bill's areas | sex-based rights, tier 2 |
-| 19 May 2022 | Não | AVANTE (at the vote) | [Rejeitada a Emenda de Plenário n° 5. Sim: 99; não: 229; total: 328.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
+| 19 May 2022 | Não | AVANTE (at the vote) | [Rejeitada a Emenda de Plenário n° 5. Sim: 99; não: 229; total: 328.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 19 May 2022 | Não | AVANTE (at the vote) | [Rejeitada a Emenda de Plenário n° 12. Sim: 96; não: 197; total: 293.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 
-36 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+38 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (14)
 
 - **Committees:** Comissão de Fiscalização Financeira e Controle (Titular, since 11 August 2026).
-- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (17)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aeronave | SOCIEDADE EM AERONAVE R-44 |  | R$ 100.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | APLICAÇÕES DE RENDA FIXA JUNTO AO BRB BANDO DE BRASILIA S/A |  | R$ 297.169,90 |  |
+| Caderneta de poupança | SALDO EM CONTA POUPANÇA BANCO ITAÚ UNIBANCO SA |  | R$ 271,06 |  |
+| Casa | CASA ADQUIRIDA DE MANOEL MARIO DE SOUZA BARROS CPF: 345.263.586-49 EM 18/04/2011, FINANCIADA PELO BANCO BRB |  | R$ 1.122.617,07 |  |
+| Casa | CASA RECEBIDA COMO DOAÇÃO EM 1978 |  | R$ 487.545,00 |  |
+| Crédito decorrente de empréstimo | VALORES DE MUTUO PARA TELECENTER |  | R$ 93.500,00 |  |
+| Depósito bancário em conta corrente no país | CONTA ESTILO |  | R$ 9.857,25 |  |
+| Depósito bancário em conta corrente no país | SALDOS EM CARTÕES PRE-PAGOS BANCO DO BRASIL SA (DOLAR) |  | R$ 70,00 |  |
+| Dinheiro em espécie - moeda nacional | VALOR EM ESPÉCIE |  | R$ 30.000,00 |  |
+| Outros bens imóveis | 50% IMÓVEL RECEBIDO A TITULO DE INVENTARIO DE TIBELINDO SOARES RESENDE CPF: 048.573.306-44 |  | R$ 498.273,50 |  |
+| Outros bens imóveis | 50% IMÓVEL RECEBIDO A TÍTULO DE INVENTÁRIO DE TIBELINDO SOARES RESENDE CPF: 048.573.306-44 |  | R$ 203.621,20 |  |
+| Outros bens imóveis | 50% IMÓVEL RECEBIDO A TITULO DE INVENTARIO DE TIBELINDO SOARES RESENDE CPF: 048573.306-44 |  | R$ 127.070,80 |  |
+| Quotas ou quinhões de capital | 18.000 QUOTAS DE CAPITAL DA EMPRESA ROKR COMERCIO DE PRODS ELETRONICOS LTDA |  | R$ 18.000,00 |  |
+| Quotas ou quinhões de capital | 6.000 QUOTAS DE CAPITAL SOCIAL DA EMPRESA REPRESENTAÇÕES TELECENTER LTDA |  | R$ 6.000,00 |  |
+| Quotas ou quinhões de capital | 80.000 QUOTAS NO VALOR NOMINAL DE R$ 1,00 (UM REAL) DE CAPITAL SOCIAL NA EMPRESA TSR EMPREENDIMENTOS LTDA. VALOR TOTAL JÁ INTEGRALIZADO R$ 61.000,00 |  | R$ 61.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | 50% DE VEÍCULO RECEBIDO A TÍTULO DE INVENTÁRIO DE TIBELINDO SOARES RESENDE CPF: 048.573.306-44 |  | R$ 2.115,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | 50% DE VEÍCULO RECEBIDO A TÍTULO DE INVENTÁRIO DE TIBELINDO SOARES RESENTE CPF: 048.573.306-44 |  | R$ 24.608,50 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 23 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 24 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Fiscalização Financeira e Controle**: attended 0 of 3 sitting(s), 2026-08-12 to 2026-09-02.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

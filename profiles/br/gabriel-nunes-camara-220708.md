@@ -55,19 +55,36 @@ The latest 20:
 
 22 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (14)
+## Committees and groups (17)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Suplente, since 5 May 2026); Comissão de Defesa dos Direitos das Pessoas com Deficiência (Suplente, since 3 February 2026); Comissão de Minas e Energia (Suplente, since 3 February 2026); Comissão de Viação e Transportes (Suplente, since 3 February 2026); Comissão Especial sobre o Sistema Portuário Brasileiro (PL 0733/25) (Suplente, since 6 August 2025); Comissão Externa sobre a situação dos municípios que perderam recursos do FPM (Relator-Geral, since 5 September 2023); Comissão Externa sobre a situação dos municípios que perderam recursos do FPM (Titular, since 31 August 2023).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (8)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | APARTAMENTO n° DE PORTA 01 - CONDOMINIO RESIDENCIAL PORTOSEGURO - |  | R$ 110.000,00 |  |
+| Depósito bancário em conta corrente no país | Banco: 001 Agencia: 2971 Conta: 127255-1 |  | R$ 6.125,23 |  |
+| Outras aplicações e investimentos | CREDITO PARA FUTURO AUMENTO CAPITAL NA FIRMA CENTRAL DECOMUNICACAO VISUAL LTDA |  | R$ 243.300,00 |  |
+| Quotas ou quinhões de capital | QUOTAS DE CAPITAL DA FIRMA CENTRAL DE COMUNICACAO LTDA |  | R$ 170.000,00 |  |
+| Quotas ou quinhões de capital | QUOTAS DE CAPITAL DA FIRMA IGUATEMI AUTO PECAS LTD - |  | R$ 20.000,00 |  |
+| Quotas ou quinhões de capital | QUOTAS DE CAPITAL DA FIRMA NUNES PATRIMONIAL LTDA |  | R$ 885.261,00 |  |
+| Quotas ou quinhões de capital | QUOTAS DE CAPITAL NA FIRMA NUNES COMERCIAL DE PNEUS LTDA |  | R$ 10.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | RANGER LIMITED 4X4-PLACA PLS4A46 - |  | R$ 160.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 72 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Viação e Transportes**: attended 15 of 44 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-09-02.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Viação e Transportes**: attended 16 of 45 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-10-28.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 3 of 34 sitting(s) as a substitute (Suplente), 2026-05-06 to 2026-09-02.
-- **Comissão de Minas e Energia**: attended 14 of 30 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-07-15.
+- **Comissão de Minas e Energia**: attended 15 of 31 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-10-28.
 - **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 4 of 25 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-09-01.
 - **Comissão de Desenvolvimento Urbano**: attended 1 sitting(s) (not a member), 2026-03-03 to 2026-03-03.
 - **Comissão de Finanças e Tributação**: attended 1 sitting(s) (not a member), 2026-06-17 to 2026-06-17.

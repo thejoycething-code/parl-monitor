@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PP (first 25 October 2016, last 14 October 2026).
 
-## Votes on our ground (74)
+## Votes on our ground (76)
 
-Recorded positions (74): “Sim” 40, “Não” 34.
-By area (every vote): abortion: “Não” 8, “Sim” 8; parental rights and education: “Não” 4, “Sim” 3; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 19, “Não” 8; marriage and family: “Não” 9, “Sim” 7; gambling and betting: “Não” 3, “Sim” 3; drug decriminalisation: “Não” 1, “Sim” 1.
+Recorded positions (76): “Sim” 41, “Não” 35.
+By area (every vote): abortion: “Não” 8, “Sim” 8; parental rights and education: “Não” 4, “Sim” 3; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 20, “Não” 9; marriage and family: “Não” 9, “Sim” 7; gambling and betting: “Não” 3, “Sim” 3; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 52 vote(s): followed 52.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 9, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,7 +55,7 @@ The latest 20:
 | 8 Oct 2025 | Sim | PP (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 | 12 Aug 2025 | Sim | PP (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 
-54 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+56 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 
@@ -64,11 +64,28 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (8)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Caderneta de poupança | Saldo Cardeneta de Poupaça |  | R$ 10.849,85 |  |
+| Caderneta de poupança | Saldo Poupança Caixa Economica Federal |  | R$ 9.622,21 |  |
+| Construção | Em construção uma casa situada no Loteamento Portal do Sol, Lote Urbano. |  | R$ 208.327,24 |  |
+| Depósito bancário em conta corrente no país | Saldo Conta Corrente Bradesco Brasil S/A |  | R$ 1,00 |  |
+| Depósito bancário em conta corrente no país | Saldo Conta Corrente Caixa Economica |  | R$ 29.736,61 |  |
+| Depósito bancário em conta corrente no país | Saldo em 31.12.2021 Bradesco Brasil S/A |  | R$ 18.989,39 |  |
+| Outros fundos | Fundo de Investimento Saldo em 31/12/2021 |  | R$ 17.645,14 |  |
+| Terreno | Aquisição de um lote Urbano sob no 01, quadra 03, situado nesta Cidade, Loteamento Portal do Sol. |  | R$ 52.313,58 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 0 of 54 sitting(s), 2026-02-04 to 2026-09-02.
-- **Comissão de Minas e Energia**: attended 0 of 30 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-07-15.
+- **Comissão de Minas e Energia**: attended 0 of 31 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-10-28.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

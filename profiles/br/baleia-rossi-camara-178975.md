@@ -20,14 +20,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PMDB (first 25 October 2016, last 16 May 2018); MDB (first 22 May 2018, last 14 October 2026).
 
-## Votes on our ground (71)
+## Votes on our ground (73)
 
-Recorded positions (71): “Sim” 41, “Não” 30.
-By area (every vote): abortion: “Sim” 10, “Não” 7; sex-based rights: “Sim” 1; parental rights and education: “Não” 4, “Sim” 4; free speech and civil liberties: “Sim” 3; religious freedom: “Sim” 17, “Não” 5; marriage and family: “Não” 10, “Sim” 6; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 3, “Sim” 1; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 44 vote(s): followed 38, differed 3, free vote 3.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (73): “Sim” 43, “Não” 30.
+By area (every vote): abortion: “Sim” 10, “Não” 7; sex-based rights: “Sim” 1; parental rights and education: “Sim” 5, “Não” 4; free speech and civil liberties: “Sim” 3; religious freedom: “Sim” 18, “Não” 5; marriage and family: “Não” 10, “Sim” 6; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 3, “Sim” 1; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 45 vote(s): followed 39, differed 3, free vote 3.
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 9, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,18 +54,37 @@ The latest 20:
 | 26 Nov 2024 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 357; Não: 56; Abstenção: 1; Total: 414.; on: PL 3821/2024: Altera o Decreto-Le…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2461213) · bill's areas | free speech and civil liberties, prostitution and trafficking, tier 2 |
 | 26 Nov 2024 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 355; Não: 35; Total: 390.; on: PL 3224/2024: Institui a Campanha Nacional de U…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-51 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+53 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (6)
+## Committees and groups (8)
 
 - **Committees:** Comissão de Relações Exteriores e de Defesa Nacional (Titular, since 3 February 2026).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (10)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aplicação de renda fixa (cdb, rdb e outros) | Aplicação LCI CEF |  | R$ 82.597,05 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | Banco do Brasil |  | R$ 497,62 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | Caixa Economica Federal |  | R$ 50.000,00 |  |
+| Casa | 20% Casa Juquey - SP |  | R$ 15.645,68 |  |
+| Casa | Casa Ribeirão Preto |  | R$ 541.450,00 |  |
+| Depósito bancário em conta corrente no país | Banco do Brasil |  | R$ 671,42 |  |
+| Depósito bancário em conta corrente no país | Poupança CEF |  | R$ 4,47 |  |
+| Quotas ou quinhões de capital | ICE Imoveis e participações Ltda |  | R$ 505.500,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Kia Sorento ano 2018 |  | R$ 152.936,02 |  |
+| Vgbl - vida gerador de benefício livre | VGBL Elisa Cunha Rossi |  | R$ 68.108,51 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 68 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 70 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 5 of 28 sitting(s), 2026-02-03 to 2026-08-12.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

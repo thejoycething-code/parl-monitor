@@ -21,7 +21,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: UNIÃO (first 14 March 2023, last 25 March 2026); PL (first 7 April 2026, last 14 October 2026).
+- Recorded at votes in the store: DEM (first 26 April 2017, last 11 December 2018); UNIÃO (first 14 March 2023, last 25 March 2026); PL (first 7 April 2026, last 14 October 2026).
 
 ## Votes on our ground (35)
 
@@ -57,23 +57,41 @@ The latest 20:
 
 15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (29)
+## Committees and groups (38)
 
 - **Committees:** Comissão de Desenvolvimento Econômico (Titular, since 5 May 2026); Comissão de Educação (Suplente, since 23 April 2026); Comissão de Finanças e Tributação (Suplente, since 23 April 2026); Comissão de Minas e Energia (Titular, since 9 June 2026); Comissão de Segurança Pública e Combate ao Crime Organizado (Suplente, since 9 June 2026); Comissão Especial da Lei de Incentivo ao Esporte (PLP 234/24) (Titular, since 8 May 2025); Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25) (Relator, since 9 September 2025); Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25) (Titular, since 3 September 2025); Comissão Especial sobre Maioridade Penal (PEC 032/15) (Relator, since 13 August 2026); Comissão Especial sobre Maioridade Penal (PEC 032/15) (Titular, since 11 August 2026); Comissão Especial sobre o Plano Nacional de Educação 2024-2034 (PL 2614/24) (Suplente, since 25 April 2025).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 - **Other bodies:** Bancada do Partido União Brasil (Titular, since 16 December 2024); Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (9)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Ações (inclusive as provenientes de linha telefônica) | participação com 90% no capital social da mfe consultoria Ltda. |  | R$ 18.000,00 |  |
+| Ações (inclusive as provenientes de linha telefônica) | participação no capital da empresa mendonça bezerra participações s/a |  | R$ 105.500,00 |  |
+| Apartamento | apartamento no edificio modular mobile. |  | R$ 1.208.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | saldo de aplicações banco do bradesco |  | R$ 252.665,00 |  |
+| Crédito decorrente de empréstimo | credito de emprestimo a vale do cumbe participações Ltda. |  | R$ 121.936,55 |  |
+| Depósito bancário em conta corrente no país | saldo banco do bradesco |  | R$ 14.222,96 |  |
+| Depósito bancário em conta corrente no país | saldo banco do brasil |  | R$ 1.596,63 |  |
+| Outros bens imóveis | 1/6 da fazenda ingá no municipio de são bento da una / PE |  | R$ 100.000,00 |  |
+| Quotas ou quinhões de capital | quotas do capital social da vale do cumbe participações Ltda. |  | R$ 701.272,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 72 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Educação**: attended 11 of 43 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-09-01.
-- **Comissão de Finanças e Tributação**: attended 4 of 21 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-10-14.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Educação**: attended 11 of 45 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-10-28.
+- **Comissão de Finanças e Tributação**: attended 4 of 22 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 20 sitting(s) (not a member), 2026-02-10 to 2026-07-08.
-- **Comissão de Desenvolvimento Econômico**: attended 7 of 16 sitting(s), 2026-05-06 to 2026-10-14.
-- **Comissão de Minas e Energia**: attended 0 of 7 sitting(s), 2026-06-09 to 2026-07-15.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 2 of 5 sitting(s) as a substitute (Suplente), 2026-06-09 to 2026-09-01.
+- **Comissão de Desenvolvimento Econômico**: attended 7 of 18 sitting(s), 2026-05-06 to 2026-10-28.
+- **Comissão de Minas e Energia**: attended 0 of 8 sitting(s), 2026-06-09 to 2026-10-28.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 2 of 6 sitting(s) as a substitute (Suplente), 2026-06-09 to 2026-10-27.
 - **Comissão de Fiscalização Financeira e Controle**: attended 3 sitting(s) (not a member), 2026-03-25 to 2026-06-17.
 - **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 2 of 2 sitting(s), 2026-08-12 to 2026-09-01.
 - **Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25)**: attended 0 of 1 sitting(s), 2026-03-04 to 2026-03-04.

@@ -57,18 +57,29 @@ The latest 20:
 
 21 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (10)
+## Committees and groups (15)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Titular, since 3 February 2026); Comissão de Minas e Energia (Suplente, since 3 February 2026); Comissão Externa sobre o Colapso do Solo em Bairros de Maceió-AL (Titular, since 31 March 2023); Conselho de Ética e Decoro Parlamentar (Titular, since 19 March 2026); Subcomissão Especial Direito de Propriedade (CAPADR/SUBPROP) (Titular, since 24 March 2026).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (2)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Dinheiro em espécie - moeda nacional | Valor em cofre residencial |  | R$ 39.500,00 |  |
+| Prédio residencial | 1/3 de Prédio Residencial |  | R$ 43.333,34 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 72 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 16 of 54 sitting(s), 2026-02-04 to 2026-09-02.
-- **Comissão de Minas e Energia**: attended 22 of 30 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-07-15.
+- **Comissão de Minas e Energia**: attended 23 of 31 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-10-28.
 - **Conselho de Ética e Decoro Parlamentar**: attended 8 of 9 sitting(s), 2026-04-07 to 2026-08-11.
 - **Comissão Mista de Orçamento**: attended 4 sitting(s) (not a member), 2026-06-16 to 2026-08-11.
 - **Comissão de Defesa do Consumidor**: attended 1 sitting(s) (not a member), 2026-06-30 to 2026-06-30.

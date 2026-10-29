@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PSD (first 25 October 2016, last 14 October 2026).
 
-## Votes on our ground (81)
+## Votes on our ground (85)
 
-Recorded positions (81): “Sim” 41, “Não” 39, “Abstenção” 1.
-By area (every vote): abortion: “Sim” 11, “Não” 6; sex-based rights: “Sim” 1; parental rights and education: “Não” 5, “Sim” 3; free speech and civil liberties: “Não” 3; religious freedom: “Sim” 13, “Não” 8; marriage and family: “Não” 11, “Sim” 7; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 7, “Não” 6, “Abstenção” 1; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 50 vote(s): followed 42, differed 7, free vote 1.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (85): “Sim” 44, “Não” 40, “Abstenção” 1.
+By area (every vote): abortion: “Sim” 11, “Não” 6; sex-based rights: “Sim” 1; parental rights and education: “Não” 5, “Sim” 4; free speech and civil liberties: “Não” 3; religious freedom: “Sim” 15, “Não” 9; marriage and family: “Não” 11, “Sim” 7; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 7, “Não” 6, “Abstenção” 1; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 52 vote(s): followed 44, differed 7, free vote 1.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 8, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,18 +56,39 @@ The latest 20:
 | 28 May 2025 | Não | PSD (at the vote) | [Suprimido o texto. Sim: 152; Não: 220; Abstenção: 1; Total: 373.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Não | PSD (at the vote) | [Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-61 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+65 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (12)
+## Committees and groups (18)
 
 - **Committees:** Comissão de Meio Ambiente e Desenvolvimento Sustentável (Suplente, since 3 March 2026); Comissão de Relações Exteriores e de Defesa Nacional (Titular, since 3 February 2026); Comissão Especial da Imunidade Tributária (PEC005/23) (Titular, since 7 February 2024).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (12)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aplicação de renda fixa (cdb, rdb e outros) | BANCO DO BRASIL |  | R$ 12.166,80 |  |
+| Depósito bancário em conta corrente no país | BANCO DO BRASIL |  | R$ 12.166,80 |  |
+| Dinheiro em espécie - moeda nacional | DINHEIRO EM ESPÉCIE |  | R$ 5.000,00 |  |
+| Outras aplicações e investimentos | CRÉDITO A PESSOA FÍSICA |  | R$ 94.125,55 |  |
+| Outras aplicações e investimentos | EMPRESTIMO A RAFAEL DE CASTRO MELO ALEXANDRE |  | R$ 280.000,00 |  |
+| Outras aplicações e investimentos | EMPRESTIMO A RECEBER DA EMPRESA SLAVO |  | R$ 70.803,30 |  |
+| Outros bens imóveis | 1/6 IMÓVEL DE 116.931.23 HA FAZENDA MARGARIDA |  | R$ 50.000,00 |  |
+| Outros bens imóveis | DOIS QUARTOS DE HOTEL EM CONGONHAS |  | R$ 360.000,00 |  |
+| Quotas ou quinhões de capital | 50% PARTICIPAÇÃO NA EMPRESA STAVO |  | R$ 1.752.400,00 |  |
+| Terreno | LOTE COM BENFEITORIAS |  | R$ 451.546,42 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | CAMINHONETE CHEVROLET C14 |  | R$ 20.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | TOYOTA |  | R$ 150.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 60 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 61 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 8 of 28 sitting(s), 2026-02-03 to 2026-08-12.
 - **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 5 of 22 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-08-12.
 

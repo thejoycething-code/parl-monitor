@@ -55,18 +55,30 @@ The latest 20:
 
 16 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (13)
 
 - **Committees:** Comissão de Educação (1º Vice-Presidente, since 18 March 2026); Comissão de Educação (Titular, since 10 March 2026); Comissão de Saúde (Suplente, since 22 April 2026); Comissão Especial sobre o Plano Nacional de Educação 2024-2034 (PL 2614/24) (Titular, since 25 April 2025); Comissão Externa sobre o Colapso do Solo em Bairros de Maceió-AL (Titular, since 31 March 2023); Subcomissão Especial para debater e acompanhar a tramitação do Projeto de Lei nº 657, de 2025, que altera que altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial (Suplente, since 24 July 2026).
-- **Cross-party groups:** Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro).
+- **Cross-party groups:** Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (3)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | RUA JOSE OLIVEIRA COELHO - VILA ANDRADE DIST. SANTO AMARO -SP/SP |  | R$ 300.000,00 |  |
+| Depósito bancário em conta corrente no país | SALDO EM CONTA CORRENTE NO BANCO DO BRASIL |  | R$ 536,68 |  |
+| Quotas ou quinhões de capital | PARTICIPAÇÃO SOCIETARIA NA EMPRESA DN PUBLICIDADE E MARKETING LTDA |  | R$ 10.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 68 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Educação**: attended 7 of 48 sitting(s), 2026-03-18 to 2026-09-01.
-- **Comissão de Saúde**: attended 6 of 22 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-08-12.
+- **Plenary**: present at 70 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Educação**: attended 7 of 50 sitting(s), 2026-03-18 to 2026-10-28.
+- **Comissão de Saúde**: attended 6 of 24 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-10-28.
 - **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 3 sitting(s) (not a member), 2026-03-04 to 2026-05-28.
 - **Subcomissão Especial para debater e acompanhar a tramitação do Projeto de Lei nº 657, de 2025, que altera que altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial**: attended 0 of 1 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-08-12.
 

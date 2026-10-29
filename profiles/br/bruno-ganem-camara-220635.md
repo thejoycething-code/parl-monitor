@@ -56,17 +56,40 @@ The latest 20:
 
 20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (12)
+## Committees and groups (20)
 
 - **Committees:** **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família (Presidente, since 4 February 2026)** (on our ground: the Câmara's family committee (CPASF)); Comissão de Meio Ambiente e Desenvolvimento Sustentável (Titular, since 3 March 2026); Comissão Especial sobre o Plano Nacional de Educação 2024-2034 (PL 2614/24) (Suplente, since 25 April 2025).
-- **Cross-party groups:** **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (14)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aplicação de renda fixa (cdb, rdb e outros) | ITAU RENDA FIXA |  | R$ 5.147,22 |  |
+| Caderneta de poupança | POUPANÇA ITAU |  | R$ 15.176,70 |  |
+| Depósito bancário em conta corrente no país | AGORA INVESTIMENTOS |  | R$ 3.844,74 |  |
+| Depósito bancário em conta corrente no país | CONTA CORRENTE BANCO BRADESCO |  | R$ 3.211,44 |  |
+| Depósito bancário em conta corrente no país | CONTA CORRENTE ITAU |  | R$ 5.603,30 |  |
+| Fundos: ações, mútuos de privatização, invest. empresas emergentes, invest.participação e invest. índice mercado | 25% DE AÇÕES EM CARTEIRA LIVRE - BANCO BRADESCO |  | R$ 32.188,30 |  |
+| Fundos: ações, mútuos de privatização, invest. empresas emergentes, invest.participação e invest. índice mercado | AÇÕES NO AGORA INVESTIMENTOS |  | R$ 7.111,04 |  |
+| Fundos: ações, mútuos de privatização, invest. empresas emergentes, invest.participação e invest. índice mercado | ITAU FUNDO DE AÇÕES |  | R$ 16.684,04 |  |
+| Quotas ou quinhões de capital | 25% CAPITAL DA RC INFORMATICA LTDA |  | R$ 247,50 |  |
+| Quotas ou quinhões de capital | 25% CAPITAL RGC SERVICO DE APOIO ADM LTDA |  | R$ 250,00 |  |
+| Terra nua | 01 TERRENO SMART CITY INDAIA |  | R$ 121.605,52 |  |
+| Terreno | 01 LOTE DE TERRA NA CIDADE DE INDAIATUBA |  | R$ 31.298,60 |  |
+| Terreno | 01 TERRENO SMART CITY INDAIA |  | R$ 122.472,37 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | 01 AUTOMOVEL HYUNDAI HB 20 ANO 2014 |  | R$ 35.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 24 of 25 sitting(s), 2026-02-04 to 2026-10-14.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 25 of 26 sitting(s), 2026-02-04 to 2026-10-28.
 - **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 18 of 22 sitting(s), 2026-03-04 to 2026-08-12.
 - **Comissão de Trabalho**: attended 6 sitting(s) (not a member), 2026-04-29 to 2026-07-02.
 - **Comissão de Desenvolvimento Econômico**: attended 1 sitting(s) (not a member), 2026-05-13 to 2026-05-13.

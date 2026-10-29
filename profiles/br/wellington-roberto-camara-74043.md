@@ -19,14 +19,14 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 15 October 2019, last 25 March 2026); PSD (first 22 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PR (first 25 October 2016, last 8 May 2019); PL (first 28 May 2019, last 25 March 2026); PSD (first 22 April 2026, last 14 October 2026).
 
-## Votes on our ground (59)
+## Votes on our ground (60)
 
-Recorded positions (59): “Sim” 39, “Não” 20.
-By area (every vote): abortion: “Sim” 9, “Não” 5; sex-based rights: “Sim” 1; parental rights and education: “Não” 4, “Sim” 4; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 13, “Não” 5; marriage and family: “Sim” 4; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 8, “Não” 4; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 44 vote(s): followed 35, differed 4, free vote 5.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (60): “Sim” 39, “Não” 21.
+By area (every vote): abortion: “Sim” 9, “Não” 5; sex-based rights: “Sim” 1; parental rights and education: “Não” 4, “Sim” 4; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 13, “Não” 6; marriage and family: “Sim” 4; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 8, “Não” 4; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 45 vote(s): followed 36, differed 4, free vote 5.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 8, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -53,22 +53,69 @@ The latest 20:
 | 8 Oct 2025 | Sim | PL (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 | 12 Aug 2025 | Sim | PL (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 
-39 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+40 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (19)
+## Committees and groups (32)
 
 - **Committees:** Comissão de Finanças e Tributação (Suplente, since 18 March 2026); Comissão de Fiscalização Financeira e Controle (Titular, since 24 February 2026); Comissão de Integração Nacional e Desenvolvimento Regional (Suplente, since 24 March 2026); Comissão Especial sobre o Sistema Portuário Brasileiro (PL 0733/25) (Titular, since 8 October 2025).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (38)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | UM APARTAMENTO EM JOÃO PESSOA - PB |  | R$ 51.881,39 |  |
+| Apartamento | UM APARTAMENTO NO EDF. SÃO CAETANO, PERNAMBUCO - PE |  | R$ 20.819,17 |  |
+| Apartamento | UM APARTAMENTO NO EMPREENDIMENTO AMPLIFY |  | R$ 617.556,36 |  |
+| Apartamento | UM APARTAMENTO NO EMPREENDIMENTO VILA MAGNA |  | R$ 589.272,63 |  |
+| Apartamento | UM APARTAMENTO NO RECIFE FLAT SERVICE, PERNAMBUCO - PE |  | R$ 83.276,73 |  |
+| Caderneta de poupança | SALDO EM POUPANÇA NA CEF |  | R$ 5.973,94 |  |
+| Caderneta de poupança | SALDO EM POUPANÇA OURO NO BANCO DO BRASIL |  | R$ 551,54 |  |
+| Crédito decorrente de empréstimo | SALDO CREDOR DE EMPRÉSTIMO |  | R$ 300.000,00 |  |
+| Depósito bancário em conta corrente no país | SALDO EM CONTA CORRENTE NA CEF |  | R$ 115,65 |  |
+| Depósito bancário em conta corrente no país | SALDO EM CONTA CORRENTE NO BANCO DO RBASIL |  | R$ 47.570,15 |  |
+| Outras aplicações e investimentos | SALDO DO FUNDO DE INVESTIMENTO NA CEF |  | R$ 69.956,92 |  |
+| Outros bens imóveis | SÍTIO EM BAIANOPOLIS - BA |  | R$ 41.638,37 |  |
+| Prédio comercial | 25% DO ARMAZEM NA RUA MANOEL VILAR, CAMPINA GANDE - PB |  | R$ 13.879,45 |  |
+| Prédio comercial | 25% DO PRÉDIO COMERCIAL NA RUA QUINTINO BOCAIUVA, CAMPINA GRANDE - PB |  | R$ 13.878,47 |  |
+| Prédio comercial | 25% DO PRÉDIO NA RUA JOÃO SUASSUNA, 841, CAMPINA GRANDE - PB |  | R$ 20.819,17 |  |
+| Quotas ou quinhões de capital | QUOTA DE CAPITAL DE RICCOL-ROBERTO IND. CERÂMICA, COM. E CONSTRUÇÕES LTDA |  | R$ 20.000,00 |  |
+| Quotas ou quinhões de capital | QUOTAS DE CAPITALDA AUTO COMERCIAL HOLANDA LTDA |  | R$ 1.176.000,00 |  |
+| Sala ou conjunto | 25% DE 02 SALAS 112 E 113 NO EDF. JOSÉ ROMERO, CAMPINA GRANDE - PB |  | R$ 2.775,89 |  |
+| Terreno | 25% DE LOTE NA RUA QUINTINO BOCAUIVA, CAMPINA GRANDE - PB |  | R$ 41.638,37 |  |
+| Terreno | 25% DO LOTE 04 DO LOTEAMENTO ARRUDA, CAMPINA GRANDE - PB |  | R$ 3.469,85 |  |
+| Terreno | 25% DO LOTE 05 DO LOTEAMENTO ARRUDA, CAMPINA GRANDE - PB |  | R$ 3.469,85 |  |
+| Terreno | 25% DO LOTE 06, RUA VEREADOR MANOEL UCHOA, CAMPINA GRANDE - PB |  | R$ 1.387,93 |  |
+| Terreno | 25% DO LOTE 08 DO LOTEAMENTO ZÉ MARINHO, CAMPINA GRANDE - PB |  | R$ 693,98 |  |
+| Terreno | 25% DOS LOTES 01, 02, 05, 14, 17 E 18 DO LOTEAMENTO ZÉ MARINHO, CAMPINA GRANDE - PB |  | R$ 1.387,93 |  |
+| Terreno | 25% DOS LOTES 01, 05, 14, 15, 16 E 18 NA RUA LINO GOMES FILHO, CAMPINA GRANDE - PB |  | R$ 1.665,54 |  |
+| Terreno | 25% DOS LOTES 01, 08, 12 E 13 DO LOTEAMENTO ZÉ MARINHEIRO, CAMPINA GRANDE - PB |  | R$ 1.387,93 |  |
+| Terreno | 25% DOS LOTES 03, 04, 15 E 16 DO LOTEAMENTO ZÉ MARINHEIRO, CAMPINA GRANDE - PB |  | R$ 1.387,93 |  |
+| Terreno | 25% DOS LOTES 05, 06, 13 E 14 DO LOTEAMENTO ZÉ MARINHEIRO, CAMPINA GRANDE - PB |  | R$ 1.387,93 |  |
+| Terreno | 25% DOS LOTES 06, 07 E 09 DO LOTEAMENTO ZÉ MARINHEIRO, CAMPINA GRANDE - PB |  | R$ 1.387,93 |  |
+| Terreno | 25% DOS LOTES 06, 07, 08 E 10 NO LOTEAMENTO ZÉ MARINHEIRO, CAMPINA GRANDE - PB |  | R$ 1.387,93 |  |
+| Terreno | 50% DO LOTE 19 NO LOTEAMENTO SÍTIO PIRINEUS, CAMPINA GRANDE - PB |  | R$ 2.775,89 |  |
+| Terreno | 50% DO LOTE 195 NA RUA ADEMAR MAIA PAIVA, CAMPINA GRANDE - PB |  | R$ 2.775,89 |  |
+| Terreno | UM LOTE 03 NO LOTEAMENTO SÍTIO PIRINEUS, CAMPINA GRANDE - PB |  | R$ 2.775,89 |  |
+| Terreno | UM LOTE 15 NO LOTEAMENTO FRANCISCO P. OLIVEIRA |  | R$ 2.775,89 |  |
+| Terreno | UM LOTE NO LOTEAMENTO MIRANTE, CAMPINA GRANDE - PB |  | R$ 2.775,89 |  |
+| Terreno | UM LOTE NO SÍTIO DA RUA PRESIDENTE KENNEDY, CRATO - CE |  | R$ 1.387,93 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEÍCULO FIAT WEEKEND ATTRACTIVE, PLACA OMO-6565/PB |  | R$ 25.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEÍCULO FIAT WEEKEND ATTRACTIVE, PLACA OMP-1515/PB |  | R$ 20.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 62 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Finanças e Tributação**: attended 0 of 27 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-10-14.
+- **Plenary**: present at 64 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Finanças e Tributação**: attended 0 of 28 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-10-28.
 - **Comissão de Fiscalização Financeira e Controle**: attended 0 of 23 sitting(s), 2026-02-25 to 2026-09-02.
-- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 1 of 22 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-08-12.
+- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 1 of 23 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-10-28.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

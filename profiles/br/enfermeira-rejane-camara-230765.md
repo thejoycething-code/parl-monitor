@@ -56,18 +56,30 @@ The latest 20:
 
 1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (6)
+## Committees and groups (9)
 
 - **Committees:** **Comissão de Defesa dos Direitos da Mulher (Titular, since 14 May 2026)** (on our ground: the women's rights committee, where abortion bills are read); Comissão de Saúde (Titular, since 11 February 2026).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 1 January 2025); SECRETARIA DA MULHER (Titular, since 1 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (3)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | APARTAMENTO NA VILA DA PENHA RIO DE JANEIRO |  | R$ 124.385,87 |  |
+| Apartamento | IMÓVEL |  | R$ 228.442,66 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | FIAT ARGO TREKKING |  | R$ 59.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 70 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Saúde**: attended 15 of 40 sitting(s), 2026-02-25 to 2026-08-12.
+- **Plenary**: present at 72 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Saúde**: attended 16 of 42 sitting(s), 2026-02-25 to 2026-10-28.
 - **Comissão de Defesa dos Direitos da Mulher**: attended 6 of 15 sitting(s), 2026-05-20 to 2026-08-12.
 - **Comissão de Fiscalização Financeira e Controle**: attended 1 sitting(s) (not a member), 2026-02-11 to 2026-02-11.
 - **SECRETARIA DA MULHER**: attended 1 sitting(s) (not a member), 2026-02-25 to 2026-02-25.

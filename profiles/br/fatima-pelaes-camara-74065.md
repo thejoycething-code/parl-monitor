@@ -42,7 +42,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 21 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 21 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Saúde**: attended 12 sitting(s) (not a member), 2026-02-04 to 2026-03-25.
 - **Comissão de Minas e Energia**: attended 9 sitting(s) (not a member), 2026-02-03 to 2026-03-25.
 - **SECRETARIA DA MULHER**: attended 1 sitting(s) (not a member), 2026-02-25 to 2026-02-25.

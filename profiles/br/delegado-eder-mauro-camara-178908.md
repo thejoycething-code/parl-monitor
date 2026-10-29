@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 15 October 2019, last 16 March 2022); PL (first 22 March 2022, last 14 October 2026).
+- Recorded at votes in the store: PSD (first 25 October 2016, last 16 March 2022); PL (first 22 March 2022, last 14 October 2026).
 
-## Votes on our ground (107)
+## Votes on our ground (112)
 
-Recorded positions (107): “Não” 55, “Sim” 52.
-By area (every vote): abortion: “Não” 15, “Sim” 12; sex-based rights: “Não” 2, “Sim” 1; parental rights and education: “Não” 11, “Sim” 6; free speech and civil liberties: “Não” 3, “Sim” 3; religious freedom: “Sim” 20, “Não” 9; marriage and family: “Não” 10, “Sim” 6; gambling and betting: “Não” 7, “Sim” 4; drug decriminalisation: “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 102 vote(s): followed 85, differed 12, free vote 5.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (112): “Não” 58, “Sim” 54.
+By area (every vote): abortion: “Não” 15, “Sim” 12; sex-based rights: “Não” 2, “Sim” 1; parental rights and education: “Não” 11, “Sim” 7; free speech and civil liberties: “Não” 3, “Sim” 3; religious freedom: “Sim” 21, “Não” 12; marriage and family: “Não” 10, “Sim” 6; gambling and betting: “Não” 7, “Sim” 4; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 106 vote(s): followed 89, differed 12, free vote 5.
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 14, against us 1 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,20 +55,48 @@ The latest 20:
 | 4 Nov 2025 | Sim | PL (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · party line: Sim | marriage and family, tier 2 |
 | 27 Oct 2025 | Não | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 
-87 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+92 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (21)
+## Committees and groups (33)
 
 - **Committees:** **Comissão de Defesa dos Direitos da Mulher (Titular, since 11 March 2026)** (on our ground: the women's rights committee, where abortion bills are read); **Comissão de Direitos Humanos, Minorias e Igualdade Racial (Suplente, since 4 February 2026)** (on our ground: the human rights committee); Comissão de Constituição e Justiça e de Cidadania (Titular, since 9 February 2026); Comissão Especial sobre o Fundo Nacional da Igualdade Racial (PEC 027/24) (Titular, since 16 September 2025); Comissão Especial sobre o Plano Nacional de Educação 2024-2034 (PL 2614/24) (Suplente, since 28 April 2025).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (19)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | APARTAMENTO AINDA NÃO ENTREGUE CONDOMINIO FUNCHAL PONTA NEGRA |  | R$ 265.900,00 |  |
+| Apartamento | APARTAMENTO CONDOMINIO MARTE - AV. CANAL NOVA |  | R$ 162.702,25 |  |
+| Apartamento | APARTAMENTO EM BRASILIA - AV. SIBIPIRUNA APTO 2408 |  | R$ 400.000,00 |  |
+| Apartamento | VENDA DE APARTAMENTO EM BRASILIA - ED. SMART RESIDENCE |  | R$ 60.000,00 |  |
+| Casa | CASA DE ALVENARIA |  | R$ 25.000,00 |  |
+| Casa | CASA DE ALVENARIA - GLEBA III - NOVA MARAMBAIA |  | R$ 80.000,00 |  |
+| Depósito bancário em conta corrente no país | DEPOSITO CONTA CORRENTE |  | R$ 43.312,62 |  |
+| Outros bens e direitos | RENDIMENTOS RECEBIVEIS DE PESSOA JURIDICA - CAMAAR DOS DEPUTADOS |  | R$ 399.673,65 |  |
+| Prédio comercial | PREDIO COM 03 ANDARES |  | R$ 75.000,00 |  |
+| Sala ou conjunto | SALA COMERCIAL - LIVING NEXT OFFICE TORRE 1 - SALA 602 |  | R$ 175.916,12 |  |
+| Sala ou conjunto | SALA COMERCIAL LIVING NEXT OFFICE TORRE 1 SALA 601 |  | R$ 208.822,73 |  |
+| Terra nua | FAZENDA BENÇÃO DIVINAL |  | R$ 330.000,00 |  |
+| Terreno | TERRENO ADIQUIRIDO ATRAVÉS DE PROMESSA DE COMPRA E VENDA - LOCALIZADO NO COND. MONTENEGRO BOULEVARD |  | R$ 370.000,00 |  |
+| Terreno | TERRENO AGRICOLA LOCALIZADO NO KM 36 ESTRADA DE VIGIA |  | R$ 25.000,00 |  |
+| Terreno | TERRENO COM PEQUENO GALPÃO EM ESTRUTURA METALICA E ALVENARIA |  | R$ 102.500,00 |  |
+| Terreno | TERRENO LOCALIZADO NO MURININ DISTRITO DE BENFICA |  | R$ 35.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | CAMINHONETE TOYOTA HILUX 2019/2019 |  | R$ 193.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | MOTO HONDA, ANO 1999 |  | R$ 20.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | ONIBUS MARCA MERCEDEZ BENZ ANO 2012/2012 |  | R$ 20.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 65 of 72 sitting(s), 2026-02-03 to 2026-10-15.
-- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 8 of 51 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-09-02.
+- **Plenary**: present at 67 of 74 sitting(s), 2026-02-03 to 2026-10-28.
+- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 8 of 52 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 15 of 43 sitting(s), 2026-02-10 to 2026-09-01.
 - **Comissão de Defesa dos Direitos da Mulher**: attended 7 of 26 sitting(s), 2026-03-11 to 2026-08-12.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 2 sitting(s) (not a member), 2026-03-25 to 2026-05-27.

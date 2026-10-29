@@ -20,14 +20,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 22 October 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 14 October 2026).
+- Recorded at votes in the store: DEM (first 25 October 2016, last 22 February 2022); UNIÃO (first 23 February 2022, last 14 October 2026).
 
 ## Votes on our ground (54)
 
 Recorded positions (54): “Sim” 28, “Não” 26.
 By area (every vote): abortion: “Sim” 5, “Não” 4; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 2, “Sim” 1; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 8, “Não” 7; marriage and family: “Não” 5, “Sim” 5; gambling and betting: “Não” 7, “Sim” 5; drug decriminalisation: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 33 vote(s): followed 33.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 3, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,16 +56,33 @@ The latest 20:
 
 34 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (7)
+## Committees and groups (9)
 
-- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro).
 - **Other bodies:** 2ª Vice-Presidência da Câmara dos Deputados (2º Vice-Presidente, since 1 February 2025); Bancada do Partido União Brasil (Titular, since 16 December 2024); Mesa Diretora (2º Vice-Presidente, since 1 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (8)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | 50% apartamento em (construção) no empreendimento Premium Stella Maris lotes 04 e 05 Itapua - Salvador - Bahia |  | R$ 93.478,53 |  |
+| Apartamento | 50% apartamento no Porto Trapiche Residence, Salvador - Bahia |  | R$ 206.532,69 |  |
+| Casa | Casa residencial localizada na Alameda Praia de Tramandai, 412, Stella Maris, Salvador - Bahia |  | R$ 1.182.627,40 |  |
+| Depósito bancário em conta corrente no país | SALDO EM CONTA CORRENTE BANCO DO BRASIL |  | R$ 110.000,00 |  |
+| Outros bens e direitos | JET SKY Yamaha 2014/2015 |  | R$ 49.500,00 |  |
+| Quotas ou quinhões de capital | 50% de capital social da empresa N2 Distribuidora de Bebidas LTDA |  | R$ 200.000,00 |  |
+| Quotas ou quinhões de capital | 50% de participação do capital social da empresa agropecuária Citrus Baixio LTDA |  | R$ 250.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Quadriciclo 2021/2021 |  | R$ 190.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 67 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 69 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

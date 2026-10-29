@@ -20,14 +20,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: MDB (first 13 February 2019, last 14 October 2026).
 
-## Votes on our ground (83)
+## Votes on our ground (88)
 
-Recorded positions (83): “Sim” 52, “Não” 31.
-By area (every vote): abortion: “Sim” 14, “Não” 13; sex-based rights: “Sim” 2; parental rights and education: “Sim” 7, “Não” 2; free speech and civil liberties: “Sim” 4; religious freedom: “Sim” 17, “Não” 7; marriage and family: “Sim” 2, “Não” 1; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 8, “Sim” 8; drug decriminalisation: “Não” 1.
+Recorded positions (88): “Sim” 53, “Não” 35.
+By area (every vote): abortion: “Sim” 14, “Não” 13; sex-based rights: “Sim” 2; parental rights and education: “Sim” 7, “Não” 2; free speech and civil liberties: “Sim” 4; religious freedom: “Sim” 18, “Não” 11; marriage and family: “Sim” 2, “Não” 1; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 8, “Sim” 8; drug decriminalisation: “Não” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 45 vote(s): followed 41, differed 1, free vote 3.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 5, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,27 +54,67 @@ The latest 20:
 | 28 May 2025 | Sim | MDB (at the vote) | [Suprimido o texto. Sim: 152; Não: 220; Abstenção: 1; Total: 373.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Sim | MDB (at the vote) | [Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-63 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+68 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (10)
+## Committees and groups (18)
 
 - **Committees:** Comissão de Saúde (Titular, since 3 February 2026).
-- **Cross-party groups:** Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro).
+- **Cross-party groups:** Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 - **Other bodies:** Representação Brasileira no Parlamento do Mercosul (Suplente, since 29 August 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (27)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aplicação de renda fixa (cdb, rdb e outros) | Aplicação de Renda Fixa |  | R$ 24.166,67 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | Aplicação de renda fixa |  | R$ 292.333,33 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | CDB - Banco Mercantil |  | R$ 21.149,36 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | CDB - BB |  | R$ 5.039,72 |  |
+| Caderneta de poupança | Caderneta de poupança |  | R$ 17.128,07 |  |
+| Casa | Barracão em Governador Valadares |  | R$ 27.758,00 |  |
+| Casa | Imóvel residêncial em Governador Valadares |  | R$ 132.373,00 |  |
+| Crédito decorrente de empréstimo | Crédito decorrente de empréstimo |  | R$ 10.174.705,71 |  |
+| Crédito decorrente de empréstimo | C´redito decorrente de empréstimo |  | R$ 380.000,00 |  |
+| Crédito decorrente de empréstimo | C´rédito decorrente de empréstimo |  | R$ 760.000,00 |  |
+| Depósito bancário em conta corrente no país | Depósito em conta corrente no país |  | R$ 8.408,68 |  |
+| Depósito bancário em conta corrente no país | Saldo em conta corrente |  | R$ 1.359,33 |  |
+| Dinheiro em espécie - moeda nacional | Dinheiro em espécie - Moeda Nacional |  | R$ 18.300,00 |  |
+| Fundo de longo prazo e fundo de investimentos em direitos creditórios (fidc) | Fundo de investimentos CEF |  | R$ 534.307,31 |  |
+| Outras aplicações e investimentos | 1/6 aplicação Investimento Prime FIC Brasdesco |  | R$ 18.038,26 |  |
+| Outros bens imóveis | 1/6 de imóvel rural na cidade de Boca do Acre/AM |  | R$ 20.857,00 |  |
+| Outros bens imóveis | 1/6 imóvel rural na cidade de Tumiritinga/MG |  | R$ 10.871,16 |  |
+| Outros bens imóveis | Imóvel rural na cidade de Boca do Acre/AM |  | R$ 42.500,00 |  |
+| Quotas ou quinhões de capital | Quotas ou quinhôes de capital |  | R$ 1.057.113,00 |  |
+| Quotas ou quinhões de capital | Quotas ou quinhões de capital |  | R$ 500,00 |  |
+| Terra nua | 1/6 avos de terra na cidade de Boca do Acre/AM |  | R$ 2.857,00 |  |
+| Terra nua | 1/6 de área de terra na cidade de Lábrea/AM |  | R$ 74.400,00 |  |
+| Terra nua | 1/6 de área de terra na cidadea de Governador Valadares/MG |  | R$ 15.833,33 |  |
+| Terra nua | Lotes de terra na cidade de Lábrea/AM |  | R$ 1.419.301,95 |  |
+| Terreno | Dois lotes de terreno em Alcobaça/BA |  | R$ 1.387,00 |  |
+| Terreno | Dois lotes de terreno em Governador Valadares |  | R$ 5.550,00 |  |
+| Terreno | Fazenda em Governador Valadares |  | R$ 800.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 64 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Saúde**: attended 22 of 41 sitting(s), 2026-02-04 to 2026-08-12.
+- **Plenary**: present at 66 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Saúde**: attended 23 of 43 sitting(s), 2026-02-04 to 2026-10-28.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 10 sitting(s) (not a member), 2026-03-25 to 2026-08-12.
+- **Comissão de Finanças e Tributação**: attended 2 sitting(s) (not a member), 2026-09-02 to 2026-10-28.
+- **Comissão de Viação e Transportes**: attended 2 sitting(s) (not a member), 2026-09-02 to 2026-10-28.
+- **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 1 sitting(s) (not a member), 2026-10-27 to 2026-10-27.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 1 sitting(s) (not a member), 2026-09-02 to 2026-09-02.
 - **Comissão de Defesa do Consumidor**: attended 1 sitting(s) (not a member), 2026-09-02 to 2026-09-02.
-- **Comissão de Finanças e Tributação**: attended 1 sitting(s) (not a member), 2026-09-02 to 2026-09-02.
+- **Comissão de Desenvolvimento Econômico**: attended 1 sitting(s) (not a member), 2026-10-28 to 2026-10-28.
+- **Comissão de Desenvolvimento Urbano**: attended 1 sitting(s) (not a member), 2026-10-28 to 2026-10-28.
 - **Comissão de Fiscalização Financeira e Controle**: attended 1 sitting(s) (not a member), 2026-09-02 to 2026-09-02.
-- **Comissão de Viação e Transportes**: attended 1 sitting(s) (not a member), 2026-09-02 to 2026-09-02.
-- **Representação Brasileira no Parlamento do Mercosul**: attended 1 sitting(s) (not a member), 2026-08-11 to 2026-08-11.
+- **Comissão de Indústria, Comércio e Serviços**: attended 1 sitting(s) (not a member), 2026-10-27 to 2026-10-27.
+- 2 more body(ies) in the store.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -20,14 +20,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PROS (first 9 October 2019, last 22 March 2023); SOLIDARIEDADE (first 30 March 2023, last 13 May 2026); PSD (first 20 May 2026, last 14 October 2026).
+- Recorded at votes in the store: PMB (first 25 October 2016, last 9 August 2017); PROS (first 16 August 2017, last 22 March 2023); SOLIDARIEDADE (first 30 March 2023, last 13 May 2026); PSD (first 20 May 2026, last 14 October 2026).
 
-## Votes on our ground (111)
+## Votes on our ground (116)
 
-Recorded positions (111): “Sim” 63, “Não” 46, “Abstenção” 2.
-By area (every vote): abortion: “Sim” 12, “Não” 8; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Não” 10, “Sim” 8, “Abstenção” 1; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 18, “Não” 7; marriage and family: “Não” 12, “Sim” 10; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 10, “Não” 8, “Abstenção” 1; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 56 vote(s): followed 37, differed 18, free vote 1.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (116): “Sim” 66, “Não” 48, “Abstenção” 2.
+By area (every vote): abortion: “Sim” 12, “Não” 8; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Não” 10, “Sim” 9, “Abstenção” 1; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 20, “Não” 9; marriage and family: “Não” 12, “Sim” 10; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 10, “Não” 8, “Abstenção” 1; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 57 vote(s): followed 38, differed 18, free vote 1.
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 10, against us 2 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,22 +54,36 @@ The latest 20:
 | 21 Dec 2023 | Sim | SOLIDARIEDADE (at the vote) | [Rejeitada a Emenda do Senado Federal nº 3. Sim: 120; não: 261; abstenção: 1; total: 382.; on: PL 3626/2023: Altera a Medida Provisória nº 2…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 | 21 Dec 2023 | Não | SOLIDARIEDADE (at the vote) | [Aprovadas as Emendas do Senado Federal nº 1 (na parte em que altera os arts. 1º e 14 do PL 3.626, de 2023); e das Emendas nºs 2, 4 a 7, 10…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 
-91 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+96 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (21)
+## Committees and groups (39)
 
 - **Committees:** Comissão de Defesa dos Direitos da Pessoa Idosa (Presidente, since 10 February 2026); Comissão de Defesa dos Direitos das Pessoas com Deficiência (Titular, since 3 February 2026); Comissão de Saúde (Suplente, since 17 April 2026); Comissão Especial sobre Agentes de Saúde e de Combate às Endemias (PEC 014/21) (Suplente, since 10 June 2025); Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração (Presidente, since 25 April 2023); Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração (Titular, since 7 February 2024).
-- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar para o Fomento da Qualificação, Inclusão e Subsistência das Mulheres na Construção Civil (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023); Grupo de Trabalho para Consolidação da Legislação Brasileira (Coordenador, since 17 March 2023); Grupo de Trabalho para Consolidação da Legislação Brasileira (Titular, since 30 April 2025); Representação Brasileira no Parlamento do Mercosul (Suplente, since 17 July 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (5)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Crédito decorrente de empréstimo | CREDITO DECORRENTE DE EMPRESTIMO |  | R$ 44.900,00 |  |
+| Depósito bancário em conta corrente no país | SALDO CONTA CORRENTE |  | R$ 57.214,96 |  |
+| Loja | LOJA |  | R$ 210.000,00 |  |
+| Outros bens imóveis | IMOVEL |  | R$ 58.000,00 |  |
+| Terreno | TERRENO |  | R$ 130.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 72 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 17 of 25 sitting(s), 2026-02-04 to 2026-09-01.
-- **Comissão de Saúde**: attended 17 of 22 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-08-12.
-- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 17 of 19 sitting(s), 2026-02-10 to 2026-08-12.
+- **Comissão de Saúde**: attended 18 of 24 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-10-28.
+- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 18 of 20 sitting(s), 2026-02-10 to 2026-10-28.
 - **Comissão de Defesa do Consumidor**: attended 11 sitting(s) (not a member), 2026-02-04 to 2026-08-12.
 - **Comissão de Trabalho**: attended 11 sitting(s) (not a member), 2026-02-03 to 2026-07-02.
 - **Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20)**: attended 9 sitting(s) (not a member), 2026-02-24 to 2026-08-11.

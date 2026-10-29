@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 9 October 2019, last 29 September 2020); AVANTE (first 18 November 2020, last 21 December 2022).
+- Recorded at votes in the store: PR (first 2 August 2017, last 8 May 2019); PL (first 28 May 2019, last 29 September 2020); AVANTE (first 18 November 2020, last 21 December 2022).
 
-## Votes on our ground (30)
+## Votes on our ground (34)
 
-Recorded positions (30): “Sim” 19, “Não” 11.
-By area (every vote): abortion: “Sim” 8, “Não” 4; sex-based rights: “Não” 1; parental rights and education: “Sim” 2, “Não” 1; religious freedom: “Sim” 6, “Não” 3; marriage and family: “Sim” 2; gambling and betting: “Não” 3, “Sim” 3.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 24 vote(s): followed 23, free vote 1.
+Recorded positions (34): “Sim” 20, “Não” 14.
+By area (every vote): abortion: “Sim” 8, “Não” 4; sex-based rights: “Não” 1; parental rights and education: “Sim” 2, “Não” 1; religious freedom: “Sim” 7, “Não” 6; marriage and family: “Sim” 2; gambling and betting: “Não” 3, “Sim” 3.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 28 vote(s): followed 27, free vote 1.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 6 Oct 2021 | Não | AVANTE (at the vote) | [Rejeitado o Requerimento. Sim: 105; não: 285; total: 390.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para disciplina…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 | 6 Oct 2021 | Não | AVANTE (at the vote) | [Rejeitado o Requerimento. Sim: 121; não: 318; total: 439.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para disciplina…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas | abortion, tier 2 |
 
-10 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+14 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -56,21 +56,36 @@ The latest 20:
 
 17 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (7)
+## Committees and groups (13)
 
 - **Committees:** **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família (Suplente, since 20 May 2026)** (on our ground: the Câmara's family committee (CPASF)); Comissão de Cultura (Suplente, since 23 April 2026); Comissão de Defesa dos Direitos da Pessoa Idosa (Titular, since 22 April 2026); Comissão de Indústria, Comércio e Serviços (Titular, since 20 May 2026); Conselho de Ética e Decoro Parlamentar (Titular, since 1 July 2025).
-- **Cross-party groups:** Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro).
+- **Cross-party groups:** Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (6)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Ações (inclusive as provenientes de linha telefônica) | AÇÕES BANCO DO BRASIL |  | R$ 28.694,59 |  |
+| Apartamento | CD AQUAVILLE, AP 201, TORRE 3 |  | R$ 530.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | Tesouro Direto |  | R$ 4.984,11 |  |
+| Caderneta de poupança | Poupança BB |  | R$ 96.846,77 |  |
+| Fundo de investimento imobiliário | Fundos Imobiliários Banco do Brasil |  | R$ 5.036,90 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | AMAROK 4X4 - 2015/2015 |  | R$ 85.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 71 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Cultura**: attended 9 of 21 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-08-12.
+- **Plenary**: present at 73 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Cultura**: attended 9 of 22 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-10-28.
 - **Conselho de Ética e Decoro Parlamentar**: attended 11 of 14 sitting(s), 2026-02-03 to 2026-08-11.
-- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 10 of 12 sitting(s), 2026-04-29 to 2026-08-12.
-- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 8 of 11 sitting(s) as a substitute (Suplente), 2026-05-20 to 2026-10-14.
-- **Comissão de Indústria, Comércio e Serviços**: attended 6 of 9 sitting(s), 2026-05-26 to 2026-10-13.
+- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 11 of 13 sitting(s), 2026-04-29 to 2026-10-28.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 9 of 12 sitting(s) as a substitute (Suplente), 2026-05-20 to 2026-10-28.
+- **Comissão de Indústria, Comércio e Serviços**: attended 6 of 10 sitting(s), 2026-05-26 to 2026-10-27.
 - **Comissão de Trabalho**: attended 1 sitting(s) (not a member), 2026-05-27 to 2026-05-27.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

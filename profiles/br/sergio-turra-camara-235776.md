@@ -49,7 +49,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 41 of 52 sitting(s), 2026-04-07 to 2026-10-15.
+- **Plenary**: present at 41 of 54 sitting(s), 2026-04-07 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 18 sitting(s) (not a member), 2026-04-28 to 2026-07-08.
 - **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 7 sitting(s) (not a member), 2026-05-13 to 2026-06-30.
 - **Comissão de Indústria, Comércio e Serviços**: attended 6 sitting(s) (not a member), 2026-04-28 to 2026-07-14.

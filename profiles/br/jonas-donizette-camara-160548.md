@@ -58,18 +58,54 @@ The latest 20:
 
 22 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (20)
+## Committees and groups (27)
 
 - **Committees:** Comissão de Relações Exteriores e de Defesa Nacional (Titular, since 3 February 2026); Comissão de Viação e Transportes (Titular, since 22 April 2026); Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14) (Suplente, since 27 February 2026); Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19) (Suplente, since 3 November 2025).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (27)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | Apto. flat localizado em Campinas/SP |  | R$ 98.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | Banco Santander |  | R$ 45.582,17 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | Bradesco |  | R$ 26.028,90 |  |
+| Caderneta de poupança | Banco Santander |  | R$ 4.506,37 |  |
+| Crédito decorrente de empréstimo | Financiamento junto ao Banco Safra - Aquisição Veículo |  | R$ 11.089,28 |  |
+| Depósito bancário em conta corrente no país | Banco BTG Pactual Conta Corrente |  | R$ 70,64 |  |
+| Depósito bancário em conta corrente no país | Banco Pactual |  | R$ 21.752,51 |  |
+| Outros fundos | Anga Portifolio Fim |  | R$ 20.358,64 |  |
+| Outros fundos | Banco BTG Pactual |  | R$ 10.000,00 |  |
+| Outros fundos | Banco BTG Pactual CDB |  | R$ 42,60 |  |
+| Outros fundos | Banco BTG Pactual SA |  | R$ 766,78 |  |
+| Outros fundos | Banco Original SA CDB |  | R$ 5.000,00 |  |
+| Outros fundos | BRB Banco Brasilia SA |  | R$ 5.000,00 |  |
+| Outros fundos | BRK Ambiental Part |  | R$ 11.118,21 |  |
+| Outros fundos | Capitania TOP CP |  | R$ 7.727,10 |  |
+| Outros fundos | Centrais Eletricas Brasileiras |  | R$ 10.241,05 |  |
+| Outros fundos | Concessionária Rota das Bandeiras |  | R$ 12.305,65 |  |
+| Outros fundos | Devant Audax Fim CP |  | R$ 10.078,74 |  |
+| Outros fundos | Pactual Investmais Simples FI |  | R$ 194,87 |  |
+| Outros fundos | RB Capital Companhia |  | R$ 10.669,99 |  |
+| Outros fundos | True Securitizadora SA |  | R$ 19.079,61 |  |
+| Outros fundos | V8 Cash Fundo de Investimento |  | R$ 2.228,21 |  |
+| Outros fundos | Vale SA |  | R$ 10.036,70 |  |
+| Outros fundos | Virgo CIA de Securitização |  | R$ 9.249,27 |  |
+| Outros fundos | Western Asset US Index 500 |  | R$ 3.797,30 |  |
+| Outros fundos | Wise Selection FIC |  | R$ 16.999,47 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Carro |  | R$ 190.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 17 of 28 sitting(s), 2026-02-03 to 2026-08-12.
-- **Comissão de Viação e Transportes**: attended 11 of 26 sitting(s), 2026-04-28 to 2026-09-02.
+- **Comissão de Viação e Transportes**: attended 12 of 27 sitting(s), 2026-04-28 to 2026-10-28.
 - **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 4 of 21 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-09-02.
 - **Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19)**: attended 3 of 6 sitting(s) as a substitute (Suplente), 2026-03-03 to 2026-07-02.
 - **Comissão de Fiscalização Financeira e Controle**: attended 1 sitting(s) (not a member), 2026-02-25 to 2026-02-25.

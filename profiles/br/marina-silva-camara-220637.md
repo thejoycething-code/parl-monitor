@@ -48,9 +48,25 @@ Every vote:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (7)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aplicação de renda fixa (cdb, rdb e outros) | Renda Fixa |  | R$ 681,87 |  |
+| Caderneta de poupança | Poupança |  | R$ 458,26 |  |
+| Casa | Casa em Rio Branco - AC |  | R$ 60.000,00 |  |
+| Depósito bancário em conta corrente no país | Conta corrente |  | R$ 1,00 |  |
+| Depósito bancário em conta corrente no país | Conta corrente e VGBL |  | R$ 12.322,78 |  |
+| Outros bens imóveis | Lotes em chácara (Rio Branco - AC) |  | R$ 42.481,50 |  |
+| Quotas ou quinhões de capital | Capital de firma individual |  | R$ 5.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 52 of 52 sitting(s), 2026-04-07 to 2026-10-15.
+- **Plenary**: present at 54 of 54 sitting(s), 2026-04-07 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 26 of 26 sitting(s), 2026-04-22 to 2026-09-01.
 - **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 18 of 20 sitting(s), 2026-04-08 to 2026-08-12.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 14 of 16 sitting(s), 2026-04-28 to 2026-08-12.

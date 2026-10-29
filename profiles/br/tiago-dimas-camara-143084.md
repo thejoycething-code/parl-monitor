@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: SOLIDARIEDADE (first 9 October 2019, last 31 March 2022); PODE (first 5 April 2022, last 14 October 2026).
+- Recorded at votes in the store: SOLIDARIEDADE (first 12 February 2019, last 31 March 2022); PODE (first 5 April 2022, last 14 October 2026).
 
-## Votes on our ground (97)
+## Votes on our ground (102)
 
-Recorded positions (97): “Não” 48, “Sim” 48, “Artigo 17” 1.
-By area (every vote): abortion: “Não” 14, “Sim” 11; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 11, “Sim” 3, “Artigo 17” 1; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 19, “Não” 8; marriage and family: “Sim” 10, “Não” 8; gambling and betting: “Não” 5, “Sim” 3; drug decriminalisation: “Não” 1, “Sim” 1.
+Recorded positions (102): “Não” 51, “Sim” 50, “Artigo 17” 1.
+By area (every vote): abortion: “Não” 14, “Sim” 11; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 11, “Sim” 3, “Artigo 17” 1; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 21, “Não” 11; marriage and family: “Sim” 10, “Não” 8; gambling and betting: “Não” 5, “Sim” 3; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 14 vote(s): followed 12, differed 2.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 12, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,7 +55,7 @@ The latest 20:
 | 4 Nov 2025 | Sim | PODE (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
 | 27 Oct 2025 | Não | PODE (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 
-77 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (7)
 
@@ -64,12 +64,31 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (10)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aeronave | 95% aeronave |  | R$ 380.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | APLICACAO DE RENDA FIXA BANCO SANTANDER |  | R$ 268,26 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | FUNDO DE INVESTIMENTO CAIXA AG 3434 |  | R$ 141,69 |  |
+| Depósito bancário em conta corrente no país | POUPANÇA CAIXA ECONOMICA FEDERAL |  | R$ 130,26 |  |
+| Depósito bancário em conta corrente no país | SALDO CONTA CORRENTE CAIXA ECONOMICA FEDERAL |  | R$ 9.675,37 |  |
+| Outras aplicações e investimentos | TITULOS DE CAPITALIZACAO |  | R$ 7.799,00 |  |
+| Outras participações societárias | 95% cotas de capital social em empresa |  | R$ 47.500,00 |  |
+| Outros bens imóveis | Lote em Araguaína |  | R$ 190.000,00 |  |
+| Outros bens imóveis | Sala Comercial JK Bussines |  | R$ 400.000,00 |  |
+| Outros bens móveis | Carretinha aberta para moto |  | R$ 1.200,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 72 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 0 of 51 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-09-02.
-- **Comissão de Minas e Energia**: attended 1 of 30 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-07-15.
-- **Comissão de Finanças e Tributação**: attended 2 of 27 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-10-14.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 0 of 52 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
+- **Comissão de Minas e Energia**: attended 1 of 31 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-10-28.
+- **Comissão de Finanças e Tributação**: attended 2 of 28 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-10-28.
 - **Comissão de Defesa do Consumidor**: attended 4 of 25 sitting(s), 2026-02-04 to 2026-09-02.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 3 of 12 sitting(s), 2026-04-29 to 2026-07-08.
 - **Comissão Mista de Orçamento**: attended 5 of 8 sitting(s), 2026-06-16 to 2026-08-18.

@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 20 April 2021, last 31 March 2022).
+- Recorded at votes in the store: PR (first 25 October 2016, last 12 December 2018); PL (first 20 April 2021, last 31 March 2022).
 
 ## Votes on our ground (31)
 

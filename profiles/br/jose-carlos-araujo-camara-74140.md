@@ -4,13 +4,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** DC; latest seen in the member list
 - **Constituency or region:** BA
-- **Status:** sitting, on the source's current list
+- **Status:** not on the source's current list
 - **Source id:** `camara-74140`
 
 ## Length of service
 
-- **Serving since:** 30 June 2026 (Câmara dos Deputados; legislature 57; PDT; the current unbroken run of periods, as the source dates them)
-- **Earlier periods:** 1 February 2003 to 31 January 2019 (legislature 52, 53, 54, 55; PFL / PR / PDT / PSD)
+- **Periods:** 30 June 2026 to ? (Câmara dos Deputados; legislature 57; PDT); 1 February 2003 to 31 January 2019 (Câmara dos Deputados; legislature 52, 53, 54, 55; PFL / PR / PDT / PSD)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
@@ -19,7 +18,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 1 July 2026, last 7 July 2026); DC (first 14 July 2026, last 14 October 2026).
+- Recorded at votes in the store: PR (first 25 October 2016, last 12 December 2018); PDT (first 1 July 2026, last 7 July 2026); DC (first 14 July 2026, last 14 October 2026).
 
 ## Votes on our ground (1)
 
@@ -34,7 +33,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 18 of 18 sitting(s), 2026-06-30 to 2026-10-15.
+- **Plenary**: present at 18 of 20 sitting(s), 2026-06-30 to 2026-10-28.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

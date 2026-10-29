@@ -53,17 +53,33 @@ Every vote:
 | 8 Oct 2025 | Não | PSOL (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas · party line (Fdr PSOL-REDE): Não | gambling and betting, tier 2 |
 | 12 Aug 2025 | Sim | PSOL (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas · party line (Fdr PSOL-REDE): Sim | religious freedom, tier 2 |
 
-## Committees and groups (3)
+## Committees and groups (4)
 
 - **Committees:** Comissão de Administração e Serviço Público (Titular, since 17 April 2026); Comissão de Educação (Titular, since 22 April 2026).
+- **Cross-party groups:** Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 31 March 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (6)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Embarcação | CASCO DE ALUMINIO MODELO PARU, MOTOR DE POPA 40 HP |  | R$ 25.000,00 |  |
+| Terreno | FAZENDA SÃO JOSÉ - IMOVEL RURAL |  | R$ 50.000,00 |  |
+| Terreno | LOTE URBANO 12X30 NO LOTEAMENTO ALFAVILE |  | R$ 60.000,00 |  |
+| Terreno | lote urbano medindo 12x30 LOTEAMENTO ALFAVILE |  | R$ 60.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEICULO DE MARCA GOL, 1,6 PLACA NEJ 9653 |  | R$ 13.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEICULO SAVEIRO |  | R$ 25.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 52 of 52 sitting(s), 2026-04-07 to 2026-10-15.
-- **Comissão de Educação**: attended 20 of 43 sitting(s), 2026-04-29 to 2026-09-01.
+- **Plenary**: present at 54 of 54 sitting(s), 2026-04-07 to 2026-10-28.
+- **Comissão de Educação**: attended 21 of 45 sitting(s), 2026-04-29 to 2026-10-28.
 - **Comissão de Administração e Serviço Público**: attended 14 of 18 sitting(s), 2026-04-28 to 2026-08-04.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 4 sitting(s) (not a member), 2026-07-15 to 2026-09-01.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 1 sitting(s) (not a member), 2026-05-05 to 2026-05-05.

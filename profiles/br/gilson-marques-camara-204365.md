@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: NOVO (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: NOVO (first 12 February 2019, last 14 October 2026).
 
-## Votes on our ground (136)
+## Votes on our ground (141)
 
-Recorded positions (136): “Não” 75, “Sim” 61.
-By area (every vote): abortion: “Não” 17, “Sim” 13; sex-based rights: “Não” 3, “Sim” 2; parental rights and education: “Não” 12, “Sim” 11; free speech and civil liberties: “Não” 4, “Sim” 2; religious freedom: “Não” 16, “Sim” 15; marriage and family: “Não” 13, “Sim” 11; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Não” 1; gambling and betting: “Não” 10, “Sim” 9; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 123 vote(s): followed 117, differed 3, free vote 3.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (141): “Não” 80, “Sim” 61.
+By area (every vote): abortion: “Não” 17, “Sim” 13; sex-based rights: “Não” 3, “Sim” 2; parental rights and education: “Não” 12, “Sim” 11; free speech and civil liberties: “Não” 4, “Sim” 2; religious freedom: “Não” 21, “Sim” 15; marriage and family: “Não” 13, “Sim” 11; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Não” 1; gambling and betting: “Não” 10, “Sim” 9; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 126 vote(s): followed 120, differed 3, free vote 3.
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 13, against us 2 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,19 +55,56 @@ The latest 20:
 | 4 Nov 2025 | Sim | NOVO (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · party line: Sim | marriage and family, tier 2 |
 | 27 Oct 2025 | Não | NOVO (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas · party line: Não | abortion, tier 2 |
 
-116 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+121 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (20)
+## Committees and groups (27)
 
 - **Committees:** Comissão de Defesa do Consumidor (Titular, since 4 February 2026); COMISSÃO ESPECIAL - TESTE COMISSÃO (Suplente, since 21 February 2025); Comissão Especial da Imunidade sobre IPVA de Veículos Específicos (PEC 072/23) (Titular, since 20 October 2025); Comissão Especial sobre Maioridade Penal (PEC 032/15) (Suplente, since 11 August 2026); Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19) (Titular, since 29 April 2026); Comissão Especial sobre o Fundo Nacional da Igualdade Racial (PEC 027/24) (Titular, since 18 September 2025); Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25) (Titular, since 13 August 2025); Conselho de Ética e Decoro Parlamentar (Suplente, since 2 October 2025).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 - **Other bodies:** Grupo de Trabalho para Consolidação da Legislação Brasileira (Titular, since 30 April 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (28)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Ações (inclusive as provenientes de linha telefônica) | 6429 ACOES BRADESCO BBDC4 |  | R$ 123.501,09 |  |
+| Ações (inclusive as provenientes de linha telefônica) | ACOES BRK (ESTADOS UNIDOS) |  | R$ 60.757,38 |  |
+| Ações (inclusive as provenientes de linha telefônica) | ACOES GOOGLE |  | R$ 66.843,65 |  |
+| Ações (inclusive as provenientes de linha telefônica) | AÇÕES PLPL3 |  | R$ 51.675,00 |  |
+| Ações (inclusive as provenientes de linha telefônica) | AÇÕES TELEF BRASIL VIVT3 |  | R$ 48.190,00 |  |
+| Ações (inclusive as provenientes de linha telefônica) | AÇÕES UNIFIQUE TELECOMUNICAÇÕES |  | R$ 9.609,60 |  |
+| Ações (inclusive as provenientes de linha telefônica) | ACOES VISA INC (ESTADOS UNIDOS) |  | R$ 140.465,56 |  |
+| Ações (inclusive as provenientes de linha telefônica) | ACOES XP (ESTADOS UNIDOS) |  | R$ 92.457,42 |  |
+| Apartamento | 62,5% DE APARTAMENTO. BALNEARIO CAMBORIU/SC |  | R$ 450.000,00 |  |
+| Apartamento | APARTAMENTO CONDOMINIO SAN SEBASTIAN. POMERODE/SC |  | R$ 300.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | APLICAÇÃO RENDA FIXA NU PAGAMENTOS S.A. |  | R$ 500,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | APLICACAO RENDA FIXA NUBANK |  | R$ 10.301,14 |  |
+| Caderneta de poupança | CONTA POUPANCA BRADESCO |  | R$ 7.747,51 |  |
+| Caderneta de poupança | POUPANÇA CEF |  | R$ 273,28 |  |
+| Depósito bancário em conta corrente no exterior | SALDO DE US$ 144,04 DOLARES AMERICANOS NA CORRETORA AVENUE SECURITIES LLC |  | R$ 803,73 |  |
+| Depósito bancário em conta corrente no país | CONTA CORRENTE CEF |  | R$ 4.099,32 |  |
+| Depósito bancário em conta corrente no país | CONTA CORRENTE UNICRED |  | R$ 1.476,17 |  |
+| Depósito bancário em conta corrente no país | CONTA DEPOSITO XP INVESTIMENTOS |  | R$ 147,66 |  |
+| Fundos: ações, mútuos de privatização, invest. empresas emergentes, invest.participação e invest. índice mercado | FUNDO ACOES IVV CUSTODIADAS NA AVENUE (ESTADOS UNIDOS) |  | R$ 86.235,71 |  |
+| Outros bens e direitos | 0,13506286 BITCOIN |  | R$ 37.410,00 |  |
+| Outros fundos | BRADESCO FIC DE FIRF |  | R$ 53,57 |  |
+| Quotas ou quinhões de capital | COTAS DE CAPITAL DA EMPRESA PORTOACO CONSTRUTORA E INCORPORADORA E PARTICIPACOES LTDA |  | R$ 34.500,00 |  |
+| Quotas ou quinhões de capital | QUOTAS DE CAPITAL DA EMPRESA LIBER CURSOS LTDA |  | R$ 2.500,00 |  |
+| Quotas ou quinhões de capital | QUOTAS DE CAPITAL DA EMPRESA VASSELAI VIEIRA ADVOGADOS ASSOCIADOS |  | R$ 1.000,00 |  |
+| Quotas ou quinhões de capital | QUOTAS DE CAPITAL DA UNICRED |  | R$ 2.508,82 |  |
+| Sala ou conjunto | SALA COMERCIAL N 07. POMERODE/SC |  | R$ 625.000,00 |  |
+| Terreno | TERRENO COM AREA DE 472,00 M2. POMERODE/SC |  | R$ 260.400,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | AUDI Q3 ATTRACTION 2.0 TBFSI ANO/MOS 2013/2014 |  | R$ 105.500,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **COMISSÃO ESPECIAL - TESTE COMISSÃO**: attended 13 of 55 sitting(s) as a substitute (Suplente), 2026-02-02 to 2026-08-31.
 - **Comissão de Defesa do Consumidor**: attended 15 of 25 sitting(s), 2026-02-04 to 2026-09-02.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 9 of 15 sitting(s), 2026-04-29 to 2026-05-27.

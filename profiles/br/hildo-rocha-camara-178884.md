@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PMDB (first 25 October 2016, last 16 May 2018); MDB (first 22 May 2018, last 14 October 2026).
 
-## Votes on our ground (89)
+## Votes on our ground (92)
 
-Recorded positions (89): “Sim” 46, “Não” 43.
-By area (every vote): abortion: “Não” 13, “Sim” 12; sex-based rights: “Sim” 1; parental rights and education: “Não” 9, “Sim” 8; free speech and civil liberties: “Não” 2, “Sim” 2; religious freedom: “Sim” 16, “Não” 10; marriage and family: “Sim” 3; gambling and betting: “Não” 6, “Sim” 5; drug decriminalisation: “Não” 3, “Sim” 2.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 61 vote(s): followed 54, differed 2, free vote 5.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 2, against us 4 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (92): “Sim” 47, “Não” 45.
+By area (every vote): abortion: “Não” 13, “Sim” 12; sex-based rights: “Sim” 1; parental rights and education: “Não” 9, “Sim” 9; free speech and civil liberties: “Não” 2, “Sim” 2; religious freedom: “Sim” 16, “Não” 12; marriage and family: “Sim” 3; gambling and betting: “Não” 6, “Sim” 5; drug decriminalisation: “Não” 3, “Sim” 2.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 62 vote(s): followed 55, differed 2, free vote 5.
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 8, against us 5 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,28 +55,45 @@ The latest 20:
 | 27 Oct 2025 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 8 Oct 2025 | Não | MDB (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 
-69 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+72 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (8)
+## Committees and groups (10)
 
 - **Committees:** Comissão de Constituição e Justiça e de Cidadania (Suplente, since 1 September 2026); Comissão de Desenvolvimento Urbano (Suplente, since 1 September 2026); Comissão de Finanças e Tributação (Titular, since 1 September 2026); Comissão de Fiscalização Financeira e Controle (Suplente, since 1 September 2026); Comissão de Viação e Transportes (Suplente, since 22 October 2026); Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14) (Suplente, since 2 September 2026).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (7)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Casa | CASA EM CANTANHEDE/MA |  | R$ 150.000,00 |  |
+| Casa | CASA EM SÃO LUÍS/MA |  | R$ 250.000,00 |  |
+| Depósito bancário em conta corrente no país | SALDO BANCARIO |  | R$ 100.000,00 |  |
+| Galpão | GALPÃO EM SÃO LUIS/MA |  | R$ 600.000,00 |  |
+| Terreno | TERRENO DOADO POR NILDA PEREIRA ROCHA - SÃO LUÍS/MA |  | R$ 100.000,00 |  |
+| Terreno | TERRENO EM CANTANHEDE/MA |  | R$ 200.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEÍCULO TRAIL BLAZER 2019/2020 |  | R$ 267.984,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 69 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 71 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 12 sitting(s) (not a member), 2026-04-29 to 2026-05-27.
+- **Comissão de Finanças e Tributação**: attended 4 of 4 sitting(s), 2026-09-01 to 2026-10-28.
 - **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 4 sitting(s) (not a member), 2026-05-27 to 2026-07-01.
-- **Comissão de Finanças e Tributação**: attended 3 of 3 sitting(s), 2026-09-01 to 2026-10-14.
 - **Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19)**: attended 2 sitting(s) (not a member), 2026-03-17 to 2026-06-10.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 2 of 2 sitting(s) as a substitute (Suplente), 2026-09-01 to 2026-09-01.
+- **Comissão de Desenvolvimento Urbano**: attended 2 of 2 sitting(s) as a substitute (Suplente), 2026-10-14 to 2026-10-28.
 - **Comissão de Fiscalização Financeira e Controle**: attended 1 of 2 sitting(s) as a substitute (Suplente), 2026-09-02 to 2026-09-02.
 - **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 1 of 1 sitting(s) as a substitute (Suplente), 2026-09-02 to 2026-09-02.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 1 sitting(s) (not a member), 2026-05-13 to 2026-05-13.
-- **Comissão de Desenvolvimento Urbano**: attended 1 of 1 sitting(s) as a substitute (Suplente), 2026-10-14 to 2026-10-14.
 - **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 1 sitting(s) (not a member), 2026-03-04 to 2026-03-04.
+- **Comissão de Viação e Transportes**: attended 1 of 1 sitting(s) as a substitute (Suplente), 2026-10-28 to 2026-10-28.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

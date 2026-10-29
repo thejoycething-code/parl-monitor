@@ -20,14 +20,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 9 October 2019, last 8 November 2023); PP (first 21 November 2023, last 14 October 2026).
+- Recorded at votes in the store: PR (first 12 February 2019, last 21 May 2019); PL (first 28 May 2019, last 8 November 2023); PP (first 21 November 2023, last 14 October 2026).
 
-## Votes on our ground (101)
+## Votes on our ground (104)
 
-Recorded positions (101): “Sim” 62, “Não” 39.
-By area (every vote): abortion: “Sim” 8, “Não” 3; sex-based rights: “Sim” 2; parental rights and education: “Sim” 12, “Não” 8; free speech and civil liberties: “Sim” 4; religious freedom: “Sim” 21, “Não” 8; marriage and family: “Sim” 11, “Não” 9; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 9, “Sim” 9; drug decriminalisation: “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 73 vote(s): followed 57, differed 4, free vote 12.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0.
+Recorded positions (104): “Sim” 63, “Não” 41.
+By area (every vote): abortion: “Sim” 8, “Não” 3; sex-based rights: “Sim” 2; parental rights and education: “Sim” 12, “Não” 8; free speech and civil liberties: “Sim” 4; religious freedom: “Sim” 22, “Não” 10; marriage and family: “Sim” 11, “Não” 9; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 9, “Sim” 9; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 75 vote(s): followed 59, differed 4, free vote 12.
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 12, against us 0 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,22 +54,51 @@ The latest 20:
 | 26 Nov 2024 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 357; Não: 56; Abstenção: 1; Total: 414.; on: PL 3821/2024: Altera o Decreto-Le…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2461213) · bill's areas | free speech and civil liberties, prostitution and trafficking, tier 2 |
 | 26 Nov 2024 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 355; Não: 35; Total: 390.; on: PL 3224/2024: Institui a Campanha Nacional de U…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-81 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+84 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (8)
+## Committees and groups (14)
 
 - **Committees:** Comissão de Administração e Serviço Público (Suplente, since 4 February 2026); Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Suplente, since 3 February 2026); Comissão de Integração Nacional e Desenvolvimento Regional (Titular, since 3 February 2026); Comissão Mista de Orçamento (Suplente, since 15 June 2026).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (19)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | NÃO ENTREGUE ENCOL |  | R$ 945,45 |  |
+| Casa | CASA EM JARDIM DE PIRANHAS |  | R$ 5.000,00 |  |
+| Casa | CASA JARDIM DE PIRANHAS |  | R$ 10.000,00 |  |
+| Consórcio não contemplado | BB |  | R$ 4.280,67 |  |
+| Crédito decorrente de empréstimo | EMPRESTIMO CONSIGNADO |  | R$ 92.905,98 |  |
+| Depósito bancário em conta corrente no país | BB CONTA 5715-0 |  | R$ 1.283,58 |  |
+| Depósito bancário em conta corrente no país | CONTA 268437-3 |  | R$ 0,00 |  |
+| Outras aplicações e investimentos | EMPRESTIMO A FILHA |  | R$ 210.000,00 |  |
+| Quotas ou quinhões de capital | 100 QUOTAS DA EMPRESA MAIA ASSESSORIA |  | R$ 2.500,00 |  |
+| Quotas ou quinhões de capital | 284.400 QUOTAS DE 1,00 R$ 54% EMPRESA PONTA D AGUA S/C LTDA |  | R$ 124.200,00 |  |
+| Quotas ou quinhões de capital | 5,75% DA EMPRESA PIPA EMPREENDIMENTO |  | R$ 28.807,50 |  |
+| Quotas ou quinhões de capital | 990 QUOTAS DA JSM CONSULTORIA |  | R$ 495,00 |  |
+| Terra nua | JARDIM DE PIRANHAS |  | R$ 4.813,52 |  |
+| Terra nua | JARDIM DE PIRANHAS, ZONA RUAL, SITIO SOBRADO |  | R$ 10.000,00 |  |
+| Terreno | ALECRIM NATAL/RN |  | R$ 15.000,00 |  |
+| Terreno | CAÇAPAVA |  | R$ 11.751,41 |  |
+| Terreno | JARDIM DE PIRANHAS |  | R$ 6.230,40 |  |
+| Terreno | TIPO GRANJA MACAIBA/RN |  | R$ 50.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | LAND ROVER/DISCOVERY |  | R$ 225.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 11 of 54 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-09-02.
 - **Comissão de Administração e Serviço Público**: attended 16 of 27 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-08-04.
-- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 20 of 26 sitting(s), 2026-02-04 to 2026-08-12.
+- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 21 of 27 sitting(s), 2026-02-04 to 2026-10-28.
 - **Comissão Mista de Orçamento**: attended 7 of 8 sitting(s) as a substitute (Suplente), 2026-06-16 to 2026-08-18.
+- **Comissão de Desenvolvimento Econômico**: attended 1 sitting(s) (not a member), 2026-10-28 to 2026-10-28.
 - **Comissão de Finanças e Tributação**: attended 1 sitting(s) (not a member), 2026-06-17 to 2026-06-17.
 - **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 1 sitting(s) (not a member), 2026-07-09 to 2026-07-09.
 
