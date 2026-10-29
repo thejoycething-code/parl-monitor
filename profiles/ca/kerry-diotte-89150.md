@@ -9,13 +9,16 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- **In our records since:** 21 March 2016 (House of Commons; DERIVED: the first division or speech the store records for this member, last 7 October 2026. Not the parliament's record of their service, and not when they were first elected or appointed)
-- **What the source covers:** DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
+- **Serving since:** 28 April 2025 (House of Commons; term 45; Conservative; the current unbroken run of periods, as the source dates them)
+- **Earlier periods:** 19 October 2015 to 19 September 2021 (term 42, 43; Conservative)
+- **What the source covers:** every House of Commons seat the House's own member profiles list for each sitting MP (roles), with the caucus; the Senate and Parlinfo are not read; DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
+
+Party spells, as the source dates them: Conservative (19 October 2015 to 19 September 2021); Conservative (28 April 2025 to now).
 
 ## 5CA placement
 
 - Abortion (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
-- Assisted dying (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 weeks ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 weeks ago; strong (recorded vote, human-confirmed reading)).
 - Conversion practices (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
@@ -76,6 +79,12 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 24 Mar 2021 | [Petitions - Falun Gong](https://www.ourcommons.ca/DocumentViewer/en/43-2/house/sitting-75/hansard) | House of Commons | 1 | organ donation |
 | 27 Jan 2021 | [Petitions - Human Rights](https://www.ourcommons.ca/DocumentViewer/en/43-2/house/sitting-51/hansard) | House of Commons | 1 | abortion, organ donation |
 | 18 May 2017 | [Crimean Tatars](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-180/hansard) | House of Commons | 1 | free speech and civil liberties |
+
+## Committees and groups (11)
+
+- **Cross-party groups:** Canada-Africa Parliamentary Association (Member); Canada-China Legislative Association (Vice-Chairs); Canada-Europe Parliamentary Association (Member); Canada-Japan Inter-Parliamentary Group (Member); Canada-United Kingdom Inter-Parliamentary Association (Member); Canada-United States Inter-Parliamentary Group (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Member); Canadian NATO Parliamentary Association (Member); Canadian Section of ParlAmericas (Member).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Declared interests (5)
 

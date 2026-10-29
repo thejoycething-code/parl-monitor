@@ -85,9 +85,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 46 earlier debate(s) are in the store.
 
-## Committees and groups (4)
+## Committees and groups (12)
 
 - **Committees:** Committee of Selection (Member); Standing Senate Committee on Banking, Commerce and the Economy (Member); Standing Senate Committee on Legal and Constitutional Affairs (Member); Standing Senate Committee on National Finance (Member).
+- **Cross-party groups:** Canada-China Legislative Association (Vice-Chairs); Canada-Europe Parliamentary Association (Member); Canada-France Inter-Parliamentary Association (Members); Canada-United States Inter-Parliamentary Group (Member); Canadian Branch of the Assemblée parlementaire de la Francophonie (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Member); Canadian NATO Parliamentary Association (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

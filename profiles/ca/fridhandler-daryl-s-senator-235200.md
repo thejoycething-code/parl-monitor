@@ -34,9 +34,10 @@ Every vote:
 | 4 Jun 2026 | Did not vote | Progressive Senate Group (at the vote) | [Combatting Hate Act - C-9 - Third Reading - Amendment (Sen. Martin); on: An Act to amend the Criminal Code (hate propaganda, hate crime and…](https://sencanada.ca/en/in-the-chamber/votes/details/700344/45-1) · **watched** | free speech and civil liberties, religious freedom, tier 2 |
 | 3 Jun 2026 | Nay | Progressive Senate Group (at the vote) | [Combatting Hate Act - C-9 - RIDR No. 3 - Report on bill with amendments and observations - Adoption of Committee Report; on: An Act to amen…](https://sencanada.ca/en/in-the-chamber/votes/details/699935/45-1) · **watched** · their vote meant: against adopting the report (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 
-## Committees and groups (2)
+## Committees and groups (8)
 
-- **Committees:** Standing Senate Committee on Banking, Commerce and the Economy (Member); Standing Senate Committee on Energy, the Environment and Natural Resources (Member).
+- **Committees:** Standing Senate Committee on Banking, Commerce and the Economy (Member).
+- **Cross-party groups:** Canada-Europe Parliamentary Association (Member); Canada-Japan Inter-Parliamentary Group (Members); Canada-United Kingdom Inter-Parliamentary Association (Member); Canada-United States Inter-Parliamentary Group (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -9,13 +9,15 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- **In our records since:** 21 March 2016 (House of Commons; DERIVED: the first division or speech the store records for this member, last 7 October 2026. Not the parliament's record of their service, and not when they were first elected or appointed)
-- **What the source covers:** DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
+- **Serving since:** 19 October 2015 (House of Commons; term 42, 43, 44, 45; Liberal; the current unbroken run of periods, as the source dates them)
+- **What the source covers:** every House of Commons seat the House's own member profiles list for each sitting MP (roles), with the caucus; the Senate and Parlinfo are not read; DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
+
+Party spells, as the source dates them: Liberal (19 October 2015 to now).
 
 ## 5CA placement
 
 - Abortion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
-- Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 weeks ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 weeks ago; strong (recorded vote, human-confirmed reading)).
 - Conversion practices (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
@@ -85,13 +87,14 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 8 Feb 2024 | [Business of the House](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-278/hansard) | House of Commons | 1 | assisted dying |
 | 1 Feb 2024 | [Business of the House](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-273/hansard) | House of Commons | 1 | assisted dying |
 
-## Declared interests (7)
+## Declared interests (8)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
 | Gift or other benefit | 1 ticket to attend the Tapisvert evening that will benefit the Fondation Forêt Boucher on November 8, 2022, in Gatineau, Québec: Fondation Forêt Boucher ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=3d9df08d-965f-ed11-8169-001dd8b72449), made public 8 November 2022) | Invited in my capacity as Member of Parliament for Gatineau |  | 2022-11-04 to now |
 | Gift or other benefit | 2 tickets to attend the Cocktail Reception and Gregory Charles Concert on february 9, 2023 at Lac Leamy Casino, Gatineau, Québec: Casinos et salons de jeux de Loto-Québec ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=1afd226a-afab-ed11-8173-001dd8b72449), made public 14 February 2023) | Invited in my capacity as Member of Parliament for Gatineau |  | 2023-02-09 to now |
 | Gift or other benefit | Artwork (canvas) from LoulArt School of Fine Arts: Ambassador of Tunisia to Canada, Mohamed Imed Torjemane ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=a99f6ea3-4acd-ec11-815a-001dd8b72449), made public 3 May 2022) | Ramadan dinner at the Souk restaurant |  | 2022-05-29 to now |
+| Gift or other benefit | Two tickets to Gala Excelor 2026 (30e édition) of the Chambre de commerce de Gatineau on November 14, 2026 at the Palais des congrès de Gatineau in Gatineau, Quebec.: Chambre de commerce de Gatineau ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=f44727a9-6dd1-f111-81b4-001dd8b72449), made public 27 October 2026) | As a guest of honour, I delivered a speech in my capacity as Member of Parliament for Gatineau. |  | 2026-10-16 to now |
 | Gift or other benefit | Two tickets to the Gala of the Association des professionnels de la construction et de l'habitation du Québec (APCHQ) on April 24, 2026 at the Canadian Museum of History in Gatineau: Nicolas Brisson, General Manager, APCHQ ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=b22dc133-ee3f-f111-81a7-001dd8b72449), made public 25 April 2026) | I delivered a speech as the Member of Parliament for Gatineau, Quebec |  | 2026-04-24 to now |
 | Gift or other benefit | Two tickets to the Gala of the Association des professionnels de la construction et de l'habitation du Québec (APCHQ) on April 26, 2024 at the Canadian Museum of History in Gatineau.: APCHQ ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=f0acce87-e607-ef11-8172-001dd8b7242d), made public 6 May 2024) | I delivered a speech as the Member of Parliament for Gatineau, Quebec |  | 2024-04-19 to now |
 | Gift or other benefit | Two tickets to the Gatineau Chamber of Commerce's Excelor 2025 Gala on November 15, 2025 at the Hilton Lac-Leamy hotel: The Gatineau Chamber of Commerce ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=f6ebf415-d1c3-f011-819e-001dd8b72449), made public 18 November 2025) | I gave a speech at the gala in my capacity as Member of Parliament for Gatineau |  | 2025-11-06 to now |

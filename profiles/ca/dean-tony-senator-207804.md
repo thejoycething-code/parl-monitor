@@ -79,9 +79,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 14 Dec 2017 | [The Senate - Motion to Resolve into Committee of the Whole to Consider Subject Matter of Bill C-45 - Debate Continued (Bill C-45)](https://sencanada.ca/en/content/sen/chamber/421/debates/173db_2017-12-14-e) | Senate | 1 | assisted dying |
 | 3 Oct 2017 | [“Sober Second Thinking” Proposal - Inquiry - Debate Continued](https://sencanada.ca/en/content/sen/chamber/421/debates/144db_2017-10-03-e) | Senate | 1 | assisted dying |
 
-## Committees and groups (1)
+## Committees and groups (2)
 
 - **Committees:** Standing Committee on Ethics and Conflict of Interest for Senators (Member).
+- **Cross-party groups:** Canada-United Kingdom Inter-Parliamentary Association (Members).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

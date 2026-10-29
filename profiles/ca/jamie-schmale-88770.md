@@ -9,13 +9,15 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- **In our records since:** 21 March 2016 (House of Commons; DERIVED: the first division or speech the store records for this member, last 7 October 2026. Not the parliament's record of their service, and not when they were first elected or appointed)
-- **What the source covers:** DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
+- **Serving since:** 19 October 2015 (House of Commons; term 42, 43, 44, 45; Conservative; the current unbroken run of periods, as the source dates them)
+- **What the source covers:** every House of Commons seat the House's own member profiles list for each sitting MP (roles), with the caucus; the Senate and Parlinfo are not read; DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
+
+Party spells, as the source dates them: Conservative (19 October 2015 to now).
 
 ## 5CA placement
 
 - Abortion (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
-- Assisted dying (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 weeks ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 3 weeks ago; strong (recorded vote, human-confirmed reading)).
 - Conversion practices (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
@@ -85,6 +87,12 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 20 Jun 2018 | [Petitions - Human Organ Trafficking](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-318/hansard) | House of Commons | 1 | organ donation |
 | 30 Jan 2018 | [Tobacco Act (Bill S-5)](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-253/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 21 Mar 2016 | [(untitled debate)](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-32/hansard) | House of Commons | 1 | religious freedom |
+
+## Committees and groups (7)
+
+- **Cross-party groups:** Canada-Africa Parliamentary Association (Vice-Chairs); Canada-Europe Parliamentary Association (Members); Canada-Japan Inter-Parliamentary Group (Members); Canadian Branch of the Commonwealth Parliamentary Association (Members); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Members); Canadian Section of ParlAmericas (Counsellors).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Declared interests (11)
 

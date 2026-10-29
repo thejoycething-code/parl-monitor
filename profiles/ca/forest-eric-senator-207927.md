@@ -65,9 +65,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 |---|---|---|---|---|
 | 10 Feb 2021 | [Justice - Medical Assistance in Dying](https://sencanada.ca/en/content/sen/chamber/432/debates/026db_2021-02-10-e) | Senate | 2 | assisted dying |
 
-## Committees and groups (3)
+## Committees and groups (6)
 
 - **Committees:** Standing Committee on Internal Economy, Budgets and Administration (Member); Standing Senate Committee on National Finance (Deputy Chair); Subcommittee on the Senate Estimates (Chair).
+- **Cross-party groups:** Canada-Europe Parliamentary Association (Member); Canadian Branch of the Assemblée parlementaire de la Francophonie (Members); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

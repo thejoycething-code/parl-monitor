@@ -68,9 +68,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 30 Mar 2021 | [Internal Economy, Budgets and Administration - Motion to Repeal the 2009 Senate Policy on the Prevention and Resolution of Harassment in th…](https://sencanada.ca/en/content/sen/chamber/432/debates/034db_2021-03-30-e) | Senate | 1 | free speech and civil liberties |
 | 10 Mar 2020 | [Deficiencies or Gaps in Senate Policies - Inquiry - Debate Continued](https://sencanada.ca/en/content/sen/chamber/431/debates/014db_2020-03-10-e) | Senate | 1 | free speech and civil liberties |
 
-## Committees and groups (2)
+## Committees and groups (12)
 
 - **Committees:** Standing Senate Committee on Energy, the Environment and Natural Resources (Member); Standing Senate Committee on National Finance (Member).
+- **Cross-party groups:** Canada-China Legislative Association (Member); Canada-Europe Parliamentary Association (Member); Canada-France Inter-Parliamentary Association (Member); Canada-Japan Inter-Parliamentary Group (Member); Canada-United Kingdom Inter-Parliamentary Association (Member); Canada-United States Inter-Parliamentary Group (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Member); Canadian NATO Parliamentary Association (Member); Canadian Section of ParlAmericas (Vice-Chairs).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -85,9 +85,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 2 earlier debate(s) are in the store.
 
-## Committees and groups (2)
+## Committees and groups (4)
 
 - **Committees:** Standing Senate Committee on Energy, the Environment and Natural Resources (Chair); Standing Senate Committee on Foreign Affairs and International Trade (Member).
+- **Cross-party groups:** Canada-United Kingdom Inter-Parliamentary Association (Member); Canadian Group of the Inter-Parliamentary Union (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

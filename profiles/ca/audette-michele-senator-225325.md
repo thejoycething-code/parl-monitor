@@ -60,9 +60,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 3 Jun 2026 | [Criminal Code - Bill to Amend - Third Report of Human Rights Committee - Debate (Bill C-9)](https://sencanada.ca/en/content/sen/chamber/451/debates/078db_2026-06-03-e) | Senate | 3 | free speech and civil liberties, religious freedom |
 | 14 Apr 2026 | [Criminal Code - Bill to Amend - Second Reading - Debate Adjourned (Bill C-9)](https://sencanada.ca/en/content/sen/chamber/451/debates/062db_2026-04-14-e) | Senate | 1 | free speech and civil liberties, religious freedom |
 
-## Committees and groups (2)
+## Committees and groups (3)
 
 - **Committees:** Standing Committee on Internal Economy, Budgets and Administration (Member); Standing Senate Committee on Indigenous Peoples (Chair).
+- **Cross-party groups:** Canada-Mongolia Parliamentary Friendship Group (Chair or contact).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

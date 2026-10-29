@@ -34,9 +34,9 @@ Every vote:
 | 4 Jun 2026 | Did not vote | Canadian Senators Group (at the vote) | [Combatting Hate Act - C-9 - Third Reading - Amendment (Sen. Martin); on: An Act to amend the Criminal Code (hate propaganda, hate crime and…](https://sencanada.ca/en/in-the-chamber/votes/details/700344/45-1) · **watched** | free speech and civil liberties, religious freedom, tier 2 |
 | 3 Jun 2026 | Nay | Canadian Senators Group (at the vote) | [Combatting Hate Act - C-9 - RIDR No. 3 - Report on bill with amendments and observations - Adoption of Committee Report; on: An Act to amen…](https://sencanada.ca/en/in-the-chamber/votes/details/699935/45-1) · **watched** · their vote meant: against adopting the report (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 
-## Committees and groups (2)
+## Committees and groups (1)
 
-- **Committees:** Standing Senate Committee on Energy, the Environment and Natural Resources (Member); Standing Senate Committee on Foreign Affairs and International Trade (Member).
+- **Committees:** Standing Senate Committee on Foreign Affairs and International Trade (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

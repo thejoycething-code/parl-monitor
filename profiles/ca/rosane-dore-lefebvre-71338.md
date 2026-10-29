@@ -9,7 +9,7 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- **In our records since:** 1 February 2012 (House of Commons; DERIVED: the first division or speech the store records for this member, last 6 October 2014. Not the parliament's record of their service, and not when they were first elected or appointed)
+- **In our records since:** 1 February 2012 (House of Commons; DERIVED: the first division or speech the store records for this member, last 24 February 2015. Not the parliament's record of their service, and not when they were first elected or appointed)
 - **What the source covers:** DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement

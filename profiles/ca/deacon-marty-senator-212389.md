@@ -73,9 +73,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 15 Dec 2020 | [Criminal Code - Bill to Amend - Second Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/021db_2020-12-15-e) | Senate | 3 | assisted dying |
 | 1 May 2020 | [Canada Emergency Student Benefit Bill - Consideration of Subject Matter in Committee of the Whole (Bill C-15)](https://sencanada.ca/en/content/sen/chamber/431/debates/020db_2020-05-01-e) | Senate | 1 | organ donation |
 
-## Committees and groups (2)
+## Committees and groups (8)
 
-- **Committees:** Standing Senate Committee on Foreign Affairs and International Trade (Member); Standing Senate Committee on National Security, Defence and Veterans Affairs (Chair).
+- **Committees:** Standing Senate Committee on National Security, Defence and Veterans Affairs (Chair).
+- **Cross-party groups:** Canada-Europe Parliamentary Association (Member); Canada-Slovenia Friendship Group (Chair or contact); Canada-United Kingdom Inter-Parliamentary Association (Member); Canada-United States Inter-Parliamentary Group (Vice-Chairs); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian NATO Parliamentary Association (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -95,7 +96,7 @@ The register's own words; nothing here is a judgment of the interest.
 ## Attendance
 
 - **Plenary**: present at 68 of 86 sitting(s) (18 excused or with a reason given), 2025-05-26 to 2026-06-18.
-- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 20 of 23 sitting(s), 2025-10-20 to 2026-10-05.
+- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 22 of 25 sitting(s), 2025-10-20 to 2026-10-26.
 - **The Standing Senate Committee on Human Rights**: attended 1 sitting(s) as a member (absences not recorded), 2026-02-02 to 2026-02-02.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.

@@ -9,13 +9,15 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- **In our records since:** 4 May 2016 (House of Commons; DERIVED: the first division or speech the store records for this member, last 7 October 2026. Not the parliament's record of their service, and not when they were first elected or appointed)
-- **What the source covers:** DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
+- **Serving since:** 19 October 2015 (House of Commons; term 42, 43, 44, 45; Liberal; the current unbroken run of periods, as the source dates them)
+- **What the source covers:** every House of Commons seat the House's own member profiles list for each sitting MP (roles), with the caucus; the Senate and Parlinfo are not read; DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
+
+Party spells, as the source dates them: Liberal (19 October 2015 to now).
 
 ## 5CA placement
 
 - Abortion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
-- Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 weeks ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 weeks ago; strong (recorded vote, human-confirmed reading)).
 - Conversion practices (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
@@ -62,19 +64,21 @@ The latest 20:
 
 62 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (2)
+## Bills and items on our ground they authored or introduced (3)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 27 Oct 2026 | [Medical Assistance in Dying Safeguards Act](https://www.parl.ca/legisinfo/en/bill/45-1/c-41) | 45-1/C-41 | sponsor | assisted dying |
 | 9 Dec 2025 | [Protecting Victims Act](https://www.parl.ca/legisinfo/en/bill/45-1/c-16) | 45-1/C-16 | sponsor | sex-based rights, parental rights and education |
 | 19 Sep 2025 | [Combatting Hate Act](https://www.parl.ca/legisinfo/en/bill/45-1/c-9) | 45-1/C-9 | sponsor | free speech and civil liberties, religious freedom, **watched** |
 
-## Debates on our ground they spoke in (17)
+## Debates on our ground they spoke in (18)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 27 Oct 2026 | [Medical Assistance in Dying Safeguards Act (Bill C-41)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-156/hansard) | House of Commons | 1 | assisted dying |
 | 7 Oct 2026 | [Justice](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-147/hansard) | House of Commons | 2 | assisted dying |
 | 29 Jun 2026 | [Nomination of the Honourable Glenn D. Joyal to the Supreme Court of Canada](https://www.ourcommons.ca/DocumentViewer/en/45-1/JUST/meeting-36/evidence) | House of Commons committee JUST | 1 | free speech and civil liberties |
 | 17 Jun 2026 | [The Economy](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-138/hansard) | House of Commons | 1 | free speech and civil liberties, religious freedom |

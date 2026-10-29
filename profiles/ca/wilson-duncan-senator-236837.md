@@ -45,9 +45,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 |---|---|---|---|---|
 | 28 May 2026 | [Ministry of Justice - Hate Crime Definition](https://sencanada.ca/en/content/sen/chamber/451/debates/076db_2026-05-28-e) | Senate | 1 | free speech and civil liberties, religious freedom |
 
-## Committees and groups (4)
+## Committees and groups (11)
 
 - **Committees:** Committee of Selection (Member); Special Senate Committee on the Building Canada Strong Act (Deputy Chair); Standing Senate Committee on Foreign Affairs and International Trade (Member); Standing Senate Committee on Transport and Communications (Member).
+- **Cross-party groups:** Canada-China Legislative Association (Vice-Chairs); Canada-Europe Parliamentary Association (Member); Canada-Japan Inter-Parliamentary Group (Member); Canada-United Kingdom Inter-Parliamentary Association (Member); Canada-United States Inter-Parliamentary Group (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian NATO Parliamentary Association (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

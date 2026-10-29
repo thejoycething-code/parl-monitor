@@ -9,13 +9,15 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- **In our records since:** 20 July 2020 (House of Commons; DERIVED: the first division or speech the store records for this member, last 7 October 2026. Not the parliament's record of their service, and not when they were first elected or appointed)
-- **What the source covers:** DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
+- **Serving since:** 21 October 2019 (House of Commons; term 43, 44, 45; NDP; the current unbroken run of periods, as the source dates them)
+- **What the source covers:** every House of Commons seat the House's own member profiles list for each sitting MP (roles), with the caucus; the Senate and Parlinfo are not read; DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
+
+Party spells, as the source dates them: NDP (21 October 2019 to now).
 
 ## 5CA placement
 
 - Abortion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
-- Assisted dying (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 weeks ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 3 weeks ago; strong (recorded vote, human-confirmed reading)).
 - Conversion practices (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
@@ -90,7 +92,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 6 earlier debate(s) are in the store.
 
-## Declared interests (9)
+## Declared interests (10)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
@@ -100,6 +102,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | Sponsored travel | Amman, Jordan and Jerusalem, Israel: The Canadian-Muslim Vote ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=5a5a1a68-81e8-ee11-816f-001dd8b7242d), made public 18 March 2024) | To meet with local stakeholders/humanitarian groups; Gain first-hand understanding of humanitarian crisis. |  | 2024-01-13 to 2024-01-19 |
 | Sponsored travel | Berlin, Germany: Das Progressive Zentrum ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=05cb4ea3-fe7a-ed11-816d-001dd8b72449), made public 12 December 2022) | Guest Speaker - Progressive Governance Summit 2022 |  | 2022-10-10 to 2022-10-14 |
 | Sponsored travel | Berlin, Germany: Friedrich-Ebert-Stiftung ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=4348b400-f07a-ed11-816d-001dd8b72449), made public 12 December 2022) | Meet with Gov'T Officials / SPD Leaders |  | 2022-11-03 to 2022-11-10 |
+| Sponsored travel | Michigan USA (Ann Arbor, Lansing, Detroit) Windsor ON, Toronto ON: Friedrich-Ebert-Stiftung ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=1af388ad-34d2-f111-81b4-001dd8b72449), made public 22 October 2026) | to meet with US elected officials, industry leaders, auto industry, union leadership re: international trade, CND-US relations |  | 2026-09-27 to 2026-10-02 |
 | Sponsored travel | Taipei, Taiwan: Taipei Economic and Cultural Office in Canada ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=69ad972e-2cf4-ed11-8166-001dd8b7242d), made public 9 May 2023) | To enhance the bilateral relations between Taiwan and Canada and exchange views on issues of mutual concern |  | 2023-04-05 to 2023-04-15 |
 | Sponsored travel | Tokyo and Hiroshima, Japan: International Campaign to Abolish Nuclear Weapons ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=6e442185-c8f4-ed11-8166-001dd8b7242d), made public 9 May 2023) | Attend the G7 Parliamentarian Forum for the elimination of nuclear weapons |  | 2023-04-26 to 2023-04-30 |
 | Sponsored travel | Vilnius, Lithuania: National Democratic Institute and International Republic Institute ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=f8a89848-c886-f111-81ab-001dd8b72449), made public 20 July 2026) | Participate in-person forum, addressing political polarization and strengthening democracy, trans-Atlantic relationship |  | 2026-06-21 to 2026-06-25 |

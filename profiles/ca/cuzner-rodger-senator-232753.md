@@ -34,9 +34,10 @@ Every vote:
 | 4 Jun 2026 | Did not vote | Progressive Senate Group (at the vote) | [Combatting Hate Act - C-9 - Third Reading - Amendment (Sen. Martin); on: An Act to amend the Criminal Code (hate propaganda, hate crime and…](https://sencanada.ca/en/in-the-chamber/votes/details/700344/45-1) · **watched** | free speech and civil liberties, religious freedom, tier 2 |
 | 3 Jun 2026 | Did not vote | Progressive Senate Group (at the vote) | [Combatting Hate Act - C-9 - RIDR No. 3 - Report on bill with amendments and observations - Adoption of Committee Report; on: An Act to amen…](https://sencanada.ca/en/in-the-chamber/votes/details/699935/45-1) · **watched** | free speech and civil liberties, religious freedom, tier 2 |
 
-## Committees and groups (4)
+## Committees and groups (5)
 
 - **Committees:** Special Senate Committee on the Building Canada Strong Act (Member); Standing Senate Committee on Fisheries and Oceans (Member); Standing Senate Committee on Social Affairs, Science and Technology (Member); Subcommittee on Long Term Vision and Plan (Member).
+- **Cross-party groups:** Canada-United States Inter-Parliamentary Group (Vice-Chairs).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -55,7 +56,7 @@ The register's own words; nothing here is a judgment of the interest.
 ## Attendance
 
 - **Plenary**: present at 71 of 86 sitting(s) (14 excused or with a reason given), 2025-05-26 to 2026-06-18.
-- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 24 of 43 sitting(s), 2025-10-01 to 2026-10-08.
+- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 26 of 45 sitting(s), 2025-10-01 to 2026-10-22.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 3 sitting(s) as a member (absences not recorded), 2026-02-12 to 2026-02-12.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.

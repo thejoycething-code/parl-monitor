@@ -13,7 +13,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-- Assisted dying (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
 - Sex based rights (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
@@ -76,9 +76,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 9 Jun 2016 | [Criminal Code - Bill to Amend - Third Reading - Debate Continued (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/046db_2016-06-09-e) | Senate | 3 | assisted dying |
 | 23 Jun 2015 | [Canadian Human Rights Act Criminal Code - Bill to Amend - Twenty-Fourth Report of Legal and Constitutional Affairs Committee - Motion in Am…](https://sencanada.ca/en/content/sen/chamber/412/debates/158db_2015-06-23-e) | Senate | 1 | sex-based rights |
 
-## Committees and groups (3)
+## Committees and groups (10)
 
 - **Committees:** Committee of Selection (Chair); Standing Senate Committee on Foreign Affairs and International Trade (Member); Standing Senate Committee on National Finance (Member).
+- **Cross-party groups:** Canada-Europe Parliamentary Association (Member); Canada-Japan Inter-Parliamentary Group (Members); Canada-United States Inter-Parliamentary Group (Co-Chairs); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Member); Canadian Section of ParlAmericas (Counsellors).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

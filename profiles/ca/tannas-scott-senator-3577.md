@@ -74,9 +74,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 11 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/027db_2021-02-11-e) | Senate | 8 | assisted dying |
 | 13 Jun 2017 | [Canadian Human Rights Act Criminal Code - Bill to Amend - Third Reading - Motion in Amendment Negatived - Debate Continued (Bill C-16)](https://sencanada.ca/en/content/sen/chamber/421/debates/131db_2017-06-13-e) | Senate | 1 | sex-based rights |
 
-## Committees and groups (5)
+## Committees and groups (6)
 
-- **Committees:** Standing Committee on Internal Economy, Budgets and Administration (Deputy Chair); Standing Senate Committee on Indigenous Peoples (Member); Standing Senate Committee on Legal and Constitutional Affairs (Member); Subcommittee on Long Term Vision and Plan (Chair); Subcommittee on the Senate Estimates (Member).
+- **Committees:** Standing Committee on Internal Economy, Budgets and Administration (Deputy Chair); Subcommittee on Long Term Vision and Plan (Chair); Subcommittee on the Senate Estimates (Member).
+- **Cross-party groups:** Canada-Africa Parliamentary Association (Directors); Canada-Japan Inter-Parliamentary Group (Member); Canada-United States Inter-Parliamentary Group (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -111,7 +112,7 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 49 of 56 sitting(s), 2025-09-24 to 2026-10-22.
+- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 49 sitting(s) as a member (absences not recorded), 2025-09-24 to 2026-10-22.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 

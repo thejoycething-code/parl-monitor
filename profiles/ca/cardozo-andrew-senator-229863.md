@@ -69,16 +69,17 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 16 Feb 2023 | [Online News Bill - Second Reading - Debate Continued (Bill C-18)](https://sencanada.ca/en/content/sen/chamber/441/debates/102db_2023-02-16-e) | Senate | 1 | free speech and civil liberties |
 | 1 Feb 2023 | [Online Streaming Bill - Bill to Amend - Third Reading - Debate Continued (Bill C-11)](https://sencanada.ca/en/content/sen/chamber/441/debates/095db_2023-02-01-e) | Senate | 1 | free speech and civil liberties |
 
-## Committees and groups (2)
+## Committees and groups (9)
 
-- **Committees:** Standing Senate Committee on National Finance (Member); Standing Senate Committee on National Security, Defence and Veterans Affairs (Member).
+- **Committees:** Standing Senate Committee on Energy, the Environment and Natural Resources (Member); Standing Senate Committee on National Finance (Member); Standing Senate Committee on National Security, Defence and Veterans Affairs (Member).
+- **Cross-party groups:** Canada-Europe Parliamentary Association (Member); Canada-United States Inter-Parliamentary Group (Member); Canadian Branch of the Commonwealth Parliamentary Association (Members); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian NATO Parliamentary Association (Counsellors); Canadian Section of ParlAmericas (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
 - **Plenary**: present at 82 of 86 sitting(s) (3 excused or with a reason given), 2025-05-26 to 2026-06-18.
-- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 21 of 23 sitting(s), 2025-10-20 to 2026-10-05.
+- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 23 of 25 sitting(s), 2025-10-20 to 2026-10-26.
 - **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 3 sitting(s) as a member (absences not recorded), 2025-11-17 to 2026-04-30.
 - **The Standing Senate Committee on Human Rights**: attended 1 sitting(s) (not a member), 2025-10-20 to 2025-10-20.
 

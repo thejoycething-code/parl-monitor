@@ -42,9 +42,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 |---|---|---|---|---|
 | 24 Sep 2025 | [Walk for Pulmonary Fibrosis](https://sencanada.ca/en/content/sen/chamber/451/debates/018db_2025-09-24-e) | Senate | 1 | assisted dying |
 
-## Committees and groups (2)
+## Committees and groups (9)
 
-- **Committees:** Standing Senate Committee on Agriculture and Forestry (Chair); Standing Senate Committee on Human Rights (Member).
+- **Committees:** Standing Senate Committee on Agriculture and Forestry (Chair).
+- **Cross-party groups:** Canada-China Legislative Association (Member); Canada-Europe Parliamentary Association (Member); Canada-Japan Inter-Parliamentary Group (Member); Canada-United Kingdom Inter-Parliamentary Association (Member); Canada-United States Inter-Parliamentary Group (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Members); Canadian Section of ParlAmericas (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -79,7 +80,7 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **The Standing Senate Committee on Human Rights**: attended 14 of 22 sitting(s), 2025-10-20 to 2026-10-05.
+- **The Standing Senate Committee on Human Rights**: attended 15 sitting(s) as a member (absences not recorded), 2025-10-20 to 2026-10-19.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 

@@ -43,17 +43,18 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 6 May 2026 | [Examine and report on matters related to the impact of artificial intelligence in Canada](https://sencanada.ca/en/content/sen/committee/451/soci/38ev-57693-e) | Senate committee SOCI | 1 | free speech and civil liberties |
 | 15 Apr 2026 | [Bill S-5, An Act respecting the interoperability of health information technology and to prohibit data blocking by health information techn…](https://sencanada.ca/en/content/sen/committee/451/soci/32ev-57611-e) | Senate committee SOCI | 1 | abortion |
 
-## Committees and groups (4)
+## Committees and groups (14)
 
 - **Committees:** Standing Senate Committee on National Security, Defence and Veterans Affairs (Member); Standing Senate Committee on Social Affairs, Science and Technology (Member); Subcommittee on Human Resources (Member); Subcommittee on the Senate Estimates (Member).
+- **Cross-party groups:** Canada-Europe Parliamentary Association (Member); Canada-France Inter-Parliamentary Association (Member); Canada-Japan Inter-Parliamentary Group (Member); Canada-United Kingdom Inter-Parliamentary Association (Member); Canada-United States Inter-Parliamentary Group (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Members); Canadian NATO Parliamentary Association (Member); Canadian Section of ParlAmericas (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
 - **Plenary**: present at 83 of 86 sitting(s) (3 excused or with a reason given), 2025-05-26 to 2026-06-18.
-- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 36 of 43 sitting(s), 2025-10-01 to 2026-10-08.
-- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 15 of 23 sitting(s), 2025-10-20 to 2026-10-05.
+- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 37 of 45 sitting(s), 2025-10-01 to 2026-10-22.
+- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 16 of 25 sitting(s), 2025-10-20 to 2026-10-26.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 1 sitting(s) as a member (absences not recorded), 2026-06-15 to 2026-06-15.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.

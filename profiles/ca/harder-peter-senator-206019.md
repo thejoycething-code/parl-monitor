@@ -86,30 +86,29 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 29 earlier debate(s) are in the store.
 
-## Committees and groups (3)
+## Committees and groups (4)
 
 - **Committees:** Standing Committee on Ethics and Conflict of Interest for Senators (Chair); Standing Committee on Rules, Procedures and the Rights of Parliament (Chair); Standing Senate Committee on Foreign Affairs and International Trade (Deputy Chair).
+- **Cross-party groups:** Parliamentary Friends of the Ismaili Imamat (Chair or contact).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (12)
+## Declared interests (10)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
-| Assets over $10,000 (nature) | Differed share units from Magn a International Inc. |  |  |  |
-| Assets over $10,000 (nature) | Registered retirement savings plan with Investors Group composed of mutual funds |  |  |  |
-| Assets over $10,000 (nature) | Shareholder of Sherpa Counsel Inc. |  |  |  |
-| Assets over $10,000 (nature) | Sherpa Counsel Inc. holds a non- registered investment account with Investors Group composed of mutual funds |  |  |  |
-| Income over $2,000 (source and nature) | Directors’ Fees in the form of differed share units, Magna International Inc. |  |  |  |
+| Assets over $10,000 (nature) | Deferred share units from Magna International Inc. |  |  |  |
+| Assets over $10,000 (nature) | Registered Retirement Income Fund with Investors Group composed of mutual funds |  |  |  |
+| Assets over $10,000 (nature) | Shares of Sherpa Counsel Inc and beneficial owner of Sherpa Counsel Inc’s non-registered investment account with Investors Group composed of mutual funds |  |  |  |
+| Income over $2,000 (source and nature) | Directors’ Fees in the form of deferred share units, Magna International Inc |  |  |  |
 | Income over $2,000 (source and nature) | Dividends on investments. |  |  |  |
 | Income over $2,000 (source and nature) | Pension, Public Service Superannuation Plan |  |  |  |
-| Outside activities: director or officer of a corporation, income trust or trade union, or partner | Director, Sherpa Counsel Inc., an investment holding company. |  |  |  |
-| Outside activities: director or officer of a corporation, income trust or trade union, or partner | Member, Magna International Inc. Board of Directors |  |  |  |
+| Outside activities: director or officer of a corporation, income trust or trade union, or partner | Director, Magna International Inc , a parts manufacturer for automakers that designs, engineer s, and manufactures automotive systems, assemblies, and complete vehicles for global automakers. |  |  |  |
+| Outside activities: director or officer of a corporation, income trust or trade union, or partner | Director, Sherpa Counsel Inc, an investment holding company |  |  |  |
 | Outside activities: director, officer, patron or honorary positions in associations and not-for-profit organizations | Member, Canadian Group of the Trilateral Commission. |  |  |  |
 | Outside activities: director, officer, patron or honorary positions in associations and not-for-profit organizations | Member, External Advisory Board, Interdisciplinary Undergraduate Global Engagement Program, University of Waterloo |  |  |  |
-| Outside activities: employment, profession or business | Business as owner of Sherpa Counsel Inc., an investment holding company (inactive). |  |  |  |
 
-From the public disclosure summary as of 22 March 2024 the Senate Ethics Officer made public (Ethics and Conflict of Interest Code for Senators); the family members' section and any item naming a relative never stored; [the source's page](https://seo-cse.sencanada.ca/reports/2023-2024/Harder%2C%20V.%20Peter_1_Public%20Disclosure%20Summary%20-%20R%C3%A9sum%C3%A9%20public.pdf).
+From the public disclosure summary as of 21 March 2025 the Senate Ethics Officer made public (Ethics and Conflict of Interest Code for Senators); the family members' section and any item naming a relative never stored; [the source's page](https://seo-cse.sencanada.ca/reports/2024-2025/Harder%2C%20V.%20Peter_1_Public%20Disclosure%20Summary%20-%20R%C3%A9sum%C3%A9%20public.pdf).
 
 The register's own words; nothing here is a judgment of the interest.
 

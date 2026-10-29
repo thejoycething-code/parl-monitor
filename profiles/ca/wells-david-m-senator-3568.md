@@ -72,9 +72,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 11 Dec 2019 | [Tributes - The Honourable Serge Joyal, P.C., O.C., O.Q.](https://sencanada.ca/en/content/sen/chamber/431/debates/003db_2019-12-11-e) | Senate | 1 | assisted dying |
 | 14 Jun 2016 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/049db_2016-06-14-e) | Senate | 3 | assisted dying |
 
-## Committees and groups (4)
+## Committees and groups (14)
 
 - **Committees:** Special Senate Committee on the Building Canada Strong Act (Member); Standing Committee on Audit and Oversight (Deputy Chair); Standing Senate Committee on Energy, the Environment and Natural Resources (Member); Standing Senate Committee on Transport and Communications (Chair).
+- **Cross-party groups:** Canada-Africa Parliamentary Association (Member); Canada-Europe Parliamentary Association (Vice-Chair/Vice-President); Canada-Japan Inter-Parliamentary Group (Member); Canada-United Kingdom Inter-Parliamentary Association (Member); Canada-United States Inter-Parliamentary Group (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Member); Canadian NATO Parliamentary Association (Member); Canadian Section of ParlAmericas (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

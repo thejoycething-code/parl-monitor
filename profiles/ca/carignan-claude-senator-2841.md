@@ -13,7 +13,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-- Assisted dying (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
 - Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
@@ -86,9 +86,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 35 earlier debate(s) are in the store.
 
-## Committees and groups (4)
+## Committees and groups (9)
 
 - **Committees:** Standing Committee on Ethics and Conflict of Interest for Senators (Deputy Chair); Standing Senate Committee on National Finance (Chair); Standing Senate Committee on National Security, Defence and Veterans Affairs (Member); Subcommittee on the Senate Estimates (Deputy Chair).
+- **Cross-party groups:** Canada-Europe Parliamentary Association (Member); Canada-France Inter-Parliamentary Association (Members); Canadian Branch of the Assemblée parlementaire de la Francophonie (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian NATO Parliamentary Association (Counsellors).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -118,7 +119,7 @@ The register's own words; nothing here is a judgment of the interest.
 ## Attendance
 
 - **Plenary**: present at 73 of 76 sitting(s), 2025-05-26 to 2026-05-28.
-- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 21 of 23 sitting(s), 2025-10-20 to 2026-10-05.
+- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 21 of 25 sitting(s), 2025-10-20 to 2026-10-26.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 

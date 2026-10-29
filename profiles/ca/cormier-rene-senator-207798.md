@@ -84,9 +84,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 7 May 2019 | [Criminal Code - Bill to Amend - Second Reading - Debate Adjourned (Bill S-260)](https://sencanada.ca/en/content/sen/chamber/421/debates/284db_2019-05-07-e) | Senate | 3 | conversion practices, sex-based rights |
 | 21 Mar 2019 | [Accessible Canada Bill - Second Reading (Bill C-81)](https://sencanada.ca/en/content/sen/chamber/421/debates/273db_2019-03-21-e) | Senate | 1 | free speech and civil liberties |
 
-## Committees and groups (2)
+## Committees and groups (9)
 
 - **Committees:** Standing Senate Committee on Official Languages (Member); Standing Senate Committee on Transport and Communications (Member).
+- **Cross-party groups:** Canada-Africa Parliamentary Association (Member); Canada-China Legislative Association (Member); Canada-France Inter-Parliamentary Association (Member); Canada-Japan Inter-Parliamentary Group (Member); Canadian Branch of the Assemblée parlementaire de la Francophonie (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Section of ParlAmericas (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

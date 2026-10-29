@@ -9,13 +9,15 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- **In our records since:** 22 November 2011 (House of Commons; DERIVED: the first division or speech the store records for this member, last 7 October 2026. Not the parliament's record of their service, and not when they were first elected or appointed)
-- **What the source covers:** DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
+- **Serving since:** 2 May 2011 (House of Commons; term 41, 42, 43, 44, 45; Green Party; the current unbroken run of periods, as the source dates them)
+- **What the source covers:** every House of Commons seat the House's own member profiles list for each sitting MP (roles), with the caucus; the Senate and Parlinfo are not read; DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
+
+Party spells, as the source dates them: Green Party (2 May 2011 to now).
 
 ## 5CA placement
 
 - Abortion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
-- Assisted dying (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 weeks ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 3 weeks ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
 - Prostitution, trafficking and sexual exploitation (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 years ago; strong (recorded vote, human-confirmed reading)).
@@ -60,12 +62,13 @@ The latest 20:
 
 81 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (100)
+## Debates on our ground they spoke in (101)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 28 Oct 2026 | [Safe Social Media Act (Bill C-34)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-157/hansard) | House of Commons | 2 | parental rights and education, free speech and civil liberties |
 | 16 Jun 2026 | [Combatting Hate Act (Bill C-9)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-137/hansard) | House of Commons | 3 | free speech and civil liberties, religious freedom |
 | 15 Jun 2026 | [Combatting Hate Act - Bill C-9 - Time Allocation Motion](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-136/hansard) | House of Commons | 1 | free speech and civil liberties, religious freedom |
 | 12 Jun 2026 | [Petitions - Persons with Disabilities](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-135/hansard) | House of Commons | 1 | assisted dying |
@@ -85,9 +88,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 16 Oct 2023 | [Former Parliamentarians](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-232/hansard) | House of Commons | 1 | abortion |
 | 20 Sep 2023 | [Criminal Code](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-221/hansard) | House of Commons | 1 | abortion |
 | 20 Jun 2023 | [Online News Act (Bill C-18)](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-217/hansard) | House of Commons | 1 | free speech and civil liberties |
-| 30 Mar 2023 | [Motion No. 2 - Senate Amendments to Bill C-11 - Motion that debate be not further adjourned (Bill C-11)](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-176/hansard) | House of Commons | 1 | free speech and civil liberties |
 
-80 earlier debate(s) are in the store.
+81 earlier debate(s) are in the store.
 
 ## Declared interests (8)
 

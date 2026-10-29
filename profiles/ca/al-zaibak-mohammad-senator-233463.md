@@ -46,6 +46,12 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 11 Jun 2026 | [The Honourable Mohammad Al Zaibak - Expression of Thanks](https://sencanada.ca/en/content/sen/chamber/451/debates/082db_2026-06-11-e) | Senate | 1 | assisted dying, free speech and civil liberties, religious freedom |
 | 3 Dec 2024 | [Speech from the Throne - Motion for Address in Reply - Debate Continued](https://sencanada.ca/en/content/sen/chamber/441/debates/244db_2024-12-03-e) | Senate | 1 | assisted dying |
 
+## Committees and groups (2)
+
+- **Cross-party groups:** Canada-Qatar Parliamentary Friendship Group (Chair or contact); Canada-Saudi Arabia Interparliamentary Group (Chair or contact).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Attendance
 
 - **Plenary**: present at 78 of 86 sitting(s) (4 excused or with a reason given), 2025-05-26 to 2026-06-18.

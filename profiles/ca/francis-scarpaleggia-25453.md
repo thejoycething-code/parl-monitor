@@ -9,8 +9,10 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- **In our records since:** 16 March 2010 (House of Commons; DERIVED: the first division or speech the store records for this member, last 31 October 2024. Not the parliament's record of their service, and not when they were first elected or appointed)
-- **What the source covers:** DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
+- **Serving since:** at least 28 June 2004 (House of Commons; term 38, 39, 40, 41, 42, 43, 44, 45; Liberal; the current unbroken run of periods, as the source dates them)
+- **What the source covers:** every House of Commons seat the House's own member profiles list for each sitting MP (roles), with the caucus; the Senate and Parlinfo are not read; DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
+
+Party spells, as the source dates them: Liberal (28 June 2004 to now).
 
 ## 5CA placement
 
@@ -89,7 +91,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 21 Apr 2010 | [Veterans Affairs](https://www.ourcommons.ca/DocumentViewer/en/40-3/house/sitting-30/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 16 Mar 2010 | [Environment Canada](https://www.ourcommons.ca/DocumentViewer/en/40-3/house/sitting-10/hansard) | House of Commons | 2 | free speech and civil liberties |
 
-## Declared interests (22)
+## Declared interests (23)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
@@ -113,6 +115,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | Gift or other benefit | A piece of glass craftsmanship, a book on the history of Pan, and a painting: Speaker of the Assembly of Representatives of Trinidad and Tobago ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=603e3203-2360-f111-81a9-001dd8b72449), made public 4 June 2026) | I met with the Speaker at the ParlAmericas conference |  | 2026-05-20 to now |
 | Gift or other benefit | A ticket to attend the Walrus Leadership Dinner on Groundwater September 27, 2022 in Ottawa, Ontario: The Walrus ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=c2a48428-1844-ed11-8157-001dd8b7242d), made public 4 October 2022) | Educational opportunity regarding the importance of groundwater |  | 2022-09-27 to now |
 | Gift or other benefit | Christofle silver-plated serving tray, ALBI model: Yaël Braun-Pivet, President of the French National Assembly ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=3e78a334-a9f7-f011-81a1-001dd8b72449), made public 5 January 2026) | At the time of the G7 meeting in the Nation’s Capital Region |  | 2025-09-04 to now |
+| Gift or other benefit | Clover-shaped dish, bottle of champagne, reusable wine stopper, tablet stand, poster of an artwork by Seth, and multicable.: Yaël Braun-Pivet, President of the National Assembly of France ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=ff8fc6ea-c8c8-f111-81b2-001dd8b72449), made public 5 October 2026) | On the occasion of the G7 Summit, in France (15-17 June, 2026) |  | 2026-09-11 to now |
 | Gift or other benefit | Najeon Chilgi-style lacquered document box inlaid with mother-of-pearl: National Assembly of the Republic of Korea ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=a7476a40-a9f7-f011-81a1-001dd8b72449), made public 5 January 2026) | During a visit by a delegation from the Korean Parliament to Ottawa |  | 2025-11-04 to now |
 | Gift or other benefit | On September 5, 2025: I accepted the following Speaker’s House Collection Fine bone China items: two tankard mugs, a sugar bowl, a milk jug and a Teapot On November 12, 2025: I accepted the following Houses of Parliament items: chocolates by chocolatiers Linden Lady, a pair of square silver-plated portcullis cufflinks, a Challenge coin, and a personalized Sheffield stainless steel carving set: Speaker of the House of Commons of the United Kingdom ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=2823836a-a9f7-f011-81a1-001dd8b72449), made public 5 January 2026) | On September 5, 2025: During a visit with a parliamentary delegation to the United Kingdom On November 12, 2025: At the time of the G7 meeting in the Nation’s Capital Region |  | 2025-11-12 to now |
 

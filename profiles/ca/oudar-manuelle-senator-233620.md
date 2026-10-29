@@ -52,9 +52,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 5 Nov 2024 | [Health of Animals Act - Bill to Amend - Fourteenth Report of Agriculture and Forestry Committee - Debate Continued (Bill C-275)](https://sencanada.ca/en/content/sen/chamber/441/debates/235db_2024-11-05-e) | Senate | 1 | free speech and civil liberties |
 | 21 Mar 2024 | [World Down Syndrome Day](https://sencanada.ca/en/content/sen/chamber/441/debates/187db_2024-03-21-e) | Senate | 1 | abortion |
 
-## Committees and groups (4)
+## Committees and groups (12)
 
 - **Committees:** Standing Committee on Internal Economy, Budgets and Administration (Member); Standing Senate Committee on Legal and Constitutional Affairs (Member); Standing Senate Committee on National Finance (Member); Subcommittee on Human Resources (Chair).
+- **Cross-party groups:** Canada-Africa Parliamentary Association (Vice-Chairs); Canada-China Legislative Association (Member); Canada-Europe Parliamentary Association (Member); Canada-France Inter-Parliamentary Association (Members); Canadian Branch of the Assemblée parlementaire de la Francophonie (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian NATO Parliamentary Association (Member); Canadian Section of ParlAmericas (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -76,9 +77,10 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
+- **Plenary**: present at 86 of 86 sitting(s), 2025-05-26 to 2026-06-18.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 49 of 56 sitting(s), 2025-09-24 to 2026-10-22.
 
-Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
+Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 
 ## Notes
 

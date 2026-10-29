@@ -37,6 +37,12 @@ Every vote:
 | 4 Jun 2026 | Nay | Government Representative Office (at the vote) | [Combatting Hate Act - C-9 - Third Reading - Amendment (Sen. Martin); on: An Act to amend the Criminal Code (hate propaganda, hate crime and…](https://sencanada.ca/en/in-the-chamber/votes/details/700344/45-1) · **watched** · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 | 3 Jun 2026 | Nay | Government Representative Office (at the vote) | [Combatting Hate Act - C-9 - RIDR No. 3 - Report on bill with amendments and observations - Adoption of Committee Report; on: An Act to amen…](https://sencanada.ca/en/in-the-chamber/votes/details/699935/45-1) · **watched** · their vote meant: against adopting the report (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 
+## Committees and groups (4)
+
+- **Cross-party groups:** Canada-Japan Inter-Parliamentary Group (Member); Canada-United Kingdom Inter-Parliamentary Association (Member); Canada-United States Inter-Parliamentary Group (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Declared interests (7)
 
 | Category | Interest | Function | Paid | Period |
@@ -52,6 +58,12 @@ Every vote:
 From the public disclosure summary as of 31 May 2024 the Senate Ethics Officer made public (Ethics and Conflict of Interest Code for Senators); the family members' section and any item naming a relative never stored; [the source's page](https://seo-cse.sencanada.ca/reports/2024-2025/Petten%2C%20Iris_1_Public%20Disclosure%20Summary%20-%20R%C3%A9sum%C3%A9%20public.pdf).
 
 The register's own words; nothing here is a judgment of the interest.
+
+## Attendance
+
+- **Plenary**: present at 86 of 86 sitting(s), 2025-05-26 to 2026-06-18.
+
+Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -9,13 +9,15 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- **In our records since:** 2 May 2016 (House of Commons; DERIVED: the first division or speech the store records for this member, last 7 October 2026. Not the parliament's record of their service, and not when they were first elected or appointed)
-- **What the source covers:** DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
+- **Serving since:** 19 October 2015 (House of Commons; term 42, 43, 44, 45; Liberal; the current unbroken run of periods, as the source dates them)
+- **What the source covers:** every House of Commons seat the House's own member profiles list for each sitting MP (roles), with the caucus; the Senate and Parlinfo are not read; DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
+
+Party spells, as the source dates them: Liberal (19 October 2015 to now).
 
 ## 5CA placement
 
 - Abortion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
-- Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 weeks ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 weeks ago; strong (recorded vote, human-confirmed reading)).
 - Conversion practices (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
@@ -62,12 +64,13 @@ The latest 20:
 
 61 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (17)
+## Debates on our ground they spoke in (18)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 28 Oct 2026 | [Safe Social Media Act (Bill C-34)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-157/hansard) | House of Commons | 2 | free speech and civil liberties |
 | 16 Jun 2026 | [Combatting Hate Act (Bill C-9)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-137/hansard) | House of Commons | 1 | free speech and civil liberties, religious freedom |
 | 27 Apr 2026 | [Online Harm](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-111/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 21 Nov 2024 | [The Economy](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-373/hansard) | House of Commons | 1 | free speech and civil liberties |
@@ -86,7 +89,13 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 9 Jun 2016 | [Business of Supply - Opposition Motion - ISIS](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-69/hansard) | House of Commons | 1 | religious freedom |
 | 2 May 2016 | [Criminal Code (Bill C-14)](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-46/hansard) | House of Commons | 1 | assisted dying |
 
-## Declared interests (5)
+## Committees and groups (10)
+
+- **Cross-party groups:** Canada-Europe Parliamentary Association (Member); Canada-France Inter-Parliamentary Association (Member); Canada-Japan Inter-Parliamentary Group (Member); Canada-United Kingdom Inter-Parliamentary Association (Member); Canada-United States Inter-Parliamentary Group (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Member); Canadian NATO Parliamentary Association (Member); Canadian Section of ParlAmericas (Member).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (6)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
@@ -94,6 +103,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | Gift or other benefit | Two tickets to the Public Policy Forum - 30th Annual Testimonial Dinner and Awards: Edward Greenspon, President and CEO, Public Policy Forum ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=25c178a3-0134-e711-ae68-000e1e0776f0), made public 8 June 2017) | Offered within the customary standards of hospitality that normally accompanies the Member's position. |  | 2017-04-20 to now |
 | Investment in Private Corporations | Nominal interest in 2748382 Ontario Inc., a limited liability partnership, based in Burlington, Ontario |  |  |  |
 | Liabilities | Vehicle loan with Desjardins |  |  |  |
+| Sponsored travel | Milan, Italy: Georgetown University Institute for Women, Peace and Security ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=33a75e65-98b2-f111-81b0-001dd8b72449), made public 14 September 2026) | To attend the Global Women Leaders Summit in Milan, Italy |  | 2026-06-20 to 2026-06-25 |
 | Trusts | I am a beneficiary of The KAJAN Family Trust. The trust was not established for political reasons and I am ordered by the Conflict of Interest and Ethics Commissioner, as required by subsection 41.3(2) of the Parliament of Canada Act, not to derive any income from it, including the distribution of assets on its termination, for the purpose of financing a nomination contest, a leadership contest or an electoral campaign. |  |  |  |
 
 From the disclosure summary the Conflict of Interest and Ethics Commissioner made public on 19 May 2026 (Conflict of Interest Code for Members of the House of Commons); spouses' and dependants' sections never stored; [the source's page](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=0d0ea28f-766a-49c4-a3ff-97a915159672).

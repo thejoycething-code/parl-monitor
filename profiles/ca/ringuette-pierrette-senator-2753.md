@@ -79,9 +79,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 17 Jun 2013 | [Income Tax Act - Bill to Amend - Third Reading - Debate Adjourned (Bill C-377)](https://sencanada.ca/en/content/sen/chamber/411/debates/175db_2013-06-17-e) | Senate | 1 | free speech and civil liberties |
 | 7 May 2013 | [Income Tax Act - Bill to Amend - Second Reading (Bill C-377)](https://sencanada.ca/en/content/sen/chamber/411/debates/160db_2013-05-07-e) | Senate | 1 | free speech and civil liberties |
 
-## Committees and groups (2)
+## Committees and groups (8)
 
 - **Committees:** Standing Committee on Rules, Procedures and the Rights of Parliament (Deputy Chair); Standing Senate Committee on Banking, Commerce and the Economy (Member).
+- **Cross-party groups:** Canada-China Legislative Association (Vice-Chairs); Canada-Europe Parliamentary Association (Members); Canada-Japan Inter-Parliamentary Group (Vice-Chairs); Canada-Spain Parliamentary Friendship Group (Chair or contact); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

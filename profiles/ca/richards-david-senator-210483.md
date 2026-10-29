@@ -66,6 +66,12 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 29 Jun 2021 | [Broadcasting Act - Bill to Amend - Second Reading (Bill C-10)](https://sencanada.ca/en/content/sen/chamber/432/debates/056db_2021-06-29-e) | Senate | 1 | free speech and civil liberties |
 | 17 Apr 2018 | [Criminal Code Immigration and Refugee Protection Act - Bill to Amend - Second Reading - Debate (Bill S-240)](https://sencanada.ca/en/content/sen/chamber/421/debates/193db_2018-04-17-e) | Senate | 2 | prostitution and trafficking, organ donation |
 
+## Attendance
+
+- **Plenary**: present at 16 of 16 sitting(s), 2025-05-26 to 2025-06-26.
+
+Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
+
 ## Notes
 
 - Party: The caucus the House of Commons prints for each member on the recorded division itself, and for senators the affiliation the Senate's vote page names (its recognized group by its full name): party at the vote. Paired members place nobody.

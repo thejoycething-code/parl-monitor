@@ -69,9 +69,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 15 Jun 2016 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/050db_2016-06-15-e) | Senate | 3 | assisted dying |
 | 14 Jun 2016 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/049db_2016-06-14-e) | Senate | 3 | assisted dying |
 
-## Committees and groups (3)
+## Committees and groups (10)
 
 - **Committees:** Special Senate Committee on the Building Canada Strong Act (Chair); Standing Senate Committee on Banking, Commerce and the Economy (Member); Standing Senate Committee on Fisheries and Oceans (Chair).
+- **Cross-party groups:** Canada-China Legislative Association (Member); Canada-Europe Parliamentary Association (Member); Canada-United Kingdom Inter-Parliamentary Association (Member); Canada-United States Inter-Parliamentary Group (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

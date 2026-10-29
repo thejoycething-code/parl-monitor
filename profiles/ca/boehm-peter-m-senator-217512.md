@@ -67,9 +67,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 9 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/025db_2021-02-09-e) | Senate | 1 | assisted dying |
 | 8 Dec 2020 | [The Senate - Motion to Call Upon the Government to Condemn the Joint Azerbaijani-Turkish Aggression Against the Republic of Artsakh Negativ…](https://sencanada.ca/en/content/sen/chamber/432/debates/017db_2020-12-08-e) | Senate | 1 | free speech and civil liberties |
 
-## Committees and groups (3)
+## Committees and groups (10)
 
 - **Committees:** Special Senate Committee on the Building Canada Strong Act (Member); Standing Committee on Internal Economy, Budgets and Administration (Member); Standing Senate Committee on Foreign Affairs and International Trade (Chair).
+- **Cross-party groups:** Canada-China Legislative Association (Member); Canada-Europe Parliamentary Association (Members); Canada-Mexico Friendship Group (Chair or contact); Canada-United States Inter-Parliamentary Group (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian NATO Parliamentary Association (Member); Canadian Section of ParlAmericas (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
