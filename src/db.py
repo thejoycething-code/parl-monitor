@@ -2604,6 +2604,9 @@ TABLES = (
     "pe_vote_ocr",
     "pe_regional_norms",
     "pe_questions",                 # tools/pe_questions.py (20 October 2026)
+    # The Latam edition's ministers, Peru and Uruguay (tools/pull_latam_ministers.py,
+    # 29 October 2026), created by src/latam_ministers.ensure_schema.
+    "latam_gov_posts",
     # Ecuador's Asamblea Nacional (tools/ec_rollcalls.py), created by
     # src/ec_store.ensure_schema -- declared from day one.
     "ec_members",
@@ -3293,6 +3296,8 @@ def init_db(conn):
     sv_store.ensure_schema(conn)
     from src import pe_store
     pe_store.ensure_schema(conn)
+    from src import latam_ministers
+    latam_ministers.ensure_schema(conn)
     from src import ec_store
     ec_store.ensure_schema(conn)
     from src import gt_store
