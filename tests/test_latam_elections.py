@@ -172,6 +172,24 @@ class PageTests(unittest.TestCase):
         self.assertIn('data-cd="2027-02-28"', up)                           # El Salvador, the TSE's own date
         self.assertLess(up.index('data-cd="2027-02-28"'), up.index('data-cd="2029-05-06"'))
 
+    def test_no_unverified_past_date_is_stated(self):
+        cfg = le.load_config()
+        glance = self.page().split('id="glance"')[1]
+        for m in cfg.values():
+            for x in m["last"]:
+                if x.get("status") == "tbc":
+                    self.assertNotIn("date", x)                      # a tbc entry carries no date at all
+                    self.assertTrue(x.get("why"))
+                else:
+                    self.assertTrue(x.get("source"), x)              # a stated date names the page it was read on
+        self.assertIn("2026 <span class=\"el-mu\">(date to be confirmed)</span>: Presidential election, run-off", glance)
+        self.assertNotIn("7 Jun 2026", glance)
+        self.assertNotIn("4 Oct 2026", glance)
+        self.assertNotIn("16 Nov 2025", glance)
+        self.assertIn("21 Jun 2026: Presidential election, run-off", glance)
+        # The KPI's last poll is a verified one only.
+        self.assertIn("21 Jun 2026</b><span>last poll: Colombia", self.page())
+
     def test_results_and_credits(self):
         html = self.page()
         res = html.split('id="results"')[1].split('id="glance"')[0]

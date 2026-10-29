@@ -12,6 +12,16 @@
 # read on an official page we may read, with `why`. When an election is held,
 # move it to `last` and work out the next from the rule.
 #
+# A `last` entry keeps its `date` only where an official page we read gives
+# it (`source`); otherwise it has the year, `status: tbc` and `why`, and the
+# page says "date to be confirmed" (29 October 2026: no unverified date is
+# stated as fact). Verified from the Mac Mini, 29 October 2026: Colombia's
+# 31 May and 21 June 2026 (the Registraduría's Observatorio), Peru's
+# 12 April 2026 (a gob.pe legal norm naming "las Elecciones Generales del 12
+# de abril 2026"), Uruguay's 27 October 2024 (the Corte Electoral's dataset
+# on catalogodatos.gub.uy) and Panama's 5 May 2024 (the Tribunal Electoral's
+# cuadros).
+#
 # `results` says what the page shows: `collected` (tools/pull_latam_elections.py,
 # the source and its licence), or `not` with the reason (the Mac Mini's
 # probes, 29 October 2026). Every member has a row, collected or not.
@@ -25,9 +35,10 @@ members:
     name: Colombia
     body: Registraduría Nacional del Estado Civil
     last:
-      - {date: 2026-03-08, what: "Congress (Senate and House of Representatives)"}
-      - {date: 2026-05-31, what: "Presidential election, first round"}
-      - {date: 2026-06-21, what: "Presidential election, run-off"}
+      - {year: 2026, what: "Congress (Senate and House of Representatives)", status: tbc,
+         why: "the Observatorio lists 'Congreso de la República 2026' without a polling day"}
+      - {date: 2026-05-31, what: "Presidential election, first round", source: "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php"}
+      - {date: 2026-06-21, what: "Presidential election, run-off", source: "https://observatorio.registraduria.gov.co/views/electoral/historicos-resultados.php"}
     next:
       - {date: 2027-10-31, what: "Local elections: governors, departmental assemblies, mayors, municipal councils", status: fixed,
          rule: "the last Sunday of October (Ley 163 de 1994, art. 1), apart from the national elections (Const. art. 262)"}
@@ -46,11 +57,13 @@ members:
     name: Chile
     body: Servicio Electoral de Chile (Servel)
     last:
-      - {date: 2025-11-16, what: "Presidential election (first round), Chamber of Deputies and part of the Senate"}
-      - {date: 2025-12-14, what: "Presidential election, run-off"}
+      - {year: 2025, what: "Presidential election (first round), Chamber of Deputies and part of the Senate", status: tbc,
+         why: "Servel's pages were not read, so the date has not been checked on an official page"}
+      - {year: 2025, what: "Presidential election, run-off", status: tbc,
+         why: "Servel's pages were not read, so the date has not been checked on an official page"}
     next:
       - {year: 2028, what: "Municipal and regional elections", status: rule,
-         rule: "October 2028, four-year terms from the October 2024 elections (Ley 18.695 and Ley 19.175)"}
+         rule: "October 2028, four-year terms from the 2024 elections (Ley 18.695 and Ley 19.175)"}
       - {date: 2029-11-18, what: "Presidential and parliamentary elections", status: fixed,
          rule: "the third Sunday of November of the year before the President's term ends (Const. art. 26)"}
     basis: "Constitución Política, arts. 26, 47 and 49; Ley 18.700"
@@ -61,9 +74,11 @@ members:
     name: Peru
     body: Jurado Nacional de Elecciones (JNE) and ONPE
     last:
-      - {date: 2026-04-12, what: "General election: president (first round), Senate and Chamber of Deputies"}
-      - {date: 2026-06-07, what: "Presidential election, run-off"}
-      - {date: 2026-10-04, what: "Regional and municipal elections"}
+      - {date: 2026-04-12, what: "General election: president (first round), Senate and Chamber of Deputies", source: "https://www.gob.pe/institucion/muninamora/normas-legales/8115348-001-2026-mdn-cm"}
+      - {year: 2026, what: "Presidential election, run-off", status: tbc,
+         why: "not found on a gob.pe, JNE or ONPE page we could read (ONPE answers 403)"}
+      - {year: 2026, what: "Regional and municipal elections", status: tbc,
+         why: "not found on a gob.pe, JNE or ONPE page we could read (ONPE answers 403); due on the first Sunday of October (Ley 26864, art. 4)"}
     next:
       - {date: 2030-10-06, what: "Regional and municipal elections", status: fixed,
          rule: "the first Sunday of October every four years (Ley 26864, art. 4; Ley 27683, art. 4)"}
@@ -77,12 +92,15 @@ members:
     name: Ecuador
     body: Consejo Nacional Electoral (CNE)
     last:
-      - {date: 2025-02-09, what: "General election: president (first round) and National Assembly"}
-      - {date: 2025-04-13, what: "Presidential election, run-off"}
-      - {date: 2025-11-16, what: "Referendum and popular consultation"}
+      - {year: 2025, what: "General election: president (first round) and National Assembly", status: tbc,
+         why: "the CNE's and the Registro Oficial's sites could not be read (Incapsula), so it has not been checked"}
+      - {year: 2025, what: "Presidential election, run-off", status: tbc,
+         why: "the CNE's and the Registro Oficial's sites could not be read (Incapsula), so it has not been checked"}
+      - {year: 2025, what: "Referendum and popular consultation", status: tbc,
+         why: "the CNE's and the Registro Oficial's sites could not be read (Incapsula), so it has not been checked"}
     next:
       - {year: 2027, what: "Sectional elections (prefects, mayors, councils) and the CPCCS", status: tbc,
-         rule: "February 2027, four years after the February 2023 sectional elections (Código de la Democracia)",
+         rule: "February 2027, four-year terms from the 2023 sectional elections (Código de la Democracia)",
          why: "the CNE's calendar could not be read: cne.gob.ec is behind an Incapsula challenge"}
       - {year: 2029, what: "General election", status: rule, rule: "four-year terms (Const. arts. 118, 144)"}
     basis: "Constitución, arts. 118 and 144; Código de la Democracia"
@@ -93,11 +111,13 @@ members:
     name: Bolivia
     body: Órgano Electoral Plurinacional (OEP)
     last:
-      - {date: 2025-08-17, what: "General election: president (first round) and Plurinational Legislative Assembly"}
-      - {date: 2025-10-19, what: "Presidential election, run-off"}
+      - {year: 2025, what: "General election: president (first round) and Plurinational Legislative Assembly", status: tbc,
+         why: "the OEP refused our collectors, so it has not been checked on an official page"}
+      - {year: 2025, what: "Presidential election, run-off", status: tbc,
+         why: "the OEP refused our collectors, so it has not been checked on an official page"}
     next:
       - {year: 2026, what: "Subnational elections (governors, mayors, assemblies and councils)", status: tbc,
-         rule: "due in 2026: five-year terms from the March 2021 subnational elections (Ley 026 del Régimen Electoral)",
+         rule: "due in 2026: five-year terms from the 2021 subnational elections (Ley 026 del Régimen Electoral)",
          why: "the OEP refused our collectors, so whether and when they were held could not be read on its own page"}
       - {year: 2030, what: "General election", status: rule, rule: "five-year terms (Const. arts. 156, 168)"}
     basis: "Constitución Política del Estado, arts. 156, 166 and 168; Ley 026 del Régimen Electoral"
@@ -108,9 +128,11 @@ members:
     name: Uruguay
     body: Corte Electoral
     last:
-      - {date: 2024-10-27, what: "National election: president (first round), Senate and Chamber of Representatives"}
-      - {date: 2024-11-24, what: "Presidential election, run-off"}
-      - {date: 2025-05-11, what: "Departmental and municipal elections"}
+      - {date: 2024-10-27, what: "National election: president (first round), Senate and Chamber of Representatives", source: "https://catalogodatos.gub.uy/dataset/corte-electoral-elecciones-nacionales-2024"}
+      - {year: 2024, what: "Presidential election, run-off", status: tbc,
+         why: "not stated on the Corte Electoral's open-data pages we read"}
+      - {year: 2025, what: "Departmental and municipal elections", status: tbc,
+         why: "not stated on the Corte Electoral's open-data pages we read"}
     next:
       - {date: 2029-10-28, what: "National election", status: fixed,
          rule: "the last Sunday of October every five years (Const. art. 77)"}
@@ -122,13 +144,15 @@ members:
       source: "Corte Electoral, Elecciones Nacionales 2024 (catalogodatos.gub.uy): desglose de votos, by polling station"
       url: https://catalogodatos.gub.uy/dataset/corte-electoral-elecciones-nacionales-2024
       licence: "Licencia de Datos Abiertos del Uruguay"
-      not_collected: "The run-off of 24 November 2024: no open dataset of it on catalogodatos.gub.uy"
+      not_collected: "The run-off (November 2024): no open dataset of it on catalogodatos.gub.uy"
   gt:
     name: Guatemala
     body: Tribunal Supremo Electoral (TSE)
     last:
-      - {date: 2023-06-25, what: "General election: president (first round), Congress, municipal councils, PARLACEN"}
-      - {date: 2023-08-20, what: "Presidential election, run-off"}
+      - {year: 2023, what: "General election: president (first round), Congress, municipal councils, PARLACEN", status: tbc,
+         why: "the TSE's sites answer us with HTTP 403, so it has not been checked"}
+      - {year: 2023, what: "Presidential election, run-off", status: tbc,
+         why: "the TSE's sites answer us with HTTP 403, so it has not been checked"}
     next:
       - {year: 2027, what: "General election", status: rule,
          rule: "every four years; the TSE convenes it in January of the election year and sets polling day (Ley Electoral y de Partidos Políticos, art. 196); not yet convened"}
@@ -140,7 +164,7 @@ members:
     name: Panama
     body: Tribunal Electoral
     last:
-      - {date: 2024-05-05, what: "General election: president, National Assembly, mayors, representatives, councillors"}
+      - {date: 2024-05-05, what: "General election: president, National Assembly, mayors, representatives, councillors", source: "https://www.datosabiertos.gob.pa/dataset/te-proclamados-diputados-2024"}
     next:
       - {date: 2029-05-06, what: "General election", status: fixed,
          rule: "the first Sunday of May every five years (Código Electoral)"}
@@ -154,7 +178,8 @@ members:
     name: Honduras
     body: Consejo Nacional Electoral (CNE)
     last:
-      - {date: 2025-11-30, what: "General election: president, National Congress, municipal councils, PARLACEN"}
+      - {year: 2025, what: "General election: president, National Congress, municipal councils, PARLACEN", status: tbc,
+         why: "the CNE's sites are behind a Cloudflare challenge, so it has not been checked"}
     next:
       - {date: 2029-11-25, what: "General election", status: fixed,
          rule: "the last Sunday of November every four years (Ley Electoral de Honduras; four-year terms, Const. art. 237)"}
@@ -166,8 +191,10 @@ members:
     name: El Salvador
     body: Tribunal Supremo Electoral (TSE)
     last:
-      - {date: 2024-02-04, what: "Presidential and Legislative Assembly elections, PARLACEN"}
-      - {date: 2024-03-03, what: "Municipal elections"}
+      - {year: 2024, what: "Presidential and Legislative Assembly elections, PARLACEN", status: tbc,
+         why: "not shown on the TSE pages we read, so it has not been checked"}
+      - {year: 2024, what: "Municipal elections", status: tbc,
+         why: "not shown on the TSE pages we read, so it has not been checked"}
     next:
       - {date: 2027-02-28, what: "Elecciones 2027: president, Legislative Assembly and municipal councils", status: convened,
          rule: "the elections unified by the 2025 constitutional reform", source: "https://tse.gob.sv/"}
@@ -179,8 +206,10 @@ members:
     name: Dominican Republic
     body: Junta Central Electoral (JCE)
     last:
-      - {date: 2024-02-18, what: "Municipal elections"}
-      - {date: 2024-05-19, what: "Presidential and congressional elections"}
+      - {year: 2024, what: "Municipal elections", status: tbc,
+         why: "the JCE's pages were not read; the ONE's table gives the year only"}
+      - {year: 2024, what: "Presidential and congressional elections", status: tbc,
+         why: "the JCE's pages were not read; the ONE's table gives the year only"}
     next:
       - {date: 2028-02-20, what: "Municipal elections", status: fixed,
          rule: "the third Sunday of February every four years (Const. art. 209)"}

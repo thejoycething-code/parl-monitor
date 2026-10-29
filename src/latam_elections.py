@@ -113,7 +113,7 @@ PAGES = {
     "pa": PA_DS + "te-votos-por-candidatos-presidente-2024",
     "do": "https://datos.gob.do/dataset/numero-de-votos-validos-obtenidos-en-las-elecciones-presidenciales-por-partido-politico-y-alianza",
 }
-DO_DATES = {"2016": "2016-05-15", "2020": "2020-07-05", "2024": "2024-05-19"}
+DO_DATES = {}                # the ONE's table gives the year only; the polling days are not read on an official page
 
 
 def fold(text):
@@ -387,6 +387,21 @@ def _iso(d):
     return str(d)[:10] if d else None
 
 
+def last_key(x):
+    return _iso(x.get("date")) or "{0}-99".format(x.get("year") or "")
+
+
+def last_html(e, x):
+    """A past election: its date where an official page we read gives it,
+    else its year, 'date to be confirmed' and why (status tbc, no date)."""
+    if x.get("status") == "tbc" or not x.get("date"):
+        return ('{0} <span class="el-mu">(date to be confirmed)</span>: {1}<br><span class="el-mu" style="font-size:.76rem">'
+                'Not confirmed: {2}</span>').format(e(str(x.get("year") or "")), e(x.get("what") or ""),
+                                                    e(x.get("why") or "not read on an official page"))
+    src = ' <a href="{0}" target="_blank" rel="noopener">source ↗</a>'.format(e(x["source"])) if x.get("source") else ""
+    return "{0}: {1}{2}".format(e(_when(_iso(x["date"]))), e(x.get("what") or ""), src)
+
+
 def coming_up(cfg, today):
     """[(date or None, year, cc, entry)] every next election, dated ones soonest first."""
     out = []
@@ -469,7 +484,7 @@ def country_results(e, cc, m, evs):
             tot = {r["option_key"]: r["votes"] for r in evs.get("uy-2024-totals", {}).get("rows", [])}
             if tot:
                 note = ('<p class="el-mu" style="font-size:.78rem">Votes by party (lema), every polling station summed; shares are of '
-                        'the votes for parties. {0:,} blank and {1:,} annulled votes of {2:,} cast. The run-off of 24 November 2024 has '
+                        'the votes for parties. {0:,} blank and {1:,} annulled votes of {2:,} cast. The run-off (November 2024) has '
                         'no open dataset.</p>').format(
                     tot.get("TotalEnBlanco", 0), tot.get("TotalAnulados", 0), tot.get("TotalVotosEmitidos", 0))
         if cc == "do":
@@ -500,7 +515,8 @@ def page_html(conn, name, today, cfg=None):
     soon = [u for u in dated if u[0] <= year_on]
     evs = {cc: results(conn, cc) for cc in cfg}
     collected = [cc for cc in cfg if evs[cc]]
-    lasts = sorted([(_iso(x["date"]), cc, x) for cc, m in cfg.items() for x in (m.get("last") or []) if _iso(x["date"]) <= t],
+    lasts = sorted([(_iso(x["date"]), cc, x) for cc, m in cfg.items() for x in (m.get("last") or [])
+                    if x.get("date") and x.get("status") != "tbc" and _iso(x["date"]) <= t],
                    reverse=True)
     kpis = ('<div class="el-kpis"><div><b>{0}</b><span>{1}</span></div><div><b>{2}</b><span>dated elections in the next 12 months</span></div>'
             '<div><b>{3} of {4}</b><span>members with results collected</span></div><div><b>{5}</b><span>{6}</span></div></div>').format(
@@ -523,11 +539,11 @@ def page_html(conn, name, today, cfg=None):
             '</div></section>')
     rows = []
     for cc, m in cfg.items():
-        last = sorted(m.get("last") or [], key=lambda x: _iso(x["date"]))
+        last = sorted(m.get("last") or [], key=last_key)
         nxt = [u for u in ups if u[2] == cc]
         rows.append('<tr><td><b>{0}</b><br><span class="el-mu">{1}</span></td><td>{2}</td><td>{3}</td><td class="el-mu">{4}</td><td>{5}</td></tr>'.format(
             e(m["name"]), e(m.get("body") or ""),
-            "<br>".join("{0}: {1}".format(e(_when(_iso(x["date"]))), e(x["what"])) for x in last),
+            "<br>".join(last_html(e, x) for x in last),
             "<br>".join(("{0}: ".format(e(_when(d))) if d else "{0}: ".format(y)) + e(n.get("what") or "") +
                         ('<br><span class="el-mu" style="font-size:.76rem">{0}</span>'.format(e(n.get("rule") or ""))) for d, y, _c, n in nxt),
             e(m.get("basis") or ""),
