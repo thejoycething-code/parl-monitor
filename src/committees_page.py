@@ -379,7 +379,7 @@ JS = r"""
   function face(c){
     var ev = evOpen(c), reps = c.p.filter(function(p){ return p.ty === 'Report'; }), resp = c.p.filter(function(p){ return p.ty === 'Government Response' || p.rt; });
     var nw = c.s.reduce(function(n, s){ return n + (s.w ? s.w.length : 0); }, 0);
-    var bits = [c.s.length + (c.s.length === 1 ? ' session' : ' sessions')];
+    var bits = [c.s.length + ' ' + (c.su ? c.su[c.s.length === 1 ? 0 : 1] : (c.s.length === 1 ? 'session' : 'sessions'))];
     if (nw) bits.push(nw + (nw === 1 ? ' witness' : ' witnesses'));
     if (reps.length) bits.push('report ' + day(reps[0].d));
     if (resp.length) bits.push('response ' + day(resp[0].d));
@@ -394,7 +394,7 @@ JS = r"""
       (c.u ? '<p><a class="cm-s" href="' + esc(c.u) + '" target="_blank" rel="noopener"><b>The inquiry on committees.parliament.uk ↗</b></a>' + (c.od ? ' <span class="cm-s">· opened ' + day(c.od) + '</span>' : '') + '</p>' : '') +
       (c.ev.length ? '<h4>Written evidence</h4>' + c.ev.map(function(p){ return '<div class="cm-box">' + (p.o && (!p.e || p.e.slice(0, 10) >= TODAY) ? 'Open: closes ' : 'Closed ') + day(p.e) + (hm(p.e) ? ', ' + hm(p.e) : '') + '</div>'; }).join('') : '') +
       (c.p.length ? '<h4>Publications</h4>' + c.p.map(pub).join('') : (c.ty === 'Agenda items' ? '' : '<h4>Publications</h4><p class="cm-s">No report or response yet.</p>'));
-    var right = '<h4>' + (c.ty === 'Agenda items' ? 'On the agenda' : 'Evidence sessions') + '</h4>' + (c.s.length ? c.s.slice().reverse().map(sess).join('') : '<p class="cm-s">No public session listed.</p>');
+    var right = '<h4>' + (c.sh || (c.ty === 'Agenda items' ? 'On the agenda' : 'Evidence sessions')) + '</h4>' + (c.s.length ? c.s.slice().reverse().map(sess).join('') : '<p class="cm-s">No public session listed.</p>');
     return '<div class="cm-det"><div>' + left + '</div><div>' + right + '</div></div>'; }
   function card(c){ return '<div class="cm-c ' + (c.st === 'open' ? 'open' : '') + '" id="' + esc(c.i) + '">' + face(c) + detail(c) + '</div>'; }
   function text(c){ return (c.t + ' ' + c.c + ' ' + c.ar.join(' ') + ' ' + c.s.map(function(s){ return (s.b || '') + ' ' + (s.w || []).map(function(w){ return w.n + ' ' + w.o.map(function(x){ return x.join(' '); }).join(' '); }).join(' '); }).join(' ')).toLowerCase(); }

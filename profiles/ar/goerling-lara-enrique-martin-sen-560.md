@@ -26,7 +26,7 @@ Argentina, Senado. From the parliamentary monitor's store; positions are as the 
 Recorded positions (6): “AFIRMATIVO” 4, “AUSENTE” 1, “NEGATIVO” 1.
 By area (every vote): free speech and civil liberties: “AFIRMATIVO” 1; religious freedom: “AFIRMATIVO” 1; prostitution and trafficking: “AFIRMATIVO” 2, “AUSENTE” 1, “NEGATIVO” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0.
 
 Every vote:
 
@@ -36,7 +36,7 @@ Every vote:
 | 26 Sep 2024 | AFIRMATIVO | FRENTE PRO (at the vote) | [Ampliación del Registro Nacional de Datos Genéticos.; on: PROYECTO DE LEY EN REVISION QUE MODIFICA SU SIMILAR 26.879 - CREACION DEL REGISTR…](https://www.senado.gob.ar/votaciones/detalleActa/2517) · bill's areas | prostitution and trafficking |
 | 26 Sep 2024 | NEGATIVO | FRENTE PRO (at the vote) | [Ampliación del Registro Nacional de Datos Genéticos.; on: PROYECTO DE LEY EN REVISION QUE MODIFICA SU SIMILAR 26.879 - CREACION DEL REGISTR…](https://www.senado.gob.ar/votaciones/detalleActa/2516) · bill's areas | prostitution and trafficking |
 | 22 Aug 2024 | AUSENTE | FRENTE PRO (at the vote) | [Modificación del Código Penal de la Nación sobre la sustracción y/o comercialización de menores de edad.; on: LOSADA Y GALARETTO: PROYECTO…](https://www.senado.gob.ar/votaciones/detalleActa/2486) | prostitution and trafficking, tier 1 |
-| 4 Jul 2024 | AFIRMATIVO | FRENTE PRO (at the vote) | [Modificación del art. 139 del Código Penal tipificando la sustracción y/o comercialización de menores de edad.; on: LOSADA Y GALARETTO: PRO…](https://www.senado.gob.ar/votaciones/detalleActa/2480) · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to adopt the amendment or part put to the vote (“EN GENERAL: Modificación del art. 139 del Código Penal tipificando la…”) on the text “Modificación del art. 139 del Código Penal tipificando la sustracción y/o…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 4 Jul 2024 | AFIRMATIVO | FRENTE PRO (at the vote) | [Modificación del art. 139 del Código Penal tipificando la sustracción y/o comercialización de menores de edad.; on: LOSADA Y GALARETTO: PRO…](https://www.senado.gob.ar/votaciones/detalleActa/2480) · **with us** (confirmed reading) · their vote meant: to adopt the amendment or part put to the vote (“EN GENERAL: Modificación del art. 139 del Código Penal tipificando la…”) on the text “Modificación del art. 139 del Código Penal tipificando la sustracción y/o…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 18 Apr 2024 | AFIRMATIVO | FRENTE PRO (at the vote) | [Acuerdos internacionales relacionados con el Mercosur, servicios aéreos, asistencia jurídica y tratados de extradición. Establecimiento del…](https://www.senado.gob.ar/votaciones/detalleActa/2443) | religious freedom, tier 2 |
 
 ## Committees and groups (26)

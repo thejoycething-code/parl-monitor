@@ -2268,6 +2268,7 @@ TABLES = (
     # United States Congress (tools/us_rollcalls.py), created by
     # src/us_store.ensure_schema -- declared from day one.
     "us_members",
+    "us_gov_posts",          # 29 October 2026, tools/pull_us_ministers.py
     "us_bills",
     "us_cosponsors",
     "us_divisions",
@@ -2292,12 +2293,24 @@ TABLES = (
     # The Ministry and the shadow ministry (tools/pull_au_ministers.py, 29 October 2026), same module.
     "au_ministries",
     "au_gov_posts",
+    # Ministers of the EU and the European editions (tools/pull_intl_ministers.py,
+    # 29 October 2026), created by src/intl_ministers.ensure_schema.
+    "gov_posts_intl",
+    "gov_posts_intl_reads",
+    # Committees: the Handbook's and the Hansard's (tools/au_committees.py, 29 October 2026), same module.
+    "au_committees",
+    "au_committee_members",
+    "au_committee_events",
+    "au_committee_days",
     # Australian debates (tools/au_debates.py, 9 October 2026), same module.
     "au_speeches",
     "au_debate_days",
     # The Elections page (tools/pull_au_elections.py, 29 October 2026), same module.
     "au_elections",
     "au_election_results",
+    # Petitions from the Hansard (tools/au_petitions.py, 29 October 2026), same module.
+    "au_petition_days",
+    "au_petition_responses",
     # Australia's states and territories (tools/au_states.py, 13 October
     # 2026): bills with their stage, Acts, NSW divisions and members, created
     # by src/au_states_store.ensure_schema.
@@ -2313,6 +2326,7 @@ TABLES = (
     "us_schedule",
     "us_meetings",
     "us_schedule_weeks",
+    "us_elections",           # the Elections page (29 October 2026, tools/us_elections.py)
     # The US executive and the Supreme Court (9 October 2026):
     # tools/us_federal_register.py and tools/us_courts.py, same module.
     "us_fr_documents",
@@ -2327,6 +2341,10 @@ TABLES = (
     # October 2026: Chris, parity for the leaders), same module.
     "us_cra_receipts",
     "us_cra_days",
+    # The Constituencies pages (29 October 2026, tools/pull_us_seat_results.py), same module.
+    "us_house_roll",
+    "us_seat_terms",
+    "us_seat_results",
     # The fifty state legislatures (tools/us_states.py, 9 October 2026),
     # created by src/us_states_store.ensure_schema.
     "uss_sessions",
@@ -2489,6 +2507,10 @@ TABLES = (
     "mx_rulings",                 # tools/country_courts.py (parity package 6)
     "ar_rulings",                 # tools/country_courts.py (parity package 6)
     "br_rulings",                 # tools/country_courts.py (parity package 6)
+    # The Elections page (tools/pull_br_elections.py, 29 October 2026), src/br_store.py.
+    "br_elections",
+    "br_election_totals",
+    "br_election_results",
     "ie_rulings",                 # tools/country_courts.py (parity package 6)
     "ch_rulings",                 # tools/country_courts.py (parity package 6)
     "hr_rulings",                 # tools/country_courts.py (parity package 6)
@@ -2541,6 +2563,8 @@ TABLES = (
     "br_divisions",
     "br_votes",
     "br_orientations",
+    # The Ministers of State (tools/pull_br_ministers.py, 29 October 2026), same module.
+    "br_gov_posts",
     # Brazil's state assemblies (tools/br_states.py, 13 October 2026): the
     # bills, votes and members the readable Assembleias publish, created by
     # src/brs_store.ensure_schema.
@@ -2584,6 +2608,9 @@ TABLES = (
     "pe_vote_ocr",
     "pe_regional_norms",
     "pe_questions",                 # tools/pe_questions.py (20 October 2026)
+    # The Latam edition's ministers, Peru and Uruguay (tools/pull_latam_ministers.py,
+    # 29 October 2026), created by src/latam_ministers.ensure_schema.
+    "latam_gov_posts",
     # Ecuador's Asamblea Nacional (tools/ec_rollcalls.py), created by
     # src/ec_store.ensure_schema -- declared from day one.
     "ec_members",
@@ -2653,6 +2680,9 @@ TABLES = (
     "pa_agenda",
     "pa_agenda_items",
     "pa_tallies",                   # tools/pa_tallies.py (20 October 2026)
+    # The Latam edition's results by electoral area (tools/pull_latam_seat_results.py,
+    # 29 October 2026), created by src/latam_constituencies.ensure_schema.
+    "latam_seat_results",
     # Honduras's Congreso Nacional (tools/hn_rollcalls.py), created by
     # src/hn_store.ensure_schema -- declared from day one.
     "hn_members",
@@ -2670,6 +2700,9 @@ TABLES = (
     "uy_diario_reads",
     "uy_diario_votes",
     "uy_decrees",
+    # The Latam edition's election results (tools/pull_latam_elections.py,
+    # 29 October 2026), created by src/latam_elections.ensure_schema.
+    "latam_election_results",
     # The Latam monitor's light checks (tools/ve_news.py, tools/nic_gaceta.py),
     # created by src/latam_store.ensure_schema -- declared from day one.
     "ve_news",
@@ -2694,6 +2727,10 @@ TABLES = (
     "br_questions",
     "br_speeches",
     "br_record_reads",
+    # The Constituencies page (tools/pull_br_seat_results.py, 29 October 2026), src/br_store.py.
+    "br_seat_results",
+    "br_seat_parties",
+    "br_seat_events",
     "pt_questions",
     "pt_record_reads",
     "be_speeches",
@@ -2802,6 +2839,10 @@ TABLES = (
     "de_judgments",
     "de_petitions",
     "de_petition_snapshots",
+    # The Petitionsausschuss's Sammelübersichten from DIP (29 October 2026,
+    # tools/de_petition_decisions.py), created by src/de_petition_decisions.ensure_schema.
+    "de_petition_lists",
+    "de_petition_decisions",
     "de_speeches",
     "de_protocols",
     "de_authorship",
@@ -3240,6 +3281,8 @@ def init_db(conn):
     it_store.ensure_schema(conn)
     from src import ch_store
     ch_store.ensure_schema(conn)
+    from src import de_petition_decisions
+    de_petition_decisions.ensure_schema(conn)
     from src import be_store
     be_store.ensure_schema(conn)
     from src import be_regions_store
@@ -3270,6 +3313,8 @@ def init_db(conn):
     sv_store.ensure_schema(conn)
     from src import pe_store
     pe_store.ensure_schema(conn)
+    from src import latam_ministers
+    latam_ministers.ensure_schema(conn)
     from src import ec_store
     ec_store.ensure_schema(conn)
     from src import gt_store
@@ -3288,14 +3333,21 @@ def init_db(conn):
     bo_store.ensure_schema(conn)
     from src import pa_store
     pa_store.ensure_schema(conn)
+    from src import latam_constituencies
+    latam_constituencies.ensure_schema(conn)
     from src import hn_store
     hn_store.ensure_schema(conn)
     from src import uy_store
     uy_store.ensure_schema(conn)
+    from src import latam_elections
+    latam_elections.ensure_schema(conn)
     from src import latam_store
     latam_store.ensure_schema(conn)
     from src import chamber_store
     chamber_store.ensure_schema(conn)
+    # Ministers of the EU and the European editions (29 October 2026), one shared table.
+    from src import intl_ministers
+    intl_ministers.ensure_schema(conn)
     # ca_questions (chamber_store's) carries ca_store's provenance column
     # (22 October 2026): added now that the table exists.
     ca_store.add_columns(conn)

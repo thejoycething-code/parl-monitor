@@ -150,6 +150,16 @@ fi
 # is gaps recorded. Never fatal: a failure is a [gap] line.
 python3 tools/country_courts.py br --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
   || echo "  [gap] br-courts recorded gaps or failed; the next run retries"
+# The Ministers of State (tools/pull_br_ministers.py, 29 October 2026) for the
+# Ministers page (src/country_ministers_page.py): one request to the
+# Planalto's list on gov.br, through src/robots_guard. A refused or unreadable
+# page is a [gap] that keeps the stored rows and marks nobody gone (exit 3);
+# never the run's.
+r=0
+python3 tools/pull_br_ministers.py || r=$?
+if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+  echo "  [gap] br-ministers exited $r; the Ministers page shows the last read"
+fi
 # Government consultations and publications (tools/gov_docs_step.sh,
 # tools/country_gov_docs.py, src/gov_docs.py, 16 October 2026): this
 # country's government consultations and publications on our ground into
@@ -161,6 +171,18 @@ bash tools/gov_docs_step.sh br
 # gov docs (which it mirrors), so comment and disallowance deadlines are
 # this week's countdown rows. Never fatal.
 bash tools/secondary_leg_step.sh br
+# Elections (tools/pull_br_elections.py, 29 October 2026) for the Elections
+# page (src/country_elections_page.py): the TSE's results files for 2018,
+# 2022 and 2026 (candidacies, votes by party, turnout; about 30 MB a year)
+# from cdn.tse.jus.br, 2.5 s apart, robots.txt asked at run time. A past year
+# is read once; 2026 every run until config/br_elections.yaml's reread_until
+# (the diplomação plus two weeks), then once more. At most five minutes; a
+# refused file is a [gap] that keeps the year's rows (exit 3); never the run's.
+r=0
+python3 tools/pull_br_elections.py --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" || r=$?
+if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+  echo "  [gap] br-elections exited $r; the Elections page shows the last read"
+fi
 # The edition, from the store just collected (not when the collector failed
 # outright: a half-read week is not worth a DM).
 export SLACK_DM_USER_ID="${SLACK_DM_USER_ID:-U05LJP0BT61}"
@@ -233,6 +255,18 @@ python3 tools/country_briefs.py --cc br \
 # failure is a [gap] line and never costs the store.
 python3 tools/country_debate_packs.py --cc br \
   || echo "  [gap] debate packs failed for br; last week's packs stand"
+# Results by state (tools/pull_br_seat_results.py, 29 October 2026) for the
+# Constituencies page and its state pages (src/br_constituencies.py): the
+# TSE's open-data zips on cdn.tse.jus.br, 2.5 s apart, robots.txt asked at
+# run time. 2018 and 2022 are read once; 2026 every run until 5 January 2027
+# (about 480 MB downloaded and a minute and a half a run until then), then
+# never. A refused or unreadable file is a [gap] that keeps what is stored
+# (exit 3); never the run's.
+r=0
+python3 tools/pull_br_seat_results.py || r=$?
+if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+  echo "  [gap] br-seat-results exited $r; the Constituencies pages show the last read"
+fi
 # The archive before the store: a store that cites payloads the archive
 # lacks is the worse of the two failures. Both merge, never clobber.
 python3 tools/raw_state.py --push

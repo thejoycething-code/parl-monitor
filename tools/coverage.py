@@ -167,6 +167,10 @@ FEEDS = [
     # All four re-stamp on every sweep, so each is a real heartbeat.
     ("de_petitions", "last_seen", 7, 4, "Bundestag e-petitions open for co-signature (Germany weekly)"),
     ("de_petition_snapshots", "captured_at", 7, 4, "German petition signature snapshots"),
+    # The Petitionsausschuss's Sammelübersichten from DIP (29 October 2026,
+    # tools/de_petition_decisions.py): the whole list is re-read and every
+    # row re-stamped each run, recess or not; a week's grace for a DIP outage.
+    ("de_petition_lists", "last_seen", 7, 7, "Bundestag petitions decided, the Sammelübersichten (Germany weekly)"),
     ("de_judgments", "last_seen", 7, 4, "Bundesverfassungsgericht cases listed for decision"),
     ("de_amendments", "last_seen", 7, 4, "Änderungsanträge to bills (Germany weekly)"),
     ("de_committee_reports", "last_seen", 7, 4, "Bundestag committee reports and laid papers (Germany weekly)"),
@@ -260,7 +264,16 @@ FEEDS = [
     # month expected plus a month's grace, or every election recess cries wolf.
     ("us_bills", "last_seen", 7, 4, "Congress bills (US weekly)"),
     ("us_members", "last_seen", 7, 4, "Congress members crosswalk (US weekly)"),
+    # The US Ministers page (29 October 2026, tools/pull_us_ministers.py): the
+    # Cabinet page and congress-legislators are re-read whole and re-stamped
+    # every run they answer, recess or not.
+    ("us_gov_posts", "last_seen", 7, 7, "Cabinet and congressional party leadership (US weekly)"),
     ("us_divisions", "last_seen", 31, 31, "House and Senate roll calls (US weekly)"),
+    # The Constituencies pages (29 October 2026, tools/pull_us_seat_results.py):
+    # the Clerk's roll is replaced whole and congress-legislators' current
+    # terms re-stamped every run they answer.
+    ("us_house_roll", "last_seen", 7, 4, "the House Clerk's roll of districts (US weekly)"),
+    ("us_seat_terms", "last_seen", 7, 4, "House terms by district number, congress-legislators (US weekly)"),
     # Australia (9 October 2026). MEASURED which re-stamp: the OpenAustralia
     # member lists are re-read whole every run, and every bill that became an
     # Act is re-stamped from the Federal Register's listing every run, so
@@ -291,6 +304,18 @@ FEEDS = [
     # grace, as Canada's ministers.
     ("au_gov_posts", "last_seen", 7, 7, "Ministry and shadow ministry, Parliamentary Handbook (Australia weekly)"),
     ("au_ministries", "last_seen", 7, 7, "the Handbook's lists of Ministries and shadow ministries (Australia weekly)"),
+    # Ministers of the EU and the European editions (29 October 2026,
+    # tools/pull_intl_ministers.py, one shared table): every list is re-read
+    # whole each weekly; a week's grace, as Canada's and Australia's.
+    ("gov_posts_intl", "last_seen", 7, 7, "Ministers of the EU and European editions, the governments' own lists (weeklies)"),
+    # Committees (tools/au_committees.py, 29 October 2026): the Handbook's
+    # committees every run; members up to the step's budget, longest-read
+    # first, so a week's grace more; the Hansard's days re-stamped every run,
+    # an item written only when its day is read (the speeches' month plus two).
+    ("au_committees", "last_seen", 7, 7, "current committees, Parliamentary Handbook (Australia weekly)"),
+    ("au_committee_members", "last_seen", 7, 14, "committee members and seats, Parliamentary Handbook (Australia weekly)"),
+    ("au_committee_days", "last_seen", 7, 4, "Hansard day files read for committee business (Australia weekly)"),
+    ("au_committee_events", "last_seen", 31, 62, "committee reports, responses, referrals and reporting dates from the Hansard (Australia weekly)"),
     # Australian debates (tools/au_debates.py, 9 October 2026). Every run
     # re-stamps each day file the listing still names, so au_debate_days
     # moves weekly, recess included. A speech is written only when its day is
@@ -302,6 +327,12 @@ FEEDS = [
     # the Tally Room's index is re-stamped each run it answers, so this moves
     # weekly between elections too.
     ("au_elections", "last_seen", 7, 4, "Elections: the AEC Tally Room's federal elections and by-elections (Australia weekly)"),
+    # Australian petitions from the Hansard (tools/au_petitions.py, 29 October
+    # 2026). Every run re-stamps each day of the six-month window the listing
+    # still names; a ministerial response is written only when its House day
+    # is read (about monthly while sitting), so the speeches' month plus two.
+    ("au_petition_days", "last_seen", 7, 4, "Hansard day files read for petitions (Australia weekly)"),
+    ("au_petition_responses", "last_seen", 31, 62, "House ministerial responses to petitions (Australia weekly)"),
     # The week ahead (tools/us_schedule.py, 9 October 2026). MEASURED on the
     # live run of that day, in the election recess: us_schedule_weeks gains
     # or re-stamps a row for every week and source ASKED, 404 or not, so it
@@ -311,6 +342,10 @@ FEEDS = [
     # and the House posts none in recess, so a month plus a month's grace,
     # as for the roll calls.
     ("us_schedule_weeks", "last_seen", 7, 4, "the week ahead, one row per week and source asked (US weekly)"),
+    # The US Elections page (29 October 2026, tools/us_elections.py): the
+    # general-election rows are re-stamped every run and the seats replaced
+    # whole, so this moves weekly whatever the Clerk lists.
+    ("us_elections", "last_seen", 7, 4, "Elections: House vacancies, Senate seats up, the general election (US weekly)"),
     ("us_schedule", "last_seen", 7, 7, "bills scheduled for the floor or a committee (US weekly)"),
     ("us_meetings", "last_seen", 31, 31, "House and Senate committee meetings (US weekly)"),
     # The executive and the Court (9 October 2026). Each Federal Register run
@@ -657,7 +692,15 @@ FEEDS = [
     # January the new year's file is empty until Congress returns in
     # February. br_votes and br_orientations carry no sighting column.
     ("br_members", "last_seen", 7, 4, "Câmara and Senado members (Brazil weekly)"),
+    # The Ministers of State (29 October 2026, tools/pull_br_ministers.py):
+    # the Planalto's list is re-read whole and re-stamped every run it
+    # answers; a week's grace, as Canada's and Australia's ministers.
+    ("br_gov_posts", "last_seen", 7, 7, "Ministers of State, the Planalto's list (Brazil weekly)"),
     ("br_bills", "last_seen", 7, 4, "Proposições the nominal votes are about (Brazil weekly)"),
+    # Elections (29 October 2026, tools/pull_br_elections.py): every stored
+    # year is re-stamped each run, read or not due, so this moves weekly
+    # between elections too; a week's grace, as Australia's.
+    ("br_elections", "last_seen", 7, 7, "Elections: the TSE's general election results, 2018-2026 (Brazil weekly)"),
     # Brazil's state assemblies (13 October 2026, tools/br_states.py, a step
     # of the Brazil weekly). brs_reads is re-stamped for every source each
     # run, read or not. brs_bills moves whenever any source lists a bill
@@ -666,6 +709,10 @@ FEEDS = [
     ("brs_reads", "last_seen", 7, 4, "state assembly reads, one row per source (Brazil weekly)"),
     ("brs_bills", "last_seen", 7, 4, "state assembly bills: ALESP, ALMG, ALERJ, the SAPL houses, ALRN, ALECE, ALEPE, ALEPA, PR and GO laws (Brazil weekly)"),
     ("br_divisions", "last_seen", 31, 31, "Câmara and Senado nominal votes (Brazil weekly)"),
+    # Results by state (29 October 2026, tools/pull_br_seat_results.py): each
+    # year read is re-stamped every run the step completes, so this watches
+    # the step; the results themselves are quiet between elections (EXEMPT).
+    ("br_seat_events", "last_seen", 7, 7, "Results by state: the TSE's files read (Brazil weekly)"),
     # Chile (9 October 2026). MEASURED which re-stamp: the deputy and senator
     # lists are re-read whole every run, and so are the bills introduced this
     # year and last, so members and bills move every week, district week
@@ -718,6 +765,10 @@ FEEDS = [
     # Every request of the current period is re-listed and re-stamped every
     # run (tools/pe_questions.py, 20 October 2026).
     ("pe_questions", "last_seen", 7, 4, "Written requests for information, both chambers (Peru weekly)"),
+    # The Latam edition's ministers (29 October 2026, tools/pull_latam_ministers.py):
+    # Peru's from the Peru weekly, Uruguay's from the Uruguay weekly, every
+    # listed post re-stamped each read; a week's grace, as Canada's ministers.
+    ("latam_gov_posts", "last_seen", 7, 7, "Peru's and Uruguay's ministers, gob.pe and gub.uy (Peru and Uruguay weeklies)"),
     # Ecuador (9 October 2026). MEASURED which re-stamp: the register and the
     # roster are re-read whole every run, and the vote list is re-read from
     # the last stored vote's date less a fortnight, so the latest votes are
@@ -969,7 +1020,7 @@ PIPELINE_FEEDS = {
     # legitimately never move -- the Bundestag takes recorded votes in
     # bursts, so listing them here would cry clobber every quiet month.
     "Germany weekly": ["de_vorgaenge", "de_agenda", "de_petitions",
-                       "de_petition_snapshots", "de_judgments",
+                       "de_petition_snapshots", "de_petition_lists", "de_judgments",
                        "de_amendments", "de_committee_reports"],
     "UPR monthly": ["upr_recommendations"],
     # "EU day sweep" is deliberately absent. PIPELINE_FEEDS drives the clobber
@@ -1232,6 +1283,18 @@ AWAITING_FIRST_RUN.update({
 # is exactly how EU weekly stayed off the failure alert from the day it
 # was written, and how Member profiles was missing from this file.
 EXEMPT = {
+    # 29 October 2026: the TSE's results by state, re-read only until an
+    # election's results settle; br_seat_events, re-stamped weekly, is watched.
+    "br_seat_results": "the TSE's results by state and candidate, read once per election "
+                       "(tools/pull_br_seat_results.py); quiet between elections",
+    "br_seat_parties": "the TSE's federal-deputy votes and seats by state and party, read with "
+                       "br_seat_results; quiet between elections",
+    # 29 October 2026: the TSE's results, aggregated; a past year is read once
+    # and the current cycle until its diplomação; br_elections, re-stamped
+    # weekly, is watched.
+    "br_election_results": "the TSE's results by party and candidate, read once a year after the diplomação "
+                           "(tools/pull_br_elections.py); quiet between elections",
+    "br_election_totals": "the TSE's turnout, blank and null votes, read with br_election_results; quiet between elections",
     # 26 October 2026, the Parliament & Government pages: reference sets the
     # Sunday pull refreshes whole each week; a quiet week adds no rows, so a
     # sighting gap is not a failure. Each run's gaps are recorded, and the
@@ -1615,6 +1678,10 @@ ONCE_EVER = {
     # Ireland's (29 October 2026, tools/pull_ie_seat_history.py): rewritten only
     # when a constituency's Wikipedia article changes; quiet between elections.
     "ie_seat_results": "constituency results from Wikipedia, rewritten only when an article's revision changes",
+    # The US Constituencies pages (29 October 2026, tools/pull_us_seat_results.py):
+    # each FEC cycle's House results are read once; quiet until the FEC
+    # publishes the next cycle's spreadsheet.
+    "us_seat_results": "FEC House results, one cycle read once when the FEC publishes it; quiet between",
     # One row per Supreme Court order PDF read; an order list is final, so
     # it is read once and never re-stamped.
     "us_court_orders": "one row per Supreme Court order PDF read, stored once",

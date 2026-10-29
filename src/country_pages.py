@@ -301,9 +301,40 @@ def _source_names(cc):
     try:
         from src import petitions
         mod = petitions.module(cc)
-        return {s.code: s.name for s in getattr(mod, "SOURCES", ())}
+        # NAMES: codes whose rows another collector writes (Australia's, read
+        # from the Hansard by tools/au_petitions.py; 29 October 2026).
+        return dict(getattr(mod, "NAMES", {}), **{s.code: s.name for s in getattr(mod, "SOURCES", ())})
     except Exception:                                       # noqa: BLE001
         return {}
+
+
+def _page_window(cc, today):
+    """The first ISO day a country's petitions page shows, when its source
+    module sets PAGE_WINDOW_DAYS (Australia's are petitions already
+    presented, read from the Hansard, with no platform listing to drop
+    them: 29 October 2026); else None."""
+    try:
+        from src import petitions
+        days = getattr(petitions.module(cc), "PAGE_WINDOW_DAYS", None)
+    except Exception:                                       # noqa: BLE001
+        days = None
+    return (today - datetime.timedelta(days=days)).isoformat() if days else None
+
+
+def _page_notes(code):
+    """Each member country's PAGE_NOTE (what its petitions page does not
+    collect, said on the page), from its petition source module."""
+    from src import country_site
+    out = []
+    for cc in country_site.members(code):
+        try:
+            from src import petitions
+            note = getattr(petitions.module(cc), "PAGE_NOTE", None)
+        except Exception:                                   # noqa: BLE001
+            note = None
+        if note:
+            out.append(note)
+    return out
 
 
 def petition_rows(conn, code, today):
@@ -320,6 +351,7 @@ def petition_rows(conn, code, today):
     if _table(conn, "country_petitions"):
         for cc in ccs:
             names = _source_names(cc)
+            window = _page_window(cc, today)
             latest = {r[0]: r[1] for r in conn.execute(
                 "SELECT source, MAX(last_seen) FROM country_petitions WHERE cc = ? GROUP BY source", (cc,))}
             if latest:
@@ -333,6 +365,8 @@ def petition_rows(conn, code, today):
                     continue
                 if r["last_seen"] != latest.get(r["source"]):
                     continue                     # no longer listed by its platform
+                if window and (r["opened"] or "") < window:
+                    continue                     # presented before the country's PAGE_WINDOW_DAYS
                 prev = conn.execute("SELECT signatures FROM country_petition_snapshots WHERE cc = ? AND item_id = ? "
                                     "AND captured_at < ? ORDER BY captured_at DESC LIMIT 1",
                                     (cc, r["item_id"], r["last_seen"])).fetchone()
@@ -423,10 +457,37 @@ Every petition, citizens' initiative and consultation on our campaign areas that
 """
 
 
-def petitions_page(code, rows, labels):
+def decided_block(decided, labels):
+    """Germany's decided petitions (src/de_petition_decisions.py): the
+    Petitions Committee's recommendation and the plenary's vote, one row per
+    recommendation and subject in a Sammelübersicht."""
+    from src import de_petition_decisions as dpd
+    decided = [g for g in decided or () if _labels_visible(g["areas"], labels)]   # migration alone: not shown
+    if not decided:
+        return []
+    out = ["## Decided by the Bundestag ({0})\n".format(len(decided)),
+           "The Petitions Committee's recommendations on petitions on our ground and the plenary's vote on them, "
+           "from the committee's Sammelübersichten in DIP, newest first. One row per recommendation and subject; "
+           "petitions are listed by the committee's Aktenzeichen only (the Sammelübersichten print no petitioner's "
+           "name, and the place they print is not shown).\n",
+           "| Subject | Petitions | Committee's recommendation | Outcome | Plenary | Decided | Areas |",
+           "|---|---|---|---|---|---|---|"]
+    for g in decided:
+        pets = g["pets"]
+        shown = ", ".join(pets[:3]) + (" and {0} more".format(len(pets) - 3) if len(pets) > 3 else "")
+        out.append("| {0} | {1}: {2} | {3} | {4} | {5} | {6} | {7} |".format(
+            _x(g["subject"]), len(pets), _x(shown), _x(_clip(g["recommendation"], 240)) or "-",
+            _x(dpd.gloss(g["outcome"])), _x(g["plenary"]),
+            _link("{0}, {1}".format(g["decided"] or "", g["list"]), g["list_url"]),
+            ", ".join(_labels_visible(g["areas"], labels))))
+    out.append("")
+    return out
+
+
+def petitions_page(code, rows, labels, decided=None):
     """The UK petitions page's Markdown for a country, or None with no rows."""
     from src import country_site
-    if not rows:
+    if not rows and not decided_block(decided, labels):
         return None
 
     def cell(r):
@@ -453,7 +514,9 @@ def petitions_page(code, rows, labels):
             cell(r), sig(r), _movement(r), _x(r["milestone"]), ", ".join(_labels_visible(r["areas"], labels)),
             r["first_seen"] or "") for r in rs]
         blocks.append("")
-    return PETITIONS_PAGE.format(country=country_site.name_of(code), tables="\n".join(blocks))
+    blocks += decided_block(decided, labels)
+    notes = "".join("*{0}*\n\n".format(n) for n in _page_notes(code))
+    return PETITIONS_PAGE.format(country=country_site.name_of(code), tables=notes + "\n".join(blocks))
 
 
 # ---------------------------------------------------------------- questions
@@ -1924,7 +1987,11 @@ def build(site_dir, conn, code, today, labels, tracker_items, gathered, editions
 
     # Petitions and questions first: the issue pages use them.
     pet_rows, pet_read = petition_rows(conn, code, today)
-    md = petitions_page(code, pet_rows, labels)
+    decided = []
+    if conn is not None and "de" in country_site.members(code):
+        from src import de_petition_decisions
+        decided = de_petition_decisions.decided_rows(conn)
+    md = petitions_page(code, pet_rows, labels, decided=decided)
     if md:
         files[os.path.join(base, "petitions.html")] = brand.lift(partner.to_html(md, "Petitions on our ground - {0}".format(country)),
                                                                     "Petitions · " + html.escape(country), "Petitions on our issues")

@@ -1142,6 +1142,12 @@ def build_edition(site_dir, conn, code, today, labels, sidecar=None, snap_dir=No
     except Exception:                                       # noqa: BLE001
         traceback.print_exc()
         gaps.append("{0}: statements page failed".format(code))
+    try:                                         # the Latam members' areas (29 October 2026, src/latam_constituencies.py)
+        from src import latam_constituencies
+        files_bills += latam_constituencies.write(site_dir, code, conn, today, name_of(code))
+    except Exception:                                       # noqa: BLE001
+        traceback.print_exc()
+        gaps.append("{0}: constituencies page failed".format(code))
     try:                                         # Canada's ridings (28 October 2026, src/ca_constituencies.py)
         from src import ca_constituencies
         files_bills += ca_constituencies.write(site_dir, code, conn, today)
@@ -1161,6 +1167,18 @@ def build_edition(site_dir, conn, code, today, labels, sidecar=None, snap_dir=No
         except Exception:                                   # noqa: BLE001
             traceback.print_exc()
             gaps.append("ie: constituencies pages failed")
+    try:                                         # the US's districts (29 October 2026, src/us_constituencies.py)
+        from src import us_constituencies
+        files_bills += us_constituencies.write(site_dir, code, conn, today)
+    except Exception:                                       # noqa: BLE001
+        traceback.print_exc()
+        gaps.append("{0}: constituencies pages failed".format(code))
+    try:                                         # Brazil's states (29 October 2026, src/br_constituencies.py)
+        from src import br_constituencies
+        files_bills += br_constituencies.write(site_dir, code, conn, today)
+    except Exception:                                       # noqa: BLE001
+        traceback.print_exc()
+        gaps.append("{0}: constituencies pages failed".format(code))
     try:
         from src import country_committees_page
         files_bills += country_committees_page.write(site_dir, code, name_of(code), conn, labels, today)

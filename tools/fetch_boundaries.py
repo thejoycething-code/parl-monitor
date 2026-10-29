@@ -29,9 +29,29 @@ change only at a review, so re-run by hand when one lands).
                        {cd: slug of the name, n, x, y: label point}
                        (29 October 2026, the Australia edition's Constituencies page).
 
+    python3 tools/fetch_boundaries.py --br [--br-zip BR_UF_2024.zip]
+
+  br-uf.geojson        IBGE, Malha Municipal 2024, the 27 federative units
+                       (states and the Distrito Federal), geoftp.ibge.gov.br/
+                       organizacao_do_territorio/malhas_territoriais/
+                       malhas_municipais/municipio_2024/Brasil/BR_UF_2024.zip,
+                       public (IBGE), {cd: the two-letter UF, n, x, y: label point}
+                       (29 October 2026, the Brazil edition's Constituencies page).
+
 ONS Open Geography is Open Government Licence; the map credits both. Shapes
 are the ONS's own generalised versions, coordinates rounded to 4 places
 (about 10 m), which keeps the five files under 2 MB together.
+
+    python3 tools/fetch_boundaries.py --us [--us-zip cb_2024_us_cd119_500k.zip]
+
+  us-cd.geojson        the Census Bureau's cartographic boundary file of the
+                       119th Congress's districts, 1:500,000 (2024; public
+                       domain), 441 areas (the 435 districts and the six
+                       delegates: DC, PR, AS, GU, MP, VI), {cd: the Clerk's 'FL20' / 'AK00', st, d, x, y}
+                       (29 October 2026, the US edition's Constituencies page).
+                       Already longitude and latitude (NAD83), simplified as
+                       Canada's is; the 1:20,000,000 file was too coarse for
+                       city districts and the 1:500,000 one is 7 MB unsimplified.
 
 CANADA (--ca). Elections Canada publishes the districts only as a 10 MB
 shapefile in Statistics Canada's Lambert projection (NAD83), and the Mini
@@ -61,6 +81,16 @@ apply from the next general election; they are not these boundaries, and
 this file is re-made from the AEC's new national file when that election's
 boundaries are published. www.aec.gov.au/robots.txt does not disallow
 /Electorates/files/.
+
+BRAZIL (--br). The IBGE's state file (14.7 MB zipped, 20 MB of .shp) is in
+SIRGAS 2000 longitude and latitude (SIRGAS 2000 is WGS84 at map scale). It
+is read with the same pure-Python reader and simplified the same
+topology-aware way, in metres on the sinusoidal projection (x = R lon cos
+lat, y = R lat; equal-area, exactly invertible), at BR_TOLERANCE, and put
+back. The .dbf has CD_UF, NM_UF, SIGLA_UF and the region. geoftp.ibge.gov.br
+has no robots.txt (a 404, so no rules). A state's federal deputies are
+elected statewide, so the state is the constituency: these 27 shapes change
+only if a state is created.
 """
 
 from __future__ import annotations
@@ -429,6 +459,90 @@ def main_ca(zip_path=None):
     return 0
 
 
+# -- the United States: the Census Bureau's cartographic boundary file -------------
+
+US_ZIP = "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_cd119_500k.zip"
+US_SCALE = 1e5               # degrees -> working units (about a metre of latitude), so _clean's rounding is fine
+US_TOLERANCE = 900.0         # working units, Douglas-Peucker per shared arc (about 1 km)
+US_MIN_AREA = 2e6            # working units squared (about 2.5 km2): smaller islands go
+US_PLACES = 4
+# The Census Bureau's state FIPS codes -> postal codes (the 50 states, DC and the five territories are in the file).
+US_FIPS = {"01": "AL", "02": "AK", "04": "AZ", "05": "AR", "06": "CA", "08": "CO", "09": "CT", "10": "DE", "11": "DC",
+           "12": "FL", "13": "GA", "15": "HI", "16": "ID", "17": "IL", "18": "IN", "19": "IA", "20": "KS", "21": "KY",
+           "22": "LA", "23": "ME", "24": "MD", "25": "MA", "26": "MI", "27": "MN", "28": "MS", "29": "MO", "30": "MT",
+           "31": "NE", "32": "NV", "33": "NH", "34": "NJ", "35": "NM", "36": "NY", "37": "NC", "38": "ND", "39": "OH",
+           "40": "OK", "41": "OR", "42": "PA", "44": "RI", "45": "SC", "46": "SD", "47": "TN", "48": "TX", "49": "UT",
+           "50": "VT", "51": "VA", "53": "WA", "54": "WV", "55": "WI", "56": "WY", "60": "AS", "66": "GU", "69": "MP",
+           "72": "PR", "78": "VI"}
+
+
+def us_seat(statefp, cd):
+    """'FL20', 'AK00': the House Clerk's statedistrict code. The Census
+    Bureau numbers an at-large state 00 and a delegate's area 98; both are
+    the Clerk's 00."""
+    st = US_FIPS.get(statefp)
+    if not st:
+        return None
+    return st + ("00" if cd in ("00", "98", "ZZ") else cd)
+
+
+def us_features(dbf, shp, tol=US_TOLERANCE, min_area=US_MIN_AREA, places=US_PLACES):
+    """GeoJSON features {cd: 'FL20', st, d, x, y} from the district file's parts.
+    The file is in NAD83 longitude and latitude (WGS84 at map scale); the
+    Aleutians west of 180 are moved to -180 and beyond, so Alaska is drawn in
+    one piece. Simplified as Canada's is (topology-aware, shared arcs once)."""
+    attrs, shapes = read_dbf(dbf), read_shp(shp)
+    scaled = [[[((x - 360.0 if a.get("STATEFP") == "02" and x > 0 else x) * US_SCALE, y * US_SCALE) for x, y in ring]
+               for ring in shape] for a, shape in zip(attrs, shapes)]
+    simple = topo_simplify(scaled, tol)
+
+    def lonlat(ring):
+        out = []
+        for x, y in ring:
+            p = [round(x / US_SCALE, places), round(y / US_SCALE, places)]
+            if not out or p != out[-1]:
+                out.append(p)
+        if out[0] != out[-1]:
+            out.append(out[0])
+        return out
+    feats = []
+    for rec, rings in zip(attrs, simple):
+        cd = us_seat(rec.get("STATEFP"), rec.get("CD119FP"))
+        polys, main = polygons(rings, min_area)
+        if not cd or not polys:
+            continue
+        lx, ly = label_point(main)
+        coords = [[r for r in (lonlat(r) for r in poly) if len(r) >= 4] for poly in polys]
+        coords = [poly for poly in coords if poly]
+        feats.append({"type": "Feature",
+                      "properties": {"cd": cd, "st": cd[:2], "d": cd[2:],
+                                     "x": round(lx / US_SCALE, places), "y": round(ly / US_SCALE, places)},
+                      "geometry": {"type": "MultiPolygon", "coordinates": coords} if len(coords) > 1
+                      else {"type": "Polygon", "coordinates": coords[0]}})
+    feats.sort(key=lambda f: f["properties"]["cd"])
+    return feats
+
+
+def main_us(zip_path=None):
+    """python3 tools/fetch_boundaries.py --us [--us-zip cb_2024_us_cd119_500k.zip] -> data/geo/us-cd.geojson.
+    Run by hand (boundaries change at a redistricting), from the Mac Mini when it fetches."""
+    os.makedirs(OUT, exist_ok=True)
+    if zip_path:
+        with open(zip_path, "rb") as handle:
+            raw = handle.read()
+    else:
+        time.sleep(2.5)
+        req = urllib.request.Request(US_ZIP, headers={"User-Agent": CA_UA})
+        with urllib.request.urlopen(req, timeout=300) as resp:
+            raw = resp.read()
+    with zipfile.ZipFile(io.BytesIO(raw)) as z:
+        names = z.namelist()
+        dbf = z.read(next(n for n in names if n.lower().endswith(".dbf")))
+        shp = z.read(next(n for n in names if n.lower().endswith(".shp")))
+    write("us-cd", us_features(dbf, shp))
+    return 0
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     for name, service, extra, keep in LAYERS:
@@ -520,10 +634,92 @@ def main_au(zip_path=None):
     return 0
 
 
+# -- Brazil: the IBGE's state file, in SIRGAS 2000 degrees ----------------------
+
+BR_ZIP = ("https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/"
+          "municipio_2024/Brasil/BR_UF_2024.zip")
+BR_TOLERANCE = 1200.0        # metres, Douglas-Peucker, per shared arc: a state map at country scale
+BR_MIN_AREA = 2.5e7          # m2: smaller islands are dropped (never a state's largest ring)
+BR_PLACES = 3                # decimal places of a degree, about 100 m
+BR_R = 6371008.8
+
+
+def _br_sinu(ring):
+    return [(BR_R * math.radians(lon) * math.cos(math.radians(lat)), BR_R * math.radians(lat)) for lon, lat in ring]
+
+
+def _br_unsinu(x, y):
+    lat = math.degrees(y / BR_R)
+    return math.degrees(x / (BR_R * math.cos(math.radians(lat)))), lat
+
+
+def br_features(dbf, shp, tol=BR_TOLERANCE, min_area=BR_MIN_AREA, places=BR_PLACES):
+    """GeoJSON features {cd: 'SP', n: 'São Paulo', x, y} from the IBGE's state file (bytes)."""
+    attrs = read_dbf(dbf)
+    shapes = [[_br_sinu(r) for r in rings] for rings in read_shp(shp)]
+    simple = topo_simplify(shapes, tol)
+
+    def lonlat(ring):
+        out = []
+        for x, y in ring:
+            lon, lat = _br_unsinu(x, y)
+            p = [round(lon, places), round(lat, places)]
+            if not out or p != out[-1]:
+                out.append(p)
+        if out and out[0] != out[-1]:
+            out.append(out[0])
+        return out
+    feats = []
+    for rec, rings in zip(attrs, simple):
+        polys, main = polygons(rings, min_area)
+        if not polys:
+            continue
+        lx, ly = _br_unsinu(*label_point(main))
+        coords = [[lonlat(r) for r in poly] for poly in polys]
+        coords = [[r for r in poly if len(r) >= 4] for poly in coords]
+        coords = [poly for poly in coords if poly]
+        feats.append({"type": "Feature",
+                      "properties": {"cd": (rec.get("SIGLA_UF") or "").strip().upper(), "n": (rec.get("NM_UF") or "").strip(),
+                                     "x": round(lx, places), "y": round(ly, places)},
+                      "geometry": {"type": "MultiPolygon", "coordinates": coords} if len(coords) > 1
+                      else {"type": "Polygon", "coordinates": coords[0]}})
+    feats.sort(key=lambda f: f["properties"]["cd"])
+    return feats
+
+
+def main_br(zip_path=None):
+    """Run by hand from the Mac Mini (or with --br-zip, offline): one request,
+    robots.txt asked first (src/robots_guard.probe_refusal)."""
+    os.makedirs(OUT, exist_ok=True)
+    if zip_path:
+        with open(zip_path, "rb") as handle:
+            raw = handle.read()
+    else:
+        sys.path.insert(0, ROOT)
+        from src import robots_guard
+        why = robots_guard.probe_refusal(BR_ZIP, "br-boundaries")
+        if why:
+            print("br boundaries: robots.txt refuses {0}: {1}".format(BR_ZIP, why))
+            return 3
+        time.sleep(2.5)
+        req = urllib.request.Request(BR_ZIP, headers={"User-Agent": CA_UA})
+        with urllib.request.urlopen(req, timeout=600) as resp:
+            raw = resp.read()
+    dbf, shp, _prj = ca_from_zip(raw)
+    write("br-uf", br_features(dbf, shp))
+    return 0
+
+
 if __name__ == "__main__":
+    if "--br" in sys.argv:
+        zp = sys.argv[sys.argv.index("--br-zip") + 1] if "--br-zip" in sys.argv else None
+        sys.exit(main_br(zp))
     if "--au" in sys.argv:
         zp = sys.argv[sys.argv.index("--au-zip") + 1] if "--au-zip" in sys.argv else None
         sys.exit(main_au(zp))
+    if "--us" in sys.argv:
+        zp = sys.argv[sys.argv.index("--us-zip") + 1] if "--us-zip" in sys.argv else None
+        sys.exit(main_us(zp))
     if "--ca" in sys.argv:
         zp = sys.argv[sys.argv.index("--ca-zip") + 1] if "--ca-zip" in sys.argv else None
         sys.exit(main_ca(zp))

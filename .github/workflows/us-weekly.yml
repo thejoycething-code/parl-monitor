@@ -203,7 +203,9 @@ jobs:
           # Phase 1b: House amendment purposes from Congress.gov, and phase
           # 3a: the Congressional Record's listing on GovInfo (one api.data.gov
           # key; sent as a header by tools/us_rollcalls.py and
-          # tools/us_record.py; on the Mini it is in ~/runner/env).
+          # tools/us_record.py; on the Mini it is in ~/runner/env). Since 29
+          # October 2026 also the Cabinet's Senate confirmation dates
+          # (tools/pull_us_ministers.py, Congress.gov nominations).
           CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY }}
           # The fifty states (tools/us_states.py): sent as the X-API-KEY
           # header only. Unset: one [gap] and the step skips.

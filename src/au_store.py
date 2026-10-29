@@ -361,6 +361,34 @@ SCHEMA = (
         gone_seen    TEXT,               -- the day a complete read no longer listed it
         PRIMARY KEY (kind, mid, phid, title, started)
     )""",
+    # Petitions as the Hansard prints them (29 October 2026, tools/au_petitions.py,
+    # src/au_petitions.py): the petitions themselves are country_petitions rows
+    # (cc 'au'); these are the days read and the House's ministerial responses.
+    """CREATE TABLE IF NOT EXISTS au_petition_days (
+        path         TEXT PRIMARY KEY,   -- 'representatives_debates/2026-10-12.xml' (the scrapedxml listing's)
+        chamber      TEXT,
+        date         TEXT,
+        listed_modified TEXT,            -- the scrapedxml listing's stamp when read
+        read_at      TEXT,
+        petitions    INTEGER,            -- petitions presented or tabled that day
+        responses    INTEGER,            -- ministerial responses presented (House)
+        ours         INTEGER,            -- petitions on our ground
+        last_seen    TEXT
+    )""",
+    """CREATE TABLE IF NOT EXISTS au_petition_responses (
+        date         TEXT NOT NULL,      -- the day the House's Petitions Committee presented it
+        seq          INTEGER NOT NULL,   -- its place in that day's list, from 1
+        subject      TEXT,               -- the Hansard's heading: 'Migration'
+        minister     TEXT,               -- 'Assistant Minister for Immigration, Mr Thistlethwaite'
+        cites        TEXT,               -- JSON: petition numbers its letter names ('EN10015')
+        excerpt      TEXT,               -- the letter, at most 600 characters
+        areas        TEXT,               -- JSON, from the subject and the excerpt
+        matched_terms TEXT,
+        tier         INTEGER,
+        first_seen   TEXT,
+        last_seen    TEXT,
+        PRIMARY KEY (date, seq)
+    )""",
     "CREATE INDEX IF NOT EXISTS au_speeches_date ON au_speeches (date)",
     "CREATE INDEX IF NOT EXISTS au_votes_member ON au_votes (person_id)",
     "CREATE INDEX IF NOT EXISTS au_offices_person ON au_offices (person_id)",
@@ -368,7 +396,8 @@ SCHEMA = (
 
 TABLES = ("au_members", "au_offices", "au_bills", "au_divisions", "au_votes", "au_elections", "au_election_results",
           "au_hansard_files", "au_instruments", "au_sitting_days", "au_parliaments",
-          "au_speeches", "au_debate_days", "au_house_business", "au_ministries", "au_gov_posts")
+          "au_speeches", "au_debate_days", "au_house_business", "au_ministries", "au_gov_posts",
+          "au_petition_days", "au_petition_responses")
 
 
 # The judge's score and why-line (tools/au_triage.py), added after the first
@@ -382,6 +411,75 @@ ADDED_COLUMNS = (
 
 # The Constituencies page's tables (29 October 2026, tools/pull_au_seat_results.py).
 TABLES += ("au_seat_results", "au_seat_events")
+# Committees (tools/au_committees.py, 29 October 2026), on their own lines.
+SCHEMA += (
+    # Committees (29 October 2026, tools/au_committees.py, src/au_committees.py):
+    # the Parliamentary Handbook's current committees and their members, and
+    # the committee business the Hansard records (reports, government
+    # responses, referrals and reporting dates). `stale` says why a row the
+    # Handbook calls current is not (see src/au_committees.py, STALE MEMBERSHIP).
+    """CREATE TABLE IF NOT EXISTS au_committees (
+        cid          TEXT PRIMARY KEY,   -- the Handbook's CID: 'CS116'
+        name         TEXT,               -- 'Community Affairs: Legislation'
+        chamber      TEXT,               -- 'House' / 'Senate' / 'Joint'
+        ctype        TEXT,               -- 'Senate Legislative and General Purpose Standing', ...
+        started      TEXT,
+        ended        TEXT,
+        parliaments  TEXT,               -- JSON: the Parliaments it sat in
+        member_count INTEGER,            -- the Handbook's CurrentMemberCount (not trusted for seats)
+        stale        TEXT,               -- why it is not current although the Handbook says so; NULL when it is
+        members_read TEXT,               -- the day its members were last read
+        first_seen   TEXT,
+        last_seen    TEXT
+    )""",
+    """CREATE TABLE IF NOT EXISTS au_committee_members (
+        cid          TEXT NOT NULL,
+        phid         TEXT NOT NULL,      -- the Handbook's PHID (au_members.phid)
+        name         TEXT,               -- 'WHITEAKER, Ellie', as the Handbook prints it
+        roles        TEXT,               -- 'Chair, Member', 'Substitute member'
+        started      TEXT NOT NULL,
+        ended        TEXT,               -- NULL while open
+        stale        TEXT,               -- why an open service is no seat; NULL when it is one
+        last_seen    TEXT,
+        PRIMARY KEY (cid, phid, started)
+    )""",
+    """CREATE TABLE IF NOT EXISTS au_committee_events (
+        event_key    TEXT PRIMARY KEY,   -- 'senate-2026-10-15-1-r4'
+        chamber      TEXT,
+        date         TEXT,
+        committee    TEXT,               -- as the Hansard names it: 'Economics Legislation Committee'
+        kind         TEXT,               -- report / response / reference / referral / reporting_date / appointment / membership / other
+        subject      TEXT,               -- the inquiry or the bills, from the words said
+        bill_titles  TEXT,               -- JSON: titles named
+        bills        TEXT,               -- JSON: bill IDs ('r7553'), tagged or joined by title
+        report_by    TEXT,               -- ISO reporting date, when set or extended
+        outcome      TEXT,               -- agreed / negatived (a motion), NULL when not one
+        via          TEXT,               -- 'Selection of Bills Committee report No. 13 of 2026'
+        excerpt      TEXT,               -- at most 600 characters of what was said
+        speaker      TEXT,
+        office_id    TEXT,
+        own_areas    TEXT,               -- JSON: its own words
+        areas        TEXT,               -- JSON: + its bills' areas
+        areas_from   TEXT,               -- 'own' / 'bill' / 'watch'
+        matched_terms TEXT,
+        tier         INTEGER,
+        url          TEXT,               -- the OpenAustralia page of the speech
+        first_seen   TEXT,
+        last_seen    TEXT
+    )""",
+    """CREATE TABLE IF NOT EXISTS au_committee_days (
+        path         TEXT PRIMARY KEY,   -- 'senate_debates/2026-10-15.xml'
+        chamber      TEXT,
+        date         TEXT,
+        listed_modified TEXT,
+        read_at      TEXT,
+        events       INTEGER,
+        ours         INTEGER,
+        last_seen    TEXT
+    )""",
+    "CREATE INDEX IF NOT EXISTS au_committee_events_date ON au_committee_events (date)",
+)
+TABLES += ("au_committees", "au_committee_members", "au_committee_events", "au_committee_days")
 
 
 def ensure_schema(conn):
