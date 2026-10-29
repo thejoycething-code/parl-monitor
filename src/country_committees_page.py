@@ -38,6 +38,18 @@ government responses) and carry the committees panel with each committee's
 seats from the Parliamentary Handbook (src/au_committees.panel). Hearings,
 witnesses, submissions and evidence are not collected, and each tab says so.
 
+SWITZERLAND (29 October 2026, "fill all gaps"): a Swiss committee meets in
+private, and its agendas, minutes and evidence are confidential by law
+(Art. 47 ParlG). Each committee publishes a press release after a meeting
+with its decisions, read by tools/ch_committee_releases.py into
+ch_committee_releases / ch_committee_decisions. So the Nationalrat and
+Ständerat tabs carry a card per business on our issues (its own areas in
+ch_businesses, or the decision's text, matched in German), each committee
+meeting's decision a line quoted from the release and linked to it, and the
+committees panel lists each committee with its seats (mi_groups, the
+Federal Assembly's MemberCommittee). The page says the meetings are
+confidential and that only the published decisions are shown.
+
     write(site_dir, code, name, conn, labels, today) -> [paths]
 """
 
@@ -172,6 +184,93 @@ def ca_inquiries(conn, labels, today):
     return out
 
 
+CH_TABS = {"N": "Nationalrat", "S": "Ständerat", "NS": "Both councils"}
+CH_CURIA = "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId={0}"
+CH_EXCERPT = 700
+CH_ABOUT = ("{0} businesses and subjects on our issues in the committees' press releases since December 2023 "
+            "({1} releases read). Committee meetings are confidential by law (Art. 47 ParlG): no agenda, minutes "
+            "or evidence is published, so only the decisions each committee publishes after a meeting are shown, "
+            "quoted in German from its press release on parlament.ch, each line linked to its release. ")
+
+
+def _ch_excerpt(heading, text):
+    """The decision as the release words it, cut at a sentence near CH_EXCERPT."""
+    body = " ".join((text or "").split("\n"))
+    if len(body) > CH_EXCERPT:
+        cut = body[:CH_EXCERPT]
+        stop = cut.rfind(". ")
+        body = (cut[:stop + 1] if stop > CH_EXCERPT // 3 else cut.rsplit(" ", 1)[0]) + " …"
+    return "{0}: {1}".format(heading, body) if heading and not body.startswith(heading) else body
+
+
+def ch_releases(conn, labels, today):
+    """Switzerland's cards {tab label: [cards]}, committees panels {tab label:
+    [[line, None]]} and the number of releases read (see the docstring)."""
+    from src import ch_store
+    rows = _rows(conn, "SELECT r.release_key, r.url, r.committee, r.council, r.date, d.short_number, d.business_id, "
+                       "d.heading, d.text, d.areas FROM ch_committee_decisions d JOIN ch_committee_releases r "
+                       "ON r.release_key = d.release_key WHERE r.status = 'read' ORDER BY r.date, r.release_key, d.seq")
+    read = (_rows(conn, "SELECT COUNT(*) FROM ch_committee_releases WHERE status = 'read'") or [(0,)])[0][0]
+    biz = {r[0]: r[1:] for r in _rows(
+        conn, "SELECT business_id, short_number, business_type, title_de, status, status_date, areas FROM ch_businesses "
+              "WHERE business_id IN (SELECT business_id FROM ch_committee_decisions)")}
+    groups, latest = {}, {}
+    for key, url, committee, council, day, short, bid, heading, text, areas in rows:
+        latest[committee] = max(latest.get(committee, ""), day or "")
+        b = biz.get(bid)
+        shown = set(cp._shown(cp._areas(areas))) | set(cp._shown(cp._areas(b[5] if b else None)))
+        if not shown:
+            continue
+        tab = CH_TABS.get(council, "Both councils")
+        gkey = (tab, short) if short else (tab, committee, (heading or "").lower())
+        g = groups.setdefault(gkey, {"short": short, "bid": bid, "b": b, "heading": heading, "committees": set(),
+                                     "ar": set(), "s": {}})
+        g["ar"].update(shown)
+        g["committees"].add(committee)
+        line = _ch_excerpt(heading, text)
+        s = g["s"].setdefault(key, {"d": day or "", "e": "", "ty": "Committee decision", "loc": committee or "",
+                                    "tr": "", "w": [], "b": "", "u": url})
+        s["b"] = (s["b"] + " / " + line) if s["b"] else line
+    out = {}
+    for (tab, *_k), g in groups.items():
+        b = g["b"]
+        sessions = sorted(g["s"].values(), key=lambda s: s["d"])
+        dates = [s["d"] for s in sessions if s["d"]]
+        done = bool(b) and (b[3] or "") == "Erledigt"
+        title = "{0} {1}".format(g["short"], b[2]) if b and b[2] else (
+            "{0} {1}".format(g["short"], g["heading"]) if g["short"] else g["heading"])
+        pubs = []
+        if g["short"] and g["bid"]:
+            pubs.append({"d": (b[4] or "")[:10] if b else "", "ty": "Curia Vista",
+                         "t": "{0} on Curia Vista{1}".format(g["short"], ": " + b[3] if b and b[3] else ""),
+                         "u": CH_CURIA.format(g["bid"]), "dep": "", "rt": 0, "id": g["bid"], "ans": False})
+        out.setdefault(tab, []).append({
+            "i": "", "t": title, "ty": (b[1] if b and b[1] else "Committee decision"),
+            "c": "; ".join("{0} ({1})".format(ch_store.committee_name(c), c) for c in sorted(g["committees"])), "h": "",
+            "st": "open" if b and not done else "closed", "od": min(dates) if dates else "",
+            "cd": max(dates) if dates and (done or not b) else "", "sc": "", "more": False, "u": "",
+            "ar": [labels.get(a, str(a)) for a in sorted(g["ar"])], "ev": [], "s": sessions, "p": pubs})
+    for tab, cards in out.items():
+        cards.sort(key=lambda c: max([s["d"] for s in c["s"]] + [""]), reverse=True)
+        for n, c in enumerate(cards):
+            c["i"] = "ch{0}{1}".format(_slug(tab)[:2], n)
+    panels = {}
+    for name, seats, chair in _rows(
+            conn, "SELECT group_name, COUNT(*), GROUP_CONCAT(CASE WHEN role LIKE 'Präsident%' THEN name END) "
+                  "FROM mi_groups WHERE cc = 'ch' AND source = 'ch-committees' AND kind = 'committee' "
+                  "GROUP BY group_name ORDER BY group_name"):
+        for acr, base in ch_store.COMMITTEES.items():
+            for council, chamber in ch_store.COMMITTEE_COUNCILS.items():
+                if name != "{0} {1}".format(base, chamber):
+                    continue
+                code = "{0}-{1}".format({"SIK": "SiK"}.get(acr, acr), council)
+                last = latest.get(code)
+                panels.setdefault(CH_TABS[council], []).append([
+                    "{0} ({1}) · {2} seats{3}{4}".format(name, code, seats, " · president " + chair if chair else "",
+                                                       " · latest decisions " + cp._day(last) if last else ""), None])
+    return out, panels, read
+
+
 def legs(conn, code, labels, today):
     """{slug: leg} in committees_page's shape, and the tab order [(slug, label)]."""
     from src import country_countdown as cdn, country_site
@@ -205,6 +304,9 @@ def legs(conn, code, labels, today):
         from src import au_committees
         inquiries = au_committees.inquiries(conn, labels, today)
         panels = au_committees.panel(conn)
+    released = 0
+    if code == "ch":
+        inquiries, panels, released = ch_releases(conn, labels, today)
     for label in list(inquiries) + list(panels):
         names.setdefault(_slug(label), label)
         by_leg.setdefault(_slug(label), [])
@@ -227,15 +329,18 @@ def legs(conn, code, labels, today):
                      "government responses; click a card for each item. The panel lists the committees with their seats, "
                      "from the Parliamentary Handbook (a membership the Handbook still shows open after its Parliament "
                      "ended is left out). {1} ").format(len(studied), au_committees.NOT_COLLECTED)
+        elif studied and code == "ch":
+            about = CH_ABOUT.format(len(studied), released)
         elif studied:
             about = ("{0} studies and bills on our issues from the committees' evidence and reports, since the {1}th "
                      "Parliament: click a card for each meeting's witnesses and transcript, and the reports with the "
                      "government's response. ").format(len(studied), CA_FIRST_PARLIAMENT)
         if not rows:
             out[slug] = {"label": names[slug], "cards": cards, "committees": seats, "note": "",
-                         "about": about + ("" if code == "au" else "No committee agenda items on our issues held.")}
+                         "about": about + ("" if code in ("au", "ch") else "No committee agenda items on our issues held.")}
             if not cards:
-                out[slug]["empty"] = "No committee business on our issues in what the Hansard records."
+                out[slug]["empty"] = ("No published committee decision on our issues held." if code == "ch" else
+                                      "No committee business on our issues in what the Hansard records.")
             continue
         span = (min(r[0] for r in rows)[:10], max(r[0] for r in rows)[:10])
         out[slug] = {"label": names[slug], "cards": cards, "committees": seats or sorted([[c, d] for c, d in nxt.items()]), "note": "",
@@ -271,6 +376,12 @@ def write(site_dir, code, name, conn, labels, today):
                     else ("report", len(reports), "reports with a government response"))
         foot = ("Every date, witness and report is the legislature's own, as the monitor last collected it. Witnesses are "
                 "listed as the evidence prints them; a meeting that covered several studies is shown under each.")
+    elif code == "ch":
+        kpis[1] = ("open", kpis[1][1], "businesses still before Parliament")
+        foot = ("Committee meetings of the Federal Assembly are confidential (Art. 47 ParlG): their agendas, minutes and "
+                "hearings are not published. Each line here is a committee's own published decision, quoted in German "
+                "from its press release on parlament.ch and linked to it; committee seats from the Federal Assembly's "
+                "open data (ws.parlament.ch).")
     else:
         foot = ("Every date and agenda item is the legislature's own, in its own language, as the monitor last collected it. "
                 "The editions hold committee agendas only: no inquiry, witness list, report or government response is collected.")
