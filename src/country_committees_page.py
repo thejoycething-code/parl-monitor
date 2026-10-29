@@ -30,6 +30,14 @@ reports and responses. A meeting that took up more than one study is shown
 under each, with every study it covered named on the line: the evidence
 does not say which study a witness spoke to.
 
+AUSTRALIA (29 October 2026, "fill all gaps we can"): aph.gov.au refuses us,
+so its tabs lead with inquiry cards built from the committee business the
+Hansard records (src/au_committees.inquiries: references and the Selection
+of Bills Committee's referrals with their reporting dates, reports presented,
+government responses) and carry the committees panel with each committee's
+seats from the Parliamentary Handbook (src/au_committees.panel). Hearings,
+witnesses, submissions and evidence are not collected, and each tab says so.
+
     write(site_dir, code, name, conn, labels, today) -> [paths]
 """
 
@@ -171,9 +179,11 @@ def legs(conn, code, labels, today):
     many = len(ccs) > 1
     by_leg, names = {}, {}
     for cc in ccs:
+        # Australia's committee reporting dates (item 'cmte-...') are on the
+        # inquiry cards already: not agenda cards a second time.
         rows = _rows(conn, "SELECT date || CASE WHEN time IS NOT NULL AND time != '' THEN 'T' || time ELSE '' END, body, title, kind, "
                            "NULL, url, areas FROM country_agenda WHERE cc = ? AND kind != 'plenary' AND date IS NOT NULL "
-                           "ORDER BY date, time", (cc,))
+                           "AND item_id NOT LIKE 'cmte-%' ORDER BY date, time", (cc,))
         if cc == "us":
             rows += _rows(conn, "SELECT date, CASE chamber WHEN 'house' THEN 'House committee' ELSE 'Senate committee' END, "
                                 "text, kind, NULL, doc_url, own_areas FROM us_schedule WHERE kind IN ('hearing','markup','meeting') "
@@ -187,33 +197,51 @@ def legs(conn, code, labels, today):
             names[slug] = label
             by_leg.setdefault(slug, []).append(tuple(r))
     inquiries = ca_inquiries(conn, labels, today) if code == "ca" else {}
-    for label in inquiries:
+    panels = {}
+    if code == "au":
+        # Australia (29 October 2026): inquiry cards from the Hansard's
+        # committee business and the committees panel with seats from the
+        # Parliamentary Handbook (src/au_committees.py).
+        from src import au_committees
+        inquiries = au_committees.inquiries(conn, labels, today)
+        panels = au_committees.panel(conn)
+    for label in list(inquiries) + list(panels):
         names.setdefault(_slug(label), label)
         by_leg.setdefault(_slug(label), [])
     out = {}
     for slug, rows in by_leg.items():
         studied = inquiries.get(names[slug], [])
         cards = studied + cp.agenda_cards(rows, slug[:2], labels, today)
-        if not cards:
+        seats = panels.get(names[slug], [])
+        if not cards and not seats:
             continue
         nxt = {}
         for dated, committee, *_rest in rows:
             if committee and dated and dated[:10] >= today.isoformat() and (committee not in nxt or dated < nxt[committee]):
                 nxt[committee] = dated[:10]
         about = ""
-        if studied:
+        if code == "au":
+            from src import au_committees
+            about = ("{0} inquiries and bills on our issues from the committee business the Hansard records: references "
+                     "and the Selection of Bills Committee's referrals with their reporting dates, reports presented and "
+                     "government responses; click a card for each item. The panel lists the committees with their seats, "
+                     "from the Parliamentary Handbook (a membership the Handbook still shows open after its Parliament "
+                     "ended is left out). {1} ").format(len(studied), au_committees.NOT_COLLECTED)
+        elif studied:
             about = ("{0} studies and bills on our issues from the committees' evidence and reports, since the {1}th "
                      "Parliament: click a card for each meeting's witnesses and transcript, and the reports with the "
                      "government's response. ").format(len(studied), CA_FIRST_PARLIAMENT)
         if not rows:
-            out[slug] = {"label": names[slug], "cards": cards, "committees": [], "note": "",
-                         "about": about + "No committee agenda items on our issues held."}
+            out[slug] = {"label": names[slug], "cards": cards, "committees": seats, "note": "",
+                         "about": about + ("" if code == "au" else "No committee agenda items on our issues held.")}
+            if not cards:
+                out[slug]["empty"] = "No committee business on our issues in what the Hansard records."
             continue
         span = (min(r[0] for r in rows)[:10], max(r[0] for r in rows)[:10])
-        out[slug] = {"label": names[slug], "cards": cards, "committees": sorted([[c, d] for c, d in nxt.items()]), "note": "",
+        out[slug] = {"label": names[slug], "cards": cards, "committees": seats or sorted([[c, d] for c, d in nxt.items()]), "note": "",
                      "about": about + ("Committee agenda items on our issues from the published agendas ({0} committee items held, {1} to {2}). "
                                "Each card is one subject; each line a slot on a committee's agenda, as the legislature titles it. "
-                               + ("Not collected: terms of reference." if studied else
+                               + ("" if code == "au" else "Not collected: terms of reference." if studied else
                                   "Not collected: inquiries' terms of reference, witness lists, reports and government responses.")).format(
                                    len(rows), cp._day(span[0]), cp._day(span[1]))}
     order = sorted(out, key=lambda s: (-len(out[s]["cards"]), names[s]))

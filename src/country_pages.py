@@ -301,9 +301,40 @@ def _source_names(cc):
     try:
         from src import petitions
         mod = petitions.module(cc)
-        return {s.code: s.name for s in getattr(mod, "SOURCES", ())}
+        # NAMES: codes whose rows another collector writes (Australia's, read
+        # from the Hansard by tools/au_petitions.py; 29 October 2026).
+        return dict(getattr(mod, "NAMES", {}), **{s.code: s.name for s in getattr(mod, "SOURCES", ())})
     except Exception:                                       # noqa: BLE001
         return {}
+
+
+def _page_window(cc, today):
+    """The first ISO day a country's petitions page shows, when its source
+    module sets PAGE_WINDOW_DAYS (Australia's are petitions already
+    presented, read from the Hansard, with no platform listing to drop
+    them: 29 October 2026); else None."""
+    try:
+        from src import petitions
+        days = getattr(petitions.module(cc), "PAGE_WINDOW_DAYS", None)
+    except Exception:                                       # noqa: BLE001
+        days = None
+    return (today - datetime.timedelta(days=days)).isoformat() if days else None
+
+
+def _page_notes(code):
+    """Each member country's PAGE_NOTE (what its petitions page does not
+    collect, said on the page), from its petition source module."""
+    from src import country_site
+    out = []
+    for cc in country_site.members(code):
+        try:
+            from src import petitions
+            note = getattr(petitions.module(cc), "PAGE_NOTE", None)
+        except Exception:                                   # noqa: BLE001
+            note = None
+        if note:
+            out.append(note)
+    return out
 
 
 def petition_rows(conn, code, today):
@@ -320,6 +351,7 @@ def petition_rows(conn, code, today):
     if _table(conn, "country_petitions"):
         for cc in ccs:
             names = _source_names(cc)
+            window = _page_window(cc, today)
             latest = {r[0]: r[1] for r in conn.execute(
                 "SELECT source, MAX(last_seen) FROM country_petitions WHERE cc = ? GROUP BY source", (cc,))}
             if latest:
@@ -333,6 +365,8 @@ def petition_rows(conn, code, today):
                     continue
                 if r["last_seen"] != latest.get(r["source"]):
                     continue                     # no longer listed by its platform
+                if window and (r["opened"] or "") < window:
+                    continue                     # presented before the country's PAGE_WINDOW_DAYS
                 prev = conn.execute("SELECT signatures FROM country_petition_snapshots WHERE cc = ? AND item_id = ? "
                                     "AND captured_at < ? ORDER BY captured_at DESC LIMIT 1",
                                     (cc, r["item_id"], r["last_seen"])).fetchone()
@@ -481,7 +515,8 @@ def petitions_page(code, rows, labels, decided=None):
             r["first_seen"] or "") for r in rs]
         blocks.append("")
     blocks += decided_block(decided, labels)
-    return PETITIONS_PAGE.format(country=country_site.name_of(code), tables="\n".join(blocks))
+    notes = "".join("*{0}*\n\n".format(n) for n in _page_notes(code))
+    return PETITIONS_PAGE.format(country=country_site.name_of(code), tables=notes + "\n".join(blocks))
 
 
 # ---------------------------------------------------------------- questions

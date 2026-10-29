@@ -16,11 +16,12 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 5 Oct 2026 | EXPRESAR BENEPLACITO POR EL 20° ANIVERSARIO DE LA LEY 26150 DE EDUCACION SEXUAL INTEGRAL (ESI), SANCIONADA EL 4 DE OCTUBRE DE 2006. | dip/5270-D-2026 | author | parental rights and education |
+| 26 Jun 2026 | INSTITUYASE EL 2 DE JUNIO DE CADA AÑO COMO EL "DIA NACIONAL DE LAS PERSONAS TRABAJADORAS SEXUALES", EN CONMEMORACION DE DICHO DIA A NIVEL I… | dip/3116-D-2026 | author | prostitution and trafficking, **watched** |
 
 ## Declared interests (7)
 

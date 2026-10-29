@@ -374,6 +374,16 @@ if [ "$JUDGE" = "on" ]; then
     || echo "  [gap] the judge left items unscored; they are retried next run"
 fi
 
+# The districts (tools/pull_us_seat_results.py, 29 October 2026; the
+# Constituencies pages, src/us_constituencies.py): the House Clerk's member
+# file and congress-legislators' current terms (two requests; the historical
+# file only while the store has none of it), and each FEC "Federal Elections"
+# cycle once, when the FEC publishes it (one index read a run while a cycle is
+# missing; www.fec.gov's Crawl-delay of 10 is honoured). A refused source is a
+# [gap]; stored rows stand.
+python3 tools/pull_us_seat_results.py | tee "$LOG/us-seats.log" \
+  || echo "  [gap] us-seats: not fully read; last run's rows kept"
+
 # The 5CA sheets (tools/us_5ca.py, data/5ca/us-5ca-*.csv): offline, from the
 # store just collected, seconds to run, as prov_5ca.py runs in the provinces
 # weekly. They place members only from SIGNED readings in config/us_stance.yaml;
@@ -394,6 +404,15 @@ US_FD_BUDGET="$(bash tools/collector_budget.sh 900 "$SECONDS")" \
   python3 tools/member_intel.py us | tee "$LOG/us-member-intel.log" \
   || echo "  [gap] member-intel: us not fully read; last run's rows kept"
 
+# Elections (tools/us_elections.py, 29 October 2026; the edition's Elections
+# page, src/us_elections_page.py): the House Clerk's vacancies page (each
+# vacancy, its special election and successor) and congress-legislators'
+# sitting members (the Senate seats up, appointees' special elections), two
+# requests, and the general-election dates in config/us_elections.yaml. A
+# refused source is a [gap] line; its stored rows stand.
+python3 tools/us_elections.py | tee "$LOG/us-elections.log" \
+  || echo "  [gap] us-elections: not fully read; last run's rows kept"
+
 # Length of service (tools/member_service.py, src/member_service.py, 21 October
 # 2026): every term in Congress of each sitting member from congress-legislators
 # (one request, weekly), before the member pages read it. A failure is a [gap]
@@ -406,6 +425,16 @@ python3 tools/member_service.py us | tee "$LOG/us-member-service.log" \
 # (src/older_vote_pages.py) at every deploy (jobs/deploy-tracker.sh) and in the
 # Sunday editions-session-judge job. tools/make_us_votes.py and the docs/ copy
 # are gone.
+
+# The Ministers page (tools/pull_us_ministers.py, 29 October 2026;
+# src/us_ministers.py): the President and Vice President and each chamber's
+# party leadership from congress-legislators, and the White House's Cabinet
+# page (names and titles only), three requests. With CONGRESS_API_KEY the
+# Cabinet's Senate confirmation dates from Congress.gov's nominations (the
+# hook; no key yet on the Mini, 29 October 2026: one line, not a gap). A
+# refused source is a [gap] that keeps the stored rows and marks nobody gone.
+python3 tools/pull_us_ministers.py | tee "$LOG/us-ministers.log" \
+  || echo "  [gap] us-ministers: not fully read; last run's rows kept"
 
 TODAY=$(date +%Y-%m-%d)
 # Government consultations and publications (tools/gov_docs_step.sh,
