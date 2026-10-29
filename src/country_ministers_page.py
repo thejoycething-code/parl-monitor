@@ -620,8 +620,15 @@ def au_sections(conn, code, today):
     return sections, seen[0][0] if seen else None, foot
 
 
+def us_sections(conn, code, today):
+    """The United States (29 October 2026): src/us_ministers.sections."""
+    from src import us_ministers
+    return us_ministers.sections(conn, code, today)
+
+
 BUILDERS = {"ca": ca_sections, "au": au_sections}
 BUILDERS["ie"] = ie_sections         # 29 October 2026
+BUILDERS["us"] = us_sections         # 29 October 2026 (src/us_ministers.py)
 
 
 def write(site_dir, code, name, conn, labels, today):
@@ -636,7 +643,7 @@ def write(site_dir, code, name, conn, labels, today):
     sections, seen, foot = build(conn, code, today)
     if not seen:
         return []
-    eyebrow = "Government of " + mp.e(name) + " · as of " + mp.e(mp._day(seen))
+    eyebrow = "Government of " + mp.e("the " + name if code == "us" else name) + " · as of " + mp.e(mp._day(seen))
     page = mp.page_html(sections, eyebrow, mp.e(foot), "Find a minister, portfolio or member")
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as handle:

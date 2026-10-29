@@ -2268,6 +2268,7 @@ TABLES = (
     # United States Congress (tools/us_rollcalls.py), created by
     # src/us_store.ensure_schema -- declared from day one.
     "us_members",
+    "us_gov_posts",          # 29 October 2026, tools/pull_us_ministers.py
     "us_bills",
     "us_cosponsors",
     "us_divisions",
@@ -2313,6 +2314,7 @@ TABLES = (
     "us_schedule",
     "us_meetings",
     "us_schedule_weeks",
+    "us_elections",           # the Elections page (29 October 2026, tools/us_elections.py)
     # The US executive and the Supreme Court (9 October 2026):
     # tools/us_federal_register.py and tools/us_courts.py, same module.
     "us_fr_documents",
@@ -2327,6 +2329,10 @@ TABLES = (
     # October 2026: Chris, parity for the leaders), same module.
     "us_cra_receipts",
     "us_cra_days",
+    # The Constituencies pages (29 October 2026, tools/pull_us_seat_results.py), same module.
+    "us_house_roll",
+    "us_seat_terms",
+    "us_seat_results",
     # The fifty state legislatures (tools/us_states.py, 9 October 2026),
     # created by src/us_states_store.ensure_schema.
     "uss_sessions",
