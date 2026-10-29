@@ -76,6 +76,15 @@ python3 tools/amendment_text.py --cc ie --budget-seconds "$(bash tools/collector
 if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
   echo "  [gap] the amendment text step failed (exit $r); last week's reads stand"
 fi
+# The Ministers page (tools/pull_ie_ministers.py, 29 October 2026;
+# src/country_ministers_page.py): the Government and the Ministers of State
+# from the Oireachtas members API (two requests), the Tánaiste and the
+# Sinn Féin, Labour and Social Democrats front benches from English Wikipedia's
+# Action API (four requests; approved 29 October 2026), 2.5 seconds apart per
+# host. After the collector, whose ie_members the spokespeople are matched to.
+# A refused source is a [gap] that keeps the stored rows; never fatal.
+python3 tools/pull_ie_ministers.py | tee "$LOG_DIR/ie-ministers.log" \
+  || echo "  [gap] the ministers step ended with gaps; the rows stored stand"
 
 # Phase 2 (9 October 2026): the week ahead, parliamentary questions and debate
 # speeches, before the judge (which scores questions and speeches) and the

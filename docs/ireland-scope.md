@@ -726,6 +726,37 @@ Parity with the UK Division watch (Christopher: "start the same-day vote briefs"
   from its first meeting, so it must be dissolved by December 2029 (law, not
   measured). Every bill lapses then; restoration motions follow.
 
+## Ministers and departments page (29 October 2026, branch `ie-ministers`)
+
+Chris approved the build on 29 October 2026 ("Wikipedia is fine for Ireland").
+`/ie/ministers.html`, drawn by `src/country_ministers_page.ie_sections` in the
+UK page's shell, from `tools/pull_ie_ministers.py` (a step of
+`jobs/ie-weekly.sh`, after the collector) into `ie_gov_posts` and
+`ie_spokespeople`.
+
+| What | Source | How it is keyed |
+|---|---|---|
+| Taoiseach, Ministers, Ministers of State (with history) | Oireachtas members API, `memberships[].offices[]`, Dáil 34 and Seanad 27 | memberCode; the API's own dates |
+| Tánaiste | English Wikipedia, "Tánaiste" infobox (`incumbent`, `incumbent_since`) | name, unique among sitting TDs |
+| Opposition spokespeople | English Wikipedia: Sinn Féin, Labour and Social Democrats front-bench articles | name + constituency (TDs), name (Senators); unique or nothing |
+
+Measured from the Mini on 29 October 2026 (a scratch store, never the
+runner's): 77 Dáil offices, 43 open (the Taoiseach, 17 Minister offices held
+by 15 people, 23 Ministers of State, the Ceann Comhairle and her deputy),
+plus the Cathaoirleach in the Seanad; the Tánaiste Simon Harris (Wikipedia
+revision 1379876096, since 23 January 2025); spokespeople 33 Sinn Féin
+entries (41 portfolios), 14 Labour (22) and 13 Social Democrats (23), every
+TD and Senator matched; Labour's MEP Aodhán Ó Ríordáin is left out (not an
+Oireachtas member).
+
+Not used: www.gov.ie answers the Mini 403 from CloudFront, robots.txt
+included, so the Government's own list of ministers is not read. People
+Before Profit-Solidarity, Aontú, Independent Ireland, the Green Party and the
+independents have no front-bench article; the page says so. Wikipedia is
+read through its Action API only, each row keeping the article's revision id;
+the page credits Wikipedia, CC BY-SA 4.0, and links each article at the
+revision read.
+
 ## Open questions for Christopher
 
 Settled: the assumed decisions (confirmed 9 October 2026); the judge

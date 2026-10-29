@@ -346,6 +346,11 @@ FEEDS = [
     # week, recess included (the Dail divided on no day between 15 July and
     # 16 September 2026 except a recall on 28 August).
     ("ie_members", "last_seen", 7, 4, "Dail and Seanad rosters (Ireland weekly)"),
+    # The Ministers page (29 October 2026, tools/pull_ie_ministers.py): both
+    # Houses' offices and the front-bench articles are re-read whole and
+    # re-stamped every run they answer, recess or not.
+    ("ie_gov_posts", "last_seen", 7, 4, "Government and Ministers of State, Oireachtas API (Ireland weekly)"),
+    ("ie_spokespeople", "last_seen", 7, 7, "Opposition spokespeople, Wikipedia front benches (Ireland weekly)"),
     ("ie_bills", "last_seen", 7, 4, "Oireachtas bills (Ireland weekly)"),
     ("ie_divisions", "last_seen", 7, 4, "Dail, Seanad and committee divisions (Ireland weekly)"),
     # Ireland phase 2 (9 October 2026). MEASURED which re-stamp: questions
