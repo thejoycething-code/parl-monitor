@@ -2280,7 +2280,7 @@
       "sha256": "99abe19c4d03fe7fbed725fc946ec8f4370cbf0dcfec5fca923f692b26de0dc2"
     },
     "2026-10-29": {
-      "bytes": 19335992,
+      "bytes": 19336070,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -2297,6 +2297,7 @@
         "division",
         "member-intel",
         "member-service",
+        "niassembly",
         "nl-agenda",
         "nl-chamber",
         "nl-courts",
@@ -2306,10 +2307,10 @@
         "nl-rollcalls",
         "us-division-brief"
       ],
-      "files": 307,
+      "files": 308,
       "published_by": "local",
-      "published_utc": "2026-10-29T20:39:16Z",
-      "sha256": "dcf58410fe4c68bd29092ef57ef53a9d7efbdd1b4de3a29c8a66b47012efc060"
+      "published_utc": "2026-10-29T20:46:28Z",
+      "sha256": "a949234a5f708823527f52d631edcca3142d773e5311e7f9fd0b44ff776b4616"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
