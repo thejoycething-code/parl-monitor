@@ -59,6 +59,36 @@ SCHEMA = (
         first_seen   TEXT,
         last_seen    TEXT
     )""",
+    # The US Ministers page (29 October 2026, tools/pull_us_ministers.py,
+    # src/us_ministers.py): one row per holder and post. kind 'executive'
+    # (the President and the Vice President, congress-legislators
+    # executive.json, with their term's dates), 'cabinet' (the White House's
+    # Cabinet page: names and titles only, no dates, so changes are
+    # first_seen / gone_seen) and 'leadership' (each chamber's presiding
+    # officer and party leaders, congress-legislators leadership_roles, with
+    # their start dates; person_key is the bioguide). confirmed / nomination
+    # are written only by the Congress.gov nomination hook
+    # (us_ministers.match_confirmations), NULL until a key exists. Only a
+    # complete read of a list marks a holder it no longer lists gone.
+    """CREATE TABLE IF NOT EXISTS us_gov_posts (
+        kind         TEXT NOT NULL,      -- 'executive' | 'cabinet' | 'leadership'
+        person_key   TEXT NOT NULL,      -- bioguide, or 'wh:<folded-name>' for a Cabinet holder
+        title        TEXT NOT NULL,      -- as the source prints it
+        name         TEXT,
+        party        TEXT,               -- 'R', 'D', 'I' (none for the Cabinet page)
+        chamber      TEXT,               -- 'house' / 'senate' (leadership)
+        state        TEXT,
+        position     INTEGER,            -- order on the White House's page
+        started      TEXT,               -- the source's own start date, where it has one
+        ended        TEXT,
+        confirmed    TEXT,               -- Senate confirmation (Congress.gov), Cabinet only
+        nomination   TEXT,               -- its citation, 'PN12-3'
+        nomination_url TEXT,
+        first_seen   TEXT,
+        last_seen    TEXT,
+        gone_seen    TEXT,               -- the day a complete read no longer listed it
+        PRIMARY KEY (kind, person_key, title)
+    )""",
     """CREATE TABLE IF NOT EXISTS us_bills (
         bill_key     TEXT PRIMARY KEY,   -- '119/hr/28'
         congress     INTEGER NOT NULL,
