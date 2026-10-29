@@ -43,16 +43,24 @@ class Client:
 def store():
     conn = db.init_db(sqlite3.connect(":memory:"))
     br_store.ensure_schema(conn)
-    rows = [("camara-220639", "camara", "220639", "Guilherme Boulos", "PSOL", "SP", 0, "2026-10-20"),
-            ("camara-141470", "camara", "141470", "José Guimarães", "PT", "CE", 0, "2026-10-20"),
-            ("camara-204503", "camara", "204503", "Alexandre Padilha", "PT", "SP", 0, "2026-10-20"),
-            ("camara-74471", "camara", "74471", "André de Paula", "PSD", "PE", 0, "2026-10-20"),
-            ("senado-5016", "senado", "5016", "Wellington Dias", "PT", "PI", 0, "2026-10-20"),
-            ("senado-4610", "senado", "4610", "Alexandre Silveira", "PSD", "MG", 0, "2026-10-20"),
-            ("camara-220542", "camara", "220542", "Alexandre Guimarães", "MDB", "TO", 1, "2026-10-20"),
-            ("camara-150418", "camara", "150418", "Márcio Marinho", "REPUBLICANOS", "BA", 1, "2026-10-20")]
-    conn.executemany("INSERT INTO br_members (member_key, chamber, source_id, name, party, uf, in_office, last_seen) "
-                     "VALUES (?,?,?,?,?,?,?,?)", rows)
+    # (key, name, party, uf, in_office, as_of), as the Mini's members on 29 October 2026
+    rows = [("camara-220639", "Guilherme Boulos", "PSOL", "SP", 0, "2025-10-15"),
+            ("camara-141470", "José Guimarães", "PT", "CE", 0, "2026-04-08"),
+            ("camara-204503", "Alexandre Padilha", "PT", "SP", 0, "2022-12-21"),
+            ("camara-74471", "André de Paula", "PSD", "PE", 0, "2022-12-21"),
+            ("camara-74439", "Wolney Queiroz", "PDT", "PE", 0, "2022-12-21"),
+            ("senado-5016", "Wellington Dias", "PT", "PI", 0, "2026-04-29"),
+            ("senado-4610", "Alexandre Silveira", "PSD", "MG", 0, "2022-12-20"),
+            # namesakes who are not ministers: sitting, of an old legislature, or not the name's start or end
+            ("camara-141555", "Vinicius Carvalho", "PL", "SP", 1, "2026-10-24"),
+            ("senado-5002", "Luiz Henrique", "MDB", "SC", 0, "2014-12-10"),
+            ("senado-916", "João Ribeiro", "PL", "TO", 0, "2013-12-17"),
+            ("camara-235800", "Jorge Araújo", "PP", "BA", 0, "2026-10-10"),
+            ("camara-220542", "Alexandre Guimarães", "MDB", "TO", 1, "2026-10-20"),
+            ("camara-150418", "Márcio Marinho", "REPUBLICANOS", "BA", 1, "2026-10-20")]
+    conn.executemany("INSERT INTO br_members (member_key, chamber, source_id, name, party, uf, in_office, as_of, "
+                     "last_seen) VALUES (?,?,?,?,?,?,?,?,'2026-10-23')",
+                     [(k, k.split("-")[0], k.split("-")[1], n, p, u, i, a) for k, n, p, u, i, a in rows])
     return conn
 
 
@@ -88,13 +96,18 @@ class MatchTest(unittest.TestCase):
         self.assertTrue(bm.names_match("Alexandre Silveira", "Alexandre Silveira de Oliveira"))
         self.assertFalse(bm.names_match("Alexandre Guimarães", "José Nobre Guimarães"))
         self.assertFalse(bm.names_match("Márcio Marinho", "Luiz Marinho"))
+        self.assertTrue(bm.names_match("Wolney Queiroz", "Wolney Queiroz Maciel"))
+        self.assertFalse(bm.names_match("Jorge Araújo", "Jorge Rodrigo Araújo Messias"))
+        self.assertFalse(bm.names_match("João Ribeiro", "João Paulo Ribeiro Capobianco"))
         self.assertFalse(bm.names_match("Marinho", "Luiz Marinho"))          # one word is never enough
 
     def test_ambiguous_is_no_match(self):
-        members = [("camara-1", "Luiz Marinho", "2026"), ("senado-2", "Luiz Marinho", "2025")]
-        self.assertEqual(bm.match(members, "Luiz Marinho"), "camara-1")     # one person, two chambers: the latest
-        members.append(("camara-3", "Luiz Henrique Marinho", "2026"))
-        self.assertIsNone(bm.match(members, "Luiz Henrique Marinho Silva"))
+        members = [("camara-1", "Luiz Marinho", "2026-10", 0, "2026-01-01"), ("senado-2", "Luiz Marinho", "2025-10", 0, "2025-01-01")]
+        self.assertEqual(bm.match(members, "Luiz Marinho", TODAY), "camara-1")     # one person, two chambers: the latest
+        members.append(("camara-3", "Luiz Marinho Silva", "2026-10", 0, "2026-01-01"))
+        self.assertIsNone(bm.match(members, "Luiz Marinho Silva Santos", TODAY))   # two different names fit
+        self.assertIsNone(bm.match([("camara-4", "Ana Souza", "2026-10", 1, "2026-01-01")], "Ana Souza", TODAY))  # sitting
+        self.assertIsNone(bm.match([("senado-5", "Ana Souza", "2026-10", 0, "2014-01-01")], "Ana Souza", TODAY))  # old
 
 
 class StoreTest(unittest.TestCase):
@@ -108,7 +121,8 @@ class StoreTest(unittest.TestCase):
                                   "Alexandre Rocha Santos Padilha": "camara-204503",
                                   "André Carlos Alves de Paula Filho": "camara-74471",
                                   "José Wellington Barroso de Araujo Dias": "senado-5016",
-                                  "Alexandre Silveira de Oliveira": "senado-4610"})
+                                  "Alexandre Silveira de Oliveira": "senado-4610",
+                                  "Wolney Queiroz Maciel": "camara-74439"})
         self.assertEqual(bm.recent(conn, TODAY, 120), [])                    # the first read is the baseline
         # a week later the Planalto names a new Minister of Tourism
         changed = page().replace("Gustavo Costa Feliciano", "Fulana de Tal")

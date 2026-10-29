@@ -25,11 +25,18 @@ read; Wikidata is not an approved source.
 
 MEMBERS OF CONGRESS. Many ministers hold a seat in Congress and are on leave
 from it while in office. A holder is joined to br_members (match()) only when
-exactly one person there has a parliamentary name whose words are, in order,
-words of the minister's full civil name, sharing its first or last name
-('Alexandre Padilha' in 'Alexandre Rocha Santos Padilha'); else not joined,
-never guessed. The page then shows that member's party and state as the
-Câmara or the Senate last listed them.
+exactly one person there fits: a parliamentary name that is the start of the
+minister's full civil name, or whose words are words of it in order ending
+with its surname ('Alexandre Silveira' in 'Alexandre Silveira de Oliveira',
+'Wellington Dias' in 'José Wellington Barroso de Araujo Dias', 'Alexandre
+Padilha' in 'Alexandre Rocha Santos Padilha'; never 'Jorge Araújo' in 'Jorge
+Rodrigo Araújo Messias'), Filho, Júnior and Neto aside; NOT sitting (in_office 1: a minister's
+seat is held by an alternate while they serve, so a sitting namesake is
+someone else, as 'Vinicius Carvalho' is); and with a fact dated in the last
+RECENT_MEMBER_DAYS (a senator of 2014 who shares a name is not today's
+minister). Else not joined, never guessed. Measured 29 October 2026 on the
+Mini's members: 7 of the 38. The page then shows that member's party and
+state as the Câmara or the Senate last listed them.
 
 No shadow cabinet: Brazil has none, and none is invented. A read shorter than
 MIN_SHARE of the open posts last listed marks nobody gone; a refused or
@@ -47,6 +54,7 @@ URL = "https://www.gov.br/planalto/pt-br/conheca-a-presidencia/ministros-e-minis
 HOST = "www.gov.br"
 CREDIT = "the Presidency of the Republic (Planalto), gov.br/planalto"
 MIN_SHARE = 0.5
+RECENT_MEMBER_DAYS = 1600         # a legislature (four years) and some
 CHALLENGE = ("cf-chl", "Just a moment", "captcha", "Access Denied")
 # Groups, by the post's own words.
 PRESIDENCY = "presidency"          # '... da Presidência da República'
@@ -129,17 +137,21 @@ def _core(words):
 
 def names_match(parliamentary, civil):
     short, full = _core(_words(parliamentary)), _core(_words(civil))
-    if len(short) < 2 or not _within(short, full):
+    if len(short) < 2 or len(short) > len(full):
         return False
-    return short[0] == full[0] or short[-1] == full[-1]
+    return full[:len(short)] == short or (short[-1] == full[-1] and _within(short, full))
 
 
-def match(members, name):
-    """The member_key of the one br_members person whose parliamentary name
-    fits `name` (names_match), or None. members: [(member_key, name, last_seen)].
-    The same name in both chambers (a deputy who became a senator) is the
-    latest seen; two different names that fit are no match."""
-    hits = [m for m in members if names_match(m[1], name)]
+def match(members, name, today=None):
+    """The member_key of the one br_members person who fits `name`
+    (names_match), not sitting and with a fact dated in the last
+    RECENT_MEMBER_DAYS before `today`, or None. members: [(member_key, name,
+    last_seen, in_office, as_of)]. The same name in both chambers (a deputy
+    who became a senator) is the latest seen; two different names that fit
+    are no match."""
+    import datetime
+    cut = ((today or datetime.date.today()) - datetime.timedelta(days=RECENT_MEMBER_DAYS)).isoformat()
+    hits = [m for m in members if not m[3] and (m[4] or "") >= cut and names_match(m[1], name)]
     if not hits or len({fold(m[1]) for m in hits}) > 1:
         return None
     return max(hits, key=lambda m: m[2] or "")[0]
@@ -151,13 +163,16 @@ def store(conn, parsed, stamp):
     """Upsert the posts read and mark gone the holders no longer listed.
     Returns (stored, matched, gone); gone is None when the read was too short
     to trust for departures (rows are stored all the same)."""
-    members = conn.execute("SELECT member_key, name, last_seen FROM br_members WHERE name IS NOT NULL").fetchall()
+    import datetime
+    members = conn.execute("SELECT member_key, name, last_seen, in_office, as_of FROM br_members "
+                           "WHERE name IS NOT NULL").fetchall()
+    today = datetime.date.fromisoformat(stamp[:10])
     current = conn.execute("SELECT COUNT(*) FROM br_gov_posts WHERE gone_seen IS NULL").fetchone()[0]
     rows = parsed["posts"]
     trusted = not current or len(rows) >= current * MIN_SHARE
     matched = 0
     for r in rows:
-        key = match(members, r["name"])
+        key = match(members, r["name"], today)
         matched += key is not None
         conn.execute(
             "INSERT INTO br_gov_posts (title, name, portfolio, grp, gender, position, member_key, page_updated, "
