@@ -12,6 +12,16 @@ on:
         description: "Reclassify stored Mexican iniciativas and votes"
         type: boolean
         default: false
+      samples_only:
+        # The one-off sample fetch (29 October 2026, tools/mx_chamber.py
+        # --samples): robots.txt and at most 20 pages of the Crónica, the
+        # committees and the grupos de amistad / declaraciones pages, uploaded
+        # as a 3-day artifact. No store fetched, nothing published or
+        # committed. Run by hand: gh workflow run mx-weekly.yml --ref <branch>
+        # -f samples_only=true
+        description: "Only fetch sample pages (no store, no commit)"
+        type: boolean
+        default: false
       from_mini:
         # Set by jobs/mx-weekly.sh: the Mini dispatched this and holds its
         # lock while it waits, so its running marker must not skip the run.
@@ -49,9 +59,31 @@ jobs:
   # The second slot is a retry, not a second pass (copied from us-weekly.yml):
   # when the 14:30 backup (or the run the Mini dispatched) already ran
   # today, 16:30 has nothing to do.
+  samples:
+    # The sample fetch alone (input samples_only): about 2 minutes of runner time.
+    if: github.event_name == 'workflow_dispatch' && inputs.samples_only == true
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install pyyaml
+      - name: Fetch sample pages (robots.txt first)
+        run: python3 tools/mx_chamber.py --samples mx-samples --budget-seconds 300
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mx-samples
+          path: mx-samples/
+          retention-days: 3
+
   gate:
     needs: mini-check
-    if: needs.mini-check.outputs.run == 'true'
+    if: needs.mini-check.outputs.run == 'true' && inputs.samples_only != true
     runs-on: ubuntu-latest
     timeout-minutes: 5
     outputs:
@@ -144,7 +176,7 @@ jobs:
           {
             echo "## Mexico weekly"
             echo '```'
-            grep -hE "mx-rollcalls:|mx-gaceta:|mx-agenda:|mxs:|store:|\[gap\]" /tmp/mx-weekly.log 2>/dev/null | head -60 || echo "(no summary lines)"
+            grep -hE "mx-rollcalls:|mx-gaceta:|mx-agenda:|mx-chamber:|mxs:|store:|\[gap\]" /tmp/mx-weekly.log 2>/dev/null | head -60 || echo "(no summary lines)"
             echo '```'
             TOTAL=$({ grep -hc "\[gap\]" /tmp/mx-weekly.log 2>/dev/null \
                       || true; } | awk '{s+=$1} END {print s+0}')

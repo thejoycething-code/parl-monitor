@@ -1756,6 +1756,9 @@ AWAITING_STEP_UNTIL = {
     # month (the second round is 25 October).
     "pl_speeches": ("2026-11-08", "speeches added to the Polish chamber step (tools/"
                     "pl_chamber.py) 11 October 2026; they fill as the Sejm sits"),
+    "mx_speeches": ("2026-11-30", "speeches added to the Mexican chamber layer (tools/"
+                    "mx_chamber.py, 29 October 2026) on GitHub's fortnightly runner; they fill "
+                    "once the Crónica's layout is confirmed by the sample fetch"),
     "br_speeches": ("2026-11-30", "speeches added to the Brazilian chamber step (tools/"
                     "br_chamber.py) 11 October 2026; they fill as the Câmara sits after the "
                     "election"),
