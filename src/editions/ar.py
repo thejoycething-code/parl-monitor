@@ -473,12 +473,12 @@ COUNTRY = ce.Country(
         "and the Diputados register of expedientes, read gently (one month a request, a few "
         "requests a run) because datos.hcdn.gob.ar turns clients away.",
         "Blocked: Diputados roll calls (AR2: to be tried from the Mini).",
-        "Not yet collected: the full Senate register, the Chamber of Deputies' agenda and "
-        "committee dictámenes.",
+        "Not yet collected: the full Senate register and committee dictámenes.",
         "The provincial legislatures have their own section above, with its own coverage "
         "lines (docs/argentina-regions-scope.md).",
         "The week ahead is the Senate's agenda of activities (committee meetings and their "
-        "Temario, sessions), classified on its own words.",
+        "Temario, sessions) and the Chamber of Deputies' committee agenda (read by the "
+        "scheduled monitor), each classified on its own words.",
         "Lapse dates follow Ley 13.640 (AR7) and are computed, not printed by either chamber.",
     ),
 )

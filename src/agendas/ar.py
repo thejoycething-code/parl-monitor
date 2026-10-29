@@ -13,9 +13,12 @@ Expedientes named in a Temario become store keys: Senate 'S-1234/26' or
 '1234-S-2026' -> 'sen/1234-S-2026', Diputados '1234-D-2026' ->
 'dip/1234-D-2026' (ar_bills, config/watchlist-ar.yaml).
 
-The Chamber of Deputies' committee agenda (www.hcdn.gob.ar) is not read
-here: AR4 lets the scheduled monitor read that host, but no session probed
-its agenda pages for this step, and its robots.txt names Claude agents.
+The Chamber of Deputies' committee agenda (www.hcdn.gob.ar/comisiones/agenda/)
+is not FETCHED here: AR4 lets only the scheduled monitor on the Mac Mini read
+that host. Since 29 October 2026 that monitor (tools/ar_hcdn_actas.py) reads it
+and caches the meetings (src/agendas/ar_hcdn.py, data/ar-hcdn-agenda.json);
+fill_from_store below adds them to the Senate's points, so both chambers are
+classified and stored under cc 'ar' by this one step.
 """
 
 from __future__ import annotations
@@ -28,7 +31,7 @@ from src import agenda
 from src.http import FetchError
 
 CC = "ar"
-SOURCE = "the Senate's agenda of activities"
+SOURCE = "the Senate's agenda of activities and the Diputados committee agenda"
 BILLS = ("ar_bills", "exp_key", "title")
 FEED = "ar-agenda"
 HOST = "https://www.senado.gob.ar"
@@ -127,3 +130,24 @@ def fetch(client, today, days, log=print):
         monday += datetime.timedelta(days=7)
     sessions = sorted(p["date"] for p in points if p["kind"] == "plenary")
     return agenda.fetched(points, next_sitting=sessions[0] if sessions else None, gaps=gaps)
+
+
+def fill_from_store(conn, today, days, fetched, log=print):
+    """The Diputados committee meetings the Mac Mini monitor cached
+    (src/agendas/ar_hcdn.py), dated today to the window's end, added to the
+    Senate's points. No request: the cache is the monitor's last read."""
+    from src.agendas import ar_hcdn
+    cache = ar_hcdn.load_cache()
+    extra = ar_hcdn.points(cache, today, days)
+    if not cache:
+        log("ar-agenda: no Diputados agenda cached yet (tools/ar_hcdn_actas.py on the Mac Mini)")
+    elif not extra:
+        log("ar-agenda: Diputados agenda read {0} ({1}): no meeting ahead to add".format(
+            cache.get("read_on"), cache.get("status") or "?"))
+    if not extra:
+        return fetched
+    log("ar-agenda: {0} Diputados committee meeting(s) added from the monitor's read of {1}".format(
+        len(extra), cache.get("read_on")))
+    pts = list(fetched.points) + extra
+    dates = [p["date"] for p in pts if p.get("date")]
+    return fetched._replace(points=pts, horizon=max(dates) if dates else fetched.horizon)
