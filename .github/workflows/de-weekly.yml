@@ -139,6 +139,11 @@ jobs:
         # The ONLY German source with a date to act on. Needs a cookie
         # session; the collector handles that itself.
         run: python3 tools/de_petitions.py | tee /tmp/de-petitions.log
+      - name: Read the Petitions Committee's decided petitions (Sammelübersichten)
+        # tools/de_petition_decisions.py (29 October 2026): new and changed
+        # Sammelübersichten from DIP and the plenary's vote on each, for the
+        # petitions page. Exit 3 means gaps were recorded, not a failure.
+        run: python3 tools/de_petition_decisions.py --budget-seconds 300 || [ $? -eq 3 ]
       - name: Watch Karlsruhe (cases listed for decision)
         run: python3 tools/de_courts.py | tee /tmp/de-courts.log
       - name: Collect amendments to bills we watch

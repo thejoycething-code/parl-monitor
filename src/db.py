@@ -2838,6 +2838,10 @@ TABLES = (
     "de_judgments",
     "de_petitions",
     "de_petition_snapshots",
+    # The Petitionsausschuss's Sammelübersichten from DIP (29 October 2026,
+    # tools/de_petition_decisions.py), created by src/de_petition_decisions.ensure_schema.
+    "de_petition_lists",
+    "de_petition_decisions",
     "de_speeches",
     "de_protocols",
     "de_authorship",
@@ -3276,6 +3280,8 @@ def init_db(conn):
     it_store.ensure_schema(conn)
     from src import ch_store
     ch_store.ensure_schema(conn)
+    from src import de_petition_decisions
+    de_petition_decisions.ensure_schema(conn)
     from src import be_store
     be_store.ensure_schema(conn)
     from src import be_regions_store

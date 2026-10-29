@@ -41,6 +41,12 @@ rc=0
   python3 tools/de_agenda.py
   python3 tools/de_speeches.py
   python3 tools/de_petitions.py
+  # Decided petitions (29 October 2026, tools/de_petition_decisions.py): the
+  # Petitionsausschuss's Sammelübersichten from DIP, new and changed ones, and
+  # the plenary's vote on each, for the petitions page. The first backfill
+  # (338 of WP 21) took 15-16 minutes on the Mini; at most ten here,
+  # the rest on later runs. Exit 3 (gaps recorded) is not a failure.
+  python3 tools/de_petition_decisions.py --budget-seconds "$(bash tools/collector_budget.sh 600 "$SECONDS")" || [ $? -eq 3 ]
   python3 tools/de_courts.py
   python3 tools/de_amendments.py
   # What a roll call is ON (16 October 2026, tools/amendment_text.py, src/amendtext_de.py):
