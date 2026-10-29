@@ -69,6 +69,17 @@ change only at a review, so re-run by hand when one lands).
                        {cd: the two-letter canton, n, x, y: label point}
                        (29 October 2026, the Switzerland edition's Constituencies page).
 
+    python3 tools/fetch_boundaries.py --fr --fr-file circonscriptions-legislatives-p10.geojson
+
+  fr-circ.geojson      the 2010 circonscriptions législatives (used 2012-2024),
+                       from data.gouv.fr dataset 666b1890fcffad38a387aeba
+                       ("Contours géographiques des circonscriptions
+                       législatives", the p10 GeoJSON: polling-station
+                       contours aggregated per circonscription), Licence
+                       Ouverte 2.0, {cd: '01-01', n, d: department code, x, y:
+                       label point} (29 October 2026, the France edition's
+                       Constituencies page). BY HAND ONLY: see FRANCE below.
+
 ONS Open Geography is Open Government Licence; the map credits both. Shapes
 are the ONS's own generalised versions, coordinates rounded to 4 places
 (about 10 m), which keeps the five files under 2 MB together.
@@ -160,6 +171,19 @@ projection library). One record per canton (KANTONSNUM, the BFS number
 26 shapes change only if a canton's border does (Moutier moved from Bern to
 Jura on 1 January 2026: the 2026 edition has it in Jura, the 2023 election
 had it in Bern).
+
+FRANCE (--fr). data.gouv.fr's robots.txt (served on static.data.gouv.fr
+too) disallows /resources, where the file is, so no robot of ours fetches
+it: a person downloads circonscriptions-legislatives-p10.geojson from the
+dataset's page in a browser and passes it with --fr-file. The source is
+GeoJSON in WGS84 degrees (5.4 MB, 559 features: the 577 seats less the 11 of
+the French abroad and the 7 of New Caledonia, French Polynesia, Wallis and
+Futuna and Saint-Martin/Saint-Barthélemy, which it does not draw). Each ring
+is projected to sinusoidal metres, oriented as a shapefile's (outer
+clockwise), simplified the same topology-aware way at FR_TOLERANCE (1.3 MB
+out) and put back; the code is rewritten from the file's '0104' / 'ZA01' to
+the results' '01-04' / '971-01' (src/fr_seat_results.seat_key). The
+boundaries are those of the 2010 redistricting, in force for the 2012, 2017, 2022 and 2024 elections.
 """
 
 from __future__ import annotations
@@ -1042,7 +1066,89 @@ def main_ch(zip_path=None):
     return 0
 
 
+# -- France: the 2010 circonscriptions, GeoJSON in WGS84 degrees --------------------
+
+FR_URL = ("https://static.data.gouv.fr/resources/contours-geographiques-des-circonscriptions-legislatives/"
+          "20240613-191520/circonscriptions-legislatives-p10.geojson")
+FR_TOLERANCE = 300.0         # metres, Douglas-Peucker, per shared arc: Paris's seats are 2-3 km across; 1.3 MB
+FR_MIN_AREA = 1.5e6          # m2: smaller islands are dropped (never a seat's largest ring)
+FR_PLACES = 4
+
+
+def fr_features(geo, tol=FR_TOLERANCE, min_area=FR_MIN_AREA, places=FR_PLACES):
+    """GeoJSON features {cd: '01-04', n, d, x, y} from the data.gouv.fr file (parsed JSON)."""
+    sys.path.insert(0, ROOT)
+    from src import fr_seat_results as fs
+    attrs, shapes = [], []
+    for f in geo.get("features", []):
+        g = f.get("geometry") or {}
+        polys = g.get("coordinates") or []
+        if g.get("type") == "Polygon":
+            polys = [polys]
+        elif g.get("type") != "MultiPolygon":
+            continue
+        rings = []
+        for poly in polys:
+            for k, r in enumerate(poly):
+                ring = _br_sinu([(p[0], p[1]) for p in r])
+                if len(ring) < 4:
+                    continue
+                if (signed_area(ring) > 0) == (k == 0):      # shapefile winding: outers clockwise, holes anticlockwise
+                    ring = ring[::-1]
+                rings.append(ring)
+        attrs.append(f.get("properties") or {})
+        shapes.append(rings)
+    simple = topo_simplify(shapes, tol)
+
+    def lonlat(ring):
+        out = []
+        for x, y in ring:
+            lon, lat = _br_unsinu(x, y)
+            p = [round(lon, places), round(lat, places)]
+            if not out or p != out[-1]:
+                out.append(p)
+        if out and out[0] != out[-1]:
+            out.append(out[0])
+        return out
+    feats = []
+    for rec, rings in zip(attrs, simple):
+        polys, main = polygons(rings, min_area)
+        if not polys:
+            continue
+        code = (rec.get("codeCirconscription") or "").strip()
+        cd = fs.seat_key(rec.get("codeDepartement") or code[:-2], code[-2:])
+        lx, ly = _br_unsinu(*label_point(main))
+        coords = [[lonlat(r) for r in poly] for poly in polys]
+        coords = [[r for r in poly if len(r) >= 4] for poly in coords]
+        coords = [poly for poly in coords if poly]
+        feats.append({"type": "Feature",
+                      "properties": {"cd": cd, "n": "{0} · {1}".format((rec.get("nomDepartement") or "").strip(),
+                                                                       (rec.get("nomCirconscription") or "").strip()),
+                                     "d": cd.split("-")[0], "x": round(lx, places), "y": round(ly, places)},
+                      "geometry": {"type": "MultiPolygon", "coordinates": coords} if len(coords) > 1
+                      else {"type": "Polygon", "coordinates": coords[0]}})
+    feats.sort(key=lambda f: f["properties"]["cd"])
+    return feats
+
+
+def main_fr(path=None):
+    """Offline only, from a copy downloaded by hand (--fr-file): data.gouv.fr's
+    robots.txt disallows /resources, so the file is never fetched here."""
+    if not path:
+        print("fr boundaries: data.gouv.fr's robots.txt disallows {0}; download it from the dataset page in a "
+              "browser and pass --fr-file".format(FR_URL))
+        return 3
+    os.makedirs(OUT, exist_ok=True)
+    with open(path, "rb") as handle:
+        raw = handle.read()
+    write("fr-circ", fr_features(json.loads(raw.decode("utf-8"))))
+    return 0
+
+
 if __name__ == "__main__":
+    if "--fr" in sys.argv:
+        fp = sys.argv[sys.argv.index("--fr-file") + 1] if "--fr-file" in sys.argv else None
+        sys.exit(main_fr(fp))
     if "--ch" in sys.argv:
         zp = sys.argv[sys.argv.index("--ch-zip") + 1] if "--ch-zip" in sys.argv else None
         sys.exit(main_ch(zp))

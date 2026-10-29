@@ -721,6 +721,10 @@ FEEDS = [
     # year read is re-stamped every run the step completes, so this watches
     # the step; the results themselves are quiet between elections (EXEMPT).
     ("br_seat_events", "last_seen", 7, 7, "Results by state: the TSE's files read (Brazil weekly)"),
+    # Results by circonscription (29 October 2026, tools/pull_fr_seat_results.py):
+    # each year read is re-stamped every run the step completes, so this
+    # watches the step; the results themselves are final (EXEMPT).
+    ("fr_seat_events", "last_seen", 7, 7, "Results by circonscription: the Ministry's files read (France weekly)"),
     # Results by Wahlkreis (29 October 2026, tools/pull_de_seat_results.py):
     # each election read is re-stamped every run the step completes, so this
     # watches the step; the results themselves are read once (EXEMPT).
@@ -1295,6 +1299,13 @@ AWAITING_FIRST_RUN.update({
 # is exactly how EU weekly stayed off the failure alert from the day it
 # was written, and how Member profiles was missing from this file.
 EXEMPT = {
+    # 29 October 2026: the Ministère de l'Intérieur's final results by
+    # circonscription, read once per election; fr_seat_events, re-stamped
+    # weekly, is watched.
+    "fr_seat_results": "the Ministry's results by circonscription and candidate, 2017-2024, read once per election "
+                       "(tools/pull_fr_seat_results.py); final, quiet between elections",
+    "fr_seat_totals": "the Ministry's registered, voters and votes cast by circonscription, read with "
+                      "fr_seat_results; quiet between elections",
     # 29 October 2026: the BFS's Nationalrat and Ständerat results by canton,
     # read once per election; ch_seat_events, re-stamped weekly, is watched.
     "ch_seat_parties": "the BFS's Nationalrat seats and party strength by canton, 1991-2023, read once per election "
