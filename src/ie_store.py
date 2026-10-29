@@ -141,6 +141,50 @@ SCHEMA = (
         party        TEXT,               -- AT THE VOTE, from ie_member_parties; NULL if none covers it
         PRIMARY KEY (division_key, member_code)
     ) WITHOUT ROWID""",
+    # The Ministers page (29 October 2026, tools/pull_ie_ministers.py,
+    # src/ie_ministers.py, src/country_ministers_page.py). ie_gov_posts is
+    # every office the Oireachtas members API lists for a membership of the
+    # 34th Dáil or 27th Seanad (Taoiseach, Ministers, Ministers of State,
+    # the chairs), dated by the API and keyed on the memberCode, history
+    # kept; plus the Tánaiste, who is not an office there, from English
+    # Wikipedia's "Tánaiste" infobox (source 'wikipedia', matched by name).
+    """CREATE TABLE IF NOT EXISTS ie_gov_posts (
+        member_code  TEXT NOT NULL,
+        office       TEXT NOT NULL,      -- as the API prints it: 'Minister for Health'
+        started      TEXT NOT NULL,      -- the API's start ('' when Wikipedia gives none)
+        name         TEXT,
+        kind         TEXT,               -- 'taoiseach' | 'tanaiste' | 'minister' | 'minister_of_state' | 'chair' | 'other'
+        house_key    TEXT,               -- 'dail/34'
+        ended        TEXT,               -- the API's end; NULL while held
+        source       TEXT,               -- 'oireachtas' | 'wikipedia'
+        url          TEXT,               -- the Wikipedia revision read, for a Wikipedia row
+        rev          TEXT,
+        first_seen   TEXT,
+        last_seen    TEXT,
+        PRIMARY KEY (member_code, office, started)
+    )""",
+    # The opposition's spokespeople (29 October 2026: Chris approved
+    # Wikipedia for them): each party's front-bench article on English
+    # Wikipedia, one row per member and portfolio, matched to a sitting
+    # member by name and constituency (a Senator by name), unique or nothing:
+    # an entry nobody fits is a gap, never stored. No dates in the articles:
+    # changes are first_seen / gone_seen.
+    """CREATE TABLE IF NOT EXISTS ie_spokespeople (
+        article      TEXT NOT NULL,      -- 'Sinn Féin Front Bench'
+        member_code  TEXT NOT NULL,
+        role         TEXT NOT NULL,      -- as printed: 'Spokesperson on Health'
+        party        TEXT,
+        name         TEXT,               -- as printed
+        section      TEXT,               -- the article's heading over the table
+        elected      TEXT,               -- 'TD for Donegal'
+        position     INTEGER,            -- order in the article
+        url          TEXT,               -- the revision read
+        rev          TEXT,
+        first_seen   TEXT,
+        last_seen    TEXT,
+        gone_seen    TEXT,
+        PRIMARY KEY (article, member_code, role)
+    )""",
     # --- phase 2 (9 October 2026): questions, debates, the week ahead -------
     #
     # STORED ON OUR GROUND ONLY. About 8,000 questions and 15,000 utterances
@@ -291,6 +335,7 @@ SCHEMA = SCHEMA + _courts.schema("ie")
 
 TABLES = ("ie_members", "ie_member_parties", "ie_bills", "ie_sponsors",
           "ie_bill_debates", "ie_divisions", "ie_votes",
+          "ie_gov_posts", "ie_spokespeople",                 # the Ministers page (29 October 2026)
           "ie_questions", "ie_speeches", "ie_testimony", "ie_windows", "ie_schedule", "ie_schedule_days",
           "ie_rulings")
 

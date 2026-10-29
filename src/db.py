@@ -2350,6 +2350,8 @@ TABLES = (
     "ie_bill_debates",
     "ie_divisions",
     "ie_votes",
+    "ie_gov_posts",           # the Ministers page (29 October 2026, tools/pull_ie_ministers.py)
+    "ie_spokespeople",
     # Ireland phase 2 (tools/ie_questions.py, ie_debates.py, ie_schedule.py).
     "ie_questions",
     "ie_speeches",
