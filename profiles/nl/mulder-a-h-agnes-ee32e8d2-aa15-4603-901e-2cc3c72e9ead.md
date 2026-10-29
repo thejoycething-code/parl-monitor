@@ -13,6 +13,10 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: CDA (20 September 2012 to 9 May 2023).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
+
 ## Votes on our ground (225)
 
 Recorded positions (5): “Voor” 3, “Tegen” 2.

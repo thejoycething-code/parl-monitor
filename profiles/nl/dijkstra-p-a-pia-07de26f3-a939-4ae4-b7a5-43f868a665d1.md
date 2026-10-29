@@ -13,6 +13,10 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: D66 (17 June 2010 to 30 March 2021).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
+
 ## Votes on our ground (38)
 
 DERIVED positions (38, from the group's vote, X5; not recorded per member): “Voor” 25, “Tegen” 13.

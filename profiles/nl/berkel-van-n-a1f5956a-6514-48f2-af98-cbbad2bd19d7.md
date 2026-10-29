@@ -13,13 +13,21 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: D66 (12 November 2025 to 16 February 2026).
 
+## 5CA placement
+
+- parental rights and education (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-09; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-02-04; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-02-04; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/nl-5ca-*.csv).
+
 ## Votes on our ground (32)
 
 Recorded positions (2): “Tegen” 1, “Voor” 1.
 DERIVED positions (30, from the group's vote, X5; not recorded per member): “Voor” 16, “Tegen” 14.
 By area (every vote): sex-based rights: “Voor” 3, “Tegen” 1; parental rights and education: “Tegen” 3, “Voor” 1; free speech and civil liberties: “Voor” 1; religious freedom: “Voor” 5, “Tegen” 2; marriage and family: “Voor” 2, “Tegen” 1; surrogacy and embryology: “Tegen” 7, “Voor” 5; prostitution and trafficking: “Tegen” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2.
 
 The latest 20:
 

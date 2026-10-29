@@ -13,6 +13,17 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: PvdD (16 October 2018 to 3 February 2019); PvdD (13 October 2022 to 1 February 2023); PvdD (10 May 2023 to 28 August 2023); PvdD (27 September 2023 to 5 December 2023).
 
+## 5CA placement
+
+- abortion (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
+- assisted dying (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-18; weak (automatic verdict, not signed off)).
+- marriage and family (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
+- parental rights and education (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-03; weak (automatic verdict, not signed off)).
+- religious freedom (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-06; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/nl-5ca-*.csv).
+
 ## Votes on our ground (91)
 
 Recorded positions (1): “Tegen” 1.

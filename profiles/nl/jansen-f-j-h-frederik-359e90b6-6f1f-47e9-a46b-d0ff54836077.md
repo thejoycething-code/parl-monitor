@@ -13,13 +13,17 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: FVD (31 March 2021 to 15 January 2024); FVD (12 November 2025 to 12 May 2026).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
+
 ## Votes on our ground (336)
 
 Recorded positions (9): “Tegen” 5, “Voor” 4.
 DERIVED positions (327, from the group's vote, X5; not recorded per member): “Voor” 173, “Tegen” 154.
 By area (every vote): abortion: “Tegen” 20, “Voor” 14; assisted dying: “Voor” 7, “Tegen” 3; gender medicine and children: “Tegen” 7, “Voor” 2; sex-based rights: “Tegen” 24, “Voor” 5; parental rights and education: “Tegen” 27, “Voor” 26; free speech and civil liberties: “Voor” 35, “Tegen” 21; religious freedom: “Tegen” 23, “Voor” 13; marriage and family: “Voor” 33, “Tegen” 19; surrogacy and embryology: “Voor” 21, “Tegen” 5; prostitution and trafficking: “Voor” 23, “Tegen” 22; organ donation: “Tegen” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 9, against it 0.
-With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -13,13 +13,24 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: Nieuw Sociaal Contract (6 December 2023 to 11 December 2024).
 
+## 5CA placement
+
+- abortion (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-04-16; weak (automatic verdict, not signed off)).
+- assisted dying (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-05-21; weak (automatic verdict, not signed off)).
+- gender medicine and children (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-02-27; weak (automatic verdict, not signed off)).
+- parental rights and education (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-03; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-11-26; weak (automatic verdict, not signed off)).
+- religious freedom (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-05; weak (automatic verdict, not signed off)).
+- sex-based rights (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-05; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/nl-5ca-*.csv).
+
 ## Votes on our ground (102)
 
 Recorded positions (1): “Voor” 1.
 DERIVED positions (101, from the group's vote, X5; not recorded per member): “Voor” 66, “Tegen” 35.
 By area (every vote): abortion: “Tegen” 3, “Voor” 3; assisted dying: “Voor” 9, “Tegen” 4; gender medicine and children: “Voor” 4, “Tegen” 2; sex-based rights: “Voor” 8, “Tegen” 6; parental rights and education: “Voor” 11, “Tegen” 1; free speech and civil liberties: “Voor” 8, “Tegen” 2; religious freedom: “Voor” 8, “Tegen” 5; marriage and family: “Tegen” 3, “Voor” 2; prostitution and trafficking: “Voor” 18, “Tegen” 12.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -13,6 +13,10 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: PvdA (23 March 2017 to 21 April 2022).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
+
 ## Votes on our ground (151)
 
 Recorded positions (5): “Tegen” 3, “Voor” 2.

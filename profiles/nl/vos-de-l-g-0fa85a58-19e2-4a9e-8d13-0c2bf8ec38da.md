@@ -13,13 +13,27 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: FVD (16 January 2025 to 31 March 2025); FVD (4 September 2025 to 5 August 2026).
 
+## 5CA placement
+
+- abortion (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-02; derived (group vote, confirmed reading; not the member's own record)).
+- conversion practices (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-09-09; derived (group vote, confirmed reading; not the member's own record)).
+- free speech and civil liberties (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- gender medicine and children (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-04-07; derived (group vote, confirmed reading; not the member's own record)).
+- marriage and family (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- parental rights and education (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-09; derived (group vote, confirmed reading; not the member's own record)).
+- prostitution and trafficking (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-02-04; derived (group vote, confirmed reading; not the member's own record)).
+- religious freedom (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-11; derived (group vote, confirmed reading; not the member's own record)).
+- sex-based rights (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-16; derived (group vote, confirmed reading; not the member's own record)).
+- surrogacy and embryology (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/nl-5ca-*.csv).
+
 ## Votes on our ground (230)
 
 Recorded positions (11): “Niet deelgenomen” 6, “Voor” 3, “Tegen” 2.
 DERIVED positions (219, from the group's vote, X5; not recorded per member): “Voor” 121, “Tegen” 89, “Niet deelgenomen” 9.
 By area (every vote): abortion: “Niet deelgenomen” 10, “Tegen” 7, “Voor” 6; assisted dying: “Voor” 3, “Tegen” 1; gender medicine and children: “Voor” 3, “Tegen” 1; conversion practices: “Voor” 4, “Tegen” 1; sex-based rights: “Voor” 21, “Tegen” 18; parental rights and education: “Voor” 18, “Tegen” 15; free speech and civil liberties: “Voor” 22, “Tegen” 21; religious freedom: “Tegen” 28, “Voor” 14; marriage and family: “Voor” 11, “Tegen” 4; surrogacy and embryology: “Voor” 18, “Niet deelgenomen” 6, “Tegen” 2; prostitution and trafficking: “Voor” 6, “Tegen” 1; organ donation: “Voor” 7.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

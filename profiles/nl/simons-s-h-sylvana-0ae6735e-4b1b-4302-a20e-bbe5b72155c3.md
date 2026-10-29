@@ -13,6 +13,10 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: BIJ1 (31 March 2021 to 5 December 2023).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
+
 ## Votes on our ground (250)
 
 Recorded positions (7): “Tegen” 5, “Niet deelgenomen” 1, “Voor” 1.

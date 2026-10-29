@@ -12,13 +12,14 @@
  },
  "nl-appreciatie-van-het-amendement-van-de-leden-fabe-2026p16137": {
   "changelog": [
-   "2026-10-21 tools/country_briefs.py drafted every cell"
+   "2026-10-21 tools/country_briefs.py drafted every cell",
+   "2026-10-29 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "a8c364623a9ac21438ebfbf5cc9692e8c421aa9d7c579ee52eaf5987a058dfa1",
+  "content": "364eac1b6b8c45a4a1eb892099c14c2e701576d4e342e491fd9b99ce9b2f1065",
   "generated": "2026-10-21",
   "key": "2026P16137",
   "ready": false,
-  "sha": "d056eef672b5758aa18ce7056f198478c2729d600d8c1a179034e7f9d51c1115",
+  "sha": "796e0cfb6cea2259a00ec6e728162f0e395f46ce6d5440fd402ff9379e792b7e",
   "title": "Appreciatie van het amendement van de leden Faber en Diederik van Dijk over het schrappen van 'oogmerk' als bestanddeel van de delictsomschrijving van mensenhandel (Kamerstuk 36835-30)"
  },
  "nl-igj-jaarrapportage-2025-wet-afbreking-zwangersch-2026p16709": {
@@ -69,35 +70,38 @@
  },
  "nl-onderzoeksrapport-een-onmenselijke-wet-getuigeni-2026p16521": {
   "changelog": [
-   "2026-10-22 tools/country_briefs.py drafted every cell"
+   "2026-10-22 tools/country_briefs.py drafted every cell",
+   "2026-10-29 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "47f1f79951bce8c0a33ace569ad0b67969b9f8885c24b1f0cf659ae8532486f7",
+  "content": "4416ced4f2660cfaab4714279c21a7206b9df27794d654cdf2d7cb03f5e2d906",
   "generated": "2026-10-22",
   "key": "2026P16521",
   "ready": false,
-  "sha": "7534e72b1f8df2cfdd0177ee5c962f3456e814868bf68f72f883c51fb1c6bf57",
+  "sha": "113200f00ab0008c03361f6cf138c4362081bc4f3635887724cc814415c9cb0b",
   "title": "Onderzoeksrapport “Een Onmenselijke Wet: Getuigenissen van schade en leed veroorzaakt door de voorwaarden in de wet op de wijziging van geslachtsregistratie in Nederland 1985-2014”"
  },
  "nl-reactie-op-een-burgerbrief-over-thuisonderwijs-2026p17054": {
   "changelog": [
-   "2026-10-22 tools/country_briefs.py drafted every cell"
+   "2026-10-22 tools/country_briefs.py drafted every cell",
+   "2026-10-29 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "a115fad16d68f2e25c0497a6cca2519a5410100055b2087e63516b51d58b6480",
+  "content": "e475ed942e79145346cdca029d968173a8a80f899e7f0fe62ddaac9117f74089",
   "generated": "2026-10-22",
   "key": "2026P17054",
   "ready": false,
-  "sha": "9f6830779d5f39d9dc14846c280053ac3f1840d133512218463d27973660c2c4",
+  "sha": "447231d0d104bcd7e0f422ed9744ff6846bb15d189669f13fe684adf0791aea1",
   "title": "Reactie op een burgerbrief over thuisonderwijs"
  },
  "nl-reactie-op-motie-van-de-leden-diederik-van-dijk-2026p16138": {
   "changelog": [
-   "2026-10-21 tools/country_briefs.py drafted every cell"
+   "2026-10-21 tools/country_briefs.py drafted every cell",
+   "2026-10-29 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "2dd526200cac70cc8eefd90e3c38610d2efef3ae7685514b66deede197241e94",
+  "content": "c3a69496c7d80bd1c17816fae9d555ee037f858c7d2e797bfd87179820426415",
   "generated": "2026-10-21",
   "key": "2026P16138",
   "ready": false,
-  "sha": "b6b15fbf41708d31706ab917af5cb489d775540eab58d075d49add248a94cd3f",
+  "sha": "70d51bf6c342b9959116fbc745abf2f02aa56f8268dbb274c515ee1f32f941c2",
   "title": "Reactie op motie van de leden Diederik van Dijk en Bikker over waarborgen dat contractuele afspraken waar draagmoeders op terugkomen nooit mogen leiden tot feitelijke dwang of scheiding van moeder en kind (Kamerstuk 36835-22)"
  },
  "nl-transgenderzorg-2026a07186": {

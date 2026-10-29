@@ -13,6 +13,10 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: SP (30 November 2006 to 29 March 2023); SP (20 July 2023 to 5 December 2023).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
+
 ## Votes on our ground (242)
 
 Recorded positions (6): “Niet deelgenomen” 3, “Tegen” 2, “Voor” 1.

@@ -13,6 +13,10 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: VVD (22 March 2022 to 7 July 2022); VVD (23 August 2022 to 5 December 2023).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
+
 ## Votes on our ground (138)
 
 Recorded positions (2): “Tegen” 2.

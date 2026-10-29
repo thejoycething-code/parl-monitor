@@ -2280,15 +2280,25 @@
       "sha256": "99abe19c4d03fe7fbed725fc946ec8f4370cbf0dcfec5fca923f692b26de0dc2"
     },
     "2026-10-29": {
-      "bytes": 854528,
+      "bytes": 5063976,
       "feeds": [
+        "attendance",
         "au-rollcalls",
+        "member-intel",
+        "member-service",
+        "nl-agenda",
+        "nl-chamber",
+        "nl-courts",
+        "nl-eerstekamer",
+        "nl-govdocs",
+        "nl-petitions",
+        "nl-rollcalls",
         "us-division-brief"
       ],
-      "files": 4,
+      "files": 63,
       "published_by": "local",
-      "published_utc": "2026-10-29T01:40:12Z",
-      "sha256": "1dc53d78c13751eaa63abe82326f7cbff6def8962676af7cbd5fa9090b1acaa8"
+      "published_utc": "2026-10-29T03:11:12Z",
+      "sha256": "6bfa7bca55414696e360717d4aae3a15013f9aa068c7d8c7bb9e6471859ad45e"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

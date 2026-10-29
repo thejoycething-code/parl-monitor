@@ -13,6 +13,10 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: D66 (23 March 2017 to 30 March 2021); D66 (1 April 2021 to 5 December 2023); D66 (12 December 2023 to 28 March 2024).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
+
 ## Votes on our ground (317)
 
 Recorded positions (7): “Tegen” 4, “Voor” 3.

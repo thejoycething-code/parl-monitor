@@ -35,13 +35,13 @@ Political Impact: a named deciding body and a key date in the record.
 
 What: Reactie op motie van de leden Diederik van Dijk en Bikker over waarborgen dat contractuele afspraken waar draagmoeders op terugkomen nooit mogen leiden tot feitelijke dwang of scheiding van moeder en kind (Kamerstuk 36835-22). Who: [CAMPAIGNER: who brought it]. The decision lies with the Tweede Kamer. Where it stands: Gepland (last recorded event: 2026-11-04). What's next: on the agenda of the Tweede Kamer on 2026-11-04. Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 54 with us, 117 against, 242 undecided or with no record (Tweede Kamer). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 109 with us, 227 against, 77 undecided or with no record (Tweede Kamer). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Reactie op motie van de leden Diederik van Dijk en Bikker over waarborgen dat contractuele afspraken waar draagmoeders op terugkomen nooit mogen leiden tot feitelijke dwang of scheiding van moeder en kind (Kamerstuk 36835-22) (2026P16138)
 - Who: [CAMPAIGNER: who brought it]; Tweede Kamer
 - Stage: Gepland (2026-11-04)
 - Next date: 2026-11-04
-- 5CA summary: 54 with us, 117 against, 242 undecided or with no record (Tweede Kamer).
+- 5CA summary: 109 with us, 227 against, 77 undecided or with no record (Tweede Kamer).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 242; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 54 with us, 117 against, 242 undecided or with no record (Tweede Kamer).
+1. **Vote arithmetic:** 109 with us, 227 against, 77 undecided or with no record (Tweede Kamer).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -155,7 +155,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Tweede Kamer): ++ x54  + x0  0 x242  - x0  -- x117. Targets (Y): 242. The sheet is beside this file: nl-reactie-op-motie-van-de-leden-diederik-van-dijk-2026p16138-5ca.csv.
+Five Column Analysis (Tweede Kamer): ++ x54  + x55  0 x77  - x110  -- x117. Targets (Y): 242. The sheet is beside this file: nl-reactie-op-motie-van-de-leden-diederik-van-dijk-2026p16138-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -170,7 +170,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-10-26, latest 2026-10-19; delivery 2026-11-02. Working days skip weekends only; the country's public holidays are not checked. URGENT: the key date is too close for a normal run.
 - SIGN-OFF: no bill direction on file for `2026P16138`. Add a `bill_directions` line (direction with/against, why) to config/nl_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc nl --confirm-direction 2026P16138 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
-- 5CA: tk surrogacy and embryology, from CONFIRMED readings only. Readings for area 10: 18 signed, 29 unsigned. Only signed readings place anyone; unsigned divisions appear in Comments as evidence.
+- 5CA: tk surrogacy and embryology, from CONFIRMED readings only. Readings for area 10: 24 signed, 23 unsigned; 5 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Dutch (Netherlands).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
@@ -178,3 +178,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-21 tools/country_briefs.py drafted every cell
+- 2026-10-29 tools/country_briefs.py refreshed by the builder
