@@ -2551,6 +2551,8 @@ TABLES = (
     "br_divisions",
     "br_votes",
     "br_orientations",
+    # The Ministers of State (tools/pull_br_ministers.py, 29 October 2026), same module.
+    "br_gov_posts",
     # Brazil's state assemblies (tools/br_states.py, 13 October 2026): the
     # bills, votes and members the readable Assembleias publish, created by
     # src/brs_store.ensure_schema.

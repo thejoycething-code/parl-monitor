@@ -150,6 +150,16 @@ fi
 # is gaps recorded. Never fatal: a failure is a [gap] line.
 python3 tools/country_courts.py br --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
   || echo "  [gap] br-courts recorded gaps or failed; the next run retries"
+# The Ministers of State (tools/pull_br_ministers.py, 29 October 2026) for the
+# Ministers page (src/country_ministers_page.py): one request to the
+# Planalto's list on gov.br, through src/robots_guard. A refused or unreadable
+# page is a [gap] that keeps the stored rows and marks nobody gone (exit 3);
+# never the run's.
+r=0
+python3 tools/pull_br_ministers.py || r=$?
+if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+  echo "  [gap] br-ministers exited $r; the Ministers page shows the last read"
+fi
 # Government consultations and publications (tools/gov_docs_step.sh,
 # tools/country_gov_docs.py, src/gov_docs.py, 16 October 2026): this
 # country's government consultations and publications on our ground into
