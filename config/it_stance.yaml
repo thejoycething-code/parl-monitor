@@ -5300,7 +5300,7 @@ divisions:
     title: "MOZ 1-518 NF RIF CPV 2,3,8,13 DISP - Votazione"
     dated: "2026-02-18"
     chamber: "camera"
-    areas: [4, 5, 6, 7, 12]
+    areas: [6]
     tier: 1
     result: "Respinta"
     lobbies: "Favorevole: PD-IDP 56, M5S 39, APERRE 7, AVS 7, M-MIN 4, IVICRE 3, M-+EUR 2, M-ALT 2, FI-PPE 2, LEGA 1, NM-M-C 1. Contrario: FDI 79, LEGA 34, FI-PPE 32, NM-M-C 4, M-ALT 2"
@@ -5310,7 +5310,7 @@ divisions:
     why_yea: "Voted Favorevole: against CitizenGO's position. Commitments to compulsory sex and relationship education in schools and universities: Asks for sexual or affective education in schools: against parental rights in education (area 6)."
     nay: 1
     why_nay: "Voted Contrario: with CitizenGO's position."
-    reasoning: "Areas [4, 5, 6, 7, 12]. Commitments to compulsory sex and relationship education in schools and universities: Asks for sexual or affective education in schools: against parental rights in education (area 6). Claude for Chris, 29 October 2026 (Italy readings: 'Have Claude score them')."
+    reasoning: "Areas [6]. Commitments to compulsory sex and relationship education in schools and universities: Asks for sexual or affective education in schools: against parental rights in education (area 6). Claude for Chris, 29 October 2026 (Italy readings: 'Have Claude score them'). Scored on the area the reading names only (narrowed from [4, 5, 6, 7, 12], 29 October 2026)."
 
   - key: "camera-vs19_618_004"
     status: confirmed
@@ -5526,7 +5526,7 @@ divisions:
     "on": "Istituzione di una Commissione parlamentare di inchiesta sul femminicidio, nonché su ogni forma di violenza di genere"
     dated: "2023-01-24"
     chamber: "camera"
-    areas: [1, 5]
+    areas: [1]
     tier: 1
     result: "Approvata; Favorevole 257, Contrario 0, Abstain 3"
     lobbies: "Favorevole: FDI 73, PD-IDP 49, M5S 40, LEGA 36, FI-PPE 22, AZ-PER-RE 13, AVS 11, NM(N-C-U-I)-M 7, MISTO 6. Abstain: FI-PPE 1, LEGA 1, FDI 1"
@@ -5536,7 +5536,7 @@ divisions:
     why_yea: "Voted Favorevole: against CitizenGO's position. Commits the Government never to limit law 194: Defends or widens abortion access under law 194: against us (area 1)."
     nay: 2
     why_nay: "Voted Contrario: with CitizenGO's position."
-    reasoning: "Areas [1, 5]. Commits the Government never to limit law 194: Defends or widens abortion access under law 194: against us (area 1). Claude for Chris, 29 October 2026 (Italy readings: 'Have Claude score them')."
+    reasoning: "Areas [1]. Commits the Government never to limit law 194: Defends or widens abortion access under law 194: against us (area 1). Claude for Chris, 29 October 2026 (Italy readings: 'Have Claude score them'). Scored on the area the reading names only (narrowed from [1, 5], 29 October 2026)."
 
   - key: "camera-vs19_046_003"
     status: confirmed
@@ -6739,7 +6739,7 @@ divisions:
     "on": "Disposizioni per il contrasto della violenza sulle donne e della violenza domestica"
     dated: "2023-10-26"
     chamber: "camera"
-    areas: [5, 6]
+    areas: [6]
     tier: 1
     result: "Respinta; Favorevole 77, Contrario 119"
     lobbies: "Favorevole: PD-IDP 35, M5S 26, AVS 8, AZ-PER-RE 5, MISTO 3. Contrario: FDI 75, LEGA 28, FI-PPE 12, NM(N-C-U-I)-M 3, MISTO 1"
@@ -6749,7 +6749,7 @@ divisions:
     why_yea: "Voted Favorevole: against CitizenGO's position. Asks for sexual or affective education in schools: against parental rights in education (area 6)."
     nay: 2
     why_nay: "Voted Contrario: with CitizenGO's position."
-    reasoning: "Areas [5, 6]. Asks for sexual or affective education in schools: against parental rights in education (area 6). Claude for Chris, 29 October 2026 (Italy readings: 'Have Claude score them')."
+    reasoning: "Areas [6]. Asks for sexual or affective education in schools: against parental rights in education (area 6). Claude for Chris, 29 October 2026 (Italy readings: 'Have Claude score them'). Scored on the area the reading names only (narrowed from [5, 6], 29 October 2026)."
 
   - key: "camera-vs19_185_064"
     status: confirmed
@@ -9442,7 +9442,7 @@ divisions:
     "on": "Modifica dell'articolo 609-bis del codice penale in materia di violenza sessuale e di libera manifestazione del consenso"
     dated: "2025-11-19"
     chamber: "camera"
-    areas: [6, 12]
+    areas: [6]
     tier: 1
     result: "Respinta; Favorevole 103, Contrario 121, Abstain 1"
     lobbies: "Favorevole: PD-IDP 57, M5S 22, AZ-PER-RE 7, AVS 7, IV-C-RE 5, MISTO 5. Contrario: FDI 66, LEGA 28, FI-PPE 22, NM(N-C-U-I)-M 4, MISTO 1. Abstain: MISTO 1"
@@ -9452,7 +9452,7 @@ divisions:
     why_yea: "Voted Favorevole: against CitizenGO's position. Asks for sexual or affective education in schools: against parental rights in education (area 6)."
     nay: 2
     why_nay: "Voted Contrario: with CitizenGO's position."
-    reasoning: "Areas [6, 12]. Asks for sexual or affective education in schools: against parental rights in education (area 6). Claude for Chris, 29 October 2026 (Italy readings: 'Have Claude score them')."
+    reasoning: "Areas [6]. Asks for sexual or affective education in schools: against parental rights in education (area 6). Claude for Chris, 29 October 2026 (Italy readings: 'Have Claude score them'). Scored on the area the reading names only (narrowed from [6, 12], 29 October 2026)."
 
   - key: "camera-vs19_569_002"
     status: confirmed
@@ -9462,7 +9462,7 @@ divisions:
     "on": "Modifica dell'articolo 609-bis del codice penale in materia di violenza sessuale e di libera manifestazione del consenso"
     dated: "2025-11-19"
     chamber: "camera"
-    areas: [6, 12]
+    areas: [6]
     tier: 1
     result: "Respinta; Favorevole 104, Contrario 125, Abstain 1"
     lobbies: "Favorevole: PD-IDP 57, M5S 23, AZ-PER-RE 7, AVS 7, IV-C-RE 5, MISTO 5. Contrario: FDI 69, LEGA 30, FI-PPE 21, NM(N-C-U-I)-M 4, MISTO 1. Abstain: MISTO 1"
@@ -9472,7 +9472,7 @@ divisions:
     why_yea: "Voted Favorevole: against CitizenGO's position. Asks for sexual or affective education in schools: against parental rights in education (area 6)."
     nay: 2
     why_nay: "Voted Contrario: with CitizenGO's position."
-    reasoning: "Areas [6, 12]. Asks for sexual or affective education in schools: against parental rights in education (area 6). Claude for Chris, 29 October 2026 (Italy readings: 'Have Claude score them')."
+    reasoning: "Areas [6]. Asks for sexual or affective education in schools: against parental rights in education (area 6). Claude for Chris, 29 October 2026 (Italy readings: 'Have Claude score them'). Scored on the area the reading names only (narrowed from [6, 12], 29 October 2026)."
 
   - key: "camera-vs19_571_007"
     status: confirmed
@@ -9518,7 +9518,7 @@ divisions:
     "on": "Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto alla violenza nei confronti delle donne e per la tutela delle vittime"
     dated: "2025-11-25"
     chamber: "camera"
-    areas: [5, 6]
+    areas: [6]
     tier: 1
     result: "Respinta; Favorevole 103, Contrario 139, Abstain 3"
     lobbies: "Favorevole: PD-IDP 50, M5S 30, AVS 10, AZ-PER-RE 6, IV-C-RE 4, MISTO 3. Contrario: FDI 75, LEGA 31, FI-PPE 24, NM(N-C-U-I)-M 9. Abstain: MISTO 3"
@@ -9528,7 +9528,7 @@ divisions:
     why_yea: "Voted Favorevole: against CitizenGO's position. Asks for sexual or affective education in schools: against parental rights in education (area 6)."
     nay: 2
     why_nay: "Voted Contrario: with CitizenGO's position."
-    reasoning: "Areas [5, 6]. Asks for sexual or affective education in schools: against parental rights in education (area 6). Claude for Chris, 29 October 2026 (Italy readings: 'Have Claude score them')."
+    reasoning: "Areas [6]. Asks for sexual or affective education in schools: against parental rights in education (area 6). Claude for Chris, 29 October 2026 (Italy readings: 'Have Claude score them'). Scored on the area the reading names only (narrowed from [5, 6], 29 October 2026)."
 
   - key: "camera-vs19_571_033"
     status: confirmed
@@ -9556,7 +9556,7 @@ divisions:
     "on": "Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto alla violenza nei confronti delle donne e per la tutela delle vittime"
     dated: "2025-11-25"
     chamber: "camera"
-    areas: [5, 6]
+    areas: [6]
     tier: 1
     result: "Respinta; Favorevole 108, Contrario 140, Abstain 3"
     lobbies: "Favorevole: PD-IDP 52, M5S 34, AVS 10, AZ-PER-RE 5, IV-C-RE 4, MISTO 3. Contrario: FDI 77, LEGA 30, FI-PPE 25, NM(N-C-U-I)-M 8. Abstain: MISTO 3"
@@ -9566,7 +9566,7 @@ divisions:
     why_yea: "Voted Favorevole: against CitizenGO's position. Asks for sexual or affective education in schools: against parental rights in education (area 6)."
     nay: 2
     why_nay: "Voted Contrario: with CitizenGO's position."
-    reasoning: "Areas [5, 6]. Asks for sexual or affective education in schools: against parental rights in education (area 6). Claude for Chris, 29 October 2026 (Italy readings: 'Have Claude score them')."
+    reasoning: "Areas [6]. Asks for sexual or affective education in schools: against parental rights in education (area 6). Claude for Chris, 29 October 2026 (Italy readings: 'Have Claude score them'). Scored on the area the reading names only (narrowed from [5, 6], 29 October 2026)."
 
   - key: "camera-vs19_571_036"
     status: confirmed
@@ -9576,7 +9576,7 @@ divisions:
     "on": "Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto alla violenza nei confronti delle donne e per la tutela delle vittime"
     dated: "2025-11-25"
     chamber: "camera"
-    areas: [5, 6]
+    areas: [6]
     tier: 1
     result: "Respinta; Favorevole 106, Contrario 137, Abstain 3"
     lobbies: "Favorevole: PD-IDP 50, M5S 34, AVS 10, AZ-PER-RE 5, IV-C-RE 4, MISTO 3. Contrario: FDI 76, LEGA 29, FI-PPE 24, NM(N-C-U-I)-M 8. Abstain: MISTO 3"
@@ -9586,7 +9586,7 @@ divisions:
     why_yea: "Voted Favorevole: against CitizenGO's position. A fund for teaching under law 107/2015 art. 1(16) (gender-equality education): against us (area 6)."
     nay: 2
     why_nay: "Voted Contrario: with CitizenGO's position."
-    reasoning: "Areas [5, 6]. A fund for teaching under law 107/2015 art. 1(16) (gender-equality education): against us (area 6). Claude for Chris, 29 October 2026 (Italy readings: 'Have Claude score them')."
+    reasoning: "Areas [6]. A fund for teaching under law 107/2015 art. 1(16) (gender-equality education): against us (area 6). Claude for Chris, 29 October 2026 (Italy readings: 'Have Claude score them'). Scored on the area the reading names only (narrowed from [5, 6], 29 October 2026)."
 
   - key: "camera-vs19_571_042"
     status: confirmed
@@ -9596,7 +9596,7 @@ divisions:
     "on": "Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto alla violenza nei confronti delle donne e per la tutela delle vittime"
     dated: "2025-11-25"
     chamber: "camera"
-    areas: [5, 6]
+    areas: [6]
     tier: 1
     result: "Respinta; Favorevole 99, Contrario 121"
     lobbies: "Favorevole: PD-IDP 46, M5S 29, AVS 9, AZ-PER-RE 6, MISTO 5, IV-C-RE 4. Contrario: FDI 64, LEGA 30, FI-PPE 23, NM(N-C-U-I)-M 4"
@@ -9606,7 +9606,7 @@ divisions:
     why_yea: "Voted Favorevole: against CitizenGO's position. A fund for affective and sentimental education in every school: Asks for sexual or affective education in schools: against parental rights in education (area 6)."
     nay: 2
     why_nay: "Voted Contrario: with CitizenGO's position."
-    reasoning: "Areas [5, 6]. A fund for affective and sentimental education in every school: Asks for sexual or affective education in schools: against parental rights in education (area 6). Claude for Chris, 29 October 2026 (Italy readings: 'Have Claude score them')."
+    reasoning: "Areas [6]. A fund for affective and sentimental education in every school: Asks for sexual or affective education in schools: against parental rights in education (area 6). Claude for Chris, 29 October 2026 (Italy readings: 'Have Claude score them'). Scored on the area the reading names only (narrowed from [5, 6], 29 October 2026)."
 
   - key: "camera-vs19_571_044"
     status: confirmed
@@ -9942,7 +9942,7 @@ divisions:
     "on": "Conversione in legge, con modificazioni, del decreto-legge 24 febbraio 2026, n. 23, recante disposizioni urgenti in materia di sicurezza pubblica, di attività di indagine dell'autorità giudiziaria in"
     dated: "2026-04-22"
     chamber: "camera"
-    areas: [6, 11]
+    areas: [6]
     tier: 1
     result: "Respinta; Favorevole 105, Contrario 167, Abstain 3"
     lobbies: "Favorevole: PD-IDP 56, M5S 32, AVS 8, AZ-PER-RE 4, MISTO 3, IV-C-RE 2. Contrario: FDI 83, LEGA 43, FI-PPE 36, NM(N-C-U-I)-M 3, MISTO 2. Abstain: MISTO 3"
@@ -9952,7 +9952,7 @@ divisions:
     why_yea: "Voted Favorevole: against CitizenGO's position. Asks for sexual or affective education in schools: against parental rights in education (area 6)."
     nay: 2
     why_nay: "Voted Contrario: with CitizenGO's position."
-    reasoning: "Areas [6, 11]. Asks for sexual or affective education in schools: against parental rights in education (area 6). Claude for Chris, 29 October 2026 (Italy readings: 'Have Claude score them')."
+    reasoning: "Areas [6]. Asks for sexual or affective education in schools: against parental rights in education (area 6). Claude for Chris, 29 October 2026 (Italy readings: 'Have Claude score them'). Scored on the area the reading names only (narrowed from [6, 11], 29 October 2026)."
 
   - key: "camera-vs19_648_110"
     status: confirmed
@@ -9980,7 +9980,7 @@ divisions:
     "on": "Conversione in legge, con modificazioni, del decreto-legge 24 febbraio 2026, n. 23, recante disposizioni urgenti in materia di sicurezza pubblica, di attività di indagine dell'autorità giudiziaria in"
     dated: "2026-04-22"
     chamber: "camera"
-    areas: [7, 11]
+    areas: [7]
     tier: 1
     result: "Respinta; Favorevole 103, Contrario 162, Abstain 2"
     lobbies: "Favorevole: PD-IDP 55, M5S 32, AVS 8, AZ-PER-RE 4, MISTO 2, IV-C-RE 2. Contrario: FDI 82, LEGA 42, FI-PPE 33, MISTO 3, NM(N-C-U-I)-M 2. Abstain: MISTO 2"
@@ -9990,7 +9990,7 @@ divisions:
     why_yea: "Voted Favorevole: with CitizenGO's position. Asks for full respect of freedom of assembly and of expression: Defends press freedom and free expression: with us (area 7)."
     nay: -1
     why_nay: "Voted Contrario: against CitizenGO's position."
-    reasoning: "Areas [7, 11]. Asks for full respect of freedom of assembly and of expression: Defends press freedom and free expression: with us (area 7). Claude for Chris, 29 October 2026 (Italy readings: 'Have Claude score them')."
+    reasoning: "Areas [7]. Asks for full respect of freedom of assembly and of expression: Defends press freedom and free expression: with us (area 7). Claude for Chris, 29 October 2026 (Italy readings: 'Have Claude score them'). Scored on the area the reading names only (narrowed from [7, 11], 29 October 2026)."
 
   - key: "camera-vs19_666_040"
     status: confirmed
@@ -10280,7 +10280,7 @@ divisions:
     "on": "Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per il riordino della materia"
     dated: "2026-07-08"
     chamber: "camera"
-    areas: [5, 6, 9]
+    areas: [6, 9]
     tier: 1
     result: "Respinta; Favorevole 99, Contrario 148, Abstain 15"
     lobbies: "Favorevole: PD-IDP 51, M5S 36, AVS 9, MISTO 3. Contrario: FDI 70, LEGA 37, FI-PPE 32, MISTO 6, NM(N-C-U-I)-M 3. Abstain: AZ-PER-RE 8, MISTO 4, IV-C-RE 3"
@@ -10290,7 +10290,7 @@ divisions:
     why_yea: "Voted Favorevole: against CitizenGO's position. Replaces with sex education including sexual orientation and identity 'the protection of the family and of births' in the school guidelines: against us (areas 6 and 9)."
     nay: 1
     why_nay: "Voted Contrario: with CitizenGO's position."
-    reasoning: "Areas [5, 6, 9]. Replaces with sex education including sexual orientation and identity 'the protection of the family and of births' in the school guidelines: against us (areas 6 and 9). Claude for Chris, 29 October 2026 (Italy readings: 'Have Claude score them')."
+    reasoning: "Areas [6, 9]. Replaces with sex education including sexual orientation and identity 'the protection of the family and of births' in the school guidelines: against us (areas 6 and 9). Claude for Chris, 29 October 2026 (Italy readings: 'Have Claude score them'). Scored on the area the reading names only (narrowed from [5, 6, 9], 29 October 2026)."
 
   - key: "camera-vs19_687_020"
     status: confirmed
