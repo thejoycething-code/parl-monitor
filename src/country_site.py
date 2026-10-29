@@ -1180,6 +1180,12 @@ def build_edition(site_dir, conn, code, today, labels, sidecar=None, snap_dir=No
         traceback.print_exc()
         gaps.append("{0}: elections page failed".format(code))
     try:
+        from src import europe_elections_page        # 29 October 2026: EU + 13 European editions, config-driven
+        files_bills += europe_elections_page.write(site_dir, code, name_of(code), conn, today)
+    except Exception:                                       # noqa: BLE001
+        traceback.print_exc()
+        gaps.append("{0}: elections page failed".format(code))
+    try:
         ref = country_pages.build(site_dir, conn, code, today, labels, items,
                                   gathered(conn, code, today, gaps, cache), editions_dir)
     except Exception:                                       # noqa: BLE001
