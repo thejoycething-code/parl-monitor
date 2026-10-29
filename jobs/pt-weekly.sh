@@ -110,6 +110,13 @@ fi
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/country_petitions.py pt || echo "  [gap] the petitions step failed"
 fi
+# Ministers and departments (tools/pull_intl_ministers.py, src/intl_ministers.py,
+# 29 October 2026): who holds each government post, for /pt/ministers.html.
+# robots.txt asked for every request, 2.5 s apart; a refused or unreadable
+# list is a [gap] that keeps the stored rows and marks nobody gone (exit 3).
+# At most five minutes of what the hour leaves; never fatal.
+python3 tools/pull_intl_ministers.py pt --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+  || echo "  [gap] pt-ministers recorded gaps or failed; the Ministers page shows the last read"
 # Government consultations and publications (tools/gov_docs_step.sh,
 # tools/country_gov_docs.py, src/gov_docs.py, 16 October 2026): this
 # country's government consultations and publications on our ground into

@@ -226,6 +226,13 @@ jobs:
       # The vote page step is gone (23 October 2026: Chris, 'Move them onto the shared template'):
       # partner_site/de-votes.html is built by tools/make_country_votes.py on the
       # shared template at every deploy and in the Sunday Mini job.
+      - name: Ministers (the Federal Cabinet)
+        # tools/pull_intl_ministers.py de, as jobs/de-weekly.sh runs it (29
+        # October 2026). A [gap] on failure, never a red run.
+        if: always() && steps.fetch.outcome == 'success'
+        run: |
+          python3 tools/pull_intl_ministers.py de | tee -a /tmp/de-shared.log \
+            || echo "  [gap] de-ministers recorded gaps or failed" | tee -a /tmp/de-shared.log
       - name: The shared frameworks (member intelligence, profiles, vote briefs)
         # 16 October 2026 (branch de-ca-gaps): the same steps as
         # jobs/de-weekly.sh, through the reader adapter src/editions/de.py.
