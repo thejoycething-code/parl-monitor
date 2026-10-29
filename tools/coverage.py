@@ -290,6 +290,12 @@ FEEDS = [
     ("au_instruments", "last_seen", 7, 4, "instruments open for disallowance (Australia week ahead)"),
     ("au_parliaments", "last_seen", 7, 4, "the Handbook's Parliaments, for a dissolution (Australia week ahead)"),
     ("au_sitting_days", "last_seen", 31, 62, "sitting days ahead, from the Register's disallowance clock (Australia week ahead)"),
+    # The Ministry and the shadow ministry (29 October 2026,
+    # tools/pull_au_ministers.py): the current one's records are re-read whole
+    # and re-stamped every run the Handbook answers, recess or not; a week's
+    # grace, as Canada's ministers.
+    ("au_gov_posts", "last_seen", 7, 7, "Ministry and shadow ministry, Parliamentary Handbook (Australia weekly)"),
+    ("au_ministries", "last_seen", 7, 7, "the Handbook's lists of Ministries and shadow ministries (Australia weekly)"),
     # Australian debates (tools/au_debates.py, 9 October 2026). Every run
     # re-stamps each day file the listing still names, so au_debate_days
     # moves weekly, recess included. A speech is written only when its day is
@@ -297,6 +303,10 @@ FEEDS = [
     # December to early February: a month plus two months' recess grace.
     ("au_debate_days", "last_seen", 7, 4, "Hansard day files read for debates (Australia debates)"),
     ("au_speeches", "last_seen", 31, 62, "House and Senate speeches and motions on our ground (Australia debates)"),
+    # Elections (29 October 2026, tools/pull_au_elections.py): every event in
+    # the Tally Room's index is re-stamped each run it answers, so this moves
+    # weekly between elections too.
+    ("au_elections", "last_seen", 7, 4, "Elections: the AEC Tally Room's federal elections and by-elections (Australia weekly)"),
     # The week ahead (tools/us_schedule.py, 9 October 2026). MEASURED on the
     # live run of that day, in the election recess: us_schedule_weeks gains
     # or re-stamps a row for every week and source ASKED, 404 or not, so it
@@ -351,8 +361,15 @@ FEEDS = [
     # week, recess included (the Dail divided on no day between 15 July and
     # 16 September 2026 except a recall on 28 August).
     ("ie_members", "last_seen", 7, 4, "Dail and Seanad rosters (Ireland weekly)"),
+    # The Ministers page (29 October 2026, tools/pull_ie_ministers.py): both
+    # Houses' offices and the front-bench articles are re-read whole and
+    # re-stamped every run they answer, recess or not.
+    ("ie_gov_posts", "last_seen", 7, 4, "Government and Ministers of State, Oireachtas API (Ireland weekly)"),
+    ("ie_spokespeople", "last_seen", 7, 7, "Opposition spokespeople, Wikipedia front benches (Ireland weekly)"),
     ("ie_bills", "last_seen", 7, 4, "Oireachtas bills (Ireland weekly)"),
     ("ie_divisions", "last_seen", 7, 4, "Dail, Seanad and committee divisions (Ireland weekly)"),
+    # Every row is re-stamped each run (tools/ie_elections.py, 29 October 2026).
+    ("ie_elections", "last_seen", 7, 4, "Elections: the next Dáil general election and by-elections (Ireland weekly)"),
     # Ireland phase 2 (9 October 2026). MEASURED which re-stamp: questions
     # and debates are read a week at a time and the last fourteen days are
     # read again every run, so ie_windows moves every run, recess included;
@@ -364,6 +381,11 @@ FEEDS = [
     # fortnight the re-read keeps them fresh.
     ("ie_windows", "last_seen", 7, 4, "Oireachtas question and debate weeks read (Ireland weekly)"),
     ("ie_schedule_days", "last_seen", 7, 4, "Oireachtas schedule days, as the page lists them (Ireland weekly)"),
+    # The Constituencies pages (29 October 2026, tools/pull_ie_seat_history.py):
+    # the current Dáil's memberships and every article's revision check are
+    # re-stamped each run; the results themselves only when an article changes.
+    ("ie_seat_holders", "last_seen", 7, 4, "Dáil seat holders since 1919, Oireachtas API (Ireland weekly)"),
+    ("ie_seat_articles", "last_seen", 7, 7, "Constituency results articles checked, Wikipedia (Ireland weekly)"),
     ("ie_schedule", "last_seen", 31, 31, "Dail, Seanad and committee business scheduled (Ireland weekly)"),
     ("ie_questions", "last_seen", 31, 31, "parliamentary questions on our ground (Ireland weekly)"),
     ("ie_speeches", "last_seen", 31, 31, "Oireachtas debate speeches on our ground (Ireland weekly)"),
@@ -1275,6 +1297,10 @@ EXEMPT = {
     # sec_leg_runs and the eu-secleg gaps rows.
     "eu_dea_seen": "a read-once cache of the EP's delegated-act procedures; the secondary "
                    "legislation step's own runs (sec_leg_runs) say whether it read",
+    # 29 October 2026: the AEC's results, read once per event (a final
+    # result does not move); au_elections, re-stamped weekly, is watched.
+    "au_election_results": "the AEC's results for each election and by-election, read once when the Tally Room "
+                           "lists the event (tools/pull_au_elections.py); quiet between elections",
     # 20 October 2026: the House's Daily Program and Notice Paper lines
     # (tools/au_schedule.py from HouseLive) exist only from the afternoon
     # before a sitting to the sitting: empty for weeks in a recess. Read in
@@ -1283,6 +1309,11 @@ EXEMPT = {
     "au_house_business": "the House's Daily Program and Notice Paper, up only around a sitting "
                          "(empty in a recess); read in the same step as au_sitting_days, "
                          "which is watched",
+    # 29 October 2026: the AEC's division results, read once per event (a
+    # final result does not move), again only when the Tally Room lists a new
+    # election or by-election: quiet between elections.
+    "au_seat_results": "the AEC's division results, read once per election or by-election "
+                       "(tools/pull_au_seat_results.py); quiet between elections",
     # 13 October 2026: Belgium's regional members (tools/be_regions.py) are
     # read in the same step as ber_docs, which is watched; the member lists
     # are a side read (a failure there is a [gap] line of that step), so a
@@ -1586,6 +1617,9 @@ ONCE_EVER = {
     # Elections Canada's official results, read whole once and again only when
     # its index lists a new by-election; quiet between elections.
     "ca_seat_results": "official riding results, read again only when a by-election is added; quiet between elections",
+    # Ireland's (29 October 2026, tools/pull_ie_seat_history.py): rewritten only
+    # when a constituency's Wikipedia article changes; quiet between elections.
+    "ie_seat_results": "constituency results from Wikipedia, rewritten only when an article's revision changes",
     # The US Constituencies pages (29 October 2026, tools/pull_us_seat_results.py):
     # each FEC cycle's House results are read once; quiet until the FEC
     # publishes the next cycle's spreadsheet.

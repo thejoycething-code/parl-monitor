@@ -75,8 +75,9 @@ OPERATIVE = re.compile(
 NOT_OPERATIVE = re.compile(r"^(?:NOTA|FUENTE|HTTP|TRANSITORIO|DECRETO$|DECLARATORIA$)", re.I)
 
 
-def form_fields(page):
-    """The page's hidden ASP.NET fields plus the Puebla search, as its own
+def form_fields(page, entidad=ENTIDAD_PUEBLA):
+    """The page's hidden ASP.NET fields plus the state search (Puebla unless
+    another Entidad is given; src/ingest/mxs_scjn_gazette.py), as its own
     "Buscar" button posts them; None if the page carries no ViewState."""
     fields = {}
     for tag in HIDDEN.findall(page or ""):
@@ -85,7 +86,7 @@ def form_fields(page):
             fields[attrs["name"]] = attrs.get("value", "")
     if "__VIEWSTATE" not in fields:
         return None
-    fields.update({FORM + "ddlAmbito": AMBITO_ESTATAL, FORM + "ddlEntidad": ENTIDAD_PUEBLA,
+    fields.update({FORM + "ddlAmbito": AMBITO_ESTATAL, FORM + "ddlEntidad": entidad,
                    FORM + "ddlPageSize": "50", FORM + "Button1": "Buscar"})
     return fields
 
@@ -131,8 +132,9 @@ def _trim(text, limit=320):
     return cut.rstrip(" ,;") + " ..."
 
 
-def parse(reply):
-    """[item] for the Congress's decrees among the listed reforms."""
+def parse(reply, state="pue", legislature=LEGISLATURE):
+    """[item] for the Congress's decrees among the listed reforms (the same
+    rows for every state the Court compiles; src/ingest/mxs_scjn_gazette.py)."""
     out, seen = [], set()
     starts = [m.start() for m in ROW_START.finditer(reply or "")]
     for i, s in enumerate(starts):
@@ -156,8 +158,8 @@ def parse(reply):
         seen.add(digest)
         dm = DETAIL.search(row)
         out.append({
-            "state": "pue", "source_id": "po/scjn/" + digest,
-            "legislature": LEGISLATURE,
+            "state": state, "source_id": "po/scjn/" + digest,
+            "legislature": legislature,
             "kind": "declaratoria" if category == "DECLARATORIA" else "decreto",
             "title": title,
             "presenter": "Congreso del Estado (Periódico Oficial, compiled by the SCJN)",
@@ -169,6 +171,9 @@ def parse(reply):
 
 
 def collect(ctx, since, today=None):
+    pace = getattr(ctx.client, "set_host_throttle", None)
+    if pace:                    # at least 2.5 s at the Court (29 October 2026)
+        pace("legislacion.scjn.gob.mx", 2.5)
     page = ctx.text(PAGE, "pue-scjn-form")
     if page is None:
         return []                                       # the gap is recorded by ctx
