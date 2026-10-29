@@ -690,3 +690,83 @@ stored (Bolivia, Honduras and Panama store none):
 | Argentina | Senate "EN PARTICULAR" votes on a Título or Artículo of the bill | Not an amendment: the bill's own words, which the bill's classification already reads |
 | Peru | about 25 of 51 votes are on mociones (admission, texto sustitutorio) | Not built: the vote's subject is the motion's own summary ("QUE PROPONE CONFORMAR LA COMISIÓN ...") |
 | Colombia, Ecuador, El Salvador, Uruguay | Colombia's questions name only the bill; Ecuador's `proposal` already describes the motion or resolution in its own words; El Salvador's votes are on dictámenes and piezas already linked; Uruguay's Diario votes carry no member positions | Nothing to read |
+
+## Constituencies page, 29 October 2026 (branch `br-constituencies`)
+
+`/br/constituencies.html` and `/br/constituencies/<uf>.html`, the UK's
+Constituencies page (src/constituencies.py) for the federal edition, as
+Canada's (#514) and Australia's (#524): the same styles, hemicycle, side
+panel, table and seat-page chart, drawn by `src/br_constituencies.py` and
+linked in the sidebar wherever the file exists (`country_site._has`). Chris
+asked on 29 October 2026 to "fill all gaps we can".
+
+**The state is the constituency.** The 513 federal deputies are elected by
+open-list proportional representation, each of the 27 federative units one
+constituency of 8 to 70 seats (Constitution art. 45, Lei Complementar
+78/1993). So a state's history is seats per party at each election and the
+deputies elected, never a single member's seat: both pages say so. The
+senators, the governor and the President's result in the state are majority
+races, shown with every candidate (both rounds where there was a second).
+
+**Boundaries** `data/geo/br-uf.geojson` (219 KB, 27 states), from the IBGE's
+Malha Municipal 2024 state file (geoftp.ibge.gov.br/organizacao_do_territorio/
+malhas_territoriais/malhas_municipais/municipio_2024/Brasil/BR_UF_2024.zip,
+14.7 MB, SIRGAS 2000 degrees; robots.txt a 404), by `tools/fetch_boundaries.py
+--br`: the pure-Python reader, sinusoidal metres, the topology-aware
+simplification at 1,200 m. Run by hand from the Mini (through robots_guard);
+the result is byte-identical to the offline `--br-zip` run.
+
+**Collector** `tools/pull_br_seat_results.py` (logic in
+`src/br_seat_results.py`, the TSE files' shape in `src/br_tse.py`), a step of
+the Brazil weekly after the debate packs. Three zips a year from
+cdn.tse.jus.br (robots.txt a 404), 2.5 s apart, not archived, each read into
+memory and its all-states CSV streamed:
+
+| File | 2026 (measured from the Mini, 29 October 2026) | Used for |
+|---|---|---|
+| consulta_cand | 3 MB | the outcome (ELEITO POR QP / POR MÉDIA, SUPLENTE, 2º TURNO), federation |
+| votacao_partido_munzona | 23 MB | each party's nominal and list votes for federal deputy |
+| votacao_candidato_munzona | 455 MB (6.4 GB of CSV) | each candidate's votes |
+
+summed over every municipality and zone into `br_seat_results` (every
+candidate for President, governor and senator; the elected federal deputies
+only), `br_seat_parties` (votes, share and seats per party and state) and
+`br_seat_events` (one row a year read). Only the ballot name, party,
+federation, office, state, votes and outcome are kept: never the CPF, title,
+birth date, e-mail or the rest of consulta_cand.
+
+**Counts** (one-off on the Mini into a scratch store): 2026 1,399 result rows
+and 611 party rows; 2022 1,327 and 725; 2018 1,461 and 877; 513 federal
+deputies each year, the seat sums per state matching LC 78/1993 (SP 70 ... the
+eight-seat states). Seats 2026: PL 121, PT 70, União 46, PSD 43,
+Republicanos 41, PP 41, MDB 36, Podemos 27. 2022 reads PL 98 (99 on election
+night): the TSE's current file, as later rulings left it. 2018: PT 56, PSL 52.
+
+**Cost.** The first run reads three years: 5 min 21 s, 1.15 GB of memory at
+most, about 1.5 GB downloaded. 2018 and 2022 are then never read again; 2026
+is re-read every run until `SETTLE` (5 January 2027, the President's
+inauguration under EC 111/2021, after the diplomas by 19 December), because
+the TSE rewrites its files as candidacies are judged: about 480 MB and 105 s
+a run until then, nothing after. A refused or unreadable file is a `[gap]`
+(feed `br-seat-results`) that keeps the year's rows (exit 3, never the
+run's); a year whose files elect fewer than 500 deputies is stored and a gap.
+Data health watches `br_seat_events` (re-stamped every run the step
+completes); the results tables are exempt (quiet between elections).
+`jobs/deploy-tracker.sh` runs it `--if-empty`.
+
+**The pages.** Index: region tabs (Brazil, Norte, Nordeste, Centro-Oeste,
+Sudeste, Sul), the map coloured by the party with the most federal deputies
+elected in each state (ties marked) or by the governor's party, the 513
+seats by party, a panel per state (seats by party, most-voted deputies,
+governor, senators, President in the state, the largest party at each
+election) and a sortable table. State page: federal-deputy vote share by
+party since 2018 (the UK chart), seats per party at each election, the
+deputies elected in 2026 by votes, the party votes, and the governor,
+Senate and President races. Parties show under the sigla of their day (PSL
+and DEM in 2018; 'PC do B' and 'PCDOB' are one party), merged and renamed
+parties footnoted (src/br_parties.FORMER). An elected deputy links to their
+profile where one sitting Câmara member of that state has the same name
+(274 of 513 on the 24 October laptop store; never guessed). The 2026
+deputies take their seats on 1 February 2027. About 65 KB for the index and
+70-90 KB a state page (2 MB in all). Not used: resultados.tse.jus.br (down
+since the 24-25 October outage), the TSE portal's /api/.

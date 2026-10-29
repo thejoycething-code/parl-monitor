@@ -650,6 +650,10 @@ FEEDS = [
     ("brs_reads", "last_seen", 7, 4, "state assembly reads, one row per source (Brazil weekly)"),
     ("brs_bills", "last_seen", 7, 4, "state assembly bills: ALESP, ALMG, ALERJ, the SAPL houses, ALRN, ALECE, ALEPE, ALEPA, PR and GO laws (Brazil weekly)"),
     ("br_divisions", "last_seen", 31, 31, "Câmara and Senado nominal votes (Brazil weekly)"),
+    # Results by state (29 October 2026, tools/pull_br_seat_results.py): each
+    # year read is re-stamped every run the step completes, so this watches
+    # the step; the results themselves are quiet between elections (EXEMPT).
+    ("br_seat_events", "last_seen", 7, 7, "Results by state: the TSE's files read (Brazil weekly)"),
     # Chile (9 October 2026). MEASURED which re-stamp: the deputy and senator
     # lists are re-read whole every run, and so are the bills introduced this
     # year and last, so members and bills move every week, district week
@@ -1216,6 +1220,12 @@ AWAITING_FIRST_RUN.update({
 # is exactly how EU weekly stayed off the failure alert from the day it
 # was written, and how Member profiles was missing from this file.
 EXEMPT = {
+    # 29 October 2026: the TSE's results by state, re-read only until an
+    # election's results settle; br_seat_events, re-stamped weekly, is watched.
+    "br_seat_results": "the TSE's results by state and candidate, read once per election "
+                       "(tools/pull_br_seat_results.py); quiet between elections",
+    "br_seat_parties": "the TSE's federal-deputy votes and seats by state and party, read with "
+                       "br_seat_results; quiet between elections",
     # 26 October 2026, the Parliament & Government pages: reference sets the
     # Sunday pull refreshes whole each week; a quiet week adds no rows, so a
     # sighting gap is not a failure. Each run's gaps are recorded, and the
