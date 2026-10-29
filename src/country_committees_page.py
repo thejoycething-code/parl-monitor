@@ -19,6 +19,17 @@ Each tab says what is not collected: the stores hold agendas, not
 inquiries' terms of reference, witness lists, reports or government
 responses. Migration-only items are left out, as everywhere.
 
+CANADA HAS MORE (29 October 2026, "build the Canada pages"): the store holds
+the House, Senate and joint committees' evidence (ca_testimony, each
+witness's interventions on our issues, tools/ca_committees.py and
+tools/ca_senate_committees.py) and their reports with the government's
+response (ca_committee_reports). So its House, Senate and joint tabs lead
+with the UK's inquiry cards: a card per study of the 44th Parliament on,
+each meeting a session with its witnesses and transcript, and the study's
+reports and responses. A meeting that took up more than one study is shown
+under each, with every study it covered named on the line: the evidence
+does not say which study a witness spoke to.
+
     write(site_dir, code, name, conn, labels, today) -> [paths]
 """
 
@@ -40,6 +51,117 @@ def _rows(conn, sql, args=()):
 
 def _slug(text):
     return re.sub(r"[^a-z0-9]+", "-", (text or "").lower()).strip("-")[:30] or "chamber"
+
+
+CA_COMMITTEES = {
+    "AMAD": "Medical Assistance in Dying", "CHPC": "Canadian Heritage",
+    "ETHI": "Access to Information, Privacy and Ethics", "FEWO": "Status of Women", "HESA": "Health",
+    "HUMA": "Human Resources, Skills and Social Development and the Status of Persons with Disabilities",
+    "JUST": "Justice and Human Rights", "SDIR": "Subcommittee on International Human Rights",
+    "SECU": "Public Safety and National Security", "LCJC": "Legal and Constitutional Affairs",
+    "RIDR": "Human Rights", "SOCI": "Social Affairs, Science and Technology"}
+CA_JOINT = frozenset(("AMAD", "REGS", "BILI"))
+CA_FIRST_PARLIAMENT = 44
+# A meeting's procedural items, never a study of their own.
+_PROCEDURAL = re.compile(r"(?i)^(committee business|election of (the )?(vice-)?chairs?|organization meeting|"
+                         r"(main|supplementary) estimates\b.*|briefing session|in camera)$")
+_BILL = re.compile(r"(?i)\bbill ([cs]-\d+)\b")
+
+
+def _ca_body(chamber, acr):
+    """The committee as the agenda names it: 'House committee: Health (HESA)'."""
+    house = "Joint" if acr in CA_JOINT else ("Senate" if chamber == "senate" else "House")
+    return "{0} committee: {1} ({2})".format(house, CA_COMMITTEES.get(acr, acr), acr)
+
+
+def _ca_study_key(acr, title):
+    m = _BILL.search(title or "")
+    return (acr, "bill " + m.group(1).lower()) if m else (acr, re.sub(r"[^a-z0-9]+", " ", (title or "").lower()).strip())
+
+
+def ca_inquiries(conn, labels, today):
+    """Canada's inquiry cards {chamber label: [cards]}: a card per study on our
+    issues, from the committees' evidence and reports (see the docstring)."""
+    from src import country_countdown as cdn
+    meetings = {r[0]: r[1:] for r in _rows(conn, "SELECT meeting_key, date, evidence_url, studies FROM ca_committee_meetings")}
+    studies = {}
+
+    def study(acr, chamber, title):
+        g = studies.setdefault(_ca_study_key(acr, title), {"acr": acr, "chamber": chamber, "titles": {}, "ar": set(),
+                                                           "s": {}, "p": []})
+        g["titles"][title] = g["titles"].get(title, 0) + 1
+        return g
+
+    for key, acr, chamber, day, subject, witness, affiliation, areas in _rows(
+            conn, "SELECT meeting_key, committee, chamber, date, subject, witness, affiliation, areas FROM ca_testimony "
+                  "ORDER BY date, meeting_key, rowid"):
+        try:
+            if int(key.split("-")[0]) < CA_FIRST_PARLIAMENT:
+                continue
+        except ValueError:
+            continue
+        shown = cp._shown(cp._areas(areas))
+        listed = [t.strip() for t in (subject or "").split(";") if t.strip()]
+        own = [t for t in listed if not _PROCEDURAL.match(t)] or listed or ["Committee evidence"]
+        for title in own:
+            g = study(acr, chamber, title)
+            g["ar"].update(shown)
+            m = meetings.get(key) or (day, "", "")
+            s = g["s"].setdefault(key, {"d": m[0] or day, "e": "", "ty": "Evidence", "loc": "", "tr": m[1] or "",
+                                        "w": [], "seen": set(),
+                                        "b": "Meeting on: " + "; ".join(own) if len(own) > 1 else "", "u": ""})
+            if witness and (witness, affiliation) not in s["seen"]:
+                s["seen"].add((witness, affiliation))
+                s["w"].append({"n": witness, "o": [[affiliation or "", ""]] if affiliation else [], "m": ""})
+    reports = _rows(conn, "SELECT report_key, chamber, committee, parliament, number, title, study, date, url, "
+                          "recommendations, areas, response_url, response_date FROM ca_committee_reports "
+                          "WHERE parliament >= ? ORDER BY date", (CA_FIRST_PARLIAMENT,))
+    for n, (rkey, chamber, acr, parl, number, title, stdy, day, url, recs, areas, resp_url, resp_day) in enumerate(reports, 1):
+        name = stdy or title or rkey
+        g = studies.get(_ca_study_key(acr, name)) or studies.get(_ca_study_key(acr, title or ""))
+        shown = cp._shown(cp._areas(areas))
+        if g is None:
+            if not shown:
+                continue
+            g = study(acr, "senate" if chamber == "senate" else "", name)
+        g["ar"].update(shown)
+        label = "Report {0}".format(number) if number else "Report"
+        # 'Report' (the UK's word, which the page asks a response of) only where
+        # one is due or given: a report that makes recommendations, or has a
+        # response. A bill's report and a Senate study's without either are
+        # 'Committee report', never counted as unanswered.
+        kind = "Report" if (recs or resp_url) else "Committee report"
+        g["p"].append({"d": day or "", "ty": kind, "t": "{0}: {1}".format(label, title or name) + (
+            " ({0} recommendations)".format(recs) if recs else ""), "u": url or "", "dep": "", "rt": 0,
+            "id": n, "ans": bool(resp_url)})
+        if resp_url:
+            g["p"].append({"d": resp_day or "", "ty": "Government Response", "t": "Government response to " + label.lower(),
+                           "u": resp_url, "dep": "", "rt": n, "id": 10000 + n, "ans": False})
+    current = max((r[0][:4] for r in _rows(conn, "SELECT meeting_key FROM ca_committee_meetings")), default="")
+    out = {}
+    for g in studies.values():
+        if not g["ar"]:
+            continue
+        sessions = sorted(g["s"].items(), key=lambda kv: (kv[1]["d"] or "", kv[0]))
+        for _key, s in sessions:
+            s.pop("seen", None)
+        g["p"].sort(key=lambda p: p["d"], reverse=True)
+        dates = [s["d"] for _k, s in sessions if s["d"]] + [p["d"] for p in g["p"] if p["d"]]
+        reported = any(p["ty"] in ("Report", "Committee report") for p in g["p"])
+        live = any(k.startswith(current) for k, _s in sessions) if current else False
+        body = _ca_body(g["chamber"], g["acr"])
+        title = max(g["titles"].items(), key=lambda kv: (kv[1], len(kv[0])))[0]
+        out.setdefault(cdn._title(cdn.chamber_tag("ca", body)), []).append({
+            "i": "", "t": title, "ty": "Bill" if _BILL.search(title) else "Study", "c": body, "h": "",
+            "st": "open" if live and not reported else "closed",
+            "od": min(dates) if dates else "", "cd": max(dates) if dates and (reported or not live) else "",
+            "sc": "", "more": False, "u": "", "ar": [labels.get(a, str(a)) for a in sorted(g["ar"])], "ev": [],
+            "s": [s for _k, s in sessions], "p": g["p"]})
+    for label, cards in out.items():
+        cards.sort(key=lambda c: max([s["d"] for s in c["s"]] + [p["d"] for p in c["p"]] + [""]), reverse=True)
+        for n, c in enumerate(cards):
+            c["i"] = "ca{0}{1}".format(_slug(label)[:2], n)
+    return out
 
 
 def legs(conn, code, labels, today):
@@ -64,20 +186,35 @@ def legs(conn, code, labels, today):
             slug = _slug(label)
             names[slug] = label
             by_leg.setdefault(slug, []).append(tuple(r))
+    inquiries = ca_inquiries(conn, labels, today) if code == "ca" else {}
+    for label in inquiries:
+        names.setdefault(_slug(label), label)
+        by_leg.setdefault(_slug(label), [])
     out = {}
     for slug, rows in by_leg.items():
-        cards = cp.agenda_cards(rows, slug[:2], labels, today)
+        studied = inquiries.get(names[slug], [])
+        cards = studied + cp.agenda_cards(rows, slug[:2], labels, today)
         if not cards:
             continue
         nxt = {}
         for dated, committee, *_rest in rows:
             if committee and dated and dated[:10] >= today.isoformat() and (committee not in nxt or dated < nxt[committee]):
                 nxt[committee] = dated[:10]
+        about = ""
+        if studied:
+            about = ("{0} studies and bills on our issues from the committees' evidence and reports, since the {1}th "
+                     "Parliament: click a card for each meeting's witnesses and transcript, and the reports with the "
+                     "government's response. ").format(len(studied), CA_FIRST_PARLIAMENT)
+        if not rows:
+            out[slug] = {"label": names[slug], "cards": cards, "committees": [], "note": "",
+                         "about": about + "No committee agenda items on our issues held."}
+            continue
         span = (min(r[0] for r in rows)[:10], max(r[0] for r in rows)[:10])
         out[slug] = {"label": names[slug], "cards": cards, "committees": sorted([[c, d] for c, d in nxt.items()]), "note": "",
-                     "about": ("Committee agenda items on our issues from the published agendas ({0} committee items held, {1} to {2}). "
+                     "about": about + ("Committee agenda items on our issues from the published agendas ({0} committee items held, {1} to {2}). "
                                "Each card is one subject; each line a slot on a committee's agenda, as the legislature titles it. "
-                               "Not collected: inquiries' terms of reference, witness lists, reports and government responses.").format(
+                               + ("Not collected: terms of reference." if studied else
+                                  "Not collected: inquiries' terms of reference, witness lists, reports and government responses.")).format(
                                    len(rows), cp._day(span[0]), cp._day(span[1]))}
     order = sorted(out, key=lambda s: (-len(out[s]["cards"]), names[s]))
     return out, [(s, names[s]) for s in order]
@@ -98,8 +235,17 @@ def write(site_dir, code, name, conn, labels, today):
     cards = [c for leg in got.values() for c in leg["cards"]]
     kpis = [("", len(cards), "committee subjects on our issues"),
             ("open", sum(1 for c in cards if c["st"] == "open"), "on an agenda from today")]
-    foot = ("Every date and agenda item is the legislature's own, in its own language, as the monitor last collected it. "
-            "The editions hold committee agendas only: no inquiry, witness list, report or government response is collected.")
+    reports = [p for c in cards for p in c["p"] if p["ty"] == "Report"]
+    if any(p["ty"] in ("Report", "Committee report") for c in cards for p in c["p"]):
+        kpis[1] = ("open", kpis[1][1], "open studies and agenda items")
+        unanswered = sum(1 for p in reports if not p["ans"])
+        kpis.append(("noresp", unanswered, "reports with recommendations and no government response listed") if unanswered
+                    else ("report", len(reports), "reports with a government response"))
+        foot = ("Every date, witness and report is the legislature's own, as the monitor last collected it. Witnesses are "
+                "listed as the evidence prints them; a meeting that covered several studies is shown under each.")
+    else:
+        foot = ("Every date and agenda item is the legislature's own, in its own language, as the monitor last collected it. "
+                "The editions hold committee agendas only: no inquiry, witness list, report or government response is collected.")
     page = cp.page_html(got, kpis, today, "", cp.e(foot), order, "Committees · " + cp.e(name), order[0][0])
     # The House filter is Westminster's (Commons, Lords, Joint): never shown here.
     page = re.sub(r"document\.getElementById\('cm-house'\)\.style\.display = cur === '[^']*' \? '' : 'none';",

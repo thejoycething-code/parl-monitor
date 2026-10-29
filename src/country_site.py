@@ -1107,7 +1107,7 @@ def build_edition(site_dir, conn, code, today, labels, sidecar=None, snap_dir=No
     try:
         from src import country_bills_page
         files_bills = country_bills_page.write(site_dir, code, name_of(code), bill_timelines(conn, code, today, sidecar, gaps),
-                                               labels, today, built)
+                                               labels, today, built, conn=conn)
     except Exception:                                       # noqa: BLE001
         traceback.print_exc()
         files_bills = []
