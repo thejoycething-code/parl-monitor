@@ -45,9 +45,15 @@ Every vote:
 | 12 Aug 2025 | Sim | PT (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 | 28 May 2025 | Não | PT (at the vote) | [Rejeitado o Requerimento. Sim: 64; Não: 197; Abstenção: 1; Total: 262.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consci…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
+## Committees and groups (2)
+
+- **Cross-party groups:** Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Attendance
 
-- **Plenary**: present at 21 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 21 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Cultura**: attended 5 sitting(s) (not a member), 2026-02-04 to 2026-03-18.
 - **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 5 sitting(s) (not a member), 2026-02-11 to 2026-03-25.
 - **Comissão de Defesa dos Direitos da Mulher**: attended 2 sitting(s) (not a member), 2026-03-11 to 2026-03-18.

@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: AVANTE (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: AVANTE (first 12 February 2019, last 14 October 2026).
 
-## Votes on our ground (129)
+## Votes on our ground (134)
 
-Recorded positions (129): “Sim” 78, “Não” 49, “Abstenção” 2.
-By area (every vote): abortion: “Sim” 23, “Não” 8; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Sim” 11, “Não” 9, “Abstenção” 2; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 16, “Não” 10; marriage and family: “Não” 14, “Sim” 12; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 11, “Não” 7; drug decriminalisation: “Não” 2.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 71 vote(s): followed 44, differed 25, free vote 2.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (134): “Sim” 80, “Não” 52, “Abstenção” 2.
+By area (every vote): abortion: “Sim” 23, “Não” 8; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Sim” 11, “Não” 9, “Abstenção” 2; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 18, “Não” 13; marriage and family: “Não” 14, “Sim” 12; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 11, “Não” 7; drug decriminalisation: “Não” 2.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 75 vote(s): followed 48, differed 25, free vote 2.
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 8, against us 4 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,22 +55,40 @@ The latest 20:
 | 8 Oct 2025 | Não | AVANTE (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 | 28 May 2025 | Sim | AVANTE (at the vote) | [Suprimido o texto. Sim: 152; Não: 220; Abstenção: 1; Total: 373.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-109 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+114 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (20)
+## Committees and groups (28)
 
 - **Committees:** **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família (Titular, since 4 February 2026)** (on our ground: the Câmara's family committee (CPASF)); Comissão de Administração e Serviço Público (1º Vice-Presidente, since 19 May 2026); Comissão de Administração e Serviço Público (Titular, since 4 February 2026); Comissão de Saúde (Suplente, since 3 February 2026); Comissão Especial sobre a 1ª Infância Direitos Garantias Constitucionais (PEC 034/24) (Titular, since 2 October 2025); Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19) (Suplente, since 29 April 2026).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (9)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aplicação de renda fixa (cdb, rdb e outros) | APLICACAO RENDA FIXA BANCO DO BRADESCO |  | R$ 55.244,39 |  |
+| Caderneta de poupança | CONTA POUPANCA BANCO DO BRADESCO |  | R$ 0,10 |  |
+| Casa | UMA CASA RESIDENCIAL NA LOCALIDADE MENINO JESUS NOMUNICIPIO DE CANDEIAS/BA |  | R$ 110.000,00 |  |
+| Depósito bancário em conta corrente no país | CONTA CORRENTE - BANCO BRASIL |  | R$ 7,51 |  |
+| Depósito bancário em conta corrente no país | CONTA CORRENTE BANCO BRADESCO |  | R$ 0,33 |  |
+| Dinheiro em espécie - moeda nacional | DINHEIRO EM ESPECIE |  | R$ 135.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEICULO FIAT UNO ANO 2014 |  | R$ 17.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEICULO PICKUP GM S10 ANO 2012 |  | R$ 40.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEICULO TOPIC ANO 2012/2012, PLACA OKY 8441 |  | R$ 38.500,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 69 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Saúde**: attended 3 of 41 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-08-12.
+- **Plenary**: present at 71 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Saúde**: attended 3 of 43 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
 - **Comissão de Administração e Serviço Público**: attended 17 of 27 sitting(s), 2026-02-04 to 2026-08-04.
-- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 16 of 25 sitting(s), 2026-02-04 to 2026-10-14.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 16 of 26 sitting(s), 2026-02-04 to 2026-10-28.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 7 of 15 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-05-27.
 - **Comissão Especial sobre a 1ª Infância Direitos Garantias Constitucionais (PEC 034/24)**: attended 1 of 1 sitting(s), 2026-06-17 to 2026-06-17.
 - **Representação Brasileira no Parlamento do Mercosul**: attended 1 sitting(s) (not a member), 2026-08-11 to 2026-08-11.

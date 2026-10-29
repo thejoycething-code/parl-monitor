@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PODE (first 9 October 2019, last 6 April 2022); UNIÃO (first 11 December 2019, last 14 October 2026); PP (first 11 April 2022, last 14 August 2024).
+- Recorded at votes in the store: PODE (first 12 February 2019, last 6 April 2022); UNIÃO (first 11 December 2019, last 14 October 2026); PP (first 11 April 2022, last 14 August 2024).
 
-## Votes on our ground (65)
+## Votes on our ground (67)
 
-Recorded positions (65): “Sim” 38, “Não” 27.
-By area (every vote): abortion: “Sim” 9, “Não” 6; sex-based rights: “Sim” 1; parental rights and education: “Sim” 6, “Não” 5; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 12, “Não” 4; marriage and family: “Não” 7, “Sim” 4; gambling and betting: “Sim” 4, “Não” 3; drug decriminalisation: “Não” 1, “Sim” 1.
+Recorded positions (67): “Sim” 39, “Não” 28.
+By area (every vote): abortion: “Sim” 9, “Não” 6; sex-based rights: “Sim” 1; parental rights and education: “Sim” 6, “Não” 5; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 13, “Não” 5; marriage and family: “Não” 7, “Sim” 4; gambling and betting: “Sim” 4, “Não” 3; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 17 vote(s): followed 12, differed 5.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 5, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 6, against us 3 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,22 +55,55 @@ The latest 20:
 | 30 Oct 2023 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; não: 55; total: 413.; on: PL 4968/2020: Altera a Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2305739) · bill's areas | abortion, tier 2 |
 | 13 Sep 2023 | Não | PP (at the vote) | [Suprimido o texto. Sim: 222; não: 242; abstenção: 2; total: 466.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 
-45 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+47 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (14)
 
 - **Committees:** Comissão de Educação (Suplente, since 11 March 2026); Comissão de Saúde (Titular, since 11 March 2026); Comissão de Viação e Transportes (Suplente, since 3 February 2026).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 - **Other bodies:** Bancada do Partido União Brasil (Titular, since 16 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (24)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Ações (inclusive as provenientes de linha telefônica) | 2 LINHAS TELEFONICAS |  | R$ 600,00 |  |
+| Apartamento | GOIÂNIA |  | R$ 1.234.876,12 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | BANCO DO BRASIL |  | R$ 337.477,41 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | CEF |  | R$ 275.690,49 |  |
+| Casa | CENTRO |  | R$ 50.000,00 |  |
+| Casa | SETOR CRIMEIA OESTE |  | R$ 134.098,23 |  |
+| Galpão | SETOR CAPUAVA |  | R$ 558.097,00 |  |
+| Galpão | SETOR GUANABARA |  | R$ 486.808,00 |  |
+| Outras aplicações e investimentos | FUNDO SOCIAL SCP VIVER BEM EMPREENDIMENTOS IMOB. |  | R$ 428.000,00 |  |
+| Outras aplicações e investimentos | JNFC EMPREENDIMENTOS IMOBILIARIOS |  | R$ 280.000,00 |  |
+| Outras aplicações e investimentos | SCP ALEXANIA VIVER BEM EMPREENDIMENTOS IMOBILIARIOS |  | R$ 795.000,00 |  |
+| Outras aplicações e investimentos | SCP NOVA GOIANIRA MAC |  | R$ 1.830.722,73 |  |
+| Outras aplicações e investimentos | VIVER BEM EMPREENDIMENTOS IMOBILIARIOS - DAIA |  | R$ 683.974,51 |  |
+| Outras aplicações e investimentos | VIVER BEM EMPREENDIMENTOS IMOBILIARIOS - QUIRINOPOLIS |  | R$ 716.800,00 |  |
+| Prédio comercial | SETOR OESTE |  | R$ 459.083,00 |  |
+| Quotas ou quinhões de capital | 20% - LSJ EMPREENDIMENTOS IMOBILIARIOS |  | R$ 2.000,00 |  |
+| Quotas ou quinhões de capital | 25% - GOIANIRA EMPREENDIMENTOS IMOBILIARIOS |  | R$ 5.000,00 |  |
+| Quotas ou quinhões de capital | 25% - TRINDADE EMPREENDIMENTOS IMOBILIARIOS |  | R$ 10.000,00 |  |
+| Quotas ou quinhões de capital | JNFC EMPREENDIMENTOS IMOBILIARIOS |  | R$ 4.900,00 |  |
+| Terra nua | FAZENDA ESTADO DO TOCANTINS |  | R$ 32.873.358,14 |  |
+| Terra nua | FAZENDA MUNICIPIO DE BARRO ALTO |  | R$ 35.000,00 |  |
+| Terreno | LOTE |  | R$ 25.000,00 |  |
+| Terreno | LOTE SETOR CRIMEIA OESTE |  | R$ 450.000,00 |  |
+| Vgbl - vida gerador de benefício livre | BANCO DO BRASIL |  | R$ 2.537.284,93 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 63 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Educação**: attended 0 of 48 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-09-01.
-- **Comissão de Viação e Transportes**: attended 0 of 44 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-09-02.
-- **Comissão de Saúde**: attended 2 of 37 sitting(s), 2026-03-11 to 2026-08-12.
+- **Plenary**: present at 65 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Educação**: attended 0 of 50 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-10-28.
+- **Comissão de Viação e Transportes**: attended 0 of 45 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-10-28.
+- **Comissão de Saúde**: attended 2 of 39 sitting(s), 2026-03-11 to 2026-10-28.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

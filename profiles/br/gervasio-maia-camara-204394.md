@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 9 October 2019, last 7 April 2026); PCdoB (first 8 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PSB (first 12 February 2019, last 7 April 2026); PCdoB (first 8 April 2026, last 14 October 2026).
 
-## Votes on our ground (113)
+## Votes on our ground (117)
 
-Recorded positions (113): “Sim” 71, “Não” 41, “Obstrução” 1.
-By area (every vote): abortion: “Sim” 21, “Não” 9; sex-based rights: “Sim” 4, “Não” 1; parental rights and education: “Não” 6, “Sim” 5, “Obstrução” 1; free speech and civil liberties: “Sim” 5, “Não” 1; religious freedom: “Sim” 20, “Não” 10; marriage and family: “Sim” 8, “Não” 5; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 9, “Sim” 9; drug decriminalisation: “Sim” 2, “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 75 vote(s): followed 65, differed 5, free vote 5.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 2, against us 5 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (117): “Sim” 72, “Não” 41, “Obstrução” 4.
+By area (every vote): abortion: “Sim” 21, “Não” 9; sex-based rights: “Sim” 4, “Não” 1; parental rights and education: “Não” 6, “Sim” 5, “Obstrução” 1; free speech and civil liberties: “Sim” 5, “Não” 1; religious freedom: “Sim” 21, “Não” 10, “Obstrução” 3; marriage and family: “Sim” 8, “Não” 5; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 9, “Sim” 9; drug decriminalisation: “Sim” 2, “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 79 vote(s): followed 68, differed 5, free vote 6.
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 4, against us 6 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,18 +55,34 @@ The latest 20:
 | 4 Nov 2025 | Sim | PSB (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · party line: Sim | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | PSB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 
-93 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+97 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (8)
+## Committees and groups (9)
 
 - **Committees:** Comissão de Comunicação (Suplente, since 22 April 2026); Comissão de Relações Exteriores e de Defesa Nacional (Titular, since 22 April 2026).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (7)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | apartamento |  | R$ 217.000,00 |  |
+| Casa | casa |  | R$ 150.000,00 |  |
+| Depósito bancário em conta corrente no país | dinheiro em conta bancaria |  | R$ 85.637,72 |  |
+| Dinheiro em espécie - moeda nacional | dinheiro em especie |  | R$ 80.000,00 |  |
+| Quotas ou quinhões de capital | capital social |  | R$ 150.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | automovel |  | R$ 50.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | caminhao |  | R$ 30.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 16 sitting(s) (not a member), 2026-02-10 to 2026-04-15.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 8 of 16 sitting(s), 2026-04-28 to 2026-08-12.
 - **Comissão de Comunicação**: attended 11 of 12 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-08-12.

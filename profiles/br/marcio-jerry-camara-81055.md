@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PCdoB (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PCdoB (first 12 February 2019, last 14 October 2026).
 
-## Votes on our ground (64)
+## Votes on our ground (65)
 
-Recorded positions (64): “Sim” 38, “Não” 23, “Obstrução” 3.
-By area (every vote): abortion: “Sim” 7, “Não” 4; sex-based rights: “Sim” 3; parental rights and education: “Sim” 7, “Não” 6, “Obstrução” 3; free speech and civil liberties: “Sim” 5, “Não” 1; religious freedom: “Sim” 7; marriage and family: “Sim” 8, “Não” 5; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 6, “Sim” 3; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 54 vote(s): followed 50, differed 3, free vote 1.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (65): “Sim” 39, “Não” 23, “Obstrução” 3.
+By area (every vote): abortion: “Sim” 7, “Não” 4; sex-based rights: “Sim” 3; parental rights and education: “Sim” 7, “Não” 6, “Obstrução” 3; free speech and civil liberties: “Sim” 5, “Não” 1; religious freedom: “Sim” 8; marriage and family: “Sim” 8, “Não” 5; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 6, “Sim” 3; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 55 vote(s): followed 51, differed 3, free vote 1.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 0, against us 5 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,19 +55,32 @@ The latest 20:
 | 28 May 2025 | Sim | PCdoB (at the vote) | [Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Sim | PCdoB (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 3.224, de 2024, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-44 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+45 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (25)
+## Committees and groups (42)
 
 - **Committees:** Comissão de Defesa dos Direitos das Pessoas com Deficiência (Titular, since 28 April 2026); Comissão de Fiscalização Financeira e Controle (Titular, since 28 April 2026).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar para o Fomento da Qualificação, Inclusão e Subsistência das Mulheres na Construção Civil (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023); CENTRO DE ESTUDOS E DEBATES ESTRATÉGICOS (Presidente, since 9 April 2025); Grupo de Trabalho para Consolidação da Legislação Brasileira (Titular, since 30 April 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (4)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Caderneta de poupança | Banco: 001 Agência: 2954 Conta: 34909-7 |  | R$ 80.283,29 |  |
+| Depósito bancário em conta corrente no país | Banco: 001 Agência: 2954 Conta: 34909-7 |  | R$ 26.584,06 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | FIESTA ANO 2005 - RENAVAN 844229016 |  | R$ 4.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | HILUX ANO 2017 - PLACA - PSX 8901 |  | R$ 200.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 11 of 15 sitting(s), 2026-04-28 to 2026-09-01.
 - **Comissão de Fiscalização Financeira e Controle**: attended 7 of 15 sitting(s), 2026-04-28 to 2026-09-02.
 - **CENTRO DE ESTUDOS E DEBATES ESTRATÉGICOS**: attended 5 sitting(s) (not a member), 2026-03-10 to 2026-05-20.

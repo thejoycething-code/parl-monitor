@@ -50,15 +50,15 @@ Every vote:
 | 21 Dec 2023 | Não | UNIÃO (at the vote) | [Rejeitado o Requerimento. Sim: 100; não: 275; total: 375.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 | 21 Dec 2023 | Não | UNIÃO (at the vote) | [Rejeitado o Requerimento. Sim: 106; não: 281; total: 387.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 
-## Committees and groups (5)
+## Committees and groups (8)
 
-- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 14 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 14 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão do Esporte**: attended 4 sitting(s) (not a member), 2026-02-04 to 2026-03-11.
 - **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 1 sitting(s) (not a member), 2026-02-24 to 2026-02-24.
 

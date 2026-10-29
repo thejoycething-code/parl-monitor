@@ -54,18 +54,43 @@ The latest 20:
 
 12 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (27)
+## Committees and groups (38)
 
 - **Committees:** Comissão de Fiscalização Financeira e Controle (Titular, since 24 February 2026); Comissão de Viação e Transportes (Suplente, since 6 May 2026); Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14) (Suplente, since 17 April 2026); Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19) (Suplente, since 10 November 2025); Comissão Externa para Monitorar Obras do Túnel Santos-Guarujá (Titular, since 7 May 2025).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 - **Other bodies:** Mesa Diretora (1º Suplente de Secretário, since 1 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (16)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Caderneta de poupança | BANCO BRADESCO |  | R$ 57,03 |  |
+| Casa | CASA NA RUA BACELAR |  | R$ 52.670,42 |  |
+| Crédito decorrente de empréstimo | EMPRÉSTIMO PARA EDUARDO RODRIGUES |  | R$ 40.000,00 |  |
+| Crédito decorrente de empréstimo | EMPRÉSTIMO PARA VIVIANE RODRIGUES |  | R$ 40.000,00 |  |
+| Depósito bancário em conta corrente no país | BANCO BRADESCO |  | R$ 717,45 |  |
+| Depósito bancário em conta corrente no país | BANCO DO BRASIL |  | R$ 9.750,00 |  |
+| Dinheiro em espécie - moeda estrangeira | MOEDA ESTRANGEIRA |  | R$ 72.800,00 |  |
+| Dinheiro em espécie - moeda nacional | MOEDA NACIONAL EM ESPÉCIE |  | R$ 125.800,00 |  |
+| Jóia, quadro, objeto de arte, de coleção, antiguidade, etc. | JOIAS |  | R$ 219.000,00 |  |
+| Jóia, quadro, objeto de arte, de coleção, antiguidade, etc. | OBRAS DE ARTE |  | R$ 25.000,00 |  |
+| Outras aplicações e investimentos | OURO CAP BANCO DO BRASIL |  | R$ 445,81 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | 50% VEÍCULO MONTANA |  | R$ 11.525,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | BMW 2013 |  | R$ 120.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | CHEVROLET 1950 |  | R$ 15.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | HONDA FIT 2013 |  | R$ 29.977,67 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | MERCEDES BENS ANO 2005 |  | R$ 196.301,24 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Viação e Transportes**: attended 15 of 24 sitting(s) as a substitute (Suplente), 2026-05-06 to 2026-09-02.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Viação e Transportes**: attended 16 of 25 sitting(s) as a substitute (Suplente), 2026-05-06 to 2026-10-28.
 - **Comissão de Fiscalização Financeira e Controle**: attended 17 of 23 sitting(s), 2026-02-25 to 2026-09-02.
 - **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 7 of 15 sitting(s) as a substitute (Suplente), 2026-04-17 to 2026-09-02.
 - **Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19)**: attended 5 of 6 sitting(s) as a substitute (Suplente), 2026-03-03 to 2026-07-02.

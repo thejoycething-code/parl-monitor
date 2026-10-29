@@ -17,13 +17,14 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSOL (first 9 October 2019, last 23 June 2021); PSB (first 29 June 2021, last 21 December 2022).
+- Recorded at votes in the store: PSOL (first 12 February 2019, last 23 June 2021); PSB (first 29 June 2021, last 21 December 2022).
 
-## Votes on our ground (55)
+## Votes on our ground (59)
 
-Recorded positions (55): “Sim” 36, “Não” 18, “Obstrução” 1.
-By area (every vote): abortion: “Sim” 14, “Não” 5; sex-based rights: “Sim” 1; parental rights and education: “Não” 4, “Obstrução” 1, “Sim” 1; religious freedom: “Sim” 11, “Não” 5; marriage and family: “Sim” 5, “Não” 2; gambling and betting: “Sim” 6, “Não” 3.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 49 vote(s): followed 42, differed 3, free vote 4.
+Recorded positions (59): “Sim” 36, “Não” 19, “Obstrução” 4.
+By area (every vote): abortion: “Sim” 14, “Não” 5; sex-based rights: “Sim” 1; parental rights and education: “Não” 4, “Obstrução” 1, “Sim” 1; religious freedom: “Sim” 11, “Não” 6, “Obstrução” 3; marriage and family: “Sim” 5, “Não” 2; gambling and betting: “Sim” 6, “Não” 3.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 53 vote(s): followed 46, differed 3, free vote 4.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,7 +51,7 @@ The latest 20:
 | 16 Feb 2022 | Sim | PSB (at the vote) | [Rejeitado o destaque. Sim: 116; não: 258; abstenção: 1; total: 375.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Sim | abortion, tier 2 |
 | 16 Feb 2022 | Sim | PSB (at the vote) | [Rejeitado o destaque. Sim: 128; não: 255; abstenção: 1; total: 384.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Sim | abortion, tier 2 |
 
-35 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+39 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

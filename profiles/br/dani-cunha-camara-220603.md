@@ -27,7 +27,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (37): “Sim” 26, “Não” 11.
 By area (every vote): abortion: “Sim” 10, “Não” 2; parental rights and education: “Sim” 3, “Não” 1; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 6, “Não” 2; marriage and family: “Sim” 1; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 6, “Não” 3; drug decriminalisation: “Não” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 12 vote(s): followed 11, free vote 1.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,19 +56,32 @@ The latest 20:
 
 17 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (16)
+## Committees and groups (26)
 
 - **Committees:** Comissão de Comunicação (Titular, since 17 April 2026); Comissão de Finanças e Tributação (Titular, since 13 April 2026); Comissão de Saúde (Suplente, since 23 April 2026); Comissão Especial da Imunidade Tributária (PEC005/23) (Titular, since 7 February 2024); Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19) (Titular, since 29 April 2026).
-- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro).
+- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar para o Fomento da Qualificação, Inclusão e Subsistência das Mulheres na Construção Civil (Membro).
 - **Other bodies:** Bancada do Partido União Brasil (Titular, since 16 December 2024); SECRETARIA DA MULHER (Titular, since 4 May 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (4)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | Barra da Tijuca, Rio de Janeiro/RJ |  | R$ 2.023.890,10 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | CDB/RDB - Banco Santander |  | R$ 23.766,45 |  |
+| Dinheiro em espécie - moeda nacional | Dinheiro em espécie em poder da contribuinte |  | R$ 25.000,00 |  |
+| Outros bens e direitos | Valor adiantado a empresa |  | R$ 750.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 66 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Finanças e Tributação**: attended 4 of 24 sitting(s), 2026-04-13 to 2026-10-14.
-- **Comissão de Saúde**: attended 1 of 22 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-08-12.
+- **Plenary**: present at 68 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Finanças e Tributação**: attended 4 of 25 sitting(s), 2026-04-13 to 2026-10-28.
+- **Comissão de Saúde**: attended 1 of 24 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-10-28.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 5 of 15 sitting(s), 2026-04-29 to 2026-05-27.
 - **Comissão de Comunicação**: attended 11 of 12 sitting(s), 2026-04-29 to 2026-08-12.
 - **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 1 sitting(s) (not a member), 2026-03-17 to 2026-03-17.

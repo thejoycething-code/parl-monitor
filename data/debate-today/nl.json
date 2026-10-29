@@ -1,0 +1,28 @@
+{
+ "agenda": null,
+ "cc": "nl",
+ "date": "2026-10-29",
+ "debates": [
+  {
+   "agenda_point": false,
+   "areas": [
+    7
+   ],
+   "chamber": null,
+   "debate_id": "b1888a9304b0",
+   "speakers": 2,
+   "speeches": 3,
+   "tier": 1,
+   "title": "Begroting Onderwijs, Cultuur en Wetenschap (37020-VIII) (voortzetting)",
+   "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Verslag(4104588c-5c38-4735-8978-9a9937a1594f)/resource"
+  }
+ ],
+ "documents": 1,
+ "gaps": [],
+ "key": null,
+ "key_speakers": 5,
+ "live": true,
+ "published": true,
+ "read_at": "2026-10-29T22:10",
+ "source": "Handelingen (Tweede Kamer open data, Verslag)"
+}

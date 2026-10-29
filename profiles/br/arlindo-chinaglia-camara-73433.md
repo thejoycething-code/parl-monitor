@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 15 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PT (first 25 October 2016, last 14 October 2026).
 
-## Votes on our ground (111)
+## Votes on our ground (112)
 
-Recorded positions (111): “Sim” 65, “Não” 43, “Obstrução” 3.
-By area (every vote): abortion: “Sim” 20, “Não” 10; sex-based rights: “Sim” 3; parental rights and education: “Sim” 10, “Não” 9, “Obstrução” 3; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 14, “Não” 11; marriage and family: “Sim” 8, “Não” 5; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 9, “Não” 7; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 106 vote(s): followed 102, differed 2, free vote 2.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 0, against us 6 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (112): “Sim” 65, “Não” 44, “Obstrução” 3.
+By area (every vote): abortion: “Sim” 20, “Não” 10; sex-based rights: “Sim” 3; parental rights and education: “Sim” 10, “Não” 9, “Obstrução” 3; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 14, “Não” 12; marriage and family: “Sim” 8, “Não” 5; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 9, “Não” 7; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 107 vote(s): followed 102, differed 2, free vote 3.
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 0, against us 12 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,23 +55,38 @@ The latest 20:
 | 8 Oct 2025 | Não | PT (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas · party line (Fdr PT-PCdoB-PV): Não | gambling and betting, tier 2 |
 | 12 Aug 2025 | Sim | PT (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 
-91 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+92 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (18)
+## Committees and groups (24)
 
 - **Committees:** Comissão de Desenvolvimento Econômico (Suplente, since 10 August 2026); Comissão de Relações Exteriores e de Defesa Nacional (Titular, since 3 February 2026); Comissão de Saúde (Suplente, since 3 February 2026).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
 - **Other bodies:** Representação Brasileira no Parlamento do Mercosul (Titular, since 23 August 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (6)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Depósito bancário em conta corrente no país | DEPOSITO EM CONTA CORRENTE BANCARIA Conta: 00100024844-0 Agência: 0005 Banco: 104 |  | R$ 3.196,51 |  |
+| Outros bens e direitos | 50% (CINQUENTA POR CENTO) DE UMA SOCIEDADE EM CONTADE PARTICIPACAO CELEBRADA COM ANTONIO DA CUNHA LIMA(CPF N.O 644.101.378-91)99 |  | R$ 400.000,00 |  |
+| Outros bens e direitos | SALDO EM CARTAO PRE-PAGO N. 489410 ∗∗∗ 0328 (DOLARESDOS EUA) |  | R$ 333,58 |  |
+| Quotas ou quinhões de capital | COTAS DE DCT ADMINISTRACAO DE IMOVEIS LTDA. |  | R$ 35.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | FORD TAURUS BRANCO GASOLINA PLACA CMC 6883 |  | R$ 15.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | TOYOTA HYLUX SW4 DIESEL 1999/2000 VERDE, PLACA CTA3331 |  | R$ 75.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 71 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Saúde**: attended 0 of 41 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-08-12.
+- **Plenary**: present at 73 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Saúde**: attended 0 of 43 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 13 of 28 sitting(s), 2026-02-03 to 2026-08-12.
 - **Representação Brasileira no Parlamento do Mercosul**: attended 7 sitting(s) (not a member), 2026-02-10 to 2026-08-11.
-- **Comissão de Desenvolvimento Econômico**: attended 0 of 4 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-10-14.
+- **Comissão de Desenvolvimento Econômico**: attended 0 of 6 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-10-28.
 - **Comissão de Finanças e Tributação**: attended 1 sitting(s) (not a member), 2026-04-13 to 2026-04-13.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

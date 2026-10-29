@@ -4,6 +4,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** PSD; latest seen in the member list
 - **Constituency or region:** RJ
+- **Status:** not on the source's current list
 - **Source id:** `camara-178833`
 
 ## Length of service
@@ -16,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 9 October 2019, last 22 December 2020).
+- Recorded at votes in the store: PMDB (first 25 October 2016, last 27 March 2018); PSD (first 10 April 2018, last 22 December 2020).
 
-## Votes on our ground (14)
+## Votes on our ground (18)
 
-Recorded positions (14): “Não” 7, “Sim” 7.
-By area (every vote): sex-based rights: “Não” 1; religious freedom: “Não” 1; marriage and family: “Sim” 7, “Não” 6.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 14 vote(s): followed 7, differed 6, free vote 1.
+Recorded positions (18): “Sim” 10, “Não” 8.
+By area (every vote): sex-based rights: “Não” 1; parental rights and education: “Sim” 1; religious freedom: “Não” 2, “Sim” 2; marriage and family: “Sim” 7, “Não” 6.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 17 vote(s): followed 10, differed 6, free vote 1.
 
 Every vote:
 
@@ -42,6 +43,10 @@ Every vote:
 | 3 Dec 2020 | Sim | PSD (at the vote) | [Rejeitada a Emenda de Comissão nº 50. Sim: 96; não: 222; total: 318.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENT…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
 | 3 Dec 2020 | Sim | PSD (at the vote) | [Rejeitada a Emenda de Comissão nº 137. Sim: 115; não: 242; abstenção: 1; total: 358.; on: MPV 996/2020: Institui o Programa Casa Verde e Am…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
 | 3 Dec 2020 | Sim | PSD (at the vote) | [Rejeitada a Emenda de Comissão nº 408. Sim: 87; não: 220; abstenção: 1; total: 308.; on: MPV 996/2020: Institui o Programa Casa Verde e Ama…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
+| 8 May 2019 | Sim | PSD (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei Complementar nº 55, de 2019, adotado pelo Relator da Comissão de Finanças e Tributação. Sim: 382;…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · bill's areas · party line: Sim | religious freedom, tier 2 |
+| 8 May 2019 | Não | PSD (at the vote) | [Rejeitado o Requerimento. Sim: 5; não: 260; abstenção: 3; total: 268.; on: PLP 55/2019: Altera a Lei Complementar 160 de 07 de agosto de 20…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · bill's areas · party line: Não | religious freedom, tier 2 |
+| 26 Mar 2019 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 329; não: 47; abstenção: 4 ; total: 380.; on: PLP 55/2019: Altera a Lei Comple…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · bill's areas | religious freedom, tier 2 |
+| 15 Feb 2017 | Sim | PMDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 274; não: 15; abstenção: 1; total: 290.; on: PL 5850/2016: Altera a Lei nº 8.0…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2092189) · bill's areas · party line: Sim | parental rights and education, tier 2 |
 
 ## Notes
 

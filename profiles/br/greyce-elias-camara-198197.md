@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: AVANTE (first 9 October 2019, last 22 April 2026); PL (first 6 May 2026, last 2 September 2026).
+- Recorded at votes in the store: AVANTE (first 12 February 2019, last 22 April 2026); PL (first 6 May 2026, last 2 September 2026).
 
-## Votes on our ground (110)
+## Votes on our ground (115)
 
-Recorded positions (110): “Sim” 56, “Não” 54.
-By area (every vote): abortion: “Sim” 13, “Não” 10; sex-based rights: “Não” 2, “Sim” 2; parental rights and education: “Não” 11, “Sim” 10; free speech and civil liberties: “Não” 3, “Sim” 3; religious freedom: “Sim” 18, “Não” 10; marriage and family: “Não” 11, “Sim” 8; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 7, “Sim” 4; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 68 vote(s): followed 64, differed 1, free vote 3.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (115): “Sim” 58, “Não” 57.
+By area (every vote): abortion: “Sim” 13, “Não” 10; sex-based rights: “Não” 2, “Sim” 2; parental rights and education: “Não” 11, “Sim” 10; free speech and civil liberties: “Não” 3, “Sim” 3; religious freedom: “Sim” 20, “Não” 13; marriage and family: “Não” 11, “Sim” 8; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 7, “Sim” 4; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 72 vote(s): followed 68, differed 1, free vote 3.
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 15, against us 0 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,22 +56,50 @@ The latest 20:
 | 4 Nov 2025 | Sim | AVANTE (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
 | 8 Oct 2025 | Sim | AVANTE (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 
-90 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+95 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (23)
+## Committees and groups (37)
 
 - **Committees:** Comissão de Educação (Suplente, since 27 May 2026); Comissão de Minas e Energia (Titular, since 3 February 2026); Comissão de Viação e Transportes (Suplente, since 19 March 2026); Comissão Especial da Imunidade Tributária (PEC005/23) (Titular, since 7 February 2024); Comissão Especial sobre Inteligência Artificial (PL 2338/23) (Suplente, since 6 May 2025); Comissão Especial sobre o Plano Nacional de Educação 2024-2034 (PL 2614/24) (Suplente, since 29 April 2025); Comissão Especial sobre Violência Obstétrica e Morte Materna (Titular, since 7 February 2024); Comissão Mista de Orçamento (Suplente, since 16 June 2026).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar para o Fomento da Qualificação, Inclusão e Subsistência das Mulheres na Construção Civil (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro).
 - **Other bodies:** Coordenadoria-Geral do Observatório Nacional da Mulher na Política (3º Coordenador Adjunto, since 25 February 2026); SECRETARIA DA MULHER (Titular, since 4 May 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (19)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | 25% DE UM APARTAMENTO EM PATROCÍNIO/MG |  | R$ 20.000,00 |  |
+| Caderneta de poupança | POUPANÇA NA CAIXA ECONÔMICA |  | R$ 35.628,17 |  |
+| Casa | 25% DE IMÓVEL COMERCIAL EM PATROCÍNIO/MG |  | R$ 99.000,00 |  |
+| Casa | 25% DE UMA CASA EM PATROCÍCIO/MG |  | R$ 122.333,33 |  |
+| Construção | 50% DE CONSTRUÇÃO DE IMÓVEL RESIDENCIAL EM NOVA LIMA/MG |  | R$ 400.000,00 |  |
+| Depósito bancário em conta corrente no país | SALDO EM CONTA CORRENTE CAIXA ECONOMICA |  | R$ 22.454,68 |  |
+| Depósito bancário em conta corrente no país | SALDO EM CONTA CORRENTE NO BRADESCO |  | R$ 115,00 |  |
+| Dinheiro em espécie - moeda nacional | MOEDA CORRENTE |  | R$ 310.000,00 |  |
+| Quotas ou quinhões de capital | QUEIROZ ELIAS SOCIEDADE INDIVIDUAL DE ADVOCACIA |  | R$ 10.000,00 |  |
+| Quotas ou quinhões de capital | QUOTA SICOOB COOPACREDI |  | R$ 205,07 |  |
+| Terreno | 1/3 DE LOTE LOCALIZADO NA CIDADE DE PATROCÍNIO/MG |  | R$ 695,55 |  |
+| Terreno | 25% DE LOTE NA ÁREA URBANA DE PATROCÍNIO |  | R$ 1.310,00 |  |
+| Terreno | 25% DE LOTE NA ÁREA URBANA DE PATROCÍNIO/MG |  | R$ 521,67 |  |
+| Terreno | 25% DE UM LOTE DE 327,30M² LOCALIZADO NA CIDADE DE PATROCÍNIO/MG |  | R$ 1.635,00 |  |
+| Terreno | 25% DE UM LOTE NO BAIRRO SÃO CRISTOVÃO LOCALIZADO NA CIDADE DE PATROCÍNIO/MG |  | R$ 1.563,60 |  |
+| Terreno | 25% DE UMA FRAÇÃO EM FAZENDA EM ÁREA RURAL LOCALIZADO NA CIDADE DE PATROCÍNIO/MG |  | R$ 9.700,00 |  |
+| Terreno | 25% DE UMA FRAÇÃO EM FAZENDA LOCALIZADA NO RECANTO DA SERRA PATROCÍNIO/MG |  | R$ 4.314,50 |  |
+| Terreno | 50% DE IMÓVEL RURAL LOCALIZADO NA CIDADE DE PATROCÍNIO/MG |  | R$ 531.000,00 |  |
+| Terreno | 50% DE UM LOTE LOCALIZADO NA CIDADE DE NOVA LIMA/MG |  | R$ 105.056,41 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 69 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Educação**: attended 7 of 33 sitting(s) as a substitute (Suplente), 2026-05-27 to 2026-09-01.
-- **Comissão de Viação e Transportes**: attended 17 of 33 sitting(s) as a substitute (Suplente), 2026-03-24 to 2026-09-02.
-- **Comissão de Minas e Energia**: attended 19 of 30 sitting(s), 2026-02-03 to 2026-07-15.
+- **Plenary**: present at 71 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Educação**: attended 8 of 35 sitting(s) as a substitute (Suplente), 2026-05-27 to 2026-10-28.
+- **Comissão de Viação e Transportes**: attended 18 of 34 sitting(s) as a substitute (Suplente), 2026-03-24 to 2026-10-28.
+- **Comissão de Minas e Energia**: attended 20 of 31 sitting(s), 2026-02-03 to 2026-10-28.
 - **Comissão Mista de Orçamento**: attended 2 of 8 sitting(s) as a substitute (Suplente), 2026-06-16 to 2026-08-18.
 - **Comissão de Defesa dos Direitos da Mulher**: attended 5 sitting(s) (not a member), 2026-03-11 to 2026-05-20.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 3 sitting(s) (not a member), 2026-05-07 to 2026-06-17.

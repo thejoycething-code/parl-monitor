@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PCdoB (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PCdoB (first 25 October 2016, last 14 October 2026).
 
-## Votes on our ground (119)
+## Votes on our ground (120)
 
-Recorded positions (119): “Sim” 70, “Não” 46, “Obstrução” 3.
-By area (every vote): abortion: “Sim” 18, “Não” 11; sex-based rights: “Sim” 3; parental rights and education: “Não” 10, “Sim” 8, “Obstrução” 3; free speech and civil liberties: “Sim” 5, “Não” 1; religious freedom: “Sim” 19, “Não” 11; marriage and family: “Sim” 8, “Não” 6; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 11, “Não” 7; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 105 vote(s): followed 100, differed 4, free vote 1.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 0, against us 7 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (120): “Sim” 70, “Não” 46, “Obstrução” 4.
+By area (every vote): abortion: “Sim” 18, “Não” 11; sex-based rights: “Sim” 3; parental rights and education: “Não” 10, “Sim” 8, “Obstrução” 3; free speech and civil liberties: “Sim” 5, “Não” 1; religious freedom: “Sim” 19, “Não” 11, “Obstrução” 1; marriage and family: “Sim” 8, “Não” 6; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 11, “Não” 7; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 106 vote(s): followed 101, differed 4, free vote 1.
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 2, against us 11 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,21 +56,32 @@ The latest 20:
 | 4 Nov 2025 | Não | PCdoB (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · party line (Fdr PT-PCdoB-PV): Sim | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | PCdoB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas · party line (Fdr PT-PCdoB-PV): Sim | abortion, tier 2 |
 
-99 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+100 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (21)
+## Committees and groups (28)
 
 - **Committees:** Comissão de Ciência, Tecnologia e Inovação (Suplente, since 3 February 2026); Comissão de Cultura (Titular, since 4 February 2026); Comissão de Saúde (Titular, since 3 February 2026); Comissão Especial sobre Inteligência Artificial (PL 2338/23) (Titular, since 29 April 2025); Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21) (Titular, since 29 April 2026); Comissão Externa sobre Propostas para Análise do Enfrentamento da Tuberculose (Titular, since 5 September 2023).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
 - **Other bodies:** Representação Brasileira no Parlamento do Mercosul (Suplente, since 23 August 2023); SECRETARIA DA MULHER (Titular, since 4 May 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (2)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Casa | CASA EM SANTA TERESA RIO DE JANEIRO |  | R$ 390.561,74 |  |
+| Depósito bancário em conta corrente no país | CONTA CORRENTE BB |  | R$ 4.485,40 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 72 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Saúde**: attended 17 of 41 sitting(s), 2026-02-04 to 2026-08-12.
-- **Comissão de Cultura**: attended 16 of 32 sitting(s), 2026-02-04 to 2026-08-12.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Saúde**: attended 18 of 43 sitting(s), 2026-02-04 to 2026-10-28.
+- **Comissão de Cultura**: attended 17 of 33 sitting(s), 2026-02-04 to 2026-10-28.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 10 of 15 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-08-12.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 0 of 12 sitting(s), 2026-04-29 to 2026-07-08.
 - **Representação Brasileira no Parlamento do Mercosul**: attended 1 sitting(s) (not a member), 2026-04-29 to 2026-04-29.

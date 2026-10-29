@@ -20,14 +20,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: REPUBLICANOS (first 9 October 2019, last 8 April 2026); UNIÃO (first 15 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PRB (first 12 February 2019, last 14 August 2019); REPUBLICANOS (first 20 August 2019, last 8 April 2026); UNIÃO (first 15 April 2026, last 14 October 2026).
 
-## Votes on our ground (56)
+## Votes on our ground (60)
 
-Recorded positions (56): “Sim” 32, “Não” 24.
-By area (every vote): abortion: “Não” 8, “Sim” 5; sex-based rights: “Não” 1; free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 14, “Não” 4; marriage and family: “Não” 9, “Sim” 7; gambling and betting: “Sim” 6, “Não” 3.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 17 vote(s): followed 16, differed 1.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0.
+Recorded positions (60): “Sim” 33, “Não” 27.
+By area (every vote): abortion: “Não” 8, “Sim” 5; sex-based rights: “Não” 1; free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 15, “Não” 7; marriage and family: “Não” 9, “Sim” 7; gambling and betting: “Sim” 6, “Não” 3.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 21 vote(s): followed 20, differed 1.
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,7 +54,7 @@ The latest 20:
 | 16 Feb 2022 | Não | REPUBLICANOS (at the vote) | [Rejeitado o destaque. Sim: 115; não: 244; abstenção: 1; total: 360.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas | abortion, tier 2 |
 | 16 Feb 2022 | Não | REPUBLICANOS (at the vote) | [Rejeitado o destaque. Sim: 116; não: 258; abstenção: 1; total: 375.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas | abortion, tier 2 |
 
-36 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+40 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 
@@ -64,7 +64,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 46 of 52 sitting(s), 2026-04-07 to 2026-10-15.
+- **Plenary**: present at 48 of 54 sitting(s), 2026-04-07 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 2 sitting(s) (not a member), 2026-09-01 to 2026-09-01.
 - **Comissão de Educação**: attended 1 sitting(s) (not a member), 2026-04-15 to 2026-04-15.
 - **Comissão de Finanças e Tributação**: attended 1 sitting(s) (not a member), 2026-04-13 to 2026-04-13.

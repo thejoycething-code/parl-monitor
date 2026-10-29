@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: REPUBLICANOS (first 9 October 2019, last 30 November 2022).
+- Recorded at votes in the store: PRB (first 25 October 2016, last 12 December 2018); REPUBLICANOS (first 9 October 2019, last 30 November 2022).
 
-## Votes on our ground (11)
+## Votes on our ground (12)
 
-Recorded positions (11): “Não” 6, “Sim” 5.
-By area (every vote): abortion: “Sim” 2; marriage and family: “Não” 6, “Sim” 5.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 9 vote(s): followed 9.
+Recorded positions (12): “Não” 6, “Sim” 6.
+By area (every vote): abortion: “Sim” 2; parental rights and education: “Sim” 1; marriage and family: “Não” 6, “Sim” 5.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 10 vote(s): followed 10.
 
 Every vote:
 
@@ -40,6 +40,7 @@ Every vote:
 | 3 Dec 2020 | Não | REPUBLICANOS (at the vote) | [Rejeitado o Requerimento. Sim: 2; não: 255; abstenção: 1; total: 258.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMEN…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
 | 3 Dec 2020 | Não | REPUBLICANOS (at the vote) | [Rejeitado o Requerimento. Sim: 4; não: 308; total: 312.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENTA: Institui o…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
 | 3 Dec 2020 | Não | REPUBLICANOS (at the vote) | [Rejeitado o Requerimento. Sim: 6; não: 280; total: 286.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENTA: Institui o…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
+| 15 Feb 2017 | Sim | PRB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 274; não: 15; abstenção: 1; total: 290.; on: PL 5850/2016: Altera a Lei nº 8.0…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2092189) · bill's areas · party line: Sim | parental rights and education, tier 2 |
 
 ## Notes
 

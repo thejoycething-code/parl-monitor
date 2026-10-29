@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 9 October 2019, last 21 December 2022).
+- Recorded at votes in the store: PR (first 12 February 2019, last 21 May 2019); PL (first 22 May 2019, last 21 December 2022).
 
-## Votes on our ground (27)
+## Votes on our ground (30)
 
-Recorded positions (27): “Sim” 14, “Não” 13.
-By area (every vote): abortion: “Sim” 2; sex-based rights: “Sim” 1; parental rights and education: “Não” 3, “Sim” 2; religious freedom: “Sim” 2; marriage and family: “Não” 10, “Sim” 10.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 26 vote(s): followed 23, differed 2, free vote 1.
+Recorded positions (30): “Sim” 16, “Não” 14.
+By area (every vote): abortion: “Sim” 2; sex-based rights: “Sim” 1; parental rights and education: “Não” 3, “Sim” 2; religious freedom: “Sim” 4, “Não” 1; marriage and family: “Não” 10, “Sim” 10.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 28 vote(s): followed 25, differed 2, free vote 1.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 3 Dec 2020 | Não | PL (at the vote) | [Rejeitado o Requerimento. Sim: 2; não: 255; abstenção: 1; total: 258.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMEN…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
 | 3 Dec 2020 | Sim | PL (at the vote) | [Rejeitado o Requerimento. Sim: 4; não: 308; total: 312.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENTA: Institui o…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
 
-7 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+10 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

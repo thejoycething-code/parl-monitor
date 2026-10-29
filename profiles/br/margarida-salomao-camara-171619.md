@@ -4,6 +4,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** PT; latest seen in the member list
 - **Constituency or region:** MG
+- **Status:** not on the source's current list
 - **Source id:** `camara-171619`
 
 ## Length of service
@@ -16,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 9 October 2019, last 22 December 2020).
+- Recorded at votes in the store: PT (first 25 October 2016, last 22 December 2020).
 
-## Votes on our ground (7)
+## Votes on our ground (11)
 
-Recorded positions (7): “Sim” 4, “Não” 3.
-By area (every vote): sex-based rights: “Sim” 1; religious freedom: “Sim” 1; marriage and family: “Não” 3, “Sim” 3.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 7 vote(s): followed 6, differed 1.
+Recorded positions (11): “Sim” 5, “Não” 3, “Obstrução” 3.
+By area (every vote): sex-based rights: “Sim” 1; parental rights and education: “Sim” 1; religious freedom: “Obstrução” 3, “Sim” 1; marriage and family: “Não” 3, “Sim” 3.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 11 vote(s): followed 10, differed 1.
 
 Every vote:
 
@@ -35,6 +36,10 @@ Every vote:
 | 3 Dec 2020 | Não | PT (at the vote) | [Mantido o texto. Sim: 291; não: 111; total: 402.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENTA: Institui o Progra…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
 | 3 Dec 2020 | Sim | PT (at the vote) | [Rejeitada a Emenda de Comissão nº 408. Sim: 87; não: 220; abstenção: 1; total: 308.; on: MPV 996/2020: Institui o Programa Casa Verde e Ama…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Sim | marriage and family, tier 2 |
 | 3 Dec 2020 | Não | PT (at the vote) | [Mantido o texto. Sim: 224; não: 93; total: 317.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENTA: Institui o Program…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Sim | marriage and family, tier 2 |
+| 8 May 2019 | Obstrução | PT (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei Complementar nº 55, de 2019, adotado pelo Relator da Comissão de Finanças e Tributação. Sim: 382;…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · bill's areas · party line: Obstrução | religious freedom, tier 2 |
+| 8 May 2019 | Obstrução | PT (at the vote) | [Rejeitado o Requerimento. Sim: 1, não: 274; abstenção: 1; total: 276; on: PLP 55/2019: Altera a Lei Complementar 160 de 07 de agosto de 201…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · bill's areas · party line: Obstrução | religious freedom, tier 2 |
+| 8 May 2019 | Obstrução | PT (at the vote) | [Rejeitado o Requerimento. Sim: 5; não: 260; abstenção: 3; total: 268.; on: PLP 55/2019: Altera a Lei Complementar 160 de 07 de agosto de 20…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · bill's areas · party line: Obstrução | religious freedom, tier 2 |
+| 15 Feb 2017 | Sim | PT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 274; não: 15; abstenção: 1; total: 290.; on: PL 5850/2016: Altera a Lei nº 8.0…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2092189) · bill's areas · party line: Sim | parental rights and education, tier 2 |
 
 ## Notes
 

@@ -167,6 +167,10 @@ FEEDS = [
     # All four re-stamp on every sweep, so each is a real heartbeat.
     ("de_petitions", "last_seen", 7, 4, "Bundestag e-petitions open for co-signature (Germany weekly)"),
     ("de_petition_snapshots", "captured_at", 7, 4, "German petition signature snapshots"),
+    # The Petitionsausschuss's Sammelübersichten from DIP (29 October 2026,
+    # tools/de_petition_decisions.py): the whole list is re-read and every
+    # row re-stamped each run, recess or not; a week's grace for a DIP outage.
+    ("de_petition_lists", "last_seen", 7, 7, "Bundestag petitions decided, the Sammelübersichten (Germany weekly)"),
     ("de_judgments", "last_seen", 7, 4, "Bundesverfassungsgericht cases listed for decision"),
     ("de_amendments", "last_seen", 7, 4, "Änderungsanträge to bills (Germany weekly)"),
     ("de_committee_reports", "last_seen", 7, 4, "Bundestag committee reports and laid papers (Germany weekly)"),
@@ -300,6 +304,10 @@ FEEDS = [
     # grace, as Canada's ministers.
     ("au_gov_posts", "last_seen", 7, 7, "Ministry and shadow ministry, Parliamentary Handbook (Australia weekly)"),
     ("au_ministries", "last_seen", 7, 7, "the Handbook's lists of Ministries and shadow ministries (Australia weekly)"),
+    # Ministers of the EU and the European editions (29 October 2026,
+    # tools/pull_intl_ministers.py, one shared table): every list is re-read
+    # whole each weekly; a week's grace, as Canada's and Australia's.
+    ("gov_posts_intl", "last_seen", 7, 7, "Ministers of the EU and European editions, the governments' own lists (weeklies)"),
     # Committees (tools/au_committees.py, 29 October 2026): the Handbook's
     # committees every run; members up to the step's budget, longest-read
     # first, so a week's grace more; the Hansard's days re-stamped every run,
@@ -553,6 +561,10 @@ FEEDS = [
     # ground: a month plus a fortnight's grace.
     ("it_senate_amendments", "last_seen", 31, 14, "Senate amendment and order-of-the-day texts, from the Senate's AkomaNtosoBulkData repository (Italy weekly)"),
     ("it_senate_amend_acts", "last_seen", 31, 14, "Senate acts whose amendment folders are read (Italy weekly)"),
+    # Results by collegio (29 October 2026, tools/pull_it_seat_results.py):
+    # each chamber read is re-stamped every run the step completes, so this
+    # watches the step; the results themselves are quiet between elections (EXEMPT).
+    ("it_seat_events", "last_seen", 7, 7, "Results by collegio: the Ministero dell'Interno's 2022 files read (Italy weekly)"),
     # Switzerland (9 October 2026). MEASURED which re-stamp: members and the
     # legislature's sessions are re-read whole every run; businesses only when
     # the service has modified them, which it did to 4,018 between 1 September
@@ -569,6 +581,10 @@ FEEDS = [
     # MEASURED which re-stamp: Bern's two daily exports, Vaud's pending lists,
     # Ticino's order of the day and Geneva's searches are re-read whole every
     # run, recess included, so both tables move every week.
+    # Results by canton (29 October 2026, tools/pull_ch_seat_results.py): each
+    # file read is re-stamped every run the step completes, so this watches
+    # the step; the results themselves are a past election's (EXEMPT).
+    ("ch_seat_events", "last_seen", 7, 7, "Results by canton: the BFS's election files read (Switzerland weekly)"),
     ("ch_canton_acts", "last_seen", 7, 4, "Cantonal parliaments' business: Zürich, Bern, Geneva, Vaud, Ticino (Switzerland weekly)"),
     ("ch_canton_divisions", "last_seen", 7, 4, "Grosser Rat Bern votes with tallies (Switzerland weekly)"),
     # Belgium (9 October 2026). MEASURED which re-stamp: both member lists and
@@ -705,6 +721,14 @@ FEEDS = [
     # year read is re-stamped every run the step completes, so this watches
     # the step; the results themselves are quiet between elections (EXEMPT).
     ("br_seat_events", "last_seen", 7, 7, "Results by state: the TSE's files read (Brazil weekly)"),
+    # Results by circonscription (29 October 2026, tools/pull_fr_seat_results.py):
+    # each year read is re-stamped every run the step completes, so this
+    # watches the step; the results themselves are final (EXEMPT).
+    ("fr_seat_events", "last_seen", 7, 7, "Results by circonscription: the Ministry's files read (France weekly)"),
+    # Results by Wahlkreis (29 October 2026, tools/pull_de_seat_results.py):
+    # each election read is re-stamped every run the step completes, so this
+    # watches the step; the results themselves are read once (EXEMPT).
+    ("de_seat_events", "last_seen", 7, 7, "Results by Wahlkreis: the Bundeswahlleiterin's files read (Germany weekly)"),
     # Chile (9 October 2026). MEASURED which re-stamp: the deputy and senator
     # lists are re-read whole every run, and so are the bills introduced this
     # year and last, so members and bills move every week, district week
@@ -1012,7 +1036,7 @@ PIPELINE_FEEDS = {
     # legitimately never move -- the Bundestag takes recorded votes in
     # bursts, so listing them here would cry clobber every quiet month.
     "Germany weekly": ["de_vorgaenge", "de_agenda", "de_petitions",
-                       "de_petition_snapshots", "de_judgments",
+                       "de_petition_snapshots", "de_petition_lists", "de_judgments",
                        "de_amendments", "de_committee_reports"],
     "UPR monthly": ["upr_recommendations"],
     # "EU day sweep" is deliberately absent. PIPELINE_FEEDS drives the clobber
@@ -1275,6 +1299,32 @@ AWAITING_FIRST_RUN.update({
 # is exactly how EU weekly stayed off the failure alert from the day it
 # was written, and how Member profiles was missing from this file.
 EXEMPT = {
+    # 29 October 2026: the Ministère de l'Intérieur's final results by
+    # circonscription, read once per election; fr_seat_events, re-stamped
+    # weekly, is watched.
+    "fr_seat_results": "the Ministry's results by circonscription and candidate, 2017-2024, read once per election "
+                       "(tools/pull_fr_seat_results.py); final, quiet between elections",
+    "fr_seat_totals": "the Ministry's registered, voters and votes cast by circonscription, read with "
+                      "fr_seat_results; quiet between elections",
+    # 29 October 2026: the BFS's Nationalrat and Ständerat results by canton,
+    # read once per election; ch_seat_events, re-stamped weekly, is watched.
+    "ch_seat_parties": "the BFS's Nationalrat seats and party strength by canton, 1991-2023, read once per election "
+                       "(tools/pull_ch_seat_results.py); quiet between elections",
+    "ch_seat_results": "the BFS's 2023 Nationalrat members elected and Ständerat candidates by canton, read with "
+                       "ch_seat_parties; quiet between elections",
+    # 29 October 2026: the Ministero dell'Interno's 2022 results by collegio,
+    # read once; it_seat_events, re-stamped weekly, is watched.
+    "it_seat_results": "the Ministero dell'Interno's 2022 results by collegio uninominale and candidate, read once "
+                       "per election (tools/pull_it_seat_results.py); quiet between elections",
+    "it_seat_lists": "the 2022 list votes and seats by collegio, read with it_seat_results; quiet between elections",
+    # 29 October 2026: the Bundeswahlleiterin's results by Wahlkreis, every
+    # election since 1949, each read once; de_seat_events, re-stamped weekly, is watched.
+    "de_seat_areas": "the Bundeswahlleiterin's results by Wahlkreis, read once per election "
+                     "(tools/pull_de_seat_results.py); quiet between elections",
+    "de_seat_results": "the Bundeswahlleiterin's first and second votes by Wahlkreis and party, read with "
+                       "de_seat_areas; quiet between elections",
+    "de_seat_list": "2025's list members by the Wahlkreis they stood in, read with de_seat_areas; "
+                    "quiet between elections",
     # 29 October 2026: the TSE's results by state, re-read only until an
     # election's results settle; br_seat_events, re-stamped weekly, is watched.
     "br_seat_results": "the TSE's results by state and candidate, read once per election "

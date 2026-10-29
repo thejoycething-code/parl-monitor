@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 9 October 2019, last 21 December 2022).
+- Recorded at votes in the store: PSDB (first 25 October 2016, last 21 December 2022).
 
-## Votes on our ground (37)
+## Votes on our ground (43)
 
-Recorded positions (37): “Não” 21, “Sim” 16.
-By area (every vote): abortion: “Não” 5, “Sim” 3; sex-based rights: “Não” 1; religious freedom: “Sim” 5, “Não” 4; marriage and family: “Sim” 10, “Não” 7; gambling and betting: “Não” 5.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 34 vote(s): followed 29, differed 5.
+Recorded positions (43): “Não” 24, “Sim” 19.
+By area (every vote): abortion: “Não” 5, “Sim” 3; sex-based rights: “Não” 1; parental rights and education: “Sim” 1; religious freedom: “Não” 7, “Sim” 7; marriage and family: “Sim” 10, “Não” 7; gambling and betting: “Não” 5.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 39 vote(s): followed 34, differed 5.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 4 May 2021 | Sim | PSDB (at the vote) | [Mantido o texto. Sim: 390; não: 52; total: 442.; on: PL 2462/1991: Define os crimes contra o Estado Democrático de Direito e a Humanidade N…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=18156) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 4 May 2021 | Sim | PSDB (at the vote) | [Mantido o texto. Sim: 343; não: 75; abstenção: 1; total: 419.; on: PL 2462/1991: Define os crimes contra o Estado Democrático de Direito e…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=18156) · bill's areas · party line: Sim | religious freedom, tier 2 |
 
-17 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+23 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

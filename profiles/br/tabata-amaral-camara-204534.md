@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 9 October 2019, last 22 September 2021); PSB (first 28 September 2021, last 14 October 2026).
+- Recorded at votes in the store: PDT (first 12 February 2019, last 22 September 2021); PSB (first 28 September 2021, last 14 October 2026).
 
-## Votes on our ground (124)
+## Votes on our ground (126)
 
-Recorded positions (124): “Sim” 63, “Não” 60, “Obstrução” 1.
-By area (every vote): abortion: “Sim” 20, “Não” 10; sex-based rights: “Sim” 3; parental rights and education: “Não” 9, “Sim” 8, “Obstrução” 1; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Não” 19, “Sim” 13; marriage and family: “Não” 12, “Sim” 11; surrogacy and embryology: “Sim” 1; gambling and betting: “Não” 9, “Sim” 6; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 80 vote(s): followed 51, differed 23, free vote 6.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 0, against us 7 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (126): “Sim” 65, “Não” 60, “Obstrução” 1.
+By area (every vote): abortion: “Sim” 20, “Não” 10; sex-based rights: “Sim” 3; parental rights and education: “Não” 9, “Sim” 8, “Obstrução” 1; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Não” 19, “Sim” 15; marriage and family: “Não” 12, “Sim” 11; surrogacy and embryology: “Sim” 1; gambling and betting: “Não” 9, “Sim” 6; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 81 vote(s): followed 52, differed 23, free vote 6.
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 0, against us 14 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,20 +55,31 @@ The latest 20:
 | 5 Nov 2025 | Não | PSB (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | PSB (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 
-104 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+106 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (26)
+## Committees and groups (41)
 
 - **Committees:** Comissão de Constituição e Justiça e de Cidadania (Suplente, since 9 February 2026); Comissão de Educação (Titular, since 10 March 2026); Comissão de Meio Ambiente e Desenvolvimento Sustentável (Titular, since 3 March 2026); Comissão Especial sobre o Plano Nacional de Educação 2024-2034 (PL 2614/24) (Presidente, since 29 April 2025); Comissão Especial sobre o Plano Nacional de Educação 2024-2034 (PL 2614/24) (Titular, since 25 April 2025); Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais (Titular, since 7 February 2024); Comissão Externa para Monitorar Obras do Túnel Santos-Guarujá (Titular, since 7 May 2025).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro).
 - **Other bodies:** Coordenadoria-Geral do Observatório Nacional da Mulher na Política (2º Coordenador Adjunto, since 21 May 2025); SECRETARIA DA MULHER (Titular, since 4 May 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (2)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Depósito bancário em conta corrente no país | Banco do Brasil |  | R$ 63.914,49 |  |
+| Outras aplicações e investimentos | Aplicações no Banco do Brasil |  | R$ 492.785,80 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Educação**: attended 16 of 48 sitting(s), 2026-03-18 to 2026-09-01.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Educação**: attended 17 of 50 sitting(s), 2026-03-18 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 36 of 43 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-09-01.
 - **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 13 of 22 sitting(s), 2026-03-04 to 2026-08-12.
 - **Grupo de Trabalho sobre Crimes Praticados em Razão de Misoginia**: attended 7 sitting(s) (not a member), 2026-05-05 to 2026-06-16.

@@ -57,6 +57,13 @@ bash tools/chamber_step.sh hr "$SECONDS"
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/country_agenda.py hr || echo "  [gap] the week-ahead agenda step failed"
 fi
+# Ministers and departments (tools/pull_intl_ministers.py, src/intl_ministers.py,
+# 29 October 2026): who holds each government post, for /hr/ministers.html.
+# robots.txt asked for every request, 2.5 s apart; a refused or unreadable
+# list is a [gap] that keeps the stored rows and marks nobody gone (exit 3).
+# At most five minutes of what the hour leaves; never fatal.
+python3 tools/pull_intl_ministers.py hr --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+  || echo "  [gap] hr-ministers recorded gaps or failed; the Ministers page shows the last read"
 # Court rulings (tools/country_courts.py, src/court_sources/hr.py; parity
 # package 6, 21 October 2026): the constitutional or supreme court's new
 # decisions into hr_rulings, before the edition, which shows those on our

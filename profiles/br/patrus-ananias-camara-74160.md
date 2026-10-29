@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PT (first 25 October 2016, last 14 October 2026).
 
-## Votes on our ground (104)
+## Votes on our ground (108)
 
-Recorded positions (104): “Sim” 63, “Não” 41.
-By area (every vote): abortion: “Sim” 20, “Não” 10; sex-based rights: “Sim” 4, “Não” 1; parental rights and education: “Sim” 6, “Não” 4; free speech and civil liberties: “Não” 4, “Sim” 3; religious freedom: “Sim” 18, “Não” 12; marriage and family: “Sim” 5, “Não” 4; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 8, “Não” 6; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 99 vote(s): followed 95, differed 1, free vote 3.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 0, against us 5 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (108): “Sim” 63, “Não” 42, “Obstrução” 3.
+By area (every vote): abortion: “Sim” 20, “Não” 10; sex-based rights: “Sim” 4, “Não” 1; parental rights and education: “Sim” 6, “Não” 4; free speech and civil liberties: “Não” 4, “Sim” 3; religious freedom: “Sim” 18, “Não” 13, “Obstrução” 3; marriage and family: “Sim” 5, “Não” 4; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 8, “Não” 6; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 103 vote(s): followed 98, differed 1, free vote 4.
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 2, against us 7 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,19 +56,40 @@ The latest 20:
 | 8 Oct 2025 | Não | PT (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas · party line (Fdr PT-PCdoB-PV): Não | gambling and betting, tier 2 |
 | 20 Aug 2025 | Não | PT (at the vote) | [Aprovado o Parecer, ressalvado(s) o(s) Destaque(s) com o seguinte resultado: 28 votos "Sim", 17 votos "Não". Quórum de votação: 45 votos, a…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2428122) · bill's areas · party line (Fdr PT-PCdoB-PV): Não | free speech and civil liberties, tier 2 |
 
-84 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+88 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (38)
+## Committees and groups (59)
 
 - **Committees:** Comissão de Constituição e Justiça e de Cidadania (Titular, since 9 February 2026); Comissão de Educação (Suplente, since 10 March 2026); Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25) (Titular, since 3 September 2025); Comissão Especial sobre o Plano Nacional de Educação 2024-2034 (PL 2614/24) (Suplente, since 25 April 2025); Comissão Externa sobre fiscalização dos rompimentos de barragens e repactuação (Titular, since 14 February 2023).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Apoio aos Consórcios Públicos (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar para o Fomento da Qualificação, Inclusão e Subsistência das Mulheres na Construção Civil (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (12)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | 3,28% APARTAMENTO EM BELO HORIZONTE MG |  | R$ 13.419,57 |  |
+| Apartamento | APARTAMENTO EM BELO HORIZONTE MG |  | R$ 320.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | BANCO MERCANTIL |  | R$ 150.891,37 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | BB |  | R$ 151.327,22 |  |
+| Caderneta de poupança | BANCO SANTANDER |  | R$ 13.003,40 |  |
+| Caderneta de poupança | BB |  | R$ 0,05 |  |
+| Casa | 3,28% CASA RESIDENCIAL EM BOCAIUVA |  | R$ 8.207,69 |  |
+| Depósito bancário em conta corrente no país | BB |  | R$ 4.439,47 |  |
+| Outros bens e direitos | CRÉDITO JUNTO A MARCOS NEVES VICTER ANANIAS |  | R$ 40.000,00 |  |
+| Outros bens imóveis | GARAGEM EM BELO HORIZONTE MG |  | R$ 5.477,50 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | PALIO WK ADVENTURE FLEX 2011/2012 |  | R$ 52.182,90 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | RENAULT DUSTER 2017 |  | R$ 49.210,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Educação**: attended 2 of 48 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-09-01.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Educação**: attended 2 of 50 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 36 of 43 sitting(s), 2026-02-10 to 2026-09-01.
 - **Comissão Externa sobre fiscalização dos rompimentos de barragens e repactuação**: attended 1 of 3 sitting(s), 2026-04-09 to 2026-06-09.
 - **Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25)**: attended 0 of 1 sitting(s), 2026-03-04 to 2026-03-04.

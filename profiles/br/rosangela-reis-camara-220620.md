@@ -57,19 +57,34 @@ The latest 20:
 
 20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (21)
+## Committees and groups (32)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Suplente, since 3 February 2026); Comissão de Saúde (1º Vice-Presidente, since 11 March 2026); Comissão de Saúde (Titular, since 3 February 2026); Comissão Especial da Imunidade Tributária (PEC005/23) (Titular, since 7 February 2024); Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais (Suplente, since 15 March 2024); Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração (Titular, since 7 February 2024); Comissão Especial sobre Violência Obstétrica e Morte Materna (Titular, since 7 February 2024); Comissão Externa sobre fiscalização dos rompimentos de barragens e repactuação (Titular, since 4 April 2023); Comissão Externa sobre Obras Públicas Paralisadas e Inacabadas no País (Titular, since 23 August 2023).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023); SECRETARIA DA MULHER (Titular, since 4 May 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (6)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | APARTAMENTO LOCALIZADO EM BELO HORIZONTE |  | R$ 260.000,00 |  |
+| Caderneta de poupança | SALDO EM CADERNETA DE POUPANÇA |  | R$ 68.228,27 |  |
+| Casa | CASA ALVENARIA - LOCALIZADA EM IPATINGA |  | R$ 350.000,00 |  |
+| Fundo de investimento imobiliário | APLICAÇÃO EM LCI |  | R$ 330.000,00 |  |
+| Fundos: ações, mútuos de privatização, invest. empresas emergentes, invest.participação e invest. índice mercado | APLICAÇÃO EM FUNDO DE INVESTIMENTOS |  | R$ 140.010,20 |  |
+| Quotas ou quinhões de capital | QUOTAS DE CAPITAL CLÍNICA M O BARREIRAS LTDA |  | R$ 56.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 67 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 68 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 8 of 54 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-09-02.
-- **Comissão de Saúde**: attended 17 of 41 sitting(s), 2026-02-04 to 2026-08-12.
+- **Comissão de Saúde**: attended 18 of 43 sitting(s), 2026-02-04 to 2026-10-28.
 - **Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração**: attended 1 of 5 sitting(s), 2026-02-24 to 2026-05-26.
 - **Comissão Externa sobre fiscalização dos rompimentos de barragens e repactuação**: attended 1 of 3 sitting(s), 2026-04-09 to 2026-06-09.
 - **Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais**: attended 2 of 2 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-07-14.

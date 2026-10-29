@@ -20,14 +20,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 9 October 2019, last 2 September 2021); S.PART. (first 9 September 2021, last 21 September 2021); PSL (first 22 September 2021, last 22 February 2022); UNIÃO (first 23 February 2022, last 15 April 2026); PDT (first 22 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PSDB (first 12 February 2019, last 2 September 2021); S.PART. (first 9 September 2021, last 21 September 2021); PSL (first 22 September 2021, last 22 February 2022); UNIÃO (first 23 February 2022, last 15 April 2026); PDT (first 22 April 2026, last 14 October 2026).
 
-## Votes on our ground (55)
+## Votes on our ground (57)
 
-Recorded positions (55): “Sim” 28, “Não” 27.
-By area (every vote): abortion: “Não” 5, “Sim” 3; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Sim” 2, “Não” 1; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 13, “Não” 4; marriage and family: “Não” 13, “Sim” 5; gambling and betting: “Não” 2, “Sim” 2; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 39 vote(s): followed 37, differed 2.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0.
+Recorded positions (57): “Sim” 30, “Não” 27.
+By area (every vote): abortion: “Não” 5, “Sim” 3; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Sim” 2, “Não” 1; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 15, “Não” 4; marriage and family: “Não” 13, “Sim” 5; gambling and betting: “Não” 2, “Sim” 2; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 40 vote(s): followed 38, differed 2.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,17 +54,52 @@ The latest 20:
 | 16 Feb 2022 | Não | PSL (at the vote) | [Rejeitado o destaque. Sim: 115; não: 244; abstenção: 1; total: 360.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 | 16 Feb 2022 | Não | PSL (at the vote) | [Rejeitado o destaque. Sim: 116; não: 258; abstenção: 1; total: 375.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 
-35 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+37 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (22)
+## Committees and groups (37)
 
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Apoio aos Consórcios Públicos (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (26)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Ações (inclusive as provenientes de linha telefônica) | ACOES IBRX INDEX I |  | R$ 26.000,00 |  |
+| Ações (inclusive as provenientes de linha telefônica) | MM JUROS E MOEDAS |  | R$ 50.299,11 |  |
+| Aeronave | AERONAVE PIPER CHEROCKEE SIX |  | R$ 300.000,00 |  |
+| Apartamento | BATISTA CAMPOS |  | R$ 1.140.000,00 |  |
+| Apartamento | PARQUE VERDE |  | R$ 122.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | XP INVESTIMENTOS CCTVM S/A |  | R$ 15.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | XP INVESTIMENTOS CCTVM S/A RENDA FIXA |  | R$ 357.421,97 |  |
+| Caderneta de poupança | BANCO DO BRASIL |  | R$ 2,40 |  |
+| Consórcio não contemplado | BB CONSORCIO DE AUTOMOVEIS |  | R$ 26.059,10 |  |
+| Depósito bancário em conta corrente no país | BANCO DO BRASIL |  | R$ 6.529,29 |  |
+| Depósito bancário em conta corrente no país | CAIXA |  | R$ 141,87 |  |
+| Depósito bancário em conta corrente no país | ITAU |  | R$ 31,64 |  |
+| Outras aplicações e investimentos | CAPITALIZAÇÃO BANCO DO BRASIL |  | R$ 9.900,90 |  |
+| Outras aplicações e investimentos | CDB DI BANCO DO BRASIL |  | R$ 131.000,00 |  |
+| Outras aplicações e investimentos | XP INVESTIMENTOS |  | R$ 40.342,55 |  |
+| Outras aplicações e investimentos | XP INVESTIMENTOS CCTVM S/A |  | R$ 48.265,67 |  |
+| Outros bens imóveis | BENEVIDES |  | R$ 1.000.000,00 |  |
+| Outros bens imóveis | SALA COMERCIAL CREMAÇÃO |  | R$ 167.000,00 |  |
+| Outros créditos e poupança vinculados | ITAU |  | R$ 21.523,77 |  |
+| Outros fundos | FUNDOS/CLUBES DE INVESTIMENTO. |  | R$ 1.029,15 |  |
+| Quotas ou quinhões de capital | COTAS EMPRESA MULTIPLO CAPITAL |  | R$ 200.000,00 |  |
+| Sala ou conjunto | SALA COMERCIAL CREMAÇÃO |  | R$ 167.763,04 |  |
+| Terreno | 1 COTA TERRENO ANANINDEUA |  | R$ 30.000,00 |  |
+| Terreno | TERRENO ANANINDEUA |  | R$ 30.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEÍCULO TOYOTA HILUX SW4 2016/2017 |  | R$ 225.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEICULO TOYOTA SW4 2021/2021 |  | R$ 300.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 71 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 73 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

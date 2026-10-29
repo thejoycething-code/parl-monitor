@@ -55,19 +55,34 @@ The latest 20:
 
 8 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (10)
+## Committees and groups (12)
 
 - **Committees:** Comissão de Ciência, Tecnologia e Inovação (Suplente, since 3 February 2026); Comissão de Desenvolvimento Econômico (Suplente, since 3 February 2026); Comissão de Desenvolvimento Urbano (Titular, since 4 February 2026); Comissão do Esporte (Presidente, since 4 February 2026); Comissão do Esporte (Titular, since 3 February 2026); Comissão Especial sobre Inteligência Artificial (PL 2338/23) (Titular, since 29 April 2025).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (6)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | 01 Apartamento |  | R$ 520.000,00 |  |
+| Casa | 55% De Uma Casa |  | R$ 468.000,00 |  |
+| Crédito decorrente de empréstimo | Empréstimo |  | R$ 430.000,00 |  |
+| Outras aplicações e investimentos | Aplicações |  | R$ 33.234,00 |  |
+| Quotas ou quinhões de capital | Quotas De Capital |  | R$ 29.700,00 |  |
+| Terreno | 50% De Um Terreno |  | R$ 956.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Desenvolvimento Econômico**: attended 4 of 29 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-14.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Desenvolvimento Econômico**: attended 4 of 31 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
 - **Comissão do Esporte**: attended 27 of 28 sitting(s), 2026-02-04 to 2026-10-14.
-- **Comissão de Desenvolvimento Urbano**: attended 14 of 25 sitting(s), 2026-02-04 to 2026-10-14.
+- **Comissão de Desenvolvimento Urbano**: attended 14 of 26 sitting(s), 2026-02-04 to 2026-10-28.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 2 of 15 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-08-12.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

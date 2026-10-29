@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PODE (first 9 October 2019, last 11 September 2024); PSD (first 11 September 2024, last 28 April 2026); UNIÃO (first 29 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PODE (first 13 February 2019, last 11 September 2024); PSD (first 11 September 2024, last 28 April 2026); UNIÃO (first 29 April 2026, last 14 October 2026).
 
-## Votes on our ground (85)
+## Votes on our ground (88)
 
-Recorded positions (85): “Sim” 55, “Não” 30.
-By area (every vote): abortion: “Sim” 11, “Não” 4; sex-based rights: “Sim” 3; parental rights and education: “Sim” 9, “Não” 2; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 12, “Não” 4; marriage and family: “Não” 10, “Sim” 9; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 9, “Não” 7; drug decriminalisation: “Sim” 1.
+Recorded positions (88): “Sim” 57, “Não” 31.
+By area (every vote): abortion: “Sim” 11, “Não” 4; sex-based rights: “Sim” 3; parental rights and education: “Sim” 9, “Não” 2; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 14, “Não” 5; marriage and family: “Não” 10, “Sim” 9; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 9, “Não” 7; drug decriminalisation: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 18 vote(s): followed 17, differed 1.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,20 +55,33 @@ The latest 20:
 | 28 May 2025 | Sim | PSD (at the vote) | [Suprimido o texto. Sim: 152; Não: 220; Abstenção: 1; Total: 373.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Sim | PSD (at the vote) | [Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-65 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+68 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (14)
+## Committees and groups (17)
 
 - **Committees:** Comissão de Saúde (Titular, since 17 April 2026); Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20) (2º Vice-Presidente, since 3 March 2026); Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20) (Titular, since 29 October 2025); Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14) (Titular, since 29 April 2026); Comissão Especial sobre Direito Digital (Titular, since 7 February 2024); Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19) (Suplente, since 29 April 2026); Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde (Titular, since 7 February 2024); Comissão Externa sobre fiscalização dos rompimentos de barragens e repactuação (Titular, since 18 February 2023); Comissão Externa sobre os impactos das chuvas intensas ocorridas na Zona da Mata - MG (Titular, since 4 March 2026); Comissão Mista de Orçamento (Titular, since 18 June 2026).
-- **Cross-party groups:** Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro).
+- **Cross-party groups:** Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (4)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | APTO |  | R$ 240.920,00 |  |
+| Crédito decorrente de empréstimo | EMPRESTIMO |  | R$ 2.800.000,00 |  |
+| Dinheiro em espécie - moeda nacional | EM CONTA |  | R$ 92.482,01 |  |
+| Outros bens e direitos | PREVIDENCIA PRIVADA |  | R$ 21.190,96 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Saúde**: attended 0 of 22 sitting(s), 2026-04-28 to 2026-08-12.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Saúde**: attended 0 of 24 sitting(s), 2026-04-28 to 2026-10-28.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 5 of 15 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-05-27.
 - **Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20)**: attended 9 of 13 sitting(s), 2026-02-24 to 2026-08-11.
 - **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 1 of 13 sitting(s), 2026-04-29 to 2026-09-02.

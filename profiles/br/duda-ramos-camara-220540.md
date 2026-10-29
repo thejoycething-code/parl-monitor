@@ -56,23 +56,74 @@ The latest 20:
 
 15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (30)
+## Committees and groups (42)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Suplente, since 6 May 2026); Comissão de Ciência, Tecnologia e Inovação (Suplente, since 27 April 2026); Comissão de Defesa dos Direitos da Pessoa Idosa (Titular, since 5 May 2026); Comissão de Desenvolvimento Urbano (Suplente, since 14 May 2026); Comissão de Educação (Titular, since 28 April 2026); Comissão de Indústria, Comércio e Serviços (Suplente, since 14 April 2026); Comissão de Meio Ambiente e Desenvolvimento Sustentável (Titular, since 9 June 2026); Comissão de Saúde (Suplente, since 22 April 2026); Comissão de Trabalho (Suplente, since 4 May 2026); Comissão Externa sobre a situação dos municípios que perderam recursos do FPM (Titular, since 10 August 2023).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (54)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | 50% apartamento Av. Marcos Penteado de Ulhoa Rodrigues, 3566 Santana do Parnaíba, BA |  | R$ 1.400.000,00 |  |
+| Apartamento | Rua Alameda Albania, n.. 50, Ponta Negra, Manaus, AM |  | R$ 265.000,00 |  |
+| Apartamento | Rua Alameda Zaire, n.. 50, apto 201, torre Avalon, Ponta Negra, Manaus, AM |  | R$ 875.000,00 |  |
+| Apartamento | Rua Alameda Zaire, n.. 50, Apto 202, torre avalon, Ilha Bela, Ponta Negra, Manaus, AM |  | R$ 850.000,00 |  |
+| Apartamento | Rua Michigan, n.. 470, Apto. 1001, 10. andar, Barueri, SP |  | R$ 2.400.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | Banco Bradesco |  | R$ 27.240,36 |  |
+| Casa | 50% casa Av. Margaritai, n.. 5626, Cidade de Deus, Manaus, AM |  | R$ 100.000,00 |  |
+| Casa | 50% casa Rua Capapari, n.. 08, Jorge Teixeira, |  | R$ 46.000,00 |  |
+| Casa | 50% casa Rua Caparari, n.. 10, Jorge Teixeira |  | R$ 195.000,00 |  |
+| Casa | 50% Rua Graça de Deus, n.. 43, Cidade de Deus, Manaus, AM |  | R$ 12.500,00 |  |
+| Casa | 50% Rua Pirarucu, n.. 12, bairro Jorge Teixeira, Manaus, AM |  | R$ 55.000,00 |  |
+| Casa | Av Turismo, 674, Manaus, AM |  | R$ 2.740.000,00 |  |
+| Casa | Av. Efigenio Sales, n.. 7 |  | R$ 380.000,00 |  |
+| Casa | Residencial River Park, Boa Vista, RR |  | R$ 800.000,00 |  |
+| Casa | Rua Augusto Cesar Luitgards Moura, 1682, Boa Vista RR |  | R$ 1.700.000,00 |  |
+| Casa | Rua Belford Roxo, s/n, bairro Jorge Teixeira, Manaus, AM |  | R$ 500.000,00 |  |
+| Casa | Rua Del Vale n.. 03, AlfredoNascimento |  | R$ 70.000,00 |  |
+| Casa | Rua Deusdete Coelho, n.. 1978, Paraviana, Boa Vista, RR |  | R$ 420.000,00 |  |
+| Casa | Rua Edson Vieira Alves, n.. 10, Manaus, AM |  | R$ 120.000,00 |  |
+| Casa | Rua Graça de Deus, n.. 12, Manaus, AM |  | R$ 15.000,00 |  |
+| Casa | Rua Professor MAcedon, n.. 276, Buritis, Boa Vista, RR |  | R$ 150.000,00 |  |
+| Depósito bancário em conta corrente no país | Saldo aplicação Banco Bradesco |  | R$ 53.421,45 |  |
+| Depósito bancário em conta corrente no país | Saldo Banco do Brasil |  | R$ 97.377,55 |  |
+| Depósito bancário em conta corrente no país | SALDO EM CONTA POUPANCA NO BANCO BRADESCO |  | R$ 20,53 |  |
+| Dinheiro em espécie - moeda nacional | Dinheiro em Especie |  | R$ 480.000,00 |  |
+| Outros bens e direitos | SALDO EM PREMIOS ACUMULADOS VGBL NO BRADESCO VIDAE PREVIDENCIA S.A |  | R$ 10.508.724,56 |  |
+| Prédio comercial | Av. Coronel Savio Belota, n.. 111, Manaus, AM |  | R$ 750.000,00 |  |
+| Prédio comercial | Rua 07, n.. 05, bairro Alvorada, Manaus, AM |  | R$ 800.000,00 |  |
+| Prédio comercial | Rua Ajuricaba, n.. 318, Centro, Boa Vista, RR |  | R$ 1.249.000,00 |  |
+| Prédio comercial | Rua Botafogo, n.. 347, bairro Cidade de Deus, Manaus, AM |  | R$ 625.000,00 |  |
+| Prédio comercial | Rua Espigão, n.. 167, Cidade de Deus, Manaus, AM |  | R$ 280.000,00 |  |
+| Quotas ou quinhões de capital | 0,01% DE PARTICIPACAO NA EMPRESA RAMOS SETEADMINISTRADORA LTDA - DEPENDENTE MARIA CLARA LEAORAMOS |  | R$ 1.000,00 |  |
+| Quotas ou quinhões de capital | 0,01% DE PARTICIPACAO NA EMPRESA RAMOS SETEADMINISTRADORA LTDA - DEPENDENTE MARIA FERNANDALEAO RAMOS |  | R$ 1.000,00 |  |
+| Quotas ou quinhões de capital | 100% DE PARTICIPACAO DA EMPRESA SKY BLUE AVIACAOEIRELI |  | R$ 3.600.000,00 |  |
+| Quotas ou quinhões de capital | 50% DE QUOTAS DA EMPRESA TV CIDADE DE BOA VISTA LTDA |  | R$ 50.000,00 |  |
+| Quotas ou quinhões de capital | 60% CAPITAL DA EMPRESA AMAZONIA LEGALREPRESENTAÇÕES E COMERCIO LTDA EM 20/10/2021 |  | R$ 504.000,00 |  |
+| Quotas ou quinhões de capital | 62% DE QUOTAS DA EMPRESA BES BRASIL ENERGIASUSTENTAVEL LTDA |  | R$ 640.000,00 |  |
+| Quotas ou quinhões de capital | 94% CAPITAL DA EMPRESA LHM COMUNICAÇÃO LTDA EM12/03/2021 |  | R$ 32.000,00 |  |
+| Quotas ou quinhões de capital | 95% da empresa Ramos Empreendimentos Imóbiliaris Ltda. |  | R$ 1.140.000,00 |  |
+| Quotas ou quinhões de capital | 97,5% da Sociedade DR7 Serviçoes de Obras de Alvenaria Ltda. |  | R$ 5.070.000,00 |  |
+
+14 more in the register.
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 59 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Educação**: attended 25 of 43 sitting(s), 2026-04-29 to 2026-09-01.
+- **Plenary**: present at 61 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Educação**: attended 26 of 45 sitting(s), 2026-04-29 to 2026-10-28.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 2 of 34 sitting(s) as a substitute (Suplente), 2026-05-06 to 2026-09-02.
-- **Comissão de Saúde**: attended 5 of 22 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-08-12.
+- **Comissão de Saúde**: attended 5 of 24 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-10-28.
 - **Comissão de Trabalho**: attended 2 of 19 sitting(s) as a substitute (Suplente), 2026-05-06 to 2026-09-01.
-- **Comissão de Indústria, Comércio e Serviços**: attended 5 of 13 sitting(s) as a substitute (Suplente), 2026-04-14 to 2026-10-13.
-- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 10 of 11 sitting(s), 2026-05-06 to 2026-08-12.
-- **Comissão de Desenvolvimento Urbano**: attended 2 of 11 sitting(s) as a substitute (Suplente), 2026-05-20 to 2026-10-14.
+- **Comissão de Indústria, Comércio e Serviços**: attended 6 of 14 sitting(s) as a substitute (Suplente), 2026-04-14 to 2026-10-27.
+- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 11 of 12 sitting(s), 2026-05-06 to 2026-10-28.
+- **Comissão de Desenvolvimento Urbano**: attended 3 of 12 sitting(s) as a substitute (Suplente), 2026-05-20 to 2026-10-28.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 5 of 9 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-08-12.
 - **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 2 of 6 sitting(s), 2026-06-09 to 2026-08-12.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 2 sitting(s) (not a member), 2026-09-01 to 2026-09-01.

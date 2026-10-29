@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSL (first 9 October 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 10 March 2022); PL (first 15 March 2022, last 14 October 2026).
+- Recorded at votes in the store: PSL (first 12 February 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 10 March 2022); PL (first 15 March 2022, last 14 October 2026).
 
-## Votes on our ground (108)
+## Votes on our ground (112)
 
-Recorded positions (108): “Não” 60, “Sim” 47, “Abstenção” 1.
-By area (every vote): abortion: “Não” 15, “Sim” 12; sex-based rights: “Não” 3; parental rights and education: “Não” 11, “Sim” 6; free speech and civil liberties: “Não” 4, “Sim” 1; religious freedom: “Sim” 15, “Não” 9, “Abstenção” 1; marriage and family: “Não” 12, “Sim” 7; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Não” 1; gambling and betting: “Não” 7, “Sim” 6; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 101 vote(s): followed 88, differed 9, free vote 4.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (112): “Não” 62, “Sim” 49, “Abstenção” 1.
+By area (every vote): abortion: “Não” 15, “Sim” 12; sex-based rights: “Não” 3; parental rights and education: “Não” 11, “Sim” 6; free speech and civil liberties: “Não” 4, “Sim” 1; religious freedom: “Sim” 17, “Não” 11, “Abstenção” 1; marriage and family: “Não” 12, “Sim” 7; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Não” 1; gambling and betting: “Não” 7, “Sim” 6; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 104 vote(s): followed 91, differed 9, free vote 4.
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 12, against us 0 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,18 +55,39 @@ The latest 20:
 | 28 May 2025 | Não | PL (at the vote) | [Suprimido o texto. Sim: 152; Não: 220; Abstenção: 1; Total: 373.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Não | PL (at the vote) | [Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-88 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+92 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (23)
+## Committees and groups (39)
 
 - **Committees:** Comissão de Relações Exteriores e de Defesa Nacional (Presidente, since 3 February 2026); Comissão Especial sobre Inteligência Artificial (PL 2338/23) (Titular, since 29 April 2025).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (12)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Ações (inclusive as provenientes de linha telefônica) | CUSTODIADAS ITAÚ UNIBANCO S.A. |  | R$ 198.707,49 |  |
+| Depósito bancário em conta corrente no país | BANCO DO BRASIL |  | R$ 18.424,18 |  |
+| Depósito bancário em conta corrente no país | ITAU UNIBANCO S.A. |  | R$ 949.505,93 |  |
+| Dinheiro em espécie - moeda nacional | DINHEIRO EM PODER DO DECLARANTE |  | R$ 30.000,00 |  |
+| Ouro, ativo financeiro | ADA/BTC/ETH/SOL/BUSD |  | R$ 10.750,00 |  |
+| Outras participações societárias | LHT HIGGS LTDA. ME |  | R$ 400,00 |  |
+| Outras participações societárias | SABIA VENTURES LTDA- VALOR DE CUSTO USD28,000,00- VALOR DE MERCADO USD 1.699.992,78 |  | R$ 58.184,37 |  |
+| Outros fundos | JUROS S/CAPITLA PRÓPRIO A RECEBER |  | R$ 1.640,07 |  |
+| Título de clube e assemelhado | TITULO DE CLUBE HARMONIA DE TêNIS |  | R$ 30.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | HYUNDAI AZERA 2013 |  | R$ 162.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | MERCEDES BENZ GLA 2016 |  | R$ 85.000,00 |  |
+| Vgbl - vida gerador de benefício livre | ITAÚ UINIBANCO |  | R$ 412.821,46 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 69 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 71 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 28 of 28 sitting(s), 2026-02-03 to 2026-08-12.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

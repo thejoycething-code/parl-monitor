@@ -27,7 +27,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (39): “Sim” 25, “Não” 14.
 By area (every vote): abortion: “Sim” 5, “Não” 2; sex-based rights: “Sim” 2; parental rights and education: “Sim” 3, “Não” 2; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 7, “Não” 2; marriage and family: “Sim” 1; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 5, “Sim” 3; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 3 vote(s): followed 2, free vote 1.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,24 +52,43 @@ The latest 20:
 | 28 May 2025 | Não | UNIÃO (at the vote) | [Suprimido o texto. Sim: 152; Não: 220; Abstenção: 1; Total: 373.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Sim | UNIÃO (at the vote) | [Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Sim | UNIÃO (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 3.224, de 2024, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
-| 27 Nov 2024 | Sim | UNIÃO (at the vote) | [Aprovado o Parecer com o seguinte resultado: 35 votos "Sim", 15 votos "Não". Quórum de votação: 50 votos, apresentou voto em separado o Dep…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=543252) · **watched** · bill's areas · party line: Liberado · their vote meant: to approve the committee's opinion on a constitutional amendment rewording the opening paragraph of article 5, which concerns protecting the right to life from conception (read by the free session judge) | abortion, tier 2 |
+| 27 Nov 2024 | Sim | UNIÃO (at the vote) | [Aprovado o Parecer com o seguinte resultado: 35 votos "Sim", 15 votos "Não". Quórum de votação: 50 votos, apresentou voto em separado o Dep…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=543252) · **watched** · bill's areas · party line: Liberado · **with us** (confirmed reading) · their vote meant: to approve the committee's opinion on a constitutional amendment rewording the opening paragraph of article 5, which concerns protecting the right to life from conception (read by the free session judge) | abortion, tier 2 |
 
 19 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (20)
+## Committees and groups (33)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Suplente, since 3 February 2026); Comissão de Constituição e Justiça e de Cidadania (Suplente, since 9 February 2026); Comissão de Saúde (3º Vice-Presidente, since 11 March 2026); Comissão de Saúde (Titular, since 3 February 2026); Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração (Suplente, since 7 February 2024); Subcomissão Especial Direito de Propriedade (CAPADR/SUBPROP) (Suplente, since 24 March 2026).
-- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista em Apoio aos Consórcios Públicos (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 - **Other bodies:** Bancada do Partido União Brasil (Titular, since 16 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (10)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | RESIDENCIAL |  | R$ 170.108,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | APLICAÇÃO |  | R$ 3.176,17 |  |
+| Casa | RESIDENCIAL |  | R$ 107.500,00 |  |
+| Depósito bancário em conta corrente no país | INVESTIMENTO |  | R$ 1.982.753,54 |  |
+| Depósito bancário em conta corrente no país | SALDO |  | R$ 122.504,82 |  |
+| Outras aplicações e investimentos | INVESTIMENTO |  | R$ 8.405,06 |  |
+| Quotas ou quinhões de capital | CAPITAL |  | R$ 1.585,00 |  |
+| Terreno | 1/2 LOTE |  | R$ 20.648,00 |  |
+| Terreno | LOTE |  | R$ 155.800,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | CARRO |  | R$ 46.700,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 66 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 68 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 29 of 54 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-09-02.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 27 of 43 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-09-01.
-- **Comissão de Saúde**: attended 32 of 41 sitting(s), 2026-02-04 to 2026-08-12.
+- **Comissão de Saúde**: attended 33 of 43 sitting(s), 2026-02-04 to 2026-10-28.
 - **Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração**: attended 1 of 5 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-05-26.
 - **Comissão de Desenvolvimento Econômico**: attended 1 sitting(s) (not a member), 2026-03-04 to 2026-03-04.
 - **Subcomissão Especial Direito de Propriedade (CAPADR/SUBPROP)**: attended 0 of 1 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-04-08.

@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 9 October 2019, last 1 September 2026).
+- Recorded at votes in the store: PSD (first 25 October 2016, last 1 September 2026).
 
-## Votes on our ground (41)
+## Votes on our ground (46)
 
-Recorded positions (41): “Sim” 24, “Não” 17.
-By area (every vote): abortion: “Sim” 4, “Não” 2; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 10, “Sim” 4; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 8, “Não” 2; marriage and family: “Sim” 6, “Não” 2; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 20 vote(s): followed 18, differed 1, free vote 1.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (46): “Sim” 26, “Não” 20.
+By area (every vote): abortion: “Sim” 4, “Não” 2; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 10, “Sim” 5; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 9, “Não” 5; marriage and family: “Sim” 6, “Não” 2; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 24 vote(s): followed 22, differed 1, free vote 1.
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 9, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,19 +55,37 @@ The latest 20:
 | 28 May 2025 | Não | PSD (at the vote) | [Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Não | PSD (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 3.224, de 2024, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-21 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+26 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Committees and groups (5)
 
 - **Committees:** Comissão de Viação e Transportes (Titular, since 3 February 2026); Comissão do Esporte (Titular, since 3 February 2026); Comissão Especial da Lei de Incentivo ao Esporte (PLP 234/24) (Titular, since 8 May 2025).
+- **Cross-party groups:** Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro).
 - **Other bodies:** Representação Brasileira no Parlamento do Mercosul (Titular, since 18 November 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (8)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aplicação de renda fixa (cdb, rdb e outros) | Banco do Brasil |  | R$ 57.126,92 |  |
+| Consórcio não contemplado | Ademilar Adm. Consórcio |  | R$ 47.312,04 |  |
+| Consórcio não contemplado | Banco do Brasil |  | R$ 310.955,36 |  |
+| Depósito bancário em conta corrente no país | Banco do Brasil |  | R$ 2.456,35 |  |
+| Depósito bancário em conta corrente no país | Saldo Bancário |  | R$ 11.182,92 |  |
+| Outras aplicações e investimentos | Banco Genial Investimento Corretora |  | R$ 108.871,42 |  |
+| Quotas ou quinhões de capital | Empresa Licsport |  | R$ 8.000,00 |  |
+| Vgbl - vida gerador de benefício livre | Banco do Brasil |  | R$ 10.524,32 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 65 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Viação e Transportes**: attended 7 of 44 sitting(s), 2026-02-03 to 2026-09-02.
+- **Plenary**: present at 67 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Viação e Transportes**: attended 7 of 45 sitting(s), 2026-02-03 to 2026-10-28.
 - **Comissão do Esporte**: attended 12 of 28 sitting(s), 2026-02-04 to 2026-10-14.
 - **Representação Brasileira no Parlamento do Mercosul**: attended 3 sitting(s) (not a member), 2026-02-10 to 2026-06-09.
 - **Comissão Externa sobre os Feminicídios ocorridos no Estado do Rio Grande do Sul**: attended 1 sitting(s) (not a member), 2026-02-24 to 2026-02-24.

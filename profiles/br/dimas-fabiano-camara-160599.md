@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PP (first 25 October 2016, last 14 October 2026).
 
-## Votes on our ground (91)
+## Votes on our ground (95)
 
-Recorded positions (91): “Sim” 54, “Não” 37.
-By area (every vote): abortion: “Sim” 13, “Não” 9; sex-based rights: “Sim” 3; parental rights and education: “Sim” 6, “Não” 3; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 20, “Não” 6; marriage and family: “Não” 4, “Sim” 4; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 11, “Sim” 7; drug decriminalisation: “Não” 1.
+Recorded positions (95): “Sim” 57, “Não” 38.
+By area (every vote): abortion: “Sim” 13, “Não” 9; sex-based rights: “Sim” 3; parental rights and education: “Sim” 7, “Não” 3; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 22, “Não” 7; marriage and family: “Não” 4, “Sim” 4; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 11, “Sim” 7; drug decriminalisation: “Não” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 48 vote(s): followed 47, free vote 1.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 9, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,19 +55,39 @@ The latest 20:
 | 27 Oct 2025 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 8 Oct 2025 | Sim | PP (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 
-71 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+75 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (6)
+## Committees and groups (8)
 
 - **Committees:** Comissão de Segurança Pública e Combate ao Crime Organizado (Titular, since 3 February 2026); Comissão Especial sobre Agentes de Saúde e de Combate às Endemias (PEC 014/21) (Titular, since 21 May 2025); Comissão Especial sobre Inteligência Artificial (PL 2338/23) (Titular, since 29 April 2025).
-- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (11)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | APARTAMENTO |  | R$ 70.000,00 |  |
+| Caderneta de poupança | SALDO POUPANÇA BB |  | R$ 961,73 |  |
+| Depósito bancário em conta corrente no país | BANCO DO BRASIL CARTÃO PRE PAGO |  | R$ 431,04 |  |
+| Depósito bancário em conta corrente no país | BANCO DO BRASIL CONTA ESTILO |  | R$ 22.113,61 |  |
+| Depósito bancário em conta corrente no país | DISPONIBILIDADE FINANCEIRA |  | R$ 150.000,00 |  |
+| Outras participações societárias | CAPITAL SOCIAL |  | R$ 28.880,00 |  |
+| Outros bens imóveis | 90% DE IMÓVEL |  | R$ 135.000,00 |  |
+| Outros bens imóveis | IMÓVEL |  | R$ 25.908,31 |  |
+| Outros bens imóveis | VAGA DE GARAGEM |  | R$ 10.000,00 |  |
+| Terra nua | 1/3 DE TERRA |  | R$ 2.000,00 |  |
+| Terreno | TERRENO |  | R$ 10.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 72 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 17 of 28 sitting(s), 2026-02-03 to 2026-09-01.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 17 of 29 sitting(s), 2026-02-03 to 2026-10-27.
 - **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 1 sitting(s) (not a member), 2026-09-01 to 2026-09-01.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

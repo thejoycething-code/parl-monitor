@@ -57,21 +57,34 @@ The latest 20:
 
 28 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (20)
+## Committees and groups (29)
 
 - **Committees:** **Comissão de Defesa dos Direitos da Mulher (Suplente, since 10 March 2026)** (on our ground: the women's rights committee, where abortion bills are read); Comissão de Cultura (Suplente, since 4 February 2026); Comissão de Indústria, Comércio e Serviços (Suplente, since 14 April 2026); Comissão de Integração Nacional e Desenvolvimento Regional (Titular, since 3 February 2026); Comissão Especial sobre o Fundo Nacional da Igualdade Racial (PEC 027/24) (Suplente, since 10 September 2025).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023); COORDENADORIA DOS DIREITOS DA MULHER (Coordenador-Geral, since 21 May 2025); SECRETARIA DA MULHER (Titular, since 4 May 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (4)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | AQUISICAO DE UM APTO DE MARCOS ANTONIO ORLETTI CPF696.700.647-91 FINANCIADO PELA CEF CONF CONTRATO NO |  | R$ 130.000,00 |  |
+| Depósito bancário em conta corrente no país | Banco BANESTES |  | R$ 7.537,46 |  |
+| Depósito bancário em conta corrente no país | Caixa Econômica Federal |  | R$ 993,25 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | AQUISICAO DE UM AUTOMOVEL ONIX ACTIV 4 PORTAS -MOTOR 1.4 EM 26/12/2018 - Financiado |  | R$ 72.839,28 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 69 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Cultura**: attended 7 of 32 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-08-12.
+- **Plenary**: present at 71 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Cultura**: attended 8 of 33 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
+- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 0 of 27 sitting(s), 2026-02-04 to 2026-10-28.
 - **Comissão de Defesa dos Direitos da Mulher**: attended 12 of 26 sitting(s) as a substitute (Suplente), 2026-03-11 to 2026-08-12.
-- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 0 of 26 sitting(s), 2026-02-04 to 2026-08-12.
-- **Comissão de Indústria, Comércio e Serviços**: attended 2 of 13 sitting(s) as a substitute (Suplente), 2026-04-14 to 2026-10-13.
+- **Comissão de Indústria, Comércio e Serviços**: attended 2 of 14 sitting(s) as a substitute (Suplente), 2026-04-14 to 2026-10-27.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 4 sitting(s) (not a member), 2026-05-06 to 2026-05-27.
 - **Comissão de Legislação Participativa**: attended 3 sitting(s) (not a member), 2026-02-04 to 2026-05-19.
 - **Comissão do Esporte**: attended 3 sitting(s) (not a member), 2026-03-18 to 2026-03-18.

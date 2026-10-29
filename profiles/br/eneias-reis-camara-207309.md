@@ -4,6 +4,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** PSL; latest seen in the member list
 - **Constituency or region:** MG
+- **Status:** not on the source's current list
 - **Source id:** `camara-207309`
 
 ## Length of service
@@ -16,15 +17,15 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSL (first 9 October 2019, last 10 December 2020).
+- Recorded at votes in the store: PSL (first 12 February 2019, last 10 December 2020).
 
-## Votes on our ground (19)
+## Votes on our ground (24)
 
-Recorded positions (19): “Não” 13, “Sim” 6.
-By area (every vote): marriage and family: “Não” 13, “Sim” 6.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 18 vote(s): followed 17, differed 1.
+Recorded positions (24): “Não” 16, “Sim” 8.
+By area (every vote): religious freedom: “Não” 3, “Sim” 2; marriage and family: “Não” 13, “Sim” 6.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 22 vote(s): followed 21, differed 1.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -47,6 +48,9 @@ Every vote:
 | 3 Dec 2020 | Não | PSL (at the vote) | [Rejeitada a Emenda de Comissão nº 137. Sim: 115; não: 242; abstenção: 1; total: 358.; on: MPV 996/2020: Institui o Programa Casa Verde e Am…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
 | 3 Dec 2020 | Não | PSL (at the vote) | [Rejeitada a Emenda de Comissão nº 408. Sim: 87; não: 220; abstenção: 1; total: 308.; on: MPV 996/2020: Institui o Programa Casa Verde e Ama…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
 | 3 Dec 2020 | Sim | PSL (at the vote) | [Mantido o texto. Sim: 224; não: 93; total: 317.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENTA: Institui o Program…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
+| 8 May 2019 | Sim | PSL (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei Complementar nº 55, de 2019, adotado pelo Relator da Comissão de Finanças e Tributação. Sim: 382;…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · bill's areas · party line: Sim | religious freedom, tier 2 |
+
+4 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

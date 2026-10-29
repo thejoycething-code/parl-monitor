@@ -28,7 +28,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (51): “Sim” 28, “Não” 23.
 By area (every vote): abortion: “Sim” 7, “Não” 5; sex-based rights: “Não” 1; parental rights and education: “Não” 4, “Sim” 2; free speech and civil liberties: “Não” 4, “Sim” 4; religious freedom: “Sim” 9, “Não” 3; marriage and family: “Não” 1, “Sim” 1; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Não” 1; gambling and betting: “Não” 5, “Sim” 4; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 15 vote(s): followed 15.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 8, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,17 +57,38 @@ The latest 20:
 
 31 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (29)
+## Committees and groups (39)
 
 - **Committees:** Comissão de Comunicação (Suplente, since 3 February 2026); Comissão de Desenvolvimento Econômico (Titular, since 9 February 2026); Comissão Especial sobre Direito Digital (Suplente, since 7 February 2024); Comissão Especial sobre Inteligência Artificial (PL 2338/23) (Suplente, since 29 April 2025); Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19) (Titular, since 29 April 2026); Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25) (Suplente, since 14 August 2025); Comissão Externa sobre Danos Causados pelas Enchentes no Rio Grande do Sul (Titular, since 28 November 2023).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (12)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aplicação de renda fixa (cdb, rdb e outros) | BANCO SANTANDER BRASIL S/A APLICAÇÃO DE RENDA FIXA |  | R$ 5.376,63 |  |
+| Casa | 16,666% DE UM TERRENO COM RESIDENCIA SENDO 94,20M2DE LOJA COMERCIAL E 93,00M2 DE APARTAMENTO HAVIDO DE HERANCA DE ROSANE MARIA BEDIN MARCON CPF 281.941.600-49 CONFORME PARTILHA DE BENS DE 16/09/2001 |  | R$ 3.230,11 |  |
+| Quotas ou quinhões de capital | 49% DAS COTAS DE CAPITAL NA EMPRESA NICK KIDS MODAINFANTIL LTDA. ME ADQUIRIDA EM 09/06/2017 COMALTERACAO CONTRATUAL EM 11/02/2019 |  | R$ 24.500,00 |  |
+| Terreno | 16,666% DE UM TERRENO COM 1.008,00M2 HAVIDO DEHERANCA DE ROSANE MARIA BEDIN MARCON CPF 281.941.600-49 CONFORME PARTILHA DE BENS EM 16/09/2016 |  | R$ 3.333,33 |  |
+| Terreno | 16,666% DE UM TERRENO COM 360M2 HAVIDO DE HERANCA DE ROSANE MARIA BEDIN MARCON CPF 281.941.600-49CONFORME PARTILHA DE BENS EM 16/09/2016 |  | R$ 1.238,83 |  |
+| Terreno | 16,666% DE UM TERRENO COM 504M2 COM CASA DE 96M2CONSTRUIDA EM 2004 HAVIDO DE HERANCA DE ROSANEMARIA BEDIN MARCON CPF 281.941.600-49 CONFORMEPARTILHA DE BENS EM 16/09/2016 |  | R$ 16.730,00 |  |
+| Terreno | 16,666% DE UM TERRENO LOTE 04 DA QUADRA 5050 DOLOTEAMENTO PARQUE DO SOL HAVIDO DE HERANCA DEROSANE MARIA BEDIN MARCON CPF 281.941.600-49CONFORME PARTILHA DE BENS EM 16/09/2016 |  | R$ 6.000,00 |  |
+| Terreno | 16,666% DE UM TERRENO LOTE 13 COM 330M2 HAVIDO DEHERANCA DE ROSANE MARIA BEDIN MARCON CPF 281.941.600-49 CONFORME PARTILHA DE BENS EM 16/09/2016 |  | R$ 1.666,66 |  |
+| Terreno | 16,666% DE UM TERRENO URBANO LOTE 03 DA QUADRA 5050NO RESIDENCIAL PARQUE DO SOL NO VALOR DE R$ 54.000,00CONF. ESC. 78834-78835-78836 EM 01/12/1999, HAVIDO DEHERANCA DE ROSANE MARIA BEDIN MARCON CPF |  | R$ 6.000,00 |  |
+| Terreno | 16,666% DE UM TERRENO URBANO LOTE 05 DA QUADRA 5050NO LOTEAMENTO PARQUE DO SOL, HAVIDO DE HERANCA DEROSANE MARIA BEDIN MARCON CPF 281.941.600-49CONFORME PARTILHA DE BENS EM 16/09/2016 |  | R$ 6.000,00 |  |
+| Terreno | 8,33% DE UM TERRENO COM CASA DE 141,70M2 HAVIDO DEHERANCA DE ROSANE MARIA BEDIN MARCON CPF 281.941.600-49 CONFORME PARTILHA DE BENS EM 16/09/2016 |  | R$ 3.750,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | AUTOMOVEL HONDA HR ANO 2017/2018, PLACA IYB9H91,ADQUIRIDO EM 03/09/2020 DE PONTO CERTO VEICULOS CNPJ04.142.625/0001-49 POR R$ 80.000,00 |  | R$ 80.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 72 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Desenvolvimento Econômico**: attended 8 of 28 sitting(s), 2026-02-25 to 2026-10-14.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Desenvolvimento Econômico**: attended 8 of 30 sitting(s), 2026-02-25 to 2026-10-28.
 - **Comissão de Comunicação**: attended 6 of 20 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-08-12.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 5 of 15 sitting(s), 2026-04-29 to 2026-05-27.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 11 sitting(s) (not a member), 2026-02-10 to 2026-04-22.

@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSC (first 15 October 2019, last 16 August 2023); PODE (first 22 August 2023, last 14 October 2026).
+- Recorded at votes in the store: PSC (first 12 February 2019, last 16 August 2023); PODE (first 22 August 2023, last 14 October 2026).
 
-## Votes on our ground (97)
+## Votes on our ground (99)
 
-Recorded positions (97): “Sim” 50, “Não” 47.
-By area (every vote): abortion: “Não” 10, “Sim” 9; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Sim” 10, “Não” 9; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 17, “Não” 9; marriage and family: “Não” 12, “Sim” 10; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 5, “Sim” 3; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 43 vote(s): followed 42, differed 1.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (99): “Sim” 51, “Não” 48.
+By area (every vote): abortion: “Não” 10, “Sim” 9; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Sim” 10, “Não” 9; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 18, “Não” 10; marriage and family: “Não” 12, “Sim” 10; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 5, “Sim” 3; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 44 vote(s): followed 43, differed 1.
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 12, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,19 +55,41 @@ The latest 20:
 | 21 Dec 2023 | Não | PODE (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 307; não: 115; abstenção: 1; total: 423.; on: PL 3626/2023: Altera a Medida Pr…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 | 21 Dec 2023 | Sim | PODE (at the vote) | [Rejeitada a Emenda do Senado Federal nº 3. Sim: 120; não: 261; abstenção: 1; total: 382.; on: PL 3626/2023: Altera a Medida Provisória nº 2…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 
-77 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+79 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (14)
+## Committees and groups (19)
 
 - **Committees:** **Comissão de Direitos Humanos, Minorias e Igualdade Racial (Titular, since 25 February 2026)** (on our ground: the human rights committee); Comissão Especial da Lei de Incentivo ao Esporte (PLP 234/24) (Suplente, since 3 December 2025); Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19) (Titular, since 29 April 2026); Comissão Mista de Orçamento (Suplente, since 15 June 2026).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (13)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aplicação de renda fixa (cdb, rdb e outros) | APLICACAO RENDA FIXA - BANCO BRADESCO S/A |  | R$ 426,00 |  |
+| Caderneta de poupança | SALDO CADERNETA POUPANCA - BANCOBRADESCO S/A |  | R$ 7.301,77 |  |
+| Crédito decorrente de alienação | ALIENACAO DE PARTICIPACAO SOCIETARIA PARALYZMICHELLY BOVO RIOS LOBO. |  | R$ 71.665,00 |  |
+| Crédito decorrente de alienação | ALIENACAO DE PARTICPACAO SOCIETARIA PARA ARIOS RIOS COMPANHIA |  | R$ 490.000,00 |  |
+| Crédito decorrente de alienação | ALIENACAO DE PARTICPACAO SOCIETARIA PARASTANRLLEYBATISTA RIOS |  | R$ 87.665,00 |  |
+| Crédito decorrente de empréstimo | EMPRESTIMO A ELTON FERNANDES XAVIER |  | R$ 80.100,00 |  |
+| Crédito decorrente de empréstimo | EMPRESTIMO WALDIR BATISTA RIOS |  | R$ 8.769.416,00 |  |
+| Depósito bancário em conta corrente no país | SALDO EM CONTA CORRENTE - BANCO BRADESCOS/A |  | R$ 1,00 |  |
+| Outros fundos | PREMIOS ACUMULADOS BRADESCO VIDA EPREVIDENCIA S/A - |  | R$ 178.802,65 |  |
+| Outros fundos | PREMIOS ACUMULADOS BRADESCO VIDA EPREVIDENCIA S/A -VGBL |  | R$ 12.707,16 |  |
+| Quotas ou quinhões de capital | QUOTAS DE CAPITAL DA EMPRESA FOKUSREPRESENTACOESE DISTRIBUICAO DE ALIMENTOS LTDA |  | R$ 16.666,66 |  |
+| Quotas ou quinhões de capital | QUOTAS DE CAPITAL DA EMPRESA RIOS RIOS ECOMPANHIA. |  | R$ 5.000,00 |  |
+| Quotas ou quinhões de capital | QUOTAS DE CAPITAL DA EMPRESA SIGMAPRODUTOSALIMENTICIOS LTDA |  | R$ 33.334,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 67 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 16 of 50 sitting(s), 2026-02-25 to 2026-09-02.
+- **Plenary**: present at 69 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 16 of 51 sitting(s), 2026-02-25 to 2026-10-28.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 3 of 15 sitting(s), 2026-04-29 to 2026-05-27.
 - **Comissão Mista de Orçamento**: attended 1 of 8 sitting(s) as a substitute (Suplente), 2026-06-16 to 2026-08-18.
 

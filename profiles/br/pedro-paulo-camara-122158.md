@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 9 October 2019, last 17 November 2021); PSD (first 5 April 2022, last 14 October 2026).
+- Recorded at votes in the store: PMDB (first 25 October 2016, last 10 April 2018); DEM (first 11 April 2018, last 17 November 2021); PSD (first 5 April 2022, last 14 October 2026).
 
-## Votes on our ground (48)
+## Votes on our ground (54)
 
-Recorded positions (48): “Sim” 35, “Não” 13.
-By area (every vote): abortion: “Sim” 8; sex-based rights: “Sim” 1; parental rights and education: “Sim” 9, “Não” 2; free speech and civil liberties: “Sim” 2; religious freedom: “Sim” 10, “Não” 1; marriage and family: “Não” 8, “Sim” 8; gambling and betting: “Não” 2, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 25 vote(s): followed 19, differed 6.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 5, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (54): “Sim” 38, “Não” 16.
+By area (every vote): abortion: “Sim” 8; sex-based rights: “Sim” 1; parental rights and education: “Sim” 10, “Não” 2; free speech and civil liberties: “Sim” 2; religious freedom: “Sim” 12, “Não” 4; marriage and family: “Não” 8, “Sim” 8; gambling and betting: “Não” 2, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 30 vote(s): followed 23, differed 6, free vote 1.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 5, against us 3 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,20 +55,39 @@ The latest 20:
 | 30 Oct 2023 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 401; não: 37; total: 438.; on: PL 2275/2022: Dispõe sobre medidas para prevenç…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2391621) · bill's areas | abortion, tier 2 |
 | 1 Aug 2023 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 328; não: 48; total: 376.; on: PL 1037/2023: Altera a Lei nº 8.036, de 11 de m…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2350875) · bill's areas | abortion, tier 2 |
 
-28 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+34 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (10)
+## Committees and groups (16)
 
 - **Committees:** Comissão de Finanças e Tributação (Titular, since 18 March 2026); Comissão de Segurança Pública e Combate ao Crime Organizado (Titular, since 3 February 2026).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (10)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | APARTAMENTO |  | R$ 198.628,38 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | SALDO |  | R$ 53.755,26 |  |
+| Depósito bancário em conta corrente no país | ITAÚ |  | R$ 10,00 |  |
+| Depósito bancário em conta corrente no país | SALDO BB |  | R$ 1.238,31 |  |
+| Depósito bancário em conta corrente no país | SALDO CEF |  | R$ 1.309,88 |  |
+| Outras aplicações e investimentos | INVESTIMENTO |  | R$ 10.222,95 |  |
+| Outras aplicações e investimentos | INVESTIMENTOS |  | R$ 77,59 |  |
+| Outros bens e direitos | SALDO CARTÃO PRÉ PAGO BB |  | R$ 1.344,76 |  |
+| Vgbl - vida gerador de benefício livre | ITAÚ VIDA E PREVIDENCIA |  | R$ 13.698,63 |  |
+| Vgbl - vida gerador de benefício livre | VIDA E PREVIDENCIA |  | R$ 19.050,14 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 68 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 0 of 28 sitting(s), 2026-02-03 to 2026-09-01.
-- **Comissão de Finanças e Tributação**: attended 6 of 27 sitting(s), 2026-03-19 to 2026-10-14.
+- **Plenary**: present at 70 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 0 of 29 sitting(s), 2026-02-03 to 2026-10-27.
+- **Comissão de Finanças e Tributação**: attended 6 of 28 sitting(s), 2026-03-19 to 2026-10-28.
 - **Grupo de Trabalho sobre Comercialização de Suplementos Alimentares**: attended 1 sitting(s) (not a member), 2026-03-24 to 2026-03-24.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

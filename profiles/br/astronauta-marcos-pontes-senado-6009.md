@@ -39,6 +39,29 @@ Every vote:
 | 12 Dec 2023 | Sim | PL (at the vote) | [Votação nominal da Emenda nº 139 ao Projeto de Lei nº 3.626, de 2023, destacada.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · their vote meant: to adopt amendment 139 to the text “Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 2001, a Lei nº 5.768, de 20 de…” (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
 | 20 Jun 2023 | Sim | PL (at the vote) | [Votação nominal da Emenda nº 131 à Medida Provisória nº 1.165, de 2023, destacada.; on: MPV 1165/2023: Institui a Estratégia Nacional de Fo…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351990) · bill's areas | abortion, marriage and family, tier 2 |
 
+## Declared interests (14)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Caderneta de poupança | SANTANDER |  | R$ 21,94 |  |
+| Casa | CASA EM HOUSTON - TX |  | R$ 355.300,00 |  |
+| Casa | CASA EM NATAL |  | R$ 100.000,00 |  |
+| Depósito bancário em conta corrente no exterior | HOUSTON - TX |  | R$ 6.300,00 |  |
+| Depósito bancário em conta corrente no país | BRADESCO |  | R$ 1,00 |  |
+| Depósito bancário em conta corrente no país | SANTANDER |  | R$ 240.540,79 |  |
+| Outras aplicações e investimentos | BRADESCO |  | R$ 848,58 |  |
+| Outras aplicações e investimentos | SANTANDER |  | R$ 625.706,14 |  |
+| Outros bens e direitos | CONSÓRCIO RODOBENS IMOBILIÁRIO |  | R$ 400.000,00 |  |
+| Quotas ou quinhões de capital | 50% - PARTICIPAÇÃO AGÊNCIA MARCOS PONTES |  | R$ 25.000,00 |  |
+| Quotas ou quinhões de capital | 80% - PARTICIPAÇÃO PORTALLY EVENTOS |  | R$ 8.000,00 |  |
+| Quotas ou quinhões de capital | 80% - PARTICIPAÇÕES MARCOS PONTES ENGENHARIA |  | R$ 8.000,00 |  |
+| Terreno | TERRENO EM ANGICOS - RN |  | R$ 21.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | CHEVROLET S10 2013 |  | R$ 82.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Notes
 
 - Party: The party the vote record names at each vote. Beside each Câmara position, the orientation the party (or its federation) gave for that vote, as the Câmara publishes it (orientação de bancada): the only whip line any of these parliaments publishes.

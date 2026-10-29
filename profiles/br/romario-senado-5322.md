@@ -45,6 +45,30 @@ Every vote:
 | 4 Dec 2019 | P-NRV | PODE (at the vote) | [Permite a prorrogação, por até 15 anos, das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais vinculados ao ICMS e de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) | religious freedom, tier 1 |
 | 19 Apr 2017 | Sim | PSB (at the vote) | [Votação que torna inelegível agente público denunciado por envolvimento com prostituição infantil.; on: SF PLS 209/2008: Altera a Lei nº 64…](https://www25.senado.leg.br/web/atividade/materias/-/materia/85326) | prostitution and trafficking, tier 1 |
 
+## Declared interests (15)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | 50% APTO 101, 102, 201, 301, E 302 VISTA ALEGRE - RJ |  | R$ 244.920,00 |  |
+| Caderneta de poupança | CONTA POUPANCA BRADESCO - |  | R$ 445,72 |  |
+| Caderneta de poupança | CONTA POUPANCA ITAU UNIBANCO S/A |  | R$ 50,00 |  |
+| Caderneta de poupança | POUPANCA OURO |  | R$ 15.409,86 |  |
+| Depósito bancário em conta corrente no país | CONTA CORRENTE ITAU |  | R$ 12.353,44 |  |
+| Depósito bancário em conta corrente no país | DEPOSITO CONTA CORRENTE |  | R$ 195,20 |  |
+| Depósito bancário em conta corrente no país | DEPOSITO EM CONTA CORRENTE |  | R$ 23,89 |  |
+| Outras aplicações e investimentos | BANCO SAFRA S/A ∗ CONTA POUPANCA RENDIMENTO |  | R$ 40.716,78 |  |
+| Outras aplicações e investimentos | RF AUTOMATICO ESTILO |  | R$ 178,95 |  |
+| Quotas ou quinhões de capital | 245.000 COTAS DO CAPITAL DA EMPRESA CAFE ONZE BAR E RESTAURANTES LTDA |  | R$ 245.000,00 |  |
+| Quotas ou quinhões de capital | 5000 QUOTAS DA EMPRESA SOLDATI GAMES INTERNACIONAL LTDA |  | R$ 50.000,00 |  |
+| Quotas ou quinhões de capital | 51% CAPITAL DA EMPRESA ROMARIO SPORTS MARKETING E EMPREENDIMENTOS LTDA |  | R$ 51.000,00 |  |
+| Quotas ou quinhões de capital | 900 COTAS DE CAPITAL DA EMPRESA CAFE DO GOL LTDA |  | R$ 900,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | MOTO BMW F 650 GS PLACA ANO 2002 |  | R$ 23.000,00 |  |
+| Vgbl - vida gerador de benefício livre | CONTA CORRENTE E VGBL BANCO DO BRASIL |  | R$ 34,27 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Notes
 
 - Party: The party the vote record names at each vote. Beside each Câmara position, the orientation the party (or its federation) gave for that vote, as the Câmara publishes it (orientação de bancada): the only whip line any of these parliaments publishes.

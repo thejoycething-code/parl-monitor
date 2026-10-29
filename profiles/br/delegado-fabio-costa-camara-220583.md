@@ -57,20 +57,32 @@ The latest 20:
 
 25 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (20)
+## Committees and groups (30)
 
 - **Committees:** Comissão de Constituição e Justiça e de Cidadania (Suplente, since 9 February 2026); Comissão de Relações Exteriores e de Defesa Nacional (Suplente, since 3 February 2026); Comissão de Segurança Pública e Combate ao Crime Organizado (Titular, since 3 February 2026); Comissão do Esporte (Suplente, since 3 February 2026); Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25) (Titular, since 3 September 2025); Comissão Especial sobre Maioridade Penal (PEC 032/15) (Titular, since 12 August 2026); Comissão Externa sobre o Colapso do Solo em Bairros de Maceió-AL (Titular, since 31 March 2023); Conselho de Ética e Decoro Parlamentar (Suplente, since 30 June 2025); Subcomissão Especial dos Direitos dos Presos do 8 de Janeiro (CSPCCO/SUB8J) (Suplente, since 11 March 2026).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (3)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | RUA NELSON DE AZEVEDO SOUZA, 345 EDF. INOVARE - APT. 1004 - MANGABEIRAS |  | R$ 460.000,00 |  |
+| Dinheiro em espécie - moeda nacional | ECONOMIA PROPRIA EM EPECIE |  | R$ 50.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | JEEP COMPASS |  | R$ 150.329,52 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 37 of 43 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-09-01.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 27 of 29 sitting(s), 2026-02-03 to 2026-10-27.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 24 of 28 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-08-12.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 26 of 28 sitting(s), 2026-02-03 to 2026-09-01.
 - **Comissão do Esporte**: attended 18 of 28 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-14.
 - **Conselho de Ética e Decoro Parlamentar**: attended 8 of 14 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-08-11.
 - **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 2 of 2 sitting(s), 2026-08-12 to 2026-09-01.

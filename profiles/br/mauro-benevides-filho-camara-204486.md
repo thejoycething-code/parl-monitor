@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 9 October 2019, last 8 April 2026); UNIÃO (first 15 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PDT (first 12 February 2019, last 8 April 2026); UNIÃO (first 15 April 2026, last 14 October 2026).
 
-## Votes on our ground (88)
+## Votes on our ground (90)
 
-Recorded positions (88): “Sim” 60, “Não” 27, “Obstrução” 1.
-By area (every vote): abortion: “Sim” 12, “Não” 1; sex-based rights: “Sim” 3; parental rights and education: “Sim” 11, “Não” 9, “Obstrução” 1; free speech and civil liberties: “Sim” 5; religious freedom: “Sim” 18, “Não” 3; marriage and family: “Não” 7, “Sim” 3; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 10, “Não” 6; drug decriminalisation: “Não” 2.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 42 vote(s): followed 40, differed 2.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 4, against us 2 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (90): “Sim” 62, “Não” 27, “Obstrução” 1.
+By area (every vote): abortion: “Sim” 12, “Não” 1; sex-based rights: “Sim” 3; parental rights and education: “Sim” 11, “Não” 9, “Obstrução” 1; free speech and civil liberties: “Sim” 5; religious freedom: “Sim” 20, “Não” 3; marriage and family: “Não” 7, “Sim” 3; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 10, “Não” 6; drug decriminalisation: “Não” 2.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 43 vote(s): followed 41, differed 2.
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 6, against us 7 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,20 +55,20 @@ The latest 20:
 | 28 May 2025 | Não | PDT (at the vote) | [Rejeitado o Requerimento. Sim: 64; Não: 197; Abstenção: 1; Total: 262.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consci…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 26 Nov 2024 | Sim | PDT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 357; Não: 56; Abstenção: 1; Total: 414.; on: PL 3821/2024: Altera o Decreto-Le…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2461213) · bill's areas | free speech and civil liberties, prostitution and trafficking, tier 2 |
 
-68 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+70 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (24)
+## Committees and groups (38)
 
 - **Committees:** Comissão de Finanças e Tributação (Titular, since 22 April 2026); Comissão de Saúde (Suplente, since 22 April 2026); Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19) (3º Vice-Presidente, since 29 April 2026); Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração (Suplente, since 23 February 2026); Comissão Mista de Orçamento (Titular, since 15 June 2026).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Saúde**: attended 3 of 22 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-08-12.
-- **Comissão de Finanças e Tributação**: attended 19 of 21 sitting(s), 2026-04-28 to 2026-10-14.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Saúde**: attended 3 of 24 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-10-28.
+- **Comissão de Finanças e Tributação**: attended 20 of 22 sitting(s), 2026-04-28 to 2026-10-28.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 9 of 15 sitting(s), 2026-04-29 to 2026-05-27.
 - **Comissão Mista de Orçamento**: attended 5 of 8 sitting(s), 2026-06-16 to 2026-08-18.
 - **Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração**: attended 1 of 5 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-05-26.

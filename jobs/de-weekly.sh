@@ -41,6 +41,12 @@ rc=0
   python3 tools/de_agenda.py
   python3 tools/de_speeches.py
   python3 tools/de_petitions.py
+  # Decided petitions (29 October 2026, tools/de_petition_decisions.py): the
+  # Petitionsausschuss's Sammelübersichten from DIP, new and changed ones, and
+  # the plenary's vote on each, for the petitions page. The first backfill
+  # (338 of WP 21) took 15-16 minutes on the Mini; at most ten here,
+  # the rest on later runs. Exit 3 (gaps recorded) is not a failure.
+  python3 tools/de_petition_decisions.py --budget-seconds "$(bash tools/collector_budget.sh 600 "$SECONDS")" || [ $? -eq 3 ]
   python3 tools/de_courts.py
   python3 tools/de_amendments.py
   # What a roll call is ON (16 October 2026, tools/amendment_text.py, src/amendtext_de.py):
@@ -96,6 +102,13 @@ bash tools/regional_agenda_step.sh de "$SECONDS"
 python3 tools/de_5ca.py --all \
   || echo "  [gap] de-5ca: the 5CA sheets failed; last week's stand"
 
+# Ministers and departments (tools/pull_intl_ministers.py, src/intl_ministers.py,
+# 29 October 2026): who holds each government post, for /de/ministers.html.
+# robots.txt asked for every request, 2.5 s apart; a refused or unreadable
+# list is a [gap] that keeps the stored rows and marks nobody gone (exit 3).
+# At most five minutes of what the hour leaves; never fatal.
+python3 tools/pull_intl_ministers.py de --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+  || echo "  [gap] de-ministers recorded gaps or failed; the Ministers page shows the last read"
 # THE SHARED COUNTRY FRAMEWORKS (16 October 2026, branch de-ca-gaps), read
 # through the reader adapter src/editions/de.py; each failure is a [gap]
 # line, never the run's, and none of them touches the German edition above.
@@ -128,6 +141,18 @@ python3 tools/country_vote_briefs.py --country de --send \
 # social clips. A failure is a [gap] line and never costs the store.
 python3 tools/country_debate_packs.py --cc de \
   || echo "  [gap] debate packs failed for de; last week's packs stand"
+# Results by Wahlkreis (tools/pull_de_seat_results.py, 29 October 2026) for the
+# Constituencies page and its Wahlkreis pages (src/de_constituencies.py): the
+# Bundeswahlleiterin's files (btw_kerg.zip, every election 1949-2021; the 2025
+# kerg2.csv and members file), 2.5 s apart, robots.txt asked at run time. Each
+# election is read once; once all are read a run asks nothing and only
+# re-stamps de_seat_events. A refused or unreadable file is a [gap] that keeps
+# what is stored (exit 3); never the run's.
+r=0
+python3 tools/pull_de_seat_results.py || r=$?
+if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+  echo "  [gap] de-seat-results exited $r; the Constituencies pages show the last read"
+fi
 
 WEEK=$(TZ=Europe/London python3 -c "import datetime; t=datetime.date.today(); print((t - datetime.timedelta(days=t.weekday())).isoformat())")
 echo "German judge evaluation for week commencing $WEEK"

@@ -20,14 +20,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 22 October 2019, last 5 April 2022); PSD (first 6 April 2022, last 3 September 2026).
+- Recorded at votes in the store: PSD (first 8 November 2016, last 3 September 2026); PP (first 11 April 2018, last 5 April 2022).
 
-## Votes on our ground (104)
+## Votes on our ground (108)
 
-Recorded positions (104): “Sim” 61, “Não” 43.
-By area (every vote): abortion: “Sim” 17, “Não” 7; sex-based rights: “Sim” 3; parental rights and education: “Sim” 10, “Não” 9; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 16, “Não” 8; marriage and family: “Não” 10, “Sim” 7; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 7, “Sim” 7; drug decriminalisation: “Não” 1.
+Recorded positions (108): “Sim” 62, “Não” 46.
+By area (every vote): abortion: “Sim” 17, “Não” 7; sex-based rights: “Sim” 3; parental rights and education: “Sim” 10, “Não” 9; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 17, “Não” 11; marriage and family: “Não” 10, “Sim” 7; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 7, “Sim” 7; drug decriminalisation: “Não” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 65 vote(s): followed 58, differed 6, free vote 1.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 10, against us 1 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,22 +54,37 @@ The latest 20:
 | 8 Oct 2025 | Não | PSD (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 | 12 Aug 2025 | Sim | PSD (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 
-84 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+88 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (17)
+## Committees and groups (29)
 
 - **Committees:** Comissão de Educação (Suplente, since 10 March 2026); Comissão de Finanças e Tributação (Titular, since 18 March 2026); Comissão de Integração Nacional e Desenvolvimento Regional (Suplente, since 3 February 2026); Comissão de Relações Exteriores e de Defesa Nacional (Titular, since 3 February 2026); Comissão Especial sobre o Plano Nacional de Educação 2024-2034 (PL 2614/24) (Titular, since 25 April 2025); Comissão Mista de Orçamento (Titular, since 15 June 2026).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (6)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | APARTAMENTO |  | R$ 1.741.872,58 |  |
+| Caderneta de poupança | CONTA POUPANÇA |  | R$ 7.286,31 |  |
+| Casa | CASA |  | R$ 800.000,00 |  |
+| Depósito bancário em conta corrente no país | SALDO EM CONTA CORRENTE |  | R$ 9.738,93 |  |
+| Fundos: ações, mútuos de privatização, invest. empresas emergentes, invest.participação e invest. índice mercado | FUNDO DE INVESTIMENTO |  | R$ 478,80 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | AUTOMÓVEL |  | R$ 80.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 62 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Educação**: attended 8 of 48 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-09-01.
+- **Plenary**: present at 64 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Educação**: attended 9 of 50 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-10-28.
+- **Comissão de Finanças e Tributação**: attended 10 of 28 sitting(s), 2026-03-19 to 2026-10-28.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 13 of 28 sitting(s), 2026-02-03 to 2026-08-12.
-- **Comissão de Finanças e Tributação**: attended 9 of 27 sitting(s), 2026-03-19 to 2026-10-14.
-- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 8 of 26 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-08-12.
+- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 9 of 27 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
 - **Comissão Mista de Orçamento**: attended 3 of 8 sitting(s), 2026-06-16 to 2026-08-18.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 1 sitting(s) (not a member), 2026-03-18 to 2026-03-18.
 - **Comissão do Esporte**: attended 1 sitting(s) (not a member), 2026-03-04 to 2026-03-04.

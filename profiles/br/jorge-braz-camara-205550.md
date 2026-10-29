@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: REPUBLICANOS (first 4 December 2019, last 3 September 2026).
+- Recorded at votes in the store: PRB (first 12 February 2019, last 14 August 2019); REPUBLICANOS (first 20 August 2019, last 3 September 2026).
 
-## Votes on our ground (105)
+## Votes on our ground (110)
 
-Recorded positions (105): “Sim” 57, “Não” 48.
-By area (every vote): abortion: “Sim” 16, “Não” 13; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 10, “Sim” 8; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 17, “Não” 8; marriage and family: “Não” 7, “Sim” 6; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 8, “Sim” 7; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 9 vote(s): followed 9.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (110): “Sim” 59, “Não” 51.
+By area (every vote): abortion: “Sim” 16, “Não” 13; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 10, “Sim” 8; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 19, “Não” 11; marriage and family: “Não” 7, “Sim” 6; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 8, “Sim” 7; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 14 vote(s): followed 14.
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 11, against us 2 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,21 +55,40 @@ The latest 20:
 | 27 Oct 2025 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 8 Oct 2025 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 
-85 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+90 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (12)
+## Committees and groups (16)
 
 - **Committees:** Comissão de Defesa do Consumidor (Titular, since 4 February 2026); Comissão de Defesa dos Direitos da Pessoa Idosa (Suplente, since 10 September 2026); Comissão de Relações Exteriores e de Defesa Nacional (Suplente, since 3 February 2026).
-- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro).
+- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar para o Fomento da Qualificação, Inclusão e Subsistência das Mulheres na Construção Civil (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (9)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aplicação de renda fixa (cdb, rdb e outros) | AÇÕES SEGURIDADE BANCO DO BRASIL |  | R$ 2.317,63 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | BB REF DI SOCIAL 50 |  | R$ 11.565,72 |  |
+| Caderneta de poupança | BRADESCO AG 1499 CC 265659 |  | R$ 867,53 |  |
+| Depósito bancário em conta corrente no país | BANCO DO BRASIL AG 3475 CC 1066447 |  | R$ 2.926,18 |  |
+| Depósito bancário em conta corrente no país | BANCO DO BRASIL AG 5974-9 CC 157899 |  | R$ 15.449,91 |  |
+| Depósito bancário em conta corrente no país | BANCO INTER |  | R$ 1.700,00 |  |
+| Dinheiro em espécie - moeda nacional | VALOR EM ESPÉCIE |  | R$ 30.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | HYUNDAI SANTA FÉ 2010/2011 |  | R$ 70.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | MMC/OUTLANDER 2020 |  | R$ 135.832,82 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 65 of 68 sitting(s), 2026-02-24 to 2026-10-15.
+- **Plenary**: present at 65 of 70 sitting(s), 2026-02-24 to 2026-10-28.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 3 of 28 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-08-12.
 - **Comissão de Defesa do Consumidor**: attended 14 of 25 sitting(s), 2026-02-04 to 2026-09-02.
+- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 0 of 1 sitting(s) as a substitute (Suplente), 2026-10-28 to 2026-10-28.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

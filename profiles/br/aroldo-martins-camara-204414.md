@@ -17,13 +17,14 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: REPUBLICANOS (first 9 October 2019, last 21 December 2022).
+- Recorded at votes in the store: PRB (first 12 February 2019, last 14 August 2019); REPUBLICANOS (first 20 August 2019, last 21 December 2022).
 
-## Votes on our ground (59)
+## Votes on our ground (63)
 
-Recorded positions (59): “Não” 31, “Sim” 28.
-By area (every vote): abortion: “Não” 10, “Sim” 8; sex-based rights: “Não” 1; parental rights and education: “Sim” 4, “Não” 1; religious freedom: “Sim” 9, “Não” 8; marriage and family: “Não” 7, “Sim” 4; gambling and betting: “Não” 5, “Sim” 5.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 10 vote(s): followed 10.
+Recorded positions (63): “Não” 33, “Sim” 30.
+By area (every vote): abortion: “Não” 10, “Sim” 8; sex-based rights: “Não” 1; parental rights and education: “Sim” 4, “Não” 1; religious freedom: “Sim” 11, “Não” 10; marriage and family: “Não” 7, “Sim” 4; gambling and betting: “Não” 5, “Sim” 5.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 14 vote(s): followed 14.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,7 +51,7 @@ The latest 20:
 | 16 Feb 2022 | Não | REPUBLICANOS (at the vote) | [Rejeitado o destaque. Sim: 116; não: 258; abstenção: 1; total: 375.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas | abortion, tier 2 |
 | 16 Feb 2022 | Não | REPUBLICANOS (at the vote) | [Rejeitado o destaque. Sim: 128; não: 255; abstenção: 1; total: 384.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas | abortion, tier 2 |
 
-39 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+43 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

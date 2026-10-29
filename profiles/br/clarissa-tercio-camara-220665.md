@@ -58,21 +58,32 @@ The latest 20:
 
 25 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (16)
+## Committees and groups (19)
 
 - **Committees:** **Comissão de Defesa dos Direitos da Mulher (Titular, since 10 March 2026)** (on our ground: the women's rights committee, where abortion bills are read); **Comissão de Direitos Humanos, Minorias e Igualdade Racial (Titular, since 4 February 2026)** (on our ground: the human rights committee); **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família (Titular, since 4 February 2026)** (on our ground: the Câmara's family committee (CPASF)); Comissão de Defesa dos Direitos das Pessoas com Deficiência (Suplente, since 3 February 2026); Comissão Especial sobre o Plano Nacional de Educação 2024-2034 (PL 2614/24) (Suplente, since 28 April 2025).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar para o Fomento da Qualificação, Inclusão e Subsistência das Mulheres na Construção Civil (Membro).
 - **Other bodies:** SECRETARIA DA MULHER (Titular, since 1 November 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (2)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | 01 Apartamento, situado no bairro de Boa Viagem, adquirido em 16/02/2021 |  | R$ 1.260.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | 01 Veículo marca Toyota, modelo Corola 2.0 ano/mod 2020/2021 |  | R$ 120.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 71 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 19 of 51 sitting(s), 2026-02-04 to 2026-09-02.
+- **Plenary**: present at 73 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 19 of 52 sitting(s), 2026-02-04 to 2026-10-28.
 - **Comissão de Defesa dos Direitos da Mulher**: attended 10 of 26 sitting(s), 2026-03-11 to 2026-08-12.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 19 of 26 sitting(s), 2026-02-04 to 2026-10-28.
 - **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 13 of 25 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-09-01.
-- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 18 of 25 sitting(s), 2026-02-04 to 2026-10-14.
 - **Grupo de Trabalho sobre Crimes Praticados em Razão de Misoginia**: attended 5 sitting(s) (not a member), 2026-05-05 to 2026-06-16.
 - **Comissão de Educação**: attended 1 sitting(s) (not a member), 2026-06-09 to 2026-06-09.
 - **SECRETARIA DA MULHER**: attended 1 sitting(s) (not a member), 2026-02-25 to 2026-02-25.

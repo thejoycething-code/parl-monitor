@@ -122,6 +122,13 @@ fi
 # minutes; the collector's budget above keeps 600 s back for it), never
 # fatal, skipped on GitHub (tools/chamber_step.sh).
 bash tools/chamber_step.sh it "$SECONDS"
+# Ministers and departments (tools/pull_intl_ministers.py, src/intl_ministers.py,
+# 29 October 2026): who holds each government post, for /it/ministers.html.
+# robots.txt asked for every request, 2.5 s apart; a refused or unreadable
+# list is a [gap] that keeps the stored rows and marks nobody gone (exit 3).
+# At most five minutes of what the hour leaves; never fatal.
+python3 tools/pull_intl_ministers.py it --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+  || echo "  [gap] it-ministers recorded gaps or failed; the Ministers page shows the last read"
 # Court rulings (tools/country_courts.py, src/court_sources/it.py; parity
 # package 6, 21 October 2026): the constitutional or supreme court's new
 # decisions into it_rulings, before the edition, which shows those on our
@@ -210,6 +217,17 @@ python3 tools/country_briefs.py --cc it \
 # failure is a [gap] line and never costs the store.
 python3 tools/country_debate_packs.py --cc it \
   || echo "  [gap] debate packs failed for it; last week's packs stand"
+# Results by collegio (tools/pull_it_seat_results.py, 29 October 2026) for the
+# Constituencies page and its collegio pages (src/it_constituencies.py): the
+# Ministero dell'Interno's 2022 open-data zips on dait.interno.gov.it (two
+# requests of 1.2 MB, 2.5 s apart, robots.txt asked at run time), read once;
+# later runs only re-stamp them (no request). A refused or unreadable zip is
+# a [gap] that keeps what is stored (exit 3); never the run's.
+r=0
+python3 tools/pull_it_seat_results.py || r=$?
+if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+  echo "  [gap] it-seat-results exited $r; the Constituencies pages show the last read"
+fi
 # The archive before the store: a store that cites payloads the archive
 # lacks is the worse of the two failures. Both merge, never clobber.
 python3 tools/raw_state.py --push

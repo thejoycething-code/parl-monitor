@@ -17,13 +17,14 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 9 October 2019, last 21 December 2022).
+- Recorded at votes in the store: PSD (first 12 February 2019, last 21 December 2022).
 
-## Votes on our ground (55)
+## Votes on our ground (59)
 
-Recorded positions (55): “Sim” 28, “Não” 27.
-By area (every vote): abortion: “Não” 7, “Sim” 4; sex-based rights: “Sim” 1; parental rights and education: “Sim” 2, “Não” 1; religious freedom: “Sim” 14, “Não” 5; marriage and family: “Não” 11, “Sim” 5; gambling and betting: “Não” 3, “Sim” 3.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 54 vote(s): followed 49, differed 3, free vote 2.
+Recorded positions (59): “Sim” 30, “Não” 29.
+By area (every vote): abortion: “Não” 7, “Sim” 4; sex-based rights: “Sim” 1; parental rights and education: “Sim” 2, “Não” 1; religious freedom: “Sim” 16, “Não” 7; marriage and family: “Não” 11, “Sim” 5; gambling and betting: “Não” 3, “Sim” 3.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 57 vote(s): followed 52, differed 3, free vote 2.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -42,15 +43,15 @@ The latest 20:
 | 16 Feb 2022 | Não | PSD (at the vote) | [Rejeitado o Requerimento. Sim: 115; não: 286; abstenção: 1; total: 402.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, p…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 | 16 Feb 2022 | Não | PSD (at the vote) | [Rejeitado o Requerimento. Sim: 113; não: 288; abstenção: 1; total: 402.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, p…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 | 16 Dec 2021 | Não | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 293; não: 138; abstenção: 11; total: 442.; on: PL 2234/2022: Revoga os disposi…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Liberado | gambling and betting, tier 2 |
-| 16 Dec 2021 | Sim | PSD (at the vote) | [Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 200, de 2016. Sim: 376; não: 30; abstenção: 5; total: 411.; on: PEC 200/…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · party line: Sim | religious freedom, tier 2 |
-| 16 Dec 2021 | Sim | PSD (at the vote) | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 200, de 2016. Sim: 393; não: 37; abstenção: 4; total: 434.; on: PEC 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · party line: Sim | religious freedom, tier 2 |
+| 16 Dec 2021 | Sim | PSD (at the vote) | [Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 200, de 2016. Sim: 376; não: 30; abstenção: 5; total: 411.; on: PEC 200/…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
+| 16 Dec 2021 | Sim | PSD (at the vote) | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 200, de 2016. Sim: 393; não: 37; abstenção: 4; total: 434.; on: PEC 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
 | 30 Nov 2021 | Sim | PSD (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 1.749, de 2015, adotado pelo Relator da Comissão de Constituição e Justiça e de Cidadania. Sim…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1301128) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 24 Nov 2021 | Sim | PSD (at the vote) | [Aprovada Emenda do Senado Federal nº 5. Sim: 408; não: 21; abstenção: 1; total: 430.; on: PLP 134/2019: Estabelece as condições legais requ…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 24 Nov 2021 | Sim | PSD (at the vote) | [Rejeitada a Emenda do Senado Federal nº 3. Sim: 178; não: 234; total: 412.; on: PLP 134/2019: Estabelece as condições legais requeridas pel…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 24 Nov 2021 | Sim | PSD (at the vote) | [Rejeitada a Emenda do Senado Federal nº 2. Sim: 58; não: 269; total: 327.; on: PLP 134/2019: Estabelece as condições legais requeridas pelo…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 24 Nov 2021 | Sim | PSD (at the vote) | [Rejeitada a Emenda do Senado Federal nº 1. Sim: 181; não: 258; total: 439.; on: PLP 134/2019: Estabelece as condições legais requeridas pel…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas · party line: Sim | religious freedom, tier 2 |
 
-35 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+39 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

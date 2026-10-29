@@ -17,13 +17,14 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 9 October 2019, last 18 May 2022); SOLIDARIEDADE (first 25 May 2022, last 21 December 2022).
+- Recorded at votes in the store: PT (first 13 February 2019, last 18 May 2022); SOLIDARIEDADE (first 25 May 2022, last 21 December 2022).
 
-## Votes on our ground (51)
+## Votes on our ground (52)
 
-Recorded positions (51): “Sim” 32, “Não” 17, “Abstenção” 1, “Obstrução” 1.
-By area (every vote): abortion: “Sim” 12, “Não” 6; parental rights and education: “Não” 4, “Obstrução” 1, “Sim” 1; religious freedom: “Sim” 11, “Não” 4; marriage and family: “Sim” 5, “Não” 3; gambling and betting: “Sim” 4, “Abstenção” 1, “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 49 vote(s): followed 47, free vote 2.
+Recorded positions (52): “Sim” 32, “Não” 17, “Abstenção” 2, “Obstrução” 1.
+By area (every vote): abortion: “Sim” 12, “Não” 6; parental rights and education: “Não” 4, “Obstrução” 1, “Sim” 1; religious freedom: “Sim” 11, “Não” 4, “Abstenção” 1; marriage and family: “Sim” 5, “Não” 3; gambling and betting: “Sim” 4, “Abstenção” 1, “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 50 vote(s): followed 47, free vote 3.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,9 +49,9 @@ The latest 20:
 | 16 Feb 2022 | Sim | PT (at the vote) | [Rejeitado o Requerimento. Sim: 115; não: 286; abstenção: 1; total: 402.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, p…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Sim | abortion, tier 2 |
 | 16 Feb 2022 | Sim | PT (at the vote) | [Rejeitado o Requerimento. Sim: 113; não: 288; abstenção: 1; total: 402.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, p…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Sim | abortion, tier 2 |
 | 16 Dec 2021 | Abstenção | PT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 293; não: 138; abstenção: 11; total: 442.; on: PL 2234/2022: Revoga os disposi…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Liberado | gambling and betting, tier 2 |
-| 16 Dec 2021 | Sim | PT (at the vote) | [Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 200, de 2016. Sim: 376; não: 30; abstenção: 5; total: 411.; on: PEC 200/…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · party line: Sim | religious freedom, tier 2 |
+| 16 Dec 2021 | Sim | PT (at the vote) | [Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 200, de 2016. Sim: 376; não: 30; abstenção: 5; total: 411.; on: PEC 200/…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
 
-31 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+32 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

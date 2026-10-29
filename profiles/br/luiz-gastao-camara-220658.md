@@ -28,7 +28,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (34): “Sim” 27, “Não” 7.
 By area (every vote): abortion: “Sim” 8, “Não” 2; sex-based rights: “Sim” 2; parental rights and education: “Sim” 1; free speech and civil liberties: “Sim” 3, “Não” 2; religious freedom: “Sim” 9, “Não” 2; marriage and family: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 2, “Sim” 2; drug decriminalisation: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 2 vote(s): followed 1, free vote 1.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,24 +57,45 @@ The latest 20:
 
 14 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (20)
+## Committees and groups (27)
 
 - **Committees:** Comissão de Administração e Serviço Público (Titular, since 4 February 2026); Comissão de Constituição e Justiça e de Cidadania (Suplente, since 9 February 2026); Comissão de Desenvolvimento Econômico (Titular, since 4 May 2026); Comissão de Fiscalização Financeira e Controle (Suplente, since 10 February 2026); Comissão de Minas e Energia (1º Vice-Presidente, since 11 February 2026); Comissão de Minas e Energia (Titular, since 3 February 2026); Comissão Especial sobre Agentes de Saúde e de Combate às Endemias (PEC 014/21) (Titular, since 21 May 2025); Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25) (Suplente, since 3 September 2025); Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19) (2º Vice-Presidente, since 29 April 2026); Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19) (Titular, since 28 April 2026); Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21) (Suplente, since 4 May 2026); Comissão Externa sobre a situação dos municípios que perderam recursos do FPM (Titular, since 31 August 2023); Comissão Externa sobre os atos de pirataria e a agenda do "Brasil Legal" (Titular, since 27 February 2026); Subcomissão Permanente do Fundo de Garantia do Tempo de Serviço (CTRAB/SUBFGTS) (Presidente, since 25 March 2026).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Coordenador)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Coordenador)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (12)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aplicação de renda fixa (cdb, rdb e outros) | santander |  | R$ 8.056,75 |  |
+| Caderneta de poupança | bnco do brasil |  | R$ 1,38 |  |
+| Crédito decorrente de empréstimo | emprestimo a lg bittencourt |  | R$ 10.885.402,11 |  |
+| Crédito decorrente de empréstimo | emprestimo fernanda rocha |  | R$ 79.000,00 |  |
+| Crédito decorrente de empréstimo | emprestimo francisco everton |  | R$ 189.000,00 |  |
+| Crédito decorrente de empréstimo | emprestimo louise |  | R$ 961.775,00 |  |
+| Outros créditos e poupança vinculados | cessa de direitos precatorios |  | R$ 77.100,97 |  |
+| Outros fundos | port ativo santander |  | R$ 252,95 |  |
+| Outros fundos | seleção santander |  | R$ 260,20 |  |
+| Quotas ou quinhões de capital | 100% quotas de capital |  | R$ 1.700.000,00 |  |
+| Quotas ou quinhões de capital | 100% quotas lgb consultoria |  | R$ 172.400,00 |  |
+| Título de clube e assemelhado | 02 titulos nauticos cearense |  | R$ 1.500,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 70 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 72 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 41 of 43 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-09-01.
-- **Comissão de Minas e Energia**: attended 27 of 30 sitting(s), 2026-02-03 to 2026-07-15.
+- **Comissão de Minas e Energia**: attended 28 of 31 sitting(s), 2026-02-03 to 2026-10-28.
 - **Comissão de Administração e Serviço Público**: attended 23 of 27 sitting(s), 2026-02-04 to 2026-08-04.
 - **Comissão de Fiscalização Financeira e Controle**: attended 17 of 24 sitting(s) as a substitute (Suplente), 2026-02-11 to 2026-09-02.
 - **Comissão de Trabalho**: attended 21 sitting(s) (not a member), 2026-02-03 to 2026-07-07.
 - **Comissão Externa sobre os atos de pirataria e a agenda do "Brasil Legal"**: attended 14 of 18 sitting(s), 2026-03-10 to 2026-09-01.
-- **Comissão de Desenvolvimento Econômico**: attended 13 of 16 sitting(s), 2026-05-06 to 2026-10-14.
+- **Comissão de Desenvolvimento Econômico**: attended 14 of 18 sitting(s), 2026-05-06 to 2026-10-28.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 12 of 15 sitting(s), 2026-04-29 to 2026-05-27.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 3 of 11 sitting(s) as a substitute (Suplente), 2026-05-13 to 2026-07-08.
 - **Comissão de Finanças e Tributação**: attended 2 sitting(s) (not a member), 2026-04-28 to 2026-05-12.

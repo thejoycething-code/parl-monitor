@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 9 October 2019, last 7 April 2026); PSB (first 8 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PP (first 25 October 2016, last 7 April 2026); PSB (first 8 April 2026, last 14 October 2026).
 
-## Votes on our ground (105)
+## Votes on our ground (108)
 
-Recorded positions (105): “Sim” 53, “Não” 52.
-By area (every vote): abortion: “Não” 13, “Sim” 12; sex-based rights: “Sim” 3; parental rights and education: “Não” 11, “Sim” 9; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 16, “Não” 8; marriage and family: “Não” 9, “Sim” 7; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 8, “Sim” 4; drug decriminalisation: “Sim” 2.
+Recorded positions (108): “Não” 54, “Sim” 54.
+By area (every vote): abortion: “Não” 13, “Sim” 12; sex-based rights: “Sim” 3; parental rights and education: “Não” 11, “Sim” 9; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 17, “Não” 10; marriage and family: “Não” 9, “Sim” 7; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 8, “Sim” 4; drug decriminalisation: “Sim” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 68 vote(s): followed 67, free vote 1.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 11, against us 2 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,20 +55,20 @@ The latest 20:
 | 27 Oct 2025 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 8 Oct 2025 | Não | PP (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 
-85 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+88 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (8)
+## Committees and groups (11)
 
 - **Committees:** Comissão de Finanças e Tributação (Titular, since 18 March 2026); Comissão de Minas e Energia (Suplente, since 3 February 2026).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 72 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Minas e Energia**: attended 6 of 30 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-07-15.
-- **Comissão de Finanças e Tributação**: attended 8 of 27 sitting(s), 2026-03-19 to 2026-10-14.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Minas e Energia**: attended 7 of 31 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-10-28.
+- **Comissão de Finanças e Tributação**: attended 9 of 28 sitting(s), 2026-03-19 to 2026-10-28.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

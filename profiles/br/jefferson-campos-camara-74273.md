@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 22 October 2019, last 23 March 2022); PL (first 24 March 2022, last 14 October 2026).
+- Recorded at votes in the store: PSD (first 25 October 2016, last 10 April 2018); PSB (first 11 April 2018, last 23 March 2022); PL (first 24 March 2022, last 14 October 2026).
 
-## Votes on our ground (105)
+## Votes on our ground (109)
 
-Recorded positions (105): “Sim” 52, “Não” 48, “Abstenção” 5.
-By area (every vote): abortion: “Não” 14, “Sim” 13; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 11, “Sim” 6; free speech and civil liberties: “Não” 3, “Sim” 1; religious freedom: “Sim” 15, “Não” 5; marriage and family: “Sim” 10, “Não” 9; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 7, “Abstenção” 5, “Não” 5; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 94 vote(s): followed 49, differed 38, free vote 7.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (109): “Sim” 54, “Não” 50, “Abstenção” 5.
+By area (every vote): abortion: “Não” 14, “Sim” 13; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 11, “Sim” 6; free speech and civil liberties: “Não” 3, “Sim” 1; religious freedom: “Sim” 17, “Não” 7; marriage and family: “Sim” 10, “Não” 9; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 7, “Abstenção” 5, “Não” 5; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 98 vote(s): followed 49, differed 40, free vote 9.
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 11, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,18 +56,46 @@ The latest 20:
 | 8 Oct 2025 | Sim | PL (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 | 12 Aug 2025 | Sim | PL (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 
-85 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+89 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (18)
+## Committees and groups (25)
 
 - **Committees:** Comissão de Ciência, Tecnologia e Inovação (Titular, since 3 February 2026); Comissão de Relações Exteriores e de Defesa Nacional (Titular, since 3 February 2026); Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração (Titular, since 7 February 2024).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (19)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Depósito bancário em conta corrente no país | Poupança Baco do Brasil |  | R$ 264,63 |  |
+| Outros bens e direitos | Crédito decorrente a Adiantamento para Aquisição de Imóvel |  | R$ 50.000,00 |  |
+| Outros bens e direitos | RF AUTOMATICO ESTILO - Banco do Brasil |  | R$ 13.083,42 |  |
+| Outros bens e direitos | RF REF DI PLUS AGIL - Banco do Brasil |  | R$ 16.035,54 |  |
+| Outros bens e direitos | RF REF DI VIP - Banco do Brasil |  | R$ 25.322,17 |  |
+| Outros bens imóveis | Bairro Nova Sorocaba em Sorocaba |  | R$ 85.832,66 |  |
+| Outros bens imóveis | Bairro Parque São Bento em Sorocaba |  | R$ 100.000,00 |  |
+| Outros bens imóveis | Easy Life em Sorocaba em Valor de R$ 135.000,00 |  | R$ 95.000,00 |  |
+| Outros bens imóveis | Ibiti do Paço em Sorocaba |  | R$ 205.564,84 |  |
+| Outros bens imóveis | Jardim Edgar Marques |  | R$ 80.000,00 |  |
+| Outros bens imóveis | Jardim Ipanema Ville em Sorocaba |  | R$ 14.985,14 |  |
+| Outros bens imóveis | Jardim Santa Esmeralda em Sorocaba |  | R$ 100.000,00 |  |
+| Outros bens imóveis | Jardim Santa Rosalina em Sorocaba |  | R$ 172.500,00 |  |
+| Outros bens imóveis | Parque Esmeralda em Sorocaba |  | R$ 50.000,00 |  |
+| Outros bens imóveis | Res Ipanema Garden em Sorocaba |  | R$ 83.500,00 |  |
+| Quotas ou quinhões de capital | Participação Societária - Participaçao na Empresa SJM Participações e Serviços LTDA |  | R$ 163.000,00 |  |
+| Terreno | Bairro Parque São Bento em Sorocaba |  | R$ 150.000,00 |  |
+| Terreno | Horto Florestal em Sorocaba |  | R$ 100.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Modelo Fusca 1.300 ANO 1978 |  | R$ 2.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 72 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 25 of 28 sitting(s), 2026-02-03 to 2026-08-12.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 14 of 15 sitting(s), 2026-02-03 to 2026-08-12.
 - **Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração**: attended 2 of 5 sitting(s), 2026-02-24 to 2026-05-26.

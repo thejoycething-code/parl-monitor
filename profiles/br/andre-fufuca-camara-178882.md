@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 22 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PP (first 25 October 2016, last 14 October 2026).
 
-## Votes on our ground (51)
+## Votes on our ground (52)
 
-Recorded positions (51): “Sim” 28, “Não” 23.
-By area (every vote): abortion: “Sim” 5, “Não” 1; sex-based rights: “Sim” 2; parental rights and education: “Não” 1, “Sim” 1; free speech and civil liberties: “Sim” 1; religious freedom: “Não” 10, “Sim” 9; marriage and family: “Sim” 7, “Não” 6; gambling and betting: “Não” 5, “Sim” 5.
+Recorded positions (52): “Sim” 28, “Não” 24.
+By area (every vote): abortion: “Sim” 5, “Não” 1; sex-based rights: “Sim” 2; parental rights and education: “Não” 1, “Sim” 1; free speech and civil liberties: “Sim” 1; religious freedom: “Não” 11, “Sim” 9; marriage and family: “Sim” 7, “Não” 6; gambling and betting: “Não” 5, “Sim” 5.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 40 vote(s): followed 38, differed 2.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 4, against us 2 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 6, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,18 +55,34 @@ The latest 20:
 | 24 Feb 2022 | Sim | PP (at the vote) | [Mantido o texto. Sim: 234; não: 175; abstenção: 9; total: 418.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 | 24 Feb 2022 | Não | PP (at the vote) | [Rejeitada a Emenda de Plenário nº 6. Sim: 129; não: 265; abstenção: 7; total: 401.; on: PL 2234/2022: Revoga os dispositivos legais que men…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
 
-31 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+32 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (5)
+## Committees and groups (7)
 
 - **Committees:** Comissão do Esporte (Titular, since 22 April 2026).
-- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro).
+- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (7)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Casa | CASA |  | R$ 431.201,74 |  |
+| Outros bens e direitos | AREA DE TERRA |  | R$ 65.000,00 |  |
+| Outros bens e direitos | AREA DE TERRA DENOMINADA FAZENDA |  | R$ 55.000,00 |  |
+| Outros bens e direitos | CONTA |  | R$ 7.847,32 |  |
+| Outros bens e direitos | GADO |  | R$ 256.250,00 |  |
+| Outros bens e direitos | POUPEX |  | R$ 9,71 |  |
+| Outros bens e direitos | VALOR EM MOEDA NACIONAL |  | R$ 50.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 44 of 52 sitting(s), 2026-04-07 to 2026-10-15.
+- **Plenary**: present at 46 of 54 sitting(s), 2026-04-07 to 2026-10-28.
 - **Comissão do Esporte**: attended 4 of 18 sitting(s), 2026-04-28 to 2026-10-14.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

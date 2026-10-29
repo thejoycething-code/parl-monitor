@@ -20,14 +20,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 9 October 2019, last 2 September 2026).
+- Recorded at votes in the store: PP (first 12 February 2019, last 2 September 2026).
 
-## Votes on our ground (63)
+## Votes on our ground (68)
 
-Recorded positions (63): “Sim” 33, “Não” 30.
-By area (every vote): abortion: “Sim” 8, “Não” 7; parental rights and education: “Não” 3, “Sim” 2; religious freedom: “Sim” 10, “Não” 6; marriage and family: “Sim” 9, “Não” 5; gambling and betting: “Não” 9, “Sim” 6.
+Recorded positions (68): “Sim” 35, “Não” 33.
+By area (every vote): abortion: “Sim” 8, “Não” 7; parental rights and education: “Não” 3, “Sim” 2; religious freedom: “Sim” 12, “Não” 9; marriage and family: “Sim” 9, “Não” 5; gambling and betting: “Não” 9, “Sim” 6.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 47 vote(s): followed 43, differed 4.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,18 +54,46 @@ The latest 20:
 | 4 May 2022 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; não: 32; abstenção: 1; total: 391.; on: PL 4606/2019: Veda qualquer alter…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2216376) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 24 Feb 2022 | Não | PP (at the vote) | [Rejeitada a Emenda de Plenário nº 11. Sim: 166; não: 240; abstenção: 6; total: 412.; on: PL 2234/2022: Revoga os dispositivos legais que me…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
 
-43 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+48 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (5)
+## Committees and groups (6)
 
 - **Committees:** Comissão Especial sobre Agentes de Saúde e de Combate às Endemias (PEC 014/21) (Presidente, since 10 June 2025); Comissão Especial sobre Agentes de Saúde e de Combate às Endemias (PEC 014/21) (Titular, since 21 May 2025); Comissão Especial sobre Maioridade Penal (PEC 032/15) (Suplente, since 12 August 2026); Comissão Especial sobre o Fundo Nacional da Igualdade Racial (PEC 027/24) (Suplente, since 10 September 2025).
-- **Cross-party groups:** Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro).
+- **Cross-party groups:** Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (19)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | apartamento no recreio dos bandeirantes |  | R$ 818.016,71 |  |
+| Apartamento | apartamento- centro de nova iguacu |  | R$ 615.553,90 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | BANCO BRADESCO |  | R$ 7.720,06 |  |
+| Caderneta de poupança | CONTA POUPANCA BANCO ITAU |  | R$ 3.042,58 |  |
+| Casa | 1 terço de casa residencial- sao joao de meriti |  | R$ 150.000,00 |  |
+| Depósito bancário em conta corrente no país | BANCO BRADESCO |  | R$ 1,00 |  |
+| Depósito bancário em conta corrente no país | BANCO ITAU |  | R$ 10,00 |  |
+| Depósito bancário em conta corrente no país | CAIXA ECONOMICA FEDERAL |  | R$ 300.874,16 |  |
+| Dinheiro em espécie - moeda nacional | DINHEIRO EM ESPECIE |  | R$ 150.000,00 |  |
+| Outros bens móveis | 30% do predio e de casas -duque de caxias |  | R$ 63.000,00 |  |
+| Outros bens móveis | 33,33% de predio comercial- sao joao de meriti |  | R$ 264.309,00 |  |
+| Quotas ou quinhões de capital | 2.500 quotas da firma HC ORTOTRAUMA |  | R$ 2.500,00 |  |
+| Quotas ou quinhões de capital | 25% DE QUOTAS NA LBS PARTICIPAÇÕES |  | R$ 151.000,00 |  |
+| Quotas ou quinhões de capital | 33,33% QUOTAS DE CAPITAL DA FIRMA LFH COMERCIO DE ARTIGOS ESPORTIVOS |  | R$ 33.333,00 |  |
+| Quotas ou quinhões de capital | 50% DE QUOTAS DE CAPITAL NA EMPRESA SOC. IMOB.INCORP.LTDA |  | R$ 740.000,00 |  |
+| Quotas ou quinhões de capital | QUOTAS DA UNICRED REGIONAL |  | R$ 5.389,77 |  |
+| Sala ou conjunto | sala comercia- barra da tijuca |  | R$ 60.000,00 |  |
+| Sala ou conjunto | sala comercial- barra da tijuca |  | R$ 60.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | veiculo hilux |  | R$ 154.585,60 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 19 of 72 sitting(s), 2026-02-03 to 2026-10-15.
+- **Plenary**: present at 19 of 74 sitting(s), 2026-02-03 to 2026-10-28.
 - **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 1 of 2 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-09-01.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 1 sitting(s) (not a member), 2026-02-03 to 2026-02-03.
 

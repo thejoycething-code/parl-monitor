@@ -28,7 +28,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (93): “Sim” 54, “Não” 39.
 By area (every vote): abortion: “Sim” 16, “Não” 11; parental rights and education: “Não” 11, “Sim” 8; free speech and civil liberties: “Não” 3, “Sim” 2; religious freedom: “Sim” 19, “Não” 9; marriage and family: “Sim” 4; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 7, “Não” 5; drug decriminalisation: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 16 vote(s): followed 15, differed 1.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 13, against us 1 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,19 +57,37 @@ The latest 20:
 
 73 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (18)
+## Committees and groups (29)
 
 - **Committees:** **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família (Titular, since 17 April 2026)** (on our ground: the Câmara's family committee (CPASF)); Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Suplente, since 28 April 2026); Comissão Especial da Imunidade Tributária (PEC005/23) (Suplente, since 7 February 2024); Comissão Especial sobre o Fundo Nacional da Igualdade Racial (PEC 027/24) (3º Vice-Presidente, since 16 September 2025); Comissão Especial sobre o Fundo Nacional da Igualdade Racial (PEC 027/24) (Titular, since 15 September 2025).
-- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro).
+- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (9)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aplicação de renda fixa (cdb, rdb e outros) | APLICAÇÃO DE BB AUTOMÁTICO ESTILO |  | R$ 261.597,51 |  |
+| Caderneta de poupança | CADERNETA POUPANÇA BRADESCO |  | R$ 2.819,70 |  |
+| Depósito bancário em conta corrente no país | SLADO EM CC BANCO DO BRASIL |  | R$ 49.825,71 |  |
+| Outras aplicações e investimentos | FUNDO DE INVESTIMENTO CAIXA |  | R$ 598,70 |  |
+| Outras aplicações e investimentos | FUNDOS FIC DE FIRF SIMPLES OMIC BRADESCO |  | R$ 64.717,76 |  |
+| Outras aplicações e investimentos | OUROCAP UNICO BANCO DO BRASIL |  | R$ 19.319,39 |  |
+| Quotas ou quinhões de capital | QUOTAS DE CAPITAL DA EMPRESA ATACADAO DOS IMPORTADOS 14294531000149 |  | R$ 15.000,00 |  |
+| Quotas ou quinhões de capital | QUOTAS DE CAPITAL DA EMPRESA MAGAZINA INOVA 33619237000104 |  | R$ 45.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | UMA TOYOTA HILUX 2019 BRANCA |  | R$ 240.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 67 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 69 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 1 of 42 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-09-02.
-- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 2 of 16 sitting(s), 2026-04-29 to 2026-10-14.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 3 of 17 sitting(s), 2026-04-29 to 2026-10-28.
 - **Subcomissão Especial Direito de Propriedade (CAPADR/SUBPROP)**: attended 1 sitting(s) (not a member), 2026-04-08 to 2026-04-08.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

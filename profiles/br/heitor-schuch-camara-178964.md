@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 9 October 2019, last 18 March 2026); PSD (first 7 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PSB (first 25 October 2016, last 18 March 2026); PSD (first 7 April 2026, last 14 October 2026).
 
-## Votes on our ground (84)
+## Votes on our ground (88)
 
-Recorded positions (84): “Sim” 53, “Não” 30, “Obstrução” 1.
-By area (every vote): abortion: “Sim” 12, “Não” 7; sex-based rights: “Sim” 3; parental rights and education: “Não” 10, “Sim” 8, “Obstrução” 1; free speech and civil liberties: “Sim” 4; religious freedom: “Sim” 20, “Não” 4; marriage and family: “Não” 4, “Sim” 3; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 6, “Sim” 5; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 48 vote(s): followed 38, differed 6, free vote 4.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (88): “Sim” 55, “Não” 30, “Obstrução” 3.
+By area (every vote): abortion: “Sim” 12, “Não” 7; sex-based rights: “Sim” 3; parental rights and education: “Não” 10, “Sim” 9, “Obstrução” 1; free speech and civil liberties: “Sim” 4; religious freedom: “Sim” 21, “Não” 4, “Obstrução” 2; marriage and family: “Não” 4, “Sim” 3; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 6, “Sim” 5; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 52 vote(s): followed 41, differed 6, free vote 5.
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 9, against us 5 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,23 +55,42 @@ The latest 20:
 | 28 May 2025 | Sim | PSB (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 3.224, de 2024, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Não | PSB (at the vote) | [Rejeitado o Requerimento. Sim: 64; Não: 197; Abstenção: 1; Total: 262.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consci…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-64 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+68 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (30)
+## Committees and groups (45)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Titular, since 17 April 2026); Comissão de Ciência, Tecnologia e Inovação (Suplente, since 4 March 2026); Comissão de Indústria, Comércio e Serviços (Suplente, since 22 April 2026); Comissão Especial sobre Agentes de Saúde e de Combate às Endemias (PEC 014/21) (Suplente, since 21 May 2025); Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21) (Titular, since 28 April 2026); Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais (Suplente, since 7 February 2024); Comissão Externa sobre Danos Causados pelas Enchentes no Rio Grande do Sul (Titular, since 28 November 2023).
-- **Cross-party groups:** **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Apoio aos Consórcios Públicos (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar para o Fomento da Qualificação, Inclusão e Subsistência das Mulheres na Construção Civil (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 - **Other bodies:** Representação Brasileira no Parlamento do Mercosul (Titular, since 23 August 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (10)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aplicação de renda fixa (cdb, rdb e outros) | BANRISUL - APLICAÇÕES |  | R$ 22.923,89 |  |
+| Casa | CASA ALVENARIA EM SANTA CRUZ DO SUL |  | R$ 102.160,00 |  |
+| Casa | Casa de Alvernaria em Cerro Alegre Alto |  | R$ 120.656,87 |  |
+| Depósito bancário em conta corrente no país | BANCO DO BRASIL - CONTA CORRENTE |  | R$ 16.430,88 |  |
+| Depósito bancário em conta corrente no país | CONTA CORRENTE SICREDI |  | R$ 9.228,17 |  |
+| Dinheiro em espécie - moeda nacional | Dinheiro em espécie - moeda nacional |  | R$ 48.000,00 |  |
+| Outras aplicações e investimentos | CONTA CAPITAL SICREDI |  | R$ 160.000,00 |  |
+| Terra nua | AREA DE TERRA EM CERRO ALEGRE ALTO |  | R$ 27.568,05 |  |
+| Terra nua | AREA DE TERRA EM CERRO ALEGRE ALTO Recebido de Herança de Edgar Cristovão Schuch (10ha) |  | R$ 362.200,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | FORD FOCUS FLEX - 2013 |  | R$ 45.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 69 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 71 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 13 of 45 sitting(s), 2026-04-25 to 2026-09-02.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 12 of 13 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-08-12.
+- **Comissão de Indústria, Comércio e Serviços**: attended 11 of 13 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-10-27.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 3 of 12 sitting(s), 2026-04-29 to 2026-07-08.
-- **Comissão de Indústria, Comércio e Serviços**: attended 10 of 12 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-10-13.
 - **Representação Brasileira no Parlamento do Mercosul**: attended 7 sitting(s) (not a member), 2026-02-10 to 2026-08-11.
 - **Comissão Externa sobre Danos Causados pelas Enchentes no Rio Grande do Sul**: attended 0 of 6 sitting(s), 2026-06-01 to 2026-08-03.
 - **Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais**: attended 0 of 2 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-07-14.

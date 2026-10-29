@@ -57,21 +57,47 @@ The latest 20:
 
 24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (16)
+## Committees and groups (24)
 
 - **Committees:** Comissão de Saúde (Suplente, since 17 June 2026); Comissão de Segurança Pública e Combate ao Crime Organizado (Titular, since 3 February 2026); COMISSÃO ESPECIAL - TESTE COMISSÃO (Suplente, since 21 February 2025); Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14) (Suplente, since 27 February 2026).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (17)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | APARTAMENTO NA AV. ALMIRANTE WANDENKOLK |  | R$ 400.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | APLICAÇÃO BANCO DO BRASIL |  | R$ 607.679,23 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | GANHOS DE CAPITAL NA ALIENAÇÃO DE BENS E OU DIREITOS. |  | R$ 55.000,00 |  |
+| Benfeitorias | CONTRUÇÃO NO TERRENO NA RUA 10 RESID. DONA GERCINA |  | R$ 40.000,00 |  |
+| Benfeitorias | TERRENO NA RUA CUPUAÇU N 45 QD 13 |  | R$ 40.000,00 |  |
+| Depósito bancário em conta corrente no país | DEPOSITO CONTA CORRENTE BANCO DO BRASIL |  | R$ 75.184,34 |  |
+| Outras aplicações e investimentos | RENDIMENTOS DE APLICAÇÕES FINANCEIRAS |  | R$ 8.715,83 |  |
+| Outros bens e direitos | DIARIAS E OUTROS - ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ |  | R$ 77.547,00 |  |
+| Outros bens e direitos | RENDIMENTO RECEBIDO DE PESSOA JURIDICA - ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ |  | R$ 399.350,25 |  |
+| Prédio comercial | PREDIO COMERCIAL SITUADO NA CIDADE DE RIO VERDE - RUA CORONEL VAIANO |  | R$ 130.488,11 |  |
+| Terreno | TERRENO NA CIDADE DE RIO VERDE - RUA ALBERTO PINTO |  | R$ 39.870,74 |  |
+| Terreno | TERRENO PARA CONSTRUÇÃO NA RUA 10 LOTE 14 QD 07 - RESID. DONA GERCINA |  | R$ 40.000,00 |  |
+| Terreno | TERRENO PARA CONSTRUÇÃO RUA CUPUAÇU |  | R$ 11.000,00 |  |
+| Terreno | TERRENO PARA CONSTRUÇÃO SITUADO NA FILADELFO CRUVINEL |  | R$ 137.589,95 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | AUTOMOVEL HILUX CD DSL 4X4 SRX AT 2021/2021 |  | R$ 283.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | CAMINHONETE CAB DUPLA DIESEL ANO 2018/2018 |  | R$ 155.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | MOTOCICLO YAMAHA |  | R$ 21.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **COMISSÃO ESPECIAL - TESTE COMISSÃO**: attended 14 of 55 sitting(s) as a substitute (Suplente), 2026-02-02 to 2026-08-31.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 28 of 28 sitting(s), 2026-02-03 to 2026-09-01.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 29 of 29 sitting(s), 2026-02-03 to 2026-10-27.
 - **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 3 of 21 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-09-02.
-- **Comissão de Saúde**: attended 0 of 7 sitting(s) as a substitute (Suplente), 2026-06-17 to 2026-08-12.
+- **Comissão de Saúde**: attended 0 of 9 sitting(s) as a substitute (Suplente), 2026-06-17 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 6 sitting(s) (not a member), 2026-03-04 to 2026-06-16.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 5 sitting(s) (not a member), 2026-03-11 to 2026-08-12.
 - **Comissão de Minas e Energia**: attended 3 sitting(s) (not a member), 2026-02-11 to 2026-03-24.

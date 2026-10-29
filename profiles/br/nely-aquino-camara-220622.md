@@ -57,22 +57,33 @@ The latest 20:
 
 19 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (15)
+## Committees and groups (19)
 
 - **Committees:** **Comissão de Defesa dos Direitos da Mulher (Titular, since 22 April 2026)** (on our ground: the women's rights committee, where abortion bills are read); **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família (Titular, since 23 March 2026)** (on our ground: the Câmara's family committee (CPASF)); Comissão de Defesa dos Direitos da Pessoa Idosa (Suplente, since 19 March 2026); Comissão de Educação (Suplente, since 19 March 2026); Comissão do Esporte (Titular, since 19 March 2026); Comissão Externa sobre os impactos das chuvas intensas ocorridas na Zona da Mata - MG (Titular, since 26 March 2026); Conselho de Ética e Decoro Parlamentar (Titular, since 27 April 2026); Subcomissão Especial para debater e acompanhar a tramitação do Projeto de Lei nº 657, de 2025, que altera que altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial (Suplente, since 23 July 2026).
-- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro).
+- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 19 March 2026); SECRETARIA DA MULHER (Titular, since 19 March 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (2)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Outros bens e direitos | Dinheiro em espécie |  | R$ 85.000,00 |  |
+| Terreno | LOTE DE TERRNO EM LAGOA SANTA |  | R$ 354.692,38 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 56 of 56 sitting(s), 2026-03-19 to 2026-10-15.
-- **Comissão de Educação**: attended 16 of 47 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-09-01.
+- **Plenary**: present at 58 of 58 sitting(s), 2026-03-19 to 2026-10-28.
+- **Comissão de Educação**: attended 17 of 49 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-10-28.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 13 of 21 sitting(s), 2026-03-25 to 2026-10-28.
 - **Comissão do Esporte**: attended 14 of 21 sitting(s), 2026-03-25 to 2026-10-14.
 - **Comissão de Defesa dos Direitos da Mulher**: attended 11 of 20 sitting(s), 2026-04-29 to 2026-08-12.
-- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 13 of 20 sitting(s), 2026-03-25 to 2026-10-14.
-- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 10 of 14 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-08-12.
+- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 11 of 15 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-10-28.
 - **Conselho de Ética e Decoro Parlamentar**: attended 4 of 8 sitting(s), 2026-04-28 to 2026-08-11.
 - **Grupo de Trabalho sobre Crimes Praticados em Razão de Misoginia**: attended 5 sitting(s) (not a member), 2026-05-05 to 2026-06-16.
 - **Comissão Externa sobre os impactos das chuvas intensas ocorridas na Zona da Mata - MG**: attended 2 of 4 sitting(s), 2026-04-29 to 2026-05-26.

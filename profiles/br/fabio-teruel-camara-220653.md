@@ -62,10 +62,27 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (8)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aplicação de renda fixa (cdb, rdb e outros) | APLICAÇÃO DE RENDA FIXA BRADESCO |  | R$ 153,09 |  |
+| Depósito bancário em conta corrente no país | CONTA CORRENTE BRADESCO |  | R$ 4,39 |  |
+| Dinheiro em espécie - moeda nacional | DINHEIRO EM ESPÉCIE |  | R$ 150.000,00 |  |
+| Outras aplicações e investimentos | SALDO EM AFAC |  | R$ 4.800.000,00 |  |
+| Outros bens imóveis | 1/3 IMÓVEL PARQUE DOS PRINCIPES - SP |  | R$ 40.000,00 |  |
+| Quotas ou quinhões de capital | 100% QUOTAS DA EMPRESA ATIVO TOTAL |  | R$ 7.000.000,00 |  |
+| Quotas ou quinhões de capital | QUOTAS CAPITAL SOCIAL DA EMPRESA MDPF |  | R$ 5.000,00 |  |
+| Quotas ou quinhões de capital | QUOTAS EMPRESA MDPF ARTIGOS RELIGIOSOS |  | R$ 99.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Finanças e Tributação**: attended 26 of 27 sitting(s), 2026-03-19 to 2026-10-14.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Finanças e Tributação**: attended 27 of 28 sitting(s), 2026-03-19 to 2026-10-28.
 - **Comissão de Defesa do Consumidor**: attended 19 of 24 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-09-02.
 - **Comissão de Comunicação**: attended 18 of 20 sitting(s), 2026-02-04 to 2026-08-12.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 2 sitting(s) (not a member), 2026-05-06 to 2026-05-27.

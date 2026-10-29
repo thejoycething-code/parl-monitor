@@ -57,19 +57,38 @@ The latest 20:
 
 23 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (13)
+## Committees and groups (17)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Suplente, since 3 February 2026); Comissão de Constituição e Justiça e de Cidadania (Titular, since 9 February 2026); Comissão de Meio Ambiente e Desenvolvimento Sustentável (Suplente, since 24 April 2026); Comissão de Segurança Pública e Combate ao Crime Organizado (Suplente, since 3 February 2026); Comissão Especial da Imunidade Tributária (PEC005/23) (Suplente, since 7 February 2024); Subcomissão Especial Direito de Propriedade (CAPADR/SUBPROP) (Suplente, since 24 March 2026).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (10)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aplicação de renda fixa (cdb, rdb e outros) | BRADESCO CAPITALIZAÇÃO |  | R$ 3.547,04 |  |
+| Depósito bancário em conta corrente no país | SALDO BANCO DO BRASIL |  | R$ 127.490,00 |  |
+| Depósito bancário em conta corrente no país | SALDO BRADESCO |  | R$ 12.000,31 |  |
+| Depósito bancário em conta corrente no país | SALDO SICREDI |  | R$ 67.980,66 |  |
+| Dinheiro em espécie - moeda nacional | SALDO EM CAIXA |  | R$ 330.110,00 |  |
+| Outros bens e direitos | 497,07 TONELADAS DE SOJA |  | R$ 1.491.215,40 |  |
+| Outros bens e direitos | 82,2 TONELADAS DE MILHO |  | R$ 118.426,40 |  |
+| Outros bens e direitos | IMOVEL RURAL FAZENDA SAO JOSE DA MARGARIDA II |  | R$ 1.948.750,00 |  |
+| Outros bens e direitos | NOTA PROMISSORIA |  | R$ 3.440.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | HILUX CD |  | R$ 220.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 22 of 54 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-09-02.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 43 of 43 sitting(s), 2026-02-10 to 2026-09-01.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 26 of 28 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-09-01.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 27 of 29 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-10-27.
 - **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 14 of 17 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-08-12.
 - **Comissão de Trabalho**: attended 1 sitting(s) (not a member), 2026-04-08 to 2026-04-08.
 - **Subcomissão Especial Direito de Propriedade (CAPADR/SUBPROP)**: attended 1 of 1 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-04-08.

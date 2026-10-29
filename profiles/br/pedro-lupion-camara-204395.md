@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 15 October 2019, last 22 February 2022); REPUBLICANOS (first 11 December 2019, last 14 October 2026); UNIÃO (first 23 February 2022, last 16 March 2022); PP (first 22 March 2022, last 3 November 2025).
+- Recorded at votes in the store: DEM (first 19 February 2019, last 22 February 2022); REPUBLICANOS (first 11 December 2019, last 14 October 2026); UNIÃO (first 23 February 2022, last 16 March 2022); PP (first 22 March 2022, last 3 November 2025).
 
-## Votes on our ground (79)
+## Votes on our ground (83)
 
-Recorded positions (79): “Sim” 46, “Não” 33.
-By area (every vote): abortion: “Sim” 11, “Não” 6; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Sim” 3, “Não” 1; free speech and civil liberties: “Não” 2, “Sim” 2; religious freedom: “Sim” 16, “Não” 11; marriage and family: “Não” 7, “Sim” 7; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 7, “Sim” 5; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 46 vote(s): followed 45, differed 1.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (83): “Sim” 47, “Não” 36.
+By area (every vote): abortion: “Sim” 11, “Não” 6; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Sim” 3, “Não” 1; free speech and civil liberties: “Não” 2, “Sim” 2; religious freedom: “Sim” 17, “Não” 14; marriage and family: “Não” 7, “Sim” 7; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 7, “Sim” 5; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 50 vote(s): followed 48, differed 1, free vote 1.
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 9, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,21 +55,33 @@ The latest 20:
 | 28 May 2025 | Não | PP (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 3.224, de 2024, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 13 Nov 2024 | Não | PP (at the vote) | [Rejeitado o Requerimento de Retirada de Pauta. Resultado: 13 votos "Sim", 34 votos "Não". Quórum de votação: 47 votos e 1 obstrução.; on: P…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=543252) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 
-59 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+63 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (12)
+## Committees and groups (21)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Titular, since 3 February 2026); Comissão de Constituição e Justiça e de Cidadania (Suplente, since 4 May 2026); Comissão de Finanças e Tributação (Suplente, since 30 April 2026); Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19) (Suplente, since 4 November 2025); Subcomissão Especial Direito de Propriedade (CAPADR/SUBPROP) (Titular, since 24 March 2026).
-- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Coordenador); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro).
+- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Coordenador); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (3)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | unidade autonoma |  | R$ 180.000,00 |  |
+| Outros bens e direitos | Empréstimo para pecuária seletiva Beka Lltda |  | R$ 281.876,61 |  |
+| Terreno | terreno número 26, Quadra E, Condomínio Monte Sinai ¿ Santo Antônio da Platina ¿ PR |  | R$ 180.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 59 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 60 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 13 of 54 sitting(s), 2026-02-04 to 2026-09-02.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 6 of 22 sitting(s) as a substitute (Suplente), 2026-05-05 to 2026-09-01.
-- **Comissão de Finanças e Tributação**: attended 0 of 19 sitting(s) as a substitute (Suplente), 2026-05-05 to 2026-10-14.
+- **Comissão de Finanças e Tributação**: attended 0 of 20 sitting(s) as a substitute (Suplente), 2026-05-05 to 2026-10-28.
 - **Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19)**: attended 3 of 6 sitting(s) as a substitute (Suplente), 2026-03-03 to 2026-07-02.
 - **Subcomissão Especial Direito de Propriedade (CAPADR/SUBPROP)**: attended 1 of 1 sitting(s), 2026-04-08 to 2026-04-08.
 

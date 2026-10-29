@@ -58,27 +58,65 @@ The latest 20:
 
 7 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (17)
+## Committees and groups (22)
 
 - **Committees:** Comissão de Ciência, Tecnologia e Inovação (Suplente, since 5 May 2026); Comissão de Defesa dos Direitos da Pessoa Idosa (Suplente, since 22 April 2026); Comissão de Finanças e Tributação (Suplente, since 22 April 2026); Comissão de Minas e Energia (Titular, since 17 April 2026); Comissão de Saúde (Suplente, since 17 April 2026); Comissão de Turismo (Titular, since 28 April 2026); Comissão Especial da Imunidade sobre IPVA de Veículos Específicos (PEC 072/23) (Suplente, since 20 October 2025); Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21) (Suplente, since 29 April 2026).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (29)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | Av. Dr. Mario Guimaraes - Centro, Nova Iguaçu/RJ |  | R$ 20.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | Bradesco - Aplicação Renda Fixa |  | R$ 346.164,40 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | CDB - Banco Santander (Brasil) S.A |  | R$ 8.326,68 |  |
+| Casa | Av. das Américas, Barra da Tijuca, Rio de Janeiro/RJ |  | R$ 1.702.421,83 |  |
+| Depósito bancário em conta corrente no país | Banco Bradesco S.A |  | R$ 1,00 |  |
+| Depósito bancário em conta corrente no país | Caixa Econômica Federal |  | R$ 19.369,75 |  |
+| Dinheiro em espécie - moeda nacional | Reserva em dinheiro |  | R$ 900.000,00 |  |
+| Outros bens e direitos | Adiantamento concedido a terceiro |  | R$ 290.000,00 |  |
+| Outros bens e direitos | Adiantamento para futuro aumento de capital para empresa |  | R$ 1.250.000,00 |  |
+| Outros bens e direitos | Crédito concedido a terceiro |  | R$ 50.000,00 |  |
+| Outros bens e direitos | Empréstimo concedido a empresa |  | R$ 878.928,88 |  |
+| Outros bens e direitos | Empréstimo concedido a terceiro |  | R$ 1.410.000,00 |  |
+| Outros bens e direitos | Empréstimo condedido a empresa |  | R$ 50.000,00 |  |
+| Outros bens e direitos | Empréstimo para empresa |  | R$ 3.277.978,50 |  |
+| Outros bens e direitos | FIC SELECT REF DI |  | R$ 70.668,90 |  |
+| Outros bens e direitos | Valor a receber de empresa |  | R$ 2.037.000,00 |  |
+| Quotas ou quinhões de capital | 1.280.000 cotas da empresa Ad-Hoc Serviços e Empreendimentos LTDA |  | R$ 1.000.000,00 |  |
+| Quotas ou quinhões de capital | 3.000 cotas do Auto Posto Noel Rosa LTDA |  | R$ 30.000,00 |  |
+| Quotas ou quinhões de capital | 50.000 cotas da 13X Participações LTDA |  | R$ 500.000,00 |  |
+| Quotas ou quinhões de capital | 50.000 cotas da Aira Administração de Imóveis LTDA |  | R$ 50.000,00 |  |
+| Quotas ou quinhões de capital | 75.000 cotas do Centro Automotivo Coopgas LTDA |  | R$ 75.000,00 |  |
+| Quotas ou quinhões de capital | 9.900 cotas do Posto Servauto LTDA |  | R$ 138.000,00 |  |
+| Terreno | Lote 01 - Freguesia - Rua Ituverava |  | R$ 508.149,71 |  |
+| Terreno | Lote 01 - Rua Itapiru |  | R$ 49.980,00 |  |
+| Terreno | Lote 162 - Nova Friburgo/RJ |  | R$ 6.429,29 |  |
+| Terreno | Lote 27 e 29 - proporção de 50% - Rua Antonio João Mendonça, Nilópolis/RJ |  | R$ 6.880,69 |  |
+| Terreno | Lote 27 e 29 - Rua Antonio João Mendonça, Nilópolis/RJ |  | R$ 6.880,69 |  |
+| Terreno | Terreno - proporção de 50% - desmembrado por lotes 1 a 15 - Friburgo/RJ |  | R$ 59.973,59 |  |
+| Vgbl - vida gerador de benefício livre | Prêmios acumulados em VGBL |  | R$ 66.748,13 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 69 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Turismo**: attended 23 of 23 sitting(s), 2026-04-29 to 2026-08-12.
-- **Comissão de Saúde**: attended 15 of 22 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-08-12.
-- **Comissão de Finanças e Tributação**: attended 19 of 21 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-10-14.
-- **Comissão de Minas e Energia**: attended 16 of 17 sitting(s), 2026-04-28 to 2026-07-15.
+- **Plenary**: present at 71 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Saúde**: attended 17 of 24 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-10-28.
+- **Comissão de Turismo**: attended 24 of 24 sitting(s), 2026-04-29 to 2026-10-28.
+- **Comissão de Finanças e Tributação**: attended 20 of 22 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-10-28.
+- **Comissão de Minas e Energia**: attended 17 of 18 sitting(s), 2026-04-28 to 2026-10-28.
+- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 10 of 13 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-10-28.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 3 of 12 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-07-08.
-- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 9 of 12 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-08-12.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 7 of 8 sitting(s) as a substitute (Suplente), 2026-05-13 to 2026-08-12.
 - **Grupo de Trabalho sobre Crimes Praticados em Razão de Misoginia**: attended 6 sitting(s) (not a member), 2026-05-13 to 2026-06-16.
 - **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 4 sitting(s) (not a member), 2026-06-10 to 2026-08-12.
 - **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 3 sitting(s) (not a member), 2026-03-18 to 2026-06-17.
-- **Comissão de Fiscalização Financeira e Controle**: attended 3 sitting(s) (not a member), 2026-05-13 to 2026-09-02.
+- **Comissão de Cultura**: attended 3 sitting(s) (not a member), 2026-08-12 to 2026-10-28.
 - 8 more body(ies) in the store.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

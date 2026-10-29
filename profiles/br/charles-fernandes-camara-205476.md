@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PSD (first 12 February 2019, last 14 October 2026).
 
-## Votes on our ground (115)
+## Votes on our ground (120)
 
-Recorded positions (115): “Sim” 68, “Não” 47.
-By area (every vote): abortion: “Sim” 14, “Não” 10; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Sim” 14, “Não” 7; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 21, “Não” 7; marriage and family: “Não” 9, “Sim” 7; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 11, “Sim” 6; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 72 vote(s): followed 61, differed 9, free vote 2.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (120): “Sim” 70, “Não” 50.
+By area (every vote): abortion: “Sim” 14, “Não” 10; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Sim” 14, “Não” 7; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 23, “Não” 10; marriage and family: “Não” 9, “Sim” 7; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 11, “Sim” 6; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 76 vote(s): followed 65, differed 9, free vote 2.
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 10, against us 4 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,19 +56,47 @@ The latest 20:
 | 27 Oct 2025 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 8 Oct 2025 | Não | PSD (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 
-95 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+100 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (12)
+## Committees and groups (23)
 
 - **Committees:** Comissão de Defesa do Consumidor (Suplente, since 4 February 2026).
-- **Cross-party groups:** **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Coordenador); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar para o Fomento da Qualificação, Inclusão e Subsistência das Mulheres na Construção Civil (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 23 December 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (19)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Caderneta de poupança | CADERNETA DE POUPANCA BANCO 237 C/P 1.003.030-7 |  | R$ 6.148,05 |  |
+| Caderneta de poupança | POUPANCA OURO DO BANCO DO BRASIL S/A D |  | R$ 157,83 |  |
+| Caderneta de poupança | POUPEX BANCO DO BRASIL |  | R$ 128,17 |  |
+| Casa | 50% (CINQUENTA POR CENTO) DE UMA CASA COM 320,0M2, SIT NA RUA CEL PEDRO FRANCISCO DE MORAES, EM GUANAMBI-BA, |  | R$ 37.500,00 |  |
+| Outras aplicações e investimentos | OUROCAP BANCO DO BRASIL |  | R$ 27.863,04 |  |
+| Outros bens e direitos | UMA SESSAO DE DIREITOS HEREDITARIOS AREA DE 200,0 HA, ADQ. DE GEOVANE TEIXEIRA DE AZEVEDO, CPF- 433.143.175-49, CONF. DOCUMENTO EM 13/08/1996 |  | R$ 6.000,00 |  |
+| Outros bens imóveis | - UMA PROPRIEDADE RURAL DENOMINADO AGUA FRIA, COM AREA DE 22,0 HA, SIT. NO MUNICIPIO DE GUANAMBI - BAHIA, NA FAZENDA AGUA FRIA |  | R$ 11.000,00 |  |
+| Outros bens imóveis | IMOVEL RURAL DENOMINADO DE FAZENDA TABOLEIRO DA FAZENDA CARNAIBA DE DENTRO NO MUNICIPIO DE GUANAMBI BAHIA COM AREA DE 30, 00 HECTARES |  | R$ 30.000,00 |  |
+| Outros bens imóveis | UM PRORPIEDADE RURAL DENOMINADO TABULEIRO, COM AREA DE 73,0 HA, SIT. NO MUNICIPIO DE GUANAMBI-BA, NA FAZENDA TABULEIRO E JABUTICABA, CCIR3070920296377 |  | R$ 24.000,00 |  |
+| Outros bens imóveis | UMA PROPRIEDADE RURAL DENOMINADO CAMPO FRIO, COM AREA DE 434,22 HA, SITO EM PALMAS DE MONTE ALTO-BA, |  | R$ 43.422,22 |  |
+| Outros bens imóveis | UMA PROPRIEDADE RURAL DENOMINADO FAZENDA JABUTICABA, COM AREA DE 8,00 HA, SIT. NA FAZENDA TABULEIRO, NO MUNICIPIO DE GUANAMBI - BA |  | R$ 10.000,00 |  |
+| Outros bens imóveis | UMA PROPRIEDADED RURAL DENOMINADA PAGEU, CAD. NO INCRA 307173005673-2 COM AREA DE 800,0 HA, |  | R$ 40.000,00 |  |
+| Terreno | LOTES N.O 05 E 07 DA QUADRA B, COM AREA DE 35.014M2, SIT. NA AVENIDA VEREADOR VA DONATO, CENTRO INDUSTRIAL DE GUANAMBI - BA |  | R$ 6.000,00 |  |
+| Terreno | LOTES NR. 04A 04B, COM AREA DE 600,0M2, SIT. NA RUA NAIR IVO FERNANDES NR. 7, BAIRRO PARAISO, GUANAMBI - BAHIA, |  | R$ 3.000,00 |  |
+| Terreno | UM LOTE COM AREA DE 512,35M2, SIT. NA RUA VICENTE DE PAULA, S/N, BAIRRO PARAISO, EM GUANAMBI-BA |  | R$ 4.000,00 |  |
+| Terreno | UM LOTE, SIT NO BAIRRO PARAISO EM GUANAMBI - BA |  | R$ 445,75 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEICULO HILUX CD 4X4 2014/2015 RENAVAN 202949 PRATA METALICO ADQURIDO DE CAMPO VERDE S/A COM DE VEICULOS LTDA CNPJ 00.583.018.0001-63 EM 28/07/2014 |  | R$ 134.500,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEÍCULO VW/T CROSS CL TSI AD CHASSI -4047179 PLACA RMM3E65 CINZA METALICO |  | R$ 119.300,00 |  |
+| Vgbl - vida gerador de benefício livre | SALDOS CONTA CORRENTE VGBL |  | R$ 9.436,92 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Defesa do Consumidor**: attended 7 of 25 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-09-02.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 8 sitting(s) (not a member), 2026-02-10 to 2026-04-15.
 

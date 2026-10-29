@@ -47,7 +47,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 51 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 51 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Turismo**: attended 4 sitting(s) (not a member), 2026-02-04 to 2026-05-27.
 - **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 2 sitting(s) (not a member), 2026-05-20 to 2026-05-20.
 - **Comissão de Saúde**: attended 2 sitting(s) (not a member), 2026-02-04 to 2026-03-11.

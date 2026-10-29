@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSL (first 9 October 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 31 March 2022); PL (first 5 April 2022, last 14 October 2026).
+- Recorded at votes in the store: PSL (first 13 February 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 31 March 2022); PL (first 5 April 2022, last 14 October 2026).
 
-## Votes on our ground (106)
+## Votes on our ground (111)
 
-Recorded positions (106): “Sim” 54, “Não” 46, “Abstenção” 6.
-By area (every vote): abortion: “Não” 14, “Sim” 14; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Sim” 5, “Não” 4; free speech and civil liberties: “Não” 2, “Sim” 2; religious freedom: “Sim” 19, “Não” 10; marriage and family: “Não” 12, “Sim” 8; gambling and betting: “Abstenção” 6, “Sim” 6, “Não” 5; drug decriminalisation: “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 103 vote(s): followed 86, differed 14, free vote 3.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (111): “Sim” 56, “Não” 49, “Abstenção” 6.
+By area (every vote): abortion: “Não” 14, “Sim” 14; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Sim” 5, “Não” 4; free speech and civil liberties: “Não” 2, “Sim” 2; religious freedom: “Sim” 21, “Não” 13; marriage and family: “Não” 12, “Sim” 8; gambling and betting: “Abstenção” 6, “Sim” 6, “Não” 5; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 107 vote(s): followed 90, differed 14, free vote 3.
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 12, against us 0 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,18 +55,31 @@ The latest 20:
 | 21 Dec 2023 | Sim | PL (at the vote) | [Aprovadas as Emendas do Senado Federal nº 1 (na parte em que altera os arts. 1º e 14 do PL 3.626, de 2023); e das Emendas nºs 2, 4 a 7, 10…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · party line: Não | gambling and betting, tier 2 |
 | 21 Dec 2023 | Sim | PL (at the vote) | [Rejeitado o Requerimento. Sim: 100; não: 275; total: 375.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 
-86 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+91 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (8)
+## Committees and groups (12)
 
 - **Committees:** Comissão de Relações Exteriores e de Defesa Nacional (Titular, since 3 February 2026); Comissão Especial sobre Direito Digital (Suplente, since 7 February 2024).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (4)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Depósito bancário em conta corrente no país | conta corrente banco itau |  | R$ 10,00 |  |
+| Depósito bancário em conta corrente no país | saldo em conta corrente caixa economica |  | R$ 13.425,05 |  |
+| Outras aplicações e investimentos | aplicação financeira banco itau |  | R$ 3.115,54 |  |
+| Terreno | 50% de lote n 22, quadra 07 ROYAL PARK RESIDENCE RESORT |  | R$ 272.500,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 61 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 63 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 12 of 28 sitting(s), 2026-02-03 to 2026-08-12.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

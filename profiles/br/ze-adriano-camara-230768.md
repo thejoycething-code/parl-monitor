@@ -65,11 +65,11 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 72 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Trabalho**: attended 8 of 35 sitting(s), 2026-02-03 to 2026-09-01.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 0 of 15 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-05-27.
-- **Comissão de Desenvolvimento Econômico**: attended 6 of 13 sitting(s), 2026-05-20 to 2026-10-14.
-- **Comissão de Indústria, Comércio e Serviços**: attended 1 of 13 sitting(s) as a substitute (Suplente), 2026-04-14 to 2026-10-13.
+- **Comissão de Desenvolvimento Econômico**: attended 7 of 15 sitting(s), 2026-05-20 to 2026-10-28.
+- **Comissão de Indústria, Comércio e Serviços**: attended 1 of 14 sitting(s) as a substitute (Suplente), 2026-04-14 to 2026-10-27.
 - **Subcomissão Permanente do Fundo de Garantia do Tempo de Serviço (CTRAB/SUBFGTS)**: attended 1 sitting(s) (not a member), 2026-04-08 to 2026-04-08.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

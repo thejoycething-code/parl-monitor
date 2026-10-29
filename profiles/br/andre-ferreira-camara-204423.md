@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSC (first 30 October 2019, last 7 April 2022); PL (first 11 April 2022, last 14 October 2026).
+- Recorded at votes in the store: PSC (first 12 February 2019, last 7 April 2022); PL (first 11 April 2022, last 14 October 2026).
 
-## Votes on our ground (74)
+## Votes on our ground (76)
 
-Recorded positions (74): “Não” 39, “Sim” 35.
-By area (every vote): abortion: “Não” 8, “Sim” 8; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 10, “Sim” 6; free speech and civil liberties: “Não” 4, “Sim” 1; religious freedom: “Sim” 12, “Não” 8; marriage and family: “Sim” 5, “Não” 3; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Não” 1; gambling and betting: “Não” 6, “Sim” 3.
+Recorded positions (76): “Não” 40, “Sim” 36.
+By area (every vote): abortion: “Não” 8, “Sim” 8; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 10, “Sim” 6; free speech and civil liberties: “Não” 4, “Sim” 1; religious freedom: “Sim” 13, “Não” 9; marriage and family: “Sim” 5, “Não” 3; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Não” 1; gambling and betting: “Não” 6, “Sim” 3.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 62 vote(s): followed 59, differed 1, free vote 2.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 11, against us 0 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,20 +55,54 @@ The latest 20:
 | 28 May 2025 | Não | PL (at the vote) | [Suprimido o texto. Sim: 152; Não: 220; Abstenção: 1; Total: 373.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Não | PL (at the vote) | [Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-54 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+56 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (33)
+## Committees and groups (57)
 
 - **Committees:** Comissão de Saúde (Titular, since 3 February 2026); Comissão Especial da Imunidade sobre IPVA de Veículos Específicos (PEC 072/23) (Presidente, since 22 October 2025); Comissão Especial da Imunidade sobre IPVA de Veículos Específicos (PEC 072/23) (Titular, since 21 October 2025); Comissão Especial de Documentos Sigilosos (Resolução 29/93) (Presidente, since 9 April 2025).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Apoio aos Consórcios Públicos (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar para o Fomento da Qualificação, Inclusão e Subsistência das Mulheres na Construção Civil (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (25)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | Ap 801 do Edf. Maria Teresa Coelho |  | R$ 509.250,00 |  |
+| Apartamento | Apartamento 306 tipo flat localizado na Vila Hipica Flat e Club, Lote A da Fazenda Alegria em Gravatá-PE |  | R$ 279.762,36 |  |
+| Apartamento | Apartamento 601 do Edf. Jardins de Casa Forte |  | R$ 906.829,71 |  |
+| Apartamento | Apartamento no Edificio Porto Paraiso, 13 andar |  | R$ 200.000,00 |  |
+| Apartamento | Flat 502 Edf. Studio Portal dos Arrecifes, Rua dos Navegantes, 2083 |  | R$ 201.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | BB CDB DI |  | R$ 1.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | BB DI |  | R$ 2.975,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | CDB SANTANDER |  | R$ 106.481,19 |  |
+| Caderneta de poupança | Santander |  | R$ 4.224,72 |  |
+| Casa | 1/4 da Casa localizada na quadra D3, nos lotes 02 e 03 da Praia de Serrambi Ipojuca-PE |  | R$ 48.000,00 |  |
+| Consórcio não contemplado | Consorcio Bradesco Residencial Grupo 782 Cota 0020 |  | R$ 6.290,38 |  |
+| Consórcio não contemplado | Consorcio residencial bradesco grupo 782 cota 198 |  | R$ 6.291,31 |  |
+| Consórcio não contemplado | Consorcio residencial bradesco grupo 782 cota 298 |  | R$ 6.290,38 |  |
+| Consórcio não contemplado | Consorcio residencial bradesco grupo 782 cota 326 |  | R$ 6.290,38 |  |
+| Consórcio não contemplado | Consorcio residencial bradesco grupo 783 0246 |  | R$ 6.291,31 |  |
+| Consórcio não contemplado | Consorcio residencial bradesco grupo 783 cota 0147 |  | R$ 6.291,31 |  |
+| Consórcio não contemplado | Consorcio residencial bradesco grupo 783 cota 0349 |  | R$ 6.290,38 |  |
+| Consórcio não contemplado | Consorcio residencial bradesco grupo 783 cota 213 |  | R$ 6.291,31 |  |
+| Consórcio não contemplado | Consorcio Santander Contrato 30055768 Grupo 489 Cota 111 |  | R$ 68.592,93 |  |
+| Consórcio não contemplado | Consorcio Santander Grupo 550 Cota 0958 |  | R$ 60.589,99 |  |
+| Crédito decorrente de empréstimo | Contas a receber com a mãe Iranete Ferreira Rodrigues CPF 194604494-68 |  | R$ 100.000,00 |  |
+| Depósito bancário em conta corrente no exterior | BB |  | R$ 79.345,65 |  |
+| Outras aplicações e investimentos | Titulo de capitalização Santander |  | R$ 3.449,10 |  |
+| Outras participações societárias | Quotas para construção de residencial no Plage Premiere Residence SPE LTDA |  | R$ 29.691,84 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Volvo cx40 2021 |  | R$ 213.665,52 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 71 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Saúde**: attended 10 of 41 sitting(s), 2026-02-04 to 2026-08-12.
+- **Plenary**: present at 73 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Saúde**: attended 11 of 43 sitting(s), 2026-02-04 to 2026-10-28.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

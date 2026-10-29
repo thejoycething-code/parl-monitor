@@ -17,13 +17,14 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 9 October 2019, last 21 December 2022).
+- Recorded at votes in the store: PMDB (first 25 October 2016, last 19 December 2017); MDB (first 30 October 2018, last 21 December 2022).
 
 ## Votes on our ground (51)
 
 Recorded positions (51): “Sim” 27, “Não” 24.
 By area (every vote): abortion: “Não” 7, “Sim” 2; parental rights and education: “Não” 1, “Sim” 1; religious freedom: “Sim” 13, “Não” 2; marriage and family: “Não” 10, “Sim” 7; gambling and betting: “Sim” 6, “Não” 4.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 46 vote(s): followed 41, differed 3, free vote 2.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

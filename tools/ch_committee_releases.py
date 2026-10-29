@@ -33,7 +33,8 @@ FINDING THEM. Three routes, all to the same pages on parlament.ch:
     queued.
   * For the backfill (the current legislature, from the Wintersession of
     4 December 2023), the Internet Archive's CDX index of the press-release
-    folder (web.archive.org/cdx: discovery only, never the archived copy):
+    folder (web.archive.org/cdx: discovery only, never the archived copy;
+    approved by Chris on 29 October 2026, "Yes it can"):
     about 630 committee releases since December 2023 on 29 October 2026. The
     site's own news search runs through /_vti_bin/, which robots.txt
     disallows, so it is not used. Asked on the first run and again with

@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 9 October 2019, last 21 December 2022).
+- Recorded at votes in the store: PSD (first 25 October 2016, last 21 December 2022).
 
-## Votes on our ground (46)
+## Votes on our ground (50)
 
-Recorded positions (46): “Sim” 25, “Não” 21.
-By area (every vote): abortion: “Não” 4, “Sim” 3; sex-based rights: “Sim” 1; parental rights and education: “Não” 2, “Sim” 2; religious freedom: “Sim” 8, “Não” 2; marriage and family: “Não” 11, “Sim” 8; gambling and betting: “Sim” 5, “Não” 3.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 46 vote(s): followed 41, differed 4, free vote 1.
+Recorded positions (50): “Sim” 27, “Não” 23.
+By area (every vote): abortion: “Não” 4, “Sim” 3; sex-based rights: “Sim” 1; parental rights and education: “Sim” 3, “Não” 2; religious freedom: “Sim” 9, “Não” 4; marriage and family: “Não” 11, “Sim” 8; gambling and betting: “Sim” 5, “Não” 3.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 49 vote(s): followed 44, differed 4, free vote 1.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 24 Nov 2021 | Sim | PSD (at the vote) | [Rejeitada a Emenda do Senado Federal nº 1. Sim: 181; não: 258; total: 439.; on: PLP 134/2019: Estabelece as condições legais requeridas pel…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 24 Nov 2021 | Não | PSD (at the vote) | [Rejeitadas a Emenda do Senado Federal nº 4, com exceção do § 5º do art. 32, e a Emenda nº 6 ao Projeto de Lei Complementar nº 134, de 2019,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas · party line: Não | religious freedom, tier 2 |
 
-26 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+30 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

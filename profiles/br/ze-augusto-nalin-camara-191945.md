@@ -4,6 +4,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** DEM; latest seen in the member list
 - **Constituency or region:** RJ
+- **Status:** not on the source's current list
 - **Source id:** `camara-191945`
 
 ## Length of service
@@ -16,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 1 September 2021, last 26 October 2021).
+- Recorded at votes in the store: PMDB (first 7 February 2017, last 13 March 2018); DEM (first 14 March 2018, last 26 October 2021).
 
-## Votes on our ground (11)
+## Votes on our ground (12)
 
-Recorded positions (11): “Sim” 6, “Não” 5.
-By area (every vote): abortion: “Não” 5, “Sim” 4; parental rights and education: “Sim” 1; religious freedom: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 10 vote(s): followed 10.
+Recorded positions (12): “Sim” 7, “Não” 5.
+By area (every vote): abortion: “Não” 5, “Sim” 4; parental rights and education: “Sim” 2; religious freedom: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 11 vote(s): followed 11.
 
 Every vote:
 
@@ -39,6 +40,7 @@ Every vote:
 | 6 Oct 2021 | Não | DEM (at the vote) | [Rejeitado o Destaque. Sim: 112; não: 251; total: 363.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para disciplinar as…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 | 5 Oct 2021 | Sim | DEM (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 315; não: 97; total: 412.; on: PL 9432/2017: Altera dispositivos do Decreto-le…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2166877) · bill's areas · party line: Sim | parental rights and education, tier 2 |
 | 21 Sep 2021 | Sim | DEM (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 413; não: 6; total: 419.; on: PLP 134/2019: Estabelece as condições legais req…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas · party line: Sim | religious freedom, tier 2 |
+| 15 Feb 2017 | Sim | PMDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 274; não: 15; abstenção: 1; total: 290.; on: PL 5850/2016: Altera a Lei nº 8.0…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2092189) · bill's areas · party line: Sim | parental rights and education, tier 2 |
 
 ## Notes
 

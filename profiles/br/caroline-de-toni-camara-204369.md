@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSL (first 9 October 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 16 March 2022); PL (first 22 March 2022, last 14 October 2026).
+- Recorded at votes in the store: PSL (first 12 February 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 16 March 2022); PL (first 22 March 2022, last 14 October 2026).
 
-## Votes on our ground (125)
+## Votes on our ground (130)
 
-Recorded positions (125): “Não” 66, “Sim” 59.
-By area (every vote): abortion: “Não” 18, “Sim” 11; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 10, “Sim” 10; free speech and civil liberties: “Sim” 3, “Não” 2; religious freedom: “Sim” 18, “Não” 10; marriage and family: “Não” 13, “Sim” 7; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 11, “Sim” 8; drug decriminalisation: “Não” 3, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 118 vote(s): followed 103, differed 11, free vote 4.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (130): “Não” 69, “Sim” 61.
+By area (every vote): abortion: “Não” 18, “Sim” 11; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 10, “Sim” 10; free speech and civil liberties: “Sim” 3, “Não” 2; religious freedom: “Sim” 20, “Não” 13; marriage and family: “Não” 13, “Sim” 7; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 11, “Sim” 8; drug decriminalisation: “Não” 3, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 122 vote(s): followed 107, differed 11, free vote 4.
+With us or against us, on the 16 recorded vote(s) with a verdict: with us 16, against us 0 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,19 +55,19 @@ The latest 20:
 | 20 Aug 2025 | Sim | PL (at the vote) | [Aprovada a matéria destacada. Fica mantido o texto do Relator. Resultado: 27 votos "Sim", 18 votos "Não". Quórum de votação: 45 votos.; on:…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2428122) · bill's areas · party line: Sim | free speech and civil liberties, tier 2 |
 | 12 Aug 2025 | Sim | PL (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 
-105 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+110 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (16)
+## Committees and groups (21)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Titular, since 23 June 2026); Comissão de Constituição e Justiça e de Cidadania (Suplente, since 13 February 2026); Comissão Especial sobre Inteligência Artificial (PL 2338/23) (Titular, since 29 April 2025); Comissão Especial sobre o Sistema Portuário Brasileiro (PL 0733/25) (Suplente, since 1 October 2025).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro).
 - **Other bodies:** SECRETARIA DA MULHER (Titular, since 4 May 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 44 of 61 sitting(s), 2026-03-10 to 2026-10-15.
+- **Plenary**: present at 46 of 63 sitting(s), 2026-03-10 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 17 of 42 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-09-01.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 3 of 5 sitting(s), 2026-07-01 to 2026-09-02.
 

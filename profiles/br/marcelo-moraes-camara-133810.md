@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PTB (first 9 October 2019, last 23 March 2022); PL (first 24 March 2022, last 14 October 2026).
+- Recorded at votes in the store: PTB (first 12 February 2019, last 23 March 2022); PL (first 24 March 2022, last 14 October 2026).
 
-## Votes on our ground (100)
+## Votes on our ground (104)
 
-Recorded positions (100): “Sim” 51, “Não” 48, “Obstrução” 1.
-By area (every vote): abortion: “Não” 11, “Sim” 9; sex-based rights: “Não” 2, “Sim” 2; parental rights and education: “Não” 10, “Sim” 8; free speech and civil liberties: “Não” 3, “Obstrução” 1, “Sim” 1; religious freedom: “Sim” 14, “Não” 8; marriage and family: “Não” 10, “Sim” 9; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Não” 1; gambling and betting: “Sim” 8, “Não” 5; drug decriminalisation: “Sim” 1.
+Recorded positions (104): “Sim” 52, “Não” 51, “Obstrução” 1.
+By area (every vote): abortion: “Não” 11, “Sim” 9; sex-based rights: “Não” 2, “Sim” 2; parental rights and education: “Não” 10, “Sim” 8; free speech and civil liberties: “Não” 3, “Obstrução” 1, “Sim” 1; religious freedom: “Sim” 15, “Não” 11; marriage and family: “Não” 10, “Sim” 9; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Não” 1; gambling and betting: “Sim” 8, “Não” 5; drug decriminalisation: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 79 vote(s): followed 70, differed 5, free vote 4.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 13, against us 0 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,21 +55,41 @@ The latest 20:
 | 12 Aug 2025 | Não | PL (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 | 28 May 2025 | Não | PL (at the vote) | [Suprimido o texto. Sim: 152; Não: 220; Abstenção: 1; Total: 373.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-80 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+84 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (16)
+## Committees and groups (20)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Titular, since 3 February 2026); Comissão de Indústria, Comércio e Serviços (Suplente, since 14 April 2026); Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19) (3º Vice-Presidente, since 5 November 2025); Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19) (Titular, since 3 November 2025); Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais (Titular, since 7 February 2024); Comissão Externa sobre Danos Causados pelas Enchentes no Rio Grande do Sul (Titular, since 28 November 2023).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (11)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | Apartamento 401 localizado no edifício das Hortencias, localizado na Rua/Travessa Haunn, n°96, bairro Centro, Santa Cruz do Sul, CEP 96825-150 |  | R$ 300.000,00 |  |
+| Apartamento | APARTAMENTO 605 LOCALIZADO NO EDIFÍCIO GUARUJÁ, LOCALIZADO NA RUA/RIACHUELO, N°948, BAIRRO CENTRO, PORTO ALEGRE, CEP 64000-050 |  | R$ 191.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | BANCO DO ESTADO DO RIO GRANDE DO SUL - APLICACAO RENDA FIXA CDB |  | R$ 1.733,63 |  |
+| Depósito bancário em conta corrente no país | BANCO DO ESTADO DO RIO GRANDE DO SUL - CONTA CORRENTE |  | R$ 72,24 |  |
+| Depósito bancário em conta corrente no país | CAIXA ECONOMICA FEDERAL - CONTA CORRENTE |  | R$ 6.526,34 |  |
+| Outros bens imóveis | LOTE 07 QUADRA Y CONDOMÍNIO BELLE VILLE, LOCALIZADO NA RUA/ AVENIDA LEO KRAETHER, N°3300, BAIRRO CONTRY, SANTA CRUZ DO SUL, CEP 96824-400 |  | R$ 140.000,00 |  |
+| Outros créditos e poupança vinculados | CREDITO REFERENTE ADIANTAMENTO PARA INTEGRALIZACAO DE CAPITAL SOCIAL DA EMPRESA MPM INCORPORADORA LTDA |  | R$ 61.000,00 |  |
+| Quotas ou quinhões de capital | QUOTAS DA EMPRESA MPM INCORPORADORA LTDA |  | R$ 590.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | AUTOMOVEL PEUGEOT/208 ACTIVE, ANO/MODELO 2013/2014, COR BRANCA. |  | R$ 28.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | MOTOCICLETA HONDA/NC 750X, ANO/MODELO 2017/2018, COR VERDE |  | R$ 41.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | MOTOCICLETA KAWASAKI/NINJA 300, ANO/MODELO 2015/2015, COR BRANCA |  | R$ 17.500,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 72 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 2 of 54 sitting(s), 2026-02-04 to 2026-09-02.
-- **Comissão de Indústria, Comércio e Serviços**: attended 1 of 13 sitting(s) as a substitute (Suplente), 2026-04-14 to 2026-10-13.
+- **Comissão de Indústria, Comércio e Serviços**: attended 1 of 14 sitting(s) as a substitute (Suplente), 2026-04-14 to 2026-10-27.
 - **Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19)**: attended 4 of 6 sitting(s), 2026-03-03 to 2026-07-02.
 - **Comissão Externa sobre Danos Causados pelas Enchentes no Rio Grande do Sul**: attended 1 of 6 sitting(s), 2026-06-01 to 2026-08-03.
 - **Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais**: attended 1 of 2 sitting(s), 2026-03-04 to 2026-07-14.

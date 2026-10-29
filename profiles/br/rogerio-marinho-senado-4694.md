@@ -40,6 +40,25 @@ Every vote:
 | 12 Dec 2023 | Sim | PL (at the vote) | [Votação nominal da Emenda nº 139 ao Projeto de Lei nº 3.626, de 2023, destacada.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · their vote meant: to adopt amendment 139 to the text “Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 2001, a Lei nº 5.768, de 20 de…” (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
 | 20 Jun 2023 | Sim | PL (at the vote) | [Votação nominal da Emenda nº 131 à Medida Provisória nº 1.165, de 2023, destacada.; on: MPV 1165/2023: Institui a Estratégia Nacional de Fo…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351990) · bill's areas | abortion, marriage and family, tier 2 |
 
+## Declared interests (10)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | APARTAMENTO RESIDENCIAL |  | R$ 1.200.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | ATIVA INVESTIMENTOS |  | R$ 15.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | BRASILPREV |  | R$ 40.626,22 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | PIC PAY |  | R$ 13.644,86 |  |
+| Depósito bancário em conta corrente no país | SALDO EM CONTA BANCÁRIA NA ATIVA INVESTIMENTOS |  | R$ 4.798,63 |  |
+| Depósito bancário em conta corrente no país | SALDO EM CONTA CORRENTE - BANCO DO BRASIL |  | R$ 852,97 |  |
+| Depósito bancário em conta corrente no país | SALDO EM CONTA CORRENTE - CAIXA |  | R$ 35.248,60 |  |
+| Depósito bancário em conta corrente no país | SALDO EM CONTA CORRENTE - NUBANK |  | R$ 801,83 |  |
+| Quotas ou quinhões de capital | Cotas de capital da empresa Gameleira Vida Empreendimentos Imobiliários |  | R$ 282.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Jeep Compass Sport cinza, ano, 2020 |  | R$ 116.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Notes
 
 - Party: The party the vote record names at each vote. Beside each Câmara position, the orientation the party (or its federation) gave for that vote, as the Câmara publishes it (orientação de bancada): the only whip line any of these parliaments publishes.

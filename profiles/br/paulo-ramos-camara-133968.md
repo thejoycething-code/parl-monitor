@@ -17,13 +17,14 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 9 October 2019, last 21 December 2022).
+- Recorded at votes in the store: PDT (first 12 February 2019, last 21 December 2022).
 
-## Votes on our ground (62)
+## Votes on our ground (66)
 
-Recorded positions (62): “Sim” 43, “Não” 18, “Abstenção” 1.
-By area (every vote): abortion: “Sim” 13, “Não” 6; sex-based rights: “Sim” 1; parental rights and education: “Sim” 2, “Não” 1; religious freedom: “Sim” 16, “Não” 5; marriage and family: “Sim” 6, “Não” 5, “Abstenção” 1; gambling and betting: “Sim” 7, “Não” 2.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 59 vote(s): followed 53, differed 5, free vote 1.
+Recorded positions (66): “Sim” 46, “Não” 18, “Abstenção” 1, “Obstrução” 1.
+By area (every vote): abortion: “Sim” 13, “Não” 6; sex-based rights: “Sim” 1; parental rights and education: “Sim” 2, “Não” 1; religious freedom: “Sim” 19, “Não” 5, “Obstrução” 1; marriage and family: “Sim” 6, “Não” 5, “Abstenção” 1; gambling and betting: “Sim” 7, “Não” 2.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 62 vote(s): followed 55, differed 6, free vote 1.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,7 +51,7 @@ The latest 20:
 | 16 Feb 2022 | Sim | PDT (at the vote) | [Rejeitado o Requerimento. Sim: 106; não: 267; abstenção: 1; total: 374.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, p…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Sim | abortion, tier 2 |
 | 16 Feb 2022 | Sim | PDT (at the vote) | [Rejeitado o Requerimento. Sim: 115; não: 286; abstenção: 1; total: 402.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, p…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Sim | abortion, tier 2 |
 
-42 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+46 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

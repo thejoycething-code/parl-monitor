@@ -50,11 +50,23 @@ Every vote:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (3)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Casa | Casa |  | R$ 80.000,00 |  |
+| Depósito bancário em conta corrente no país | Saldo |  | R$ 19.763,17 |  |
+| Quotas ou quinhões de capital | Quotas de capital |  | R$ 1.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 52 of 52 sitting(s), 2026-04-07 to 2026-10-15.
-- **Comissão de Cultura**: attended 3 of 21 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-08-12.
-- **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 14 of 19 sitting(s), 2026-04-07 to 2026-09-01.
+- **Plenary**: present at 54 of 54 sitting(s), 2026-04-07 to 2026-10-28.
+- **Comissão de Cultura**: attended 3 of 22 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-10-28.
+- **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 15 of 20 sitting(s), 2026-04-07 to 2026-10-27.
 - **Subcomissão Especial Exploração Minerais Críticos (CPOVOS/SUBTRAMZ)**: attended 1 of 2 sitting(s), 2026-05-12 to 2026-05-19.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 1 sitting(s) (not a member), 2026-05-27 to 2026-05-27.
 

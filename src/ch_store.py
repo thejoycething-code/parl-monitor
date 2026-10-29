@@ -246,6 +246,55 @@ TABLES = ("ch_members", "ch_sessions", "ch_businesses", "ch_divisions", "ch_vote
           "ch_canton_acts", "ch_canton_divisions", "ch_canton_votes",
           "ch_rulings", "ch_committee_releases", "ch_committee_decisions")
 
+
+# The Constituencies page and its canton pages (29 October 2026,
+# tools/pull_ch_seat_results.py, src/ch_seat_results.py,
+# src/ch_constituencies.py): the BFS's election statistics by canton, the
+# canton being the Nationalrat's constituency. Written only by
+# tools/pull_ch_seat_results.py; a file's rows are replaced whole when it is
+# re-read. Only the name, party, list, votes and outcome are kept.
+SCHEMA = SCHEMA + (
+    """CREATE TABLE IF NOT EXISTS ch_seat_parties (
+        year         INTEGER NOT NULL,   -- 1991 ... 2023
+        canton       TEXT NOT NULL,      -- 'ZH' ... ('CH': the whole country)
+        party_id     INTEGER NOT NULL,   -- the BFS's partei_id (35: the others together)
+        party        TEXT,               -- the BFS's short German name: 'SVP', 'Mitte', 'GRÜNE'
+        share        REAL,               -- party strength: per cent of the canton's Nationalrat vote
+        seats        INTEGER,            -- Nationalrat members elected
+        lists        INTEGER,
+        candidates   INTEGER,
+        largest      INTEGER,            -- 1: the BFS's strongest party there that year
+        last_seen    TEXT,
+        PRIMARY KEY (year, canton, party_id)
+    )""",
+    """CREATE TABLE IF NOT EXISTS ch_seat_results (
+        year         INTEGER NOT NULL,
+        council      TEXT NOT NULL,      -- 'NR' (the elected only) / 'SR' (every candidate)
+        round        INTEGER NOT NULL,   -- the Ständerat's Wahlgang: 1 or 2; the Nationalrat: 1
+        canton       TEXT NOT NULL,
+        name         TEXT NOT NULL,      -- 'Gregor Rutz'
+        last_name    TEXT,
+        party_id     INTEGER,
+        party        TEXT,
+        list_name    TEXT,               -- the Nationalrat list; 'tacit' for a Ständerat stille Wahl
+        votes        INTEGER,            -- NULL: a tacit election or the Landsgemeinde
+        share        REAL,               -- the Ständerat: per cent of the candidates' votes in the round
+        elected      INTEGER,
+        position     INTEGER,            -- rank by votes in the race
+        last_seen    TEXT,
+        PRIMARY KEY (year, council, round, canton, name, party_id)
+    )""",
+    """CREATE TABLE IF NOT EXISTS ch_seat_events (
+        kind         TEXT PRIMARY KEY,   -- src/ch_seat_results.FILES: 'nr-parties', 'sr-2023-1' ...
+        read_at      TEXT,               -- when the file was last read
+        generated    TEXT,               -- the file's own timestamp, where it has one
+        rows         INTEGER,
+        first_seen   TEXT,
+        last_seen    TEXT                -- re-stamped every run the step completes
+    )""",
+)
+TABLES = TABLES + ("ch_seat_parties", "ch_seat_results", "ch_seat_events")
+
 # Columns added after a table was first shipped: (table, column, type).
 # CH6 (10 October 2026): the Italian pass.
 ADDED_COLUMNS = (

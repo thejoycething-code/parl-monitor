@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSL (first 9 October 2019, last 22 February 2022); PL (first 7 July 2021, last 14 October 2026); UNIÃO (first 23 February 2022, last 16 March 2022).
+- Recorded at votes in the store: PSL (first 12 February 2019, last 22 February 2022); PL (first 7 July 2021, last 14 October 2026); UNIÃO (first 23 February 2022, last 16 March 2022).
 
-## Votes on our ground (125)
+## Votes on our ground (130)
 
-Recorded positions (125): “Sim” 61, “Não” 59, “Abstenção” 4, “Obstrução” 1.
-By area (every vote): abortion: “Não” 16, “Sim” 13; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 12, “Sim” 10; free speech and civil liberties: “Não” 4, “Obstrução” 1; religious freedom: “Sim” 19, “Não” 8; marriage and family: “Não” 13, “Sim” 11; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Não” 1; gambling and betting: “Sim” 7, “Não” 5, “Abstenção” 4; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 117 vote(s): followed 98, differed 16, free vote 3.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (130): “Sim” 63, “Não” 62, “Abstenção” 4, “Obstrução” 1.
+By area (every vote): abortion: “Não” 16, “Sim” 13; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 12, “Sim” 10; free speech and civil liberties: “Não” 4, “Obstrução” 1; religious freedom: “Sim” 21, “Não” 11; marriage and family: “Não” 13, “Sim” 11; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Não” 1; gambling and betting: “Sim” 7, “Não” 5, “Abstenção” 4; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 121 vote(s): followed 102, differed 16, free vote 3.
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 15, against us 0 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,25 +55,39 @@ The latest 20:
 | 5 Nov 2025 | Não | PL (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line: Não · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 4 Nov 2025 | Sim | PL (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · party line: Sim | marriage and family, tier 2 |
 
-105 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+110 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (25)
+## Committees and groups (35)
 
 - **Committees:** **Comissão de Defesa dos Direitos da Mulher (Titular, since 10 March 2026)** (on our ground: the women's rights committee, where abortion bills are read); **Comissão de Direitos Humanos, Minorias e Igualdade Racial (Suplente, since 4 February 2026)** (on our ground: the human rights committee); **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família (Titular, since 4 February 2026)** (on our ground: the Câmara's family committee (CPASF)); Comissão de Constituição e Justiça e de Cidadania (Suplente, since 9 February 2026); Comissão de Educação (Suplente, since 10 March 2026); COMISSÃO ESPECIAL - TESTE COMISSÃO (Titular, since 21 February 2025); Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14) (Titular, since 27 February 2026); Comissão Especial sobre o Plano Nacional de Educação 2024-2034 (PL 2614/24) (Suplente, since 28 April 2025).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Coordenador)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Coordenador)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro).
 - **Other bodies:** SECRETARIA DA MULHER (Titular, since 4 May 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (5)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aplicação de renda fixa (cdb, rdb e outros) | alicações |  | R$ 40.785,71 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | aplicação CDB/RDB BANCO ITAU |  | R$ 84.067,20 |  |
+| Depósito bancário em conta corrente no país | CONTA CORRENTE |  | R$ 8.331,69 |  |
+| Depósito bancário em conta corrente no país | DEPOSITO EM CONTA CORRENTE |  | R$ 7.221,38 |  |
+| Sala ou conjunto | sala comercial/ doação 2014 |  | R$ 200.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 72 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **COMISSÃO ESPECIAL - TESTE COMISSÃO**: attended 39 of 55 sitting(s), 2026-02-02 to 2026-08-31.
-- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 17 of 51 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-09-02.
-- **Comissão de Educação**: attended 10 of 48 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-09-01.
+- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 17 of 52 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
+- **Comissão de Educação**: attended 10 of 50 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 38 of 43 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-09-01.
 - **Comissão de Defesa dos Direitos da Mulher**: attended 21 of 26 sitting(s), 2026-03-11 to 2026-08-12.
-- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 25 of 25 sitting(s), 2026-02-04 to 2026-10-14.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 26 of 26 sitting(s), 2026-02-04 to 2026-10-28.
 - **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 13 of 21 sitting(s), 2026-03-04 to 2026-09-02.
 - **Grupo de Trabalho sobre Crimes Praticados em Razão de Misoginia**: attended 2 sitting(s) (not a member), 2026-05-20 to 2026-06-16.
 - **SECRETARIA DA MULHER**: attended 1 sitting(s) (not a member), 2026-02-25 to 2026-02-25.

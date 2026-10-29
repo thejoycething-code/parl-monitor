@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: REPUBLICANOS (first 9 October 2019, last 24 March 2026); PP (first 25 March 2026, last 14 October 2026).
+- Recorded at votes in the store: PRB (first 12 February 2019, last 14 August 2019); REPUBLICANOS (first 20 August 2019, last 24 March 2026); PP (first 25 March 2026, last 14 October 2026).
 
-## Votes on our ground (123)
+## Votes on our ground (128)
 
-Recorded positions (123): “Sim” 69, “Não” 54.
-By area (every vote): abortion: “Sim” 17, “Não” 13; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Não” 11, “Sim” 10; free speech and civil liberties: “Sim” 5, “Não” 1; religious freedom: “Sim” 19, “Não” 10; marriage and family: “Não” 9, “Sim” 9; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 10, “Não” 9; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 15 vote(s): followed 15.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (128): “Sim” 71, “Não” 57.
+By area (every vote): abortion: “Sim” 17, “Não” 13; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Não” 11, “Sim” 10; free speech and civil liberties: “Sim” 5, “Não” 1; religious freedom: “Sim” 21, “Não” 13; marriage and family: “Não” 9, “Sim” 9; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 10, “Não” 9; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 20 vote(s): followed 20.
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 11, against us 2 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,18 +55,44 @@ The latest 20:
 | 4 Nov 2025 | Sim | REPUBLICANOS (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 
-103 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+108 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (20)
+## Committees and groups (32)
 
 - **Committees:** Comissão de Ciência, Tecnologia e Inovação (Suplente, since 22 April 2026); Comissão de Comunicação (3º Vice-Presidente, since 6 May 2026); Comissão de Comunicação (Titular, since 3 February 2026); Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25) (Titular, since 3 September 2025); Comissão Especial sobre Inteligência Artificial (PL 2338/23) (Suplente, since 5 August 2025).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (17)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aplicação de renda fixa (cdb, rdb e outros) | Nu Invest |  | R$ 2.085,50 |  |
+| Caderneta de poupança | Caderneta de poupança Bradesco |  | R$ 12,16 |  |
+| Consórcio não contemplado | Consórcio Bradesco Fiat Uno Way |  | R$ 56.063,98 |  |
+| Depósito bancário em conta corrente no país | Saldo em Conta Corrente Bradesco |  | R$ 21.048,48 |  |
+| Depósito bancário em conta corrente no país | Saldo em conta Nu Invest |  | R$ 417,15 |  |
+| Dinheiro em espécie - moeda nacional | Dinheiro declarado |  | R$ 300.000,00 |  |
+| Loja | Loja Comercial - Vitória |  | R$ 150.000,00 |  |
+| Outras aplicações e investimentos | Nu Financeira |  | R$ 12.076,84 |  |
+| Outras aplicações e investimentos | Tesouro direto |  | R$ 84.943,43 |  |
+| Outros créditos e poupança vinculados | Juros S/ Capital Próp. Cred. e não pagos - Brasil |  | R$ 145,58 |  |
+| Outros créditos e poupança vinculados | Juros S/ Capital próprio Cred e não pagos - Banestes |  | R$ 91,02 |  |
+| Outros créditos e poupança vinculados | Juros s/ capital próprio cred e não pagos - Itausa |  | R$ 65,34 |  |
+| Outros créditos e poupança vinculados | Juros S/ Capital prórpio cred. e não pagos - Brasil |  | R$ 17,00 |  |
+| Poupança para construção ou aquisição de bem imóvel | Aquisição - Apartamento duplex - Financiado |  | R$ 745.964,85 |  |
+| Quotas ou quinhões de capital | Cotas ARX |  | R$ 2.940,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Automóvel Hyundai |  | R$ 92.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Automóvel Renaut |  | R$ 54.900,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Comunicação**: attended 19 of 20 sitting(s), 2026-02-04 to 2026-08-12.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 7 of 9 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-08-12.
 - **Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25)**: attended 0 of 1 sitting(s), 2026-03-04 to 2026-03-04.

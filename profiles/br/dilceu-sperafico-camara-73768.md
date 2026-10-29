@@ -22,12 +22,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 14 March 2023, last 14 October 2026).
+- Recorded at votes in the store: PP (first 25 October 2016, last 14 October 2026).
 
-## Votes on our ground (42)
+## Votes on our ground (43)
 
-Recorded positions (42): “Sim” 28, “Não” 14.
-By area (every vote): abortion: “Sim” 9, “Não” 1; sex-based rights: “Sim” 1; parental rights and education: “Não” 1, “Sim” 1; free speech and civil liberties: “Sim” 5, “Não” 3; religious freedom: “Sim” 7, “Não” 2; marriage and family: “Sim” 2; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 6, “Sim” 3; drug decriminalisation: “Não” 1, “Sim” 1.
+Recorded positions (43): “Sim” 29, “Não” 14.
+By area (every vote): abortion: “Sim” 9, “Não” 1; sex-based rights: “Sim” 1; parental rights and education: “Sim” 2, “Não” 1; free speech and civil liberties: “Sim” 5, “Não” 3; religious freedom: “Sim” 7, “Não” 2; marriage and family: “Sim” 2; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 6, “Sim” 3; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 2 vote(s): followed 2.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -56,19 +56,51 @@ The latest 20:
 | 5 Nov 2025 | Não | PP (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 4 Nov 2025 | Sim | PP (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
 
-22 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+23 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (11)
+## Committees and groups (16)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Titular, since 3 February 2026); Comissão de Constituição e Justiça e de Cidadania (Suplente, since 9 February 2026); Comissão de Relações Exteriores e de Defesa Nacional (Titular, since 3 February 2026); Comissão Especial da Lei de Incentivo ao Esporte (PLP 234/24) (Suplente, since 8 May 2025); Subcomissão Especial Direito de Propriedade (CAPADR/SUBPROP) (Suplente, since 24 March 2026).
-- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 - **Other bodies:** Representação Brasileira no Parlamento do Mercosul (Titular, since 10 April 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (23)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Ações (inclusive as provenientes de linha telefônica) | Ações |  | R$ 1.408,00 |  |
+| Apartamento | Apartamento |  | R$ 370.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | Aplicação |  | R$ 252,80 |  |
+| Benfeitorias | Benfeitoria em Lote Rural |  | R$ 1.077.292,86 |  |
+| Consórcio não contemplado | Consórcio |  | R$ 60.478,51 |  |
+| Construção | Armazém Sementeiro |  | R$ 72.032,11 |  |
+| Outros bens móveis | Elevador de Cereais |  | R$ 1.858,76 |  |
+| Outros créditos e poupança vinculados | Conta Capital |  | R$ 440.391,10 |  |
+| Outros créditos e poupança vinculados | Conta Corrente em Banco |  | R$ 181,49 |  |
+| Outros créditos e poupança vinculados | Créditos a receber venda rural |  | R$ 11.984.300,00 |  |
+| Outros créditos e poupança vinculados | Poupança |  | R$ 1.379,30 |  |
+| Outros fundos | Empréstimo em Haver Mútuo |  | R$ 4.220.000,00 |  |
+| Outros fundos | Empréstimo em haver mútuo |  | R$ 3.155.649,91 |  |
+| Outros fundos | Título de Capitalização |  | R$ 32.310,42 |  |
+| Quotas ou quinhões de capital | Quotas de Cooperativa |  | R$ 50.000,00 |  |
+| Quotas ou quinhões de capital | Quotas de Empresa |  | R$ 1.082.000,00 |  |
+| Terreno | Aréa de Terras |  | R$ 140.356,74 |  |
+| Terreno | Ch´ácara |  | R$ 10.515,84 |  |
+| Terreno | Lote Rural |  | R$ 201.529,70 |  |
+| Terreno | Lote Urbano |  | R$ 182.827,13 |  |
+| Terreno | Lotes Urbanos |  | R$ 2.100,00 |  |
+| Terreno | Parte Lote Rural |  | R$ 163.170,50 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Veículo Utilitário |  | R$ 243.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 21 of 54 sitting(s), 2026-02-04 to 2026-09-02.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 32 of 43 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-09-01.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 25 of 28 sitting(s), 2026-02-03 to 2026-08-12.

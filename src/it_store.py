@@ -235,6 +235,59 @@ TABLES = ("it_members", "it_bills", "it_divisions", "it_votes", "it_reg_acts",
           "it_senate_amendments", "it_senate_amendment_votes", "it_senate_amend_acts",
           "it_rulings")
 
+# The Constituencies page and its collegio pages (29 October 2026,
+# tools/pull_it_seat_results.py, src/it_seat_results.py,
+# src/it_constituencies.py): the Ministero dell'Interno's 2022 results summed
+# per collegio. Written only by tools/pull_it_seat_results.py; a chamber's
+# rows are replaced whole when it is re-read. Only the candidate's name,
+# lists, votes and outcome are kept (never the birth date, birthplace or sex).
+SCHEMA = SCHEMA + (
+    """CREATE TABLE IF NOT EXISTS it_seat_results (
+        year          INTEGER NOT NULL,   -- 2022
+        chamber       TEXT NOT NULL,      -- 'camera' / 'senato'
+        collegio      TEXT NOT NULL,      -- the collegio uninominale: 'piemonte-1-u03'
+        circ          TEXT,               -- circoscrizione (Camera) or region (Senato), as printed
+        number        INTEGER,            -- U03 -> 3
+        collegio_name TEXT,               -- 'COLLEGNO', as printed
+        pluri         TEXT,               -- its collegio plurinominale: 'piemonte-1-p01' (none in Valle d'Aosta, TAA Senato)
+        position      INTEGER NOT NULL,   -- rank by votes
+        candidate     TEXT NOT NULL,      -- 'ELENA MACCANTI'
+        lists         TEXT,               -- JSON [list or mark, ...] backing the candidate
+        coalition     TEXT,               -- src/it_parties.coalition
+        votes         INTEGER,            -- the candidate's votes, every comune summed
+        share         REAL,               -- per cent of the candidates' votes in the collegio
+        elected       INTEGER,            -- 1: the most votes, the seat
+        electors      INTEGER,            -- the collegio's, on every row
+        voters        INTEGER,
+        last_seen     TEXT,
+        PRIMARY KEY (year, chamber, collegio, candidate)
+    )""",
+    """CREATE TABLE IF NOT EXISTS it_seat_lists (
+        year          INTEGER NOT NULL,
+        chamber       TEXT NOT NULL,
+        level         TEXT NOT NULL,      -- 'U' collegio uninominale / 'P' collegio plurinominale
+        area          TEXT NOT NULL,      -- 'piemonte-1-u03' / 'piemonte-1-p01'
+        circ          TEXT,
+        list          TEXT NOT NULL,      -- as printed (src/it_parties.clean)
+        votes         INTEGER,            -- list votes
+        share         REAL,               -- per cent of the lists' votes there
+        seats         INTEGER,            -- 'P': the list's candidates elected in this collegio; 'U': NULL
+        last_seen     TEXT,
+        PRIMARY KEY (year, chamber, level, area, list)
+    )""",
+    """CREATE TABLE IF NOT EXISTS it_seat_events (
+        year          INTEGER NOT NULL,
+        chamber       TEXT NOT NULL,
+        read_at       TEXT,               -- when the chamber's zip was last read
+        collegi       INTEGER,            -- single-member winners as read (147 / 74)
+        list_seats    INTEGER,            -- list candidates elected in the collegi plurinominali, as read
+        first_seen    TEXT,
+        last_seen     TEXT,               -- re-stamped every run the step completes
+        PRIMARY KEY (year, chamber)
+    )""",
+)
+TABLES = TABLES + ("it_seat_results", "it_seat_lists", "it_seat_events")
+
 # Columns added after a table was first shipped: (table, column, type).
 # IT2 (10 October 2026): the dati.camera.it backup for the Camera.
 ADDED_COLUMNS = (

@@ -20,13 +20,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 15 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PT (first 25 October 2016, last 14 October 2026).
 
-## Votes on our ground (69)
+## Votes on our ground (70)
 
-Recorded positions (69): “Sim” 37, “Não” 31, “Obstrução” 1.
-By area (every vote): abortion: “Sim” 12, “Não” 8; sex-based rights: “Sim” 2; parental rights and education: “Sim” 6, “Não” 4, “Obstrução” 1; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 10, “Não” 9; marriage and family: “Não” 3, “Sim” 2; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 5, “Sim” 5; drug decriminalisation: “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 64 vote(s): followed 62, differed 1, free vote 1.
+Recorded positions (70): “Sim” 37, “Não” 31, “Obstrução” 2.
+By area (every vote): abortion: “Sim” 12, “Não” 8; sex-based rights: “Sim” 2; parental rights and education: “Sim” 6, “Não” 4, “Obstrução” 1; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 10, “Não” 9, “Obstrução” 1; marriage and family: “Não” 3, “Sim” 2; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 5, “Sim” 5; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 65 vote(s): followed 63, differed 1, free vote 1.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 0, against us 6 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,19 +54,40 @@ The latest 20:
 | 28 May 2025 | Sim | PT (at the vote) | [Suprimido o texto. Sim: 152; Não: 220; Abstenção: 1; Total: 373.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Sim | PT (at the vote) | [Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-49 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+50 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (21)
+## Committees and groups (35)
 
 - **Committees:** Comissão de Educação (Titular, since 10 March 2026); Comissão de Legislação Participativa (Suplente, since 16 March 2026).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (12)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | APARTAENTO SITO NA RUA GILHERMINO DE FREITASJATOBA, 146, BAIRRO CIDADE JARDIM, EDF. CIDADEJARDIM PALACE, APTO. 1004, SALVADOR - BA.,ADQUIRIDO DE CARLOS ALBERTO PONTES DE SOUZA,CPF114.258.065-20, E |  | R$ 282.522,95 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | APLICAÇÃO MM JUROS E MOEDAS (B. BRASIL) AG.1965-8, CC-246919-7 |  | R$ 15.317,53 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | APLICAÇÃO OUROCAP MENSAL (BANCO DO BRASIL)AG. 1965-8, CC-246919-7.. |  | R$ 4.104,71 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | SALDO CONTA POUPANÇA BRADESCO S/A E CONTADE INVESTIMENTO CCDI BRADESCO.ag: 3571 conta40.672-4 |  | R$ 11.345,08 |  |
+| Casa | CASA RESIDENCIAL SITO NA DIREITA DO COMERCIO,112, CENTRO, MUCUGE, BAHIA, ADQUIRIDA DEMOACIRA DE CARVALHO MATOS, CPF:182.486.085-49, EM MARCO DE 2015, POR R$220.000,00, SENDOR$110.000,00 DE ENTRAD |  | R$ 220.000,00 |  |
+| Casa | CASA RESIDENCIAL SITO NA RUA ALBERTO LEAL, 700,CANDEIAS, NESTA CIDADE, ADQUIRIDA PELO SHF, EM27/07/2007 EM 120 MESES, SENDO ENTRADA DE R$85.000,00, REGISTRADO NO CRI SOB N. R6/7/8052EM09/08/2007, |  | R$ 358.591,90 |  |
+| Depósito bancário em conta corrente no país | SALDO CONTA ESTILO BANCO DO BRASIL, AG. 1965-8,CC-246919-7 |  | R$ 20.695,00 |  |
+| Depósito bancário em conta corrente no país | SALDO CONTA ESTILO BANCO DO BRASIL, AG. 1999-2,CC-74596-0 |  | R$ 35.016,67 |  |
+| Outros bens imóveis | UMA CHACARA SITO NO LOTEAMENTO MORUMBINESTA CIDADE |  | R$ 5.551,77 |  |
+| Sala ou conjunto | SALA COMERCIAL NO 207, 3O PAVIMENTO DO PREDIOMANOELITO FREITAS, SITO NA RUA GOES CALMON,145, CENTRO, VITORIA DA CONQUISTA-BA.,ADQUIRIDO DE HERANCA DO ESPOLIO DE WALDENORALVES |  | R$ 8.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | UM VEÍCULO Chevrolet SPIN 1.8L AT ACT7 ¿ Renavan011.918.087-40 ¿ placa QQV 0F10 |  | R$ 87.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEICULO CHEVROLET TRAIL BLAZER LTZ, ANOMODELO 2015, PLACA PAH-6898,ADQUIRIDO DE CARRERA ACELERA. |  | R$ 100.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 72 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Educação**: attended 3 of 48 sitting(s), 2026-03-18 to 2026-09-01.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Educação**: attended 3 of 50 sitting(s), 2026-03-18 to 2026-10-28.
 - **Comissão de Legislação Participativa**: attended 7 of 19 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-09-02.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

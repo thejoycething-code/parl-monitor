@@ -28,7 +28,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (51): “Sim” 30, “Não” 21.
 By area (every vote): abortion: “Sim” 8, “Não” 4; sex-based rights: “Sim” 2; parental rights and education: “Sim” 5, “Não” 1; free speech and civil liberties: “Sim” 5, “Não” 3; religious freedom: “Sim” 7, “Não” 4; marriage and family: “Sim” 2; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 7, “Sim” 2; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 3 vote(s): followed 3.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 5, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 5, against us 3 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,16 +57,42 @@ The latest 20:
 
 31 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (10)
+## Committees and groups (13)
 
 - **Committees:** Comissão de Constituição e Justiça e de Cidadania (Titular, since 9 February 2026); Comissão Especial sobre Agentes de Saúde e de Combate às Endemias (PEC 014/21) (Suplente, since 21 May 2025); Comissão Especial sobre Direito Digital (Titular, since 7 February 2024); Comissão Especial sobre o Sistema Portuário Brasileiro (PL 0733/25) (Suplente, since 7 July 2025).
-- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Coordenador); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Coordenador); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (17)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | APARTAMENTO |  | R$ 350.000,00 |  |
+| Casa | CASA |  | R$ 370.000,00 |  |
+| Depósito bancário em conta corrente no país | DINHEIRO EM ESPÉCIE ¿ MOEDA NACIONAL |  | R$ 210.000,00 |  |
+| Dinheiro em espécie - moeda estrangeira | DINHEIRO EM ESPÉCIE ¿ MOEDA ESTRANGEIRA |  | R$ 71.500,00 |  |
+| Embarcação | EMBARCAÇÃO |  | R$ 173.090,91 |  |
+| Galpão | 50% GALPAO COMERCIAL |  | R$ 450.000,00 |  |
+| Galpão | GALPAO |  | R$ 200.000,00 |  |
+| Jóia, quadro, objeto de arte, de coleção, antiguidade, etc. | JÓIA, QUADRO, OBJETO DE ARTE, DE COLEÇÃO, ANTIGUIDADE, ETC |  | R$ 350.000,00 |  |
+| Outras aplicações e investimentos | OUTRAS APLICAÇÕES E INVESTIMENTOS |  | R$ 29.992,00 |  |
+| Outras aplicações e investimentos | TÍTULOS PÚBLICOS E PRIVADOS SUJEITOS A TRIBUTAÇÃO |  | R$ 36.634,28 |  |
+| Outras participações societárias | PARTICIPAÇÃO SOCIETÁRIA |  | R$ 50.000,00 |  |
+| Outros bens e direitos | CONSÓRCIO NÃO CONTEMPLADOVGBL |  | R$ 21.528,11 |  |
+| Outros bens e direitos | OUTROS BENS E DIREITOS |  | R$ 120.000,00 |  |
+| Sala ou conjunto | SALA COMERCIAL |  | R$ 220.013,10 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEÍCULO AUTOMOTOR TERRESTRE CARRO |  | R$ 300.957,50 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEÍCULO AUTOMOTOR TERRESTRE MOTO |  | R$ 40.000,00 |  |
+| Vgbl - vida gerador de benefício livre | VGBL |  | R$ 12.900,22 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 41 of 43 sitting(s), 2026-02-10 to 2026-09-01.
 - **Comissão de Administração e Serviço Público**: attended 16 sitting(s) (not a member), 2026-02-04 to 2026-06-09.
 

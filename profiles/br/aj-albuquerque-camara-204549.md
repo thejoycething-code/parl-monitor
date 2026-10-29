@@ -20,14 +20,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PP (first 12 February 2019, last 14 October 2026).
 
-## Votes on our ground (116)
+## Votes on our ground (120)
 
-Recorded positions (116): “Sim” 61, “Não” 54, “Abstenção” 1.
-By area (every vote): abortion: “Sim” 14, “Não” 12, “Abstenção” 1; sex-based rights: “Sim” 2; parental rights and education: “Não” 11, “Sim” 5; free speech and civil liberties: “Sim” 5, “Não” 1; religious freedom: “Sim” 19, “Não” 8; marriage and family: “Não” 10, “Sim” 10; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 11, “Sim” 8; drug decriminalisation: “Não” 1, “Sim” 1.
+Recorded positions (120): “Sim” 62, “Não” 57, “Abstenção” 1.
+By area (every vote): abortion: “Sim” 14, “Não” 12, “Abstenção” 1; sex-based rights: “Sim” 2; parental rights and education: “Não” 11, “Sim” 5; free speech and civil liberties: “Sim” 5, “Não” 1; religious freedom: “Sim” 20, “Não” 11; marriage and family: “Não” 10, “Sim” 10; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 11, “Sim” 8; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 78 vote(s): followed 76, differed 2.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 5, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 11, against us 2 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,21 +54,47 @@ The latest 20:
 | 27 Oct 2025 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 8 Oct 2025 | Sim | PP (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 
-96 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+100 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (12)
+## Committees and groups (14)
 
 - **Committees:** Comissão de Educação (Suplente, since 10 March 2026); Comissão de Viação e Transportes (Titular, since 3 February 2026); Comissão Especial da Imunidade sobre IPVA de Veículos Específicos (PEC 072/23) (Suplente, since 20 October 2025); Comissão Especial sobre Inteligência Artificial (PL 2338/23) (Suplente, since 29 April 2025); Comissão Mista de Orçamento (Titular, since 15 June 2026); Conselho de Ética e Decoro Parlamentar (Titular, since 5 May 2026).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 - **Other bodies:** CENTRO DE ESTUDOS E DEBATES ESTRATÉGICOS (Titular, since 7 February 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (17)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aplicação de renda fixa (cdb, rdb e outros) | CDB BRADESCO |  | R$ 52.820,38 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | CDB ITAU |  | R$ 12.663,94 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | FIRF SIMPLES ONIX |  | R$ 54.616,40 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | ITAU RENDA FIXA EXCELLENCE |  | R$ 480.182,15 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | RF AUTOMATICO ESTILO |  | R$ 16.287,21 |  |
+| Depósito bancário em conta corrente no país | BB ESTILO AG 3475-4 CONTA 2609-3 |  | R$ 150.121,60 |  |
+| Depósito bancário em conta corrente no país | SALDO EM CONTA AGENCIA 4097 CONTA CORRENTE 26983-3 |  | R$ 10,00 |  |
+| Depósito bancário em conta corrente no país | SALDO EM CONTA CORRENTE BRADESCO |  | R$ 1,00 |  |
+| Dinheiro em espécie - moeda nacional | DINHEIRO EM ESPECIE |  | R$ 50.000,00 |  |
+| Outras aplicações e investimentos | FIM DE ALOCACAO DINAMICA |  | R$ 27.362,94 |  |
+| Outros bens imóveis | QUOTA DE AQUISIÇÃO DE IMÓVEL CONDOMÍNO THE VILLAGEEMPREENDIMENTO IMOBILIÁRIO SPE LTDA |  | R$ 77.917,02 |  |
+| Quotas ou quinhões de capital | QUOTAS DE CAPITAL DA FIRMA CNPJ 07540366/0001-00 |  | R$ 114.000,00 |  |
+| Terreno | TERRENO A, LOCALIZADO AS MARGENS DA BR 116, MATRICULADE NO 22328 DO CRATORIO DE REGISTRO DE IMOVEIS DA 1AZONA DA COMARCA DE FORTALEZA |  | R$ 5.000,00 |  |
+| Terreno | TERRENO B, LOCALIZADO AS MARGENS DA BR 116, MATRICULADE NO 27220 REGISTRADA NO CARTORIO DE REGISTRO DEIMOVEIS DA 1A ZONA DA COMARCA DE FORTALEZA |  | R$ 5.000,00 |  |
+| Terreno | TERRENO C, LOCALIZADO AS MARGENS DA BR 116, MATRICULADE NO 30175 REGISTRADA NO CARTORIO DE REGISTRO DEIMOVEIS DA 1A ZONA DA COMARCA DE FORTALEZA |  | R$ 5.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | HILUX ANO 2017 |  | R$ 260.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | REBOQUE, |  | R$ 2.500,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 72 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Educação**: attended 3 of 48 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-09-01.
-- **Comissão de Viação e Transportes**: attended 35 of 44 sitting(s), 2026-02-03 to 2026-09-02.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Educação**: attended 4 of 50 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-10-28.
+- **Comissão de Viação e Transportes**: attended 35 of 45 sitting(s), 2026-02-03 to 2026-10-28.
 - **Comissão Mista de Orçamento**: attended 5 of 8 sitting(s), 2026-06-16 to 2026-08-18.
 - **Conselho de Ética e Decoro Parlamentar**: attended 5 of 6 sitting(s), 2026-05-05 to 2026-08-11.
 - **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 3 sitting(s) (not a member), 2026-07-01 to 2026-08-12.

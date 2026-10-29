@@ -57,19 +57,33 @@ The latest 20:
 
 17 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (7)
+## Committees and groups (16)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Suplente, since 14 October 2026); Comissão de Defesa dos Direitos das Pessoas com Deficiência (Titular, since 14 October 2026); Comissão de Finanças e Tributação (Titular, since 14 October 2026).
-- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro).
+- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (5)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | APARTAMENTO 703, RESIDENCIAL AQUALUX FINANCIADO, CABEDELO-PB |  | R$ 1.020.000,00 |  |
+| Depósito bancário em conta corrente no país | DINHEIRO EM MOEDA NACIONAL EM CONTAS BANCÁRIAS |  | R$ 547.659,42 |  |
+| Dinheiro em espécie - moeda nacional | DINHEIRO EM ESPÉCIE EM MOEDA NACIONAL EM CASA |  | R$ 80.000,00 |  |
+| Sala ou conjunto | 0902 NO CENTRO JURÍDICO LIBERDADE RONALDO CUNHA LIMA, CAMPINA GRANDE-PB |  | R$ 132.572,31 |  |
+| Terreno | CONDOMINIO ALAMOANA, FINANCIADO, CABEDELO-PB |  | R$ 295.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 52 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 54 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Saúde**: attended 11 sitting(s) (not a member), 2026-02-04 to 2026-05-27.
+- **Comissão de Finanças e Tributação**: attended 1 of 2 sitting(s), 2026-10-14 to 2026-10-28.
 - **Conselho de Ética e Decoro Parlamentar**: attended 2 sitting(s) (not a member), 2026-05-05 to 2026-05-19.
-- **Comissão de Finanças e Tributação**: attended 0 of 1 sitting(s), 2026-10-14 to 2026-10-14.
 - **Comissão de Fiscalização Financeira e Controle**: attended 1 sitting(s) (not a member), 2026-03-25 to 2026-03-25.
 - **Subcomissão Especial Direito de Propriedade (CAPADR/SUBPROP)**: attended 1 sitting(s) (not a member), 2026-04-08 to 2026-04-08.
 
