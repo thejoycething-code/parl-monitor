@@ -2280,7 +2280,7 @@
       "sha256": "99abe19c4d03fe7fbed725fc946ec8f4370cbf0dcfec5fca923f692b26de0dc2"
     },
     "2026-10-29": {
-      "bytes": 46913709,
+      "bytes": 46914043,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -2338,6 +2338,7 @@
         "hansard",
         "hn-rollcalls",
         "hr-rollcalls",
+        "ie-rollcalls",
         "it-agenda",
         "it-rollcalls",
         "member-intel",
@@ -2362,10 +2363,10 @@
         "us-schedule",
         "uy-rollcalls"
       ],
-      "files": 1674,
+      "files": 1677,
       "published_by": "local",
-      "published_utc": "2026-10-29T23:51:51Z",
-      "sha256": "00f281786f597b6cd13cb803ec0f383b07762cc5fec147b0bfa772f744ba2282"
+      "published_utc": "2026-10-29T23:52:57Z",
+      "sha256": "9c03ceb360769f6b384642af3f448873e46b0bc58979f6faef2f667d4cd81718"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
