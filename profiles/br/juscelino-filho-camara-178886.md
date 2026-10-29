@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 15 October 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 25 March 2026); PSDB (first 7 April 2026, last 14 October 2026).
+- Recorded at votes in the store: DEM (first 25 October 2016, last 22 February 2022); UNIÃO (first 23 February 2022, last 25 March 2026); PSDB (first 7 April 2026, last 14 October 2026).
 
-## Votes on our ground (69)
+## Votes on our ground (74)
 
-Recorded positions (69): “Sim” 40, “Não” 29.
-By area (every vote): abortion: “Não” 11, “Sim” 7; sex-based rights: “Não” 1; parental rights and education: “Não” 8, “Sim” 8; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 16, “Não” 6; marriage and family: “Sim” 5, “Não” 1; gambling and betting: “Sim” 5, “Não” 1; drug decriminalisation: “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 46 vote(s): followed 45, differed 1.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 5, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (74): “Sim” 42, “Não” 32.
+By area (every vote): abortion: “Não” 11, “Sim” 7; sex-based rights: “Não” 1; parental rights and education: “Não” 8, “Sim” 8; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 18, “Não” 9; marriage and family: “Sim” 5, “Não” 1; gambling and betting: “Sim” 5, “Não” 1; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 50 vote(s): followed 48, differed 1, free vote 1.
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 10, against us 1 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,7 +55,7 @@ The latest 20:
 | 12 Aug 2025 | Sim | UNIÃO (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 | 28 May 2025 | Não | UNIÃO (at the vote) | [Suprimido o texto. Sim: 152; Não: 220; Abstenção: 1; Total: 373.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-49 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+54 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 
@@ -64,10 +64,37 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (18)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aeronave | 50% DE AERONAVE |  | R$ 275.000,00 |  |
+| Apartamento | APTO 600, EDF. HORIZONTE |  | R$ 2.200.000,00 |  |
+| Fundos: ações, mútuos de privatização, invest. empresas emergentes, invest.participação e invest. índice mercado | QUOTA CAPITAL MMF |  | R$ 350.000,00 |  |
+| Fundos: ações, mútuos de privatização, invest. empresas emergentes, invest.participação e invest. índice mercado | QUOTA DE CAPITAL UNICLINICA |  | R$ 100.000,00 |  |
+| Outros bens e direitos | RECURSOS FINANCEIROS |  | R$ 300.000,00 |  |
+| Outros bens imóveis | FAZENDA BOA ESPERANÇA |  | R$ 42.647,00 |  |
+| Outros bens imóveis | FAZENDA ESTIRÃO |  | R$ 48.940,00 |  |
+| Outros bens imóveis | FAZENDA MAGALHÃES |  | R$ 61.625,20 |  |
+| Outros bens imóveis | FAZENDA PAU VERMELHO |  | R$ 80.010,00 |  |
+| Outros bens imóveis | FAZENDA PAU VERMELHO II |  | R$ 119.800,00 |  |
+| Outros bens imóveis | FAZENDA PAU VERMELHO III |  | R$ 57.600,00 |  |
+| Outros bens imóveis | FAZENDA PAU VERMELHO VIII |  | R$ 80.125,00 |  |
+| Outros bens imóveis | FAZENDA ROCAPORENA |  | R$ 56.315,00 |  |
+| Outros bens imóveis | FAZENDA VITORINO FREIRE |  | R$ 58.590,00 |  |
+| Outros bens imóveis | HARAS PARQUE |  | R$ 167.034,86 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEÍCULO CCROS |  | R$ 186.150,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEÍCULO COROLLA |  | R$ 149.250,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEÍCULO HILUX |  | R$ 124.687,67 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 60 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Saúde**: attended 0 of 22 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-08-12.
+- **Plenary**: present at 62 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Saúde**: attended 0 of 24 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-10-28.
 - **Comissão de Comunicação**: attended 0 of 12 sitting(s), 2026-04-29 to 2026-08-12.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 1 sitting(s) (not a member), 2026-02-10 to 2026-02-10.
 

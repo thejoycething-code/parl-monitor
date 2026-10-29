@@ -20,14 +20,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PT (first 12 February 2019, last 14 October 2026).
 
-## Votes on our ground (82)
+## Votes on our ground (85)
 
-Recorded positions (82): “Sim” 47, “Não” 27, “Abstenção” 5, “Obstrução” 3.
-By area (every vote): abortion: “Sim” 12, “Não” 8; sex-based rights: “Sim” 3; parental rights and education: “Sim” 8, “Não” 7, “Obstrução” 3; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 16, “Não” 6, “Abstenção” 5; marriage and family: “Sim” 6, “Não” 3; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 2, “Sim” 2; drug decriminalisation: “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 81 vote(s): followed 72, differed 6, free vote 3.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (85): “Sim” 49, “Não” 27, “Abstenção” 5, “Obstrução” 4.
+By area (every vote): abortion: “Sim” 12, “Não” 8; sex-based rights: “Sim” 3; parental rights and education: “Sim” 8, “Não” 7, “Obstrução” 3; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 18, “Não” 6, “Abstenção” 5, “Obstrução” 1; marriage and family: “Sim” 6, “Não” 3; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 2, “Sim” 2; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 84 vote(s): followed 73, differed 7, free vote 4.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 2, against us 6 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,23 +54,69 @@ The latest 20:
 | 26 Nov 2024 | Sim | PT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 357; Não: 56; Abstenção: 1; Total: 414.; on: PL 3821/2024: Altera o Decreto-Le…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2461213) · bill's areas · party line (Fdr PT-PCdoB-PV): Sim | free speech and civil liberties, prostitution and trafficking, tier 2 |
 | 26 Nov 2024 | Sim | PT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 355; Não: 35; Total: 390.; on: PL 3224/2024: Institui a Campanha Nacional de U…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas · party line (Fdr PT-PCdoB-PV): Sim | parental rights and education, tier 2 |
 
-62 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+65 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (29)
+## Committees and groups (46)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Suplente, since 3 February 2026); Comissão de Desenvolvimento Econômico (Titular, since 3 February 2026); Comissão de Finanças e Tributação (Titular, since 18 March 2026); Comissão de Segurança Pública e Combate ao Crime Organizado (Suplente, since 3 February 2026); Comissão de Viação e Transportes (Suplente, since 3 February 2026); Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14) (Titular, since 27 February 2026); Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21) (Titular, since 29 April 2026); Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25) (Suplente, since 14 August 2025).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Coordenador); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Apoio aos Consórcios Públicos (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Coordenador); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (37)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aeronave | PORCENTAGEM DE 33,34% DA AERONAVE MONOMOTOR, 3 LUGARES, USADA,PREFIXO PTNOH, FABRICANTE NEIVA S/A, MOD EMB-711C, ANO DEFABRICACAO1977, COR BRANCA, SERIE 711172, NO CA-9628, ADQUIRIDO EM18/12/2017A |  | R$ 66.680,00 |  |
+| Apartamento | APARTAMENTO N. 002, BLOCO A, CONDOMINIO PARQUE DAS ACACIAS, InscriçãoMunicipal (IPTU): 24.098-2. Data de Aquisição: 05/02/1993, de Benedito Dilson dosSantos Gomes e Rosa Correia Alves Gomes, à época |  | R$ 16.000,00 |  |
+| Apartamento | APARTAMENTO RESIDENCIAL, ADQUIRIDO PELA SEGUINTE FORMA DEPAGAMENTO: R$ 118.762,36 DE ENTRADA + 120 PRESTACOES DE R$ 845,43. InscriçãoMunicipal (IPTU): 6658296. |  | R$ 188.507,87 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | . BB ¿ RF DI PLUS ES, C/C 5490-9, AGENCIA: 4765-1: CNPJ: 05.943.661/0001-74,Banco: 105 |  | R$ 61.651,35 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | BRADESCO-APLICACAO EM RENDA FIXA-CDB, CNPJ: 60.746.948/0001-12, C0C40.629-5, AG: 3571 |  | R$ 8.288,43 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | OUROCAP ÚNICO. CNPJ: 15.138.043/0001-05. |  | R$ 17.297,78 |  |
+| Caderneta de poupança | SALDO CADERNETA DE POUPANCA. CNPJ: 00.360.305/0001-04, Banco: 105,Agência: 1611, Conta: 01300004608-2 |  | R$ 33.720,27 |  |
+| Caderneta de poupança | SALDO POUPANCA OURO, 105- BRASIL , CNPJ: 00.000.000/6255-31 |  | R$ 32.044,96 |  |
+| Casa | .CASA VILAGE NO CONDOMINIO VILAGE ARAUA, CASA 8, BLOCO A.Adquirida em22.04.2010.Localizado: Distrito de Barra Grande, Vera Cruz/BA. |  | R$ 40.000,00 |  |
+| Casa | CASA EDIFICADA, com área total: 256,25M, FRACAO IDEAL: 420,12M ,COMPRADA EM 02/15 A 09/15. O VALOR DE TODA A TRANSACAO FOI DE R$670.000,00 (SEISCENTOS E SETENTA MIL), SENDO QUE O SALDO DE R$ 112.865 |  | R$ 627.865,26 |  |
+| Casa | CASA MEDINDO 15 MTS DE FRENTE E 45 MTS DE FRENTE AFUNDO, COMAREA TOTAL DE 652 M, Adquirida do Sr. Reniedson Mattos de Borges-ME. Adquiridoem novembro de 2011.Localizada: Rua Domingos Barbosa de Ara |  | R$ 193.700,00 |  |
+| Casa | CASA, Adquirido por cessão de direitos hereditários de Odete Juliano e Mariade Fatima Alves Pinto Juliano, conforme processo de inventario n.0008194.55.2005.805.0080.Adquirida em 05/12/2003Locali |  | R$ 110.000,00 |  |
+| Casa | CASA. Adquirida em 12/05/2006.Localizada: Rua Donizete de Carvalho, n. 245, Porta 10, Alameda, Cond. ResidencialRosemary Carvalho, Vila Olímpia, nesta cidade de Feira de Santana/BA. |  | R$ 71.299,67 |  |
+| Casa | REFINANCIAMENTO DA CASA RESIDENCIAL, JUNTO A CAIXA ECONOMICA FEDERAL,SENDO 240 PRESTACOES DE R$ 2.436,56. Inscrição Municipal (IPTU): 2173948.Adquirida em 27/07/2010 e refinanciada em 18/03/2015 |  | R$ 186.149,63 |  |
+| Depósito bancário em conta corrente no país | CONTA LIVRE MOVIMENTAÇÃO, AGENCIA 1611, CONTA: 6625-0 |  | R$ 8.490,81 |  |
+| Dinheiro em espécie - moeda nacional | DINHEIRO EM ESPECIE: |  | R$ 50.000,00 |  |
+| Outras participações societárias | PESSOA JURIDICA INDIVIDUAL, JOSE CERQUEIRA DE SANTANA NETO SOCIEDADEINDIVIDUAL, OAB-11758, CNPJ: 33.114.989/0001-13 |  | R$ 10.000,00 |  |
+| Outros bens imóveis | IMOVEL CHACARA, DISTRITO HUMILDES, FEIRA DE SANTANA/BA. Adquiridaem 25 de novembro de 2008 de Claudio Tsuneo Tsukuda e Sonia Maria AlvesTsukuda.Valor de mer |  | R$ 22.000,00 |  |
+| Terreno | AREA DE TERRA AGRICOLA DENOMINADA CHACARA CHACRETINHA, MEDINDO 53TAREFAS, DISTRITO DE HUMILDES, FEIRA DE SANTANA/BA. Adquirida em24/07/1995, mais benfeitorias, do Espolio de Jose de Anchieta Andrade |  | R$ 40.000,00 |  |
+| Terreno | LOTE NO ALPHAVILLE FEIRA DE SANTANA-ALPHA FEIRA DE SANTANA2,UNIDADE F07, JUNTO A ALPHAVILLE URBANISMO S.A. Adquirido em 13/05/2017. |  | R$ 121.363,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | AQUISICAO DE VEICULO KOMBI/VW, ANO 2010/2011, CHASSI9BWMF07XXBP014605, BRANCA, PLACA-HEC-1830, RENAVAN-00258295821, EM05/12/2013 DE NEIBSON FONSECA BRITO, CPF: 667.831.435-20, SENDO UMAENTRADA |  | R$ 26.673,12 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | CAMIONETE S-10, 2.2.D, GM, CHASSI-9BG138ASWWC922217, BRANCA, PLACAJKZ-5438, ADQUIRIDA EM 05/09/2014. |  | R$ 10.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | COROLLA GLI 1,8L CVT, 18/19, CHASSI-9BRBL3HE8K0181250, BRANCA, PLACAPLL0J56, FINANCIADO DA SEGUINTE FORMA: ENTRADA DE R$40.000,00 + 36PARCELAS DE R$ 1.034,08. RENAVAM: 01177793366. (em processo de ve |  | R$ 74.072,69 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | HYUNDAI AZERA 3.0 V6, ANO 2013/2014, CHASSI KMHFH41HBEA357918, CORPRETA, PLACA PJC6550, ADQUIRIDO DE JUVENAL SANTOS NOGUEIRA EM15/04/2019, SENDO PAGO: UM SINAL DE R$ 25.000,00 + 01PARCELA DE R$ 20.0 |  | R$ 45.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | KOMBI/VW, ANO 1970, PLACA-CRH-4872, CHASSI NO B187388, AZUL. Adquiridaem 17/12/2013. RENAVAM: 00359904980. |  | R$ 10.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | ONIBUS MARCOPOLO, 46 PASSAGEIROS, ANO 1991, PLACA JME-0137,ADQUIRIDO EM 08/2004.RENAVAM: 00278066488. |  | R$ 20.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | V/W GOL 1.0 MC4, BRANCO, ALCOOL/GASOLINA,2020, PLACA RCU0G97, CHASSI9BWAG45U3MT042353, FINANCIADO PELO BANCO DO BRASIL CONTRATO N.978330662. |  | R$ 49.990,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEICULO FLEX MASTER, GM/CHEVROLET, ANO-1948, VERMELHO,CHASSIFAM110453, PLACA-OZE-0578, ADQUIRIDO EM 23/05/2014. RENAVAM:01007596268. |  | R$ 12.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEICULO FORD, F75, PLACA JOH-5827, ADQUIRIDO EM 02/02/2000.RENAVAM:00216290295. |  | R$ 8.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEICULO FORD, RURAL, ANO 1973, PLACA JMN-0075, ADQUIRIDO EM04/03/2003.RENAVAM: 00215010809. |  | R$ 10.500,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEICULO FUSCA 1600, VOLKSWAGEN, PLACA HZI-9818, ADQUIRIDO EM03/04/2017.ATRAVES DE PERMUTA COM OS VEICULOS DE PLACAS-JNH-3240 E JMF3589 COM SR. MARIO DE JESUS SOUZA-CPF-527.133.185-72, SENDO R$7.000,0 |  | R$ 16.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEICULO GM CHEVROLET, BEL AIR, PLACA KFK-1952, ANO 1952, ADQUIRIDO EM2007. RENAVAM: 00185655297. |  | R$ 10.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEICULO HILUX SW4, PLACA-PLI-1323, ADQUERIDA EM 2018, COM A SEGUINTEFORMA DE PAGAMENTO: R$ 120.000,00 NO ATO E MAIS 36 PARCELAS DER$1.421,62. RENAVAM: 01170137277. |  | R$ 156.830,83 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEICULO OPALA, GM, PLACA JNU-7043, ADQUIRIDO EM 04/2010.RENAVAM:00220529302. |  | R$ 6.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEICULO SPRINTER PRATA, PLACA-PJL-7299, ADQUIRIDA EM 16.07.2015, COM ASEGUINTE FORMA DE PAGAMENTO: R$ 70.000,00 NO ATO, MAIS R$56.000,00DIVIDIDOS EM PARCELAS DE R$ 1.654,00.RENAVAM: 01059583752 |  | R$ 122.120,86 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEICULO VOLKSWAGEN, FUSCA 1300, PLACA JOH-7726, ADQUIRIDO EM05/2003.RENAVAM: 00221688188. |  | R$ 2.000,00 |  |
+| Vgbl - vida gerador de benefício livre | SALDO VGBL |  | R$ 300.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 69 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 71 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 1 of 54 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-09-02.
-- **Comissão de Viação e Transportes**: attended 9 of 44 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-09-02.
-- **Comissão de Desenvolvimento Econômico**: attended 18 of 29 sitting(s), 2026-02-04 to 2026-10-14.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 1 of 28 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-09-01.
-- **Comissão de Finanças e Tributação**: attended 16 of 27 sitting(s), 2026-03-19 to 2026-10-14.
+- **Comissão de Viação e Transportes**: attended 9 of 45 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-10-28.
+- **Comissão de Desenvolvimento Econômico**: attended 18 of 31 sitting(s), 2026-02-04 to 2026-10-28.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 1 of 29 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-10-27.
+- **Comissão de Finanças e Tributação**: attended 16 of 28 sitting(s), 2026-03-19 to 2026-10-28.
 - **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 10 of 21 sitting(s), 2026-03-04 to 2026-09-02.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 4 of 12 sitting(s), 2026-04-29 to 2026-07-08.
 - **Comissão de Saúde**: attended 2 sitting(s) (not a member), 2026-05-13 to 2026-05-27.

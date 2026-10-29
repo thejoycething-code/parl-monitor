@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: REPUBLICANOS (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PRB (first 12 February 2019, last 14 August 2019); REPUBLICANOS (first 20 August 2019, last 14 October 2026).
 
-## Votes on our ground (95)
+## Votes on our ground (99)
 
-Recorded positions (95): “Sim” 53, “Não” 42.
-By area (every vote): abortion: “Sim” 15, “Não” 6; sex-based rights: “Não” 2, “Sim” 1; parental rights and education: “Não” 11, “Sim” 9; free speech and civil liberties: “Não” 3, “Sim” 3; religious freedom: “Sim” 15, “Não” 8; marriage and family: “Não” 9, “Sim” 8; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 4, “Sim” 4; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 14 vote(s): followed 14.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (99): “Sim” 55, “Não” 44.
+By area (every vote): abortion: “Sim” 15, “Não” 6; sex-based rights: “Não” 2, “Sim” 1; parental rights and education: “Não” 11, “Sim” 9; free speech and civil liberties: “Não” 3, “Sim” 3; religious freedom: “Sim” 17, “Não” 10; marriage and family: “Não” 9, “Sim” 8; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 4, “Sim” 4; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 18 vote(s): followed 18.
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 10, against us 2 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,22 +56,36 @@ The latest 20:
 | 4 Nov 2025 | Sim | REPUBLICANOS (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 
-75 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+79 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (27)
+## Committees and groups (36)
 
 - **Committees:** Comissão de Comunicação (Presidente, since 4 February 2026); Comissão de Comunicação (Titular, since 3 February 2026); Comissão de Defesa dos Direitos das Pessoas com Deficiência (Suplente, since 4 March 2026); Comissão de Educação (Titular, since 10 March 2026); Comissão de Finanças e Tributação (Suplente, since 18 March 2026); Comissão de Saúde (Suplente, since 3 February 2026); Comissão Especial da Imunidade Tributária (PEC005/23) (Titular, since 7 February 2024); Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20) (Presidente, since 28 October 2025); Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20) (Titular, since 20 October 2025); Comissão Especial sobre o Plano Nacional de Educação 2024-2034 (PL 2614/24) (Titular, since 25 April 2025); Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração (Suplente, since 7 February 2024); Subcomissão Especial para debater e acompanhar a tramitação do Projeto de Lei nº 657, de 2025, que altera que altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial (Titular, since 23 July 2026).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar para o Fomento da Qualificação, Inclusão e Subsistência das Mulheres na Construção Civil (Membro).
 - **Other bodies:** PROCURADORIA DA MULHER (2º Procurador Adjunto, since 21 May 2025); PROCURADORIA DA MULHER (Titular, since 11 May 2023); SECRETARIA DA MULHER (Titular, since 4 May 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (5)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aplicação de renda fixa (cdb, rdb e outros) | BRADESCO AP. RENDA FIXA |  | R$ 102,18 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | NU FINANCEIRA |  | R$ 369,58 |  |
+| Caderneta de poupança | POPANÇA OURO AG. 1494 C/P 16103-9 |  | R$ 10,90 |  |
+| Depósito bancário em conta corrente no país | BANCO BRADESCO AG. 6130 C/C 0599-0 |  | R$ 1,00 |  |
+| Depósito bancário em conta corrente no país | BANCO CEF AG 0051 |  | R$ 2.856,93 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 72 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Educação**: attended 29 of 48 sitting(s), 2026-03-18 to 2026-09-01.
-- **Comissão de Saúde**: attended 18 of 41 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-08-12.
-- **Comissão de Finanças e Tributação**: attended 14 of 27 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-10-14.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Educação**: attended 30 of 50 sitting(s), 2026-03-18 to 2026-10-28.
+- **Comissão de Saúde**: attended 19 of 43 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
+- **Comissão de Finanças e Tributação**: attended 15 of 28 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-10-28.
 - **Comissão de Comunicação**: attended 20 of 20 sitting(s), 2026-02-04 to 2026-08-12.
 - **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 15 of 20 sitting(s) as a substitute (Suplente), 2026-03-17 to 2026-09-01.
 - **Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20)**: attended 13 of 13 sitting(s), 2026-02-24 to 2026-08-11.
@@ -79,8 +93,8 @@ As the parliament records them; a group is flagged on our ground by its name onl
 - **Comissão de Fiscalização Financeira e Controle**: attended 2 sitting(s) (not a member), 2026-04-28 to 2026-05-05.
 - **Comissão Mista de Orçamento**: attended 1 sitting(s) (not a member), 2026-07-08 to 2026-07-08.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 1 sitting(s) (not a member), 2026-02-25 to 2026-02-25.
-- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 1 sitting(s) (not a member), 2026-05-13 to 2026-05-13.
-- 4 more body(ies) in the store.
+- **Comissão de Desenvolvimento Econômico**: attended 1 sitting(s) (not a member), 2026-10-28 to 2026-10-28.
+- 5 more body(ies) in the store.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -20,14 +20,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: CIDADANIA (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PPS (first 10 April 2018, last 2 April 2019); CIDADANIA (first 7 May 2019, last 14 October 2026).
 
-## Votes on our ground (100)
+## Votes on our ground (105)
 
-Recorded positions (100): “Sim” 55, “Não” 45.
-By area (every vote): abortion: “Não” 13, “Sim” 13; sex-based rights: “Sim” 3; parental rights and education: “Sim” 7, “Não” 4; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 13, “Não” 11; marriage and family: “Sim” 10, “Não” 8; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 9, “Não” 8; drug decriminalisation: “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 61 vote(s): followed 60, differed 1.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 2, against us 2.
+Recorded positions (105): “Sim” 57, “Não” 48.
+By area (every vote): abortion: “Não” 13, “Sim” 13; sex-based rights: “Sim” 3; parental rights and education: “Sim” 7, “Não” 4; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 15, “Não” 14; marriage and family: “Sim” 10, “Não” 8; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 9, “Não” 8; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 66 vote(s): followed 65, differed 1.
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 2, against us 5 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,22 +54,60 @@ The latest 20:
 | 26 Nov 2024 | Sim | CIDADANIA (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 355; Não: 35; Total: 390.; on: PL 3224/2024: Institui a Campanha Nacional de U…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 27 Feb 2024 | Sim | CIDADANIA (at the vote) | [Rejeitado o Requerimento. Sim: 237; não: 171; abstenção: 3; total: 411.; on: PL 5996/2023: Altera a Lei no 9.394, de 20 de dezembro de 1996…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2412941) · bill's areas | parental rights and education, tier 2 |
 
-80 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+85 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (24)
+## Committees and groups (34)
 
 - **Committees:** Comissão de Ciência, Tecnologia e Inovação (Suplente, since 3 February 2026); Comissão de Desenvolvimento Econômico (Titular, since 3 February 2026); Comissão de Desenvolvimento Urbano (Suplente, since 4 February 2026); Comissão de Minas e Energia (Titular, since 3 February 2026); Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19) (Relator, since 5 November 2025); Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19) (Titular, since 3 November 2025); Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde (Presidente, since 31 May 2023); Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde (Titular, since 7 February 2024); Comissão Externa para Monitorar Obras do Túnel Santos-Guarujá (Titular, since 7 May 2025).
-- **Cross-party groups:** **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
+- **Cross-party groups:** **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista em Apoio aos Consórcios Públicos (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
 - **Other bodies:** CENTRO DE ESTUDOS E DEBATES ESTRATÉGICOS (Titular, since 7 February 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (29)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Ações (inclusive as provenientes de linha telefônica) | AÇOES DA CREDICOONAI |  | R$ 150,00 |  |
+| Apartamento | APARTAMENTO EM SÃO PAULO |  | R$ 434.720,15 |  |
+| Apartamento | PARTE IDEAL DE 25% DE APARTAMENTO EM RIBEIRÃO PRETO |  | R$ 13.915,80 |  |
+| Crédito decorrente de empréstimo | EMPRESTIMO CONCEDIDO A EMPREMSA ADMINISTRADORA DE CARTÃO DE TODOS TIMBAUBA LTDA |  | R$ 40.000,00 |  |
+| Crédito decorrente de empréstimo | EMPRESTIMO CONCEDIDO A EMPRESA AMOR E SAUDE TIMBAUBA |  | R$ 90.000,00 |  |
+| Depósito bancário em conta corrente no país | CONTA CORENTE BANCO DO BRASIL |  | R$ 10.396,93 |  |
+| Depósito bancário em conta corrente no país | CONTA CORRENTE BANCO DO BRASIL |  | R$ 611,58 |  |
+| Depósito bancário em conta corrente no país | POUPANÇA BANCO DO BRASIL |  | R$ 1.126,62 |  |
+| Depósito bancário em conta corrente no país | SALDO EM CONTA CORRENTE SANTANDER |  | R$ 42.912,60 |  |
+| Depósito bancário em conta corrente no país | SALDO EM CONTA DO BANCO DO BRASIL |  | R$ 4.254,67 |  |
+| Dinheiro em espécie - moeda estrangeira | 10.000 DOLARES ADQUIRIDOS EM 10/05/2019 |  | R$ 41.300,00 |  |
+| Dinheiro em espécie - moeda estrangeira | 2.000 EUROS ADQUIRIDOS EM 27/11/2019 |  | R$ 9.746,10 |  |
+| Dinheiro em espécie - moeda estrangeira | 2.300 DOLARES ADQUIRIDOS EM 10/11/2021 |  | R$ 13.043,77 |  |
+| Dinheiro em espécie - moeda estrangeira | 8.000 DOLARES ADQUIRIDOS EM 04/05/2018 |  | R$ 29.439,44 |  |
+| Outras aplicações e investimentos | CREDITO A RECEBER DA ILIMICONSTRU PROJETOS E CONTRUÇÕES LTDA |  | R$ 390.000,00 |  |
+| Outras aplicações e investimentos | LCA BANCO SANTANDER |  | R$ 50.566,50 |  |
+| Outras aplicações e investimentos | PGBL XP INVESTIMENTOS |  | R$ 211.079,71 |  |
+| Outras aplicações e investimentos | TITULO DE CAPITALIZAÇÃO SANTANDER |  | R$ 3.545,04 |  |
+| Outras aplicações e investimentos | XP INVESTIMENTOS |  | R$ 1.545.760,05 |  |
+| Outros bens móveis | 25% AQUISIÇÃO VACA FEMEA NELORE PO AGROPECUARIA VILA REAL |  | R$ 173.812,50 |  |
+| Outros bens móveis | 50% DE 9 PRENHEZES ADQUIRIDAS DE MARCELO F. M. GAETA EM 13/09/2021 |  | R$ 34.304,80 |  |
+| Outros bens móveis | NOTA FISCAL 02 AGROPECUARIA VILA REAL 25% NOVILHA FEMEA NELORE PO 144.000,00 |  | R$ 114.000,00 |  |
+| Quotas ou quinhões de capital | 30% DO CAPITAL SOCIAL DA EMPRESA ADMINISTRADORA E CARTÃO E TODOS TIMBAUBA/PE |  | R$ 60.000,00 |  |
+| Quotas ou quinhões de capital | 30% DO CAPITAL SOCIAL DA EMPRESA AMOR E SAUDE TIMBAUBA LTDA |  | R$ 60.000,00 |  |
+| Quotas ou quinhões de capital | CAPITAL SOCIAL DA COOPERATIVA DE CREDITO RURAL JOÃO PINHEIRO LTDA |  | R$ 200,00 |  |
+| Quotas ou quinhões de capital | COTAS DA AGROPECUARIA CONFIANÇA LTDA |  | R$ 600.617,00 |  |
+| Terreno | LOTE DE TERRENO EM SÃO BERNDADO DO CAMPO |  | R$ 3.919,02 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | CARRO CIVIC |  | R$ 93.370,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | CARRO COROLLA TOYOTA |  | R$ 121.774,20 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 65 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Minas e Energia**: attended 11 of 30 sitting(s), 2026-02-03 to 2026-07-15.
-- **Comissão de Desenvolvimento Econômico**: attended 5 of 29 sitting(s), 2026-02-04 to 2026-10-14.
-- **Comissão de Desenvolvimento Urbano**: attended 0 of 25 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-14.
+- **Plenary**: present at 67 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Desenvolvimento Econômico**: attended 6 of 31 sitting(s), 2026-02-04 to 2026-10-28.
+- **Comissão de Minas e Energia**: attended 12 of 31 sitting(s), 2026-02-03 to 2026-10-28.
+- **Comissão de Desenvolvimento Urbano**: attended 0 of 26 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 5 of 15 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-08-12.
 - **Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19)**: attended 4 of 6 sitting(s), 2026-03-03 to 2026-07-02.
 - **Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde**: attended 2 of 2 sitting(s), 2026-02-25 to 2026-09-02.

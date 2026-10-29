@@ -57,22 +57,38 @@ The latest 20:
 
 23 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (31)
+## Committees and groups (44)
 
 - **Committees:** **Comissão de Direitos Humanos, Minorias e Igualdade Racial (Titular, since 4 February 2026)** (on our ground: the human rights committee); Comissão de Administração e Serviço Público (Suplente, since 17 March 2026); Comissão de Ciência, Tecnologia e Inovação (Suplente, since 3 February 2026); Comissão de Defesa dos Direitos da Pessoa Idosa (Titular, since 10 February 2026); Comissão de Educação (Suplente, since 23 April 2026); Comissão de Trabalho (Titular, since 17 March 2026); Comissão Especial da Imunidade Tributária (PEC005/23) (Titular, since 7 February 2024); Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21) (Suplente, since 29 April 2026); Comissão Especial sobre o Plano Nacional de Educação 2024-2034 (PL 2614/24) (Suplente, since 24 October 2025); Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais (Suplente, since 7 February 2024); Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25) (Titular, since 14 August 2025); Conselho de Ética e Decoro Parlamentar (Suplente, since 1 September 2025).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Coordenador); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Coordenador); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar para o Fomento da Qualificação, Inclusão e Subsistência das Mulheres na Construção Civil (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (7)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | APARTAMENTO NA TIJUCA RIO DE JANEIRO |  | R$ 235.774,92 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | APLICAÇÃO LCA POS CDI |  | R$ 13.743,72 |  |
+| Caderneta de poupança | POUPANÇA BB |  | R$ 56.707,40 |  |
+| Caderneta de poupança | POUPANÇA CEF |  | R$ 11.971,62 |  |
+| Outras aplicações e investimentos | PREVIDÊNCIA BRASILPREV |  | R$ 87.910,48 |  |
+| Outros fundos | TÍTULO DE CAPITALIZAÇÃO OUROCAP |  | R$ 7.505,82 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | FIAT DOBLO ANO 2015 |  | R$ 42.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 72 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 47 of 51 sitting(s), 2026-02-04 to 2026-09-02.
-- **Comissão de Educação**: attended 8 of 43 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-09-01.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 48 of 52 sitting(s), 2026-02-04 to 2026-10-28.
+- **Comissão de Educação**: attended 8 of 45 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-10-28.
 - **Comissão de Trabalho**: attended 21 of 28 sitting(s), 2026-03-18 to 2026-09-01.
 - **Comissão de Administração e Serviço Público**: attended 12 of 23 sitting(s) as a substitute (Suplente), 2026-03-17 to 2026-08-04.
-- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 13 of 19 sitting(s), 2026-02-10 to 2026-08-12.
+- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 14 of 20 sitting(s), 2026-02-10 to 2026-10-28.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 11 of 15 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-08-12.
 - **Conselho de Ética e Decoro Parlamentar**: attended 11 of 14 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-08-11.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 1 of 12 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-07-08.

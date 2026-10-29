@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 15 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PP (first 10 April 2018, last 14 October 2026).
 
-## Votes on our ground (87)
+## Votes on our ground (89)
 
-Recorded positions (87): “Sim” 44, “Não” 43.
-By area (every vote): abortion: “Não” 11, “Sim” 7; sex-based rights: “Sim” 2; parental rights and education: “Não” 10, “Sim” 7; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 16, “Não” 6; marriage and family: “Não” 9, “Sim” 6; gambling and betting: “Não” 5, “Sim” 5; drug decriminalisation: “Não” 1, “Sim” 1.
+Recorded positions (89): “Sim” 45, “Não” 44.
+By area (every vote): abortion: “Não” 11, “Sim” 7; sex-based rights: “Sim” 2; parental rights and education: “Não” 10, “Sim” 7; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 17, “Não” 7; marriage and family: “Não” 9, “Sim” 6; gambling and betting: “Não” 5, “Sim” 5; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 65 vote(s): followed 63, differed 1, free vote 1.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 10, against us 1 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,7 +55,7 @@ The latest 20:
 | 28 May 2025 | Sim | PP (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 3.224, de 2024, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Não | PP (at the vote) | [Rejeitado o Requerimento. Sim: 64; Não: 197; Abstenção: 1; Total: 262.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consci…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-67 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+69 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 
@@ -63,10 +63,49 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (30)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Ações (inclusive as provenientes de linha telefônica) | 40% das ações Empresa Correspodente Bancario |  | R$ 28.000,00 |  |
+| Apartamento | parte ideial de 41,94% - apartamento - Maringá |  | R$ 130.000,00 |  |
+| Crédito decorrente de empréstimo | Crédito decorrente de emprestimo |  | R$ 193.153,73 |  |
+| Crédito decorrente de empréstimo | Emprestimo efetuado a Empresa AKB Magalhaes Barros Locações |  | R$ 216.008,00 |  |
+| Crédito decorrente de empréstimo | Emprestimo efetuado a empresa Correspondente Bamcario Mais em Conta |  | R$ 28.000,00 |  |
+| Crédito decorrente de empréstimo | Emprestimo efetuado a Empresa MBR Locação de Veiculos |  | R$ 64.515,53 |  |
+| Crédito decorrente de empréstimo | Emprestimo efetuado a empresa Mineralizadora Fonte de Luz |  | R$ 445.250,00 |  |
+| Crédito decorrente de empréstimo | Emprestimo efetuado a empresa RC1 Incorporações |  | R$ 514.487,64 |  |
+| Crédito decorrente de empréstimo | Emprestimo efetuado a empresa RC3 Incorporações |  | R$ 115.140,00 |  |
+| Crédito decorrente de empréstimo | Emprestimo efetuado a RC4 Incorporações |  | R$ 361.779,32 |  |
+| Crédito decorrente de empréstimo | Emprestimo efetuado a RJM Loteadora |  | R$ 953.558,25 |  |
+| Dinheiro em espécie - moeda nacional | Disponibilidade em especie |  | R$ 420.500,00 |  |
+| Outros bens e direitos | Adiaantamento para aumento de capital empresa Monlevade Incorporação |  | R$ 141.770,50 |  |
+| Outros bens e direitos | Adiantamento para a empresa RC3 Participações |  | R$ 2.100.000,00 |  |
+| Outros bens e direitos | Adiantamento para aumento de capital - Empresa RC1 Incorporações |  | R$ 100.000,00 |  |
+| Outros bens e direitos | Adiantamento para aumento de capital Empresa RC4 Incorporações |  | R$ 400.000,00 |  |
+| Quotas ou quinhões de capital | 100% Capital Social Empresa BHT Consultoria Ltda |  | R$ 50.000,00 |  |
+| Quotas ou quinhões de capital | 30% quotas de Capital da Empresa Mineraliz Fonte de Luz |  | R$ 123.000,00 |  |
+| Quotas ou quinhões de capital | 50% Capital Social Empresa IFGVE INS de Formação Gestão e Valor Educacional P D |  | R$ 208.640,00 |  |
+| Quotas ou quinhões de capital | 50% Capital Social Empresa R.C.¨6 Mineração Ltda |  | R$ 10.000,00 |  |
+| Quotas ou quinhões de capital | 50% do Capital Social Empresa RC1 Incorporações |  | R$ 5.000,00 |  |
+| Quotas ou quinhões de capital | 50% do Capital Social Empresa RC3 Incorporações |  | R$ 5.000,00 |  |
+| Quotas ou quinhões de capital | 50% quotas de Capital Empresa RC4 Incorporações |  | R$ 843.272,77 |  |
+| Quotas ou quinhões de capital | 87% quotas de Capital da Empresa MBR Locação de Veiculos |  | R$ 488.153,92 |  |
+| Quotas ou quinhões de capital | 97% das quotas de Capital Empresa Construtora Magalhães Barros |  | R$ 194.000,00 |  |
+| Quotas ou quinhões de capital | 99% quotas de Capital da Empresa RJM Loteadora |  | R$ 488.153,92 |  |
+| Quotas ou quinhões de capital | 99% quotas de Capital Empresa BB Corretora |  | R$ 9.900,00 |  |
+| Sala ou conjunto | Sala com 48 m2 em Maringá |  | R$ 26.648,55 |  |
+| Terreno | Imóvel Rural com area de 1.732 HA em Baixa Grande do Ribeirão PI |  | R$ 30.000,00 |  |
+| Terreno | Imóvel Rural com área de 3.472 HA em Baixa Grande do Ribeirão PI |  | R$ 60.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Saúde**: attended 5 of 41 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-08-12.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Saúde**: attended 5 of 43 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 9 of 15 sitting(s), 2026-02-03 to 2026-08-12.
 - **Comissão Mista de Orçamento**: attended 7 of 8 sitting(s), 2026-06-16 to 2026-08-18.
 - **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 2 of 2 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-09-01.

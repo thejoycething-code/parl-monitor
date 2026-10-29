@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 9 October 2019, last 17 November 2021); REPUBLICANOS (first 18 April 2022, last 21 December 2022).
+- Recorded at votes in the store: PSDB (first 19 February 2019, last 17 November 2021); REPUBLICANOS (first 18 April 2022, last 21 December 2022).
 
-## Votes on our ground (41)
+## Votes on our ground (45)
 
-Recorded positions (41): “Sim” 21, “Não” 20.
-By area (every vote): abortion: “Sim” 6, “Não” 3; sex-based rights: “Não” 1; parental rights and education: “Sim” 1; religious freedom: “Sim” 7, “Não” 5; marriage and family: “Não” 12, “Sim” 9.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 34 vote(s): followed 32, differed 2.
+Recorded positions (45): “Não” 23, “Sim” 22.
+By area (every vote): abortion: “Sim” 6, “Não” 3; sex-based rights: “Não” 1; parental rights and education: “Sim” 1; religious freedom: “Não” 8, “Sim” 8; marriage and family: “Não” 12, “Sim” 9.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 38 vote(s): followed 36, differed 2.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 4 May 2021 | Sim | PSDB (at the vote) | [Mantido o texto. Sim: 390; não: 52; total: 442.; on: PL 2462/1991: Define os crimes contra o Estado Democrático de Direito e a Humanidade N…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=18156) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 4 May 2021 | Sim | PSDB (at the vote) | [Mantido o texto. Sim: 343; não: 75; abstenção: 1; total: 419.; on: PL 2462/1991: Define os crimes contra o Estado Democrático de Direito e…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=18156) · bill's areas · party line: Sim | religious freedom, tier 2 |
 
-21 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+25 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

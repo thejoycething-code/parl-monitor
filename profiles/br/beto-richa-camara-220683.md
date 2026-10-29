@@ -57,18 +57,37 @@ The latest 20:
 
 24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (27)
+## Committees and groups (47)
 
 - **Committees:** Comissão de Indústria, Comércio e Serviços (1º Vice-Presidente, since 14 April 2026); Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21) (Titular, since 29 April 2026); Comissão Especial sobre o Sistema Portuário Brasileiro (PL 0733/25) (Titular, since 28 April 2026); Comissão Mista de Orçamento (Titular, since 17 June 2026).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar para o Fomento da Qualificação, Inclusão e Subsistência das Mulheres na Construção Civil (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 - **Other bodies:** Representação Brasileira no Parlamento do Mercosul (Titular, since 23 August 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (10)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aplicação de renda fixa (cdb, rdb e outros) | JUNTO AO BANCO ITAU S.A |  | R$ 602.850,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | SALDO EM INVESTIMENTO JUNTO AO BANCO SANTANDER CDB E LCI |  | R$ 9.156,19 |  |
+| Depósito bancário em conta corrente no país | SALDO DE ADIANTAMENTO PARA FUTURO AUMENTO DE CAPITAL CONFORME DEPOSITO EM CONTA CORRENTE NO DIA 05/10/2017, COM ORIGEM DO BANCO ITAÚ S.A PARA EMPRESA SAGGEZZA ADMINISTRADORA DE BENS S.A |  | R$ 92.981,54 |  |
+| Depósito bancário em conta corrente no país | SALDO EM CONTA CORRENTE JUNTO AO BANCO ITAU S.A |  | R$ 10,00 |  |
+| Depósito bancário em conta corrente no país | SALDO EM CONTA CORRENTE JUNTO AO BRADESCO AG 5726 CONTA 75086 |  | R$ 10,02 |  |
+| Outros bens móveis | MOTO MARCA HARLEY DAVIDSON ANO 2007 |  | R$ 50.000,00 |  |
+| Outros créditos e poupança vinculados | SALDO EM CONTA POUPANÇA JUNTO AO BANCO ITAÚ S.A BANCO 341 AGENCIA 7013 CONTA 33130-6 |  | R$ 12.224,46 |  |
+| Outros créditos e poupança vinculados | SALDO EM POUPANÇA JUNTO AO BANCO DO BRASIL S.A AGENCIA 4818-6 AGENCIA 6106-9 |  | R$ 22,32 |  |
+| Quotas ou quinhões de capital | EMPRESA SAGGEZZA ADMINISTRADORA DE BENS LTDA CNPJ 22827033000166, CAPITAL ESTE INTEGRALIZADO COM BENS IMOVEIS NO TOTAL DE R$ 617.652,39 E R$3.347,61 POR DEPOSITO EM CONTA CORRENTE |  | R$ 621.000,00 |  |
+| Título de clube e assemelhado | TITULO PATRIMONIAL DO ITE CLUBE DE CAIOBA |  | R$ 5.772,94 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 68 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Indústria, Comércio e Serviços**: attended 7 of 13 sitting(s), 2026-04-14 to 2026-10-13.
+- **Plenary**: present at 70 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Indústria, Comércio e Serviços**: attended 7 of 14 sitting(s), 2026-04-14 to 2026-10-27.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 2 of 12 sitting(s), 2026-04-29 to 2026-07-08.
 - **Comissão Mista de Orçamento**: attended 3 of 7 sitting(s), 2026-06-23 to 2026-08-18.
 - **Representação Brasileira no Parlamento do Mercosul**: attended 3 sitting(s) (not a member), 2026-06-09 to 2026-08-11.

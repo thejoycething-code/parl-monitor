@@ -53,15 +53,15 @@ The latest 20:
 
 6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (2)
+## Committees and groups (3)
 
-- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 18 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 18 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 5 sitting(s) (not a member), 2026-02-03 to 2026-03-24.
 - **Comissão de Saúde**: attended 4 sitting(s) (not a member), 2026-02-04 to 2026-03-24.
 - **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 2 sitting(s) (not a member), 2026-02-11 to 2026-02-25.

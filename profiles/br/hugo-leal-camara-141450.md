@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PSB (first 25 October 2016, last 27 March 2018); PSD (first 10 April 2018, last 14 October 2026).
 
-## Votes on our ground (97)
+## Votes on our ground (99)
 
-Recorded positions (97): “Sim” 56, “Não” 41.
-By area (every vote): abortion: “Não” 11, “Sim” 11; sex-based rights: “Não” 2; parental rights and education: “Não” 11, “Sim” 10; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 18, “Não” 8; marriage and family: “Sim” 10, “Não” 7; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 7, “Não” 1; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 72 vote(s): followed 65, differed 5, free vote 2.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (99): “Sim” 57, “Não” 42.
+By area (every vote): abortion: “Não” 11, “Sim” 11; sex-based rights: “Não” 2; parental rights and education: “Não” 11, “Sim” 10; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 19, “Não” 9; marriage and family: “Sim” 10, “Não” 7; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 7, “Não” 1; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 74 vote(s): followed 67, differed 5, free vote 2.
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 12, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,22 +55,58 @@ The latest 20:
 | 28 May 2025 | Sim | PSD (at the vote) | [Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Sim | PSD (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 3.224, de 2024, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-77 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+79 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (28)
+## Committees and groups (43)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Suplente, since 3 February 2026); Comissão de Constituição e Justiça e de Cidadania (Suplente, since 9 February 2026); Comissão de Minas e Energia (Titular, since 3 February 2026); Comissão de Viação e Transportes (Suplente, since 3 February 2026); Comissão do Esporte (Titular, since 3 February 2026); Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25) (Titular, since 3 September 2025); Comissão Especial sobre Inteligência Artificial (PL 2338/23) (Suplente, since 29 April 2025); Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais (Suplente, since 20 May 2024); Comissão Mista de Orçamento (Titular, since 15 June 2026); Subcomissão Especial Direito de Propriedade (CAPADR/SUBPROP) (Suplente, since 24 March 2026).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Coordenador); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Coordenador); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (27)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | 16,666% DO APARTAMENTO EM IPANEMA RECEBIDO DE HERANÇA |  | R$ 9.781,46 |  |
+| Apartamento | 30% DO APARTAMENTO 201 NO LEBLON |  | R$ 540.000,00 |  |
+| Apartamento | APARTAMENTO 106 NO LEBLON |  | R$ 189.705,05 |  |
+| Apartamento | APARTAMENTO 901 NO CENTRO RJ |  | R$ 35.213,90 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | EM NOME DO DEPENDENTE |  | R$ 963,18 |  |
+| Benfeitorias | NO PRÉDIO EM PETRÓPOLIS |  | R$ 13.694,46 |  |
+| Caderneta de poupança | BANCO DO BRASIL |  | R$ 5,01 |  |
+| Caderneta de poupança | ITAÚ |  | R$ 25.892,38 |  |
+| Crédito decorrente de empréstimo | BANCO DO BRASIL - CONSIGNAÇÃO EM FOLHA |  | R$ 49.688,52 |  |
+| Depósito bancário em conta corrente no país | BANCO DO BRASIL |  | R$ 35.206,05 |  |
+| Depósito bancário em conta corrente no país | BLOQUEIO JUDICIAL NA C/C DO ITAÚ |  | R$ 4.278,16 |  |
+| Depósito bancário em conta corrente no país | ITAÚ |  | R$ 14.099,49 |  |
+| Depósito bancário em conta corrente no país | ITAÚ EM NOME DO DEPENDENTE |  | R$ 10,00 |  |
+| Linha telefônica | 16,666% DA LINHA TELEFONICA RESIDENCIAL DO LEBLON |  | R$ 733,60 |  |
+| Linha telefônica | AQUISIÇÃO DO DIREITO REAL DE USO DAS LINHAS TELEFONICA CELULAR E CONVENCIONAL |  | R$ 2.000,00 |  |
+| Linha telefônica | DIREITO DE USO DE 3 LINHAS TELEFONICAS |  | R$ 7.453,72 |  |
+| Outras aplicações e investimentos | BANCO DO BRASIL, ESTILO CAM. DEPUTADOS - SALDO EM CARTÕES PRE PAGOS DE 89,52 DOLARES |  | R$ 465,15 |  |
+| Outras aplicações e investimentos | ITAU VIDA E PREVIDENCIA |  | R$ 88.607,35 |  |
+| Outros bens e direitos | 50% DO PREDIO BEM COMO SEU RESPCTIVO TERRENO EM PETRÓPOLIS |  | R$ 250.000,00 |  |
+| Outros bens imóveis | 0,694% DO IMÓVEL EM OURO FINO |  | R$ 120,77 |  |
+| Outros bens imóveis | 16,666% DO IMÓVEL EM MOGI - OURO FINO |  | R$ 929,23 |  |
+| Outros bens imóveis | 16,666% DO IMÓVEL EM OURO FINO |  | R$ 1.956,28 |  |
+| Outros bens imóveis | 16,666% IMÓVEL EM OURO FINO |  | R$ 48,89 |  |
+| Outros bens imóveis | IMÓVEL RURAL MUTUO COM LUIZ GUSTAVO |  | R$ 86.000,00 |  |
+| Quotas ou quinhões de capital | 11.000 QUOTAS CORRESPONDENTES A 55% DO CAPITAL SOCIAL DA SOCIEDADE BRAZILIAN GEO WORKS LTDA |  | R$ 11.000,00 |  |
+| Quotas ou quinhões de capital | 4 QUOTAS DO CAPITAL DA SOCIEDADE MILMAN, BARROS E BINATO ADVOGADOS |  | R$ 4.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | CARRO |  | R$ 85.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 65 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 67 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 17 of 54 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-09-02.
-- **Comissão de Viação e Transportes**: attended 32 of 44 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-09-02.
+- **Comissão de Viação e Transportes**: attended 33 of 45 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 15 of 43 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-09-01.
-- **Comissão de Minas e Energia**: attended 20 of 30 sitting(s), 2026-02-03 to 2026-07-15.
+- **Comissão de Minas e Energia**: attended 21 of 31 sitting(s), 2026-02-03 to 2026-10-28.
 - **Comissão do Esporte**: attended 8 of 28 sitting(s), 2026-02-04 to 2026-10-14.
 - **Comissão Mista de Orçamento**: attended 5 of 8 sitting(s), 2026-06-16 to 2026-08-18.
 - **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 3 sitting(s) (not a member), 2026-02-24 to 2026-08-11.

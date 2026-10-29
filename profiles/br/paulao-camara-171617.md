@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PT (first 25 October 2016, last 14 October 2026).
 
-## Votes on our ground (112)
+## Votes on our ground (114)
 
-Recorded positions (112): “Sim” 65, “Não” 44, “Abstenção” 2, “Obstrução” 1.
-By area (every vote): abortion: “Sim” 20, “Não” 10; sex-based rights: “Sim” 3; parental rights and education: “Sim” 10, “Não” 7, “Obstrução” 1; free speech and civil liberties: “Sim” 3, “Não” 2; religious freedom: “Sim” 15, “Não” 12; marriage and family: “Sim” 8, “Não” 5; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 9, “Não” 8, “Abstenção” 2; drug decriminalisation: “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 108 vote(s): followed 103, differed 2, free vote 3.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 0, against us 7 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (114): “Sim” 65, “Não” 45, “Abstenção” 2, “Obstrução” 2.
+By area (every vote): abortion: “Sim” 20, “Não” 10; sex-based rights: “Sim” 3; parental rights and education: “Sim” 10, “Não” 7, “Obstrução” 1; free speech and civil liberties: “Sim” 3, “Não” 2; religious freedom: “Sim” 15, “Não” 13, “Obstrução” 1; marriage and family: “Sim” 8, “Não” 5; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 9, “Não” 8, “Abstenção” 2; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 110 vote(s): followed 104, differed 2, free vote 4.
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 2, against us 10 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,19 +55,31 @@ The latest 20:
 | 28 May 2025 | Sim | PT (at the vote) | [Suprimido o texto. Sim: 152; Não: 220; Abstenção: 1; Total: 373.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Sim | PT (at the vote) | [Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-92 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+94 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (15)
+## Committees and groups (26)
 
 - **Committees:** Comissão Mista de Orçamento (Titular, since 14 October 2026).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Apoio aos Consórcios Públicos (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
 - **Other bodies:** Representação Brasileira no Parlamento do Mercosul (Titular, since 13 October 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (3)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Ações (inclusive as provenientes de linha telefônica) | Lote de 949 Ações Ordinárias e 111 Preferênciais - Tele Norte Leste Participações S.A. |  | R$ 100,00 |  |
+| Caderneta de poupança | BANCO DO BRASIL - VALOR DECLARADO NO IMPOSTO DE RENDA DE 2021 |  | R$ 1.334,36 |  |
+| Depósito bancário em conta corrente no país | BANCO DO BRASIL - VALOR DECLARADO NO IMPOSTO DE RENDA DE 2021 |  | R$ 3.512,18 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 63 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 65 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Defesa do Consumidor**: attended 6 sitting(s) (not a member), 2026-02-04 to 2026-06-09.
 - **Representação Brasileira no Parlamento do Mercosul**: attended 3 sitting(s) (not a member), 2026-02-10 to 2026-06-09.
 - **Comissão Especial sobre a 1ª Infância Direitos Garantias Constitucionais (PEC 034/24)**: attended 1 sitting(s) (not a member), 2026-06-17 to 2026-06-17.

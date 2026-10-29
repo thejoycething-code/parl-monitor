@@ -19,14 +19,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: REPUBLICANOS (first 15 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PMDB (first 25 October 2016, last 21 March 2018); PRB (first 10 April 2018, last 14 August 2019); REPUBLICANOS (first 20 August 2019, last 14 October 2026).
 
-## Votes on our ground (65)
+## Votes on our ground (70)
 
-Recorded positions (65): “Sim” 28, “Não” 27, “Artigo 17” 10.
-By area (every vote): abortion: “Sim” 5, “Não” 3; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Artigo 17” 3, “Sim” 3, “Não” 1; free speech and civil liberties: “Artigo 17” 4, “Sim” 2; religious freedom: “Sim” 9, “Não” 5, “Artigo 17” 2; marriage and family: “Não” 9, “Artigo 17” 1, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 9, “Sim” 7, “Artigo 17” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 11 vote(s): followed 11.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (70): “Não” 30, “Sim” 30, “Artigo 17” 10.
+By area (every vote): abortion: “Sim” 5, “Não” 3; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Artigo 17” 3, “Sim” 3, “Não” 1; free speech and civil liberties: “Artigo 17” 4, “Sim” 2; religious freedom: “Sim” 11, “Não” 8, “Artigo 17” 2; marriage and family: “Não” 9, “Artigo 17” 1, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 9, “Sim” 7, “Artigo 17” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 16 vote(s): followed 16.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -53,18 +53,39 @@ The latest 20:
 | 13 Sep 2023 | Não | REPUBLICANOS (at the vote) | [Rejeitada a Emenda de Plenário nº 26. Sim: 82; não: 342; abstenção: 8; total: 432.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-3…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 | 8 Aug 2023 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 287; não: 95; abstenção: 1; total: 383.; on: PL 1246/2021: Dispõe sobre a cria…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2277019) · bill's areas | sex-based rights, tier 2 |
 
-45 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+50 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (13)
+## Committees and groups (20)
 
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar para o Fomento da Qualificação, Inclusão e Subsistência das Mulheres na Construção Civil (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 - **Other bodies:** Mesa Diretora (Presidente, since 1 February 2025); Presidência da Câmara dos Deputados (Presidente, since 1 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (12)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aeronave | 50% de Aeronave |  | R$ 100.000,00 |  |
+| Apartamento | 50% apartamento 2501, João Pessoa-PB |  | R$ 125.000,00 |  |
+| Apartamento | Apartamento 906 do Edifício Praia Bela, Brasília-DF |  | R$ 153.880,49 |  |
+| Apartamento | Apartamento 907 do Edifício Praia Bela, Brasília-DF |  | R$ 153.880,49 |  |
+| Casa | 50% casa Avenida Maranhão, João Pessoa-PB |  | R$ 55.000,00 |  |
+| Depósito bancário em conta corrente no país | Dinheiro em contas bancárias |  | R$ 58.220,82 |  |
+| Dinheiro em espécie - moeda nacional | Dinheiro em epécie, moeda nacional, em casa |  | R$ 250.000,00 |  |
+| Outros bens e direitos | Saldo de cota de capital em empresa |  | R$ 100.000,00 |  |
+| Outros bens imóveis | 02 Garagens, Brasília-DF |  | R$ 48.266,68 |  |
+| Outros bens imóveis | 1/3 propriedade rural, Emas-PB |  | R$ 16.000,00 |  |
+| Terreno | 03 terrenos em Patos-PB |  | R$ 31.200,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Fiat Strada |  | R$ 75.643,92 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

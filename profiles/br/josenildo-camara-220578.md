@@ -56,21 +56,35 @@ The latest 20:
 
 19 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (16)
+## Committees and groups (24)
 
 - **Committees:** Comissão de Ciência, Tecnologia e Inovação (Suplente, since 28 April 2026); Comissão de Finanças e Tributação (Suplente, since 18 March 2026); Comissão de Fiscalização Financeira e Controle (Suplente, since 10 February 2026); Comissão de Indústria, Comércio e Serviços (3º Vice-Presidente, since 14 April 2026); Comissão Especial da Imunidade Tributária (PEC005/23) (Titular, since 29 October 2024); Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21) (Titular, since 29 April 2026); Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais (Suplente, since 7 February 2024); Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25) (Suplente, since 13 August 2025); Conselho de Ética e Decoro Parlamentar (Titular, since 30 June 2025).
-- **Cross-party groups:** **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (5)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Casa | CASA AVENIDA PRINCIPAL, 08, VILA AMAZONAS |  | R$ 621.172,80 |  |
+| Casa | CASA EM ALVENARIA |  | R$ 760.850,00 |  |
+| Casa | CASA NA AVENIDA RUI BARBOSA, 1567 - VILA MAIA, SANTANA |  | R$ 420.178,00 |  |
+| Outros fundos | SALDO EM CONTA CORRENTE |  | R$ 12.125,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEÍCULO ANO/MODELO 2021 COROLLA CROSS |  | R$ 150.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Finanças e Tributação**: attended 26 of 27 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-10-14.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Finanças e Tributação**: attended 27 of 28 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-10-28.
 - **Comissão de Fiscalização Financeira e Controle**: attended 17 of 24 sitting(s) as a substitute (Suplente), 2026-02-11 to 2026-09-02.
+- **Comissão de Indústria, Comércio e Serviços**: attended 14 of 14 sitting(s), 2026-04-14 to 2026-10-27.
 - **Conselho de Ética e Decoro Parlamentar**: attended 12 of 14 sitting(s), 2026-02-03 to 2026-08-11.
-- **Comissão de Indústria, Comércio e Serviços**: attended 13 of 13 sitting(s), 2026-04-14 to 2026-10-13.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 3 of 12 sitting(s), 2026-04-29 to 2026-07-08.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 8 of 9 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-08-12.
 - **Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais**: attended 2 of 2 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-07-14.

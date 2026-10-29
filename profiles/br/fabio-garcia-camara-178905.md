@@ -19,13 +19,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UNIÃO (first 14 March 2023, last 14 October 2026).
+- Recorded at votes in the store: PSB (first 25 October 2016, last 7 November 2017); S.PART. (first 21 November 2017, last 19 December 2017); DEM (first 19 February 2018, last 27 November 2018); UNIÃO (first 14 March 2023, last 14 October 2026).
 
-## Votes on our ground (11)
+## Votes on our ground (12)
 
-Recorded positions (11): “Sim” 8, “Não” 3.
-By area (every vote): abortion: “Não” 1, “Sim” 1; free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 7, “Não” 1; marriage and family: “Não” 1; drug decriminalisation: “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 1 vote(s): followed 1.
+Recorded positions (12): “Sim” 9, “Não” 3.
+By area (every vote): abortion: “Não” 1, “Sim” 1; parental rights and education: “Sim” 1; free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 7, “Não” 1; marriage and family: “Não” 1; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 2 vote(s): followed 2.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0.
 
 Every vote:
@@ -43,17 +43,38 @@ Every vote:
 | 28 May 2026 | Sim | UNIÃO (at the vote) | [Aprovada a preferência. Sim: 467; Não: 4; Abstenção: 1; Total: 472.; on: PEC 5/2023: Acrescenta § 4º-A ao art. 150 da Constituição Federal,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · their vote meant: to agree the procedural motion (“Aprovada a preferência. Sim: 467; Não: 4; Abstenção: 1…”) on PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)): the handling, not the substance (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
 | 14 Jun 2023 | Não | UNIÃO (at the vote) | [Aprovada a Medida Provisória nº 1.165 de 2023, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 353; não: 58; absten…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351990) · bill's areas | abortion, marriage and family, tier 2 |
 | 21 Mar 2023 | Sim | UNIÃO (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 397; não: 1 ; total: 398.; on: PRC 31/2023: Altera o Regimento Interno da Câma…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349730) · bill's areas · party line: Sim | abortion, tier 2 |
+| 15 Feb 2017 | Sim | PSB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 274; não: 15; abstenção: 1; total: 290.; on: PL 5850/2016: Altera a Lei nº 8.0…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2092189) · bill's areas · party line: Sim | parental rights and education, tier 2 |
 
-## Committees and groups (13)
+## Committees and groups (23)
 
 - **Committees:** Comissão de Constituição e Justiça e de Cidadania (Titular, since 17 April 2026); Comissão Especial sobre Maioridade Penal (PEC 032/15) (Titular, since 11 August 2026).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (11)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | 01 apartamento em Cuiabá-MT |  | R$ 385.350,25 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | APLICACAO BB AUTOMATICO ESTILO |  | R$ 1.701.614,67 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | APLICACAO RENDA FIXA BANCO BRADESCO |  | R$ 1.104.329,39 |  |
+| Caderneta de poupança | POUPANCA CAIXA ECON. FEDERAL |  | R$ 8.111,10 |  |
+| Caderneta de poupança | SALDO POUPANCA SICREDI |  | R$ 92.210,29 |  |
+| Crédito decorrente de empréstimo | Crédito decorrente de contrato de mutuo |  | R$ 600.000,00 |  |
+| Depósito bancário em conta corrente no país | Saldo conta corrente Bradesco |  | R$ 792,00 |  |
+| Fundos: ações, mútuos de privatização, invest. empresas emergentes, invest.participação e invest. índice mercado | FUNDO DE ACOES SAFRA PETROB |  | R$ 17.895,15 |  |
+| Outros bens imóveis | 50% IMOVEL RURAL COM AREA DE 961,98 HECTARES MUNICÍPIO DE SANTO ANTONIO DE LEVERGER-MT |  | R$ 66.659,10 |  |
+| Quotas ou quinhões de capital | Quotas da empresa RGPAR - PARTIC. E CONS. EMPRESARIAL LTDA |  | R$ 139.000,00 |  |
+| Quotas ou quinhões de capital | QUOTAS DE CAPITAL DA C.C.L.A.A. DE MATO GROSSO |  | R$ 15.201,87 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 51 of 52 sitting(s), 2026-04-07 to 2026-10-15.
+- **Plenary**: present at 53 of 54 sitting(s), 2026-04-07 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 21 of 26 sitting(s), 2026-04-22 to 2026-09-01.
 - **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 1 of 2 sitting(s), 2026-08-12 to 2026-09-01.
 

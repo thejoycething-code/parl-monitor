@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PR (first 12 February 2019, last 21 May 2019); PL (first 22 May 2019, last 14 October 2026).
 
-## Votes on our ground (101)
+## Votes on our ground (103)
 
-Recorded positions (101): “Sim” 54, “Não” 46, “Obstrução” 1.
-By area (every vote): abortion: “Sim” 14, “Não” 10; sex-based rights: “Não” 2; parental rights and education: “Não” 11, “Sim” 7; free speech and civil liberties: “Não” 3, “Sim” 2, “Obstrução” 1; religious freedom: “Sim” 16, “Não” 5; marriage and family: “Não” 9, “Sim” 8; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 8, “Não” 7.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 93 vote(s): followed 80, differed 3, free vote 10.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (103): “Sim” 54, “Não” 48, “Obstrução” 1.
+By area (every vote): abortion: “Sim” 14, “Não” 10; sex-based rights: “Não” 2; parental rights and education: “Não” 11, “Sim” 7; free speech and civil liberties: “Não” 3, “Sim” 2, “Obstrução” 1; religious freedom: “Sim” 16, “Não” 7; marriage and family: “Não” 9, “Sim” 8; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 8, “Não” 7.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 95 vote(s): followed 82, differed 3, free vote 10.
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 13, against us 0 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,22 +55,22 @@ The latest 20:
 | 27 Oct 2025 | Não | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 8 Oct 2025 | Sim | PL (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 
-81 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+83 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (15)
+## Committees and groups (25)
 
 - **Committees:** Comissão de Constituição e Justiça e de Cidadania (Suplente, since 10 June 2026); Comissão de Educação (Titular, since 11 June 2026); Comissão de Saúde (Suplente, since 11 June 2026); Comissão Especial sobre o Plano Nacional de Educação 2024-2034 (PL 2614/24) (Suplente, since 25 November 2025); Comissão Especial sobre Violência Obstétrica e Morte Materna (Titular, since 7 February 2024); Comissão Externa sobre a Transposição do Rio São Francisco (Titular, since 16 March 2023).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 - **Other bodies:** Representação Brasileira no Parlamento do Mercosul (Suplente, since 23 August 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 68 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Educação**: attended 4 of 26 sitting(s), 2026-06-17 to 2026-09-01.
+- **Plenary**: present at 70 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Educação**: attended 5 of 28 sitting(s), 2026-06-17 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 5 of 11 sitting(s) as a substitute (Suplente), 2026-06-10 to 2026-09-01.
-- **Comissão de Saúde**: attended 2 of 8 sitting(s) as a substitute (Suplente), 2026-06-16 to 2026-08-12.
+- **Comissão de Saúde**: attended 3 of 10 sitting(s) as a substitute (Suplente), 2026-06-16 to 2026-10-28.
 - **Comissão de Comunicação**: attended 1 sitting(s) (not a member), 2026-05-27 to 2026-05-27.
 - **Comissão de Trabalho**: attended 1 sitting(s) (not a member), 2026-05-27 to 2026-05-27.
 

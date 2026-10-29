@@ -20,14 +20,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PT (first 25 October 2016, last 14 October 2026).
 
-## Votes on our ground (80)
+## Votes on our ground (81)
 
-Recorded positions (80): “Sim” 47, “Não” 29, “Abstenção” 4.
-By area (every vote): abortion: “Sim” 15, “Não” 9; sex-based rights: “Sim” 2; parental rights and education: “Não” 3, “Sim” 2; free speech and civil liberties: “Não” 2, “Sim” 2; religious freedom: “Sim” 14, “Não” 8, “Abstenção” 1; marriage and family: “Sim” 7, “Não” 5, “Abstenção” 1; gambling and betting: “Sim” 7, “Abstenção” 2, “Não” 2; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 78 vote(s): followed 71, differed 5, free vote 2.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (81): “Sim” 48, “Não” 29, “Abstenção” 4.
+By area (every vote): abortion: “Sim” 15, “Não” 9; sex-based rights: “Sim” 2; parental rights and education: “Não” 3, “Sim” 3; free speech and civil liberties: “Não” 2, “Sim” 2; religious freedom: “Sim” 14, “Não” 8, “Abstenção” 1; marriage and family: “Sim” 7, “Não” 5, “Abstenção” 1; gambling and betting: “Sim” 7, “Abstenção” 2, “Não” 2; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 79 vote(s): followed 72, differed 5, free vote 2.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 0, against us 3 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,7 +54,7 @@ The latest 20:
 | 30 Aug 2022 | Sim | PT (at the vote) | [Aprovada a Medida Provisória nº 1.116 de 2022, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 395; não: 7; total:…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas · party line: Sim | abortion, marriage and family, tier 2 |
 | 11 May 2022 | Sim | PT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 334; não: 17; abstenção: 1; total: 352.; on: PL 4188/2020: Dispõe sobre as Gar…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2259975) · bill's areas · party line: Sim | religious freedom, tier 2 |
 
-60 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+61 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (6)
 
@@ -63,9 +63,21 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (3)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | Matricula 85129 - Porto Alegre - RS |  | R$ 97.450,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | Banco do Brasil Agencia 3475-4 |  | R$ 10.389,00 |  |
+| Outros bens e direitos | Espaço de Estacionamento - Matricula 85130 - Porto Alegre - RS |  | R$ 85.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Defesa do Consumidor**: attended 1 of 25 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-09-02.
 - **Comissão de Fiscalização Financeira e Controle**: attended 1 of 24 sitting(s), 2026-02-11 to 2026-09-02.
 - **Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19)**: attended 0 of 6 sitting(s), 2026-03-03 to 2026-07-02.

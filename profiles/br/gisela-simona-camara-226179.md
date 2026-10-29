@@ -25,7 +25,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (37): “Sim” 26, “Não” 11.
 By area (every vote): abortion: “Sim” 5, “Não” 3; sex-based rights: “Sim” 1; parental rights and education: “Não” 3, “Sim” 3; free speech and civil liberties: “Sim” 5, “Não” 1; religious freedom: “Sim” 3, “Não” 1; marriage and family: “Sim” 1; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 6, “Não” 3; drug decriminalisation: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 5 vote(s): followed 3, differed 1, free vote 1.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,19 +50,19 @@ The latest 20:
 | 28 May 2025 | Sim | UNIÃO (at the vote) | [Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Sim | UNIÃO (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 3.224, de 2024, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Não | UNIÃO (at the vote) | [Rejeitado o Requerimento. Sim: 64; Não: 197; Abstenção: 1; Total: 262.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consci…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
-| 27 Nov 2024 | Não | UNIÃO (at the vote) | [Aprovado o Parecer com o seguinte resultado: 35 votos "Sim", 15 votos "Não". Quórum de votação: 50 votos, apresentou voto em separado o Dep…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=543252) · **watched** · bill's areas · party line: Liberado · their vote meant: to reject that committee opinion on the constitutional amendment, so the committee would not adopt the opinion as its position (read by the free session judge) | abortion, tier 2 |
+| 27 Nov 2024 | Não | UNIÃO (at the vote) | [Aprovado o Parecer com o seguinte resultado: 35 votos "Sim", 15 votos "Não". Quórum de votação: 50 votos, apresentou voto em separado o Dep…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=543252) · **watched** · bill's areas · party line: Liberado · **against us** (confirmed reading) · their vote meant: to reject that committee opinion on the constitutional amendment, so the committee would not adopt the opinion as its position (read by the free session judge) | abortion, tier 2 |
 
 17 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (6)
+## Committees and groups (8)
 
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 21 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 21 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 12 sitting(s) (not a member), 2026-02-10 to 2026-03-25.
 - **Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20)**: attended 5 sitting(s) (not a member), 2026-02-24 to 2026-03-24.
 - **Comissão de Administração e Serviço Público**: attended 5 sitting(s) (not a member), 2026-02-04 to 2026-03-17.

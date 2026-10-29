@@ -20,14 +20,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 9 October 2019, last 25 March 2025); REPUBLICANOS (first 27 March 2025, last 26 November 2025); PSD (first 2 December 2025, last 14 October 2026).
+- Recorded at votes in the store: PP (first 25 October 2016, last 25 March 2025); REPUBLICANOS (first 27 March 2025, last 26 November 2025); PSD (first 2 December 2025, last 14 October 2026).
 
-## Votes on our ground (113)
+## Votes on our ground (119)
 
-Recorded positions (113): “Sim” 58, “Não” 55.
-By area (every vote): abortion: “Sim” 14, “Não” 8; sex-based rights: “Sim” 3; parental rights and education: “Não” 10, “Sim” 9; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 14, “Não” 10; marriage and family: “Não” 13, “Sim” 11; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 12, “Sim” 7; drug decriminalisation: “Sim” 2.
+Recorded positions (119): “Sim” 61, “Não” 58.
+By area (every vote): abortion: “Sim” 14, “Não” 8; sex-based rights: “Sim” 3; parental rights and education: “Não” 10, “Sim” 10; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 16, “Não” 13; marriage and family: “Não” 13, “Sim” 11; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 12, “Sim” 7; drug decriminalisation: “Sim” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 71 vote(s): followed 69, differed 1, free vote 1.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 2, against us 3.
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 7, against us 4 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,20 +54,31 @@ The latest 20:
 | 12 Aug 2025 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 | 28 May 2025 | Sim | REPUBLICANOS (at the vote) | [Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-93 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+99 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (6)
+## Committees and groups (9)
 
 - **Committees:** Comissão de Desenvolvimento Urbano (Suplente, since 4 February 2026); Comissão de Finanças e Tributação (Titular, since 18 March 2026); Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde (Titular, since 7 February 2024).
-- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (2)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Terreno | 01 Lot Adquirido da Construtora Carvalho Pereira- Águas Lindas de Goiás |  | R$ 30.576,15 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | 01 Veículo Jeep Cherokee Logintude Ano 2014/2015 |  | R$ 161.499,92 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 71 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Finanças e Tributação**: attended 16 of 27 sitting(s), 2026-03-19 to 2026-10-14.
-- **Comissão de Desenvolvimento Urbano**: attended 15 of 25 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-14.
+- **Plenary**: present at 73 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Finanças e Tributação**: attended 17 of 28 sitting(s), 2026-03-19 to 2026-10-28.
+- **Comissão de Desenvolvimento Urbano**: attended 15 of 26 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
 - **Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde**: attended 0 of 2 sitting(s), 2026-02-25 to 2026-09-02.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

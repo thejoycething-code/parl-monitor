@@ -4,6 +4,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** PROS; latest seen in the member list
 - **Constituency or region:** PR
+- **Status:** not on the source's current list
 - **Source id:** `camara-204397`
 
 ## Length of service
@@ -16,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PROS (first 9 October 2019, last 16 September 2021).
+- Recorded at votes in the store: PROS (first 12 February 2019, last 16 September 2021).
 
-## Votes on our ground (10)
+## Votes on our ground (14)
 
-Recorded positions (10): “Não” 5, “Sim” 5.
-By area (every vote): abortion: “Sim” 1; religious freedom: “Sim” 2, “Não” 1; marriage and family: “Não” 4, “Sim” 2.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 6 vote(s): followed 6.
+Recorded positions (14): “Não” 8, “Sim” 6.
+By area (every vote): abortion: “Sim” 1; religious freedom: “Não” 4, “Sim” 3; marriage and family: “Não” 4, “Sim” 2.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 7 vote(s): followed 7.
 
 Every vote:
 
@@ -38,6 +39,10 @@ Every vote:
 | 3 Dec 2020 | Não | PROS (at the vote) | [Rejeitado o Requerimento. Sim: 4; não: 308; total: 312.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENTA: Institui o…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
 | 3 Dec 2020 | Não | PROS (at the vote) | [Rejeitado o Requerimento. Sim: 6; não: 280; total: 286.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENTA: Institui o…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas | marriage and family, tier 2 |
 | 3 Dec 2020 | Sim | PROS (at the vote) | [Mantido o texto. Sim: 280; não: 108; abstenção: 1; total: 389.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENTA: Ins…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Sim | marriage and family, tier 2 |
+| 8 May 2019 | Sim | PROS (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei Complementar nº 55, de 2019, adotado pelo Relator da Comissão de Finanças e Tributação. Sim: 382;…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · bill's areas | religious freedom, tier 2 |
+| 8 May 2019 | Não | PROS (at the vote) | [Rejeitado o Requerimento. Sim: 1, não: 274; abstenção: 1; total: 276; on: PLP 55/2019: Altera a Lei Complementar 160 de 07 de agosto de 201…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · bill's areas | religious freedom, tier 2 |
+| 8 May 2019 | Não | PROS (at the vote) | [Rejeitado o Requerimento. Sim: 5; não: 260; abstenção: 3; total: 268.; on: PLP 55/2019: Altera a Lei Complementar 160 de 07 de agosto de 20…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · bill's areas | religious freedom, tier 2 |
+| 8 May 2019 | Não | PROS (at the vote) | [Rejeitado o Requerimento. Sim: 6; não: 276; abstenção: 4; total: 286.; on: PLP 55/2019: Altera a Lei Complementar 160 de 07 de agosto de 20…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · bill's areas · party line: Não | religious freedom, tier 2 |
 
 ## Notes
 

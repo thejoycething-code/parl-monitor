@@ -17,22 +17,23 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 9 October 2019, last 10 March 2022); REPUBLICANOS (first 10 March 2022, last 14 December 2022).
+- Recorded at votes in the store: PP (first 25 October 2016, last 10 March 2022); REPUBLICANOS (first 10 March 2022, last 14 December 2022).
 
-## Votes on our ground (54)
+## Votes on our ground (58)
 
-Recorded positions (54): “Não” 29, “Sim” 25.
-By area (every vote): abortion: “Não” 10, “Sim” 4; parental rights and education: “Não” 7, “Sim” 5; religious freedom: “Sim” 10, “Não” 2; marriage and family: “Não” 4, “Sim” 1; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 5, “Sim” 5.
+Recorded positions (58): “Não” 32, “Sim” 26.
+By area (every vote): abortion: “Não” 10, “Sim” 4; parental rights and education: “Não” 7, “Sim” 5; religious freedom: “Sim” 11, “Não” 5; marriage and family: “Não” 4, “Sim” 1; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 5, “Sim” 5.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 42 vote(s): followed 39, differed 3.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 19 May 2022 | Não | REPUBLICANOS (at the vote) | [Rejeitada a Emenda de Plenário n° 5. Sim: 99; não: 229; total: 328.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
-| 19 May 2022 | Não | REPUBLICANOS (at the vote) | [Rejeitada a Emenda de Plenário n° 6. Sim: 111; não: 252: total: 363.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
-| 19 May 2022 | Não | REPUBLICANOS (at the vote) | [Rejeitada a Emenda de Plenário n° 4. Sim: 54; não: 271; total: 325.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
-| 19 May 2022 | Sim | REPUBLICANOS (at the vote) | [Mantido o texto. Sim: 227; não: 105; total: 332.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · their vote meant: to keep the challenged part of PL 1338/2022 (Home education (educação domiciliar)) as drafted (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
+| 19 May 2022 | Não | REPUBLICANOS (at the vote) | [Rejeitada a Emenda de Plenário n° 5. Sim: 99; não: 229; total: 328.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
+| 19 May 2022 | Não | REPUBLICANOS (at the vote) | [Rejeitada a Emenda de Plenário n° 6. Sim: 111; não: 252: total: 363.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
+| 19 May 2022 | Não | REPUBLICANOS (at the vote) | [Rejeitada a Emenda de Plenário n° 4. Sim: 54; não: 271; total: 325.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 19 May 2022 | Sim | REPUBLICANOS (at the vote) | [Mantido o texto. Sim: 227; não: 105; total: 332.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to keep the challenged part of PL 1338/2022 (Home education (educação domiciliar)) as drafted (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 19 May 2022 | Não | REPUBLICANOS (at the vote) | [Rejeitada a Emenda de Plenário n° 11. Sim: 42; não: 231; abstenção: 2; total: 275.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Le…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 19 May 2022 | Não | REPUBLICANOS (at the vote) | [Rejeitado o Requerimento. Sim: 29; não: 228; abstenção: 1; total: 258.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 18 May 2022 | Sim | REPUBLICANOS (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 3.179, de 2012, adotada pela Relatora da Comissão Especial, ressalvados os de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · their vote meant: to adopt the amendment or part put to the vote (“Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 3.179…”) on PL 1338/2022 (Home education (educação domiciliar)) (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
@@ -50,7 +51,7 @@ The latest 20:
 | 23 Feb 2022 | Não | PP (at the vote) | [Rejeitado o Requerimento. Sim: 211; não: 243; abstenção: 1; total: 455.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , ref…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
 | 17 Feb 2022 | Não | PP (at the vote) | [Rejeitada a Emenda de Plenário n° 14. Sim: 136; não: 310; abstenção: 1; total: 447.; on: PL 9432/2017: Altera dispositivos do Decreto-lei n…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2166877) · bill's areas · party line: Não | parental rights and education, tier 2 |
 
-34 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+38 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -55,17 +55,34 @@ The latest 20:
 
 15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (16)
 
 - **Committees:** Comissão de Desenvolvimento Urbano (Titular, since 4 February 2026); Comissão Externa sobre Obras Públicas Paralisadas e Inacabadas no País (Titular, since 17 March 2023).
-- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (8)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Outros bens imóveis | FAZENDA ROD. PA 124 KM 01 OUREM/PA |  | R$ 200.000,00 |  |
+| Outros bens imóveis | SITO. ROD. ALÇA VIARIA KM 04 |  | R$ 150.000,00 |  |
+| Quotas ou quinhões de capital | EMPRESA A. LEOCADIO DOS SANTOS |  | R$ 20.000,00 |  |
+| Terreno | ROD. BR 316 KM 11 |  | R$ 730.000,00 |  |
+| Terreno | ROD. PA 150 - ALÇA VIARIA COM 12091M² |  | R$ 1.150.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | BMW X3 |  | R$ 195.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | CAMIONETE A/B CABINE DUPLA |  | R$ 150.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | PORCHE 2015 |  | R$ 530.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Desenvolvimento Urbano**: attended 20 of 25 sitting(s), 2026-02-04 to 2026-10-14.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Desenvolvimento Urbano**: attended 20 of 26 sitting(s), 2026-02-04 to 2026-10-28.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

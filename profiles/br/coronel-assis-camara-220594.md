@@ -28,7 +28,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (46): “Sim” 28, “Não” 18.
 By area (every vote): abortion: “Sim” 8, “Não” 4; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 5, “Sim” 1; free speech and civil liberties: “Não” 4, “Sim” 2; religious freedom: “Sim” 8, “Não” 2; marriage and family: “Não” 1, “Sim” 1; prostitution and trafficking: “Não” 1; gambling and betting: “Sim” 6, “Não” 3; drug decriminalisation: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 14 vote(s): followed 12, free vote 2.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 8, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,20 +57,37 @@ The latest 20:
 
 26 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (26)
+## Committees and groups (41)
 
 - **Committees:** Comissão de Constituição e Justiça e de Cidadania (Titular, since 23 April 2026); Comissão de Segurança Pública e Combate ao Crime Organizado (Suplente, since 24 April 2026); Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14) (Suplente, since 27 February 2026); Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25) (Titular, since 9 September 2025); Comissão Especial sobre Maioridade Penal (PEC 032/15) (Titular, since 11 August 2026); Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21) (Suplente, since 15 June 2026); Comissão Externa para acompanhar a investigação da crise dos Yanomami (Titular, since 14 May 2024); Comissão Externa sobre a Intervenção na Saúde Pública do Município de Cuiabá-MT (Titular, since 31 March 2023).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar para o Fomento da Qualificação, Inclusão e Subsistência das Mulheres na Construção Civil (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 - **Other bodies:** Bancada do Partido União Brasil (Titular, since 16 December 2024); Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (8)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | APARTAMENTO FINANCIADO PELA CEF |  | R$ 268.526,56 |  |
+| Depósito bancário em conta corrente no país | BANCO DO BRASIL S.A |  | R$ 10.494,03 |  |
+| Depósito bancário em conta corrente no país | BANCO DO BRASIL SA CNPJ 00.000.000/4110-60 AG 2963-7 CONTA 8843-9 ¿ POUPEX |  | R$ 4,60 |  |
+| Depósito bancário em conta corrente no país | Conta BANCO DO BRASIL SA CNPJ 00.000.000/4110-60 AG 2963-7 CONTA 8843-9 - POUPANCA OURO |  | R$ 104,27 |  |
+| Depósito bancário em conta corrente no país | CONTAS CORRENTE CEF |  | R$ 940,08 |  |
+| Fundos: ações, mútuos de privatização, invest. empresas emergentes, invest.participação e invest. índice mercado | FUNDO DE INVESTIMENTO - 6800N - CAIXA ECONOMICAFEDERAL |  | R$ 0,01 |  |
+| Outras aplicações e investimentos | SALDOS EM CARTAO PRE PAGO - BANCO DO BRASIL, NR |  | R$ 261,69 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | CHEVROLET/S10 LTZ DDA4A2018/2018, BRANCA |  | R$ 126.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 68 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 70 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 23 of 25 sitting(s), 2026-04-28 to 2026-09-01.
 - **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 3 of 21 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-09-02.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 11 of 15 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-09-01.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 12 of 16 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-10-27.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 1 of 7 sitting(s) as a substitute (Suplente), 2026-06-15 to 2026-07-08.
 - **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 2 of 2 sitting(s), 2026-08-12 to 2026-09-01.
 - **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 2 sitting(s) (not a member), 2026-03-04 to 2026-03-04.

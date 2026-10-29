@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 4 December 2019, last 14 October 2026).
+- Recorded at votes in the store: PR (first 25 October 2016, last 21 May 2019); PL (first 22 May 2019, last 14 October 2026).
 
-## Votes on our ground (91)
+## Votes on our ground (94)
 
-Recorded positions (91): “Sim” 50, “Não” 41.
-By area (every vote): abortion: “Sim” 15, “Não” 6; sex-based rights: “Sim” 2; parental rights and education: “Não” 9, “Sim” 7; free speech and civil liberties: “Não” 2, “Sim” 2; religious freedom: “Sim” 15, “Não” 10; marriage and family: “Sim” 10, “Não” 9; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 4, “Sim” 3; drug decriminalisation: “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 86 vote(s): followed 75, differed 6, free vote 5.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (94): “Sim” 50, “Não” 44.
+By area (every vote): abortion: “Sim” 15, “Não” 6; sex-based rights: “Sim” 2; parental rights and education: “Não” 9, “Sim” 7; free speech and civil liberties: “Não” 2, “Sim” 2; religious freedom: “Sim” 15, “Não” 13; marriage and family: “Sim” 10, “Não” 9; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 4, “Sim” 3; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 89 vote(s): followed 78, differed 6, free vote 5.
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 10, against us 0 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,19 +55,36 @@ The latest 20:
 | 27 Oct 2025 | Não | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 12 Aug 2025 | Sim | PL (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 
-71 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+74 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (3)
+## Committees and groups (7)
 
 - **Committees:** Comissão de Comunicação (Suplente, since 3 February 2026); Comissão de Saúde (Titular, since 3 February 2026).
-- **Cross-party groups:** Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro).
+- **Cross-party groups:** Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (8)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Depósito bancário em conta corrente no país | Valor em conta do Banco do Brasil |  | R$ 235.343,83 |  |
+| Outros bens imóveis | Lote 005 - Benfeitorias, localizado no bairro de fazendinha - Macapá/AP |  | R$ 600.000,00 |  |
+| Outros bens imóveis | Lote 006 - Pousada, localizado no bairro de Fazendinha -Macapá/AP |  | R$ 1.800.000,00 |  |
+| Outros bens imóveis | Lote 007 - Benfeitorias, localizado no bairro de Fazendinha - Macapá/AP |  | R$ 3.000.000,00 |  |
+| Terreno | Lote 001 localizado no bairro de fazendinha - Macapá/AP |  | R$ 250.000,00 |  |
+| Terreno | Lote 002 localizado no bairro de fazendinha - Macapá/AP |  | R$ 500.000,00 |  |
+| Terreno | Lote 003 localizado no bairro de fazendinha - Macapá/AP |  | R$ 300.000,00 |  |
+| Terreno | Lote 004 localizado no bairro de fazendinha - Macapá/AP |  | R$ 800.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 72 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Saúde**: attended 24 of 41 sitting(s), 2026-02-04 to 2026-08-12.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Saúde**: attended 25 of 43 sitting(s), 2026-02-04 to 2026-10-28.
 - **Comissão de Comunicação**: attended 9 of 20 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-08-12.
 - **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 1 sitting(s) (not a member), 2026-06-09 to 2026-06-09.
 - **Comissão do Esporte**: attended 1 sitting(s) (not a member), 2026-02-04 to 2026-02-04.

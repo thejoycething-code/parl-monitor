@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 15 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PSD (first 25 October 2016, last 14 October 2026).
 
-## Votes on our ground (64)
+## Votes on our ground (67)
 
-Recorded positions (64): “Sim” 43, “Não” 21.
-By area (every vote): abortion: “Sim” 12, “Não” 7; sex-based rights: “Sim” 2; parental rights and education: “Sim” 6, “Não” 3; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 15, “Não” 3; marriage and family: “Sim” 2; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 6, “Sim” 4; drug decriminalisation: “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 30 vote(s): followed 28, differed 1, free vote 1.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (67): “Sim” 45, “Não” 22.
+By area (every vote): abortion: “Sim” 12, “Não” 7; sex-based rights: “Sim” 2; parental rights and education: “Sim” 7, “Não” 3; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 16, “Não” 4; marriage and family: “Sim” 2; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 6, “Sim” 4; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 32 vote(s): followed 30, differed 1, free vote 1.
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,20 +55,53 @@ The latest 20:
 | 8 Oct 2025 | Não | PSD (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 | 28 May 2025 | Sim | PSD (at the vote) | [Suprimido o texto. Sim: 152; Não: 220; Abstenção: 1; Total: 373.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-44 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+47 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (20)
+## Committees and groups (32)
 
 - **Committees:** Comissão de Constituição e Justiça e de Cidadania (Titular, since 9 February 2026); Comissão de Finanças e Tributação (Suplente, since 11 May 2026); Comissão Especial sobre Inteligência Artificial (PL 2338/23) (Suplente, since 22 April 2026); Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25) (Suplente, since 29 August 2025); Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde (Titular, since 7 February 2024); Comissão Mista de Orçamento (Titular, since 15 June 2026).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (24)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aplicação de renda fixa (cdb, rdb e outros) | conta corrente bb |  | R$ 175,72 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | tesouro nac |  | R$ 78.553,54 |  |
+| Depósito bancário em conta corrente no país | inter bc |  | R$ 1.827,12 |  |
+| Depósito bancário em conta corrente no país | xp bc |  | R$ 5.000,00 |  |
+| Dinheiro em espécie - moeda nacional | dinheiro em especie |  | R$ 20.000,00 |  |
+| Fundo de longo prazo e fundo de investimentos em direitos creditórios (fidc) | brasil capital |  | R$ 3.000,00 |  |
+| Fundo de longo prazo e fundo de investimentos em direitos creditórios (fidc) | cef cont corrente |  | R$ 16.662,97 |  |
+| Fundo de longo prazo e fundo de investimentos em direitos creditórios (fidc) | dimona brasil |  | R$ 5.000,00 |  |
+| Fundo de longo prazo e fundo de investimentos em direitos creditórios (fidc) | inter selection |  | R$ 2.000,00 |  |
+| Fundo de longo prazo e fundo de investimentos em direitos creditórios (fidc) | porto seguro classico |  | R$ 3.093,92 |  |
+| Fundo de longo prazo e fundo de investimentos em direitos creditórios (fidc) | xp firf |  | R$ 25.093,24 |  |
+| Fundo de longo prazo e fundo de investimentos em direitos creditórios (fidc) | xp fundos de investimentos |  | R$ 7.824,99 |  |
+| Fundo de longo prazo e fundo de investimentos em direitos creditórios (fidc) | xp index |  | R$ 6.429,86 |  |
+| Fundo de longo prazo e fundo de investimentos em direitos creditórios (fidc) | xp trend ouro |  | R$ 1.066,58 |  |
+| Fundo de longo prazo e fundo de investimentos em direitos creditórios (fidc) | xp trend tecn americana |  | R$ 2.788,22 |  |
+| Fundos: ações, mútuos de privatização, invest. empresas emergentes, invest.participação e invest. índice mercado | alaska black |  | R$ 13.000,00 |  |
+| Fundos: ações, mútuos de privatização, invest. empresas emergentes, invest.participação e invest. índice mercado | impacto valua |  | R$ 5.000,00 |  |
+| Fundos: ações, mútuos de privatização, invest. empresas emergentes, invest.participação e invest. índice mercado | ip value |  | R$ 5.000,00 |  |
+| Fundos: ações, mútuos de privatização, invest. empresas emergentes, invest.participação e invest. índice mercado | rio açoes |  | R$ 8.000,00 |  |
+| Fundos: ações, mútuos de privatização, invest. empresas emergentes, invest.participação e invest. índice mercado | sparta debentures |  | R$ 1.000,00 |  |
+| Outros depósitos à vista e numerário | xp investimentos |  | R$ 9.086,29 |  |
+| Quotas ou quinhões de capital | dn participações ltda |  | R$ 172.200,00 |  |
+| Quotas ou quinhões de capital | domingos de aguiar neto advogados |  | R$ 5.000,00 |  |
+| Terreno | fazenda barão de aquiraz |  | R$ 176.310,60 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 71 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 73 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 40 of 43 sitting(s), 2026-02-10 to 2026-09-01.
-- **Comissão de Finanças e Tributação**: attended 5 of 17 sitting(s) as a substitute (Suplente), 2026-05-12 to 2026-10-14.
+- **Comissão de Finanças e Tributação**: attended 5 of 18 sitting(s) as a substitute (Suplente), 2026-05-12 to 2026-10-28.
 - **Comissão Mista de Orçamento**: attended 3 of 8 sitting(s), 2026-06-16 to 2026-08-18.
 - **Comissão de Saúde**: attended 4 sitting(s) (not a member), 2026-03-04 to 2026-05-06.
 - **Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde**: attended 0 of 2 sitting(s), 2026-02-25 to 2026-09-02.

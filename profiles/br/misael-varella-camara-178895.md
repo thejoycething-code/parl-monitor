@@ -20,14 +20,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: DEM (first 25 October 2016, last 27 March 2018); PSD (first 10 April 2018, last 14 October 2026).
 
-## Votes on our ground (89)
+## Votes on our ground (94)
 
-Recorded positions (89): “Sim” 54, “Não” 35.
-By area (every vote): abortion: “Sim” 13, “Não” 6; sex-based rights: “Sim” 2; parental rights and education: “Não” 9, “Sim” 8; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 12, “Não” 4; marriage and family: “Sim” 10, “Não” 7; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 9, “Não” 8; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 54 vote(s): followed 51, differed 1, free vote 2.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 5, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (94): “Sim” 56, “Não” 38.
+By area (every vote): abortion: “Sim” 13, “Não” 6; sex-based rights: “Sim” 2; parental rights and education: “Não” 9, “Sim” 9; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 13, “Não” 7; marriage and family: “Sim” 10, “Não” 7; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 9, “Não” 8; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 59 vote(s): followed 56, differed 1, free vote 2.
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 9, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,19 +54,70 @@ The latest 20:
 | 28 May 2025 | Sim | PSD (at the vote) | [Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Sim | PSD (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 3.224, de 2024, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-69 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+74 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (17)
+## Committees and groups (27)
 
 - **Committees:** Comissão de Saúde (Suplente, since 3 February 2026); Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração (Suplente, since 7 February 2024).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (42)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | apartamento na cidade de goiania-GO |  | R$ 1.100.000,00 |  |
+| Apartamento | RESIDENCIAL |  | R$ 204.147,66 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | BRADESCO S/A |  | R$ 1.454.024,82 |  |
+| Casa | 1/3 parte de uma casa situada na cidade de Belo Horizonte-MG |  | R$ 50.000,00 |  |
+| Casa | BENFEITORIAS NOS IMÓVEIS CHÁCARA LAGLÓRIA I e II |  | R$ 448.057,72 |  |
+| Depósito bancário em conta corrente no país | BANCO DO BRASIL |  | R$ 2.188.668,41 |  |
+| Dinheiro em espécie - moeda nacional | dinheiro em especie |  | R$ 90.000,00 |  |
+| Outras aplicações e investimentos | Crédito a título de juros s/ capital próprio a receber junto aCooperativa de Crédito de Muriaé-MG |  | R$ 4.719,27 |  |
+| Outras aplicações e investimentos | Juros s/ capital proprio a receber da Covepe Comercio deVeículos Pesados Ltda, situada em Muriaé |  | R$ 19.737,00 |  |
+| Outras aplicações e investimentos | Juros s/ capital proprio a receber da Lael Varella Educação eCultura Ltda, situada em Muriaé-MG |  | R$ 740.010,00 |  |
+| Outras aplicações e investimentos | Juros s/ capital proprio a receber da Lael Varella Lael VarellaAdm. Assessoria Ltda, situada em Muriaé-MG |  | R$ 1.906.232,10 |  |
+| Outras aplicações e investimentos | Juros s/ capital proprio a receber da Varella Veículos Ltda,situada em Aparecida de Goiania-GO |  | R$ 617.100,00 |  |
+| Outras aplicações e investimentos | Juros s/ capital proprio a receber da Varella Veículos Ltda,situada em Brasilia-DF |  | R$ 15.300,00 |  |
+| Outras aplicações e investimentos | Juros s/ capital proprio a receber da Venac VeículosNacionais Ltda, situada em Viana-ES |  | R$ 95.030,00 |  |
+| Outras aplicações e investimentos | Saldo a receber de Beatriz Rodrigues Caldas Varella |  | R$ 500.000,00 |  |
+| Outras participações societárias | saldo a Receber de Eduardo Rodrigues Caldas Varella |  | R$ 500.000,00 |  |
+| Outras participações societárias | Saldo a Receber de Luisa Montesano Goulart Varella |  | R$ 500.000,00 |  |
+| Quotas ou quinhões de capital | Pariticipação societária na empresa Lael VarellaEmpreendimentos Imobiliarios Ltda, cidade de Muriaé |  | R$ 4.963.538,40 |  |
+| Quotas ou quinhões de capital | PARTICIPAÇÃO EMPRESA RÁDIO PRINCESA DA MATA LTDA |  | R$ 90.029,95 |  |
+| Quotas ou quinhões de capital | PARTICIPAÇÃO NA EMPRESA MILA TRANSPORTES LTDA. |  | R$ 3.014.934,17 |  |
+| Quotas ou quinhões de capital | Participação societária na empresa Aguas Minerais Ltda, nacidade de Muriaé |  | R$ 1.342.486,87 |  |
+| Quotas ou quinhões de capital | Participação societária na empresa Covepe Comercio deVeículos Pesados Ltda |  | R$ 68.154,93 |  |
+| Quotas ou quinhões de capital | Participação societária na empresa Lael Varella Adm. eAsses. Ltda, com sede em Muriaé-MG |  | R$ 6.879.323,30 |  |
+| Quotas ou quinhões de capital | Participação societária na empresa Lael Varella Educação eCultura Ltda |  | R$ 9.737.442,00 |  |
+| Quotas ou quinhões de capital | Participação societária na empresa Varella Veículos PesadosLtda, com sede em Aparecida de Goiania-GO |  | R$ 654.500,00 |  |
+| Quotas ou quinhões de capital | Participação societária na empresa Varella Veículos PesadosLtda, com sede em Brasília-DF |  | R$ 192.000,00 |  |
+| Quotas ou quinhões de capital | Participação societária na empresa Venac Pneus Ltda |  | R$ 16.768,36 |  |
+| Quotas ou quinhões de capital | Participação societária na empresa Venac Veículos NacionaisLtda |  | R$ 759.178,02 |  |
+| Terreno | 1/3 CHÁCARA LAGLÓRIA I e II |  | R$ 52.712,67 |  |
+| Terreno | 1/3 parte de Imóvel rural denominado Fazenda BoaEsperança, situada na cidade de Muriaé-MG |  | R$ 206.130,95 |  |
+| Terreno | 24,03 % imóvel rural denominado Chacara laglória II, situadona cidade de Muriaé-MG |  | R$ 721.014,28 |  |
+| Terreno | IMOVEL RURAL - CLUB HÍPICO E ESTANCIA BRASÍLIA |  | R$ 122.949,85 |  |
+| Terreno | Imóvel rural denominado Fazenda Eldorado, situada nalocalidade Campo Formoso, cidade de muriaé-MG |  | R$ 785.174,69 |  |
+| Terreno | Imóvel rural denominado Fazenda São José situada nacidade de Itaperuna-RJ |  | R$ 1.000.000,00 |  |
+| Terreno | Imóvel rural denominado Fazenda Sofocó, na cidade deMuriaé-MG |  | R$ 105.000,00 |  |
+| Terreno | Imóvel rural denonimado Sitio Pedra Azul, localizado nazona rural de Muriaé-MG |  | R$ 150.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | CAMINHONETA EFA |  | R$ 5.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | MERCEDES BENS 13/13 |  | R$ 10.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | TOYOTA HILUX |  | R$ 182.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | TOYOTA SW4 |  | R$ 330.000,00 |  |
+
+2 more in the register.
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 72 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Saúde**: attended 1 of 41 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-08-12.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Saúde**: attended 1 of 43 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
 - **Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração**: attended 1 of 5 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-05-26.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

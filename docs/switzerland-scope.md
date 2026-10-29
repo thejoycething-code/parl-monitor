@@ -559,3 +559,12 @@ Examples:
 - "Konversionsmassnahmen: Bundesrat offen für gesetzliche Regelung auf Bundesebene", `press_release`, Der Schweizerische Bundesrat, 2 September 2026 (areas 4, 5).
 - "Individualbesteuerung tritt 2032 in Kraft", `press_release`, Der Schweizerische Bundesrat, 19 August 2026 (area 9).
 - Mirrored, off our ground: "Änderung der Verordnung über die Schweizerische Nationalbibliothek (Dépôt légal numérique)", `regulation_draft`, Bundesverwaltung, closed 12 October 2026.
+
+## Constituencies (29 October 2026)
+
+`/ch/constituencies.html` and a page per canton (`/ch/constituencies/<cd>.html`), the UK's Constituencies page for the federal edition, built like Brazil's (#536): the canton is the constituency, the Nationalrat is elected there by list PR (the six one-seat cantons by plurality), so each canton's record is seats and party strength per party at each election, the members elected, and the Ständerat's races.
+
+- **Results** (`tools/pull_ch_seat_results.py`, `src/ch_seat_results.py`): five BFS files on `dam-api.bfs.admin.ch` (robots.txt 404), listed by opendata.swiss's BFS datasets: the Nationalrat time series by canton and party 1991-2023 (asset 28845369), the 2023 candidates (28845350, 103 MB, only the 200 elected kept, never birth date, profession, residence or sex), the Ständerat's two 2023 rounds (28845370, 30010704) and the party names (28845355). All under opendata.swiss `terms_by` (open use, the source named). Each is read once (about a minute, measured on the Mini), then re-stamped weekly; Data health watches `ch_seat_events`.
+- **Not used**: `ogd-static.voteinfo-app.ch` (robots.txt answered 403); the 2019 candidate and Ständerat files (`terms_by_ask`: commercial use needs permission). 2019 is on the pages through the time series (seats and shares).
+- **Boundaries**: swisstopo swissBOUNDARIES3D 2026-01, the canton layer, by `tools/fetch_boundaries.py --ch` (LV95 simplified in metres, then swisstopo's approximate formulas to WGS84; 109 KB). Free geodata, © swisstopo. Moutier is in Jura on the 2026 map; it voted in Bern in 2023.
+- **2027**: the election of 24 October 2027 will be new BFS assets; add them to `src/ch_seat_results.FILES`.

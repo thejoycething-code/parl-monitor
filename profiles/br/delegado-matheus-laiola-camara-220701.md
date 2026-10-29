@@ -57,18 +57,30 @@ The latest 20:
 
 24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (11)
+## Committees and groups (15)
 
 - **Committees:** Comissão de Legislação Participativa (Suplente, since 9 February 2026); Comissão de Meio Ambiente e Desenvolvimento Sustentável (Titular, since 3 March 2026); Comissão de Segurança Pública e Combate ao Crime Organizado (Suplente, since 3 February 2026); Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25) (Suplente, since 3 September 2025); Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde (2º Vice-Presidente, since 31 May 2023); Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde (Titular, since 7 February 2024).
-- **Cross-party groups:** Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro).
+- **Cross-party groups:** Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 - **Other bodies:** Bancada do Partido União Brasil (Titular, since 16 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (3)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Depósito bancário em conta corrente no país | Conta corrente Banco do Brasil |  | R$ 4.240,53 |  |
+| Depósito bancário em conta corrente no país | Conta poupança no Banco do Brasil |  | R$ 36.124,11 |  |
+| Outros bens e direitos | 275 cabeças de boi adquiridas desde 2015 |  | R$ 415.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 71 of 71 sitting(s), 2026-02-09 to 2026-10-15.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 5 of 28 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-09-01.
+- **Plenary**: present at 73 of 73 sitting(s), 2026-02-09 to 2026-10-28.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 6 of 29 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-10-27.
 - **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 15 of 22 sitting(s), 2026-03-04 to 2026-08-12.
 - **Comissão de Legislação Participativa**: attended 8 of 20 sitting(s) as a substitute (Suplente), 2026-03-11 to 2026-09-02.
 - **Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde**: attended 0 of 2 sitting(s), 2026-02-25 to 2026-09-02.

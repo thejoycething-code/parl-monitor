@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 9 February 2021, last 22 February 2022); UNIÃO (first 23 February 2022, last 25 March 2026); PSDB (first 8 April 2026, last 3 September 2026).
+- Recorded at votes in the store: DEM (first 25 October 2016, last 22 February 2022); UNIÃO (first 23 February 2022, last 25 March 2026); PSDB (first 8 April 2026, last 3 September 2026).
 
 ## Votes on our ground (61)
 
 Recorded positions (61): “Sim” 36, “Não” 25.
 By area (every vote): abortion: “Sim” 10, “Não” 9; parental rights and education: “Não” 2, “Sim” 2; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 14, “Não” 6; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 8, “Não” 7; drug decriminalisation: “Não” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 32 vote(s): followed 29, differed 3.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 8, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,19 +57,19 @@ The latest 20:
 
 41 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (8)
+## Committees and groups (9)
 
 - **Committees:** Comissão de Constituição e Justiça e de Cidadania (Titular, since 17 April 2026); Comissão de Viação e Transportes (Suplente, since 17 April 2026); Comissão Especial da Imunidade Tributária (PEC005/23) (Titular, since 7 February 2024).
-- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro).
+- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro).
 - **Other bodies:** Bancada do Partido União Brasil (Titular, since 16 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 65 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 67 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Viação e Transportes**: attended 12 of 27 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 24 of 26 sitting(s), 2026-04-22 to 2026-09-01.
-- **Comissão de Viação e Transportes**: attended 12 of 26 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-09-02.
 - **Comissão de Comunicação**: attended 5 sitting(s) (not a member), 2026-02-04 to 2026-03-18.
 - **Comissão de Defesa do Consumidor**: attended 2 sitting(s) (not a member), 2026-02-04 to 2026-03-18.
 

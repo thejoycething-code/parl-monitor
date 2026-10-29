@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PDT (first 25 October 2016, last 14 October 2026).
 
-## Votes on our ground (107)
+## Votes on our ground (110)
 
-Recorded positions (107): “Sim” 71, “Não” 35, “Obstrução” 1.
-By area (every vote): abortion: “Sim” 16, “Não” 8; sex-based rights: “Sim” 2; parental rights and education: “Sim” 13, “Não” 9, “Obstrução” 1; free speech and civil liberties: “Não” 4, “Sim” 4; religious freedom: “Sim” 23, “Não” 5; marriage and family: “Sim” 7, “Não” 5; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 9, “Não” 4; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 69 vote(s): followed 58, differed 10, free vote 1.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (110): “Sim” 73, “Não” 35, “Obstrução” 2.
+By area (every vote): abortion: “Sim” 16, “Não” 8; sex-based rights: “Sim” 2; parental rights and education: “Sim” 13, “Não” 9, “Obstrução” 1; free speech and civil liberties: “Não” 4, “Sim” 4; religious freedom: “Sim” 25, “Não” 5, “Obstrução” 1; marriage and family: “Sim” 7, “Não” 5; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 9, “Não” 4; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 71 vote(s): followed 60, differed 10, free vote 1.
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 8, against us 6 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,21 +55,39 @@ The latest 20:
 | 8 Oct 2025 | Não | PDT (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas · party line: Não | gambling and betting, tier 2 |
 | 20 Aug 2025 | Não | PDT (at the vote) | [Aprovado o Parecer, ressalvado(s) o(s) Destaque(s) com o seguinte resultado: 28 votos "Sim", 17 votos "Não". Quórum de votação: 45 votos, a…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2428122) · bill's areas · party line: Não | free speech and civil liberties, tier 2 |
 
-87 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+90 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (44)
+## Committees and groups (69)
 
 - **Committees:** Comissão de Constituição e Justiça e de Cidadania (Suplente, since 1 September 2026); Comissão de Saúde (Suplente, since 3 February 2026); Comissão de Turismo (Titular, since 3 February 2026); Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14) (Titular, since 6 April 2026); Comissão Especial sobre Inteligência Artificial (PL 2338/23) (Suplente, since 29 April 2025); Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19) (Suplente, since 28 April 2026); Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19) (1º Vice-Presidente, since 5 November 2025); Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19) (Titular, since 3 November 2025); Comissão Externa sobre Danos Causados pelas Enchentes no Rio Grande do Sul (Relator, since 13 December 2023); Comissão Externa sobre Danos Causados pelas Enchentes no Rio Grande do Sul (Titular, since 28 November 2023).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar pela Duplicação da BR-290 (Coordenador); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar pela Duplicação da BR-290 (Coordenador); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 - **Other bodies:** Representação Brasileira no Parlamento do Mercosul (Suplente, since 23 August 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (9)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | Apartamento |  | R$ 164.000,00 |  |
+| Casa | Casa |  | R$ 350.000,00 |  |
+| Depósito bancário em conta corrente no país | Depósito em conta corrente |  | R$ 600.000,00 |  |
+| Dinheiro em espécie - moeda nacional | Dinheiro em espécie |  | R$ 80.000,00 |  |
+| Sala ou conjunto | Sala Comercial |  | R$ 155.000,00 |  |
+| Terreno | Terreno |  | R$ 100.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Jet Sky |  | R$ 27.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Moto |  | R$ 8.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Veículo |  | R$ 42.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 71 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Saúde**: attended 1 of 41 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-08-12.
-- **Comissão de Turismo**: attended 8 of 30 sitting(s), 2026-02-04 to 2026-08-12.
+- **Plenary**: present at 73 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Saúde**: attended 1 of 43 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
+- **Comissão de Turismo**: attended 8 of 31 sitting(s), 2026-02-04 to 2026-10-28.
 - **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 7 of 17 sitting(s), 2026-04-08 to 2026-09-02.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 4 of 15 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-05-27.
 - **Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19)**: attended 3 of 6 sitting(s), 2026-03-03 to 2026-07-02.

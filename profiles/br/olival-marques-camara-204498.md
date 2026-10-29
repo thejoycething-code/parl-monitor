@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 9 October 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 31 March 2022); MDB (first 5 April 2022, last 25 March 2026); PODE (first 8 April 2026, last 14 October 2026).
+- Recorded at votes in the store: DEM (first 12 February 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 31 March 2022); MDB (first 5 April 2022, last 25 March 2026); PODE (first 8 April 2026, last 14 October 2026).
 
-## Votes on our ground (94)
+## Votes on our ground (99)
 
-Recorded positions (94): “Sim” 49, “Não” 45.
-By area (every vote): abortion: “Não” 14, “Sim” 13; sex-based rights: “Não” 2, “Sim” 1; parental rights and education: “Sim” 3, “Não” 1; free speech and civil liberties: “Não” 3, “Sim” 2; religious freedom: “Sim” 17, “Não” 10; marriage and family: “Não” 12, “Sim” 11; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 4, “Não” 3; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 59 vote(s): followed 55, differed 4.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (99): “Sim” 51, “Não” 48.
+By area (every vote): abortion: “Não” 14, “Sim” 13; sex-based rights: “Não” 2, “Sim” 1; parental rights and education: “Sim” 3, “Não” 1; free speech and civil liberties: “Não” 3, “Sim” 2; religious freedom: “Sim” 19, “Não” 13; marriage and family: “Não” 12, “Sim” 11; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 4, “Não” 3; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 63 vote(s): followed 58, differed 4, free vote 1.
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 9, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,21 +55,47 @@ The latest 20:
 | 5 Nov 2025 | Não | MDB (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 4 Nov 2025 | Sim | MDB (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
 
-74 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+79 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (8)
+## Committees and groups (12)
 
 - **Committees:** Comissão de Desenvolvimento Econômico (Titular, since 28 April 2026); Comissão de Turismo (Suplente, since 28 April 2026).
-- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
+- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Apoio aos Consórcios Públicos (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (17)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aplicação de renda fixa (cdb, rdb e outros) | CDB BANCO BANPARÁ |  | R$ 220.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | CDB SANTANDER |  | R$ 7.870,46 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | PREVIDENCIA SANTANDER |  | R$ 148.830,88 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | RF AUTOMÁTICO BANCO DO BRASIL |  | R$ 22.853,29 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | VGBL SANTANDER |  | R$ 118.526,10 |  |
+| Depósito bancário em conta corrente no país | BANCO BANPARÁ |  | R$ 21.742,97 |  |
+| Depósito bancário em conta corrente no país | BANCO BRADESCO |  | R$ 27.692,91 |  |
+| Depósito bancário em conta corrente no país | BANCO DO BRASIL |  | R$ 36.602,06 |  |
+| Depósito bancário em conta corrente no país | POUPANÇA BANCO BRADESCO |  | R$ 18.193,55 |  |
+| Outros bens imóveis | IMOVEL VILA FIRENZE |  | R$ 170.000,00 |  |
+| Terreno | SALINAS |  | R$ 50.000,00 |  |
+| Terreno | SANTA BARBARA DO PARA |  | R$ 44.794,50 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | BMW/320I ACTIVE FLEX |  | R$ 145.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | MOTO HONDA CBR 650F |  | R$ 37.560,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | TOYOTA HILUX |  | R$ 207.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | TOYOTA HILUX - MIS/ULTILITAR/JIPE |  | R$ 205.000,00 |  |
+| Vgbl - vida gerador de benefício livre | BANCO BRADESCO |  | R$ 52.638,22 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 69 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Turismo**: attended 6 of 23 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-08-12.
-- **Comissão de Desenvolvimento Econômico**: attended 5 of 17 sitting(s), 2026-04-29 to 2026-10-14.
+- **Plenary**: present at 71 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Turismo**: attended 7 of 24 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-10-28.
+- **Comissão de Desenvolvimento Econômico**: attended 5 of 19 sitting(s), 2026-04-29 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 8 sitting(s) (not a member), 2026-02-24 to 2026-04-15.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

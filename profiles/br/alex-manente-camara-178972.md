@@ -20,14 +20,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: CIDADANIA (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PPS (first 8 November 2016, last 2 April 2019); CIDADANIA (first 7 May 2019, last 14 October 2026).
 
-## Votes on our ground (81)
+## Votes on our ground (86)
 
-Recorded positions (81): “Sim” 52, “Não” 29.
-By area (every vote): abortion: “Sim” 10, “Não” 4; sex-based rights: “Sim” 2; parental rights and education: “Sim” 8, “Não” 3; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 15, “Não” 7; marriage and family: “Sim” 7, “Não” 6; gambling and betting: “Sim” 9, “Não” 8; drug decriminalisation: “Sim” 3, “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 52 vote(s): followed 52.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (86): “Sim” 55, “Não” 31.
+By area (every vote): abortion: “Sim” 10, “Não” 4; sex-based rights: “Sim” 2; parental rights and education: “Sim” 9, “Não” 3; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 17, “Não” 9; marriage and family: “Sim” 7, “Não” 6; gambling and betting: “Sim” 9, “Não” 8; drug decriminalisation: “Sim” 3, “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 57 vote(s): followed 57.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 6, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,18 +54,35 @@ The latest 20:
 | 30 Oct 2023 | Sim | CIDADANIA (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 401; não: 37; total: 438.; on: PL 2275/2022: Dispõe sobre medidas para prevenç…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2391621) · bill's areas | abortion, tier 2 |
 | 30 Oct 2023 | Sim | CIDADANIA (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; não: 55; total: 413.; on: PL 4968/2020: Altera a Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2305739) · bill's areas | abortion, tier 2 |
 
-61 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+66 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (13)
 
 - **Committees:** Comissão de Comunicação (Suplente, since 10 February 2026); Comissão de Constituição e Justiça e de Cidadania (Titular, since 9 February 2026); Comissão Externa para Monitorar Obras do Túnel Santos-Guarujá (Titular, since 7 May 2025).
-- **Cross-party groups:** **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro).
+- **Cross-party groups:** **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (8)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Ações (inclusive as provenientes de linha telefônica) | AÇÕES CPLE6 - CIA PARANAENSE DE ENERGIA |  | R$ 1.013,75 |  |
+| Apartamento | IMOVEL , RUA LUIZ NELLO ROSSI, 75 |  | R$ 438.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | INVESTIMENTO DE RENDA FIXA BANCO DO BRASIL |  | R$ 50.754,25 |  |
+| Outros bens imóveis | 25% APTO RUA DR BAETA NEVES, 95 |  | R$ 8.750,00 |  |
+| Quotas ou quinhões de capital | 10% COTAS DA CONSTRUTORA ANEX |  | R$ 31.000,00 |  |
+| Quotas ou quinhões de capital | 25% COTAS DO CAPITAL SOCIAL DA EMPRESA ÂNIMA CENTRO DE PSICOLOGIA E FONOAUDIOLOGIA SPINELLI S/C LTDA |  | R$ 250,00 |  |
+| Quotas ou quinhões de capital | 25% DE PARTICIPAÇÃO DE CAPITAL SOCIAL DA EMPRESA LAOCARES ADMINISTRAÇÃO DE BENS |  | R$ 167.500,00 |  |
+| Quotas ou quinhões de capital | 53% DE PARTICIPAÇÃO DO CAPITAL SOCIAL DA EMPRESA MAEX PARTICIPAÇÃO LTDA |  | R$ 530.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 67 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 69 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 21 of 43 sitting(s), 2026-02-10 to 2026-09-01.
 - **Comissão de Comunicação**: attended 0 of 19 sitting(s) as a substitute (Suplente), 2026-02-11 to 2026-08-12.
 

@@ -1179,6 +1179,30 @@ def build_edition(site_dir, conn, code, today, labels, sidecar=None, snap_dir=No
     except Exception:                                       # noqa: BLE001
         traceback.print_exc()
         gaps.append("{0}: constituencies pages failed".format(code))
+    try:                                         # France's circonscriptions (29 October 2026, src/fr_constituencies.py)
+        from src import fr_constituencies
+        files_bills += fr_constituencies.write(site_dir, code, conn, today)
+    except Exception:                                       # noqa: BLE001
+        traceback.print_exc()
+        gaps.append("{0}: constituencies pages failed".format(code))
+    try:                                         # Switzerland's cantons (29 October 2026, src/ch_constituencies.py)
+        from src import ch_constituencies
+        files_bills += ch_constituencies.write(site_dir, code, conn, today)
+    except Exception:                                       # noqa: BLE001
+        traceback.print_exc()
+        gaps.append("{0}: constituencies pages failed".format(code))
+    try:                                         # Italy's collegi (29 October 2026, src/it_constituencies.py)
+        from src import it_constituencies
+        files_bills += it_constituencies.write(site_dir, code, conn, today)
+    except Exception:                                       # noqa: BLE001
+        traceback.print_exc()
+        gaps.append("{0}: constituencies pages failed".format(code))
+    try:                                         # Germany's Wahlkreise (29 October 2026, src/de_constituencies.py)
+        from src import de_constituencies
+        files_bills += de_constituencies.write(site_dir, code, conn, today)
+    except Exception:                                       # noqa: BLE001
+        traceback.print_exc()
+        gaps.append("{0}: constituencies pages failed".format(code))
     try:
         from src import country_committees_page
         files_bills += country_committees_page.write(site_dir, code, name_of(code), conn, labels, today)

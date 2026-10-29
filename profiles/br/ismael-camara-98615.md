@@ -57,18 +57,36 @@ The latest 20:
 
 19 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (19)
+## Committees and groups (29)
 
 - **Committees:** Comissão de Educação (Titular, since 10 March 2026); Comissão Especial sobre o Plano Nacional de Educação 2024-2034 (PL 2614/24) (Titular, since 25 April 2025); Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais (Titular, since 7 February 2024).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 - **Other bodies:** Representação Brasileira no Parlamento do Mercosul (Suplente, since 23 August 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (9)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | APTO NO EDIFICIO RESIDENCIAL PARQUE PREMIATT, BLUMENAU, SC |  | R$ 230.888,50 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | APLICAÇÃ EM CDB BANCO ITAU |  | R$ 2.074,35 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | PGBL BANCO ITAU |  | R$ 35.673,13 |  |
+| Consórcio não contemplado | CONSORCIO BANCO ITAU |  | R$ 48.757,17 |  |
+| Consórcio não contemplado | CONSORCIO DE IMOVEL ROCAN |  | R$ 30.284,80 |  |
+| Depósito bancário em conta corrente no país | CONTA CORRENTE BANCO DO BRASIL |  | R$ 8.404,47 |  |
+| Depósito bancário em conta corrente no país | MOEDA CORRENTE NACIONAL |  | R$ 50.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEICULO NISSA KICKS SL CVT ANO 2019 MODELO 2020 |  | R$ 115.000,00 |  |
+| Vgbl - vida gerador de benefício livre | VGBL BANCO ITAU |  | R$ 41.079,58 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 72 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Educação**: attended 26 of 48 sitting(s), 2026-03-18 to 2026-09-01.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Educação**: attended 27 of 50 sitting(s), 2026-03-18 to 2026-10-28.
 - **Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais**: attended 1 of 2 sitting(s), 2026-03-04 to 2026-07-14.
 - **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 2 sitting(s) (not a member), 2026-03-04 to 2026-03-04.
 - **Comissão de Saúde**: attended 1 sitting(s) (not a member), 2026-06-16 to 2026-06-16.

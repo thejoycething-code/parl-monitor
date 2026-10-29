@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 9 October 2019, last 28 February 2024); PSD (first 19 March 2024, last 14 October 2026).
+- Recorded at votes in the store: PSDB (first 25 October 2016, last 28 February 2024); PSD (first 19 March 2024, last 14 October 2026).
 
 ## Votes on our ground (111)
 
 Recorded positions (111): “Sim” 65, “Não” 46.
 By area (every vote): abortion: “Sim” 13, “Não” 12; sex-based rights: “Sim” 2; parental rights and education: “Sim” 10, “Não” 9; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 23, “Não” 5; marriage and family: “Sim” 11, “Não” 10; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 6, “Sim” 6; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 61 vote(s): followed 57, differed 4.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 13, against us 1 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,18 +57,45 @@ The latest 20:
 
 91 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (12)
 
 - **Committees:** Comissão de Constituição e Justiça e de Cidadania (Suplente, since 9 February 2026); Comissão de Defesa do Consumidor (Suplente, since 4 February 2026); Comissão de Segurança Pública e Combate ao Crime Organizado (Titular, since 3 February 2026); Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14) (Titular, since 27 February 2026); Comissão Externa para Monitorar Obras do Túnel Santos-Guarujá (Titular, since 7 May 2025).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (18)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | 50% DE UM APARTAMENTO EM RIBEIRAO PRETO |  | R$ 65.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | 50% DE APLICAÇÃO XP INVESTIMENTOS |  | R$ 15.784,65 |  |
+| Crédito decorrente de empréstimo | A RECEBER JOÃO RIBEIRO |  | R$ 15.000,00 |  |
+| Crédito decorrente de empréstimo | A RECEBER LUCCA RIBEIRO |  | R$ 15.000,00 |  |
+| Crédito decorrente de empréstimo | A RECEBER PEDRO HENRIQUE |  | R$ 15.000,00 |  |
+| Depósito bancário em conta corrente no país | CONTA CORENTE BANCO ITAU |  | R$ 1.360,00 |  |
+| Depósito bancário em conta corrente no país | CONTA CORRENTE BANCO DO BRASIL |  | R$ 2.141,00 |  |
+| Depósito bancário em conta corrente no país | CONTA SICOOB |  | R$ 23,00 |  |
+| Depósito bancário em conta corrente no país | POUPANÇA ITAU |  | R$ 46,00 |  |
+| Outros bens imóveis | 10% DE LOTE DE TERRENO EM CAMPINAS |  | R$ 266.331,50 |  |
+| Outros bens imóveis | 20 DO BOX DE GARAGEM EM CAMPINAS |  | R$ 4.863,98 |  |
+| Outros bens imóveis | 20% CONOMINIO EDIFICIO BIARRITZ HAVIDO COMO HERANÇA |  | R$ 131.484,74 |  |
+| Outros bens imóveis | 20% DO BOX DE GARAGEM EM CAMPINAS |  | R$ 4.863,98 |  |
+| Outros bens imóveis | 20% DO IMOVEL RESIDENCIAL HAVIDOCOMO HERANÇA |  | R$ 359.059,20 |  |
+| Outros bens imóveis | 50% DE UM IMOVEL EM CAMPINAS |  | R$ 247.000,00 |  |
+| Outros bens imóveis | IMOVEL RESIDENCIAL EM CAMPINAS |  | R$ 249.711,40 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | 50% MOTO PCX ANO 2020 |  | R$ 5.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | 50% TAOS VW CL TSI ANO 2022 |  | R$ 80.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 0 of 43 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-09-01.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 6 of 28 sitting(s), 2026-02-03 to 2026-09-01.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 6 of 29 sitting(s), 2026-02-03 to 2026-10-27.
 - **Comissão de Defesa do Consumidor**: attended 1 of 25 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-09-02.
 - **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 4 of 21 sitting(s), 2026-03-04 to 2026-09-02.
 - **COMISSÃO ESPECIAL - TESTE COMISSÃO**: attended 1 sitting(s) (not a member), 2026-02-03 to 2026-02-03.

@@ -17,13 +17,14 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 9 October 2019, last 30 October 2024).
+- Recorded at votes in the store: PSD (first 12 February 2019, last 30 October 2024).
 
-## Votes on our ground (62)
+## Votes on our ground (67)
 
-Recorded positions (62): “Sim” 36, “Não” 26.
-By area (every vote): abortion: “Não” 11, “Sim” 7; sex-based rights: “Sim” 2; parental rights and education: “Sim” 4, “Não” 1; religious freedom: “Sim” 14, “Não” 5; marriage and family: “Sim” 2; gambling and betting: “Não” 9, “Sim” 9.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 51 vote(s): followed 50, free vote 1.
+Recorded positions (67): “Sim” 38, “Não” 29.
+By area (every vote): abortion: “Não” 11, “Sim” 7; sex-based rights: “Sim” 2; parental rights and education: “Sim” 4, “Não” 1; religious freedom: “Sim” 16, “Não” 8; marriage and family: “Sim” 2; gambling and betting: “Não” 9, “Sim” 9.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 55 vote(s): followed 54, free vote 1.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,11 +51,11 @@ The latest 20:
 | 24 Feb 2022 | Sim | PSD (at the vote) | [Mantido o texto. Sim: 355; não: 36; abstenção: 5; total: 396.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 | 24 Feb 2022 | Não | PSD (at the vote) | [Rejeitada a Emenda de Plenário nº 37. Sim: 162; não: 224; abstenção: 5; total: 391.; on: PL 2234/2022: Revoga os dispositivos legais que me…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
 
-42 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+47 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (3)
+## Committees and groups (6)
 
-- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

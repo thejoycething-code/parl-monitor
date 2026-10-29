@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSL (first 9 October 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 10 March 2022); PL (first 15 March 2022, last 14 October 2026).
+- Recorded at votes in the store: PSL (first 12 February 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 10 March 2022); PL (first 15 March 2022, last 14 October 2026).
 
-## Votes on our ground (121)
+## Votes on our ground (126)
 
-Recorded positions (121): “Não” 61, “Sim” 59, “Obstrução” 1.
-By area (every vote): abortion: “Sim” 16, “Não” 13; sex-based rights: “Não” 3; parental rights and education: “Não” 12, “Sim” 7; free speech and civil liberties: “Não” 4, “Obstrução” 1, “Sim” 1; religious freedom: “Sim” 17, “Não” 10; marriage and family: “Sim” 10, “Não” 9; surrogacy and embryology: “Não” 1, “Sim” 1; prostitution and trafficking: “Não” 1; gambling and betting: “Não” 10, “Sim” 8; drug decriminalisation: “Sim” 2, “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 114 vote(s): followed 100, differed 9, free vote 5.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (126): “Não” 64, “Sim” 61, “Obstrução” 1.
+By area (every vote): abortion: “Sim” 16, “Não” 13; sex-based rights: “Não” 3; parental rights and education: “Não” 12, “Sim” 7; free speech and civil liberties: “Não” 4, “Obstrução” 1, “Sim” 1; religious freedom: “Sim” 19, “Não” 13; marriage and family: “Sim” 10, “Não” 9; surrogacy and embryology: “Não” 1, “Sim” 1; prostitution and trafficking: “Não” 1; gambling and betting: “Não” 10, “Sim” 8; drug decriminalisation: “Sim” 2, “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 118 vote(s): followed 104, differed 9, free vote 5.
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 11, against us 0 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,23 +55,37 @@ The latest 20:
 | 4 Nov 2025 | Sim | PL (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · party line: Sim | marriage and family, tier 2 |
 | 27 Oct 2025 | Não | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 
-101 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+106 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (38)
+## Committees and groups (58)
 
 - **Committees:** Comissão da Amazônia e dos Povos Originários e Tradicionais (Titular, since 4 March 2026); Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Suplente, since 3 February 2026); Comissão de Integração Nacional e Desenvolvimento Regional (Suplente, since 4 February 2026); Comissão de Meio Ambiente e Desenvolvimento Sustentável (Suplente, since 11 March 2026); Comissão de Minas e Energia (3º Vice-Presidente, since 11 February 2026); Comissão de Minas e Energia (Titular, since 3 February 2026); COMISSÃO ESPECIAL - TESTE COMISSÃO (Titular, since 21 February 2025); Comissão Especial da Lei de Incentivo ao Esporte (PLP 234/24) (Titular, since 19 May 2025); Comissão Especial sobre o Fundo Nacional da Igualdade Racial (PEC 027/24) (Suplente, since 16 September 2025); Comissão Externa para acompanhar a investigação da crise dos Yanomami (Titular, since 14 May 2024); Comissão Externa sobre a situação dos municípios que perderam recursos do FPM (Sub-Relator, since 5 September 2023); Comissão Externa sobre a situação dos municípios que perderam recursos do FPM (Titular, since 10 August 2023).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Coordenador); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Coordenador); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista em Apoio aos Consórcios Públicos (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (5)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | Apto n. 12 no 10 Andar do 3. Pavimento do Edifício Aguida na Cidade de Lages - SC |  | R$ 320.000,00 |  |
+| Casa | Casa de alvenaria situada na Qd. 80, Lote 173 na Cidade de Porto Velho - RO |  | R$ 400.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Fiat Doblo, ano 2010 |  | R$ 35.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Fiat Punto, ano 2010 |  | R$ 20.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Kia Soul, ano 2017/2018 |  | R$ 72.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 71 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 73 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **COMISSÃO ESPECIAL - TESTE COMISSÃO**: attended 29 of 55 sitting(s), 2026-02-02 to 2026-08-31.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 12 of 54 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-09-02.
-- **Comissão de Minas e Energia**: attended 21 of 30 sitting(s), 2026-02-03 to 2026-07-15.
-- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 12 of 26 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-08-12.
-- **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 10 of 21 sitting(s), 2026-03-17 to 2026-09-01.
+- **Comissão de Minas e Energia**: attended 21 of 31 sitting(s), 2026-02-03 to 2026-10-28.
+- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 12 of 27 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
+- **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 11 of 22 sitting(s), 2026-03-17 to 2026-10-27.
 - **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 14 of 21 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-08-12.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 9 sitting(s) (not a member), 2026-05-13 to 2026-07-15.
 - **Comissão de Educação**: attended 7 sitting(s) (not a member), 2026-06-10 to 2026-08-12.

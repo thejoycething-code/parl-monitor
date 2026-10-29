@@ -28,7 +28,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (43): “Não” 21, “Sim” 21, “Abstenção” 1.
 By area (every vote): abortion: “Sim” 8, “Não” 3; sex-based rights: “Não” 2; parental rights and education: “Não” 5; free speech and civil liberties: “Não” 4; religious freedom: “Sim” 7, “Não” 3; marriage and family: “Não” 1, “Sim” 1; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Não” 1; gambling and betting: “Não” 4, “Sim” 4, “Abstenção” 1; drug decriminalisation: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 12 vote(s): followed 10, free vote 2.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 8, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,19 +57,34 @@ The latest 20:
 
 23 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (15)
+## Committees and groups (31)
 
 - **Committees:** Comissão de Constituição e Justiça e de Cidadania (Titular, since 22 April 2026); Comissão de Finanças e Tributação (Suplente, since 13 April 2026); Comissão de Relações Exteriores e de Defesa Nacional (Suplente, since 23 April 2026); Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25) (Suplente, since 9 September 2025); Comissão Externa sobre o Colapso do Solo em Bairros de Maceió-AL (Coordenador, since 31 March 2023); Comissão Externa sobre os atos de pirataria e a agenda do "Brasil Legal" (Titular, since 27 February 2026).
-- **Cross-party groups:** **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro).
+- **Cross-party groups:** **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista em Apoio aos Consórcios Públicos (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro).
 - **Other bodies:** Bancada do Partido União Brasil (Titular, since 16 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (6)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Caderneta de poupança | SALDO EM CADERNETA DE POUPANÇA OURO NO BANCO DO BRASIL/AS. |  | R$ 106,85 |  |
+| Depósito bancário em conta corrente no país | SALDO EM CONTA CORRENTE NO BANCO DO BRASIL S/A. |  | R$ 60.044,36 |  |
+| Dinheiro em espécie - moeda nacional | DINHEIRO EM ESPÉCIE ¿ MOEDA NACIONAL |  | R$ 60.000,00 |  |
+| Terreno | 02 (DOIS) LOTES DE TERRENO NO JARDIM DO HORTO ¿ LOTES 04 E 05 ¿ ONDE CONSTA SUA CASA RESIDÊNCIAL. |  | R$ 63.085,44 |  |
+| Terreno | LOTE DE TERRENO NO LOTEAMENTO JARDIM DO HORTO I. |  | R$ 10.121,45 |  |
+| Terreno | TERRENO EM MARECHAL DEODORO ¿ BARRA NOVA ¿ ALAGOAS ¿ |  | R$ 95.900,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 19 of 26 sitting(s), 2026-04-22 to 2026-09-01.
-- **Comissão de Finanças e Tributação**: attended 1 of 24 sitting(s) as a substitute (Suplente), 2026-04-13 to 2026-10-14.
+- **Comissão de Finanças e Tributação**: attended 1 of 25 sitting(s) as a substitute (Suplente), 2026-04-13 to 2026-10-28.
 - **Comissão Externa sobre os atos de pirataria e a agenda do "Brasil Legal"**: attended 0 of 18 sitting(s), 2026-03-10 to 2026-09-01.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 7 of 16 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-08-12.
 - **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 5 sitting(s) (not a member), 2026-02-24 to 2026-06-16.

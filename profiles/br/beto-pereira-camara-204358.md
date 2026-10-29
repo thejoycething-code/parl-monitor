@@ -20,14 +20,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 9 October 2019, last 8 April 2026); REPUBLICANOS (first 15 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PSDB (first 12 February 2019, last 8 April 2026); REPUBLICANOS (first 15 April 2026, last 14 October 2026).
 
-## Votes on our ground (114)
+## Votes on our ground (118)
 
-Recorded positions (114): “Sim” 67, “Não” 47.
-By area (every vote): abortion: “Sim” 14, “Não” 11; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Sim” 10, “Não” 9; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 22, “Não” 5; marriage and family: “Não” 10, “Sim” 8; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 10, “Não” 9; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 62 vote(s): followed 59, differed 3.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (118): “Sim” 69, “Não” 49.
+By area (every vote): abortion: “Sim” 14, “Não” 11; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Sim” 10, “Não” 9; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 24, “Não” 7; marriage and family: “Não” 10, “Sim” 8; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 10, “Não” 9; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 65 vote(s): followed 62, differed 3.
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 11, against us 1 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,22 +54,40 @@ The latest 20:
 | 27 Oct 2025 | Sim | PSDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 8 Oct 2025 | Sim | PSDB (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 
-94 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+98 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (14)
+## Committees and groups (20)
 
 - **Committees:** Comissão de Minas e Energia (Titular, since 22 April 2026); Comissão do Esporte (Suplente, since 22 April 2026); Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14) (Suplente, since 27 February 2026); Comissão Especial sobre o Sistema Portuário Brasileiro (PL 0733/25) (Suplente, since 7 July 2025); Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25) (Suplente, since 13 August 2025).
-- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (9)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aeronave | 16,67% de Aeronave Neiva EMB-810D 1993 |  | R$ 73.333,36 |  |
+| Depósito bancário em conta corrente no país | Saldo em conta |  | R$ 11.401,00 |  |
+| Quotas ou quinhões de capital | 50000 Quotas da empresa Agropecuária Cachoeirão Ltda |  | R$ 500.000,00 |  |
+| Terra nua | 50% de Fazenda 409,6737he |  | R$ 225.000,00 |  |
+| Terreno | 50% de terreno M30511 |  | R$ 52.500,00 |  |
+| Terreno | Lote n. 23 Q03 M255139 |  | R$ 163.390,38 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | FORD F4000 1989 |  | R$ 35.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Nissan Sentra 2019 |  | R$ 75.618,11 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VW GOL 2013 |  | R$ 25.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 0 of 21 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-09-02.
+- **Comissão de Minas e Energia**: attended 8 of 18 sitting(s), 2026-04-28 to 2026-10-28.
 - **Comissão do Esporte**: attended 6 of 18 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-10-14.
-- **Comissão de Minas e Energia**: attended 7 of 17 sitting(s), 2026-04-28 to 2026-07-15.
 - **Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25)**: attended 0 of 1 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-02-24.
 - **Comissão de Saúde**: attended 1 sitting(s) (not a member), 2026-05-19 to 2026-05-19.
 

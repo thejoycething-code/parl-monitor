@@ -26,7 +26,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 Recorded positions (39): “Sim” 28, “Não” 11.
 By area (every vote): abortion: “Sim” 9, “Não” 1; sex-based rights: “Sim” 1; parental rights and education: “Não” 3, “Sim” 2; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 6, “Não” 2; marriage and family: “Sim” 2; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 6, “Não” 3; drug decriminalisation: “Não” 1, “Sim” 1.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,18 +55,32 @@ The latest 20:
 
 19 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (19)
+## Committees and groups (21)
 
 - **Committees:** Comissão de Ciência, Tecnologia e Inovação (1º Vice-Presidente, since 13 May 2026); Comissão de Ciência, Tecnologia e Inovação (Titular, since 11 May 2026); Comissão de Comunicação (Titular, since 17 April 2026); Comissão de Turismo (Suplente, since 22 April 2026); Comissão Externa sobre Obras Públicas Paralisadas e Inacabadas no País (Titular, since 15 March 2023).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar para o Fomento da Qualificação, Inclusão e Subsistência das Mulheres na Construção Civil (Membro).
 - **Other bodies:** CENTRO DE ESTUDOS E DEBATES ESTRATÉGICOS (Titular, since 9 June 2025); SECRETARIA DA MULHER (Titular, since 4 May 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (5)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aplicação de renda fixa (cdb, rdb e outros) | APLICAÇÃO RENDA FIXA |  | R$ 31.707,20 |  |
+| Casa | CASA RESIDENCIAL - JD. ASTRO - SOROCABA |  | R$ 350.680,00 |  |
+| Casa | CASA RESIDENCIAL - JD. SHANGRILA - ITAPÉTININGA |  | R$ 120.698,00 |  |
+| Prédio residencial | 50% DE UM PREDIO RESIDENCIAL |  | R$ 10.000,00 |  |
+| Terreno | 50% TERRENO - JD. ALVORADA - ITAPETININGA |  | R$ 2.500,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 72 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Turismo**: attended 13 of 23 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-08-12.
+- **Plenary**: present at 73 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Turismo**: attended 14 of 24 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-10-28.
 - **Comissão de Comunicação**: attended 7 of 12 sitting(s), 2026-04-29 to 2026-08-12.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 6 of 8 sitting(s), 2026-05-13 to 2026-08-12.
 - **Comissão de Defesa dos Direitos da Mulher**: attended 3 sitting(s) (not a member), 2026-03-11 to 2026-04-08.

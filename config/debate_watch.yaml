@@ -123,6 +123,13 @@ watches:
   area: 4
   note: 'auto: Oral evidence; conversion practices; Conversion Practices Bill'
   source: auto
+- date: '2026-10-29'
+  house: Lords
+  term: 'Online Safety Act 2023: Platform Categorisation'
+  area: 7
+  note: 'same-day: 9 speakers by the net; Online Safety Act; online safety'
+  source: same-day
+  min_speakers: 8
 - date: '2026-11-03'
   house: Commons
   term: Immigration and Asylum Bill

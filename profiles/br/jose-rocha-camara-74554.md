@@ -20,14 +20,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 9 October 2019, last 6 April 2022); UNIÃO (first 7 July 2021, last 2 September 2026).
+- Recorded at votes in the store: PR (first 25 October 2016, last 21 May 2019); PL (first 28 May 2019, last 6 April 2022); UNIÃO (first 7 July 2021, last 2 September 2026).
 
-## Votes on our ground (75)
+## Votes on our ground (77)
 
-Recorded positions (75): “Sim” 46, “Não” 29.
-By area (every vote): abortion: “Sim” 9, “Não” 8; sex-based rights: “Sim” 3; parental rights and education: “Sim” 6, “Não” 4; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 17, “Não” 2; marriage and family: “Não” 6, “Sim” 4; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 7, “Sim” 6; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 38 vote(s): followed 34, free vote 4.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 5, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (77): “Sim” 47, “Não” 30.
+By area (every vote): abortion: “Sim” 9, “Não” 8; sex-based rights: “Sim” 3; parental rights and education: “Sim” 6, “Não” 4; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 18, “Não” 3; marriage and family: “Não” 6, “Sim” 4; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 7, “Sim” 6; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 40 vote(s): followed 36, free vote 4.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,20 +54,71 @@ The latest 20:
 | 12 Aug 2025 | Sim | UNIÃO (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 | 28 May 2025 | Sim | UNIÃO (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 3.224, de 2024, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-55 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+57 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (40)
+## Committees and groups (62)
 
 - **Committees:** Comissão de Constituição e Justiça e de Cidadania (Titular, since 6 April 2026); Comissão de Educação (Suplente, since 10 March 2026); Comissão de Relações Exteriores e de Defesa Nacional (Titular, since 3 February 2026); Comissão Especial da Lei de Incentivo ao Esporte (PLP 234/24) (Titular, since 8 May 2025); Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19) (Titular, since 29 April 2026).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista em Apoio aos Consórcios Públicos (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar para o Fomento da Qualificação, Inclusão e Subsistência das Mulheres na Construção Civil (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro).
 - **Other bodies:** Bancada do Partido União Brasil (Titular, since 16 December 2024); Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (58)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Ações (inclusive as provenientes de linha telefônica) | AÇÕES BANCO ECONOMICO |  | R$ 0,90 |  |
+| Ações (inclusive as provenientes de linha telefônica) | AÇÕES DA EMPRESA JR PATRIMONIAL S/A |  | R$ 638.823,50 |  |
+| Ações (inclusive as provenientes de linha telefônica) | AÇOES ORDINARIAS BANCO DO BRASIL |  | R$ 142,00 |  |
+| Ações (inclusive as provenientes de linha telefônica) | AÇÕES PREFERENCIAIS NOMINATIVAS DO BANEB |  | R$ 70,57 |  |
+| Aeronave | PT-VQQ MODELO EMB-810D 1993 |  | R$ 50.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | APLICAÇÃO BB RF AUTOMATICO ESTILO |  | R$ 117.821,67 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | APLICAÇÃO BB RF ESTILO |  | R$ 543,33 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | BNB APLICAÇÃO RESERVA FI RF DI |  | R$ 13.732,19 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | CDB BRADESCO |  | R$ 180.683,45 |  |
+| Casa | CASA RESIDENCIAL , LOCALIZADA EM CORIBE BAHIA |  | R$ 5.000,00 |  |
+| Casa | CASA RESIDENCIAL CONDOMINIO ENSEADA DO CASTELO MATA DE SÃO JOÃO BAHIA |  | R$ 3.774.433,78 |  |
+| Consórcio não contemplado | CONSORCIO DA ABM |  | R$ 69.805,06 |  |
+| Depósito bancário em conta corrente no país | SALDO EM CONTA BRADESCO |  | R$ 657,50 |  |
+| Dinheiro em espécie - moeda estrangeira | DOLARES EM CARTÃO PRE PAGO BANCO DO BRASIL |  | R$ 1.113,92 |  |
+| Dinheiro em espécie - moeda nacional | DINHEIRO EM ESPÉCIE |  | R$ 300.000,00 |  |
+| Fundo de curto prazo | FUNDO DE INVESTIMENTO CURTO PRAZO |  | R$ 1.988,47 |  |
+| Outros bens e direitos | ADIANTAMENTO PARA AUMENTO DE CAPITAL DA EMPRESA RADIO RIO CORRENTE LTDA |  | R$ 56.207,72 |  |
+| Outros bens e direitos | CDC BB CONSIGNAÇÃO EM FOLHA |  | R$ 197.308,13 |  |
+| Outros bens e direitos | DIREITO DE POSSE DE UMA ÁREA DE TERRA SITUADA NA FAZENDA TATAÍRA EM CORIBE BAHIA |  | R$ 20.000,00 |  |
+| Outros bens e direitos | EMPRESTIMO FEITO A TERCEIRO |  | R$ 133.000,00 |  |
+| Outros bens e direitos | MOTO AQUATICA BRP MODELO SEADOO 2021 |  | R$ 115.000,00 |  |
+| Outros bens imóveis | AREAS DE TERRAS JACU NA FAZENDA FORMOSO EM CORIBE BAHIA |  | R$ 34.000,00 |  |
+| Outros bens imóveis | FAZENDA BOA VISTA CORIBE BAHIA |  | R$ 7.500,00 |  |
+| Outros bens imóveis | FAZENDA BONITO EM CORIBE BAHIA |  | R$ 49.250,00 |  |
+| Outros bens imóveis | FAZENDA LAJEDO ITAMBORIL EM CORIBE BAHIA |  | R$ 115.795,00 |  |
+| Outros bens imóveis | FAZENDA TATAIRA EM CORIBE BAHIA |  | R$ 7.980,00 |  |
+| Outros bens imóveis | FAZENDA VAZANTE GRANDE EM CORRENTINA BAHIA |  | R$ 6.400,00 |  |
+| Outros bens imóveis | FAZENDA VOLTA DO REGO EM CORIBE BAHIA |  | R$ 5.000,00 |  |
+| Outros bens imóveis | IMOVEL RURAL FAZENDA FORMIGAS EM CORIBE BAHIA |  | R$ 6.349,00 |  |
+| Outros bens imóveis | IMOVEL RURAL FAZENDA FORMIGAS GLEBA 2 CORIBE BAHIA |  | R$ 42.231,30 |  |
+| Outros bens imóveis | UMA ÁREA DE TERRA FAZENDA BEIRA RIO EM CORIBE BAHIA |  | R$ 2.000.000,00 |  |
+| Outros bens imóveis | UMA AREA DE TERRA FAZENDA JACU EM CORIBE BAHIA |  | R$ 18.500,00 |  |
+| Outros bens imóveis | UMA AREA DE TERRA JACU, MUNICIPIO DE CORIBE BAHIA |  | R$ 37.000,00 |  |
+| Outros bens imóveis | UMA AREA DE TERRAS FAZENDA LAGEDO EM CORIBE BAHIA |  | R$ 187.530,00 |  |
+| Outros bens imóveis | UMA AREA DE TERRAS FAZENDO FORMOSO GLEBA 1 PARTE 1 FAZENDA PORCOS EM CORIBE BAHIA |  | R$ 117.126,05 |  |
+| Outros créditos e poupança vinculados | POUPANÇA OURO |  | R$ 73,65 |  |
+| Quotas ou quinhões de capital | QUOTAS DE CAPITAL DA EMPRESA BAHIA SOL COM DE VEICULOS LTDA |  | R$ 250.000,00 |  |
+| Quotas ou quinhões de capital | QUOTAS DE CAPITAL DA FIRMA RADIO RIO ALEGRE RADIOFUSAO LTDA |  | R$ 3.699,33 |  |
+| Quotas ou quinhões de capital | QUOTAS DO CAPITAL SOCIAL DA RADIO RIO CORRENTE LTDA |  | R$ 4.600,00 |  |
+| Sala ou conjunto | SALA NO CENTRO EMPRESARIAL PREVINOR, SALVADOR BAHIA |  | R$ 23.268,00 |  |
+
+18 more in the register.
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 67 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Educação**: attended 11 of 48 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-09-01.
+- **Plenary**: present at 69 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Educação**: attended 12 of 50 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 24 of 31 sitting(s), 2026-04-07 to 2026-09-01.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 23 of 28 sitting(s), 2026-02-03 to 2026-08-12.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 12 of 15 sitting(s), 2026-04-29 to 2026-05-27.

@@ -28,7 +28,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (53): “Sim” 27, “Não” 26.
 By area (every vote): abortion: “Não” 5, “Sim” 5; conversion practices: “Não” 2; sex-based rights: “Não” 3; parental rights and education: “Não” 5, “Sim” 1; free speech and civil liberties: “Não” 4, “Sim” 4; religious freedom: “Sim” 9, “Não” 3; marriage and family: “Não” 2, “Sim” 1; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Não” 1, “Sim” 1; gambling and betting: “Sim” 5, “Não” 4; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 45 vote(s): followed 33, differed 9, free vote 3.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 8, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,22 +57,35 @@ The latest 20:
 
 33 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (34)
+## Committees and groups (48)
 
 - **Committees:** **Comissão de Direitos Humanos, Minorias e Igualdade Racial (Suplente, since 5 February 2026)** (on our ground: the human rights committee); Comissão de Comunicação (Titular, since 11 February 2026); Comissão de Constituição e Justiça e de Cidadania (Suplente, since 9 February 2026); Comissão de Cultura (Titular, since 29 April 2026); Comissão de Educação (Titular, since 2 June 2026); Comissão de Segurança Pública e Combate ao Crime Organizado (Titular, since 3 February 2026); Comissão de Turismo (Suplente, since 23 April 2026); Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25) (Suplente, since 5 September 2025); Comissão Especial sobre Direito Digital (Titular, since 7 February 2024); Comissão Especial sobre Maioridade Penal (PEC 032/15) (Suplente, since 11 August 2026); Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração (Titular, since 7 February 2024); Conselho de Ética e Decoro Parlamentar (Suplente, since 14 July 2025); Subcomissão Especial dos Direitos dos Presos do 8 de Janeiro (CSPCCO/SUB8J) (Suplente, since 11 March 2026).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (4)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | Apartamento em São Bernardo do Campo, casa em Curitiba |  | R$ 400.000,00 |  |
+| Depósito bancário em conta corrente no país | Conta-corrente Banco do Brasil |  | R$ 3.870,00 |  |
+| Depósito bancário em conta corrente no país | Poupança Banco do Brasil |  | R$ 13.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Audi A3 2016 e Opala 1990 |  | R$ 38.200,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 72 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 34 of 50 sitting(s) as a substitute (Suplente), 2026-02-25 to 2026-09-02.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 34 of 51 sitting(s) as a substitute (Suplente), 2026-02-25 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 39 of 43 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-09-01.
-- **Comissão de Educação**: attended 12 of 30 sitting(s), 2026-06-09 to 2026-09-01.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 25 of 28 sitting(s), 2026-02-03 to 2026-09-01.
-- **Comissão de Turismo**: attended 17 of 23 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-08-12.
-- **Comissão de Cultura**: attended 17 of 21 sitting(s), 2026-04-29 to 2026-08-12.
+- **Comissão de Educação**: attended 12 of 32 sitting(s), 2026-06-09 to 2026-10-28.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 25 of 29 sitting(s), 2026-02-03 to 2026-10-27.
+- **Comissão de Turismo**: attended 17 of 24 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-10-28.
+- **Comissão de Cultura**: attended 17 of 22 sitting(s), 2026-04-29 to 2026-10-28.
 - **Comissão de Comunicação**: attended 17 of 19 sitting(s), 2026-02-11 to 2026-08-12.
 - **Conselho de Ética e Decoro Parlamentar**: attended 13 of 14 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-08-11.
 - **Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração**: attended 3 of 5 sitting(s), 2026-02-24 to 2026-05-26.

@@ -57,18 +57,37 @@ The latest 20:
 
 21 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (27)
+## Committees and groups (39)
 
 - **Committees:** Comissão de Administração e Serviço Público (Presidente, since 19 May 2026); Comissão de Administração e Serviço Público (Titular, since 18 May 2026); Comissão de Constituição e Justiça e de Cidadania (Suplente, since 9 February 2026); Comissão de Viação e Transportes (Titular, since 3 February 2026); Comissão Externa sobre Obras Públicas Paralisadas e Inacabadas no País (Titular, since 15 March 2023); Comissão Mista de Orçamento (Titular, since 15 June 2026).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (10)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aeronave | MARCA PT-OS CONDOMÍNIO EM 16,66% |  | R$ 300.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | BANCO DO BRASIL BB CDB DI, ACOES IBOVESPA ATIVO CNPJ00822059/0001-65, ACOES RETORNO TOTAL CNPJ09.005.805/0001-00, ACOES SIDERURGIA CNPJ 08973951/0001-59, ACOES CONST. CIVIL 09648050/0001-54. |  | R$ 36.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | BCO SANTANDER AG E C/C 19910000100021532 |  | R$ 15.997,22 |  |
+| Caderneta de poupança | SALDO BCO BRADESCO |  | R$ 14,96 |  |
+| Outros fundos | EMPRESA O. SULZ DE ALMEIDA NETO |  | R$ 30.000,00 |  |
+| Outros fundos | FUNDO DE INVESTIMENTO BCO SANTANDER AG/CONTA1991000010002153 |  | R$ 25.404,17 |  |
+| Outros fundos | SALDO CONTA CORRENTE BCO DO BRASIL |  | R$ 21,90 |  |
+| Terreno | LOTE JARDIM DAS ACÁCIAS - EUNÁPOLIS/BA |  | R$ 60.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | COROLLA GLI |  | R$ 106.528,05 |  |
+| Vgbl - vida gerador de benefício livre | SALDO VGB L. PREMIOS ACUMULADOS EM VGBL BCOSANTANDER |  | R$ 17.698,72 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Viação e Transportes**: attended 8 of 44 sitting(s), 2026-02-03 to 2026-09-02.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Viação e Transportes**: attended 9 of 45 sitting(s), 2026-02-03 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 4 of 43 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-09-01.
 - **Comissão de Administração e Serviço Público**: attended 2 of 12 sitting(s), 2026-05-19 to 2026-08-04.
 - **Comissão Mista de Orçamento**: attended 4 of 8 sitting(s), 2026-06-16 to 2026-08-18.

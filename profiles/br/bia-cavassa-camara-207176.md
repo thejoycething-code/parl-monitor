@@ -17,13 +17,14 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 9 October 2019, last 31 March 2022).
+- Recorded at votes in the store: PSDB (first 12 February 2019, last 31 March 2022).
 
-## Votes on our ground (62)
+## Votes on our ground (67)
 
-Recorded positions (62): “Sim” 32, “Não” 30.
-By area (every vote): abortion: “Não” 11, “Sim” 7; sex-based rights: “Sim” 1; parental rights and education: “Sim” 1; religious freedom: “Sim” 11, “Não” 4; marriage and family: “Não” 11, “Sim” 6; surrogacy and embryology: “Sim” 1; gambling and betting: “Sim” 6, “Não” 4.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 59 vote(s): followed 54, differed 5.
+Recorded positions (67): “Sim” 34, “Não” 33.
+By area (every vote): abortion: “Não” 11, “Sim” 7; sex-based rights: “Sim” 1; parental rights and education: “Sim” 1; religious freedom: “Sim” 13, “Não” 7; marriage and family: “Não” 11, “Sim” 6; surrogacy and embryology: “Sim” 1; gambling and betting: “Sim” 6, “Não” 4.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 63 vote(s): followed 58, differed 5.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,11 +47,11 @@ The latest 20:
 | 16 Feb 2022 | Não | PSDB (at the vote) | [Rejeitado o Requerimento. Sim: 115; não: 286; abstenção: 1; total: 402.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, p…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 | 16 Feb 2022 | Não | PSDB (at the vote) | [Rejeitado o Requerimento. Sim: 113; não: 288; abstenção: 1; total: 402.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, p…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 | 16 Dec 2021 | Sim | PSDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 293; não: 138; abstenção: 11; total: 442.; on: PL 2234/2022: Revoga os disposi…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
-| 16 Dec 2021 | Sim | PSDB (at the vote) | [Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 200, de 2016. Sim: 376; não: 30; abstenção: 5; total: 411.; on: PEC 200/…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · party line: Sim | religious freedom, tier 2 |
-| 16 Dec 2021 | Sim | PSDB (at the vote) | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 200, de 2016. Sim: 393; não: 37; abstenção: 4; total: 434.; on: PEC 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · party line: Sim | religious freedom, tier 2 |
+| 16 Dec 2021 | Sim | PSDB (at the vote) | [Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 200, de 2016. Sim: 376; não: 30; abstenção: 5; total: 411.; on: PEC 200/…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
+| 16 Dec 2021 | Sim | PSDB (at the vote) | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 200, de 2016. Sim: 393; não: 37; abstenção: 4; total: 434.; on: PEC 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
 | 7 Dec 2021 | Sim | PSDB (at the vote) | [Aprovado o Parecer Vencedor com o seguinte resultado: 8 votos "Sim", 7 votos "Não". Quórum de votação: 15 votos, apresentaram votos em sepa…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=565397) · bill's areas | surrogacy and embryology, tier 2 |
 
-42 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+47 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

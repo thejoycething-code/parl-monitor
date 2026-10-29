@@ -56,18 +56,47 @@ The latest 20:
 
 19 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (19)
+## Committees and groups (33)
 
 - **Committees:** **Comissão de Defesa dos Direitos da Mulher (Suplente, since 24 March 2026)** (on our ground: the women's rights committee, where abortion bills are read); Comissão de Saúde (Suplente, since 6 April 2026).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar para o Fomento da Qualificação, Inclusão e Subsistência das Mulheres na Construção Civil (Membro).
 - **Other bodies:** Bancada do Partido União Brasil (Titular, since 16 December 2024); SECRETARIA DA MULHER (Titular, since 4 May 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (20)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aplicação de renda fixa (cdb, rdb e outros) | BANCO BGM S/A CDB |  | R$ 85.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | BANCO LUSO BRASILEIRO S/A CDB XP INVESTIMENTOS |  | R$ 27.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | BANCO PAN S/A CDB XP INVESTIMENTOS |  | R$ 25.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | BANCO PINE S/A CDB |  | R$ 85.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | BANCO XP S/A CDB |  | R$ 20.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | INVESTIMENTO BANCO BV S/A CDB |  | R$ 27.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | MIDWAY- RIACHUELO S/A CDB |  | R$ 25.000,00 |  |
+| Caderneta de poupança | SALDO EM CONTA POUPANÇA BANCO BRASIL |  | R$ 6.544,07 |  |
+| Caderneta de poupança | SALDO EM CONTA POUPANÇA CEF |  | R$ 23.190,73 |  |
+| Casa | APARTAMENTO / EDIFÍCIO FIT MARUMBI - FINANCIADO JUNTO A CEF |  | R$ 176.165,00 |  |
+| Casa | APARTAMENTO CURITIBA/PR |  | R$ 192.060,00 |  |
+| Depósito bancário em conta corrente no país | SALDO EM CONTA CORRENTE BANCO BRASIL |  | R$ 7.594,14 |  |
+| Depósito bancário em conta corrente no país | SALDO EM CONTA CORRENTE CEF |  | R$ 11.383,15 |  |
+| Dinheiro em espécie - moeda nacional | SALDO EM CONTA CORRENTE BANCO ITAÚ |  | R$ 5.309,23 |  |
+| Outras aplicações e investimentos | BANCO DAYCON S/A |  | R$ 55.807,89 |  |
+| Outras aplicações e investimentos | INVESTIMENTOS BANCO ITAÚ |  | R$ 311.740,00 |  |
+| Outras aplicações e investimentos | SALDO EM CONTA XP INVESTIMENTOS |  | R$ 595,72 |  |
+| Quotas ou quinhões de capital | 5.000 COTAS SOCIEDADE DE ADVOCACIA WOLFF MORO (CNPJ: 26.167.840/0001-37) |  | R$ 5.000,00 |  |
+| Sala ou conjunto | SALA COMERCIAL, CURITIBA/SP |  | R$ 45.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | TIGUAN |  | R$ 155.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 67 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Saúde**: attended 12 of 28 sitting(s) as a substitute (Suplente), 2026-04-07 to 2026-08-12.
+- **Plenary**: present at 69 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Saúde**: attended 12 of 30 sitting(s) as a substitute (Suplente), 2026-04-07 to 2026-10-28.
 - **Comissão de Defesa dos Direitos da Mulher**: attended 9 of 24 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-08-12.
 - **Comissão de Trabalho**: attended 1 sitting(s) (not a member), 2026-05-20 to 2026-05-20.
 - **SECRETARIA DA MULHER**: attended 1 sitting(s) (not a member), 2026-02-25 to 2026-02-25.

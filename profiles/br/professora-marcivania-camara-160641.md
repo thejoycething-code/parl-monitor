@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PCdoB (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PCdoB (first 25 October 2016, last 14 October 2026).
 
-## Votes on our ground (86)
+## Votes on our ground (89)
 
-Recorded positions (86): “Sim” 57, “Não” 28, “Obstrução” 1.
-By area (every vote): abortion: “Sim” 16, “Não” 9; sex-based rights: “Sim” 2; parental rights and education: “Não” 8, “Sim” 6, “Obstrução” 1; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 21, “Não” 3; marriage and family: “Sim” 6, “Não” 5; gambling and betting: “Sim” 6, “Não” 3.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 77 vote(s): followed 69, differed 8.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 5, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (89): “Sim” 59, “Não” 28, “Obstrução” 2.
+By area (every vote): abortion: “Sim” 16, “Não” 9; sex-based rights: “Sim” 2; parental rights and education: “Não” 8, “Sim” 7, “Obstrução” 1; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 22, “Não” 3, “Obstrução” 1; marriage and family: “Sim” 6, “Não” 5; gambling and betting: “Sim” 6, “Não” 3.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 80 vote(s): followed 72, differed 8.
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 7, against us 6 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,7 +55,7 @@ The latest 20:
 | 30 Aug 2022 | Não | PCdoB (at the vote) | [Mantido o texto. Sim: 238; não:100; total: 338.; on: MPV 1116/2022: Institui o Programa Emprega + Mulheres e Jovens e altera a Lei nº 11.77…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas | abortion, marriage and family, tier 2 |
 | 30 Aug 2022 | Sim | PCdoB (at the vote) | [Aprovada a Medida Provisória nº 1.116 de 2022, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 395; não: 7; total:…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas | abortion, marriage and family, tier 2 |
 
-66 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+69 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (5)
 
@@ -64,10 +64,20 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (1)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Casa | CASA EM ALVENARIA DE DOIS PAVIMENTOS EM ÁREA URBANA NA CIDADE DE SANTANA-AP. |  | R$ 250.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Educação**: attended 1 of 48 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-09-01.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Educação**: attended 1 of 50 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-10-28.
 - **Comissão de Trabalho**: attended 30 of 34 sitting(s), 2026-02-11 to 2026-09-01.
 - **Subcomissão Permanente do Fundo de Garantia do Tempo de Serviço (CTRAB/SUBFGTS)**: attended 1 sitting(s) (not a member), 2026-04-08 to 2026-04-08.
 

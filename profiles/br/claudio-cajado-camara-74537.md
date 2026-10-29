@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 22 October 2019, last 14 October 2026).
+- Recorded at votes in the store: DEM (first 9 November 2016, last 11 April 2018); PP (first 17 April 2018, last 14 October 2026).
 
-## Votes on our ground (111)
+## Votes on our ground (115)
 
-Recorded positions (111): “Sim” 70, “Não” 40, “Abstenção” 1.
-By area (every vote): abortion: “Sim” 16, “Não” 5; sex-based rights: “Sim” 4, “Abstenção” 1; parental rights and education: “Sim” 8, “Não” 7; free speech and civil liberties: “Sim” 7; religious freedom: “Sim” 19, “Não” 8, “Abstenção” 1; marriage and family: “Não” 11, “Sim” 11; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 8, “Sim” 8; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 66 vote(s): followed 64, differed 1, free vote 1.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (115): “Sim” 73, “Não” 41, “Abstenção” 1.
+By area (every vote): abortion: “Sim” 16, “Não” 5; sex-based rights: “Sim” 4, “Abstenção” 1; parental rights and education: “Sim” 9, “Não” 7; free speech and civil liberties: “Sim” 7; religious freedom: “Sim” 21, “Não” 9, “Abstenção” 1; marriage and family: “Não” 11, “Sim” 11; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 8, “Sim” 8; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 67 vote(s): followed 65, differed 1, free vote 1.
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 11, against us 2 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,21 +55,70 @@ The latest 20:
 | 4 Nov 2025 | Sim | PP (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 
-91 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+95 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (18)
+## Committees and groups (31)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Suplente, since 3 February 2026); Comissão de Relações Exteriores e de Defesa Nacional (Titular, since 3 February 2026); Comissão de Viação e Transportes (Presidente, since 3 February 2026); Comissão Especial sobre o Sistema Portuário Brasileiro (PL 0733/25) (Suplente, since 9 July 2025); Comissão Externa sobre os atos de pirataria e a agenda do "Brasil Legal" (Titular, since 27 February 2026).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista em Apoio aos Consórcios Públicos (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (40)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Ações (inclusive as provenientes de linha telefônica) | Telecomunicações da Bahia S/S |  | R$ 1,00 |  |
+| Ações (inclusive as provenientes de linha telefônica) | Telef Leste Celular |  | R$ 1.000,00 |  |
+| Apartamento | Apto 501 Edf Mansão Margarida |  | R$ 1.805.174,30 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | BANCO DO BRASIL AG 1875-9 N 8179-X |  | R$ 517.602,86 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | BB AG 1875-9 CONTA 8720-3 |  | R$ 7.947,68 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | BB AUTOMATICO MAIS AG 1803 CONTA 127131-8 |  | R$ 1.921,08 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | BB RF REF DI CASH PVT |  | R$ 5.493,06 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | CRA COLOMBO - JUNTO AO BANCO DO BRASIL |  | R$ 149.836,32 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | CRA IPIRANGA - JUNTO AO BANCO DO BRASIL |  | R$ 100.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | CRA MINERVA - JUNTO AO BANCO DO BRASIL AG 1803-1 C/C 127131-8 |  | R$ 700.667,21 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | CRI REDE DOR - JUNTO AO BANCO DO BRASIL |  | R$ 300.602,40 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | CRI ULTRA SOM - JUNTO AO BANCO DO BRASIL |  | R$ 300.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | DEB ARTERIS - JUUNTO AO BANCO DO BRASIL |  | R$ 150.491,38 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | DEB CESP - JUNTO AO BANCO DO BRASIL |  | R$ 200.948,24 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | DEB ELETROBRAS - JUNTO AO BANCO DO BRASIL |  | R$ 500.450,53 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | DEB GASMIG - JUNTO AO BANCO DO BRASIL |  | R$ 180.765,51 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | DEB LIGHT - JUNTO AO BANCO DO BRASIL |  | R$ 150.264,18 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | DEB LOCALIZA - JUNTO AO BANCO DO BRASIL |  | R$ 200.644,50 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | DEBENT CIA ENERG |  | R$ 100.000,00 |  |
+| Dinheiro em espécie - moeda estrangeira | 10.000 EUROS |  | R$ 63.200,00 |  |
+| Dinheiro em espécie - moeda estrangeira | 8.000 DÓLARES |  | R$ 44.640,00 |  |
+| Dinheiro em espécie - moeda nacional | DINHEIRO EM ESPÉCIE |  | R$ 15.000,00 |  |
+| Jóia, quadro, objeto de arte, de coleção, antiguidade, etc. | Aquisição Esculturas e Quadro |  | R$ 35.000,00 |  |
+| Jóia, quadro, objeto de arte, de coleção, antiguidade, etc. | Joias Diversas |  | R$ 61.708,54 |  |
+| Jóia, quadro, objeto de arte, de coleção, antiguidade, etc. | Tela de Carybe Intitulada Validação |  | R$ 4.700,00 |  |
+| Linha telefônica | n. 3358-2220 |  | R$ 1.117,63 |  |
+| Linha telefônica | n. 9982-2522 e 3334-0534 |  | R$ 2.000,00 |  |
+| Outros bens imóveis | 50% Fazenda Ribeiro - Itapicuru/BA |  | R$ 435.801,35 |  |
+| Outros bens imóveis | UM Lote n. 01 Vila do Imbasahy |  | R$ 91.590,00 |  |
+| Outros bens móveis | Ar condicionado |  | R$ 4.863,60 |  |
+| Outros bens móveis | Lancha Intermarine |  | R$ 298.491,15 |  |
+| Outros fundos | CONTA CORRENTE E VGBL CC/PRIVATE |  | R$ 20.921,84 |  |
+| Outros fundos | CONTA CORRENTE N. 278674-5 JUNTO AO BANCO DO BRASIL |  | R$ 28.417,50 |  |
+| Outros fundos | EMPRESTIMO CCS EMPREENDIMENTOS RURAIS LTDA |  | R$ 507.000,00 |  |
+| Outros fundos | EMPRESTIMO EFETUADO CCS EMPREENDIMENTOS |  | R$ 1.954.359,64 |  |
+| Outros fundos | EMPRESTIMO EMPRESA CCS PATRIMONIAL |  | R$ 62.800,00 |  |
+| Quotas ou quinhões de capital | CC Empreendimentos e Participações Ltda. |  | R$ 51.000,00 |  |
+| Quotas ou quinhões de capital | CCJ Agropecuária Ltda. |  | R$ 2.592.000,00 |  |
+| Quotas ou quinhões de capital | Firma CCS Patrimonial LTDA. |  | R$ 376.000,00 |  |
+| Vgbl - vida gerador de benefício livre | BRASIL PREV VGBL |  | R$ 200,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 72 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 3 of 54 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-09-02.
-- **Comissão de Viação e Transportes**: attended 25 of 44 sitting(s), 2026-02-03 to 2026-09-02.
+- **Comissão de Viação e Transportes**: attended 26 of 45 sitting(s), 2026-02-03 to 2026-10-28.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 26 of 28 sitting(s), 2026-02-03 to 2026-08-12.
 - **Comissão Externa sobre os atos de pirataria e a agenda do "Brasil Legal"**: attended 7 of 18 sitting(s), 2026-03-10 to 2026-09-01.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 1 sitting(s) (not a member), 2026-03-10 to 2026-03-10.

@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 15 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PP (first 25 October 2016, last 14 October 2026).
 
-## Votes on our ground (68)
+## Votes on our ground (70)
 
-Recorded positions (68): “Sim” 35, “Não” 33.
-By area (every vote): abortion: “Não” 12, “Sim” 8; sex-based rights: “Sim” 3; parental rights and education: “Não” 5, “Sim” 5; free speech and civil liberties: “Sim” 3; religious freedom: “Sim” 9, “Não” 6; marriage and family: “Não” 2, “Sim” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 7, “Sim” 4; drug decriminalisation: “Não” 1, “Sim” 1.
+Recorded positions (70): “Sim” 36, “Não” 34.
+By area (every vote): abortion: “Não” 12, “Sim” 8; sex-based rights: “Sim” 3; parental rights and education: “Não” 5, “Sim” 5; free speech and civil liberties: “Sim” 3; religious freedom: “Sim” 10, “Não” 7; marriage and family: “Não” 2, “Sim” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 7, “Sim” 4; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 47 vote(s): followed 42, differed 5.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 1, against us 4 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,23 +52,48 @@ The latest 20:
 | 13 Sep 2023 | Não | PP (at the vote) | [Rejeitada a Emenda de Plenário nº 26. Sim: 82; não: 342; abstenção: 8; total: 432.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-3…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 | 8 Aug 2023 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 287; não: 95; abstenção: 1; total: 383.; on: PL 1246/2021: Dispõe sobre a cria…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2277019) · bill's areas | sex-based rights, tier 2 |
 | 25 Apr 2023 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 154 do RICD). Sim: 238; não: 192; total: 430.; on: PL 2630/2020: Institui a Lei Brasileira de Lib…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to grant urgency procedure to the bill regulating internet platforms and online disinformation (the "fake news" bill), so it could be taken up faster (read by the free session judge) | free speech and civil liberties, tier 2 |
-| 19 May 2022 | Sim | PP (at the vote) | [Rejeitada a Emenda de Plenário n° 6. Sim: 111; não: 252: total: 363.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: to adopt the amendment or part put to the vote (“Rejeitada a Emenda de Plenário n° 6. Sim: 111; não: 252: total: 363.”) on PL 1338/2022 (Home education (educação domiciliar)) (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
-| 19 May 2022 | Não | PP (at the vote) | [Rejeitada a Emenda de Plenário n° 4. Sim: 54; não: 271; total: 325.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 19 May 2022 | Sim | PP (at the vote) | [Rejeitada a Emenda de Plenário n° 6. Sim: 111; não: 252: total: 363.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the amendment or part put to the vote (“Rejeitada a Emenda de Plenário n° 6. Sim: 111; não: 252: total: 363.”) on PL 1338/2022 (Home education (educação domiciliar)) (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
+| 19 May 2022 | Não | PP (at the vote) | [Rejeitada a Emenda de Plenário n° 4. Sim: 54; não: 271; total: 325.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 
-48 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+50 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (10)
+## Committees and groups (15)
 
 - **Committees:** Comissão de Constituição e Justiça e de Cidadania (Titular, since 9 February 2026); Comissão de Finanças e Tributação (Suplente, since 18 March 2026); Comissão Especial sobre Inteligência Artificial (PL 2338/23) (Relator, since 20 May 2025); Comissão Especial sobre Inteligência Artificial (PL 2338/23) (Titular, since 29 April 2025).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (16)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | CONDOMINIO RESENDICIAL |  | R$ 93.218,59 |  |
+| Apartamento | EM CONSTRUÇÃO |  | R$ 2.293.909,80 |  |
+| Apartamento | RESIDENCIAL |  | R$ 62.196,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | #NULO |  | R$ 15.300,22 |  |
+| Caderneta de poupança | POUPANÇA JUNTO A CEF |  | R$ 820,98 |  |
+| Dinheiro em espécie - moeda nacional | #NULO |  | R$ 3.000,00 |  |
+| Outras participações societárias | COTAS PESSOA JURIDICA |  | R$ 471,88 |  |
+| Outras participações societárias | PARTICIPAÇÃO SOCIAL PESSOA JURIDICA |  | R$ 100.000,00 |  |
+| Outros bens imóveis | IMOVEL RURAL |  | R$ 1,00 |  |
+| Sala ou conjunto | SALA COMERCIAL |  | R$ 65.000,00 |  |
+| Terreno | LOTEAMENTO PRAIA BELA |  | R$ 71.691,24 |  |
+| Terreno | LOTEAMENTO VILLAGE |  | R$ 35.000,00 |  |
+| Terreno | LOTES DE TERRENO MUNICIPIO DE PITIMBU |  | R$ 230.000,00 |  |
+| Terreno | LOTES DE TERRENO PLANALTO DA BOA ESPERANÇA |  | R$ 200.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | HONDA CIVIC |  | R$ 125.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VERA CRUZ |  | R$ 143.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 57 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 58 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 2 of 43 sitting(s), 2026-02-10 to 2026-09-01.
-- **Comissão de Finanças e Tributação**: attended 1 of 27 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-10-14.
+- **Comissão de Finanças e Tributação**: attended 1 of 28 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-10-28.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

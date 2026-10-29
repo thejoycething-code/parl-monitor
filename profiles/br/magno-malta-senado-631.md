@@ -45,6 +45,26 @@ Every vote:
 | 7 Jul 2010 | Sim | PL (at the vote) | [Votação da PEC nº 64, de 2007 - Altera a redação do inciso XVIII do art. 7º da Constituição Federal, para aumentar para 180 (cento e oitent…](https://www25.senado.leg.br/web/atividade/materias/-/materia/82056) | abortion, tier 2 |
 | 7 Jul 2010 | Não | PL (at the vote) | [Votação da PEC nº 28, de 2009 (2º turno) - Dá nova redação ao § 6º do art. 226 da Constituição Federal, que dispõe sobre a dissolubilidade…](https://www25.senado.leg.br/web/atividade/materias/-/materia/91651) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 
+## Declared interests (11)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | apartamento itapua |  | R$ 75.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | aplicação |  | R$ 2.314,47 |  |
+| Caderneta de poupança | rendimentos |  | R$ 3.392,67 |  |
+| Dinheiro em espécie - moeda nacional | Dinheiro |  | R$ 60.000,00 |  |
+| Outras aplicações e investimentos | aldo brasil PREV |  | R$ 108.651,51 |  |
+| Outras aplicações e investimentos | SALDO RF BANCO BRASIL |  | R$ 146.306,08 |  |
+| Outras participações societárias | 95 % da empresa MMA |  | R$ 9.500,00 |  |
+| Terreno | LOTE |  | R$ 50.000,00 |  |
+| Terreno | terreno xuri |  | R$ 110.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | CARRO YUNDAI |  | R$ 35.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEICULO OMEGA |  | R$ 57.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Notes
 
 - Party: The party the vote record names at each vote. Beside each Câmara position, the orientation the party (or its federation) gave for that vote, as the Câmara publishes it (orientação de bancada): the only whip line any of these parliaments publishes.

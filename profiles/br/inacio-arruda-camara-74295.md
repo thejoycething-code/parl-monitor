@@ -50,11 +50,24 @@ Every vote:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (4)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aplicação de renda fixa (cdb, rdb e outros) | cotas de renda fixa |  | R$ 342.867,03 |  |
+| Depósito bancário em conta corrente no país | Conta corrente |  | R$ 6.347,11 |  |
+| Fundo de longo prazo e fundo de investimentos em direitos creditórios (fidc) | Fundo de Investimento em Cotas de FIRF referenciado DI MAX |  | R$ 109.558,80 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VW FOX |  | R$ 26.112,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 49 of 49 sitting(s), 2026-04-14 to 2026-10-15.
+- **Plenary**: present at 51 of 51 sitting(s), 2026-04-14 to 2026-10-28.
 - **Comissão Mista de Orçamento**: attended 5 of 8 sitting(s), 2026-06-16 to 2026-08-18.
-- **Comissão de Desenvolvimento Urbano**: attended 4 of 7 sitting(s), 2026-06-24 to 2026-10-14.
+- **Comissão de Desenvolvimento Urbano**: attended 5 of 8 sitting(s), 2026-06-24 to 2026-10-28.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 3 sitting(s) (not a member), 2026-05-25 to 2026-05-27.
 - **CENTRO DE ESTUDOS E DEBATES ESTRATÉGICOS**: attended 2 sitting(s) (not a member), 2026-05-19 to 2026-06-17.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 2 of 2 sitting(s) as a substitute (Suplente), 2026-07-01 to 2026-08-12.

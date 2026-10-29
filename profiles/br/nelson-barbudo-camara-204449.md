@@ -20,14 +20,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSL (first 9 October 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 15 March 2022); PL (first 16 March 2022, last 4 March 2026); PODE (first 15 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PSL (first 12 February 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 15 March 2022); PL (first 16 March 2022, last 4 March 2026); PODE (first 15 April 2026, last 14 October 2026).
 
-## Votes on our ground (67)
+## Votes on our ground (71)
 
-Recorded positions (67): “Sim” 39, “Não” 28.
-By area (every vote): abortion: “Não” 11, “Sim” 8; sex-based rights: “Sim” 1; parental rights and education: “Sim” 5, “Não” 2; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 16, “Não” 7; marriage and family: “Sim” 7, “Não” 6; surrogacy and embryology: “Não” 1, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 2, “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 58 vote(s): followed 56, differed 2.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0.
+Recorded positions (71): “Sim” 41, “Não” 30.
+By area (every vote): abortion: “Não” 11, “Sim” 8; sex-based rights: “Sim” 1; parental rights and education: “Sim” 5, “Não” 2; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 18, “Não” 9; marriage and family: “Sim” 7, “Não” 6; surrogacy and embryology: “Não” 1, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 2, “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 61 vote(s): followed 59, differed 2.
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,7 +54,7 @@ The latest 20:
 | 23 Feb 2022 | Não | UNIÃO (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei 442, de 1991, adotada pelo relator da Comissão Especial, ressalvados os Destaque…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 | 23 Feb 2022 | Sim | UNIÃO (at the vote) | [Rejeitado o Requerimento. Sim: 211; não: 243; abstenção: 1; total: 455.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , ref…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
 
-47 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+51 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 
@@ -63,12 +63,27 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (6)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Caderneta de poupança | Banco Bradesco |  | R$ 1.483,10 |  |
+| Casa | Em Alto Taquari/MT |  | R$ 135.000,00 |  |
+| Crédito decorrente de empréstimo | com a Agropecuária Netinho Ltda |  | R$ 140.000,00 |  |
+| Depósito bancário em conta corrente no país | Banco do Brasil |  | R$ 988,77 |  |
+| Depósito bancário em conta corrente no país | Cooperativa Sicredi |  | R$ 244,70 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Reboque Carroceria ABT 2015/2015 |  | R$ 2.500,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 48 of 71 sitting(s), 2026-02-09 to 2026-10-15.
+- **Plenary**: present at 50 of 73 sitting(s), 2026-02-09 to 2026-10-28.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 6 of 42 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-09-02.
-- **Comissão de Desenvolvimento Econômico**: attended 2 of 29 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-14.
-- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 0 of 19 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-08-12.
+- **Comissão de Desenvolvimento Econômico**: attended 2 of 31 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
+- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 0 of 20 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-10-28.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

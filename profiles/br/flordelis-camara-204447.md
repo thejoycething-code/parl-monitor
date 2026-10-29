@@ -4,6 +4,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** PSD; latest seen in the member list
 - **Constituency or region:** RJ
+- **Status:** not on the source's current list
 - **Source id:** `camara-204447`
 
 ## Length of service
@@ -16,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 9 October 2019, last 10 August 2021).
+- Recorded at votes in the store: PSD (first 12 February 2019, last 10 August 2021).
 
-## Votes on our ground (23)
+## Votes on our ground (27)
 
-Recorded positions (23): “Não” 14, “Sim” 9.
-By area (every vote): abortion: “Sim” 1; sex-based rights: “Não” 1; religious freedom: “Não” 4, “Sim” 2; marriage and family: “Não” 10, “Sim” 6.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 22 vote(s): followed 20, differed 1, free vote 1.
+Recorded positions (27): “Não” 16, “Sim” 11.
+By area (every vote): abortion: “Sim” 1; sex-based rights: “Não” 1; religious freedom: “Não” 6, “Sim” 4; marriage and family: “Não” 10, “Sim” 6.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 25 vote(s): followed 23, differed 1, free vote 1.
 
 The latest 20:
 
@@ -49,7 +50,7 @@ The latest 20:
 | 3 Dec 2020 | Sim | PSD (at the vote) | [Mantido o texto. Sim: 280; não: 108; abstenção: 1; total: 389.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENTA: Ins…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Sim | marriage and family, tier 2 |
 | 3 Dec 2020 | Não | PSD (at the vote) | [Rejeitada a Emenda de Comissão nº 50. Sim: 96; não: 222; total: 318.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENT…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
 
-3 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+7 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

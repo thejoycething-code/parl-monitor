@@ -17,13 +17,14 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 9 October 2019, last 4 May 2022); UNIÃO (first 24 May 2022, last 21 December 2022).
+- Recorded at votes in the store: PSDB (first 12 February 2019, last 4 May 2022); UNIÃO (first 24 May 2022, last 21 December 2022).
 
-## Votes on our ground (46)
+## Votes on our ground (51)
 
-Recorded positions (46): “Sim” 24, “Não” 22.
-By area (every vote): abortion: “Sim” 3, “Não” 1; sex-based rights: “Não” 1; parental rights and education: “Não” 2, “Sim” 1; religious freedom: “Sim” 7, “Não” 5; marriage and family: “Não” 12, “Sim” 9; gambling and betting: “Sim” 5, “Não” 3.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 45 vote(s): followed 36, differed 9.
+Recorded positions (51): “Sim” 26, “Não” 25.
+By area (every vote): abortion: “Sim” 3, “Não” 1; sex-based rights: “Não” 1; parental rights and education: “Não” 2, “Sim” 1; religious freedom: “Sim” 9, “Não” 8; marriage and family: “Não” 12, “Sim” 9; gambling and betting: “Sim” 5, “Não” 3.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 49 vote(s): followed 40, differed 9.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -41,8 +42,8 @@ The latest 20:
 | 23 Feb 2022 | Sim | PSDB (at the vote) | [Rejeitado o Requerimento. Sim: 211; não: 243; abstenção: 1; total: 455.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , ref…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
 | 17 Feb 2022 | Não | PSDB (at the vote) | [Rejeitada a Emenda de Plenário n° 14. Sim: 136; não: 310; abstenção: 1; total: 447.; on: PL 9432/2017: Altera dispositivos do Decreto-lei n…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2166877) · bill's areas · party line: Não | parental rights and education, tier 2 |
 | 17 Feb 2022 | Não | PSDB (at the vote) | [Mantido o texto. Sim: 291; não: 134; abstenção: 1; total: 426.; on: PL 9432/2017: Altera dispositivos do Decreto-lei nº 1.001, de 21 de out…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2166877) · bill's areas · party line: Não | parental rights and education, tier 2 |
-| 16 Dec 2021 | Sim | PSDB (at the vote) | [Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 200, de 2016. Sim: 376; não: 30; abstenção: 5; total: 411.; on: PEC 200/…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · party line: Sim | religious freedom, tier 2 |
-| 16 Dec 2021 | Sim | PSDB (at the vote) | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 200, de 2016. Sim: 393; não: 37; abstenção: 4; total: 434.; on: PEC 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · party line: Sim | religious freedom, tier 2 |
+| 16 Dec 2021 | Sim | PSDB (at the vote) | [Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 200, de 2016. Sim: 376; não: 30; abstenção: 5; total: 411.; on: PEC 200/…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
+| 16 Dec 2021 | Sim | PSDB (at the vote) | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 200, de 2016. Sim: 393; não: 37; abstenção: 4; total: 434.; on: PEC 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
 | 24 Nov 2021 | Sim | PSDB (at the vote) | [Aprovada Emenda do Senado Federal nº 5. Sim: 408; não: 21; abstenção: 1; total: 430.; on: PLP 134/2019: Estabelece as condições legais requ…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 24 Nov 2021 | Não | PSDB (at the vote) | [Rejeitadas a Emenda do Senado Federal nº 4, com exceção do § 5º do art. 32, e a Emenda nº 6 ao Projeto de Lei Complementar nº 134, de 2019,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas · party line: Não | religious freedom, tier 2 |
 | 24 Nov 2021 | Sim | PSDB (at the vote) | [Aprovadas as Emendas do Senado Federal nºs 1, 2, 3, 5 e o § 5º do art. 32 contido na Emenda nº 4 ao Projeto de Lei Complementar nº 134, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas · party line: Sim | religious freedom, tier 2 |
@@ -50,7 +51,7 @@ The latest 20:
 | 21 Sep 2021 | Sim | PSDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 413; não: 6; total: 419.; on: PLP 134/2019: Estabelece as condições legais req…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 15 Jul 2021 | Sim | PSDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 334; não: 103; total: 437.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Sim | abortion, tier 2 |
 
-26 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+31 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

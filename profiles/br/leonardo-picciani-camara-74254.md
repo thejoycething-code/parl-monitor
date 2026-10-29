@@ -17,13 +17,14 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 29 June 2021, last 31 March 2022).
+- Recorded at votes in the store: PMDB (first 2 August 2017, last 16 May 2018); MDB (first 22 May 2018, last 31 March 2022).
 
 ## Votes on our ground (19)
 
 Recorded positions (19): “Sim” 13, “Não” 5, “Abstenção” 1.
 By area (every vote): abortion: “Não” 4, “Sim” 4; parental rights and education: “Sim” 2, “Não” 1; religious freedom: “Sim” 3, “Abstenção” 1; gambling and betting: “Sim” 4.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 16 vote(s): followed 13, differed 3.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -39,7 +40,7 @@ Every vote:
 | 16 Feb 2022 | Não | MDB (at the vote) | [Rejeitado o Requerimento. Sim: 115; não: 286; abstenção: 1; total: 402.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, p…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 | 16 Feb 2022 | Não | MDB (at the vote) | [Rejeitado o Requerimento. Sim: 113; não: 288; abstenção: 1; total: 402.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, p…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 | 16 Dec 2021 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 293; não: 138; abstenção: 11; total: 442.; on: PL 2234/2022: Revoga os disposi…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
-| 16 Dec 2021 | Sim | MDB (at the vote) | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 200, de 2016. Sim: 393; não: 37; abstenção: 4; total: 434.; on: PEC 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · party line: Sim | religious freedom, tier 2 |
+| 16 Dec 2021 | Sim | MDB (at the vote) | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 200, de 2016. Sim: 393; não: 37; abstenção: 4; total: 434.; on: PEC 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
 | 28 Oct 2021 | Abstenção | MDB (at the vote) | [Rejeitada a Emenda de Plenário nº 6. Sim: 112; não: 221; abstenção: 1; total: 334.; on: PLP 134/2019: Estabelece as condições legais requer…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas | religious freedom, tier 2 |
 | 28 Oct 2021 | Sim | MDB (at the vote) | [Suprimido o texto. Sim: 251; não: 75; abstenção: 1; total: 327.; on: PLP 134/2019: Estabelece as condições legais requeridas pelo preceito…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas | religious freedom, tier 2 |
 | 28 Oct 2021 | Sim | MDB (at the vote) | [Aprovada a Submenda Substitutiva Global ao Projeto de Lei Complementar nº 134, de 2019, adotado pelo relator da Comissão de Seguridade Soci…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas | religious freedom, tier 2 |

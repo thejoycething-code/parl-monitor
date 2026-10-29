@@ -55,17 +55,32 @@ The latest 20:
 
 4 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (6)
+## Committees and groups (8)
 
 - **Committees:** Comissão de Comunicação (Titular, since 3 February 2026); Comissão de Saúde (Titular, since 3 February 2026); Comissão de Trabalho (Suplente, since 3 February 2026); Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25) (3º Vice-Presidente, since 26 August 2025); Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25) (Titular, since 13 August 2025).
-- **Cross-party groups:** Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro).
+- **Cross-party groups:** Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (6)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Casa | 01 Casa |  | R$ 450.000,00 |  |
+| Outros bens imóveis | 01 Chácara em Piracaia |  | R$ 550.000,00 |  |
+| Quotas ou quinhões de capital | 90% de quotas empresariais |  | R$ 22.500,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Hilux Toyota |  | R$ 140.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Hyundai HB20 |  | R$ 35.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Nissan |  | R$ 49.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Saúde**: attended 39 of 41 sitting(s), 2026-02-04 to 2026-08-12.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Saúde**: attended 40 of 43 sitting(s), 2026-02-04 to 2026-10-28.
 - **Comissão de Trabalho**: attended 9 of 35 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-09-01.
 - **Comissão de Comunicação**: attended 20 of 20 sitting(s), 2026-02-04 to 2026-08-12.
 - **Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25)**: attended 0 of 1 sitting(s), 2026-02-24 to 2026-02-24.

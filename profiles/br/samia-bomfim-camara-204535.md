@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSOL (first 15 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PSOL (first 12 February 2019, last 14 October 2026).
 
-## Votes on our ground (101)
+## Votes on our ground (103)
 
-Recorded positions (101): “Sim” 55, “Não” 43, “Obstrução” 3.
-By area (every vote): abortion: “Sim” 12, “Não” 6; conversion practices: “Sim” 2; sex-based rights: “Sim” 5; parental rights and education: “Não” 5, “Sim” 5, “Obstrução” 3; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Não” 16, “Sim” 11; marriage and family: “Não” 7, “Sim” 6; prostitution and trafficking: “Não” 1, “Sim” 1; gambling and betting: “Sim” 11, “Não” 7; drug decriminalisation: “Sim” 4, “Não” 2.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 93 vote(s): followed 89, differed 3, free vote 1.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 0, against us 7 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (103): “Sim” 55, “Não” 44, “Obstrução” 4.
+By area (every vote): abortion: “Sim” 12, “Não” 6; conversion practices: “Sim” 2; sex-based rights: “Sim” 5; parental rights and education: “Não” 5, “Sim” 5, “Obstrução” 3; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Não” 17, “Sim” 11, “Obstrução” 1; marriage and family: “Não” 7, “Sim” 6; prostitution and trafficking: “Não” 1, “Sim” 1; gambling and betting: “Sim” 11, “Não” 7; drug decriminalisation: “Sim” 4, “Não” 2.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 95 vote(s): followed 91, differed 3, free vote 1.
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 0, against us 10 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,22 +55,34 @@ The latest 20:
 | 27 Oct 2025 | Sim | PSOL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas · party line (Fdr PSOL-REDE): Sim | abortion, tier 2 |
 | 8 Oct 2025 | Não | PSOL (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas · party line (Fdr PSOL-REDE): Não | gambling and betting, tier 2 |
 
-81 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+83 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (40)
+## Committees and groups (58)
 
 - **Committees:** **Comissão de Defesa dos Direitos da Mulher (Titular, since 10 March 2026)** (on our ground: the women's rights committee, where abortion bills are read); Comissão de Administração e Serviço Público (Titular, since 4 February 2026); Comissão de Constituição e Justiça e de Cidadania (Titular, since 10 February 2026); Comissão de Cultura (Suplente, since 4 February 2026); Comissão de Educação (Suplente, since 10 March 2026); Comissão de Legislação Participativa (Titular, since 4 February 2026); Comissão de Meio Ambiente e Desenvolvimento Sustentável (Titular, since 3 March 2026); Comissão de Relações Exteriores e de Defesa Nacional (Suplente, since 17 August 2026); Comissão Especial sobre a 1ª Infância Direitos Garantias Constitucionais (PEC 034/24) (Suplente, since 21 October 2025); Comissão Especial sobre Agentes de Saúde e de Combate às Endemias (PEC 014/21) (Titular, since 10 June 2025); Comissão Especial sobre o Plano Nacional de Educação 2024-2034 (PL 2614/24) (Suplente, since 6 May 2025); Comissão Especial sobre o Sistema Portuário Brasileiro (PL 0733/25) (Titular, since 5 November 2025); Comissão Especial sobre Violência Obstétrica e Morte Materna (Suplente, since 28 March 2023).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pela Educação no Campo - FPMEDOC (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar para o Fomento da Qualificação, Inclusão e Subsistência das Mulheres na Construção Civil (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
 - **Other bodies:** SECRETARIA DA MULHER (Titular, since 4 May 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (3)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Caderneta de poupança | Saldo |  | R$ 45,89 |  |
+| Depósito bancário em conta corrente no país | Saldo |  | R$ 438,65 |  |
+| Terreno | Terreno |  | R$ 70.839,15 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 69 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Educação**: attended 15 of 48 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-09-01.
+- **Plenary**: present at 70 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Educação**: attended 16 of 50 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 42 of 43 sitting(s), 2026-02-10 to 2026-09-01.
-- **Comissão de Cultura**: attended 20 of 32 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-08-12.
+- **Comissão de Cultura**: attended 21 of 33 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
 - **Comissão de Administração e Serviço Público**: attended 22 of 27 sitting(s), 2026-02-04 to 2026-08-04.
 - **Comissão de Defesa dos Direitos da Mulher**: attended 17 of 26 sitting(s), 2026-03-11 to 2026-08-12.
 - **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 21 of 22 sitting(s), 2026-03-04 to 2026-08-12.

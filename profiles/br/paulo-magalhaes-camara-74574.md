@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 2 December 2019, last 14 October 2026).
+- Recorded at votes in the store: PSD (first 25 October 2016, last 14 October 2026).
 
-## Votes on our ground (117)
+## Votes on our ground (122)
 
-Recorded positions (117): “Sim” 69, “Não” 48.
-By area (every vote): abortion: “Sim” 16, “Não” 6; sex-based rights: “Sim” 4; parental rights and education: “Sim” 11, “Não” 9; free speech and civil liberties: “Sim” 3, “Não” 2; religious freedom: “Sim” 22, “Não” 8; marriage and family: “Não” 13, “Sim” 10; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 10, “Sim” 7; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 78 vote(s): followed 73, differed 3, free vote 2.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (122): “Sim” 72, “Não” 50.
+By area (every vote): abortion: “Sim” 16, “Não” 6; sex-based rights: “Sim” 4; parental rights and education: “Sim” 12, “Não” 9; free speech and civil liberties: “Sim” 3, “Não” 2; religious freedom: “Sim” 24, “Não” 10; marriage and family: “Não” 13, “Sim” 10; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 10, “Sim” 7; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 81 vote(s): followed 76, differed 3, free vote 2.
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 11, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,21 +55,59 @@ The latest 20:
 | 27 Oct 2025 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 8 Oct 2025 | Não | PSD (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 
-97 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+102 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (12)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Suplente, since 3 February 2026); Comissão de Comunicação (Suplente, since 3 February 2026); Comissão de Constituição e Justiça e de Cidadania (Titular, since 9 February 2026); Comissão de Minas e Energia (Suplente, since 3 February 2026); Comissão Especial sobre o Sistema Portuário Brasileiro (PL 0733/25) (Titular, since 6 August 2025).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (29)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aeronave | Aeronave beech craft, modelo baron 58, prefixo PT-OOJ, ano 1978 |  | R$ 40.000,00 |  |
+| Aeronave | Posse Aeronave Baron 58, Prefixo PR-LLA |  | R$ 150.000,00 |  |
+| Apartamento | ¿ Apartamento, localizado na av. sete de setembro, Ed. Mansão Leonor Calmon |  | R$ 1.578.268,73 |  |
+| Casa | Casa, localizada na rua basilio catala castro No 27 |  | R$ 400.000,00 |  |
+| Consórcio não contemplado | Aquisição de Consorcio Banco Bradesco |  | R$ 65.875,30 |  |
+| Consórcio não contemplado | Consórcio Bradesco não contemplado |  | R$ 17.609,96 |  |
+| Depósito bancário em conta corrente no país | - Saldo em C\C - 269130-2 AG - 3475 ¿ Banco do Brasil, |  | R$ 1,02 |  |
+| Depósito bancário em conta corrente no país | Saldo em C\C - -2 AG ¿ Banco da Caixa Econômica Federal |  | R$ 13.085,42 |  |
+| Depósito bancário em conta corrente no país | Saldo em C\C - 269130-2 AG - 4884 ¿ Banco do Brasil |  | R$ 0,00 |  |
+| Depósito bancário em conta corrente no país | Saldo em C\C ¿ 289130-1 AG - 4884 ¿ Banco do Brasil |  | R$ 3,27 |  |
+| Depósito bancário em conta corrente no país | Saldo em C/C ¿ 20.970-8 AG ¿ 2390 Banco do Bradesco |  | R$ 0,00 |  |
+| Outros bens imóveis | Expansão da Fazenda MC, Localizada no município de Itaju do Colônia |  | R$ 300.000,00 |  |
+| Outros bens imóveis | Fazenda Bom Jesus, Localizada no município de Itacaré-BA - |  | R$ 76.800,00 |  |
+| Outros bens imóveis | Fazenda Bom Sossego, Localizada no município de Uruçuca-BA |  | R$ 96.000,00 |  |
+| Outros bens imóveis | Fazenda Conjunto Pedro Maria, Localizada no município de Itacaré-BA |  | R$ 126.443,00 |  |
+| Outros bens imóveis | Fazenda Dois Irmãos, Localizada no município de Uruçuca |  | R$ 179.200,00 |  |
+| Outros bens imóveis | Fazenda Iracema |  | R$ 3.300.000,00 |  |
+| Outros bens imóveis | Fazenda Karoá, Localizada no município de Itaju do Colônia |  | R$ 663.600,00 |  |
+| Outros bens imóveis | Fazenda Mandacaru, Localizada no município de Itororó-BA |  | R$ 250.000,00 |  |
+| Outros bens imóveis | Fazenda Margarida |  | R$ 1.500.000,00 |  |
+| Outros bens imóveis | Fazenda MC ¿ Curral Novo, Localizada no município de Itaju do Colônia -BA - |  | R$ 1.800.000,00 |  |
+| Outros bens imóveis | Fazenda Monte Carlo ¿ Curral Novo, Localizada no município de Itaju do Colônia -BA |  | R$ 1.750.000,00 |  |
+| Outros bens imóveis | Fazenda Nova Florentina, Localizada no município de Itaete-BA |  | R$ 330.000,00 |  |
+| Outros bens imóveis | ¿ Fazenda Confidencia, Localizada no município de Itororó-BA |  | R$ 391.000,00 |  |
+| Outros bens imóveis | ¿ Fazenda Pindorama, Localizada no município de Itaju do Colônia-BA |  | R$ 1.100.000,00 |  |
+| Terreno | Terreno Localizado no município de porto seguro-BA - adquirida como acordo judicial |  | R$ 1.500.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Veículo marca AUDI, modelo A4, Ano 2011 |  | R$ 135.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Veículo marca HONDA CR-V EXL, Ano 2008 |  | R$ 58.500,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Veículo marca Hyundai ix35, ano 2016 |  | R$ 96.950,40 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 72 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 2 of 54 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-09-02.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 31 of 43 sitting(s), 2026-02-10 to 2026-09-01.
-- **Comissão de Minas e Energia**: attended 8 of 30 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-07-15.
+- **Comissão de Minas e Energia**: attended 9 of 31 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-10-28.
 - **Comissão de Comunicação**: attended 5 of 20 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-08-12.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 4 sitting(s) (not a member), 2026-03-25 to 2026-06-17.
 - **Comissão de Finanças e Tributação**: attended 2 sitting(s) (not a member), 2026-04-08 to 2026-05-27.

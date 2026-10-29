@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 9 October 2019, last 9 November 2021); PODE (first 11 December 2019, last 14 October 2026); UNIÃO (first 15 March 2022, last 7 April 2026).
+- Recorded at votes in the store: DEM (first 12 February 2019, last 9 November 2021); PODE (first 11 December 2019, last 14 October 2026); UNIÃO (first 15 March 2022, last 7 April 2026).
 
-## Votes on our ground (80)
+## Votes on our ground (81)
 
-Recorded positions (80): “Sim” 45, “Não” 34, “Abstenção” 1.
-By area (every vote): abortion: “Sim” 10, “Não” 6; conversion practices: “Não” 1; sex-based rights: “Não” 2; parental rights and education: “Não” 7, “Sim” 6; free speech and civil liberties: “Sim” 2, “Abstenção” 1; religious freedom: “Sim” 12, “Não” 4, “Abstenção” 1; marriage and family: “Sim” 10, “Não” 9; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 5, “Não” 4; drug decriminalisation: “Não” 1, “Sim” 1.
+Recorded positions (81): “Sim” 46, “Não” 34, “Abstenção” 1.
+By area (every vote): abortion: “Sim” 10, “Não” 6; conversion practices: “Não” 1; sex-based rights: “Não” 2; parental rights and education: “Não” 7, “Sim” 6; free speech and civil liberties: “Sim” 2, “Abstenção” 1; religious freedom: “Sim” 13, “Não” 4, “Abstenção” 1; marriage and family: “Sim” 10, “Não” 9; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 5, “Não” 4; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 44 vote(s): followed 35, differed 9.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 11, against us 0 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,19 +55,50 @@ The latest 20:
 | 3 Dec 2024 | Não | UNIÃO (at the vote) | Aprovado o Requerimento. Resultado: 11 votos "Sim", 3 votos "Não". Quórum de votação: 14 votos. · bill's areas | conversion practices, tier 2 |
 | 26 Nov 2024 | Sim | UNIÃO (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 357; Não: 56; Abstenção: 1; Total: 414.; on: PL 3821/2024: Altera o Decreto-Le…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2461213) · bill's areas | free speech and civil liberties, prostitution and trafficking, tier 2 |
 
-60 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+61 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (20)
+## Committees and groups (32)
 
 - **Committees:** Comissão de Ciência, Tecnologia e Inovação (Titular, since 7 April 2026); Comissão de Comunicação (Suplente, since 7 April 2026); Comissão Especial da Imunidade Tributária (PEC005/23) (Suplente, since 7 February 2024); Comissão Especial sobre o Plano Nacional de Educação 2024-2034 (PL 2614/24) (Titular, since 11 November 2025).
-- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Coordenador); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
+- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Coordenador); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Apoio aos Consórcios Públicos (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica (Membro).
 - **Other bodies:** Bancada do Partido União Brasil (Titular, since 16 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (22)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aplicação de renda fixa (cdb, rdb e outros) | BANCO DO BRASIL - RF MAIS AUTOMÁTICO |  | R$ 6.499,55 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | BANCO ITAÚ RDB / CDB |  | R$ 17.493,64 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | SANTANDER - RENDA FIXA |  | R$ 67.520,46 |  |
+| Depósito bancário em conta corrente no país | PNC BANK |  | R$ 24.873,35 |  |
+| Depósito bancário em conta corrente no país | SALDO EM CONTA CORRENTE NO BANCO ITAÚ |  | R$ 10,00 |  |
+| Depósito bancário em conta corrente no país | SALDO EM CONTA CORRENTE NO BANCO SANTANDER |  | R$ 50.000,00 |  |
+| Dinheiro em espécie - moeda nacional | DINHEIRO |  | R$ 53.000,00 |  |
+| Fundo de investimento imobiliário | BANCO ITAÚ LETRAS CRÉDITO IMOBILIÁRIO |  | R$ 20.000,00 |  |
+| Outras aplicações e investimentos | ICATU VANGAUARDA |  | R$ 30.828,15 |  |
+| Outras aplicações e investimentos | INDEX GOLD MULTIMERCADO FICFI |  | R$ 10.000,00 |  |
+| Outras aplicações e investimentos | ITAÚ AÇÕES MOMENTO 30 FICFI |  | R$ 50.000,00 |  |
+| Outras aplicações e investimentos | ITAÚ ACTIVE FIX 5RF CP FICFI |  | R$ 50.816,68 |  |
+| Outras aplicações e investimentos | ITAÚ CARTEIRA DE INVESTIMENTOS |  | R$ 345.243,69 |  |
+| Outras aplicações e investimentos | ITAÚ FUNDO MULTIMERCADO GLOBAL |  | R$ 60.413,41 |  |
+| Outras aplicações e investimentos | SAFRA VIDA E PREVIDÊNCIA |  | R$ 9.175,39 |  |
+| Outras aplicações e investimentos | SANTANDER FUNDO E INVESTIMENTO |  | R$ 10.272,10 |  |
+| Outros bens imóveis | CESSÃO DE DIREITO DE BEM IMÓVEL, LOTE |  | R$ 73.000,00 |  |
+| Quotas ou quinhões de capital | 10% DO CAPITAL SOCIAL DA GRAÇA FILMES PRODUTORA DE DISTRIBUIDORA |  | R$ 12.000,00 |  |
+| Quotas ou quinhões de capital | 10% DO CAPITAL SOCIAL DA GRAVADORA DO POVO DE DEUS |  | R$ 12.000,00 |  |
+| Quotas ou quinhões de capital | 10% DO CAPITAL SOCIAL DO SHOPPING DO POVO EVANGÉLICO |  | R$ 5.000,00 |  |
+| Terreno | TERRENO EM CALDAS NOVAS/GO |  | R$ 12.000,00 |  |
+| Vgbl - vida gerador de benefício livre | ITAU VIDA GERADOR DE BENEFÍCIOS LIVRE |  | R$ 10.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 68 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 70 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Comunicação**: attended 10 of 14 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-08-12.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 9 of 12 sitting(s), 2026-04-08 to 2026-08-12.
 - **Comissão de Defesa do Consumidor**: attended 3 sitting(s) (not a member), 2026-02-04 to 2026-03-18.

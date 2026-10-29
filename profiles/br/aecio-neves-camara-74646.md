@@ -18,7 +18,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PSDB (first 12 February 2019, last 14 October 2026).
 
 ## Votes on our ground (60)
 
@@ -54,17 +54,37 @@ The latest 20:
 
 40 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (2)
+## Committees and groups (4)
 
 - **Committees:** Comissão de Finanças e Tributação (Suplente, since 18 March 2026); Comissão de Relações Exteriores e de Defesa Nacional (Titular, since 3 February 2026).
+- **Cross-party groups:** Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (10)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Ações (inclusive as provenientes de linha telefônica) | Ações |  | R$ 217,35 |  |
+| Apartamento | Apartamento |  | R$ 220.000,00 |  |
+| Crédito decorrente de empréstimo | Empréstimos |  | R$ 122.000,00 |  |
+| Jóia, quadro, objeto de arte, de coleção, antiguidade, etc. | Joias |  | R$ 20.000,00 |  |
+| Outras aplicações e investimentos | Aplicações ou Investimentos |  | R$ 365.389,52 |  |
+| Outros bens e direitos | Créditos a receber |  | R$ 304.973,56 |  |
+| Outros bens e direitos | objeto de arte adquirido de leilão |  | R$ 13.650,00 |  |
+| Outros bens imóveis | Imóvel rural |  | R$ 87.000,00 |  |
+| Quotas ou quinhões de capital | Quotas de capital |  | R$ 680.813,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Veículo automotor |  | R$ 129.890,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 68 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 70 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Finanças e Tributação**: attended 0 of 28 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-10-28.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 11 of 28 sitting(s), 2026-02-03 to 2026-08-12.
-- **Comissão de Finanças e Tributação**: attended 0 of 27 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-10-14.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

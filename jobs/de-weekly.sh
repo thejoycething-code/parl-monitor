@@ -141,6 +141,18 @@ python3 tools/country_vote_briefs.py --country de --send \
 # social clips. A failure is a [gap] line and never costs the store.
 python3 tools/country_debate_packs.py --cc de \
   || echo "  [gap] debate packs failed for de; last week's packs stand"
+# Results by Wahlkreis (tools/pull_de_seat_results.py, 29 October 2026) for the
+# Constituencies page and its Wahlkreis pages (src/de_constituencies.py): the
+# Bundeswahlleiterin's files (btw_kerg.zip, every election 1949-2021; the 2025
+# kerg2.csv and members file), 2.5 s apart, robots.txt asked at run time. Each
+# election is read once; once all are read a run asks nothing and only
+# re-stamps de_seat_events. A refused or unreadable file is a [gap] that keeps
+# what is stored (exit 3); never the run's.
+r=0
+python3 tools/pull_de_seat_results.py || r=$?
+if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+  echo "  [gap] de-seat-results exited $r; the Constituencies pages show the last read"
+fi
 
 WEEK=$(TZ=Europe/London python3 -c "import datetime; t=datetime.date.today(); print((t - datetime.timedelta(days=t.weekday())).isoformat())")
 echo "German judge evaluation for week commencing $WEEK"

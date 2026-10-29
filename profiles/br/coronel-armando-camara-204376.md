@@ -17,13 +17,14 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSL (first 9 October 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 16 March 2022); PL (first 22 March 2022, last 26 June 2025); PP (first 1 July 2025, last 20 August 2025).
+- Recorded at votes in the store: PSL (first 12 February 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 16 March 2022); PL (first 22 March 2022, last 26 June 2025); PP (first 1 July 2025, last 20 August 2025).
 
-## Votes on our ground (66)
+## Votes on our ground (71)
 
-Recorded positions (66): “Não” 33, “Sim” 33.
-By area (every vote): abortion: “Não” 10, “Sim” 5; sex-based rights: “Não” 1; parental rights and education: “Não” 5, “Sim” 4; religious freedom: “Sim” 12, “Não” 6; marriage and family: “Não” 9, “Sim” 7; gambling and betting: “Sim” 7, “Não” 3.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 61 vote(s): followed 56, differed 5.
+Recorded positions (71): “Não” 36, “Sim” 35.
+By area (every vote): abortion: “Não” 10, “Sim” 5; sex-based rights: “Não” 1; parental rights and education: “Não” 5, “Sim” 4; religious freedom: “Sim” 14, “Não” 9; marriage and family: “Não” 9, “Sim” 7; gambling and betting: “Sim” 7, “Não” 3.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 65 vote(s): followed 60, differed 5.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,7 +51,7 @@ The latest 20:
 | 24 Feb 2022 | Não | UNIÃO (at the vote) | [Rejeitada a Emenda de Plenário nº 37. Sim: 162; não: 224; abstenção: 5; total: 391.; on: PL 2234/2022: Revoga os dispositivos legais que me…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
 | 23 Feb 2022 | Não | UNIÃO (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei 442, de 1991, adotada pelo relator da Comissão Especial, ressalvados os Destaque…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 
-46 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+51 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

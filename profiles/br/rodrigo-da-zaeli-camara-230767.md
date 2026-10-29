@@ -56,28 +56,47 @@ The latest 20:
 
 4 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (13)
+## Committees and groups (15)
 
-- **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (1º Vice-Presidente, since 6 May 2026); Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Titular, since 3 February 2026); Comissão de Ciência, Tecnologia e Inovação (Suplente, since 9 March 2026); Comissão de Comunicação (Suplente, since 4 February 2026); Comissão de Desenvolvimento Econômico (Titular, since 3 February 2026); Comissão de Finanças e Tributação (Suplente, since 18 March 2026); Comissão de Minas e Energia (Suplente, since 3 February 2026); Comissão de Segurança Pública e Combate ao Crime Organizado (Suplente, since 3 February 2026); Comissão Especial da Imunidade sobre IPVA de Veículos Específicos (PEC 072/23) (Titular, since 20 October 2025); Comissão Especial sobre a 1ª Infância Direitos Garantias Constitucionais (PEC 034/24) (Titular, since 14 October 2025); Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19) (Titular, since 29 April 2026); Conselho de Ética e Decoro Parlamentar (Suplente, since 1 July 2025).
-- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro).
+- **Committees:** Comissão da Amazônia e dos Povos Originários e Tradicionais (Titular, since 27 October 2026); Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (1º Vice-Presidente, since 6 May 2026); Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Titular, since 3 February 2026); Comissão de Ciência, Tecnologia e Inovação (Suplente, since 9 March 2026); Comissão de Comunicação (Suplente, since 4 February 2026); Comissão de Desenvolvimento Econômico (Titular, since 3 February 2026); Comissão de Finanças e Tributação (Suplente, since 18 March 2026); Comissão de Minas e Energia (Suplente, since 3 February 2026); Comissão de Segurança Pública e Combate ao Crime Organizado (Suplente, since 3 February 2026); Comissão Especial da Imunidade sobre IPVA de Veículos Específicos (PEC 072/23) (Titular, since 20 October 2025); Comissão Especial sobre a 1ª Infância Direitos Garantias Constitucionais (PEC 034/24) (Titular, since 14 October 2025); Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19) (Titular, since 29 April 2026); Conselho de Ética e Decoro Parlamentar (Suplente, since 1 July 2025).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (10)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Casa | Casa em Rondonópolis |  | R$ 250.000,00 |  |
+| Quotas ou quinhões de capital | Empresa H. Avante Administradora de Bens Ltda |  | R$ 86.000,00 |  |
+| Quotas ou quinhões de capital | Empresa Lugli Lugli LTDA |  | R$ 641.004,00 |  |
+| Quotas ou quinhões de capital | Empresa Supervendas Comércio Gênero Alimentícios Ltda |  | R$ 10.000,00 |  |
+| Terreno | Lote 20 no Parque dos Lírios em Rondonópolis |  | R$ 51.993,96 |  |
+| Terreno | Lote 21 no Parque dos Lírios em Rondonópolis |  | R$ 51.933,96 |  |
+| Terreno | Lote 22 no Parque dos Lírios em Rondonópolis |  | R$ 51.933,96 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Blazer, 2015/2015, cor branca |  | R$ 110.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | S10, cor branca, placa PXD823 |  | R$ 44.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Titan, cor vermelha, placa KAD9219 |  | R$ 4.200,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 67 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 69 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 16 of 54 sitting(s), 2026-02-04 to 2026-09-02.
-- **Comissão de Minas e Energia**: attended 15 of 30 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-07-15.
-- **Comissão de Desenvolvimento Econômico**: attended 19 of 29 sitting(s), 2026-02-04 to 2026-10-14.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 20 of 28 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-09-01.
-- **Comissão de Finanças e Tributação**: attended 17 of 27 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-10-14.
+- **Comissão de Desenvolvimento Econômico**: attended 19 of 31 sitting(s), 2026-02-04 to 2026-10-28.
+- **Comissão de Minas e Energia**: attended 15 of 31 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-10-28.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 21 of 29 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-10-27.
+- **Comissão de Finanças e Tributação**: attended 17 of 28 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-10-28.
 - **Comissão de Comunicação**: attended 13 of 20 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-08-12.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 9 of 15 sitting(s), 2026-04-29 to 2026-05-27.
 - **Conselho de Ética e Decoro Parlamentar**: attended 12 of 14 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-08-11.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 10 of 13 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-08-12.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 4 sitting(s) (not a member), 2026-04-14 to 2026-06-16.
 - **Comissão de Indústria, Comércio e Serviços**: attended 3 sitting(s) (not a member), 2026-04-14 to 2026-08-11.
-- 6 more body(ies) in the store.
+- 7 more body(ies) in the store.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

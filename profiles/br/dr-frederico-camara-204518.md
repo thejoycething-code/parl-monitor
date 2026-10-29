@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PATRIOTA (first 9 October 2019, last 21 December 2023); PRD (first 20 February 2024, last 13 May 2026); PL (first 19 May 2026, last 14 October 2026).
+- Recorded at votes in the store: PATRI (first 12 February 2019, last 29 May 2019); PATRIOTA (first 5 June 2019, last 21 December 2023); PRD (first 20 February 2024, last 13 May 2026); PL (first 19 May 2026, last 14 October 2026).
 
-## Votes on our ground (99)
+## Votes on our ground (103)
 
-Recorded positions (99): “Sim” 53, “Não” 46.
-By area (every vote): abortion: “Sim” 10, “Não” 7; sex-based rights: “Sim” 2; parental rights and education: “Não” 14, “Sim” 7; free speech and civil liberties: “Não” 4, “Sim” 2; religious freedom: “Sim” 16, “Não” 8; marriage and family: “Não” 9, “Sim” 7; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Não” 1; gambling and betting: “Sim” 9, “Não” 6; drug decriminalisation: “Sim” 1.
+Recorded positions (103): “Sim” 55, “Não” 48.
+By area (every vote): abortion: “Sim” 10, “Não” 7; sex-based rights: “Sim” 2; parental rights and education: “Não” 14, “Sim” 7; free speech and civil liberties: “Não” 4, “Sim” 2; religious freedom: “Sim” 18, “Não” 10; marriage and family: “Não” 9, “Sim” 7; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Não” 1; gambling and betting: “Sim” 9, “Não” 6; drug decriminalisation: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 54 vote(s): followed 48, differed 4, free vote 2.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 13, against us 1 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,19 +55,45 @@ The latest 20:
 | 8 Oct 2025 | Sim | PRD (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 | 12 Aug 2025 | Sim | PRD (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 
-79 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+83 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (25)
+## Committees and groups (35)
 
 - **Committees:** Comissão de Legislação Participativa (Presidente, since 4 February 2026); Comissão de Saúde (Titular, since 3 February 2026); Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração (Titular, since 19 April 2023); Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25) (Suplente, since 13 August 2025); Comissão Especial sobre Violência Obstétrica e Morte Materna (Titular, since 7 February 2024); Comissão Externa sobre o deslizamento de rejeitos de minério em Conceição do Par (Titular, since 20 December 2024); Comissão Externa sobre Prevenção e Enfrentamento da Violência Sexual Infantojuvenil (Titular, since 11 May 2026).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar para o Fomento da Qualificação, Inclusão e Subsistência das Mulheres na Construção Civil (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (17)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aplicação de renda fixa (cdb, rdb e outros) | Aplicação Renda Fixa SICOOB |  | R$ 252.229,66 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | RF RES Inflação curt Banco do Brasil |  | R$ 305.613,41 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | Tesouro Banco do Brasil |  | R$ 550.000,00 |  |
+| Casa | 16,67 de 25% dos 50% do imóvel da casa Teresópolis |  | R$ 1.408,57 |  |
+| Depósito bancário em conta corrente no país | Crédito em Conta Corrente BB Estilo |  | R$ 5.151,74 |  |
+| Depósito bancário em conta corrente no país | Depósito em conta corrente SICOOB |  | R$ 3.407,54 |  |
+| Depósito bancário em conta corrente no país | Depósito em conta do Banco do Brasil |  | R$ 31.250,68 |  |
+| Loja | 16,67% dos 25% dos 50% da loja 05 Teresópolis |  | R$ 3.918,49 |  |
+| Loja | 16,67% dos 25% dos 50% da loja 08 Teresópolis |  | R$ 4.413,85 |  |
+| Ouro, ativo financeiro | Ouro Escritural no Banco do Brasil |  | R$ 100,00 |  |
+| Outras aplicações e investimentos | Aplicação Banco do Brasil |  | R$ 315.921,73 |  |
+| Outras aplicações e investimentos | Aplicação Invest Plus Bradesco |  | R$ 6.056,61 |  |
+| Outras aplicações e investimentos | BB automártico mais |  | R$ 11.529,46 |  |
+| Quotas ou quinhões de capital | 546 quotas do capital social da empresa Peloso Melo |  | R$ 22.862,00 |  |
+| Quotas ou quinhões de capital | Capital Social SICOOB |  | R$ 6.775,91 |  |
+| Quotas ou quinhões de capital | Saldo capital social UNIMED |  | R$ 63.674,89 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Automóvel Ford KA Valor |  | R$ 42.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 72 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Saúde**: attended 17 of 41 sitting(s), 2026-02-04 to 2026-08-12.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Saúde**: attended 18 of 43 sitting(s), 2026-02-04 to 2026-10-28.
 - **Comissão de Legislação Participativa**: attended 14 of 21 sitting(s), 2026-02-04 to 2026-09-02.
 - **Comissão Externa sobre Prevenção e Enfrentamento da Violência Sexual Infantojuvenil**: attended 2 of 6 sitting(s), 2026-05-12 to 2026-10-21.
 - **Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração**: attended 2 of 5 sitting(s), 2026-02-24 to 2026-05-26.

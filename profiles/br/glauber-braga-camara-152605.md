@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSOL (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PSOL (first 25 October 2016, last 14 October 2026).
 
-## Votes on our ground (97)
+## Votes on our ground (103)
 
-Recorded positions (97): “Sim” 53, “Não” 40, “Obstrução” 3, “Abstenção” 1.
-By area (every vote): abortion: “Sim” 17, “Não” 8; sex-based rights: “Sim” 2; parental rights and education: “Não” 10, “Sim” 9, “Obstrução” 3; free speech and civil liberties: “Sim” 3, “Abstenção” 1; religious freedom: “Não” 12, “Sim” 9; marriage and family: “Sim” 7, “Não” 4; prostitution and trafficking: “Abstenção” 1; gambling and betting: “Sim” 9, “Não” 6.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 93 vote(s): followed 90, differed 2, free vote 1.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (103): “Sim” 53, “Não” 42, “Obstrução” 7, “Abstenção” 1.
+By area (every vote): abortion: “Sim” 17, “Não” 8; sex-based rights: “Sim” 2; parental rights and education: “Não” 11, “Sim” 9, “Obstrução” 3; free speech and civil liberties: “Sim” 3, “Abstenção” 1; religious freedom: “Não” 13, “Sim” 9, “Obstrução” 4; marriage and family: “Sim” 7, “Não” 4; prostitution and trafficking: “Abstenção” 1; gambling and betting: “Sim” 9, “Não” 6.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 99 vote(s): followed 96, differed 2, free vote 1.
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 0, against us 9 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,18 +55,18 @@ The latest 20:
 | 21 Dec 2023 | Sim | PSOL (at the vote) | [Aprovadas as Emendas do Senado Federal nº 1 (na parte em que altera os arts. 1º e 14 do PL 3.626, de 2023); e das Emendas nºs 2, 4 a 7, 10…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · party line (Fdr PSOL-REDE): Sim | gambling and betting, tier 2 |
 | 21 Dec 2023 | Não | PSOL (at the vote) | [Rejeitado o Requerimento. Sim: 100; não: 275; total: 375.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · party line (Fdr PSOL-REDE): Não | gambling and betting, tier 2 |
 
-77 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+83 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (10)
+## Committees and groups (15)
 
 - **Committees:** Comissão de Legislação Participativa (Titular, since 16 June 2026).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 20 of 20 sitting(s), 2026-06-16 to 2026-10-15.
+- **Plenary**: present at 22 of 22 sitting(s), 2026-06-16 to 2026-10-28.
 - **Comissão de Legislação Participativa**: attended 4 of 6 sitting(s), 2026-06-17 to 2026-09-02.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

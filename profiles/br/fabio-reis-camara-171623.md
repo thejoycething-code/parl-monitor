@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 9 October 2019, last 31 March 2022); PSD (first 5 April 2022, last 14 October 2026).
+- Recorded at votes in the store: PMDB (first 25 October 2016, last 16 May 2018); MDB (first 22 May 2018, last 31 March 2022); PSD (first 5 April 2022, last 14 October 2026).
 
-## Votes on our ground (96)
+## Votes on our ground (100)
 
-Recorded positions (96): “Sim” 55, “Não” 41.
-By area (every vote): abortion: “Sim” 13, “Não” 11; sex-based rights: “Sim” 2; parental rights and education: “Sim” 4, “Não” 2; free speech and civil liberties: “Não” 2, “Sim” 2; religious freedom: “Sim” 20, “Não” 8; marriage and family: “Sim” 12, “Não” 11; gambling and betting: “Não” 6, “Sim” 6; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 69 vote(s): followed 63, differed 3, free vote 3.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (100): “Sim” 58, “Não” 42.
+By area (every vote): abortion: “Sim” 13, “Não” 11; sex-based rights: “Sim” 2; parental rights and education: “Sim” 5, “Não” 2; free speech and civil liberties: “Não” 2, “Sim” 2; religious freedom: “Sim” 22, “Não” 9; marriage and family: “Sim” 12, “Não” 11; gambling and betting: “Não” 6, “Sim” 6; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 70 vote(s): followed 64, differed 3, free vote 3.
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,19 +55,36 @@ The latest 20:
 | 13 Sep 2023 | Não | PSD (at the vote) | [Rejeitada a Emenda de Plenário nº 26. Sim: 82; não: 342; abstenção: 8; total: 432.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-3…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 | 1 Aug 2023 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 328; não: 48; total: 376.; on: PL 1037/2023: Altera a Lei nº 8.036, de 11 de m…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2350875) · bill's areas | abortion, tier 2 |
 
-76 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+80 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (6)
+## Committees and groups (10)
 
 - **Committees:** Comissão de Ciência, Tecnologia e Inovação (Titular, since 3 February 2026); Comissão de Turismo (Suplente, since 3 February 2026); Comissão do Esporte (Suplente, since 4 February 2026).
-- **Cross-party groups:** Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro).
+- **Cross-party groups:** Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (8)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | COND. ANTONIO FONSECA |  | R$ 174.167,00 |  |
+| Caderneta de poupança | SALDO EM POUPANÇA |  | R$ 73.350,00 |  |
+| Casa | RESIDENCIAL |  | R$ 125.193,00 |  |
+| Dinheiro em espécie - moeda nacional | SALDO EM ESPÉCIE |  | R$ 300.000,00 |  |
+| Terreno | LOTE |  | R$ 75.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | AUTOMÓVEL |  | R$ 112.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | MOTOCICLETA |  | R$ 46.787,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | REBOQUE |  | R$ 2.500,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 72 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Turismo**: attended 15 of 30 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-08-12.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Turismo**: attended 16 of 31 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
 - **Comissão do Esporte**: attended 14 of 28 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-14.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 9 of 15 sitting(s), 2026-02-03 to 2026-08-12.
 - **Comissão de Desenvolvimento Urbano**: attended 1 sitting(s) (not a member), 2026-03-18 to 2026-03-18.

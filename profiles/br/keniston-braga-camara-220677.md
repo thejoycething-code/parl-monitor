@@ -56,18 +56,18 @@ The latest 20:
 
 22 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (7)
+## Committees and groups (10)
 
 - **Committees:** Comissão de Desenvolvimento Urbano (Presidente, since 4 February 2026); Comissão de Minas e Energia (Suplente, since 4 February 2026); Comissão Especial sobre Agentes de Saúde e de Combate às Endemias (PEC 014/21) (Titular, since 26 May 2025); Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25) (Titular, since 3 September 2025).
-- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Minas e Energia**: attended 8 of 29 sitting(s) as a substitute (Suplente), 2026-02-11 to 2026-07-15.
-- **Comissão de Desenvolvimento Urbano**: attended 24 of 25 sitting(s), 2026-02-04 to 2026-10-14.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Minas e Energia**: attended 8 of 30 sitting(s) as a substitute (Suplente), 2026-02-11 to 2026-10-28.
+- **Comissão de Desenvolvimento Urbano**: attended 25 of 26 sitting(s), 2026-02-04 to 2026-10-28.
 - **Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25)**: attended 0 of 1 sitting(s), 2026-03-04 to 2026-03-04.
 - **Comissão de Desenvolvimento Econômico**: attended 1 sitting(s) (not a member), 2026-06-17 to 2026-06-17.
 

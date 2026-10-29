@@ -56,19 +56,33 @@ The latest 20:
 
 11 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (15)
+## Committees and groups (20)
 
 - **Committees:** Comissão de Educação (Suplente, since 10 March 2026); Comissão de Saúde (Titular, since 4 March 2026); Comissão do Esporte (Suplente, since 4 February 2026); Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20) (Suplente, since 20 October 2025); Comissão Especial sobre a 1ª Infância Direitos Garantias Constitucionais (PEC 034/24) (Titular, since 2 October 2025); Comissão Especial sobre Agentes de Saúde e de Combate às Endemias (PEC 014/21) (Titular, since 21 May 2025); Comissão Especial sobre Violência Obstétrica e Morte Materna (Titular, since 7 February 2024); Comissão Externa sobre Propostas para Análise do Enfrentamento da Tuberculose (Titular, since 5 September 2023).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo (Membro); Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro).
 - **Other bodies:** Coordenadoria-Geral do Observatório Nacional da Mulher na Política (Coordenador-Geral, since 21 May 2025); SECRETARIA DA MULHER (Titular, since 4 May 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (5)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Caderneta de poupança | SANTANDER |  | R$ 1,00 |  |
+| Depósito bancário em conta corrente no país | BANCO ITAU |  | R$ 1,00 |  |
+| Dinheiro em espécie - moeda nacional | DINHEIRO EM ESPECIE |  | R$ 46.200,00 |  |
+| Outras aplicações e investimentos | PLANO ITAU DE CAPITALIZAÇÃO |  | R$ 2.531,11 |  |
+| Quotas ou quinhões de capital | 20% DE PARTICIPAÇÃO DA EMPRESA COLÉGIO RADAR LTDA |  | R$ 6.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Educação**: attended 7 of 48 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-09-01.
-- **Comissão de Saúde**: attended 30 of 39 sitting(s), 2026-03-04 to 2026-08-12.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Educação**: attended 7 of 50 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-10-28.
+- **Comissão de Saúde**: attended 30 of 41 sitting(s), 2026-03-04 to 2026-10-28.
 - **Comissão do Esporte**: attended 5 of 28 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-14.
 - **Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20)**: attended 2 of 13 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-08-11.
 - **Comissão Especial sobre a 1ª Infância Direitos Garantias Constitucionais (PEC 034/24)**: attended 1 of 1 sitting(s), 2026-06-17 to 2026-06-17.

@@ -57,18 +57,18 @@ The latest 20:
 
 14 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (10)
+## Committees and groups (14)
 
 - **Committees:** Comissão de Relações Exteriores e de Defesa Nacional (Suplente, since 17 April 2026); Comissão de Viação e Transportes (Titular, since 22 April 2026); Comissão Especial da Imunidade sobre IPVA de Veículos Específicos (PEC 072/23) (Titular, since 20 October 2025); Comissão Especial da Imunidade Tributária (PEC005/23) (Titular, since 7 February 2024).
-- **Cross-party groups:** **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar Mista da Educação (Membro).
+- **Cross-party groups:** **Frente Parlamentar Mista por Cidadania e Direitos LGBTI+ (Membro)** (on our ground: an LGBTI+ rights front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro).
 - **Other bodies:** SEC. DE PARTICIPAÇÃO,INTERAÇÃO E MÍDIAS DIGITAIS (Sec de Part Inter e Mídias Digitais, since 9 April 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 70 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Viação e Transportes**: attended 13 of 26 sitting(s), 2026-04-28 to 2026-09-02.
+- **Plenary**: present at 72 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Viação e Transportes**: attended 14 of 27 sitting(s), 2026-04-28 to 2026-10-28.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 7 of 16 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-08-12.
 - **Comissão de Desenvolvimento Econômico**: attended 2 sitting(s) (not a member), 2026-05-20 to 2026-05-20.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 1 sitting(s) (not a member), 2026-05-20 to 2026-05-20.

@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 9 October 2019, last 16 June 2021); S.PART. (first 21 June 2021, last 19 October 2022); PSDB (first 7 December 2022, last 21 December 2022).
+- Recorded at votes in the store: DEM (first 25 October 2016, last 16 June 2021); S.PART. (first 21 June 2021, last 19 October 2022); PSDB (first 7 December 2022, last 21 December 2022).
 
-## Votes on our ground (9)
+## Votes on our ground (13)
 
-Recorded positions (9): “Não” 4, “Sim” 4, “Artigo 17” 1.
-By area (every vote): abortion: “Sim” 2; religious freedom: “Não” 2, “Sim” 2; marriage and family: “Não” 2, “Artigo 17” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 7 vote(s): followed 6, other 1.
+Recorded positions (13): “Sim” 5, “Artigo 17” 4, “Não” 4.
+By area (every vote): abortion: “Sim” 2; parental rights and education: “Artigo 17” 1; religious freedom: “Sim” 3, “Artigo 17” 2, “Não” 2; marriage and family: “Não” 2, “Artigo 17” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 10 vote(s): followed 7, other 3.
 
 Every vote:
 
@@ -38,6 +38,10 @@ Every vote:
 | 3 Dec 2020 | Não | DEM (at the vote) | [Rejeitado o Requerimento. Sim: 3; não: 269; abstenção: 1; total: 273.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMEN…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
 | 3 Dec 2020 | Não | DEM (at the vote) | [Rejeitado o Requerimento. Sim: 3; não: 328; total: 331.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENTA: Institui o…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
 | 3 Dec 2020 | Artigo 17 | DEM (at the vote) | [Rejeitado o Requerimento. Sim: 6; não: 280; total: 286.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENTA: Institui o…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
+| 8 May 2019 | Sim | DEM (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei Complementar nº 55, de 2019, adotado pelo Relator da Comissão de Finanças e Tributação. Sim: 382;…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · bill's areas · party line: Sim | religious freedom, tier 2 |
+| 8 May 2019 | Artigo 17 | DEM (at the vote) | [Rejeitado o Requerimento. Sim: 1, não: 274; abstenção: 1; total: 276; on: PLP 55/2019: Altera a Lei Complementar 160 de 07 de agosto de 201…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · bill's areas · party line: Não | religious freedom, tier 2 |
+| 26 Mar 2019 | Artigo 17 | DEM (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 329; não: 47; abstenção: 4 ; total: 380.; on: PLP 55/2019: Altera a Lei Comple…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · bill's areas | religious freedom, tier 2 |
+| 15 Feb 2017 | Artigo 17 | DEM (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 274; não: 15; abstenção: 1; total: 290.; on: PL 5850/2016: Altera a Lei nº 8.0…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2092189) · bill's areas · party line: Sim | parental rights and education, tier 2 |
 
 ## Notes
 

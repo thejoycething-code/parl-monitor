@@ -57,22 +57,73 @@ The latest 20:
 
 22 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (42)
+## Committees and groups (65)
 
 - **Committees:** **Comissão de Defesa dos Direitos da Mulher (Suplente, since 17 April 2026)** (on our ground: the women's rights committee, where abortion bills are read); Comissão de Comunicação (Titular, since 30 June 2026); Comissão de Desenvolvimento Econômico (Suplente, since 3 February 2026); Comissão de Indústria, Comércio e Serviços (Titular, since 14 April 2026); Comissão Especial sobre Direito Digital (Titular, since 7 February 2024); Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19) (Titular, since 28 April 2026); Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19) (Titular, since 26 May 2026); Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21) (Presidente, since 29 April 2026); Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21) (Titular, since 28 April 2026); Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25) (Titular, since 13 August 2025); Comissão Especial sobre Violência Obstétrica e Morte Materna (Relator, since 29 March 2023); Comissão Especial sobre Violência Obstétrica e Morte Materna (Titular, since 7 February 2024); Comissão Externa sobre Danos Causados pelas Enchentes no Rio Grande do Sul (Titular, since 28 November 2023); Comissão Externa sobre os atos de pirataria e a agenda do "Brasil Legal" (Titular, since 27 February 2026); Comissão Externa sobre os Feminicídios ocorridos no Estado do Rio Grande do Sul (Subcoordenador, since 28 May 2025).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Apoio aos Consórcios Públicos (Membro); Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa da Transição Climática Justa (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 - **Other bodies:** SECRETARIA DA MULHER (Titular, since 4 May 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (46)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | 50% apartamento Av. Francisco Petuco n. 45 ap 1404 Bl.B |  | R$ 456.269,00 |  |
+| Outros bens e direitos | 1/3 prédio com terreno Lote n. 39.953, rua dos Bancários n. 251, Praia do Quintão em Palmares do Sul |  | R$ 1.155,42 |  |
+| Outros bens e direitos | 10000 ações CIEL3 PM |  | R$ 41.700,00 |  |
+| Outros bens e direitos | 1200 ações BB BBAS3 |  | R$ 39.264,00 |  |
+| Outros bens e direitos | 1210 ações PN BBDCA4 Bradesco |  | R$ 0,00 |  |
+| Outros bens e direitos | 1800 ações PNVL3 PM |  | R$ 38.538,00 |  |
+| Outros bens e direitos | 3500 ações Lavi Lav V3 Lavvi Empreendimentos Imobiliários |  | R$ 27.196,70 |  |
+| Outros bens e direitos | 360 ações Habitat Habt11 |  | R$ 0,00 |  |
+| Outros bens e direitos | 420 ações Patria Pail 11 Patria Logistica Ltda |  | R$ 37.736,87 |  |
+| Outros bens e direitos | 50% Box 242 na Avenida Francisco Petuco, n. 45 Ap 1404 |  | R$ 17.500,00 |  |
+| Outros bens e direitos | 50% box 243 na Avenida FRancisco Petuco, 45 ap 1404 em Porto Alegre |  | R$ 17.500,00 |  |
+| Outros bens e direitos | 700 ações CVC Brasil |  | R$ 30.541,00 |  |
+| Outros bens e direitos | 761 ações XPFS11 PM |  | R$ 72.477,64 |  |
+| Outros bens e direitos | 900ações Sul América Sulav 11 Sul America SA |  | R$ 28.857,93 |  |
+| Outros bens e direitos | Banco Bradesco S/A Saldo Poupança |  | R$ 38.433,16 |  |
+| Outros bens e direitos | Banco Bradesco SA Saldo C/C |  | R$ 1,00 |  |
+| Outros bens e direitos | Empréstimo para mãe Isalete Cassanego Machado |  | R$ 45.000,00 |  |
+| Outros bens e direitos | Juros s/capital próprio Banco Bradesco |  | R$ 0,00 |  |
+| Outros bens e direitos | Juros s/capital próprio Cielo SA |  | R$ 741,70 |  |
+| Outros bens e direitos | Juros sobre capital próprio Dimed SA |  | R$ 206,04 |  |
+| Outros bens e direitos | Máquina de Limpeza Mod EPL 30 de cereais com motores e equipamentos |  | R$ 17.330,00 |  |
+| Outros bens e direitos | SALCC Ativa Inv SA |  | R$ 2.094,11 |  |
+| Outros bens e direitos | Saldo aplicação CBD Banrisul |  | R$ 2.905,28 |  |
+| Outros bens e direitos | Saldo Aplicação de Investimento Vinci impacto e retorno Advisory |  | R$ 11.575,00 |  |
+| Outros bens e direitos | Saldo aplicação Fundo Investimento TRend PE III Fic Firf |  | R$ 39.801,36 |  |
+| Outros bens e direitos | Saldo Aplicação Fundo Investimentos Kinea Chronos Fim |  | R$ 0,00 |  |
+| Outros bens e direitos | Saldo aplicação Renda Fixa XP |  | R$ 264.000,00 |  |
+| Outros bens e direitos | Saldo Aplicação Renda Fixa XP Investimentos |  | R$ 72.656,28 |  |
+| Outros bens e direitos | Saldo aplicação RF CRI RB Capital Securitizadora SA |  | R$ 39.702,17 |  |
+| Outros bens e direitos | Saldo CC |  | R$ 96,43 |  |
+| Outros bens e direitos | Saldo XP Investimentos CCTVM S/A |  | R$ 29.250,63 |  |
+| Outros bens e direitos | Silo Ext Mod SS1221 em CH Zar c/Col int |  | R$ 34.670,00 |  |
+| Outros bens imóveis | 1/3 prédio com terreno do Lote n. 2.241 Quadra A-67 na rua Julio Cesar na Praia do Quintão em Palmares do Sul |  | R$ 1.215,78 |  |
+| Outros bens imóveis | Uma área de terra de 10HA, Zona Rural, Estrada Pedro Simon no município de Palmares do Sul |  | R$ 80.000,00 |  |
+| Terreno | 1/3 terreno com casa - Lote n. 11 e 12 Quadra 71 em Palmares do Sul |  | R$ 8.149,38 |  |
+| Terreno | 1/3 terreno com edificação Lote n. 2.244 quadra A-67 na Praia do Quintão em Palmares do Sul |  | R$ 1.215,78 |  |
+| Terreno | 1/3 terreno com edificação Lote n. 2.262Quadra A-67 na Avenida Amaury Fagundes Xavier na Praia do Quintão em Palmares do Sul |  | R$ 1.155,42 |  |
+| Terreno | 1/3 terreno com edificação Lote n. 2243 quadra A-67 na Praia do Quintão em Palmares do Sul |  | R$ 1.155,42 |  |
+| Terreno | 1/3 terreno com edificação no Lote 2263 Quadra A-67, na Avenida AmauryFagundes Xavier na Praia do Quintão em Palmares do Sul |  | R$ 1.215,78 |  |
+| Terreno | 1/3 terreno Lote n. 37.488 e 37.489 Quadra C959 Praia do Quintão em Palmares do Sul |  | R$ 18.418,58 |  |
+
+6 more in the register.
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Desenvolvimento Econômico**: attended 16 of 29 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-14.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Desenvolvimento Econômico**: attended 17 of 31 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
 - **Comissão de Defesa dos Direitos da Mulher**: attended 9 of 20 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-08-12.
 - **Comissão Externa sobre os atos de pirataria e a agenda do "Brasil Legal"**: attended 14 of 18 sitting(s), 2026-03-10 to 2026-09-01.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 12 of 15 sitting(s), 2026-04-29 to 2026-05-27.
-- **Comissão de Indústria, Comércio e Serviços**: attended 13 of 13 sitting(s), 2026-04-14 to 2026-10-13.
+- **Comissão de Indústria, Comércio e Serviços**: attended 14 of 14 sitting(s), 2026-04-14 to 2026-10-27.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 6 of 12 sitting(s), 2026-04-29 to 2026-07-08.
 - **Comissão Externa sobre os Feminicídios ocorridos no Estado do Rio Grande do Sul**: attended 1 of 8 sitting(s), 2026-02-10 to 2026-06-25.
 - **Comissão Externa sobre Danos Causados pelas Enchentes no Rio Grande do Sul**: attended 0 of 6 sitting(s), 2026-06-01 to 2026-08-03.

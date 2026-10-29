@@ -42,7 +42,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 27 of 30 sitting(s), 2026-05-20 to 2026-10-15.
+- **Plenary**: present at 27 of 32 sitting(s), 2026-05-20 to 2026-10-28.
 - **Comissão de Cultura**: attended 7 sitting(s) (not a member), 2026-06-10 to 2026-08-12.
 - **Comissão de Defesa do Consumidor**: attended 7 sitting(s) (not a member), 2026-06-09 to 2026-09-02.
 - **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 7 sitting(s) (not a member), 2026-06-10 to 2026-08-12.

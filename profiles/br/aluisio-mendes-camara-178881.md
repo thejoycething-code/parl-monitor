@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSC (first 9 October 2019, last 21 December 2022); REPUBLICANOS (first 14 March 2023, last 14 October 2026).
+- Recorded at votes in the store: PTN (first 25 October 2016, last 16 May 2017); PODE (first 23 May 2017, last 3 September 2019); PSC (first 4 September 2019, last 21 December 2022); REPUBLICANOS (first 14 March 2023, last 14 October 2026).
 
-## Votes on our ground (98)
+## Votes on our ground (102)
 
-Recorded positions (98): “Sim” 52, “Não” 46.
-By area (every vote): abortion: “Sim” 11, “Não” 8; sex-based rights: “Não” 2, “Sim” 1; parental rights and education: “Não” 8, “Sim” 7; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 17, “Não” 10; marriage and family: “Não” 10, “Sim” 9; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 8, “Não” 6; drug decriminalisation: “Não” 1.
+Recorded positions (102): “Sim” 53, “Não” 49.
+By area (every vote): abortion: “Sim” 11, “Não” 8; sex-based rights: “Não” 2, “Sim” 1; parental rights and education: “Não” 8, “Sim” 7; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 18, “Não” 13; marriage and family: “Não” 10, “Sim” 9; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 8, “Não” 6; drug decriminalisation: “Não” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 52 vote(s): followed 48, differed 4.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 3, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 9, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,20 +56,38 @@ The latest 20:
 | 28 May 2025 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 3.224, de 2024, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 16 Oct 2024 | Não | REPUBLICANOS (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 149; Não: 204; Total: 353.; on: PL 5010/2013: Dispõe sobre o controle de material genético animal…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=565397) · bill's areas | surrogacy and embryology, tier 2 |
 
-78 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (26)
+## Committees and groups (46)
 
 - **Committees:** Comissão de Constituição e Justiça e de Cidadania (Titular, since 9 February 2026); Comissão de Fiscalização Financeira e Controle (Suplente, since 10 February 2026); Comissão de Segurança Pública e Combate ao Crime Organizado (Titular, since 3 February 2026); Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25) (Presidente, since 9 September 2025); Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25) (Titular, since 3 September 2025); Comissão Especial sobre Maioridade Penal (PEC 032/15) (Presidente, since 12 August 2026); Comissão Especial sobre Maioridade Penal (PEC 032/15) (Titular, since 11 August 2026).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Cuidados Paliativos (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista para Garantia do Direito à Identidade (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar para o Fomento da Qualificação, Inclusão e Subsistência das Mulheres na Construção Civil (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (9)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | APT ADQUIRIDO DA DIFUSORA E INCORPORADORA LTDA CNPJ00.16.349/0001-93 - ED. MONT BLANC - FINANCIADO EM 30 PARCELAS E REALIZADO MELHORIAS NO VALOR DE 20.000,00 |  | R$ 121.000,00 |  |
+| Apartamento | UM APARTAMENTO ADQUIRIDO NA PLANTA, ATRAVES DA CONTRUTORA- ALFA ENGENHARIA LTDA - CNPJ06.273.155/0001-88 |  | R$ 251.836,43 |  |
+| Apartamento | UM APARTAMENTO NA PLANTA EM CONSTRUCAO ADQUIRIDO ATRAVES DA - MONACO EMPREENDIMENTOS E PARTICIPACOES S/A |  | R$ 2.250.000,00 |  |
+| Apartamento | UM APTO. ADQUIRIDO NA PLANTA, NO CONDOMINIO RESIDENCIAL FAROL DA ILHA - COND. CLUBE BLOCO 05 APTO.63 EDIFICIO AGUA VIVA- CALHAU - SAO LUIS MA |  | R$ 515.433,52 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | RF REF DI PLUS AGIL |  | R$ 194.690,41 |  |
+| Caderneta de poupança | SALDO CADERNETA DE POUPANCA NA CAIXA ECONOMICA FEDERAL |  | R$ 83.442,03 |  |
+| Casa | CASA SITUADA SMDB CONJUNTO 24 CASA 06 - LAGO SUL |  | R$ 108.000,00 |  |
+| Casa | IMOVEL RESIDENCIAL CONSTITUIDO POR LOTE NO 25, DA RUA 05, DA QUADRA 02, AVENIDA SOLAR, DO SETOR HABITACIONAL JARDIM BOTANICO(SHJB), BRASILIA, DF |  | R$ 1.465.000,00 |  |
+| Dinheiro em espécie - moeda estrangeira | DINHEIRO EM ESPECIE - MOEDA NACIONAL EM MEU PODER, R$60.000,00(SESSENTA MIL REAIS) |  | R$ 60.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 28 of 43 sitting(s), 2026-02-10 to 2026-09-01.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 15 of 28 sitting(s), 2026-02-03 to 2026-09-01.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 16 of 29 sitting(s), 2026-02-03 to 2026-10-27.
 - **Comissão de Fiscalização Financeira e Controle**: attended 4 of 24 sitting(s) as a substitute (Suplente), 2026-02-11 to 2026-09-02.
 - **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 2 of 2 sitting(s), 2026-08-12 to 2026-09-01.
 - **Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25)**: attended 0 of 1 sitting(s), 2026-03-04 to 2026-03-04.

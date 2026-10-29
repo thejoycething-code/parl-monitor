@@ -63,10 +63,22 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (3)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aplicação de renda fixa (cdb, rdb e outros) | RENDA FIXA BRADESCO |  | R$ 89.906,77 |  |
+| Depósito bancário em conta corrente no país | CONTA CORRENTE BANCO DO BRASIL |  | R$ 12.428,03 |  |
+| Terreno | 50% lote em CAMANDUCAIA -MG |  | R$ 31.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 71 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 19 of 28 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-09-01.
+- **Plenary**: present at 73 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 20 of 29 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-10-27.
 - **Comissão de Legislação Participativa**: attended 9 of 21 sitting(s), 2026-02-04 to 2026-09-02.
 - **Comissão de Defesa dos Direitos da Mulher**: attended 5 of 19 sitting(s) as a substitute (Suplente), 2026-05-06 to 2026-08-12.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 2 of 9 sitting(s), 2026-06-09 to 2026-08-12.

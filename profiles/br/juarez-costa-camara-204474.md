@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 9 October 2019, last 24 March 2026); REPUBLICANOS (first 25 March 2026, last 14 October 2026).
+- Recorded at votes in the store: MDB (first 13 February 2019, last 24 March 2026); REPUBLICANOS (first 25 March 2026, last 14 October 2026).
 
-## Votes on our ground (95)
+## Votes on our ground (100)
 
-Recorded positions (95): “Sim” 51, “Não” 44.
-By area (every vote): abortion: “Sim” 15, “Não” 14; sex-based rights: “Sim” 3, “Não” 1; parental rights and education: “Sim” 5, “Não” 4; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 14, “Não” 5; marriage and family: “Não” 11, “Sim” 9; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 6, “Sim” 4; drug decriminalisation: “Não” 1, “Sim” 1.
+Recorded positions (100): “Sim” 53, “Não” 47.
+By area (every vote): abortion: “Sim” 15, “Não” 14; sex-based rights: “Sim” 3, “Não” 1; parental rights and education: “Sim” 5, “Não” 4; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 16, “Não” 8; marriage and family: “Não” 11, “Sim” 9; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 6, “Sim” 4; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 59 vote(s): followed 55, differed 1, free vote 3.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 7, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,20 +54,37 @@ The latest 20:
 | 27 Oct 2025 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 8 Oct 2025 | Não | MDB (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 | 12 Aug 2025 | Sim | MDB (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
-| 27 Nov 2024 | Sim | MDB (at the vote) | [Aprovado o Parecer com o seguinte resultado: 35 votos "Sim", 15 votos "Não". Quórum de votação: 50 votos, apresentou voto em separado o Dep…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=543252) · **watched** · bill's areas · their vote meant: to approve the committee's opinion on a constitutional amendment rewording the opening paragraph of article 5, which concerns protecting the right to life from conception (read by the free session judge) | abortion, tier 2 |
+| 27 Nov 2024 | Sim | MDB (at the vote) | [Aprovado o Parecer com o seguinte resultado: 35 votos "Sim", 15 votos "Não". Quórum de votação: 50 votos, apresentou voto em separado o Dep…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=543252) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: to approve the committee's opinion on a constitutional amendment rewording the opening paragraph of article 5, which concerns protecting the right to life from conception (read by the free session judge) | abortion, tier 2 |
 
-75 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+80 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (14)
+## Committees and groups (20)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Suplente, since 22 April 2026); Comissão de Constituição e Justiça e de Cidadania (Titular, since 22 April 2026).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil - ASEAN (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar para o Fomento da Qualificação, Inclusão e Subsistência das Mulheres na Construção Civil (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (8)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | APARTAMENTO 1704, COM ÁREA DE 153,00 M3, NO CONDOMÍNIO CARAVELAS, SITUADO NA RUA G 144, BOSQUE DA SAÚDE, EM CUIABÁ/MT, ADQUIRIDO DE CONSTRUTORA SÃO BENEDITO ¿ MTM CONSTRUÇÕES LTDA- CNPJ 37.517.596/000 |  | R$ 480.000,00 |  |
+| Crédito decorrente de empréstimo | EMPRESTIMO CONCEDIDO PARA MARIANA LATANZI DA COSTA ¿ CPF 024.792.001-08 |  | R$ 311.000,00 |  |
+| Crédito decorrente de empréstimo | EMPRESTIMO CONCEDIDO PARA MATHEUS LATANZI DA COSTA |  | R$ 190.000,00 |  |
+| Depósito bancário em conta corrente no país | SALDO CONTA CORRENTE AG 0854-0, CC 001. 00004620-7, CAIXA ECONOMICA FEDERAL |  | R$ 5.302,24 |  |
+| Depósito bancário em conta corrente no país | SALDO CONTA ESTILO BANCO DO BRASIL S/A AGENCIA 1180-0 CONTA 15-9 |  | R$ 14.306,00 |  |
+| Dinheiro em espécie - moeda nacional | DISPONIBILIDADE EM PODER DO DECLARANTE |  | R$ 165.000,00 |  |
+| Outras aplicações e investimentos | CONTA CAPITAL SOCIAL DA COOPERATIVA DE CREDITO DE LIVRE ADMISSAO UNIAO E NEGOCIOS ¿ SICOOB INTEGRADO ¿ AGENCIA 4425 60 |  | R$ 9.287,13 |  |
+| Outros bens imóveis | IMOVEL URBANO DATA 09 DA QUADRA 15, C/525,00 M2 E DATA 08 DA QUADRA 15, COM ÁREA DE 225,00 M2 ZONA 11, JD. MARINGA II, EM SINOP/MT |  | R$ 987.080,86 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 66 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 68 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 1 of 45 sitting(s) as a substitute (Suplente), 2026-04-25 to 2026-09-02.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 16 of 26 sitting(s), 2026-04-22 to 2026-09-01.
 - **Comissão de Administração e Serviço Público**: attended 2 sitting(s) (not a member), 2026-05-19 to 2026-05-19.

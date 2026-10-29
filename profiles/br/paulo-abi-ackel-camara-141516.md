@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 9 October 2019, last 14 October 2026).
+- Recorded at votes in the store: PSDB (first 25 October 2016, last 14 October 2026).
 
-## Votes on our ground (61)
+## Votes on our ground (63)
 
-Recorded positions (61): “Sim” 41, “Não” 20.
-By area (every vote): abortion: “Sim” 12, “Não” 2; sex-based rights: “Não” 2, “Sim” 2; parental rights and education: “Sim” 6, “Não” 1; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 11, “Não” 7; marriage and family: “Não” 5, “Sim” 4; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 5, “Não” 2; drug decriminalisation: “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 23 vote(s): followed 21, differed 2.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 5, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (63): “Sim” 43, “Não” 20.
+By area (every vote): abortion: “Sim” 12, “Não” 2; sex-based rights: “Não” 2, “Sim” 2; parental rights and education: “Sim” 7, “Não” 1; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 12, “Não” 7; marriage and family: “Não” 5, “Sim” 4; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 5, “Não” 2; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 25 vote(s): followed 23, differed 2.
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 8, against us 2 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,20 +55,36 @@ The latest 20:
 | 28 May 2025 | Não | PSDB (at the vote) | [Suprimido o texto. Sim: 152; Não: 220; Abstenção: 1; Total: 373.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Sim | PSDB (at the vote) | [Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-41 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+43 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (3)
+## Committees and groups (4)
 
 - **Committees:** Comissão de Constituição e Justiça e de Cidadania (Suplente, since 9 February 2026); Comissão de Minas e Energia (Titular, since 10 March 2026).
-- **Cross-party groups:** Frente Parlamentar Mista em Defesa da Advocacia (Membro).
+- **Cross-party groups:** Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (7)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Casa | Casa |  | R$ 696.780,00 |  |
+| Depósito bancário em conta corrente no país | Saldo bancário em agosto de 2022 |  | R$ 585.000,00 |  |
+| Outros bens imóveis | Vaga de garagem |  | R$ 10.000,00 |  |
+| Quotas ou quinhões de capital | Quotas de capital em três empresas |  | R$ 1.824.000,00 |  |
+| Sala ou conjunto | Salas diversas |  | R$ 1.465.552,49 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Fusca |  | R$ 5.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Jeep Compass 2022 |  | R$ 150.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 70 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 72 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 3 of 43 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-09-01.
-- **Comissão de Minas e Energia**: attended 1 of 25 sitting(s), 2026-03-11 to 2026-07-15.
+- **Comissão de Minas e Energia**: attended 1 of 26 sitting(s), 2026-03-11 to 2026-10-28.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

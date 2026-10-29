@@ -53,11 +53,28 @@ Every vote:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (8)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | Apartamento |  | R$ 550.658,26 |  |
+| Caderneta de poupança | Banco 341 |  | R$ 2.220,12 |  |
+| Outros bens imóveis | Direito de compra e venda de apartamento |  | R$ 320.000,00 |  |
+| Outros bens imóveis | Fazenda Vera Cruz |  | R$ 370.515,75 |  |
+| Outros fundos | Consórcio |  | R$ 22.216,93 |  |
+| Outros fundos | Pic Itaú |  | R$ 1.498,83 |  |
+| Terreno | Terreno |  | R$ 30.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Veículo |  | R$ 291.576,12 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 71 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 73 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 13 of 54 sitting(s), 2026-02-04 to 2026-09-02.
-- **Comissão de Saúde**: attended 18 of 41 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-08-12.
+- **Comissão de Saúde**: attended 18 of 43 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 11 of 13 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-08-12.
 - **Comissão de Fiscalização Financeira e Controle**: attended 6 sitting(s) (not a member), 2026-02-25 to 2026-04-15.
 - **Comissão de Finanças e Tributação**: attended 1 sitting(s) (not a member), 2026-06-17 to 2026-06-17.

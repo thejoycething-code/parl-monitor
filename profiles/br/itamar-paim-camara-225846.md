@@ -49,10 +49,22 @@ Every vote:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (3)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Casa | CASA EM ALVENARIA EM PONTAL DO ´PARANÁ-PR |  | R$ 224.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | AUTOMOVEL CHEVROLET COBAL 1.4 LTZ BRANCA ANO 2015 |  | R$ 17.077,58 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEÍCULO MARCA TOYOTA MODELO HILUX SW4 |  | R$ 59.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 40 of 40 sitting(s), 2026-05-05 to 2026-10-15.
-- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 4 of 5 sitting(s), 2026-06-17 to 2026-08-12.
+- **Plenary**: present at 42 of 42 sitting(s), 2026-05-05 to 2026-10-28.
+- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 5 of 6 sitting(s), 2026-06-17 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 4 sitting(s) (not a member), 2026-06-09 to 2026-09-01.
 - **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 2 of 4 sitting(s), 2026-06-30 to 2026-09-01.
 - **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 2 of 2 sitting(s), 2026-08-12 to 2026-09-01.

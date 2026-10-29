@@ -4,6 +4,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** PSB; latest seen in the member list
 - **Constituency or region:** PE
+- **Status:** not on the source's current list
 - **Source id:** `camara-204429`
 
 ## Length of service
@@ -16,19 +17,23 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 9 October 2019, last 22 December 2020).
+- Recorded at votes in the store: PSB (first 12 February 2019, last 22 December 2020).
 
-## Votes on our ground (1)
+## Votes on our ground (5)
 
-Recorded positions (1): “Não” 1.
-By area (every vote): marriage and family: “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 1 vote(s): followed 1.
+Recorded positions (5): “Obstrução” 3, “Não” 1, “Sim” 1.
+By area (every vote): religious freedom: “Obstrução” 3, “Sim” 1; marriage and family: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 5 vote(s): followed 4, free vote 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 3 Dec 2020 | Não | PSB (at the vote) | [Mantido o texto. Sim: 280; não: 108; abstenção: 1; total: 389.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENTA: Ins…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
+| 8 May 2019 | Sim | PSB (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei Complementar nº 55, de 2019, adotado pelo Relator da Comissão de Finanças e Tributação. Sim: 382;…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · bill's areas · party line: Liberado | religious freedom, tier 2 |
+| 8 May 2019 | Obstrução | PSB (at the vote) | [Rejeitado o Requerimento. Sim: 1, não: 274; abstenção: 1; total: 276; on: PLP 55/2019: Altera a Lei Complementar 160 de 07 de agosto de 201…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · bill's areas · party line: Obstrução | religious freedom, tier 2 |
+| 8 May 2019 | Obstrução | PSB (at the vote) | [Rejeitado o Requerimento. Sim: 5; não: 260; abstenção: 3; total: 268.; on: PLP 55/2019: Altera a Lei Complementar 160 de 07 de agosto de 20…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · bill's areas · party line: Obstrução | religious freedom, tier 2 |
+| 8 May 2019 | Obstrução | PSB (at the vote) | [Rejeitado o Requerimento. Sim: 6; não: 276; abstenção: 4; total: 286.; on: PLP 55/2019: Altera a Lei Complementar 160 de 07 de agosto de 20…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · bill's areas · party line: Obstrução | religious freedom, tier 2 |
 
 ## Notes
 

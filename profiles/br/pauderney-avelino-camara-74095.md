@@ -18,12 +18,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: UNIÃO (first 20 February 2024, last 3 March 2026).
+- Recorded at votes in the store: DEM (first 25 October 2016, last 12 December 2018); UNIÃO (first 20 February 2024, last 3 March 2026).
 
-## Votes on our ground (14)
+## Votes on our ground (15)
 
-Recorded positions (14): “Sim” 12, “Não” 2.
-By area (every vote): abortion: “Sim” 4, “Não” 1; parental rights and education: “Sim” 3, “Não” 1; religious freedom: “Sim” 1; marriage and family: “Sim” 1; surrogacy and embryology: “Sim” 1; gambling and betting: “Sim” 1; drug decriminalisation: “Sim” 1.
+Recorded positions (15): “Sim” 13, “Não” 2.
+By area (every vote): abortion: “Sim” 4, “Não” 1; parental rights and education: “Sim” 4, “Não” 1; religious freedom: “Sim” 1; marriage and family: “Sim” 1; surrogacy and embryology: “Sim” 1; gambling and betting: “Sim” 1; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 1 vote(s): followed 1.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
@@ -44,10 +45,17 @@ Every vote:
 | 28 May 2025 | Sim | UNIÃO (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 3.224, de 2024, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 16 Oct 2024 | Sim | UNIÃO (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 149; Não: 204; Total: 353.; on: PL 5010/2013: Dispõe sobre o controle de material genético animal…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=565397) · bill's areas | surrogacy and embryology, tier 2 |
 | 27 Feb 2024 | Sim | UNIÃO (at the vote) | [Rejeitado o Requerimento. Sim: 237; não: 171; abstenção: 3; total: 411.; on: PL 5996/2023: Altera a Lei no 9.394, de 20 de dezembro de 1996…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2412941) · bill's areas | parental rights and education, tier 2 |
+| 15 Feb 2017 | Sim | DEM (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 274; não: 15; abstenção: 1; total: 290.; on: PL 5850/2016: Altera a Lei nº 8.0…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2092189) · bill's areas · party line: Sim | parental rights and education, tier 2 |
+
+## Committees and groups (1)
+
+- **Cross-party groups:** Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 10 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 10 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 1 sitting(s) (not a member), 2026-02-03 to 2026-02-03.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

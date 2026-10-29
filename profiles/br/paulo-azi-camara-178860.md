@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 9 October 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 14 October 2026).
+- Recorded at votes in the store: DEM (first 25 October 2016, last 22 February 2022); UNIÃO (first 23 February 2022, last 14 October 2026).
 
-## Votes on our ground (95)
+## Votes on our ground (100)
 
-Recorded positions (95): “Sim” 50, “Não” 45.
-By area (every vote): abortion: “Sim” 10, “Não” 6; sex-based rights: “Sim” 2; parental rights and education: “Não” 12, “Sim” 4; free speech and civil liberties: “Sim” 4, “Não” 3; religious freedom: “Sim” 18, “Não” 7; marriage and family: “Não” 7, “Sim” 6; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 9, “Sim” 7; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 53 vote(s): followed 50, differed 3.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (100): “Sim” 54, “Não” 46.
+By area (every vote): abortion: “Sim” 10, “Não” 6; sex-based rights: “Sim” 2; parental rights and education: “Não” 12, “Sim” 5; free speech and civil liberties: “Sim” 4, “Não” 3; religious freedom: “Sim” 21, “Não” 8; marriage and family: “Não” 7, “Sim” 6; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 9, “Sim” 7; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 57 vote(s): followed 53, differed 3, free vote 1.
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 11, against us 1 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,21 +55,41 @@ The latest 20:
 | 5 Nov 2025 | Não | UNIÃO (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 4 Nov 2025 | Sim | UNIÃO (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
 
-75 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+80 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (16)
 
 - **Committees:** Comissão de Constituição e Justiça e de Cidadania (Titular, since 9 February 2026); Comissão de Cultura (Suplente, since 25 March 2026).
-- **Cross-party groups:** Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
+- **Cross-party groups:** Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
 - **Other bodies:** Bancada do Partido União Brasil (Titular, since 16 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (11)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | APARTAMENTO EDF LUCY BILLIAN, HORTO FLORESTAL - SALVADOR - BAHIA |  | R$ 217.722,48 |  |
+| Apartamento | APARTAMENTO EDF MORADA DA PRAÇA - ALAGOINHAS - BAHIA |  | R$ 126.161,41 |  |
+| Apartamento | APARTAMENTO NA PLANTA, ONDINA, SALVADOR - BAHIA |  | R$ 386.000,00 |  |
+| Depósito bancário em conta corrente no país | SALDO EM CONTA BANCO DO BRASIL |  | R$ 65.755,19 |  |
+| Depósito bancário em conta corrente no país | SALDO EM CONTA NO BANCO DO BRASIL |  | R$ 42.846,32 |  |
+| Dinheiro em espécie - moeda nacional | DINHEIRO EM ESPECIE |  | R$ 80.000,00 |  |
+| Outros bens e direitos | FAZENDA OURO VERDE - MUNICÍPIO DE ENTRE RIOS - BAHIA |  | R$ 76.075,00 |  |
+| Outros bens e direitos | FAZENDA SÃO JOSÉ DO MUCURI - MUNICÍPIO DE ESPLANADA - BAHIA |  | R$ 25.000,00 |  |
+| Sala ou conjunto | SALA NO CONDOMINIO ONDINA EMPRESARIAL - SALVADOR - BAHIA |  | R$ 25.705,00 |  |
+| Terreno | TERRENO EM PRAIA DO FORTE - MATA DO SÃO JOÃO - BAHIA |  | R$ 271.626,22 |  |
+| Terreno | TERRENO NO MUNICIPIO DE ALAGOINHAS - BAHIA |  | R$ 310.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 71 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 73 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 27 of 43 sitting(s), 2026-02-10 to 2026-09-01.
-- **Comissão de Cultura**: attended 0 of 27 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-08-12.
+- **Comissão de Cultura**: attended 0 of 28 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-10-28.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -4,6 +4,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** DEM; latest seen in the member list
 - **Constituency or region:** CE
+- **Status:** not on the source's current list
 - **Source id:** `camara-74212`
 
 ## Length of service
@@ -16,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 10 February 2021, last 4 November 2021).
+- Recorded at votes in the store: PMDB (first 25 October 2016, last 21 March 2018); DEM (first 25 April 2018, last 4 November 2021).
 
 ## Votes on our ground (16)
 

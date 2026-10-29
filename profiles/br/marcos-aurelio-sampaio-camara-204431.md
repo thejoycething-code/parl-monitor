@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 9 October 2019, last 14 October 2026); PSD (first 6 April 2022, last 25 March 2026).
+- Recorded at votes in the store: MDB (first 12 February 2019, last 14 October 2026); PSD (first 6 April 2022, last 25 March 2026).
 
-## Votes on our ground (113)
+## Votes on our ground (117)
 
-Recorded positions (113): “Sim” 64, “Não” 49.
-By area (every vote): abortion: “Sim” 13, “Não” 7; sex-based rights: “Sim” 3; parental rights and education: “Não” 11, “Sim” 11; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 18, “Não” 11; marriage and family: “Não” 9, “Sim” 9; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 9, “Não” 8; drug decriminalisation: “Não” 1, “Sim” 1.
+Recorded positions (117): “Sim” 65, “Não” 52.
+By area (every vote): abortion: “Sim” 13, “Não” 7; sex-based rights: “Sim” 3; parental rights and education: “Não” 11, “Sim” 11; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 19, “Não” 14; marriage and family: “Não” 9, “Sim” 9; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 9, “Não” 8; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 66 vote(s): followed 61, differed 1, free vote 4.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 3, against us 4 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 9, against us 6 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,17 +55,38 @@ The latest 20:
 | 4 Nov 2025 | Sim | PSD (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 
-93 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+97 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (1)
+## Committees and groups (3)
 
-- **Cross-party groups:** Frente Parlamentar Mista Brasil - Portugal (Membro).
+- **Cross-party groups:** Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (12)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Ações (inclusive as provenientes de linha telefônica) | Aplicação financeira (aplicação em ações) |  | R$ 3.305,40 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | Aplicação financeira (fundo imobiliário) |  | R$ 8.476,60 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | Aplicação financeira (itaú) |  | R$ 2.963,51 |  |
+| Depósito bancário em conta corrente no país | Banco do brasil conta corrente |  | R$ 43.453,69 |  |
+| Depósito bancário em conta corrente no país | Banco do brasil conta investimento |  | R$ 32.874,99 |  |
+| Depósito bancário em conta corrente no país | Banco itaú conta corrente |  | R$ 221,05 |  |
+| Dinheiro em espécie - moeda nacional | Dinheiro em espécie |  | R$ 70.000,00 |  |
+| Quotas ou quinhões de capital | Participação no capital social ¿ SJMR empreendimentos Ltda |  | R$ 75.000,00 |  |
+| Quotas ou quinhões de capital | Participação Sociedade ¿ Marllus Santos imóveis Ltda |  | R$ 20.000,00 |  |
+| Terreno | 01 Gleba de terra ¿ Município de Batalha |  | R$ 47.100,00 |  |
+| Terreno | 03 Glebas de terra ¿ Município de Batalha |  | R$ 102.900,00 |  |
+| Terreno | 25% de um terreno ¿ Município Cajueiro da Praia |  | R$ 50.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 68 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Plenary**: present at 70 of 75 sitting(s), 2026-02-02 to 2026-10-28.
 - **Comissão de Turismo**: attended 2 sitting(s) (not a member), 2026-02-04 to 2026-03-04.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

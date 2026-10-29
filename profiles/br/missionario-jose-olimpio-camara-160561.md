@@ -20,7 +20,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 25 March 2025, last 14 October 2026).
+- Recorded at votes in the store: DEM (first 25 October 2016, last 12 December 2018); PL (first 25 March 2025, last 14 October 2026).
 
 ## Votes on our ground (14)
 
@@ -54,11 +54,28 @@ Every vote:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (8)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Apartamento | Apartamento em São Paulo - SP |  | R$ 85.000,00 |  |
+| Casa | Residência em Itu-SP |  | R$ 11.000,00 |  |
+| Depósito bancário em conta corrente no país | Conta Corrente Bradesco |  | R$ 7,46 |  |
+| Depósito bancário em conta corrente no país | Conta corrente Santander |  | R$ 6,31 |  |
+| Depósito bancário em conta corrente no país | Poupança Caixa Economica Federal |  | R$ 14.169,24 |  |
+| Dinheiro em espécie - moeda nacional | Recursos financeiros em espécie |  | R$ 96.000,00 |  |
+| Outros bens imóveis | Prédio em Itu-SP |  | R$ 120.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Reboque |  | R$ 3.700,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 72 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 12 of 26 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-08-12.
-- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 1 of 2 sitting(s), 2026-09-02 to 2026-10-14.
+- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 12 of 27 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 2 of 3 sitting(s), 2026-09-02 to 2026-10-28.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

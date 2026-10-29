@@ -28,7 +28,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (47): “Não” 24, “Sim” 22, “Abstenção” 1.
 By area (every vote): abortion: “Sim” 7, “Não” 5; sex-based rights: “Não” 2; parental rights and education: “Não” 6; free speech and civil liberties: “Não” 4, “Sim” 1; religious freedom: “Sim” 7, “Não” 3; marriage and family: “Não” 1, “Sim” 1; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Não” 1; gambling and betting: “Sim” 5, “Não” 3, “Abstenção” 1; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 40 vote(s): followed 34, differed 2, free vote 4.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 8, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,22 +57,63 @@ The latest 20:
 
 27 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (25)
+## Committees and groups (35)
 
-- **Committees:** Comissão de Constituição e Justiça e de Cidadania (Titular, since 1 September 2026); Comissão de Defesa dos Direitos das Pessoas com Deficiência (Suplente, since 3 February 2026); Comissão de Segurança Pública e Combate ao Crime Organizado (Suplente, since 3 February 2026); Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20) (Titular, since 20 October 2025); Subcomissão Especial da Segurança Privada e Bombeiros Civis (CSPCCO/SUBSPBC) (Titular, since 31 March 2026).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro).
+- **Committees:** Comissão de Constituição e Justiça e de Cidadania (Titular, since 1 September 2026); Comissão de Defesa dos Direitos das Pessoas com Deficiência (Suplente, since 3 February 2026); Comissão de Segurança Pública e Combate ao Crime Organizado (Suplente, since 3 February 2026); Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20) (Titular, since 20 October 2025).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (33)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Ações (inclusive as provenientes de linha telefônica) | AZUL4 |  | R$ 7.308,00 |  |
+| Ações (inclusive as provenientes de linha telefônica) | CAPITAL SOCIAL COOPERATIVA |  | R$ 521,16 |  |
+| Ações (inclusive as provenientes de linha telefônica) | CAPITAL SOCIAL DA EMPRESA PROARMAS |  | R$ 10.000,00 |  |
+| Ações (inclusive as provenientes de linha telefônica) | DEBENTURE DE INFRAESTRUTURA |  | R$ 17.673,94 |  |
+| Ações (inclusive as provenientes de linha telefônica) | ETF - GURU11 |  | R$ 48.624,00 |  |
+| Ações (inclusive as provenientes de linha telefônica) | ETF - TRIG11 |  | R$ 26.412,00 |  |
+| Ações (inclusive as provenientes de linha telefônica) | FII - BTRA11 - FUNDO DE INVESTIMENTO |  | R$ 26.929,80 |  |
+| Ações (inclusive as provenientes de linha telefônica) | FUNDO DE INVESTIMENTO BTG PACTUAL |  | R$ 1.965,67 |  |
+| Ações (inclusive as provenientes de linha telefônica) | FUNDO DE INVESTIMENTO PORTO SEGURO |  | R$ 229.294,46 |  |
+| Ações (inclusive as provenientes de linha telefônica) | RAIZ4 - RAIZEN SA |  | R$ 13.907,20 |  |
+| Ações (inclusive as provenientes de linha telefônica) | SUZB3 |  | R$ 24.044,00 |  |
+| Ações (inclusive as provenientes de linha telefônica) | VALE3 |  | R$ 30.028,00 |  |
+| Ações (inclusive as provenientes de linha telefônica) | VAMO3 |  | R$ 11.980,00 |  |
+| Ações (inclusive as provenientes de linha telefônica) | VIIA3 |  | R$ 7.875,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | BANCO BTH |  | R$ 67.576,32 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | BANCO DIGIMAIS |  | R$ 50.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | BANCO MODAL |  | R$ 30.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | TESOURO IPCA |  | R$ 43.970,79 |  |
+| Caderneta de poupança | CEF |  | R$ 96.909,73 |  |
+| Depósito bancário em conta corrente no país | BANCO BTG |  | R$ 3.312,34 |  |
+| Depósito bancário em conta corrente no país | C/C COOPERATIVA DE CREDITO |  | R$ 16,75 |  |
+| Depósito bancário em conta corrente no país | C/C SICREDI |  | R$ 17.676,73 |  |
+| Depósito bancário em conta corrente no país | SICREDI |  | R$ 3.377,04 |  |
+| Fundos: ações, mútuos de privatização, invest. empresas emergentes, invest.participação e invest. índice mercado | COE - CERTIFICADO DE OPERACOES ESTRUTURADAS |  | R$ 24.000,00 |  |
+| Fundos: ações, mútuos de privatização, invest. empresas emergentes, invest.participação e invest. índice mercado | COE - CERTIFICADO DE OPERAÇOES ESTRUTURADAS |  | R$ 10.000,00 |  |
+| Fundos: ações, mútuos de privatização, invest. empresas emergentes, invest.participação e invest. índice mercado | FII - FEXC11 - FUNDO DE INVESTIMENTO |  | R$ 12.460,00 |  |
+| Fundos: ações, mútuos de privatização, invest. empresas emergentes, invest.participação e invest. índice mercado | FUNDO DE INVESTIMENTO EM ACOES TEQ11 |  | R$ 4.356,90 |  |
+| Fundos: ações, mútuos de privatização, invest. empresas emergentes, invest.participação e invest. índice mercado | FUNDO DE INVESTIMENTO WESTERN ASSET |  | R$ 70.000,00 |  |
+| Fundos: ações, mútuos de privatização, invest. empresas emergentes, invest.participação e invest. índice mercado | LETRA DE CREDITO DO AGRONEGOCIO |  | R$ 50.000,00 |  |
+| Fundos: ações, mútuos de privatização, invest. empresas emergentes, invest.participação e invest. índice mercado | LETRA DE CREDITO IMOBILIARIO |  | R$ 50.000,00 |  |
+| Outros créditos e poupança vinculados | LETRA DE CREDITO IMOBILIARIO |  | R$ 125.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Automóvel Modelo 2004/2005 |  | R$ 14.427,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | Automóvel Modelo 2008/2009 |  | R$ 20.457,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 70 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 24 of 28 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-09-01.
+- **Plenary**: present at 72 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 25 of 29 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-10-27.
 - **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 17 of 25 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-09-01.
 - **Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20)**: attended 9 of 13 sitting(s), 2026-02-24 to 2026-08-11.
 - **Conselho de Ética e Decoro Parlamentar**: attended 8 sitting(s) (not a member), 2026-02-03 to 2026-06-09.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 0 of 2 sitting(s), 2026-09-01 to 2026-09-01.
-- **Subcomissão Especial da Segurança Privada e Bombeiros Civis (CSPCCO/SUBSPBC)**: attended 0 of 1 sitting(s), 2026-04-08 to 2026-04-08.
 - **Subcomissão Especial das Leis Orgânicas dos Policiais e Bombeiros (CSPCCO/SUBLOR)**: attended 1 sitting(s) (not a member), 2026-04-08 to 2026-04-08.
 - **Subcomissão Especial dos Direitos dos Presos do 8 de Janeiro (CSPCCO/SUB8J)**: attended 1 sitting(s) (not a member), 2026-05-05 to 2026-05-05.
 

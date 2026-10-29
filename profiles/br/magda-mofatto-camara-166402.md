@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 9 October 2019, last 14 October 2026); PATRIOTA (first 27 September 2023, last 21 December 2023); PRD (first 20 February 2024, last 4 March 2026).
+- Recorded at votes in the store: PR (first 25 October 2016, last 21 May 2019); PL (first 22 May 2019, last 14 October 2026); PATRIOTA (first 27 September 2023, last 21 December 2023); PRD (first 20 February 2024, last 4 March 2026).
 
-## Votes on our ground (115)
+## Votes on our ground (116)
 
-Recorded positions (115): “Sim” 61, “Não” 54.
-By area (every vote): abortion: “Sim” 16, “Não” 12; sex-based rights: “Sim” 3, “Não” 1; parental rights and education: “Não” 11, “Sim” 10; free speech and civil liberties: “Não” 3, “Sim” 2; religious freedom: “Sim” 12, “Não” 9; marriage and family: “Não” 13, “Sim” 9; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 10, “Não” 5; drug decriminalisation: “Sim” 2.
+Recorded positions (116): “Sim” 62, “Não” 54.
+By area (every vote): abortion: “Sim” 16, “Não” 12; sex-based rights: “Sim” 3, “Não” 1; parental rights and education: “Não” 11, “Sim” 10; free speech and civil liberties: “Não” 3, “Sim” 2; religious freedom: “Sim” 13, “Não” 9; marriage and family: “Não” 13, “Sim” 9; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 10, “Não” 5; drug decriminalisation: “Sim” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 93 vote(s): followed 80, differed 3, free vote 10.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 15, against us 0 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,20 +56,67 @@ The latest 20:
 | 8 Oct 2025 | Sim | PRD (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 | 28 May 2025 | Não | PRD (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 3.224, de 2024, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-95 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+96 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (10)
+## Committees and groups (17)
 
 - **Committees:** **Comissão de Defesa dos Direitos da Mulher (Suplente, since 6 May 2026)** (on our ground: the women's rights committee, where abortion bills are read); Comissão de Turismo (Titular, since 29 April 2026); Comissão Especial sobre o Plano Nacional de Educação 2024-2034 (PL 2614/24) (Titular, since 29 April 2025).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro).
 - **Other bodies:** SECRETARIA DA MULHER (Titular, since 4 May 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (38)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Aeronave | HELICOPTERO A119 Koala - Serie 14514 - Prefixo PP-JGE (fabricação 2006) |  | R$ 5.000.000,00 |  |
+| Aeronave | HELICOPTERO PR-HON Robinson R66 Serie 0322 |  | R$ 1.270.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | BB RENDA FIXA SIMPLES FUNDO DE INVESTIMENTO - 22.051.699/0001-51 - RF Simples |  | R$ 148.111,11 |  |
+| Caderneta de poupança | 237 BRADESCO Agência 1923 Conta 18209-5 - Saldo/Depósito |  | R$ 13.409,45 |  |
+| Casa | Imóvel Residencial CASA - Lotes 20 21 22 Qd 90 Avenida E Estancia Itanhanga - Caldas Novas-Go |  | R$ 95.661,96 |  |
+| Depósito bancário em conta corrente no país | 001 B.BRASIL Agência 1705 Conta 44798-6 - Saldo/Depósito |  | R$ 130.389,28 |  |
+| Depósito bancário em conta corrente no país | 001 B.BRASIL Agência 1705 Conta 6988-4 - Saldo/Depósito |  | R$ 55.534,07 |  |
+| Depósito bancário em conta corrente no país | 237 BRADESCO Agência 1923 Conta 18209-5 - Saldo/Depósito |  | R$ 1,00 |  |
+| Dinheiro em espécie - moeda nacional | Dinheiro em Espécie |  | R$ 2.100.000,00 |  |
+| Embarcação | BARCO em Fibra de Vidro VENTRURA - 26,5 Pés e 8,30 M |  | R$ 28.000,00 |  |
+| Outros bens e direitos | Aplicação OURO CAP UNICO |  | R$ 86.858,70 |  |
+| Outros créditos e poupança vinculados | CREDITO com a Empresa ROMA EMPREENDIMENTOS E TURISMO LTDA - 03.465.317/0001-91 |  | R$ 5.792.708,25 |  |
+| Prédio comercial | Imóvel PRÉDIO - Lote n. 04/09 Qd 11 Av. Orcalino Santos - Centro - Caldas Novas-Go |  | R$ 134.706,00 |  |
+| Prédio comercial | Imóvel PRÉDIO - Lote n. 12 Qd 16 Praça Mestre Orlando 368 - Centro - Caldas Novas-Go |  | R$ 79.804,80 |  |
+| Quotas ou quinhões de capital | Empresa: DI ROMA EMPREENDIMENTOS IMOBILIARIOS LTDA - CNPJ 01.753.713/0001-99 |  | R$ 993.363,01 |  |
+| Quotas ou quinhões de capital | Empresa: DI ROMA VIAGENS E TURISMO LTDA - CNPJ 02.333.505/0001-01 |  | R$ 35.000,00 |  |
+| Quotas ou quinhões de capital | Empresa: GIRASSOL EMPRESA DE MINERAÇÃO LTDA - CNPJ 03.767.704/0001-82 |  | R$ 504.450,00 |  |
+| Quotas ou quinhões de capital | Empresa: IMPERIO ROMANO EMPREENDIMENTOS IMOBILIÁRIOS LTDA - CNPJ 36.832.798/0001-85 |  | R$ 202.760,24 |  |
+| Quotas ou quinhões de capital | Empresa: JARDINS DI ROMA COMERCIAL LTDA - CNPJ 12.947.899/0001-33 |  | R$ 94.000,00 |  |
+| Quotas ou quinhões de capital | Empresa: MAGDA MOFATTO HON - CNPJ 01.346.360/0001-02 |  | R$ 2.596.063,87 |  |
+| Quotas ou quinhões de capital | Empresa: OCM CONSTRUTORA LTDA - CNPJ 01.250.348/0001-08 |  | R$ 2.870.190,00 |  |
+| Quotas ou quinhões de capital | Empresa: PIAZZZA DI ROMA HOTÉIS LTDA - CNPJ 32.295.355/0001-41 |  | R$ 9.400,00 |  |
+| Quotas ou quinhões de capital | Empresa: RA COMERCIO E SERVIÇOS LTDA - CNPJ 37.891.587/0001-86 |  | R$ 372.750,00 |  |
+| Quotas ou quinhões de capital | Empresa: ROMA EMPREENDIMENTOS E TURISMO LTDA - CNPJ 03.465.317/0001-91 |  | R$ 7.799.575,52 |  |
+| Quotas ou quinhões de capital | Empresa: ROMA HOTEIS E REALIZAÇÕES LTDA - CNPJ 00.071.556/0001-79 |  | R$ 56.168,50 |  |
+| Quotas ou quinhões de capital | Empresa: SAMAMBAIA EMPREENDIMENTOS IMOBILIÁRIOS LTDA - CNPJ 17.230.537/0001-40 |  | R$ 549.500,00 |  |
+| Quotas ou quinhões de capital | Empresa: SOMA EMPRESA DE MINERAÇÃO LTDA - CNPJ 03.299.740/0001-69 |  | R$ 626.947,55 |  |
+| Quotas ou quinhões de capital | Empresa: THERMAS DE GOIAS MINERADORA LTDA - CNPJ 00.707.400/0001-31 |  | R$ 10.000,00 |  |
+| Terreno | Imóvel LOTES - n. 01 02 17 18 19 Qd 59 - Bairro Turista II - Caldas Novas-Go |  | R$ 73,36 |  |
+| Terreno | Imóvel LOTES - n. 05 Qd 44 - Bairro Turista II - Caldas Novas-Go |  | R$ 1.090,91 |  |
+| Terreno | Imóvel LOTES - n. 13 Qd 33 - Bairro Turista II - Caldas Novas-Go |  | R$ 1.260,00 |  |
+| Terreno | Imóvel LOTES - n. 16 Qd 05 - Bairro Turista II - Caldas Novas-Go |  | R$ 3.199,49 |  |
+| Terreno | Imóvel LOTES - n. 21 Qd 17 - Bairro Turista II - Caldas Novas-Go |  | R$ 772,28 |  |
+| Terreno | Imóvel TERRAS - Gleba de 98,0 ha - FAZENDA BOA VISTA DO MARZAGÃO - Laranjeiras - Marzagão-Go |  | R$ 0,13 |  |
+| Terreno | Imóvel TERRENO URBANO - Chácara Roma Rodovia GO 213 - Gleba A (área 48.648,0M²) - Caldas Novas-Go |  | R$ 328.065,19 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | caminhonete STRADA ADVENTURE 2015/2015 cor Verde - PAH0840 - RENAVAM 0105349269 |  | R$ 40.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | DODGE RAM 2500 2006/2006 - cor Vermelha - RENAVAM 00892949821 |  | R$ 79.835,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | MERCEDES BENS 1960/1960 - GQN8228 - RENAVAM 235244724 |  | R$ 15.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 67 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Turismo**: attended 1 of 23 sitting(s), 2026-04-29 to 2026-08-12.
+- **Plenary**: present at 68 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Turismo**: attended 1 of 24 sitting(s), 2026-04-29 to 2026-10-28.
 - **Comissão de Defesa dos Direitos da Mulher**: attended 1 of 19 sitting(s) as a substitute (Suplente), 2026-05-06 to 2026-08-12.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

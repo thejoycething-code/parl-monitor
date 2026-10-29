@@ -57,11 +57,42 @@ Every vote:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (22)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Ações (inclusive as provenientes de linha telefônica) | AÇÕES QUANTITATIVO - BANCO DO BRASIL |  | R$ 15.000,00 |  |
+| Ações (inclusive as provenientes de linha telefônica) | AÇÕES RETORNO TOTAL - BANCO DO BRASIL |  | R$ 15.000,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | BANCO DO BRASIL |  | R$ 68.500,00 |  |
+| Aplicação de renda fixa (cdb, rdb e outros) | BB AGRONEGOCIO - LCA POS - CDI |  | R$ 51.500,00 |  |
+| Consórcio não contemplado | COTA CONSORCIO CAIXA CONSORCIOS S/A - |  | R$ 130.495,22 |  |
+| Consórcio não contemplado | COTA CONSORCIO IMOVEL - BRADESCO |  | R$ 17.496,24 |  |
+| Consórcio não contemplado | COTA CONSORCIO IMOVEL BRADESCO |  | R$ 16.581,91 |  |
+| Consórcio não contemplado | COTA CONSORSIO IMOVEL BRADESCO |  | R$ 16.107,07 |  |
+| Construção | NO LOTE 9 - SOCIEDADE HIPICA DE BOTUCATU |  | R$ 549.518,15 |  |
+| Outras aplicações e investimentos | AÇÕES GLOBAIS ATIVO - BANCO DO BRASIL |  | R$ 15.000,00 |  |
+| Outras aplicações e investimentos | BB MULTIMERCADOS LP JUROS E MOEDAS FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTOS |  | R$ 65.415,73 |  |
+| Outras aplicações e investimentos | ESP MM OCCAM EQUIT - BB ESPELHO MULTIMERCADO |  | R$ 15.251,72 |  |
+| Outras aplicações e investimentos | MM MULTIESTRATEGIA - BANCO DO BRASIL |  | R$ 22.777,16 |  |
+| Outras aplicações e investimentos | RF LP HIGH - BANCO DO BRASIL |  | R$ 7.730,32 |  |
+| Outras aplicações e investimentos | RF TESOURO INFLAÇÃO - BANCO DO BRASIL |  | R$ 15.000,00 |  |
+| Outras aplicações e investimentos | RF TESOURO PREFIXADO - BANCO DO BRASIL |  | R$ 3.500,00 |  |
+| Outros bens imóveis | CESSÃO DE DIREITO - SANTA GEMA - PERIMETRO URBANO DE BOTUCATU |  | R$ 750.000,00 |  |
+| Quotas ou quinhões de capital | QUOTA DA SOCIEDADE UNIPESSOAL - UNIBO CONSULTORIA EM GESTÃO EMPRESARIAL E PARTICIPAÇÕES LTDA |  | R$ 1.000,00 |  |
+| Quotas ou quinhões de capital | QUOTAS DE CAPITAL NA EMPRESA GIGAMAVIS ADMINISTRAÇÃO E PARTICIPAÇÃO LTDA |  | R$ 529.000,00 |  |
+| Terreno | LOTE 9 - SOCIEDADE HIPICA DE BOTUCATU |  | R$ 125.000,00 |  |
+| Terreno | LOTE TERRENO - SOCIEDADE HIPICA DE BOTUCATU |  | R$ 9.665,98 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | CAMINHONETA TOYOTA RAV4-4X2 |  | R$ 138.417,28 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 71 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Desenvolvimento Urbano**: attended 7 of 25 sitting(s), 2026-02-04 to 2026-10-14.
-- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 0 of 25 sitting(s) as a substitute (Suplente), 2026-02-11 to 2026-08-12.
+- **Plenary**: present at 73 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Desenvolvimento Urbano**: attended 7 of 26 sitting(s), 2026-02-04 to 2026-10-28.
+- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 0 of 26 sitting(s) as a substitute (Suplente), 2026-02-11 to 2026-10-28.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -57,17 +57,68 @@ The latest 20:
 
 25 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (17)
+## Committees and groups (24)
 
 - **Committees:** Comissão de Turismo (Titular, since 3 February 2026); Comissão Especial da Imunidade sobre IPVA de Veículos Específicos (PEC 072/23) (Titular, since 20 October 2025); Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25) (Suplente, since 3 September 2025); Comissão Mista de Orçamento (Suplente, since 15 June 2026).
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (42)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Ações (inclusive as provenientes de linha telefônica) | EMPRESA AGRESTE COMUNICAÇÕES |  | R$ 1.044.000,00 |  |
+| Ações (inclusive as provenientes de linha telefônica) | EMPRESA SALINA |  | R$ 213.956,50 |  |
+| Ações (inclusive as provenientes de linha telefônica) | ENERGIAS NATURAIS S/A |  | R$ 932.287,07 |  |
+| Ações (inclusive as provenientes de linha telefônica) | SALINAS |  | R$ 594.141,00 |  |
+| Apartamento | AREIA PRETA |  | R$ 604.120,40 |  |
+| Casa | PORTO BRASIL |  | R$ 303.500,00 |  |
+| Crédito decorrente de alienação | MRV |  | R$ 107.162,82 |  |
+| Dinheiro em espécie - moeda nacional | DESPESAS PESSOAIS |  | R$ 50.000,00 |  |
+| Prédio comercial | NATAL |  | R$ 96.775,68 |  |
+| Prédio comercial | NATAL RN |  | R$ 7.272,72 |  |
+| Quotas ou quinhões de capital | AGRESTE COMUNICAÇÕES |  | R$ 47.500,00 |  |
+| Quotas ou quinhões de capital | ENERGIA SPE |  | R$ 500,00 |  |
+| Quotas ou quinhões de capital | RADIO AGRESTE |  | R$ 19.000,00 |  |
+| Quotas ou quinhões de capital | RAIZ ADM |  | R$ 5.500,00 |  |
+| Quotas ou quinhões de capital | SPE |  | R$ 500,00 |  |
+| Terra nua | CAIBEIRA SERRA DE SÃO BENTO |  | R$ 37.500,00 |  |
+| Terra nua | CAIEIRAS SÃO JOSÉ DE MIPIBU |  | R$ 1.272,22 |  |
+| Terra nua | FAZENDA PITANGA |  | R$ 17.453,75 |  |
+| Terra nua | FAZENDA SANTO AMARO |  | R$ 9.609,06 |  |
+| Terra nua | FAZENDA SÃO LUCAS |  | R$ 1.183,99 |  |
+| Terra nua | FAZENDA SÃO MIGUEL |  | R$ 4.981,82 |  |
+| Terra nua | FAZENDA TIMBIRAS |  | R$ 3.818,18 |  |
+| Terra nua | FAZENDA VELHA |  | R$ 4.545,44 |  |
+| Terra nua | MONTE ALEGRE |  | R$ 300.000,00 |  |
+| Terra nua | SÃO JOSÉ DE MIPIBU |  | R$ 1.418,18 |  |
+| Terra nua | SAUE MONTE ALEGRE |  | R$ 6.547,46 |  |
+| Terra nua | SERRA DE SÃO BENTO |  | R$ 120.833,33 |  |
+| Terra nua | SITIO JOÃO FERNANDES |  | R$ 3.090,90 |  |
+| Terra nua | VARZEA MONTE ALEGRE |  | R$ 305.295,35 |  |
+| Terra nua | VARZEA REDONDA |  | R$ 4.909,08 |  |
+| Terra nua | VARZEA REDONDA MONTE ALEGRE |  | R$ 1.672,72 |  |
+| Terreno | CONDOMINIO PORTO BRASIL |  | R$ 320.000,00 |  |
+| Terreno | GRANJA PASSAGEM DE AREIA |  | R$ 1.581,82 |  |
+| Terreno | LOTE 07 PORTO BRASIL |  | R$ 790.000,00 |  |
+| Terreno | MONTE ALEGRE |  | R$ 1.454,54 |  |
+| Terreno | SÃO MIGUEL MONTE ALEGRE |  | R$ 945,46 |  |
+| Terreno | SÃO MIGUEL MONTE ALGRE |  | R$ 1.454,54 |  |
+| Terreno | TERRENO ALPHAVILLE |  | R$ 250.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | DOBLO |  | R$ 65.000,00 |  |
+| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | JEEP |  | R$ 175.000,00 |  |
+
+2 more in the register.
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-02 to 2026-10-15.
-- **Comissão de Turismo**: attended 16 of 30 sitting(s), 2026-02-04 to 2026-08-12.
+- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Comissão de Turismo**: attended 16 of 31 sitting(s), 2026-02-04 to 2026-10-28.
 - **Comissão Mista de Orçamento**: attended 2 of 8 sitting(s) as a substitute (Suplente), 2026-06-16 to 2026-08-18.
 - **Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25)**: attended 0 of 1 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-03-04.
 
