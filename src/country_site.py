@@ -1161,6 +1161,12 @@ def build_edition(site_dir, conn, code, today, labels, sidecar=None, snap_dir=No
         except Exception:                                   # noqa: BLE001
             traceback.print_exc()
             gaps.append("ie: constituencies pages failed")
+    try:                                         # the US's districts (29 October 2026, src/us_constituencies.py)
+        from src import us_constituencies
+        files_bills += us_constituencies.write(site_dir, code, conn, today)
+    except Exception:                                       # noqa: BLE001
+        traceback.print_exc()
+        gaps.append("{0}: constituencies pages failed".format(code))
     try:                                         # Brazil's states (29 October 2026, src/br_constituencies.py)
         from src import br_constituencies
         files_bills += br_constituencies.write(site_dir, code, conn, today)

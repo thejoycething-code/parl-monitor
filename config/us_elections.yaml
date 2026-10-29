@@ -1,0 +1,42 @@
+# The United States' federal general elections, by hand (29 October 2026, the
+# US Elections page; tools/us_elections.py reads this file,
+# src/us_elections_page.py draws it).
+#
+# The House and a third of the Senate are elected on one day: the Tuesday
+# next after the first Monday in November of every even-numbered year
+# (2 U.S.C. 7 for the House; 2 U.S.C. 1 puts the Senate's regular election
+# with it). The day is fixed by statute and Congress cannot be dissolved, so
+# the date is exact, not "on or before". The new Congress convenes at noon on
+# 3 January (the Twentieth Amendment, section 2, unless a law sets another
+# day). When an election is held, move `next` to `last`, `then` to `next` and
+# work out the new `then` from the rule.
+#
+# The rule as the statutes state it. Not re-read from the Mac Mini on 29
+# October 2026: uscode.house.gov answered 404 to the two section URLs tried,
+# and no other official copy was asked. The dates were checked against the
+# rule by hand.
+#
+# Senate classes: class 1 was elected in 2024 (terms to 3 January 2031),
+# class 2 is elected in 2026 (terms from 3 January 2027) and class 3 in 2028.
+# Appointees and their special elections come from congress-legislators, not
+# from here.
+
+general:
+  rule: the Tuesday next after the first Monday in November of every even-numbered year
+  statute: 2 U.S.C. 7 (the House); 2 U.S.C. 1 (the Senate, at the same election)
+  source: by hand, from the statute
+  url: null
+  last: 2024-11-05
+  next: 2026-11-03
+  then: 2028-11-07
+  note_last: the 119th Congress, with the presidential election
+  note_next: the 120th Congress (midterm)
+  note_then: the 121st Congress, with the presidential election
+  senate_class:
+    2024: 1
+    2026: 2
+    2028: 3
+  convenes:
+    2024: 2025-01-03
+    2026: 2027-01-03
+    2028: 2029-01-03

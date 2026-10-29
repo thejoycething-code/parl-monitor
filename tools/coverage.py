@@ -260,7 +260,16 @@ FEEDS = [
     # month expected plus a month's grace, or every election recess cries wolf.
     ("us_bills", "last_seen", 7, 4, "Congress bills (US weekly)"),
     ("us_members", "last_seen", 7, 4, "Congress members crosswalk (US weekly)"),
+    # The US Ministers page (29 October 2026, tools/pull_us_ministers.py): the
+    # Cabinet page and congress-legislators are re-read whole and re-stamped
+    # every run they answer, recess or not.
+    ("us_gov_posts", "last_seen", 7, 7, "Cabinet and congressional party leadership (US weekly)"),
     ("us_divisions", "last_seen", 31, 31, "House and Senate roll calls (US weekly)"),
+    # The Constituencies pages (29 October 2026, tools/pull_us_seat_results.py):
+    # the Clerk's roll is replaced whole and congress-legislators' current
+    # terms re-stamped every run they answer.
+    ("us_house_roll", "last_seen", 7, 4, "the House Clerk's roll of districts (US weekly)"),
+    ("us_seat_terms", "last_seen", 7, 4, "House terms by district number, congress-legislators (US weekly)"),
     # Australia (9 October 2026). MEASURED which re-stamp: the OpenAustralia
     # member lists are re-read whole every run, and every bill that became an
     # Act is re-stamped from the Federal Register's listing every run, so
@@ -311,6 +320,10 @@ FEEDS = [
     # and the House posts none in recess, so a month plus a month's grace,
     # as for the roll calls.
     ("us_schedule_weeks", "last_seen", 7, 4, "the week ahead, one row per week and source asked (US weekly)"),
+    # The US Elections page (29 October 2026, tools/us_elections.py): the
+    # general-election rows are re-stamped every run and the seats replaced
+    # whole, so this moves weekly whatever the Clerk lists.
+    ("us_elections", "last_seen", 7, 4, "Elections: House vacancies, Senate seats up, the general election (US weekly)"),
     ("us_schedule", "last_seen", 7, 7, "bills scheduled for the floor or a committee (US weekly)"),
     ("us_meetings", "last_seen", 31, 31, "House and Senate committee meetings (US weekly)"),
     # The executive and the Court (9 October 2026). Each Federal Register run
@@ -1625,6 +1638,10 @@ ONCE_EVER = {
     # Ireland's (29 October 2026, tools/pull_ie_seat_history.py): rewritten only
     # when a constituency's Wikipedia article changes; quiet between elections.
     "ie_seat_results": "constituency results from Wikipedia, rewritten only when an article's revision changes",
+    # The US Constituencies pages (29 October 2026, tools/pull_us_seat_results.py):
+    # each FEC cycle's House results are read once; quiet until the FEC
+    # publishes the next cycle's spreadsheet.
+    "us_seat_results": "FEC House results, one cycle read once when the FEC publishes it; quiet between",
     # One row per Supreme Court order PDF read; an order list is final, so
     # it is read once and never re-stamped.
     "us_court_orders": "one row per Supreme Court order PDF read, stored once",

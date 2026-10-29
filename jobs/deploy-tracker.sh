@@ -136,6 +136,9 @@ python3 tools/pull_ca_seat_results.py --if-empty || echo "Canada riding results 
 # Australia's division results (29 October 2026): the Australia weekly keeps them; until the
 # store first has them, read them here (about three minutes) for the Constituencies pages.
 python3 tools/pull_au_seat_results.py --if-empty || echo "Australia division results not pulled; no Constituencies pages yet"
+# The US's districts (29 October 2026): the US weekly keeps them; until the store first has
+# them, read them here (about a minute: the FEC asks ten seconds between requests).
+python3 tools/pull_us_seat_results.py --if-empty || echo "US district results not pulled; the districts show the roll only"
 # Brazil's state results (29 October 2026): the Brazil weekly keeps them; until the store
 # first has them, read them here (three years of TSE files, about 1.5 GB, some five minutes).
 python3 tools/pull_br_seat_results.py --if-empty || echo "Brazil state results not pulled; no Constituencies pages yet"
