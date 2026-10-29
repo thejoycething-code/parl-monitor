@@ -134,6 +134,11 @@ collect python3 tools/ca_gazette.py
 # robots.txt asked at run time. A House list refused (the breaker, a 403, a
 # challenge) is a [gap] that keeps the stored rows and marks nobody gone.
 collect python3 tools/pull_ca_ministers.py
+# The House's sitting calendar for this year and next (tools/pull_ca_house_calendar.py,
+# 29 October 2026) for the Sitting calendar page's expected days and recesses
+# (src/country_sittings_page.py): two requests, robots.txt asked at run time;
+# a refused year is a [gap] that keeps its stored days.
+collect python3 tools/pull_ca_house_calendar.py
 # Elections (tools/ca_elections.py, 28 October 2026; the edition's Elections
 # page): Elections Canada's vacancy and by-election releases, its elections
 # index and official results (each release and results table read once), and

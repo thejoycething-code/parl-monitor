@@ -248,6 +248,10 @@ FEEDS = [
     # Every general-election row is re-stamped each run (tools/ca_elections.py,
     # 28 October 2026), so this moves weekly whatever Elections Canada says.
     ("ca_elections", "last_seen", 7, 4, "Elections: federal vacancies and by-elections, fixed dates (Canada weekly)"),
+    # The House's sitting calendar (29 October 2026, tools/pull_ca_house_calendar.py):
+    # each year read is replaced whole and re-stamped, recess or not. A week's
+    # grace, as the Ministry's: the House's hosts refuse the Mini on and off.
+    ("ca_house_calendar", "last_seen", 7, 7, "House of Commons sitting calendar (Canada weekly)"),
     # US Congress (9 October 2026). The BILLSTATUS zips are re-read whole
     # every run and the crosswalk too, so bills and members move every week,
     # recess included. Divisions are new rows only (a vote is final), and
