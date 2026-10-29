@@ -675,6 +675,10 @@ FEEDS = [
     # answers; a week's grace, as Canada's and Australia's ministers.
     ("br_gov_posts", "last_seen", 7, 7, "Ministers of State, the Planalto's list (Brazil weekly)"),
     ("br_bills", "last_seen", 7, 4, "Proposições the nominal votes are about (Brazil weekly)"),
+    # Elections (29 October 2026, tools/pull_br_elections.py): every stored
+    # year is re-stamped each run, read or not due, so this moves weekly
+    # between elections too; a week's grace, as Australia's.
+    ("br_elections", "last_seen", 7, 7, "Elections: the TSE's general election results, 2018-2026 (Brazil weekly)"),
     # Brazil's state assemblies (13 October 2026, tools/br_states.py, a step
     # of the Brazil weekly). brs_reads is re-stamped for every source each
     # run, read or not. brs_bills moves whenever any source lists a bill
@@ -1249,6 +1253,12 @@ AWAITING_FIRST_RUN.update({
 # is exactly how EU weekly stayed off the failure alert from the day it
 # was written, and how Member profiles was missing from this file.
 EXEMPT = {
+    # 29 October 2026: the TSE's results, aggregated; a past year is read once
+    # and the current cycle until its diplomação; br_elections, re-stamped
+    # weekly, is watched.
+    "br_election_results": "the TSE's results by party and candidate, read once a year after the diplomação "
+                           "(tools/pull_br_elections.py); quiet between elections",
+    "br_election_totals": "the TSE's turnout, blank and null votes, read with br_election_results; quiet between elections",
     # 26 October 2026, the Parliament & Government pages: reference sets the
     # Sunday pull refreshes whole each week; a quiet week adds no rows, so a
     # sighting gap is not a failure. Each run's gaps are recorded, and the
