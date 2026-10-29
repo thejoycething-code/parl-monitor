@@ -38,6 +38,16 @@ change only at a review, so re-run by hand when one lands).
                        public (IBGE), {cd: the two-letter UF, n, x, y: label point}
                        (29 October 2026, the Brazil edition's Constituencies page).
 
+    python3 tools/fetch_boundaries.py --de [--de-zip btw25_geometrie_wahlkreise_shp_geo.zip]
+
+  de-wk.geojson        Die Bundeswahlleiterin, the 299 Wahlkreise of the 2025
+                       Bundestag election, generalised, in geographic
+                       coordinates (www.bundeswahlleiterin.de/bundestagswahlen/
+                       2025/wahlkreiseinteilung/downloads.html), dl-de/by-2-0,
+                       {cd: the three-digit Wahlkreis number, n, ld: the Land's
+                       two letters, x, y: label point}
+                       (29 October 2026, the Germany edition's Constituencies page).
+
     python3 tools/fetch_boundaries.py --it [--it-zip Collegi_Elettorali_BasiGeografiche.zip]
 
   it-camera.geojson    ISTAT, Basi geografiche dei collegi elettorali 2020 (Legislative
@@ -102,6 +112,19 @@ back. The .dbf has CD_UF, NM_UF, SIGLA_UF and the region. geoftp.ibge.gov.br
 has no robots.txt (a 404, so no rules). A state's federal deputies are
 elected statewide, so the state is the constituency: these 27 shapes change
 only if a state is created.
+
+GERMANY (--de). The Bundeswahlleiterin's generalised Wahlkreis file (647 KB
+zipped, 980 KB of .shp) comes in WGS84 longitude and latitude as well as
+UTM 32; the geographic one is read, with the same pure-Python reader and the
+same topology-aware simplification in sinusoidal metres (as Brazil's), at
+DE_TOLERANCE. The .dbf has WKR_NR, WKR_NAME, LAND_NR and LAND_NAME.
+www.bundeswahlleiterin.de has no robots.txt (a 404, so no rules). Its
+licence: "© Die Bundeswahlleiterin, Statistisches Bundesamt, Wiesbaden 2024,
+Wahlkreiskarte für die Wahl zum 21. Deutschen Bundestag; Grundlage der
+Geoinformationen © Geobasis-DE / BKG 2024" (Datenlizenz Deutschland
+Namensnennung 2.0), which the map credits. The Wahlkreise are redrawn by
+statute before most elections; this file is re-made
+from the next election's file when it is published.
 
 ITALY (--it). ISTAT's zip (90 MB) holds the collegi uninominali and
 plurinominali of both chambers, the circoscrizioni and a 80 MB census-tract
@@ -731,6 +754,75 @@ def main_br(zip_path=None):
     return 0
 
 
+# -- Germany: the Bundeswahlleiterin's Wahlkreis file, in WGS84 degrees ---------
+
+DE_ZIP = ("https://www.bundeswahlleiterin.de/dam/jcr/556bec9c-be80-4818-a368-fe6596f15f08/"
+          "btw25_geometrie_wahlkreise_shp_geo.zip")
+DE_TOLERANCE = 180.0         # metres, Douglas-Peucker, per shared arc (the file is generalised already)
+DE_MIN_AREA = 1.5e6          # m2: smaller islands are dropped (never a Wahlkreis's largest ring)
+DE_PLACES = 4
+DE_LAND = {"01": "SH", "02": "HH", "03": "NI", "04": "HB", "05": "NW", "06": "HE", "07": "RP", "08": "BW",
+           "09": "BY", "10": "SL", "11": "BE", "12": "BB", "13": "MV", "14": "SN", "15": "ST", "16": "TH"}
+
+
+def de_features(dbf, shp, tol=DE_TOLERANCE, min_area=DE_MIN_AREA, places=DE_PLACES):
+    """GeoJSON features {cd: '001', n, ld: 'SH', x, y} from the Bundeswahlleiterin's file (bytes)."""
+    attrs = read_dbf(dbf)
+    shapes = [[_br_sinu(r) for r in rings] for rings in read_shp(shp)]
+    simple = topo_simplify(shapes, tol)
+
+    def lonlat(ring):
+        out = []
+        for x, y in ring:
+            lon, lat = _br_unsinu(x, y)
+            p = [round(lon, places), round(lat, places)]
+            if not out or p != out[-1]:
+                out.append(p)
+        if out and out[0] != out[-1]:
+            out.append(out[0])
+        return out
+    feats = []
+    for rec, rings in zip(attrs, simple):
+        polys, main = polygons(rings, min_area)
+        if not polys:
+            continue
+        lx, ly = _br_unsinu(*label_point(main))
+        coords = [[lonlat(r) for r in poly] for poly in polys]
+        coords = [[r for r in poly if len(r) >= 4] for poly in coords]
+        coords = [poly for poly in coords if poly]
+        land = (rec.get("LAND_NR") or "").strip().zfill(2)
+        feats.append({"type": "Feature",
+                      "properties": {"cd": (rec.get("WKR_NR") or "").strip().zfill(3), "n": (rec.get("WKR_NAME") or "").strip(),
+                                     "ld": DE_LAND.get(land, land), "x": round(lx, places), "y": round(ly, places)},
+                      "geometry": {"type": "MultiPolygon", "coordinates": coords} if len(coords) > 1
+                      else {"type": "Polygon", "coordinates": coords[0]}})
+    feats.sort(key=lambda f: f["properties"]["cd"])
+    return feats
+
+
+def main_de(zip_path=None):
+    """Run by hand from the Mac Mini (or with --de-zip, offline): one request,
+    robots.txt asked first (src/robots_guard.probe_refusal)."""
+    os.makedirs(OUT, exist_ok=True)
+    if zip_path:
+        with open(zip_path, "rb") as handle:
+            raw = handle.read()
+    else:
+        sys.path.insert(0, ROOT)
+        from src import robots_guard
+        why = robots_guard.probe_refusal(DE_ZIP, "de-boundaries")
+        if why:
+            print("de boundaries: robots.txt refuses {0}: {1}".format(DE_ZIP, why))
+            return 3
+        time.sleep(2.5)
+        req = urllib.request.Request(DE_ZIP, headers={"User-Agent": CA_UA})
+        with urllib.request.urlopen(req, timeout=600) as resp:
+            raw = resp.read()
+    dbf, shp, _prj = ca_from_zip(raw)
+    write("de-wk", de_features(dbf, shp))
+    return 0
+
+
 # -- Italy: ISTAT's collegi, in WGS84 UTM 32N metres ---------------------------
 
 IT_ZIP = "https://www.istat.it/storage/Basi%20Geografiche%202022/Collegi_Elettorali_BasiGeografiche.zip"
@@ -841,6 +933,9 @@ if __name__ == "__main__":
     if "--it" in sys.argv:
         zp = sys.argv[sys.argv.index("--it-zip") + 1] if "--it-zip" in sys.argv else None
         sys.exit(main_it(zp))
+    if "--de" in sys.argv:
+        zp = sys.argv[sys.argv.index("--de-zip") + 1] if "--de-zip" in sys.argv else None
+        sys.exit(main_de(zp))
     if "--br" in sys.argv:
         zp = sys.argv[sys.argv.index("--br-zip") + 1] if "--br-zip" in sys.argv else None
         sys.exit(main_br(zp))
