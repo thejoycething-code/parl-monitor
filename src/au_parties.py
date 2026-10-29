@@ -28,14 +28,19 @@ PARTIES = {
 # The AEC's spellings of the same parties (its results files).
 ALIASES = {
     "Labor": "Australian Labor Party", "A.L.P.": "Australian Labor Party", "ALP": "Australian Labor Party",
-    "Liberal": "Liberal Party", "LP": "Liberal Party",
+    "Australian Labor Party (State of Queensland)": "Australian Labor Party",
+    "Australian Labor Party (ALP)": "Australian Labor Party",
+    "Liberal": "Liberal Party", "LP": "Liberal Party", "Liberal Party of Australia": "Liberal Party",
     "Liberal National Party of Queensland": "Liberal National Party", "LNP": "Liberal National Party",
     "The Nationals": "National Party", "National Party of Australia": "National Party", "NP": "National Party",
     "The Greens": "Australian Greens", "GRN": "Australian Greens", "Queensland Greens": "Australian Greens",
     "The Greens (WA)": "Australian Greens",
     "Pauline Hanson's One Nation": "Pauline Hanson's One Nation Party", "ON": "Pauline Hanson's One Nation Party",
+    "One Nation": "Pauline Hanson's One Nation Party", "PHON": "Pauline Hanson's One Nation Party",
+    "Country Liberals (NT)": "Country Liberal Party", "CLP - The Territory Party": "Country Liberal Party", "Country Liberals": "Country Liberal Party", "CLP": "Country Liberal Party",
     "Katter's Australian Party (KAP)": "Katter's Australian Party", "KAP": "Katter's Australian Party",
-    "Centre Alliance": "Centre Alliance", "XEN": "Centre Alliance",
+    # The Nick Xenophon Team renamed itself Centre Alliance in April 2018.
+    "Centre Alliance": "Centre Alliance", "XEN": "Centre Alliance", "Nick Xenophon Team": "Centre Alliance",
     "IND": "Independent", "Independents": "Independent",
 }
 
