@@ -165,11 +165,14 @@ def is_seat(roles):
 
 
 def display_name(handbook):
-    """'WHITEAKER, Ellie' -> 'Ellie Whiteaker'; "O'NEILL, Deborah" -> "Deborah O'Neill"."""
+    """'WHITEAKER, Ellie' -> 'Ellie Whiteaker'; 'BROCKMAN, William (Slade)' ->
+    'Slade Brockman' (the name in brackets is the one the member goes by)."""
     surname, _, rest = (handbook or "").partition(",")
+    known = re.search(r"\(([^)]+)\)", rest)
+    first = known.group(1).strip() if known else rest.strip()
     last = re.sub(r"[A-Z]{2,}", lambda m: m.group(0)[0] + m.group(0)[1:].lower(), surname.strip())
     last = re.sub(r"\bMc([a-z])", lambda m: "Mc" + m.group(1).upper(), last)
-    return " ".join(x for x in (rest.strip(), last) if x)
+    return " ".join(x for x in (first, last) if x)
 
 
 # --- the Hansard ---------------------------------------------------------------
@@ -270,6 +273,10 @@ _SUBJECTS = (
     re.compile(r"\breport of the [^.]*?Committee on (?![A-Z])(?P<s>.+?)" + _END),
     re.compile(r"\bI present (?:the |an |a )?(?P<s>.+?)" + _END, re.I),
 )
+
+
+_PROCEDURE = re.compile(r"^(?:Leave granted|by leave|I move|At the request of [^,]+, I move|I, and also on behalf|"
+                        r"The question is|Question agreed to|I seek leave)\b[^.]{0,80}[.:\u2014-]?\s*$", re.I)
 
 
 def _subject(paras):
@@ -383,7 +390,12 @@ def parse_committee_business(raw, chamber, date):
             m = _REPORT_BY.search(whole) or _EXTENDED.search(whole)
             titles = bill_titles(" ".join(p for p in first[:3] if "Bill" in p))
             matters = [p for p in first if re.match(r"^\([a-z]{1,3}\)", p)]
-            subject = "; ".join(titles) or _clip(" ".join(matters[:2]) or " ".join(first[1:3]) or said, 240)
+            motion = next((p for p in first if re.search(r"\bbe (?:referred|established)\b", p)), "")
+            # "That the following matter be referred to the X Committee for
+            # inquiry and report by 20 November 2026: The rise in ..." -> "The rise in ..."
+            motion = re.sub(r"^That the following matters? be referred to .*?" + _DATE + r"[^:]*:\s*", "", motion) or motion
+            said_ = [p for p in first if not _PROCEDURE.match(p)]
+            subject = "; ".join(titles) or _clip(" ".join(matters[:2]) or motion or " ".join(said_[:1]) or said, 240)
             events.append(dict(base, key="{0}-{1}-{2}".format(chamber, date, n), kind=kind,
                                subject=subject, bill_titles=titles, report_by=iso_date(m.group(1)) if m else None,
                                outcome=_outcome(sec), excerpt=_clip(said), text=" ".join(first[:12])))
@@ -505,6 +517,7 @@ def panel(conn):
     """{tab: [[line, None]]}: the current committees with their seats, from
     the Handbook, stale committees and services left out."""
     parties = {r[0]: PARTY.get(r[1], r[1]) for r in _rows(conn, "SELECT phid, party FROM au_members WHERE phid IS NOT NULL")}
+    known = {r[0]: r[1] for r in _rows(conn, "SELECT phid, name FROM au_members WHERE phid IS NOT NULL AND name IS NOT NULL")}
     seats = {}
     for cid, phid, name, roles in _rows(conn, "SELECT cid, phid, name, roles FROM au_committee_members "
                                               "WHERE ended IS NULL AND stale IS NULL ORDER BY cid, name"):
@@ -518,10 +531,11 @@ def panel(conn):
         if not read:
             line = "{0} ({1}): members not read yet".format(name, ctype)
         else:
-            chair = [display_name(n) for _p, n, r in got if r.startswith("Chair")]
+            chair = [known.get(p) or display_name(n) for p, n, r in got if r.startswith("Chair")]
             split = {}
             for phid, _n, _r in got:
-                split[parties.get(phid) or "?"] = split.get(parties.get(phid) or "?", 0) + 1
+                party = parties.get(phid) or "party not matched"
+                split[party] = split.get(party, 0) + 1
             line = "{0} ({1}): {2} seat{3}{4}{5}".format(
                 name, ctype, len(got), "" if len(got) == 1 else "s",
                 "; " + ", ".join("{0} {1}".format(k, v) for k, v in sorted(split.items(), key=lambda kv: (-kv[1], kv[0])))

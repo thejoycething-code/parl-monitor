@@ -158,6 +158,21 @@ class HansardTests(unittest.TestCase):
         ref = [e for e in ev if e["kind"] == "reference"][0]
         self.assertEqual((ref["report_by"], ref["outcome"]), ("2026-11-24", "negatived"))     # 28-32
 
+    def test_a_reference_takes_its_matter_not_the_procedure_before_it(self):
+        raw = ('<publicwhip><major-heading>COMMITTEES </major-heading><minor-heading>Education and Employment '
+               'References Committee; Reference </minor-heading><speech id="uk.org.publicwhip/lords/2026-03-12.40.2" '
+               'speakerid="uk.org.publicwhip/lord/1" speakername="A Senator" talktype="speech"><p>I seek leave to amend '
+               'the motion before moving it.</p><p>Leave granted.</p><p>I move the motion as amended in the terms '
+               'circulated in the chamber:</p><p>That the following matter be referred to the Education and Employment '
+               'References Committee for inquiry and report by 20 November 2026: The rise in the number of Australian '
+               'university graduates who struggle to find work.</p></speech><speech talktype="speech" '
+               'speakerid="uk.org.publicwhip/lord/2" speakername="The President"><p>Question agreed to.</p></speech>'
+               '</publicwhip>').encode()
+        e = C.parse_committee_business(raw, "senate", "2026-03-12")[0]
+        self.assertEqual(e["kind"], "reference")
+        self.assertTrue(e["subject"].startswith("The rise in the number of Australian university graduates"))
+        self.assertEqual((e["report_by"], e["outcome"]), ("2026-11-20", "agreed"))
+
     def test_bill_titles(self):
         self.assertEqual(C.bill_titles("the provisions of the Treasury Laws Amendment (Tax Reform No. 3) Bill 2026 "
                                        "and Income Tax Rates Amendment (Minimum Tax on Discretionary Trusts) Bill 2026"),
