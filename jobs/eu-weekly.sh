@@ -65,6 +65,13 @@ rc=0
   # template's, built by tools/make_country_votes.py (Sunday editions-session-judge, every deploy).
   python3 tools/make_eu_5ca.py
 ) || rc=1
+# Ministers and departments (tools/pull_intl_ministers.py, src/intl_ministers.py,
+# 29 October 2026): who holds each government post, for /eu/ministers.html.
+# robots.txt asked for every request, 2.5 s apart; a refused or unreadable
+# list is a [gap] that keeps the stored rows and marks nobody gone (exit 3).
+# At most five minutes of what the hour leaves; never fatal.
+python3 tools/pull_intl_ministers.py eu --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+  || echo "  [gap] eu-ministers recorded gaps or failed; the Ministers page shows the last read"
 # Length of service (tools/member_service.py, src/member_service.py, 21 October
 # 2026): every EP term and dated political group of each MEP from the EP's open
 # data (one request an MEP at the API's Crawl-delay of 2 s, every four weeks,

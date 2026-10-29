@@ -2293,6 +2293,10 @@ TABLES = (
     # The Ministry and the shadow ministry (tools/pull_au_ministers.py, 29 October 2026), same module.
     "au_ministries",
     "au_gov_posts",
+    # Ministers of the EU and the European editions (tools/pull_intl_ministers.py,
+    # 29 October 2026), created by src/intl_ministers.ensure_schema.
+    "gov_posts_intl",
+    "gov_posts_intl_reads",
     # Committees: the Handbook's and the Hansard's (tools/au_committees.py, 29 October 2026), same module.
     "au_committees",
     "au_committee_members",
@@ -2838,6 +2842,10 @@ TABLES = (
     "de_judgments",
     "de_petitions",
     "de_petition_snapshots",
+    # The Petitionsausschuss's Sammelübersichten from DIP (29 October 2026,
+    # tools/de_petition_decisions.py), created by src/de_petition_decisions.ensure_schema.
+    "de_petition_lists",
+    "de_petition_decisions",
     "de_speeches",
     "de_protocols",
     "de_authorship",
@@ -3276,6 +3284,8 @@ def init_db(conn):
     it_store.ensure_schema(conn)
     from src import ch_store
     ch_store.ensure_schema(conn)
+    from src import de_petition_decisions
+    de_petition_decisions.ensure_schema(conn)
     from src import be_store
     be_store.ensure_schema(conn)
     from src import be_regions_store
@@ -3338,6 +3348,9 @@ def init_db(conn):
     latam_store.ensure_schema(conn)
     from src import chamber_store
     chamber_store.ensure_schema(conn)
+    # Ministers of the EU and the European editions (29 October 2026), one shared table.
+    from src import intl_ministers
+    intl_ministers.ensure_schema(conn)
     # ca_questions (chamber_store's) carries ca_store's provenance column
     # (22 October 2026): added now that the table exists.
     ca_store.add_columns(conn)
