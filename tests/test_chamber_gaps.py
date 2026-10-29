@@ -120,6 +120,9 @@ class SchemaTests(unittest.TestCase):
             self.assertIn(cc, sv.COUNTRIES)
             self.assertIn(cc, dr.COUNTRIES)
             self.assertIn(cc, dr.LANGUAGES)
+            if cc == "br":      # the Senate's shorthand notes since 29 October 2026
+                self.assertIn(cc, cl.COUNTRIES)
+                continue
             # Collected, but none measured as a same-day source.
             self.assertNotIn(cc, cl.COUNTRIES)
             self.assertIn("collected", cl.NOT_QUALIFYING[cc])
