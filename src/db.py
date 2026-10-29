@@ -2640,6 +2640,9 @@ TABLES = (
     "pa_agenda",
     "pa_agenda_items",
     "pa_tallies",                   # tools/pa_tallies.py (20 October 2026)
+    # The Latam edition's results by electoral area (tools/pull_latam_seat_results.py,
+    # 29 October 2026), created by src/latam_constituencies.ensure_schema.
+    "latam_seat_results",
     # Honduras's Congreso Nacional (tools/hn_rollcalls.py), created by
     # src/hn_store.ensure_schema -- declared from day one.
     "hn_members",
@@ -3275,6 +3278,8 @@ def init_db(conn):
     bo_store.ensure_schema(conn)
     from src import pa_store
     pa_store.ensure_schema(conn)
+    from src import latam_constituencies
+    latam_constituencies.ensure_schema(conn)
     from src import hn_store
     hn_store.ensure_schema(conn)
     from src import uy_store

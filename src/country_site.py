@@ -1142,6 +1142,12 @@ def build_edition(site_dir, conn, code, today, labels, sidecar=None, snap_dir=No
     except Exception:                                       # noqa: BLE001
         traceback.print_exc()
         gaps.append("{0}: statements page failed".format(code))
+    try:                                         # the Latam members' areas (29 October 2026, src/latam_constituencies.py)
+        from src import latam_constituencies
+        files_bills += latam_constituencies.write(site_dir, code, conn, today, name_of(code))
+    except Exception:                                       # noqa: BLE001
+        traceback.print_exc()
+        gaps.append("{0}: constituencies page failed".format(code))
     try:                                         # Canada's ridings (28 October 2026, src/ca_constituencies.py)
         from src import ca_constituencies
         files_bills += ca_constituencies.write(site_dir, code, conn, today)
