@@ -145,6 +145,15 @@ python3 tools/pull_br_seat_results.py --if-empty || echo "Brazil state results n
 # France's circonscription results (29 October 2026): the France weekly keeps them; until the store
 # first has them, read them here (data.gouv.fr's tabular API, about 100 requests, some five minutes).
 python3 tools/pull_fr_seat_results.py --if-empty || echo "France circonscription results not pulled; no Constituencies pages yet"
+# Switzerland's canton results (29 October 2026): the Switzerland weekly keeps them; until the store
+# first has them, read them here (five BFS files, about 105 MB, a minute).
+python3 tools/pull_ch_seat_results.py --if-empty || echo "Switzerland canton results not pulled; no Constituencies pages yet"
+# Italy's collegi (29 October 2026): the Italy weekly keeps them; until the store first has
+# them, read them here (two 1.2 MB zips from the Ministero dell'Interno, under ten seconds).
+python3 tools/pull_it_seat_results.py --if-empty || echo "Italy collegio results not pulled; no Constituencies pages yet"
+# Germany's Wahlkreis results (29 October 2026): the Germany weekly keeps them; until the store
+# first has them, read them here (three files, about 4 MB, ten seconds).
+python3 tools/pull_de_seat_results.py --if-empty || echo "Germany Wahlkreis results not pulled; no Constituencies pages yet"
 python3 tools/make_country_tracker.py --no-snapshot || exit 1
 # Germany's, the US's, Ireland's and Australia's pages too, from their data
 # adapter (src/older_vote_pages.py) (23 October 2026: Chris, 'Move them onto the shared template'); their own tools are gone.

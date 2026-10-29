@@ -217,6 +217,17 @@ python3 tools/country_briefs.py --cc it \
 # failure is a [gap] line and never costs the store.
 python3 tools/country_debate_packs.py --cc it \
   || echo "  [gap] debate packs failed for it; last week's packs stand"
+# Results by collegio (tools/pull_it_seat_results.py, 29 October 2026) for the
+# Constituencies page and its collegio pages (src/it_constituencies.py): the
+# Ministero dell'Interno's 2022 open-data zips on dait.interno.gov.it (two
+# requests of 1.2 MB, 2.5 s apart, robots.txt asked at run time), read once;
+# later runs only re-stamp them (no request). A refused or unreadable zip is
+# a [gap] that keeps what is stored (exit 3); never the run's.
+r=0
+python3 tools/pull_it_seat_results.py || r=$?
+if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+  echo "  [gap] it-seat-results exited $r; the Constituencies pages show the last read"
+fi
 # The archive before the store: a store that cites payloads the archive
 # lacks is the worse of the two failures. Both merge, never clobber.
 python3 tools/raw_state.py --push

@@ -1896,6 +1896,63 @@ CREATE TABLE IF NOT EXISTS de_votes (
   position TEXT NOT NULL,         -- 'yes' | 'no' | 'abstain' | 'no_show'
   PRIMARY KEY (vote_id, person_id)
 ) WITHOUT ROWID;
+-- The Constituencies page and its Wahlkreis pages (29 October 2026,
+-- tools/pull_de_seat_results.py, src/de_seat_results.py,
+-- src/de_constituencies.py): the Bundeswahlleiterin's results by Wahlkreis
+-- for every Bundestag election since 1949, each on the Wahlkreise of its day.
+-- Written only by tools/pull_de_seat_results.py; an election's rows are
+-- replaced whole when it is re-read. Names, parties and votes only.
+CREATE TABLE IF NOT EXISTS de_seat_areas (
+  year INTEGER NOT NULL,          -- 1949 ... 2025
+  wkr INTEGER NOT NULL,           -- the Wahlkreis number of that election
+  name TEXT,                      -- its name that election, as the file prints it
+  land TEXT,                      -- 'SH', 'NW' ...
+  eligible INTEGER, voters INTEGER,
+  valid_erst INTEGER, valid_zweit INTEGER,   -- 1949: one vote, valid_zweit NULL
+  turnout REAL,
+  winner_party TEXT,              -- the party (or independent) with the most first votes
+  margin INTEGER, margin_pct REAL,           -- first votes over the runner-up
+  -- 1 the first-vote winner took the seat; 0 not (2025 on: no
+  -- Zweitstimmendeckung, the 2023 reform); before 2025 always 1.
+  covered INTEGER,
+  elected TEXT,                   -- 2025: the member elected (gewaehlte_02.xml); NULL otherwise
+  last_seen TEXT,
+  PRIMARY KEY (year, wkr)
+);
+CREATE TABLE IF NOT EXISTS de_seat_results (
+  year INTEGER NOT NULL,
+  wkr INTEGER NOT NULL,
+  party TEXT NOT NULL,            -- the group as that election's file names it ('GRÜNE', 'PDS' ...)
+  independent INTEGER,            -- 1 an Einzelbewerber or Wählergruppe (2017 on)
+  erst INTEGER, erst_pct REAL,    -- first votes (the Wahlkreis's candidate)
+  zweit INTEGER, zweit_pct REAL,  -- second votes (the Land list)
+  -- 2025 only: the 2021 result recalculated by the Bundeswahlleiterin onto
+  -- the 2025 Wahlkreise (the file's VorpAnzahl), for the change since.
+  erst_prev INTEGER, erst_prev_pct REAL,
+  zweit_prev INTEGER, zweit_prev_pct REAL,
+  position INTEGER,               -- rank by first votes
+  last_seen TEXT,
+  PRIMARY KEY (year, wkr, party)
+);
+CREATE TABLE IF NOT EXISTS de_seat_list (
+  year INTEGER NOT NULL,          -- 2025
+  wkr INTEGER NOT NULL,           -- the Wahlkreis the list member also stood in
+  name TEXT NOT NULL,
+  party TEXT,                     -- the list's party, in full
+  land TEXT,
+  place INTEGER,                  -- the list place
+  last_seen TEXT,
+  PRIMARY KEY (year, wkr, name)
+);
+CREATE TABLE IF NOT EXISTS de_seat_events (
+  year INTEGER PRIMARY KEY,
+  read_at TEXT,                   -- when the election's file was last read
+  source TEXT,                    -- the file read
+  wahlkreise INTEGER,             -- Wahlkreise read (299 since 2002)
+  seated INTEGER,                 -- of them, the first-vote winner seated (276 in 2025)
+  first_seen TEXT,
+  last_seen TEXT                  -- re-stamped every run the step completes
+);
 CREATE TABLE IF NOT EXISTS eu_meps (
   person_id TEXT PRIMARY KEY,     -- 'person/197529' -> '197529'
   name TEXT,
@@ -2455,6 +2512,10 @@ TABLES = (
     "it_senate_amendments",
     "it_senate_amendment_votes",
     "it_senate_amend_acts",
+    # The Constituencies page (tools/pull_it_seat_results.py, 29 October 2026), src/it_store.py.
+    "it_seat_results",
+    "it_seat_lists",
+    "it_seat_events",
     # Swiss Federal Assembly (tools/ch_rollcalls.py), created by
     # src/ch_store.ensure_schema -- declared from day one.
     "ch_members",
@@ -2513,6 +2574,10 @@ TABLES = (
     "br_election_results",
     "ie_rulings",                 # tools/country_courts.py (parity package 6)
     "ch_rulings",                 # tools/country_courts.py (parity package 6)
+    # The Constituencies page (tools/pull_ch_seat_results.py, 29 October 2026), src/ch_store.py.
+    "ch_seat_parties",
+    "ch_seat_results",
+    "ch_seat_events",
     "hr_rulings",                 # tools/country_courts.py (parity package 6)
     "sk_rulings",                 # tools/country_courts.py (parity package 6)
     "hu_rulings",                 # tools/country_courts.py (parity package 6)
@@ -2834,6 +2899,11 @@ TABLES = (
     "de_committee_reports",
     "de_affiliations",
     "de_canvas",
+    # The Constituencies page (tools/pull_de_seat_results.py, 29 October 2026).
+    "de_seat_areas",
+    "de_seat_results",
+    "de_seat_list",
+    "de_seat_events",
     "brief_log",
     "publish_log",
     "stance",
