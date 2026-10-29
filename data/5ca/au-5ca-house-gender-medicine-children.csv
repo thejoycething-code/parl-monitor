@@ -1,5 +1,5 @@
 Decision-Maker,++,+,0,-,--,Target (Y/N),Based on,Confidence,Evidence items,Profile,Comments,Party,Where
-Anne Webster (National Party) - Mallee,,,1,,,,no signed reading,n/a (evidence only),1,,"2025-10-09 SPEECHES x1 on the area in the Hansard, latest on ""Consideration of Legislation"": ""I second the motion. Victorians, families and all Australians are reeling from the sentence imposed "" [activity, not direction]",National Party,Mallee
+Anne Webster (National Party) - Mallee [SPEECH READING],,1,,,,,"a reading of a speech's matched passage (stance pass, automatic, not signed off), 13 months ago",thin (only 1 evidence item on record),2,,"2025-10-09 SPEECHES x1 on the area in the Hansard, latest on ""Consideration of Legislation"": ""I second the motion. Victorians, families and all Australians are reeling from the sentence imposed "" [activity, not direction] | 2025-10-09 SPEECH (passage) Consideration of Legislation: ""I second the motion. Victorians, families and all Australians are reeling from the sentence imposed "" [stance pass +1: The member seconds a motion on a lenient sentence and raises the offender's placement in a women's prison, leaning towar; automatic, not signed off]",National Party,Mallee
 Aaron Violi (Liberal Party) - Casey,,,1,,,,no evidence,,0,,No recorded activity on this area,Liberal Party,Casey
 Alex Hawke (Liberal Party) - Mitchell,,,1,,,,no evidence,,0,,No recorded activity on this area,Liberal Party,Mitchell
 Ali France (Australian Labor Party) - Dickson,,,1,,,,no evidence,,0,,No recorded activity on this area,Australian Labor Party,Dickson
@@ -149,5 +149,5 @@ Zali Steggall (Independent) - Warringah,,,1,,,,no evidence,,0,,No recorded activ
 Zaneta Mascarenhas (Australian Labor Party) - Swan,,,1,,,,no evidence,,0,,No recorded activity on this area,Australian Labor Party,Swan
 Zhi Soon (Australian Labor Party) - Banks,,,1,,,,no evidence,,0,,No recorded activity on this area,Australian Labor Party,Banks
 Zoe McKenzie (Liberal Party) - Flinders,,,1,,,,no evidence,,0,,No recorded activity on this area,Liberal Party,Flinders
-"Totals - 150 sitting decision-makers (0 former listed, not counted)",0,0,150,0,0,,,,,,,,
-"NO SIGNED READINGS for Gender medicine children: 0 drafted, 0 signed. No member is placed; every row sits at 0 and the sheet is an evidence list. Sign readings in the sign-off guide to fill the columns.",,,,,,,,,,,,,
+"Totals - 150 sitting decision-makers (0 former listed, not counted)",0,1,149,0,0,,,,,,,,
+"NO SIGNED READINGS for Gender medicine children: 0 drafted, 0 signed. No member is placed; every row sits at 0 and the sheet is an evidence list. Sign readings in the sign-off guide to fill the columns. Rows marked [SPEECH READING] are placed by the stance pass's AUTOMATIC readings of the member's own speeches or questions (src/stance_pass.py, the free session judge, not signed off), only where no signed reading places them.",,,,,,,,,,,,,
