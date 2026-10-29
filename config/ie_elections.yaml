@@ -1,0 +1,82 @@
+# Ireland's Dáil elections: the rules, by hand (29 October 2026, the Ireland
+# Elections page; tools/ie_elections.py reads this file,
+# src/ie_elections_page.py draws it).
+#
+# Ireland has no fixed election date: the Taoiseach may ask the President to
+# dissolve the Dáil at any time. So the page gives the LATEST possible
+# dissolution and polling day, each from its rule, never a predicted date.
+# Nothing here is computed at run time. When a general election is held,
+# move its date to `last`, the new Dáil's first meeting to `first_meeting`,
+# and work the two latest dates out again from the rules.
+#
+# VERIFIED 29 OCTOBER 2026 (fetched from the Mac Mini, robots.txt obeyed,
+# 2.5 seconds a host at least; docs/ireland-scope.md):
+#   * Electoral Act 1992, s. 33, read in the Irish Statute Book
+#     (irishstatutebook.ie, whose robots.txt answers 404: no rules): "The
+#     same Dáil shall not continue for a longer period than five years from
+#     the date of its first meeting."
+#   * Bunreacht na hÉireann, Art. 16.5 (the same site, the Constitution's
+#     text): "The same Dáil Éireann shall not continue for a longer period
+#     than seven years from the date of its first meeting: a shorter period
+#     may be fixed by law." Art. 16.3.2: "A general election for members of
+#     Dáil Éireann shall take place not later than thirty days after a
+#     dissolution of Dáil Éireann." Art. 16.4.2: the Dáil meets within thirty
+#     days from that polling day.
+#   * The Electoral Commission's general elections page: the most recent
+#     general election "took place on Friday 29 November 2024" (each run
+#     looks for this sentence and says whether it was found).
+#   * The 34th Dáil's first meeting, 18 December 2024: the Oireachtas members
+#     API dates the Ceann Comhairle's office from it (Verona Murphy, elected
+#     at the first sitting); tools/ie_rollcalls.py records the same.
+#
+# THE LATEST DATES. Five years from a first meeting on 18 December 2024 ends
+# with 17 December 2029, so that is the last day the 34th Dáil may sit;
+# polling not later than thirty days after a dissolution on that day is 16
+# January 2030. These two are the rules applied to the date, by hand, and
+# the page shows them as "at the latest".
+
+general:
+  name: Dáil Éireann
+  seats: 174
+  constituencies: 43
+  agency: The Electoral Commission (An Coimisiún Toghcháin)
+  last: 2024-11-29
+  first_meeting: 2024-12-18
+  first_meeting_source: Oireachtas members API (the Ceann Comhairle's office, from the first sitting)
+  latest_dissolution: 2029-12-17
+  latest_poll: 2030-01-16
+  rule: The Dáil may not continue for more than five years from its first meeting; polling not later than thirty days after a dissolution
+  statute: Electoral Act 1992, s. 33; Bunreacht na hÉireann, Art. 16.3.2 and 16.5
+  statute_url: https://www.irishstatutebook.ie/eli/1992/act/23/section/33/enacted/en/html
+  constitution_url: https://www.irishstatutebook.ie/eli/cons/en/html
+  check: https://www.electoralcommission.ie/general-elections/
+  check_phrase: The most recent general election took place on
+
+by_elections:
+  rule: A vacancy's by-election writ must issue within six months of the death, resignation or retirement of the TD, unless a general election is called within that time
+  rule_source: The Electoral Commission's bye-election page
+  check: https://www.electoralcommission.ie/bye-election/
+  check_phrase: The most recent bye-elections were held on
+
+# The other rules shown at a glance, each as read on 29 October 2026.
+glance:
+  - rule: Maximum life of a Dáil, by law
+    value: five years from its first meeting
+    basis: Electoral Act 1992, s. 33
+    url: https://www.irishstatutebook.ie/eli/1992/act/23/section/33/enacted/en/html
+  - rule: Maximum life of a Dáil, by the Constitution
+    value: seven years from its first meeting (a shorter period may be fixed by law)
+    basis: Bunreacht na hÉireann, Art. 16.5
+    url: https://www.irishstatutebook.ie/eli/cons/en/html
+  - rule: Polling after a dissolution
+    value: not later than thirty days after it
+    basis: Bunreacht na hÉireann, Art. 16.3.2
+    url: https://www.irishstatutebook.ie/eli/cons/en/html
+  - rule: The new Dáil meets
+    value: within thirty days from polling day
+    basis: Bunreacht na hÉireann, Art. 16.4.2
+    url: https://www.irishstatutebook.ie/eli/cons/en/html
+  - rule: A vacant Dáil seat
+    value: by-election writ within six months of the vacancy
+    basis: The Electoral Commission's bye-election page
+    url: https://www.electoralcommission.ie/bye-election/
