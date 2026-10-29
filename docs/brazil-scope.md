@@ -690,3 +690,45 @@ stored (Bolivia, Honduras and Panama store none):
 | Argentina | Senate "EN PARTICULAR" votes on a Título or Artículo of the bill | Not an amendment: the bill's own words, which the bill's classification already reads |
 | Peru | about 25 of 51 votes are on mociones (admission, texto sustitutorio) | Not built: the vote's subject is the motion's own summary ("QUE PROPONE CONFORMAR LA COMISIÓN ...") |
 | Colombia, Ecuador, El Salvador, Uruguay | Colombia's questions name only the bill; Ecuador's `proposal` already describes the motion or resolution in its own words; El Salvador's votes are on dictámenes and piezas already linked; Uruguay's Diario votes carry no member positions | Nothing to read |
+
+## Ministers and departments page, 29 October 2026 (branch `br-ministers`)
+
+`/br/ministers.html`, the UK's Ministers page (src/ministers_page.py) for the
+federal edition, as Canada's (#512) and Australia's (#522): the same shell,
+drawn by `src/country_ministers_page.py` (`BUILDERS["br"]`), linked in the
+sidebar's Parliament & Government group wherever the file exists. Chris asked
+on 29 October 2026 to "fill all gaps we can".
+
+**Collector** `tools/pull_br_ministers.py` (logic in `src/br_ministers.py`), a
+step of the Brazil weekly (`jobs/br-weekly.sh`, after the court rulings). One
+request a run, through `src/robots_guard` and the project's User-Agent:
+
+| Request | What (measured from the Mini, 29 October 2026) | Table |
+|---|---|---|
+| www.gov.br/planalto/pt-br/conheca-a-presidencia/ministros-e-ministras/ministros-1 (robots.txt allows; 138 KB) | 38 posts, each a bold title and the holder's full civil name, in the Planalto's order: 5 ministers of the Presidency, the AGU and the CGU, 31 ministries; "Atualizado em 05/05/2026" | `br_gov_posts` |
+
+**No dates.** The page gives no date of appointment, so a holder first listed
+or no longer listed is dated by the weekly read ("the day our weekly read
+noticed"), as Canada's parliamentary secretaries; the first read is the
+baseline. The Diário Oficial da União would date them, but in.gov.br's
+robots.txt is `Disallow: /`: not used. Wikidata is not an approved source.
+
+**Members of Congress.** A minister is joined to `br_members` only when one
+person's parliamentary name fits the full civil name (its words in order,
+sharing the first or last name, Filho/Júnior/Neto aside): 'Alexandre Padilha'
+in 'Alexandre Rocha Santos Padilha'. The page then shows the party and state
+the Câmara or the Senate last listed, the profile link and photo. Two
+different names that fit are no match, never a guess.
+
+**Rules.** A refused, challenged or unreadable page (or one with under ten
+posts) is a `[gap]` (feed `br-ministers`) that keeps the stored rows and marks
+nobody gone; exit 3, never the run's. A read shorter than half the open posts
+last listed marks nobody gone either. Data health watches `br_gov_posts` (7
+days plus a week's grace).
+
+**The page.** Tabs: Presidency, Ministries (AGU and CGU first, as the Planalto
+orders them), Recent changes (120 days). Brazil has no shadow cabinet, and
+none is shown. The Câmara's and the Senate's government and opposition
+leaders are not in the store (the Câmara's `/legislaturas/{id}/lideres` would
+give them, with dates): a possible later tab, not built. The President and
+Vice-President are not on the Planalto's list and are not shown.

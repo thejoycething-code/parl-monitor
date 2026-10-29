@@ -47,6 +47,21 @@ weekly; 29 October 2026, Chris: "Yes, build ... Australia's pages"):
     29 October 2026), shadow Cabinet, shadow ministers and shadow assistant
     ministers, the same way; its records do carry mid-term dates.
 
+BRAZIL (src/br_ministers.py, tools/pull_br_ministers.py, the Brazil weekly;
+29 October 2026, Chris: "fill all gaps we can"):
+
+  * Presidency: the five ministers of the Presidency of the Republic, as
+    the Planalto lists them.
+  * Ministries: the ministers of the ministries, then the Advocacia-Geral
+    and the Controladoria-Geral da União (heads with a minister's status),
+    in the Planalto's order, each with the post as printed.
+  * Recent changes: holders first listed or no longer listed in the last
+    RECENT_DAYS days, dated by the weekly read (the page gives no dates; the
+    first read is the baseline, not a change).
+  A minister who holds a seat in Congress is joined to br_members by name
+  (br_ministers.match, only where unambiguous) and shown with that member's
+  party, state and profile. Brazil has no shadow cabinet: none is shown.
+
 People are linked to au_members by the Handbook's PHID (au_members.phid,
 kept only where unambiguous); a PHID no member carries is shown with the
 Handbook's own name, unlinked. Party tags: src/au_parties.py.
@@ -626,9 +641,101 @@ def us_sections(conn, code, today):
     return us_ministers.sections(conn, code, today)
 
 
+# -- Brazil ----------------------------------------------------------------------
+
+def _br_tag(party):
+    from src import br_parties
+    colour, short, full = br_parties.info(party)
+    if not short:
+        return ""
+    return '<span class="ptag" style="background:{0};color:#FFFFFF" title="{1}">{2}</span>'.format(
+        mp.e(colour), mp.e(full), mp.e(short))
+
+
+def br_profile_links(profiles_dir=None):
+    """{member_key: '/br/members/<file>.html'} for every Brazil profile
+    (profiles/br/<name>-camara-<id>.md / -senado-<id>.md)."""
+    from src import country_pages
+    if not country_pages.profiles_on("br"):
+        return {}
+    out = {}
+    for path in glob.glob(os.path.join(profiles_dir or country_pages.PROFILES_DIR, "br", "*.md")):
+        stem = os.path.basename(path)[:-3]
+        hit = re.search(r"-((camara|senado)-\d+)$", stem)
+        if hit:
+            out[hit.group(1)] = "/br/members/{0}.html".format(stem)
+    return out
+
+
+def br_sections(conn, code, today):
+    from src import br_ministers as bm, br_parties
+    members = {k: (n, party, uf, chamber) for k, n, party, uf, chamber in _rows(
+        conn, "SELECT member_key, name, party, uf, chamber FROM br_members")}
+    links = br_profile_links()
+    posts = bm.current(conn) if _rows(conn, "SELECT 1 FROM br_gov_posts LIMIT 1") else []
+    updated = next((p["updated"] for p in posts if p["updated"]), None)
+
+    def person(p):
+        m = members.get(p["member_key"]) if p["member_key"] else None
+        party = m[1] if m else None
+        sub = mp.e(p["title"])
+        if m:
+            sub += " · {0} {1}{2}".format("Senator" if m[3] == "senado" else "Federal deputy",
+                                          "for " + mp.e(m[2]) if m[2] else "", " (" + mp.e(m[0]) + ")" if m[0] else "")
+        who = '<a href="{0}">{1}</a>'.format(mp.e(links[p["member_key"]]), mp.e(p["name"])) \
+            if p["member_key"] in links else mp.e(p["name"])
+        colour = br_parties.info(party)[0] if party else br_parties.GREY
+        return '<div class="mn-p" data-q="{0}">{1}<span><b>{2}</b> {3}<br><small>{4}</small></span></div>'.format(
+            mp.e(" ".join([p["name"], p["title"], m[0] if m else ""]).lower()),
+            mp._face(mp._dev_photo(code, p["member_key"]) if p["member_key"] else None, p["name"], colour), who,
+            _br_tag(party) if party else "", sub)
+
+    def card(heading, note, people, empty):
+        if not people:
+            return '<p class="mn-empty">{0}</p>'.format(mp.e(empty))
+        return ('<article class="mn-c mn-wide"><h3>{0} <a class="mn-ext" href="{1}" target="_blank" rel="noopener">'
+                'gov.br/planalto ↗</a></h3><p class="mn-s">{2}</p><div class="mn-team">{3}</div></article>').format(
+            mp.e(heading), mp.e(bm.URL), note, "".join(person(p) for p in people))
+
+    as_listed = ("As listed by the Planalto{0}; the page gives no dates of appointment.".format(
+        ", its page last updated " + mp._day(updated) if updated else ""))
+    joined = sum(1 for p in posts if p["member_key"])
+    pres = [p for p in posts if p["group"] == bm.PRESIDENCY]
+    mins = [p for p in posts if p["group"] != bm.PRESIDENCY]
+    pres_html = card("Ministers of the Presidency", mp.e("{0} ministers of the Presidency of the Republic: the Casa Civil, "
+                     "the Secretariats and the Institutional Security Cabinet. {1}".format(len(pres), as_listed)), pres,
+                     "No ministers collected yet (tools/pull_br_ministers.py).")
+    min_html = card("Ministries", mp.e("{0} Ministers of State in the Planalto's order: the Advocacia-Geral and the "
+                    "Controladoria-Geral da União, whose heads have a minister's status, then the ministries. {1} {2} of "
+                    "the {3} ministers hold a seat in Congress as far as the members we keep show (matched by name; "
+                    "the party and state are the Câmara's or the Senate's).".format(
+                        len(mins), as_listed, joined, len(posts))), mins, "No ministers collected yet.")
+    verbs = {"listed": ("First listed", "in"), "gone": ("No longer listed", "out")}
+    rec = "".join(
+        '<div class="mn-ch" data-q="{0}"><span class="mn-d">{1}</span><span class="mn-k {2}">{3}</span><span>{4}</span></div>'.format(
+            mp.e((name + " " + title).lower()), mp.e(mp._day(when)), verbs[kind][1], verbs[kind][0],
+            ('<a href="{0}">{1}</a>'.format(mp.e(links[key]), mp.e(name)) if key in links else mp.e(name)) + " " +
+            (_br_tag(members[key][1]) if key in members and members[key][1] else "") + " · " + mp.e(title) +
+            ' <small>(the day our weekly read noticed; the Planalto gives no date)</small>')
+        for when, kind, title, name, key in bm.recent(conn, today, RECENT_DAYS)) or \
+        '<p class="mn-empty">No minister first listed or no longer listed in the last {0} days.</p>'.format(RECENT_DAYS)
+    rec = ('<p class="mn-s">The last {0} days, as our weekly read of the Planalto\'s list noticed them. The first read '
+           'is the baseline, not a change. Brazil has no shadow cabinet.</p>'.format(RECENT_DAYS) + rec)
+    sections = (("presidency", "Presidency", "", pres_html), ("ministries", "Ministries", "", min_html),
+                ("recent", "Recent changes", "", '<div class="mn-c mn-wide">' + rec + '</div>'))
+    seen = _rows(conn, "SELECT MAX(last_seen) FROM br_gov_posts")
+    foot = ("The Ministers of State: " + bm.CREDIT + ", as last read; posts as printed, holders by their full civil "
+            "names, in the Planalto's order. The page gives no dates of appointment, so a change is the day our weekly "
+            "read noticed it. Members of Congress: the Câmara's and the Senate's lists we keep, matched by name only "
+            "where one member fits. Photos: the member photos the edition holds (src/member_photos.py; each photo's own "
+            "licence on the photo credits page) or initials.")
+    return sections, seen[0][0] if seen else None, foot
+
+
 BUILDERS = {"ca": ca_sections, "au": au_sections}
 BUILDERS["ie"] = ie_sections         # 29 October 2026
 BUILDERS["us"] = us_sections         # 29 October 2026 (src/us_ministers.py)
+BUILDERS["br"] = br_sections         # 29 October 2026
 
 
 def write(site_dir, code, name, conn, labels, today):
