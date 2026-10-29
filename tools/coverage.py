@@ -561,6 +561,10 @@ FEEDS = [
     # ground: a month plus a fortnight's grace.
     ("it_senate_amendments", "last_seen", 31, 14, "Senate amendment and order-of-the-day texts, from the Senate's AkomaNtosoBulkData repository (Italy weekly)"),
     ("it_senate_amend_acts", "last_seen", 31, 14, "Senate acts whose amendment folders are read (Italy weekly)"),
+    # Results by collegio (29 October 2026, tools/pull_it_seat_results.py):
+    # each chamber read is re-stamped every run the step completes, so this
+    # watches the step; the results themselves are quiet between elections (EXEMPT).
+    ("it_seat_events", "last_seen", 7, 7, "Results by collegio: the Ministero dell'Interno's 2022 files read (Italy weekly)"),
     # Switzerland (9 October 2026). MEASURED which re-stamp: members and the
     # legislature's sessions are re-read whole every run; businesses only when
     # the service has modified them, which it did to 4,018 between 1 September
@@ -717,6 +721,10 @@ FEEDS = [
     # year read is re-stamped every run the step completes, so this watches
     # the step; the results themselves are quiet between elections (EXEMPT).
     ("br_seat_events", "last_seen", 7, 7, "Results by state: the TSE's files read (Brazil weekly)"),
+    # Results by Wahlkreis (29 October 2026, tools/pull_de_seat_results.py):
+    # each election read is re-stamped every run the step completes, so this
+    # watches the step; the results themselves are read once (EXEMPT).
+    ("de_seat_events", "last_seen", 7, 7, "Results by Wahlkreis: the Bundeswahlleiterin's files read (Germany weekly)"),
     # Chile (9 October 2026). MEASURED which re-stamp: the deputy and senator
     # lists are re-read whole every run, and so are the bills introduced this
     # year and last, so members and bills move every week, district week
@@ -1293,6 +1301,19 @@ EXEMPT = {
                        "(tools/pull_ch_seat_results.py); quiet between elections",
     "ch_seat_results": "the BFS's 2023 Nationalrat members elected and Ständerat candidates by canton, read with "
                        "ch_seat_parties; quiet between elections",
+    # 29 October 2026: the Ministero dell'Interno's 2022 results by collegio,
+    # read once; it_seat_events, re-stamped weekly, is watched.
+    "it_seat_results": "the Ministero dell'Interno's 2022 results by collegio uninominale and candidate, read once "
+                       "per election (tools/pull_it_seat_results.py); quiet between elections",
+    "it_seat_lists": "the 2022 list votes and seats by collegio, read with it_seat_results; quiet between elections",
+    # 29 October 2026: the Bundeswahlleiterin's results by Wahlkreis, every
+    # election since 1949, each read once; de_seat_events, re-stamped weekly, is watched.
+    "de_seat_areas": "the Bundeswahlleiterin's results by Wahlkreis, read once per election "
+                     "(tools/pull_de_seat_results.py); quiet between elections",
+    "de_seat_results": "the Bundeswahlleiterin's first and second votes by Wahlkreis and party, read with "
+                       "de_seat_areas; quiet between elections",
+    "de_seat_list": "2025's list members by the Wahlkreis they stood in, read with de_seat_areas; "
+                    "quiet between elections",
     # 29 October 2026: the TSE's results by state, re-read only until an
     # election's results settle; br_seat_events, re-stamped weekly, is watched.
     "br_seat_results": "the TSE's results by state and candidate, read once per election "

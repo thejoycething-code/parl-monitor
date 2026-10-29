@@ -38,6 +38,27 @@ change only at a review, so re-run by hand when one lands).
                        public (IBGE), {cd: the two-letter UF, n, x, y: label point}
                        (29 October 2026, the Brazil edition's Constituencies page).
 
+    python3 tools/fetch_boundaries.py --de [--de-zip btw25_geometrie_wahlkreise_shp_geo.zip]
+
+  de-wk.geojson        Die Bundeswahlleiterin, the 299 Wahlkreise of the 2025
+                       Bundestag election, generalised, in geographic
+                       coordinates (www.bundeswahlleiterin.de/bundestagswahlen/
+                       2025/wahlkreiseinteilung/downloads.html), dl-de/by-2-0,
+                       {cd: the three-digit Wahlkreis number, n, ld: the Land's
+                       two letters, x, y: label point}
+                       (29 October 2026, the Germany edition's Constituencies page).
+
+    python3 tools/fetch_boundaries.py --it [--it-zip Collegi_Elettorali_BasiGeografiche.zip]
+
+  it-camera.geojson    ISTAT, Basi geografiche dei collegi elettorali 2020 (Legislative
+  it-senato.geojson    Decree 177/2020, the collegi of the 25 September 2022 election),
+                       www.istat.it/storage/Basi Geografiche 2022/
+                       Collegi_Elettorali_BasiGeografiche.zip, CC BY 4.0 (ISTAT),
+                       the 147 Camera and 74 Senato collegi uninominali,
+                       {cd: 'piemonte-1-u03' (src/it_seat_results.key), n: ISTAT's
+                       'Piemonte 1 - U03', x, y: label point}
+                       (29 October 2026, the Italy edition's Constituencies page).
+
     python3 tools/fetch_boundaries.py --ch [--ch-zip swissboundaries3d_2026-01_2056_5728.shp.zip]
 
   ch-cantons.geojson   swisstopo, swissBOUNDARIES3D 2026-01, the KANTONSGEBIET
@@ -101,6 +122,29 @@ back. The .dbf has CD_UF, NM_UF, SIGLA_UF and the region. geoftp.ibge.gov.br
 has no robots.txt (a 404, so no rules). A state's federal deputies are
 elected statewide, so the state is the constituency: these 27 shapes change
 only if a state is created.
+
+GERMANY (--de). The Bundeswahlleiterin's generalised Wahlkreis file (647 KB
+zipped, 980 KB of .shp) comes in WGS84 longitude and latitude as well as
+UTM 32; the geographic one is read, with the same pure-Python reader and the
+same topology-aware simplification in sinusoidal metres (as Brazil's), at
+DE_TOLERANCE. The .dbf has WKR_NR, WKR_NAME, LAND_NR and LAND_NAME.
+www.bundeswahlleiterin.de has no robots.txt (a 404, so no rules). Its
+licence: "© Die Bundeswahlleiterin, Statistisches Bundesamt, Wiesbaden 2024,
+Wahlkreiskarte für die Wahl zum 21. Deutschen Bundestag; Grundlage der
+Geoinformationen © Geobasis-DE / BKG 2024" (Datenlizenz Deutschland
+Namensnennung 2.0), which the map credits. The Wahlkreise are redrawn by
+statute before most elections; this file is re-made
+from the next election's file when it is published.
+
+ITALY (--it). ISTAT's zip (90 MB) holds the collegi uninominali and
+plurinominali of both chambers, the circoscrizioni and a 80 MB census-tract
+layer; only the two uninominali layers are read (17 and 14 MB of .shp). They
+are in WGS84 UTM zone 32N metres: simplified there, the same topology-aware
+way, at IT_TOLERANCE, and put back to degrees by the inverse transverse
+Mercator below (Snyder 1987, the USGS series; well under a metre off over
+Italy, which spans zones 32 to 34 but is drawn in 32 as ISTAT does).
+www.istat.it/robots.txt has no rules. The collegi date from the 2020 redraw
+(Legislative Decree 177/2020) and change only at a new one.
 
 SWITZERLAND (--ch). swisstopo's swissBOUNDARIES3D zip (36 MB, five layers;
 the canton layer's .shp is 6 MB of PolygonZ, read by the same reader, which
@@ -735,6 +779,181 @@ def main_br(zip_path=None):
     return 0
 
 
+# -- Germany: the Bundeswahlleiterin's Wahlkreis file, in WGS84 degrees ---------
+
+DE_ZIP = ("https://www.bundeswahlleiterin.de/dam/jcr/556bec9c-be80-4818-a368-fe6596f15f08/"
+          "btw25_geometrie_wahlkreise_shp_geo.zip")
+DE_TOLERANCE = 180.0         # metres, Douglas-Peucker, per shared arc (the file is generalised already)
+DE_MIN_AREA = 1.5e6          # m2: smaller islands are dropped (never a Wahlkreis's largest ring)
+DE_PLACES = 4
+DE_LAND = {"01": "SH", "02": "HH", "03": "NI", "04": "HB", "05": "NW", "06": "HE", "07": "RP", "08": "BW",
+           "09": "BY", "10": "SL", "11": "BE", "12": "BB", "13": "MV", "14": "SN", "15": "ST", "16": "TH"}
+
+
+def de_features(dbf, shp, tol=DE_TOLERANCE, min_area=DE_MIN_AREA, places=DE_PLACES):
+    """GeoJSON features {cd: '001', n, ld: 'SH', x, y} from the Bundeswahlleiterin's file (bytes)."""
+    attrs = read_dbf(dbf)
+    shapes = [[_br_sinu(r) for r in rings] for rings in read_shp(shp)]
+    simple = topo_simplify(shapes, tol)
+
+    def lonlat(ring):
+        out = []
+        for x, y in ring:
+            lon, lat = _br_unsinu(x, y)
+            p = [round(lon, places), round(lat, places)]
+            if not out or p != out[-1]:
+                out.append(p)
+        if out and out[0] != out[-1]:
+            out.append(out[0])
+        return out
+    feats = []
+    for rec, rings in zip(attrs, simple):
+        polys, main = polygons(rings, min_area)
+        if not polys:
+            continue
+        lx, ly = _br_unsinu(*label_point(main))
+        coords = [[lonlat(r) for r in poly] for poly in polys]
+        coords = [[r for r in poly if len(r) >= 4] for poly in coords]
+        coords = [poly for poly in coords if poly]
+        land = (rec.get("LAND_NR") or "").strip().zfill(2)
+        feats.append({"type": "Feature",
+                      "properties": {"cd": (rec.get("WKR_NR") or "").strip().zfill(3), "n": (rec.get("WKR_NAME") or "").strip(),
+                                     "ld": DE_LAND.get(land, land), "x": round(lx, places), "y": round(ly, places)},
+                      "geometry": {"type": "MultiPolygon", "coordinates": coords} if len(coords) > 1
+                      else {"type": "Polygon", "coordinates": coords[0]}})
+    feats.sort(key=lambda f: f["properties"]["cd"])
+    return feats
+
+
+def main_de(zip_path=None):
+    """Run by hand from the Mac Mini (or with --de-zip, offline): one request,
+    robots.txt asked first (src/robots_guard.probe_refusal)."""
+    os.makedirs(OUT, exist_ok=True)
+    if zip_path:
+        with open(zip_path, "rb") as handle:
+            raw = handle.read()
+    else:
+        sys.path.insert(0, ROOT)
+        from src import robots_guard
+        why = robots_guard.probe_refusal(DE_ZIP, "de-boundaries")
+        if why:
+            print("de boundaries: robots.txt refuses {0}: {1}".format(DE_ZIP, why))
+            return 3
+        time.sleep(2.5)
+        req = urllib.request.Request(DE_ZIP, headers={"User-Agent": CA_UA})
+        with urllib.request.urlopen(req, timeout=600) as resp:
+            raw = resp.read()
+    dbf, shp, _prj = ca_from_zip(raw)
+    write("de-wk", de_features(dbf, shp))
+    return 0
+
+
+# -- Italy: ISTAT's collegi, in WGS84 UTM 32N metres ---------------------------
+
+IT_ZIP = "https://www.istat.it/storage/Basi%20Geografiche%202022/Collegi_Elettorali_BasiGeografiche.zip"
+IT_TOLERANCE = 450.0         # metres, Douglas-Peucker, per shared arc
+IT_MIN_AREA = 3e6            # m2: smaller islands are dropped (never a collegio's largest ring)
+IT_PLACES = 3                # decimal places of a degree, about 100 m
+IT_LAYERS = (("it-camera", "CAMERA_CollegiUNINOMINALI_2020", "CU20_DEN"),
+             ("it-senato", "SENATO_CollegiUNINOMINALI_2020", "SU20_DEN"))
+
+
+def utm_inverse(x, y, zone=32, a=6378137.0, invf=298.257223563, k0=0.9996):
+    """(lon, lat) in degrees from UTM metres, northern hemisphere (Snyder, Map
+    Projections: A Working Manual, 1987, eq. 8-12 to 8-25)."""
+    f = 1.0 / invf
+    e2 = f * (2 - f)
+    ep2 = e2 / (1 - e2)
+    m = y / k0
+    mu = m / (a * (1 - e2 / 4 - 3 * e2 ** 2 / 64 - 5 * e2 ** 3 / 256))
+    e1 = (1 - math.sqrt(1 - e2)) / (1 + math.sqrt(1 - e2))
+    p1 = (mu + (3 * e1 / 2 - 27 * e1 ** 3 / 32) * math.sin(2 * mu) + (21 * e1 ** 2 / 16 - 55 * e1 ** 4 / 32) * math.sin(4 * mu)
+          + (151 * e1 ** 3 / 96) * math.sin(6 * mu) + (1097 * e1 ** 4 / 512) * math.sin(8 * mu))
+    c1 = ep2 * math.cos(p1) ** 2
+    t1 = math.tan(p1) ** 2
+    n1 = a / math.sqrt(1 - e2 * math.sin(p1) ** 2)
+    r1 = a * (1 - e2) / (1 - e2 * math.sin(p1) ** 2) ** 1.5
+    d = (x - 500000.0) / (n1 * k0)
+    lat = p1 - (n1 * math.tan(p1) / r1) * (d ** 2 / 2 - (5 + 3 * t1 + 10 * c1 - 4 * c1 ** 2 - 9 * ep2) * d ** 4 / 24
+                                           + (61 + 90 * t1 + 298 * c1 + 45 * t1 ** 2 - 252 * ep2 - 3 * c1 ** 2) * d ** 6 / 720)
+    lon = (d - (1 + 2 * t1 + c1) * d ** 3 / 6 + (5 - 2 * c1 + 28 * t1 - 3 * c1 ** 2 + 8 * ep2 + 24 * t1 ** 2) * d ** 5 / 120) / math.cos(p1)
+    return math.degrees(lon) + (zone * 6 - 183), math.degrees(lat)
+
+
+def it_features(dbf, shp, den_field, tol=IT_TOLERANCE, min_area=IT_MIN_AREA, places=IT_PLACES):
+    """GeoJSON features {cd: 'piemonte-1-u03', n: 'Piemonte 1 - U03', x, y} from one ISTAT collegi layer (bytes)."""
+    sys.path.insert(0, ROOT)
+    from src import it_seat_results
+    attrs = read_dbf(dbf)
+    simple = topo_simplify(read_shp(shp), tol)
+
+    def lonlat(ring):
+        out = []
+        for x, y in ring:
+            lon, lat = utm_inverse(x, y)
+            p = [round(lon, places), round(lat, places)]
+            if not out or p != out[-1]:
+                out.append(p)
+        if out and out[0] != out[-1]:
+            out.append(out[0])
+        return out
+    feats = []
+    for rec, rings in zip(attrs, simple):
+        den = (rec.get(den_field) or "").strip()
+        hit = re.match(r"^(.*) - U(\d+)$", den)
+        if not hit:
+            continue
+        polys, main = polygons(rings, min_area)
+        if not polys:
+            continue
+        lx, ly = utm_inverse(*label_point(main))
+        coords = [[lonlat(r) for r in poly] for poly in polys]
+        coords = [[r for r in poly if len(r) >= 4] for poly in coords]
+        coords = [poly for poly in coords if poly]
+        feats.append({"type": "Feature",
+                      "properties": {"cd": it_seat_results.key("", hit.group(1), int(hit.group(2))), "n": den,
+                                     "x": round(lx, places), "y": round(ly, places)},
+                      "geometry": {"type": "MultiPolygon", "coordinates": coords} if len(coords) > 1
+                      else {"type": "Polygon", "coordinates": coords[0]}})
+    feats.sort(key=lambda f: f["properties"]["cd"])
+    return feats
+
+
+def it_layer(raw, stem):
+    """(dbf, shp) of the layer `stem` inside ISTAT's zip."""
+    with zipfile.ZipFile(io.BytesIO(raw)) as z:
+        names = z.namelist()
+
+        def part(ext):
+            hit = [n for n in names if n.endswith("/" + stem + ext) or n == stem + ext]
+            return z.read(hit[0]) if hit else b""
+        return part(".dbf"), part(".shp")
+
+
+def main_it(zip_path=None):
+    """Run by hand from the Mac Mini (or with --it-zip, offline): one request,
+    robots.txt asked first (src/robots_guard.probe_refusal)."""
+    os.makedirs(OUT, exist_ok=True)
+    if zip_path:
+        with open(zip_path, "rb") as handle:
+            raw = handle.read()
+    else:
+        sys.path.insert(0, ROOT)
+        from src import robots_guard
+        why = robots_guard.probe_refusal(IT_ZIP, "it-boundaries")
+        if why:
+            print("it boundaries: robots.txt refuses {0}: {1}".format(IT_ZIP, why))
+            return 3
+        time.sleep(2.5)
+        req = urllib.request.Request(IT_ZIP, headers={"User-Agent": CA_UA})
+        with urllib.request.urlopen(req, timeout=1800) as resp:
+            raw = resp.read()
+    for name, stem, den in IT_LAYERS:
+        dbf, shp = it_layer(raw, stem)
+        write(name, it_features(dbf, shp, den))
+    return 0
+
+
 # -- Switzerland: swisstopo's swissBOUNDARIES3D canton layer, in LV95 metres ----
 
 CH_ZIP = ("https://data.geo.admin.ch/ch.swisstopo.swissboundaries3d/swissboundaries3d_2026-01/"
@@ -827,6 +1046,12 @@ if __name__ == "__main__":
     if "--ch" in sys.argv:
         zp = sys.argv[sys.argv.index("--ch-zip") + 1] if "--ch-zip" in sys.argv else None
         sys.exit(main_ch(zp))
+    if "--it" in sys.argv:
+        zp = sys.argv[sys.argv.index("--it-zip") + 1] if "--it-zip" in sys.argv else None
+        sys.exit(main_it(zp))
+    if "--de" in sys.argv:
+        zp = sys.argv[sys.argv.index("--de-zip") + 1] if "--de-zip" in sys.argv else None
+        sys.exit(main_de(zp))
     if "--br" in sys.argv:
         zp = sys.argv[sys.argv.index("--br-zip") + 1] if "--br-zip" in sys.argv else None
         sys.exit(main_br(zp))
