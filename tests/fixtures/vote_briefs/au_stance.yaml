@@ -1,0 +1,21 @@
+# Test fixture for tests/test_vote_briefs.py: the draft readings as
+# config/au_stance.yaml held them before they were signed on 28 October
+# 2026 (#491), copied from 459109e4b^. The live file is signed and keeps
+# changing; these stay drafts so the tests can check a draft is never
+# rendered, only its status. Do not sign them.
+
+divisions:
+- key: senate-2026-07-01-16
+  title: 'Sex Discrimination Amendment (Restoring Common Sense and Recognising Biological Sex) Bill 2026; First Reading: The question is that the motion as moved by Senator Cash be agreed to.'
+  dated: '2026-07-01'
+  result: Ayes 21, Noes 30, pairs 11
+  lobbies: 'Aye: Liberal Party 14, Pauline Hanson''s One Nation Party 3, National Party 2, United Australia Party 1, Country Liberal Party 1. No: Australian Labor Party 19, Australian Greens 10, Independent 1. Paired (side not published): Australian Labor Party 11, Liberal Party 7, Liberal National Party 2, National Party 1, Jacqui Lambie Network 1.'
+  motion: I move:That the following bill be introduced:A Bill for an Act to amend the Sex Discrimination Act 1984, and for related purposes. A division having been called and the bells being rung—
+  aye_means: For introducing the Sex Discrimination Amendment (Restoring Common Sense and Recognising Biological Sex) Bill 2026 (Senator Cash, Opposition).
+  yea: 1
+  why_yea: Voted to let the bill recognising biological sex in the Sex Discrimination Act be introduced.
+  nay: -1
+  why_nay: Voted to refuse the bill recognising biological sex its introduction.
+  flag: 'A vote on whether a private senator''s bill may be introduced (or restored to the Notice Paper), not on its merits: drafted at +/-1. Refusing a first reading is unusual, so the vote is still a real signal. 11 pairs a side: 22 senators place nobody here.'
+  draft: true
+  drafted: Claude, 9 October 2026
