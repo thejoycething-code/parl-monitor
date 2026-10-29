@@ -1179,6 +1179,12 @@ def build_edition(site_dir, conn, code, today, labels, sidecar=None, snap_dir=No
     except Exception:                                       # noqa: BLE001
         traceback.print_exc()
         gaps.append("{0}: constituencies pages failed".format(code))
+    try:                                         # Italy's collegi (29 October 2026, src/it_constituencies.py)
+        from src import it_constituencies
+        files_bills += it_constituencies.write(site_dir, code, conn, today)
+    except Exception:                                       # noqa: BLE001
+        traceback.print_exc()
+        gaps.append("{0}: constituencies pages failed".format(code))
     try:                                         # Germany's Wahlkreise (29 October 2026, src/de_constituencies.py)
         from src import de_constituencies
         files_bills += de_constituencies.write(site_dir, code, conn, today)

@@ -761,3 +761,62 @@ What changed:
 - **Openpolis only after a refusal**, as before (`positions_source` 'openpolis'; 'senato' when
   the Senate answered). The flags "while the Senate refuses" above describe that fallback; the
   Senate is not treated as refusing by default anywhere (no stored flag, no job switch).
+
+## Constituencies page, 29 October 2026 (branch `it-constituencies`)
+
+`/it/constituencies.html` and `/it/constituencies/<chamber>-<collegio>.html`
+(221 collegio pages), the UK's Constituencies page (src/constituencies.py)
+for the Italy edition, as Australia's (#524) and Brazil's (#536): the same
+styles, hemicycle, side panel and table, drawn by `src/it_constituencies.py`
+and linked in the sidebar wherever the file exists (`country_site._has`).
+Chris asked on 29 October 2026 to "fill all gaps we can".
+
+**The Rosatellum, said on every page.** Law 165/2017, as cut to 400 deputies
+and 200 senators (Constitutional Law 1/2020) and redrawn by Legislative
+Decree 177/2020: 147 Camera and 74 Senato seats are single-member collegi
+uninominali, first past the post; 245 and 122 go to lists by PR in collegi
+plurinominali; 8 and 4 abroad. One vote counts for both, so each candidate is
+shown with the lists backing them and coloured by coalition
+(`src/it_parties.py`), and each collegio page also shows the list result of
+its collegio plurinominale. A Camera / Senato switch, area tabs (Nord-ovest,
+Nord-est, Centro, Sud, Isole), Coalition or Margin colouring.
+
+**One election on these lines.** The collegi date from the 2020 redraw; 25
+September 2022 is the only election held on them, so there is no seat
+history, and the pages say so. The 2018 zips are on the same server, but on
+the old 232 / 116 collegi; they are not matched to these and not read.
+
+**Boundaries** `data/geo/it-camera.geojson` (312 KB, 147) and
+`it-senato.geojson` (221 KB, 74), from ISTAT's Basi geografiche dei collegi
+elettorali 2020 (www.istat.it/storage/Basi Geografiche 2022/
+Collegi_Elettorali_BasiGeografiche.zip, 90 MB; robots.txt has no rules; CC BY
+4.0) by `tools/fetch_boundaries.py --it`: the pure-Python reader, the
+topology-aware simplification at 450 m in ISTAT's own UTM 32N metres, then a
+pure-Python inverse transverse Mercator. Run by hand from the Mini.
+
+**Collector** `tools/pull_it_seat_results.py` (logic in
+`src/it_seat_results.py`), an Italy weekly step after the debate packs, and
+an `--if-empty` line in jobs/deploy-tracker.sh. Two zips, about 1.2 MB each,
+from dait.interno.gov.it/documenti/opendata/{camera,senato}/
+{camera,senato}-20220925.zip (the Eligendo archive's open-data page,
+elezionistorico.interno.gov.it/eligendo/opendata.php, lists them and
+redirects there; the live results site elezioni.interno.gov.it refused us
+with a 403 and is not used; dati.gov.it refused robots.txt with a 403 and is
+not used). Read once; later runs only re-stamp `it_seat_events`. Measured on
+the Mini, 29 October 2026: both chambers in under 10 s.
+
+| Read | Camera | Senato |
+|---|---|---|
+| collegi uninominali | 147 (121 centre-right, 12 centre-left, 10 M5S, 2 SVP-PATT, 1 Valdostan autonomists, 1 Sud chiama Nord) | 74 (59, 7, 5, 2 SVP-PATT, 1 Sud chiama Nord) |
+| candidate rows | 1,310 | 693 |
+| list seats flagged elected | 244 of 245 (one M5S seat is not flagged in the file) | 122 of 122 |
+
+Valle d'Aosta (both chambers) and Trentino-Alto Adige's six Senate collegi
+come from their own files (one candidate, one mark). Not shown: the Estero
+constituency (xlsx at national level only, no collegi) and Trentino-Alto
+Adige's seventh senator. Only the candidate's name, lists, votes and outcome
+are stored, never the birth date, birthplace or sex the files carry. A
+winner links to their profile where one member of that chamber in
+`it_members` has the same name (213 of 221 on the laptop store). The files
+print no licence; the pages credit the Ministero dell'Interno (DAIT) and
+cite CAD art. 52 (public data published without a licence are open data).

@@ -2512,6 +2512,10 @@ TABLES = (
     "it_senate_amendments",
     "it_senate_amendment_votes",
     "it_senate_amend_acts",
+    # The Constituencies page (tools/pull_it_seat_results.py, 29 October 2026), src/it_store.py.
+    "it_seat_results",
+    "it_seat_lists",
+    "it_seat_events",
     # Swiss Federal Assembly (tools/ch_rollcalls.py), created by
     # src/ch_store.ensure_schema -- declared from day one.
     "ch_members",
