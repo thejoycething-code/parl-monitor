@@ -52,7 +52,8 @@ def run(conn, cc, client, today, stamp, budget=None, boe_limit=120, log=print):
     f = im.feed(cc)
     if rows is not None:
         n, gone = im.store(conn, cc, rows, stamp, source, complete=complete)
-        dated = sum(1 for r in rows if r.get("started"))
+        dated = conn.execute("SELECT COUNT(*) FROM gov_posts_intl WHERE cc = ? AND last_seen = ? AND started IS NOT NULL",
+                             (cc, stamp)).fetchone()[0]
         log("{0}: {1} post(s) from {2}, {3} dated by the source, {4}".format(
             f, n, source, dated, "{0} no longer listed".format(gone) if gone is not None else
             "nobody marked gone (an incomplete or short read)"))

@@ -359,6 +359,19 @@ COLLECTIVE = re.compile(r"por el que se nombran Ministr[oa]s del Gobierno")
 DECREE = re.compile(r"Real Decreto \d+/(?P<y>\d{4}), de (?P<d>\d{1,2}) de (?P<m>\w+)")
 
 
+def _items(node, out):
+    """Every item (a dict with a 'titulo') under `node`, in order."""
+    if isinstance(node, list):
+        for x in node:
+            _items(x, out)
+    elif isinstance(node, dict):
+        if "titulo" in node and "identificador" in node:
+            out.append(node)
+            return
+        for v in node.values():
+            _items(v, out)
+
+
 def parse_boe_sumario(payload):
     """The day's appointments to the Government in section 2A (any
     department: the President's own decree is the Head of State's):
@@ -371,24 +384,22 @@ def parse_boe_sumario(payload):
         for sec in _as_list(diario.get("seccion")):
             if sec.get("codigo") != "2A":
                 continue
-            for dep in _as_list(sec.get("departamento")):
-                items = _as_list(dep.get("item"))
-                for ep in _as_list(dep.get("epigrafe")):
-                    items += _as_list(ep.get("item"))
-                for it in items:
-                    title = (it.get("titulo") or "").strip()
-                    dec = DECREE.search(title)
-                    when = day_from(dec.group("d"), dec.group("m"), dec.group("y")) if dec else None
-                    url = it.get("url_html")
-                    url = url.get("texto") if isinstance(url, dict) else url
-                    if COLLECTIVE.search(title):
-                        out.append({"id": it.get("identificador"), "date": when, "post": None, "name": None,
-                                    "collective": True, "url": url or BOE_TXT.format(it.get("identificador"))})
-                        continue
-                    hit = NOMBRA.search(title)
-                    if hit and re.search(r"Ministr|Vicepresident|Presidente del Gobierno", hit.group("post")):
-                        out.append({"id": it.get("identificador"), "date": when, "post": hit.group("post").strip(),
-                                    "name": hit.group("name").strip(), "collective": False, "url": url})
+            items = []
+            _items(sec, items)                          # 'item' sits under epigrafe, departamento or its 'texto'
+            for it in items:
+                title = (it.get("titulo") or "").strip()
+                dec = DECREE.search(title)
+                when = day_from(dec.group("d"), dec.group("m"), dec.group("y")) if dec else None
+                url = it.get("url_html")
+                url = url.get("texto") if isinstance(url, dict) else url
+                if COLLECTIVE.search(title):
+                    out.append({"id": it.get("identificador"), "date": when, "post": None, "name": None,
+                                "collective": True, "url": url or BOE_TXT.format(it.get("identificador"))})
+                    continue
+                hit = NOMBRA.search(title)
+                if hit and re.search(r"Ministr|Vicepresident|Presidente del Gobierno", hit.group("post")):
+                    out.append({"id": it.get("identificador"), "date": when, "post": hit.group("post").strip(),
+                                "name": hit.group("name").strip(), "collective": False, "url": url})
     return out
 
 
