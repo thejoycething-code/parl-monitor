@@ -123,6 +123,31 @@ SCHEMA = SCHEMA + _courts.schema("br")
 
 TABLES = ("br_members", "br_bills", "br_divisions", "br_votes", "br_orientations", "br_rulings")
 
+# The Ministers of State (29 October 2026, the Brazil "Ministers and
+# departments" page; tools/pull_br_ministers.py, src/br_ministers.py,
+# src/country_ministers_page.py), from the Planalto's list: one row per post
+# and holder, in the page's order. The page gives no dates, so first_seen and
+# gone_seen (the day a trusted read no longer listed the holder) date the
+# changes, as the UK's gov_posts. member_key joins br_members only where one
+# member's name fits (src/br_ministers.match), else NULL.
+SCHEMA = SCHEMA + (
+    """CREATE TABLE IF NOT EXISTS br_gov_posts (
+        title        TEXT NOT NULL,      -- as printed: 'Ministra de Estado da Casa Civil da Presidência da República'
+        name         TEXT NOT NULL,      -- the holder's full civil name, as printed
+        portfolio    TEXT,               -- 'Casa Civil da Presidência da República'
+        grp          TEXT,               -- 'presidency' / 'status' (AGU, CGU) / 'ministry'
+        gender       TEXT,               -- 'f' / 'm', from Ministra / Ministro
+        position     INTEGER,            -- the Planalto's order
+        member_key   TEXT,               -- br_members, where unambiguous
+        page_updated TEXT,               -- the page's own "Atualizado em", ISO
+        first_seen   TEXT,
+        last_seen    TEXT,
+        gone_seen    TEXT,
+        PRIMARY KEY (title, name)
+    )""",
+)
+TABLES = TABLES + ("br_gov_posts",)
+
 MEMBER_UPSERT = (
     "INSERT INTO br_members (member_key, chamber, source_id, name, party, uf, in_office, "
     "as_of, first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?) "

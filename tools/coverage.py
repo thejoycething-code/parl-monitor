@@ -641,6 +641,10 @@ FEEDS = [
     # January the new year's file is empty until Congress returns in
     # February. br_votes and br_orientations carry no sighting column.
     ("br_members", "last_seen", 7, 4, "Câmara and Senado members (Brazil weekly)"),
+    # The Ministers of State (29 October 2026, tools/pull_br_ministers.py):
+    # the Planalto's list is re-read whole and re-stamped every run it
+    # answers; a week's grace, as Canada's and Australia's ministers.
+    ("br_gov_posts", "last_seen", 7, 7, "Ministers of State, the Planalto's list (Brazil weekly)"),
     ("br_bills", "last_seen", 7, 4, "Proposições the nominal votes are about (Brazil weekly)"),
     # Brazil's state assemblies (13 October 2026, tools/br_states.py, a step
     # of the Brazil weekly). brs_reads is re-stamped for every source each
