@@ -1,6 +1,7 @@
 """Mexico's state congresses (tools/mxs_collect.py, src/ingest/mxs_*.py,
 src/mxs_store.py, src/mxs_edition.py) on trimmed real pages saved on 12
 October 2026 (tests/fixtures/mxs/). No network."""
+import gzip
 import json
 import os
 import shutil
@@ -20,7 +21,8 @@ from src.http import FetchError  # noqa: E402
 from src.ingest import (mxs_ags, mxs_bc, mxs_cdmx, mxs_chih, mxs_chis, mxs_common,  # noqa: E402
                         mxs_mex, mxs_nay, mxs_oax, mxs_qroo, mxs_sin, mxs_tab,
                         mxs_tamps, mxs_yuc, mxs_slp_gazette, mxs_cam_gazette,
-                        mxs_dgo_gazette, mxs_qro_gazette, mxs_pue_gazette)
+                        mxs_dgo_gazette, mxs_qro_gazette, mxs_pue_gazette,
+                        mxs_scjn_gazette)
 from src.prov_fetch import Context  # noqa: E402
 import mxs_collect  # noqa: E402
 
@@ -28,6 +30,9 @@ FIX = os.path.join(ROOT, "tests", "fixtures", "mxs")
 
 
 def fixture(name, mode="r"):
+    if name.endswith(".gz"):
+        with gzip.open(os.path.join(FIX, name), "rt", encoding="utf-8") as fh:
+            return fh.read()
     with open(os.path.join(FIX, name), mode, encoding=None if "b" in mode else "utf-8") as fh:
         return fh.read()
 
@@ -86,6 +91,17 @@ class FakeClient:
         if url not in self.posts:
             raise FetchError(url, feed, slug, 1, "HTTP Error 404: Not Found")
         return self.posts[url]
+
+
+def patch_readers(case, drop, not_read):
+    """Run as if `drop` had no reader (the NOT_READ and PROBE path)."""
+    from unittest import mock
+    readers = dict(mxs_collect.READERS)
+    readers.pop(drop, None)
+    for p in (mock.patch.dict(mxs_collect.READERS, readers, clear=True),
+              mock.patch.dict(mxs_collect.NOT_READ, not_read)):
+        p.start()
+        case.addCleanup(p.stop)
 
 
 def ctx_for(conn, client, state):
@@ -262,15 +278,19 @@ class CollectorTests(unittest.TestCase):
         self.assertEqual(tuple(read), ("ok", 20, 20))
 
     def test_unbuilt_and_blocked_states_are_recorded_with_their_reason(self):
+        # Every state has a reader since 29 October 2026; the path stays for
+        # a state whose reader is withdrawn.
         conn = store()
+        patch_readers(self, drop="coah", not_read={"coah": mxs_collect.CONGRESS_NOT_READ["coah"]})
         mxs_collect.run_state(conn, FakeClient(), "coah", None, None, None, "2026-10-12",
                               "2026-10-12T10:00:00Z", log=lambda *a: None)
         row = conn.execute("SELECT status, detail FROM mxs_reads WHERE state='coah'").fetchone()
         self.assertEqual(row[0], "not built")
-        self.assertEqual(mxs_collect.NOT_READ["mich"][0], "unreachable")
+        self.assertEqual(mxs_collect.CONGRESS_NOT_READ["mich"][0], "unreachable")
 
     def test_jalisco_probe_asks_the_gazette_never_the_congress(self):
         conn = store()
+        patch_readers(self, drop="jal", not_read={"jal": mxs_collect.CONGRESS_NOT_READ["jal"]})
         client = FakeClient({"https://periodicooficial.jalisco.gob.mx/": "x" * 5000})
         mxs_collect._PROBE_CLIENT[:] = [client]
         self.addCleanup(mxs_collect._PROBE_CLIENT.clear)
@@ -466,6 +486,65 @@ class GazetteTests(unittest.TestCase):
         ctx = ctx_for(conn, client, "pue")
         self.assertEqual(mxs_pue_gazette.collect(ctx, "2026-07-01"), [])
         self.assertIn("fault on the Court's side", ctx.gaps[0])
+
+    # The fourteen states with no congress reader, through the same SCJN
+    # route (29 October 2026; fixture: Veracruz, from the Mini, trimmed).
+    def test_scjn_states_are_wired_as_gazette_readers(self):
+        self.assertEqual(set(mxs_collect.SCJN_STATES), set(mxs_scjn_gazette.ENTIDAD))
+        for st in mxs_collect.SCJN_STATES:
+            self.assertEqual(mxs_collect.READERS[st], "mxs_scjn_gazette")
+            self.assertIn(st, mxs_collect.GAZETTE)
+        for st in ("ver", "gto", "nl", "mich", "zac"):          # the unreachable five
+            self.assertIn(st, mxs_collect.SCJN_STATES)
+        self.assertEqual(mxs_collect.NOT_READ, {})
+        # after every congress reader, so a spent clock costs these first
+        order = list(mxs_collect.READERS)
+        self.assertGreater(order.index("ver"), order.index("pue"))
+
+    def test_scjn_entidad_values_are_the_forms_own_options(self):
+        import re
+        form = fixture("pue_scjn_form.html")
+        sel = form[form.index('ddlEntidad"'):]
+        sel = sel[:sel.index("</select>")]
+        options = {v: re.sub(r"\s+", " ", n).strip()
+                   for v, n in re.findall(r'<option[^>]*value="(\d+)">([^<]+)', sel)}
+        names = {"ver": "VERACRUZ", "gto": "GUANAJUATO", "nl": "NUEVO LEON",
+                 "mich": "MICHOACAN", "zac": "ZACATECAS", "jal": "JALISCO",
+                 "coah": "COAHUILA", "son": "SONORA", "hgo": "HIDALGO", "mor": "MORELOS",
+                 "gro": "GUERRERO", "tlax": "TLAXCALA", "col": "COLIMA",
+                 "bcs": "BAJA CALIFORNIA SUR"}
+        for st, value in mxs_scjn_gazette.ENTIDAD.items():
+            self.assertEqual(options[value], names[st], st)
+
+    def test_scjn_collect_posts_the_states_entidad_and_keeps_adopted_decrees(self):
+        conn = store()
+        page = mxs_pue_gazette.PAGE
+        client = FakeClient({page: fixture("pue_scjn_form.html")},
+                            forms={page: fixture("ver_scjn_reformas.html.gz")})
+        items = mxs_scjn_gazette.collect(ctx_for(conn, client, "ver"), "2026-09-01")
+        posted = [f for u, f in client.asked if f and isinstance(f, dict)]
+        self.assertEqual(posted[0][mxs_pue_gazette.FORM + "ddlEntidad"], "29")  # VERACRUZ
+        self.assertEqual(posted[0][mxs_pue_gazette.FORM + "ddlAmbito"], "1")    # ESTATAL
+        self.assertEqual(len(items), 7)
+        self.assertTrue(all(it["state"] == "ver" and it["source_id"].startswith("po/scjn/")
+                            and it["legislature"] is None and it["kind"] == "decreto"
+                            and it["status"] == "Publicado en el Periódico Oficial"
+                            for it in items))
+        self.assertTrue(any("LEY NUMERO 113 DE SALUD" in it["title"] for it in items))
+        asked = [u for u, _ in client.asked if not u.endswith("/robots.txt")]
+        self.assertEqual(asked, [page, page])                # the page, then its postback
+        self.assertFalse([u for u, _ in client.asked if "legisver" in u])
+        # an edition line marks them adopted, from the gazette
+        self.assertTrue(mxs_edition.from_gazette(items[0]["source_id"]))
+
+    def test_scjn_collect_records_a_missing_grid_as_a_gap(self):
+        conn = store()
+        page = mxs_pue_gazette.PAGE
+        client = FakeClient({page: fixture("pue_scjn_form.html")},
+                            forms={page: "<html>nothing</html>"})
+        ctx = ctx_for(conn, client, "zac")
+        self.assertEqual(mxs_scjn_gazette.collect(ctx, "2026-07-01"), [])
+        self.assertIn("zac (SCJN)", ctx.gaps[0])
 
 
 class EditionTests(unittest.TestCase):
