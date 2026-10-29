@@ -47,6 +47,14 @@ python3 tools/nic_gaceta.py | tee "$LOG/nic-gaceta.log" \
 python3 tools/latam_alerts.py --country ve --country nic --send | tee "$LOG/latam-alerts.log" \
   || echo "  [gap] latam-alerts failed for ve/nic; the next run retries"
 
+# The member countries' election results for the Elections page
+# (tools/pull_latam_elections.py, 29 October 2026): official open-data files
+# (Colombia, Uruguay, Panama, the Dominican Republic), each event read once
+# and never again, through src/robots_guard at each host's Crawl-delay. A
+# refused or unreadable file is a [gap] that keeps what is stored (exit 3).
+python3 tools/pull_latam_elections.py | tee "$LOG/latam-elections.log" \
+  || echo "  [gap] latam-elections recorded gaps or failed; the next run retries"
+
 # THE REVIEW WINDOW (src/edition_review.py, config/edition-review.yaml): with the
 # review on, --dm writes reviews/latam-review-<date>.md instead of sending, and
 # jobs/edition-publish.sh sends the edition, honouring the review, at the window's end.
