@@ -2279,6 +2279,16 @@
       "published_utc": "2026-10-28T22:50:09Z",
       "sha256": "99abe19c4d03fe7fbed725fc946ec8f4370cbf0dcfec5fca923f692b26de0dc2"
     },
+    "2026-10-29": {
+      "bytes": 845846,
+      "feeds": [
+        "au-rollcalls"
+      ],
+      "files": 3,
+      "published_by": "local",
+      "published_utc": "2026-10-29T01:20:19Z",
+      "sha256": "1f95de1d22b5641ab059aa306e44e8658ebc1adbc8cadda637d69bf63612139f"
+    },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
       "feeds": [
