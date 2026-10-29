@@ -26,6 +26,27 @@ Everything comes from ca_elections and ca_election_results
 (tools/ca_elections.py). Nothing is guessed: a seat with no stored result says
 its defending party is not recorded.
 
+AUSTRALIA (29 October 2026, Chris: "Yes, build ... Australia's pages";
+src/au_elections.py, tools/pull_au_elections.py, config/au_elections.yaml):
+
+  1. Coming up: the next federal general election, which has no fixed date,
+     shown as the LATEST polling day the law allows, step by step from the
+     current House's first meeting (au_parliaments, the Handbook's): expiry
+     (Constitution s. 28), writs (s. 32), nominations and polling day
+     (Commonwealth Electoral Act ss. 156-158); from the dissolution once
+     there is one. The half-Senate election's window (s. 13) is a window,
+     never a day.
+  2. Recent results: House by-elections since the last general election,
+     from the AEC's division pages (two-candidate-preferred votes and
+     shares), each a hold or gain against the division's winner at that
+     general election, matched by division name.
+  3. Federal elections at a glance: every general election since 2001, the
+     House seats each party won (2004 on: the AEC's members-elected
+     downloads; 2001 publishes none), and every by-election since 2005.
+
+Polling days are the Handbook's; an event it does not date shows its year.
+Results are the AEC's, CC BY 4.0, credited on the page.
+
     write(site_dir, code, name, conn, today) -> [paths]
 """
 
@@ -320,6 +341,208 @@ def page_html(conn, name, today):
             "<script>" + ep.JS + "</script></body></html>")
 
 
+# -- Australia ------------------------------------------------------------------------
+
+def au_party(label):
+    """(colour, short, full) for an AEC party label (src/au_parties.py)."""
+    from src import au_parties
+    return au_parties.info(label)
+
+
+def _au_chip(label):
+    if not label:
+        return '<span class="el-mu">not recorded</span>'
+    colour, short, full = au_party(label)
+    return '<span class="el-chip" title="{0}"><i style="background:{1}"></i>{2}</span>'.format(e(full), e(colour), e(short))
+
+
+def au_general_results(conn):
+    """[{event_id, year, poll_date, url, seats: [(full party, n)], total, read}] newest first."""
+    out = []
+    for g in _rows(conn, "SELECT * FROM au_elections WHERE kind = 'ge' ORDER BY year DESC"):
+        seats = {}
+        for r in _rows(conn, "SELECT party FROM au_election_results WHERE event_id = ? AND elected = 1", (g["event_id"],)):
+            full = au_party(r["party"])[2] or "not recorded"
+            seats[full] = seats.get(full, 0) + 1
+        out.append({"event_id": g["event_id"], "year": g["year"], "poll_date": g["poll_date"], "url": g["url"],
+                    "seats": sorted(seats.items(), key=lambda kv: (-kv[1], kv[0])), "total": sum(seats.values()),
+                    "read": g["results_read"], "source": g["results_source"]})
+    return out
+
+
+def au_previous(conn, division, before):
+    """The division's winner at the last general election before `before`: {candidate, party, year} or None."""
+    got = _rows(conn, "SELECT r.candidate, r.party, g.year, g.poll_date FROM au_election_results r JOIN au_elections g "
+                      "ON g.event_id = r.event_id WHERE g.kind = 'ge' AND r.elected = 1 AND lower(r.division) = lower(?) "
+                      "AND COALESCE(g.poll_date, g.year || '-12-31') < ? ORDER BY g.year DESC LIMIT 1",
+                (division or "", before or "9999"))
+    return got[0] if got else None
+
+
+def _hold_or_gain(prev, win):
+    if not (prev and win and prev["party"] and win["party"]):
+        return None
+    a, b = au_party(prev["party"])[2], au_party(win["party"])[2]
+    if a != b:
+        return "gain"
+    if a == "Independent":                                   # two independents are two people
+        return "hold" if _fold(prev["candidate"]).split()[-1:] == _fold(win["candidate"]).split()[-1:] else "gain"
+    return "hold"
+
+
+def au_byelections(conn):
+    """[{event_id, d, year, seat, state, winner, party, share, second, prev, result, url, source}] newest first."""
+    out = []
+    for b in _rows(conn, "SELECT * FROM au_elections WHERE kind = 'by'"):
+        rows = sorted(_rows(conn, "SELECT * FROM au_election_results WHERE event_id = ?", (b["event_id"],)),
+                      key=lambda r: (-(r["elected"] or 0), -(r["votes"] or 0)))
+        win = rows[0] if rows and rows[0]["elected"] else None
+        second = rows[1] if win and len(rows) > 1 else None
+        prev = au_previous(conn, b["division"], b["poll_date"] or "{0}-12-31".format(b["year"]))
+        out.append({"event_id": b["event_id"], "d": b["poll_date"], "year": b["year"], "seat": b["division"],
+                    "state": (win or {}).get("state"), "winner": win["candidate"] if win else _handbook_name(b["winner"]),
+                    "party": win["party"] if win else None, "share": win["share"] if win else None,
+                    "second": second, "prev": prev, "result": _hold_or_gain(prev, win), "url": b["url"],
+                    "source": b["results_source"]})
+    return sorted(out, key=lambda x: (x["d"] or str(x["year"]), x["seat"] or ""), reverse=True)
+
+
+def _handbook_name(display):
+    """'FARLEY, David' -> 'David Farley' (the Handbook's name, when the AEC's is not read)."""
+    if not display:
+        return None
+    surname, _, rest = display.partition(",")
+    rest = re.sub(r"\b(the\s+)?(Hon\.?|Dr|AM|OAM|AO)\b\.?", " ", rest)
+    known = re.search(r"\(([^)]+)\)", rest)
+    first = known.group(1) if known else (rest.split() or [""])[0]
+    last = re.sub(r"[A-Z]{2,}", lambda m: m.group(0)[0] + m.group(0)[1:].lower(), surname.strip())
+    return " ".join(x for x in (first, last) if x)
+
+
+def au_page_html(conn, name, today):
+    from src import au_elections as ae, brand
+    rules = ae.load_rules()
+    t = today.isoformat()
+    parl = (_rows(conn, "SELECT * FROM au_parliaments WHERE ended IS NULL OR ended = '' ORDER BY parliament DESC LIMIT 1")
+            or [None])[0]
+    latest = ae.latest_general(parl["opening"], parl["dissolution"], rules) if parl else None
+    s_from, s_to = ae.half_senate_window(rules)
+    gens = au_general_results(conn)
+    byes = au_byelections(conn)
+    last_ge = next((g for g in gens if g["poll_date"] and g["poll_date"] <= t), None)
+    since = [b for b in byes if last_ge and b["d"] and b["d"] > last_ge["poll_date"]]
+    seen = max([r.get("last_seen") or "" for r in _rows(conn, "SELECT last_seen FROM au_elections")] or [""])
+    h = rules["house"]
+
+    kpis = ('<div class="el-kpis"><div><b>{0}</b><span>latest possible House polling day</span></div>'
+            '<div><b>{1}</b><span>House by-elections since the {2} general election</span></div>'
+            '<div><b>{3}</b><span>House seats at the {2} general election</span></div>'
+            '<div><b>{4}</b><span>half-Senate election window opens</span></div></div>').format(
+        e(_when(latest["poll"].isoformat(), False) + " " + str(latest["poll"].year)) if latest else "Not known",
+        len(since), e(str(last_ge["year"]) if last_ge else ""), last_ge["total"] if last_ge and last_ge["total"] else "–",
+        e(_when(s_from.isoformat())))
+
+    if latest:
+        p = latest["poll"].isoformat()
+        steps = ([("The House first met", parl["opening"], ""),
+                  ("It expires", latest["expiry"].isoformat(), h["term_basis"])] if latest["start_kind"] == "expiry" else
+                 [("The House was dissolved", parl["dissolution"], "")]) + [
+            ("Writs issued by", latest["writs_by"].isoformat(), h["writs_basis"]),
+            ("Nominations close by", latest["nominations_by"].isoformat(), h["nomination_basis"]),
+            ("Polling day no later than", latest["polling_by"].isoformat(), h["polling_basis"])]
+        line = ('No date is fixed: the Governor-General may dissolve the House early. The latest polling day the law '
+                'allows is <b>Saturday {0}</b>, worked out as follows.').format(e(_when(p)))
+        house = ('<div class="el-c" data-k="general" style="border-left-color:transparent"><div class="el-d">{0}<b>{1}</b>{2}</div>'
+                 '<div><div class="k">Federal general election</div><div class="t">House of Representatives{3}</div>'
+                 '<div class="w">{4}</div><ol class="el-mu" style="font-size:.8rem;margin:.3rem 0 .2rem 1.1rem;padding:0">{5}</ol>'
+                 '<div class="m"><span class="el-mu">on or before</span> <span class="el-cd" data-cd="{6}">{7}</span>'
+                 '<span class="el-mu">the {8}\'s first meeting: the Parliamentary Handbook · rules: '
+                 '<a href="{9}" target="_blank" rel="noopener">Constitution ↗</a>, <a href="{10}" target="_blank" rel="noopener">'
+                 'Commonwealth Electoral Act 1918 ↗</a></span></div></div></div>').format(
+            e(_when(p)[-8:-5]), e(p[8:10].lstrip("0")), e(p[:4]),
+            ", {0} seats".format(last_ge["total"]) if last_ge and last_ge["total"] else "", line,
+            "".join('<li>{0} {1}{2}</li>'.format(e(lab), e(_when(d)), " <span>({0})</span>".format(e(why)) if why else "")
+                    for lab, d, why in steps),
+            e(p), e(_when(p)), e(parl["name"] or "current Parliament"), e(h["constitution_url"]), e(h["statute_url"]))
+    else:
+        house = '<p class="el-empty">The current Parliament\'s first meeting is not in the store (tools/au_schedule.py reads it).</p>'
+    senate = ('<div class="el-c" data-k="general" style="border-left-color:transparent"><div class="el-d">Window<b>·</b>{0}</div>'
+              '<div><div class="k">Half-Senate election</div><div class="t">The state senators whose places fall vacant on {1}</div>'
+              '<div class="w">Between {2} and {3}. {4}. A window the law fixes, not a day; it can be held with the House election '
+              'or apart from it.</div></div></div>').format(
+        e(str(s_to.year)), e(_when(rules["senate"]["places_vacant"])), e(_when(s_from.isoformat())), e(_when(s_to.isoformat())),
+        e(rules["senate"]["basis"]))
+    sec1 = ('<section class="el-sec" id="coming-up"><h2>Coming up</h2><p class="el-lede">Australia has no fixed election date. '
+            'The House election is shown on or before the latest day the law allows, worked out from the current House\'s first '
+            'meeting; the half-Senate election by its window. A House by-election appears here once the AEC\'s Tally Room lists '
+            'it; vacancies are announced on aph.gov.au, which refuses our collectors, so a vacancy not yet called is not shown.</p>'
+            '<div class="el-list" id="el-up">' + house + senate + '</div></section>')
+
+    def by_rows(items):
+        return "".join(
+            '<tr><td>{0}</td><td><b>{1}</b><br><span class="el-mu">{2}</span></td><td>{3}<br><span class="el-mu">{4}</span></td>'
+            '<td class="n">{5}</td><td>{6}</td><td>{7}</td><td><a href="{8}" target="_blank" rel="noopener">AEC ↗</a></td></tr>'.format(
+                e(_when(b["d"])) if b["d"] else e(str(b["year"])) + ' <span class="el-mu">(no date in the Handbook)</span>',
+                e(b["seat"]), e(b["state"] or ""), _au_chip(b["party"]) if b["party"] else
+                '<span class="el-mu">party not read</span>', e(b["winner"] or ""),
+                "{0:.1f}%".format(b["share"]) if b["share"] is not None else "",
+                ('<span class="el-tag {0}">{0}</span>'.format(b["result"]) + (
+                    ' <span class="el-mu">from {0}</span>'.format(e(au_party(b["prev"]["party"])[1]))
+                    if b["result"] == "gain" else "")) if b["result"] else "",
+                '{0} {1}'.format(_au_chip(b["second"]["party"]), '<span class="el-mu">{0:.1f}%</span>'.format(b["second"]["share"])
+                                 if b["second"]["share"] is not None else "") if b["second"] else "", e(b["url"]))
+            for b in items)
+    head = ('<div class="el-wrap"><table class="el"><tr><th>Polling day</th><th>Division</th><th>Winner</th><th class="n">TCP</th>'
+            '<th>Result</th><th>Runner-up</th><th></th></tr>')
+    rec = (head + by_rows(since) + '</table></div>') if since else \
+        '<p class="el-empty">No House by-election since the {0} general election is in the store.</p>'.format(
+            e(str(last_ge["year"])) if last_ge else "last")
+    ge_line = ""
+    if last_ge and last_ge["seats"]:
+        ge_line = ('<h3>The {0} general election ({1})</h3><p class="el-lede">House seats won, {2} in all, from the AEC\'s '
+                   'members elected: {3}.</p>').format(
+            e(str(last_ge["year"])), e(_when(last_ge["poll_date"])), last_ge["total"],
+            ", ".join("{0} {1}".format(_au_chip(p), n) for p, n in last_ge["seats"]))
+    sec2 = ('<section class="el-sec" id="results"><h2>Recent results</h2><p class="el-lede">House by-elections since the last '
+            'general election, from the AEC\'s division pages: the two-candidate-preferred count (TCP), and a hold or gain '
+            'against the division\'s winner at that general election, matched by division name.</p>'
+            '<h3>By-elections</h3>' + rec + ge_line + '</section>')
+
+    if gens:
+        grow = "".join(
+            '<tr><td><b>{0}</b></td><td>{1}</td><td>{2}</td><td><a href="{3}" target="_blank" rel="noopener">AEC ↗</a></td></tr>'.format(
+                e(str(g["year"])), e(_when(g["poll_date"])) if g["poll_date"] else '<span class="el-mu">no date in the Handbook</span>',
+                (", ".join("{0} {1}".format(_au_chip(p), n) for p, n in g["seats"]) + ' <span class="el-mu">({0} seats)</span>'.format(
+                    g["total"])) if g["seats"] else '<span class="el-mu">{0}</span>'.format(
+                    "no CSV downloads for this election" if g["year"] < ae.FIRST_CSV_YEAR else "results not read yet"),
+                e(g["url"])) for g in gens)
+        older = [b for b in byes if b not in since]
+        sec3 = ('<section class="el-sec" id="glance"><h2>Federal elections at a glance</h2><p class="el-lede">Every federal general '
+                'election in the AEC\'s Tally Room, with the House seats each party won (the AEC\'s members elected; the Liberal '
+                'National Party of Queensland is counted as itself), and every House by-election since 2005. Before 2017 the AEC\'s '
+                'by-election downloads give the winner and party but not the full count, so no share is shown.</p>'
+                '<h3>General elections</h3><div class="el-wrap"><table class="el"><tr><th>Election</th><th>Polling day</th>'
+                '<th>House seats won</th><th></th></tr>' + grow + '</table></div>'
+                '<h3>By-elections</h3>' + ((head + by_rows(older) + '</table></div>') if older else
+                                           '<p class="el-empty">No earlier by-election in the store.</p>') + '</section>')
+    else:
+        sec3 = ""
+    return ("<!doctype html><html lang=\"en-GB\"><head><meta charset=\"utf-8\">"
+            "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Elections · CitizenGO staff</title>"
+            "<link href=\"https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap\" rel=\"stylesheet\">"
+            "<style>body{font-family:Roboto,-apple-system,'Segoe UI',sans-serif;color:#20242a;margin:0}/*__BRAND_CSS__*/" + ep.CSS +
+            "</style></head><body>" +
+            brand.header("Elections · " + e(name) + " · as of " + e(_when(t)), "Elections") + kpis +
+            '<nav class="el-nav"><a href="#coming-up">Coming up</a><a href="#results">Recent results</a>'
+            '<a href="#glance">Federal elections at a glance</a></nav>' + sec1 + sec2 + sec3 +
+            '<p class="el-foot">Results: the Australian Electoral Commission\'s <a href="{0}" target="_blank" rel="noopener">Tally '
+            'Room</a>{1}, {2}, under the {3}. Polling days and the House\'s first meeting: the Parliamentary Handbook '
+            '(handbookapi.aph.gov.au). The latest possible polling day is the law\'s rules applied to those dates '
+            '(config/au_elections.yaml), not a forecast. Party colours are the site\'s own.</p>'.format(
+                e(rules["results_url"]), ", read " + e(_when(seen[:10])) if seen else "", e(rules["credit"]), e(rules["licence"])) +
+            "<script>" + ep.JS + "</script></body></html>")
+
+
 def write(site_dir, code, name, conn, today):
     if code == "ie":                             # 29 October 2026: Ireland's own (src/ie_elections_page.py)
         from src import ie_elections_page
@@ -328,12 +551,12 @@ def write(site_dir, code, name, conn, today):
     path = os.path.join(site_dir, code, "elections.html")
     if os.path.exists(path):
         os.remove(path)
-    if conn is None or code != "ca":
+    if conn is None or code not in ("ca", "au"):
         return []
     today = today if isinstance(today, datetime.date) else datetime.date.fromisoformat(str(today)[:10])
-    if not _rows(conn, "SELECT 1 FROM ca_elections LIMIT 1"):
+    if not _rows(conn, "SELECT 1 FROM {0}_elections LIMIT 1".format(code)):
         return []
-    page = page_html(conn, name, today)
+    page = (au_page_html if code == "au" else page_html)(conn, name, today)
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as handle:
         handle.write(home_page.wrap(brand.inject(page), "{0}/elections.html".format(code)))
