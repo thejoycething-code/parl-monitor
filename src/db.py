@@ -2705,6 +2705,10 @@ TABLES = (
     "br_questions",
     "br_speeches",
     "br_record_reads",
+    # The Constituencies page (tools/pull_br_seat_results.py, 29 October 2026), src/br_store.py.
+    "br_seat_results",
+    "br_seat_parties",
+    "br_seat_events",
     "pt_questions",
     "pt_record_reads",
     "be_speeches",

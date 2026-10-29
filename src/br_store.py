@@ -280,3 +280,53 @@ def add_watch_areas(res, bill_key, path=None):
 
 def dumps(values):
     return json.dumps(values or [], ensure_ascii=False)
+
+
+# The Constituencies page and its state pages (29 October 2026,
+# tools/pull_br_seat_results.py, src/br_seat_results.py,
+# src/br_constituencies.py): the TSE's results summed per state (UF), the
+# state being the federal deputies' constituency. Written only by
+# tools/pull_br_seat_results.py; a year's rows are replaced whole when it is
+# re-read. Only the ballot name, party, votes and outcome are kept.
+SCHEMA = SCHEMA + (
+    """CREATE TABLE IF NOT EXISTS br_seat_results (
+        year         INTEGER NOT NULL,   -- 2026, 2022, 2018
+        round        INTEGER NOT NULL,   -- NR_TURNO: 1, or 2 for a second round
+        uf           TEXT NOT NULL,      -- the state ('ZZ': the President's votes abroad)
+        office       TEXT NOT NULL,      -- 'president' / 'governor' / 'senator' / 'federal_deputy'
+        sq           TEXT NOT NULL,      -- the TSE's SQ_CANDIDATO
+        name         TEXT,               -- the name on the ballot (NM_URNA_CANDIDATO)
+        party        TEXT,               -- SG_PARTIDO, as printed that year
+        federation   TEXT,               -- SG_FEDERACAO ('' when none)
+        votes        INTEGER,            -- valid nominal votes, every municipality and zone summed
+        share        REAL,               -- per cent of the race's valid nominal votes in the state
+        elected      INTEGER,            -- 1 elected, 2 into the second round, 0 not
+        status       TEXT,               -- DS_SIT_TOT_TURNO: 'ELEITO POR QP', 'ELEITO POR MÉDIA' ...
+        position     INTEGER,            -- rank by votes in the race
+        last_seen    TEXT,
+        PRIMARY KEY (year, round, uf, office, sq)
+    )""",
+    """CREATE TABLE IF NOT EXISTS br_seat_parties (
+        year         INTEGER NOT NULL,
+        uf           TEXT NOT NULL,
+        office       TEXT NOT NULL,      -- 'federal_deputy'
+        party        TEXT NOT NULL,
+        federation   TEXT,
+        nominal      INTEGER,            -- votes for the party's candidates
+        list_votes   INTEGER,            -- votes for the party (legenda), converted votes included
+        votes        INTEGER,            -- nominal + list
+        share        REAL,               -- per cent of the state's valid votes for federal deputy
+        seats        INTEGER,            -- federal deputies elected
+        last_seen    TEXT,
+        PRIMARY KEY (year, uf, office, party)
+    )""",
+    """CREATE TABLE IF NOT EXISTS br_seat_events (
+        year         INTEGER PRIMARY KEY,
+        read_at      TEXT,               -- when the year's files were last read
+        generated    TEXT,               -- the TSE's DT_GERACAO of consulta_cand
+        deputies     INTEGER,            -- federal deputies elected, as read (513)
+        first_seen   TEXT,
+        last_seen    TEXT                -- re-stamped every run the step completes
+    )""",
+)
+TABLES = TABLES + ("br_seat_results", "br_seat_parties", "br_seat_events")
