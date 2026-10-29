@@ -947,6 +947,56 @@ index 149 KB, a division page about 68 KB).
 
 tools/au_monitor.py now carries the UK-style "Secondary legislation" block (`secondary_leg_blocks`). The Register's 264 instruments open for disallowance hold none on our ground (only migration), so no block this week. Questions on Notice and their answers are published only on aph.gov.au (ParlInfo included), which refuses us (403 since 21 October 2026): blocked, never worked round; no other official host republishes them. See docs/country-parity-handover.md, "Source the data where we are short".
 
+## Committees and the Senate's agenda from the Handbook and the Hansard, 29 October 2026 (branch `au-committees`)
+
+Chris, 29 October 2026: "fill all gaps we can including exploring alternative
+methods". Inquiries, hearings, submissions, evidence and reports are on
+www.aph.gov.au (403, the Azure WAF): not worked around. Two open sources:
+
+**The Parliamentary Handbook API** (`handbookapi.aph.gov.au/api/`, documented,
+keyless): `committees?$filter=Current eq true` (70 on 29 October 2026: House
+18, Senate 29, Joint 23, with chamber, type, start and ParliamentList) and
+`committeemembers('<CID>')` (every service: PHID, role, dates; only the key
+form answers). **Stale membership**: CH105 (House Agriculture) is marked
+current but lists only the 47th Parliament, its seven services still open. A
+committee whose ParliamentList lacks the 48th is stale; a House or joint
+committee's open service that began before the 48th first met (22 July 2025)
+is stale (the House's dissolution ends them); a member au_members has as gone
+is stale. Each stale row says why (`stale`) and is never counted as a seat. A
+seat is a Member, Chair or Deputy Chair (not a substitute or participating
+member).
+
+**The Hansard's COMMITTEES sections** (the scrapedxml day files the divisions
+read; a file fetched in the same run is read from today's archive): each
+"<committee>; <event>" item becomes an `au_committee_events` row: `report`,
+`response` (government response), `reference` (a matter or bill referred "for
+inquiry and report by <date>", with whether the Senate agreed, from "Question
+agreed to" or the division's count), `referral` (each bill the Selection of
+Bills Committee's report recommends referring, to which committee and by
+when), `reporting_date` (an extension), `appointment` (a select committee),
+`membership`, `other` (kept only on our ground). Bills come from the section's
+`<bills>` tags and the titles named, joined to `au_bills` by title; areas from
+the words said (passage by passage, tier 1 counts) and the bills' stored
+areas.
+
+**Collector** `tools/au_committees.py` (parser `src/au_committees.py`), a step
+of the Australia weekly after the Ministers step, at most seven minutes: the
+Handbook first (71 requests, 2.5 s apart, longest-read committees first),
+then the Hansard newest first.
+
+**Committees page** (`/au/committees.html`, `src/country_committees_page.py`):
+House, Senate and Joint tabs; a card per inquiry or bill on our issues
+(references, referrals, reporting dates, reports, government responses; a
+reporting date still ahead in Coming up) and the committees panel with each
+committee's seats by party and its chair. **Agenda** (`src/agendas/au.py`):
+committees' reporting dates (kind `committee`, the latest set; a negatived
+motion sets none) and the Senate's notices of motion given aloud (au_speeches
+kind `notice`), dated to the next sitting day the store knows within three
+weeks, never guessed. It reaches one sitting day ahead plus reporting dates;
+notices given in writing are on the Notice Paper alone. **Not collected:**
+hearings, witnesses, submissions, evidence, full terms of reference and the
+reports' text.
+
 ## Ministers and departments page, 29 October 2026 (branch `au-ministers`)
 
 `/au/ministers.html`, the UK's Ministers page (src/ministers_page.py) for the
@@ -996,3 +1046,4 @@ ministers, Recent changes (120 days), Opposition (shadow Cabinet, shadow
 ministers, shadow assistant ministers, Leader and Deputy first). Not used:
 www.aph.gov.au (403 to us), pmc.gov.au (Incapsula challenge), data.gov.au
 (robots.txt Disallow: /).
+

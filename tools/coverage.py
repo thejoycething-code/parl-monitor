@@ -300,6 +300,14 @@ FEEDS = [
     # grace, as Canada's ministers.
     ("au_gov_posts", "last_seen", 7, 7, "Ministry and shadow ministry, Parliamentary Handbook (Australia weekly)"),
     ("au_ministries", "last_seen", 7, 7, "the Handbook's lists of Ministries and shadow ministries (Australia weekly)"),
+    # Committees (tools/au_committees.py, 29 October 2026): the Handbook's
+    # committees every run; members up to the step's budget, longest-read
+    # first, so a week's grace more; the Hansard's days re-stamped every run,
+    # an item written only when its day is read (the speeches' month plus two).
+    ("au_committees", "last_seen", 7, 7, "current committees, Parliamentary Handbook (Australia weekly)"),
+    ("au_committee_members", "last_seen", 7, 14, "committee members and seats, Parliamentary Handbook (Australia weekly)"),
+    ("au_committee_days", "last_seen", 7, 4, "Hansard day files read for committee business (Australia weekly)"),
+    ("au_committee_events", "last_seen", 31, 62, "committee reports, responses, referrals and reporting dates from the Hansard (Australia weekly)"),
     # Australian debates (tools/au_debates.py, 9 October 2026). Every run
     # re-stamps each day file the listing still names, so au_debate_days
     # moves weekly, recess included. A speech is written only when its day is

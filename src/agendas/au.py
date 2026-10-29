@@ -2,6 +2,9 @@
 Parliament, in the shared agenda table (src/agenda.py), for the countdown
 layout of the Australian edition (tools/au_monitor.py, 19 October 2026).
 
+(29 October 2026) Committees' REPORTING DATES and the Senate's NOTICES OF
+MOTION given aloud, from the Hansard: see the end of this module.
+
 THE APH CALENDAR IS BLOCKED, as tools/au_schedule.py says at length: the APH
 sitting calendar, both Notice Papers, the Daily Programs and committee
 deadlines live on www.aph.gov.au and ParlInfo, which refuse the laptop, the
@@ -37,13 +40,16 @@ from __future__ import annotations
 
 import datetime
 import json
+import re
 
 from src import agenda
 
 CC = "au"
 SOURCE = ("HouseLive (the House's calendar, Daily Program and Notice Paper) and the Federal "
-          "Register of Legislation's disallowance clocks, read by tools/au_schedule.py; the Senate's "
-          "business is on aph.gov.au, which is blocked")
+          "Register of Legislation's disallowance clocks, read by tools/au_schedule.py; committees' "
+          "reporting dates and the Senate's notices of motion given aloud, from the Hansard "
+          "(tools/au_committees.py, tools/au_debates.py); the Senate's Notice Paper is on aph.gov.au, "
+          "which is blocked")
 BILLS = (("au_instruments", "title_id", "name"), ("au_bills", "bill_id", "title"))
 FEED = "au-schedule"
 HOUSE = {"house": "House of Representatives", "senate": "Senate"}
@@ -93,12 +99,94 @@ def read_store(conn, today, days, log=print):
         points.append(agenda.point("house-" + r["item_id"], r["date"], r["text"], body=HOUSE["house"],
                                    kind="plenary" if r["source"] == "program" else "other",
                                    time=r["time"], refs=bills, url=r["url"], status=r["status"]))
+    points += committee_dates(conn, today, until)
+    points += notices(conn, today, until)
     sit = sorted({p["date"] for p in points if p["item_id"].startswith("sitting-")})
-    log("au-agenda: {0} sitting day(s), {1} House business line(s) and {2} disallowance deadline(s) "
-        "in the window (read {3})".format(
+    log("au-agenda: {0} sitting day(s), {1} House business line(s), {2} disallowance deadline(s), {3} committee "
+        "reporting date(s) and {4} Senate notice(s) of motion in the window (read {5})".format(
             len(sit), sum(1 for p in points if p["item_id"].startswith("house-")),
-            sum(1 for p in points if p["item_id"].startswith("disallow-")), latest))
+            sum(1 for p in points if p["item_id"].startswith("disallow-")),
+            sum(1 for p in points if p["item_id"].startswith("cmte-")),
+            sum(1 for p in points if p["item_id"].startswith("notice-")), latest))
     return agenda.fetched(points, next_sitting=sit[0] if sit else None,
                           note="the House's days and business are HouseLive's (a Daily Program is up the "
                                "afternoon before its sitting); the Senate's days are those on which a "
-                               "disallowance clock ends, and its business is on aph.gov.au, which is blocked")
+                               "disallowance clock ends, and its Notice Paper is on aph.gov.au, which is blocked: "
+                               "of the Senate's business only the notices of motion given aloud in the Hansard "
+                               "(one sitting day ahead) and the committees' reporting dates the Hansard records "
+                               "are here")
+
+
+# --- what the Hansard says is coming (29 October 2026) ------------------------------
+#
+# The Senate's Notice Paper is on aph.gov.au (blocked). Two things its Hansard
+# says are read instead (Chris, 29 October 2026, "fill all gaps we can"):
+#   * a committee's REPORTING DATE: set when the Senate refers a bill or a
+#     matter "for inquiry and report by <date>" (a reference motion, or the
+#     Selection of Bills Committee's report it adopts) or extends one
+#     (au_committee_events, tools/au_committees.py). The latest date set for
+#     an inquiry stands; a negatived motion sets none. Kind 'committee',
+#     item 'cmte-<event>', refs its bills (au_bills joins their areas);
+#   * a NOTICE OF MOTION given aloud ("I give notice that, on the next day of
+#     sitting, I shall move ..."), stored with the debates on our ground
+#     (au_speeches kind 'notice', tools/au_debates.py), dated to the next
+#     sitting day the store knows within three weeks (au_sitting_days); one
+#     with no known next sitting day is left out, never guessed. It reaches
+#     one sitting day ahead only, and notices given in writing (most of them)
+#     are on the Notice Paper alone.
+
+NOTICE_DAYS = 21
+_SHALL = re.compile(r"^.*?\bI shall move:?\s*", re.I)
+SENATE_URL = "https://www.openaustralia.org.au/senate/?id={0}"
+
+
+def committee_dates(conn, today, until):
+    rows = _rows(conn, "SELECT * FROM au_committee_events WHERE report_by IS NOT NULL AND "
+                       "(outcome IS NULL OR outcome != 'negatived') AND kind IN ('referral', 'reference', "
+                       "'appointment', 'reporting_date') ORDER BY date, event_key") or []
+    latest = {}
+    for r in rows:
+        try:
+            bills = [b for b in json.loads(r["bills"] or "[]") if b]
+            titles = [t for t in json.loads(r["bill_titles"] or "[]") if t]
+        except (TypeError, ValueError):
+            bills, titles = [], []
+        key = (r["committee"].lower(), tuple(sorted(bills)) or tuple(sorted(titles)) or (r["subject"] or "").lower())
+        latest[key] = (r, bills, titles)        # the last one set stands
+    out = []
+    for r, bills, titles in latest.values():
+        if not (today <= r["report_by"] <= until):
+            continue
+        what = "; ".join(titles) or r["subject"] or r["committee"]
+        out.append(agenda.point(
+            "cmte-" + r["event_key"], r["report_by"], "Report due: {0}".format(what),
+            body="{0} committee: {1}".format("Senate" if r["chamber"] == "senate" else "House", r["committee"]),
+            kind="committee", refs=bills, url=r["url"],
+            detail="reporting date set in the Senate on {0}{1}".format(
+                r["date"], " ({0})".format(r["via"]) if r["via"] else ""),
+            status="reporting date", text="{0} {1}".format(what, r["excerpt"] or "")))
+    return out
+
+
+def notices(conn, today, until):
+    days = sorted({r[0] for r in (_rows(conn, "SELECT DISTINCT date FROM au_sitting_days") or [])})
+    out = []
+    since = (datetime.date.fromisoformat(today) - datetime.timedelta(days=NOTICE_DAYS)).isoformat()
+    for r in _rows(conn, "SELECT * FROM au_speeches WHERE kind = 'notice' AND chamber = 'senate' AND date >= ? "
+                         "ORDER BY date, speech_key", (since,)) or []:
+        text = r["excerpt"] or ""
+        if "give notice" not in text.lower():
+            continue
+        cap = (datetime.date.fromisoformat(r["date"]) + datetime.timedelta(days=NOTICE_DAYS)).isoformat()
+        nxt = next((d for d in days if r["date"] < d <= cap), None)
+        if not nxt or not (today <= nxt <= until):
+            continue
+        try:
+            bills = [b for b in json.loads(r["bill_ids"] or "[]") if b]
+        except (TypeError, ValueError):
+            bills = []
+        out.append(agenda.point(
+            "notice-" + r["speech_key"], nxt, _SHALL.sub("", text).strip() or text,
+            body="Senate: notice of motion by {0}".format(r["name"] or "a senator"), kind="other",
+            refs=bills, url=r["url"], status="notice given {0} for the next day of sitting".format(r["date"])))
+    return out
