@@ -815,7 +815,8 @@ def fetch_roster(ctx):
     # the read no longer produced kept sitting=1 from an older read: after
     # the general election of 5 October 2026 four 2022 members (Zaga
     # Mendez, Roy, Schmaltz, and Boissonneault's old key) sat beside their
-    # successors, 127 sitting members for 125 seats.
+    # successors. (Quebec has 127 seats since that election: SEATS in
+    # src/prov_store.py.)
     if current:
         ctx.conn.execute("UPDATE prov_members SET sitting=0 WHERE prov=?", (PROV,))
     for key, (m, ts) in terms.items():

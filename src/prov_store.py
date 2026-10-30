@@ -67,10 +67,13 @@ POSITIONS = ("Yea", "Nay", "Abstain")
 # one member under two keys. tools/prov_collect.py records a gap whenever
 # a province's count is over its ceiling (sitting_over_seats). Nova Scotia
 # has 56 since the by-election of 23 June 2026 in the new riding of
-# Chéticamp-Margarees-Pleasant Bay (Claude Bourgeois); the others are the
-# seats of their last general election. A change of seats is a change here.
+# Chéticamp-Margarees-Pleasant Bay (Claude Bourgeois). Quebec has 127 since
+# the general election of 5 October 2026 (the law of May 2026 that added two
+# ridings after the Supreme Court's ruling; the Assembly's own roster lists
+# 127 ridings, 30 October 2026). The others are the seats of their last
+# general election. A change of seats is a change here.
 SEATS = {"ab": 87, "bc": 93, "mb": 57, "nb": 49, "nl": 40, "ns": 56, "on": 124,
-         "pe": 27, "qc": 125, "sk": 61}
+         "pe": 27, "qc": 127, "sk": 61}
 
 SCHEMA = (
     """CREATE TABLE IF NOT EXISTS prov_members (

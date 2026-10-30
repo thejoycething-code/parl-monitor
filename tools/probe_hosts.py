@@ -213,11 +213,17 @@ def main(argv=None):
     ap.add_argument("--delay", type=float, default=2.0)
     ap.add_argument("--out", default="/tmp/probe")
     ap.add_argument("--show-links", type=int, default=150, help="links printed per seed page")
+    # 30 October 2026: the cloud session that reads these runs cannot fetch
+    # the artifact (its blob host is refused), so a body is read from the
+    # log: every line matching --grep, numbered, cut at --grep-chars.
+    ap.add_argument("--grep", default="", help="regex: print the matching lines of each body fetched")
+    ap.add_argument("--grep-chars", type=int, default=400, help="characters printed per matching line")
     a = ap.parse_args(argv)
     a.delay = max(a.delay, 2.0)
     os.makedirs(a.out, exist_ok=True)
     pr = Prober(a.out, a.delay)
     follow = re.compile(a.follow) if a.follow else None
+    grep = re.compile(a.grep) if a.grep else None
     queue, seen, n = list(a.seeds), set(), 0
     seeds = set(a.seeds)
     print("UA: " + UA)
@@ -231,6 +237,11 @@ def main(argv=None):
         if not got:
             continue
         final, status, ctype, body = got
+        if grep:
+            print("  lines of {0} matching {1!r}:".format(final, a.grep))
+            for i, line in enumerate(body.decode("utf-8", "replace").splitlines(), 1):
+                if grep.search(line):
+                    print("    {0}: {1}".format(i, " ".join(line.split())[:a.grep_chars]))
         if status == 200 and "html" in ctype.lower():
             ls = links(final, body)
             if url in seeds:
