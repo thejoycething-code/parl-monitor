@@ -67,9 +67,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 7 Dec 2022 | [Human Rights - Business of the Committee](https://sencanada.ca/en/content/sen/chamber/441/debates/089db_2022-12-07-e) | Senate | 1 | free speech and civil liberties |
 | 15 Dec 2020 | [Criminal Code - Bill to Amend - Second Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/021db_2020-12-15-e) | Senate | 2 | assisted dying |
 
-## Committees and groups (1)
+## Committees and groups (7)
 
 - **Committees:** Standing Senate Committee on Agriculture and Forestry (Member).
+- **Cross-party groups:** Canada-Europe Parliamentary Association (Member); Canada-Japan Inter-Parliamentary Group (Member); Canada-United Kingdom Inter-Parliamentary Association (Members); Canada-United States Inter-Parliamentary Group (Vice-Chairs); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

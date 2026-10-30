@@ -13,7 +13,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-- Assisted dying (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, human-confirmed reading)).
 - Sex based rights (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
@@ -57,12 +57,13 @@ The latest 20:
 
 24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (46)
+## Debates on our ground they spoke in (47)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 28 Oct 2026 | [International Trade - Trade Diversification](https://sencanada.ca/en/content/sen/chamber/451/debates/097db_2026-10-28-e) | Senate | 1 | religious freedom |
 | 4 Jun 2026 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-9)](https://sencanada.ca/en/content/sen/chamber/451/debates/079db_2026-06-04-e) | Senate | 3 | free speech and civil liberties, religious freedom |
 | 26 Mar 2026 | [Criminal Code - Bill to Amend - Second Reading - Debate Continued (Bill S-231)](https://sencanada.ca/en/content/sen/chamber/451/debates/061db_2026-03-26-e) | Senate | 1 | assisted dying |
 | 10 Mar 2026 | [Public Safety - Anti-Semitism](https://sencanada.ca/en/content/sen/chamber/451/debates/056db_2026-03-10-e) | Senate | 1 | free speech and civil liberties |
@@ -82,13 +83,13 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 25 Apr 2023 | [Online Streaming Bill - Time Allocation - Motion Adopted (Bill C-11)](https://sencanada.ca/en/content/sen/chamber/441/debates/115db_2023-04-25-e) | Senate | 1 | free speech and civil liberties |
 | 8 Feb 2023 | [Canadian Heritage - Legislation on Online Streaming Services](https://sencanada.ca/en/content/sen/chamber/441/debates/098db_2023-02-08-e) | Senate | 1 | free speech and civil liberties |
 | 7 Feb 2023 | [Canadian Heritage - Legislation on Online Streaming Services](https://sencanada.ca/en/content/sen/chamber/441/debates/097db_2023-02-07-e) | Senate | 1 | free speech and civil liberties |
-| 2 Feb 2023 | [Online Streaming Bill - Bill to Amend - Third Reading - Debate (Bill C-11)](https://sencanada.ca/en/content/sen/chamber/441/debates/096db_2023-02-02-e) | Senate | 1 | free speech and civil liberties |
 
-26 earlier debate(s) are in the store.
+27 earlier debate(s) are in the store.
 
-## Committees and groups (1)
+## Committees and groups (13)
 
 - **Committees:** Subcommittee on Long Term Vision and Plan (Member).
+- **Cross-party groups:** Canada-Africa Parliamentary Association (Member); Canada-Artsakh Friendship Group (Chair or contact); Canada-Europe Parliamentary Association (Member); Canada-France Inter-Parliamentary Association (Member); Canada-United Kingdom Inter-Parliamentary Association (Vice-Chairs); Canada-United States Inter-Parliamentary Group (Member); Canadian Branch of the Assemblée parlementaire de la Francophonie (Members); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Member); Canadian NATO Parliamentary Association (Member); Canadian Section of ParlAmericas (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

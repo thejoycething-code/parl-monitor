@@ -57,9 +57,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 2 Oct 2025 | [Vote 16 Bill - Bill to Amend - Second Reading - Debate Adjourned (Bill S-222)](https://sencanada.ca/en/content/sen/chamber/451/debates/021db_2025-10-02-e) | Senate | 1 | parental rights and education |
 | 8 Oct 2024 | [Criminal Code - Bill to Amend - Third Reading (Bill C-291)](https://sencanada.ca/en/content/sen/chamber/441/debates/226db_2024-10-08-e) | Senate | 1 | free speech and civil liberties |
 
-## Committees and groups (3)
+## Committees and groups (10)
 
 - **Committees:** Special Senate Committee on the Building Canada Strong Act (Member); Standing Senate Committee on National Security, Defence and Veterans Affairs (Member); Subcommittee on Veterans Affairs (Deputy Chair).
+- **Cross-party groups:** Canada-Europe Parliamentary Association (Member); Canada-Japan Inter-Parliamentary Group (Member); Canada-Latvia Parliamentary Friendship Group (Chair or contact); Canada-United Kingdom Inter-Parliamentary Association (Member); Canada-United States Inter-Parliamentary Group (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian NATO Parliamentary Association (Counsellors).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -83,9 +84,10 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 0 of 23 sitting(s), 2025-10-20 to 2026-10-05.
+- **Plenary**: present at 78 of 86 sitting(s) (8 excused or with a reason given), 2025-05-26 to 2026-06-18.
+- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 0 of 25 sitting(s), 2025-10-20 to 2026-10-26.
 
-Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
+Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 
 ## Notes
 

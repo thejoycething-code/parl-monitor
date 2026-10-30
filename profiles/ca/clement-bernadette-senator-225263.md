@@ -61,9 +61,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 8 Oct 2025 | [Bill S-209, An Act to restrict young persons’ online access to pornographic material](https://sencanada.ca/en/content/sen/committee/451/lcjc/06ev-57246-e) | Senate committee LCJC | 1 | free speech and civil liberties |
 | 2 Oct 2025 | [Bill S-209, An Act to restrict young persons’ online access to pornographic material](https://sencanada.ca/en/content/sen/committee/451/lcjc/05ev-57230-e) | Senate committee LCJC | 1 | free speech and civil liberties |
 
-## Committees and groups (4)
+## Committees and groups (6)
 
-- **Committees:** Special Senate Committee on the Building Canada Strong Act (Member); Standing Senate Committee on Energy, the Environment and Natural Resources (Member); Standing Senate Committee on Indigenous Peoples (Member); Standing Senate Committee on Legal and Constitutional Affairs (Member).
+- **Committees:** Standing Senate Committee on Indigenous Peoples (Member); Standing Senate Committee on Legal and Constitutional Affairs (Member).
+- **Cross-party groups:** Canada-Africa Parliamentary Association (Member); Canadian Branch of the Assemblée parlementaire de la Francophonie (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Group of the Inter-Parliamentary Union (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -66,9 +66,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 23 Jun 2021 | [Broadcasting Act - Bill to Amend - Second Reading - Debate Adjourned (Bill C-10)](https://sencanada.ca/en/content/sen/chamber/432/debates/054db_2021-06-23-e) | Senate | 1 | free speech and civil liberties |
 | 9 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/025db_2021-02-09-e) | Senate | 1 | assisted dying |
 
-## Committees and groups (2)
+## Committees and groups (17)
 
 - **Committees:** Standing Committee on Internal Economy, Budgets and Administration (Chair); Standing Senate Committee on Banking, Commerce and the Economy (Member).
+- **Cross-party groups:** Canada-Africa Parliamentary Association (Member); Canada-China Legislative Association (Member); Canada-Europe Parliamentary Association (Member); Canada-France Inter-Parliamentary Association (Member); Canada-Japan Inter-Parliamentary Group (Member); Canada-Romania Parliamentary Friendship Group (Chair or contact); Canada-United Kingdom Inter-Parliamentary Association (Member); Canada-United States Inter-Parliamentary Group (Member); Canadian Branch of the Assemblée parlementaire de la Francophonie (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Chapter of the Parliamentary Network on the World Bank and the International Monetary Fund (Chair or contact); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Member); Canadian NATO Parliamentary Association (Member); Canadian Section of ParlAmericas (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

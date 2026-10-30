@@ -69,9 +69,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 19 Jun 2019 | [Oil Tanker Moratorium Bill - Message from Commons - Motion for Concurrence in Commons Amendments - Debate Adjourned (Bill C-48)](https://sencanada.ca/en/content/sen/chamber/421/debates/306db_2019-06-19-e) | Senate | 1 | abortion |
 | 30 Mar 2010 | [Erosion of Freedom of Speech - Inquiry - Debate Adjourned](https://sencanada.ca/en/content/sen/chamber/403/debates/013db_2010-03-30-e) | Senate | 3 | free speech and civil liberties |
 
-## Committees and groups (3)
+## Committees and groups (9)
 
 - **Committees:** Committee of Selection (Member); Standing Committee on Rules, Procedures and the Rights of Parliament (Deputy Chair); Standing Senate Committee on Foreign Affairs and International Trade (Member).
+- **Cross-party groups:** Canada-China Legislative Association (Member); Canada-Europe Parliamentary Association (Members); Canada-Japan Inter-Parliamentary Group (Member); Canada-United States Inter-Parliamentary Group (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Section of ParlAmericas (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

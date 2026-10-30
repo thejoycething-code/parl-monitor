@@ -83,9 +83,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 5 Oct 2017 | [Non-Nuclear Sanctions Against Iran Bill - Third Reading - Debate Continued (Bill S-219)](https://sencanada.ca/en/content/sen/chamber/421/debates/146db_2017-10-05-e) | Senate | 1 | free speech and civil liberties |
 | 13 Jun 2017 | [Budget Implementation Bill, 2017, No. 1 - Second Reading - Debate Adjourned (Bill C-44)](https://sencanada.ca/en/content/sen/chamber/421/debates/131db_2017-06-13-e) | Senate | 1 | assisted dying, sex-based rights |
 
-## Committees and groups (2)
+## Committees and groups (6)
 
 - **Committees:** Special Senate Committee on the Building Canada Strong Act (Member); Standing Senate Committee on Foreign Affairs and International Trade (Member).
+- **Cross-party groups:** All Party Parliamentary Group on Peace and Security in the Korean Peninsula (Chair or contact); Canada-China Legislative Association (Member); Canada-Japan Inter-Parliamentary Group (Member); Canada-United States Inter-Parliamentary Group (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

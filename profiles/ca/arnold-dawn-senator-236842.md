@@ -50,17 +50,18 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 20 May 2026 | [Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural places)](https://sencanada.ca/en/content/sen/committee/451/ridr/18ev-57705-e) | Senate committee RIDR | 16 | free speech and civil liberties, religious freedom |
 | 4 May 2026 | [Examine and report on the impact of artificial intelligence on human rights and economic security in Canada, especially in relation to vuln…](https://sencanada.ca/en/content/sen/committee/451/ridr/17ev-57678-e) | Senate committee RIDR | 1 | free speech and civil liberties |
 
-## Committees and groups (3)
+## Committees and groups (4)
 
 - **Committees:** Standing Senate Committee on Human Rights (Member); Standing Senate Committee on Social Affairs, Science and Technology (Member); Standing Senate Committee on Transport and Communications (Member).
+- **Cross-party groups:** Canadian Branch of the Commonwealth Parliamentary Association (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
 - **Plenary**: present at 84 of 84 sitting(s), 2025-05-28 to 2026-06-18.
-- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 42 of 43 sitting(s), 2025-10-01 to 2026-10-08.
-- **The Standing Senate Committee on Human Rights**: attended 18 of 22 sitting(s), 2025-10-20 to 2026-10-05.
+- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 44 of 45 sitting(s), 2025-10-01 to 2026-10-22.
+- **The Standing Senate Committee on Human Rights**: attended 19 of 23 sitting(s), 2025-10-20 to 2026-10-19.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 

@@ -2528,6 +2528,9 @@ TABLES = (
     "ch_canton_divisions",
     # 13 October 2026: members' votes in Basel-Stadt and Thurgau (written permissions).
     "ch_canton_votes",
+    # 29 October 2026: the committees' press releases (tools/ch_committee_releases.py).
+    "ch_committee_releases",
+    "ch_committee_decisions",
     # Belgium's federal Chamber (tools/be_rollcalls.py), created by
     # src/be_store.ensure_schema -- declared from day one.
     "be_members",

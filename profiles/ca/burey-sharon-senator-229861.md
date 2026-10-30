@@ -56,9 +56,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 |---|---|---|---|---|
 | 6 May 2026 | [Examine and report on matters related to the impact of artificial intelligence in Canada](https://sencanada.ca/en/content/sen/committee/451/soci/38ev-57693-e) | Senate committee SOCI | 1 | free speech and civil liberties |
 
-## Committees and groups (4)
+## Committees and groups (9)
 
 - **Committees:** Standing Committee on Rules, Procedures and the Rights of Parliament (Member); Standing Senate Committee on Agriculture and Forestry (Member); Standing Senate Committee on Social Affairs, Science and Technology (Deputy Chair); Subcommittee on Human Resources (Member).
+- **Cross-party groups:** Canada-United Kingdom Inter-Parliamentary Association (Member); Canada-United States Inter-Parliamentary Group (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Group of the Inter-Parliamentary Union (Member); Canadian Section of ParlAmericas (Counsellors).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -77,7 +78,7 @@ The register's own words; nothing here is a judgment of the interest.
 ## Attendance
 
 - **Plenary**: present at 84 of 86 sitting(s) (2 excused or with a reason given), 2025-05-26 to 2026-06-18.
-- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 38 of 43 sitting(s), 2025-10-01 to 2026-10-08.
+- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 40 of 45 sitting(s), 2025-10-01 to 2026-10-22.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 

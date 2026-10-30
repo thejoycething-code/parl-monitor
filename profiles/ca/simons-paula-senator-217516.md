@@ -85,9 +85,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 31 earlier debate(s) are in the store.
 
-## Committees and groups (2)
+## Committees and groups (5)
 
 - **Committees:** Standing Senate Committee on Legal and Constitutional Affairs (Member); Standing Senate Committee on Transport and Communications (Deputy Chair).
+- **Cross-party groups:** Canada-United Kingdom Inter-Parliamentary Association (Member); Canada-United States Inter-Parliamentary Group (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

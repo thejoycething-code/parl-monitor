@@ -23,14 +23,19 @@ party's second votes in the Land cover it (Zweitstimmendeckung): in 2025 23
 did not, and those Wahlkreise have no directly elected member. The pages say
 who won the first vote and whether the seat was taken.
 
-SAME NUMBER AND NAME. The Wahlkreise are redrawn before most elections, and
-their numbers and names move with them. A Wahlkreis page's history is the
-results under the same number and the same name (spelling folded), back to
-the first election where either differs: an older result is the Wahlkreis of
-that number and name on the boundaries of its day, never a notional result
-on today's lines. The one exception is the Bundeswahlleiterin's own: the
-2021 result recalculated onto the 2025 Wahlkreise, shown as the change since
-2021 in the 2025 table and said so.
+LINKED BY NAME, AS CANADA'S (Christopher, 29 October 2026: "Yes, link by
+name like Canada"). The Wahlkreise are redrawn before most elections, and
+their numbers move with them: 2025's renumbering left 192 of 299 with no
+earlier election under the same number, though 184 of them kept their name
+(Köln I was 93 in 2021, 92 in 2025). A Wahlkreis page's history is the
+results under the same name (spelling folded), whatever its number then,
+back to the first election where no Wahlkreis, or more than one, bore the
+name. An older result is that Wahlkreis on the boundaries of its day, never a
+notional result on today's lines; a redraw that kept the name may have moved
+the area, and every page says so, and names the number each election had.
+The one exception is the Bundeswahlleiterin's own: the 2021 result
+recalculated onto the 2025 Wahlkreise, shown as the change since 2021 in the
+2025 table and said so.
 
 Sources, all read from the store and data/geo, nothing fetched here:
 de_seat_areas, de_seat_results and de_seat_list (tools/pull_de_seat_results.py:
@@ -102,17 +107,11 @@ def slug(wkr, name):
     return "{0:03d}-{1}".format(wkr, re.sub(r"[^a-z0-9]+", "-", plain).strip("-"))
 
 
-def renumbered(ar, wkr, name, before):
-    """[(year, number)] of the elections before `before` where a Wahlkreis of this
-    name had another number: named on the page, never joined."""
-    want, out = fold(name), []
-    for year in sorted((y for y in ar if y < before), reverse=True):
-        hit = next((a["wkr"] for a in ar[year].values() if fold(a["name"]) == want), None)
-        if hit is None:
-            break
-        if hit != wkr:
-            out.append((year, hit))
-    return out
+def renumbered(ar, wkr, name, before=None):
+    """[(year, number)] of the linked elections (linked(), before `before` if
+    given) where the Wahlkreis had another number than today's: named on the
+    page beside each such result."""
+    return [(y, n) for y, n in linked(ar, wkr, name) if n != wkr and (before is None or y < before)]
 
 
 # -- data ------------------------------------------------------------------------
@@ -150,15 +149,29 @@ def results(conn):
     return out
 
 
-def chain(ar, wkr, name):
-    """The elections, newest first, back to the first where the Wahlkreis's number or name differs."""
+def linked(ar, wkr, name):
+    """[(year, number)], newest first: the latest election under today's number,
+    then each earlier one where exactly one Wahlkreis bore this name (folded),
+    whatever its number then; back to the first where none, or more than one,
+    did."""
     want, out = fold(name), []
     for year in sorted(ar, reverse=True):
-        a = ar[year].get(wkr)
-        if not a or fold(a["name"]) != want:
+        if not out:
+            a = ar[year].get(wkr)
+            if not a or fold(a["name"]) != want:
+                break
+            out.append((year, wkr))
+            continue
+        hits = [n for n, a in ar[year].items() if fold(a["name"]) == want]
+        if len(hits) != 1:
             break
-        out.append(year)
+        out.append((year, hits[0]))
     return out
+
+
+def chain(ar, wkr, name):
+    """The linked elections' years, newest first (linked())."""
+    return [y for y, _n in linked(ar, wkr, name)]
 
 
 def holders(conn):
@@ -237,15 +250,16 @@ def seats_data(conn, feats=None, ar=None, res=None, held=None, members=None):
     for wkr in sorted(names):
         a = now.get(wkr, {})
         rows = res.get((LATEST, wkr), [])
-        years = chain(ar, wkr, a.get("name") or names[wkr]) if a else []
+        link = linked(ar, wkr, a.get("name") or names[wkr]) if a else []
+        years, num = [y for y, _n in link], dict(link)
         z = max((r for r in rows if r["zweit"]), key=lambda r: r["zweit"], default=None)
         strip = []
         for y in reversed(years[:12]):
-            w = ar[y][wkr]["winner_party"]
-            strip.append([str(y), colour(w), w or "", ar[y][wkr]["covered"]])
+            w = ar[y][num[y]]["winner_party"]
+            strip.append([str(y), colour(w), w or "", ar[y][num[y]]["covered"]])
         runs = []
         for y in years:
-            k = key(ar[y][wkr]["winner_party"])
+            k = key(ar[y][num[y]]["winner_party"])
             if runs and runs[-1][0] == k:
                 runs[-1][1] = y
             else:
@@ -320,9 +334,9 @@ INDEX_JS = r"""
       h += '<div class="cs-lvl">Sitting members from here</div>' + s.mem.map(who).join('');
       if (s.lst.length) h += '<span class="cs-mu" style="font-size:.74rem">Elected on a Land list, stood here:</span>' + s.lst.map(who).join('');
     }
-    if (s.strip.length > 1) h += '<div class="cs-lvl">First-vote winner, ' + s.strip.length + ' elections under this number and name</div><div class="cs-hist">' + s.strip.map(function(x){ return '<i title="' + esc(x[0] + ' · ' + x[2]) + '" style="background:' + x[1] + (x[3] === 0 ? ';opacity:.4' : '') + '"></i>'; }).join('') + '</div>' +
+    if (s.strip.length > 1) h += '<div class="cs-lvl">First-vote winner, ' + s.strip.length + ' elections under this name</div><div class="cs-hist">' + s.strip.map(function(x){ return '<i title="' + esc(x[0] + ' · ' + x[2]) + '" style="background:' + x[1] + (x[3] === 0 ? ';opacity:.4' : '') + '"></i>'; }).join('') + '</div>' +
       '<span class="cs-mu" style="display:flex;justify-content:space-between;font-size:.7rem"><span>' + esc(s.strip[0][0]) + '</span><span>' + esc(s.strip[s.strip.length - 1][0]) + '</span></span>';
-    else if (s.first) h += '<span class="cs-mu">A Wahlkreis of this number and name only since ' + esc(s.first) + '.</span>';
+    else if (s.first) h += '<span class="cs-mu">A Wahlkreis of this name only since ' + esc(s.first) + '.</span>';
     h += '<div class="cs-btns"><a href="/de/constituencies/' + s.s + '.html">Wahlkreis page →</a></div>';
     panel(h);
   }
@@ -437,7 +451,8 @@ def index_page(seats, built):
             'the Wahlkreis is drawn faded. Majorities: the first-vote lead over the runner-up, as a share of the valid first votes. '
             'Changes: on the 2021 result as the Bundeswahlleiterin recalculated it onto the 2025 Wahlkreise. Sitting members: the members '
             'we keep (abgeordnetenwatch), by the Wahlkreis each won or stood in; a member elected on a Land list who also stood in a '
-            'Wahlkreis is shown under it. A Wahlkreis\'s history is every election under the same number and name, on the boundaries '
+            'Wahlkreis is shown under it. A Wahlkreis\'s history is every election under the same name, whatever its number then (as the Canada '
+            'pages link theirs), on the boundaries '
             'of its day: the Wahlkreise are redrawn before most elections, so an older result is not a result on today\'s lines. '
             'Results since 1949 (the 1949 election had one vote). ' + e(LICENCE) + ' Built ' + e(built) + '.</p>'
             "<script>" + uk.COMMON_JS + "window.CS = " + uk._data(data) + ";" + INDEX_JS + "</script></body></html>")
@@ -490,20 +505,21 @@ def _results_table(year, a, rows):
     return t + "</table>"
 
 
-def story(ar, res, wkr, years, held, held_as):
-    """The chart's series and the winners, for one Wahlkreis's elections (oldest first)."""
-    order = sorted(years)
+def story(ar, res, num, held, held_as):
+    """The chart's series and the winners, for one Wahlkreis's linked elections
+    ({year: number}, linked()), oldest first."""
+    order = sorted(num)
     fams = []
     for y in order:
-        for r in res.get((y, wkr), []):
+        for r in res.get((y, num[y]), []):
             k = key(r["party"])
             if (r["erst_pct"] or 0) >= 5 and k not in fams:
                 fams.append(k)
     series, win, wname, maj = {}, {}, {}, {}
     for y in order:
-        a = ar[y][wkr]
+        a = ar[y][num[y]]
         sh = {}
-        for r in res.get((y, wkr), []):
+        for r in res.get((y, num[y]), []):
             k = key(r["party"])
             if k in fams and r["erst_pct"] is not None:
                 sh[k] = round(sh.get(k, 0) + r["erst_pct"], 1)
@@ -520,7 +536,8 @@ def seat_page(cd, s, ar, res, built, held=None, held_as=None):
     from src import brand
     held, held_as = held or {}, held_as or {}
     wkr = s["nr"]
-    years = chain(ar, wkr, s["n"]) if ar.get(LATEST, {}).get(wkr) else []
+    link = linked(ar, wkr, s["n"]) if ar.get(LATEST, {}).get(wkr) else []
+    years, num = [y for y, _n in link], dict(link)
     now = ar.get(LATEST, {}).get(wkr)
     glance = [("Land", s["pv"]), ("Number", "Wahlkreis {0}".format(wkr))]
     if now:
@@ -532,12 +549,15 @@ def seat_page(cd, s, ar, res, built, held=None, held_as=None):
         if s.get("z"):
             glance.append(("Second vote", "{0} first, {1:.1f}%".format(s["z"], s["zp"] or 0)))
     if years:
-        glance.append(("On record", "{0} election{1} since {2} under this number and name".format(
+        glance.append(("On record", "{0} election{1} since {2} under this name".format(
             len(years), "" if len(years) == 1 else "s", years[-1])))
-        moved = renumbered(ar, wkr, s["n"], years[-1])
+        moved = renumbered(ar, wkr, s["n"])
         if moved:
-            glance.append(("Earlier", "a Wahlkreis of this name was number {0} in {1}, on the boundaries of its day; not joined "
-                           "here, the number changed".format(moved[0][1], ", ".join(str(y) for y, n in moved if n == moved[0][1]))))
+            by = {}
+            for y, n in moved:
+                by.setdefault(n, []).append(str(y))
+            glance.append(("Earlier numbers", "; ".join("{0} in {1}".format(n, ", ".join(sorted(ys))) for n, ys in by.items()) +
+                           ": linked by name, on the boundaries of each election"))
     glance_html = '<table class="sp-kv">' + "".join("<tr><td>{0}</td><td>{1}</td></tr>".format(e(k), e(v)) for k, v in glance) + "</table>"
     def person(m):
         name = '<a href="{0}">{1}</a>'.format(e(m[2]), e(m[0])) if m[2] else "<b>{0}</b>".format(e(m[0]))
@@ -554,39 +574,41 @@ def seat_page(cd, s, ar, res, built, held=None, held_as=None):
         who = '<p class="cs-note">No sitting member linked to this Wahlkreis in the members we keep.</p>'
     parts, decade, winners = [], None, []
     for y in years:
-        a = ar[y][wkr]
+        a = ar[y][num[y]]
         nm = winner_name(y, a, held, held_as)
         prev = next((x for x in years if x < y), None)
-        gain = prev and key(ar[prev][wkr]["winner_party"]) != key(a["winner_party"])
-        summary = "<b>{0}</b> · {1}{2}{3}{4}".format(
+        gain = prev and key(ar[prev][num[prev]]["winner_party"]) != key(a["winner_party"])
+        summary = "<b>{0}</b>{5} · {1}{2}{3}{4}".format(
             y, e(a["winner_party"] or ""), " · " + e(nm) if nm else "",
-            ' <span class="cs-badge">no seat</span>' if a["covered"] == 0 else "", ' <span class="sp-gain">gain</span>' if gain else "")
+            ' <span class="cs-badge">no seat</span>' if a["covered"] == 0 else "", ' <span class="sp-gain">gain</span>' if gain else "",
+            ' <span class="cs-mu">(then Wahlkreis {0})</span>'.format(num[y]) if num[y] != wkr else "")
         dec = "{0}0s".format(str(y)[:3])
         if dec != decade:
             parts.append('<div class="cs-lvl" style="margin-top:.6rem">Elections in the {0}</div>'.format(dec))
             decade = dec
         parts.append('<details class="sp-el"{0}><summary>{1}</summary><div class="sp-tw">{2}</div></details>'.format(
-            " open" if y == years[0] else "", summary, _results_table(y, a, res.get((y, wkr), []))))
+            " open" if y == years[0] else "", summary, _results_table(y, a, res.get((y, num[y]), []))))
         winners.append((y, nm, a["winner_party"], a["covered"]))
     results_html = "<h3>Election results</h3>" + ("".join(parts) or '<p class="cs-note">No results stored for this Wahlkreis yet.</p>')
     if years and years[0] == LATEST:
         results_html += ('<span class="cs-note">2025\'s "±" is the change on the 2021 result as the Bundeswahlleiterin recalculated '
-                         'it onto the 2025 Wahlkreise; the 2021 row below is the Wahlkreis of this number and name as it was then.</span>')
+                         'it onto the 2025 Wahlkreise; the rows below are the Wahlkreis of this name as it was at each election, on that '
+                         'election\'s boundaries and under the number it had then.</span>')
     mps = ('<div class="sp-tw"><table class="cs"><tr><th>Elected</th><th>First-vote winner</th><th>Party</th></tr>' + "".join(
         '<tr><td>{0}</td><td>{1}</td><td><i class="cs-sw" style="background:{2}"></i>{3}</td></tr>'.format(
             y, ("<b>" + e(nm) + "</b>" if nm else '<span class="cs-mu">not named in our sources</span>') +
             (' <span class="cs-badge">no seat</span>' if cov == 0 else ""), colour(p), e(p or "")) for y, nm, p, cov in winners) +
         '</table></div><span class="cs-note">Names: the Bundeswahlleiterin\'s 2025 members file; before 2025 the Bundestag\'s register of '
-        'members (the direct mandate of each Wahlperiode under this number), from 1953. A Wahlkreis won at a by-election shows both '
+        'members (the direct mandate of each Wahlperiode under the number the Wahlkreis had then), from 1953. A Wahlkreis won at a by-election shows both '
         'members ("then").</span>') if winners else '<p class="cs-note">No results stored yet.</p>'
-    chart = story(ar, res, wkr, years, held, held_as) if years else {"el": []}
+    chart = story(ar, res, num, held, held_as) if years else {"el": []}
     chart_card = ""
     if len(chart["el"]) > 1:
         chart_card = ('<div class="sp-card"><h3>First-vote share since {0} <span class="cs-seg" id="sp-pick"><button data-k="A" class="on">Lines</button>'
                       '<button data-k="C">Majority</button><button data-k="T">Table</button></span></h3><div class="sp-chart" id="sp-chart"></div>'
                       '<div class="cs-leg" id="sp-leg"></div><span class="cs-note">Each party\'s share of the first votes, parties with 5% or more '
-                      'at one election at least, for the Wahlkreis of this number and name on the boundaries of each election (no result here is '
-                      'notional). PDS, Die Linke. and Die Linke are one line, as are the Greens\' labels. The larger point is the winner.</span></div>').format(
+                      'at one election at least, for the Wahlkreis of this name on the boundaries of each election, whatever its number then '
+                      '(no result here is notional; a redraw that kept the name may have moved the area). PDS, Die Linke. and Die Linke are one line, as are the Greens\' labels. The larger point is the winner.</span></div>').format(
             e(chart["el"][0]))
     body = (brand.header("Wahlkreis {0} · {1}".format(wkr, e(s["pv"])), e(s["n"])) +
             '<p class="cs-note" style="margin:0 0 .75rem">' + e(TWO_VOTES) + '</p>' + chart_card +
@@ -594,7 +616,7 @@ def seat_page(cd, s, ar, res, built, held=None, held_as=None):
             '<div class="sp-card"><h3>Who sits for it</h3>{1}</div></div>'
             '<div class="sp-two"><div class="sp-card">{2}</div><div class="sp-card"><h3>First-vote winners</h3>{3}</div></div>'
             '<p class="cs-foot"><a href="/de/constituencies.html">← All Wahlkreise</a> · Results: the Bundeswahlleiterin\'s results by Wahlkreis, '
-            'matched to this Wahlkreis by its number and name. Parties under 0.5% of both votes are summed as others. Boundaries: the 2025 '
+            'linked to this Wahlkreis by its name, as the Canada pages are: a redraw that kept the name may have moved the area. Parties under 0.5% of both votes are summed as others. Boundaries: the 2025 '
             'election\'s. {4} Built {5}.</p>').format(glance_html, who, results_html, mps, e(LICENCE), e(built))
     sp = {"chart": chart if len(chart["el"]) > 1 else {"el": []}, "cd": cd, "la": None}
     return (_head(e(s["n"]) + " · Germany · Constituencies") + body + "<script>" + uk.COMMON_JS + "window.SP = " + uk._data(sp) + ";" +

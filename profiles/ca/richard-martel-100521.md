@@ -74,9 +74,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 4 Nov 2020 | [Foreign Affairs](https://www.ourcommons.ca/DocumentViewer/en/43-2/house/sitting-26/hansard) | House of Commons | 2 | free speech and civil liberties |
 | 8 Apr 2019 | [National Physicians’ Day (Bill S-248)](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-400/hansard) | House of Commons | 1 | assisted dying, free speech and civil liberties |
 
-## Committees and groups (2)
+## Committees and groups (9)
 
 - **Committees:** Standing Senate Committee on Energy, the Environment and Natural Resources (Member); Standing Senate Committee on National Security, Defence and Veterans Affairs (Member).
+- **Cross-party groups:** Canada-Europe Parliamentary Association (Member); Canada-France Inter-Parliamentary Association (Member); Canada-United States Inter-Parliamentary Group (Member); Canadian Branch of the Assemblée parlementaire de la Francophonie (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian NATO Parliamentary Association (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -9,13 +9,15 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- **In our records since:** 23 March 2010 (House of Commons; DERIVED: the first division or speech the store records for this member, last 7 October 2026. Not the parliament's record of their service, and not when they were first elected or appointed)
-- **What the source covers:** DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
+- **Serving since:** at least 14 October 2008 (House of Commons; term 40, 41, 42, 43, 44, 45; NDP; the current unbroken run of periods, as the source dates them)
+- **What the source covers:** every House of Commons seat the House's own member profiles list for each sitting MP (roles), with the caucus; the Senate and Parlinfo are not read; DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
+
+Party spells, as the source dates them: NDP (14 October 2008 to now).
 
 ## 5CA placement
 
 - Abortion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
-- Assisted dying (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 weeks ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 3 weeks ago; strong (recorded vote, human-confirmed reading)).
 - Conversion practices (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
@@ -89,6 +91,12 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 9 Apr 2019 | [LGBTQ2 Health in Canada; Committee Business; Impacts of Methamphetamine Abuse in Canada](https://www.ourcommons.ca/DocumentViewer/en/42-1/HESA/meeting-138/evidence) | House of Commons committee HESA | 1 | conversion practices |
 
 44 earlier debate(s) are in the store.
+
+## Committees and groups (2)
+
+- **Cross-party groups:** Canada-Hungary Friendship Group (Chair or contact); The Global Health Caucus on HIV/AIDS, Tuberculosis and Malaria (Chair or contact).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Declared interests (16)
 

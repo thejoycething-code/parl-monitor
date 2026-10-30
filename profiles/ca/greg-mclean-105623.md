@@ -9,8 +9,10 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- **In our records since:** 28 October 2020 (House of Commons; DERIVED: the first division or speech the store records for this member, last 7 October 2026. Not the parliament's record of their service, and not when they were first elected or appointed)
-- **What the source covers:** DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
+- **Serving since:** 21 October 2019 (House of Commons; term 43, 44, 45; Conservative; the current unbroken run of periods, as the source dates them)
+- **What the source covers:** every House of Commons seat the House's own member profiles list for each sitting MP (roles), with the caucus; the Senate and Parlinfo are not read; DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
+
+Party spells, as the source dates them: Conservative (21 October 2019 to now).
 
 ## 5CA placement
 
@@ -73,6 +75,12 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 15 Dec 2021 | [Petitions - Human Organ Trafficking](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-18/hansard) | House of Commons | 1 | organ donation |
 | 14 Jun 2021 | [Broadcasting Act - Bill C-10 - Time Allocation Motion](https://www.ourcommons.ca/DocumentViewer/en/43-2/house/sitting-117/hansard) | House of Commons | 3 | assisted dying, free speech and civil liberties |
 | 15 Apr 2021 | [United Nations Declaration on the Rights of Indigenous Peoples Act - Second reading (Bill C-15)](https://www.ourcommons.ca/DocumentViewer/en/43-2/house/sitting-81/hansard) | House of Commons | 1 | assisted dying |
+
+## Committees and groups (11)
+
+- **Cross-party groups:** Canada-Africa Parliamentary Association (Member); Canada-China Legislative Association (Vice-Chairs); Canada-Europe Parliamentary Association (Member); Canada-Japan Inter-Parliamentary Group (Member); Canada-United Kingdom Inter-Parliamentary Association (Member); Canada-United States Inter-Parliamentary Group (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Member); Canadian NATO Parliamentary Association (Member); Canadian Section of ParlAmericas (Member).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Declared interests (21)
 

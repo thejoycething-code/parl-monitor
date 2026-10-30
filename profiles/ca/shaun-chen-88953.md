@@ -70,6 +70,12 @@ The edition's debates on our ground where the record names them as a speaker: a 
 |---|---|---|---|---|
 | 7 May 2019 | [LGBTQ2 Health in Canada; Committee Business](https://www.ourcommons.ca/DocumentViewer/en/42-1/HESA/meeting-142/evidence) | House of Commons committee HESA | 1 | sex-based rights, parental rights and education, marriage and family |
 
+## Committees and groups (2)
+
+- **Cross-party groups:** Canada-Malaysia Friendship Group (Chair or contact); Canada-Vietnam Parliamentary Friendship Group (Chair or contact).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Notes
 
 - Party: The caucus the House of Commons prints for each member on the recorded division itself, and for senators the affiliation the Senate's vote page names (its recognized group by its full name): party at the vote. Paired members place nobody.

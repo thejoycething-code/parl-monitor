@@ -63,9 +63,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 |---|---|---|---|---|
 | 19 Jun 2025 | [Tributes - The Honourable Judith G. Seidman](https://sencanada.ca/en/content/sen/chamber/451/debates/014db_2025-06-19-e) | Senate | 1 | assisted dying |
 
-## Committees and groups (3)
+## Committees and groups (11)
 
 - **Committees:** Standing Committee on Internal Economy, Budgets and Administration (Member); Standing Senate Committee on Fisheries and Oceans (Member); Standing Senate Committee on Indigenous Peoples (Member).
+- **Cross-party groups:** Canada-Africa Parliamentary Association (Member); Canada-China Legislative Association (Vice-Chairs); Canada-Europe Parliamentary Association (Members); Canada-Japan Inter-Parliamentary Group (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian NATO Parliamentary Association (Member); Canadian Section of ParlAmericas (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

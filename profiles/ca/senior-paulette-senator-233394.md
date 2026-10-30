@@ -49,9 +49,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 1 Jun 2026 | [Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural places)](https://sencanada.ca/en/content/sen/committee/451/ridr/22ev-57737-e) | Senate committee RIDR | 9 | free speech and civil liberties, religious freedom |
 | 14 Apr 2026 | [Criminal Code - Bill to Amend - Second Reading - Debate Adjourned (Bill C-9)](https://sencanada.ca/en/content/sen/chamber/451/debates/062db_2026-04-14-e) | Senate | 1 | free speech and civil liberties, religious freedom |
 
-## Committees and groups (2)
+## Committees and groups (5)
 
 - **Committees:** Standing Senate Committee on Human Rights (Chair); Standing Senate Committee on Social Affairs, Science and Technology (Member).
+- **Cross-party groups:** Canada-Africa Parliamentary Association (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Section of ParlAmericas (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -74,8 +75,8 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 43 of 43 sitting(s), 2025-10-01 to 2026-10-08.
-- **The Standing Senate Committee on Human Rights**: attended 21 of 22 sitting(s), 2025-10-20 to 2026-10-05.
+- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 45 of 45 sitting(s), 2025-10-01 to 2026-10-22.
+- **The Standing Senate Committee on Human Rights**: attended 22 of 23 sitting(s), 2025-10-20 to 2026-10-19.
 - **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 1 sitting(s) (not a member), 2026-02-23 to 2026-02-23.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.

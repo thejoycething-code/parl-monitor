@@ -50,9 +50,10 @@ Every vote:
 | 25 Oct 2022 | Did not vote | Canadian Senators Group (at the vote) | [Online Streaming Act - C-11 - Second Reading; on: An Act to amend the Broadcasting Act and to make related and consequential amendments to…](https://sencanada.ca/en/in-the-chamber/votes/details/590158/44-1) · **watched** | free speech and civil liberties, tier 2 |
 | 31 May 2022 | Nay | Canadian Senators Group (at the vote) | [Government Motion no. 42 - Pre-Study of Bill C-11, Online Streaming Act; on: An Act to amend the Broadcasting Act and to make related and c…](https://sencanada.ca/en/in-the-chamber/votes/details/579724/44-1) · **watched** · their vote meant: against the pre-study (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
 
-## Committees and groups (3)
+## Committees and groups (6)
 
 - **Committees:** Special Senate Committee on the Building Canada Strong Act (Member); Standing Committee on Internal Economy, Budgets and Administration (Deputy Chair); Standing Senate Committee on Transport and Communications (Member).
+- **Cross-party groups:** Canada-Japan Inter-Parliamentary Group (Member); Canada-United States Inter-Parliamentary Group (Member); Canadian NATO Parliamentary Association (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -72,9 +73,10 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
+- **Plenary**: present at 72 of 86 sitting(s) (6 excused or with a reason given), 2025-05-26 to 2026-06-18.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 1 sitting(s) as a member (absences not recorded), 2026-10-08 to 2026-10-08.
 
-Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
+Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 
 ## Notes
 

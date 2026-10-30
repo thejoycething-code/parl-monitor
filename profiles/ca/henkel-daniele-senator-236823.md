@@ -13,7 +13,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-- Free speech, privacy and civil liberties (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, not signed off), this week; neutral (spoke, no stance)).
+- Free speech, privacy and civil liberties (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, not signed off), last week; neutral (spoke, no stance)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 1 rest on speech readings.
 
 ## Party history
@@ -43,9 +43,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 |---|---|---|---|---|
 | 21 Oct 2026 | [Lawful Access Bill, 2026 - Second Reading - Debate Continued (Bill C-22)](https://sencanada.ca/en/content/sen/chamber/451/debates/094db_2026-10-21-e) | Senate | 1 | free speech and civil liberties |
 
-## Committees and groups (5)
+## Committees and groups (18)
 
 - **Committees:** Committee of Selection (Member); Standing Committee on Internal Economy, Budgets and Administration (Deputy Chair); Standing Senate Committee on Banking, Commerce and the Economy (Member); Standing Senate Committee on Official Languages (Member); Subcommittee on Diversity (Member).
+- **Cross-party groups:** Canada-Africa Parliamentary Association (Member); Canada-China Legislative Association (Member); Canada-Europe Parliamentary Association (Member); Canada-France Inter-Parliamentary Association (Members); Canada-Japan Inter-Parliamentary Group (Member); Canada-United Kingdom Inter-Parliamentary Association (Member); Canada-United States Inter-Parliamentary Group (Member); Canadian Branch of the Assemblée parlementaire de la Francophonie (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Member); Canadian NATO Parliamentary Association (Member); Canadian Section of ParlAmericas (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

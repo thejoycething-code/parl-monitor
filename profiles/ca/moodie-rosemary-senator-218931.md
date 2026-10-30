@@ -78,9 +78,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 11 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/027db_2021-02-11-e) | Senate | 2 | assisted dying |
 | 10 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/026db_2021-02-10-e) | Senate | 1 | assisted dying, organ donation |
 
-## Committees and groups (2)
+## Committees and groups (7)
 
 - **Committees:** Standing Senate Committee on Social Affairs, Science and Technology (Chair); Subcommittee on Diversity (Chair).
+- **Cross-party groups:** Canada-CARICOM Parliamentary Friendship Group (Chair or contact); Canada-Europe Parliamentary Association (Member); Canadian Branch of the Commonwealth Parliamentary Association (Vice-Chairs); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -103,11 +104,12 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 39 of 43 sitting(s), 2025-10-01 to 2026-10-08.
+- **Plenary**: present at 82 of 86 sitting(s) (4 excused or with a reason given), 2025-05-26 to 2026-06-18.
+- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 41 of 45 sitting(s), 2025-10-01 to 2026-10-22.
 - **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 2 sitting(s) (not a member), 2026-02-09 to 2026-02-23.
 - **The Standing Senate Committee on Human Rights**: attended 1 sitting(s) (not a member), 2026-05-20 to 2026-05-20.
 
-Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
+Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 
 ## Notes
 

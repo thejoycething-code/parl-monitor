@@ -9,8 +9,10 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- **In our records since:** 8 February 2012 (House of Commons; DERIVED: the first division or speech the store records for this member, last 7 October 2026. Not the parliament's record of their service, and not when they were first elected or appointed)
-- **What the source covers:** DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
+- **Serving since:** 2 May 2011 (House of Commons; term 41, 42, 43, 44, 45; Conservative; the current unbroken run of periods, as the source dates them)
+- **What the source covers:** every House of Commons seat the House's own member profiles list for each sitting MP (roles), with the caucus; the Senate and Parlinfo are not read; DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
+
+Party spells, as the source dates them: Conservative (2 May 2011 to now).
 
 ## 5CA placement
 
@@ -69,12 +71,13 @@ The latest 20:
 | 19 Jun 2025 | [Promotion of Safety in the Digital Age Act](https://www.parl.ca/legisinfo/en/bill/45-1/c-216) | 45-1/C-216 | sponsor | parental rights and education, free speech and civil liberties, **watched** |
 |  | [Promotion of Safety in the Digital Age Act](https://www.parl.ca/legisinfo/en/bill/44-1/c-412) | 44-1/C-412 | sponsor | parental rights and education, free speech and civil liberties |
 
-## Debates on our ground they spoke in (46)
+## Debates on our ground they spoke in (47)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 28 Oct 2026 | [Safe Social Media Act (Bill C-34)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-157/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 24 Feb 2026 | [Business of Supply - Opposition Motion - Interim Federal Health Program](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-88/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 25 Nov 2025 | [Criminal Code](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-60/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 4 Nov 2025 | [Citizenship Act](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-50/hansard) | House of Commons | 1 | free speech and civil liberties |
@@ -94,9 +97,14 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 20 Jun 2023 | [Online News Act (Bill C-18)](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-217/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 24 Apr 2023 | [Committees of the House - Citizenship and Immigration](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-183/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 30 Mar 2023 | [Motion No. 2 - Senate Amendments to Bill C-11 - Motion that debate be not further adjourned (Bill C-11)](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-176/hansard) | House of Commons | 3 | free speech and civil liberties |
-| 13 Feb 2023 | [Criminal Code (Bill C-39)](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-159/hansard) | House of Commons | 3 | assisted dying |
 
-26 earlier debate(s) are in the store.
+27 earlier debate(s) are in the store.
+
+## Committees and groups (2)
+
+- **Cross-party groups:** Canada-Slovakia Friendship Group (Chair or contact); Canadian Group of the Inter-Parliamentary Union (Members).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Declared interests (15)
 

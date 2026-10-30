@@ -71,6 +71,12 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 8 Feb 2024 | [Justice - Charter Statement in Relation to Bill C-62 - Document Tabled](https://sencanada.ca/en/content/sen/chamber/441/debates/176db_2024-02-08-e) | Senate | 1 | assisted dying |
 | 15 Jun 2023 | [Medical Assistance in Dying - Second Report of Special Joint Committee - Government Response Tabled](https://sencanada.ca/en/content/sen/chamber/441/debates/135db_2023-06-15-e) | Senate | 1 | assisted dying |
 
+## Committees and groups (3)
+
+- **Cross-party groups:** Canada-Australia-New Zealand Parliamentary Friendship Group (Chair or contact); Canadian Group of the Inter-Parliamentary Union (Member); Canadian NATO Parliamentary Association (Member).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Declared interests (3)
 
 | Category | Interest | Function | Paid | Period |

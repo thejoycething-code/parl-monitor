@@ -4,13 +4,14 @@
    "2026-10-21 tools/country_briefs.py drafted every cell",
    "2026-10-22 tools/country_briefs.py refreshed by the builder",
    "2026-10-23 tools/country_briefs.py refreshed by the builder",
-   "2026-10-27 tools/country_briefs.py refreshed by the builder"
+   "2026-10-27 tools/country_briefs.py refreshed by the builder",
+   "2026-10-29 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "659af6ab14268fdc17544101f19e9b7e06d36b3f8ee0066abb9b75617157078a",
+  "content": "0ab00d9cda515fd6fc389c9964bb3ccf1c2ae07d01054538424547ee64cd3f02",
   "generated": "2026-10-21",
   "key": "45-1/S-240",
   "ready": false,
-  "sha": "0e7ca5aa8be4e808dff9b5bc3b52d04d2b04ee4d6846aeddfe5489dbcf71552a",
+  "sha": "c88b5a30683cc3974d76b480e26a395bc0fc237231678ea0079d3b278ded7dac",
   "title": "An Act to amend the Criminal Code (declaration of exception pursuant to subsection 33(1) of the Charter for mandatory minimum sentences for child sexual abuse and exploitation material offences)"
  },
  "ca-an-act-to-amend-the-criminal-code-medical-assist-45-1-c-218": {
@@ -31,13 +32,25 @@
    "2026-10-21 tools/country_briefs.py drafted every cell",
    "2026-10-22 tools/country_briefs.py refreshed by the builder",
    "2026-10-23 tools/country_briefs.py refreshed by the builder",
-   "2026-10-27 tools/country_briefs.py refreshed by the builder"
+   "2026-10-27 tools/country_briefs.py refreshed by the builder",
+   "2026-10-29 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "69777c45b81a1264c0d8c70ef22d68f2c49ab2bd966de8389daad1b7acf30829",
+  "content": "dce22430b32d2215ae53ed032ce95570b6afd8ce8d62d59751f70d2ec85bd346",
   "generated": "2026-10-21",
   "key": "45-1/S-231",
   "ready": false,
-  "sha": "e20eda55be974fcdd9ec35b5ec553ff6063b5c70937576d80c06de4ceb15b560",
+  "sha": "4114f4888c3f163509e1c927a5e75843501d490c3569ada0bdafc9c37427eeb7",
   "title": "An Act to amend the Criminal Code (medical assistance in dying)"
+ },
+ "ca-medical-assistance-in-dying-safeguards-act-45-1-c-41": {
+  "changelog": [
+   "2026-10-29 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "57c7e5d6cdc3d5e16a04a0952b889cc8501c6d4b22a319d7979f901cbb35350d",
+  "generated": "2026-10-29",
+  "key": "45-1/C-41",
+  "ready": false,
+  "sha": "3321c9d076059e6b813be77680ebe6401c95ed88a1885055224740a54a85ae8d",
+  "title": "Medical Assistance in Dying Safeguards Act"
  }
 }

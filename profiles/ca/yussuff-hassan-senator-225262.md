@@ -62,9 +62,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 17 Jun 2024 | [Canada Labour Code Canada Industrial Relations Board Regulations, 2012 - Bill to Amend - Third Reading (Bill C-58)](https://sencanada.ca/en/content/sen/chamber/441/debates/213db_2024-06-17-e) | Senate | 1 | free speech and civil liberties |
 | 17 Dec 2021 | [Criminal Code Canada Labour Code - Bill to Amend - Second Reading (Bill C-3)](https://sencanada.ca/en/content/sen/chamber/441/debates/014db_2021-12-17-e) | Senate | 1 | free speech and civil liberties |
 
-## Committees and groups (4)
+## Committees and groups (11)
 
 - **Committees:** Special Senate Committee on the Building Canada Strong Act (Deputy Chair); Standing Committee on Rules, Procedures and the Rights of Parliament (Member); Standing Senate Committee on Banking, Commerce and the Economy (Member); Standing Senate Committee on National Security, Defence and Veterans Affairs (Member).
+- **Cross-party groups:** Canada-Europe Parliamentary Association (Member); Canada-Japan Inter-Parliamentary Group (Member); Canada-United States Inter-Parliamentary Group (Vice-Chairs); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian NATO Parliamentary Association (Member); Canadian Section of ParlAmericas (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -87,7 +88,7 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 22 of 23 sitting(s), 2025-10-20 to 2026-10-05.
+- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 23 of 25 sitting(s), 2025-10-20 to 2026-10-26.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 

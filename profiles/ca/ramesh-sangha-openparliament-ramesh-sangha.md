@@ -4,11 +4,13 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - **Party:** Liberal; latest seen in the member list
 - **Constituency (province):** Brampton Centre (Ontario)
+- **Status:** not on the source's current list
 - **Source id:** `openparliament:ramesh-sangha`
 
 ## Length of service
 
-- Not in the service source read (ca-senate-list, 22 October 2026: the Senate of Canada's list of sitting senators (sencanada.ca): each senator's date of nomination; a senator sits from then until retirement; ca-store-records, 22 October 2026: DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us): nothing is said about this member's service.
+- **In our records since:** 1 December 2016 (House of Commons; DERIVED: the first division or speech the store records for this member, last 23 May 2018. Not the parliament's record of their service, and not when they were first elected or appointed)
+- **What the source covers:** DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 

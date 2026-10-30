@@ -9,12 +9,14 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- **In our records since:** 4 June 2026 (House of Commons; DERIVED: the first division or speech the store records for this member, last 7 October 2026. Not the parliament's record of their service, and not when they were first elected or appointed)
-- **What the source covers:** DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
+- **Serving since:** 13 April 2026 (House of Commons; term 45; Liberal; the current unbroken run of periods, as the source dates them)
+- **What the source covers:** every House of Commons seat the House's own member profiles list for each sitting MP (roles), with the caucus; the Senate and Parlinfo are not read; DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
+
+Party spells, as the source dates them: Liberal (13 April 2026 to now).
 
 ## 5CA placement
 
-- Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 weeks ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 weeks ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
@@ -43,6 +45,46 @@ Every vote:
 | 8 Jun 2026 | Nay | Liberal (at the vote) | [C-16, An Act to amend certain Acts in relation to criminal and correctional matters (child protection, gender-based violence, delays and ot…](https://www.ourcommons.ca/members/en/votes/45/1/136) | sex-based rights, parental rights and education, tier 2 |
 | 8 Jun 2026 | Nay | Liberal (at the vote) | [C-16, An Act to amend certain Acts in relation to criminal and correctional matters (child protection, gender-based violence, delays and ot…](https://www.ourcommons.ca/members/en/votes/45/1/135) | sex-based rights, parental rights and education, tier 2 |
 | 4 Jun 2026 | Yea | Liberal (at the vote) | [Time allocation for Bill C-16, An Act to amend certain Acts in relation to criminal and correctional matters (child protection, gender-base…](https://www.ourcommons.ca/members/en/votes/45/1/134) | sex-based rights, parental rights and education, tier 2 |
+
+## Committees and groups (6)
+
+- **Cross-party groups:** Canada-Africa Parliamentary Association (Member); Canada-China Legislative Association (Member); Canada-Europe Parliamentary Association (Member); Canadian Branch of the Assemblée parlementaire de la Francophonie (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Member).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (25)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Assets | Shares of Amazon.com, Inc. |  |  |  |
+| Assets | Shares of Apple Inc. |  |  |  |
+| Assets | Shares of Barrick Mining Corporation |  |  |  |
+| Assets | Shares of BCE Inc. |  |  |  |
+| Assets | Shares of Constellation Software Inc. |  |  |  |
+| Assets | Shares of Deep Sea Minerals Corp. |  |  |  |
+| Assets | Shares of Elevate SV Group Inc. |  |  |  |
+| Assets | Shares of Enbridge Inc. |  |  |  |
+| Assets | Shares of Newmont Corporation |  |  |  |
+| Assets | Shares of NIO Inc. American Depositary Shares, Class A |  |  |  |
+| Assets | Shares of Nutrien Ltd. |  |  |  |
+| Assets | Shares of PesoRama Inc. |  |  |  |
+| Assets | Shares of Royal Bank of Canada |  |  |  |
+| Assets | Shares of Talon Metals Corp. |  |  |  |
+| Assets | Shares of the Toronto-Dominion Bank |  |  |  |
+| Assets | Units of BMO Equal Weight Banks Index ETF |  |  |  |
+| Assets | Units of CEN Apartment REIT |  |  |  |
+| Assets | Units of Fidelity Global Innovators ETF |  |  |  |
+| Assets | Units of iShares S&P/TSX Global Gold Index ETF |  |  |  |
+| Assets | Units of MCORI Mortgage Investment Corporation |  |  |  |
+| Assets | Units of PesoRama Inc. 2024AJG26 Convertible Debentures |  |  |  |
+| Assets | Units of PesoRama Inc. 9% Bond Due June 18, 2029 |  |  |  |
+| Other Sources of Income (Last 12 months) | Business income from consulting contracts with the Government of Prince Edward Island |  |  |  |
+| Other Sources of Income (Last 12 months) | Employment income from the University of Toronto |  |  |  |
+| Other Sources of Income (Last 12 months) | Professional income from the practice of medicine |  |  |  |
+
+From the disclosure summary the Conflict of Interest and Ethics Commissioner made public on 20 October 2026 (Conflict of Interest Code for Members of the House of Commons); spouses' and dependants' sections never stored; [the source's page](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=ebaaebb4-119b-f111-81ad-001dd8b72449).
+
+The register's own words; nothing here is a judgment of the interest.
 
 ## Notes
 

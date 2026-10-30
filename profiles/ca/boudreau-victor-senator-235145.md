@@ -46,17 +46,18 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 2 Jun 2026 | [Living Donor Recognition Medal Bill - Second Reading (Bill C-234)](https://sencanada.ca/en/content/sen/chamber/451/debates/077db_2026-06-02-e) | Senate | 1 | organ donation |
 | 10 Jun 2025 | [Speech from the Throne - Motion for Address in Reply - Debate Continued](https://sencanada.ca/en/content/sen/chamber/451/debates/008db_2025-06-10-e) | Senate | 1 | assisted dying, organ donation |
 
-## Committees and groups (3)
+## Committees and groups (9)
 
-- **Committees:** Standing Senate Committee on Fisheries and Oceans (Member); Standing Senate Committee on National Security, Defence and Veterans Affairs (Member); Standing Senate Committee on Social Affairs, Science and Technology (Member).
+- **Committees:** Standing Senate Committee on Fisheries and Oceans (Member).
+- **Cross-party groups:** Canada-Africa Parliamentary Association (Member); Canada-Europe Parliamentary Association (Member); Canada-France Inter-Parliamentary Association (Member); Canadian Branch of the Assemblée parlementaire de la Francophonie (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Member); Canadian Section of ParlAmericas (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
 - **Plenary**: present at 79 of 86 sitting(s) (6 excused or with a reason given), 2025-05-26 to 2026-06-18.
-- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 35 of 43 sitting(s), 2025-10-01 to 2026-10-08.
-- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 0 of 23 sitting(s), 2025-10-20 to 2026-10-05.
+- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 37 sitting(s) as a member (absences not recorded), 2025-10-09 to 2026-10-22.
+- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 1 sitting(s) as a member (absences not recorded), 2026-10-26 to 2026-10-26.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 

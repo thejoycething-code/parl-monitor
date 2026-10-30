@@ -45,18 +45,21 @@ The edition's debates on our ground where the record names them as a speaker: a 
 |---|---|---|---|---|
 | 16 Jun 2026 | [Strong and Free Elections Act - Bill to Amend - Second Reading (Bill C-25)](https://sencanada.ca/en/content/sen/chamber/451/debates/084db_2026-06-16-e) | Senate | 1 | free speech and civil liberties |
 
-## Committees and groups (3)
+## Committees and groups (9)
 
-- **Committees:** Special Senate Committee on the Building Canada Strong Act (Member); Standing Senate Committee on Transport and Communications (Member); Subcommittee on the Senate Estimates (Member).
+- **Committees:** Special Senate Committee on the Building Canada Strong Act (Member); Standing Senate Committee on Foreign Affairs and International Trade (Member); Standing Senate Committee on Transport and Communications (Member); Subcommittee on the Senate Estimates (Member).
+- **Cross-party groups:** Canada-Africa Parliamentary Association (Directors); Canada-Europe Parliamentary Association (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Members).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
+- **Plenary**: present at 76 of 84 sitting(s) (4 excused or with a reason given), 2025-05-28 to 2026-06-18.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 3 sitting(s) as a member (absences not recorded), 2026-05-27 to 2026-06-03.
 - **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 3 sitting(s) (not a member), 2026-02-09 to 2026-02-12.
+- **The Standing Senate Committee on Human Rights**: attended 1 sitting(s) as a member (absences not recorded), 2026-10-19 to 2026-10-19.
 
-Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
+Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 
 ## Notes
 

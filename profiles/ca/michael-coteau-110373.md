@@ -9,8 +9,10 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- **In our records since:** 11 May 2022 (House of Commons; DERIVED: the first division or speech the store records for this member, last 7 October 2026. Not the parliament's record of their service, and not when they were first elected or appointed)
-- **What the source covers:** DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
+- **Serving since:** 20 September 2021 (House of Commons; term 44, 45; Liberal; the current unbroken run of periods, as the source dates them)
+- **What the source covers:** every House of Commons seat the House's own member profiles list for each sitting MP (roles), with the caucus; the Senate and Parlinfo are not read; DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
+
+Party spells, as the source dates them: Liberal (20 September 2021 to now).
 
 ## 5CA placement
 
@@ -60,12 +62,13 @@ The latest 20:
 
 24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (10)
+## Debates on our ground they spoke in (11)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 28 Oct 2026 | [Safe Social Media Act (Bill C-34)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-157/hansard) | House of Commons | 1 | parental rights and education, free speech and civil liberties |
 | 4 Jun 2025 | [Resumption of Debate on Address in Reply](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-8/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 25 Nov 2024 | [Committee Business; Protection of Freedom of Expression](https://www.ourcommons.ca/DocumentViewer/en/44-1/CHPC/meeting-141/evidence) | House of Commons committee CHPC | 8 | free speech and civil liberties |
 | 20 Nov 2024 | [Protection of Freedom of Expression](https://www.ourcommons.ca/DocumentViewer/en/44-1/CHPC/meeting-139/evidence) | House of Commons committee CHPC | 5 | free speech and civil liberties |
@@ -76,6 +79,12 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 23 Nov 2023 | [Protecting Young Persons from Exposure to Pornography Act (Bill S-210)](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-254/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 5 Oct 2023 | [Committee Business; Bill S-202](https://www.ourcommons.ca/DocumentViewer/en/44-1/CHPC/meeting-91/evidence) | House of Commons committee CHPC | 1 | free speech and civil liberties |
 | 14 Jun 2022 | [Bill C-11](https://www.ourcommons.ca/DocumentViewer/en/44-1/CHPC/meeting-36/evidence) | House of Commons committee CHPC | 1 | free speech and civil liberties |
+
+## Committees and groups (11)
+
+- **Cross-party groups:** Canada-Africa Parliamentary Association (Co-Chairs); Canada-Armenia Parliamentary Friendship Group (Chair or contact); Canada-Europe Parliamentary Association (Member); Canada-Japan Inter-Parliamentary Group (Member); Canada-United Kingdom Inter-Parliamentary Association (Members); Canada-United States Inter-Parliamentary Group (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Member); Canadian NATO Parliamentary Association (Member); Canadian Section of ParlAmericas (Member).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Declared interests (13)
 

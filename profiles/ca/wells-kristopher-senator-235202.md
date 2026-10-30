@@ -98,7 +98,7 @@ The register's own words; nothing here is a judgment of the interest.
 ## Attendance
 
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 51 of 56 sitting(s), 2025-09-24 to 2026-10-22.
-- **The Standing Senate Committee on Human Rights**: attended 21 of 22 sitting(s), 2025-10-20 to 2026-10-05.
+- **The Standing Senate Committee on Human Rights**: attended 22 of 23 sitting(s), 2025-10-20 to 2026-10-19.
 - **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 1 sitting(s) as a member (absences not recorded), 2026-02-12 to 2026-02-12.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.

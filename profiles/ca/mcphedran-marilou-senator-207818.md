@@ -86,6 +86,12 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 17 earlier debate(s) are in the store.
 
+## Committees and groups (1)
+
+- **Cross-party groups:** Canada-Iceland Parliamentary Friendship Group (Chair or contact).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Attendance
 
 - **Plenary**: present at 78 of 86 sitting(s) (1 excused or with a reason given), 2025-05-26 to 2026-06-18.

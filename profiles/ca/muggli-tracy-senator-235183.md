@@ -45,9 +45,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 |---|---|---|---|---|
 | 24 Feb 2026 | [Georgina’s Law - Third Reading (Bill S-242)](https://sencanada.ca/en/content/sen/chamber/451/debates/052db_2026-02-24-e) | Senate | 1 | free speech and civil liberties |
 
-## Committees and groups (3)
+## Committees and groups (15)
 
 - **Committees:** Standing Senate Committee on Agriculture and Forestry (Member); Standing Senate Committee on Social Affairs, Science and Technology (Member); Subcommittee on Veterans Affairs (Member).
+- **Cross-party groups:** Canada-Africa Parliamentary Association (Member); Canada-China Legislative Association (Member); Canada-Europe Parliamentary Association (Member); Canada-France Inter-Parliamentary Association (Member); Canada-Japan Inter-Parliamentary Group (Member); Canada-United Kingdom Inter-Parliamentary Association (Member); Canada-United States Inter-Parliamentary Group (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Member); Canadian NATO Parliamentary Association (Member); Canadian Section of ParlAmericas (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -67,10 +68,11 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 39 of 43 sitting(s), 2025-10-01 to 2026-10-08.
+- **Plenary**: present at 79 of 86 sitting(s) (5 excused or with a reason given), 2025-05-26 to 2026-06-18.
+- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 41 of 45 sitting(s), 2025-10-01 to 2026-10-22.
 - **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 1 sitting(s) (not a member), 2026-02-23 to 2026-02-23.
 
-Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
+Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 
 ## Notes
 

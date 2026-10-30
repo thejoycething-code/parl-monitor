@@ -62,17 +62,17 @@ The edition's debates on our ground where the record names them as a speaker: a 
 |---|---|---|---|---|
 | 16 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/028db_2021-02-16-e) | Senate | 1 | assisted dying |
 
-## Committees and groups (1)
+## Committees and groups (2)
 
-- **Committees:** Subcommittee on Veterans Affairs (Chair).
+- **Committees:** Standing Senate Committee on Social Affairs, Science and Technology (Member); Subcommittee on Veterans Affairs (Chair).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
 - **Plenary**: present at 50 of 86 sitting(s) (34 excused or with a reason given), 2025-05-26 to 2026-06-18.
+- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 1 of 45 sitting(s), 2025-10-01 to 2026-10-22.
 - **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 11 sitting(s) as a member (absences not recorded), 2025-10-20 to 2026-09-28.
-- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 1 sitting(s) as a member (absences not recorded), 2026-10-01 to 2026-10-01.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 

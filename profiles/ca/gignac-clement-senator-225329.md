@@ -57,9 +57,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 |---|---|---|---|---|
 | 20 Jun 2023 | [Budget Implementation Bill, 2023, No. 1 - Third Reading - Debate (Bill C-47)](https://sencanada.ca/en/content/sen/chamber/441/debates/136db_2023-06-20-e) | Senate | 1 | free speech and civil liberties |
 
-## Committees and groups (3)
+## Committees and groups (19)
 
 - **Committees:** Special Senate Committee on the Building Canada Strong Act (Deputy Chair); Standing Senate Committee on Banking, Commerce and the Economy (Chair); Standing Senate Committee on National Finance (Member).
+- **Cross-party groups:** Canada-Africa Parliamentary Association (Member); Canada-ASEAN Interparliamentary Friendship Group (Chair or contact); Canada-Belgium Parliamentary Friendship Group (Chair or contact); Canada-China Legislative Association (Co-Chairs); Canada-Europe Parliamentary Association (Member); Canada-France Inter-Parliamentary Association (Member); Canada-Indonesian Friendship Group (Chair or contact); Canada-Japan Inter-Parliamentary Group (Member); Canada-United Kingdom Inter-Parliamentary Association (Member); Canada-United States Inter-Parliamentary Group (Member); Canadian Branch of the Assemblée parlementaire de la Francophonie (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Member); Canadian NATO Parliamentary Association (Member); Canadian Section of ParlAmericas (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
