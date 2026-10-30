@@ -1,0 +1,30 @@
+# Names the Chamber's vote lists print that no rule ties to its member list:
+# a formal forename where the list has the one the member uses, or one half
+# of a double surname. Read by tools/be_rollcalls.py (load_aliases); every
+# entry checked by hand against be_members on 29 October 2026, from the
+# legislature the name was printed in. A name not here and not matched stays
+# unresolved: never a guess between members.
+#
+# Left out on purpose (no member on the list is certainly them): "Bauchau
+# Marie", "de Coster-Bauchau Marie", "Dedry Marie", "Dedrij Marie", "Van Gool
+# Dominica", "Flahaux André", "Collignon Christophe", "Annane Jihane",
+# "Ramaekers Jef", "Bihed Mathieu", "Van Biesen Luc".
+aliases:
+  - {printed: "Arens Joseph", member_key: "00866", member: "Arens Josy", seen: "53rd"}
+  - {printed: "Battheu Sabien", member_key: "01032", member: "Lahaye-Battheu Sabien", seen: "53rd, 54th"}
+  - {printed: "Fernandez Fernandez Julia", member_key: "01279", member: "Fernandez Fernandez Julie", seen: "53rd, 54th"}
+  - {printed: "Demol Elsa", member_key: "04665", member: "Demol Els", seen: "53rd"}
+  - {printed: "Calvo y Castañer Kristof", member_key: "06128", member: "Calvo Kristof", seen: "53rd, 54th"}
+  - {printed: "Caverenne Valérie", member_key: "06445", member: "Warzée-Caverenne Valérie", seen: "53rd"}
+  - {printed: "Wierinck Godelieve", member_key: "06244", member: "Wierinck Lieve", seen: "53rd"}
+  - {printed: "Van Noppen Florentinus", member_key: "01229", member: "Van Noppen Flor", seen: "53rd"}
+  - {printed: "De Ridder Min", member_key: "06146", member: "De Ridder Minneke", seen: "53rd"}
+  - {printed: "Rolin Myriam", member_key: "06201", member: "Delacroix-Rolin Myriam", seen: "53rd"}
+  - {printed: "Hugon Claire", member_key: "07108", member: "Hugon Lecharlier Claire", seen: "55th"}
+  - {printed: "Van Hees Marc", member_key: "06701", member: "Van Hees Marco", seen: "54th"}
+  - {printed: "De Coninck Ines", member_key: "06842", member: "De Coninck Inez", seen: "54th"}
+  - {printed: "Van Peel Valerie-Anne", member_key: "06589", member: "Van Peel Valerie", seen: "54th"}
+  - {printed: "Mailleux Caroline", member_key: "06385", member: "Cassart-Mailleux Caroline", seen: "54th"}
+  - {printed: "Geens Koenraad", member_key: "06850", member: "Geens Koen", seen: "54th"}
+  - {printed: "Wollants Ber", member_key: "06147", member: "Wollants Bert", seen: "55th"}
+  - {printed: "A ouasti Khalil", member_key: "07124", member: "Aouasti Khalil", seen: "55th"}
