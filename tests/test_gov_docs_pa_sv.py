@@ -90,6 +90,16 @@ class SalvadorTests(unittest.TestCase):
                                 "url": "https://www.diariooficial.gob.sv/seleccion/31859"}])
         self.assertEqual(len(sv.parse_list(fixture("sv", "sv_sep.json"))), 21)
 
+    def test_list_wrapped_or_encoded_twice(self):
+        raw = fixture("sv", "sv_oct.json")
+        raw = raw.decode("utf-8") if isinstance(raw, bytes) else raw
+        want = sv.parse_list(raw)
+        import json as _json
+        self.assertEqual(sv.parse_list(_json.dumps(raw)), want)          # a JSON string of the list
+        self.assertEqual(sv.parse_list(_json.dumps({"data": _json.loads(raw)})), want)
+        self.assertEqual(sv.parse_list(raw.encode("utf-8")), want)
+        self.assertEqual(sv.parse_list('["x"]'), [])                      # never a crash
+
     def test_sumario(self):
         got = sv.parse_sumario(fixture("sv", "diario-31859-p1.txt"), "2026-10-01", "u", "31859")
         self.assertEqual(len(got), 5)

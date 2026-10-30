@@ -175,8 +175,8 @@ the European Parliament (`EUSource`, cc "eu": config/eu_divisions.yaml's
 signed and drafted readings, the EP's own roll-call labels read by
 `eu_kind`), the Canadian provinces (`ProvSource`, cc "prov": trusted
 recorded divisions only, config/prov_stance.yaml), the Australian states
-(`AusStatesSource`, cc "aus") and Colombia's Senate (`ColombiaSource`, cc
-"co"); provincial and state stages are read by `stage_kind`. A country code
+(`AusStatesSource`, cc "aus") and Colombia's Senate (cc "co"; a
+country5ca Spec since 30 October 2026); provincial and state stages are read by `stage_kind`. A country code
 may now be two to four letters (`parse_id`). On the store of 20 October
 (sha 6bb784d5e0f4) that put 812 EP roll calls on our ground (12 signed, 1
 by rule, 799 for the judge), 418 provincial divisions (63 signed, 353 signed
@@ -886,25 +886,6 @@ class AusStatesSource(OwnSource):
         return stage_kind(row.get("stage"), row.get("question"))
 
 
-class ColombiaSource(OwnSource):
-    """Colombia's Senate (co_divisions, co_votes; tools/co_rollcalls.py). No
-    stance file and no 5CA sheet; no vote is tagged on our ground yet, so it
-    is offered nothing until the collector tags one."""
-
-    def __init__(self):
-        super().__init__(
-            "co", "Colombia", ("Sí", "No"),
-            "SELECT division_key AS key, chamber, date, question, question AS subject, areas, "
-            "NULL AS tier, bill_key, NULL AS result, yes, no, NULL AS abstain FROM co_divisions",
-            "SELECT v.member_key AS member_id, m.name, m.party, v.position FROM co_votes v "
-            "LEFT JOIN co_members m ON m.member_key = v.member_key WHERE v.division_key = ?",
-            {"yes": "yea", "si": "yea", "no": "nay"})
-
-    def kind(self, row):
-        from src import country5ca as c5
-        return c5.vote_kind(row.get("question"))[0]
-
-
 # --- the devolved UK chambers -----------------------------------------------------------
 #
 # 23 October 2026: Chris, "Just go for the Mac Mini suggestions for now. I can't
@@ -1197,7 +1178,8 @@ def _sources():
     out["eu"] = EUSource()
     out["prov"] = ProvSource()
     out["aus"] = AusStatesSource()
-    out["co"] = ColombiaSource()
+    # Colombia's Senate is a country5ca Spec since 30 October 2026 (SpecSource
+    # above, config/co_stance.yaml); its own ColombiaSource is gone.
     out["nlek"] = NLSenateSource()
     out["chc"] = CantonSource()
     out.update(devolved_sources())     # 23 October 2026: Chris, "Just go for the Mac Mini suggestions"

@@ -600,6 +600,20 @@ SPECS = {
         ("SI",), ("NO",), ("ABST",),
         refs=lambda r: [x for x in (r["expediente"], r["item_key"]) if x], labels=("Sí", "No"),
         watchlist=_latam_watchlist("sv")),
+    # Colombia (30 October 2026): the Senate's recorded votes, 2017-2024, from
+    # the store's co_divisions and co_votes (tools/co_rollcalls.py). The
+    # Cámara publishes no named votes in the store yet. Positions are 'yes'
+    # and 'no' as stored.
+    "co": Spec(
+        "co", "Colombia",
+        "SELECT division_key AS key, chamber, date, question, COALESCE(bill_title, question) AS subject, "
+        "areas, tier, bill_key, NULL AS result, yes, no, NULL AS abstain FROM co_divisions",
+        "SELECT v.member_key AS member_id, COALESCE(m.name, v.member_key) AS name, m.party, v.position "
+        "FROM co_votes v LEFT JOIN co_members m USING (member_key) WHERE v.division_key=?",
+        "SELECT member_key AS member_id, name, party, chamber, 1 AS sitting FROM co_members",
+        ("yes", "Sí", "SI"), ("no",), (),
+        refs=lambda r: [r["bill_key"]] if r["bill_key"] else [], labels=("Sí", "No"),
+        watchlist=_latam_watchlist("co"), chambers={"senado": "Senado", "camara": "Cámara"}),
     "gt": Spec(
         "gt", "Guatemala",
         "SELECT division_key AS key, 'congreso' AS chamber, date, title AS question, title AS subject, "
