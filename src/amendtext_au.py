@@ -126,6 +126,13 @@ _NAMED_SENATOR = re.compile(r"moved by (?:Senator|the Minister,? Senator)\s+([A-
 _NAMED_MEMBER = re.compile(r"(?:moved by )?the (?:honourable |hon\.? )?member for ([A-Z][\w'’ -]+?)(?=\s+be\b|,|\.|$)")
 _NAMED_TITLE = re.compile(r"moved by (?:Mr|Ms|Mrs|Dr|Miss)\.?\s+([A-Z][\w'’-]+)")
 _QUESTION = re.compile(r"\bthe question is\b", re.I)
+# "In accordance with the resolution agreed to on 27 October 2026, the House
+# will now consider the bill in detail as a whole. The question now is that
+# the amendments circulated by the member for Ryan be agreed to." followed by
+# the amendments in full: the House's consideration in detail of 29 October
+# 2026, where nobody says "I move" and the question put before the division
+# names the mover only.
+_CIRCULATED = re.compile(r"\bthe question (?:now )?is (?:that )?the amendments? circulated by\b", re.I)
 
 
 def operative(text):
@@ -218,6 +225,28 @@ def division_texts(raw, number):
     return None
 
 
+def circulated_text(raw, number):
+    """The Chair's "question now is that the amendments circulated by the
+    member for X be agreed to" speech, from that sentence, put since the
+    previous division of division `number`'s section; None when there is
+    none. The amendments it puts are printed after it."""
+    root = ET.fromstring(raw)
+    found = None
+    for el in root:
+        if el.tag in ("major-heading", "minor-heading"):
+            found = None
+        elif el.tag == "speech":
+            text = _speech(el)
+            m = _CIRCULATED.search(text)
+            if m:
+                found = text[m.start():]
+        elif el.tag == "division":
+            if int(el.get("divnumber") or 0) == int(number):
+                return found
+            found = None
+    return None
+
+
 def purpose_of(text):
     """What a moved text is for (module docstring)."""
     if _BILL_CHANGE.search(text or "") and not _SECOND_READING.search(text or ""):
@@ -290,6 +319,19 @@ class AustraliaReader(amendtext.Reader):
             return amendtext.unreadable(refs, "{0}: no question put before the division".format(row["key"]))
         head = re.split(r"(?<=be agreed to\.)|(?<=stand as printed\.)", question, maxsplit=1)
         incorporated = len(head) > 1 and len(head[1].strip()) > 80
+        if not incorporated and not movers:
+            # Put once with the amendments printed in full, then again before
+            # the division naming the mover only (CIRCULATED): the earlier
+            # one, when it names the same member.
+            try:
+                circ = circulated_text(self._days[url], row["number"])
+            except ET.ParseError:
+                circ = None
+            who = named_mover(question)
+            if circ and who and named_mover(circ) == who:
+                split = re.split(r"(?<=be agreed to\.)", circ, maxsplit=1)
+                if len(split) > 1 and len(split[1].strip()) > 80:
+                    question, head, incorporated = circ, split, True
         sheets = _SHEET.findall(head[0])
         mover = None
         if sheets:
