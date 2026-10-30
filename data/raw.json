@@ -2369,9 +2369,10 @@
       "sha256": "91ef899890b554e980c32220caa43c9011b8e258789828ff8b793604a58f3b29"
     },
     "2026-10-30": {
-      "bytes": 84370420,
+      "bytes": 300494131,
       "feeds": [
         "attendance",
+        "au-rollcalls",
         "de-agenda",
         "de-govdocs",
         "de-ministers",
@@ -2386,10 +2387,10 @@
         "fr-senat",
         "member-intel"
       ],
-      "files": 222,
+      "files": 1250,
       "published_by": "local",
-      "published_utc": "2026-10-30T01:14:34Z",
-      "sha256": "608bc8e47da50d3008aa46dc512bfdb71e1955f6edb6b84e0250a53760a39642"
+      "published_utc": "2026-10-30T02:08:01Z",
+      "sha256": "4eb3fddf5c49cb2e15ff7f6b9afa6f1f49c89b40923e0d093c6dd009aa50c982"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
