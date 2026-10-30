@@ -423,11 +423,16 @@ def pull_camara_year(conn, client, today, year, log=print):
 def pull_camara_positions(conn, client, today, log=print, limit=None, budget=None):
     """Every Câmara division still without its positions, newest first.
     Returns (fetched, gaps). A run cut short resumes here next time."""
-    pending = conn.execute(
-        "SELECT division_key, source_id, date FROM br_divisions WHERE chamber='camara' "
+    # Our ground first, then the plenary, then the rest, newest first in
+    # each (30 October 2026). Newest first alone left 55 votes on our ground
+    # (35 of them plenary roll calls of 2010-2016 whose positions the API
+    # holds) behind 1,165 committee votes, because the budget ran out first.
+    rows = conn.execute(
+        "SELECT division_key, source_id, date, areas, organ FROM br_divisions WHERE chamber='camara' "
         "AND COALESCE(positions_fetched, 0)=0 ORDER BY date DESC, division_key").fetchall()
+    pending = sorted(rows, key=lambda r: (not on_our_ground(json.loads(r[3] or "[]")), r[4] != "PLEN"))
     done = gaps = 0
-    for dkey, sid, date in pending:
+    for dkey, sid, date, _areas, _organ in pending:
         if limit is not None and done >= limit:
             log("  fetch cap ({0}) reached; {1} vote(s) left for the next run "
                 "-- disclosed, not silent".format(limit, len(pending) - done))
@@ -444,6 +449,17 @@ def pull_camara_positions(conn, client, today, log=print, limit=None, budget=Non
             gaps += 1
             continue
         positions = parse_camara_votos(raw)
+        if not positions and symbolic(conn, dkey):
+            # A committee's symbolic vote: the year file counts only the
+            # members it names as voting against or abstaining ("Aprovado o
+            # Parecer contra os votos dos Deputados Flavinho e Mandetta") and
+            # records no Sim at all. There is no roll call to fetch; asked
+            # every run, 349 of them were listed as gaps on 29 October 2026.
+            # Marked 2 (no roll call exists), said once, never asked again.
+            conn.execute("UPDATE br_divisions SET positions_fetched=2 WHERE division_key=?", (dkey,))
+            conn.commit()
+            log("  camara votos {0}: a symbolic committee vote, no roll call".format(sid))
+            continue
         if not positions:
             # A vote the year file counts as nominal but the API holds no
             # position for: a hole in the source, said, and retried next run.
@@ -455,6 +471,14 @@ def pull_camara_positions(conn, client, today, log=print, limit=None, budget=Non
         conn.commit()
         done += 1
     return done, gaps
+
+
+def symbolic(conn, dkey):
+    """True for a committee vote the year file records with no Sim: a
+    symbolic vote whose only named members are those against or
+    abstaining. Never the plenary."""
+    row = conn.execute("SELECT organ, yes FROM br_divisions WHERE division_key=?", (dkey,)).fetchone()
+    return bool(row) and row[0] != "PLEN" and not row[1]
 
 
 def pull_bill_details(conn, client, today, log=print, budget=None):

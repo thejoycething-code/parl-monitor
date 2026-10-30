@@ -277,6 +277,49 @@ class GapTests(unittest.TestCase):
         self.assertTrue(any("budget: Câmara vote positions" in l for l in lines))
 
 
+class PositionOrderTests(unittest.TestCase):
+    """30 October 2026: committee symbolic votes and the drain's order."""
+
+    def _division(self, conn, sid, date, organ, yes, no, areas="[]"):
+        brr.store_division(conn, {"chamber": "camara", "source_id": sid, "date": date, "organ": organ,
+                                  "description": "x", "result": "approved", "yes": yes, "no": no,
+                                  "other": 0, "secret": 0}, TODAY)
+        conn.execute("UPDATE br_divisions SET areas=? WHERE source_id=?", (areas, sid))
+
+    def test_a_symbolic_committee_vote_is_marked_once_and_not_a_gap(self):
+        # "Aprovado o Parecer contra os votos dos Deputados Flavinho e
+        # Mandetta": the API answers {"dados": []} (probed 30 October 2026).
+        conn = store()
+        self._division(conn, "1046197-43", "2018-08-14", "CSAUDE", 0, 2)
+        client = FakeClient({"{0}/votacoes/1046197-43/votos".format(brr.CAMARA_API): {"dados": []}})
+        done, gaps = brr.pull_camara_positions(conn, client, TODAY, log=quiet)
+        self.assertEqual((done, gaps), (0, 0))
+        self.assertEqual(conn.execute("SELECT positions_fetched FROM br_divisions").fetchone()[0], 2)
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM gaps").fetchone()[0], 0)
+        brr.pull_camara_positions(conn, client, TODAY, log=quiet)
+        self.assertEqual(len(client.asked), 1)
+        # Re-reading the year file keeps the mark.
+        self._division(conn, "1046197-43", "2018-08-14", "CSAUDE", 0, 2)
+        self.assertEqual(conn.execute("SELECT positions_fetched FROM br_divisions").fetchone()[0], 2)
+
+    def test_an_empty_plenary_roll_call_is_still_a_gap(self):
+        conn = store()
+        self._division(conn, "19319-71", "2015-10-20", "PLEN", 318, 79)
+        client = FakeClient({"{0}/votacoes/19319-71/votos".format(brr.CAMARA_API): {"dados": []}})
+        self.assertEqual(brr.pull_camara_positions(conn, client, TODAY, log=quiet), (0, 1))
+        self.assertEqual(conn.execute("SELECT positions_fetched FROM br_divisions").fetchone()[0], 0)
+
+    def test_our_ground_then_the_plenary_then_the_rest(self):
+        conn = store()
+        self._division(conn, "9-1", "2026-10-01", "CCJC", 10, 2)
+        self._division(conn, "9-2", "2026-09-01", "PLEN", 300, 100)
+        self._division(conn, "9-3", "2015-10-20", "PLEN", 318, 79, areas='[1]')
+        self._division(conn, "9-4", "2013-01-01", "CSAUDE", 0, 1, areas='[1]')
+        client = FakeClient({})
+        brr.pull_camara_positions(conn, client, TODAY, log=quiet)
+        self.assertEqual([u.split("/")[-2] for u in client.asked], ["9-3", "9-4", "9-2", "9-1"])
+
+
 class RenumberTests(unittest.TestCase):
     def test_a_bill_seen_under_a_new_number_moves_with_its_divisions(self):
         # PL 3179/2012 became PL 1338/2022 on reaching the Senate; the Câmara
