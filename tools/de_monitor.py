@@ -608,7 +608,11 @@ def band(closes, today):
 
 
 def petitions(conn, today):
-    """Open for co-signature, on our ground, closing soonest first."""
+    """Open for co-signature, on our ground, closing soonest first.
+
+    The petitions the committee has DECIDED (de_petition_decisions, #544)
+    are not in the edition: they are the staff site's petitions page
+    (src/country_pages.py), and tools/de_triage.py exempts them."""
     if not SHOW_PETITIONS:
         return []
     try:

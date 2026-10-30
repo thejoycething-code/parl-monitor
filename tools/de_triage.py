@@ -77,7 +77,14 @@ SOURCES = {
 }
 
 # A de_ table with `areas` that is deliberately NOT judged, with the reason.
-EXEMPT = {}
+EXEMPT = {
+    # 30 October 2026 (#544): a decided petition's row is a subject heading
+    # and the committee's recommendation, both verbatim; its areas only sort
+    # the staff site's petitions page (src/country_pages.py). No passage to
+    # judge, and the edition never shows it, so a score would be unused.
+    "de_petition_decisions": "Verbatim subject heading and committee recommendation only, "
+                             "shown on the staff site's petitions page; nothing to judge.",
+}
 
 SLICE = 4
 # A CAP AND A CLOCK (26 September 2026). This tool scored EVERYTHING pending
