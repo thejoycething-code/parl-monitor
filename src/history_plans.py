@@ -309,12 +309,15 @@ VOTES = [
     Plan("au", "votes", "ready", "OpenAustralia day files (documented), by Parliament and chamber",
          "2006-02",
          "au_rollcalls.PARLIAMENTS now holds the 42nd to 45th. Every division with every vote. "
-         "Members from the handbook API's current Parliament only, so past members are named "
-         "from the day files. Never aph.gov.au or parlinfo (WAF 403).",
+         "Every office spell comes from OpenAustralia's member files (the handbook API names "
+         "current members only). The first pass ran with --no-members and stored every "
+         "division short of its departed members' votes (29 October 2026: 4,821); the r2 "
+         "periods pull the members and --refill re-reads those days. "
+         "Never aph.gov.au or parlinfo (WAF 403).",
          periods=tuple(
-             Period("{0}-{1}".format(parl, ch), s0, e0,
+             Period("{0}-{1}-r2".format(parl, ch), s0, e0,
                     ("tools/au_rollcalls.py", "--parliament", str(parl), "--chamber", ch,
-                     "--no-members", "--budget-seconds", B), 600)
+                     "--refill", "--no-acts", "--budget-seconds", B), 600)
              for parl, s0, e0 in ((45, "2016-08-30", "2019-04-11"), (44, "2013-11-12", "2016-05-09"),
                                   (43, "2010-09-28", "2013-08-05"), (42, "2008-02-12", "2010-07-19"))
              for ch in ("house", "senate")),
