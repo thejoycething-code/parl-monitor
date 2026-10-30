@@ -1,0 +1,54 @@
+# Colombia: what a recorded vote MEANS for CitizenGO, for the 5CA.
+#
+# Written 30 October 2026 for tools/country_5ca.py (src/country5ca.py), the
+# 5CA-with-sign-off layer of docs/country-parity-handover.md (item 2). The
+# rule is Canada's: which lobby is CitizenGO's is a HUMAN judgement, and
+# nothing places anyone until a named person has confirmed it.
+#
+# THE STORE HOLDS THE SENATE'S NAMED VOTES ONLY (co_votes, 2017-2024): 241
+# divisions, 11 on our ground, nine of them unanimous. The Cámara's are not
+# read yet.
+#
+# status:
+#   draft          proposed by the drafter's rules (or by Claude): unsigned,
+#                  places nobody.
+#   needs_reading  no direction proposed: the drafter could not tell which
+#                  side is ours without reading the text. A person writes
+#                  `yea:`/`nay:` (and why lines), then confirms.
+#   confirmed      signed: `confirmed_by:` (a named person) and
+#                  `confirmed_on:` (the date) are both required, or it still
+#                  counts as unsigned.
+#
+# To confirm: tick the box in docs/5ca-co-readings.md and run
+#   python3 tools/country_5ca.py --cc co --sign-from-doc --by NAME
+# or confirm by key:
+#   python3 tools/country_5ca.py --cc co --confirm KEY [KEY ...] --by NAME
+# To strike a reading for good, write `placeable: false` and a `reason:`.
+#
+# bill_directions: whether PASSING a bill or motion is with CitizenGO
+# (`with`) or against it (`against`). Drafted by Claude on 30 October 2026
+# from config/settled_positions.yaml; the next --draft uses them for NEW
+# votes (an existing entry is never rewritten).
+#
+# divisions: one entry per watched or tier-1 vote, appended by --draft.
+# Keys are the store's division keys. `yea:`/`nay:` are the stance (-2..2)
+# of voting Yes / No as the chamber records it (Sí / No). An
+# abstention never places anyone. Keep `divisions:` the LAST section: the
+# drafter appends to the end of this file.
+
+
+bill_directions:
+  - key: "senado/2023/64"
+    direction: against
+    status: draft
+    areas: [9]
+    why: "Divorce by the sole will of either spouse: weakens marriage in law (settled_positions area 9, the Polish divorce-without-a-court precedent)."
+    drafted: "Claude, 30 October 2026, from config/watchlist-co.yaml"
+  - key: "senado/2016/123"
+    direction: against
+    status: draft
+    areas: [10]
+    why: "Brings infertility treatment into the public benefits plan: funds IVF (settled_positions area 10: a vote that funds, extends or eases IVF is against us)."
+    drafted: "Claude, 30 October 2026, from config/watchlist-co.yaml"
+
+divisions:
