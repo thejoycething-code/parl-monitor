@@ -4,6 +4,7 @@
     python3 tools/be_rollcalls.py                     # the current (56th) legislature
     python3 tools/be_rollcalls.py --dry-run           # parse the latest sitting, store nothing
     python3 tools/be_rollcalls.py --reclassify        # re-apply taxonomy-nl, taxonomy-fr and watchlist-be, offline
+    python3 tools/be_rollcalls.py --legislature 52 --reresolve   # tie stored names no member matched
     python3 tools/be_rollcalls.py --db /tmp/be.db --raw-dir /tmp/be-raw   # a scratch run
 
 PHASE 1 (9 October 2026). See docs/belgium-scope.md. No edition reads these
@@ -197,10 +198,28 @@ def _squash(text):
     return re.sub(r"\s+", " ", text or "").strip()
 
 
+def _demojibake(text):
+    """'BenoÃ®t' -> 'Benoît': UTF-8 read as windows-1252 (one 55th record)."""
+    if "Ã" not in (text or ""):
+        return text
+    for enc in ("cp1252", "latin-1"):
+        try:
+            return text.encode(enc).decode("utf-8")
+        except (UnicodeEncodeError, UnicodeDecodeError):
+            continue
+    return text
+
+
 def fold(text):
-    """Accent- and case-free, single-spaced: the key a printed name is matched on."""
-    text = unicodedata.normalize("NFKD", text or "")
-    return _squash("".join(c for c in text if not unicodedata.combining(c))).lower()
+    """Accent- and case-free, single-spaced: the key a printed name is matched on.
+
+    Apostrophes go and hyphens are spaces, and a closing full stop is dropped
+    (29 October 2026: "DHaese Christoph" is D'Haese, "Dedecker Jean Marie" is
+    Jean-Marie, and "Zanchetta Laurence." ends a list)."""
+    text = unicodedata.normalize("NFKD", _demojibake(text or ""))
+    text = "".join(c for c in text if not unicodedata.combining(c))
+    text = re.sub(r"['\u2019`]", "", text).replace("-", " ").replace("\u2010", " ")
+    return _squash(text).strip(" .").lower()
 
 
 def decode(raw):
@@ -453,6 +472,10 @@ def pull_members(conn, client, today, legislature=CURRENT_LEGISLATURE):
     seen = {}
     for key, name, group in everyone + current:      # the sitting list wins for the group
         seen[key] = (name, group or (seen.get(key) or (None, None))[1])
+    terms = [(k, legislature) for k, _n, _g in everyone] + \
+        [(k, CURRENT_LEGISLATURE) for k, _n, _g in current]
+    conn.executemany("INSERT OR IGNORE INTO be_member_terms (member_key, legislature) "
+                     "VALUES (?,?)", terms)
     for key, (name, group) in seen.items():
         conn.execute(
             "INSERT INTO be_members (member_key, name, party_group, legislature, current, "
@@ -478,14 +501,48 @@ def _rotations(folded):
     return {" ".join(words[i:] + words[:i]) for i in range(1, len(words))}
 
 
-def member_index(conn):
+ALIASES = os.path.join(ROOT, "config", "be_name_aliases.yaml")
+
+
+def load_aliases(path=ALIASES):
+    """{folded printed name: member_key} from config/be_name_aliases.yaml: the
+    names the vote lists print that no rule can tie to the member list (a
+    formal forename, half of a double surname), each one checked by hand."""
+    if not os.path.exists(path):
+        return {}
+    import yaml
+    with open(path, encoding="utf-8") as fh:
+        data = yaml.safe_load(fh) or {}
+    return {fold(a["printed"]): str(a["member_key"]) for a in data.get("aliases") or []}
+
+
+def member_index(conn, legislature=None, aliases=None):
     """{folded name: (member_key, group)}; a name two members share maps to None.
-    Rotated forms are added under ('rot', name) keys, never over a real name."""
+    Rotated forms are added under ('rot', name) keys, never over a real name.
+
+    With a legislature: [that legislature's members' index, everyone's], for
+    `resolve` to try in turn (be_member_terms; 29 October 2026), plus the
+    checked aliases under ('alias', name) keys in both."""
+    if legislature is None:
+        return _index(conn, None, aliases)
+    held = conn.execute("SELECT 1 FROM be_member_terms WHERE legislature=? LIMIT 1",
+                        (legislature,)).fetchone()
+    out = [_index(conn, legislature, aliases)] if held else []
+    return out + [_index(conn, None, aliases)]
+
+
+def _index(conn, legislature, aliases=None):
+    aliases = load_aliases() if aliases is None else aliases
+    sql = "SELECT member_key, name, party_group, legislature FROM be_members"
+    args = ()
+    if legislature is not None:
+        sql += " WHERE member_key IN (SELECT member_key FROM be_member_terms WHERE legislature=?)"
+        args = (legislature,)
     index = {}
     rotated = {}
-    for key, name, group, leg in conn.execute(
-            "SELECT member_key, name, party_group, legislature FROM be_members "
-            "ORDER BY legislature"):
+    groups = {}
+    for key, name, group, leg in conn.execute(sql + " ORDER BY legislature", args):
+        groups[key] = group
         k = fold(name)
         if k in index and index[k] and index[k][0] != key:
             index[k] = None
@@ -495,6 +552,9 @@ def member_index(conn):
             rotated[r] = None if (r in rotated and rotated[r] and rotated[r][0] != key) else (key, group)
     for r, v in rotated.items():
         index[("rot", r)] = v
+    for printed, key in aliases.items():
+        if key in groups:
+            index[("alias", printed)] = (key, groups[key])
     return index
 
 
@@ -504,8 +564,19 @@ def resolve(index, name):
     Exact (accent- and case-free) first. Failing that, the one member whose
     name EXTENDS the printed one: the 2024 records print "Mutyebele Ngoi"
     for Lydia Mutyebele Ngoi (sittings 56/11 onwards). Two candidates, or
-    none, is None: never a guess between members."""
+    none, is None: never a guess between members.
+
+    A list of indexes (member_index with a legislature) is tried in order:
+    the legislature's own members first, then everyone."""
+    if isinstance(index, list):
+        for one in index:
+            hit = resolve(one, name)
+            if hit:
+                return hit
+        return None
     key = fold(name)
+    if ("alias", key) in index:
+        return index[("alias", key)]
     if key in index:
         return index[key]
     if ("rot", key) in index:
@@ -714,7 +785,7 @@ def pull_dossiers(conn, client, today, legislature=CURRENT_LEGISLATURE, budget=N
 
 def store_sitting(conn, legislature, number, raw, parsed, today, index=None):
     """Upsert one sitting's divisions and positions. Returns (divisions, unresolved names)."""
-    index = index if index is not None else member_index(conn)
+    index = index if index is not None else member_index(conn, legislature)
     unresolved = set()
     for d in parsed["divisions"]:
         areas, terms = division_areas(conn, d["dossier_key"], d.get("heading_nl"), d.get("heading_fr"))
@@ -770,7 +841,7 @@ def pull_sittings(conn, client, today, legislature=CURRENT_LEGISLATURE, budget=N
     todo = [n for n in listed if n not in stored] + [n for n in listed[-REREAD_LAST:] if n in stored]
     stats = {"listed": len(listed), "read": 0, "divisions": 0, "ours": 0, "gaps": 0,
              "unresolved": set()}
-    index = member_index(conn)
+    index = member_index(conn, legislature)
     for number in todo:
         if limit is not None and stats["read"] >= limit:
             break
@@ -805,6 +876,38 @@ def pull_sittings(conn, client, today, legislature=CURRENT_LEGISLATURE, budget=N
 
 
 # --- offline -------------------------------------------------------------------
+
+def reresolve(conn, legislature=None, log=print):
+    """Offline: tie every stored vote whose printed name matched no member
+    to one now, with the legislature's own members first and the checked
+    aliases. Returns (resolved, left)."""
+    sql = ("SELECT v.division_key, v.member_name, d.legislature FROM be_votes v "
+           "JOIN be_divisions d ON d.division_key=v.division_key WHERE v.member_key IS NULL")
+    args = ()
+    if legislature is not None:
+        sql += " AND d.legislature=?"
+        args = (legislature,)
+    rows = conn.execute(sql, args).fetchall()
+    aliases = load_aliases()
+    indexes = {}
+    fixed = 0
+    for dkey, name, leg in rows:
+        if leg not in indexes:
+            indexes[leg] = member_index(conn, leg, aliases)
+        hit = resolve(indexes[leg], name)
+        if not hit:
+            continue
+        # A member already stored on this division (a repeated name) keeps that row.
+        conn.execute("UPDATE OR IGNORE be_votes SET member_key=?, group_seen=? "
+                     "WHERE division_key=? AND member_name=? AND member_key IS NULL",
+                     (hit[0], hit[1], dkey, name))
+        fixed += 1
+    conn.commit()
+    left = len(rows) - fixed
+    log("be-rollcalls: {0} stored vote(s) tied to a member now; {1} name(s) still match "
+        "none".format(fixed, left))
+    return fixed, left
+
 
 def reclassify(conn, log=print, wl_path=None):
     """Re-apply the taxonomies and config/watchlist-be.yaml to every stored
@@ -862,6 +965,9 @@ def main():
     ap.add_argument("--dossier-cap", type=int, default=DOSSIER_CAP)
     ap.add_argument("--reclassify", action="store_true",
                     help="re-apply config/watchlist-be.yaml to stored rows, offline")
+    ap.add_argument("--reresolve", action="store_true",
+                    help="pull the legislature's member list (unless --no-members), tie the "
+                    "stored votes no member matched, and stop")
     ap.add_argument("--budget-seconds", type=float, default=BUDGET_S)
     ap.add_argument("--limit", type=int, help="stop after this many sittings")
     ap.add_argument("--dry-run", action="store_true",
@@ -905,6 +1011,10 @@ def main():
             _gap(conn, today, "members: {0}".format(exc))
             conn.commit()
             print("  [gap] members: {0}".format(str(exc)[:70]))
+    if args.reresolve:
+        reresolve(conn, leg)
+        conn.close()
+        return GAPS_EXIT if gaps else 0
     if not args.no_sittings:
         try:
             s = pull_sittings(conn, client, today, leg, budget=budget, limit=args.limit)

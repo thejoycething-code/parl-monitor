@@ -2534,6 +2534,7 @@ TABLES = (
     # Belgium's federal Chamber (tools/be_rollcalls.py), created by
     # src/be_store.ensure_schema -- declared from day one.
     "be_members",
+    "be_member_terms",
     "be_senators",
     "be_dossiers",
     "be_sittings",

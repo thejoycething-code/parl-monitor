@@ -52,6 +52,14 @@ SCHEMA = (
         first_seen   TEXT,
         last_seen    TEXT
     )""",
+    # Every legislature a member was listed in (29 October 2026): the vote
+    # lists of the 52nd print a surname alone ("De Croo"), unique only among
+    # that legislature's members, so names resolve there first.
+    """CREATE TABLE IF NOT EXISTS be_member_terms (
+        member_key   TEXT NOT NULL,
+        legislature  INTEGER NOT NULL,
+        PRIMARY KEY (member_key, legislature)
+    )""",
     """CREATE TABLE IF NOT EXISTS be_dossiers (
         dossier_key  TEXT PRIMARY KEY,   -- '56/1338'
         legislature  INTEGER NOT NULL,
@@ -141,7 +149,7 @@ from src import courts as _courts  # noqa: E402
 
 SCHEMA = SCHEMA + _courts.schema("be")
 
-TABLES = ("be_members", "be_senators", "be_dossiers", "be_sittings", "be_divisions", "be_votes", "be_rulings")
+TABLES = ("be_members", "be_member_terms", "be_senators", "be_dossiers", "be_sittings", "be_divisions", "be_votes", "be_rulings")
 
 
 def ensure_schema(conn):

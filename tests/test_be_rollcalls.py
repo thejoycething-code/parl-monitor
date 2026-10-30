@@ -361,6 +361,53 @@ class ResolveTests(unittest.TestCase):
                          ber.resolve(index, "Van der Donckt Wim"))
         self.assertIsNotNone(ber.resolve(index, "Katrijn van Riet"))
 
+    def test_punctuation_and_a_misread_accent_do_not_hide_a_member(self):
+        index = {ber.fold("D'Haese Christoph"): ("06907", "N-VA"),
+                 ber.fold("Dedecker Jean-Marie"): ("00954", "N-VA"),
+                 ber.fold("Zanchetta Laurence"): ("07170", "PS"),
+                 ber.fold("Piedboeuf Benoît"): ("06423", "LE")}
+        self.assertEqual(ber.resolve(index, "DHaese Christoph"), ("06907", "N-VA"))
+        self.assertEqual(ber.resolve(index, "Dedecker Jean Marie"), ("00954", "N-VA"))
+        self.assertEqual(ber.resolve(index, "Zanchetta Laurence."), ("07170", "PS"))
+        self.assertEqual(ber.resolve(index, "Piedboeuf BenoÃ®t"), ("06423", "LE"))
+
+    def _members(self, rows, terms):
+        conn = store()
+        conn.executemany("INSERT INTO be_members (member_key, name, legislature) VALUES (?,?,?)", rows)
+        conn.executemany("INSERT INTO be_member_terms (member_key, legislature) VALUES (?,?)", terms)
+        return conn
+
+    def test_a_surname_alone_resolves_among_that_legislatures_members(self):
+        # The 52nd's lists print "De Croo": Herman sat then, Alexander did not.
+        conn = self._members([("00113", "De Croo Herman", 53), ("06447", "De Croo Alexander", 56)],
+                             [("00113", 52), ("00113", 53), ("06447", 55), ("06447", 56)])
+        self.assertIsNone(ber.resolve(ber.member_index(conn, aliases={}), "De Croo"))
+        self.assertEqual(ber.resolve(ber.member_index(conn, 52, aliases={}), "De Croo")[0], "00113")
+        # A legislature with no term rows yet falls back to everyone: no guess.
+        self.assertIsNone(ber.resolve(ber.member_index(conn, 50, aliases={}), "De Croo"))
+
+    def test_a_checked_alias_resolves_and_stored_votes_are_tied_offline(self):
+        conn = self._members([("00866", "Arens Josy", 55)], [("00866", 53)])
+        aliases = ber.load_aliases()
+        self.assertEqual(aliases[ber.fold("Arens Joseph")], "00866")
+        self.assertEqual(ber.resolve(ber.member_index(conn, 53), "Arens Joseph")[0], "00866")
+        conn.execute("INSERT INTO be_divisions (division_key, legislature, sitting, vote_no) "
+                     "VALUES ('53/10/1', 53, 10, 1)")
+        conn.executemany("INSERT INTO be_votes (division_key, member_name, member_key, position) "
+                         "VALUES ('53/10/1', ?, NULL, 'yes')", [("Arens Joseph",), ("Nobody Here",)])
+        self.assertEqual(ber.reresolve(conn, 53, log=lambda *_: None), (1, 1))
+        self.assertEqual(conn.execute("SELECT member_key FROM be_votes WHERE member_name="
+                                      "'Arens Joseph'").fetchone()[0], "00866")
+
+    def test_every_alias_names_a_key_and_the_member(self):
+        import yaml
+        with open(ber.ALIASES, encoding="utf-8") as fh:
+            rows = yaml.safe_load(fh)["aliases"]
+        self.assertEqual(len({ber.fold(r["printed"]) for r in rows}), len(rows))
+        for r in rows:
+            self.assertRegex(str(r["member_key"]), r"^[0O]\d+$")
+            self.assertTrue(r["member"] and r["seen"])
+
     def test_a_sitting_whose_only_vote_was_a_count(self):
         raw = ("<p>du jeudi 12 juin 2025</p><p>(Elektronische telling/comptage électronique 1)</p>"
                "<p>En conséquence, le quorum est atteint.</p><p>Ce compte rendu n'a pas d'annexe.</p>"

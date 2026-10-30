@@ -349,7 +349,13 @@ VOTES = [
          "a sitting it cannot parse is a gap, and the first run says. Crawl-delay 5 s.",
          periods=terms("be_rollcalls.py", "--legislature",
                        [(55, "2019-06-20", "2024-06-09", 1500), (54, "2014-06-19", "2019-05-26", 1500),
-                        (53, "2010-07-06", "2014-05-25", 1500), (52, "2007-06-28", "2010-05-06", 1200)]),
+                        (53, "2010-07-06", "2014-05-25", 1500), (52, "2007-06-28", "2010-05-06", 1200)])
+         # 29 October 2026: each legislature's member list again, for be_member_terms,
+         # then the stored votes no member matched tied offline (25,155 of them).
+         + tuple(Period("legislature-{0}-names".format(leg), s0, e0,
+                        ("tools/be_rollcalls.py", "--legislature", str(leg), "--reresolve"), 2)
+                 for leg, s0, e0 in ((55, "2019-06-20", "2024-06-09"), (54, "2014-06-19", "2019-05-26"),
+                                     (53, "2010-07-06", "2014-05-25"), (52, "2007-06-28", "2010-05-06"))),
          hosts=("www.lachambre.be",)),
     Plan("hr", "votes", "ready", "Sabor agenda pages by saziv (robots.txt asked)", "2000",
          "hr_rollcalls --saziv N --all-sessions: the saziv's agenda items and their votes. The "
