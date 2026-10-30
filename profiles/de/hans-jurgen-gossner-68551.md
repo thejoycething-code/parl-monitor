@@ -9,11 +9,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68551`
 
-## Votes on our ground (3)
+## Votes on our ground (4)
 
-Recorded positions (3): “yes” 2, “abstain” 1.
-By area (every vote): abortion: “abstain” 1, “yes” 1; free speech and civil liberties: “yes” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
+Recorded positions (4): “yes” 2, “abstain” 1, “no” 1.
+By area (every vote): abortion: “abstain” 1, “yes” 1; free speech and civil liberties: “no” 1, “yes” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 
 Every vote:
 
@@ -22,13 +22,14 @@ Every vote:
 | 8 Oct 2026 | abstain | AfD (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | AfD (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 29 Jan 2026 | yes | AfD (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
+| 6 Nov 2025 | no | AfD (the Fraktion at the member's latest recorded vote, X6) | [Änderung der internationalen Gesundheitsvorschriften](https://dserver.bundestag.de/btd/21/015/2101508.pdf) · **watched** | free speech and civil liberties |
 
 ## Bills and items on our ground they authored or introduced (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 22 Jul 2026 | [Meinungsfreiheit schützen - Transparenz und Verhältnismäßigkeit bei Volksverhetzungsdelikten gewährleisten](https://dip.bundestag.de/vorgang/-/337565) | 337565 | Antrag: named on the cover with the Fraktion | free speech and civil liberties |
-| 15 Oct 2025 | [Privatsphäre schützen - Nein zur EU-Chatkontrolle](https://dip.bundestag.de/vorgang/-/326902) | 326902 | Antrag: named on the cover with the Fraktion | free speech and civil liberties |
+| 22 Jul 2026 | [Meinungsfreiheit schützen - Transparenz und Verhältnismäßigkeit bei Volksverhetzungsdelikten gewährleisten](https://dip.bundestag.de/vorgang/-/337565) | 337565 | Antrag: named on the cover with the Fraktion | free speech and civil liberties, **watched** |
+| 15 Oct 2025 | [Privatsphäre schützen - Nein zur EU-Chatkontrolle](https://dip.bundestag.de/vorgang/-/326902) | 326902 | Antrag: named on the cover with the Fraktion | free speech and civil liberties, **watched** |
 
 ## Committees and groups (4)
 

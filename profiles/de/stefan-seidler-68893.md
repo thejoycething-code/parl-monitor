@@ -9,10 +9,10 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68893`
 
-## Votes on our ground (3)
+## Votes on our ground (4)
 
-Recorded positions (3): “abstain” 1, “no” 1, “yes” 1.
-By area (every vote): abortion: “abstain” 1, “yes” 1; free speech and civil liberties: “no” 1.
+Recorded positions (4): “yes” 2, “abstain” 1, “no” 1.
+By area (every vote): abortion: “abstain” 1, “yes” 1; free speech and civil liberties: “no” 1, “yes” 1.
 
 Every vote:
 
@@ -21,6 +21,7 @@ Every vote:
 | 8 Oct 2026 | yes | fraktionslos (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | abstain | fraktionslos (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 29 Jan 2026 | no | fraktionslos (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
+| 6 Nov 2025 | yes | fraktionslos (the Fraktion at the member's latest recorded vote, X6) | [Änderung der internationalen Gesundheitsvorschriften](https://dserver.bundestag.de/btd/21/015/2101508.pdf) · **watched** | free speech and civil liberties |
 
 ## Committees and groups (1)
 

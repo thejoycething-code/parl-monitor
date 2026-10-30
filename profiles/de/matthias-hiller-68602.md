@@ -8,11 +8,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68602`
 
-## Votes on our ground (3)
+## Votes on our ground (4)
 
-Recorded positions (3): “yes” 2, “no” 1.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
+Recorded positions (4): “yes” 3, “no” 1.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1, “yes” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
 
 Every vote:
 
@@ -21,6 +21,7 @@ Every vote:
 | 8 Oct 2026 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 29 Jan 2026 | no | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
+| 6 Nov 2025 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Änderung der internationalen Gesundheitsvorschriften](https://dserver.bundestag.de/btd/21/015/2101508.pdf) · **watched** | free speech and civil liberties |
 
 ## Committees and groups (3)
 
@@ -36,14 +37,14 @@ As the parliament records them; a group is flagged on our ground by its name onl
 |  | Mitglied des Berufsrechtsauschusses, ehrenamtlich (ab 03.07.2026), Steuerberaterkammer |  |  |  |
 |  | Mitglied des Gemeinderates, ehrenamtlich (bis 30.09.2025), Stadt Nürtingen |  |  |  |
 |  | Mitglied des Vorstandes, ehrenamtlich (ab 19.06.2026), Steuerberaterkammer |  |  |  |
-|  | Mitglied des wissenschaftliches Beirates im wissenschaftlichen Institut, ehrenamtlich (bis 07.05.2025), Bundesverband der Bilanzbuchhalter und Controller e.V. |  |  |  |
+|  | Mitglied des wissenschaftlichen Beirates im wissenschaftlichen Institut, ehrenamtlich (bis 07.05.2025), Bundesverband der Bilanzbuchhalter und Controller e.V. |  |  |  |
 |  | Professor für Rechnungswesen und Steuerlehre, Rückkehrrecht (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), SRH Fernhochschule GmbH |  |  |  |
 |  | Steuerberater (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Brodbeck & Hiller PartG mbB |  |  |  |
 |  | Steuerberater - Mandanten 21. WP, Brodbeck & Hiller PartG mbB |  |  |  |
 |  | Steuerberater, Brodbeck & Hiller PartG mbB |  | income level 3 |  |
 | Einkommen im Jahr 2025 | Steuerberater, Brodbeck & Hiller PartG mbB |  | income level 6 |  |
 
-Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 11 September 2026.
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 26 October 2026.
 
 The register's own words; nothing here is a judgement of the interest.
 

@@ -9,11 +9,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68874`
 
-## Votes on our ground (3)
+## Votes on our ground (4)
 
-Recorded positions (3): “yes” 2, “no” 1.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
+Recorded positions (4): “yes” 3, “no” 1.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1, “yes” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
 
 Every vote:
 
@@ -22,6 +22,7 @@ Every vote:
 | 8 Oct 2026 | yes | SPD (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | SPD (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 29 Jan 2026 | no | SPD (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
+| 6 Nov 2025 | yes | SPD (the Fraktion at the member's latest recorded vote, X6) | [Änderung der internationalen Gesundheitsvorschriften](https://dserver.bundestag.de/btd/21/015/2101508.pdf) · **watched** | free speech and civil liberties |
 
 ## Committees and groups (3)
 
@@ -30,18 +31,19 @@ Every vote:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (6)
+## Declared interests (7)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
 |  | Co-Vorsitzender des Vorstandes, ehrenamtlich, Norwegisch-Deutsche Willy-Brandt-Stiftung |  |  |  |
 |  | Mitglied des Advisory Board, ehrenamtlich, Europäisches Netzwerk Erinnerung und Solidarität |  |  |  |
 |  | Mitglied des Kreistages, Landkreis Hameln-Pyrmont |  |  |  |
+|  | Mitglied des Kuratoriums, ehrenamtlich (ab 17.09.2026), Institut für Europäische Politik e.V. (IEP) |  |  |  |
 |  | Mitglied des Vorstandes, ehrenamtlich, Deutsch-Moldauisches Forum e.V. |  |  |  |
 |  | Mitglied des Vorstandes, ehrenamtlich, Europa-Union Kreisverband Hameln-Pyrmont |  |  |  |
 |  | Wissenschaftlicher Mitarbeiter, Heinz-Joachim Barchmann, MdB |  |  |  |
 
-Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 10 September 2026.
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 29 October 2026.
 
 The register's own words; nothing here is a judgement of the interest.
 

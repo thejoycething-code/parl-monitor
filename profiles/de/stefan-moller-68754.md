@@ -9,11 +9,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68754`
 
-## Votes on our ground (3)
+## Votes on our ground (4)
 
-Recorded positions (3): “yes” 2, “no\_show” 1.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no\_show” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
+Recorded positions (4): “yes” 2, “no” 1, “no\_show” 1.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1, “no\_show” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 
 Every vote:
 
@@ -22,15 +22,16 @@ Every vote:
 | 8 Oct 2026 | yes | AfD (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | AfD (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 29 Jan 2026 | no\_show | AfD (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
+| 6 Nov 2025 | no | AfD (the Fraktion at the member's latest recorded vote, X6) | [Änderung der internationalen Gesundheitsvorschriften](https://dserver.bundestag.de/btd/21/015/2101508.pdf) · **watched** | free speech and civil liberties |
 
 ## Bills and items on our ground they authored or introduced (5)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 22 Jul 2026 | [Meinungsfreiheit schützen - Transparenz und Verhältnismäßigkeit bei Volksverhetzungsdelikten gewährleisten](https://dip.bundestag.de/vorgang/-/337565) | 337565 | Antrag: named on the cover with the Fraktion | free speech and civil liberties |
-| 9 Jun 2026 | [Gesetz zur Abschaffung des § 188 des Strafgesetzbuches (Meinungsfreiheits- und Demokratiestärkungsgesetz)](https://dip.bundestag.de/vorgang/-/335813) | 335813 | Gesetzentwurf: named on the cover with the Fraktion | free speech and civil liberties |
+| 22 Jul 2026 | [Meinungsfreiheit schützen - Transparenz und Verhältnismäßigkeit bei Volksverhetzungsdelikten gewährleisten](https://dip.bundestag.de/vorgang/-/337565) | 337565 | Antrag: named on the cover with the Fraktion | free speech and civil liberties, **watched** |
+| 9 Jun 2026 | [Gesetz zur Abschaffung des § 188 des Strafgesetzbuches (Meinungsfreiheits- und Demokratiestärkungsgesetz)](https://dip.bundestag.de/vorgang/-/335813) | 335813 | Gesetzentwurf: named on the cover with the Fraktion | free speech and civil liberties, **watched** |
 | 5 May 2026 | [Kein Geld für das syrische Übergangsregime - Menschenrechte schützen, religiöse Minderheiten in Syrien vor Verfolgung bewahren](https://dip.bundestag.de/vorgang/-/334608) | 334608 | Antrag: named on the cover with the Fraktion | religious freedom |
-| 8 Oct 2025 | [Gesetz zur Stärkung der Meinungsfreiheit und zur Änderung der Strafprozessordnung - Einschränkung der Zulässigkeit der Hausdurchsuchung bei…](https://dip.bundestag.de/vorgang/-/326650) | 326650 | Gesetzentwurf: named on the cover with the Fraktion | free speech and civil liberties |
+| 8 Oct 2025 | [Gesetz zur Stärkung der Meinungsfreiheit und zur Änderung der Strafprozessordnung - Einschränkung der Zulässigkeit der Hausdurchsuchung bei…](https://dip.bundestag.de/vorgang/-/326650) | 326650 | Gesetzentwurf: named on the cover with the Fraktion | free speech and civil liberties, **watched** |
 | 26 Jun 2025 | [Gesetz zur Abschaffung des § 188 des Strafgesetzbuchs - Stärkung der Meinungsfreiheit und Gleichheit vor dem Gesetz](https://dip.bundestag.de/vorgang/-/322910) | 322910 | Gesetzentwurf: named on the cover with the Fraktion | free speech and civil liberties |
 
 ## Questions on our ground (2)
@@ -65,7 +66,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Einkommen vom 01.04. bis 31.07.2025 | Mitglied des Stadtrates, Stadt Erfurt |  |  |  |
 | Einkommen vom 01.08.2025 bis 31.01.2026 | Mitglied des Stadtrates, Stadt Erfurt |  |  |  |
 
-Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 18 September 2026.
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 28 October 2026.
 
 The register's own words; nothing here is a judgement of the interest.
 

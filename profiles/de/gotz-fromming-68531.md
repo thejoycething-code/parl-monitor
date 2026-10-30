@@ -9,11 +9,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68531`
 
-## Votes on our ground (3)
+## Votes on our ground (4)
 
-Recorded positions (3): “no\_show” 2, “yes” 1.
-By area (every vote): abortion: “no\_show” 2; free speech and civil liberties: “yes” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
+Recorded positions (4): “no\_show” 2, “no” 1, “yes” 1.
+By area (every vote): abortion: “no\_show” 2; free speech and civil liberties: “no” 1, “yes” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
 
 Every vote:
 
@@ -22,14 +22,15 @@ Every vote:
 | 8 Oct 2026 | no\_show | AfD (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | no\_show | AfD (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 29 Jan 2026 | yes | AfD (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
+| 6 Nov 2025 | no | AfD (the Fraktion at the member's latest recorded vote, X6) | [Änderung der internationalen Gesundheitsvorschriften](https://dserver.bundestag.de/btd/21/015/2101508.pdf) · **watched** | free speech and civil liberties |
 
 ## Bills and items on our ground they authored or introduced (4)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 7 Jul 2026 | [Pro familia von der Schwangerschaftskonfliktberatung ausschließen - Ungeborenes Leben schützen](https://dip.bundestag.de/vorgang/-/337053) | 337053 | Antrag: named on the cover with the Fraktion | abortion |
-| 9 Jun 2026 | [Gesetz zur Abschaffung des § 188 des Strafgesetzbuches (Meinungsfreiheits- und Demokratiestärkungsgesetz)](https://dip.bundestag.de/vorgang/-/335813) | 335813 | Gesetzentwurf: named on the cover with the Fraktion | free speech and civil liberties |
-| 7 Oct 2025 | [Dem Deutschen Volke - Unsere Zukunft gestalten und durch geeignete Familienpolitik sichern](https://dip.bundestag.de/vorgang/-/326581) | 326581 | Antrag: named on the cover with the Fraktion | marriage and family |
+| 7 Jul 2026 | [Pro familia von der Schwangerschaftskonfliktberatung ausschließen - Ungeborenes Leben schützen](https://dip.bundestag.de/vorgang/-/337053) | 337053 | Antrag: named on the cover with the Fraktion | abortion, **watched** |
+| 9 Jun 2026 | [Gesetz zur Abschaffung des § 188 des Strafgesetzbuches (Meinungsfreiheits- und Demokratiestärkungsgesetz)](https://dip.bundestag.de/vorgang/-/335813) | 335813 | Gesetzentwurf: named on the cover with the Fraktion | free speech and civil liberties, **watched** |
+| 7 Oct 2025 | [Dem Deutschen Volke - Unsere Zukunft gestalten und durch geeignete Familienpolitik sichern](https://dip.bundestag.de/vorgang/-/326581) | 326581 | Antrag: named on the cover with the Fraktion | marriage and family, **watched** |
 | 26 Jun 2025 | [Gesetz zur Abschaffung des § 188 des Strafgesetzbuchs - Stärkung der Meinungsfreiheit und Gleichheit vor dem Gesetz](https://dip.bundestag.de/vorgang/-/322910) | 322910 | Gesetzentwurf: named on the cover with the Fraktion | free speech and civil liberties |
 
 ## Questions on our ground (3)
@@ -47,7 +48,7 @@ Every vote:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (5)
+## Declared interests (6)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
@@ -55,9 +56,10 @@ As the parliament records them; a group is flagged on our ground by its name onl
 |  | Mitglied des Kreistages, Landkreis Havelland |  |  |  |
 |  | Mitglied des Kuratoriums (17.06. 2025 bis 18.03.2026), Stiftung Haus der Geschichte der Bundesrepublik Deutschland |  |  |  |
 |  | Mitglied des Stiftungsrates, Stiftung Berliner Schloss - Humboldtforum |  |  |  |
-|  | Stellv. Mitglied des Stiftungsrates (ab 25.09.2025), Bundesstiftung Bauakademie |  |  |  |
+|  | Stellv. Mitglied des Stiftungsrates (25.09.2025 bis 15.10.2026), Bundesstiftung Bauakademie |  |  |  |
+|  | Studiendirektor (Tätigkeit vor der Mitgliedschaft im Bundestag), Land Berlin |  |  |  |
 
-Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 1 April 2026.
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 26 October 2026.
 
 The register's own words; nothing here is a judgement of the interest.
 
