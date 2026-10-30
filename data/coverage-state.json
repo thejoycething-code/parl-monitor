@@ -1,7 +1,17 @@
 {
-  "empty:ar_speeches": {
-    "first": "2026-10-25",
-    "reported": "2026-10-25",
+  "empty:be_senators": {
+    "first": "2026-10-30",
+    "reported": "2026-10-30",
+    "reported_age": null
+  },
+  "empty:ch_committee_releases": {
+    "first": "2026-10-30",
+    "reported": "2026-10-30",
+    "reported_age": null
+  },
+  "empty:ch_seat_events": {
+    "first": "2026-10-30",
+    "reported": "2026-10-30",
     "reported_age": null
   },
   "empty:cl_resolutions": {
@@ -9,14 +19,24 @@
     "reported": "2026-10-24",
     "reported_age": null
   },
+  "empty:it_seat_events": {
+    "first": "2026-10-30",
+    "reported": "2026-10-30",
+    "reported_age": null
+  },
+  "empty:latam_gov_posts": {
+    "first": "2026-10-30",
+    "reported": "2026-10-30",
+    "reported_age": null
+  },
   "feed:pa_bills": {
     "first": "2026-10-23",
-    "reported": "2026-10-23",
-    "reported_age": 12
+    "reported": "2026-10-30",
+    "reported_age": 19
   },
   "lost:Panama weekly:pa_bills": {
     "first": "2026-10-22",
-    "reported": "2026-10-22",
-    "reported_age": 11
+    "reported": "2026-10-30",
+    "reported_age": 19
   }
 }
