@@ -2369,10 +2369,19 @@
       "sha256": "91ef899890b554e980c32220caa43c9011b8e258789828ff8b793604a58f3b29"
     },
     "2026-10-30": {
-      "bytes": 306805503,
+      "bytes": 308028109,
       "feeds": [
         "attendance",
+        "au-agenda",
+        "au-committees",
+        "au-elections",
+        "au-govdocs",
+        "au-ministers",
+        "au-regional-agenda",
         "au-rollcalls",
+        "au-schedule",
+        "au-seat-results",
+        "au-states",
         "be-rollcalls",
         "de-agenda",
         "de-govdocs",
@@ -2396,10 +2405,10 @@
         "member-service",
         "us-division-brief"
       ],
-      "files": 1532,
+      "files": 1673,
       "published_by": "local",
-      "published_utc": "2026-10-30T03:06:46Z",
-      "sha256": "072fefcc1d56cf5fc2717737c9384c06a8e40c1972f8a861839335d61b516038"
+      "published_utc": "2026-10-30T03:33:56Z",
+      "sha256": "41f7a9af91afefb4de6789bfbcac93fe64c56cc877f248c1b4c1c12abe904c68"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
