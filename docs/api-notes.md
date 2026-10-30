@@ -1683,3 +1683,15 @@ request is the probe. Record what it answers here.
 - www.senate.be and senate.be answer every request, robots.txt included, with a Cloudflare challenge: HTTP 403, `Server: cloudflare`, `Cf-Mitigated: challenge`. Read from the laptop on 28 October 2026 with our honest user agent (3 requests) and then with the browser user agent Chris authorised for this host that day (2 requests): the same challenge, so the browser user agent was not kept (src/http.py has no entry for the host). A challenge needs a browser to run its script, and none is ever passed. The cloud sandbox's proxy refuses the host outright.
 - Wikidata does not know the current Senate. "Senator of Belgium" is Q17619252 (the only Belgian Senate position item); its P39 statements mostly carry no qualifiers: of 1,581 holders, 1,580 have no end date, 25 a term (P2937; the 2024-2029 term, Q126869796, on 2), and the 41 that look current (term 2024-2029, or a start on or after 2024-01-01, often a 1 January 2024 placeholder) include 8 who have left and miss 27 of the 60 sitting senators. The Belgian Senate person ID is P3298 (152 items; formatter `https://www.senate.be/www/?MIval=showSenator&ID=$1&LANG=nl`).
 - The roster is therefore the Dutch Wikipedia's "Samenstelling Belgische Senaat 2024-2029" (section "Lijst van de senatoren": Senator, Partij, Taalgroep, Aanduiding, Opmerkingen; names as `{{SortNaam|First|Last|article}}`), read through the Action API: 60 rows, every one linked to an article with a wikibase_item. A senator who left has no row; the successor's remarks name them ("Vervangt vanaf ..."). The French page ("Liste des sénateurs belges (législature 2024-2029)") also has 60 rows but 17 red links, so it is not used.
+
+## senate.gov and GovTrack challenge GitHub's runners (30 October 2026, tools/us_senate_record.py)
+
+Probe of 30 October (probe-hosts.yml): `www.senate.gov` answers a bot
+challenge at `vote_menu_119_2.xml` and `www.govtrack.us` a challenge too,
+from GitHub's runners; senate.gov already refused the Mini. Neither is
+worked around. `www.govinfo.gov` answers 200 to both, and its Congressional
+Record prints every Senate roll call with each senator's vote, so Senate
+votes now come from there (docs/us-scope.md). `api.govinfo.gov` answered 500
+to robots.txt on the same probe; the Record reader uses only www.govinfo.gov
+(the sitemap, MODS and granule pages). The Digest's text carries runs of
+NUL bytes after some lines; the reader strips them.

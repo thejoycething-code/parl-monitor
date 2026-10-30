@@ -535,6 +535,11 @@ ADDED_COLUMNS = (
     # explained yet). Added with the keyless route, 9 October 2026. Senate
     # votes: 'senate-vote', the purpose in senate.gov's own vote file.
     ("us_divisions", "purpose_source", "TEXT"),
+    # Where a Senate vote came from (30 October 2026): NULL for senate.gov's
+    # own vote file, 'crec' for the Congressional Record (tools/us_senate_record.py),
+    # read while senate.gov refuses us. A 'crec' row is replaced when
+    # senate.gov answers again (us_rollcalls.pull_senate).
+    ("us_divisions", "record_source", "TEXT"),
 )
 
 
