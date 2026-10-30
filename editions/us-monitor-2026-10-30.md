@@ -156,7 +156,7 @@ _...and 77 more._
 
 #### Nothing on our ground this week (1 day(s) of the Record read); the latest
 
-- · **Salud O. Carbajal (D-CA)**, Extensions of Remarks, 2026-10-22: "Her direct engagement with the SBCC Board of Trustees led to a unanimous vote in January 2026 prohibiting ICE from entering campus grounds. Beyond her leadership with ISB and CTD,…" [172 Cong. Rec. E1115](https://www.govinfo.gov/app/details/CREC-2026-10-22/CREC-2026-10-22-pt1-PgE1115-2). *Areas: Abortion (matched on own words).*
+- **[1]** **Salud O. Carbajal (D-CA)**, Extensions of Remarks, 2026-10-22: A tribute in the Extensions of Remarks that mentions a Planned Parenthood board role in passing. Background on how abortion providers are honoured by members, with no legislative consequence. [172 Cong. Rec. E1115](https://www.govinfo.gov/app/details/CREC-2026-10-22/CREC-2026-10-22-pt1-PgE1115-2). *Areas: Abortion (matched on own words).*
 
 #### Most often on our ground on the floor, 119th Congress
 
@@ -218,7 +218,8 @@ _...and 77 more._
 
 #### Pennsylvania
 
-- · [PA SB 1499](https://www.palegis.us/legislation/bills/2025/sb1499): An Act amending Titles 23 (Domestic Relations) and 67 (Public Welfare) of the Pennsylvania Consolidated Statu… *Introduced 2026-10-27; areas: Parental rights education.* *(via the Pennsylvania LDPC's bill history export)*
+- **[1]** [PA SB 1499](https://www.palegis.us/legislation/bills/2025/sb1499): An Act amending Titles 23 (Domestic Relations) and 67 (Public Welfare) of the Pennsylvania Consolidated Statu… *Introduced 2026-10-27; areas: Parental rights education.* *(via the Pennsylvania LDPC's bill history export)*
+  - *Routine kinship care and child protection changes in Pennsylvania. Family-related background only, with no sign of touching parental rights or other campaign areas.*
 
 ### Coverage
 
