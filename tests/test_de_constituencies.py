@@ -202,12 +202,15 @@ class PageTests(unittest.TestCase):
                      "('1', 'Old Member', 'SPD', '92 - Köln I (Bundestag 2021 - 2025)', 'constituency', 1, '', '')")
         return conn
 
-    def test_the_history_is_the_same_number_and_name_only(self):
+    def test_the_history_is_linked_by_name_whatever_the_number(self):
         conn = self.store()
         ar = dc.areas(conn)
         self.assertEqual(dc.chain(ar, 1, "Flensburg – Schleswig")[-1], 1976)      # 'Flensburg' until 1972
-        self.assertEqual(dc.chain(ar, 92, "Köln I"), [2025])                      # Köln I was 93 in 2021
-        self.assertEqual(dc.renumbered(ar, 92, "Köln I", 2025)[0], (2021, 93))
+        # Köln I was 93 until 2021 and is 92 since 2025: linked by name (Chris, 29 October 2026).
+        self.assertEqual(dc.linked(ar, 92, "Köln I"), [(2025, 92), (2021, 93), (2017, 93), (2013, 93)])
+        self.assertEqual(dc.renumbered(ar, 92, "Köln I")[0], (2021, 93))
+        # Today's 93 is Köln II: it never takes the old 93's (Köln I's) results.
+        self.assertEqual(dc.chain(ar, 93, "Köln II"), [2025])
 
     def test_winners_are_named_from_the_register_except_1949(self):
         conn = self.store()
@@ -243,7 +246,9 @@ class PageTests(unittest.TestCase):
                 self.assertIn("/geo/de-wk.geojson", page)
                 koeln = open(os.path.join(site, "de", "constituencies", "092-koln-i.html"), encoding="utf-8").read()
                 self.assertIn("Sanae Abdi", koeln)
-                self.assertIn("was number 93 in 2021", koeln)
+                self.assertIn("93 in 2013, 2017, 2021: linked by name", koeln)      # the earlier numbers, named
+                self.assertIn("(then Wahlkreis 93)", koeln)                         # and on each older result
+                self.assertIn("4 elections since 2013 under this name", koeln)
                 index = open(os.path.join(site, "de", "constituencies.html"), encoding="utf-8").read()
                 self.assertIn("Erststimme", index)
                 self.assertIn("Geobasis-DE", index)
