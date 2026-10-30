@@ -54,6 +54,17 @@
   "sha": "488144b87e90e2230358097f7db9b18af2defab55ec8632dc47471395bf853b5",
   "title": "H.R. 10734: Title IX Take Responsibility Act of 2026"
  },
+ "us-h-r-10884-to-provide-additional-options-on-certa-119-hr-10884": {
+  "changelog": [
+   "2026-10-30 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "aac159472994d0d647a4ea89ef884267f7ca47a4520b5364d620ab741e0734d0",
+  "generated": "2026-10-30",
+  "key": "119/hr/10884",
+  "ready": false,
+  "sha": "20048995fa1016083c7a33376b757aa4b56b272ad288e29805f2629b343d9708",
+  "title": "H.R. 10884: To provide additional options on certain federal application forms to allow an individual to elect to be an organ donor and for other purposes."
+ },
  "us-h-r-8781-title-ix-clarification-act-of-2026-119-hr-8781": {
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell"
