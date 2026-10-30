@@ -95,6 +95,15 @@ class ReaderTests(unittest.TestCase):
         self.assertEqual(r.fetch({"key": "E-10-2026-002605"}).status, "unreadable")
         self.assertEqual(r.fetch({"key": "nonsense"}).status, "unreadable")
 
+    def test_a_list_of_roles_is_read_like_one(self):
+        # Some 2023 records give participation_role as a list (E-9-2023-003157).
+        rec = {"workHadParticipation": [
+            {"participation_role": ["def/ep-roles/AUTHOR"], "had_participant_person": ["person/197400"]},
+            {"participation_role": ["def/ep-roles/X", "def/ep-roles/ADDRESSEE"],
+             "had_participant_organization": ["org/COM"]}]}
+        self.assertEqual(eu.author_id(rec), "197400")
+        self.assertIsNotNone(eu.addressee(rec))
+
     def test_many_authors_are_capped(self):
         rec = {"is_realized_by": [{"title_alternative": {"en": "Q - Rule 144 - A (S&D), B (Renew), "
                                                                "C (PPE), D (ECR), E (PfE)"}}]}

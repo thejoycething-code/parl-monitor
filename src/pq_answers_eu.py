@@ -81,9 +81,20 @@ def askers(record):
     return None
 
 
+def _has_role(p, role):
+    """Whether a participation carries the role. The API gives
+    participation_role as one IRI or, for some 2023 questions, a LIST of
+    them (24 October 2026: 'list' object has no attribute 'endswith' on
+    E-9-2023-003157 and four more)."""
+    roles = p.get("participation_role") or []
+    if isinstance(roles, str):
+        roles = [roles]
+    return any(str(r).endswith("/" + role) for r in roles)
+
+
 def author_id(record):
     for p in record.get("workHadParticipation") or []:
-        if (p.get("participation_role") or "").endswith("/AUTHOR"):
+        if _has_role(p, "AUTHOR"):
             for who in p.get("had_participant_person") or []:
                 return str(who).rsplit("/", 1)[-1]
     for who in record.get("creator") or []:
@@ -94,7 +105,7 @@ def author_id(record):
 
 def addressee(record):
     for p in record.get("workHadParticipation") or []:
-        if (p.get("participation_role") or "").endswith("/ADDRESSEE"):
+        if _has_role(p, "ADDRESSEE"):
             for org in p.get("had_participant_organization") or []:
                 code = str(org).rsplit("/", 1)[-1]
                 return ORGS.get(code, code)

@@ -76,9 +76,19 @@ def slug(s):
 
 def parse_list(raw):
     """[{'id', 'date', 'url'}] from a diarios-disponibles reply."""
-    rows = json.loads(raw) if isinstance(raw, str) else raw
+    rows = raw.decode("utf-8") if isinstance(raw, bytes) else raw
+    # The reply has come back as a bare list, and (25 October 2026: "'str'
+    # object has no attribute 'get'" for September and October) as something
+    # else: a JSON string holding the list, or an object wrapping it.
+    for _ in range(3):
+        if isinstance(rows, str):
+            rows = json.loads(rows) if rows.strip() else []
+        elif isinstance(rows, dict):
+            rows = next((v for v in rows.values() if isinstance(v, (list, str))), [])
+        else:
+            break
     return [{"id": str(r["Id"]), "date": G.iso(r.get("FechaInicio")), "url": PDF.format(r["Id"])}
-            for r in rows or [] if r.get("Id")]
+            for r in rows or [] if isinstance(r, dict) and r.get("Id")]
 
 
 def parse_sumario(text, date, url, issue_id):
