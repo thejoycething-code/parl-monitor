@@ -29,6 +29,70 @@ agreed to.</p></speech>
 </debates>"""
 
 
+# The House's consideration in detail of 29 October 2026 (OpenAustralia
+# representatives_debates/2026-10-29.xml, divisions 21-23, trimmed): the
+# Speaker puts each circulated amendment in full, the mover speaks, and the
+# question is put again naming the mover only. Nobody says "I move".
+CIRCULATED_DAY = """<debates>
+<minor-heading>Domestic Gas Reservation Bill 2026; Consideration in Detail</minor-heading>
+<bills><bill id="r7559">Domestic Gas Reservation Bill 2026</bill></bills>
+<speech speakername="Milton Dick"><p>In accordance with the resolution agreed to on 27 October 2026, the House
+will now consider the bill in detail as a whole. The question now is that the amendments circulated by the member
+for Ryan be agreed to.</p><p>Australian Greens' circulated amendments&#x2014;</p><p>(1) Clause 15, page 22 (after
+line 24), after the heading "Other obligations", insert: (3A) A gas supplier must not make a political donation.</p></speech>
+<speech speakername="Elizabeth Watson-Brown"><p>These amendments keep gas money out of politics.</p></speech>
+<speech speakername="Milton Dick"><p>The question is that the amendments moved by the honourable member for Ryan be
+agreed to.</p></speech>
+<division divnumber="21"><divisioncount ayes="5" noes="80"/></division>
+<speech speakername="Milton Dick"><p>The question now is that the amendment circulated by the member for Curtin be
+agreed to.</p></speech>
+<speech speakername="Milton Dick"><p>The question is that the amendment moved by the honourable member for Curtin be
+agreed to.</p></speech>
+<division divnumber="22"><divisioncount ayes="9" noes="80"/></division>
+<speech speakername="Milton Dick"><p>Lock the doors means do not enter. The question now is the amendments circulated
+by the member for Mackellar be agreed to.</p><p>(1) Clause 20, page 30 (line 4), omit "2030", substitute "2027", so
+that the reservation ends with the transition plan.</p></speech>
+<speech speakername="Milton Dick"><p>The question is the amendment moved by the honourable member for Curtin be agreed
+to.</p></speech>
+<division divnumber="23"><divisioncount ayes="7" noes="80"/></division>
+</debates>"""
+
+
+class StubClient:
+    def __init__(self, raw):
+        self.raw = raw
+
+    def get_bytes(self, url, feed, slug, **kw):
+        return self.raw
+
+
+class CirculatedTests(unittest.TestCase):
+    def fetch(self, number, question):
+        reader = au.AustraliaReader(StubClient(CIRCULATED_DAY.encode("utf-8")))
+        row = {"key": "house-2026-10-29-{0}".format(number), "chamber": "house", "date": "2026-10-29",
+               "number": number, "question": question}
+        return reader.fetch(row, reader.refs(row))
+
+    def test_the_circulated_amendments_are_the_text(self):
+        lk = self.fetch(21, "The question is that the amendments moved by the honourable member for Ryan be agreed to.")
+        self.assertEqual(lk.status, "ok")
+        self.assertIn("political donation", " ".join(t["text"] for t in lk.texts))
+
+    def test_a_circulated_question_with_no_text_stays_a_gap(self):
+        lk = self.fetch(22, "The question is that the amendment moved by the honourable member for Curtin be agreed to.")
+        self.assertNotEqual(lk.status, "ok")
+
+    def test_a_different_member_is_never_joined(self):
+        lk = self.fetch(23, "The question is the amendment moved by the honourable member for Curtin be agreed to.")
+        self.assertNotEqual(lk.status, "ok")
+
+    def test_circulated_text_is_bounded_by_the_previous_division(self):
+        raw = CIRCULATED_DAY.encode("utf-8")
+        self.assertIn("member for Ryan", au.circulated_text(raw, 21))
+        self.assertIn("member for Curtin", au.circulated_text(raw, 22))
+        self.assertIn("member for Mackellar", au.circulated_text(raw, 23))
+
+
 class AustraliaReaderTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
