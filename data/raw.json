@@ -2369,7 +2369,7 @@
       "sha256": "91ef899890b554e980c32220caa43c9011b8e258789828ff8b793604a58f3b29"
     },
     "2026-10-30": {
-      "bytes": 317816233,
+      "bytes": 318094958,
       "feeds": [
         "ar-agenda",
         "ar-rollcalls",
@@ -2410,6 +2410,7 @@
         "fr-pq-answers",
         "fr-rollcalls",
         "fr-senat",
+        "hansard",
         "hn-rollcalls",
         "holyrood",
         "hr-rollcalls",
@@ -2447,10 +2448,10 @@
         "uy-rollcalls",
         "whatson"
       ],
-      "files": 2105,
+      "files": 2162,
       "published_by": "local",
-      "published_utc": "2026-10-30T07:50:05Z",
-      "sha256": "57b435e954c704ec2208bcb8a982e4f4933a75da1759f53015ed062f852f82db"
+      "published_utc": "2026-10-30T08:10:08Z",
+      "sha256": "d6b3169d68696d2b955cde5289f4dc76f10170b65db6f770286a24324f119134"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
