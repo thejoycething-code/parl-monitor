@@ -170,55 +170,8 @@ from src import courts as _courts  # noqa: E402
 
 SCHEMA = SCHEMA + _courts.schema("mx")
 
-# The Chamber's committees from the GraphQL API behind web.diputados.gob.mx
-# (tools/mx_committees.py, 29 October 2026: Chris approved, "Yes"; GitHub
-# runners only). Office location and telephone extension are never asked for.
-SCHEMA = SCHEMA + (
-    """CREATE TABLE IF NOT EXISTS mx_committees (
-        oid          TEXT PRIMARY KEY,   -- the API's Oid (the uuid in /inicio/comision/<uuid>)
-        legislature  TEXT,               -- the Legislacion the list was asked for: 'LXVI'
-        name         TEXT,               -- Nombre
-        short_name   TEXT,               -- NombreCorto
-        acronym      TEXT,               -- AcronimoComision
-        id_comision  TEXT,               -- IdComision
-        members_read TEXT,               -- the day getIntComision was last read
-        meetings_read TEXT,              -- the day getReunionComision was last read
-        first_seen   TEXT,
-        last_seen    TEXT
-    )""",
-    """CREATE TABLE IF NOT EXISTS mx_committee_members (
-        committee_oid TEXT NOT NULL,
-        member_oid   TEXT NOT NULL,      -- OidDiputado
-        member_key   TEXT,               -- '66/<dipt>' when the name matches one deputy (mx_members)
-        name         TEXT,               -- DiputadoNombre; NULL when the API says OcultarNombre
-        party        TEXT,               -- Partido, as served
-        role         TEXT,               -- Rol: 'Presidente', 'Secretaria', 'Integrante' ...
-        role_order   INTEGER,            -- OrdenRol
-        state        TEXT,               -- Estado (the deputy's state)
-        on_leave     TEXT,               -- Licencia, as served
-        last_seen    TEXT,
-        PRIMARY KEY (committee_oid, member_oid)
-    )""",
-    """CREATE TABLE IF NOT EXISTS mx_committee_meetings (
-        oid          TEXT PRIMARY KEY,   -- the meeting's Oid
-        committee_oid TEXT,
-        committee    TEXT,               -- NombreComision
-        name         TEXT,               -- NombreReunion: 'Décima Reunión Ordinaria'
-        date         TEXT,               -- ISO, from Fecha
-        time         TEXT,               -- 'HH:MM' when Fecha carries one
-        convocatoria TEXT,               -- UrlConvocatoria
-        orden_dia    TEXT,               -- UrlOrdenDia
-        asistencia   TEXT,               -- UrlListaAsistencia
-        acta         TEXT,               -- UrlActa
-        estenografica TEXT,              -- UrlVersionEstenografica
-        first_seen   TEXT,
-        last_seen    TEXT
-    )""",
-)
-
 TABLES = ("mx_members", "mx_iniciativas", "mx_divisions", "mx_votes", "mx_reservas", "mx_rulings",
-          "mx_seat_events", "mx_profiles", "mx_committees", "mx_committee_members",
-          "mx_committee_meetings")
+          "mx_seat_events", "mx_profiles")
 
 
 def ensure_schema(conn):

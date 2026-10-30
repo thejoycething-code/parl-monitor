@@ -50,12 +50,6 @@ class Client:
     def allowed(self, url):
         return url not in self.refuse
 
-    def post_json(self, url, body, feed, slug, **_):
-        self.asked.append(url)
-        q = json.loads(body)["query"]
-        if "getAllComisiones" in q:
-            return {"data": {"getAllComisiones": [{"Oid": "d570e13a-5ea3-42fc-9be6-bf82acc0b638"}]}}
-        return {"data": {}}
 
 
 def store():
@@ -325,11 +319,8 @@ class Samples(unittest.TestCase):
         self.assertTrue(os.path.exists(os.path.join(out, "api-candidates.json")))
         # The GraphQL endpoint: robots.txt asked, the endpoint never requested.
         self.assertTrue(any(r["slug"] == "graphql-robots" for r in index))
-        # One reply per committees query, robots.txt asked first.
-        posted = [r for r in index if r["slug"].startswith("graphql-") and r.get("query")]
-        self.assertEqual([r["slug"] for r in posted],
-                         ["graphql-committees-LXVI", "graphql-members", "graphql-meetings"])
-        self.assertIn("d570e13a-5ea3-42fc-9be6-bf82acc0b638", posted[1]["query"])
+        # The GraphQL endpoint answered 403 (30 October 2026): never queried.
+        self.assertNotIn("https://micrositios.diputados.gob.mx:4001/graphql", client.asked)
         self.assertTrue(os.path.exists(os.path.join(out, "index.json")))
 
 

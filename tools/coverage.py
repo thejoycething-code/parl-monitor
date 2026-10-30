@@ -1359,15 +1359,6 @@ EXEMPT = {
     # and only the actas of the walk's ten days are re-read, so the table can
     # rightly stand still for months; the step's own health is the MX chamber
     # heartbeat and mx_record_reads.
-    # 29 October 2026: Mexico's committees from the Chamber's GraphQL API
-    # (tools/mx_committees.py, fortnightly on GitHub): a committee list and its
-    # seats change rarely, members are re-read every 28 days, and meetings stop
-    # in the recesses; the step's health is its mx-committees gaps.
-    "mx_committees": "the Chamber's committee list (tools/mx_committees.py); changes at the "
-                     "start of a legislature",
-    "mx_committee_members": "committee seats (tools/mx_committees.py), re-read every 28 days; "
-                            "changes are rare",
-    "mx_committee_meetings": "committee meetings (tools/mx_committees.py); none in the recesses",
     "mx_seat_events": "seat changes the Gaceta's actas narrate, every month or two; the "
                       "tools/mx_gaceta.py step is watched by its MX chamber heartbeat and "
                       "mx_record_reads",
@@ -1907,12 +1898,6 @@ AWAITING_STEP_UNTIL = {
     # month (the second round is 25 October).
     "pl_speeches": ("2026-11-08", "speeches added to the Polish chamber step (tools/"
                     "pl_chamber.py) 11 October 2026; they fill as the Sejm sits"),
-    "mx_committees": ("2026-11-30", "the Mexican committees step (tools/mx_committees.py, 29 "
-                      "October 2026) on GitHub's fortnightly runner; it fills on its first run"),
-    "mx_committee_members": ("2026-11-30", "the Mexican committees step (tools/mx_committees.py) "
-                             "fills on its first run"),
-    "mx_committee_meetings": ("2026-11-30", "the Mexican committees step (tools/mx_committees.py) "
-                              "fills on its first run"),
     "mx_speeches": ("2026-11-30", "speeches added to the Mexican chamber layer (tools/"
                     "mx_chamber.py, 29 October 2026) on GitHub's fortnightly runner; they fill "
                     "once the Crónica's layout is confirmed by the sample fetch"),

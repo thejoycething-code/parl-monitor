@@ -138,17 +138,6 @@ def _mx_gaceta():
     return mod
 
 
-def _load_committees():
-    """tools/mx_committees.py as module 'tools_mx_committees' (its queries)."""
-    name = "tools_mx_committees"
-    if name not in sys.modules:
-        spec = importlib.util.spec_from_file_location(name, os.path.join(ROOT, "tools", "mx_committees.py"))
-        mod = importlib.util.module_from_spec(spec)
-        sys.modules[name] = mod
-        spec.loader.exec_module(mod)
-    return sys.modules[name]
-
-
 def make_client(raw_dir=None):
     mg = _mx_gaceta()
     client = mg.make_client(raw_dir)
@@ -757,30 +746,6 @@ def fetch_samples(out_dir, client, budget, log=print):
         log("mx-samples: {0} {1} ({2} characters)".format(slug, url, rec["chars"]))
         return page
 
-    def get_post(slug, query):
-        mxc = _load_committees()
-        ENDPOINT, body = mxc.ENDPOINT, mxc.body
-        if len(asked) >= SAMPLE_MAX or budget.exhausted():
-            return None
-        asked.add(ENDPOINT + "#" + slug)
-        rec = {"slug": slug, "url": ENDPOINT, "query": query, "allowed": bool(client.allowed(ENDPOINT))}
-        index.append(rec)
-        if not rec["allowed"]:
-            rec["status"] = "robots.txt refuses"
-            return None
-        try:
-            got = client.post_json(ENDPOINT, body(query), "mx-samples", slug)
-        except FetchError as exc:
-            rec["status"] = "not read: " + str(exc)[:160]
-            log("mx-samples: {0} not read ({1})".format(slug, str(exc)[:120]))
-            return None
-        name = "{0:02d}-{1}.json".format(len(index), slug)
-        with open(os.path.join(out_dir, name), "w", encoding="utf-8") as fh:
-            json.dump(got, fh, ensure_ascii=False, indent=1)
-        rec.update(status="ok", file=name)
-        log("mx-samples: {0} answered".format(slug))
-        return got
-
     pages = {slug: get(slug, url) for slug, url in SAMPLE_START}
     # The Crónica: its frames, then the index pages they link, then two of the
     # most recent sittings they list (Diario de los Debates / estenográfica).
@@ -809,36 +774,11 @@ def fetch_samples(out_dir, client, budget, log=print):
                 log("mx-samples: robots.txt {0} {1}".format("allows" if rec["allowed"] else "REFUSES", u))
     elif shell:
         log("mx-samples: the web shell names no main.<hash>.js bundle")
-    # One reply of each committees query (tools/mx_committees.py; Chris approved
-    # the API on 29 October 2026), robots.txt asked first, so the reader's
-    # shapes can be checked: the list, then one committee's members and meetings.
-    graphql_samples(get_post, index)
     with open(os.path.join(out_dir, "index.json"), "w", encoding="utf-8") as fh:
         json.dump(index, fh, ensure_ascii=False, indent=1)
     log("mx-samples: {0} page(s) asked, {1} read, written to {2}".format(
         len(index), sum(1 for r in index if r.get("status") == "ok"), out_dir))
     return index
-
-
-def graphql_samples(get_post, index):
-    """getAllComisiones for the first legislature that answers, then one
-    committee's getIntComision and getReunionComision (the committee the Gaceta
-    linked, d570e13a-..., else the list's first)."""
-    mxc = _load_committees()
-    first = None
-    for leg in mxc.LEGISLATURES:
-        got = get_post("graphql-committees-" + leg, mxc.Q_COMMITTEES % leg)
-        rows = ((got or {}).get("data") or {}).get("getAllComisiones") if isinstance(got, dict) else None
-        if rows:
-            oids = [r.get("Oid") for r in rows if isinstance(r, dict) and r.get("Oid")]
-            first = SAMPLE_COMMITTEE if SAMPLE_COMMITTEE in oids else (oids[0] if oids else None)
-            break
-    oid = first or SAMPLE_COMMITTEE
-    get_post("graphql-members", mxc.Q_MEMBERS % mxc._safe(oid))
-    get_post("graphql-meetings", mxc.Q_MEETINGS % mxc._safe(oid))
-
-
-SAMPLE_COMMITTEE = "d570e13a-5ea3-42fc-9be6-bf82acc0b638"
 
 
 # --- main ----------------------------------------------------------------------------
