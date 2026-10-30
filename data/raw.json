@@ -2369,7 +2369,7 @@
       "sha256": "91ef899890b554e980c32220caa43c9011b8e258789828ff8b793604a58f3b29"
     },
     "2026-10-30": {
-      "bytes": 303692911,
+      "bytes": 306796821,
       "feeds": [
         "attendance",
         "au-rollcalls",
@@ -2386,12 +2386,19 @@
         "fr-pq-answers",
         "fr-rollcalls",
         "fr-senat",
-        "member-intel"
+        "ie-elections",
+        "ie-govdocs",
+        "ie-ministers",
+        "ie-rollcalls",
+        "ie-schedule",
+        "ie-seat-history",
+        "member-intel",
+        "member-service"
       ],
-      "files": 1443,
+      "files": 1531,
       "published_by": "local",
-      "published_utc": "2026-10-30T02:41:24Z",
-      "sha256": "b06f860d55fc792670767addb50d9d2a895d61b6284d941a2f3f68477e7cdcc8"
+      "published_utc": "2026-10-30T02:58:22Z",
+      "sha256": "507391d78dc6c719d9d601c189145d6b1abd69f712382718b8f7d16cf3f2de23"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

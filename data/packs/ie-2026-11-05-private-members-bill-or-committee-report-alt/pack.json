@@ -1,0 +1,35 @@
+{
+ "cc": "ie",
+ "date": "2026-11-05",
+ "built": "2026-10-30",
+ "sample": false,
+ "subject": "2026/13",
+ "title": "Private Members' Bill or Committee Report (alternating weekly): Harassment, Harmful Communications and Related Offences (Amendment) (No. 2) Bill 2026 - Second Stage",
+ "ids": [
+  "2026/13",
+  "agenda:dail/2026-11-05/16:28/9"
+ ],
+ "areas": [
+  7
+ ],
+ "chamber": null,
+ "bill_votes": [],
+ "decisive": [],
+ "topic_votes": [],
+ "own_votes": [],
+ "agenda": [
+  "dail/2026-11-05/16:28/9"
+ ],
+ "agenda_state": "collected",
+ "confirmed_readings": 0,
+ "members": 0,
+ "watch": [],
+ "speakers": [],
+ "attendance": [],
+ "auto": {
+  "reason": "watched_unread",
+  "score": null,
+  "where": "DÁIL",
+  "matched_by": "2026/13"
+ }
+}

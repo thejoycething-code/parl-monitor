@@ -33,13 +33,13 @@ Family & Education
 
 ### 🔒 Background / Context
 
-What: Non-Binary and Intersex Recognition Bill 2026. Who: [CAMPAIGNER: who brought it]. The decision lies with the Houses of the Oireachtas. Where it stands: Second Stage (last recorded event: 2026-09-24). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Non-Binary and Intersex Recognition Bill 2026. Who: [CAMPAIGNER: who brought it]. The decision lies with the Houses of the Oireachtas. Where it stands: Second Stage (last recorded event: 2026-10-21). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Non-Binary and Intersex Recognition Bill 2026 (2026/92)
 - Who: [CAMPAIGNER: who brought it]; Houses of the Oireachtas
-- Stage: Second Stage (2026-09-24)
+- Stage: Second Stage (2026-10-21)
 - Next date: none published
 - 5CA summary: In this edition's own 5CA sheets (data/5ca/ie-5ca-*.csv, signed readings only); not copied into this brief.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
@@ -95,7 +95,7 @@ All members of the Houses of the Oireachtas (TDs and senators).
 
 ### 🔒 What is happening that we are responding to?
 
-2026-09-24: Non-Binary and Intersex Recognition Bill 2026, stage 'Second Stage'.
+2026-10-21: the Houses of the Oireachtas voted on 'Dáil division: Question put:' (?).
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -160,10 +160,12 @@ Left blank at build time (rulebook cell 35).
 
 - Tier: B (open parliamentary data, the IE store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `2026/92`, https://data.oireachtas.ie/ie/oireachtas/bill/2026/92, areas 5 (sex-based rights).
-- Key dates: introduced 2026-09-24; last recorded event 2026-09-24; next none in the store (no Urgent proposed: news-only dates never trigger it).
+- Key dates: introduced 2026-09-24; last recorded event 2026-10-21; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-26; delivery 2026-11-16 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `2026/92`. Add a `bill_directions` line (direction with/against, why) to config/ie_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc ie --confirm-direction 2026/92 --by NAME`.
 - 5CA: In this edition's own 5CA sheets (data/5ca/ie-5ca-*.csv, signed readings only); not copied into this brief.
+- Recorded votes on the bill (1), newest last:
+  - 2026-10-21  'Dáil division: Question put:'
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in English (Irish spelling).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Main Purposes; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Why is it urgent that we take action now?; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
@@ -171,3 +173,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-21 tools/country_briefs.py drafted every cell
+- 2026-10-30 tools/country_briefs.py refreshed by the builder
