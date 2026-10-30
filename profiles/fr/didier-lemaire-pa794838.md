@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); HOR (
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 14 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: HOR (first 14 October 2024, last 27 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (118)
 
 Recorded positions (118): “contre” 68, “pour” 40, “abstention” 10.
 By area (every vote): abortion: “pour” 3; assisted dying: “contre” 33, “pour” 32, “abstention” 10; free speech and civil liberties: “pour” 4, “contre” 2; marriage and family: “contre” 32, “pour” 1; surrogacy and embryology: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 107 vote(s): with their party's majority 100, against it 7.
-With us or against us, on the 59 recorded vote(s) with a verdict: with us 23, against us 36 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 60 recorded vote(s) with a verdict: with us 23, against us 37 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -51,7 +51,7 @@ The latest 20:
 | 24 Jun 2026 | abstention | HOR (at the vote) | [l'amendement n° 1156 de M. Lenoir et l'amendement identique suiant à l’article 4 de la proposition de loi relative au droit à l’aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7519) · **watched** | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | HOR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** · **against their party's majority** (derived from the roll call) · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | HOR (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
-| 24 Feb 2026 | pour | HOR (at the vote) | [l'article 19 bis de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5717) · **watched** · their vote meant: to adopt article 19 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 24 Feb 2026 | pour | HOR (at the vote) | [l'article 19 bis de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5717) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 19 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | pour | HOR (at the vote) | [l'article 19 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5716) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 19 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | contre | HOR (at the vote) | [l'amendement n° 1245 de Mme de Maistre à l'article 19 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on:…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5715) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | pour | HOR (at the vote) | [l'article 18 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5714) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 18 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 50 of 181 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission de la défense nationale et des forces armées**: attended 50 of 183 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 7 of 10 sitting(s), 2025-03-12 to 2026-03-30.
 - **Commission des affaires étrangères**: attended 1 of 2 sitting(s), 2024-10-09 to 2024-10-09.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 1 sitting(s), 2025-04-08 to 2025-04-08.

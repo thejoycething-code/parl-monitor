@@ -23,14 +23,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LR (2
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 15 October 2024, last 21 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DR (first 15 October 2024, last 27 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (42)
 
 Recorded positions (42): “contre” 22, “pour” 16, “abstention” 4.
 By area (every vote): assisted dying: “pour” 14, “contre” 10, “abstention” 4; free speech and civil liberties: “pour” 1; religious freedom: “contre” 12, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 37 vote(s): with their party's majority 36, against it 1.
-With us or against us, on the 22 recorded vote(s) with a verdict: with us 18, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 22 recorded vote(s) with a verdict: with us 18, against us 4 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,10 +46,10 @@ The latest 20:
 | 25 Feb 2026 | contre | DR (at the vote) | [l'article 6 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5725) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | DR (at the vote) | [l'amendement n° 4 de M. Valletoux à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5724) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 4 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | contre | DR (at the vote) | [l'article 4 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5723) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 25 Feb 2026 | pour | DR (at the vote) | [l'amendement n° 8 de M. Hetzel à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5722) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 8 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 25 Feb 2026 | pour | DR (at the vote) | [l'amendement n° 8 de M. Hetzel à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5722) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 8 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | DR (at the vote) | [l'amendement n° 1 du Gouvernement et l'amendement identique suivant à l'article 4 de la proposition de loi relative au droit à l'aide à mou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5721) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | DR (at the vote) | [l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5720) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 3 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 25 Feb 2026 | pour | DR (at the vote) | [le sous-amendement n° 6 de Mme Gruet à l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5719) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 6 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 25 Feb 2026 | pour | DR (at the vote) | [le sous-amendement n° 6 de Mme Gruet à l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5719) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 6 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 18 Feb 2026 | pour | DR (at the vote) | [l'amendement n° 445 de Mme Gruet et l'amendement identique suivant à l'article 2 de la proposition de loi relative au droit à l'aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5523) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 445 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 18 Feb 2026 | abstention | DR (at the vote) | [l'amendement n° 2109 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5522) · **watched** | assisted dying, tier 1 |
 | 18 Feb 2026 | abstention | DR (at the vote) | [l'amendement n° 418 de Mme Hamelet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5521) · **watched** | assisted dying, tier 1 |
@@ -101,7 +101,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 62 of 132 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires sociales**: attended 63 of 134 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **PO847238**: attended 3 of 3 sitting(s), 2024-10-09 to 2024-12-18.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 2 sitting(s), 2025-01-22 to 2026-06-10.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2026-01-14 to 2026-01-14.

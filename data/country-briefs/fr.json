@@ -27,13 +27,14 @@
  "fr-la-necessite-pour-l-union-europeenne-de-se-doter-dlr5l17n55124": {
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell",
-   "2026-10-24 tools/country_briefs.py refreshed by the builder"
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-30 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "5a41dc0d377542ac7eb09251e5010ac2f37d786847f1906129cc04379f766ca2",
+  "content": "ae35752d5241f59a50c2619679865e4d697d13804c47df28a99afe095dbad44e",
   "generated": "2026-10-21",
   "key": "DLR5L17N55124",
   "ready": false,
-  "sha": "e57132ee226dca63d76be5be515aea207ea540243686297ef19355ee32805e1f",
+  "sha": "f4cad41dbe2375bc32e95d8a98dbac36b4939ea1eddae27abad2bca6a96465a9",
   "title": "La nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des Frères musulmans"
  },
  "fr-nomination-de-rapporteur-ruanr5l17s2027idc461260pt37876": {

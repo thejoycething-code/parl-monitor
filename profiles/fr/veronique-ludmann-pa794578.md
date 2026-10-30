@@ -22,14 +22,14 @@ Group spells, as the source dates them: NI (2 March 2026 to 22 March 2026); HOR 
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 1 April 2026, last 20 October 2026).
+- Recorded at votes in the store: HOR (first 1 April 2026, last 29 October 2026).
 
 ## Votes on our ground (45)
 
 Recorded positions (45): “contre” 41, “pour” 4.
 By area (every vote): assisted dying: “contre” 40, “pour” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 44 vote(s): with their party's majority 44, against it 0.
-With us or against us, on the 37 recorded vote(s) with a verdict: with us 7, against us 30 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 40 recorded vote(s) with a verdict: with us 7, against us 33.
 
 The latest 20:
 
@@ -53,8 +53,8 @@ The latest 20:
 | 24 Jun 2026 | contre | HOR (at the vote) | [l’amendement n° 1085 de M. Bentz à l’article 3 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7500) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | contre | HOR (at the vote) | [l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7492) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | contre | HOR (at the vote) | [l'amendement n° 880 de M. Juvin à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7491) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 23 Jun 2026 | contre | HOR (at the vote) | [l'amendement n° 390 de Mme Gruet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7490) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 23 Jun 2026 | contre | HOR (at the vote) | [l'amendement n° 389 de Mme Gruet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7489) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 23 Jun 2026 | contre | HOR (at the vote) | [l'amendement n° 390 de Mme Gruet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7490) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 23 Jun 2026 | contre | HOR (at the vote) | [l'amendement n° 389 de Mme Gruet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7489) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
 25 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
@@ -68,9 +68,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 35 of 52 sitting(s), 2026-03-24 to 2026-10-22.
+- **Commission des affaires culturelles et de l'éducation**: attended 36 of 53 sitting(s), 2026-03-24 to 2026-10-28.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 5 of 12 sitting(s), 2026-06-09 to 2026-10-28.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 8 of 10 sitting(s), 2026-06-23 to 2026-07-15.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 3 of 10 sitting(s), 2026-06-09 to 2026-10-07.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

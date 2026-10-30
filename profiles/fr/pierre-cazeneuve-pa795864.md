@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 9 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (184)
 
 Recorded positions (184): “contre” 149, “pour” 31, “abstention” 4.
 By area (every vote): abortion: “pour” 2; assisted dying: “contre” 80, “pour” 17, “abstention” 4; free speech and civil liberties: “contre” 30, “pour” 7; religious freedom: “contre” 10, “pour” 1; marriage and family: “contre” 30, “pour” 2; prostitution and trafficking: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 179 vote(s): with their party's majority 173, against it 6.
-With us or against us, on the 88 recorded vote(s) with a verdict: with us 15, against us 73 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 93 recorded vote(s) with a verdict: with us 16, against us 77 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -45,9 +45,9 @@ The latest 20:
 | 19 Feb 2026 | contre | EPR (at the vote) | [l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5547) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 19 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 2093 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5546) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 19 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 1308 de M. Juvin à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5545) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 19 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 408 de Mme Gruet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5544) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 19 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 407 de Mme Gruet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5543) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 19 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 7 de M. Hetzel à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de v…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5542) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 19 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 408 de Mme Gruet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5544) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 19 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 407 de Mme Gruet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5543) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 19 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 7 de M. Hetzel à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de v…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5542) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 19 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 6 de M. Hetzel à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de v…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5541) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 19 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 1490 de Mme Pollet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5540) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 19 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 136 de Mme Lorho à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5539) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -93,7 +93,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 50 of 148 sitting(s), 2024-10-18 to 2026-10-23.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 51 of 156 sitting(s), 2024-10-18 to 2026-10-29.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 30 of 58 sitting(s), 2024-07-20 to 2025-10-15.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 0 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 15 of 20 sitting(s), 2025-02-19 to 2026-07-16.

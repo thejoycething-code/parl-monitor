@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); GDR -
 
 ## Party history
 
-- Recorded at votes in the store: GDR (first 8 October 2024, last 22 October 2026).
+- Recorded at votes in the store: GDR (first 8 October 2024, last 29 October 2026).
 
 ## Votes on our ground (18)
 
@@ -56,7 +56,7 @@ Every vote:
 
 ## Committees and groups (7)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 24 October 2026).
+- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 27 October 2026).
 - **Cross-party groups:** Forêt et filière bois (Membre, since 17 February 2025); Forêt et filière bois (Vice-Président, since 18 February 2025).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024); Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024).
 - **Other bodies:** Mission d'information sur la stratégie de développement économique des outre-mer (Co-rapporteur, since 2 April 2026); Mission d'information sur la stratégie de développement économique des outre-mer (Membre, since 2 April 2026).
@@ -79,15 +79,15 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 16 of 126 sitting(s) (103 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 16 of 128 sitting(s) (105 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 4 of 43 sitting(s), 2024-12-19 to 2025-05-28.
-- **Délégation aux outre-mer**: attended 12 of 22 sitting(s), 2024-10-02 to 2026-10-01.
+- **Délégation aux outre-mer**: attended 13 of 23 sitting(s), 2024-10-02 to 2026-10-29.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 10 of 11 sitting(s) (1 excused or with a reason given), 2024-10-30 to 2026-10-21.
 - **Commission des affaires culturelles et de l'éducation**: attended 3 of 7 sitting(s) (3 excused or with a reason given), 2026-04-07 to 2026-06-16.
 - **Commission des affaires économiques**: attended 2 of 6 sitting(s), 2025-03-12 to 2026-06-10.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 6 sitting(s), 2025-09-24 to 2026-10-26.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 5 sitting(s) (2 excused or with a reason given), 2024-11-27 to 2026-07-01.
 - **Commission des affaires sociales**: attended 5 of 5 sitting(s), 2025-09-24 to 2026-01-20.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2025-09-24 to 2025-11-12.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-04-01 to 2026-04-01.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 1 of 1 sitting(s), 2025-11-04 to 2025-11-04.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la restitution de biens culturels provenant d'États qui, du fait d'une appropriation illicite, en ont été privés**: attended 1 of 1 sitting(s), 2026-04-30 to 2026-04-30.

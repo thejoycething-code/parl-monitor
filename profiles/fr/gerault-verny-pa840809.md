@@ -22,14 +22,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); AD (19
 
 ## Party history
 
-- Recorded at votes in the store: UDR (first 15 October 2024, last 9 July 2025); UDDPLR (first 8 September 2025, last 20 October 2026).
+- Recorded at votes in the store: UDR (first 15 October 2024, last 9 July 2025); UDDPLR (first 8 September 2025, last 28 October 2026).
 
 ## Votes on our ground (330)
 
 Recorded positions (330): “pour” 245, “contre” 81, “abstention” 4.
 By area (every vote): assisted dying: “pour” 242, “contre” 54, “abstention” 4; free speech and civil liberties: “pour” 2; marriage and family: “contre” 27, “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 292 vote(s): with their party's majority 288, against it 4.
-With us or against us, on the 264 recorded vote(s) with a verdict: with us 254, against us 10 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 274 recorded vote(s) with a verdict: with us 263, against us 11 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -58,10 +58,10 @@ The latest 20:
 
 310 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Committees and groups (5)
 
 - **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 28 June 2025).
-- **Cross-party groups:** **Chrétiens d'Orient (Membre, since 7 April 2025)** (on our ground: a study group on Christians in the East or the Holy See); Industries de défense (Membre, since 7 April 2025); Vigne, vin et œnologie (Membre, since 7 April 2025).
+- **Cross-party groups:** **Chrétiens d'Orient (Membre, since 7 April 2025)** (on our ground: a study group on Christians in the East or the Holy See); Chasse et pêche (Membre, since 27 October 2026); Industries de défense (Membre, since 7 April 2025); Vigne, vin et œnologie (Membre, since 7 April 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 105 of 302 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-10-23.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 105 of 310 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-10-29.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 0 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Commission des affaires économiques**: attended 3 of 13 sitting(s) (3 excused or with a reason given), 2025-06-03 to 2025-06-25.
 - **Commission des affaires sociales**: attended 2 of 2 sitting(s), 2025-01-28 to 2025-02-19.

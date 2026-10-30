@@ -19,18 +19,19 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LR (2
 
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- gender medicine and children (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), this week; neutral (spoke, no stance)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 3 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 22 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DR (first 22 October 2024, last 27 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (846)
 
 Recorded positions (846): “pour” 644, “contre” 160, “abstention” 42.
 By area (every vote): assisted dying: “pour” 640, “contre” 151, “abstention” 42; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “contre” 8, “pour” 1; prostitution and trafficking: “pour” 2; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 801 vote(s): with their party's majority 789, against it 12.
-With us or against us, on the 662 recorded vote(s) with a verdict: with us 645, against us 17 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 685 recorded vote(s) with a verdict: with us 666, against us 19 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -91,7 +92,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 131 of 227 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires sociales**: attended 132 of 229 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission des affaires culturelles et de l'éducation**: attended 13 of 16 sitting(s), 2024-10-29 to 2026-10-14.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 11 of 13 sitting(s), 2024-11-05 to 2026-10-14.
 - **Commission des affaires économiques**: attended 9 of 9 sitting(s), 2024-11-12 to 2026-06-09.

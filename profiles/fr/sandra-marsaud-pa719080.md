@@ -31,7 +31,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 Recorded positions (87): “contre” 70, “pour” 17.
 By area (every vote): abortion: “contre” 1; assisted dying: “contre” 66, “pour” 16; free speech and civil liberties: “contre” 3, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 87 vote(s): with their party's majority 87, against it 0.
-With us or against us, on the 76 recorded vote(s) with a verdict: with us 5, against us 71 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 78 recorded vote(s) with a verdict: with us 5, against us 73 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 98 of 256 sitting(s) (29 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires économiques**: attended 98 of 260 sitting(s) (31 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 9 of 60 sitting(s), 2025-11-12 to 2026-04-27.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 1 of 55 sitting(s), 2025-03-05 to 2025-06-13.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 2 of 17 sitting(s) (2 excused or with a reason given), 2024-10-03 to 2026-10-13.

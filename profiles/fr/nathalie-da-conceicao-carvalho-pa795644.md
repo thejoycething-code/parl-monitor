@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 21 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RN (first 9 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (606)
 
 Recorded positions (606): “pour” 475, “contre” 103, “abstention” 28.
 By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “pour” 467, “contre” 98, “abstention” 25; sex-based rights: “abstention” 2, “contre” 1; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 1; religious freedom: “contre” 2, “pour” 1; marriage and family: “contre” 1; surrogacy and embryology: “pour” 3, “abstention” 1; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 578 vote(s): with their party's majority 571, against it 7.
-With us or against us, on the 447 recorded vote(s) with a verdict: with us 429, against us 18 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 462 recorded vote(s) with a verdict: with us 444, against us 18 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -80,7 +80,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 14 of 211 sitting(s) (186 excused or with a reason given), 2024-07-20 to 2026-10-22.
+- **Commission des affaires culturelles et de l'éducation**: attended 14 of 212 sitting(s) (187 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 0 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

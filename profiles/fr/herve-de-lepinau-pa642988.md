@@ -23,14 +23,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 15 October 2024, last 14 October 2026).
+- Recorded at votes in the store: RN (first 15 October 2024, last 29 October 2026).
 
 ## Votes on our ground (480)
 
 Recorded positions (480): “pour” 361, “contre” 105, “abstention” 14.
 By area (every vote): abortion: “contre” 1; assisted dying: “pour” 351, “contre” 57, “abstention” 14; free speech and civil liberties: “pour” 4; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 34, “pour” 5; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 466 vote(s): with their party's majority 466, against it 0.
-With us or against us, on the 359 recorded vote(s) with a verdict: with us 347, against us 12 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 370 recorded vote(s) with a verdict: with us 358, against us 12 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 105 of 271 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-10-20.
+- **Commission des affaires économiques**: attended 106 of 275 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 0 of 54 sitting(s), 2025-06-18 to 2025-11-27.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 2 of 47 sitting(s) (4 excused or with a reason given), 2026-01-22 to 2026-06-09.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 23 sitting(s), 2025-04-08 to 2026-10-14.

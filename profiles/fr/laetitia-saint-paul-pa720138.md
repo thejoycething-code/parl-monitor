@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 14 October 2024, last 13 October 2026).
+- Recorded at votes in the store: HOR (first 14 October 2024, last 29 October 2026).
 
 ## Votes on our ground (77)
 
@@ -65,7 +65,7 @@ The latest 20:
 - **Committees:** Commission des affaires étrangères (Membre, since 10 April 2026); Commission des affaires étrangères (Secrétaire, since 1 October 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 10 April 2025).
 - **Cross-party groups:** Cheval (Membre, since 14 January 2025); Cheval (Vice-Président, since 12 February 2025); Commerce, artisanat et métiers d'art (Membre, since 6 March 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 14 January 2025); Groupe d'études à vocation internationale Taïwan (Membre, since 4 April 2025).
 - **Delegations:** Délégation française à l'Assemblée parlementaire de l'OTAN (Membre suppléant, since 15 October 2024); Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024); Groupe français de l'Union interparlementaire (U.I.P.) (Secrétaire, since 15 October 2024).
-- **Other bodies:** Mission d'information"flash" sur la préparation de la France à la démultiplication des ingérences étrangères grâce à l'intelligence artificielle, notamment dans la perspective des échéance électorales 2027 (Co-rapporteur, since 8 July 2026); Mission d'information"flash" sur la préparation de la France à la démultiplication des ingérences étrangères grâce à l'intelligence artificielle, notamment dans la perspective des échéance électorales 2027 (Membre, since 8 July 2026).
+- **Other bodies:** Mission d'information"flash" sur la préparation de la France à la démultiplication des ingérences étrangères grâce à l'intelligence artificielle, notamment dans la perspective des échéances électorales 2027 (Co-rapporteur, since 8 July 2026); Mission d'information"flash" sur la préparation de la France à la démultiplication des ingérences étrangères grâce à l'intelligence artificielle, notamment dans la perspective des échéances électorales 2027 (Membre, since 8 July 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -82,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 72 of 176 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires étrangères**: attended 73 of 177 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 6 of 22 sitting(s) (4 excused or with a reason given), 2025-05-07 to 2026-10-14.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 6 sitting(s), 2025-05-13 to 2026-10-21.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 4 sitting(s), 2026-02-25 to 2026-04-07.

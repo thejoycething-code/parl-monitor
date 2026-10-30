@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (520)
 
 Recorded positions (520): “contre” 323, “pour” 177, “abstention” 20.
 By area (every vote): abortion: “pour” 5; assisted dying: “contre” 305, “pour” 100, “abstention” 17; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 30, “contre” 9, “abstention” 3; religious freedom: “pour” 11, “contre” 2; marriage and family: “pour” 23, “contre” 6; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 494 vote(s): with their party's majority 492, against it 2.
-With us or against us, on the 323 recorded vote(s) with a verdict: with us 29, against us 294 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 335 recorded vote(s) with a verdict: with us 29, against us 306 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -89,9 +89,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 112 of 181 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-10-21.
-- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 4 of 43 sitting(s), 2024-10-02 to 2026-10-21.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 11 of 11 sitting(s), 2024-10-18 to 2026-10-08.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 113 of 182 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 4 of 44 sitting(s), 2024-10-02 to 2026-10-27.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 12 of 12 sitting(s), 2024-10-18 to 2026-10-26.
 - **Commission des affaires sociales**: attended 7 of 9 sitting(s), 2025-02-19 to 2026-10-14.
 - **Commission des affaires étrangères**: attended 0 of 4 sitting(s), 2025-01-29 to 2025-06-11.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 3 of 3 sitting(s), 2026-09-21 to 2026-09-21.

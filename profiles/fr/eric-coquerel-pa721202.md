@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 23 October 2026).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026).
 
 ## Votes on our ground (50)
 
 Recorded positions (50): “contre” 32, “pour” 17, “abstention” 1.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 29, “pour” 11, “abstention” 1; free speech and civil liberties: “contre” 3, “pour” 2; religious freedom: “pour” 3, “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 49 vote(s): with their party's majority 49, against it 0.
-With us or against us, on the 35 recorded vote(s) with a verdict: with us 4, against us 31 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 40 recorded vote(s) with a verdict: with us 4, against us 36 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -51,7 +51,7 @@ The latest 20:
 | 5 Dec 2025 | pour | LFI-NFP (at the vote) | [l'amendement n° 525 de Mme Erodi à l'article 17 et annexe (précédemment réservé) du projet de loi de financement de la sécurité sociale pou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/4576) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 525 to the text “Projet de loi de financement de la sécurité sociale pour 2026” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 27 May 2025 | pour | LFI-NFP (at the vote) | [l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2107) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 May 2025 | pour | LFI-NFP (at the vote) | [l’ensemble de la proposition de loi visant à garantir l'égal accès de tous à l’accompagnement et aux soins palliatifs (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2106) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
-| 24 May 2025 | pour | LFI-NFP (at the vote) | [l'article 19 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2103) · **watched** · their vote meant: to adopt article 19 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 24 May 2025 | pour | LFI-NFP (at the vote) | [l'article 19 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2103) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 19 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 May 2025 | pour | LFI-NFP (at the vote) | [l'article 18 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2102) · **watched** · their vote meant: to adopt article 18 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 May 2025 | contre | LFI-NFP (at the vote) | [l'amendement n° 862 de M. Valletoux et l'amendement identique suivant après l'article 17 de la proposition de loi relative au droit à l'aid…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2101) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 May 2025 | contre | LFI-NFP (at the vote) | [le sous-amendement n° 2733 de Mme Vidal à l'amendement n° 862 de M. Valletoux et à l'amendement identique suivant après l'article 17 de la…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2100) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -80,7 +80,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 284 of 313 sitting(s) (25 excused or with a reason given), 2024-07-20 to 2026-10-23.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 292 of 321 sitting(s) (25 excused or with a reason given), 2024-07-20 to 2026-10-29.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 16 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 1 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission des affaires culturelles et de l'éducation**: attended 3 of 3 sitting(s), 2025-10-08 to 2026-05-13.

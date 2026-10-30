@@ -23,14 +23,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (138)
 
 Recorded positions (138): “contre” 115, “pour” 22, “abstention” 1.
 By area (every vote): assisted dying: “contre” 111, “pour” 18, “abstention” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 3; surrogacy and embryology: “pour” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 137 vote(s): with their party's majority 137, against it 0.
-With us or against us, on the 119 recorded vote(s) with a verdict: with us 5, against us 114 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 123 recorded vote(s) with a verdict: with us 5, against us 118 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -38,7 +38,7 @@ The latest 20:
 |---|---|---|---|---|
 | 15 Jul 2026 | pour | LFI-NFP (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | pour | LFI-NFP (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 22 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 1078 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7442) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 22 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 1078 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7442) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 22 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 623 de M. Sitzenstuhl à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7441) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 22 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 372 de Mme Gruet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7440) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 22 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 1291 (rect.) de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7439) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -88,8 +88,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 43 of 170 sitting(s) (71 excused or with a reason given), 2024-07-20 to 2026-10-21.
-- **Commission des affaires européennes**: attended 14 of 65 sitting(s) (8 excused or with a reason given), 2024-10-02 to 2026-10-21.
+- **Commission des affaires étrangères**: attended 43 of 171 sitting(s) (71 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires européennes**: attended 14 of 66 sitting(s) (8 excused or with a reason given), 2024-10-02 to 2026-10-28.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 2 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des affaires économiques**: attended 0 of 5 sitting(s), 2025-01-27 to 2025-01-29.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 3 sitting(s), 2025-03-12 to 2025-04-02.

@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (10 June 2023 to 10 June 2023); GDR -
 
 ## Party history
 
-- Recorded at votes in the store: GDR (first 8 October 2024, last 23 October 2026).
+- Recorded at votes in the store: GDR (first 8 October 2024, last 29 October 2026).
 
 ## Votes on our ground (13)
 
@@ -53,7 +53,7 @@ Every vote:
 
 ## Committees and groups (13)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 24 October 2026).
+- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 27 October 2026).
 - **Cross-party groups:** Groupe d'études à vocation internationale sur les Iles du Pacifique (Membre, since 10 February 2025); Groupe d'études à vocation internationale sur les Iles du Pacifique (Vice-Président, since 10 February 2025).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024); Délégation chargée de l’application du statut du député, de la transparence et des représentants d’intérêts (Membre, since 6 January 2026); Délégation chargée de la recevabilité financière des propositions de loi (Membre, since 6 January 2026); Délégation chargée des groupes d’amitié et des groupes d’études à vocation internationale (Membre, since 6 January 2026); Délégation chargée du patrimoine artistique et culturel (Membre, since 6 January 2026); Office parlementaire d'évaluation des choix scientifiques et technologiques (Membre, since 20 September 2024).
 - **Other bodies:** Commission consultative de suivi des conséquences des essais nucléaires (Membre titulaire, since 6 November 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Mission d'information sur la stratégie de développement économique des outre-mer (Co-rapporteur, since 2 April 2026); Mission d'information sur la stratégie de développement économique des outre-mer (Membre, since 2 April 2026).
@@ -83,11 +83,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 15 of 180 sitting(s) (158 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission de la défense nationale et des forces armées**: attended 15 of 182 sitting(s) (160 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 8 of 36 sitting(s) (3 excused or with a reason given), 2024-10-03 to 2026-10-22.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 32 of 33 sitting(s), 2025-01-14 to 2025-06-10.
-- **Délégation aux outre-mer**: attended 9 of 22 sitting(s), 2024-10-02 to 2026-10-01.
+- **Délégation aux outre-mer**: attended 10 of 23 sitting(s), 2024-10-02 to 2026-10-29.
 - **Commission des affaires sociales**: attended 5 of 11 sitting(s) (1 excused or with a reason given), 2025-01-27 to 2026-06-10.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 4 sitting(s), 2026-10-26 to 2026-10-26.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 3 sitting(s), 2025-11-19 to 2026-03-24.
 - **Commission des affaires économiques**: attended 1 of 2 sitting(s), 2024-10-30 to 2024-10-30.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2025-10-02 to 2025-10-02.

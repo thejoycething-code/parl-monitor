@@ -23,14 +23,14 @@ Group spells, as the source dates them: NI (27 March 2026 to 27 March 2026); EPR
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 31 March 2026, last 22 October 2026).
+- Recorded at votes in the store: EPR (first 31 March 2026, last 28 October 2026).
 
 ## Votes on our ground (105)
 
 Recorded positions (105): “contre” 99, “pour” 6.
 By area (every vote): assisted dying: “contre” 97, “pour” 4; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 1; prostitution and trafficking: “contre” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 105 vote(s): with their party's majority 102, against it 3.
-With us or against us, on the 97 recorded vote(s) with a verdict: with us 11, against us 86 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 100 recorded vote(s) with a verdict: with us 11, against us 89 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -67,7 +67,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 30 of 59 sitting(s), 2026-04-01 to 2026-10-21.
+- **Commission des affaires sociales**: attended 32 of 61 sitting(s), 2026-04-01 to 2026-10-28.
 - **Commission des affaires économiques**: attended 0 of 2 sitting(s), 2026-04-15 to 2026-04-15.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2026-05-20 to 2026-05-20.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-10-21 to 2026-10-21.

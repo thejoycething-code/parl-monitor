@@ -85,8 +85,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 121 of 140 sitting(s) (16 excused or with a reason given), 2024-07-20 to 2026-10-21.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 10 sitting(s), 2026-06-09 to 2026-10-07.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 121 of 142 sitting(s) (18 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 12 sitting(s), 2026-06-09 to 2026-10-28.
 - **Commission des affaires économiques**: attended 6 of 6 sitting(s), 2025-05-13 to 2025-05-26.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 5 sitting(s), 2025-10-21 to 2025-11-12.
 - **PO853879**: attended 5 of 5 sitting(s), 2024-12-17 to 2025-06-24.

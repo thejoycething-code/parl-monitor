@@ -29,7 +29,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 Recorded positions (35): “contre” 22, “pour” 9, “abstention” 4.
 By area (every vote): assisted dying: “contre” 19, “pour” 7, “abstention” 4; sex-based rights: “contre” 1; free speech and civil liberties: “contre” 2, “pour” 1; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 31 vote(s): with their party's majority 31, against it 0.
-With us or against us, on the 22 recorded vote(s) with a verdict: with us 1, against us 21 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 23 recorded vote(s) with a verdict: with us 1, against us 22 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

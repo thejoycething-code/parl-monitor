@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 14 October 2024, last 21 October 2026).
+- Recorded at votes in the store: HOR (first 14 October 2024, last 29 October 2026).
 
 ## Votes on our ground (32)
 
 Recorded positions (32): “pour” 18, “contre” 14.
 By area (every vote): abortion: “pour” 2; assisted dying: “pour” 15, “contre” 13; free speech and civil liberties: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 32 vote(s): with their party's majority 29, against it 3.
-With us or against us, on the 31 recorded vote(s) with a verdict: with us 8, against us 23 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 31 recorded vote(s) with a verdict: with us 8, against us 23 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -47,10 +47,10 @@ The latest 20:
 | 25 Feb 2026 | pour | HOR (at the vote) | [l'article 6 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5725) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 6 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | HOR (at the vote) | [l'amendement n° 4 de M. Valletoux à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5724) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 4 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | HOR (at the vote) | [l'article 4 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5723) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 4 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 25 Feb 2026 | contre | HOR (at the vote) | [l'amendement n° 8 de M. Hetzel à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5722) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 25 Feb 2026 | contre | HOR (at the vote) | [l'amendement n° 8 de M. Hetzel à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5722) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | HOR (at the vote) | [l'amendement n° 1 du Gouvernement et l'amendement identique suivant à l'article 4 de la proposition de loi relative au droit à l'aide à mou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5721) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | HOR (at the vote) | [l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5720) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 3 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 25 Feb 2026 | contre | HOR (at the vote) | [le sous-amendement n° 6 de Mme Gruet à l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5719) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 25 Feb 2026 | contre | HOR (at the vote) | [le sous-amendement n° 6 de Mme Gruet à l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5719) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 18 Dec 2025 | pour | HOR (at the vote) | [l'ensemble de la proposition de loi visant à reconnaître le préjudice subi par les personnes condamnées sur le fondement de la législation…](https://www.assemblee-nationale.fr/dyn/17/scrutins/4839) · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass, as a whole, the bill recognising the harm done to women convicted under the old abortion ban, and to all women, before the 1975 abortion law (read by the free session judge) | abortion, tier 1 |
 | 18 Dec 2025 | pour | HOR (at the vote) | [l'article 2 de la proposition de loi visant à reconnaître le préjudice subi par les personnes condamnées sur le fondement de la législation…](https://www.assemblee-nationale.fr/dyn/17/scrutins/4838) · **against us** (confirmed reading) · their vote meant: to adopt article 2 of the bill recognising the harm done to women convicted under the old abortion ban, and to all women, before the 1975 abortion law (read by the free session judge) | abortion, tier 1 |
 | 27 May 2025 | pour | HOR (at the vote) | [l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2107) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -85,8 +85,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 97 of 138 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-10-21.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 6 of 13 sitting(s) (1 excused or with a reason given), 2026-07-21 to 2026-10-21.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 99 of 140 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 7 of 14 sitting(s) (1 excused or with a reason given), 2026-07-21 to 2026-10-27.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 9 of 10 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2026-05-19 to 2026-09-22.
 - **Commission des affaires étrangères**: attended 1 of 2 sitting(s), 2026-03-31 to 2026-04-01.

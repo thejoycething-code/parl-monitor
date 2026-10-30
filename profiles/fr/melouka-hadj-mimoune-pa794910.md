@@ -20,7 +20,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 13 October 2026, last 22 October 2026).
+- Recorded at votes in the store: SOC (first 13 October 2026, last 29 October 2026).
 
 ## Votes on our ground (1)
 
@@ -42,7 +42,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 8 of 14 sitting(s), 2026-10-12 to 2026-10-21.
+- **Commission des affaires sociales**: attended 9 of 16 sitting(s), 2026-10-12 to 2026-10-28.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

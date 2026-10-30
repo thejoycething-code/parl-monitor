@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 6 February 2025); NI (first 10 February 2025, last 8 September 2025); SOC (first 15 October 2025, last 22 October 2026).
+- Recorded at votes in the store: EPR (first 9 October 2024, last 6 February 2025); NI (first 10 February 2025, last 8 September 2025); SOC (first 15 October 2025, last 29 October 2026).
 
 ## Votes on our ground (141)
 
 Recorded positions (141): “contre” 71, “pour” 61, “abstention” 9.
 By area (every vote): abortion: “pour” 4; assisted dying: “contre” 66, “pour” 41, “abstention” 5; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 5, “contre” 3, “abstention” 1; religious freedom: “pour” 6, “abstention” 3, “contre” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 76 vote(s): with their party's majority 72, against it 4.
-With us or against us, on the 64 recorded vote(s) with a verdict: with us 15, against us 49 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 68 recorded vote(s) with a verdict: with us 15, against us 53 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 63 of 142 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-10-22.
+- **Commission des affaires culturelles et de l'éducation**: attended 63 of 143 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 7 of 64 sitting(s), 2025-11-12 to 2026-04-27.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 19 of 35 sitting(s) (1 excused or with a reason given), 2025-02-12 to 2026-07-01.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 1 of 32 sitting(s) (1 excused or with a reason given), 2025-03-25 to 2025-09-04.

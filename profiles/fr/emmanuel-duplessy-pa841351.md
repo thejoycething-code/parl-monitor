@@ -30,7 +30,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 Recorded positions (203): “contre” 123, “pour” 75, “abstention” 5.
 By area (every vote): assisted dying: “contre” 113, “pour” 33, “abstention” 5; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “pour” 11, “contre” 3; marriage and family: “pour” 25, “contre” 5; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 197 vote(s): with their party's majority 192, against it 5.
-With us or against us, on the 133 recorded vote(s) with a verdict: with us 18, against us 115 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 138 recorded vote(s) with a verdict: with us 18, against us 120 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 121 of 193 sitting(s), 2024-07-20 to 2026-10-21.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 121 of 194 sitting(s), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 1 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 2 of 43 sitting(s), 2024-12-19 to 2025-05-28.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 0 of 41 sitting(s), 2026-06-17 to 2026-10-14.

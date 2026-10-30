@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (24 January 2025 to 24 January 2025);
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 27 January 2025, last 23 October 2026).
+- Recorded at votes in the store: EPR (first 27 January 2025, last 29 October 2026).
 
 ## Votes on our ground (115)
 
@@ -86,9 +86,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 67 of 135 sitting(s), 2025-03-11 to 2026-10-21.
+- **Commission des affaires économiques**: attended 69 of 139 sitting(s), 2025-03-11 to 2026-10-28.
 - **Commission des affaires sociales**: attended 45 of 71 sitting(s), 2025-01-27 to 2026-10-15.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 3 of 13 sitting(s), 2026-07-21 to 2026-10-21.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 3 of 14 sitting(s), 2026-07-21 to 2026-10-27.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 9 sitting(s), 2025-02-19 to 2025-11-12.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 8 of 9 sitting(s), 2025-03-19 to 2025-04-08.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 6 sitting(s), 2025-03-12 to 2026-04-01.

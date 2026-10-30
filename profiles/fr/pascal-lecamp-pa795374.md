@@ -23,14 +23,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 9 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DEM (first 9 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (421)
 
 Recorded positions (421): “contre” 373, “pour” 47, “abstention” 1.
 By area (every vote): assisted dying: “contre” 371, “pour” 41, “abstention” 1; free speech and civil liberties: “contre” 2, “pour” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 2; organ donation: “contre” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 408 vote(s): with their party's majority 398, against it 10.
-With us or against us, on the 371 recorded vote(s) with a verdict: with us 46, against us 325 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 381 recorded vote(s) with a verdict: with us 46, against us 335 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -43,12 +43,12 @@ The latest 20:
 | 30 Jun 2026 | pour | DEM (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | DEM (at the vote) | [l'article 7 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7729) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 7 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 462 de Mme Gruet à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7728) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 26 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 463 de Mme Gruet à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7727) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 26 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 463 de Mme Gruet à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7727) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 464 de Mme Gruet à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7726) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 211 de M. Hetzel à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7725) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 62 de M. Hetzel à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7724) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 923 de M. Juvin à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7723) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 26 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 209 et les amendements identiques suivants de M. Hetzel à l'article 7 de la proposition de loi relative au droit à l'aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7722) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 26 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 209 et les amendements identiques suivants de M. Hetzel à l'article 7 de la proposition de loi relative au droit à l'aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7722) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 458 de Mme Gruet à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7721) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 208 (rect.) de M. Hetzel à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7720) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 922 de M. Juvin à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7719) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -84,9 +84,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 151 of 269 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-10-21.
-- **Commission des affaires européennes**: attended 21 of 73 sitting(s), 2024-10-16 to 2026-10-21.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 20 of 26 sitting(s), 2024-10-17 to 2026-10-21.
+- **Commission des affaires économiques**: attended 153 of 273 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires européennes**: attended 21 of 74 sitting(s), 2024-10-16 to 2026-10-28.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 22 of 28 sitting(s), 2024-10-17 to 2026-10-28.
 - **Commission des affaires sociales**: attended 6 of 7 sitting(s), 2025-01-22 to 2026-06-10.
 - **Commission des affaires étrangères**: attended 3 of 5 sitting(s) (2 excused or with a reason given), 2025-05-21 to 2026-04-08.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 4 of 4 sitting(s), 2025-03-25 to 2025-05-07.

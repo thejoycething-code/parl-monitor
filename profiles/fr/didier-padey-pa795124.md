@@ -23,14 +23,14 @@ Group spells, as the source dates them: NI (9 March 2024 to 9 March 2024); Dem (
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 23 October 2024, last 23 October 2026).
+- Recorded at votes in the store: DEM (first 23 October 2024, last 28 October 2026).
 
 ## Votes on our ground (120)
 
 Recorded positions (120): “contre” 107, “pour” 8, “abstention” 5.
 By area (every vote): assisted dying: “contre” 94, “pour” 6, “abstention” 4; free speech and civil liberties: “pour” 1; religious freedom: “contre” 13, “abstention” 1, “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 114 vote(s): with their party's majority 109, against it 5.
-With us or against us, on the 94 recorded vote(s) with a verdict: with us 15, against us 79 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 97 recorded vote(s) with a verdict: with us 15, against us 82 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 81 of 168 sitting(s), 2024-10-23 to 2026-10-23.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 83 of 176 sitting(s), 2024-10-23 to 2026-10-29.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 6 of 13 sitting(s), 2025-11-26 to 2026-10-13.
 - **Commission des affaires économiques**: attended 3 of 6 sitting(s), 2026-01-21 to 2026-05-20.
 - **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2026-04-14 to 2026-09-29.

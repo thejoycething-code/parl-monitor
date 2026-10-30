@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); HOR (
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 9 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: HOR (first 9 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (379)
 
 Recorded positions (379): “contre” 233, “pour” 141, “abstention” 5.
 By area (every vote): abortion: “abstention” 1, “contre” 1; assisted dying: “contre” 216, “pour” 138, “abstention” 4; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 2, “pour” 1; religious freedom: “contre” 13; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 358 vote(s): with their party's majority 330, against it 28.
-With us or against us, on the 227 recorded vote(s) with a verdict: with us 91, against us 136 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 232 recorded vote(s) with a verdict: with us 92, against us 140 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -103,7 +103,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 152 of 223 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires sociales**: attended 153 of 225 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 1 of 44 sitting(s), 2025-07-09 to 2025-12-10.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 4 of 41 sitting(s) (10 excused or with a reason given), 2026-06-17 to 2026-10-14.
 - **PO847238**: attended 2 of 33 sitting(s) (1 excused or with a reason given), 2024-10-09 to 2026-07-08.
@@ -111,7 +111,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 4 sitting(s), 2026-05-06 to 2026-06-03.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 3 sitting(s), 2025-03-12 to 2025-03-12.
 - **Commission des affaires économiques**: attended 3 of 3 sitting(s), 2026-05-05 to 2026-05-06.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2025-11-09 to 2026-10-09.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 3 sitting(s), 2025-11-09 to 2026-10-29.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-11-26 to 2025-11-26.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à interdire les dispositifs électroniques de vapotage à usage unique**: attended 0 of 1 sitting(s), 2025-01-23 to 2025-01-23.
 

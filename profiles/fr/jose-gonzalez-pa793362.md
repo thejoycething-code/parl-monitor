@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 14 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 16 April 2026).
+- Recorded at votes in the store: RN (first 14 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 16 April 2026).
 
 ## Votes on our ground (324)
 
 Recorded positions (324): “pour” 248, “contre” 65, “abstention” 11.
 By area (every vote): abortion: “abstention” 1; assisted dying: “pour” 237, “contre” 47, “abstention” 9; parental rights and education: “abstention” 1; free speech and civil liberties: “contre” 2, “pour” 2, “abstention” 1; religious freedom: “contre” 13, “pour” 2; marriage and family: “pour” 5, “contre” 3; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 313 vote(s): with their party's majority 312, against it 1.
-With us or against us, on the 239 recorded vote(s) with a verdict: with us 230, against us 9 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 246 recorded vote(s) with a verdict: with us 237, against us 9 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -81,7 +81,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 80 of 99 sitting(s) (1 excused or with a reason given), 2025-09-30 to 2026-10-21.
+- **Commission de la défense nationale et des forces armées**: attended 82 of 101 sitting(s) (1 excused or with a reason given), 2025-09-30 to 2026-10-28.
 - **Commission des affaires culturelles et de l'éducation**: attended 34 of 78 sitting(s), 2024-12-18 to 2025-09-24.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 23 of 59 sitting(s), 2024-07-20 to 2024-12-12.
 - **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2025-03-12 to 2026-09-30.

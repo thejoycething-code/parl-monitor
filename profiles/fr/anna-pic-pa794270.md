@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 23 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 29 October 2026).
 
 ## Votes on our ground (279)
 
 Recorded positions (279): “contre” 230, “pour” 46, “abstention” 3.
 By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “contre” 227, “pour” 44, “abstention” 2; parental rights and education: “contre” 1; free speech and civil liberties: “abstention” 1, “contre” 1; prostitution and trafficking: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 275 vote(s): with their party's majority 274, against it 1.
-With us or against us, on the 259 recorded vote(s) with a verdict: with us 17, against us 242 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 267 recorded vote(s) with a verdict: with us 17, against us 250 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -93,8 +93,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 69 of 176 sitting(s) (46 excused or with a reason given), 2024-07-20 to 2026-10-21.
-- **Commission des affaires européennes**: attended 18 of 60 sitting(s), 2024-10-02 to 2026-10-21.
+- **Commission de la défense nationale et des forces armées**: attended 69 of 178 sitting(s) (46 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires européennes**: attended 19 of 61 sitting(s), 2024-10-02 to 2026-10-28.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 4 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 1 of 19 sitting(s), 2025-10-07 to 2025-12-10.
 - **Commission des affaires économiques**: attended 5 of 9 sitting(s), 2024-10-09 to 2026-09-30.

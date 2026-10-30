@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (22 October 2024 to 22 October 2024);
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 22 October 2024, last 21 October 2026).
+- Recorded at votes in the store: DR (first 22 October 2024, last 28 October 2026).
 
 ## Votes on our ground (143)
 
 Recorded positions (143): “contre” 86, “pour” 42, “abstention” 15.
 By area (every vote): abortion: “contre” 1; assisted dying: “contre” 68, “pour” 31, “abstention” 15; free speech and civil liberties: “pour” 4, “contre” 1; religious freedom: “contre” 15, “pour” 2; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 2, “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 126 vote(s): with their party's majority 67, against it 59.
-With us or against us, on the 88 recorded vote(s) with a verdict: with us 25, against us 63 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 90 recorded vote(s) with a verdict: with us 25, against us 65 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -89,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires culturelles et de l'éducation**: attended 68 of 150 sitting(s) (3 excused or with a reason given), 2024-10-29 to 2026-05-13.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 26 of 36 sitting(s), 2025-01-15 to 2026-10-21.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 26 of 38 sitting(s) (2 excused or with a reason given), 2025-01-15 to 2026-10-28.
 - **Commission des affaires économiques**: attended 19 of 27 sitting(s), 2024-11-20 to 2026-05-06.
 - **Commission des affaires sociales**: attended 5 of 5 sitting(s), 2025-03-25 to 2025-11-26.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 5 sitting(s), 2025-02-05 to 2026-05-20.

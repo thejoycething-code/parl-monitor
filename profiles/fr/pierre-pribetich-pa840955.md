@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 21 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 29 October 2026).
 
 ## Votes on our ground (577)
 
 Recorded positions (577): “contre” 416, “pour” 153, “abstention” 8.
 By area (every vote): abortion: “pour” 2; assisted dying: “contre” 408, “pour” 129, “abstention” 3; sex-based rights: “abstention” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 3, “abstention” 2, “pour” 2; religious freedom: “pour” 12, “contre” 4, “abstention” 1; marriage and family: “pour” 1; surrogacy and embryology: “pour” 4, “abstention” 1; prostitution and trafficking: “pour” 2; organ donation: “contre” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 568 vote(s): with their party's majority 565, against it 3.
-With us or against us, on the 443 recorded vote(s) with a verdict: with us 32, against us 411 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 457 recorded vote(s) with a verdict: with us 33, against us 424 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -95,8 +95,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 145 of 180 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-10-21.
-- **Commission des affaires européennes**: attended 24 of 63 sitting(s), 2024-10-02 to 2026-10-21.
+- **Commission des affaires étrangères**: attended 146 of 181 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires européennes**: attended 25 of 64 sitting(s), 2024-10-02 to 2026-10-28.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 5 of 56 sitting(s) (7 excused or with a reason given), 2025-03-05 to 2025-07-10.
 - **Commission des affaires économiques**: attended 7 of 7 sitting(s), 2025-02-18 to 2026-09-22.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 4 sitting(s), 2025-10-15 to 2025-11-07.

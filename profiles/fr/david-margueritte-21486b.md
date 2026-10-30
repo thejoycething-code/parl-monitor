@@ -22,14 +22,14 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## Party history
 
-- Recorded at votes in the store: Les Républicains (first 6 March 2025, last 21 July 2026).
+- Recorded at votes in the store: Les Républicains (first 6 March 2025, last 28 October 2026).
 
 ## Votes on our ground (57)
 
 Recorded positions (57): “contre” 35, “pour” 21, “abstention” 1.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 25, “pour” 13, “abstention” 1; sex-based rights: “contre” 3, “pour” 1; free speech and civil liberties: “contre” 3, “pour” 2; religious freedom: “contre” 4, “pour” 1; prostitution and trafficking: “pour” 1; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 56 vote(s): with their party's majority 48, against it 8.
-With us or against us, on the 25 recorded vote(s) with a verdict: with us 22, against us 3 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 35 recorded vote(s) with a verdict: with us 32, against us 3 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

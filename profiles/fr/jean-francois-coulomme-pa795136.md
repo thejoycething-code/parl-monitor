@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (440)
 
 Recorded positions (440): “contre” 278, “pour” 151, “abstention” 11.
 By area (every vote): abortion: “pour” 4; assisted dying: “contre” 260, “pour” 105, “abstention” 9; sex-based rights: “contre” 2, “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 22, “contre” 11, “abstention” 2; religious freedom: “pour” 13, “contre” 2; marriage and family: “pour” 5, “contre” 3; surrogacy and embryology: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 429 vote(s): with their party's majority 427, against it 2.
-With us or against us, on the 301 recorded vote(s) with a verdict: with us 30, against us 271 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 316 recorded vote(s) with a verdict: with us 30, against us 286 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -68,9 +68,9 @@ The latest 20:
 | 28 Oct 2025 | [Supprimer la mention du sexe sur les cartes nationales d'identité](https://www.assemblee-nationale.fr/dyn/17/dossiers/supprimer_mention_sexe_cartes_nationales_identite_CNI_17e) | DLR5L17N53065 | first author (initiator of the dossier) | sex-based rights |
 | 14 Oct 2025 | [Supprimer la mention du sexe sur les cartes nationales d’identité](https://www.assemblee-nationale.fr/dyn/17/dossiers/_supprimer_mention_du_sexe_sur_les_cartes_nationales_identite_17e) | DLR5L17N52967 | first author (initiator of the dossier) | sex-based rights |
 
-## Committees and groups (18)
+## Committees and groups (19)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 21 May 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission chargée de l'application de l'article 26 de la Constitution (Membre suppléant, since 9 October 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025); Commission spéciale chargée de vérifier et d'apurer les comptes (Membre, since 9 October 2026).
+- **Committees:** Commission chargée de l'application de l'article 26 de la Constitution (Membre suppléant, since 9 October 2026); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 29 October 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025); Commission spéciale chargée de vérifier et d'apurer les comptes (Membre, since 9 October 2026); Commission spéciale chargée de vérifier et d'apurer les comptes (Vice-Président, since 27 October 2026).
 - **Cross-party groups:** **Racisme et discriminations raciales ou religieuses (Membre, since 28 January 2025)** (on our ground: the study group on racial and religious discrimination); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 20 December 2024); Conditions d’accueil des migrants et mineurs non accompagnés (Vice-Président, since 18 February 2025); Économie, sécurité et souveraineté numériques (Membre, since 28 January 2025); Économie, sécurité et souveraineté numériques (Vice-Président, since 18 February 2025); Montagne (Membre, since 20 December 2024); Prisons et conditions carcérales (Membre, since 20 December 2024); Prisons et conditions carcérales (Président, since 28 January 2025); Santé mentale (Membre, since 20 December 2024); Santé mentale (Secrétaire, since 18 February 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Conseil d’orientation des infrastructures (Membre titulaire, since 6 November 2024); Mission d'information sur l’évaluation de la mise en œuvre de la loi n° 2025-532 du 13 juin 2025 visant à sortir la France du piège du narcotrafic (Membre, since 8 January 2026).
 
@@ -90,9 +90,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 118 of 188 sitting(s), 2024-07-20 to 2026-10-21.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 119 of 189 sitting(s), 2024-07-20 to 2026-10-28.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 23 sitting(s), 2025-04-08 to 2026-10-14.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 11 of 11 sitting(s), 2024-10-17 to 2026-10-22.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 13 of 13 sitting(s), 2024-10-17 to 2026-10-29.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 4 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des affaires économiques**: attended 4 of 8 sitting(s), 2024-10-23 to 2025-12-09.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 3 of 4 sitting(s), 2025-04-02 to 2026-06-03.

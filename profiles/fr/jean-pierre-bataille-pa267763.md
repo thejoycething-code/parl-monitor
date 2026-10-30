@@ -23,14 +23,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LIOT (
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 22 October 2024, last 20 October 2026).
+- Recorded at votes in the store: LIOT (first 22 October 2024, last 28 October 2026).
 
 ## Votes on our ground (46)
 
 Recorded positions (46): “contre” 23, “pour” 18, “abstention” 5.
 By area (every vote): abortion: “contre” 1; assisted dying: “contre” 21, “pour” 17, “abstention” 5; free speech and civil liberties: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 31 vote(s): with their party's majority 28, against it 3.
-With us or against us, on the 38 recorded vote(s) with a verdict: with us 11, against us 27 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 40 recorded vote(s) with a verdict: with us 11, against us 29 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,7 +46,7 @@ The latest 20:
 | 25 Feb 2026 | pour | LIOT (at the vote) | [l'article 6 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5725) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 6 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | LIOT (at the vote) | [l'amendement n° 4 de M. Valletoux à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5724) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 4 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | LIOT (at the vote) | [l'article 4 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5723) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 4 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 25 Feb 2026 | contre | LIOT (at the vote) | [l'amendement n° 8 de M. Hetzel à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5722) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 25 Feb 2026 | contre | LIOT (at the vote) | [l'amendement n° 8 de M. Hetzel à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5722) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | LIOT (at the vote) | [l'amendement n° 1 du Gouvernement et l'amendement identique suivant à l'article 4 de la proposition de loi relative au droit à l'aide à mou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5721) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Feb 2026 | pour | LIOT (at the vote) | [l'article 13 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5662) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 13 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Feb 2026 | contre | LIOT (at the vote) | [l'amendement n° 705 de M. Trébuchet et les amendements identiques suivants à l'article 13 de la proposition de loi relative au droit à l'ai…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5661) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -96,7 +96,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 108 of 306 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-23.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 110 of 314 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-29.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 12 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission des affaires étrangères**: attended 1 of 3 sitting(s), 2025-10-15 to 2026-05-20.
 - **Commission des affaires sociales**: attended 2 of 2 sitting(s), 2025-03-04 to 2025-05-07.

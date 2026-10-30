@@ -66,11 +66,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 11 of 178 sitting(s) (165 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission de la défense nationale et des forces armées**: attended 11 of 180 sitting(s) (167 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 4 of 54 sitting(s), 2025-06-18 to 2025-11-27.
-- **Délégation aux outre-mer**: attended 2 of 22 sitting(s), 2024-10-02 to 2026-10-01.
+- **Délégation aux outre-mer**: attended 3 of 23 sitting(s), 2024-10-02 to 2026-10-29.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 9 sitting(s) (8 excused or with a reason given), 2025-05-07 to 2025-05-21.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 3 sitting(s), 2025-06-02 to 2025-11-13.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 4 sitting(s), 2025-06-02 to 2026-10-26.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

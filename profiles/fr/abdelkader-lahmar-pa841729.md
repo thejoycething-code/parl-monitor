@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LFI-NF
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (121)
 
@@ -79,9 +79,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 85 of 185 sitting(s) (35 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission de la défense nationale et des forces armées**: attended 85 of 187 sitting(s) (37 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 7 of 33 sitting(s), 2025-01-14 to 2025-06-10.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 9 sitting(s), 2024-09-25 to 2026-10-23.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 10 sitting(s), 2024-09-25 to 2026-10-23.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 6 sitting(s), 2026-04-27 to 2026-10-21.
 - **Commission des affaires culturelles et de l'éducation**: attended 3 of 3 sitting(s), 2025-05-14 to 2025-11-04.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 3 of 3 sitting(s), 2024-11-20 to 2026-10-14.

@@ -33,13 +33,13 @@ Freedom
 
 ### 🔒 Background / Context
 
-What: La nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des Frères musulmans. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assemblée nationale. Where it stands: Renvoi préalable (last recorded event: 2026-10-20). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: La nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des Frères musulmans. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assemblée nationale. Where it stands: Réunion de commission (last recorded event: 2026-10-28). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: 58 with us, 87 against, 429 undecided or with no record (Assemblée nationale). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: La nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des Frères musulmans (DLR5L17N55124)
 - Who: [CAMPAIGNER: who brought it]; Assemblée nationale
-- Stage: Renvoi préalable (2026-10-20)
+- Stage: Réunion de commission (2026-10-28)
 - Next date: none published
 - 5CA summary: 58 with us, 87 against, 429 undecided or with no record (Assemblée nationale).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
@@ -97,7 +97,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 574; al
 
 ### 🔒 What is happening that we are responding to?
 
-2026-10-20: La nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau..., stage 'Renvoi préalable'.
+2026-10-28: La nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau..., stage 'Réunion de commission'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -162,9 +162,8 @@ Left blank at build time (rulebook cell 35).
 
 - Tier: B (open parliamentary data, the FR store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `DLR5L17N55124`, https://www.assemblee-nationale.fr/dyn/17/dossiers/necessite_Union_europeenne_doter_strategie_cvontre_entrisme_islamiste_influence_reseau_Freres_musulmans, areas 8 (religious freedom).
-- Store takeaway: Résolution; latest act on 20 October 2026
-- Session judge: A new French resolution urges an EU strategy against Islamist entryism and the Muslim Brotherhood. It is a political signal on religion in public life, not binding law, so it merits a digest line.
-- Key dates: introduced 2026-10-20; last recorded event 2026-10-20; next none in the store (no Urgent proposed: news-only dates never trigger it).
+- Store takeaway: Résolution; latest act on 28 October 2026
+- Key dates: introduced 2026-10-28; last recorded event 2026-10-28; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-26; delivery 2026-11-16 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `DLR5L17N55124`. Add a `bill_directions` line (direction with/against, why) to config/fr_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc fr --confirm-direction DLR5L17N55124 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
@@ -178,3 +177,4 @@ Changelog:
 
 - 2026-10-21 tools/country_briefs.py drafted every cell
 - 2026-10-24 tools/country_briefs.py refreshed by the builder
+- 2026-10-30 tools/country_briefs.py refreshed by the builder

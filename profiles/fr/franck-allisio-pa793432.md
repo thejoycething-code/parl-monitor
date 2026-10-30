@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 52 of 220 sitting(s), 2024-07-20 to 2026-05-06.
-- **Commission des affaires étrangères**: attended 5 of 33 sitting(s), 2025-01-15 to 2026-10-21.
+- **Commission des affaires étrangères**: attended 6 of 34 sitting(s), 2025-01-15 to 2026-10-28.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 7 sitting(s), 2025-03-11 to 2025-07-02.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - **Commission des affaires sociales**: attended 0 of 2 sitting(s), 2024-10-21 to 2024-10-21.

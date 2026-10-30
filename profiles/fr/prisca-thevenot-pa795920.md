@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 9 October 2024, last 27 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (365)
 
 Recorded positions (365): “contre” 267, “pour” 92, “abstention” 6.
 By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “contre” 206, “pour” 75, “abstention” 5; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 30, “pour” 7; religious freedom: “contre” 5; marriage and family: “contre” 22, “pour” 2, “abstention” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1; organ donation: “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 359 vote(s): with their party's majority 334, against it 25.
-With us or against us, on the 221 recorded vote(s) with a verdict: with us 50, against us 171 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 229 recorded vote(s) with a verdict: with us 52, against us 177 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -51,7 +51,7 @@ The latest 20:
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 1198 de M. Bentz à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7776) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 1201 de M. Bentz à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7775) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 1200 de M. Bentz à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7774) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 1562 de M. Potier à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7773) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 1562 de M. Potier à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7773) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 931 de M. Juvin à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7755) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 468 de Mme Gruet à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7754) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 68 de M. Hetzel à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7753) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -95,9 +95,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 70 of 185 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-10-22.
+- **Commission des affaires culturelles et de l'éducation**: attended 70 of 186 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 0 of 52 sitting(s), 2025-06-24 to 2026-02-11.
-- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 11 of 43 sitting(s), 2024-10-02 to 2026-10-21.
+- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 11 of 44 sitting(s), 2024-10-02 to 2026-10-27.
 - **Commission des affaires sociales**: attended 21 of 34 sitting(s), 2024-10-21 to 2025-11-26.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 3 of 20 sitting(s), 2025-07-02 to 2025-12-10.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 0 of 12 sitting(s), 2025-01-30 to 2025-04-02.

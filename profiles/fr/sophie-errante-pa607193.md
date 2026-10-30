@@ -30,7 +30,7 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 Recorded positions (437): “contre” 375, “pour” 60, “abstention” 2.
 By area (every vote): assisted dying: “contre” 375, “pour” 59, “abstention” 2; free speech and civil liberties: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 136 vote(s): with their party's majority 131, against it 5.
-With us or against us, on the 394 recorded vote(s) with a verdict: with us 39, against us 355 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 401 recorded vote(s) with a verdict: with us 39, against us 362 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -80,7 +80,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 97 of 186 sitting(s) (30 excused or with a reason given), 2024-09-25 to 2026-10-21.
+- **Commission de la défense nationale et des forces armées**: attended 98 of 188 sitting(s) (30 excused or with a reason given), 2024-09-25 to 2026-10-28.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 2 of 23 sitting(s) (4 excused or with a reason given), 2025-04-08 to 2026-10-14.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 3 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des affaires économiques**: attended 3 of 5 sitting(s), 2024-07-20 to 2026-09-30.

@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 23 October 2026).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 29 October 2026).
 
 ## Votes on our ground (820)
 
 Recorded positions (820): “contre” 621, “pour” 193, “abstention” 6.
 By area (every vote): abortion: “pour” 3; assisted dying: “contre” 613, “pour” 176, “abstention” 5; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 2; religious freedom: “pour” 8, “contre” 2; marriage and family: “pour” 5, “contre” 3; prostitution and trafficking: “contre” 2, “abstention” 1, “pour” 1; organ donation: “contre” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 775 vote(s): with their party's majority 768, against it 7.
-With us or against us, on the 644 recorded vote(s) with a verdict: with us 32, against us 612 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 670 recorded vote(s) with a verdict: with us 32, against us 638 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 27 Jun 2026 | pour | ECOS (at the vote) | [l'article 19 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7814) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 19 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 1154 de Mme Pollet l'article 19 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7813) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | ECOS (at the vote) | [l'article 18 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7812) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 18 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 27 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 535 de Mme Gruet à l'article 18 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7811) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 27 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 535 de Mme Gruet à l'article 18 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7811) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 1278 de M. Meurin de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7810) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 1112 de M. Bernhardt et l'amendement identique suivant de rétablissement de l'article 17 (supprimé) de la proposition de lo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7809) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | ECOS (at the vote) | [l'amendement n° 1362 de M. Clouet de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7808) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt amendment 1362 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -84,8 +84,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 45 of 133 sitting(s), 2024-07-20 to 2026-10-23.
-- **Commission des affaires sociales**: attended 76 of 127 sitting(s), 2025-04-09 to 2026-10-21.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 46 of 134 sitting(s), 2024-07-20 to 2026-10-23.
+- **Commission des affaires sociales**: attended 77 of 129 sitting(s), 2025-04-09 to 2026-10-28.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 8 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission des affaires économiques**: attended 7 of 15 sitting(s), 2024-10-22 to 2026-02-11.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 9 sitting(s), 2024-10-29 to 2026-05-13.

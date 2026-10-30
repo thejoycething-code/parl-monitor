@@ -23,14 +23,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 12 November 2024, last 13 October 2026).
+- Recorded at votes in the store: EPR (first 12 November 2024, last 29 October 2026).
 
 ## Votes on our ground (66)
 
 Recorded positions (66): “contre” 38, “pour” 25, “abstention” 3.
 By area (every vote): assisted dying: “contre” 38, “pour” 22, “abstention” 3; free speech and civil liberties: “pour” 1; prostitution and trafficking: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 63 vote(s): with their party's majority 61, against it 2.
-With us or against us, on the 56 recorded vote(s) with a verdict: with us 17, against us 39 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 61 recorded vote(s) with a verdict: with us 19, against us 42 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -51,11 +51,11 @@ The latest 20:
 | 25 Feb 2026 | abstention | EPR (at the vote) | [l'amendement n° 8 de M. Hetzel à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5722) · **watched** | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | EPR (at the vote) | [l'amendement n° 1 du Gouvernement et l'amendement identique suivant à l'article 4 de la proposition de loi relative au droit à l'aide à mou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5721) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | EPR (at the vote) | [l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5720) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 3 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 25 Feb 2026 | contre | EPR (at the vote) | [le sous-amendement n° 6 de Mme Gruet à l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5719) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 25 Feb 2026 | contre | EPR (at the vote) | [le sous-amendement n° 6 de Mme Gruet à l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5719) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 506 de Mme Mansouri et les amendements identiques suivants de suppression de l'article 16 de la proposition de loi relative…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5710) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 24 Feb 2026 | pour | EPR (at the vote) | [l'article 15 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5709) · **watched** · their vote meant: to adopt article 15 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 24 Feb 2026 | pour | EPR (at the vote) | [l'article 15 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5709) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 15 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 1890 de M. Bernhardt à l'article 15 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5708) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 24 Feb 2026 | pour | EPR (at the vote) | [l'amendement n° 1710 de M. Juvin à l'article 15 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5707) · **watched** · **against their party's majority** (derived from the roll call) · their vote meant: to adopt amendment 1710 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 24 Feb 2026 | pour | EPR (at the vote) | [l'amendement n° 1710 de M. Juvin à l'article 15 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5707) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to adopt amendment 1710 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
 46 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 63 of 185 sitting(s) (46 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission de la défense nationale et des forces armées**: attended 63 of 187 sitting(s) (46 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 0 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 5 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission des affaires étrangères**: attended 1 of 2 sitting(s), 2024-10-09 to 2024-10-09.

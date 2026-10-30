@@ -23,14 +23,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); NG (2
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 13 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 27 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (240)
 
 Recorded positions (240): “contre” 195, “pour” 41, “abstention” 4.
 By area (every vote): assisted dying: “contre” 192, “pour” 35, “abstention” 4; sex-based rights: “pour” 2; free speech and civil liberties: “contre” 2, “pour” 2; religious freedom: “contre” 1, “pour” 1; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 236 vote(s): with their party's majority 232, against it 4.
-With us or against us, on the 212 recorded vote(s) with a verdict: with us 11, against us 201 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 220 recorded vote(s) with a verdict: with us 11, against us 209 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 107 of 185 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 108 of 186 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 15 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 4 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 7 of 10 sitting(s), 2026-06-23 to 2026-07-15.

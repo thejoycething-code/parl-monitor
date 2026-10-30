@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 23 October 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 29 October 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (280)
 
 Recorded positions (280): “pour” 186, “contre” 87, “abstention” 7.
 By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “pour” 175, “contre” 39, “abstention” 7; free speech and civil liberties: “pour” 2; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 33, “pour” 3; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 273 vote(s): with their party's majority 271, against it 2.
-With us or against us, on the 201 recorded vote(s) with a verdict: with us 187, against us 14 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 204 recorded vote(s) with a verdict: with us 190, against us 14 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **Commission des affaires économiques**: attended 77 of 261 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-10-07.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 5 of 29 sitting(s), 2025-03-05 to 2025-07-02.
-- **Commission des affaires sociales**: attended 15 of 22 sitting(s), 2026-06-22 to 2026-10-21.
+- **Commission des affaires sociales**: attended 16 of 24 sitting(s), 2026-06-22 to 2026-10-28.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à relancer les investissements dans le secteur de l’hydroélectricité pour contribuer à la transition énergétique**: attended 1 of 1 sitting(s), 2026-06-02 to 2026-06-02.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

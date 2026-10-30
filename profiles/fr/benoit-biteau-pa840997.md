@@ -22,14 +22,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 21 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (119)
 
 Recorded positions (119): “pour” 69, “contre” 50.
 By area (every vote): assisted dying: “contre” 48, “pour” 36; marriage and family: “pour” 32, “contre” 1; prostitution and trafficking: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 118 vote(s): with their party's majority 115, against it 3.
-With us or against us, on the 73 recorded vote(s) with a verdict: with us 17, against us 56 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 74 recorded vote(s) with a verdict: with us 17, against us 57 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,10 +46,10 @@ The latest 20:
 | 25 Feb 2026 | pour | ECOS (at the vote) | [l'article 6 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5725) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 6 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 4 de M. Valletoux à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5724) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | ECOS (at the vote) | [l'article 4 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5723) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 4 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 25 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 8 de M. Hetzel à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5722) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 25 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 8 de M. Hetzel à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5722) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 1 du Gouvernement et l'amendement identique suivant à l'article 4 de la proposition de loi relative au droit à l'aide à mou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5721) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5720) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 25 Feb 2026 | contre | ECOS (at the vote) | [le sous-amendement n° 6 de Mme Gruet à l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5719) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 25 Feb 2026 | contre | ECOS (at the vote) | [le sous-amendement n° 6 de Mme Gruet à l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5719) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 17 Feb 2026 | pour | ECOS (at the vote) | [l'amendement n° 219 du Gouvernement à l'article 10 (supprimé) de la proposition de loi visant à garantir l'égal accès de tous à l'accompagn…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5479) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 219 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 17 Feb 2026 | pour | ECOS (at the vote) | [le sous-amendement n° 229 de Mme Dombre Coste à l'amendement n° 219 du Gouvernement à l'article 10 (supprimé) de la proposition de loi visa…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5478) · **watched** · their vote meant: to adopt amendment 229 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 17 Feb 2026 | contre | ECOS (at the vote) | [le sous-amendement n° 222 de Mme Pollet à l'amendement n° 219 du Gouvernement à l'article 10 (supprimé) de la proposition de loi visant à g…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5477) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -86,8 +86,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 96 of 267 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-10-21.
-- **Commission des affaires européennes**: attended 15 of 64 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-21.
+- **Commission des affaires économiques**: attended 97 of 271 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires européennes**: attended 15 of 65 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-28.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 11 of 12 sitting(s), 2025-01-15 to 2026-09-23.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 9 sitting(s), 2024-10-28 to 2025-11-08.
 - **Commission des affaires sociales**: attended 2 of 2 sitting(s), 2025-12-03 to 2025-12-03.

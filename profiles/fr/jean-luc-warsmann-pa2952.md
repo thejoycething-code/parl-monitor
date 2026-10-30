@@ -23,7 +23,7 @@ Group spells, as the source dates them: UMP (26 June 2012 to 1 June 2015); Les R
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 12 November 2024, last 13 October 2026).
+- Recorded at votes in the store: LIOT (first 12 November 2024, last 29 October 2026).
 
 ## Votes on our ground (9)
 
@@ -103,8 +103,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 57 of 180 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-10-21.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 18 of 21 sitting(s), 2024-10-16 to 2026-04-29.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 57 of 181 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 20 of 23 sitting(s), 2024-10-16 to 2026-10-28.
 - **Commission des affaires économiques**: attended 17 of 17 sitting(s), 2024-09-18 to 2026-05-13.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 11 of 15 sitting(s), 2024-09-24 to 2026-07-01.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 3 of 11 sitting(s), 2024-11-07 to 2025-04-08.

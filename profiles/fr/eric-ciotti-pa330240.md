@@ -91,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 33 of 164 sitting(s) (52 excused or with a reason given), 2024-10-30 to 2026-05-28.
-- **Commission des affaires étrangères**: attended 7 of 53 sitting(s) (45 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires étrangères**: attended 7 of 54 sitting(s) (46 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission des affaires sociales**: attended 0 of 2 sitting(s) (2 excused or with a reason given), 2026-05-20 to 2026-05-20.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

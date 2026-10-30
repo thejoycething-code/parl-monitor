@@ -19,19 +19,20 @@ Group spells, as the source dates them: LR (1 December 2023 to 9 June 2024); NI 
 
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; neutral (spoke, no stance)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 15 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DR (first 15 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (304)
 
 Recorded positions (304): “pour” 229, “contre” 71, “abstention” 4.
 By area (every vote): assisted dying: “pour” 217, “contre” 56, “abstention” 4; sex-based rights: “pour” 2; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “contre” 13, “pour” 2; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 298 vote(s): with their party's majority 292, against it 6.
-With us or against us, on the 228 recorded vote(s) with a verdict: with us 216, against us 12 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 236 recorded vote(s) with a verdict: with us 224, against us 12 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -89,10 +90,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 121 of 217 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires sociales**: attended 121 of 219 sitting(s) (14 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 3 of 44 sitting(s) (7 excused or with a reason given), 2024-10-02 to 2026-10-27.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 5 of 43 sitting(s) (7 excused or with a reason given), 2025-09-03 to 2025-12-10.
-- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 3 of 43 sitting(s) (6 excused or with a reason given), 2024-10-02 to 2026-10-21.
-- **Délégation aux droits des enfants**: attended 7 of 36 sitting(s) (6 excused or with a reason given), 2024-10-02 to 2026-10-14.
+- **Délégation aux droits des enfants**: attended 7 of 37 sitting(s) (6 excused or with a reason given), 2024-10-02 to 2026-10-28.
 - **PO847238**: attended 4 of 33 sitting(s) (10 excused or with a reason given), 2024-10-09 to 2026-07-08.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 0 of 29 sitting(s) (8 excused or with a reason given), 2025-03-05 to 2025-07-02.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 2 of 20 sitting(s), 2025-07-02 to 2025-12-10.

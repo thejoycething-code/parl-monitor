@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 22 October 2026).
+- Recorded at votes in the store: EPR (first 9 October 2024, last 28 October 2026).
 
 ## Votes on our ground (222)
 
 Recorded positions (222): “contre” 177, “pour” 45.
 By area (every vote): abortion: “contre” 1; assisted dying: “contre” 146, “pour” 35; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 28, “pour” 8; surrogacy and embryology: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 222 vote(s): with their party's majority 219, against it 3.
-With us or against us, on the 160 recorded vote(s) with a verdict: with us 20, against us 140 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 164 recorded vote(s) with a verdict: with us 20, against us 144 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 23 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 107 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7457) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 105 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7456) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 220 de Mme Lorho à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7455) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 22 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 1078 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7442) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 22 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 1078 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7442) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 22 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 623 de M. Sitzenstuhl à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7441) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 22 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 372 de Mme Gruet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7440) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 22 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 1291 (rect.) de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7439) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -82,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 97 of 192 sitting(s) (55 excused or with a reason given), 2024-07-20 to 2026-10-22.
+- **Commission des affaires culturelles et de l'éducation**: attended 98 of 193 sitting(s) (55 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 3 of 24 sitting(s) (7 excused or with a reason given), 2024-10-03 to 2026-03-24.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 4 of 10 sitting(s), 2024-10-16 to 2026-05-13.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 8 sitting(s), 2024-10-29 to 2025-11-08.

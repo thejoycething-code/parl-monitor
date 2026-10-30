@@ -27,14 +27,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 21 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 29 October 2026).
 
 ## Votes on our ground (262)
 
 Recorded positions (262): “contre” 176, “pour” 80, “abstention” 6.
 By area (every vote): abortion: “pour” 2; assisted dying: “contre” 168, “pour” 36, “abstention” 3; sex-based rights: “abstention” 1, “pour” 1; free speech and civil liberties: “abstention” 2, “contre” 2, “pour” 2; religious freedom: “pour” 8, “contre” 1; marriage and family: “pour” 25, “contre” 5; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 3; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 256 vote(s): with their party's majority 254, against it 2.
-With us or against us, on the 191 recorded vote(s) with a verdict: with us 9, against us 182 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 198 recorded vote(s) with a verdict: with us 9, against us 189 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -86,8 +86,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 93 of 268 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-10-20.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 29 of 31 sitting(s), 2024-10-16 to 2026-10-09.
+- **Commission des affaires économiques**: attended 93 of 272 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 30 of 32 sitting(s), 2024-10-16 to 2026-10-29.
 - **Commission des affaires culturelles et de l'éducation**: attended 4 of 11 sitting(s) (4 excused or with a reason given), 2024-09-18 to 2025-06-17.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 3 of 4 sitting(s) (1 excused or with a reason given), 2024-09-24 to 2026-06-03.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 2 sitting(s) (1 excused or with a reason given), 2026-10-21 to 2026-10-21.

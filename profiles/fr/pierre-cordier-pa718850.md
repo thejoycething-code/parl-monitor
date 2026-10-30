@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 9 October 2024, last 21 October 2026).
+- Recorded at votes in the store: DR (first 9 October 2024, last 27 October 2026).
 
 ## Votes on our ground (108)
 
 Recorded positions (108): “pour” 71, “contre” 35, “abstention” 2.
 By area (every vote): assisted dying: “pour” 66, “contre” 19, “abstention” 2; free speech and civil liberties: “pour” 3, “contre” 1; religious freedom: “contre” 15, “pour” 2; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 106 vote(s): with their party's majority 105, against it 1.
-With us or against us, on the 74 recorded vote(s) with a verdict: with us 71, against us 3 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 77 recorded vote(s) with a verdict: with us 74, against us 3 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 71 of 171 sitting(s) (14 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires étrangères**: attended 72 of 172 sitting(s) (14 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 12 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 12 of 32 sitting(s) (5 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 15 of 15 sitting(s), 2024-09-18 to 2026-10-14.

@@ -22,14 +22,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 22 October 2026).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 29 October 2026).
 
 ## Votes on our ground (113)
 
 Recorded positions (113): “contre” 84, “pour” 28, “abstention” 1.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 83, “pour” 22; free speech and civil liberties: “abstention” 1; religious freedom: “pour” 2, “contre” 1; marriage and family: “pour” 3; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 109 vote(s): with their party's majority 109, against it 0.
-With us or against us, on the 94 recorded vote(s) with a verdict: with us 3, against us 91 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 98 recorded vote(s) with a verdict: with us 3, against us 95 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,7 +46,7 @@ The latest 20:
 | 26 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 251 de M. Hetzel à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7662) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 438 de Mme Gruet à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7661) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 905 de M. Juvin à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7660) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 26 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 58 de M. Hetzel à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7659) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 26 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 58 de M. Hetzel à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7659) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 1372 de M. de Lépinau à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7658) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 1115 de M. Bernhardt à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7657) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 1114 de M. Bernhardt à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7656) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -89,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 0 of 46 sitting(s), 2026-01-22 to 2026-05-21.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 43 of 43 sitting(s), 2025-03-20 to 2025-07-09.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 17 of 33 sitting(s), 2024-10-29 to 2026-10-08.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 10 of 12 sitting(s), 2026-04-15 to 2026-10-21.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 11 of 13 sitting(s), 2026-04-15 to 2026-10-28.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 5 sitting(s), 2024-11-27 to 2025-03-26.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 2 of 2 sitting(s), 2025-05-06 to 2025-05-14.

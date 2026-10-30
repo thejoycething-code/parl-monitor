@@ -22,14 +22,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 21 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 28 October 2026).
 
 ## Votes on our ground (225)
 
 Recorded positions (225): “contre” 163, “pour” 55, “abstention” 7.
 By area (every vote): assisted dying: “contre” 152, “pour” 38, “abstention” 7; free speech and civil liberties: “pour” 13, “contre” 11; religious freedom: “pour” 3; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 216 vote(s): with their party's majority 211, against it 5.
-With us or against us, on the 152 recorded vote(s) with a verdict: with us 8, against us 144 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 159 recorded vote(s) with a verdict: with us 9, against us 150 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -97,13 +97,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 85 of 184 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-10-22.
+- **Commission des affaires culturelles et de l'éducation**: attended 85 of 185 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 1 of 55 sitting(s), 2026-01-27 to 2026-07-01.
-- **Délégation aux droits des enfants**: attended 6 of 36 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-14.
+- **Délégation aux droits des enfants**: attended 6 of 37 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-28.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 1 of 17 sitting(s), 2025-10-07 to 2025-12-02.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 9 of 17 sitting(s), 2025-02-05 to 2026-04-07.
 - **Commission des affaires sociales**: attended 8 of 12 sitting(s), 2024-09-25 to 2026-05-20.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 8 sitting(s), 2025-05-20 to 2026-10-23.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 9 sitting(s), 2025-05-20 to 2026-10-23.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 4 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission des affaires économiques**: attended 0 of 4 sitting(s), 2026-09-21 to 2026-09-22.
 - **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2025-06-04 to 2025-06-04.

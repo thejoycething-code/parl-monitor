@@ -21,14 +21,14 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## Party history
 
-- Recorded at votes in the store: Les Indépendants (first 15 October 2025, last 21 July 2026).
+- Recorded at votes in the store: Les Indépendants (first 15 October 2025, last 28 October 2026).
 
 ## Votes on our ground (52)
 
 Recorded positions (52): “abstention” 28, “contre” 14, “pour” 10.
 By area (every vote): assisted dying: “abstention” 27, “contre” 8, “pour” 4; free speech and civil liberties: “pour” 3, “contre” 2; religious freedom: “contre” 4, “abstention” 1; prostitution and trafficking: “pour” 1; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 24 vote(s): with their party's majority 24, against it 0.
-With us or against us, on the 12 recorded vote(s) with a verdict: with us 8, against us 4 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 8, against us 4 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -22,14 +22,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 22 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 22 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
 ## Votes on our ground (87)
 
 Recorded positions (87): “pour” 62, “contre” 20, “abstention” 5.
 By area (every vote): assisted dying: “pour” 62, “contre” 20, “abstention” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 82 vote(s): with their party's majority 82, against it 0.
-With us or against us, on the 64 recorded vote(s) with a verdict: with us 60, against us 4 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 66 recorded vote(s) with a verdict: with us 62, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -92,7 +92,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 52 of 154 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-05-11.
-- **Commission des affaires étrangères**: attended 10 of 32 sitting(s), 2025-06-17 to 2026-10-21.
+- **Commission des affaires étrangères**: attended 11 of 33 sitting(s), 2025-06-17 to 2026-10-28.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 3 sitting(s), 2024-10-31 to 2026-09-29.
 

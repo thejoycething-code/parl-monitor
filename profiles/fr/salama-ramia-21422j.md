@@ -25,7 +25,7 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 Recorded positions (12): “pour” 7, “contre” 3, “abstention” 2.
 By area (every vote): abortion: “pour” 1; sex-based rights: “pour” 4; religious freedom: “abstention” 2, “contre” 1; marriage and family: “contre” 2, “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 10 vote(s): with their party's majority 10, against it 0.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -42,7 +42,7 @@ Every vote:
 | 20 Feb 2025 | contre | RDPI (at the vote) | [sur la motion n° 1, présentée par Mme Marianne Margaté et les membres du groupe Communiste Républicain Citoyen et Écologiste - Kanaky, tend…](https://www.senat.fr/scrutin-public/2024/scr2024-206.html) | marriage and family, tier 2 |
 | 18 Feb 2025 | abstention | RDPI (at the vote) | [sur l'ensemble de la proposition de loi visant à assurer le respect du principe de laïcité dans le sport; on: Proposition de loi visant à a…](https://www.senat.fr/scrutin-public/2024/scr2024-199.html) | religious freedom, tier 1 |
 | 18 Feb 2025 | abstention | RDPI (at the vote) | [sur l'article 1er de la proposition de loi visant à assurer le respect du principe de laïcité dans le sport; on: Proposition de loi visant…](https://www.senat.fr/scrutin-public/2024/scr2024-198.html) | religious freedom, tier 1 |
-| 18 Feb 2025 | contre | RDPI (at the vote) | [sur les amendements identiques n° 4, présenté par Mme Sylvie Robert et les membres du groupe Socialiste, Écologiste et Républicain, n° 9, p…](https://www.senat.fr/scrutin-public/2024/scr2024-197.html) · their vote meant: voted against deleting article 1, leaving that article of the secularism in sport bill in place (read by the free session judge) | religious freedom, tier 1 |
+| 18 Feb 2025 | contre | RDPI (at the vote) | [sur les amendements identiques n° 4, présenté par Mme Sylvie Robert et les membres du groupe Socialiste, Écologiste et Républicain, n° 9, p…](https://www.senat.fr/scrutin-public/2024/scr2024-197.html) · **with us** (confirmed reading) · their vote meant: voted against deleting article 1, leaving that article of the secularism in sport bill in place (read by the free session judge) | religious freedom, tier 1 |
 
 ## Notes
 

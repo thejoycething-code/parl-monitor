@@ -23,14 +23,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 20 October 2026).
+- Recorded at votes in the store: RN (first 9 October 2024, last 29 October 2026).
 
 ## Votes on our ground (161)
 
 Recorded positions (161): “pour” 97, “contre” 55, “abstention” 9.
 By area (every vote): assisted dying: “pour” 92, “contre” 22, “abstention” 7; sex-based rights: “abstention” 2; free speech and civil liberties: “pour” 3; marriage and family: “contre” 33, “pour” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 152 vote(s): with their party's majority 152, against it 0.
-With us or against us, on the 103 recorded vote(s) with a verdict: with us 102, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 106 recorded vote(s) with a verdict: with us 105, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,9 +59,9 @@ The latest 20:
 
 141 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (6)
+## Committees and groups (7)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 18 June 2025); Commission spéciale chargée de vérifier et d'apurer les comptes (Membre, since 9 October 2026).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 18 June 2025); Commission spéciale chargée de vérifier et d'apurer les comptes (Membre, since 9 October 2026); Commission spéciale chargée de vérifier et d'apurer les comptes (Président, since 27 October 2026).
 - **Cross-party groups:** Condition et bien-être des animaux (Membre, since 28 January 2025).
 - **Delegations:** Délégation aux collectivités territoriales et à la décentralisation (Membre, since 20 September 2024).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Conseil supérieur de l'Agence France-Presse (Membre titulaire, since 2 October 2024).
@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 73 of 207 sitting(s), 2024-07-20 to 2026-10-22.
+- **Commission des affaires culturelles et de l'éducation**: attended 74 of 208 sitting(s), 2024-07-20 to 2026-10-28.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 2 of 43 sitting(s), 2024-12-19 to 2025-05-28.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 0 of 32 sitting(s) (1 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 7 of 7 sitting(s), 2025-02-19 to 2025-06-17.

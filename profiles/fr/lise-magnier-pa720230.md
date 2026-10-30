@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LC (2
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 14 October 2024, last 15 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: HOR (first 14 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (629)
 
 Recorded positions (629): “contre” 467, “pour” 118, “abstention” 44.
 By area (every vote): assisted dying: “contre” 465, “pour” 112, “abstention” 44; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 2, “pour” 1; free speech and civil liberties: “contre” 1, “pour” 1; prostitution and trafficking: “pour” 2; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 546 vote(s): with their party's majority 509, against it 37.
-With us or against us, on the 473 recorded vote(s) with a verdict: with us 91, against us 382 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 485 recorded vote(s) with a verdict: with us 93, against us 392 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -89,8 +89,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 91 of 183 sitting(s) (55 excused or with a reason given), 2024-07-20 to 2026-10-21.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 2 of 13 sitting(s) (6 excused or with a reason given), 2026-07-21 to 2026-10-21.
+- **Commission de la défense nationale et des forces armées**: attended 92 of 185 sitting(s) (55 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 2 of 14 sitting(s) (6 excused or with a reason given), 2026-07-21 to 2026-10-27.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-05-28 to 2025-05-28.
 - **Commission des affaires sociales**: attended 1 of 1 sitting(s), 2025-03-26 to 2025-03-26.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2026-09-30 to 2026-09-30.

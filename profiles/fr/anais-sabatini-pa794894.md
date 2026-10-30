@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
 ## Votes on our ground (713)
 
 Recorded positions (713): “pour” 552, “contre” 145, “abstention” 16.
 By area (every vote): abortion: “abstention” 1, “pour” 1; assisted dying: “pour” 529, “contre” 93, “abstention” 11; sex-based rights: “abstention” 2; parental rights and education: “abstention” 1; free speech and civil liberties: “contre” 18, “pour” 14, “abstention” 2; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 20, “pour” 3; prostitution and trafficking: “pour” 3; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 697 vote(s): with their party's majority 696, against it 1.
-With us or against us, on the 567 recorded vote(s) with a verdict: with us 546, against us 21 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 584 recorded vote(s) with a verdict: with us 563, against us 21 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -89,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 63 of 140 sitting(s) (18 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 63 of 142 sitting(s) (18 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 3 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 3 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi pour une montagne vivante et souveraine**: attended 1 of 1 sitting(s), 2026-07-16 to 2026-07-16.

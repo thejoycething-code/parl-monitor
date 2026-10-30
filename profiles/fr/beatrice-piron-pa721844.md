@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 15 October 2024, last 21 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: HOR (first 15 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (436)
 
 Recorded positions (436): “contre” 338, “pour” 83, “abstention” 15.
 By area (every vote): abortion: “abstention” 1, “contre” 1; assisted dying: “contre” 291, “pour” 65, “abstention” 11; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 22, “pour” 5, “abstention” 1; religious freedom: “contre” 16, “pour” 1; marriage and family: “contre” 6, “pour” 3, “abstention” 2; surrogacy and embryology: “pour” 3, “contre” 1; prostitution and trafficking: “pour” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 393 vote(s): with their party's majority 362, against it 31.
-With us or against us, on the 317 recorded vote(s) with a verdict: with us 42, against us 275 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 328 recorded vote(s) with a verdict: with us 43, against us 285 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,10 +46,10 @@ The latest 20:
 | 15 Jul 2026 | pour | HOR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against their party's majority** (derived from the roll call) · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | pour | HOR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **against their party's majority** (derived from the roll call) · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | contre | HOR (at the vote) | [l'amendement n° 222 de Mme Lorho à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7483) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 23 Jun 2026 | contre | HOR (at the vote) | [l'amendement n° 141 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7482) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 23 Jun 2026 | contre | HOR (at the vote) | [l'amendement n° 141 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7482) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | contre | HOR (at the vote) | [l'amendement n° 115 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7481) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | contre | HOR (at the vote) | [l'amendement n° 1370 de M. de Lépinau à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7480) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 23 Jun 2026 | contre | HOR (at the vote) | [l'amendement n° 27 de M. Hetzel et les amendements identiques suivants à l'article 2 de la proposition de loi relative au droit à l'aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7479) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 23 Jun 2026 | contre | HOR (at the vote) | [l'amendement n° 27 de M. Hetzel et les amendements identiques suivants à l'article 2 de la proposition de loi relative au droit à l'aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7479) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | contre | HOR (at the vote) | [l'amendement n° 320 de Mme Corneloup à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7478) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | contre | HOR (at the vote) | [l'amendement n° 1281 de Mme Battistel à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7477) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | contre | HOR (at the vote) | [l'amendement n° 153 de Mme Hamelet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7476) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -87,18 +87,18 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 106 of 211 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-10-22.
+- **Commission des affaires culturelles et de l'éducation**: attended 107 of 212 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 4 of 64 sitting(s), 2025-11-12 to 2026-04-27.
-- **Délégation aux droits des enfants**: attended 26 of 36 sitting(s) (9 excused or with a reason given), 2024-10-02 to 2026-10-14.
+- **Délégation aux droits des enfants**: attended 26 of 37 sitting(s) (9 excused or with a reason given), 2024-10-02 to 2026-10-28.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 2 of 27 sitting(s), 2024-10-31 to 2025-04-01.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 7 of 26 sitting(s), 2025-11-17 to 2026-02-11.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 10 of 10 sitting(s), 2024-10-16 to 2025-11-07.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 6 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
 - **Commission des affaires sociales**: attended 5 of 5 sitting(s), 2025-10-29 to 2026-10-07.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 3 of 4 sitting(s), 2026-10-06 to 2026-10-28.
 - **Commission des affaires économiques**: attended 3 of 3 sitting(s), 2025-03-12 to 2026-05-05.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 2 sitting(s), 2026-10-06 to 2026-10-07.
 - 2 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

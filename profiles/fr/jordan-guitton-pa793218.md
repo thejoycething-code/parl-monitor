@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
 ## Votes on our ground (363)
 
 Recorded positions (363): “pour” 248, “contre” 104, “abstention” 11.
 By area (every vote): abortion: “pour” 1; assisted dying: “pour” 236, “contre” 53, “abstention” 9; sex-based rights: “abstention” 2, “contre” 1; free speech and civil liberties: “pour” 4, “contre” 3; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 33, “pour” 3; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 352 vote(s): with their party's majority 350, against it 2.
-With us or against us, on the 234 recorded vote(s) with a verdict: with us 223, against us 11 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 248 recorded vote(s) with a verdict: with us 237, against us 11 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -51,8 +51,8 @@ The latest 20:
 | 24 Jun 2026 | pour | RN (at the vote) | [l’amendement n° 30 de M. Hetzel et les amendements identiques suivants de suppression de l’article 3 de la proposition de loi relative au d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7495) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 30 (to delete the provision) to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | contre | RN (at the vote) | [l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7492) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 880 de M. Juvin à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7491) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 880 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 23 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 390 de Mme Gruet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7490) · **watched** · their vote meant: to adopt amendment 390 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 23 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 389 de Mme Gruet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7489) · **watched** · their vote meant: to adopt amendment 389 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 23 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 390 de Mme Gruet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7490) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 390 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 23 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 389 de Mme Gruet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7489) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 389 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 205 de M. Hetzel à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7488) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 205 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, organ donation, tier 1 |
 | 23 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 29 de M. Hetzel et l'amendement identique suivant à l'article 2 de la proposition de loi relative au droit à l'aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7487) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 29 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 881 de M. Juvin à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7486) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 881 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -122,11 +122,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 106 of 197 sitting(s) (11 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 107 of 198 sitting(s) (11 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 2 of 38 sitting(s), 2026-02-25 to 2026-06-17.
-- **Commission des affaires européennes**: attended 5 of 17 sitting(s), 2026-04-08 to 2026-10-21.
+- **Commission des affaires européennes**: attended 5 of 18 sitting(s), 2026-04-08 to 2026-10-28.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 2 of 12 sitting(s), 2026-06-09 to 2026-10-28.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 2 of 11 sitting(s), 2024-11-07 to 2025-04-08.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 10 sitting(s), 2026-06-09 to 2026-10-07.
 - **Commission des affaires sociales**: attended 2 of 2 sitting(s), 2025-12-09 to 2025-12-10.
 - **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2025-05-14 to 2026-10-07.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2025-12-09 to 2025-12-09.

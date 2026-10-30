@@ -24,14 +24,14 @@ Group spells, as the source dates them: LFI - NUPES (30 January 2023 to 9 June 2
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (1086)
 
 Recorded positions (1086): “contre” 822, “pour” 238, “abstention” 26.
 By area (every vote): assisted dying: “contre” 810, “pour” 198, “abstention” 22; sex-based rights: “contre” 2, “pour” 1; free speech and civil liberties: “pour” 20, “contre” 9, “abstention” 3; religious freedom: “pour” 15, “contre” 2; surrogacy and embryology: “pour” 3; prostitution and trafficking: “abstention” 1, “pour” 1; organ donation: “contre” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1059 vote(s): with their party's majority 1051, against it 8.
-With us or against us, on the 833 recorded vote(s) with a verdict: with us 43, against us 790 (36 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 855 recorded vote(s) with a verdict: with us 43, against us 812 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 108 of 260 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires économiques**: attended 109 of 264 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission des affaires sociales**: attended 32 of 33 sitting(s), 2025-03-25 to 2026-06-10.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 5 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 0 of 10 sitting(s), 2025-03-11 to 2025-04-08.
@@ -92,6 +92,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 4 sitting(s), 2024-10-02 to 2025-06-18.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2025-02-18 to 2025-02-18.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2025-02-18 to 2025-02-18.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-10-26 to 2026-10-26.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à l'aide à mourir**: attended 1 of 1 sitting(s), 2026-06-02 to 2026-06-02.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

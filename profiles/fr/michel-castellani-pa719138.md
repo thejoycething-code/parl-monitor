@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 17 October 2018); LT
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 22 October 2024, last 19 October 2026).
+- Recorded at votes in the store: LIOT (first 22 October 2024, last 28 October 2026).
 
 ## Votes on our ground (7)
 
@@ -65,7 +65,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 117 of 306 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-23.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 118 of 314 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-29.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 1 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 1 of 31 sitting(s), 2024-11-06 to 2026-10-13.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 17 sitting(s), 2024-10-03 to 2026-10-13.

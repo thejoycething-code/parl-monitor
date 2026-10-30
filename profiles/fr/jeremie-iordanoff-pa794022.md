@@ -23,14 +23,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (353)
 
 Recorded positions (353): “contre” 171, “pour” 96, “nonVotant” 76, “abstention” 10.
 By area (every vote): assisted dying: “contre” 161, “nonVotant” 72, “pour” 59, “abstention” 4; sex-based rights: “abstention” 1, “pour” 1; free speech and civil liberties: “pour” 26, “contre” 7, “abstention” 5, “nonVotant” 4; religious freedom: “pour” 8, “contre” 2; marriage and family: “contre” 1, “pour” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 267 vote(s): with their party's majority 260, against it 7.
-With us or against us, on the 195 recorded vote(s) with a verdict: with us 21, against us 174 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 199 recorded vote(s) with a verdict: with us 21, against us 178 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -87,8 +87,8 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires culturelles et de l'éducation**: attended 8 of 17 sitting(s) (2 excused or with a reason given), 2025-04-02 to 2026-10-14.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 4 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission des affaires économiques**: attended 1 of 4 sitting(s), 2024-11-20 to 2025-04-09.
+- **Commission des affaires étrangères**: attended 3 of 4 sitting(s), 2026-04-28 to 2026-10-28.
 - **Commission des affaires européennes**: attended 2 of 3 sitting(s) (1 excused or with a reason given), 2025-02-19 to 2025-10-22.
-- **Commission des affaires étrangères**: attended 2 of 3 sitting(s), 2026-04-28 to 2026-10-21.
 - **Commission des affaires sociales**: attended 0 of 2 sitting(s), 2025-06-03 to 2025-12-17.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

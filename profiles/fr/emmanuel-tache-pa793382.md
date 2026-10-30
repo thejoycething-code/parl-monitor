@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 15 October 2024, last 19 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RN (first 15 October 2024, last 27 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (263)
 
 Recorded positions (263): “pour” 202, “contre” 53, “abstention” 8.
 By area (every vote): assisted dying: “pour” 194, “contre” 20, “abstention” 7; free speech and civil liberties: “pour” 3, “abstention” 1; marriage and family: “contre” 33, “pour” 2; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 255 vote(s): with their party's majority 255, against it 0.
-With us or against us, on the 203 recorded vote(s) with a verdict: with us 201, against us 2 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 206 recorded vote(s) with a verdict: with us 204, against us 2 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -53,10 +53,10 @@ The latest 20:
 | 27 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 1198 de M. Bentz à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7776) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1198 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 1201 de M. Bentz à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7775) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1201 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 1200 de M. Bentz à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7774) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1200 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 27 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 1562 de M. Potier à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7773) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 1562 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 27 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 1562 de M. Potier à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7773) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1562 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 1048 de M. Bentz à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7772) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1048 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 1197 (rect.) de M. Bentz à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; o…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7771) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1197 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 27 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 935 de M. Juvin à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7770) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 935 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 27 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 935 de M. Juvin à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7770) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 935 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
 243 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
@@ -86,9 +86,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **Commission des affaires sociales**: attended 69 of 186 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-10-07.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 2 of 49 sitting(s), 2024-10-22 to 2025-04-02.
-- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 7 of 43 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-10-21.
+- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 8 of 44 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-10-27.
+- **Commission de la défense nationale et des forces armées**: attended 4 of 24 sitting(s) (2 excused or with a reason given), 2025-10-15 to 2026-10-28.
 - **Commission des affaires culturelles et de l'éducation**: attended 3 of 23 sitting(s), 2025-04-03 to 2025-11-26.
-- **Commission de la défense nationale et des forces armées**: attended 3 of 22 sitting(s) (2 excused or with a reason given), 2025-10-15 to 2026-10-21.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 1 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 4 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.

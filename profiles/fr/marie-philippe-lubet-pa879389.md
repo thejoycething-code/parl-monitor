@@ -22,14 +22,14 @@ Group spells, as the source dates them: EPR (27 February 2026 to now).
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 27 February 2026, last 22 October 2026).
+- Recorded at votes in the store: EPR (first 27 February 2026, last 29 October 2026).
 
 ## Votes on our ground (112)
 
 Recorded positions (112): “contre” 103, “pour” 9.
 By area (every vote): assisted dying: “contre” 103, “pour” 6; free speech and civil liberties: “pour” 2; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 112 vote(s): with their party's majority 110, against it 2.
-With us or against us, on the 104 recorded vote(s) with a verdict: with us 10, against us 94 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 107 recorded vote(s) with a verdict: with us 10, against us 97.
 
 The latest 20:
 
@@ -67,7 +67,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 24 of 40 sitting(s) (1 excused or with a reason given), 2026-03-25 to 2026-10-21.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 26 of 42 sitting(s) (1 excused or with a reason given), 2026-03-25 to 2026-10-28.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 6 of 8 sitting(s), 2026-03-30 to 2026-07-21.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 2 of 8 sitting(s) (1 excused or with a reason given), 2026-04-07 to 2026-10-13.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 4 sitting(s), 2026-05-20 to 2026-05-20.

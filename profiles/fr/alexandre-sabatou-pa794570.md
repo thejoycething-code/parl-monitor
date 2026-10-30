@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 15 October 2024, last 23 October 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 15 October 2024, last 29 October 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (114)
 
 Recorded positions (114): “pour” 55, “contre” 38, “abstention” 21.
 By area (every vote): abortion: “abstention” 1; assisted dying: “pour” 44, “contre” 21, “abstention” 20; parental rights and education: “abstention” 1; religious freedom: “contre” 15, “pour” 2; marriage and family: “pour” 7, “contre” 2; prostitution and trafficking: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 93 vote(s): with their party's majority 75, against it 18.
-With us or against us, on the 63 recorded vote(s) with a verdict: with us 44, against us 19 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 63 recorded vote(s) with a verdict: with us 44, against us 19 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,7 +48,7 @@ The latest 20:
 | 20 Feb 2026 | abstention | RN (at the vote) | [l'article 7 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5631) · **watched** | assisted dying, tier 1 |
 | 20 Feb 2026 | contre | RN (at the vote) | [l'amendement n° 352 de Mme Gruet et l'amendement identique suivant à l'article 7 de la proposition de loi relative au droit à l'aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5630) · **watched** · **against their party's majority** (derived from the roll call) · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 20 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 414 de Mme Gruet à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5629) · **watched** · their vote meant: to adopt amendment 414 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 20 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 413 de Mme Gruet à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5628) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 413 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 20 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 413 de Mme Gruet à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5628) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 413 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 20 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 1938 de M. Bentz à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5627) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1938 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 20 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 1886 de M. Bernhardt à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5626) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1886 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 20 Feb 2026 | abstention | RN (at the vote) | [l'amendement n° 351 de Mme Gruet à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5625) · **watched** | assisted dying, tier 1 |
@@ -88,9 +88,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 66 of 204 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-10-23.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 68 of 212 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-10-29.
 - **Commission de la défense nationale et des forces armées**: attended 21 of 75 sitting(s) (14 excused or with a reason given), 2025-10-02 to 2026-06-10.
-- **Commission des affaires européennes**: attended 12 of 72 sitting(s) (4 excused or with a reason given), 2024-10-16 to 2026-10-21.
+- **Commission des affaires européennes**: attended 13 of 73 sitting(s) (4 excused or with a reason given), 2024-10-16 to 2026-10-28.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 2 of 47 sitting(s) (9 excused or with a reason given), 2026-02-18 to 2026-07-08.
 - **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 9 of 36 sitting(s) (6 excused or with a reason given), 2024-10-03 to 2026-10-22.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 5 of 23 sitting(s), 2025-04-08 to 2026-10-14.

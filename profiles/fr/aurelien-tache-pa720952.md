@@ -17,13 +17,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
+- abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; thin (only 1 evidence item on record)).
 - assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 3 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 22 October 2026).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026).
 
 ## Votes on our ground (21)
 
@@ -81,12 +82,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 67 of 171 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-10-20.
+- **Commission des affaires étrangères**: attended 67 of 172 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 2 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 0 of 54 sitting(s), 2025-06-18 to 2025-11-27.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 5 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 0 of 23 sitting(s), 2025-04-08 to 2026-10-14.
-- **Délégation aux outre-mer**: attended 2 of 22 sitting(s), 2024-10-02 to 2026-10-01.
+- **Délégation aux outre-mer**: attended 2 of 23 sitting(s), 2024-10-02 to 2026-10-29.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 17 sitting(s) (2 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 8 of 8 sitting(s), 2024-10-31 to 2026-10-22.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 7 sitting(s) (1 excused or with a reason given), 2025-07-02 to 2026-06-10.

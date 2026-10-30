@@ -29,7 +29,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 Recorded positions (123): “contre” 91, “pour” 28, “abstention” 2, “nonVotant” 2.
 By area (every vote): abortion: “nonVotant” 1; assisted dying: “contre” 53, “pour” 25, “abstention” 2; free speech and civil liberties: “contre” 1, “pour” 1; marriage and family: “contre” 37, “pour” 2; surrogacy and embryology: “nonVotant” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 117 vote(s): with their party's majority 110, against it 7.
-With us or against us, on the 58 recorded vote(s) with a verdict: with us 17, against us 41 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 59 recorded vote(s) with a verdict: with us 17, against us 42 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

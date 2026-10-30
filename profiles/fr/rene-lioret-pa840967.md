@@ -22,14 +22,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 15 October 2024, last 23 October 2026).
+- Recorded at votes in the store: RN (first 15 October 2024, last 29 October 2026).
 
 ## Votes on our ground (236)
 
 Recorded positions (236): “pour” 195, “contre” 36, “abstention” 5.
 By area (every vote): assisted dying: “pour” 191, “contre” 32, “abstention” 5; free speech and civil liberties: “contre” 3, “pour” 2; marriage and family: “contre” 1; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 231 vote(s): with their party's majority 229, against it 2.
-With us or against us, on the 177 recorded vote(s) with a verdict: with us 171, against us 6 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 185 recorded vote(s) with a verdict: with us 179, against us 6 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -78,7 +78,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 125 of 190 sitting(s), 2024-07-20 to 2026-10-21.
+- **Commission des affaires sociales**: attended 126 of 192 sitting(s), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 8 of 32 sitting(s), 2025-03-25 to 2025-09-04.
 - **Commission des affaires économiques**: attended 17 of 29 sitting(s) (2 excused or with a reason given), 2025-05-28 to 2025-09-24.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 10 sitting(s) (1 excused or with a reason given), 2026-02-03 to 2026-02-12.

@@ -23,7 +23,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LFI-NF
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 13 October 2026).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026).
 
 ## Votes on our ground (45)
 
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 42 of 199 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-10-22.
+- **Commission des affaires culturelles et de l'éducation**: attended 42 of 200 sitting(s) (18 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission des affaires économiques**: attended 1 of 4 sitting(s), 2025-03-12 to 2025-06-25.
 - **Commission des affaires étrangères**: attended 0 of 4 sitting(s), 2024-12-04 to 2026-06-10.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 2 sitting(s), 2026-10-21 to 2026-10-21.

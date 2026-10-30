@@ -21,14 +21,14 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (226)
 
 Recorded positions (226): “contre” 148, “pour” 73, “abstention” 5.
 By area (every vote): assisted dying: “contre” 141, “pour” 48, “abstention” 3; free speech and civil liberties: “pour” 4, “contre” 3; religious freedom: “abstention” 1, “contre” 1; marriage and family: “pour” 20, “contre” 3, “abstention” 1; prostitution and trafficking: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 221 vote(s): with their party's majority 220, against it 1.
-With us or against us, on the 171 recorded vote(s) with a verdict: with us 12, against us 159 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 178 recorded vote(s) with a verdict: with us 12, against us 166 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,10 +46,10 @@ The latest 20:
 | 25 Feb 2026 | pour | ECOS (at the vote) | [l'article 6 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5725) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 6 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 4 de M. Valletoux à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5724) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | ECOS (at the vote) | [l'article 4 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5723) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 4 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 25 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 8 de M. Hetzel à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5722) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 25 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 8 de M. Hetzel à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5722) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 1 du Gouvernement et l'amendement identique suivant à l'article 4 de la proposition de loi relative au droit à l'aide à mou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5721) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5720) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 25 Feb 2026 | contre | ECOS (at the vote) | [le sous-amendement n° 6 de Mme Gruet à l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5719) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 25 Feb 2026 | contre | ECOS (at the vote) | [le sous-amendement n° 6 de Mme Gruet à l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5719) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | pour | ECOS (at the vote) | [l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5705) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 17 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | pour | ECOS (at the vote) | [l'amendement n° 261 de M. Valletoux à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5704) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 261 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | contre | ECOS (at the vote) | [le sous-amendement n° 2187 de M. Bentz à l'amendement n° 261 de M. Valletoux à l'article 17 (examen prioritaire) de la proposition de loi r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5703) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -63,9 +63,9 @@ The latest 20:
 |---|---|---|---|---|
 | 12 Jan 2026 | [Garantir l'intégrité de l'information sur le changement climatique face à la désinformation climatique et aux ingérences étrangères](https://www.assemblee-nationale.fr/dyn/17/dossiers/garantir_integrite_information_changement_climatique_desinformation_climatique_ingerences_etrangeres) | DLR5L17N52803 | first author (initiator of the dossier) | free speech and civil liberties |
 
-## Committees and groups (8)
+## Committees and groups (7)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 27 May 2026); Commission des affaires culturelles et de l'éducation (Vice-président, since 1 October 2026); Commission des affaires européennes (Membre, since 7 May 2026).
+- **Committees:** Commission des affaires européennes (Membre, since 29 October 2026); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 29 October 2026).
 - **Cross-party groups:** Cinéma et production audiovisuelle (Membre, since 6 January 2025); Cinéma et production audiovisuelle (Vice-Président, since 14 March 2025).
 - **Other bodies:** Conseil d'administration de l'Institut national de l'audiovisuel (INA) (Membre titulaire, since 6 November 2024); Mission d'information : Arcom : nouveaux usages, nouveaux enjeux (Membre, since 24 June 2026); Mission d'information : Arcom : nouveaux usages, nouveaux enjeux (Rapporteur, since 24 June 2026).
 
@@ -86,12 +86,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 80 of 192 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-10-22.
+- **Commission des affaires culturelles et de l'éducation**: attended 81 of 193 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 33 of 64 sitting(s), 2025-11-12 to 2026-04-27.
 - **Commission des affaires européennes**: attended 10 of 62 sitting(s), 2024-10-02 to 2026-10-21.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 7 of 32 sitting(s), 2025-03-25 to 2025-09-04.
-- **Commission des affaires sociales**: attended 20 of 30 sitting(s), 2024-11-06 to 2026-05-13.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 13 of 16 sitting(s), 2024-10-17 to 2026-05-26.
+- **Commission des affaires sociales**: attended 21 of 31 sitting(s), 2024-11-06 to 2026-10-27.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 15 of 18 sitting(s), 2024-10-17 to 2026-10-29.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 7 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission des affaires économiques**: attended 1 of 3 sitting(s), 2026-01-28 to 2026-01-28.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 1 sitting(s), 2026-01-14 to 2026-01-14.

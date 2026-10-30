@@ -21,7 +21,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); GDR (1
 
 ## Party history
 
-- Recorded at votes in the store: GDR (first 22 October 2024, last 13 October 2026).
+- Recorded at votes in the store: GDR (first 22 October 2024, last 29 October 2026).
 
 ## Votes on our ground (36)
 
@@ -81,8 +81,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 19 of 278 sitting(s) (245 excused or with a reason given), 2024-07-20 to 2026-10-22.
-- **Délégation aux outre-mer**: attended 7 of 22 sitting(s), 2024-10-02 to 2026-10-01.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 24 of 285 sitting(s) (247 excused or with a reason given), 2024-07-20 to 2026-10-29.
+- **Délégation aux outre-mer**: attended 7 of 23 sitting(s), 2024-10-02 to 2026-10-29.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 9 of 11 sitting(s), 2024-10-30 to 2026-10-21.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 3 sitting(s) (3 excused or with a reason given), 2025-05-14 to 2025-05-28.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 3 sitting(s) (2 excused or with a reason given), 2024-11-06 to 2026-06-10.

@@ -20,14 +20,14 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## Party history
 
-- Recorded at votes in the store: NI (first 13 April 2026, last 15 April 2026); Les Républicains (first 28 April 2026, last 21 July 2026).
+- Recorded at votes in the store: NI (first 13 April 2026, last 15 April 2026); Les Républicains (first 28 April 2026, last 28 October 2026).
 
 ## Votes on our ground (24)
 
 Recorded positions (24): “contre” 17, “pour” 7.
 By area (every vote): assisted dying: “contre” 13, “pour” 3; free speech and civil liberties: “pour” 1; religious freedom: “contre” 4, “pour” 1; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 24 vote(s): with their party's majority 24, against it 0.
-With us or against us, on the 19 recorded vote(s) with a verdict: with us 11, against us 8 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 19 recorded vote(s) with a verdict: with us 11, against us 8 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

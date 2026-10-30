@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 22 October 2024, last 22 October 2026).
+- Recorded at votes in the store: EPR (first 22 October 2024, last 29 October 2026).
 
 ## Votes on our ground (61)
 
 Recorded positions (61): “contre” 46, “pour” 14, “abstention” 1.
 By area (every vote): abortion: “contre” 1; assisted dying: “contre” 40, “pour” 10; free speech and civil liberties: “contre” 5, “pour” 4, “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 60 vote(s): with their party's majority 58, against it 2.
-With us or against us, on the 50 recorded vote(s) with a verdict: with us 6, against us 44 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 51 recorded vote(s) with a verdict: with us 6, against us 45 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,7 +55,7 @@ The latest 20:
 | 27 May 2025 | pour | EPR (at the vote) | [l’ensemble de la proposition de loi visant à garantir l'égal accès de tous à l’accompagnement et aux soins palliatifs (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2106) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 22 May 2025 | contre | EPR (at the vote) | [l'amendement n° 2334 de M. de Lépinau à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1949) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 21 May 2025 | contre | EPR (at the vote) | [l'amendement n° 153 de M. Le Fur et les amendements identiques suivants à l'article 6 de la proposition de loi relative au droit à l'aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1944) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 21 May 2025 | contre | EPR (at the vote) | [l'amendement n° 2400 de M. Bernhardt à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1943) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 21 May 2025 | contre | EPR (at the vote) | [l'amendement n° 2400 de M. Bernhardt à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1943) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 21 May 2025 | contre | EPR (at the vote) | [l'amendement n° 1730 de M. Allégret-Pilot à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; o…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1942) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
 41 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
@@ -81,11 +81,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 122 of 307 sitting(s), 2024-07-20 to 2026-10-23.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 125 of 315 sitting(s), 2024-07-20 to 2026-10-29.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 2 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 43 of 43 sitting(s), 2025-03-20 to 2025-07-09.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 2 of 38 sitting(s), 2026-02-25 to 2026-06-17.
-- **Délégation aux droits des enfants**: attended 7 of 36 sitting(s) (7 excused or with a reason given), 2024-10-02 to 2026-10-14.
+- **Délégation aux droits des enfants**: attended 7 of 37 sitting(s) (7 excused or with a reason given), 2024-10-02 to 2026-10-28.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 7 of 22 sitting(s), 2025-05-07 to 2026-10-14.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 5 of 20 sitting(s), 2026-02-24 to 2026-04-27.
 - **Commission des affaires culturelles et de l'éducation**: attended 7 of 7 sitting(s), 2024-10-22 to 2026-10-21.

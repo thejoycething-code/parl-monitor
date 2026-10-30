@@ -23,14 +23,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LFI-NF
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (255)
 
 Recorded positions (255): “contre” 168, “pour” 76, “abstention” 11.
 By area (every vote): abortion: “pour” 4; assisted dying: “contre” 164, “pour” 64, “abstention” 10; sex-based rights: “contre” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 3, “contre” 2; surrogacy and embryology: “pour” 3; prostitution and trafficking: “abstention” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 243 vote(s): with their party's majority 243, against it 0.
-With us or against us, on the 138 recorded vote(s) with a verdict: with us 6, against us 132 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 142 recorded vote(s) with a verdict: with us 6, against us 136 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -80,7 +80,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 110 of 199 sitting(s), 2024-07-20 to 2026-10-21.
+- **Commission des affaires sociales**: attended 111 of 201 sitting(s), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 4 of 44 sitting(s), 2025-07-09 to 2025-12-10.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 3 of 41 sitting(s), 2026-06-17 to 2026-10-14.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 4 of 18 sitting(s), 2026-09-07 to 2026-10-01.

@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 13 October 2026).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026).
 
 ## Votes on our ground (182)
 
 Recorded positions (182): “contre” 128, “pour” 52, “abstention” 2.
 By area (every vote): abortion: “pour” 2; assisted dying: “contre” 124, “pour” 40, “abstention” 2; sex-based rights: “contre” 2; free speech and civil liberties: “contre” 1; religious freedom: “pour” 10, “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 180 vote(s): with their party's majority 180, against it 0.
-With us or against us, on the 148 recorded vote(s) with a verdict: with us 18, against us 130 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 152 recorded vote(s) with a verdict: with us 18, against us 134 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -82,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 19 of 180 sitting(s) (35 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission de la défense nationale et des forces armées**: attended 19 of 182 sitting(s) (35 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 0 of 43 sitting(s), 2025-03-20 to 2025-07-09.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 0 of 29 sitting(s), 2025-03-05 to 2025-07-02.
 - **Commission des affaires économiques**: attended 9 of 17 sitting(s), 2024-11-06 to 2026-09-22.

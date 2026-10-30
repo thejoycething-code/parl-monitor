@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RN (first 9 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (346)
 
 Recorded positions (346): “pour” 231, “contre” 103, “abstention” 12.
 By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “pour” 213, “contre” 50, “abstention” 11; free speech and civil liberties: “contre” 3, “pour” 3; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 36, “pour” 10; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 334 vote(s): with their party's majority 334, against it 0.
-With us or against us, on the 222 recorded vote(s) with a verdict: with us 218, against us 4 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 232 recorded vote(s) with a verdict: with us 228, against us 4 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 136 of 233 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires sociales**: attended 137 of 235 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 2 of 52 sitting(s), 2025-06-24 to 2026-02-11.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 5 of 44 sitting(s), 2025-07-09 to 2025-12-10.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 2 sitting(s), 2026-06-16 to 2026-07-07.

@@ -30,7 +30,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 Recorded positions (35): “pour” 17, “contre” 14, “abstention” 4.
 By area (every vote): assisted dying: “pour” 15, “abstention” 4, “contre” 2; free speech and civil liberties: “pour” 1; religious freedom: “contre” 12, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 31 vote(s): with their party's majority 22, against it 9.
-With us or against us, on the 17 recorded vote(s) with a verdict: with us 8, against us 9 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 18 recorded vote(s) with a verdict: with us 9, against us 9 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -96,8 +96,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 46 of 177 sitting(s) (47 excused or with a reason given), 2024-07-20 to 2026-10-21.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 12 of 13 sitting(s), 2026-07-21 to 2026-10-21.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 46 of 178 sitting(s) (48 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 14 of 14 sitting(s), 2026-07-21 to 2026-10-27.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 11 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des affaires sociales**: attended 0 of 6 sitting(s), 2026-04-28 to 2026-09-23.
 - **Commission des affaires étrangères**: attended 1 of 6 sitting(s), 2024-10-09 to 2026-07-15.

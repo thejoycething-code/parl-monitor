@@ -30,7 +30,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 Recorded positions (103): “contre” 77, “pour” 26.
 By area (every vote): assisted dying: “contre” 70, “pour” 23; free speech and civil liberties: “contre” 7, “pour” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 103 vote(s): with their party's majority 101, against it 2.
-With us or against us, on the 85 recorded vote(s) with a verdict: with us 9, against us 76 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 85 recorded vote(s) with a verdict: with us 9, against us 76 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -80,8 +80,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 10 of 180 sitting(s) (91 excused or with a reason given), 2024-07-20 to 2026-10-21.
-- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 6 of 43 sitting(s), 2024-10-02 to 2026-10-21.
+- **Commission de la défense nationale et des forces armées**: attended 10 of 182 sitting(s) (93 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 6 of 44 sitting(s), 2024-10-02 to 2026-10-27.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 14 sitting(s), 2025-04-08 to 2025-07-09.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 3 sitting(s), 2025-10-20 to 2026-10-07.
 - **Commission des affaires étrangères**: attended 1 of 2 sitting(s), 2024-10-09 to 2024-10-09.

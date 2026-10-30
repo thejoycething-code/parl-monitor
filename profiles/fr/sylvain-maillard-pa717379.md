@@ -25,7 +25,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 9 October 2024, last 28 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (107)
 
@@ -97,7 +97,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 58 of 142 sitting(s), 2024-07-20 to 2026-10-21.
+- **Commission de la défense nationale et des forces armées**: attended 60 of 144 sitting(s), 2024-07-20 to 2026-10-28.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 30 of 45 sitting(s), 2025-10-20 to 2026-05-20.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 14 of 21 sitting(s), 2025-02-19 to 2026-07-21.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 2 of 9 sitting(s), 2024-11-07 to 2025-04-08.

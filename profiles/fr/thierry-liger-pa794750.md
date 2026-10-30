@@ -23,7 +23,7 @@ Group spells, as the source dates them: NI (24 January 2025 to 24 January 2025);
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 6 February 2025, last 23 October 2026).
+- Recorded at votes in the store: DR (first 6 February 2025, last 27 October 2026).
 
 ## Votes on our ground (49)
 
@@ -68,8 +68,8 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 64 of 177 sitting(s) (14 excused or with a reason given), 2025-01-28 to 2026-10-23.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 6 of 13 sitting(s), 2026-07-21 to 2026-10-21.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 66 of 185 sitting(s) (14 excused or with a reason given), 2025-01-28 to 2026-10-29.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 6 of 14 sitting(s), 2026-07-21 to 2026-10-27.
 - **Commission des affaires sociales**: attended 1 of 1 sitting(s), 2026-07-07 to 2026-07-07.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 1 sitting(s), 2026-05-20 to 2026-05-20.
 

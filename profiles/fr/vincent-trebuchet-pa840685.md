@@ -30,7 +30,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); AD (19
 Recorded positions (412): “pour” 289, “contre” 118, “abstention” 5.
 By area (every vote): abortion: “contre” 2; assisted dying: “pour” 282, “contre” 64, “abstention” 4; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 5, “pour” 2, “abstention” 1; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 33, “pour” 3; surrogacy and embryology: “contre” 1; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 363 vote(s): with their party's majority 359, against it 4.
-With us or against us, on the 312 recorded vote(s) with a verdict: with us 299, against us 13 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 321 recorded vote(s) with a verdict: with us 308, against us 13 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -84,8 +84,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 17 of 126 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-29.
 - **Commission des affaires étrangères**: attended 37 of 121 sitting(s) (5 excused or with a reason given), 2024-10-30 to 2026-05-20.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 17 of 118 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-23.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 1 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Commission des affaires économiques**: attended 0 of 9 sitting(s), 2026-10-13 to 2026-10-21.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 8 sitting(s), 2026-06-03 to 2026-06-30.

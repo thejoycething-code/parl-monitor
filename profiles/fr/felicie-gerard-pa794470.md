@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); HOR (
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 9 October 2024, last 20 October 2026).
+- Recorded at votes in the store: HOR (first 9 October 2024, last 29 October 2026).
 
 ## Votes on our ground (23)
 
@@ -86,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 123 of 314 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-10-23.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 127 of 322 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-10-29.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 1 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 1 of 33 sitting(s), 2026-01-06 to 2026-06-02.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 2 sitting(s), 2025-06-18 to 2025-06-18.

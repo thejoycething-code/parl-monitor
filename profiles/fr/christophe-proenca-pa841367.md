@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 27 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (366)
 
 Recorded positions (366): “contre” 253, “pour” 99, “abstention” 14.
 By area (every vote): abortion: “pour” 4; assisted dying: “contre” 243, “pour” 77, “abstention” 11; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 2, “pour” 1; religious freedom: “pour” 9, “contre” 4, “abstention” 2; marriage and family: “contre” 5, “pour” 4, “abstention” 1; prostitution and trafficking: “pour” 3; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 352 vote(s): with their party's majority 351, against it 1.
-With us or against us, on the 256 recorded vote(s) with a verdict: with us 22, against us 234 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 263 recorded vote(s) with a verdict: with us 22, against us 241 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -63,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (14)
 
-- **Committees:** Commission chargée de l'application de l'article 26 de la Constitution (Membre suppléant, since 9 October 2026); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 23 October 2026).
+- **Committees:** Commission chargée de l'application de l'article 26 de la Constitution (Membre suppléant, since 9 October 2026); Commission des affaires culturelles et de l'éducation (Membre, since 29 October 2026).
 - **Cross-party groups:** Aéronautique et espace (Membre, since 23 January 2025); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 23 January 2025); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Vice-Président, since 2 April 2025); Chasse et pêche (Membre, since 23 January 2025); Élevage et pastoralisme (Membre, since 23 January 2025); Énergies durables et hydrogène (Membre, since 23 January 2025); Énergies durables et hydrogène (Secrétaire, since 5 March 2025); Groupe d'études à vocation internationale sur les Iles du Pacifique (Membre, since 24 January 2025); Tourisme et patrimoine (Membre, since 23 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 12 February 2025).
 - **Other bodies:** Mission d'information sur le maillage scolaire à l'épreuve du défi démographique (Membre, since 26 May 2026); Mission d'information sur le maillage scolaire à l'épreuve du défi démographique (Vice-Président, since 9 June 2026).
 
@@ -99,8 +99,8 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires culturelles et de l'éducation**: attended 86 of 196 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-09-30.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 15 of 24 sitting(s), 2026-09-30 to 2026-10-23.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 10 sitting(s), 2026-06-09 to 2026-10-07.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 17 of 30 sitting(s), 2026-09-30 to 2026-10-28.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 12 sitting(s), 2026-06-09 to 2026-10-28.
 - **Commission des affaires économiques**: attended 1 of 2 sitting(s), 2025-03-12 to 2026-06-02.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relative à l'organisation des jeux Olympiques et Paralympiques de 2030**: attended 1 of 1 sitting(s), 2026-01-27 to 2026-01-27.
 

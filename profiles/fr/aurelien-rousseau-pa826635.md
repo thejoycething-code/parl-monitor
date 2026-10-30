@@ -32,7 +32,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 Recorded positions (480): “contre” 371, “pour” 96, “abstention” 13.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 364, “pour” 81, “abstention” 12; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 4, “pour” 1; religious freedom: “pour” 9, “contre” 2, “abstention” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 466 vote(s): with their party's majority 460, against it 6.
-With us or against us, on the 399 recorded vote(s) with a verdict: with us 30, against us 369 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 418 recorded vote(s) with a verdict: with us 30, against us 388 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -93,7 +93,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 46 of 183 sitting(s) (31 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission de la défense nationale et des forces armées**: attended 46 of 185 sitting(s) (33 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission des affaires sociales**: attended 7 of 9 sitting(s), 2025-06-18 to 2026-05-13.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 2 sitting(s), 2024-12-12 to 2024-12-12.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 2 sitting(s), 2026-07-15 to 2026-07-16.

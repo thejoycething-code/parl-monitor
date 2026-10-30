@@ -21,14 +21,14 @@ Group spells, as the source dates them: NI (21 April 2026 to 21 April 2026); RN 
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 4 May 2026, last 23 October 2026).
+- Recorded at votes in the store: RN (first 4 May 2026, last 29 October 2026).
 
 ## Votes on our ground (115)
 
 Recorded positions (115): “pour” 99, “contre” 16.
 By area (every vote): assisted dying: “pour” 98, “contre” 16; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 115 vote(s): with their party's majority 115, against it 0.
-With us or against us, on the 108 recorded vote(s) with a verdict: with us 107, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 111 recorded vote(s) with a verdict: with us 110, against us 1.
 
 The latest 20:
 
@@ -67,8 +67,8 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 25 of 47 sitting(s), 2026-04-28 to 2026-10-21.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 3 of 13 sitting(s) (1 excused or with a reason given), 2026-07-21 to 2026-10-21.
+- **Commission des affaires économiques**: attended 26 of 51 sitting(s), 2026-04-28 to 2026-10-28.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 3 of 14 sitting(s) (1 excused or with a reason given), 2026-07-21 to 2026-10-27.
 - **Commission des affaires sociales**: attended 4 of 10 sitting(s), 2026-09-23 to 2026-10-12.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 2 sitting(s), 2026-06-16 to 2026-07-07.
 

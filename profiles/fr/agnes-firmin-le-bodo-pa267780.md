@@ -31,7 +31,7 @@ Group spells, as the source dates them: LC (27 June 2017 to 28 November 2017); U
 Recorded positions (763): “contre” 618, “pour” 128, “abstention” 17.
 By area (every vote): abortion: “abstention” 1; assisted dying: “contre” 598, “pour” 115, “abstention” 15; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 19, “pour” 6, “abstention” 1; prostitution and trafficking: “pour” 5; organ donation: “contre” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 633 vote(s): with their party's majority 612, against it 21.
-With us or against us, on the 570 recorded vote(s) with a verdict: with us 82, against us 488 (27 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 591 recorded vote(s) with a verdict: with us 83, against us 508 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,7 +54,7 @@ The latest 20:
 | 27 Jun 2026 | pour | HOR (at the vote) | [l'article 8 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7744) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 8 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | HOR (at the vote) | [l'amendement n° 131 de Mme Dogor-Such à l'article 8 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7743) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | HOR (at the vote) | [l'amendement n° 926 de M. Juvin à l'article 8 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7742) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 27 Jun 2026 | contre | HOR (at the vote) | [l'amendement n° 1186 de M. Bentz à l'article 8 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7741) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 27 Jun 2026 | contre | HOR (at the vote) | [l'amendement n° 1186 de M. Bentz à l'article 8 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7741) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | HOR (at the vote) | [l'amendement n° 1477 de M. Odoul à l'article 8 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7740) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | HOR (at the vote) | [l'amendement n° 66 de M. Hetzel à l'article 8 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7739) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
@@ -120,13 +120,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 96 of 174 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 96 of 175 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 0 of 49 sitting(s), 2024-10-22 to 2025-04-02.
+- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 11 of 44 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-10-27.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 0 of 43 sitting(s) (1 excused or with a reason given), 2024-12-19 to 2025-05-28.
-- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 11 of 43 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-10-21.
 - **Commission des affaires sociales**: attended 23 of 37 sitting(s), 2025-03-12 to 2026-06-10.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 3 of 32 sitting(s) (4 excused or with a reason given), 2024-10-03 to 2026-10-13.
-- **Délégation aux outre-mer**: attended 5 of 22 sitting(s), 2024-10-02 to 2026-10-01.
+- **Délégation aux outre-mer**: attended 5 of 23 sitting(s), 2024-10-02 to 2026-10-29.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 8 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 5 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 4 of 6 sitting(s), 2026-03-25 to 2026-05-12.

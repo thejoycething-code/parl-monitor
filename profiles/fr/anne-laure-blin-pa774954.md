@@ -23,14 +23,14 @@ Group spells, as the source dates them: NI (28 September 2020 to 28 September 20
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 22 October 2024, last 23 October 2026).
+- Recorded at votes in the store: DR (first 22 October 2024, last 29 October 2026).
 
 ## Votes on our ground (367)
 
 Recorded positions (367): “pour” 299, “contre” 63, “abstention” 5.
 By area (every vote): assisted dying: “pour” 292, “contre” 46, “abstention” 4; religious freedom: “contre” 14, “pour” 2; marriage and family: “pour” 5, “contre” 3, “abstention” 1; organ donation: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 362 vote(s): with their party's majority 358, against it 4.
-With us or against us, on the 305 recorded vote(s) with a verdict: with us 301, against us 4 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 314 recorded vote(s) with a verdict: with us 310, against us 4 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -38,12 +38,12 @@ The latest 20:
 |---|---|---|---|---|
 | 15 Jul 2026 | contre | DR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | contre | DR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 26 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 463 de Mme Gruet à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7727) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 463 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 26 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 463 de Mme Gruet à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7727) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 463 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 464 de Mme Gruet à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7726) · **watched** · their vote meant: to adopt amendment 464 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 211 de M. Hetzel à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7725) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 211 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 62 de M. Hetzel à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7724) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 62 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 923 de M. Juvin à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7723) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 923 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 26 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 209 et les amendements identiques suivants de M. Hetzel à l'article 7 de la proposition de loi relative au droit à l'aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7722) · **watched** · their vote meant: to adopt amendment 209 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 26 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 209 et les amendements identiques suivants de M. Hetzel à l'article 7 de la proposition de loi relative au droit à l'aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7722) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 209 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 458 de Mme Gruet à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7721) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 458 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 208 (rect.) de M. Hetzel à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7720) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 208 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 922 de M. Juvin à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7719) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 922 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -81,11 +81,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 41 of 179 sitting(s) (89 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission de la défense nationale et des forces armées**: attended 41 of 181 sitting(s) (91 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 4 of 27 sitting(s) (7 excused or with a reason given), 2024-10-31 to 2025-04-01.
 - **Commission des affaires économiques**: attended 15 of 20 sitting(s) (1 excused or with a reason given), 2024-11-06 to 2026-05-06.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 8 of 10 sitting(s), 2025-11-12 to 2026-10-28.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 8 of 10 sitting(s), 2025-03-11 to 2025-04-08.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 7 sitting(s), 2025-11-12 to 2026-10-23.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 1 of 5 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des affaires sociales**: attended 1 of 3 sitting(s), 2026-01-13 to 2026-01-14.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.

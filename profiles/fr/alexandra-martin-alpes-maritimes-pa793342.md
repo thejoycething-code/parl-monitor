@@ -28,7 +28,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (58): “contre” 34, “pour” 20, “abstention” 4.
 By area (every vote): assisted dying: “contre” 18, “pour” 14, “abstention” 3; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “abstention” 1, “pour” 1; religious freedom: “contre” 14, “pour” 2; prostitution and trafficking: “pour” 2, “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 54 vote(s): with their party's majority 36, against it 18.
-With us or against us, on the 33 recorded vote(s) with a verdict: with us 15, against us 18 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 33 recorded vote(s) with a verdict: with us 15, against us 18 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -92,9 +92,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 38 of 186 sitting(s) (81 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission de la défense nationale et des forces armées**: attended 38 of 188 sitting(s) (83 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 2 of 45 sitting(s) (1 excused or with a reason given), 2026-02-11 to 2026-07-01.
-- **Délégation aux droits des enfants**: attended 6 of 36 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-14.
+- **Délégation aux droits des enfants**: attended 6 of 37 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-28.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 5 of 27 sitting(s) (1 excused or with a reason given), 2024-10-31 to 2025-04-01.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 1 of 20 sitting(s) (8 excused or with a reason given), 2026-09-07 to 2026-10-01.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 8 of 10 sitting(s), 2026-06-23 to 2026-07-15.

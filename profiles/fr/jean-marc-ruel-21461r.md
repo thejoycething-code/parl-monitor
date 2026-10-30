@@ -25,7 +25,7 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 Recorded positions (12): “pour” 7, “contre” 3, “abstention” 2.
 By area (every vote): abortion: “pour” 1; sex-based rights: “pour” 4; religious freedom: “abstention” 2, “pour” 1; marriage and family: “contre” 3, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 9, against it 0.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -42,7 +42,7 @@ Every vote:
 | 20 Feb 2025 | contre | RDSE (at the vote) | [sur la motion n° 1, présentée par Mme Marianne Margaté et les membres du groupe Communiste Républicain Citoyen et Écologiste - Kanaky, tend…](https://www.senat.fr/scrutin-public/2024/scr2024-206.html) | marriage and family, tier 2 |
 | 18 Feb 2025 | abstention | RDSE (at the vote) | [sur l'ensemble de la proposition de loi visant à assurer le respect du principe de laïcité dans le sport; on: Proposition de loi visant à a…](https://www.senat.fr/scrutin-public/2024/scr2024-199.html) | religious freedom, tier 1 |
 | 18 Feb 2025 | abstention | RDSE (at the vote) | [sur l'article 1er de la proposition de loi visant à assurer le respect du principe de laïcité dans le sport; on: Proposition de loi visant…](https://www.senat.fr/scrutin-public/2024/scr2024-198.html) | religious freedom, tier 1 |
-| 18 Feb 2025 | pour | RDSE (at the vote) | [sur les amendements identiques n° 4, présenté par Mme Sylvie Robert et les membres du groupe Socialiste, Écologiste et Républicain, n° 9, p…](https://www.senat.fr/scrutin-public/2024/scr2024-197.html) · their vote meant: voted to adopt the identical amendments deleting article 1 of the bill on upholding the principle of secularism in sport (read by the free session judge) | religious freedom, tier 1 |
+| 18 Feb 2025 | pour | RDSE (at the vote) | [sur les amendements identiques n° 4, présenté par Mme Sylvie Robert et les membres du groupe Socialiste, Écologiste et Républicain, n° 9, p…](https://www.senat.fr/scrutin-public/2024/scr2024-197.html) · **against us** (confirmed reading) · their vote meant: voted to adopt the identical amendments deleting article 1 of the bill on upholding the principle of secularism in sport (read by the free session judge) | religious freedom, tier 1 |
 
 ## Notes
 

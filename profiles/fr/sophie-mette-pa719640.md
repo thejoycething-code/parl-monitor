@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 9 October 2024, last 23 October 2026).
+- Recorded at votes in the store: DEM (first 9 October 2024, last 28 October 2026).
 
 ## Votes on our ground (382)
 
 Recorded positions (382): “contre” 318, “pour” 58, “abstention” 6.
 By area (every vote): abortion: “pour” 2; assisted dying: “contre” 271, “pour” 44, “abstention” 3; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 2, “pour” 2; religious freedom: “contre” 11, “abstention” 3, “pour” 1; marriage and family: “contre” 33, “pour” 2; surrogacy and embryology: “pour” 3; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 372 vote(s): with their party's majority 352, against it 20.
-With us or against us, on the 259 recorded vote(s) with a verdict: with us 36, against us 223 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 267 recorded vote(s) with a verdict: with us 37, against us 230 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -85,10 +85,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 161 of 284 sitting(s), 2024-07-20 to 2026-10-23.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 166 of 292 sitting(s), 2024-07-20 to 2026-10-29.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 21 of 64 sitting(s) (1 excused or with a reason given), 2025-11-12 to 2026-04-27.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 5 of 44 sitting(s) (2 excused or with a reason given), 2025-07-09 to 2025-12-10.
-- **Délégation aux droits des enfants**: attended 15 of 36 sitting(s) (4 excused or with a reason given), 2024-10-02 to 2026-10-14.
+- **Délégation aux droits des enfants**: attended 15 of 37 sitting(s) (4 excused or with a reason given), 2024-10-02 to 2026-10-28.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 3 of 27 sitting(s), 2024-10-31 to 2025-04-01.
 - **Commission des affaires culturelles et de l'éducation**: attended 18 of 24 sitting(s), 2024-12-18 to 2026-06-29.
 - **Commission des affaires étrangères**: attended 8 of 14 sitting(s), 2025-05-07 to 2026-10-06.

@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (84)
 
 Recorded positions (84): “contre” 65, “pour” 17, “abstention” 2.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 62, “pour” 15, “abstention” 2; free speech and civil liberties: “contre” 1; religious freedom: “contre” 1, “pour” 1; prostitution and trafficking: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 82 vote(s): with their party's majority 82, against it 0.
-With us or against us, on the 72 recorded vote(s) with a verdict: with us 3, against us 69 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 76 recorded vote(s) with a verdict: with us 3, against us 73 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -49,11 +49,11 @@ The latest 20:
 | 22 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 626 de M. Sitzenstuhl à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7449) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 22 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 1437 de M. Golliot à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7448) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 22 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 1083 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7447) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 22 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 219 de Mme Lorho à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7446) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 22 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 219 de Mme Lorho à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7446) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 22 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 350 de Mme Mansouri à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7445) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 22 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 22 de M. Hetzel et l'amendement identique suivant à l'article 2 de la proposition de loi relative au droit à l'aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7444) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 22 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 102 de M. Bentz et l'amendement identique suivant à l'article 2 de la proposition de loi relative au droit à l'aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7443) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 22 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 1078 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7442) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 22 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 1078 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7442) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 22 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 18 de M. Bentz et les amendements identiques suivants de suppression de l'article 2 de la proposition de loi relative au dr…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7438) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 22 Jun 2026 | pour | LFI-NFP (at the vote) | [l'article premier de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7437) · **watched** · **against us** (confirmed reading) · their vote meant: adopted the first article of the assisted dying bill at new reading, which sets out the principle of a right to assisted dying (read by the free session judge) | assisted dying, tier 1 |
 | 22 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 1073 de M. Bentz à l'article premier de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on:…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7436) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -63,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (1)
 
-- **Committees:** Commission des affaires économiques (Membre, since 24 October 2026).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 29 October 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -84,9 +84,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 170 of 266 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-10-20.
+- **Commission des affaires économiques**: attended 170 of 270 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 46 of 47 sitting(s), 2026-01-22 to 2026-06-09.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 12 of 20 sitting(s) (1 excused or with a reason given), 2025-11-12 to 2026-10-23.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 15 of 23 sitting(s) (1 excused or with a reason given), 2025-11-12 to 2026-10-29.
 - **Commission des affaires étrangères**: attended 3 of 5 sitting(s), 2025-02-18 to 2026-10-07.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 2 sitting(s), 2025-02-18 to 2026-09-30.
 - **Commission des affaires sociales**: attended 0 of 2 sitting(s), 2026-10-16 to 2026-10-16.

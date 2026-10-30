@@ -30,7 +30,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); HOR (
 Recorded positions (152): “contre” 93, “pour” 55, “abstention” 4.
 By area (every vote): assisted dying: “contre” 68, “pour” 45, “abstention” 2; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 24, “pour” 4, “abstention” 2; religious freedom: “contre” 1; marriage and family: “pour” 1; surrogacy and embryology: “pour” 3; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 138 vote(s): with their party's majority 117, against it 21.
-With us or against us, on the 85 recorded vote(s) with a verdict: with us 39, against us 46 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 87 recorded vote(s) with a verdict: with us 40, against us 47 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -95,10 +95,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 94 of 140 sitting(s) (18 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 94 of 142 sitting(s) (18 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 0 of 44 sitting(s) (16 excused or with a reason given), 2025-07-09 to 2025-12-10.
+- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 16 of 44 sitting(s) (5 excused or with a reason given), 2024-10-02 to 2026-10-27.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 1 of 43 sitting(s) (4 excused or with a reason given), 2025-03-20 to 2025-07-09.
-- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 16 of 43 sitting(s) (4 excused or with a reason given), 2024-10-02 to 2026-10-21.
 - **Commission des affaires européennes**: attended 4 of 5 sitting(s), 2025-02-05 to 2025-12-03.
 - **PO853879**: attended 1 of 5 sitting(s) (2 excused or with a reason given), 2024-12-17 to 2025-06-24.
 - **Commission des affaires économiques**: attended 4 of 4 sitting(s), 2025-11-26 to 2026-05-05.

@@ -24,14 +24,14 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 20 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 28 October 2026).
 
 ## Votes on our ground (534)
 
 Recorded positions (534): “contre” 420, “pour” 101, “abstention” 13.
 By area (every vote): abortion: “pour” 2; assisted dying: “contre” 420, “pour” 93, “abstention” 12; sex-based rights: “pour” 1; free speech and civil liberties: “abstention” 1, “pour” 1; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 3; organ donation: “contre” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 521 vote(s): with their party's majority 520, against it 1.
-With us or against us, on the 452 recorded vote(s) with a verdict: with us 30, against us 422 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 469 recorded vote(s) with a verdict: with us 31, against us 438 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,8 +50,8 @@ The latest 20:
 | 26 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 1241 de Mme Simonnet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7642) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 1333 de M. Ray à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de v…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7641) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 901 de M. Juvin à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7640) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 26 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 428 de Mme Gruet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7639) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 26 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 427 de Mme Gruet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7638) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 26 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 428 de Mme Gruet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7639) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 26 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 427 de Mme Gruet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7638) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 902 de M. Juvin à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7637) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 426 de Mme Gruet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7636) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 425 de Mme Gruet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7635) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -94,7 +94,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 75 of 197 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires sociales**: attended 76 of 199 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 7 of 31 sitting(s) (4 excused or with a reason given), 2024-11-06 to 2026-10-13.
 - **Commission des affaires économiques**: attended 0 of 8 sitting(s), 2024-10-24 to 2025-05-07.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 5 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-02-04.

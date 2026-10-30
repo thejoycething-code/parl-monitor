@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (204)
 
 Recorded positions (204): “contre” 139, “pour” 62, “abstention” 3.
 By area (every vote): abortion: “pour” 2; assisted dying: “contre” 133, “pour” 47, “abstention” 2; sex-based rights: “contre” 1; free speech and civil liberties: “pour” 3, “contre” 2, “abstention” 1; religious freedom: “pour” 4, “contre” 1; marriage and family: “contre” 2, “pour” 2; surrogacy and embryology: “pour” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 201 vote(s): with their party's majority 200, against it 1.
-With us or against us, on the 162 recorded vote(s) with a verdict: with us 19, against us 143 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 166 recorded vote(s) with a verdict: with us 19, against us 147 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -45,7 +45,7 @@ The latest 20:
 | 23 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 109 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7460) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | ECOS (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | ECOS (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
-| 24 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 273 de M. Bazin au titre de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5718) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 24 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 273 de M. Bazin au titre de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5718) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | pour | ECOS (at the vote) | [l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5705) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 17 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | pour | ECOS (at the vote) | [l'amendement n° 261 de M. Valletoux à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5704) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 261 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | contre | ECOS (at the vote) | [le sous-amendement n° 2187 de M. Bentz à l'amendement n° 261 de M. Valletoux à l'article 17 (examen prioritaire) de la proposition de loi r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5703) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (9)
 
-- **Committees:** Commission des affaires économiques (Membre, since 8 October 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 29 October 2026).
 - **Cross-party groups:** Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 10 February 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 10 February 2025); Vie associative, éducation populaire et bénévolat (Membre, since 10 February 2025); Villes et banlieues (Membre, since 10 February 2025); Villes et banlieues (Vice-Président, since 11 March 2025).
 - **Inquiries:** Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Membre, since 26 May 2026); Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Vice-Président, since 17 June 2026).
 - **Other bodies:** Conseil national des politiques de lutte contre la pauvreté et l'exclusion sociale (Membre titulaire, since 6 November 2024).
@@ -84,10 +84,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 103 of 246 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires économiques**: attended 104 of 247 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-10-27.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 3 of 41 sitting(s), 2026-06-17 to 2026-10-14.
 - **Commission des affaires sociales**: attended 9 of 11 sitting(s), 2025-05-07 to 2026-10-07.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 8 sitting(s), 2024-11-04 to 2026-05-20.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 8 of 9 sitting(s), 2024-11-04 to 2026-10-28.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 3 sitting(s), 2025-06-03 to 2025-06-04.
 - **Commission des affaires étrangères**: attended 3 of 3 sitting(s), 2025-01-15 to 2025-11-05.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 2 sitting(s), 2024-12-04 to 2026-01-28.

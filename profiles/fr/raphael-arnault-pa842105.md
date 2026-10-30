@@ -23,14 +23,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LFI-NF
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 22 October 2026).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026).
 
 ## Votes on our ground (465)
 
 Recorded positions (465): “contre” 343, “pour” 118, “abstention” 4.
 By area (every vote): assisted dying: “contre” 331, “pour” 77, “abstention” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 23, “contre” 10, “abstention” 3; religious freedom: “pour” 14, “contre” 2; marriage and family: “pour” 1; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 461 vote(s): with their party's majority 461, against it 0.
-With us or against us, on the 375 recorded vote(s) with a verdict: with us 15, against us 360 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 386 recorded vote(s) with a verdict: with us 15, against us 371 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -81,7 +81,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 77 of 203 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-10-22.
+- **Commission des affaires culturelles et de l'éducation**: attended 78 of 204 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 2 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 5 sitting(s), 2024-11-06 to 2025-11-07.
 - **Commission des affaires sociales**: attended 3 of 4 sitting(s), 2025-10-22 to 2026-01-21.

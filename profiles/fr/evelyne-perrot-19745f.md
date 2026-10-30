@@ -29,7 +29,7 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 Recorded positions (73): “pour” 29, “contre” 27, “nonVotant” 13, “abstention” 4.
 By area (every vote): abortion: “abstention” 2, “pour” 2, “contre” 1; assisted dying: “nonVotant” 13, “contre” 12, “pour” 12, “abstention” 2; gender medicine and children: “contre” 3, “pour” 1; sex-based rights: “pour” 3, “contre” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 3, “pour” 2; religious freedom: “contre” 5, “pour” 3; marriage and family: “contre” 2, “pour” 2; prostitution and trafficking: “pour” 1; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 56 vote(s): with their party's majority 47, against it 9.
-With us or against us, on the 19 recorded vote(s) with a verdict: with us 10, against us 9 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 26 recorded vote(s) with a verdict: with us 13, against us 13 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

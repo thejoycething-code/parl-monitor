@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 9 October 2024, last 28 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (164)
 
 Recorded positions (164): “contre” 136, “pour” 28.
 By area (every vote): abortion: “contre” 1; assisted dying: “contre” 96, “pour” 18; sex-based rights: “pour” 2; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 29, “pour” 7; marriage and family: “contre” 9, “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 164 vote(s): with their party's majority 163, against it 1.
-With us or against us, on the 121 recorded vote(s) with a verdict: with us 16, against us 105 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 124 recorded vote(s) with a verdict: with us 16, against us 108 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -102,7 +102,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 85 of 170 sitting(s), 2024-09-25 to 2026-10-23.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 90 of 178 sitting(s), 2024-09-25 to 2026-10-29.
 - **Commission des affaires économiques**: attended 36 of 123 sitting(s), 2024-07-20 to 2025-10-15.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 0 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 0 of 38 sitting(s), 2026-02-25 to 2026-06-17.

@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); HOR (
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 8 October 2024, last 23 October 2026).
+- Recorded at votes in the store: HOR (first 8 October 2024, last 27 October 2026).
 
 ## Votes on our ground (264)
 
 Recorded positions (264): “contre” 139, “nonVotant” 57, “pour” 54, “abstention” 14.
 By area (every vote): abortion: “contre” 1; assisted dying: “contre” 90, “nonVotant” 57, “pour” 47, “abstention” 14; free speech and civil liberties: “contre” 3, “pour” 1; religious freedom: “contre” 12, “pour” 1; marriage and family: “contre” 33, “pour” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 188 vote(s): with their party's majority 172, against it 16.
-With us or against us, on the 106 recorded vote(s) with a verdict: with us 55, against us 51 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 112 recorded vote(s) with a verdict: with us 56, against us 56 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -122,7 +122,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 53 of 218 sitting(s) (34 excused or with a reason given), 2025-01-28 to 2026-10-21.
+- **Commission des affaires économiques**: attended 53 of 222 sitting(s) (34 excused or with a reason given), 2025-01-28 to 2026-10-28.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 1 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 1 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 2 of 43 sitting(s) (1 excused or with a reason given), 2025-03-20 to 2025-07-09.

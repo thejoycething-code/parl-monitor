@@ -26,14 +26,14 @@ Group spells, as the source dates them: GDR (26 June 2012 to 20 June 2017); NI (
 
 ## Party history
 
-- Recorded at votes in the store: GDR (first 8 October 2024, last 23 October 2026).
+- Recorded at votes in the store: GDR (first 8 October 2024, last 29 October 2026).
 
 ## Votes on our ground (348)
 
 Recorded positions (348): “contre” 260, “pour” 82, “abstention” 6.
 By area (every vote): assisted dying: “contre” 252, “pour” 61, “abstention” 6; free speech and civil liberties: “contre” 2, “pour” 2; religious freedom: “pour” 12, “contre” 2; marriage and family: “pour” 6, “contre” 4; prostitution and trafficking: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 180 vote(s): with their party's majority 173, against it 7.
-With us or against us, on the 266 recorded vote(s) with a verdict: with us 18, against us 248 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 275 recorded vote(s) with a verdict: with us 18, against us 257 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -62,9 +62,9 @@ The latest 20:
 
 328 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (10)
 
-- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 24 October 2026).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 27 October 2026); Commission des finances, de l'économie générale et du contrôle budgétaire (Secrétaire, since 27 October 2026).
 - **Cross-party groups:** Déserts médicaux et accès aux soins (Membre, since 7 February 2025); Déserts médicaux et accès aux soins (Vice-Président, since 10 June 2025); Sahara occidental (Membre, since 7 February 2025).
 - **Delegations:** Délégation aux collectivités territoriales et à la décentralisation (Membre, since 4 October 2024).
 - **Inquiries:** Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul (Membre, since 20 July 2026).
@@ -89,10 +89,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 107 of 297 sitting(s) (32 excused or with a reason given), 2024-07-20 to 2026-10-23.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 111 of 301 sitting(s) (32 excused or with a reason given), 2024-07-20 to 2026-10-29.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 5 of 31 sitting(s) (2 excused or with a reason given), 2024-11-06 to 2026-10-13.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 1 of 19 sitting(s), 2025-10-07 to 2025-12-10.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 13 sitting(s) (3 excused or with a reason given), 2026-07-21 to 2026-10-21.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 14 sitting(s) (3 excused or with a reason given), 2026-07-21 to 2026-10-27.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 8 sitting(s), 2025-02-05 to 2026-07-01.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 1 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission des affaires économiques**: attended 2 of 4 sitting(s), 2024-09-18 to 2024-10-09.

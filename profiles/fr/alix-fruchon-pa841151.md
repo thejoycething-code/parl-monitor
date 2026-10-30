@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (13 November 2025 to 13 November 2025
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 13 November 2025, last 22 October 2026).
+- Recorded at votes in the store: DR (first 13 November 2025, last 29 October 2026).
 
 ## Votes on our ground (126)
 
 Recorded positions (126): “pour” 66, “contre” 57, “abstention” 3.
 By area (every vote): abortion: “pour” 2; assisted dying: “pour” 59, “contre” 55, “abstention” 3; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 1; religious freedom: “contre” 1; prostitution and trafficking: “pour” 3, “contre” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 122 vote(s): with their party's majority 61, against it 61.
-With us or against us, on the 112 recorded vote(s) with a verdict: with us 51, against us 61 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 115 recorded vote(s) with a verdict: with us 52, against us 63 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 39 of 78 sitting(s) (3 excused or with a reason given), 2025-11-19 to 2026-10-21.
+- **Commission des affaires étrangères**: attended 40 of 79 sitting(s) (3 excused or with a reason given), 2025-11-19 to 2026-10-28.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 8 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 3 of 7 sitting(s), 2026-07-01 to 2026-07-15.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2026-02-24 to 2026-02-24.

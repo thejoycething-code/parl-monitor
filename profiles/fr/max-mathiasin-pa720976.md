@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 4 November 2024, last 21 October 2026).
+- Recorded at votes in the store: LIOT (first 4 November 2024, last 29 October 2026).
 
 ## Votes on our ground (8)
 
@@ -69,9 +69,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 35 of 249 sitting(s) (125 excused or with a reason given), 2024-07-20 to 2026-10-21.
-- **Délégation aux outre-mer**: attended 13 of 22 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-01.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 8 sitting(s), 2024-11-04 to 2026-10-08.
+- **Commission des affaires économiques**: attended 35 of 253 sitting(s) (125 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Délégation aux outre-mer**: attended 14 of 23 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-29.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 9 sitting(s), 2024-11-04 to 2026-10-26.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 6 sitting(s), 2024-10-30 to 2026-05-27.
 - **Commission des affaires sociales**: attended 3 of 4 sitting(s), 2025-10-28 to 2026-10-07.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 4 sitting(s) (4 excused or with a reason given), 2024-11-27 to 2024-12-18.

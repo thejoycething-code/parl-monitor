@@ -23,14 +23,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 9 October 2024, last 22 October 2026).
+- Recorded at votes in the store: DEM (first 9 October 2024, last 27 October 2026).
 
 ## Votes on our ground (83)
 
 Recorded positions (83): “contre” 70, “pour” 12, “abstention” 1.
 By area (every vote): assisted dying: “contre” 62, “pour” 8, “abstention” 1; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “contre” 7, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 82 vote(s): with their party's majority 81, against it 1.
-With us or against us, on the 67 recorded vote(s) with a verdict: with us 11, against us 56 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 68 recorded vote(s) with a verdict: with us 11, against us 57 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -84,17 +84,17 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 93 of 197 sitting(s), 2024-07-20 to 2026-10-22.
+- **Commission des affaires culturelles et de l'éducation**: attended 94 of 198 sitting(s), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 11 of 56 sitting(s), 2025-03-05 to 2025-07-10.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 6 of 10 sitting(s), 2026-06-09 to 2026-10-07.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 6 of 12 sitting(s), 2026-06-09 to 2026-10-28.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 7 of 8 sitting(s), 2025-06-18 to 2026-07-15.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 2 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 5 of 6 sitting(s), 2026-07-01 to 2026-07-15.
 - **Commission des affaires sociales**: attended 3 of 4 sitting(s), 2025-01-22 to 2025-11-26.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 2 sitting(s), 2026-02-11 to 2026-02-11.
 - **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2025-03-12 to 2026-04-15.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2025-10-08 to 2026-10-29.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2025-07-02 to 2025-07-02.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2025-10-08 to 2025-10-08.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à interdire les dispositifs électroniques de vapotage à usage unique**: attended 1 of 1 sitting(s), 2025-01-23 to 2025-01-23.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

@@ -25,13 +25,13 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 Recorded positions (9): “contre” 5, “pour” 3, “nonVotant” 1.
 By area (every vote): abortion: “contre” 2, “nonVotant” 1, “pour” 1; gender medicine and children: “contre” 3, “pour” 1; parental rights and education: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 7, against it 1.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 28 May 2024 | pour | Les Républicains (at the vote) | [sur l'ensemble de la proposition de loi visant à encadrer les pratiques médicales mises en œuvre dans la prise en charge des mineurs en que…](https://www.senat.fr/scrutin-public/2023/scr2023-204.html) · their vote meant: to pass the text “sur l'ensemble de la proposition de loi visant à encadrer les pratiques médicales mises…” as a whole (by rule, from the vote's wording and the bill) | gender medicine and children, tier 1 |
+| 28 May 2024 | pour | Les Républicains (at the vote) | [sur l'ensemble de la proposition de loi visant à encadrer les pratiques médicales mises en œuvre dans la prise en charge des mineurs en que…](https://www.senat.fr/scrutin-public/2023/scr2023-204.html) · **with us** (confirmed reading) · their vote meant: to pass the text “sur l'ensemble de la proposition de loi visant à encadrer les pratiques médicales mises…” as a whole (by rule, from the vote's wording and the bill) | gender medicine and children, tier 1 |
 | 28 May 2024 | contre | Les Républicains (at the vote) | [sur les amendements identiques n° 4, présenté par Mme Silvana Silvani et plusieurs de ses collègues, n° 8 rectifié, présenté par Mme Véroni…](https://www.senat.fr/scrutin-public/2023/scr2023-203.html) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | gender medicine and children, tier 1 |
 | 28 May 2024 | contre | Les Républicains (at the vote) | [sur la motion préjudicielle n° 42, présentée par Mme Anne Souyris et les membres du groupe Écologiste - Solidarité et Territoires, tendant…](https://www.senat.fr/scrutin-public/2023/scr2023-202.html) | gender medicine and children, tier 1 |
 | 28 May 2024 | contre | Les Républicains (at the vote) | [sur la motion n° 1, présentée par Mme Mélanie Vogel et les membres du groupe Écologiste - Solidarité et Territoires, tendant à opposer la q…](https://www.senat.fr/scrutin-public/2023/scr2023-201.html) · their vote meant: against the motion, so the debate goes on (by rule, from the vote's wording and the bill) | gender medicine and children, tier 1 |

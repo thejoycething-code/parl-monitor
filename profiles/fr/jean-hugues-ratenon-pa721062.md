@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 23 October 2026).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026).
 
 ## Votes on our ground (312)
 
 Recorded positions (312): “contre” 192, “pour” 112, “abstention” 8.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 178, “pour” 74, “abstention” 4; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 22, “contre” 12, “abstention” 3; marriage and family: “pour” 12; prostitution and trafficking: “abstention” 1, “contre” 1, “pour” 1; organ donation: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 303 vote(s): with their party's majority 303, against it 0.
-With us or against us, on the 219 recorded vote(s) with a verdict: with us 30, against us 189 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 228 recorded vote(s) with a verdict: with us 30, against us 198 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,8 +52,8 @@ The latest 20:
 | 26 Jun 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 1241 de Mme Simonnet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7642) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt amendment 1241 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 1333 de M. Ray à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de v…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7641) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 901 de M. Juvin à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7640) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 26 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 428 de Mme Gruet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7639) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 26 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 427 de Mme Gruet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7638) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 26 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 428 de Mme Gruet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7639) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 26 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 427 de Mme Gruet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7638) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 902 de M. Juvin à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7637) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 124 de Mme Dogor-Such et l'amendement identique suivant à l'article 5 de la proposition de loi relative au droit à l'aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7634) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 1213 de Mme Joncour à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7633) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (6)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 22 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 29 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024); Délégation aux outre-mer (Vice-Président, since 2 October 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
 - **Inquiries:** Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul (Membre, since 20 July 2026).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024).
@@ -83,10 +83,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 39 of 178 sitting(s) (136 excused or with a reason given), 2024-07-20 to 2026-10-20.
+- **Commission des affaires sociales**: attended 39 of 180 sitting(s) (138 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 1 of 54 sitting(s), 2025-06-18 to 2025-11-27.
-- **Délégation aux outre-mer**: attended 5 of 22 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-01.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 13 sitting(s), 2026-07-21 to 2026-10-21.
+- **Délégation aux outre-mer**: attended 5 of 23 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-29.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 14 sitting(s), 2026-07-21 to 2026-10-27.
 - **Commission des affaires économiques**: attended 3 of 12 sitting(s) (2 excused or with a reason given), 2024-12-04 to 2026-10-19.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 11 sitting(s) (1 excused or with a reason given), 2024-11-04 to 2026-10-13.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 6 sitting(s) (3 excused or with a reason given), 2024-11-27 to 2025-02-12.

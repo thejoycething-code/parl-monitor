@@ -22,7 +22,7 @@ Group spells, as the source dates them: DR (9 July 2026 to now).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 15 July 2026, last 23 October 2026).
+- Recorded at votes in the store: DR (first 15 July 2026, last 28 October 2026).
 
 ## Votes on our ground (3)
 
@@ -48,7 +48,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 11 of 14 sitting(s) (1 excused or with a reason given), 2026-07-15 to 2026-10-22.
+- **Commission des affaires culturelles et de l'éducation**: attended 12 of 15 sitting(s) (1 excused or with a reason given), 2026-07-15 to 2026-10-28.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

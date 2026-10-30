@@ -30,7 +30,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 Recorded positions (250): “pour” 180, “contre” 64, “abstention” 6.
 By area (every vote): abortion: “abstention” 1; assisted dying: “pour” 171, “contre” 30, “abstention” 3; sex-based rights: “abstention” 2, “contre” 1; parental rights and education: “abstention” 1; free speech and civil liberties: “pour” 2; marriage and family: “contre” 33, “pour” 3; prostitution and trafficking: “pour” 4; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 244 vote(s): with their party's majority 243, against it 1.
-With us or against us, on the 191 recorded vote(s) with a verdict: with us 187, against us 4 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 199 recorded vote(s) with a verdict: with us 195, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -84,11 +84,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 87 of 195 sitting(s) (11 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 87 of 196 sitting(s) (11 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 8 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 7 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des affaires étrangères**: attended 0 of 3 sitting(s), 2025-07-08 to 2025-07-09.
 - **Commission des affaires sociales**: attended 1 of 1 sitting(s), 2026-10-21 to 2026-10-21.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-10-23 to 2026-10-23.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi portant reconnaissance par la Nation et réparation des préjudices subis par les personnes condamnées pour homosexualité entre 1942 et 1982**: attended 1 of 1 sitting(s), 2026-01-15 to 2026-01-15.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à garantir le droit de visite des parlementaires et des bâtonniers dans les lieux de privation de liberté**: attended 0 of 1 sitting(s), 2026-04-14 to 2026-04-14.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à modifier la définition pénale du viol et des agressions sexuelles**: attended 1 of 1 sitting(s), 2025-10-21 to 2025-10-21.

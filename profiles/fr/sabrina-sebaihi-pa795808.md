@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (136)
 
 Recorded positions (136): “pour” 92, “contre” 39, “abstention” 5.
 By area (every vote): abortion: “pour” 2; assisted dying: “contre” 25, “pour” 16, “abstention” 3; sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 23, “contre” 8, “abstention” 2; religious freedom: “pour” 7, “contre” 2; marriage and family: “pour” 40, “contre” 4; surrogacy and embryology: “pour” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 130 vote(s): with their party's majority 127, against it 3.
-With us or against us, on the 35 recorded vote(s) with a verdict: with us 17, against us 18 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 36 recorded vote(s) with a verdict: with us 17, against us 19 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -97,10 +97,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 66 of 170 sitting(s) (97 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires étrangères**: attended 67 of 171 sitting(s) (97 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 0 of 29 sitting(s) (4 excused or with a reason given), 2025-03-05 to 2025-07-02.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 5 of 23 sitting(s) (3 excused or with a reason given), 2025-04-08 to 2026-10-14.
-- **Délégation aux outre-mer**: attended 2 of 22 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-10-01.
+- **Délégation aux outre-mer**: attended 2 of 23 sitting(s) (3 excused or with a reason given), 2024-10-02 to 2026-10-29.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 3 of 20 sitting(s) (5 excused or with a reason given), 2025-07-02 to 2025-12-10.
 - **Commission des affaires sociales**: attended 11 of 17 sitting(s) (1 excused or with a reason given), 2024-10-24 to 2026-10-19.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 4 of 16 sitting(s) (9 excused or with a reason given), 2026-09-07 to 2026-10-01.

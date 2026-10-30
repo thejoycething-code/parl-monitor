@@ -77,9 +77,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 15 of 166 sitting(s) (143 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires étrangères**: attended 15 of 167 sitting(s) (144 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 39 of 54 sitting(s), 2025-06-18 to 2025-11-27.
-- **Délégation aux outre-mer**: attended 22 of 22 sitting(s), 2024-10-02 to 2026-10-01.
+- **Délégation aux outre-mer**: attended 22 of 23 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-29.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 1 of 11 sitting(s) (5 excused or with a reason given), 2024-11-07 to 2025-04-08.
 - **Commission des affaires économiques**: attended 4 of 6 sitting(s), 2025-01-13 to 2026-06-03.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 6 sitting(s), 2024-11-04 to 2025-11-12.

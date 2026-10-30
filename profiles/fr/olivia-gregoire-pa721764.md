@@ -32,7 +32,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 Recorded positions (73): “contre” 34, “pour” 29, “abstention” 10.
 By area (every vote): abortion: “contre” 2; assisted dying: “pour” 19, “abstention” 10, “contre” 5; parental rights and education: “contre” 2, “pour” 1; free speech and civil liberties: “contre” 22, “pour” 6; religious freedom: “contre” 3, “pour” 1; surrogacy and embryology: “pour” 1; prostitution and trafficking: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 63 vote(s): with their party's majority 47, against it 16.
-With us or against us, on the 32 recorded vote(s) with a verdict: with us 26, against us 6 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 32 recorded vote(s) with a verdict: with us 26, against us 6 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -87,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires économiques**: attended 46 of 217 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-09-30.
-- **Commission des affaires étrangères**: attended 4 of 9 sitting(s), 2025-02-18 to 2026-10-21.
+- **Commission des affaires étrangères**: attended 5 of 10 sitting(s), 2025-02-18 to 2026-10-28.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 7 sitting(s), 2025-05-07 to 2026-04-08.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 7 sitting(s), 2025-03-25 to 2026-09-23.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 6 sitting(s), 2025-04-29 to 2026-01-28.

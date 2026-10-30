@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 8 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (1250)
 
@@ -96,7 +96,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires économiques**: attended 0 of 11 sitting(s) (4 excused or with a reason given), 2025-01-22 to 2026-10-07.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 9 sitting(s) (7 excused or with a reason given), 2024-10-09 to 2026-05-20.
 - **PO853879**: attended 1 of 5 sitting(s) (4 excused or with a reason given), 2024-12-17 to 2025-06-24.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 2 sitting(s) (2 excused or with a reason given), 2026-10-01 to 2026-10-20.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 3 sitting(s) (3 excused or with a reason given), 2026-10-01 to 2026-10-28.
 - **Commission des affaires sociales**: attended 0 of 1 sitting(s), 2026-06-17 to 2026-06-17.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

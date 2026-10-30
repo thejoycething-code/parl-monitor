@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (353)
 
 Recorded positions (353): “contre” 220, “pour” 126, “abstention” 7.
 By area (every vote): abortion: “pour” 4; assisted dying: “contre” 213, “pour” 77, “abstention” 7; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 24, “contre” 2; religious freedom: “pour” 8, “contre” 2; marriage and family: “pour” 6, “contre” 3; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 346 vote(s): with their party's majority 345, against it 1.
-With us or against us, on the 211 recorded vote(s) with a verdict: with us 26, against us 185 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 218 recorded vote(s) with a verdict: with us 26, against us 192 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -94,11 +94,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 97 of 129 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-10-21.
-- **Commission des affaires européennes**: attended 10 of 63 sitting(s) (2 excused or with a reason given), 2024-10-30 to 2026-10-21.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 99 of 131 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires européennes**: attended 11 of 64 sitting(s) (2 excused or with a reason given), 2024-10-30 to 2026-10-28.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 21 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission des affaires économiques**: attended 20 of 25 sitting(s), 2024-12-04 to 2026-09-22.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 3 of 12 sitting(s), 2026-09-22 to 2026-10-21.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 3 of 13 sitting(s), 2026-09-22 to 2026-10-27.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 11 of 12 sitting(s), 2024-11-04 to 2026-10-22.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 4 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des affaires sociales**: attended 2 of 3 sitting(s), 2024-10-09 to 2026-10-06.

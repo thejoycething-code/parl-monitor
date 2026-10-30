@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 15 October 2024, last 20 October 2026).
+- Recorded at votes in the store: DR (first 15 October 2024, last 27 October 2026).
 
 ## Votes on our ground (53)
 
@@ -95,7 +95,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 89 of 183 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 90 of 184 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission des affaires étrangères**: attended 5 of 6 sitting(s), 2024-10-09 to 2026-01-22.
 - **Commission des affaires européennes**: attended 1 of 2 sitting(s), 2025-12-17 to 2026-01-07.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 2 sitting(s) (1 excused or with a reason given), 2026-06-02 to 2026-06-03.

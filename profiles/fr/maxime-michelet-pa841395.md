@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); AD (19
 
 ## Party history
 
-- Recorded at votes in the store: UDR (first 14 October 2024, last 9 July 2025); UDDPLR (first 8 September 2025, last 23 October 2026).
+- Recorded at votes in the store: UDR (first 14 October 2024, last 9 July 2025); UDDPLR (first 8 September 2025, last 29 October 2026).
 
 ## Votes on our ground (231)
 
 Recorded positions (231): “pour” 142, “contre” 77, “abstention” 12.
 By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “pour” 126, “contre” 24, “abstention” 9; sex-based rights: “abstention” 2; parental rights and education: “pour” 2; free speech and civil liberties: “contre” 2, “abstention” 1; religious freedom: “contre” 15, “pour” 2; marriage and family: “contre” 35, “pour” 10; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 216 vote(s): with their party's majority 215, against it 1.
-With us or against us, on the 123 recorded vote(s) with a verdict: with us 118, against us 5 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 127 recorded vote(s) with a verdict: with us 122, against us 5 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -92,8 +92,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 71 of 200 sitting(s) (69 excused or with a reason given), 2024-07-20 to 2026-10-22.
-- **Commission des affaires européennes**: attended 14 of 75 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-10-21.
+- **Commission des affaires culturelles et de l'éducation**: attended 71 of 201 sitting(s) (70 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires européennes**: attended 14 of 76 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-10-28.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 1 of 11 sitting(s), 2025-04-29 to 2025-05-28.
 - **Commission des affaires économiques**: attended 2 of 8 sitting(s) (4 excused or with a reason given), 2025-03-12 to 2026-10-07.
 - **Commission des affaires étrangères**: attended 0 of 3 sitting(s) (3 excused or with a reason given), 2026-04-08 to 2026-04-08.

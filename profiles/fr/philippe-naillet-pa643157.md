@@ -24,14 +24,14 @@ Group spells, as the source dates them: SRC (12 March 2016 to 24 May 2016); SER 
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 20 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 29 October 2026).
 
 ## Votes on our ground (180)
 
 Recorded positions (180): “contre” 116, “pour” 63, “abstention” 1.
 By area (every vote): assisted dying: “contre” 115, “pour” 42; free speech and civil liberties: “abstention” 1, “contre” 1; marriage and family: “pour” 17; prostitution and trafficking: “pour” 3; organ donation: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 179 vote(s): with their party's majority 179, against it 0.
-With us or against us, on the 116 recorded vote(s) with a verdict: with us 5, against us 111 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 125 recorded vote(s) with a verdict: with us 5, against us 120 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -49,8 +49,8 @@ The latest 20:
 | 24 Jun 2026 | contre | SOC (at the vote) | [l’amendement n° 30 de M. Hetzel et les amendements identiques suivants de suppression de l’article 3 de la proposition de loi relative au d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7495) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | pour | SOC (at the vote) | [l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7492) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 2 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 880 de M. Juvin à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7491) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 23 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 390 de Mme Gruet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7490) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 23 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 389 de Mme Gruet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7489) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 23 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 390 de Mme Gruet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7490) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 23 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 389 de Mme Gruet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7489) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 205 de M. Hetzel à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7488) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, organ donation, tier 1 |
 | 23 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 29 de M. Hetzel et l'amendement identique suivant à l'article 2 de la proposition de loi relative au droit à l'aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7487) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 881 de M. Juvin à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7486) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -82,13 +82,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 57 of 246 sitting(s) (71 excused or with a reason given), 2024-07-20 to 2026-10-20.
+- **Commission des affaires économiques**: attended 59 of 250 sitting(s) (71 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 0 of 54 sitting(s), 2025-06-18 to 2025-11-27.
-- **Délégation aux outre-mer**: attended 4 of 22 sitting(s), 2024-10-02 to 2026-10-01.
+- **Délégation aux outre-mer**: attended 4 of 23 sitting(s), 2024-10-02 to 2026-10-29.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 8 sitting(s) (7 excused or with a reason given), 2024-11-27 to 2026-02-18.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 7 sitting(s), 2025-06-11 to 2026-05-20.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 6 sitting(s), 2024-11-04 to 2026-10-29.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 4 sitting(s) (2 excused or with a reason given), 2024-10-09 to 2025-04-09.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 4 sitting(s), 2024-11-04 to 2025-05-28.
 - **Commission des affaires sociales**: attended 1 of 3 sitting(s) (1 excused or with a reason given), 2025-05-07 to 2026-10-21.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de programmation pour la refondation de Mayotte**: attended 1 of 1 sitting(s), 2025-07-08 to 2025-07-08.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi d’urgence pour Mayotte**: attended 1 of 1 sitting(s), 2025-02-10 to 2025-02-10.

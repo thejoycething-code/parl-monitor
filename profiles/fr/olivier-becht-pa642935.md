@@ -95,7 +95,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 50 of 133 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 50 of 135 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 5 sitting(s), 2024-11-06 to 2026-04-08.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 4 sitting(s), 2024-10-16 to 2026-05-27.
 - **Commission des affaires européennes**: attended 0 of 2 sitting(s), 2026-04-08 to 2026-04-15.

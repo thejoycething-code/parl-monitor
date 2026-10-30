@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
 ## Votes on our ground (325)
 
 Recorded positions (325): “contre” 145, “pour” 121, “abstention” 59.
 By area (every vote): abortion: “abstention” 1; assisted dying: “pour” 89, “contre” 74, “abstention” 53; sex-based rights: “abstention” 2; parental rights and education: “abstention” 1, “contre” 1; free speech and civil liberties: “contre” 21, “pour” 19, “abstention” 3; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 36, “pour” 10; prostitution and trafficking: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 266 vote(s): with their party's majority 204, against it 62.
-With us or against us, on the 135 recorded vote(s) with a verdict: with us 63, against us 72 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 138 recorded vote(s) with a verdict: with us 65, against us 73 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -90,11 +90,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 105 of 195 sitting(s) (26 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 105 of 196 sitting(s) (27 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 3 of 54 sitting(s) (21 excused or with a reason given), 2025-06-18 to 2025-11-27.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 19 of 33 sitting(s) (2 excused or with a reason given), 2025-01-14 to 2025-06-10.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 1 of 31 sitting(s) (19 excused or with a reason given), 2024-11-06 to 2026-10-13.
-- **Délégation aux outre-mer**: attended 9 of 22 sitting(s) (5 excused or with a reason given), 2024-10-02 to 2026-10-01.
+- **Délégation aux outre-mer**: attended 9 of 23 sitting(s) (5 excused or with a reason given), 2024-10-02 to 2026-10-29.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 6 sitting(s), 2024-10-31 to 2025-11-12.
 - **Commission des affaires sociales**: attended 4 of 4 sitting(s), 2024-11-06 to 2025-05-07.

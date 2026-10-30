@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 64 of 181 sitting(s) (11 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires étrangères**: attended 64 of 182 sitting(s) (11 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 1 sitting(s), 2025-10-02 to 2025-10-02.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

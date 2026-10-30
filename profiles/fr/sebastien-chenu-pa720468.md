@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 15 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RN (first 15 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (127)
 
 Recorded positions (127): “pour” 43, “nonVotant” 37, “contre” 24, “abstention” 23.
 By area (every vote): abortion: “contre” 1; assisted dying: “pour” 38, “abstention” 23, “contre” 23, “nonVotant” 19; free speech and civil liberties: “pour” 2, “nonVotant” 1; religious freedom: “nonVotant” 17; marriage and family: “pour” 2; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 67 vote(s): with their party's majority 46, against it 21.
-With us or against us, on the 55 recorded vote(s) with a verdict: with us 32, against us 23 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 56 recorded vote(s) with a verdict: with us 33, against us 23 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 59 of 182 sitting(s) (80 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires étrangères**: attended 59 of 183 sitting(s) (81 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 5 of 54 sitting(s), 2025-06-18 to 2025-11-27.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 1 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.

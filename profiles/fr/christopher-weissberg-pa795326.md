@@ -24,14 +24,14 @@ Group spells, as the source dates them: RE (5 August 2022 to 9 June 2024); NI (1
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 13 November 2025, last 13 October 2026).
+- Recorded at votes in the store: EPR (first 13 November 2025, last 29 October 2026).
 
 ## Votes on our ground (152)
 
 Recorded positions (152): “contre” 124, “pour” 27, “abstention” 1.
 By area (every vote): abortion: “contre” 1; assisted dying: “contre” 93, “pour” 16, “abstention” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 29, “pour” 8; prostitution and trafficking: “pour” 3, “contre” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 151 vote(s): with their party's majority 149, against it 2.
-With us or against us, on the 118 recorded vote(s) with a verdict: with us 14, against us 104 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 120 recorded vote(s) with a verdict: with us 14, against us 106 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -87,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 12 of 75 sitting(s) (63 excused or with a reason given), 2025-11-19 to 2026-10-20.
+- **Commission des affaires étrangères**: attended 12 of 76 sitting(s) (64 excused or with a reason given), 2025-11-19 to 2026-10-28.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 20 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 1 of 5 sitting(s), 2025-12-18 to 2026-04-27.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 2 sitting(s), 2026-06-17 to 2026-06-17.

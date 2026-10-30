@@ -23,14 +23,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 8 October 2024, last 22 October 2026).
+- Recorded at votes in the store: HOR (first 8 October 2024, last 29 October 2026).
 
 ## Votes on our ground (45)
 
 Recorded positions (45): “contre” 38, “pour” 7.
 By area (every vote): assisted dying: “contre” 38, “pour” 3; free speech and civil liberties: “pour” 2; prostitution and trafficking: “pour” 2; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 44 vote(s): with their party's majority 42, against it 2.
-With us or against us, on the 37 recorded vote(s) with a verdict: with us 1, against us 36 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 40 recorded vote(s) with a verdict: with us 1, against us 39.
 
 The latest 20:
 
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 33 of 46 sitting(s), 2024-10-23 to 2026-10-21.
+- **Commission des affaires étrangères**: attended 34 of 47 sitting(s), 2024-10-23 to 2026-10-28.
 - **Commission des affaires sociales**: attended 2 of 11 sitting(s), 2024-07-20 to 2024-10-22.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 6 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2026-09-30 to 2026-09-30.

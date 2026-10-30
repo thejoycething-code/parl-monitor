@@ -23,14 +23,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 9 October 2024, last 28 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (134)
 
 Recorded positions (134): “contre” 100, “pour” 30, “abstention” 4.
 By area (every vote): abortion: “contre” 1; assisted dying: “contre” 70, “pour” 18, “abstention” 4; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 28, “pour” 9; surrogacy and embryology: “contre” 1, “pour” 1; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 130 vote(s): with their party's majority 123, against it 7.
-With us or against us, on the 64 recorded vote(s) with a verdict: with us 16, against us 48 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 64 recorded vote(s) with a verdict: with us 16, against us 48 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,7 +46,7 @@ The latest 20:
 | 25 Feb 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 19 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 2093 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5546) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 19 Feb 2026 | pour | EPR (at the vote) | [l'amendement n° 1308 de M. Juvin à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5545) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to adopt amendment 1308 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 19 Feb 2026 | pour | EPR (at the vote) | [l'amendement n° 7 de M. Hetzel à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de v…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5542) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 7 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 19 Feb 2026 | pour | EPR (at the vote) | [l'amendement n° 7 de M. Hetzel à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de v…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5542) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to adopt amendment 7 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 19 Feb 2026 | pour | EPR (at the vote) | [l'amendement n° 6 de M. Hetzel à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de v…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5541) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to adopt amendment 6 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 19 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 136 de Mme Lorho à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5539) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 18 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 5 de M. Hetzel et les amendements identiques suivants à l'article 2 de la proposition de loi relative au droit à l'aide à m…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5519) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -81,7 +81,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 78 of 109 sitting(s), 2024-10-15 to 2026-10-21.
+- **Commission des affaires économiques**: attended 80 of 113 sitting(s), 2024-10-15 to 2026-10-28.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 76 of 86 sitting(s), 2024-07-20 to 2026-07-01.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 8 of 10 sitting(s), 2025-03-11 to 2025-04-08.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 6 sitting(s), 2024-11-05 to 2026-07-07.

@@ -32,7 +32,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LC (2
 Recorded positions (123): “contre” 82, “pour” 38, “abstention” 3.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 82, “pour” 34, “abstention” 2; free speech and civil liberties: “pour” 1; religious freedom: “pour” 1; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 87 vote(s): with their party's majority 80, against it 7.
-With us or against us, on the 98 recorded vote(s) with a verdict: with us 16, against us 82 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 100 recorded vote(s) with a verdict: with us 16, against us 84 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -82,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 62 of 183 sitting(s) (33 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission de la défense nationale et des forces armées**: attended 63 of 185 sitting(s) (33 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 0 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission des affaires sociales**: attended 2 of 5 sitting(s), 2024-11-20 to 2025-03-26.
 - **Commission des affaires étrangères**: attended 3 of 3 sitting(s), 2025-06-11 to 2026-05-06.

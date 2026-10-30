@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 14 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 16 April 2026).
+- Recorded at votes in the store: RN (first 14 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 16 April 2026).
 
 ## Votes on our ground (387)
 
 Recorded positions (387): “pour” 286, “contre” 90, “abstention” 11.
 By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “pour” 280, “contre” 52, “abstention” 10; sex-based rights: “contre” 1; free speech and civil liberties: “contre” 2, “abstention” 1, “pour” 1; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 20; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 376 vote(s): with their party's majority 374, against it 2.
-With us or against us, on the 305 recorded vote(s) with a verdict: with us 287, against us 18 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 314 recorded vote(s) with a verdict: with us 296, against us 18 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -89,10 +89,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 151 of 315 sitting(s), 2024-07-20 to 2026-10-23.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 155 of 323 sitting(s), 2024-07-20 to 2026-10-29.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 12 of 32 sitting(s), 2025-03-25 to 2025-09-04.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 5 of 17 sitting(s), 2024-10-03 to 2026-10-13.
-- **Commission des affaires européennes**: attended 4 of 6 sitting(s), 2026-02-18 to 2026-10-21.
+- **Commission des affaires européennes**: attended 4 of 7 sitting(s), 2026-02-18 to 2026-10-28.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 4 of 4 sitting(s), 2026-03-31 to 2026-04-01.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-10-08 to 2025-10-08.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2026-04-08 to 2026-04-08.

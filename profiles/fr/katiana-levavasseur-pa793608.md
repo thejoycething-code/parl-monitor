@@ -32,7 +32,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 Recorded positions (465): “pour” 360, “contre” 86, “abstention” 19.
 By area (every vote): abortion: “abstention” 1, “contre” 1, “pour” 1; assisted dying: “pour” 353, “contre” 82, “abstention” 17; parental rights and education: “abstention” 1; free speech and civil liberties: “pour” 4, “contre” 3; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 446 vote(s): with their party's majority 443, against it 3.
-With us or against us, on the 345 recorded vote(s) with a verdict: with us 335, against us 10 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 361 recorded vote(s) with a verdict: with us 350, against us 11 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 24 of 96 sitting(s) (1 excused or with a reason given), 2025-10-02 to 2026-10-21.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 24 of 97 sitting(s) (1 excused or with a reason given), 2025-10-02 to 2026-10-28.
 - **Commission des affaires sociales**: attended 23 of 93 sitting(s), 2024-07-20 to 2025-09-30.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 0 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 8 of 27 sitting(s), 2024-10-31 to 2025-04-01.

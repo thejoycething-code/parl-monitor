@@ -23,14 +23,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (370)
 
 Recorded positions (370): “contre” 267, “pour” 94, “abstention” 9.
 By area (every vote): assisted dying: “contre” 263, “pour” 76, “abstention” 7; sex-based rights: “pour” 3; parental rights and education: “abstention” 1, “contre” 1, “pour” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “pour” 12, “contre” 1; prostitution and trafficking: “abstention” 2, “contre” 1; organ donation: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 353 vote(s): with their party's majority 350, against it 3.
-With us or against us, on the 302 recorded vote(s) with a verdict: with us 22, against us 280 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 313 recorded vote(s) with a verdict: with us 22, against us 291 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,14 +54,14 @@ The latest 20:
 | 26 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 632 de M. Hetzel à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7617) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 418 de Mme Gruet et l'amendement identique suivant à l'article 5 de la proposition de loi relative au droit à l'aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7615) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 47 de M. Hetzel à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7614) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 26 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 757 de Mme Blin à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7613) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 26 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 757 de Mme Blin à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7613) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 52 de M. Hetzel à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7611) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
 350 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (14)
 
-- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 September 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Vice-Président, since 23 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 21 October 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer le parcours inclusif des enfants à besoins éducatifs particuliers (Membre titulaire, since 26 June 2025).
+- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 September 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Vice-Président, since 23 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 29 October 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer le parcours inclusif des enfants à besoins éducatifs particuliers (Membre titulaire, since 26 June 2025).
 - **Cross-party groups:** **Enseignement privé (Membre, since 22 January 2025)** (on our ground: the study group on independent schools); Groupe d'études à vocation internationale France-Syrie (Membre, since 6 February 2025).
 - **Delegations:** **Délégation aux droits des enfants (Membre, since 20 September 2024)** (on our ground: the children's rights delegation); **Délégation aux droits des enfants (Secrétaire, since 2 October 2024)** (on our ground: the children's rights delegation).
 - **Other bodies:** Commission d'accès aux documents administratifs (Membre suppléant, since 6 November 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Mission d'information sur l'imprescriptibilité des violences commises sur des mineurs (Co-rapporteur, since 8 October 2025); Mission d'information sur l'imprescriptibilité des violences commises sur des mineurs (Membre, since 8 October 2025); Mission d'information sur le maillage scolaire à l'épreuve du défi démographique (Membre, since 26 May 2026).
@@ -81,17 +81,17 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 84 of 156 sitting(s) (2 excused or with a reason given), 2024-10-29 to 2026-10-23.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 91 of 164 sitting(s) (2 excused or with a reason given), 2024-10-29 to 2026-10-29.
 - **Commission des affaires culturelles et de l'éducation**: attended 79 of 110 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-05-27.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 35 of 45 sitting(s), 2026-02-11 to 2026-07-01.
-- **Délégation aux droits des enfants**: attended 22 of 36 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-10-14.
+- **Délégation aux droits des enfants**: attended 23 of 37 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-10-28.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 24 of 27 sitting(s), 2024-10-31 to 2025-04-01.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 5 of 12 sitting(s), 2026-09-07 to 2026-10-01.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 0 of 12 sitting(s), 2026-06-09 to 2026-10-28.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 10 of 10 sitting(s), 2026-06-23 to 2026-07-15.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 0 of 10 sitting(s), 2026-06-09 to 2026-10-07.
 - **Commission des affaires sociales**: attended 6 of 8 sitting(s), 2025-03-19 to 2026-10-20.
 - **Commission des affaires économiques**: attended 5 of 7 sitting(s), 2024-09-24 to 2025-03-12.
-- **Commission de la défense nationale et des forces armées**: attended 1 of 4 sitting(s), 2026-04-15 to 2026-04-15.
+- **Commission de la défense nationale et des forces armées**: attended 1 of 6 sitting(s), 2026-04-15 to 2026-10-28.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 4 sitting(s), 2026-01-21 to 2026-05-06.
 - 6 more body(ies) in the store.
 

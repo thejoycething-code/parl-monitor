@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); AD (19
 
 ## Party history
 
-- Recorded at votes in the store: UDR (first 26 October 2024, last 9 July 2025); UDDPLR (first 8 September 2025, last 13 October 2026).
+- Recorded at votes in the store: UDR (first 26 October 2024, last 9 July 2025); UDDPLR (first 8 September 2025, last 29 October 2026).
 
 ## Votes on our ground (323)
 
 Recorded positions (323): “pour” 227, “contre” 89, “abstention” 7.
 By area (every vote): abortion: “contre” 1; assisted dying: “pour” 209, “contre” 35, “abstention” 5; sex-based rights: “abstention” 1; free speech and civil liberties: “pour” 11, “contre” 6, “abstention” 1; religious freedom: “contre” 15, “pour” 2; marriage and family: “contre” 32, “pour” 3; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 306 vote(s): with their party's majority 304, against it 2.
-With us or against us, on the 212 recorded vote(s) with a verdict: with us 204, against us 8 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 215 recorded vote(s) with a verdict: with us 207, against us 8 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -91,10 +91,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **Commission des affaires culturelles et de l'éducation**: attended 56 of 177 sitting(s) (25 excused or with a reason given), 2024-07-20 to 2026-05-26.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 1 of 52 sitting(s), 2025-06-24 to 2026-02-11.
-- **Commission des affaires économiques**: attended 7 of 33 sitting(s), 2025-03-12 to 2026-10-21.
+- **Commission des affaires économiques**: attended 9 of 37 sitting(s), 2025-03-12 to 2026-10-28.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 15 sitting(s), 2026-06-03 to 2026-06-30.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 12 sitting(s), 2026-06-09 to 2026-10-28.
 - **Commission des affaires sociales**: attended 7 of 11 sitting(s), 2024-10-23 to 2026-01-20.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 10 sitting(s), 2026-06-09 to 2026-10-07.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 2 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - **Commission des affaires étrangères**: attended 0 of 2 sitting(s) (2 excused or with a reason given), 2026-05-27 to 2026-05-27.

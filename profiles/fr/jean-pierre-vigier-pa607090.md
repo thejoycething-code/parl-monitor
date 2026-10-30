@@ -23,7 +23,7 @@ Group spells, as the source dates them: UMP (26 June 2012 to 27 November 2012); 
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 15 October 2024, last 21 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DR (first 15 October 2024, last 28 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (94)
 
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 94 of 204 sitting(s), 2024-07-20 to 2026-10-21.
+- **Commission des affaires économiques**: attended 96 of 208 sitting(s), 2024-07-20 to 2026-10-28.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 24 of 76 sitting(s) (2 excused or with a reason given), 2024-10-30 to 2026-10-01.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 14 of 17 sitting(s), 2024-10-09 to 2026-09-30.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 2 sitting(s), 2026-01-08 to 2026-01-08.

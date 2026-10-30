@@ -31,7 +31,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 Recorded positions (240): “pour” 155, “contre” 73, “abstention” 12.
 By area (every vote): abortion: “pour” 2, “contre” 1; assisted dying: “pour” 141, “contre” 34, “abstention” 11; sex-based rights: “abstention” 1, “pour” 1; free speech and civil liberties: “contre” 3, “pour” 3; marriage and family: “contre” 35, “pour” 8.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 226 vote(s): with their party's majority 224, against it 2.
-With us or against us, on the 137 recorded vote(s) with a verdict: with us 131, against us 6 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 141 recorded vote(s) with a verdict: with us 135, against us 6 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

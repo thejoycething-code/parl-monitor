@@ -22,14 +22,14 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## Party history
 
-- Recorded at votes in the store: Les Républicains (first 10 October 2023, last 2 April 2025); Les Indépendants (first 3 April 2025, last 21 July 2026).
+- Recorded at votes in the store: Les Républicains (first 10 October 2023, last 2 April 2025); Les Indépendants (first 3 April 2025, last 21 July 2026); UCI (first 13 October 2026, last 28 October 2026).
 
 ## Votes on our ground (73)
 
 Recorded positions (73): “pour” 29, “contre” 23, “abstention” 19, “nonVotant” 2.
 By area (every vote): abortion: “nonVotant” 2, “pour” 2, “contre” 1; assisted dying: “abstention” 19, “contre” 10, “pour” 10; gender medicine and children: “contre” 3, “pour” 1; sex-based rights: “pour” 4; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 3, “contre” 2; religious freedom: “contre” 5, “pour” 3; marriage and family: “contre” 2, “pour” 2; prostitution and trafficking: “pour” 1; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 51 vote(s): with their party's majority 44, against it 7.
-With us or against us, on the 20 recorded vote(s) with a verdict: with us 10, against us 10 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 28 recorded vote(s) with a verdict: with us 13, against us 15 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

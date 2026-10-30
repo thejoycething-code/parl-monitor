@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (399)
 
 Recorded positions (399): “contre” 301, “pour” 97, “abstention” 1.
 By area (every vote): abortion: “pour” 5; assisted dying: “contre” 292, “pour” 67, “abstention” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 6, “pour” 6; religious freedom: “pour” 15, “contre” 2; marriage and family: “pour” 1; surrogacy and embryology: “pour” 1; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 398 vote(s): with their party's majority 398, against it 0.
-With us or against us, on the 341 recorded vote(s) with a verdict: with us 17, against us 324 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 346 recorded vote(s) with a verdict: with us 17, against us 329 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -70,7 +70,7 @@ The latest 20:
 
 ## Committees and groups (1)
 
-- **Committees:** Commission des affaires étrangères (Membre, since 22 October 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 28 October 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -89,8 +89,8 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires étrangères**: attended 13 of 170 sitting(s) (153 excused or with a reason given), 2024-07-20 to 2026-10-20.
+- **Commission des affaires économiques**: attended 4 of 13 sitting(s), 2024-10-24 to 2026-10-28.
 - **Commission des affaires sociales**: attended 6 of 11 sitting(s) (4 excused or with a reason given), 2025-05-02 to 2026-05-27.
-- **Commission des affaires économiques**: attended 3 of 10 sitting(s), 2024-10-24 to 2026-10-21.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 7 sitting(s), 2024-10-19 to 2026-01-30.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 6 of 7 sitting(s) (1 excused or with a reason given), 2025-02-19 to 2026-05-19.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 2 sitting(s) (1 excused or with a reason given), 2024-10-09 to 2026-09-30.

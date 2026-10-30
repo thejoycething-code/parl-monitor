@@ -23,7 +23,7 @@ Group spells, as the source dates them: NI (21 April 2026 to 21 April 2026); DR 
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 5 May 2026, last 21 October 2026).
+- Recorded at votes in the store: DR (first 5 May 2026, last 29 October 2026).
 
 ## Votes on our ground (58)
 
@@ -68,7 +68,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 28 of 56 sitting(s) (7 excused or with a reason given), 2026-04-28 to 2026-10-21.
+- **Commission des affaires économiques**: attended 31 of 60 sitting(s) (7 excused or with a reason given), 2026-04-28 to 2026-10-28.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 2 sitting(s), 2026-06-16 to 2026-07-07.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2026-06-02 to 2026-06-02.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2026-10-07 to 2026-10-07.

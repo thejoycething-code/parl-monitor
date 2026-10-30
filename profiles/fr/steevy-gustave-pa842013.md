@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (588)
 
 Recorded positions (588): “contre” 424, “pour” 154, “abstention” 10.
 By area (every vote): abortion: “pour” 2; assisted dying: “contre” 413, “pour” 108, “abstention” 9; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 30, “contre” 8, “abstention” 1; marriage and family: “pour” 8, “contre” 3; surrogacy and embryology: “pour” 4; prostitution and trafficking: “pour” 2; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 576 vote(s): with their party's majority 568, against it 8.
-With us or against us, on the 441 recorded vote(s) with a verdict: with us 23, against us 418 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 458 recorded vote(s) with a verdict: with us 23, against us 435 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -91,10 +91,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 56 of 198 sitting(s) (21 excused or with a reason given), 2024-07-20 to 2026-10-22.
+- **Commission des affaires culturelles et de l'éducation**: attended 57 of 199 sitting(s) (21 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 0 of 54 sitting(s), 2025-06-18 to 2025-11-27.
-- **Délégation aux outre-mer**: attended 6 of 22 sitting(s), 2024-10-02 to 2026-10-01.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 17 of 21 sitting(s), 2024-10-29 to 2026-10-21.
+- **Délégation aux outre-mer**: attended 7 of 23 sitting(s), 2024-10-02 to 2026-10-29.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 18 of 22 sitting(s), 2024-10-29 to 2026-10-26.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 9 sitting(s), 2025-02-19 to 2026-10-21.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 5 sitting(s) (1 excused or with a reason given), 2026-02-04 to 2026-10-14.
 - **Commission des affaires sociales**: attended 3 of 3 sitting(s), 2026-05-27 to 2026-06-03.

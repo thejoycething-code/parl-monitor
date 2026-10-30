@@ -23,14 +23,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 15 October 2024, last 22 October 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 15 October 2024, last 29 October 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (494)
 
 Recorded positions (494): “pour” 405, “contre” 82, “abstention” 7.
 By area (every vote): assisted dying: “pour” 401, “contre” 74, “abstention” 6; free speech and civil liberties: “abstention” 1, “contre” 1; religious freedom: “contre” 6, “pour” 2; prostitution and trafficking: “pour” 2, “contre” 1; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 486 vote(s): with their party's majority 483, against it 3.
-With us or against us, on the 415 recorded vote(s) with a verdict: with us 401, against us 14 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 425 recorded vote(s) with a verdict: with us 411, against us 14 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -44,7 +44,7 @@ The latest 20:
 | 26 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 251 de M. Hetzel à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7662) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 251 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 438 de Mme Gruet à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7661) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 438 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 905 de M. Juvin à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7660) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 905 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 26 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 58 de M. Hetzel à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7659) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 58 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 26 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 58 de M. Hetzel à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7659) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 58 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 1372 de M. de Lépinau à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7658) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1372 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 1115 de M. Bernhardt à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7657) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1115 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 1114 de M. Bernhardt à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7656) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1114 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -83,13 +83,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 85 of 249 sitting(s) (39 excused or with a reason given), 2024-12-16 to 2026-10-23.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 87 of 257 sitting(s) (39 excused or with a reason given), 2024-12-16 to 2026-10-29.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 7 of 52 sitting(s) (25 excused or with a reason given), 2025-06-24 to 2026-02-11.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 8 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 2 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 12 of 43 sitting(s) (1 excused or with a reason given), 2025-03-20 to 2025-07-09.
 - **Commission des affaires culturelles et de l'éducation**: attended 13 of 26 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2025-05-21.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 13 sitting(s), 2026-07-21 to 2026-10-21.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 14 sitting(s), 2026-07-21 to 2026-10-27.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 7 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 2 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 2 sitting(s), 2025-02-19 to 2025-04-30.

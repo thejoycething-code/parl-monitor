@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
 ## Votes on our ground (411)
 
 Recorded positions (411): “pour” 299, “contre” 88, “abstention” 24.
 By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “pour” 287, “contre” 49, “abstention” 20; sex-based rights: “abstention” 2, “contre” 1; free speech and civil liberties: “contre” 5, “pour” 5, “abstention” 1; marriage and family: “contre” 32, “pour” 3; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 387 vote(s): with their party's majority 387, against it 0.
-With us or against us, on the 273 recorded vote(s) with a verdict: with us 262, against us 11 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 281 recorded vote(s) with a verdict: with us 270, against us 11 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -92,10 +92,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 116 of 188 sitting(s) (37 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission de la défense nationale et des forces armées**: attended 117 of 190 sitting(s) (37 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 1 of 43 sitting(s), 2025-03-20 to 2025-07-09.
 - **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2025-02-18 to 2026-09-30.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 2 sitting(s), 2024-11-27 to 2024-11-27.
+- **Commission des affaires sociales**: attended 1 of 1 sitting(s), 2026-10-28 to 2026-10-28.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2025-02-18 to 2025-02-18.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2025-11-05 to 2025-11-05.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative au renforcement de la sûreté dans les transports**: attended 1 of 1 sitting(s), 2025-03-06 to 2025-03-06.

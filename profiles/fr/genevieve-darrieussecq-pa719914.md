@@ -23,14 +23,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 8 October 2024, last 23 October 2026).
+- Recorded at votes in the store: DEM (first 8 October 2024, last 28 October 2026).
 
 ## Votes on our ground (490)
 
 Recorded positions (490): “contre” 408, “pour” 81, “abstention” 1.
 By area (every vote): abortion: “contre” 1; assisted dying: “contre” 402, “pour” 73, “abstention” 1; sex-based rights: “contre” 2; free speech and civil liberties: “pour” 3, “contre” 1; marriage and family: “contre” 1; surrogacy and embryology: “pour” 3, “contre” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 2, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 482 vote(s): with their party's majority 464, against it 18.
-With us or against us, on the 414 recorded vote(s) with a verdict: with us 66, against us 348 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 428 recorded vote(s) with a verdict: with us 69, against us 359 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -89,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 100 of 157 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission de la défense nationale et des forces armées**: attended 102 of 159 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 2 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission des affaires étrangères**: attended 3 of 3 sitting(s), 2025-02-18 to 2026-09-30.
 - **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2025-02-18 to 2026-09-30.

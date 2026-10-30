@@ -22,14 +22,14 @@ Group spells, as the source dates them: NI (27 April 2026 to 27 April 2026); EPR
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 28 April 2026, last 21 October 2026).
+- Recorded at votes in the store: EPR (first 28 April 2026, last 28 October 2026).
 
 ## Votes on our ground (105)
 
 Recorded positions (105): “contre” 98, “pour” 7.
 By area (every vote): assisted dying: “contre” 98, “pour” 6; free speech and civil liberties: “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 105 vote(s): with their party's majority 105, against it 0.
-With us or against us, on the 100 recorded vote(s) with a verdict: with us 6, against us 94 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 103 recorded vote(s) with a verdict: with us 6, against us 97.
 
 The latest 20:
 
@@ -69,7 +69,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 21 of 25 sitting(s), 2026-05-04 to 2026-10-21.
+- **Commission des affaires économiques**: attended 24 of 29 sitting(s), 2026-05-04 to 2026-10-28.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 15 of 24 sitting(s), 2026-04-28 to 2026-09-30.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 9 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 4 sitting(s), 2026-06-17 to 2026-09-16.

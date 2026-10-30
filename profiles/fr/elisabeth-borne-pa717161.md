@@ -31,7 +31,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 Recorded positions (141): “contre” 116, “pour” 23, “abstention” 2.
 By area (every vote): abortion: “contre” 1; assisted dying: “contre” 104, “pour” 18, “abstention” 2; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 10, “pour” 3; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 139 vote(s): with their party's majority 138, against it 1.
-With us or against us, on the 120 recorded vote(s) with a verdict: with us 15, against us 105 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 123 recorded vote(s) with a verdict: with us 15, against us 108 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 70 of 110 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires étrangères**: attended 71 of 111 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2026-02-24 to 2026-02-24.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

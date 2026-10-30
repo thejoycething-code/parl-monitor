@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); UMP (
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 14 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DR (first 14 October 2024, last 28 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (191)
 
 Recorded positions (191): “pour” 133, “contre” 57, “abstention” 1.
 By area (every vote): assisted dying: “pour” 122, “contre” 16, “abstention” 1; free speech and civil liberties: “contre” 27, “pour” 7; religious freedom: “contre” 14; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 190 vote(s): with their party's majority 188, against it 2.
-With us or against us, on the 143 recorded vote(s) with a verdict: with us 133, against us 10 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 147 recorded vote(s) with a verdict: with us 137, against us 10 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 128 of 293 sitting(s) (42 excused or with a reason given), 2024-07-20 to 2026-10-23.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 130 of 301 sitting(s) (42 excused or with a reason given), 2024-07-20 to 2026-10-29.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 4 of 17 sitting(s) (9 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 1 sitting(s), 2025-01-29 to 2025-01-29.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2026-04-08 to 2026-04-08.

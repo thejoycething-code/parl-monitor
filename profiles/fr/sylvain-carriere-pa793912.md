@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (604)
 
 Recorded positions (604): “contre” 432, “pour” 161, “abstention” 11.
 By area (every vote): abortion: “pour” 4; assisted dying: “contre” 412, “pour” 110, “abstention” 7; sex-based rights: “contre” 2, “pour” 1; free speech and civil liberties: “pour” 20, “contre” 13, “abstention” 3; religious freedom: “pour” 15, “contre” 2; marriage and family: “pour” 6, “contre” 3, “abstention” 1; surrogacy and embryology: “pour” 4; organ donation: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 593 vote(s): with their party's majority 593, against it 0.
-With us or against us, on the 459 recorded vote(s) with a verdict: with us 31, against us 428 (23 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 472 recorded vote(s) with a verdict: with us 31, against us 441 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 80 of 123 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 82 of 125 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 1 of 41 sitting(s), 2026-06-17 to 2026-10-14.
 - **Commission des affaires économiques**: attended 10 of 28 sitting(s) (4 excused or with a reason given), 2024-09-18 to 2026-06-17.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 4 sitting(s), 2024-10-30 to 2026-10-21.

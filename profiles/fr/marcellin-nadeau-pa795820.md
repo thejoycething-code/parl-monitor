@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); GDR -
 
 ## Party history
 
-- Recorded at votes in the store: GDR (first 8 October 2024, last 20 October 2026).
+- Recorded at votes in the store: GDR (first 8 October 2024, last 29 October 2026).
 
 ## Votes on our ground (25)
 
@@ -86,8 +86,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 26 of 129 sitting(s) (94 excused or with a reason given), 2024-07-20 to 2026-10-21.
-- **Délégation aux outre-mer**: attended 1 of 22 sitting(s), 2024-10-02 to 2026-10-01.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 26 of 131 sitting(s) (96 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Délégation aux outre-mer**: attended 1 of 23 sitting(s), 2024-10-02 to 2026-10-29.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 7 sitting(s), 2025-02-05 to 2026-07-02.
 - **PO853879**: attended 1 of 5 sitting(s), 2024-12-17 to 2025-06-24.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 4 sitting(s) (3 excused or with a reason given), 2025-10-22 to 2025-10-22.

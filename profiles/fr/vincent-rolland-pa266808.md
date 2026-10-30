@@ -26,14 +26,14 @@ Group spells, as the source dates them: UMP (25 July 2002 to 19 June 2007); NI (
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 22 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DR (first 22 October 2024, last 28 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (175)
 
 Recorded positions (175): “pour” 129, “contre” 42, “abstention” 4.
 By area (every vote): abortion: “pour” 3; assisted dying: “pour” 121, “contre” 27, “abstention” 4; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 1; religious freedom: “contre” 15, “pour” 1; prostitution and trafficking: “pour” 2; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 171 vote(s): with their party's majority 170, against it 1.
-With us or against us, on the 138 recorded vote(s) with a verdict: with us 131, against us 7 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 147 recorded vote(s) with a verdict: with us 140, against us 7 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,7 +46,7 @@ The latest 20:
 | 30 Jun 2026 | contre | DR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 438 de Mme Gruet à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7661) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 438 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 905 de M. Juvin à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7660) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 905 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 26 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 58 de M. Hetzel à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7659) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 58 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 26 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 58 de M. Hetzel à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7659) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 58 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 1372 de M. de Lépinau à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7658) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1372 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 1115 de M. Bernhardt à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7657) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1115 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 1114 de M. Bernhardt à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7656) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1114 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -107,7 +107,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 110 of 254 sitting(s) (13 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires économiques**: attended 111 of 258 sitting(s) (13 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 3 of 10 sitting(s), 2025-03-11 to 2025-04-08.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 7 of 8 sitting(s) (1 excused or with a reason given), 2025-02-05 to 2026-05-06.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 5 sitting(s), 2025-09-09 to 2026-10-21.

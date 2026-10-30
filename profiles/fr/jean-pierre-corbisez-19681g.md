@@ -21,14 +21,14 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## Party history
 
-- Recorded at votes in the store: CRCE-K (first 10 October 2023, last 21 July 2026).
+- Recorded at votes in the store: CRCE-K (first 10 October 2023, last 28 October 2026).
 
 ## Votes on our ground (73)
 
 Recorded positions (73): “pour” 47, “contre” 22, “abstention” 4.
 By area (every vote): abortion: “contre” 3, “pour” 2; assisted dying: “pour” 27, “contre” 12; gender medicine and children: “pour” 3, “contre” 1; sex-based rights: “pour” 4; parental rights and education: “contre” 1; free speech and civil liberties: “abstention” 2, “contre” 2, “pour” 1; religious freedom: “pour” 6, “abstention” 1, “contre” 1; marriage and family: “contre” 2, “pour” 2; prostitution and trafficking: “abstention” 1; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 69 vote(s): with their party's majority 68, against it 1.
-With us or against us, on the 25 recorded vote(s) with a verdict: with us 3, against us 22 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 38 recorded vote(s) with a verdict: with us 4, against us 34 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

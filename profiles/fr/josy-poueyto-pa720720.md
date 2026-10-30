@@ -30,7 +30,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 Recorded positions (343): “contre” 275, “pour” 59, “abstention” 9.
 By area (every vote): abortion: “contre” 1; assisted dying: “contre” 271, “pour” 53, “abstention” 1; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 3, “contre” 2; religious freedom: “abstention” 8; surrogacy and embryology: “contre” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 332 vote(s): with their party's majority 316, against it 16.
-With us or against us, on the 267 recorded vote(s) with a verdict: with us 27, against us 240 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 274 recorded vote(s) with a verdict: with us 28, against us 246 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -89,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 113 of 186 sitting(s) (13 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission de la défense nationale et des forces armées**: attended 115 of 188 sitting(s) (13 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 2 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 1 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission des affaires étrangères**: attended 3 of 3 sitting(s), 2026-02-24 to 2026-09-30.

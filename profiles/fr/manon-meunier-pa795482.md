@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (108)
 
 Recorded positions (108): “contre” 61, “pour” 40, “abstention” 7.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 58, “pour” 25, “abstention” 7; free speech and civil liberties: “contre” 1; religious freedom: “pour” 12, “contre” 2; marriage and family: “pour” 1; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 101 vote(s): with their party's majority 100, against it 1.
-With us or against us, on the 58 recorded vote(s) with a verdict: with us 5, against us 53 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 59 recorded vote(s) with a verdict: with us 5, against us 54 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -69,7 +69,7 @@ The latest 20:
 
 ## Committees and groups (13)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 23 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** Commission des affaires économiques (Membre, since 28 October 2026).
 - **Cross-party groups:** Condition et bien-être des animaux (Membre, since 20 January 2025); Déserts médicaux et accès aux soins (Membre, since 20 January 2025); Eau et biodiversité (Membre, since 20 January 2025); Élevage et pastoralisme (Membre, since 20 January 2025); Gestion des déchets, économie circulaire et économie verte (Membre, since 20 January 2025); Impact des changements climatiques (Membre, since 20 January 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 20 January 2025); Ruralité (Membre, since 20 January 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Conseil d'administration de l'Etablissement national des produits de l'agriculture et de la mer (Membre titulaire, since 6 November 2024).
 
@@ -93,7 +93,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 112 of 263 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires économiques**: attended 112 of 266 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 11 of 12 sitting(s), 2024-10-28 to 2026-10-22.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 9 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 6 of 6 sitting(s), 2025-05-06 to 2026-04-29.

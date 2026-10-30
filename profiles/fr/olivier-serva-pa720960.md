@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 8 October 2024, last 13 October 2026).
+- Recorded at votes in the store: LIOT (first 8 October 2024, last 29 October 2026).
 
 ## Votes on our ground (10)
 
@@ -81,14 +81,15 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 8 of 130 sitting(s) (111 excused or with a reason given), 2024-07-20 to 2026-10-15.
-- **Délégation aux droits des enfants**: attended 1 of 36 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-14.
-- **Délégation aux outre-mer**: attended 5 of 22 sitting(s), 2024-10-02 to 2026-10-01.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 8 of 132 sitting(s) (113 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Délégation aux droits des enfants**: attended 2 of 37 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-28.
+- **Délégation aux outre-mer**: attended 6 of 23 sitting(s), 2024-10-02 to 2026-10-29.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 7 sitting(s), 2025-02-19 to 2026-05-20.
 - **Commission des affaires économiques**: attended 3 of 4 sitting(s), 2025-10-02 to 2026-06-03.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 3 sitting(s), 2026-10-21 to 2026-10-21.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 1 sitting(s), 2025-10-23 to 2025-10-23.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2025-10-29 to 2025-10-29.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-10-26 to 2026-10-26.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 1 of 1 sitting(s), 2024-10-03 to 2024-10-03.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

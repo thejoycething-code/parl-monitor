@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 177 of 188 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission de la défense nationale et des forces armées**: attended 178 of 190 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 0 of 13 sitting(s), 2025-05-07 to 2025-07-09.
 - **Commission des affaires étrangères**: attended 6 of 6 sitting(s), 2024-11-13 to 2026-09-30.
 - **Commission des affaires économiques**: attended 3 of 3 sitting(s), 2025-02-04 to 2026-09-30.

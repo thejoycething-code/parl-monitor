@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LIOT 
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 26 October 2024, last 13 October 2026).
+- Recorded at votes in the store: LIOT (first 26 October 2024, last 29 October 2026).
 
 ## Votes on our ground (8)
 
@@ -82,12 +82,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 19 of 166 sitting(s) (143 excused or with a reason given), 2024-07-20 to 2026-10-21.
-- **Commission des affaires européennes**: attended 2 of 73 sitting(s) (16 excused or with a reason given), 2024-10-16 to 2026-10-21.
+- **Commission des affaires étrangères**: attended 20 of 167 sitting(s) (143 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires européennes**: attended 2 of 74 sitting(s) (16 excused or with a reason given), 2024-10-16 to 2026-10-28.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 1 of 58 sitting(s), 2025-11-12 to 2026-04-01.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 1 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 0 of 23 sitting(s) (1 excused or with a reason given), 2025-04-08 to 2026-10-14.
-- **Délégation aux outre-mer**: attended 4 of 22 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-01.
+- **Délégation aux outre-mer**: attended 5 of 23 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-29.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 13 of 19 sitting(s) (4 excused or with a reason given), 2024-10-02 to 2026-10-21.
 - **Commission des affaires économiques**: attended 5 of 10 sitting(s) (1 excused or with a reason given), 2025-01-13 to 2025-06-11.
 - **Commission des affaires sociales**: attended 2 of 9 sitting(s) (7 excused or with a reason given), 2025-04-09 to 2025-05-07.

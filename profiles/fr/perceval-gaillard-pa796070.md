@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 23 October 2026).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026).
 
 ## Votes on our ground (557)
 
 Recorded positions (557): “contre” 393, “pour” 151, “abstention” 13.
 By area (every vote): abortion: “pour” 2; assisted dying: “contre” 379, “pour” 121, “abstention” 9; parental rights and education: “pour” 2; free speech and civil liberties: “pour” 25, “contre” 14, “abstention” 3; surrogacy and embryology: “pour” 1; prostitution and trafficking: “abstention” 1, “contre” 1, “pour” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 544 vote(s): with their party's majority 542, against it 2.
-With us or against us, on the 390 recorded vote(s) with a verdict: with us 27, against us 363 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 405 recorded vote(s) with a verdict: with us 27, against us 378 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -84,9 +84,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 5 of 165 sitting(s) (154 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires étrangères**: attended 5 of 166 sitting(s) (155 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 1 of 27 sitting(s), 2024-10-31 to 2025-04-01.
-- **Délégation aux outre-mer**: attended 4 of 22 sitting(s), 2024-10-02 to 2026-10-01.
+- **Délégation aux outre-mer**: attended 4 of 23 sitting(s), 2024-10-02 to 2026-10-29.
 - **Commission des affaires économiques**: attended 3 of 6 sitting(s) (3 excused or with a reason given), 2025-11-05 to 2025-12-03.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 3 sitting(s) (3 excused or with a reason given), 2024-10-09 to 2026-05-27.
 - **Commission des affaires sociales**: attended 2 of 3 sitting(s), 2026-01-20 to 2026-06-04.

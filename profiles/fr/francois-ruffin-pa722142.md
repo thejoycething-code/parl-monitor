@@ -23,7 +23,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 13 October 2026).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 29 October 2026).
 
 ## Votes on our ground (54)
 
@@ -89,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 36 of 190 sitting(s) (24 excused or with a reason given), 2024-10-24 to 2026-10-20.
+- **Commission des affaires économiques**: attended 36 of 194 sitting(s) (27 excused or with a reason given), 2024-10-24 to 2026-10-28.
 - **Commission de la défense nationale et des forces armées**: attended 12 of 43 sitting(s), 2024-07-20 to 2026-10-21.
 - **Commission des affaires sociales**: attended 9 of 10 sitting(s), 2024-10-16 to 2026-10-21.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 7 sitting(s), 2025-10-20 to 2026-06-03.

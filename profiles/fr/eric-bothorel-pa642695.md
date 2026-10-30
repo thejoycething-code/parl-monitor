@@ -31,7 +31,7 @@ Group spells, as the source dates them: NI (6 May 2017 to 26 June 2017); LaREM (
 Recorded positions (390): “contre” 320, “pour” 69, “abstention” 1.
 By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “contre” 300, “pour” 51, “abstention” 1; sex-based rights: “pour” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 17, “pour” 11; religious freedom: “contre” 2, “pour” 1; marriage and family: “contre” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 388 vote(s): with their party's majority 371, against it 17.
-With us or against us, on the 295 recorded vote(s) with a verdict: with us 41, against us 254 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 302 recorded vote(s) with a verdict: with us 41, against us 261 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -81,7 +81,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 23 of 105 sitting(s), 2025-10-02 to 2026-10-22.
+- **Commission des affaires culturelles et de l'éducation**: attended 23 of 106 sitting(s), 2025-10-02 to 2026-10-28.
 - **Commission des affaires sociales**: attended 12 of 72 sitting(s), 2025-01-27 to 2026-05-20.
 - **Commission des affaires économiques**: attended 18 of 54 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-06-24.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 10 of 47 sitting(s), 2026-02-18 to 2026-07-08.

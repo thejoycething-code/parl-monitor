@@ -61,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (6)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 21 May 2026).
+- **Committees:** Commission des affaires étrangères (Membre, since 29 October 2026).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024); Délégation aux outre-mer (Secrétaire, since 2 October 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
 
@@ -87,15 +87,15 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 81 of 278 sitting(s) (186 excused or with a reason given), 2024-07-20 to 2026-10-23.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 83 of 283 sitting(s) (189 excused or with a reason given), 2024-07-20 to 2026-10-26.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 44 of 45 sitting(s), 2026-02-11 to 2026-07-01.
-- **Délégation aux outre-mer**: attended 11 of 22 sitting(s), 2024-10-02 to 2026-10-01.
+- **Délégation aux outre-mer**: attended 12 of 23 sitting(s), 2024-10-02 to 2026-10-29.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 1 of 11 sitting(s) (10 excused or with a reason given), 2026-09-07 to 2026-09-18.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 5 of 7 sitting(s), 2026-06-30 to 2026-07-02.
+- **Commission des affaires économiques**: attended 1 of 5 sitting(s), 2026-06-03 to 2026-10-28.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 4 sitting(s), 2025-12-17 to 2026-01-28.
 - **Commission des affaires sociales**: attended 1 of 3 sitting(s) (2 excused or with a reason given), 2025-10-28 to 2026-05-20.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-10-08 to 2025-10-08.
-- **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2026-06-03 to 2026-06-03.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-04-14 to 2026-04-14.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 1 sitting(s) (1 excused or with a reason given), 2024-10-30 to 2024-10-30.
 

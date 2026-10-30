@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); GDR -
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 13 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 29 October 2026).
 
 ## Votes on our ground (10)
 
@@ -48,7 +48,7 @@ Every vote:
 
 ## Committees and groups (6)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 21 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Committees:** Commission des affaires économiques (Membre, since 28 October 2026).
 - **Cross-party groups:** Gestion des déchets, économie circulaire et économie verte (Membre, since 19 December 2024); Gestion des déchets, économie circulaire et économie verte (Vice-Président, since 19 February 2025); Simplification administrative (Membre, since 19 December 2024).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
@@ -74,11 +74,11 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 32 of 146 sitting(s) (97 excused or with a reason given), 2024-07-20 to 2026-10-20.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 5 of 54 sitting(s) (7 excused or with a reason given), 2025-06-18 to 2025-11-27.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 1 of 29 sitting(s), 2025-03-05 to 2025-07-02.
+- **Délégation aux outre-mer**: attended 8 of 23 sitting(s), 2024-10-02 to 2026-10-29.
 - **Commission des affaires sociales**: attended 1 of 22 sitting(s) (3 excused or with a reason given), 2025-12-09 to 2026-10-21.
-- **Délégation aux outre-mer**: attended 8 of 22 sitting(s), 2024-10-02 to 2026-10-01.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 10 sitting(s), 2024-11-04 to 2026-07-22.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 8 sitting(s) (4 excused or with a reason given), 2025-11-19 to 2026-07-08.
-- **Commission des affaires économiques**: attended 2 of 3 sitting(s), 2024-12-04 to 2026-07-15.
+- **Commission des affaires économiques**: attended 2 of 6 sitting(s), 2024-12-04 to 2026-10-28.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 2 sitting(s) (2 excused or with a reason given), 2025-06-18 to 2025-06-18.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 2 sitting(s) (1 excused or with a reason given), 2025-04-02 to 2026-06-10.
 

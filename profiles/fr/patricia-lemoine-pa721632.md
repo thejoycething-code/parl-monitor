@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (17 November 2018 to 18 November 2018
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 28 April 2026, last 20 October 2026).
+- Recorded at votes in the store: EPR (first 28 April 2026, last 28 October 2026).
 
 ## Votes on our ground (59)
 
 Recorded positions (59): “contre” 51, “pour” 8.
 By area (every vote): assisted dying: “contre” 50, “pour” 3; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 2; prostitution and trafficking: “pour” 2; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 59 vote(s): with their party's majority 58, against it 1.
-With us or against us, on the 51 recorded vote(s) with a verdict: with us 3, against us 48 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 54 recorded vote(s) with a verdict: with us 3, against us 51 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -68,7 +68,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 17 of 34 sitting(s), 2026-04-22 to 2026-10-21.
+- **Commission de la défense nationale et des forces armées**: attended 19 of 36 sitting(s), 2026-04-22 to 2026-10-28.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 9 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 4 sitting(s), 2026-05-20 to 2026-05-20.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 2 sitting(s), 2026-05-26 to 2026-05-26.

@@ -74,8 +74,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 83 of 185 sitting(s) (24 excused or with a reason given), 2024-07-20 to 2026-10-21.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 10 of 10 sitting(s), 2026-06-09 to 2026-10-07.
+- **Commission de la défense nationale et des forces armées**: attended 84 of 187 sitting(s) (24 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 12 of 12 sitting(s), 2026-06-09 to 2026-10-28.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-09-30 to 2026-09-30.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

@@ -26,7 +26,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (75)
 
@@ -92,7 +92,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 49 of 119 sitting(s) (20 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 51 of 121 sitting(s) (20 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 1 of 52 sitting(s), 2025-06-24 to 2026-02-11.
 - **Commission des affaires économiques**: attended 14 of 24 sitting(s) (2 excused or with a reason given), 2024-10-23 to 2026-06-24.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 23 sitting(s), 2025-04-08 to 2026-10-14.
@@ -102,8 +102,9 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 3 sitting(s), 2025-02-12 to 2025-02-12.
 - **Commission des affaires sociales**: attended 1 of 2 sitting(s), 2025-05-28 to 2025-05-28.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2025-11-07 to 2026-10-23.
+- **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2026-10-28 to 2026-10-28.
 - **Commission des affaires étrangères**: attended 0 of 1 sitting(s), 2025-03-05 to 2025-03-05.
-- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de simplification de la vie économique**: attended 1 of 1 sitting(s), 2026-01-20 to 2026-01-20.
+- 1 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

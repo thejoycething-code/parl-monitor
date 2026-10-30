@@ -23,14 +23,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 15 October 2024, last 22 October 2026).
+- Recorded at votes in the store: HOR (first 15 October 2024, last 29 October 2026).
 
 ## Votes on our ground (416)
 
 Recorded positions (416): “contre” 336, “pour” 76, “abstention” 4.
 By area (every vote): abortion: “abstention” 1, “contre” 1; assisted dying: “contre” 275, “pour” 63, “abstention” 2; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 25, “pour” 9, “abstention” 1; marriage and family: “contre” 33, “pour” 1; surrogacy and embryology: “contre” 2; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 388 vote(s): with their party's majority 376, against it 12.
-With us or against us, on the 264 recorded vote(s) with a verdict: with us 34, against us 230 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 270 recorded vote(s) with a verdict: with us 35, against us 235 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 96 of 180 sitting(s) (43 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires étrangères**: attended 97 of 181 sitting(s) (43 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 3 of 41 sitting(s) (3 excused or with a reason given), 2026-06-17 to 2026-10-14.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 8 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission des affaires économiques**: attended 7 of 7 sitting(s), 2025-02-18 to 2026-05-06.

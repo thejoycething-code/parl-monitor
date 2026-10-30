@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); HOR (1
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 14 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: HOR (first 14 October 2024, last 28 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (546)
 
 Recorded positions (546): “pour” 233, “contre” 188, “abstention” 125.
 By area (every vote): abortion: “pour” 3; assisted dying: “pour” 211, “abstention” 124, “contre” 113; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 23, “pour” 9, “abstention” 1; religious freedom: “contre” 13, “pour” 1; marriage and family: “contre” 38, “pour” 2; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 384 vote(s): with their party's majority 253, against it 131.
-With us or against us, on the 295 recorded vote(s) with a verdict: with us 244, against us 51 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 307 recorded vote(s) with a verdict: with us 256, against us 51 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -107,7 +107,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 95 of 274 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires économiques**: attended 97 of 278 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 8 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 8 sitting(s), 2025-10-20 to 2026-06-08.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 2 sitting(s), 2026-05-06 to 2026-05-12.

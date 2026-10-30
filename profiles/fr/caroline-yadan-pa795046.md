@@ -26,7 +26,7 @@ Group spells, as the source dates them: RE (23 July 2022 to 9 June 2024); NI (8 
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 14 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 14 October 2024, last 28 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (97)
 
@@ -91,15 +91,15 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 75 of 159 sitting(s) (66 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 76 of 160 sitting(s) (66 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 6 of 63 sitting(s), 2025-11-25 to 2026-04-27.
 - **Commission des affaires étrangères**: attended 6 of 21 sitting(s) (14 excused or with a reason given), 2024-11-20 to 2026-01-14.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 12 of 19 sitting(s) (6 excused or with a reason given), 2026-09-16 to 2026-10-01.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 12 of 18 sitting(s), 2025-07-02 to 2025-12-10.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 11 sitting(s) (9 excused or with a reason given), 2024-11-06 to 2025-05-14.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 9 of 10 sitting(s), 2026-06-23 to 2026-07-15.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 7 sitting(s), 2025-11-07 to 2026-10-26.
 - **Commission des affaires européennes**: attended 5 of 6 sitting(s), 2025-02-05 to 2026-05-06.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 6 sitting(s), 2025-11-07 to 2026-10-22.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 5 sitting(s) (5 excused or with a reason given), 2025-02-19 to 2025-06-03.
 - **Commission des affaires économiques**: attended 0 of 4 sitting(s), 2026-02-18 to 2026-07-15.
 - **Commission des affaires sociales**: attended 0 of 3 sitting(s) (3 excused or with a reason given), 2025-05-28 to 2025-07-02.

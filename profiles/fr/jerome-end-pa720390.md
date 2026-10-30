@@ -21,7 +21,7 @@ Group spells, as the source dates them: NI (21 April 2026 to 21 April 2026); DR 
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 28 April 2026, last 22 October 2026).
+- Recorded at votes in the store: DR (first 28 April 2026, last 28 October 2026).
 
 ## Votes on our ground (4)
 
@@ -47,7 +47,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 31 of 50 sitting(s), 2026-04-28 to 2026-10-21.
+- **Commission des affaires sociales**: attended 33 of 52 sitting(s), 2026-04-28 to 2026-10-28.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 5 of 8 sitting(s), 2026-06-23 to 2026-07-02.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 3 sitting(s), 2026-06-23 to 2026-07-07.
 - **Commission des affaires économiques**: attended 1 of 2 sitting(s), 2026-09-22 to 2026-09-22.

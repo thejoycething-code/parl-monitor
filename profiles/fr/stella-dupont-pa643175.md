@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: NI (first 15 October 2024, last 21 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: NI (first 15 October 2024, last 28 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (411)
 
 Recorded positions (411): “contre” 305, “pour” 101, “abstention” 5.
 By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “contre” 300, “pour” 83, “abstention” 5; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 3, “pour” 2; marriage and family: “pour” 14; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 161 vote(s): with their party's majority 142, against it 19.
-With us or against us, on the 327 recorded vote(s) with a verdict: with us 36, against us 291 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 340 recorded vote(s) with a verdict: with us 36, against us 304 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -95,8 +95,8 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires sociales**: attended 35 of 107 sitting(s) (67 excused or with a reason given), 2024-10-16 to 2026-09-30.
 - **Commission des affaires étrangères**: attended 38 of 82 sitting(s) (1 excused or with a reason given), 2024-10-09 to 2025-09-30.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 41 of 55 sitting(s) (9 excused or with a reason given), 2026-01-27 to 2026-07-01.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 19 of 25 sitting(s), 2024-07-20 to 2026-10-21.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 11 of 13 sitting(s), 2024-10-22 to 2026-10-21.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 20 of 26 sitting(s), 2024-07-20 to 2026-10-26.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 11 of 14 sitting(s), 2024-10-22 to 2026-10-28.
 - **Commission des affaires économiques**: attended 3 of 3 sitting(s), 2024-11-20 to 2026-05-05.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 3 of 3 sitting(s), 2026-03-31 to 2026-05-06.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 2 of 2 sitting(s), 2026-09-22 to 2026-09-23.

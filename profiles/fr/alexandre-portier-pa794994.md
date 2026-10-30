@@ -23,7 +23,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LR (2
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 8 October 2024, last 20 October 2026).
+- Recorded at votes in the store: DR (first 8 October 2024, last 29 October 2026).
 
 ## Votes on our ground (142)
 
@@ -91,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 128 of 194 sitting(s), 2024-07-20 to 2026-10-22.
+- **Commission des affaires culturelles et de l'éducation**: attended 129 of 195 sitting(s), 2024-07-20 to 2026-10-28.
 - **Commission des affaires sociales**: attended 9 of 9 sitting(s), 2025-04-09 to 2025-11-26.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2026-09-30 to 2026-09-30.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2025-03-12 to 2025-03-12.

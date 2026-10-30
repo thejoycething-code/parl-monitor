@@ -20,14 +20,14 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (363)
 
 Recorded positions (363): “contre” 241, “pour” 105, “abstention” 17.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 235, “pour” 48, “abstention” 13; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 3, “contre” 2, “abstention” 1; religious freedom: “pour” 11, “abstention” 3, “contre” 2; marriage and family: “pour” 34, “contre” 1; surrogacy and embryology: “pour” 5; prostitution and trafficking: “pour” 2; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 343 vote(s): with their party's majority 343, against it 0.
-With us or against us, on the 263 recorded vote(s) with a verdict: with us 15, against us 248 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 274 recorded vote(s) with a verdict: with us 15, against us 259 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -87,8 +87,8 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 8 sitting(s), 2025-01-29 to 2026-10-21.
 - **Commission de la défense nationale et des forces armées**: attended 4 of 5 sitting(s), 2024-11-13 to 2026-02-11.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 5 sitting(s), 2025-11-07 to 2026-10-20.
+- **Commission des affaires culturelles et de l'éducation**: attended 1 of 4 sitting(s) (1 excused or with a reason given), 2026-10-20 to 2026-10-28.
 - **Commission des affaires européennes**: attended 3 of 4 sitting(s), 2024-10-02 to 2026-05-06.
-- **Commission des affaires culturelles et de l'éducation**: attended 1 of 3 sitting(s), 2026-10-20 to 2026-10-22.
 - **Commission des affaires sociales**: attended 1 of 2 sitting(s), 2025-05-07 to 2025-05-07.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer les conditions d’accès à la nationalité française à Mayotte**: attended 1 of 1 sitting(s), 2025-04-01 to 2025-04-01.
 - 1 more body(ies) in the store.

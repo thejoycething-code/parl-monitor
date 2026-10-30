@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 22 October 2026).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 29 October 2026).
 
 ## Votes on our ground (305)
 
 Recorded positions (305): “contre” 205, “pour” 93, “abstention” 7.
 By area (every vote): abortion: “pour” 3; assisted dying: “contre” 199, “pour” 67, “abstention” 6; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 3; religious freedom: “pour” 9, “contre” 2, “abstention” 1; marriage and family: “pour” 3, “contre” 2; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1; organ donation: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 297 vote(s): with their party's majority 294, against it 3.
-With us or against us, on the 233 recorded vote(s) with a verdict: with us 24, against us 209 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 249 recorded vote(s) with a verdict: with us 24, against us 225 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -86,14 +86,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 124 of 196 sitting(s), 2024-07-20 to 2026-10-22.
-- **Délégation aux droits des enfants**: attended 8 of 36 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-14.
+- **Commission des affaires culturelles et de l'éducation**: attended 125 of 197 sitting(s), 2024-07-20 to 2026-10-28.
+- **Délégation aux droits des enfants**: attended 8 of 37 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-28.
 - **Commission des affaires sociales**: attended 13 of 16 sitting(s), 2025-03-26 to 2026-10-14.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 16 of 16 sitting(s), 2024-12-04 to 2026-05-06.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 6 of 12 sitting(s), 2026-06-09 to 2026-10-28.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 7 of 10 sitting(s), 2026-06-23 to 2026-07-15.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 5 of 10 sitting(s), 2026-06-09 to 2026-10-07.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 8 of 9 sitting(s), 2024-10-29 to 2026-10-29.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 6 of 9 sitting(s), 2025-04-02 to 2026-04-01.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 8 sitting(s), 2024-10-29 to 2026-10-08.
 - **Commission des affaires économiques**: attended 5 of 6 sitting(s), 2024-11-19 to 2025-05-14.
 - **Commission des affaires européennes**: attended 2 of 2 sitting(s), 2026-07-01 to 2026-10-21.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 1 of 1 sitting(s), 2025-06-04 to 2025-06-04.

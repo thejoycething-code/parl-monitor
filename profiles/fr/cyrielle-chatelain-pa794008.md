@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (386)
 
 Recorded positions (386): “contre” 240, “pour” 146.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 224, “pour” 73; free speech and civil liberties: “pour” 22, “contre” 10; religious freedom: “pour” 9, “contre” 2; marriage and family: “pour” 39, “contre” 4; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 386 vote(s): with their party's majority 380, against it 6.
-With us or against us, on the 255 recorded vote(s) with a verdict: with us 29, against us 226 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 263 recorded vote(s) with a verdict: with us 29, against us 234 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 16 of 160 sitting(s) (137 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission de la défense nationale et des forces armées**: attended 16 of 162 sitting(s) (139 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 47 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission des affaires économiques**: attended 24 of 42 sitting(s) (4 excused or with a reason given), 2024-10-09 to 2026-09-30.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 6 sitting(s), 2024-10-16 to 2026-09-23.

@@ -82,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 48 of 245 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires économiques**: attended 48 of 249 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission des affaires sociales**: attended 1 of 4 sitting(s), 2026-04-08 to 2026-10-07.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 4 sitting(s), 2025-07-09 to 2025-10-22.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 3 of 4 sitting(s), 2024-12-11 to 2026-09-23.

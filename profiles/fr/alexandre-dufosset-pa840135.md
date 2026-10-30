@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (1 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
 ## Votes on our ground (277)
 
 Recorded positions (277): “pour” 110, “contre” 95, “abstention” 72.
 By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “pour” 103, “contre” 76, “abstention” 71; sex-based rights: “abstention” 1; free speech and civil liberties: “pour” 2; religious freedom: “contre” 11, “pour” 1; marriage and family: “contre” 6, “pour” 2; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 205 vote(s): with their party's majority 139, against it 66.
-With us or against us, on the 149 recorded vote(s) with a verdict: with us 78, against us 71 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 156 recorded vote(s) with a verdict: with us 82, against us 74 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -86,10 +86,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 69 of 168 sitting(s) (3 excused or with a reason given), 2025-10-02 to 2026-10-23.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 72 of 176 sitting(s) (3 excused or with a reason given), 2025-10-02 to 2026-10-29.
 - **Commission de la défense nationale et des forces armées**: attended 55 of 90 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2025-09-30.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 5 of 33 sitting(s) (4 excused or with a reason given), 2025-01-14 to 2025-06-10.
-- **Délégation aux outre-mer**: attended 2 of 22 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-10-01.
+- **Délégation aux outre-mer**: attended 2 of 23 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-10-29.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 2 of 17 sitting(s) (1 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 1 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission des affaires sociales**: attended 3 of 3 sitting(s), 2024-10-21 to 2025-12-10.

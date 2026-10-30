@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
 ## Votes on our ground (606)
 
 Recorded positions (606): “pour” 435, “contre” 150, “abstention” 21.
 By area (every vote): abortion: “abstention” 1, “pour” 1; assisted dying: “pour” 417, “contre” 98, “abstention” 18; sex-based rights: “abstention” 2, “contre” 1; parental rights and education: “abstention” 1; free speech and civil liberties: “pour” 5, “contre” 1; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 36, “pour” 8; prostitution and trafficking: “pour” 3, “contre” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 585 vote(s): with their party's majority 583, against it 2.
-With us or against us, on the 424 recorded vote(s) with a verdict: with us 408, against us 16 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 437 recorded vote(s) with a verdict: with us 421, against us 16 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -82,8 +82,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 162 of 280 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-10-21.
-- **Commission des affaires européennes**: attended 12 of 69 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-21.
+- **Commission des affaires économiques**: attended 163 of 284 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires européennes**: attended 13 of 70 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-28.
 - **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2025-02-18 to 2025-05-21.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2025-02-18 to 2025-02-18.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer la stabilité économique et la compétitivité du secteur agroalimentaire**: attended 1 of 1 sitting(s), 2025-04-08 to 2025-04-08.

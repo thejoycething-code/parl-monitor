@@ -23,7 +23,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 27 October 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
 ## Votes on our ground (119)
 
@@ -86,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 67 of 140 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 69 of 142 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 5 of 32 sitting(s), 2024-10-03 to 2026-10-13.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

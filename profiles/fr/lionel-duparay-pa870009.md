@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (13 November 2025 to 13 November 2025
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 13 November 2025, last 22 October 2026).
+- Recorded at votes in the store: DR (first 13 November 2025, last 29 October 2026).
 
 ## Votes on our ground (364)
 
 Recorded positions (364): “pour” 293, “contre” 61, “abstention” 10.
 By area (every vote): assisted dying: “pour” 283, “contre” 45, “abstention” 10; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 2; religious freedom: “contre” 15, “pour” 2; prostitution and trafficking: “pour” 4; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 354 vote(s): with their party's majority 354, against it 0.
-With us or against us, on the 298 recorded vote(s) with a verdict: with us 289, against us 9 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 307 recorded vote(s) with a verdict: with us 298, against us 9 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -70,7 +70,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 51 of 91 sitting(s) (2 excused or with a reason given), 2025-11-19 to 2026-10-22.
+- **Commission des affaires culturelles et de l'éducation**: attended 52 of 92 sitting(s) (2 excused or with a reason given), 2025-11-19 to 2026-10-28.
 - **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 5 of 10 sitting(s) (2 excused or with a reason given), 2026-04-02 to 2026-10-22.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 7 sitting(s), 2026-01-08 to 2026-01-10.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 6 sitting(s), 2026-04-08 to 2026-04-22.

@@ -23,7 +23,7 @@ Group spells, as the source dates them: UMP (26 June 2012 to 1 June 2015); Les R
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 14 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: HOR (first 14 October 2024, last 28 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (39)
 
@@ -92,7 +92,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 25 of 80 sitting(s) (28 excused or with a reason given), 2024-10-02 to 2026-10-07.
-- **Commission de la défense nationale et des forces armées**: attended 1 of 20 sitting(s) (14 excused or with a reason given), 2026-04-08 to 2026-10-21.
+- **Commission de la défense nationale et des forces armées**: attended 1 of 22 sitting(s) (16 excused or with a reason given), 2026-04-08 to 2026-10-28.
 - **Commission des affaires étrangères**: attended 0 of 18 sitting(s) (18 excused or with a reason given), 2024-09-11 to 2024-12-18.
 - **Commission des affaires économiques**: attended 0 of 7 sitting(s), 2025-01-14 to 2025-01-22.
 - **Commission des affaires sociales**: attended 4 of 6 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-01-28.

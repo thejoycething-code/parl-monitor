@@ -23,14 +23,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 9 October 2024, last 21 October 2026).
+- Recorded at votes in the store: DEM (first 9 October 2024, last 29 October 2026).
 
 ## Votes on our ground (277)
 
 Recorded positions (277): “contre” 174, “pour” 54, “nonVotant” 46, “abstention” 3.
 By area (every vote): assisted dying: “contre” 165, “pour” 47, “nonVotant” 46, “abstention” 3; free speech and civil liberties: “pour” 3, “contre” 1; religious freedom: “contre” 9, “pour” 1; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 227 vote(s): with their party's majority 220, against it 7.
-With us or against us, on the 175 recorded vote(s) with a verdict: with us 40, against us 135 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 179 recorded vote(s) with a verdict: with us 40, against us 139 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -97,7 +97,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 69 of 174 sitting(s) (50 excused or with a reason given), 2024-09-18 to 2026-10-21.
+- **Commission de la défense nationale et des forces armées**: attended 70 of 176 sitting(s) (51 excused or with a reason given), 2024-09-18 to 2026-10-28.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 0 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 17 sitting(s), 2024-10-03 to 2026-10-13.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 9 of 10 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2025-10-22.

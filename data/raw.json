@@ -2369,17 +2369,27 @@
       "sha256": "91ef899890b554e980c32220caa43c9011b8e258789828ff8b793604a58f3b29"
     },
     "2026-10-30": {
-      "bytes": 6184284,
+      "bytes": 84370420,
       "feeds": [
+        "attendance",
         "de-agenda",
         "de-govdocs",
         "de-ministers",
+        "fr-agenda",
+        "fr-chamber",
+        "fr-courts",
+        "fr-govdocs-dd",
+        "fr-govdocs-solidarites",
+        "fr-petitions",
+        "fr-pq-answers",
+        "fr-rollcalls",
+        "fr-senat",
         "member-intel"
       ],
-      "files": 164,
+      "files": 222,
       "published_by": "local",
-      "published_utc": "2026-10-30T00:34:53Z",
-      "sha256": "4f7f8754ffce19e80d274cc324dba2ad926ad36578e99420ff05e81f0fd361b8"
+      "published_utc": "2026-10-30T01:14:34Z",
+      "sha256": "608bc8e47da50d3008aa46dc512bfdb71e1955f6edb6b84e0250a53760a39642"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

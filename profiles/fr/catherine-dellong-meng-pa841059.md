@@ -22,14 +22,14 @@ Group spells, as the source dates them: NI (14 April 2026 to 14 April 2026); RN 
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 28 April 2026, last 23 October 2026).
+- Recorded at votes in the store: RN (first 28 April 2026, last 29 October 2026).
 
 ## Votes on our ground (123)
 
 Recorded positions (123): “pour” 108, “contre” 15.
 By area (every vote): assisted dying: “pour” 105, “contre” 15; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 123 vote(s): with their party's majority 123, against it 0.
-With us or against us, on the 114 recorded vote(s) with a verdict: with us 113, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 119 recorded vote(s) with a verdict: with us 118, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -67,7 +67,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 63 of 81 sitting(s), 2026-05-12 to 2026-10-23.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 68 of 89 sitting(s), 2026-05-12 to 2026-10-29.
 - **Commission des affaires sociales**: attended 3 of 6 sitting(s), 2026-04-15 to 2026-05-06.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 2 sitting(s), 2026-06-16 to 2026-07-07.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-09-29 to 2026-09-29.

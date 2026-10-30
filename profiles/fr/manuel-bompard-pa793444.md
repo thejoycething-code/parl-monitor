@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (213)
 
 Recorded positions (213): “contre” 136, “pour” 73, “abstention” 4.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 130, “pour” 22, “abstention” 4; free speech and civil liberties: “contre” 3, “pour” 1; religious freedom: “pour” 14, “contre” 2; marriage and family: “pour” 33, “contre” 1; prostitution and trafficking: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 209 vote(s): with their party's majority 208, against it 1.
-With us or against us, on the 144 recorded vote(s) with a verdict: with us 6, against us 138 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 148 recorded vote(s) with a verdict: with us 6, against us 142 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -81,7 +81,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 31 of 175 sitting(s) (139 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission de la défense nationale et des forces armées**: attended 31 of 177 sitting(s) (141 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 6 sitting(s), 2024-11-20 to 2025-06-18.
 - **Commission des affaires économiques**: attended 2 of 4 sitting(s), 2025-10-02 to 2025-12-16.
 - **Commission des affaires européennes**: attended 2 of 2 sitting(s), 2025-07-01 to 2025-07-02.

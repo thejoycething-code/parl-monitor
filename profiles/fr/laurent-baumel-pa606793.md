@@ -24,14 +24,14 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 21 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 29 October 2026).
 
 ## Votes on our ground (258)
 
 Recorded positions (258): “contre” 196, “pour” 56, “abstention” 6.
 By area (every vote): abortion: “pour” 2; assisted dying: “contre” 194, “pour” 46, “abstention” 5; free speech and civil liberties: “abstention” 1; religious freedom: “pour” 4, “contre” 2; marriage and family: “pour” 1; prostitution and trafficking: “pour” 3; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 251 vote(s): with their party's majority 250, against it 1.
-With us or against us, on the 219 recorded vote(s) with a verdict: with us 14, against us 205 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 225 recorded vote(s) with a verdict: with us 14, against us 211 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (3)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 24 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 27 October 2026).
 - **Cross-party groups:** Gens du voyage (Membre, since 4 February 2025).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024).
 
@@ -86,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 104 of 285 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-10-23.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 108 of 289 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-10-29.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 2 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission des affaires sociales**: attended 4 of 5 sitting(s), 2024-11-20 to 2026-05-20.
 - **Commission des affaires économiques**: attended 2 of 5 sitting(s), 2025-11-12 to 2026-09-22.

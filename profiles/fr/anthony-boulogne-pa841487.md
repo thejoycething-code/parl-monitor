@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 21 October 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 29 October 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (260)
 
 Recorded positions (260): “pour” 125, “contre” 85, “abstention” 50.
 By area (every vote): assisted dying: “pour” 110, “contre” 51, “abstention” 50; free speech and civil liberties: “pour” 3, “contre” 2; marriage and family: “contre” 31, “pour” 10; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 210 vote(s): with their party's majority 164, against it 46.
-With us or against us, on the 134 recorded vote(s) with a verdict: with us 86, against us 48 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 136 recorded vote(s) with a verdict: with us 88, against us 48 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -89,10 +89,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 120 of 315 sitting(s), 2024-07-20 to 2026-10-23.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 122 of 323 sitting(s), 2024-07-20 to 2026-10-29.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 4 of 43 sitting(s), 2025-03-20 to 2025-07-09.
-- **Délégation aux outre-mer**: attended 2 of 22 sitting(s), 2024-10-02 to 2026-10-01.
-- **Commission des affaires européennes**: attended 2 of 17 sitting(s), 2026-04-08 to 2026-10-21.
+- **Délégation aux outre-mer**: attended 2 of 23 sitting(s), 2024-10-02 to 2026-10-29.
+- **Commission des affaires européennes**: attended 3 of 18 sitting(s), 2026-04-08 to 2026-10-28.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2026-04-08 to 2026-04-08.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-09-29 to 2026-09-29.

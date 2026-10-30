@@ -22,14 +22,14 @@ Group spells, as the source dates them: UDR (2 February 2026 to now).
 
 ## Party history
 
-- Recorded at votes in the store: UDDPLR (first 3 February 2026, last 22 October 2026).
+- Recorded at votes in the store: UDDPLR (first 3 February 2026, last 29 October 2026).
 
 ## Votes on our ground (82)
 
 Recorded positions (82): “pour” 69, “contre” 12, “abstention” 1.
 By area (every vote): assisted dying: “pour” 66, “contre” 12, “abstention” 1; free speech and civil liberties: “pour” 1; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 80 vote(s): with their party's majority 80, against it 0.
-With us or against us, on the 74 recorded vote(s) with a verdict: with us 72, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 76 recorded vote(s) with a verdict: with us 74, against us 2 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -67,7 +67,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 14 of 66 sitting(s), 2026-02-04 to 2026-10-21.
+- **Commission de la défense nationale et des forces armées**: attended 14 of 68 sitting(s), 2026-02-04 to 2026-10-28.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 3 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 2 sitting(s), 2026-06-16 to 2026-07-07.
 

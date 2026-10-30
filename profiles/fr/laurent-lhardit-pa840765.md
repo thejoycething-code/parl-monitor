@@ -22,14 +22,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 21 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 29 October 2026).
 
 ## Votes on our ground (120)
 
 Recorded positions (120): “contre” 86, “pour” 30, “abstention” 4.
 By area (every vote): abortion: “pour” 4; assisted dying: “contre” 81, “pour” 16, “abstention” 3; sex-based rights: “abstention” 1; free speech and civil liberties: “pour” 1; religious freedom: “pour” 8, “contre” 4; prostitution and trafficking: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 114 vote(s): with their party's majority 114, against it 0.
-With us or against us, on the 90 recorded vote(s) with a verdict: with us 9, against us 81 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 91 recorded vote(s) with a verdict: with us 9, against us 82 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,7 +60,7 @@ The latest 20:
 
 ## Committees and groups (16)
 
-- **Committees:** Commission des affaires économiques (Membre, since 30 May 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 29 October 2026).
 - **Cross-party groups:** **Racisme et discriminations raciales ou religieuses (Membre, since 12 February 2025)** (on our ground: the study group on racial and religious discrimination); Antisémitisme (Membre, since 12 February 2025); Antisémitisme (Secrétaire, since 12 February 2025); Attractivité économique et export (Membre, since 12 February 2025); Condition et bien-être des animaux (Membre, since 12 February 2025); Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 12 February 2025); Économie, sécurité et souveraineté numériques (Membre, since 12 February 2025); Handicap et inclusion (Membre, since 12 February 2025); Littoral (Membre, since 12 February 2025); Logement et écoconstruction (Membre, since 12 February 2025); Logement et écoconstruction (Secrétaire, since 4 March 2025); Sécurité routière (Membre, since 12 February 2025); Tourisme et patrimoine (Membre, since 12 February 2025).
 - **Delegations:** Délégation aux collectivités territoriales et à la décentralisation (Membre, since 20 September 2024).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
@@ -101,10 +101,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 86 of 258 sitting(s) (34 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires économiques**: attended 86 of 259 sitting(s) (34 excused or with a reason given), 2024-07-20 to 2026-10-27.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 3 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 2 of 32 sitting(s) (1 excused or with a reason given), 2024-10-03 to 2026-10-13.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 13 of 14 sitting(s), 2024-10-31 to 2026-10-09.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 14 of 15 sitting(s), 2024-10-31 to 2026-10-28.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 4 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 8 sitting(s), 2025-03-12 to 2026-04-29.
 - **Commission des affaires étrangères**: attended 3 of 5 sitting(s), 2025-05-07 to 2026-01-21.

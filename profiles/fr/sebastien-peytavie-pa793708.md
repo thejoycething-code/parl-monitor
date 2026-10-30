@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (511)
 
 Recorded positions (511): “contre” 367, “pour” 141, “abstention” 3.
 By area (every vote): abortion: “pour” 6; assisted dying: “contre” 361, “pour” 97, “abstention” 2; sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 2; religious freedom: “pour” 9, “abstention” 1, “contre” 1; marriage and family: “pour” 23, “contre” 4; surrogacy and embryology: “pour” 1; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 501 vote(s): with their party's majority 484, against it 17.
-With us or against us, on the 383 recorded vote(s) with a verdict: with us 50, against us 333 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 396 recorded vote(s) with a verdict: with us 50, against us 346 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -87,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 108 of 204 sitting(s) (93 excused or with a reason given), 2024-07-20 to 2026-10-20.
+- **Commission des affaires sociales**: attended 108 of 206 sitting(s) (95 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **PO847238**: attended 5 of 33 sitting(s), 2024-10-09 to 2026-07-08.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 7 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 8 sitting(s), 2025-02-19 to 2026-05-06.

@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (13 October 2025 to 13 October 2025);
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 15 October 2025, last 23 October 2026).
+- Recorded at votes in the store: EPR (first 15 October 2025, last 29 October 2026).
 
 ## Votes on our ground (190)
 
 Recorded positions (190): “contre” 157, “pour” 33.
 By area (every vote): abortion: “contre” 1; assisted dying: “contre” 117, “pour” 21; free speech and civil liberties: “contre” 30, “pour” 7; religious freedom: “contre” 9, “pour” 1; prostitution and trafficking: “pour” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 190 vote(s): with their party's majority 190, against it 0.
-With us or against us, on the 141 recorded vote(s) with a verdict: with us 11, against us 130 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 143 recorded vote(s) with a verdict: with us 11, against us 132 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,10 +60,10 @@ The latest 20:
 
 170 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (5)
+## Committees and groups (8)
 
 - **Committees:** Commission des affaires européennes (Membre, since 9 July 2026); Commission du développement durable et de l'aménagement du territoire (Membre, since 1 October 2026).
-- **Cross-party groups:** Eau et biodiversité (Membre, since 3 June 2026).
+- **Cross-party groups:** Autisme (Membre, since 28 October 2026); Eau et biodiversité (Membre, since 3 June 2026); Handicap et inclusion (Membre, since 28 October 2026); Santé mentale (Membre, since 28 October 2026).
 - **Other bodies:** Mission d’information sur les réseaux de collecte, d’acheminement et de distribution d’eau (Membre, since 23 September 2026); Mission d’information sur les réseaux de collecte, d’acheminement et de distribution d’eau (Vice-président, since 23 September 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -82,8 +82,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 48 of 73 sitting(s) (3 excused or with a reason given), 2025-10-15 to 2026-10-21.
-- **Commission des affaires européennes**: attended 12 of 26 sitting(s) (2 excused or with a reason given), 2025-11-18 to 2026-10-21.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 50 of 75 sitting(s) (3 excused or with a reason given), 2025-10-15 to 2026-10-28.
+- **Commission des affaires européennes**: attended 12 of 27 sitting(s) (2 excused or with a reason given), 2025-11-18 to 2026-10-28.
 - **Commission des affaires étrangères**: attended 3 of 5 sitting(s), 2025-11-19 to 2026-04-08.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 4 sitting(s), 2026-06-24 to 2026-09-30.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 4 sitting(s), 2025-11-12 to 2026-05-26.

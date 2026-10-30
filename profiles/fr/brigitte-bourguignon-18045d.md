@@ -21,14 +21,14 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## Party history
 
-- Recorded at votes in the store: UCI (first 15 October 2025, last 21 July 2026).
+- Recorded at votes in the store: UCI (first 15 October 2025, last 28 October 2026).
 
 ## Votes on our ground (52)
 
 Recorded positions (52): “contre” 27, “pour” 21, “abstention” 3, “nonVotant” 1.
 By area (every vote): assisted dying: “contre” 20, “pour” 15, “abstention” 3, “nonVotant” 1; free speech and civil liberties: “contre” 3, “pour” 2; religious freedom: “contre” 4, “pour” 1; prostitution and trafficking: “pour” 1; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 47 vote(s): with their party's majority 35, against it 12.
-With us or against us, on the 23 recorded vote(s) with a verdict: with us 10, against us 13 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 31 recorded vote(s) with a verdict: with us 10, against us 21 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

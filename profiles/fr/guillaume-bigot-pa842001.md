@@ -31,7 +31,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 Recorded positions (97): “contre” 47, “pour” 46, “abstention” 4.
 By area (every vote): abortion: “pour” 1; assisted dying: “pour” 40, “contre” 18, “abstention” 4; free speech and civil liberties: “pour” 3; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 15.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 93 vote(s): with their party's majority 83, against it 10.
-With us or against us, on the 59 recorded vote(s) with a verdict: with us 47, against us 12 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 62 recorded vote(s) with a verdict: with us 50, against us 12 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,7 +56,7 @@ The latest 20:
 | 23 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 939 de Mme Blin et l'amendement identique suivant à l'article 12 de la proposition de loi relative au droit à l'aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5657) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 939 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 364 de Mme Gruet et l'amendement identique suivant à l'article 12 de la proposition de loi relative au droit à l'aide à mou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5656) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 364 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Feb 2026 | contre | RN (at the vote) | [l'article 10 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5653) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 23 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 1969 de M. Bentz à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5652) · **watched** · their vote meant: to adopt amendment 1969 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 23 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 1969 de M. Bentz à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5652) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1969 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
 77 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
@@ -94,9 +94,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 85 of 182 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-10-21.
-- **Commission des affaires européennes**: attended 22 of 74 sitting(s), 2024-10-16 to 2026-10-21.
-- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 1 of 43 sitting(s), 2024-10-02 to 2026-10-21.
+- **Commission des affaires étrangères**: attended 86 of 183 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires européennes**: attended 23 of 75 sitting(s), 2024-10-16 to 2026-10-28.
+- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 1 of 44 sitting(s), 2024-10-02 to 2026-10-27.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 4 sitting(s), 2025-11-07 to 2026-09-29.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 2 sitting(s), 2024-11-13 to 2025-02-18.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2026-04-08 to 2026-04-08.

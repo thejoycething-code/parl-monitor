@@ -23,14 +23,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## Party history
 
-- Recorded at votes in the store: NI (first 16 December 2024, last 21 October 2026).
+- Recorded at votes in the store: NI (first 16 December 2024, last 28 October 2026).
 
 ## Votes on our ground (248)
 
 Recorded positions (248): “contre” 189, “pour” 57, “abstention” 2.
 By area (every vote): abortion: “abstention” 1; assisted dying: “contre” 159, “pour” 44, “abstention” 1; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 29, “pour” 10; prostitution and trafficking: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 163 vote(s): with their party's majority 143, against it 20.
-With us or against us, on the 168 recorded vote(s) with a verdict: with us 21, against us 147 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 173 recorded vote(s) with a verdict: with us 21, against us 152 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -68,7 +68,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 93 of 154 sitting(s) (12 excused or with a reason given), 2024-12-18 to 2026-10-21.
+- **Commission des affaires étrangères**: attended 94 of 155 sitting(s) (12 excused or with a reason given), 2024-12-18 to 2026-10-28.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 17 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2025-02-18 to 2025-02-18.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2025-02-18 to 2025-02-18.

@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 9 October 2024, last 22 October 2026).
+- Recorded at votes in the store: DEM (first 9 October 2024, last 28 October 2026).
 
 ## Votes on our ground (141)
 
 Recorded positions (141): “pour” 67, “contre” 66, “abstention” 8.
 By area (every vote): abortion: “pour” 3, “contre” 1; assisted dying: “pour” 52, “contre” 22, “abstention” 7; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 30, “pour” 10, “abstention” 1; religious freedom: “contre” 13; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 132 vote(s): with their party's majority 79, against it 53.
-With us or against us, on the 79 recorded vote(s) with a verdict: with us 56, against us 23 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 83 recorded vote(s) with a verdict: with us 59, against us 24 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -91,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 78 of 259 sitting(s), 2024-07-20 to 2026-10-21.
+- **Commission des affaires économiques**: attended 78 of 263 sitting(s), 2024-07-20 to 2026-10-28.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 4 of 11 sitting(s), 2025-02-11 to 2026-05-13.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 2 sitting(s), 2025-05-14 to 2026-01-07.
 - **Commission des affaires sociales**: attended 0 of 1 sitting(s), 2026-05-06 to 2026-05-06.

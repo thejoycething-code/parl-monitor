@@ -80,9 +80,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 57 of 263 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-10-21.
-- **Commission des affaires européennes**: attended 4 of 61 sitting(s), 2024-10-02 to 2026-10-21.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 15 sitting(s), 2024-09-09 to 2026-10-12.
+- **Commission des affaires économiques**: attended 57 of 267 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des affaires européennes**: attended 4 of 62 sitting(s), 2024-10-02 to 2026-10-28.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 8 of 16 sitting(s), 2024-09-09 to 2026-10-28.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 9 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 2 sitting(s), 2026-04-01 to 2026-04-01.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 2 sitting(s), 2026-05-06 to 2026-05-12.

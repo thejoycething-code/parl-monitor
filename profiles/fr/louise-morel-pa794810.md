@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 9 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DEM (first 9 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (416)
 
 Recorded positions (416): “contre” 290, “pour” 99, “abstention” 27.
 By area (every vote): abortion: “contre” 1; assisted dying: “contre” 227, “pour” 86, “abstention” 23; free speech and civil liberties: “contre” 26, “pour” 7, “abstention” 4; religious freedom: “contre” 16, “pour” 1; marriage and family: “contre” 20, “pour” 2; prostitution and trafficking: “pour” 2; organ donation: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 383 vote(s): with their party's majority 320, against it 63.
-With us or against us, on the 288 recorded vote(s) with a verdict: with us 99, against us 189 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 301 recorded vote(s) with a verdict: with us 105, against us 196 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 95 of 255 sitting(s) (13 excused or with a reason given), 2024-07-20 to 2026-10-20.
+- **Commission des affaires économiques**: attended 96 of 259 sitting(s) (13 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 9 of 15 sitting(s), 2025-02-05 to 2026-10-21.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 7 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des affaires étrangères**: attended 4 of 5 sitting(s), 2025-03-04 to 2026-05-06.

@@ -31,7 +31,7 @@ Group spells, as the source dates them: NI (1 July 2024 to 18 July 2024); SOC (1
 Recorded positions (262): “contre” 187, “pour” 75.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 179, “pour” 53; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 3, “pour” 1; marriage and family: “pour” 20, “contre” 4; prostitution and trafficking: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 262 vote(s): with their party's majority 262, against it 0.
-With us or against us, on the 197 recorded vote(s) with a verdict: with us 13, against us 184 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 200 recorded vote(s) with a verdict: with us 14, against us 186 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LFI-NF
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 21 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (389)
 
 Recorded positions (389): “contre” 257, “pour” 127, “abstention” 5.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 250, “pour” 90, “abstention” 5; parental rights and education: “pour” 2; free speech and civil liberties: “contre” 3, “pour” 3; religious freedom: “pour” 13, “contre” 2; marriage and family: “pour” 18, “contre” 1; surrogacy and embryology: “pour” 1; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 384 vote(s): with their party's majority 383, against it 1.
-With us or against us, on the 282 recorded vote(s) with a verdict: with us 13, against us 269 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 290 recorded vote(s) with a verdict: with us 13, against us 277 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -87,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 61 of 163 sitting(s) (59 excused or with a reason given), 2024-07-20 to 2026-10-14.
+- **Commission des affaires étrangères**: attended 62 of 164 sitting(s) (59 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 6 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 20 of 43 sitting(s), 2024-12-19 to 2025-05-28.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 0 of 18 sitting(s), 2025-10-07 to 2025-12-10.

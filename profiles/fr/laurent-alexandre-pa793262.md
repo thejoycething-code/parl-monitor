@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (399)
 
 Recorded positions (399): “contre” 270, “pour” 120, “abstention” 9.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 264, “pour” 78, “abstention” 9; sex-based rights: “contre” 1; free speech and civil liberties: “contre” 3, “pour” 3; religious freedom: “pour” 15, “contre” 2; marriage and family: “pour” 21, “contre” 1; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 390 vote(s): with their party's majority 386, against it 4.
-With us or against us, on the 277 recorded vote(s) with a verdict: with us 25, against us 252 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 284 recorded vote(s) with a verdict: with us 25, against us 259 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (20)
 
-- **Committees:** Commission des affaires économiques (Membre, since 25 September 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 29 October 2026).
 - **Cross-party groups:** Déserts médicaux et accès aux soins (Membre, since 10 January 2025); Élevage et pastoralisme (Membre, since 28 January 2025); Énergies durables et hydrogène (Membre, since 25 February 2025); Forêt et filière bois (Membre, since 25 February 2025); Gestion des déchets, économie circulaire et économie verte (Membre, since 10 January 2025); Ruralité (Membre, since 10 January 2025); Ruralité (Vice-Président, since 26 March 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 25 February 2025); Thermalisme (Membre, since 10 January 2025); Thermalisme (Vice-Président, since 11 March 2025).
 - **Delegations:** Délégation aux collectivités territoriales et à la décentralisation (Membre, since 20 September 2024); Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024); Groupe français de l'Union interparlementaire (U.I.P.) (Vice-Président, since 15 October 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Mission d'information sur le maillage scolaire à l'épreuve du défi démographique (Membre, since 26 May 2026); Mission d'information sur le maillage scolaire à l'épreuve du défi démographique (Secrétaire, since 9 June 2026).
@@ -97,11 +97,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 105 of 258 sitting(s) (35 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires économiques**: attended 105 of 259 sitting(s) (35 excused or with a reason given), 2024-07-20 to 2026-10-27.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 4 of 32 sitting(s) (1 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 7 of 29 sitting(s) (3 excused or with a reason given), 2025-03-05 to 2025-07-02.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 7 of 10 sitting(s), 2026-06-09 to 2026-10-07.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 0 of 5 sitting(s), 2026-09-22 to 2026-09-24.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 8 of 12 sitting(s), 2026-06-09 to 2026-10-28.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 6 sitting(s), 2026-09-22 to 2026-10-28.
 - **Commission des affaires sociales**: attended 3 of 4 sitting(s), 2025-05-21 to 2026-05-27.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 3 sitting(s), 2025-04-02 to 2025-05-07.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 2 sitting(s) (1 excused or with a reason given), 2025-06-04 to 2025-06-18.

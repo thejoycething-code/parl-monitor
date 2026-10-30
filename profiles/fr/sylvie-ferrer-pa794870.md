@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (386)
 
 Recorded positions (386): “contre” 242, “pour” 133, “abstention” 11.
 By area (every vote): abortion: “pour” 3; assisted dying: “contre” 225, “pour” 83, “abstention” 11; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 23, “contre” 10; religious freedom: “pour” 14, “contre” 2; marriage and family: “pour” 6, “contre” 3; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 375 vote(s): with their party's majority 374, against it 1.
-With us or against us, on the 276 recorded vote(s) with a verdict: with us 27, against us 249 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 283 recorded vote(s) with a verdict: with us 27, against us 256 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -82,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 107 of 133 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 109 of 135 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 0 of 64 sitting(s), 2025-11-12 to 2026-04-27.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 6 of 44 sitting(s) (2 excused or with a reason given), 2025-07-09 to 2025-12-10.
 - **Commission des affaires économiques**: attended 5 of 8 sitting(s), 2024-10-23 to 2026-01-28.

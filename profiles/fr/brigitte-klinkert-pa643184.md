@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 9 October 2024, last 28 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (208)
 
 Recorded positions (208): “contre” 161, “pour” 46, “abstention” 1.
 By area (every vote): abortion: “contre” 1; assisted dying: “contre” 125, “pour” 35, “abstention” 1; free speech and civil liberties: “contre” 25, “pour” 6; marriage and family: “contre” 9, “pour” 1; surrogacy and embryology: “pour” 3, “contre” 1; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 206 vote(s): with their party's majority 198, against it 8.
-With us or against us, on the 112 recorded vote(s) with a verdict: with us 17, against us 95 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 113 recorded vote(s) with a verdict: with us 17, against us 96 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -123,7 +123,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 61 of 177 sitting(s) (113 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires étrangères**: attended 62 of 178 sitting(s) (113 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 3 sitting(s), 2026-01-28 to 2026-03-30.
 - **Commission des affaires européennes**: attended 2 of 2 sitting(s), 2026-01-28 to 2026-02-18.

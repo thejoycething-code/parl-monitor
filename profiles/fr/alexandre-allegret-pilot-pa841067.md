@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); AD (19
 
 ## Party history
 
-- Recorded at votes in the store: UDR (first 22 October 2024, last 9 July 2025); PO0 (first 2 December 2024, last 2 December 2024); UDDPLR (first 8 September 2025, last 22 October 2026).
+- Recorded at votes in the store: UDR (first 22 October 2024, last 9 July 2025); PO0 (first 2 December 2024, last 2 December 2024); UDDPLR (first 8 September 2025, last 29 October 2026).
 
 ## Votes on our ground (481)
 
 Recorded positions (481): “pour” 357, “contre” 109, “abstention” 15.
 By area (every vote): abortion: “pour” 2, “contre” 1; assisted dying: “pour” 346, “contre” 61, “abstention” 15; sex-based rights: “contre” 1; free speech and civil liberties: “contre” 3, “pour” 2; religious freedom: “contre” 10, “pour” 1; marriage and family: “contre” 33, “pour” 3; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 450 vote(s): with their party's majority 447, against it 3.
-With us or against us, on the 346 recorded vote(s) with a verdict: with us 338, against us 8 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 365 recorded vote(s) with a verdict: with us 357, against us 8 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,11 +52,11 @@ The latest 20:
 | 22 Jun 2026 | pour | UDDPLR (at the vote) | [l'amendement n° 626 de M. Sitzenstuhl à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7449) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 626 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 22 Jun 2026 | pour | UDDPLR (at the vote) | [l'amendement n° 1437 de M. Golliot à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7448) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1437 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 22 Jun 2026 | pour | UDDPLR (at the vote) | [l'amendement n° 1083 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7447) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1083 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 22 Jun 2026 | pour | UDDPLR (at the vote) | [l'amendement n° 219 de Mme Lorho à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7446) · **watched** · their vote meant: to adopt amendment 219 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 22 Jun 2026 | pour | UDDPLR (at the vote) | [l'amendement n° 219 de Mme Lorho à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7446) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 219 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 22 Jun 2026 | pour | UDDPLR (at the vote) | [l'amendement n° 350 de Mme Mansouri à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7445) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 350 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 22 Jun 2026 | pour | UDDPLR (at the vote) | [l'amendement n° 22 de M. Hetzel et l'amendement identique suivant à l'article 2 de la proposition de loi relative au droit à l'aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7444) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 22 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 22 Jun 2026 | pour | UDDPLR (at the vote) | [l'amendement n° 102 de M. Bentz et l'amendement identique suivant à l'article 2 de la proposition de loi relative au droit à l'aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7443) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 102 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 22 Jun 2026 | pour | UDDPLR (at the vote) | [l'amendement n° 1078 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7442) · **watched** · their vote meant: to adopt amendment 1078 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 22 Jun 2026 | pour | UDDPLR (at the vote) | [l'amendement n° 1078 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7442) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1078 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
 461 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
@@ -112,11 +112,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 54 of 249 sitting(s) (46 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires économiques**: attended 54 of 253 sitting(s) (50 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 2 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 3 of 36 sitting(s) (2 excused or with a reason given), 2024-10-03 to 2026-10-22.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 35 sitting(s) (8 excused or with a reason given), 2025-03-05 to 2026-10-21.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 13 sitting(s), 2026-07-21 to 2026-10-21.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 14 sitting(s), 2026-07-21 to 2026-10-27.
 - **Commission des affaires étrangères**: attended 2 of 3 sitting(s), 2025-06-18 to 2025-06-18.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2026-10-07 to 2026-10-07.

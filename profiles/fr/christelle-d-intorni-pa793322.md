@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LR (2
 
 ## Party history
 
-- Recorded at votes in the store: UDR (first 22 October 2024, last 9 July 2025); UDDPLR (first 8 September 2025, last 23 October 2026).
+- Recorded at votes in the store: UDR (first 22 October 2024, last 9 July 2025); UDDPLR (first 8 September 2025, last 29 October 2026).
 
 ## Votes on our ground (269)
 
 Recorded positions (269): “pour” 186, “contre” 76, “abstention” 7.
 By area (every vote): assisted dying: “pour” 166, “contre” 29, “abstention” 4; sex-based rights: “abstention” 1; free speech and civil liberties: “contre” 14, “pour” 14, “abstention” 2; marriage and family: “contre” 33, “pour” 3; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 261 vote(s): with their party's majority 260, against it 1.
-With us or against us, on the 174 recorded vote(s) with a verdict: with us 168, against us 6 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 182 recorded vote(s) with a verdict: with us 176, against us 6 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -117,9 +117,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 42 of 182 sitting(s) (86 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires étrangères**: attended 42 of 183 sitting(s) (87 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 0 of 41 sitting(s) (1 excused or with a reason given), 2026-06-17 to 2026-10-14.
-- **Délégation aux droits des enfants**: attended 0 of 36 sitting(s) (6 excused or with a reason given), 2024-10-02 to 2026-10-14.
+- **Délégation aux droits des enfants**: attended 0 of 37 sitting(s) (6 excused or with a reason given), 2024-10-02 to 2026-10-28.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 3 of 32 sitting(s) (3 excused or with a reason given), 2025-03-25 to 2025-09-04.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 1 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 0 of 10 sitting(s) (1 excused or with a reason given), 2026-06-23 to 2026-07-15.

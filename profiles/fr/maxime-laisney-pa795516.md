@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (751)
 
 Recorded positions (751): “contre” 530, “pour” 210, “abstention” 11.
 By area (every vote): assisted dying: “contre” 510, “pour” 123, “abstention” 8; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 24, “contre” 13, “abstention” 3; religious freedom: “pour” 15, “contre” 2; marriage and family: “pour” 40, “contre” 4; surrogacy and embryology: “pour” 4; prostitution and trafficking: “pour” 2; organ donation: “contre” 2, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 740 vote(s): with their party's majority 736, against it 4.
-With us or against us, on the 551 recorded vote(s) with a verdict: with us 30, against us 521 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 570 recorded vote(s) with a verdict: with us 30, against us 540 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -63,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (5)
 
-- **Committees:** Commission des affaires économiques (Membre, since 17 October 2026); Commission des affaires économiques (Secrétaire, since 17 October 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** Commission des affaires économiques (Membre, since 29 October 2026); Commission des affaires économiques (Secrétaire, since 29 October 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Delegations:** Office parlementaire d'évaluation des choix scientifiques et technologiques (Membre, since 20 September 2024).
 - **Other bodies:** Conseil d'administration de l'Institut de radioprotection et de sûreté nucléaire (Membre titulaire, since 6 November 2024).
 
@@ -83,10 +83,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 112 of 256 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires économiques**: attended 112 of 257 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-10-27.
 - **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 18 of 36 sitting(s) (9 excused or with a reason given), 2024-10-03 to 2026-10-22.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 19 of 33 sitting(s), 2025-01-14 to 2025-06-10.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 24 of 24 sitting(s), 2024-10-30 to 2026-10-21.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 26 of 26 sitting(s), 2024-10-30 to 2026-10-28.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 0 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 6 of 10 sitting(s), 2024-10-16 to 2026-10-15.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 7 sitting(s), 2025-02-18 to 2026-04-08.

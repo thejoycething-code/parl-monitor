@@ -24,7 +24,7 @@ Group spells, as the source dates them: Les Républicains (21 March 2016 to 20 J
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 6 February 2025, last 23 October 2026).
+- Recorded at votes in the store: EPR (first 6 February 2025, last 29 October 2026).
 
 ## Votes on our ground (53)
 
@@ -71,7 +71,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 57 of 138 sitting(s) (1 excused or with a reason given), 2025-01-29 to 2026-10-21.
+- **Commission des affaires étrangères**: attended 58 of 139 sitting(s) (1 excused or with a reason given), 2025-01-29 to 2026-10-28.
 - **Commission des affaires sociales**: attended 8 of 9 sitting(s), 2025-04-09 to 2025-04-11.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 3 sitting(s), 2025-02-19 to 2025-02-19.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.

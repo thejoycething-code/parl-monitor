@@ -26,7 +26,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (151)
 
@@ -64,7 +64,7 @@ The latest 20:
 
 ## Committees and groups (12)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 24 October 2026).
+- **Committees:** **Commission des affaires sociales (Membre, since 27 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Cross-party groups:** Sécurité routière (Membre, since 12 February 2025).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024); Délégation aux outre-mer (Vice-Président, since 2 October 2024).
 - **Inquiries:** Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Membre, since 26 May 2026); Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Vice-Président, since 17 June 2026).
@@ -89,13 +89,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 85 of 180 sitting(s) (92 excused or with a reason given), 2024-07-20 to 2026-10-20.
+- **Commission des affaires sociales**: attended 86 of 182 sitting(s) (93 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 11 of 54 sitting(s), 2025-06-18 to 2025-11-27.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 1 of 52 sitting(s), 2025-06-24 to 2026-02-11.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 6 of 41 sitting(s), 2026-06-17 to 2026-10-14.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 3 of 33 sitting(s), 2025-01-14 to 2025-06-10.
-- **Délégation aux outre-mer**: attended 15 of 22 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-10-01.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 11 sitting(s), 2024-11-04 to 2026-10-21.
+- **Délégation aux outre-mer**: attended 16 of 23 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-10-29.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 11 of 16 sitting(s), 2024-11-04 to 2026-10-29.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 9 sitting(s) (7 excused or with a reason given), 2025-01-22 to 2025-12-03.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 9 sitting(s) (9 excused or with a reason given), 2025-04-30 to 2026-07-15.
 - **Commission des affaires économiques**: attended 5 of 6 sitting(s), 2024-10-30 to 2026-10-21.

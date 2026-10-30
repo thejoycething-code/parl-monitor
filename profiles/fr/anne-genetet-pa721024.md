@@ -85,10 +85,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 45 of 172 sitting(s) (126 excused or with a reason given), 2025-01-29 to 2026-10-22.
+- **Commission des affaires culturelles et de l'éducation**: attended 45 of 173 sitting(s) (127 excused or with a reason given), 2025-01-29 to 2026-10-28.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 11 of 32 sitting(s), 2025-03-25 to 2025-09-04.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 12 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2024-10-16.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 10 sitting(s), 2026-06-09 to 2026-10-07.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 12 sitting(s), 2026-06-09 to 2026-10-28.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 6 sitting(s), 2025-03-26 to 2026-06-17.
 - **Commission des affaires sociales**: attended 3 of 3 sitting(s), 2026-04-15 to 2026-04-15.

@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 14 October 2024, last 20 October 2026).
+- Recorded at votes in the store: EPR (first 14 October 2024, last 29 October 2026).
 
 ## Votes on our ground (88)
 
@@ -60,9 +60,9 @@ The latest 20:
 
 68 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (7)
+## Committees and groups (8)
 
-- **Committees:** Commission des affaires étrangères (Membre, since 24 October 2026).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 27 October 2026); Commission des finances, de l'économie générale et du contrôle budgétaire (Vice-président, since 27 October 2026).
 - **Cross-party groups:** Chasse et pêche (Co-Président, since 28 January 2025); Chasse et pêche (Membre, since 28 January 2025); Handicap et inclusion (Membre, since 7 January 2025); Ruralité (Membre, since 7 January 2025); Vigne, vin et œnologie (Membre, since 7 January 2025).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 141 of 285 sitting(s), 2024-07-20 to 2026-10-20.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 144 of 288 sitting(s), 2024-07-20 to 2026-10-29.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 1 of 44 sitting(s) (4 excused or with a reason given), 2025-07-09 to 2025-12-10.
 - **Commission des affaires économiques**: attended 4 of 6 sitting(s), 2024-11-27 to 2026-10-21.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 3 of 5 sitting(s), 2024-09-25 to 2025-03-05.

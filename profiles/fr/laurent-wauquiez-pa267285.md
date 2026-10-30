@@ -24,7 +24,7 @@ Group spells, as the source dates them: UMP (5 July 2004 to 19 June 2007); NI (2
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 22 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DR (first 22 October 2024, last 27 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (25)
 
@@ -118,7 +118,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires étrangères**: attended 0 of 138 sitting(s) (138 excused or with a reason given), 2024-09-11 to 2026-04-15.
-- **Commission de la défense nationale et des forces armées**: attended 2 of 35 sitting(s) (33 excused or with a reason given), 2025-10-02 to 2026-10-21.
+- **Commission de la défense nationale et des forces armées**: attended 2 of 37 sitting(s) (35 excused or with a reason given), 2025-10-02 to 2026-10-28.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 1 sitting(s) (1 excused or with a reason given), 2026-01-14 to 2026-01-14.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2024-07-20 to 2024-07-20.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 1 sitting(s) (1 excused or with a reason given), 2024-10-09 to 2024-10-09.

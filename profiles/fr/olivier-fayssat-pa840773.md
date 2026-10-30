@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); AD (19
 
 ## Party history
 
-- Recorded at votes in the store: UDR (first 15 October 2024, last 10 July 2025); PO0 (first 2 December 2024, last 2 December 2024); UDDPLR (first 8 September 2025, last 23 October 2026).
+- Recorded at votes in the store: UDR (first 15 October 2024, last 10 July 2025); PO0 (first 2 December 2024, last 2 December 2024); UDDPLR (first 8 September 2025, last 29 October 2026).
 
 ## Votes on our ground (522)
 
 Recorded positions (522): “pour” 383, “contre” 121, “abstention” 18.
 By area (every vote): abortion: “pour” 2, “contre” 1; assisted dying: “pour” 357, “contre” 68, “abstention” 18; free speech and civil liberties: “pour” 5, “contre” 1; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 36, “pour” 9; surrogacy and embryology: “pour” 3, “contre” 1; prostitution and trafficking: “pour” 4; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 489 vote(s): with their party's majority 488, against it 1.
-With us or against us, on the 347 recorded vote(s) with a verdict: with us 334, against us 13 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 358 recorded vote(s) with a verdict: with us 345, against us 13 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -122,7 +122,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 81 of 207 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires sociales**: attended 82 of 209 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 9 of 27 sitting(s), 2024-10-31 to 2025-04-01.
 - **Commission des affaires économiques**: attended 8 of 16 sitting(s), 2026-04-01 to 2026-06-30.
 - **Commission des affaires culturelles et de l'éducation**: attended 4 of 7 sitting(s), 2025-06-04 to 2025-11-26.

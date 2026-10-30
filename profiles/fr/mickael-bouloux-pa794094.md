@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 20 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 29 October 2026).
 
 ## Votes on our ground (556)
 
 Recorded positions (556): “contre” 418, “pour” 114, “abstention” 24.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 417, “pour” 104, “abstention” 19; free speech and civil liberties: “abstention” 5, “pour” 2; marriage and family: “pour” 1; surrogacy and embryology: “pour” 4; prostitution and trafficking: “pour” 2, “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 529 vote(s): with their party's majority 527, against it 2.
-With us or against us, on the 453 recorded vote(s) with a verdict: with us 28, against us 425 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 469 recorded vote(s) with a verdict: with us 29, against us 440 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,9 +61,9 @@ The latest 20:
 
 536 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (18)
+## Committees and groups (19)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 24 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Rapporteur thématique, since 8 April 2025); Commission spéciale chargée de vérifier et d'apurer les comptes (Membre, since 9 October 2026).
+- **Committees:** Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 29 October 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Rapporteur thématique, since 8 April 2025); Commission spéciale chargée de vérifier et d'apurer les comptes (Membre, since 9 October 2026); Commission spéciale chargée de vérifier et d'apurer les comptes (Vice-Président, since 27 October 2026).
 - **Cross-party groups:** Aéronautique et espace (Membre, since 31 January 2025); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 31 January 2025); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Secrétaire, since 2 April 2025); Filière brassicole (Membre, since 31 January 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 31 January 2025); Groupe d'études à vocation internationale sur les Iles du Pacifique (Membre, since 31 January 2025); Groupe d'études à vocation internationale Taïwan (Membre, since 31 January 2025); Groupe d'études à vocation internationale Taïwan (Secrétaire, since 19 February 2025); Impact des changements climatiques (Membre, since 31 January 2025); Jeu vidéo (Membre, since 31 January 2025); Jeu vidéo (Vice-Président, since 12 February 2025); Littoral (Membre, since 31 January 2025).
 - **Delegations:** Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024).
 
@@ -98,14 +98,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 118 of 270 sitting(s) (25 excused or with a reason given), 2024-07-20 to 2026-10-23.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 118 of 273 sitting(s) (25 excused or with a reason given), 2024-07-20 to 2026-10-29.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 3 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 15 of 23 sitting(s) (1 excused or with a reason given), 2025-04-08 to 2026-10-14.
 - **Commission des affaires étrangères**: attended 7 of 10 sitting(s), 2025-04-09 to 2026-06-03.
+- **Commission des affaires économiques**: attended 2 of 7 sitting(s), 2026-04-08 to 2026-10-28.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 5 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
 - **Commission des affaires sociales**: attended 4 of 4 sitting(s), 2024-09-18 to 2025-11-12.
-- **Commission des affaires économiques**: attended 2 of 4 sitting(s), 2026-04-08 to 2026-05-20.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 4 sitting(s), 2024-09-04 to 2025-02-17.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 3 sitting(s) (2 excused or with a reason given), 2025-12-03 to 2026-01-14.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 3 sitting(s), 2024-09-11 to 2026-01-08.

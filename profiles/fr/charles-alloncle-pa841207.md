@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); AD (19
 
 ## Party history
 
-- Recorded at votes in the store: UDR (first 9 October 2024, last 9 July 2025); PO0 (first 2 December 2024, last 2 December 2024); UDDPLR (first 8 September 2025, last 22 October 2026).
+- Recorded at votes in the store: UDR (first 9 October 2024, last 9 July 2025); PO0 (first 2 December 2024, last 2 December 2024); UDDPLR (first 8 September 2025, last 29 October 2026).
 
 ## Votes on our ground (69)
 
@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **Commission des affaires économiques**: attended 48 of 218 sitting(s) (21 excused or with a reason given), 2024-07-20 to 2026-06-02.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 63 of 64 sitting(s), 2025-11-12 to 2026-04-27.
-- **Commission des affaires culturelles et de l'éducation**: attended 7 of 29 sitting(s) (1 excused or with a reason given), 2025-10-08 to 2026-10-22.
+- **Commission des affaires culturelles et de l'éducation**: attended 8 of 30 sitting(s) (1 excused or with a reason given), 2025-10-08 to 2026-10-28.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 7 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des affaires sociales**: attended 0 of 7 sitting(s), 2025-11-19 to 2026-04-01.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 0 of 6 sitting(s) (3 excused or with a reason given), 2025-06-25 to 2026-10-07.

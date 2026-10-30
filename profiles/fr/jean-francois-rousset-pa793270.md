@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 9 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (898)
 
 Recorded positions (898): “contre” 777, “pour” 120, “abstention” 1.
 By area (every vote): abortion: “contre” 2; assisted dying: “contre” 701, “pour” 104, “abstention” 1; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 32, “pour” 7; religious freedom: “contre” 3; marriage and family: “contre” 38, “pour” 2; surrogacy and embryology: “pour” 3, “contre” 1; prostitution and trafficking: “pour” 3; organ donation: “contre” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 894 vote(s): with their party's majority 888, against it 6.
-With us or against us, on the 673 recorded vote(s) with a verdict: with us 72, against us 601 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 700 recorded vote(s) with a verdict: with us 72, against us 628 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -93,11 +93,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 158 of 227 sitting(s), 2024-07-20 to 2026-10-21.
+- **Commission des affaires sociales**: attended 160 of 229 sitting(s), 2024-07-20 to 2026-10-28.
 - **PO847238**: attended 12 of 33 sitting(s), 2024-10-09 to 2026-07-08.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 4 of 32 sitting(s), 2026-01-15 to 2026-06-02.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 27 of 29 sitting(s), 2025-03-05 to 2025-07-02.
-- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 10 sitting(s), 2026-06-09 to 2026-10-07.
+- **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 12 sitting(s), 2026-06-09 to 2026-10-28.
 - **Commission des affaires économiques**: attended 7 of 8 sitting(s), 2025-05-16 to 2026-05-06.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 7 of 8 sitting(s), 2024-09-25 to 2026-07-01.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 4 sitting(s), 2025-01-15 to 2026-06-17.

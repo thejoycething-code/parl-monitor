@@ -27,14 +27,14 @@ Group spells, as the source dates them: Dem (10 November 2022 to 9 June 2024); N
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 22 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DEM (first 22 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (639)
 
 Recorded positions (639): “contre” 538, “pour” 90, “abstention” 11.
 By area (every vote): abortion: “contre” 3, “pour” 3; assisted dying: “contre” 462, “pour” 74, “abstention” 9; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 17, “pour” 6, “abstention” 1; religious freedom: “contre” 16, “pour” 1; marriage and family: “contre” 38, “pour” 2; surrogacy and embryology: “abstention” 1, “contre” 1; prostitution and trafficking: “pour” 2, “contre” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 621 vote(s): with their party's majority 607, against it 14.
-With us or against us, on the 461 recorded vote(s) with a verdict: with us 59, against us 402 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 472 recorded vote(s) with a verdict: with us 60, against us 412 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -92,17 +92,17 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 83 of 121 sitting(s) (1 excused or with a reason given), 2024-12-10 to 2026-10-21.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 84 of 122 sitting(s) (1 excused or with a reason given), 2024-12-10 to 2026-10-28.
 - **Commission des affaires sociales**: attended 43 of 54 sitting(s), 2025-02-05 to 2026-02-05.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 34 of 52 sitting(s) (2 excused or with a reason given), 2025-06-24 to 2026-02-11.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 1 of 33 sitting(s), 2026-01-06 to 2026-06-02.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 11 of 27 sitting(s), 2024-10-31 to 2025-04-01.
 - **Commission des affaires étrangères**: attended 14 of 21 sitting(s), 2024-10-23 to 2025-01-22.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 10 of 20 sitting(s), 2026-09-07 to 2026-10-01.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 3 of 13 sitting(s), 2026-07-21 to 2026-10-21.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 4 of 14 sitting(s), 2026-07-21 to 2026-10-27.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 5 sitting(s), 2025-04-02 to 2026-10-28.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 4 of 5 sitting(s) (1 excused or with a reason given), 2026-01-21 to 2026-03-26.
 - **Commission de la défense nationale et des forces armées**: attended 4 of 4 sitting(s), 2024-11-13 to 2026-04-21.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 4 sitting(s), 2025-04-02 to 2025-04-09.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - 3 more body(ies) in the store.
 

@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 14 October 2024, last 21 October 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 14 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
 ## Votes on our ground (574)
 
 Recorded positions (574): “pour” 426, “contre” 129, “abstention” 19.
 By area (every vote): abortion: “abstention” 1, “contre” 1, “pour” 1; assisted dying: “pour” 406, “contre” 81, “abstention” 15; sex-based rights: “abstention” 2; parental rights and education: “pour” 2, “abstention” 1; free speech and civil liberties: “pour” 4, “contre” 1; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 32, “pour” 3; surrogacy and embryology: “pour” 3, “abstention” 1; prostitution and trafficking: “pour” 4; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 555 vote(s): with their party's majority 551, against it 4.
-With us or against us, on the 405 recorded vote(s) with a verdict: with us 388, against us 17 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 421 recorded vote(s) with a verdict: with us 404, against us 17 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 56 of 141 sitting(s), 2024-09-11 to 2025-09-30.
-- **Commission des affaires culturelles et de l'éducation**: attended 45 of 108 sitting(s) (3 excused or with a reason given), 2025-10-02 to 2026-10-22.
+- **Commission des affaires culturelles et de l'éducation**: attended 46 of 109 sitting(s) (3 excused or with a reason given), 2025-10-02 to 2026-10-28.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 18 of 64 sitting(s), 2025-11-12 to 2026-04-27.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 2 sitting(s), 2024-07-20 to 2024-10-02.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-04-28 to 2026-04-28.

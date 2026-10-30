@@ -23,7 +23,7 @@ Group spells, as the source dates them: NI (22 October 2024 to 22 October 2024);
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 23 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 23 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (96)
 
@@ -68,7 +68,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 ## Attendance
 
 - **Commission de la défense nationale et des forces armées**: attended 32 of 70 sitting(s) (8 excused or with a reason given), 2024-10-23 to 2025-11-05.
-- **Commission des affaires étrangères**: attended 12 of 18 sitting(s), 2024-11-13 to 2026-10-21.
+- **Commission des affaires étrangères**: attended 13 of 19 sitting(s), 2024-11-13 to 2026-10-28.
 - **Commission des affaires économiques**: attended 4 of 12 sitting(s), 2025-02-13 to 2025-09-24.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 12 sitting(s), 2025-03-12 to 2026-10-21.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 2 of 11 sitting(s), 2025-10-07 to 2025-11-05.

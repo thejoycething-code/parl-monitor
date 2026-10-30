@@ -21,7 +21,8 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 - assisted dying (Assemblée nationale): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- sex-based rights (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; neutral (spoke, no stance)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
@@ -32,7 +33,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 Recorded positions (406): “pour” 275, “contre” 121, “abstention” 10.
 By area (every vote): abortion: “pour” 3; assisted dying: “pour” 253, “contre” 77, “abstention” 10; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 29, “pour” 9; religious freedom: “contre” 14, “pour” 2; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 394 vote(s): with their party's majority 391, against it 3.
-With us or against us, on the 306 recorded vote(s) with a verdict: with us 280, against us 26 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 315 recorded vote(s) with a verdict: with us 289, against us 26 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -114,13 +115,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 73 of 189 sitting(s) (36 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 74 of 190 sitting(s) (36 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 4 of 47 sitting(s) (32 excused or with a reason given), 2026-01-22 to 2026-06-09.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 10 of 45 sitting(s) (2 excused or with a reason given), 2026-02-11 to 2026-07-01.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 16 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 8 of 10 sitting(s), 2026-06-23 to 2026-07-15.
-- **Délégation aux droits des enfants**: attended 1 of 7 sitting(s) (1 excused or with a reason given), 2026-04-15 to 2026-10-14.
+- **Délégation aux droits des enfants**: attended 1 of 8 sitting(s) (1 excused or with a reason given), 2026-04-15 to 2026-10-28.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 3 of 3 sitting(s), 2025-04-02 to 2026-04-29.
 - **Commission des affaires sociales**: attended 1 of 2 sitting(s) (1 excused or with a reason given), 2025-04-09 to 2025-06-25.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 2 sitting(s), 2024-10-02 to 2026-01-14.

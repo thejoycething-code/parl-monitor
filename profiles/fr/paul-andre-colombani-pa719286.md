@@ -81,9 +81,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 58 of 217 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires sociales**: attended 58 of 219 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **PO847238**: attended 1 of 33 sitting(s), 2024-10-09 to 2026-07-08.
-- **Délégation aux outre-mer**: attended 1 of 22 sitting(s), 2024-10-02 to 2026-10-01.
+- **Délégation aux outre-mer**: attended 1 of 23 sitting(s), 2024-10-02 to 2026-10-29.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 9 of 15 sitting(s), 2024-10-15 to 2026-06-03.
 - **Commission des affaires économiques**: attended 1 of 7 sitting(s), 2025-01-13 to 2026-10-07.
 - **Commission des affaires étrangères**: attended 0 of 2 sitting(s), 2026-05-06 to 2026-05-06.

@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 23 October 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 29 October 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (196)
 
 Recorded positions (196): “pour” 140, “contre” 52, “abstention” 4.
 By area (every vote): abortion: “pour” 1; assisted dying: “pour” 132, “contre” 39, “abstention” 4; free speech and civil liberties: “pour” 3; religious freedom: “contre” 12, “pour” 2; marriage and family: “contre” 1; prostitution and trafficking: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 192 vote(s): with their party's majority 192, against it 0.
-With us or against us, on the 141 recorded vote(s) with a verdict: with us 134, against us 7 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 146 recorded vote(s) with a verdict: with us 139, against us 7 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 119 of 280 sitting(s), 2024-07-20 to 2026-10-21.
+- **Commission des affaires économiques**: attended 121 of 284 sitting(s), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 8 of 27 sitting(s) (1 excused or with a reason given), 2024-10-31 to 2025-04-01.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 6 of 20 sitting(s), 2025-07-02 to 2025-12-10.
 

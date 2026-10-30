@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 9 October 2024, last 28 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (421)
 
 Recorded positions (421): “contre” 364, “pour” 56, “abstention” 1.
 By area (every vote): abortion: “contre” 1; assisted dying: “contre” 334, “pour” 46, “abstention” 1; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 28, “pour” 6; surrogacy and embryology: “pour” 3; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 420 vote(s): with their party's majority 412, against it 8.
-With us or against us, on the 352 recorded vote(s) with a verdict: with us 41, against us 311 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 365 recorded vote(s) with a verdict: with us 42, against us 323 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 155 of 273 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires économiques**: attended 157 of 277 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 12 of 36 sitting(s) (2 excused or with a reason given), 2024-10-03 to 2026-10-22.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 15 of 15 sitting(s), 2024-10-28 to 2026-10-22.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 2 sitting(s), 2025-03-12 to 2025-03-25.

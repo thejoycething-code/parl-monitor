@@ -31,7 +31,7 @@ Group spells, as the source dates them: SRC (4 July 2014 to 17 July 2015); NI (2
 Recorded positions (161): “contre” 124, “pour” 35, “abstention” 2.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 122, “pour” 32, “abstention” 1; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 2, “abstention” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 158 vote(s): with their party's majority 153, against it 5.
-With us or against us, on the 142 recorded vote(s) with a verdict: with us 15, against us 127 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 143 recorded vote(s) with a verdict: with us 15, against us 128 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (8)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 4 June 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 23 September 2026)** (on our ground: a special committee on sexual violence or child protection).
+- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 23 September 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires économiques (Membre, since 28 October 2026).
 - **Cross-party groups:** Déserts médicaux et accès aux soins (Membre, since 23 January 2025); Élevage et pastoralisme (Membre, since 23 January 2025); Ruralité (Membre, since 23 January 2025); Santé mentale (Membre, since 23 January 2025); Thermalisme (Membre, since 23 January 2025).
 - **Delegations:** Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
 
@@ -85,9 +85,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 84 of 212 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission des affaires sociales**: attended 84 of 213 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-10-27.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 7 sitting(s), 2026-05-20 to 2026-06-03.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 6 sitting(s), 2024-09-25 to 2026-02-05.
+- **Commission des affaires économiques**: attended 0 of 3 sitting(s), 2026-10-28 to 2026-10-28.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 2 of 3 sitting(s), 2026-09-23 to 2026-10-01.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 2 sitting(s), 2026-01-21 to 2026-01-21.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 1 sitting(s), 2025-03-19 to 2025-03-19.

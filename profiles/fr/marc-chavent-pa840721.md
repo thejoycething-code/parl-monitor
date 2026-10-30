@@ -30,7 +30,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); AD (19
 Recorded positions (323): “pour” 238, “contre” 75, “abstention” 10.
 By area (every vote): assisted dying: “pour” 223, “contre” 37, “abstention” 7; sex-based rights: “abstention” 2, “contre” 1; parental rights and education: “pour” 2; free speech and civil liberties: “pour” 4, “contre” 3, “abstention” 1; marriage and family: “contre” 33, “pour” 3; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 3, “contre” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 311 vote(s): with their party's majority 310, against it 1.
-With us or against us, on the 221 recorded vote(s) with a verdict: with us 216, against us 5 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 227 recorded vote(s) with a verdict: with us 222, against us 5 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 59 of 131 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-10-21.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 59 of 133 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission des affaires sociales**: attended 3 of 13 sitting(s) (6 excused or with a reason given), 2026-06-03 to 2026-09-30.
 - **Groupe d'études à vocation internationale France-Syrie**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-10-07.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-04-08 to 2026-04-08.

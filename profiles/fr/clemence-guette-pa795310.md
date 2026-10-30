@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 20 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (244)
 
 Recorded positions (244): “contre” 153, “pour” 83, “nonVotant” 7, “abstention” 1.
 By area (every vote): abortion: “pour” 4; assisted dying: “contre” 147, “pour” 50, “nonVotant” 7, “abstention” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 2, “pour” 2; marriage and family: “pour” 21, “contre” 3; surrogacy and embryology: “pour” 4; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 235 vote(s): with their party's majority 234, against it 1.
-With us or against us, on the 160 recorded vote(s) with a verdict: with us 6, against us 154 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 161 recorded vote(s) with a verdict: with us 6, against us 155 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -99,7 +99,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 6 of 96 sitting(s) (87 excused or with a reason given), 2024-11-27 to 2026-10-21.
+- **Commission des affaires étrangères**: attended 6 of 97 sitting(s) (88 excused or with a reason given), 2024-11-27 to 2026-10-28.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 11 of 46 sitting(s) (24 excused or with a reason given), 2024-07-20 to 2025-06-11.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 19 sitting(s) (17 excused or with a reason given), 2024-10-23 to 2025-09-30.
 - **Commission des affaires économiques**: attended 4 of 11 sitting(s) (1 excused or with a reason given), 2025-02-11 to 2025-10-02.

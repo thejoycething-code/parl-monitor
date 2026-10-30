@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 23 October 2026); PO0 (first 2 December 2024, last 16 April 2026).
+- Recorded at votes in the store: RN (first 9 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 16 April 2026).
 
 ## Votes on our ground (668)
 
 Recorded positions (668): “pour” 461, “contre” 183, “abstention” 24.
 By area (every vote): abortion: “abstention” 1, “contre” 1; assisted dying: “pour” 425, “contre” 114, “abstention” 19; sex-based rights: “abstention” 2, “contre” 1; parental rights and education: “abstention” 1, “contre” 1; free speech and civil liberties: “pour” 19, “contre” 15, “abstention” 1; religious freedom: “contre” 15, “pour” 2; marriage and family: “contre” 35, “pour” 8; surrogacy and embryology: “pour” 3, “abstention” 1, “contre” 1; prostitution and trafficking: “pour” 4, “contre” 1; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 644 vote(s): with their party's majority 640, against it 4.
-With us or against us, on the 427 recorded vote(s) with a verdict: with us 406, against us 21 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 442 recorded vote(s) with a verdict: with us 421, against us 21 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 120 of 311 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-10-23.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 121 of 319 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-10-29.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 18 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 2 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 6 of 43 sitting(s), 2024-12-19 to 2025-05-28.

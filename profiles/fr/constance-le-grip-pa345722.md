@@ -65,13 +65,13 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 20 Oct 2026 | [La nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des Frères musulmans](https://www.assemblee-nationale.fr/dyn/17/dossiers/necessite_Union_europeenne_doter_strategie_cvontre_entrisme_islamiste_influence_reseau_Freres_musulmans) | DLR5L17N55124 | first author (initiator of the dossier) | religious freedom |
+| 28 Oct 2026 | [La nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des Frères musulmans](https://www.assemblee-nationale.fr/dyn/17/dossiers/necessite_Union_europeenne_doter_strategie_cvontre_entrisme_islamiste_influence_reseau_Freres_musulmans) | DLR5L17N55124 | first author (initiator of the dossier) | religious freedom |
 | 30 Sep 2025 | [Renforcer le principe de laïcité dans les compétitions sportives en interdisant le port de tenues ou de signes ostensiblement religieux](https://www.assemblee-nationale.fr/dyn/17/dossiers/renforcer_principe_laicite_competitions_sportives_tenues_signes_religieux_17e) | DLR5L17N52874 | first author (initiator of the dossier) | religious freedom |
 | 9 Jul 2025 | [renforcer le principe de laïcité dans les compétitions sportives en interdisant le port de tenues ou de signes ostensiblement religieux](https://www.assemblee-nationale.fr/dyn/17/dossiers/renforcer_principe_laicite_competitions_sportives_signes_religieux) | DLR5L17N50771 | first author (initiator of the dossier) | religious freedom |
 
-## Committees and groups (23)
+## Committees and groups (24)
 
-- **Committees:** Commission des affaires européennes (Membre, since 15 October 2026); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 24 October 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 9 April 2025).
+- **Committees:** Commission des affaires étrangères (Membre, since 27 October 2026); Commission des affaires étrangères (Vice-président, since 27 October 2026); Commission des affaires européennes (Membre, since 15 October 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 9 April 2025).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 19 December 2024)** (on our ground: a study group on Christians in the East or the Holy See); **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 25 August 2026)** (on our ground: a study group on Christians in the East or the Holy See); Antisémitisme (Membre, since 19 December 2024); Antisémitisme (Président, since 28 January 2025); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 4 February 2026); Cinéma et production audiovisuelle (Membre, since 19 December 2024); Cinéma et production audiovisuelle (Secrétaire, since 13 February 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 19 December 2024); Groupe d'études à vocation internationale sur la Biélorussie (Membre, since 23 January 2025); Groupe d'études à vocation internationale Taïwan (Membre, since 23 January 2025); Groupe d'études à vocation internationale Taïwan (Vice-Président, since 27 January 2025); Handicap et inclusion (Membre, since 19 December 2024); Illettrisme et illectronisme (Membre, since 19 December 2024); Industries de défense (Membre, since 20 December 2024); Jeu vidéo (Membre, since 10 February 2025); Ouïghours (Membre, since 19 December 2024); Ouïghours (Vice-Président, since 12 March 2025); Tourisme et patrimoine (Membre, since 19 December 2024).
 - **Delegations:** Délégation française à l'Assemblée parlementaire de l'OTAN (Membre titulaire, since 13 May 2026).
 - **Other bodies:** Comité consultatif du secteur financier (Membre titulaire, since 6 November 2024).
@@ -95,9 +95,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 86 of 120 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-10-21.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 49 of 105 sitting(s) (2 excused or with a reason given), 2024-07-29 to 2026-10-09.
-- **Commission des affaires européennes**: attended 54 of 71 sitting(s), 2024-10-02 to 2026-10-21.
+- **Commission des affaires étrangères**: attended 87 of 121 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 50 of 109 sitting(s) (2 excused or with a reason given), 2024-07-29 to 2026-10-26.
+- **Commission des affaires européennes**: attended 55 of 72 sitting(s), 2024-10-02 to 2026-10-28.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 3 of 32 sitting(s), 2025-03-25 to 2025-09-04.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 0 of 22 sitting(s) (1 excused or with a reason given), 2025-05-07 to 2026-10-14.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 14 of 20 sitting(s), 2025-07-02 to 2025-12-10.

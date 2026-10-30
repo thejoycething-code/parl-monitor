@@ -30,7 +30,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 Recorded positions (292): “pour” 176, “contre” 80, “abstention” 36.
 By area (every vote): assisted dying: “pour” 165, “abstention” 34, “contre” 33; sex-based rights: “abstention” 2, “contre” 1; free speech and civil liberties: “pour” 4, “contre” 1; religious freedom: “contre” 12, “pour” 2; marriage and family: “contre” 33, “pour” 3; surrogacy and embryology: “pour” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 255 vote(s): with their party's majority 252, against it 3.
-With us or against us, on the 154 recorded vote(s) with a verdict: with us 150, against us 4 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 155 recorded vote(s) with a verdict: with us 151, against us 4 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -83,8 +83,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 59 of 188 sitting(s) (79 excused or with a reason given), 2024-07-20 to 2026-10-21.
-- **Délégation aux droits des enfants**: attended 8 of 36 sitting(s) (6 excused or with a reason given), 2024-10-02 to 2026-10-14.
+- **Commission de la défense nationale et des forces armées**: attended 59 of 190 sitting(s) (81 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Délégation aux droits des enfants**: attended 8 of 37 sitting(s) (6 excused or with a reason given), 2024-10-02 to 2026-10-28.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 4 of 33 sitting(s), 2025-01-14 to 2025-06-10.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 7 of 27 sitting(s), 2024-10-31 to 2025-04-01.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2025-01-29 to 2025-01-29.

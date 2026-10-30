@@ -25,14 +25,14 @@ Group spells, as the source dates them: Écolo (26 June 2012 to 19 May 2016); NI
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 22 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (193)
 
 Recorded positions (193): “contre” 137, “pour” 53, “abstention” 3.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 133, “pour” 33, “abstention” 3; free speech and civil liberties: “pour” 4, “contre” 2; religious freedom: “pour” 11, “contre” 2; marriage and family: “pour” 1; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 2, “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 190 vote(s): with their party's majority 188, against it 2.
-With us or against us, on the 136 recorded vote(s) with a verdict: with us 11, against us 125 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 145 recorded vote(s) with a verdict: with us 11, against us 134 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -63,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (8)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 24 October 2026).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 29 October 2026).
 - **Cross-party groups:** **Discriminations et LGBTQI-phobies (Membre, since 4 February 2025)** (on our ground: the study group on LGBTQI discrimination); **Discriminations et LGBTQI-phobies (Vice-Président, since 11 March 2025)** (on our ground: the study group on LGBTQI discrimination); **Prostitution (Membre, since 4 February 2025)** (on our ground: the study group on prostitution); **Prostitution (Vice-Président, since 18 February 2025)** (on our ground: the study group on prostitution); Antisémitisme (Membre, since 22 January 2025); Antisémitisme (Vice-Président, since 11 February 2025).
 - **Other bodies:** Conseil de surveillance du Fonds de réserve pour les retraites (Membre titulaire, since 27 November 2024).
 
@@ -83,11 +83,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 135 of 288 sitting(s) (70 excused or with a reason given), 2024-07-20 to 2026-10-22.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 136 of 292 sitting(s) (70 excused or with a reason given), 2024-07-20 to 2026-10-26.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 14 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission des affaires sociales**: attended 6 of 6 sitting(s), 2025-04-11 to 2026-02-04.
+- **Commission des affaires économiques**: attended 2 of 6 sitting(s) (3 excused or with a reason given), 2026-04-08 to 2026-10-28.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 3 sitting(s) (2 excused or with a reason given), 2024-10-29 to 2025-04-30.
-- **Commission des affaires économiques**: attended 2 of 3 sitting(s), 2026-04-08 to 2026-06-03.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 2 sitting(s), 2025-11-05 to 2025-11-05.
 - **Commission des affaires étrangères**: attended 0 of 1 sitting(s), 2026-10-20 to 2026-10-20.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 1 sitting(s), 2025-12-03 to 2025-12-03.

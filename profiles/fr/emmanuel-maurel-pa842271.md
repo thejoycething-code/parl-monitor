@@ -23,7 +23,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); GDR (1
 
 ## Party history
 
-- Recorded at votes in the store: GDR (first 8 October 2024, last 23 October 2026).
+- Recorded at votes in the store: GDR (first 8 October 2024, last 29 October 2026).
 
 ## Votes on our ground (16)
 
@@ -55,7 +55,7 @@ Every vote:
 
 ## Committees and groups (10)
 
-- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 24 October 2026); Commission des affaires européennes (Membre, since 5 June 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** Commission des affaires européennes (Membre, since 5 June 2026); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 27 October 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** Cinéma et production audiovisuelle (Membre, since 15 January 2025); Cinéma et production audiovisuelle (Vice-Président, since 10 February 2025); Francophonie (Membre, since 15 January 2025).
 - **Delegations:** Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre du Bureau, since 17 June 2025).
 - **Other bodies:** Comité de suivi chargé de veiller au suivi de la mise en œuvre et à l'évaluation des mesures de soutien financier aux entreprises confrontées à l'épidémie de covid-19 et aux perturbations économiques engendrées par les conséquences de l'agression de la Russie contre l'Ukraine (Membre titulaire, since 27 November 2024); Comité de surveillance des investissements d'avenir (Membre titulaire, since 6 November 2024).
@@ -76,9 +76,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 99 of 287 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-10-23.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 101 of 291 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-10-29.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 28 of 64 sitting(s), 2025-11-12 to 2026-04-27.
-- **Commission des affaires européennes**: attended 10 of 62 sitting(s), 2024-11-20 to 2026-10-21.
+- **Commission des affaires européennes**: attended 10 of 63 sitting(s), 2024-11-20 to 2026-10-28.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 1 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 9 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 2 of 23 sitting(s), 2025-04-08 to 2026-10-14.

@@ -22,14 +22,14 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## Party history
 
-- Recorded at votes in the store: SER (first 10 October 2023, last 21 July 2026).
+- Recorded at votes in the store: SER (first 10 October 2023, last 21 July 2026); GEST (first 13 October 2026, last 28 October 2026).
 
 ## Votes on our ground (73)
 
 Recorded positions (73): “pour” 35, “contre” 29, “abstention” 7, “nonVotant” 2.
 By area (every vote): abortion: “contre” 3, “pour” 2; assisted dying: “pour” 17, “contre” 15, “abstention” 6, “nonVotant” 1; gender medicine and children: “pour” 3, “contre” 1; sex-based rights: “pour” 3, “contre” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 4, “abstention” 1; religious freedom: “pour” 5, “contre” 2, “nonVotant” 1; marriage and family: “contre” 2, “pour” 2; prostitution and trafficking: “contre” 1; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 64 vote(s): with their party's majority 61, against it 3.
-With us or against us, on the 21 recorded vote(s) with a verdict: with us 7, against us 14 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 32 recorded vote(s) with a verdict: with us 8, against us 24 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

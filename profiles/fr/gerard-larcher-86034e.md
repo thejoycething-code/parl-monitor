@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Les Républicains (first 10 October 2023, last 21 July 2026).
+- Recorded at votes in the store: Les Républicains (first 10 October 2023, last 28 October 2026).
 
 ## Votes on our ground (73)
 
