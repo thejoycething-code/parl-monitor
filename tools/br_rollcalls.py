@@ -670,6 +670,9 @@ def run(conn, client, today, years, budget=None, limit=None, members=True, camar
         done, g = pull_bill_details(conn, client, today, log=log, budget=budget)
         gaps += g
         log("br-rollcalls: {0} Câmara bill record(s) read".format(done))
+        # Classified before the drain too, so this run's new votes on our
+        # ground are fetched first (pull_camara_positions sorts on areas).
+        reclassify(conn, tax=tax, log=log)
         done, g = pull_camara_positions(conn, client, today, log=log, limit=limit, budget=budget)
         gaps += g
         log("br-rollcalls: Câmara positions fetched for {0} vote(s)".format(done))
