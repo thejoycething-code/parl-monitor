@@ -346,17 +346,30 @@ VOTES = [
          "2007",
          "be_rollcalls lists an earlier legislature's sittings with legislat=N (asked 23 October "
          "2026: 199 sittings of the 53rd). The record's layout before the 56th is untested: "
-         "a sitting it cannot parse is a gap, and the first run says. Crawl-delay 5 s.",
-         periods=terms("be_rollcalls.py", "--legislature",
-                       [(55, "2019-06-20", "2024-06-09", 1500), (54, "2014-06-19", "2019-05-26", 1500),
-                        (53, "2010-07-06", "2014-05-25", 1500), (52, "2007-06-28", "2010-05-06", 1200)])
+         "a sitting it cannot parse is a gap, and the first run says. Crawl-delay 5 s. "
+         "30 October 2026: every sitting of the 52nd to 55th is stored; what is left is the "
+         "dossier pages, 100 a legislature a run, so the run drains (drain_cap) and the names "
+         "go first.",
          # 29 October 2026: each legislature's member list again, for be_member_terms,
          # then the stored votes no member matched tied offline (25,155 of them).
-         + tuple(Period("legislature-{0}-names".format(leg), s0, e0,
-                        ("tools/be_rollcalls.py", "--legislature", str(leg), "--reresolve"), 2)
-                 for leg, s0, e0 in ((55, "2019-06-20", "2024-06-09"), (54, "2014-06-19", "2019-05-26"),
-                                     (53, "2010-07-06", "2014-05-25"), (52, "2007-06-28", "2010-05-06"))),
-         hosts=("www.lachambre.be",)),
+         # FIRST (30 October 2026): two requests each, and they waited behind
+         # dossier pages that take a month.
+         periods=tuple(Period("legislature-{0}-names".format(leg), s0, e0,
+                              ("tools/be_rollcalls.py", "--legislature", str(leg), "--reresolve"), 2)
+                       for leg, s0, e0 in ((55, "2019-06-20", "2024-06-09"),
+                                           (54, "2014-06-19", "2019-05-26"),
+                                           (53, "2010-07-06", "2014-05-25"),
+                                           (52, "2007-06-28", "2010-05-06")))
+         # Requests: the dossier pages left on 30 October 2026, and the sittings.
+         + terms("be_rollcalls.py", "--legislature",
+                 [(55, "2019-06-20", "2024-06-09", 3750), (54, "2014-06-19", "2019-05-26", 3650),
+                  (53, "2010-07-06", "2014-05-25", 2350), (52, "2007-06-28", "2010-05-06", 2530)]),
+         hosts=("www.lachambre.be",),
+         # About 103 requests a legislature a run (2 member lists, the sitting
+         # list, 100 dossier pages): four legislatures and the names fit, and
+         # stay below the ~520 in 46 minutes at which the Chamber reset us on
+         # 9 October. The nightly slot: ops/launchd/...be-history-drain.plist.
+         drain_cap=450),
     Plan("hr", "votes", "ready", "Sabor agenda pages by saziv (robots.txt asked)", "2000",
          "hr_rollcalls --saziv N --all-sessions: the saziv's agenda items and their votes. The "
          "6th-9th sazivi's node ids were read from the site's own saziv selector on 23 October "

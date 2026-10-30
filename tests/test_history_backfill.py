@@ -205,6 +205,44 @@ class RunTests(unittest.TestCase):
         self.assertEqual(len(r.calls), 2)
         self.assertIn("stopped: a host refused us", "\n".join(self.out))
 
+    def test_a_drain_plan_goes_on_after_a_period_stopped_at_its_own_cap(self):
+        # 30 October 2026: Belgium's 100 dossier pages a legislature a run.
+        self.p = plan([(9, "2019-11-12", "2023-11-12"), (8, "2015-11-12", "2019-11-11"),
+                       (7, "2011-11-08", "2015-11-11")], drain_cap=450)
+        r = Runner([(0, "100 dossier page(s) read, 3734 left for later runs, 0 gap(s)\n")] * 3)
+        self.assertEqual(self.run_(r), hb.EXIT_OK)
+        self.assertEqual(len(r.calls), 3)
+        self.assertEqual(r.calls[0][1]["PM_HOST_CAP"], "450")
+        rows = hb.progress(self.conn)
+        self.assertEqual({k[2]: v["status"] for k, v in rows.items()},
+                         {"t9": "partial", "t8": "partial", "t7": "partial"})
+
+    def test_a_drain_plan_stops_quietly_at_its_request_cap(self):
+        self.p = plan([(9, "2019-11-12", "2023-11-12"), (8, "2015-11-12", "2019-11-11"),
+                       (7, "2011-11-08", "2015-11-11")], drain_cap=450)
+        r = Runner([(0, "100 dossier page(s) read, 3734 left for later runs\n"),
+                    (0, "  dossier pages stop: request cap 450 reached for this run; the rest "
+                        "next run\n")])
+        self.assertEqual(self.run_(r), hb.EXIT_OK)
+        self.assertEqual(len(r.calls), 2)
+        self.assertIn("the drain's cap", "\n".join(self.out))
+        self.assertNotIn("a host refused us", "\n".join(self.out))
+
+    def test_a_refusal_still_stops_a_drain_plan_as_a_refusal(self):
+        self.p = plan([(9, "2019-11-12", "2023-11-12"), (8, "2015-11-12", "2019-11-11")],
+                      drain_cap=450)
+        r = Runner([(3, "  [breaker] www.lachambre.be: refused 1 request(s) in a row (HTTP 503)\n"
+                        "  dossier pages stop: request cap 450 reached for this run\n")])
+        self.assertEqual(self.run_(r), hb.EXIT_GAPS)
+        self.assertEqual(len(r.calls), 1)
+        self.assertIn("a host refused us", "\n".join(self.out))
+
+    def test_host_cap_is_the_lower_of_the_flag_and_the_drain_cap(self):
+        self.p = plan([(9, "2019-11-12", "2023-11-12")], drain_cap=450)
+        r = Runner([(0, "done\n")])
+        self.run_(r, cap=300)
+        self.assertEqual(r.calls[0][1]["PM_HOST_CAP"], "300")
+
     def test_a_failed_collector_stops_the_run(self):
         r = Runner([(1, "Traceback ...\n")])
         self.assertEqual(self.run_(r), hb.EXIT_GAPS)
