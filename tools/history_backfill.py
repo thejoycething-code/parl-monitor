@@ -8,6 +8,7 @@ everyone back to 2010" ... "I mean votes and everything we record").
     python3 tools/history_backfill.py --status                                 # every plan: left / done
     python3 tools/history_backfill.py --estimate                               # requests, runs, days
     python3 tools/history_backfill.py --inventory                              # what the store holds
+    python3 tools/history_backfill.py --country be --kind votes --left         # exit 0 if periods are left, 4 if none
     python3 tools/history_backfill.py --plans "nl:votes pl:votes" --workers 4  # side by side
     python3 tools/history_backfill.py --plans "..." --dry-run                  # the waves it would run
 
@@ -36,6 +37,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import backfill_pool, db, history_backfill as hb, history_inventory, history_plans  # noqa: E402
+
+NOTHING_LEFT = 4         # --left: every period of the plan is done
 
 
 def status_lines(conn, plans, since):
@@ -82,6 +85,10 @@ def main(argv=None):
     ap.add_argument("--status", action="store_true")
     ap.add_argument("--estimate", action="store_true")
     ap.add_argument("--inventory", action="store_true")
+    # A scheduled drain (30 October 2026, ops/launchd/...be-history-drain.plist)
+    # asks first, so a finished plan costs no pull and no publish.
+    ap.add_argument("--left", action="store_true",
+                    help="with --country/--kind: print what is left; exit 0 if any, 4 if none")
     # 23 October 2026: Chris, "expedite ... running concurrently on the Mini"
     # (src/backfill_pool.py): several plans in one job, never two on one site.
     ap.add_argument("--plans", help='"cc:kind cc:kind ..." run side by side (HB_PLANS)')
@@ -129,6 +136,11 @@ def main(argv=None):
         return 0
     conn = db.connect(args.db)
     hb.ensure_schema(conn)
+    if args.left:
+        left = hb.due(plan, args.since, hb.progress(conn, plan.cc, plan.kind))
+        print(hb.left_line(plan, left))
+        conn.close()
+        return 0 if left else NOTHING_LEFT
     rc = hb.run(conn, plan, since=args.since, minutes=args.minutes, cap=args.host_cap,
                 dry_run=args.dry_run,
                 force_hours=args.force_hours or os.environ.get("HB_FORCE_HOURS") == "1")

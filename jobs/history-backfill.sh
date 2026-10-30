@@ -2,8 +2,12 @@
 # Everything we record, back to 1 January 2010, a country and a kind at a
 # time, BY HAND on the Mac Mini, repeatedly until the log says nothing is
 # left (23 October 2026: Chris, "backfill everyone back to 2010" ... "I mean
-# votes and everything we record"). Not a feed and not scheduled (no plist,
-# no workflow): Claude or Chris starts it, one run at a time.
+# votes and everything we record"). Not a feed and not scheduled (no
+# workflow): Claude or Chris starts it, one run at a time. ONE exception, a
+# drain: Belgium's votes nightly (ops/launchd/net.citizengo.parlmonitor.
+# be-history-drain.plist, 30 October 2026: Chris, "build all three as a PR"),
+# with HB_SKIP_WHEN_DONE=1, so once its plan is done it pulls and publishes
+# nothing; then remove the plist.
 #
 #   cd ~ && HB_COUNTRY=pl HB_KIND=votes JOB_TIMEOUT=15600 nohup \
 #     ~/runner/parl-monitor/tools/mini_run.sh history-backfill \
@@ -17,6 +21,8 @@
 #                   about twenty minutes to publish
 #     HB_FORCE_HOURS=1  run a plan with quiet hours (Germany's abgeordnetenwatch:
 #                   22:00-06:00 London) outside them
+#     HB_SKIP_WHEN_DONE=1  with HB_COUNTRY/HB_KIND: exit 0 at once, before the
+#                   pull, when every period of the plan is done
 #     HB_PLANS      instead of HB_COUNTRY/HB_KIND: "nl:votes pl:votes uk:questions"
 #                   run side by side in THIS job, HB_WORKERS (default 4) at a
 #                   time, never two plans on one site at once; HB_MINUTES is
@@ -43,6 +49,15 @@ export PYTHONUNBUFFERED=1
 if [ -z "${HB_PLANS:-}" ]; then
   : "${HB_COUNTRY:?HB_COUNTRY=<cc> (or HB_PLANS) is required}"
   : "${HB_KIND:?HB_KIND=<kind> (or HB_PLANS) is required}"
+fi
+if [ "${HB_SKIP_WHEN_DONE:-}" = "1" ] && [ -z "${HB_PLANS:-}" ]; then
+  left_rc=0
+  python3 tools/history_backfill.py --country "$HB_COUNTRY" --kind "$HB_KIND" \
+    --since "${HB_SINCE:-2010-01-01}" --left || left_rc=$?
+  if [ "$left_rc" = "4" ]; then
+    echo "nothing left for $HB_COUNTRY $HB_KIND: no pull, no publish (remove its plist)"
+    exit 0
+  fi
 fi
 python3 tools/raw_state.py --pull || exit 1
 

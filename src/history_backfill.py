@@ -133,6 +133,8 @@ def permanent_line(gaps, what):
 
 # The breaker's line: a host refused us. The run stops there.
 HOST_CLOSED = re.compile(r"\[breaker\]|closed for this run|request cap \d+ reached")
+CAP_SPENT = re.compile(r"request cap \d+ reached")
+REFUSED = re.compile(r"\[breaker\]|closed for this run")
 
 EXIT_OK, EXIT_NOTHING, EXIT_GAPS = 0, 1, 3
 
@@ -165,6 +167,14 @@ class Plan:
     est_requests: int = 0         # for a plan with no periods (needs-code ...): the estimate
     quiet_hours: tuple = ()       # (start_hour, end_hour) London: only run inside them
     after: tuple = ()             # a command run after the periods (e.g. the answers)
+    # DRAIN (30 October 2026: Chris, "build all three as a PR"). 0: a period
+    # that stops short with exit 0 ends the run, its budget being taken as
+    # spent. N: the collector stops at its own per-run cap (Belgium's 100
+    # dossier pages, kept low because lachambre.be reset our connections
+    # after about 520 requests in 46 minutes on 9 October), so the run goes
+    # on to the next period while time is left, and N is the most requests
+    # to one host the whole run may send (the lower of N and --host-cap).
+    drain_cap: int = 0
 
     def total_requests(self):
         return sum(p.est_requests for p in self.periods) or self.est_requests
@@ -369,6 +379,8 @@ def run(conn, plan, since=SINCE_DEFAULT, minutes=MINUTES_DEFAULT, runner=None, c
             log("  would run {0} ({1} to {2}): {3}".format(
                 p.label, p.start, p.end or "now", " ".join(fill(p.argv, minutes * 60))))
         return EXIT_OK
+    if plan.drain_cap:
+        cap = min(cap, plan.drain_cap)
     start = clock()
     deadline = start + minutes * 60
     rc_run = EXIT_OK
@@ -403,13 +415,20 @@ def run(conn, plan, since=SINCE_DEFAULT, minutes=MINUTES_DEFAULT, runner=None, c
             record(conn, plan, p, status, rc, clock() - t0, last_line(out))
             ran += 1
             log("  -> {0} {1}: {2} (exit {3})".format(plan.cc, p.label, status, rc))
-            if status == "failed" or rc == 3 or stop:
+            # The drain's own ceiling, not a refusal: the run's share is sent.
+            cap_spent = (stop and plan.drain_cap and CAP_SPENT.search(out or "")
+                         and not REFUSED.search(out or ""))
+            if status == "failed" or rc == 3 or (stop and not cap_spent):
                 rc_run = EXIT_GAPS
+            if cap_spent:
+                log("  stopped: {0} requests to one host this run, the drain's cap; the rest "
+                    "next run".format(cap))
+                break
             if stop:
                 log("  stopped: a host refused us or the collector failed; the rest another day")
                 rc_run = EXIT_GAPS
                 break
-            if status == "partial" and rc == 0:
+            if status == "partial" and rc == 0 and not plan.drain_cap:
                 # Stopped by its own budget: the clock is spent.
                 break
         if plan.after and not dry_run and deadline - clock() >= MIN_PERIOD_S:

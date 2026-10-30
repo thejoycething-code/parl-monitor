@@ -11,12 +11,13 @@ import re
 import sqlite3
 import sys
 import unittest
+from unittest import mock
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import be_store, db  # noqa: E402
-from src.http import FetchError  # noqa: E402
+from src.http import FetchError, HostClosed  # noqa: E402
 
 FIX = os.path.join(ROOT, "tests", "fixtures", "be")
 TODAY = "2026-10-09"
@@ -416,6 +417,58 @@ class ResolveTests(unittest.TestCase):
         p = ber.parse_sitting(raw, 56, 48)
         self.assertEqual(p["problems"], [])
         self.assertEqual([(d["kind"], d["yes"]) for d in p["divisions"]], [("count", 76)])
+
+
+class ClosedLegislatureTests(unittest.TestCase):
+    """30 October 2026: the history backfill reads closed legislatures, under
+    a cap of requests a run; nothing is asked that a closed one cannot change."""
+
+    def setUp(self):
+        self.conn = store()
+        ber.pull_members(self.conn, FakeClient(), TODAY)
+        ber.pull_sittings(self.conn, FakeClient(), TODAY, log=lambda *_: None)
+
+    def test_a_closed_legislatures_last_sittings_are_not_read_again(self):
+        client = FakeClient()
+        with mock.patch.object(ber, "CURRENT_LEGISLATURE", 57):
+            stats = ber.pull_sittings(self.conn, client, TODAY, legislature=56, log=lambda *_: None)
+        self.assertEqual(stats["read"], 0)
+        self.assertEqual([u for u in client.calls if "/ip" in u], [])
+
+    def test_a_closed_legislature_does_not_ask_the_weeks_recent_documents(self):
+        client = FakeClient()
+        with mock.patch.object(ber, "CURRENT_LEGISLATURE", 57):
+            ber.pull_dossiers(self.conn, client, TODAY, legislature=56, cap=2, log=lambda *_: None)
+        self.assertFalse(any("LastDocument.cfm" in u for u in client.calls))
+        client = FakeClient()
+        ber.pull_dossiers(self.conn, client, TODAY, legislature=56, cap=2, log=lambda *_: None)
+        self.assertTrue(any("LastDocument.cfm" in u for u in client.calls))
+
+    def test_only_the_index_counts_as_the_index_stored(self):
+        # The sittings stored bare dossier keys; that is not the index.
+        self.assertGreater(self.conn.execute("SELECT COUNT(*) FROM be_dossiers").fetchone()[0], 0)
+        self.assertEqual(ber.index_stored(self.conn, 56), 0)
+        ber.pull_index(self.conn, FakeClient(), TODAY, log=lambda *_: None)
+        self.assertGreater(ber.index_stored(self.conn, 56), 0)
+        self.assertEqual(ber.index_stored(self.conn, 55), 0)
+
+    def test_the_runs_request_cap_ends_the_drain_without_a_gap(self):
+        class Capped(FakeClient):
+            def _route(self, url):
+                if "flwbn.cfm" in url:
+                    self.calls.append(url)
+                    raise HostClosed(url, "be-rollcalls", "x", "www.lachambre.be",
+                                     "request cap 450 reached for this run")
+                return super()._route(url)
+        client = Capped()
+        lines = []
+        read, g, left = ber.pull_dossiers(self.conn, client, TODAY, cap=50, log=lines.append)
+        self.assertEqual((read, g), (0, 0))
+        self.assertGreater(left, 0)
+        self.assertEqual(len([u for u in client.calls if "flwbn.cfm" in u]), 1)
+        self.assertIn("request cap 450 reached", "\n".join(lines))
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM gaps WHERE detail LIKE "
+                                           "'dossier %'").fetchone()[0], 0)
 
 
 class WatchlistTests(unittest.TestCase):

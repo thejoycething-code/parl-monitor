@@ -130,6 +130,12 @@ RECENT = (HOST + "/kvvcr/showpage.cfm?section=/flwb/recent&language=fr&cfm=/site
           "LastDocument.cfm")
 BUDGET_S = 2700.0
 REREAD_LAST = 3        # the newest sittings are read again each run: the record is corrected
+# A CLOSED legislature (any but CURRENT_LEGISLATURE, read by the history
+# backfill) is not corrected any more: its last sittings are not read again,
+# the week's recent-documents page (the current legislature's) is not asked,
+# and its dossier index, once stored, is not read again (--reindex does).
+# 30 October 2026: each backfill run spent about 90 of its 191 requests on
+# these, for nothing; the run's requests are capped (src/history_plans.py).
 # Dossier pages per run, at five seconds each: about nine minutes. MEASURED
 # 9 October 2026: after about 520 requests in 46 minutes (143 sittings, the
 # index and 272 dossier pages) the server began resetting connections. A
@@ -718,6 +724,13 @@ def pull_index(conn, client, today, legislature=CURRENT_LEGISLATURE, log=print):
     return len(seen), gaps
 
 
+def index_stored(conn, legislature):
+    """Dossiers of `legislature` the index has given titles (only the index
+    writes the Dutch title; a sitting's vote stores a bare key)."""
+    return conn.execute("SELECT COUNT(*) FROM be_dossiers WHERE legislature=? AND title_nl IS NOT "
+                        "NULL", (legislature,)).fetchone()[0]
+
+
 def dossier_queue(conn, legislature, recent=()):
     """Dossier numbers to read pages for, in order: watched and voted dossiers
     never read, then the week's recent documents, then the backlog newest first."""
@@ -740,12 +753,13 @@ def dossier_queue(conn, legislature, recent=()):
 def pull_dossiers(conn, client, today, legislature=CURRENT_LEGISLATURE, budget=None,
                   cap=DOSSIER_CAP, log=print):
     """Read dossier pages, drained. Returns (read, gaps, left)."""
-    try:
-        recent = parse_recent(decode(client.get_bytes(RECENT, FEED, "recent")))
-    except FetchError as exc:
-        _gap(conn, today, "recent documents: {0}".format(exc))
-        log("  [gap] recent documents listing")
-        recent = []
+    recent = []
+    if legislature == CURRENT_LEGISLATURE:
+        try:
+            recent = parse_recent(decode(client.get_bytes(RECENT, FEED, "recent")))
+        except FetchError as exc:
+            _gap(conn, today, "recent documents: {0}".format(exc))
+            log("  [gap] recent documents listing")
     queue = dossier_queue(conn, legislature, recent)
     read = gaps = refused = 0
     for number in queue:
@@ -760,6 +774,11 @@ def pull_dossiers(conn, client, today, legislature=CURRENT_LEGISLATURE, budget=N
             raw = client.get_bytes(DOSSIER.format(legislature, number), FEED,
                                    "dossier-{0}-{1}".format(legislature, number))
         except FetchError as exc:
+            if getattr(exc, "host_skipped", False):
+                # The run's request cap, or a host the breaker closed: not
+                # a gap of this dossier, which the next run reads.
+                log("  dossier pages stop: {0}; the rest next run".format(exc))
+                break
             gaps += 1
             refused += 1
             _gap(conn, today, "dossier {0}/{1}: {2}".format(legislature, number, exc))
@@ -838,7 +857,8 @@ def pull_sittings(conn, client, today, legislature=CURRENT_LEGISLATURE, budget=N
         raise ValueError("the plenary listing names no sitting of legislature {0}".format(legislature))
     stored = {n for (n,) in conn.execute("SELECT number FROM be_sittings WHERE legislature=?",
                                          (legislature,))}
-    todo = [n for n in listed if n not in stored] + [n for n in listed[-REREAD_LAST:] if n in stored]
+    reread = listed[-REREAD_LAST:] if legislature == CURRENT_LEGISLATURE else []
+    todo = [n for n in listed if n not in stored] + [n for n in reread if n in stored]
     stats = {"listed": len(listed), "read": 0, "divisions": 0, "ours": 0, "gaps": 0,
              "unresolved": set()}
     index = member_index(conn, legislature)
@@ -852,6 +872,9 @@ def pull_sittings(conn, client, today, legislature=CURRENT_LEGISLATURE, budget=N
             raw = client.get_bytes(CRIV.format(legislature, number), FEED,
                                    "criv-{0}-{1}".format(legislature, number))
         except FetchError as exc:
+            if getattr(exc, "host_skipped", False):
+                log("  sittings stop: {0}; the rest next run".format(exc))
+                break
             stats["gaps"] += 1
             _gap(conn, today, "sitting {0}/{1}: {2}".format(legislature, number, exc))
             log("  [gap] sitting {0}/{1}".format(legislature, number))
@@ -962,6 +985,8 @@ def main():
     ap.add_argument("--no-sittings", action="store_true")
     ap.add_argument("--no-index", action="store_true", help="skip the dossier index pages")
     ap.add_argument("--no-dossiers", action="store_true", help="skip the dossier pages")
+    ap.add_argument("--reindex", action="store_true",
+                    help="read a closed legislature's dossier index again although it is stored")
     ap.add_argument("--dossier-cap", type=int, default=DOSSIER_CAP)
     ap.add_argument("--reclassify", action="store_true",
                     help="re-apply config/watchlist-be.yaml to stored rows, offline")
@@ -1028,7 +1053,12 @@ def main():
             _gap(conn, today, "sittings: {0}".format(exc))
             conn.commit()
             print("  [gap] sittings: {0}".format(str(exc)[:70]))
-    if not args.no_index:
+    stored_index = 0 if leg == CURRENT_LEGISLATURE or args.reindex else index_stored(conn, leg)
+    if stored_index:
+        print("be-rollcalls: legislature {0}'s dossier index already stored ({1} dossier(s)); "
+              "a closed legislature's index does not change (--reindex reads it again)".format(
+                  leg, stored_index))
+    elif not args.no_index:
         try:
             n, g = pull_index(conn, client, today, leg)
             gaps += g
