@@ -3,7 +3,7 @@
 
 > **How to read this edition.** Areas come from the shared taxonomy (v1.32), with Irish bills it cannot read by title added by key (config/watchlist-ie.yaml); its Irish vocabulary has not yet been reviewed by anyone who campaigns in Ireland. Bills are matched on their short and long titles. A division takes its bill's areas, so every division says whether its **own** text, the **amendment** moved, or only its **bill** matched. Outcomes, tallies and party splits are the record; whether a vote helped or hurt is a human call and is never made here. Scores [0-3] and why-lines come from the judge (src/triage.py, Irish frame): the session judge, Claude Code on the Mac Mini on the plan allowance, or the paid API judge (IE_JUDGE).
 
-*Sitting this week:* Dáil sitting (plenary Tue 3, Wed 4 and Thu 5 Nov) · Seanad sitting (plenary Tue 3 and Wed 4 Nov)
+*Sitting this week:* Dáil sitting (plenary Tue 3, Wed 4 and Thu 5 Nov) · Seanad sitting (plenary Tue 3 and Wed 4 Nov) · Oireachtas committees: committees meeting Tue 3, Wed 4 and Thu 5 Nov
 
 ## This week · Fri 30 October to Sun 8 November
 
@@ -132,11 +132,11 @@
 
 ### Coverage
 
-- Countdown: the tables read the shared agenda (country_agenda, src/agendas/ie.py: the Oireachtas's detailed schedule (Dáil, Seanad and committees), read by tools/ie_schedule.py), 4 row(s) on our ground or watched to Sun 3 Jan; agenda read Fri 30 Oct (agenda run 2026-10-30), 37 point(s), 4 on our ground or watched.
+- Countdown: the tables read the shared agenda (country_agenda, src/agendas/ie.py: the Oireachtas's detailed schedule (Dáil, Seanad and committees), read by tools/ie_schedule.py), 4 row(s) on our ground or watched to Sun 3 Jan; agenda read Fri 30 Oct (agenda run 2026-10-30), 48 point(s), 4 on our ground or watched.
 - Big dates are rows the free session judge scored 3 (0 of 4 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - **Secondary legislation:** Irish Statute Book SIs (mirrored from gov docs): read 2026-10-30, 0 in the window, 0 on our ground; Oireachtas divisions on motions about instruments (mirrored): read 2026-10-30, 3 in the window, 0 on our ground; Instrument motions scheduled on the Dáil order paper (mirrored): read 2026-10-30, 2 in the window, 0 on our ground.
-- **Collected:** 426 bills with any event since the Dáil first met (171 alive, 36 on our ground), 443 Dáil, 223 Seanad and 61 committee divisions with every member's vote and party at the vote, 376 amendment divisions read against the transcript. Last pull: 2026-10-21.
-- **Questions and debate:** 134,730 question(s) read in 101 week(s) back to 2024-11-25, 2,532 on our ground and 24,023 member speech(es) read in 101 week(s) back to 2024-11-25, 731 on our ground. Weeks are read newest first; the backfill to the Dáil's first sitting drains over runs.
+- **Collected:** 426 bills with any event since the Dáil first met (171 alive, 36 on our ground), 443 Dáil, 223 Seanad and 61 committee divisions with every member's vote and party at the vote, 376 amendment divisions read against the transcript. Last pull: 2026-10-30.
+- **Questions and debate:** 134,730 question(s) read in 101 week(s) back to 2024-11-25, 2,532 on our ground and 24,024 member speech(es) read in 101 week(s) back to 2024-11-25, 731 on our ground. Weeks are read newest first; the backfill to the Dáil's first sitting drains over runs.
 - **Committee witnesses** are collected for internal use only and never shown in an edition; members' words in committee are read as debate above.
 - **Not yet collected:** bill text (PDF only), gov.ie consultations (refused from the laptop), Iris Oifigiúil (its robots.txt forbids collection); statutory instruments are in the secondary legislation line above, without their laying or annulment (the Oireachtas laid-documents list is refused by robots.txt).
 - **Migration** is matched and stored but not shown, as in every edition here.
