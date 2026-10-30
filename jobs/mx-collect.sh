@@ -32,6 +32,7 @@ cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Mexico weekly}"
 if [ "${MX_RECLASSIFY:-}" = "true" ]; then
   python3 tools/mx_rollcalls.py --reclassify
+  python3 tools/mx_chamber.py --reclassify || echo "  [gap] mx-chamber: reclassify failed"
 fi
 rc=0
 # The first run reads every vote of the LXVI (285 to 2 October 2026, about
@@ -60,6 +61,17 @@ fi
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/mx_gaceta.py --profiles --budget-seconds 300 --profile-budget-seconds 600 \
     || echo "  [gap] mx-gaceta recorded gaps or failed; the next run retries"
+fi
+# Plenary speeches (29 October 2026: Chris, "Extend Mexico"; tools/mx_chamber.py):
+# the Crónica Parlamentaria's versiones estenográficas / Diario de los Debates on
+# cronica.diputados.gob.mx, robots.txt asked here on the runner (the host refuses
+# UK addresses). Its indexes are remembered (data/mx-chamber-state.json); each
+# sitting is read once (mx_record_reads), at most eight a run, oldest first;
+# speeches on our ground into mx_speeches. Five minutes at most; exit 3 is gaps
+# recorded; never fatal.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/mx_chamber.py --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+    || echo "  [gap] mx-chamber recorded gaps or failed; the next run retries"
 fi
 # Length of service (tools/member_service.py, src/member_service.py): every period each
 # member has sat, from the SITL legislatures already in the store, no fetch;

@@ -99,9 +99,10 @@ COUNTRIES = {
 COUNTRIES["pt"] = ("questions", "speeches")
 # Mexico's proposiciones con punto de acuerdo (23 October 2026: Chris, 'Try
 # everything here now'): the Gaceta's Anexo III, read on GitHub's runners by
-# tools/mx_gaceta.py, kind 'proposicion'. No speeches (the Diario de los
-# Debates is not read).
-COUNTRIES["mx"] = ("questions",)
+# tools/mx_gaceta.py, kind 'proposicion'. Speeches since 29 October 2026
+# (Chris approved): the Crónica's versiones estenográficas and Diario de los
+# Debates, read on the runners by tools/mx_chamber.py.
+COUNTRIES["mx"] = ("questions", "speeches")
 
 
 def heartbeat(cc):
