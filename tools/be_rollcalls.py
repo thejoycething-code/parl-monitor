@@ -51,6 +51,8 @@ from __future__ import annotations
 
 import argparse
 import datetime
+import glob
+import gzip
 import hashlib
 import html
 import json
@@ -186,8 +188,9 @@ ANNULLED = re.compile(r"Le vote n°\s*(\d+) est annulé")
 # (sitting 56/140, vote 4): the counts are printed, the names are not.
 NO_DETAIL = re.compile(r"détail du vote n'est pas disponible")
 HEADING = re.compile(r"\x01(.*?)\x02", re.S)
-# "( 1990/7)" with a space after the bracket is printed too (sitting 54/165).
-DOC_REF = re.compile(r"\(\s*(\d{1,4})/([0-9][0-9 ,\-]*)\)")
+# "( 1990/7)" with a space after the bracket is printed too (sitting 54/165),
+# and "(1493/1+2)" (sitting 52/76).
+DOC_REF = re.compile(r"\(\s*(\d{1,4})/([0-9][0-9 ,+\-]*)\)")
 NL_WORDS = {"van", "het", "tot", "een", "over", "betreffende", "wetsontwerp", "wetsvoorstel",
             "voorstel", "geheel", "aangehouden", "moties", "ingediend", "aan", "vraag", "vragen",
             "houdende", "wijziging", "en", "op", "der", "inzake", "teneinde", "met"}
@@ -241,11 +244,18 @@ def decode(raw):
 
 def plain(markup, keep_headings=False):
     """Text of an HTML page on one line. With keep_headings, every h1-h4 is
-    wrapped in \\x01 ... \\x02 so the vote parser can see the agenda."""
+    wrapped in \\x01 ... \\x02 so the vote parser can see the agenda.
+
+    Records saved from Word print the agenda as <p class=Titre2FR> (and
+    Titre1-4, FR and NL) with no h tag: legislatures 52-54 and part of 55.
+    Those paragraphs are headings too; without them ~3,300 of those
+    legislatures' divisions had neither a heading nor a dossier (31 October
+    2026)."""
     text = re.sub(r"(?is)<(script|style)\b.*?</\1>", " ", markup)
     if keep_headings:
-        text = re.sub(r"(?is)<h[1-4]\b[^>]*>(.*?)</h[1-4]>",
-                      lambda m: " \x01" + re.sub(r"<[^>]+>", " ", m.group(1)) + "\x02 ", text)
+        wrap = lambda m: " \x01" + re.sub(r"<[^>]+>", " ", m.group(1)) + "\x02 "
+        text = re.sub(r"(?is)<h[1-4]\b[^>]*>(.*?)</h[1-4]>", wrap, text)
+        text = re.sub(r"(?is)<p\b[^>]*\bclass=\"?Titre[1-4](?:FR|NL)\b[^>]*>(.*?)</p>", wrap, text)
     text = re.sub(r"<[^>]+>", " ", text)
     return _squash(html.unescape(text).replace("\xa0", " "))
 
@@ -349,21 +359,30 @@ def _doc_refs(*texts):
     return refs
 
 
-def _dossier_of(legislature, headings, refs):
-    """The division's dossier key: the first document reference in a heading,
-    else the one dossier every reference in its subject lines names.
+def _dossier_of(legislature, headings, refs, result=None):
+    """The division's dossier key: the one dossier every reference in its
+    subject lines names, else the first document reference in a heading,
+    else the one the result sentence cites ("(1527/10) En conséquence, la
+    Chambre adopte le projet de loi": a heading cut before its reference).
 
-    Legislatures 52-54 print no heading above a vote, only "Vote sur
-    l'amendement n° 32 ... (672/16)": taken from the heading alone, none of
-    their 5,665 divisions had a dossier (31 October 2026). Subject lines that
-    name two dossiers link to neither."""
+    The subject line first: bills debated together share one heading, and
+    "Vote sur l'amendement n° 1 de Joy Donné à l'article 3. (2170/9)" under
+    the heading of 2172 is a vote on 2170 (sitting 55/139). Legislatures
+    52-54 print their agenda only in Word paragraph styles (see plain());
+    before those were read none of their 5,665 divisions had a dossier (31
+    October 2026). Subject lines that name two dossiers decide nothing."""
+    in_headings = set(_doc_refs(*headings))
+    subject = {r.split("/")[0] for r in refs if r not in in_headings}
+    if len(subject) == 1:
+        return "{0}/{1}".format(legislature, int(subject.pop()))
     for h in headings:
         hit = DOC_REF.search(h or "")
         if hit:
             return "{0}/{1}".format(legislature, int(hit.group(1)))
-    numbers = {r.split("/")[0] for r in refs}
-    if len(numbers) == 1:
-        return "{0}/{1}".format(legislature, numbers.pop())
+    if not subject:
+        numbers = {r.split("/")[0] for r in _doc_refs(result)}
+        if len(numbers) == 1:
+            return "{0}/{1}".format(legislature, int(numbers.pop()))
     return None
 
 
@@ -448,7 +467,7 @@ def parse_sitting(raw, legislature, number):
                                  d["counts"].get("abstain"))
         subj_text = " ".join(s for pair in v["subjects"] for s in pair if s)
         refs = _doc_refs(v["heading_nl"], v["heading_fr"], subj_text)
-        dossier = _dossier_of(legislature, (v["heading_nl"], v["heading_fr"]), refs)
+        dossier = _dossier_of(legislature, (v["heading_nl"], v["heading_fr"]), refs, v["result_fr"])
         divisions.append({
             "division_key": "{0}/{1}/{2}".format(legislature, number, vote_no),
             "vote_no": vote_no, "date": date, "dossier_key": dossier, "doc_refs": refs,
@@ -962,17 +981,17 @@ def relink(conn, today, legislature=None, log=print):
     stored headings and subject lines name (_dossier_of), store the bare
     dossier, and re-derive the division's areas with it. Returns the number
     linked."""
-    sql = ("SELECT division_key, legislature, heading_nl, heading_fr, subjects, doc_refs "
-           "FROM be_divisions WHERE dossier_key IS NULL")
+    sql = ("SELECT division_key, legislature, heading_nl, heading_fr, subjects, doc_refs, "
+           "result_fr FROM be_divisions WHERE dossier_key IS NULL")
     args = ()
     if legislature is not None:
         sql += " AND legislature=?"
         args = (legislature,)
     linked = 0
-    for key, leg, h_nl, h_fr, subjects, old_refs in conn.execute(sql, args).fetchall():
+    for key, leg, h_nl, h_fr, subjects, old_refs, result in conn.execute(sql, args).fetchall():
         subj_text = " ".join(s for pair in json.loads(subjects or "[]") for s in pair if s)
         refs = _doc_refs(h_nl, h_fr, subj_text)
-        dossier = _dossier_of(leg, (h_nl, h_fr), refs)
+        dossier = _dossier_of(leg, (h_nl, h_fr), refs, result)
         if be_store.dumps(refs) != (old_refs or "[]"):
             conn.execute("UPDATE be_divisions SET doc_refs=? WHERE division_key=?",
                          (be_store.dumps(refs), key))
@@ -988,6 +1007,53 @@ def relink(conn, today, legislature=None, log=print):
     if linked:
         log("be-rollcalls: {0} stored division(s) linked to their dossier".format(linked))
     return linked
+
+
+def archived_sittings(raw_dir, legislature):
+    """{sitting number: path} of the newest archived record of each sitting."""
+    out = {}
+    pattern = os.path.join(raw_dir, "*", "{0}_criv-{1}-*.json.gz".format(FEED, legislature))
+    for path in sorted(glob.glob(pattern)):       # date folders sort oldest first
+        hit = re.search(r"_criv-\d+-(\d+)\.json\.gz$", path)
+        if hit:
+            out[int(hit.group(1))] = path
+    return out
+
+
+def reparse_archived(conn, today, legislature, raw_dir, log=print):
+    """Offline: parse every archived record of the legislature again and
+    refresh each stored division's headings, subject lines, document
+    references, dossier and areas. Counts, outcomes and positions are left as
+    stored; a division the store does not hold is not added. A dossier a
+    division had keeps it unless the record now names one. Returns
+    (sittings, divisions refreshed, newly linked)."""
+    paths = archived_sittings(raw_dir, legislature)
+    divisions = linked = 0
+    for number, path in sorted(paths.items()):
+        with gzip.open(path) as fh:
+            parsed = parse_sitting(fh.read(), legislature, number)
+        for d in parsed["divisions"]:
+            row = conn.execute("SELECT dossier_key FROM be_divisions WHERE division_key=?",
+                               (d["division_key"],)).fetchone()
+            if row is None:
+                continue
+            dossier = d["dossier_key"] or row[0]
+            areas, terms = division_areas(conn, dossier, d["heading_nl"], d["heading_fr"])
+            conn.execute("UPDATE be_divisions SET heading_nl=?, heading_fr=?, subjects=?, "
+                         "doc_refs=?, dossier_key=?, areas=?, matched_terms=? "
+                         "WHERE division_key=?",
+                         (d["heading_nl"], d["heading_fr"], be_store.dumps(d["subjects"]),
+                          be_store.dumps(d["doc_refs"]), dossier, be_store.dumps(areas),
+                          be_store.dumps(terms), d["division_key"]))
+            if dossier and not row[0]:
+                _upsert_dossier(conn, legislature, int(dossier.split("/")[1]), today)
+                linked += 1
+            divisions += 1
+        conn.commit()
+    log("be-rollcalls: {0} archived sitting(s) of legislature {1} parsed again; {2} division(s) "
+        "refreshed, {3} newly linked to their dossier".format(len(paths), legislature, divisions,
+                                                             linked))
+    return len(paths), divisions, linked
 
 
 def reclassify(conn, log=print, wl_path=None):
@@ -1051,6 +1117,9 @@ def main():
     ap.add_argument("--reresolve", action="store_true",
                     help="pull the legislature's member list (unless --no-members), tie the "
                     "stored votes no member matched, and stop")
+    ap.add_argument("--reparse-archived", action="store_true",
+                    help="parse the legislature's archived sitting records again, offline, "
+                    "refresh the stored divisions' headings and dossiers, and stop")
     ap.add_argument("--budget-seconds", type=float, default=BUDGET_S)
     ap.add_argument("--limit", type=int, help="stop after this many sittings")
     ap.add_argument("--dry-run", action="store_true",
@@ -1080,6 +1149,10 @@ def main():
     if args.reclassify:
         reclassify(conn)
         summary(conn)
+        conn.close()
+        return 0
+    if args.reparse_archived:
+        reparse_archived(conn, today, leg, args.raw_dir or os.path.join(ROOT, "data", "raw"))
         conn.close()
         return 0
     budget = drain.Budget(args.budget_seconds)

@@ -329,13 +329,24 @@ class StoreTests(unittest.TestCase):
         cut = len(queue) - len(set(queue) - ours - voted - {1751} - {
             int(k.split("/")[1]) for k in be_store.watchlist()})
         self.assertTrue(set(queue[cut:]).isdisjoint(ours))
+        read, g, _left = ber.pull_dossiers(conn, FakeClient(), TODAY, cap=10, log=lambda *_: None)
+        self.assertEqual((read, g), (10, 0))
+        eurovoc, status = conn.execute("SELECT eurovoc, status FROM be_dossiers WHERE "
+                                       "dossier_key='56/1338'").fetchone()
+        self.assertIn("EUTHANASIE", json.loads(eurovoc))
+        self.assertEqual(status, "PENDANT CHAMBRE")
 
     def test_a_division_without_a_heading_takes_its_subject_lines_dossier(self):
         self.assertEqual(ber._dossier_of(54, (None, None), ["672/16"]), "54/672")
         self.assertEqual(ber._dossier_of(54, (None, None), ["672/16", "672/17"]), "54/672")
         self.assertIsNone(ber._dossier_of(54, (None, None), ["672/16", "1478/2"]))
         self.assertIsNone(ber._dossier_of(54, (None, None), []))
-        self.assertEqual(ber._dossier_of(55, ("Projet (3870/1-5)", None), ["9/1"]), "55/3870")
+        self.assertEqual(ber._dossier_of(55, ("Projet (3870/1-5)", None), ["3870/1-5"]), "55/3870")
+        # Bills debated together: the amendment's own dossier, not the shared heading's.
+        self.assertEqual(ber._dossier_of(55, ("Projet ... (2172/3)", None), ["2172/3", "2170/9"]),
+                         "55/2170")
+        self.assertEqual(ber._dossier_of(55, ("Projet (2172/3)", None), ["2172/3", "2170/9", "1/2"]),
+                         "55/2172")
         self.assertEqual(ber._doc_refs("aux demandes. ( 1990/7)"), ["1990/7"])
 
     def test_relink_fills_stored_divisions_offline(self):
@@ -356,6 +367,52 @@ class StoreTests(unittest.TestCase):
         self.assertEqual(ber.relink(conn, TODAY, 54, log=lambda *_: None), 0)
         self.assertIn(1990, ber.dossier_queue(conn, 54)[:1])
 
+    WORD_RECORD = (
+        "<html><body><p class=NormalFR>Séance plénière du jeudi 8 janvier 2009</p>"
+        "<p class=Titre1NL>Naamstemmingen</p><p class=Titre1FR>Votes nominatifs</p>"
+        "<p class=Titre2NL><span>10 Wetsontwerp betreffende de herverzekering (1493/1+2)</span></p>"
+        "<p class=Titre2FR><span>10 Projet de loi relatif à la réassurance (1493/1+2)</span></p>"
+        "<p class=NormalFR>Begin van de stemming / Début du vote. (Stemming/vote 10) Ja 102 Oui "
+        "Nee 0 Non Onthoudingen 30 Abstentions Totaal 132 Total En conséquence, la Chambre "
+        "adopte le projet de loi.</p>"
+        "<p class=Titre2FR>11 Projet de loi contenant le budget des Voies et Moyens</p>"
+        "<p class=NormalFR>(Stemming/vote 11) Ja 80 Oui Nee 50 Non Onthoudingen 0 Abstentions "
+        "Totaal 130 Total Bijgevolg neemt de Kamer het wetsontwerp aan. (1527/10) En "
+        "conséquence, la Chambre adopte le projet de loi.</p>"
+        "</body></html>").encode("utf-8")
+
+    def test_a_record_saved_from_word_has_its_agenda_headings(self):
+        parsed = ber.parse_sitting(self.WORD_RECORD, 52, 76)
+        by_no = {d["vote_no"]: d for d in parsed["divisions"]}
+        self.assertEqual(by_no[10]["heading_fr"], "Projet de loi relatif à la réassurance (1493/1+2)")
+        self.assertEqual(by_no[10]["dossier_key"], "52/1493")
+        self.assertEqual(by_no[10]["doc_refs"], ["1493/1+2"])
+        # A heading cut before its reference: the result sentence's.
+        self.assertEqual(by_no[11]["dossier_key"], "52/1527")
+        self.assertEqual((by_no[10]["yes"], by_no[10]["abstain"]), (102, 30))
+
+    def test_reparse_archived_refreshes_stored_divisions_offline(self):
+        import tempfile
+        conn = store()
+        for vote_no, dossier in ((10, None), (11, "52/9999")):
+            conn.execute("INSERT INTO be_divisions (division_key, legislature, sitting, vote_no, "
+                         "dossier_key, yes, subjects, doc_refs) VALUES (?, 52, 76, ?, ?, 1, '[]', '[]')",
+                         ("52/76/{0}".format(vote_no), vote_no, dossier))
+        with tempfile.TemporaryDirectory() as raw:
+            for day, body in (("2026-10-01", b"<html>old</html>"), ("2026-10-23", self.WORD_RECORD)):
+                os.makedirs(os.path.join(raw, day))
+                with gzip.open(os.path.join(raw, day, "be-rollcalls_criv-52-76.json.gz"), "wb") as fh:
+                    fh.write(body)
+            self.assertEqual(ber.archived_sittings(raw, 52), {76: os.path.join(
+                raw, "2026-10-23", "be-rollcalls_criv-52-76.json.gz")})
+            self.assertEqual(ber.reparse_archived(conn, TODAY, 52, raw, log=lambda *_: None),
+                             (1, 2, 1))
+        rows = dict(conn.execute("SELECT vote_no, dossier_key FROM be_divisions"))
+        self.assertEqual(rows, {10: "52/1493", 11: "52/1527"})
+        # Counts are left as stored.
+        self.assertEqual(conn.execute("SELECT yes FROM be_divisions WHERE vote_no=10").fetchone(), (1,))
+        self.assertTrue(conn.execute("SELECT 1 FROM be_dossiers WHERE dossier_key='52/1493'").fetchone())
+
     def test_the_backlog_on_our_ground_comes_before_the_rest(self):
         conn = store()
         for n, areas in ((900, "[]"), (901, "[1]"), (902, "[]"), (903, "[2, 7]"), (904, None)):
@@ -364,12 +421,6 @@ class StoreTests(unittest.TestCase):
         conn.execute("INSERT INTO be_dossiers (dossier_key, legislature, number, areas, "
                      "detail_read) VALUES ('52/905', 52, 905, '[1]', ?)", (TODAY,))
         self.assertEqual(ber.dossier_queue(conn, 52), [903, 901, 904, 902, 900])
-        read, g, _left = ber.pull_dossiers(conn, FakeClient(), TODAY, cap=10, log=lambda *_: None)
-        self.assertEqual((read, g), (10, 0))
-        eurovoc, status = conn.execute("SELECT eurovoc, status FROM be_dossiers WHERE "
-                                       "dossier_key='56/1338'").fetchone()
-        self.assertIn("EUTHANASIE", json.loads(eurovoc))
-        self.assertEqual(status, "PENDANT CHAMBRE")
 
     def test_a_server_that_starts_refusing_ends_the_drain(self):
         conn = store()
