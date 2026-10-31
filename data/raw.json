@@ -2459,7 +2459,7 @@
       "sha256": "bbae0eb2f554828fd809795fca8cd2de8bbb8a842d35c93b3c3c79cbdf79c891"
     },
     "2026-10-31": {
-      "bytes": 162961490,
+      "bytes": 163730881,
       "feeds": [
         "ar-agenda",
         "ar-rollcalls",
@@ -2560,6 +2560,7 @@
         "nl-chamber",
         "nl-rollcalls",
         "nl-sweep",
+        "pa-rollcalls",
         "pe-agenda",
         "pe-courts",
         "pe-govdocs",
@@ -2585,10 +2586,10 @@
         "us-schedule",
         "uy-rollcalls"
       ],
-      "files": 4659,
+      "files": 4664,
       "published_by": "local",
-      "published_utc": "2026-10-31T16:11:21Z",
-      "sha256": "5de0dbfa67153c85507d0ecbc7be5a8e6694d42eb89e6d685e06f1aa98aad266"
+      "published_utc": "2026-10-31T17:34:27Z",
+      "sha256": "68f99f69fc330e848ca6935989e186a1cb57a6df4d07f346be24dfa9b95073f3"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
