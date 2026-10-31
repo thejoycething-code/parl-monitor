@@ -620,12 +620,12 @@ def pull_senate(conn, client, today, congress=None, tax=None, wl=None,
                 continue
             if not d["legis_num"]:
                 d["legis_num"] = numbers.get(n)
-            drop_record_copy(conn, division_key(d))
             unknown = resolve_senators(d, lis_map)
             if unknown:
                 _gap(conn, today, "senate {0}-{1} vote {2}: no Bioguide for {3}".format(
                     congress, session, n, ", ".join(unknown)))
                 gaps += 1
+            drop_record_copy(conn, division_key(d))
             _key, areas = store_division(conn, d, tax, wl, today)
             conn.commit()
             stored += 1

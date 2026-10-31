@@ -430,6 +430,7 @@ def _read_granules(conn, client, pid, date, todo, roster, tax, wl, today, log, b
                                                   g["granule_id"]))
         except FetchError as exc:
             _gap(conn, today, "{0}: {1}".format(g["granule_id"], exc))
+            conn.commit()
             gaps += 1
             continue
         for d in parse_record_votes(text):
@@ -444,7 +445,7 @@ def _read_granules(conn, client, pid, date, todo, roster, tax, wl, today, log, b
                 ours += usr.on_our_ground(areas)
                 log("  {0} vote {1}: {2}-{3}, {4}".format(date, d["roll"], d["yeas"], d["nays"],
                                                          (d["question"] or "")[:70]))
-        conn.commit()
+            conn.commit()
     return stored, ours, gaps, found
 
 
