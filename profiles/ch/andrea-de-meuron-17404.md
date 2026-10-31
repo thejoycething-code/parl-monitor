@@ -20,6 +20,7 @@ Party spells, as the source dates them: GRÜNE (1 June 2026 to now).
 ## 5CA placement
 
 - marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-19; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/ch-5ca-*.csv).
 
 ## Party history
@@ -31,7 +32,7 @@ Party spells, as the source dates them: GRÜNE (1 June 2026 to now).
 Recorded positions (18): “Ja” 12, “Nein” 6.
 By area (every vote): abortion: “Ja” 1, “Nein” 1; assisted dying: “Nein” 1; sex-based rights: “Ja” 3, “Nein” 2; parental rights and education: “Ja” 4; free speech and civil liberties: “Ja” 2; marriage and family: “Ja” 2, “Nein” 2; surrogacy and embryology: “Ja” 1; prostitution and trafficking: “Ja” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 18 vote(s): with their party's majority 18, against it 0.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -52,7 +53,7 @@ Every vote:
 | 19 Jun 2026 | Nein | G (at the vote) | [Proposition de la majorité (classer l'initiative); on: Starke Familien durch angepasste Zulagen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230406) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 16 Jun 2026 | Ja | G (at the vote) | [Adopter le postulat; on: Berücksichtigung von Gewalt in der elterlichen Paarbeziehung bei Entscheidungen über die Elternrechte](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254226) · bill's areas | sex-based rights, parental rights and education, marriage and family |
 | 11 Jun 2026 | Nein | G (at the vote) | [Proposition de la majorité (adopter la motion); on: Kein Familiennachzug bei Stellvertreterehen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254039) · bill's areas · their vote meant: for the committee minority's proposal (to reject) (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
-| 9 Jun 2026 | Ja | G (at the vote) | [Proposition de la majorité (donner suite à l'initiative); on: Übergangsregelung zur Verlängerung der Lagerfrist für kryokonservierte Eizell…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250405) · bill's areas · their vote meant: for the committee majority's proposal (donner suite à l'initiative) on the text “Übergangsregelung zur Verlängerung der Lagerfrist für kryokonservierte Eizellen” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 9 Jun 2026 | Ja | G (at the vote) | [Proposition de la majorité (donner suite à l'initiative); on: Übergangsregelung zur Verlängerung der Lagerfrist für kryokonservierte Eizell…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250405) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: for the committee majority's proposal (donner suite à l'initiative) on the text “Übergangsregelung zur Verlängerung der Lagerfrist für kryokonservierte Eizellen” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 4 Jun 2026 | Ja | G (at the vote) | [Adopter la motion; on: Eine Strategie zur Bekämpfung von Desinformation](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244519) · bill's areas | free speech and civil liberties |
 | 4 Jun 2026 | Ja | G (at the vote) | [Adopter le postulat; on: Reform der Militärjustiz im Bereich sexueller Gewalt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244119) · bill's areas | prostitution and trafficking |
 

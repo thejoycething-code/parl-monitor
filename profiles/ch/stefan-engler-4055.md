@@ -20,10 +20,11 @@ Party spells, as the source dates them: CVP (5 December 2011 to 3 December 2023)
 ## 5CA placement
 
 - assisted dying (Ständerat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-20; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Ständerat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 12 years ago; consistent (2 items)).
 - marriage and family (Ständerat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 16 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Ständerat): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 12 years ago; thin (only 1 evidence item on record)).
 - sex-based rights (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-18; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/ch-5ca-*.csv).
+- From the sheets (data/5ca/ch-5ca-*.csv): 2 of these 5 rest on speech readings.
 
 ## Party history
 
@@ -34,7 +35,7 @@ Party spells, as the source dates them: CVP (5 December 2011 to 3 December 2023)
 Recorded positions (102): “Ja” 60, “Nein” 21, “Präsident” 14, “Nicht teilgenommen” 6, “Enthaltung” 1.
 By area (every vote): abortion: “Ja” 3, “Nicht teilgenommen” 3, “Nein” 1; assisted dying: “Ja” 3; sex-based rights: “Ja” 4, “Präsident” 4, “Nein” 3, “Nicht teilgenommen” 3; parental rights and education: “Nein” 1, “Präsident” 1; free speech and civil liberties: “Ja” 10, “Nicht teilgenommen” 1, “Präsident” 1; religious freedom: “Ja” 1; marriage and family: “Ja” 45, “Nein” 18, “Präsident” 8, “Nicht teilgenommen” 5, “Enthaltung” 1; prostitution and trafficking: “Ja” 4, “Nicht teilgenommen” 3, “Nein” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 81 vote(s): with their party's majority 74, against it 7.
-With us or against us, on the 14 recorded vote(s) with a verdict: with us 11, against us 3 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 18 recorded vote(s) with a verdict: with us 14, against us 4 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

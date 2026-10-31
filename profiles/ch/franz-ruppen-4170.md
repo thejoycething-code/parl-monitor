@@ -10,7 +10,13 @@ Switzerland, Nationalrat. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (ch-council-history, 21 October 2026: every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory)): nothing is said about this member's service.
+- **Last period ended:** 30 April 2021
+- **Periods:** 30 November 2015 to 30 April 2021 (Nationalrat; V)
+- **What the source covers:** every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: V (30 November 2015 to 30 April 2021).
+
+Party spells, as the source dates them: SVP (30 November 2015 to 30 April 2021).
 
 ## 5CA placement
 

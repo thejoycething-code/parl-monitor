@@ -20,11 +20,13 @@ Party spells, as the source dates them: FDP-Liberale (5 December 2011 to now).
 
 ## 5CA placement
 
+- prostitution and trafficking (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-06-16; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-06-16; weak (automatic verdict, not signed off)).
 - assisted dying (Ständerat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-20; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Ständerat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; thin (only 1 evidence item on record)).
 - marriage and family (Ständerat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 16 months ago; strong (recorded vote, signed reading)).
 - sex-based rights (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-18; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/ch-5ca-*.csv).
+- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 6 rest on speech readings.
 
 ## Party history
 
@@ -35,7 +37,7 @@ Party spells, as the source dates them: FDP-Liberale (5 December 2011 to now).
 Recorded positions (405): “Ja” 148, “Nicht teilgenommen” 136, “Nein” 110, “Entschuldigt” 9, “Enthaltung” 2.
 By area (every vote): abortion: “Nein” 7, “Ja” 4, “Nicht teilgenommen” 2, “Entschuldigt” 1; assisted dying: “Nein” 3, “Enthaltung” 1, “Ja” 1, “Nicht teilgenommen” 1; gender medicine and children: “Ja” 9, “Nein” 3; conversion practices: “Ja” 6, “Nein” 1; sex-based rights: “Ja” 26, “Nein” 18, “Entschuldigt” 2, “Enthaltung” 1, “Nicht teilgenommen” 1; parental rights and education: “Nein” 10, “Ja” 5, “Nicht teilgenommen” 3, “Entschuldigt” 2; free speech and civil liberties: “Ja” 13, “Nein” 11, “Enthaltung” 1, “Entschuldigt” 1; religious freedom: “Nein” 10, “Ja” 7; marriage and family: “Nicht teilgenommen” 130, “Ja” 81, “Nein” 51, “Entschuldigt” 4; surrogacy and embryology: “Entschuldigt” 1, “Ja” 1, “Nein” 1; prostitution and trafficking: “Nein” 13, “Ja” 5, “Entschuldigt” 2; organ donation: “Ja” 14, “Nein” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 253 vote(s): with their party's majority 248, against it 5.
-With us or against us, on the 17 recorded vote(s) with a verdict: with us 3, against us 14 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 31 recorded vote(s) with a verdict: with us 3, against us 28 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,7 +56,7 @@ The latest 20:
 | 4 Mar 2026 | Nein | RL (at the vote) | [Art. 30a; on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: backing the alternative wording of article 30a put forward by the first committee minority (read by the free session judge) | marriage and family, tier 1 |
 | 19 Dec 2025 | Nein | RL (at the vote) | [Schlussabstimmung; on: Überführung der Anstossfinanzierung in eine zeitgemässe Lösung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210403) | marriage and family, tier 2 |
 | 10 Dec 2025 | Ja | RL (at the vote) | [Abstimmung über die Motion; on: Kein Familiennachzug bei Stellvertreterehen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254039) · bill's areas · their vote meant: to accept a motion asking that family reunification be refused where the marriage was a proxy marriage, as its author proposed (read by the free session judge) | marriage and family, tier 1 |
-| 9 Dec 2025 | Nein | RL (at the vote) | [Abstimmung über die Motion; on: Bekämpfung von Hassreden im Internet. Öffentliche Gelder sollten nicht zur Unterstützung anonymer Kommentar…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20234530) | free speech and civil liberties, tier 2 |
+| 9 Dec 2025 | Nein | RL (at the vote) | [Abstimmung über die Motion; on: Bekämpfung von Hassreden im Internet. Öffentliche Gelder sollten nicht zur Unterstützung anonymer Kommentar…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20234530) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 26 Sep 2025 | Ja | RL (at the vote) | [Schlussabstimmung; on: Landwirtschaftsgesetz (Entschädigung im Scheidungsfall). Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240094) · bill's areas | marriage and family |
 | 24 Sep 2025 | Ja | RL (at the vote) | [Gesamtabstimmung; on: Landwirtschaftsgesetz (Entschädigung im Scheidungsfall). Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240094) · bill's areas | marriage and family |
 | 23 Sep 2025 | Ja | RL (at the vote) | [Gesamtabstimmung; on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: to adopt, in the overall vote, the federal law allowing double surnames at marriage (read by the free session judge) | marriage and family, tier 1 |

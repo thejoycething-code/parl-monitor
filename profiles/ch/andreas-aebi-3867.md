@@ -10,11 +10,19 @@ Switzerland, Nationalrat. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (ch-council-history, 21 October 2026: every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory)): nothing is said about this member's service.
+- **Last period ended:** 3 December 2023
+- **Periods:** 3 December 2007 to 3 December 2023 (Nationalrat; V)
+- **What the source covers:** every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: V (3 December 2007 to 3 December 2023).
+
+Party spells, as the source dates them: SVP (3 December 2007 to 3 December 2023).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+- abortion (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-06-08; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-06-16; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv).
 
 ## Party history
 
@@ -25,7 +33,7 @@ Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
 Recorded positions (303): “Präsident” 196, “Nein” 55, “Ja” 35, “Nicht teilgenommen” 9, “Enthaltung” 8.
 By area (every vote): abortion: “Präsident” 3, “Nein” 2, “Ja” 1, “Nicht teilgenommen” 1; assisted dying: “Präsident” 2, “Nein” 1; gender medicine and children: “Präsident” 5, “Nein” 3, “Enthaltung” 2, “Ja” 2; conversion practices: “Präsident” 3, “Enthaltung” 2, “Ja” 2; sex-based rights: “Präsident” 12, “Nein” 10, “Ja” 8, “Enthaltung” 3, “Nicht teilgenommen” 1; parental rights and education: “Präsident” 12, “Nein” 4, “Nicht teilgenommen” 2; free speech and civil liberties: “Nein” 7, “Präsident” 5, “Ja” 2; religious freedom: “Nein” 8, “Ja” 5, “Präsident” 2, “Nicht teilgenommen” 1; marriage and family: “Präsident” 142, “Nein” 20, “Ja” 17, “Enthaltung” 5, “Nicht teilgenommen” 5; surrogacy and embryology: “Nein” 2, “Präsident” 1; prostitution and trafficking: “Präsident” 6, “Nein” 4, “Ja” 2; organ donation: “Präsident” 15, “Ja” 2, “Nein” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 90 vote(s): with their party's majority 83, against it 7.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 3, against us 2 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -21,8 +21,9 @@ Party spells, as the source dates them: FDP-Liberale (5 December 2011 to now).
 ## 5CA placement
 
 - free speech and civil liberties (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-09-12; weak (automatic verdict, not signed off)).
+- gender medicine and children (Ständerat): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 12 years ago; neutral (spoke, no stance)).
 - marriage and family (Ständerat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/ch-5ca-*.csv).
+- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 3 rest on speech readings.
 
 ## Party history
 
@@ -33,7 +34,7 @@ Party spells, as the source dates them: FDP-Liberale (5 December 2011 to now).
 Recorded positions (102): “Präsident” 49, “Ja” 27, “Nein” 19, “Nicht teilgenommen” 6, “Enthaltung” 1.
 By area (every vote): abortion: “Ja” 5, “Nein” 2; assisted dying: “Präsident” 2, “Ja” 1; sex-based rights: “Ja” 7, “Nein” 6, “Präsident” 1; parental rights and education: “Ja” 1, “Präsident” 1; free speech and civil liberties: “Ja” 7, “Präsident” 4, “Nicht teilgenommen” 1; religious freedom: “Ja” 1; marriage and family: “Präsident” 42, “Ja” 15, “Nein” 15, “Nicht teilgenommen” 5; prostitution and trafficking: “Ja” 5, “Nein” 2, “Enthaltung” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 43 vote(s): with their party's majority 42, against it 1.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 1, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 0, against us 9 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -10,7 +10,13 @@ Switzerland, Nationalrat. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (ch-council-history, 21 October 2026: every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory)): nothing is said about this member's service.
+- **Last period ended:** 9 June 2022
+- **Periods:** 4 December 2006 to 9 June 2022 (Nationalrat; RL)
+- **What the source covers:** every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: RL (4 December 2006 to 9 June 2022).
+
+Party spells, as the source dates them: FDP (4 December 2006 to 4 December 2011); FDP-Liberale (5 December 2011 to 9 June 2022).
 
 ## 5CA placement
 
@@ -25,6 +31,7 @@ Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
 Recorded positions (296): “Ja” 133, “Nein” 79, “Präsident” 38, “Nicht teilgenommen” 27, “Enthaltung” 18, “Entschuldigt” 1.
 By area (every vote): abortion: “Nein” 5, “Enthaltung” 1, “Nicht teilgenommen” 1; assisted dying: “Nein” 2, “Ja” 1; gender medicine and children: “Präsident” 7, “Ja” 3, “Nein” 1, “Nicht teilgenommen” 1; conversion practices: “Präsident” 4, “Ja” 3; sex-based rights: “Präsident” 11, “Ja” 9, “Nicht teilgenommen” 5, “Enthaltung” 4, “Nein” 2, “Entschuldigt” 1; parental rights and education: “Nein” 10, “Nicht teilgenommen” 3, “Enthaltung” 2, “Präsident” 2, “Ja” 1; free speech and civil liberties: “Ja” 5, “Nein” 3, “Nicht teilgenommen” 3, “Enthaltung” 2, “Präsident” 1; religious freedom: “Präsident” 9, “Nein” 3, “Ja” 1, “Nicht teilgenommen” 1; marriage and family: “Ja” 104, “Nein” 48, “Nicht teilgenommen” 16, “Enthaltung” 10, “Präsident” 9; surrogacy and embryology: “Ja” 2, “Nicht teilgenommen” 1; prostitution and trafficking: “Nein” 5, “Nicht teilgenommen” 4, “Enthaltung” 1, “Präsident” 1; organ donation: “Ja” 10, “Nein” 4, “Präsident” 3, “Enthaltung” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 211 vote(s): with their party's majority 203, against it 8.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 0, against us 6 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -10,11 +10,21 @@ Switzerland, Nationalrat. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (ch-council-history, 21 October 2026: every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory)): nothing is said about this member's service.
+- **Last period ended:** 3 December 2023
+- **Periods:** 31 May 2010 to 3 December 2023 (Nationalrat; S)
+- **What the source covers:** every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: S (31 May 2010 to 3 December 2023).
+
+Party spells, as the source dates them: SP (31 May 2010 to 3 December 2023).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+- abortion (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-06-08; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 11 years ago; consistent (2 items)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-06-16; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-06-16; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
@@ -25,7 +35,7 @@ Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
 Recorded positions (303): “Ja” 193, “Nein” 91, “Nicht teilgenommen” 12, “Enthaltung” 4, “Entschuldigt” 3.
 By area (every vote): abortion: “Ja” 5, “Nein” 2; assisted dying: “Ja” 3; gender medicine and children: “Ja” 9, “Nein” 2, “Nicht teilgenommen” 1; conversion practices: “Ja” 6, “Nein” 1; sex-based rights: “Ja” 20, “Nein” 9, “Nicht teilgenommen” 3, “Entschuldigt” 2; parental rights and education: “Ja” 17, “Enthaltung” 1; free speech and civil liberties: “Ja” 10, “Nein” 2, “Nicht teilgenommen” 2; religious freedom: “Nein” 8, “Ja” 7, “Nicht teilgenommen” 1; marriage and family: “Ja” 116, “Nein” 67, “Enthaltung” 3, “Nicht teilgenommen” 3; surrogacy and embryology: “Entschuldigt” 1, “Ja” 1, “Nicht teilgenommen” 1; prostitution and trafficking: “Ja” 9, “Nein” 3; organ donation: “Ja” 14, “Nein” 2, “Nicht teilgenommen” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 284 vote(s): with their party's majority 280, against it 4.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 2, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 4, against us 7 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

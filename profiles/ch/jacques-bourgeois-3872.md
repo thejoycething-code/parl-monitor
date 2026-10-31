@@ -10,11 +10,20 @@ Switzerland, Nationalrat. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (ch-council-history, 21 October 2026: every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory)): nothing is said about this member's service.
+- **Last period ended:** 3 December 2023
+- **Periods:** 3 December 2007 to 3 December 2023 (Nationalrat; RL)
+- **What the source covers:** every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: RL (3 December 2007 to 3 December 2023).
+
+Party spells, as the source dates them: FDP (3 December 2007 to 4 December 2011); FDP-Liberale (5 December 2011 to 3 December 2023).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+- abortion (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-06-08; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-06-16; weak (automatic verdict, not signed off)).
+- religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-06-16; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv).
 
 ## Party history
 
@@ -25,7 +34,7 @@ Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
 Recorded positions (303): “Ja” 178, “Nein” 115, “Nicht teilgenommen” 8, “Enthaltung” 2.
 By area (every vote): abortion: “Nein” 7; assisted dying: “Nein” 2, “Ja” 1; gender medicine and children: “Ja” 8, “Nein” 4; conversion practices: “Ja” 6, “Nein” 1; sex-based rights: “Ja” 20, “Nein” 12, “Nicht teilgenommen” 2; parental rights and education: “Nein” 12, “Ja” 5, “Enthaltung” 1; free speech and civil liberties: “Nein” 8, “Ja” 5, “Nicht teilgenommen” 1; religious freedom: “Ja” 9, “Nein” 6, “Nicht teilgenommen” 1; marriage and family: “Ja” 119, “Nein” 66, “Nicht teilgenommen” 3, “Enthaltung” 1; surrogacy and embryology: “Nein” 2, “Ja” 1; prostitution and trafficking: “Nein” 9, “Ja” 2, “Nicht teilgenommen” 1; organ donation: “Ja” 16, “Nein” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 292 vote(s): with their party's majority 274, against it 18.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 2, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 4, against us 9 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

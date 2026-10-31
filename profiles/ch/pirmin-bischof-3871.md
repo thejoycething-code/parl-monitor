@@ -23,8 +23,9 @@ Party spells, as the source dates them: CVP (3 December 2007 to 3 December 2023)
 - assisted dying (Ständerat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-20; weak (automatic verdict, not signed off)).
 - marriage and family (Ständerat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 16 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Ständerat): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 12 years ago; thin (only 1 evidence item on record)).
 - sex-based rights (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-18; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/ch-5ca-*.csv).
+- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
@@ -35,7 +36,7 @@ Party spells, as the source dates them: CVP (3 December 2007 to 3 December 2023)
 Recorded positions (102): “Ja” 59, “Nein” 28, “Nicht teilgenommen” 11, “Entschuldigt” 3, “Enthaltung” 1.
 By area (every vote): abortion: “Ja” 3, “Nein” 3, “Nicht teilgenommen” 1; assisted dying: “Ja” 3; sex-based rights: “Ja” 7, “Nein” 5, “Nicht teilgenommen” 2; parental rights and education: “Ja” 1, “Nicht teilgenommen” 1; free speech and civil liberties: “Ja” 5, “Nicht teilgenommen” 5, “Entschuldigt” 1, “Nein” 1; religious freedom: “Nicht teilgenommen” 1; marriage and family: “Ja” 47, “Nein” 24, “Nicht teilgenommen” 3, “Entschuldigt” 2, “Enthaltung” 1; prostitution and trafficking: “Nein” 4, “Ja” 3, “Nicht teilgenommen” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 87 vote(s): with their party's majority 83, against it 4.
-With us or against us, on the 13 recorded vote(s) with a verdict: with us 10, against us 3 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 17 recorded vote(s) with a verdict: with us 13, against us 4 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -10,7 +10,13 @@ Switzerland, Nationalrat. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (ch-council-history, 21 October 2026: every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory)): nothing is said about this member's service.
+- **Last period ended:** 3 December 2023
+- **Periods:** 1 December 2003 to 3 December 2023 (Nationalrat; RL)
+- **What the source covers:** every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: RL (1 December 2003 to 3 December 2023).
+
+Party spells, as the source dates them: FDP (1 December 2003 to 4 December 2011); FDP-Liberale (5 December 2011 to 3 December 2023).
 
 ## 5CA placement
 
@@ -25,6 +31,7 @@ Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
 Recorded positions (303): “Ja” 152, “Nein” 84, “Entschuldigt” 35, “Enthaltung” 20, “Nicht teilgenommen” 12.
 By area (every vote): abortion: “Nein” 4, “Entschuldigt” 3; assisted dying: “Entschuldigt” 1, “Ja” 1, “Nein” 1; gender medicine and children: “Ja” 11, “Enthaltung” 1; conversion practices: “Ja” 6, “Nein” 1; sex-based rights: “Ja” 16, “Entschuldigt” 9, “Nein” 8, “Nicht teilgenommen” 1; parental rights and education: “Nein” 10, “Entschuldigt” 3, “Ja” 3, “Enthaltung” 1, “Nicht teilgenommen” 1; free speech and civil liberties: “Entschuldigt” 5, “Nein” 5, “Ja” 2, “Enthaltung” 1, “Nicht teilgenommen” 1; religious freedom: “Nicht teilgenommen” 5, “Ja” 4, “Nein” 4, “Entschuldigt” 3; marriage and family: “Ja” 106, “Nein” 49, “Enthaltung” 16, “Entschuldigt” 12, “Nicht teilgenommen” 6; surrogacy and embryology: “Entschuldigt” 1, “Ja” 1, “Nein” 1; prostitution and trafficking: “Nein” 6, “Entschuldigt” 5, “Enthaltung” 1; organ donation: “Ja” 14, “Nein” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 235 vote(s): with their party's majority 219, against it 16.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 1, against us 4 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

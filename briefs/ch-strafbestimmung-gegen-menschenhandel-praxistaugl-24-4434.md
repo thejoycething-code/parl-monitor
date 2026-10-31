@@ -35,13 +35,13 @@ Other
 
 What: Strafbestimmung gegen Menschenhandel praxistauglicher definieren. Who: [CAMPAIGNER: who brought it]. The decision lies with the Nationalrat. Where it stands: In Kommission des Ständerats (last recorded event: 2026-10-06). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 45 with us, 77 against, 79 undecided or with no record (Nationalrat). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 48 with us, 76 against, 77 undecided or with no record (Nationalrat). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Strafbestimmung gegen Menschenhandel praxistauglicher definieren (24.4434)
 - Who: [CAMPAIGNER: who brought it]; Nationalrat
 - Stage: In Kommission des Ständerats (2026-10-06)
 - Next date: none published
-- 5CA summary: 45 with us, 77 against, 79 undecided or with no record (Nationalrat).
+- 5CA summary: 48 with us, 76 against, 77 undecided or with no record (Nationalrat).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,7 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Nationalrat (Ratsmitglieder).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 201; allies (++): 0; firm opponents (--): 0, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 200; allies (++): 1; firm opponents (--): 0, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 201; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 45 with us, 77 against, 79 undecided or with no record (Nationalrat).
+1. **Vote arithmetic:** 48 with us, 76 against, 77 undecided or with no record (Nationalrat).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Nationalrat): ++ x0  + x45  0 x79  - x77  -- x0. Targets (Y): 201. The sheet is beside this file: ch-strafbestimmung-gegen-menschenhandel-praxistaugl-24-4434-5ca.csv.
+Five Column Analysis (Nationalrat): ++ x1  + x47  0 x77  - x76  -- x0. Targets (Y): 200. The sheet is beside this file: ch-strafbestimmung-gegen-menschenhandel-praxistaugl-24-4434-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -167,7 +167,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `24.4434`. Add a `bill_directions` line (direction with/against, why) to config/ch_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc ch --confirm-direction 24.4434 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
-- 5CA: NR prostitution and trafficking, from CONFIRMED readings only. NO SIGNED READINGS for area 12: 2 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 2 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- 5CA: NR prostitution and trafficking, from CONFIRMED readings only. NO SIGNED READINGS for area 12: 4 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 3 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in German (Swiss: ss, never ß).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Main Purposes; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Why is it urgent that we take action now?; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
@@ -176,3 +176,4 @@ Changelog:
 
 - 2026-10-10 tools/country_briefs.py drafted every cell
 - 2026-10-24 tools/country_briefs.py refreshed by the builder
+- 2026-10-31 tools/country_briefs.py refreshed by the builder

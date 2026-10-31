@@ -10,7 +10,13 @@ Switzerland, Nationalrat. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (ch-council-history, 21 October 2026: every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory)): nothing is said about this member's service.
+- **Last period ended:** 12 June 2020
+- **Periods:** 5 December 2011 to 12 June 2020 (Nationalrat; RL)
+- **What the source covers:** every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: RL (5 December 2011 to 12 June 2020).
+
+Party spells, as the source dates them: FDP-Liberale (5 December 2011 to 12 June 2020).
 
 ## 5CA placement
 

@@ -25,9 +25,11 @@ Party spells, as the source dates them: CVP (2 December 2019 to 3 December 2023)
 - free speech and civil liberties (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 16 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-06-16; weak (automatic verdict, not signed off)).
 - religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-13; weak (automatic verdict, not signed off)).
 - sex-based rights (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-05; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/ch-5ca-*.csv).
+- surrogacy and embryology (Nationalrat): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 10 rest on speech readings.
 
 ## Party history
 
@@ -38,7 +40,7 @@ Party spells, as the source dates them: CVP (2 December 2019 to 3 December 2023)
 Recorded positions (502): “Ja” 340, “Nein” 141, “Nicht teilgenommen” 15, “Enthaltung” 6.
 By area (every vote): abortion: “Ja” 13, “Nein” 11, “Enthaltung” 1, “Nicht teilgenommen” 1; assisted dying: “Nein” 7, “Ja” 2, “Enthaltung” 1; gender medicine and children: “Ja” 8, “Nein” 4; conversion practices: “Ja” 6, “Nein” 2; sex-based rights: “Ja” 46, “Nein” 18, “Nicht teilgenommen” 3; parental rights and education: “Ja” 25, “Nein” 8, “Nicht teilgenommen” 1; free speech and civil liberties: “Ja” 21, “Nein” 8, “Nicht teilgenommen” 3, “Enthaltung” 1; religious freedom: “Ja” 21, “Nein” 8, “Nicht teilgenommen” 1; marriage and family: “Ja” 221, “Nein” 76, “Nicht teilgenommen” 5, “Enthaltung” 3; surrogacy and embryology: “Ja” 3, “Nein” 1; prostitution and trafficking: “Ja” 19, “Nein” 6; organ donation: “Ja” 12, “Nein” 5, “Nicht teilgenommen” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 480 vote(s): with their party's majority 449, against it 31.
-With us or against us, on the 29 recorded vote(s) with a verdict: with us 15, against us 14 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 37 recorded vote(s) with a verdict: with us 18, against us 19 (28 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,7 +61,7 @@ The latest 20:
 | 19 Jun 2026 | Nein | M-E (at the vote) | [Proposition de la majorité (classer l'initiative); on: Starke Familien durch angepasste Zulagen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230406) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 16 Jun 2026 | Nein | M-E (at the vote) | [Adopter le postulat; on: Berücksichtigung von Gewalt in der elterlichen Paarbeziehung bei Entscheidungen über die Elternrechte](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254226) · bill's areas · **against their party's majority** (derived from the roll call) | sex-based rights, parental rights and education, marriage and family |
 | 11 Jun 2026 | Nicht teilgenommen | M-E (at the vote) | [Proposition de la majorité (adopter la motion); on: Kein Familiennachzug bei Stellvertreterehen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254039) · bill's areas | marriage and family, tier 1 |
-| 9 Jun 2026 | Ja | M-E (at the vote) | [Proposition de la majorité (donner suite à l'initiative); on: Übergangsregelung zur Verlängerung der Lagerfrist für kryokonservierte Eizell…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250405) · bill's areas · their vote meant: for the committee majority's proposal (donner suite à l'initiative) on the text “Übergangsregelung zur Verlängerung der Lagerfrist für kryokonservierte Eizellen” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 9 Jun 2026 | Ja | M-E (at the vote) | [Proposition de la majorité (donner suite à l'initiative); on: Übergangsregelung zur Verlängerung der Lagerfrist für kryokonservierte Eizell…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250405) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: for the committee majority's proposal (donner suite à l'initiative) on the text “Übergangsregelung zur Verlängerung der Lagerfrist für kryokonservierte Eizellen” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 4 Jun 2026 | Enthaltung | M-E (at the vote) | [Adopter la motion; on: Eine Strategie zur Bekämpfung von Desinformation](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244519) · bill's areas | free speech and civil liberties |
 | 4 Jun 2026 | Nein | M-E (at the vote) | [Adopter le postulat; on: Reform der Militärjustiz im Bereich sexueller Gewalt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244119) · bill's areas | prostitution and trafficking |
 | 30 Apr 2026 | Ja | M-E (at the vote) | [Adopter le postulat; on: Die Ost-West-Bahnverbindung über den Jurasüdfuss stärken, ohne andere Verbindungen zu verschlechtern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243483) · bill's areas · **against their party's majority** (derived from the roll call) | assisted dying |
@@ -71,7 +73,7 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 23 Sep 2026 | [Titel folgt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264227) | 26.4227 | submitted by | free speech and civil liberties, religious freedom |
+| 23 Sep 2026 | [Ausländische Einflussnahme im Abstimmungskampf zur Neutralitätsinitiative](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264227) | 26.4227 | submitted by | free speech and civil liberties, religious freedom |
 | 16 Mar 2023 | [Zustand der Bahnlinie Genf-Lyon](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233241) | 23.3241 | submitted by | assisted dying |
 
 ## Committees and groups (16)
@@ -81,11 +83,12 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (4)
+## Declared interests (5)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
 | Keine Angaben | Swiss Medical Network Advisory Board | Mitglied | ehrenamtlich |  |
+| Keine Angaben | TCS Ambulance Rescue | Mitglied | ehrenamtlich |  |
 | Stiftung | Fondation Universitaire pour le Logement Etudiant (FULE) | Mitglied | ehrenamtlich |  |
 | Verein | Mouvement Européen Suisse (MES) | Vizepräsident(in) | ehrenamtlich |  |
 | Verein | Oman Switzerland Friendship Association (OSFA) | Keine Angaben | ehrenamtlich |  |

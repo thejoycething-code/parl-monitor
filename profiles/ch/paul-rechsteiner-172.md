@@ -10,7 +10,13 @@ Switzerland, Ständerat. From the parliamentary monitor's store; positions are a
 
 ## Length of service
 
-- Not in the service source read (ch-council-history, 21 October 2026: every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory)): nothing is said about this member's service.
+- **Last period ended:** 16 December 2022
+- **Periods:** 12 December 2011 to 16 December 2022 (Ständerat; S); 2 June 1986 to 11 December 2011 (Nationalrat; S)
+- **What the source covers:** every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: S (2 June 1986 to 16 December 2022).
+
+Party spells, as the source dates them: SP (2 June 1986 to 16 December 2022).
 
 ## 5CA placement
 

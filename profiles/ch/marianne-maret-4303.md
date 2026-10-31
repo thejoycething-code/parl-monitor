@@ -34,7 +34,7 @@ Party spells, as the source dates them: CVP (2 December 2019 to 3 December 2023)
 Recorded positions (102): “Ja” 76, “Nein” 20, “Enthaltung” 3, “Nicht teilgenommen” 3.
 By area (every vote): abortion: “Ja” 4, “Nicht teilgenommen” 2, “Nein” 1; assisted dying: “Enthaltung” 1, “Ja” 1, “Nicht teilgenommen” 1; sex-based rights: “Ja” 9, “Nein” 2, “Nicht teilgenommen” 2, “Enthaltung” 1; parental rights and education: “Ja” 2; free speech and civil liberties: “Ja” 9, “Nein” 2, “Enthaltung” 1; religious freedom: “Ja” 1; marriage and family: “Ja” 57, “Nein” 18, “Nicht teilgenommen” 2; prostitution and trafficking: “Ja” 5, “Nicht teilgenommen” 2, “Nein” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 96 vote(s): with their party's majority 85, against it 11.
-With us or against us, on the 14 recorded vote(s) with a verdict: with us 9, against us 5 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 18 recorded vote(s) with a verdict: with us 12, against us 6 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

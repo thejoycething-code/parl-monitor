@@ -10,11 +10,18 @@ Switzerland, Nationalrat. From the parliamentary monitor's store; positions are 
 
 ## Length of service
 
-- Not in the service source read (ch-council-history, 21 October 2026: every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory)): nothing is said about this member's service.
+- **Last period ended:** 9 May 2022
+- **Periods:** 5 December 2011 to 9 May 2022 (Nationalrat; G)
+- **What the source covers:** every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory). Service outside it is not in it, and nothing here says whether this is a first term.
+
+Group spells, as the source dates them: G (5 December 2011 to 9 May 2022).
+
+Party spells, as the source dates them: GPS (5 December 2011 to 9 May 2022).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+- marriage and family (Nationalrat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 12 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 1 rest on speech readings.
 
 ## Party history
 
@@ -25,6 +32,7 @@ Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
 Recorded positions (272): “Ja” 169, “Nein” 85, “Nicht teilgenommen” 13, “Enthaltung” 5.
 By area (every vote): abortion: “Ja” 4; assisted dying: “Ja” 2; gender medicine and children: “Ja” 10, “Nein” 2; conversion practices: “Ja” 6, “Nein” 1; sex-based rights: “Ja” 18, “Nein” 8; parental rights and education: “Ja” 12, “Nicht teilgenommen” 3; free speech and civil liberties: “Ja” 10, “Nein” 2; religious freedom: “Nicht teilgenommen” 5, “Nein” 4, “Ja” 3, “Enthaltung” 1; marriage and family: “Ja” 103, “Nein” 68, “Nicht teilgenommen” 4, “Enthaltung” 2; surrogacy and embryology: “Nein” 2; prostitution and trafficking: “Ja” 7, “Nein” 1, “Nicht teilgenommen” 1; organ donation: “Ja” 14, “Enthaltung” 2, “Nein” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 254 vote(s): with their party's majority 251, against it 3.
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 4, against us 3 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -35,7 +43,7 @@ The latest 20:
 | 9 May 2022 | Ja | G (at the vote) | [Annahme des Postulates; on: Für mehr Neutralität der Algorithmen sorgen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20214645) · bill's areas | free speech and civil liberties |
 | 17 Mar 2022 | Ja | G (at the vote) | [Antrag der Mehrheit und des Bundesrates (Annahme der Motion); on: Präventionskampagnen gegen Gewalt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20223011) · bill's areas | sex-based rights |
 | 17 Mar 2022 | Ja | G (at the vote) | [Antrag der Mehrheit (Annahme des Postulates); on: Systematische Datenerhebung im Kultursektor zur Förderung der Gleichstellung von Frau und…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20214335) · bill's areas | sex-based rights |
-| 17 Mar 2022 | Nein | G (at the vote) | [Antrag der Mehrheit (Annahme der Motion); on: Kinderwunsch erfüllen, Eizellenspende für Ehepaare legalisieren](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20214341) · bill's areas · **against their party's majority** (derived from the roll call) | surrogacy and embryology |
+| 17 Mar 2022 | Nein | G (at the vote) | [Antrag der Mehrheit (Annahme der Motion); on: Kinderwunsch erfüllen, Eizellenspende für Ehepaare legalisieren](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20214341) · bill's areas · **against their party's majority** (derived from the roll call) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | surrogacy and embryology |
 | 16 Mar 2022 | Ja | G (at the vote) | [Annahme der Motion; on: Informations- und Beratungspflicht der Behörden über die Einbürgerung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20203814) · bill's areas | abortion |
 | 16 Mar 2022 | Ja | G (at the vote) | [Annahme des Postulates; on: Umfassende Aufarbeitung von Auslandsadoptionen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20203722) · bill's areas | parental rights and education, marriage and family |
 | 16 Mar 2022 | Ja | G (at the vote) | [Annahme der Motion; on: Jeder Kanton soll ein Gleichstellungsbüro haben](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20203693) · bill's areas | sex-based rights |

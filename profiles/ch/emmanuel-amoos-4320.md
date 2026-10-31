@@ -25,6 +25,7 @@ Party spells, as the source dates them: SP (1 June 2021 to now).
 - free speech and civil liberties (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 16 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-06-16; weak (automatic verdict, not signed off)).
 - religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-13; weak (automatic verdict, not signed off)).
 - sex-based rights (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/ch-5ca-*.csv).
@@ -38,7 +39,7 @@ Party spells, as the source dates them: SP (1 June 2021 to now).
 Recorded positions (285): “Ja” 196, “Nein” 81, “Nicht teilgenommen” 5, “Enthaltung” 3.
 By area (every vote): abortion: “Ja” 17, “Nein” 6, “Nicht teilgenommen” 1; assisted dying: “Ja” 7, “Nein” 2; conversion practices: “Ja” 1; sex-based rights: “Ja” 40, “Nein” 8; parental rights and education: “Ja” 29, “Nein” 2; free speech and civil liberties: “Ja” 25, “Nein” 5, “Nicht teilgenommen” 1; religious freedom: “Ja” 10, “Nein” 10; marriage and family: “Ja” 91, “Nein” 50, “Enthaltung” 3, “Nicht teilgenommen” 2; surrogacy and embryology: “Ja” 3, “Nicht teilgenommen” 1; prostitution and trafficking: “Ja” 18, “Nein” 4, “Nicht teilgenommen” 1; organ donation: “Ja” 2, “Nein” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 277 vote(s): with their party's majority 273, against it 4.
-With us or against us, on the 29 recorded vote(s) with a verdict: with us 8, against us 21 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 37 recorded vote(s) with a verdict: with us 8, against us 29 (28 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

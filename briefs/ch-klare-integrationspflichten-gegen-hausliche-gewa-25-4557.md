@@ -168,9 +168,9 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `25.4557`. Add a `bill_directions` line (direction with/against, why) to config/ch_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc ch --confirm-direction 25.4557 --by NAME`.
 - Readings of this bill's watched or tier-1 votes: 1 on file, 0 confirmed, 1 waiting.
-  - `nr-38765` 2026-09-22 Proposition de la majorité et du CF (Adopter la motion): no entry yet (drafted on Sunday's 5CA step)
+  - `nr-38765` 2026-09-22 Proposition de la majorité et du CF (Adopter la motion): needs reading
 - Confirm in docs/5ca-ch-readings.md (tick, then `python3 tools/country_5ca.py --cc ch --sign-from-doc --by NAME`).
-- 5CA: NR sex-based rights, from CONFIRMED readings only. NO SIGNED READINGS for area 5: 2 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 2 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- 5CA: NR sex-based rights, from CONFIRMED readings only. NO SIGNED READINGS for area 5: 12 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 2 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Recorded votes on the bill (1), newest last:
   - 2026-09-22 NR 'Proposition de la majorité et du CF (Adopter la motion)' Ja 166, Nein 24, Abst. 5
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in German (Swiss: ss, never ß).
@@ -181,3 +181,4 @@ Changelog:
 
 - 2026-10-11 tools/country_briefs.py drafted every cell
 - 2026-10-24 tools/country_briefs.py refreshed by the builder
+- 2026-10-31 tools/country_briefs.py refreshed by the builder
