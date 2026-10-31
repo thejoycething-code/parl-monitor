@@ -26,6 +26,7 @@ Group spells, as the source dates them: Grupo Parlamentario de Esquerra Republic
 - parental rights and education (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - sex-based rights (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Congreso): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-21; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/es-5ca-*.csv).
 
 ## Party history
@@ -37,7 +38,7 @@ Group spells, as the source dates them: Grupo Parlamentario de Esquerra Republic
 Recorded positions (91): “Sí” 47, “No” 37, “Abstención” 5, “No vota” 2.
 By area (every vote): abortion: “Sí” 3, “No” 1; assisted dying: “Sí” 2; conversion practices: “No” 5, “Sí” 5; sex-based rights: “Sí” 17, “No” 16, “Abstención” 2; parental rights and education: “Sí” 10, “No” 6, “Abstención” 1, “No vota” 1; free speech and civil liberties: “Sí” 8, “No” 6, “No vota” 1; religious freedom: “Abstención” 2, “No” 1; marriage and family: “Sí” 10, “No” 4; surrogacy and embryology: “Sí” 1; prostitution and trafficking: “No” 5, “Sí” 2; organ donation: “No” 1, “Sí” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 84 vote(s): with their party's majority 84, against it 0.
-With us or against us, on the 27 recorded vote(s) with a verdict: with us 2, against us 25 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 29 recorded vote(s) with a verdict: with us 3, against us 26 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

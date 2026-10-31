@@ -24,7 +24,9 @@ Group spells, as the source dates them: Grupo Parlamentario Confederal de Unidas
 - marriage and family (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Congreso): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-14; weak (automatic verdict, not signed off)).
 - sex-based rights (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Congreso): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-21; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/es-5ca-*.csv).
 
 ## Party history
@@ -36,7 +38,7 @@ Group spells, as the source dates them: Grupo Parlamentario Confederal de Unidas
 Recorded positions (91): “No” 31, “Sí” 31, “Abstención” 22, “No vota” 7.
 By area (every vote): abortion: “Sí” 3, “No” 1; assisted dying: “Sí” 2; conversion practices: “No” 5, “Sí” 5; sex-based rights: “No” 15, “Sí” 14, “Abstención” 5, “No vota” 1; parental rights and education: “Abstención” 15, “Sí” 2, “No” 1; free speech and civil liberties: “No” 7, “Sí” 6, “No vota” 2; religious freedom: “No” 2, “Abstención” 1; marriage and family: “Sí” 8, “No” 3, “No vota” 2, “Abstención” 1; surrogacy and embryology: “Sí” 1; prostitution and trafficking: “No” 4, “Sí” 2, “No vota” 1; organ donation: “No” 1, “No vota” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 62 vote(s): with their party's majority 60, against it 2.
-With us or against us, on the 22 recorded vote(s) with a verdict: with us 2, against us 20 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 25 recorded vote(s) with a verdict: with us 4, against us 21 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

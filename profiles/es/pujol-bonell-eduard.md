@@ -32,7 +32,7 @@ Group spells, as the source dates them: Grupo Parlamentario Junts per Catalunya 
 Recorded positions (26): “Sí” 14, “No” 7, “Abstención” 4, “No vota” 1.
 By area (every vote): sex-based rights: “No” 1, “Sí” 1; parental rights and education: “Sí” 8, “Abstención” 4, “No” 3; free speech and civil liberties: “Sí” 2; marriage and family: “Sí” 2, “No vota” 1; prostitution and trafficking: “No” 3; organ donation: “Sí” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 21 vote(s): with their party's majority 21, against it 0.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 0, against us 4.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 1, against us 4 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

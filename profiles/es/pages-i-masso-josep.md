@@ -25,6 +25,7 @@ Group spells, as the source dates them: Grupo Parlamentario Plural (10 March 202
 - marriage and family (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Congreso): **+** (with us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Congreso): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-14; weak (automatic verdict, not signed off)).
 - sex-based rights (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/es-5ca-*.csv).
 
@@ -37,7 +38,7 @@ Group spells, as the source dates them: Grupo Parlamentario Plural (10 March 202
 Recorded positions (65): “No” 31, “Sí” 22, “Abstención” 10, “No vota” 2.
 By area (every vote): abortion: “No” 2, “Sí” 2; assisted dying: “No” 1, “Sí” 1; conversion practices: “Sí” 4, “No” 3, “Abstención” 2, “No vota” 1; sex-based rights: “No” 14, “Sí” 11, “Abstención” 7, “No vota” 1; parental rights and education: “No” 2, “Abstención” 1; free speech and civil liberties: “No” 7, “Sí” 4, “Abstención” 1, “No vota” 1; religious freedom: “Abstención” 1, “No” 1, “Sí” 1; marriage and family: “Sí” 6, “No” 5; surrogacy and embryology: “Abstención” 1; prostitution and trafficking: “No” 2, “Sí” 2; organ donation: “No” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 53 vote(s): with their party's majority 53, against it 0.
-With us or against us, on the 20 recorded vote(s) with a verdict: with us 3, against us 17 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 21 recorded vote(s) with a verdict: with us 3, against us 18 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

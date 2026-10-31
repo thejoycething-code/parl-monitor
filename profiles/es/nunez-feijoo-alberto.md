@@ -23,7 +23,9 @@ Group spells, as the source dates them: Grupo Parlamentario Popular en el Congre
 - free speech and civil liberties (Congreso): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-04-10; weak (automatic verdict, not signed off)).
 - marriage and family (Congreso): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-10-14; weak (automatic verdict, not signed off)).
 - parental rights and education (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Congreso): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-14; weak (automatic verdict, not signed off)).
 - sex-based rights (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Congreso): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-21; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/es-5ca-*.csv).
 
 ## Party history
@@ -35,7 +37,7 @@ Group spells, as the source dates them: Grupo Parlamentario Popular en el Congre
 Recorded positions (91): “Sí” 32, “No vota” 23, “No” 21, “Abstención” 15.
 By area (every vote): abortion: “Abstención” 1, “No” 1, “No vota” 1, “Sí” 1; assisted dying: “No” 1, “No vota” 1; conversion practices: “Sí” 4, “Abstención” 2, “No” 2, “No vota” 2; sex-based rights: “No” 12, “Sí” 10, “No vota” 7, “Abstención” 6; parental rights and education: “Sí” 15, “No” 2, “Abstención” 1; free speech and civil liberties: “Abstención” 6, “No vota” 5, “Sí” 3, “No” 1; religious freedom: “No” 1, “No vota” 1, “Sí” 1; marriage and family: “No vota” 5, “Abstención” 4, “No” 3, “Sí” 2; surrogacy and embryology: “Sí” 1; prostitution and trafficking: “No vota” 5, “Abstención” 1, “No” 1; organ donation: “No vota” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 53 vote(s): with their party's majority 53, against it 0.
-With us or against us, on the 14 recorded vote(s) with a verdict: with us 14, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 16 recorded vote(s) with a verdict: with us 15, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -31,7 +31,7 @@ Group spells, as the source dates them: Grupo Parlamentario Plurinacional SUMAR 
 Recorded positions (36): “Sí” 14, “Abstención” 13, “No” 7, “No vota” 2.
 By area (every vote): abortion: “Sí” 1; assisted dying: “Sí” 1; sex-based rights: “Sí” 4, “No” 1; parental rights and education: “Abstención” 13, “No vota” 2; free speech and civil liberties: “Sí” 4, “No” 2; marriage and family: “Sí” 3; prostitution and trafficking: “No” 3, “Sí” 1; organ donation: “No” 1, “Sí” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 21 vote(s): with their party's majority 21, against it 0.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

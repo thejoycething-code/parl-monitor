@@ -25,6 +25,7 @@ Group spells, as the source dates them: Grupo Parlamentario Popular en el Congre
 - parental rights and education (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - sex-based rights (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Congreso): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-21; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/es-5ca-*.csv).
 
 ## Party history
@@ -36,7 +37,7 @@ Group spells, as the source dates them: Grupo Parlamentario Popular en el Congre
 Recorded positions (41): “Sí” 17, “No” 13, “Abstención” 11.
 By area (every vote): abortion: “No” 1, “Sí” 1; assisted dying: “No” 1; conversion practices: “Sí” 5, “Abstención” 2, “No” 2; sex-based rights: “Sí” 9, “Abstención” 6, “No” 6; parental rights and education: “No” 2, “Abstención” 1; free speech and civil liberties: “Abstención” 4, “Sí” 2, “No” 1; religious freedom: “Sí” 2, “No” 1; marriage and family: “Abstención” 3, “Sí” 3, “No” 2; surrogacy and embryology: “Sí” 1; prostitution and trafficking: “Abstención” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 30 vote(s): with their party's majority 30, against it 0.
-With us or against us, on the 14 recorded vote(s) with a verdict: with us 14, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 16 recorded vote(s) with a verdict: with us 15, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

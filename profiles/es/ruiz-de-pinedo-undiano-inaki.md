@@ -32,7 +32,7 @@ Group spells, as the source dates them: Grupo Parlamentario Mixto (30 May 2019 t
 Recorded positions (37): “Sí” 14, “No” 13, “Abstención” 10.
 By area (every vote): abortion: “Sí” 1; assisted dying: “Sí” 1; sex-based rights: “Sí” 4, “No” 1; parental rights and education: “Abstención” 10, “No” 5; free speech and civil liberties: “Sí” 4, “No” 2; marriage and family: “Sí” 3, “No” 1; prostitution and trafficking: “No” 3, “Sí” 1; organ donation: “No” 1, “Sí” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 27 vote(s): with their party's majority 27, against it 0.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 0, against us 4.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 1, against us 4 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

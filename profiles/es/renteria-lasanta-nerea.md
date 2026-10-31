@@ -26,6 +26,7 @@ Group spells, as the source dates them: Grupo Parlamentario Vasco (EAJ-PNV) (8 A
 - parental rights and education (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - sex-based rights (Congreso): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Congreso): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-21; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/es-5ca-*.csv).
 
 ## Party history
@@ -37,7 +38,7 @@ Group spells, as the source dates them: Grupo Parlamentario Vasco (EAJ-PNV) (8 A
 Recorded positions (47): “No” 28, “Sí” 14, “Abstención” 4, “No vota” 1.
 By area (every vote): abortion: “No” 2, “Sí” 1; assisted dying: “Sí” 1; conversion practices: “No” 7, “Sí” 3; sex-based rights: “No” 16, “Sí” 5, “Abstención” 2; parental rights and education: “No” 2, “Sí” 1; free speech and civil liberties: “No” 6, “Sí” 3; religious freedom: “Abstención” 2, “No” 1; marriage and family: “Sí” 6, “No” 3, “No vota” 1; surrogacy and embryology: “Sí” 1; prostitution and trafficking: “No” 2, “Sí” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 42 vote(s): with their party's majority 42, against it 0.
-With us or against us, on the 22 recorded vote(s) with a verdict: with us 6, against us 16 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 23 recorded vote(s) with a verdict: with us 6, against us 17 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

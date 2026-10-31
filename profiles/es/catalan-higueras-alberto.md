@@ -37,7 +37,7 @@ Group spells, as the source dates them: Grupo Parlamentario Mixto (28 August 202
 
 Recorded positions (91): “Sí” 46, “No” 27, “Abstención” 17, “No vota” 1.
 By area (every vote): abortion: “Sí” 2, “Abstención” 1, “No” 1; assisted dying: “No” 2; conversion practices: “Sí” 5, “Abstención” 3, “No” 2; sex-based rights: “Sí” 15, “No” 13, “Abstención” 6, “No vota” 1; parental rights and education: “Sí” 15, “No” 3; free speech and civil liberties: “Abstención” 5, “No” 5, “Sí” 5; religious freedom: “Sí” 2, “No” 1; marriage and family: “Sí” 6, “Abstención” 5, “No” 3; surrogacy and embryology: “Abstención” 1; prostitution and trafficking: “Sí” 5, “Abstención” 2; organ donation: “No” 1, “Sí” 1.
-With us or against us, on the 22 recorded vote(s) with a verdict: with us 20, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 24 recorded vote(s) with a verdict: with us 21, against us 3 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

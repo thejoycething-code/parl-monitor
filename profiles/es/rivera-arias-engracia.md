@@ -25,7 +25,9 @@ Group spells, as the source dates them: Grupo Parlamentario Plurinacional SUMAR 
 - marriage and family (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Congreso): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-14; weak (automatic verdict, not signed off)).
 - sex-based rights (Congreso): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Congreso): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-21; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/es-5ca-*.csv).
 
 ## Party history
@@ -37,7 +39,7 @@ Group spells, as the source dates them: Grupo Parlamentario Plurinacional SUMAR 
 Recorded positions (91): “No” 34, “Sí” 33, “Abstención” 23, “No vota” 1.
 By area (every vote): abortion: “Sí” 3, “No” 1; assisted dying: “Sí” 2; conversion practices: “No” 5, “Sí” 5; sex-based rights: “No” 16, “Sí” 13, “Abstención” 5, “No vota” 1; parental rights and education: “Abstención” 15, “Sí” 2, “No” 1; free speech and civil liberties: “Sí” 8, “No” 7; religious freedom: “No” 2, “Abstención” 1; marriage and family: “Sí” 8, “No” 4, “Abstención” 2; surrogacy and embryology: “Sí” 1; prostitution and trafficking: “No” 5, “Abstención” 1, “No vota” 1; organ donation: “No” 1, “Sí” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 67 vote(s): with their party's majority 67, against it 0.
-With us or against us, on the 24 recorded vote(s) with a verdict: with us 1, against us 23 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 27 recorded vote(s) with a verdict: with us 3, against us 24 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

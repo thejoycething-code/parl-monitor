@@ -33,7 +33,7 @@ Group spells, as the source dates them: Grupo Parlamentario Socialista (21 April
 Recorded positions (65): “No” 23, “Abstención” 15, “Sí” 14, “No vota” 13.
 By area (every vote): abortion: “No vota” 2; assisted dying: “No vota” 1; conversion practices: “No vota” 1; sex-based rights: “No” 16, “No vota” 5, “Sí” 4; parental rights and education: “Abstención” 15, “No” 1; free speech and civil liberties: “No vota” 4, “No” 3, “Sí” 3; marriage and family: “Sí” 5, “No” 2, “No vota” 2; prostitution and trafficking: “No” 3, “No vota” 1, “Sí” 1; organ donation: “No vota” 1, “Sí” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 3, against us 4 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 4, against us 4 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
