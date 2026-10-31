@@ -1,19 +1,20 @@
 # Ventura Urbina Luis Enrique
 
-Guatemala. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Guatemala members](index.md).
+Guatemala. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Guatemala members](index.md).
 
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (19)
+## Votes on our ground (20)
 
-Recorded positions (19): “A FAVOR” 11, “CONTRA” 8.
-By area (every vote): religious freedom: “CONTRA” 6; marriage and family: “A FAVOR” 10, “CONTRA” 2; prostitution and trafficking: “A FAVOR” 1.
+Recorded positions (20): “A FAVOR” 12, “CONTRA” 8.
+By area (every vote): religious freedom: “CONTRA” 6; marriage and family: “A FAVOR” 11, “CONTRA” 2; prostitution and trafficking: “A FAVOR” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 25 Aug 2026 | A FAVOR | not known (as listed, not at the vote) | APROBACIÓN EN TERCER DEBATE DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 6518 | marriage and family |
 | 24 Feb 2026 | CONTRA | not known (as listed, not at the vote) | APROBACIÓN DE MOCIÓN DE REVISIÓN (6337) | marriage and family |
 | 24 Feb 2026 | A FAVOR | not known (as listed, not at the vote) | APROBACIÓN DE LA REDACCIÓN FINAL DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 6337 | marriage and family |
 | 24 Feb 2026 | A FAVOR | not known (as listed, not at the vote) | APROBACIÓN DEL PREÁMBULO DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 6337 | marriage and family |

@@ -1,6 +1,6 @@
 # Ana Patricia Orantes Thomas
 
-Guatemala, Congreso de la República. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Guatemala members](index.md).
+Guatemala, Congreso de la República. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Guatemala members](index.md).
 
 - **Party:** INDEPENDIENTE; as listed, not party at the vote, X6
 - **Constituency or region:** Lista Nacional

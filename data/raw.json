@@ -2459,7 +2459,7 @@
       "sha256": "bbae0eb2f554828fd809795fca8cd2de8bbb8a842d35c93b3c3c79cbdf79c891"
     },
     "2026-10-31": {
-      "bytes": 32256368,
+      "bytes": 36439828,
       "feeds": [
         "ar-agenda",
         "ar-rollcalls",
@@ -2500,6 +2500,7 @@
         "do-rollcalls",
         "ec-rollcalls",
         "fr-rollcalls",
+        "gt-rollcalls",
         "hn-rollcalls",
         "hr-agenda",
         "hr-govdocs",
@@ -2538,10 +2539,10 @@
         "us-schedule",
         "uy-rollcalls"
       ],
-      "files": 2701,
-      "published_by": "local",
-      "published_utc": "2026-10-31T07:08:31Z",
-      "sha256": "66c6b292766a57df8068845ad5e8e6be009669655acbc32fdd92ed2a25fabe21"
+      "files": 2975,
+      "published_by": "run 41180879711",
+      "published_utc": "2026-10-31T07:42:14Z",
+      "sha256": "12e0696d6988687158884586537dde4b547e680efc6f8a4fc81ef9f532374696"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
