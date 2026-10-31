@@ -2459,7 +2459,7 @@
       "sha256": "bbae0eb2f554828fd809795fca8cd2de8bbb8a842d35c93b3c3c79cbdf79c891"
     },
     "2026-10-31": {
-      "bytes": 31966151,
+      "bytes": 32256368,
       "feeds": [
         "ar-agenda",
         "ar-rollcalls",
@@ -2519,8 +2519,10 @@
         "it-regions",
         "it-rollcalls",
         "it-secleg",
+        "legislation-gov-uk",
         "member-intel",
         "member-service",
+        "niassembly",
         "nl-agenda",
         "nl-chamber",
         "nl-rollcalls",
@@ -2536,10 +2538,10 @@
         "us-schedule",
         "uy-rollcalls"
       ],
-      "files": 2556,
+      "files": 2701,
       "published_by": "local",
-      "published_utc": "2026-10-31T06:52:56Z",
-      "sha256": "a67c31f3c265ee370c3a99af66625fa8f843fa1e1e8c188ba6cbcf03a7922217"
+      "published_utc": "2026-10-31T07:08:31Z",
+      "sha256": "66c6b292766a57df8068845ad5e8e6be009669655acbc32fdd92ed2a25fabe21"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
