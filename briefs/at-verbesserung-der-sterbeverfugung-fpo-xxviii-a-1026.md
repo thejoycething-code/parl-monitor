@@ -35,13 +35,13 @@ Life
 
 What: Verbesserung der Sterbeverfügung (FPÖ). Who: [CAMPAIGNER: who brought it]. The decision lies with the Bundesrat. Where it stands: [CAMPAIGNER: the current stage] (last recorded event: 2026-09-23). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 0 with us, 55 against, 5 undecided or with no record (Bundesrat). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 4 with us, 11 against, 45 undecided or with no record (Bundesrat). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Verbesserung der Sterbeverfügung (FPÖ) (XXVIII/A/1026)
 - Who: [CAMPAIGNER: who brought it]; Bundesrat
 - Stage: ? (2026-09-23)
 - Next date: none published
-- 5CA summary: 0 with us, 55 against, 5 undecided or with no record (Bundesrat).
+- 5CA summary: 4 with us, 11 against, 45 undecided or with no record (Bundesrat).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 60; all
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 0 with us, 55 against, 5 undecided or with no record (Bundesrat).
+1. **Vote arithmetic:** 4 with us, 11 against, 45 undecided or with no record (Bundesrat).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Bundesrat): ++ x0  + x0  0 x5  - x55  -- x0. Targets (Y): 60. The sheet is beside this file: at-verbesserung-der-sterbeverfugung-fpo-xxviii-a-1026-5ca.csv.
+Five Column Analysis (Bundesrat): ++ x0  + x4  0 x45  - x11  -- x0. Targets (Y): 60. The sheet is beside this file: at-verbesserung-der-sterbeverfugung-fpo-xxviii-a-1026-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -168,7 +168,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-10-21; delivery 2026-11-11 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `XXVIII/A/1026`. Add a `bill_directions` line (direction with/against, why) to config/at_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc at --confirm-direction XXVIII/A/1026 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
-- 5CA: BR assisted dying, from CONFIRMED readings only. NO SIGNED READINGS for area 2: 2 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 2 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- 5CA: BR assisted dying, from CONFIRMED readings only. Readings for area 2: 1 signed, 1 unsigned; 1 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in German (Austrian).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Main Purposes; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Why is it urgent that we take action now?; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
@@ -178,3 +178,4 @@ Changelog:
 - 2026-10-17 tools/country_briefs.py drafted every cell
 - 2026-10-21 tools/country_briefs.py refreshed by the builder
 - 2026-10-24 tools/country_briefs.py refreshed by the builder
+- 2026-10-31 tools/country_briefs.py refreshed by the builder

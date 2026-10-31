@@ -170,7 +170,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-10-28, latest 2026-10-16; delivery 2026-10-30. Working days skip weekends only; the country's public holidays are not checked. URGENT: the key date is too close for a normal run.
 - SIGN-OFF: no bill direction on file for `A-BI/1/00942 TOP 6`. Add a `bill_directions` line (direction with/against, why) to config/at_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc at --confirm-direction A-BI/1/00942 TOP 6 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
-- 5CA: NR parental rights and education, from CONFIRMED readings only. Readings for area 6: 1 signed, 2 unsigned. Only signed readings place anyone; unsigned divisions appear in Comments as evidence.
+- 5CA: NR parental rights and education, from CONFIRMED readings only. Readings for area 6: 1 signed, 5 unsigned; 5 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in German (Austrian).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
@@ -178,3 +178,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-24 tools/country_briefs.py drafted every cell
+- 2026-10-31 tools/country_briefs.py refreshed by the builder

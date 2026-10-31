@@ -107,7 +107,7 @@ Key dates: introduced 2026-09-28; last recorded event 2026-09-28; next none in t
 Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 "SIGN-OFF: bill direction `XXVIII/A/1054` = with, confirmed by Christopher Joyce on 2026-10-12."
 No watched or tier-1 vote on this bill in the store yet.
-"5CA: BR religious freedom, from CONFIRMED readings only. NO SIGNED READINGS for area 8: 3 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 2 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only."
+"5CA: BR religious freedom, from CONFIRMED readings only. NO SIGNED READINGS for area 8: 4 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 3 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only."
 Language: campaigner text in English (rulebook rule 6); the petition itself is in German (Austrian).
 "Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list."
 Possible Survival: a free-speech or religious-freedom measure can reach CitizenGO itself; check before typing it Opportunity.
@@ -116,3 +116,4 @@ Changelog: 2026-10-11 tools/country_briefs.py drafted every cell
 Changelog: 2026-10-17 tools/country_briefs.py refreshed by the builder; now READY (stances confirmed)
 Changelog: 2026-10-21 tools/country_briefs.py refreshed by the builder
 Changelog: 2026-10-24 tools/country_briefs.py refreshed by the builder
+Changelog: 2026-10-31 tools/country_briefs.py refreshed by the builder

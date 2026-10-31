@@ -33,15 +33,15 @@ Family & Education
 
 ### 🔒 Background / Context
 
-What: Es-gibt-nur-zwei-Geschlechter-Novelle (FPÖ). Who: [CAMPAIGNER: who brought it]. The decision lies with the Nationalrat. Where it stands: [CAMPAIGNER: the current stage] (last recorded event: 2026-09-23). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Es-gibt-nur-zwei-Geschlechter-Novelle (FPÖ). Who: [CAMPAIGNER: who brought it]. The decision lies with the Bundesrat. Where it stands: [CAMPAIGNER: the current stage] (last recorded event: 2026-09-23). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 56 with us, 126 against, 1 undecided or with no record (Nationalrat). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 6 with us, 23 against, 31 undecided or with no record (Bundesrat). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Es-gibt-nur-zwei-Geschlechter-Novelle (FPÖ) (XXVIII/A/1021)
-- Who: [CAMPAIGNER: who brought it]; Nationalrat
+- Who: [CAMPAIGNER: who brought it]; Bundesrat
 - Stage: ? (2026-09-23)
 - Next date: none published
-- 5CA summary: 56 with us, 126 against, 1 undecided or with no record (Nationalrat).
+- 5CA summary: 6 with us, 23 against, 31 undecided or with no record (Bundesrat).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -54,15 +54,15 @@ Path to victory: 56 with us, 126 against, 1 undecided or with no record (Nationa
 Method:
 1. emails to the Abgeordneten during the campaign, one per signature
 2. on the delivery date, each member receives the number of signatures from their own constituency
-3. a photographed handover at the Nationalrat and a PDF of the total for every member
+3. a photographed handover at the Bundesrat and a PDF of the total for every member
 
 ### ✏️ Ideas for eventual Offline Actions
 
-1. **Handover.** A photographed delivery of the signatures at the Nationalrat on 2026-11-11. Cost: €. Owner: Media Campaigner.
+1. **Handover.** A photographed delivery of the signatures at the Bundesrat on 2026-11-11. Cost: €. Owner: Media Campaigner.
 2. **Constituency letters.** Supporters write to their own Abgeordneten in the week before 2026-11-11. Cost: €. Owner: Media Campaigner.
-3. **Press conference.** With allied experts on the day of the handover, in front of the Nationalrat. Cost: €€. Owner: Media Campaigner.
+3. **Press conference.** With allied experts on the day of the handover, in front of the Bundesrat. Cost: €€. Owner: Media Campaigner.
 4. **Geo-targeted ads.** In the constituencies of the undecided members, in the last two weeks before 2026-11-11. Cost: €€. Owner: Media Campaigner.
-5. **Vigil.** Near the Nationalrat on the eve of 2026-11-11, where it fits the list. Cost: €. Owner: Media Campaigner.
+5. **Vigil.** Near the Bundesrat on the eve of 2026-11-11, where it fits the list. Cost: €. Owner: Media Campaigner.
 
 ### 🔒 Petitions related TIM project (Targeting Inactive Members)
 
@@ -80,8 +80,8 @@ Christopher Joyce
 
 ### ✏️ Who is the petition addressed to?
 
-All members of the Nationalrat (Abgeordneten).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 1; allies (++): 56; firm opponents (--): 126, no petition.
+All members of the Bundesrat (Abgeordneten).
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 60; allies (++): 0; firm opponents (--): 0, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 1; alli
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 56 with us, 126 against, 1 undecided or with no record (Nationalrat).
+1. **Vote arithmetic:** 6 with us, 23 against, 31 undecided or with no record (Bundesrat).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -134,7 +134,7 @@ N/A: AA emails carry the generic monthly-donation footer only.
 
 ### ✏️ What should the image for this campaign look like?
 
-Text-free 16:9 editorial photograph: the empty chamber of the Nationalrat in soft morning light, papers on a desk in the foreground. Mood: a decision is coming. Avoid: identifiable real people, party colours or logos, anything graphic.
+Text-free 16:9 editorial photograph: the empty chamber of the Bundesrat in soft morning light, papers on a desk in the foreground. Mood: a decision is coming. Avoid: identifiable real people, party colours or logos, anything graphic.
 Alternative 1: a close-up of a voting button panel, shallow depth of field.
 Alternative 2: the building's facade at dusk, lights on in the windows.
 Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Nationalrat): ++ x56  + x0  0 x1  - x0  -- x126. Targets (Y): 1. The sheet is beside this file: at-es-gibt-nur-zwei-geschlechter-novelle-fpo-xxviii-a-1021-5ca.csv.
+Five Column Analysis (Bundesrat): ++ x0  + x6  0 x31  - x23  -- x0. Targets (Y): 60. The sheet is beside this file: at-es-gibt-nur-zwei-geschlechter-novelle-fpo-xxviii-a-1021-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -168,7 +168,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-10-21; delivery 2026-11-11 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: bill direction `XXVIII/A/1021` = with is a DRAFT (Es-gibt-nur-zwei-Geschlechter-Novelle (Gesetzesantrag, 23 September 2026). No taxonomy term in the title.). Confirm with `python3 tools/country_5ca.py --cc at --confirm-direction XXVIII/A/1021 --by NAME`; the ask, the storytelling line and the campaign name wait for it.
 - No watched or tier-1 vote on this bill in the store yet.
-- 5CA: NR sex-based rights, from CONFIRMED readings only. Readings for area 5: 6 signed, 13 unsigned; 1 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- 5CA: BR sex-based rights, from CONFIRMED readings only. NO SIGNED READINGS for area 5: 4 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 2 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in German (Austrian).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Main Purposes; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Why is it urgent that we take action now?; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
@@ -178,3 +178,4 @@ Changelog:
 - 2026-10-17 tools/country_briefs.py drafted every cell
 - 2026-10-21 tools/country_briefs.py refreshed by the builder
 - 2026-10-24 tools/country_briefs.py refreshed by the builder
+- 2026-10-31 tools/country_briefs.py refreshed by the builder

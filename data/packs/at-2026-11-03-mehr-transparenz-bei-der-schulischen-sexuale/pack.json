@@ -1,0 +1,42 @@
+{
+ "cc": "at",
+ "date": "2026-11-03",
+ "built": "2026-10-31",
+ "sample": false,
+ "subject": "XXVIII/A/1120",
+ "title": "Mehr Transparenz bei der schulischen Sexualerziehung (FPÖ)",
+ "ids": [
+  "XXVIII/A/1120",
+  "agenda:A-BI/1/00942 TOP 6"
+ ],
+ "areas": [
+  6
+ ],
+ "chamber": null,
+ "bill_votes": [],
+ "decisive": [],
+ "topic_votes": [
+  "XXVIII/A/504@XXVIII/NRSITZ/87#106",
+  "XXVII/UEA/1023@XXVII/NRSITZ/202#TEXTOBJ_291396",
+  "XXVII/A/927@XXVII/NRSITZ/64#TEXTOBJ_230253",
+  "XXVI/A/911@XXVI/NRSITZ/86#Seite_0284.html+2",
+  "XXVI/A/911@XXVI/NRSITZ/86#Seite_0284.html",
+  "XXVI/A/708@XXVI/NRSITZ/74#Seite_0258.html"
+ ],
+ "own_votes": [],
+ "agenda": [
+  "A-BI/1/00942 TOP 6"
+ ],
+ "agenda_state": "collected",
+ "confirmed_readings": 1,
+ "members": 182,
+ "watch": [],
+ "speakers": [],
+ "attendance": [],
+ "auto": {
+  "reason": "big",
+  "score": 3,
+  "where": "NATIONALRAT",
+  "matched_by": "XXVIII/A/1120"
+ }
+}

@@ -4,25 +4,49 @@
    "2026-10-11 tools/country_briefs.py drafted every cell",
    "2026-10-17 tools/country_briefs.py refreshed by the builder; now READY (stances confirmed)",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
-   "2026-10-24 tools/country_briefs.py refreshed by the builder"
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "db10155063543013fa5d50607fb261cd5f1d0ebc2dd5089d5e10cec3f0a0eefa",
+  "content": "ed15c99c78bf6fa38618720b2445706da210a26a9a618887e9ef3a21f568c50d",
   "generated": "2026-10-11",
   "key": "XXVIII/A/1054",
   "ready": true,
-  "sha": "aa01a1d9f60187adab153f55cc8a7bc306dba3a24859f9c6e5fc313c1141f767",
+  "sha": "7f486e062f0cedcd86570338e639db0df0a6397550c39b22e06e1ead70769549",
   "title": "Anti-Gesichtsverhüllungsgesetz- und Strafgesetzbuch-Novelle 2026 (FPÖ)"
  },
  "at-antrag-der-abgeordneten-ricarda-berger-kolleginn-a-bi-1-00942-top-6": {
   "changelog": [
-   "2026-10-24 tools/country_briefs.py drafted every cell"
+   "2026-10-24 tools/country_briefs.py drafted every cell",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "5ae6fe278fc65dbe4136526cf9d5cedc0276591a721696fdfdb9171615668582",
+  "content": "15e897a772f96efac3b688fdbc62bcc1cf620f41beded3133990bcfe34494f00",
   "generated": "2026-10-24",
   "key": "A-BI/1/00942 TOP 6",
   "ready": false,
-  "sha": "08bd993e32ee463f3873e37fab7b37bc2464496c2e5da0d12667ab96d5accca3",
+  "sha": "dc7d548b8fa30bda29f4dcd45458e1584b118262fb0efa7f27c57ec9728574ad",
   "title": "Antrag der Abgeordneten Ricarda Berger, Kolleginnen und Kollegen betreffend Mehr Transparenz bei der schulischen Sexualerziehung (1120/A(E))"
+ },
+ "at-antrag-der-abgeordneten-ricarda-berger-kolleginn-a-fa-1-00920-top-3": {
+  "changelog": [
+   "2026-10-31 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "91eaade7951c01972bade672801554b495dbdd4a951aa801e71d0b2707c37836",
+  "generated": "2026-10-31",
+  "key": "A-FA/1/00920 TOP 3",
+  "ready": false,
+  "sha": "890c9400a3d158db36741f0ec5045404d56aeeb15241212c9c8893e830270c3c",
+  "title": "Antrag der Abgeordneten Ricarda Berger, Kolleginnen und Kollegen betreffend Österreichische Familien entlasten statt weiter vertrösten - Elterngeld jetzt! (1143/A(E))"
+ },
+ "at-ausschussbegutachtung-betr-ja-zum-schutz-der-kin-xxviii-aua-107": {
+  "changelog": [
+   "2026-10-31 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "3b05c6b2640a9269619516b718850d1aee96fd45de3dc5806ea40f11e04ea11f",
+  "generated": "2026-10-31",
+  "key": "XXVIII/AUA/107",
+  "ready": false,
+  "sha": "95017abf893fe32fb3b87137cc7562ae06b1f786808cb0a937ec4982fa5ecffc",
+  "title": "Ausschussbegutachtung betr. \"JA zum Schutz der Kinderrechte. JA zum 3. Fakultativprotokoll (individuelles Beschwerderecht für Kinder). NEIN zu den IGV der WHO, die Kinder- und Elternrechte nicht explizit schützen.\""
  },
  "at-burgerinitiative-betreffend-ja-zum-schutz-der-ki-a-pb-1-00932-top-24": {
   "changelog": [
@@ -40,13 +64,14 @@
   "changelog": [
    "2026-10-17 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
-   "2026-10-24 tools/country_briefs.py refreshed by the builder"
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "5bc7d8593dfb4c78edc024a4b102bc03049f530321466055e7d198481ff7195e",
+  "content": "1dac31017fd8ab9de4e43e1464573a5d09bab50c8b1f5d621481295a13e5b412",
   "generated": "2026-10-17",
   "key": "XXVIII/A/1021",
   "ready": false,
-  "sha": "a083335206988e5ada7ec70231be342455391a3befd4349a6526b15aecd8bee7",
+  "sha": "98197b4fd697ad95597c29318649098647662dc4c8ed9b1c7e823cbfcda63e00",
   "title": "Es-gibt-nur-zwei-Geschlechter-Novelle (FPÖ)"
  },
  "at-es-gibt-nur-zwei-geschlechter-novelle-xxviii-a-1021": {
@@ -76,26 +101,28 @@
  "at-mehr-transparenz-bei-der-schulischen-sexualerzie-xxviii-a-1120": {
   "changelog": [
    "2026-10-17 tools/country_briefs.py drafted every cell",
-   "2026-10-21 tools/country_briefs.py refreshed by the builder"
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "31d3e731681630434c533ea1cb8d795bb688ea8061981145a5c2e6227357fa70",
+  "content": "896a8d69f1503ee19825d852af8817d536eb9ac7ca9b7019cd9b6a925d8d6ec6",
   "generated": "2026-10-17",
   "key": "XXVIII/A/1120",
   "ready": false,
-  "sha": "2a39fa4164106576a6fe1c09dadcdc1e7c8a53d394e3db4297087f88f8208e3f",
+  "sha": "8703e480b7abd81779a90fd9cef4dee4fb402eea91f07c291c97b7a096ee5126",
   "title": "Mehr Transparenz bei der schulischen Sexualerziehung (FPÖ)"
  },
  "at-osterreichische-familien-entlasten-statt-weiter-xxviii-a-1143": {
   "changelog": [
    "2026-10-17 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
-   "2026-10-24 tools/country_briefs.py refreshed by the builder"
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "04f4be6200ade4e3d8a29c4d717cea52a173d968c16373b58499850bee2af0f6",
+  "content": "df04872725c3fb3e639ca9bdc9c7b9b32509ced9215e686893a72bf694e7a9ab",
   "generated": "2026-10-17",
   "key": "XXVIII/A/1143",
   "ready": false,
-  "sha": "960f94f23e50405bfd74932d5c51e8d857ab1ddc3c1c387f15fda61d75ee4996",
+  "sha": "c3508092fb3ef312e7fb17df3ca5c3ab4402472582c3511191814a5c27d938ac",
   "title": "Österreichische Familien entlasten statt weiter vertrösten - Elterngeld jetzt! (FPÖ)"
  },
  "at-schutz-christlicher-minderheiten-als-voraussetzu-xxviii-a-1022": {
@@ -103,13 +130,14 @@
    "2026-10-11 tools/country_briefs.py drafted every cell",
    "2026-10-17 tools/country_briefs.py refreshed by the builder",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
-   "2026-10-24 tools/country_briefs.py refreshed by the builder"
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "af589dc18d05e23f5928d3dd2d02061dd9b5face951f058d1a682f0986e7d363",
+  "content": "b12c1763c129cf7b1884774841a0f0b95cb4b0a2f484a47e1df943a684b0d901",
   "generated": "2026-10-11",
   "key": "XXVIII/A/1022",
   "ready": false,
-  "sha": "5d0bb93eda4ddb9e08c3599e8c4f7cd100927d12a76f6f2bb654fb5effb66aab",
+  "sha": "7f7bff7fcfb4f8741d206a5dfb8ed92ff6c8b00bc40d6c0dfeedff2426da4fbb",
   "title": "Schutz christlicher Minderheiten als Voraussetzung für österreichische Entwicklungshilfe (FPÖ)"
  },
  "at-sterbeverfugungsgesetz-novelle-2026-stvfg-nov-20-xxviii-i-525": {
@@ -117,26 +145,28 @@
    "2026-10-11 tools/country_briefs.py drafted every cell",
    "2026-10-17 tools/country_briefs.py refreshed by the builder",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
-   "2026-10-24 tools/country_briefs.py refreshed by the builder"
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "323b4fdfb4871c7a6d7537e503cd4766a726a9fc1a0b6ef664f67d0c92341e29",
+  "content": "fbe176fac4f4ffe5461e6fcab0a8bba54ffbe43475b63b49ea897416f5ac69c7",
   "generated": "2026-10-11",
   "key": "XXVIII/I/525",
   "ready": false,
-  "sha": "910b2e3c39ecc02c9b64edeaf6cb4331f1802ba89f5c5336b0c6d55943acf996",
+  "sha": "2d49a9bf664a9b3582d58b8e9c9f24b27e0133b7bba9f812e5bdc89eb4d922d5",
   "title": "Sterbeverfügungsgesetz-Novelle 2026 - StVfG-Nov 2026"
  },
  "at-verbesserung-der-sterbeverfugung-fpo-xxviii-a-1026": {
   "changelog": [
    "2026-10-17 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
-   "2026-10-24 tools/country_briefs.py refreshed by the builder"
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "0976b279541e611ef677100bbb4666ceac976859a5e2c3a97375e68849953ac6",
+  "content": "3f56e6215bd937e07d1d42c1cb5c0adff7008b07f3b737b936b7e867cde9abfb",
   "generated": "2026-10-17",
   "key": "XXVIII/A/1026",
   "ready": false,
-  "sha": "fb43f6b32cf318e790ed0fbf8990b928b3b6aec2aa82985c91b2d1f22a73cefa",
+  "sha": "14ab1c1b270632cbed489761f7a93ba4ed0c63aecd09e49cafba616e18d06870",
   "title": "Verbesserung der Sterbeverfügung (FPÖ)"
  },
  "at-verbesserung-der-sterbeverfugung-xxviii-a-1026": {
@@ -155,13 +185,14 @@
    "2026-10-11 tools/country_briefs.py drafted every cell",
    "2026-10-17 tools/country_briefs.py refreshed by the builder; now READY (stances confirmed)",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
-   "2026-10-24 tools/country_briefs.py refreshed by the builder"
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "e72ba405b7054a9e4a6a9822523a943e41250870b42e0af9c4889cb24c841c1f",
+  "content": "cb61612f83d3dc6f26db58bfb5916edd9cd1a21accdbc59bc32b614664374141",
   "generated": "2026-10-11",
   "key": "XXVIII/A/1059",
   "ready": true,
-  "sha": "dbb9abb5efcc930c7bf27b6b9d8d675f432eb7c44938b31c8aa6b9fda23ada1c",
+  "sha": "e3161bd4f537055e9794537f78fb17b3bd1246ba23c4bd19d6f330041b1aa77c",
   "title": "Verschärfung des Schutzes vor Zwangsverschleierung und Anpassung des Anti-Gesichtsverhüllungsgesetzes nach internationalem Vorbild (FPÖ)"
  }
 }

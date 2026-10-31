@@ -15,11 +15,14 @@ Group spells, as the source dates them: SPÖ (13 April 2023 to now).
 
 ## 5CA placement
 
+- abortion (Bundesrat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), this week; thin (only 1 evidence item on record)).
 - assisted dying (Bundesrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-07-15; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Bundesrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-20; weak (automatic verdict, not signed off)).
 - marriage and family (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-07-17; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Bundesrat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), this week; thin (only 1 evidence item on record)).
 - religious freedom (Bundesrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-18; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/at-5ca-*.csv).
+- surrogacy and embryology (Bundesrat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), this week; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/at-5ca-*.csv): 3 of these 7 rest on speech readings.
 
 ## Votes on our ground (20)
 
@@ -47,7 +50,7 @@ Every vote:
 | 17 Jul 2025 | Dagegen (DERIVED) | SPÖ (group's vote on the day, X5) | [Antrag; on: Kopftuchverbot an Österreichs Schulen (FPÖ)](https://www.parlament.gv.at/dokument/BR/BRSITZ/980/fnameorig_1752660.html#28) · their vote meant: to oppose the motion on a headscarf ban in Austrian schools (read by the free session judge) | religious freedom, tier 1 |
 | 8 May 2025 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Unselbständiger Entschließungsantrag; on: Menschenrechte der LGBTIQ+ Community auf europäischer und internationaler Ebene (ÖVP, SPÖ, OF)](https://www.parlament.gv.at/dokument/BR/BRSITZ/977/fnameorig_1726283.html#80) | sex-based rights, tier 2 |
 | 13 Mar 2025 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Antrag, keinen Einspruch zu erheben; on: Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung (ÖVP, SPÖ, NEOS, GRÜNE)](https://www.parlament.gv.at/dokument/BR/BRSITZ/975/fnameorig_1708974.html#55) | marriage and family, tier 2 |
-| 20 Dec 2023 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Antrag, keinen Einspruch zu erheben; on: Abstammungsrechts-Anpassungsgesetz 2023 - AbAG 2023 (ÖVP, GRÜNE)](https://www.parlament.gv.at/dokument/BR/BRSITZ/961/fnameorig_1637775.html#TEXTOBJ_314345) · their vote meant: to raise no objection to the text “Abstammungsrechts-Anpassungsgesetz 2023 - AbAG 2023 (ÖVP, GRÜNE)”, letting the law proceed (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 20 Dec 2023 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Antrag, keinen Einspruch zu erheben; on: Abstammungsrechts-Anpassungsgesetz 2023 - AbAG 2023 (ÖVP, GRÜNE)](https://www.parlament.gv.at/dokument/BR/BRSITZ/961/fnameorig_1637775.html#TEXTOBJ_314345) · their vote meant: to raise no objection to XXVII/A/3754 (Abstammungsrechts-Anpassungsgesetz 2023 - AbAG 2023: Parentage law adjusted so a mother's female partner…), letting the law proceed (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 20 Dec 2023 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Antrag; on: Den Digital Services Act in der Praxis zum Leben erwecken (SPÖ)](https://www.parlament.gv.at/dokument/BR/BRSITZ/961/fnameorig_1637775.html#TEXTOBJ_314189) | free speech and civil liberties, tier 1 |
 | 7 Dec 2023 | Dagegen (DERIVED) | SPÖ (group's vote on the day, X5) | [Antrag, keinen Einspruch zu erheben; on: Meldegesetz, Personenstandsgesetz u.a., Änderung](https://www.parlament.gv.at/dokument/BR/BRSITZ/960/fnameorig_1636507.html#TEXTOBJ_311435) · their vote meant: for objecting to it, sending it back to the Nationalrat (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 

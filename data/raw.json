@@ -2459,8 +2459,18 @@
       "sha256": "bbae0eb2f554828fd809795fca8cd2de8bbb8a842d35c93b3c3c79cbdf79c891"
     },
     "2026-10-31": {
-      "bytes": 22315216,
+      "bytes": 28840052,
       "feeds": [
+        "at-agenda",
+        "at-chamber",
+        "at-courts",
+        "at-govdocs",
+        "at-landtage",
+        "at-ministers",
+        "at-petitions",
+        "at-regional-agenda",
+        "at-ris",
+        "at-rollcalls",
         "be-agenda",
         "be-chamber",
         "be-govdocs-health",
@@ -2492,12 +2502,13 @@
         "it-rollcalls",
         "it-secleg",
         "member-intel",
+        "member-service",
         "us-division-brief"
       ],
-      "files": 1991,
+      "files": 2372,
       "published_by": "local",
-      "published_utc": "2026-10-31T04:06:03Z",
-      "sha256": "43f2b004ea90b7c9a8dbc2a539d6b983d5407b2b6ed15f8d48d0366a4c4b982c"
+      "published_utc": "2026-10-31T04:28:06Z",
+      "sha256": "f34c1a9a49e294101f8d03e646ed671631d2fac2c01ee6b2b94a6ffd699c2293"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

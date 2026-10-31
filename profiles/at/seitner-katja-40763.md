@@ -34,7 +34,7 @@ Every vote:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (12)
+## Declared interests (13)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
@@ -48,10 +48,11 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Verein Daheim in NÖ | Obfrau | keine Vermögensvorteile |  |
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Wir Niederösterreicherinnen - ÖVP-Frauen Scheibbs | Obfrau-Stellvertreterin | keine Vermögensvorteile |  |
 | Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | NÖ Bürgschaften und Beteiligungen GmbH, Seidengasse 9-11 / Top 3.1, 1070 Wien, FN 94358m | Mitglied des Aufsichtsrats | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Eigene selbstständige Tätigkeit | Selbstständige Pilates-Trainerin (ab 01.11.2026) | Vermögensvorteile (lit. b) |  |
 | Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | NÖAAB (Niederösterreichischer Arbeitnehmerinnen- u. Arbeitnehmerbund) | Landesgeschäftsführerin | Vermögensvorteile (lit. a) |  |
 | Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Stadtgemeinde Wieselburg | Mitglied im Gemeinderat | Vermögensvorteile (lit. c) |  |
 
-From the declaration lodged with the the register on 22 October 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-BR.html).
+From the declaration lodged with the the register on 30 October 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-BR.html).
 
 The register's own words; nothing here is a judgement of the interest.
 

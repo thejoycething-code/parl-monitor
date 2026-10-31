@@ -65,10 +65,11 @@ The latest 20:
 | 23 Sep 2026 | [Aufarbeitung und Konsequenzen der Unterwanderung der Direktion für Staatsschutz und Nachrichtendienst durch die islamistische Muslimbruders…](https://www.parlament.gv.at/gegenstand/XXVIII/A/1032) | XXVIII/A/1032 | named on the item (Selbständiger Entschließungsantrag) | religious freedom |
 | 18 Jun 2025 | [Stärkung des Staatsschutzes im Kampf gegen den islamistischen Terrorismus (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/A/354) | XXVIII/A/354 | named on the item (Selbständiger Entschließungsantrag) | religious freedom |
 
-## Questions on our ground (6)
+## Questions on our ground (7)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 27 Oct 2026 | [Vollzug des Anti-Gesichtsverhüllungsgesetzes in Wien - Frist für die Beantwortung 27.12.2026 (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/7431) | XXVIII/J/7431 | named on the item (Schriftliche Anfrage) | religious freedom |
 | 12 Oct 2026 | [Verbotsgesetz für den politischen Islam (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/M/93) | XXVIII/M/93 | named on the item (Mündliche Anfrage) | religious freedom |
 | 26 May 2026 | [Altersfeststellung, Obsorge, Kosten sowie Leistungen für unbegleitete minderjährige Fremde - beantwortet durch 5564/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/6150) | XXVIII/J/6150 | named on the item (Schriftliche Anfrage) | marriage and family |
 | 21 May 2026 | [Mögliche Scheinunternehmensstrukturen, ungeklärte Finanzflüsse sowie sicherheitspolitische Risiken im Umfeld des Imam-Ali-Zentrums in Wien…](https://www.parlament.gv.at/gegenstand/XXVIII/J/6124) | XXVIII/J/6124 | named on the item (Schriftliche Anfrage) | religious freedom |
