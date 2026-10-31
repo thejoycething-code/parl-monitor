@@ -2459,8 +2459,9 @@
       "sha256": "bbae0eb2f554828fd809795fca8cd2de8bbb8a842d35c93b3c3c79cbdf79c891"
     },
     "2026-10-31": {
-      "bytes": 7429388,
+      "bytes": 10329316,
       "feeds": [
+        "be-rollcalls",
         "it-agenda",
         "it-chamber",
         "it-courts",
@@ -2474,10 +2475,10 @@
         "it-secleg",
         "member-intel"
       ],
-      "files": 621,
+      "files": 1030,
       "published_by": "local",
-      "published_utc": "2026-10-31T01:29:41Z",
-      "sha256": "43cc6ab3e05ce240037bafcb6fcc763ef1c2f646df02fd6be6f696cbc29f2810"
+      "published_utc": "2026-10-31T02:30:33Z",
+      "sha256": "2166f9a7a95930390b712ace8ee727fbfa9216f9be48f4f05c2452bbf1e6c317"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
