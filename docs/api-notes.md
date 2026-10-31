@@ -1695,3 +1695,14 @@ votes now come from there (docs/us-scope.md). `api.govinfo.gov` answered 500
 to robots.txt on the same probe; the Record reader uses only www.govinfo.gov
 (the sitemap, MODS and granule pages). The Digest's text carries runs of
 NUL bytes after some lines; the reader strips them.
+
+## watch.vote public API (31 October 2026, tools/us_senate_record.py)
+
+Documented at watch.vote/docs/api-reference. `GET /api/public/v1/votes?congress=&chamber=senate&limit=&offset=`
+returns `{votes, count, offset, limit}`, newest first, limit at most 100;
+no session or date filter. `GET /votes/{id}/positions?page=` takes the
+numeric id or a key such as `119-2026-s244` and returns `{vote, positions,
+count, total, page, pageSize, pageCount}`; a position is `{bioguideId, name,
+party, state, position}`. Keyless limit 100 requests per 15 minutes (1,000
+an hour with `X-API-Key`). Not reachable from the cloud session's proxy;
+first live read will be the Mini's US weekly.

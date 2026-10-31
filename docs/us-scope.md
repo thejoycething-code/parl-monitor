@@ -556,6 +556,19 @@ question and result; `pull_senate` replaces them with senate.gov's file
 when that answers again. Runs in `jobs/us-weekly.sh` every week after the
 Congress step. Fixtures: `tests/fixtures/us_senate_record/`.
 
+**Second fallback: watch.vote (31 October 2026).** Roll calls of the current
+session that neither senate.gov nor the Record gave are read from
+watch.vote's documented public API (`/api/public/v1/votes`, newest first,
+then `/votes/{id}/positions`), keyless at 100 requests per 15 minutes and
+paced at one per 10 s, at most 8 list pages and 25 roll calls a run. Its
+positions carry Bioguide IDs, so nothing is matched by name; a roll call is
+stored only when every position is Yea/Nay/Present/Not Voting and their
+count is the total given. Rows carry `record_source = 'watchvote'`; senate.gov
+replaces them like the Record's. watch.vote's terms (section 4) bar
+systematic scraping and redistribution, so it is a narrow last resort, not a
+bulk source: if it is ever needed for more than a few votes a week, ask for
+an API key and their permission first.
+
 ### Senate amendment purposes: the House rule, both chambers (9 October 2026)
 
 A Senate amendment vote names its amendment's purpose in the vote file

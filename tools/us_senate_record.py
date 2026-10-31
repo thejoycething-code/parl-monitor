@@ -60,6 +60,19 @@ the Senate granules on those pages are read, and every Senate granule of a
 class that can hold a roll call (SKIP_CLASSES below, from the classes of 30
 September 2026) only when those pages do not give every vote counted.
 
+WATCH.VOTE, THE SECOND FALLBACK (31 October 2026, Chris: "build 1"). After
+the Record, this session's Senate roll calls still missing (none of
+senate.gov, the Record) are read from watch.vote's documented public API
+(keyless; 100 requests per 15 minutes, paced here at one per 10 s; at most
+WV_MAX_PAGES list pages and WV_MAX_VOTES roll calls a run). Its positions
+carry Bioguide IDs, so nothing is matched by name; a roll call is stored only
+when every position is one we know and their count is the total it gives.
+Rows carry record_source 'watchvote'; the Record never re-stores a held roll
+call and senate.gov replaces either fallback. watch.vote's terms (section 4)
+bar systematic scraping and redistribution: this reads a handful of roll
+calls a week through the API it documents for programs, and only when both
+official routes failed. --no-watch-vote reads the Record only.
+
 Separation guarantee: writes us_divisions, us_votes, us_members (via
 us_rollcalls.store_division) and the shared gaps table. ONE WRITER AT A
 TIME on the store.
@@ -117,6 +130,20 @@ CLOTURE_ON = re.compile(r"bring to a close debate on (.*?)\.[ \t]*\n", re.S)
 BILL = re.compile(r"(?<![A-Za-z.])(H\.R\.|H\.\s?J\.\s?Res\.|S\.\s?J\.\s?Res\.|H\.\s?Con\.\s?Res\.|"
                   r"S\.\s?Con\.\s?Res\.|H\.\s?Res\.|S\.\s?Res\.|S\.)\s?(\d+)")
 AMENDMENT = re.compile(r"amendment No\. (\d+)", re.I)
+S_AMDT = re.compile(r"S\.\s?Amdt\.\s?(\d+)", re.I)
+
+# watch.vote: the second fallback, for roll calls the Record did not give.
+WV_SOURCE = "watchvote"
+WV_FEED = "us-senate-watchvote"
+WV_HOST = "watch.vote"
+WV_LIST = "https://watch.vote/api/public/v1/votes?congress={0}&chamber=senate&limit=100&offset={1}"
+WV_POSITIONS = "https://watch.vote/api/public/v1/votes/{0}/positions?page={1}"
+# Keyless: 100 requests per 15 minutes, so one every 10 s keeps well inside
+# it. A run reads at most WV_MAX_PAGES list pages (newest first; a session
+# rarely passes 500 roll calls) and WV_MAX_VOTES roll calls.
+WV_PACE_S = 10.0
+WV_MAX_PAGES = 8
+WV_MAX_VOTES = 25
 
 
 def flat(text):
@@ -470,6 +497,115 @@ def pull(conn, client, today, since=None, until=None, tax=None, wl=None, log=pri
     return stored, ours, gaps
 
 
+def wv_missing(conn, client, today):
+    """[(watch.vote id, roll, date)] of this session's Senate roll calls the
+    store does not hold, oldest first. watch.vote lists newest first; paging
+    stops at the first roll call of an earlier session."""
+    congress, session = us_store.congress_on(today), us_store.session_on(today)
+    have = {r for (r,) in conn.execute(
+        "SELECT roll FROM us_divisions WHERE chamber='senate' AND congress=? AND session=?",
+        (congress, session))}
+    out = []
+    for page in range(WV_MAX_PAGES):
+        body = client.get_json(WV_LIST.format(congress, page * 100), WV_FEED,
+                               "list-{0}-{1}".format(congress, page))
+        votes = body.get("votes") or []
+        for v in votes:
+            date = (v.get("date") or "")[:10]
+            if not date or us_store.congress_on(date) != congress or \
+                    us_store.session_on(date) != session:
+                return sorted(out, key=lambda t: t[1])
+            if v.get("voteNumber") and int(v["voteNumber"]) not in have:
+                out.append((v["id"], int(v["voteNumber"]), date))
+        if len(votes) < 100:
+            break
+    return sorted(out, key=lambda t: t[1])
+
+
+def wv_vote(conn, client, vote_id):
+    """One roll call from watch.vote as a vote dict ready for store_division,
+    or (None, reason) when it does not add up."""
+    positions, vote, page, pages = [], None, 1, 1
+    while page <= pages:
+        body = client.get_json(WV_POSITIONS.format(vote_id, page), WV_FEED,
+                               "positions-{0}-{1}".format(vote_id, page))
+        vote = vote or body.get("vote") or {}
+        positions += body.get("positions") or []
+        pages = int(body.get("pageCount") or 1)
+        page += 1
+    total = int((body or {}).get("total") or len(positions))
+    if len(positions) != total:
+        return None, "watch.vote gave {0} of {1} positions".format(len(positions), total)
+    d = {"chamber": "senate", "roll": int(vote.get("voteNumber") or 0), "positions": []}
+    for p in positions:
+        pos = usr.POSITIONS.get(p.get("position"))
+        if pos is None or not p.get("bioguideId"):
+            return None, "watch.vote position {0!r} for {1!r}".format(p.get("position"),
+                                                                      p.get("bioguideId"))
+        lis = conn.execute("SELECT lis_id FROM us_members WHERE bioguide=?",
+                           (p["bioguideId"],)).fetchone()
+        d["positions"].append({"lis_id": lis[0] if lis else None, "bioguide": p["bioguideId"],
+                               "name": p.get("name"), "party": p.get("party"),
+                               "state": p.get("state"), "position": pos})
+    count = {k: sum(1 for p in d["positions"] if p["position"] == k)
+             for k in ("Yea", "Nay", "Present", "Not Voting")}
+    question = vote.get("question")
+    amend = S_AMDT.search(question or "") or AMENDMENT.search(question or "")
+    d.update({"question": question, "description": None, "legis_num": legis_num(question),
+              "result": vote.get("result"), "vote_type": None,
+              "amendment_num": "S.Amdt. {0}".format(amend.group(1)) if amend else None,
+              "yeas": count["Yea"], "nays": count["Nay"], "present": count["Present"] or None,
+              "not_voting": count["Not Voting"] or None})
+    return d, None
+
+
+def fill_from_watch_vote(conn, client, today, tax=None, wl=None, log=print, budget=None,
+                         limit=WV_MAX_VOTES):
+    """This session's Senate roll calls that neither senate.gov nor the Record
+    gave, from watch.vote's public API. Returns (stored, ours, gaps)."""
+    tax = tax if tax is not None else filt.load_taxonomy(usr.TAXONOMY)
+    wl = wl if wl is not None else usr.empty_watchlist()
+    try:
+        todo = wv_missing(conn, client, today)
+    except (FetchError, ValueError) as exc:
+        _gap(conn, today, "watch.vote list: {0}".format(exc))
+        conn.commit()
+        log("  [gap] watch.vote did not answer: {0}".format(str(exc)[:80]))
+        return 0, 0, 1
+    stored = ours = gaps = 0
+    for n, (vote_id, roll, date) in enumerate(todo):
+        if n >= limit or (budget is not None and budget.exhausted()):
+            log("  watch.vote: {0} roll call(s) left for the next run".format(len(todo) - n))
+            break
+        key = "senate-{0}-{1}-{2}".format(us_store.congress_on(date), us_store.session_on(date),
+                                          roll)
+        try:
+            d, why = wv_vote(conn, client, vote_id)
+        except (FetchError, ValueError) as exc:
+            d, why = None, str(exc)
+        if d is None or d["roll"] != roll:
+            detail = "{0}: {1}; nothing stored".format(key, why or "watch.vote roll number differs")
+            _gap(conn, today, detail)
+            conn.commit()
+            log("  [gap] " + detail)
+            gaps += 1
+            continue
+        row = dict(d, congress=us_store.congress_on(date), session=us_store.session_on(date),
+                   date=date, amendment_author=None, amendment_text=None,
+                   amendment_key=usr.senate_amendment_key(us_store.congress_on(date),
+                                                          d["amendment_num"]),
+                   purpose_source=None)
+        _key, areas = usr.store_division(conn, row, tax, wl, today)
+        conn.execute("UPDATE us_divisions SET record_source=? WHERE division_key=?",
+                     (WV_SOURCE, key))
+        conn.commit()
+        stored += 1
+        ours += usr.on_our_ground(areas)
+        log("  {0} vote {1} (watch.vote): {2}-{3}, {4}".format(
+            date, roll, d["yeas"], d["nays"], (d["question"] or "")[:70]))
+    return stored, ours, gaps
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -477,14 +613,24 @@ def main():
     ap.add_argument("--since", help="first Record day (default: the last stored Senate vote's)")
     ap.add_argument("--until", help="last Record day (default: today)")
     ap.add_argument("--budget-seconds", type=float, default=BUDGET_S)
+    ap.add_argument("--no-watch-vote", action="store_true",
+                    help="read the Record only, not watch.vote after it")
     args = ap.parse_args()
     today = datetime.date.today().isoformat()
-    client = guard(HttpClient(raw_dir=os.path.join(ROOT, "data", "raw")), FEED)
+    http = HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"))
+    http.set_host_throttle(WV_HOST, WV_PACE_S)
+    client = guard(http, FEED)
     conn = db.init_db(db.connect(args.db))
+    budget = drain.Budget(args.budget_seconds)
     stored, ours, gaps = pull(conn, client, today, since=args.since, until=args.until,
-                              budget=drain.Budget(args.budget_seconds))
+                              budget=budget)
     print("us-senate-record: {0} new Senate vote(s) from the Congressional Record, "
           "{1} on our ground, {2} gap(s)".format(stored, ours, gaps))
+    if not args.no_watch_vote and not budget.exhausted():
+        s, o, g = fill_from_watch_vote(conn, client, today, budget=budget)
+        print("us-senate-record: {0} more from watch.vote, {1} on our ground, "
+              "{2} gap(s)".format(s, o, g))
+        gaps += g
     conn.close()
     return 1 if gaps else 0
 

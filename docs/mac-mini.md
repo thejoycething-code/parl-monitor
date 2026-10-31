@@ -874,6 +874,12 @@ with the end of its output. Nothing caps the clock here, but give
     # also: CA_BACKFILL=true, CA_ROLLCALL_SESSIONS, CA_GAZETTE_SINCE (+CA_GAZETTE_FORGET),
     # CA_FEDERAL_BACKFILL="senate|committees|courts", CA_REFRESH_MEMBERS=true, CA_RETAG=true
 
+    # Canada before 2010 from Zenodo record 21502545 (31 October 2026): the
+    # survey downloads 8.7 GB once to ~/runner/cache/zenodo and publishes a
+    # file list and samples under data/raw/ca-zenodo/; no store writes yet.
+    cd ~ && JOB_TIMEOUT=7200 nohup ~/runner/parl-monitor/tools/mini_run.sh ca-zenodo-backfill \
+      >> ~/runner/logs/ca-zenodo-backfill.log 2>&1 &
+
     # After a taxonomy change: UK, devolved and EU rows (the trust check needs
     # the commit of the PREVIOUS taxonomy), then Canada's.
     cd ~ && RETAG_BASELINE=9437b29d~1 JOB_TIMEOUT=7200 \
