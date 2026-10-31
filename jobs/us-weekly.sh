@@ -209,6 +209,8 @@ python3 tools/us_rollcalls.py --congress "$CONGRESS" --budget-seconds 2700 "${SE
 # Mini (tools/us_senate_record.py). It reads only the days since the last
 # stored Senate vote, and a day whose votes are all held costs two requests,
 # so it runs every week; a 'crec' row is replaced when senate.gov answers.
+# Roll calls of this session still missing after it come from watch.vote's
+# public API (31 October 2026; 'watchvote' rows, replaced the same way).
 python3 tools/us_senate_record.py --budget-seconds "$(bash tools/collector_budget.sh 900 "$SECONDS")" \
   | tee "$LOG/us-senate-record.log" \
   || echo "  [gap] the Senate's votes from the Congressional Record ended with gaps; what it stored stands"

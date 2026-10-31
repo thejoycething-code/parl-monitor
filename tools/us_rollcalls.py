@@ -556,10 +556,12 @@ def resolve_senators(d, lis_map):
 
 
 def drop_record_copy(conn, key):
-    """Remove a vote stored from the Congressional Record, and its positions,
-    before senate.gov's own file is stored in its place: store_division's
-    upsert keeps an old row's question and description."""
-    if conn.execute("SELECT 1 FROM us_divisions WHERE division_key=? AND record_source='crec'",
+    """Remove a vote stored from a fallback (the Congressional Record, 'crec';
+    watch.vote, 'watchvote'), and its positions, before senate.gov's own file
+    is stored in its place: store_division's upsert keeps an old row's
+    question and description."""
+    if conn.execute("SELECT 1 FROM us_divisions WHERE division_key=? "
+                    "AND record_source IS NOT NULL",
                     (key,)).fetchone():
         conn.execute("DELETE FROM us_votes WHERE division_key=?", (key,))
         conn.execute("DELETE FROM us_divisions WHERE division_key=?", (key,))
@@ -592,8 +594,9 @@ def pull_senate(conn, client, today, congress=None, tax=None, wl=None,
                 "it answers CI)".format(congress, session, str(exc)[:60]))
             gaps += 1
             continue
-        # A vote read from the Congressional Record (tools/us_senate_record.py,
-        # record_source 'crec') is not held: senate.gov's own file replaces it.
+        # A vote read from a fallback (tools/us_senate_record.py: the
+        # Congressional Record, 'crec', or watch.vote, 'watchvote') is not
+        # held: senate.gov's own file replaces it.
         have = {r for (r,) in conn.execute(
             "SELECT roll FROM us_divisions WHERE chamber='senate' AND congress=? AND session=? "
             "AND record_source IS NULL", (congress, session))}

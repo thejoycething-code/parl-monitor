@@ -300,5 +300,98 @@ class PullTests(unittest.TestCase):
                                         usrec.Roster(conn, 119), TAX, WL, "2026-10-30"), (0, 0, 1))
 
 
+class JsonClient(FakeClient):
+    """watch.vote answers: url -> dict (or an exception)."""
+
+    def get_json(self, url, feed, slug, archive=True, **kw):
+        return self.get_bytes(url, feed, slug)
+
+
+def wv_list(*votes):
+    return {"votes": [{"id": 1192026000 + roll, "date": date + "T14:30:00-04:00",
+                       "chamber": "senate", "congress": 119, "voteNumber": roll,
+                       "question": "On the Motion"} for roll, date in votes],
+            "count": len(votes), "offset": 0, "limit": 100}
+
+
+def wv_positions(roll, question, yeas, total=100, position="Yea"):
+    out = []
+    for i, (name, state, party) in enumerate(SENATORS[:total]):
+        pos = "Yea" if i < yeas else "Nay"
+        out.append({"bioguideId": "X{0:06d}".format(i), "name": name, "party": party,
+                    "state": state, "position": position if i == 0 else pos})
+    return {"vote": {"id": 1192026000 + roll, "key": "119-2026-s{0}".format(roll),
+                     "congress": 119, "session": 2, "chamber": "senate", "voteNumber": roll,
+                     "date": "2026-09-30", "question": question, "result": "Motion Rejected"},
+            "positions": out, "count": len(out), "total": 100, "page": 1, "pageSize": 100,
+            "pageCount": 1}
+
+
+class WatchVoteTests(unittest.TestCase):
+    def client(self, **answers):
+        pages = {usrec.WV_LIST.format(119, 0): wv_list((256, "2026-09-30"), (255, "2026-09-30"),
+                                                       (254, "2026-09-30"), (252, "2026-09-29"),
+                                                       (1, "2025-01-03"))}
+        for roll in (254, 256):
+            pages[usrec.WV_POSITIONS.format(1192026000 + roll, 1)] = wv_positions(
+                roll, "On the Cloture Motion H.R. 7008", 53)
+        pages.update(answers)
+        return JsonClient(pages)
+
+    def test_missing_roll_calls_of_the_session_only(self):
+        conn = store()
+        conn.execute("INSERT INTO us_divisions (division_key, chamber, congress, session, roll) "
+                     "VALUES ('senate-119-2-255', 'senate', 119, 2, 255)")
+        todo = usrec.wv_missing(conn, self.client(), "2026-10-31")
+        # Oldest first; 252 and 255 are held, and vote 1 is the first session's.
+        self.assertEqual([t[1] for t in todo], [254, 256])
+
+    def test_stored_and_marked_and_counted_from_positions(self):
+        conn = store()
+        conn.execute("INSERT INTO us_divisions (division_key, chamber, congress, session, roll) "
+                     "VALUES ('senate-119-2-255', 'senate', 119, 2, 255)")
+        stored, _ours, gaps = usrec.fill_from_watch_vote(conn, self.client(), "2026-10-31",
+                                                         TAX, WL, log=lambda *a: None)
+        self.assertEqual((stored, gaps), (2, 0))
+        row = conn.execute("SELECT date, bill_key, yeas, nays, result, record_source FROM "
+                           "us_divisions WHERE division_key='senate-119-2-254'").fetchone()
+        self.assertEqual(row, ("2026-09-30", "119/hr/7008", 53, 47, "Motion Rejected",
+                               "watchvote"))
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM us_votes WHERE "
+                                      "division_key='senate-119-2-254'").fetchone()[0], 100)
+        # senate.gov's file replaces a watch.vote copy too.
+        usr.drop_record_copy(conn, "senate-119-2-254")
+        self.assertIsNone(conn.execute("SELECT 1 FROM us_divisions WHERE "
+                                       "division_key='senate-119-2-254'").fetchone())
+
+    def test_a_short_or_strange_answer_stores_nothing(self):
+        conn = store()
+        conn.execute("INSERT INTO us_divisions (division_key, chamber, congress, session, roll) "
+                     "VALUES ('senate-119-2-255', 'senate', 119, 2, 255)")
+        client = self.client(**{
+            usrec.WV_POSITIONS.format(1192026254, 1): wv_positions(254, "Q", 50, total=99),
+            usrec.WV_POSITIONS.format(1192026256, 1): wv_positions(256, "Q", 50,
+                                                                   position="Smith")})
+        stored, _ours, gaps = usrec.fill_from_watch_vote(conn, client, "2026-10-31", TAX, WL,
+                                                         log=lambda *a: None)
+        self.assertEqual((stored, gaps), (0, 2))
+        self.assertIsNone(conn.execute("SELECT 1 FROM us_divisions WHERE roll IN (254, 256)"
+                                       ).fetchone())
+
+    def test_the_limit_leaves_the_rest_for_the_next_run(self):
+        conn = store()
+        usrec.fill_from_watch_vote(conn, self.client(), "2026-10-31", TAX, WL, limit=1,
+                                   log=lambda *a: None)
+        self.assertEqual([r for (r,) in conn.execute(
+            "SELECT roll FROM us_divisions WHERE record_source='watchvote'")], [254])
+
+    def test_a_refused_list_is_one_gap(self):
+        conn = store()
+        url = usrec.WV_LIST.format(119, 0)
+        client = JsonClient({url: FetchError(url, usrec.WV_FEED, "x", 1, "HTTP 403")})
+        self.assertEqual(usrec.fill_from_watch_vote(conn, client, "2026-10-31", TAX, WL,
+                                                    log=lambda *a: None), (0, 0, 1))
+
+
 if __name__ == "__main__":
     unittest.main()
