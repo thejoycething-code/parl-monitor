@@ -354,7 +354,19 @@ VOTES = [
          # then the stored votes no member matched tied offline (25,155 of them).
          # FIRST (30 October 2026): two requests each, and they waited behind
          # dossier pages that take a month.
-         periods=tuple(Period("legislature-{0}-names".format(leg), s0, e0,
+         # 31 October 2026: each legislature's archived sitting records parsed
+         # again, offline: the agenda headings of records saved from Word
+         # (<p class=Titre2FR>) link ~3,300 divisions of the 52nd-55th to their
+         # dossier. No requests; before the dossier pages, which read voted
+         # dossiers first.
+         periods=tuple(Period("legislature-{0}-headings".format(leg), s0, e0,
+                              ("tools/be_rollcalls.py", "--legislature", str(leg),
+                               "--reparse-archived"), 0)
+                       for leg, s0, e0 in ((55, "2019-06-20", "2024-06-09"),
+                                           (54, "2014-06-19", "2019-05-26"),
+                                           (53, "2010-07-06", "2014-05-25"),
+                                           (52, "2007-06-28", "2010-05-06")))
+         + tuple(Period("legislature-{0}-names".format(leg), s0, e0,
                               ("tools/be_rollcalls.py", "--legislature", str(leg), "--reresolve"), 2)
                        for leg, s0, e0 in ((55, "2019-06-20", "2024-06-09"),
                                            (54, "2014-06-19", "2019-05-26"),
