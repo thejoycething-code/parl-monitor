@@ -30,7 +30,7 @@ Group spells, as the source dates them: MOVIMENTO 5 STELLE (18 October 2022 to 9
 Recorded positions (163): “absent” 107, “aye” 52, “abstain” 2, “no” 2.
 By area (every vote): abortion: “absent” 5, “aye” 2, “abstain” 1; assisted dying: “absent” 2, “aye” 1; sex-based rights: “absent” 78, “aye” 4; parental rights and education: “absent” 9, “aye” 3; free speech and civil liberties: “absent” 4, “aye” 1; marriage and family: “absent” 8, “aye” 8, “abstain” 1; surrogacy and embryology: “aye” 36, “absent” 4, “no” 2, “abstain” 1; prostitution and trafficking: “absent” 4, “aye” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 54 vote(s): with their party's majority 54, against it 0.
-With us or against us, on the 38 recorded vote(s) with a verdict: with us 2, against us 36 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 40 recorded vote(s) with a verdict: with us 1, against us 39.
 
 The latest 20:
 

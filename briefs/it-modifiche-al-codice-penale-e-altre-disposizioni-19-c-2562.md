@@ -35,13 +35,13 @@ Freedom
 
 What: Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso. Who: Dep. Kelany Sara ed altri. The decision lies with the Camera dei deputati. Where it stands: esame in comm. (last recorded event: 2026-10-21). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 331 with us, 13 against, 71 undecided or with no record (Camera dei deputati). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 203 with us, 141 against, 71 undecided or with no record (Camera dei deputati). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso (19/C.2562)
 - Who: Dep. Kelany Sara ed altri; Camera dei deputati
 - Stage: esame in comm. (2026-10-21)
 - Next date: none published
-- 5CA summary: 331 with us, 13 against, 71 undecided or with no record (Camera dei deputati).
+- 5CA summary: 203 with us, 141 against, 71 undecided or with no record (Camera dei deputati).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,7 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Camera dei deputati (parlamentari).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 415; allies (++): 0; firm opponents (--): 0, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 157; allies (++): 117; firm opponents (--): 141, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 415; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 331 with us, 13 against, 71 undecided or with no record (Camera dei deputati).
+1. **Vote arithmetic:** 203 with us, 141 against, 71 undecided or with no record (Camera dei deputati).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Camera dei deputati): ++ x0  + x331  0 x71  - x13  -- x0. Targets (Y): 415. The sheet is beside this file: it-modifiche-al-codice-penale-e-altre-disposizioni-19-c-2562-5ca.csv.
+Five Column Analysis (Camera dei deputati): ++ x117  + x86  0 x71  - x0  -- x141. Targets (Y): 157. The sheet is beside this file: it-modifiche-al-codice-penale-e-altre-disposizioni-19-c-2562-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -167,7 +167,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-10-28; delivery 2026-11-18 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `19/C.2562`. Add a `bill_directions` line (direction with/against, why) to config/it_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc it --confirm-direction 19/C.2562 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
-- 5CA: camera religious freedom, from CONFIRMED readings only. NO SIGNED READINGS for area 8: 15 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 15 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- 5CA: camera religious freedom, from CONFIRMED readings only. Readings for area 8: 2 signed, 14 unsigned; 14 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Italian.
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Possible Survival: a free-speech or religious-freedom measure can reach CitizenGO itself; check before typing it Opportunity.
@@ -176,3 +176,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-24 tools/country_briefs.py drafted every cell
+- 2026-10-31 tools/country_briefs.py refreshed by the builder

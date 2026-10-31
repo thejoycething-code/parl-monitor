@@ -28,7 +28,7 @@ Group spells, as the source dates them: LEGA - SALVINI PREMIER (18 October 2022 
 Recorded positions (404): “mission” 287, “absent” 64, “no” 40, “aye” 12, “abstain” 1.
 By area (every vote): abortion: “mission” 8, “absent” 5, “aye” 3; assisted dying: “absent” 5, “mission” 5, “no” 1; sex-based rights: “mission” 118, “absent” 13, “no” 1; parental rights and education: “mission” 70, “absent” 10, “no” 6, “abstain” 1; free speech and civil liberties: “absent” 12, “mission” 12, “aye” 1; religious freedom: “mission” 26, “absent” 1; marriage and family: “mission” 56, “no” 10, “absent” 5, “aye” 4, “abstain” 1; surrogacy and embryology: “no” 23, “absent” 18, “aye” 4; prostitution and trafficking: “mission” 11, “absent” 5, “no” 2, “abstain” 1, “aye” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 52 vote(s): with their party's majority 52, against it 0.
-With us or against us, on the 26 recorded vote(s) with a verdict: with us 26, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 28 recorded vote(s) with a verdict: with us 28, against us 0.
 
 The latest 20:
 
@@ -59,9 +59,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 230 of 4580 recorded vote(s) (2405 absent, 1945 excused or on leave), 2025-10-22 to 2026-09-10.
+- **Plenary votes** (derived): cast a vote in 230 of 4536 recorded vote(s) (2361 absent, 1945 excused or on leave), 2025-10-28 to 2026-09-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-22. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-28. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

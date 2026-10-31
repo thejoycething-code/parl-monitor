@@ -2458,6 +2458,27 @@
       "published_utc": "2026-10-30T22:40:08Z",
       "sha256": "bbae0eb2f554828fd809795fca8cd2de8bbb8a842d35c93b3c3c79cbdf79c891"
     },
+    "2026-10-31": {
+      "bytes": 7429388,
+      "feeds": [
+        "it-agenda",
+        "it-chamber",
+        "it-courts",
+        "it-govdocs",
+        "it-ministers",
+        "it-petitions",
+        "it-pq-answers",
+        "it-regional-agenda",
+        "it-regions",
+        "it-rollcalls",
+        "it-secleg",
+        "member-intel"
+      ],
+      "files": 621,
+      "published_by": "local",
+      "published_utc": "2026-10-31T01:29:41Z",
+      "sha256": "43cc6ab3e05ce240037bafcb6fcc763ef1c2f646df02fd6be6f696cbc29f2810"
+    },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
       "feeds": [

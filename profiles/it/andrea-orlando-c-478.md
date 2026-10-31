@@ -30,7 +30,7 @@ Group spells, as the source dates them: L'ULIVO (3 May 2006 to 28 April 2008); P
 Recorded positions (190): “absent” 98, “aye” 65, “mission” 17, “no” 6, “abstain” 4.
 By area (every vote): abortion: “aye” 6, “absent” 4, “mission” 3; assisted dying: “aye” 4, “absent” 2; sex-based rights: “absent” 72, “mission” 11, “aye” 1; parental rights and education: “absent” 9, “aye” 5, “mission” 3, “abstain” 1; free speech and civil liberties: “aye” 5, “absent” 3, “no” 1; religious freedom: “aye” 1; marriage and family: “absent” 7, “aye” 7, “abstain” 4, “no” 2, “mission” 1; surrogacy and embryology: “aye” 36, “absent” 5, “no” 3; prostitution and trafficking: “absent” 4, “aye” 4, “abstain” 1, “no” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 71 vote(s): with their party's majority 71, against it 0.
-With us or against us, on the 41 recorded vote(s) with a verdict: with us 5, against us 36 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 47 recorded vote(s) with a verdict: with us 5, against us 42.
 
 The latest 20:
 
@@ -55,7 +55,7 @@ The latest 20:
 | 23 Jul 2024 | absent | PD-IDP (at the vote) | [Ordine del giorno n. 9/1975/53 SPORTIELLO GILDA (M5S); on: Conversione in legge, con modificazioni, del decreto-legge 7 giugno 2024, n. 73,…](https://www.camera.it/leg19/126?leg=19&idDocumento=1975) · bill's areas | abortion, tier 1 |
 | 18 Jul 2024 | absent | PD-IDP (at the vote) | [Ordine del giorno n. 9/1896/68 D'ORSO VALENTINA (M5S) - Votazione Ordine del giorno 9/1896/68 DDL n. 1896; on: Conversione in legge, con mo…](https://www.camera.it/leg19/126?leg=19&idDocumento=1896) · bill's areas | marriage and family, tier 1 |
 | 18 Jul 2024 | absent | PD-IDP (at the vote) | [Ordine del giorno n. 9/1896/36 FURFARO MARCO (PD-IDP) - Votazione Ordine del giorno 9/1896/36 DDL n. 1896; on: Conversione in legge, con mo…](https://www.camera.it/leg19/126?leg=19&idDocumento=1896) · bill's areas | assisted dying, tier 1 |
-| 16 Jul 2024 | aye | PD-IDP (at the vote) | [Ordine del giorno n. 9/1902/19 ASCARI STEFANIA (M5S) - Votazione Ordine del giorno 9/1902/19 DDL n. 1902; on: Conversione in legge, con mod…](https://www.camera.it/leg19/126?leg=19&idDocumento=1902) · bill's areas · their vote meant: to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 31 maggio 2024, n. 71, recante…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 16 Jul 2024 | aye | PD-IDP (at the vote) | [Ordine del giorno n. 9/1902/19 ASCARI STEFANIA (M5S) - Votazione Ordine del giorno 9/1902/19 DDL n. 1902; on: Conversione in legge, con mod…](https://www.camera.it/leg19/126?leg=19&idDocumento=1902) · bill's areas · **against us** (confirmed reading) · their vote meant: to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 31 maggio 2024, n. 71, recante…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 
 170 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

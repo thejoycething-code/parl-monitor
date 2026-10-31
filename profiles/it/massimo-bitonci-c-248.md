@@ -26,6 +26,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (357): “mission” 321, “absent” 27, “no” 7, “abstain” 1, “aye” 1.
 By area (every vote): abortion: “mission” 13, “absent” 2; assisted dying: “mission” 7, “absent” 2, “no” 1; sex-based rights: “mission” 128, “absent” 1, “no” 1; parental rights and education: “mission” 63, “absent” 9, “no” 4, “abstain” 1; free speech and civil liberties: “absent” 9, “mission” 9, “aye” 1; religious freedom: “mission” 7; marriage and family: “mission” 59, “absent” 3, “abstain” 1, “no” 1; surrogacy and embryology: “mission” 43, “no” 1; prostitution and trafficking: “mission” 13, “absent” 2, “abstain” 1, “aye” 1, “no” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0.
 
 The latest 20:
 
@@ -56,9 +57,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 0 of 1096 recorded vote(s) (1001 absent, 95 excused or on leave), 2025-10-22 to 2025-12-18.
+- **Plenary votes** (derived): cast a vote in 0 of 1052 recorded vote(s) (957 absent, 95 excused or on leave), 2025-10-28 to 2025-12-18.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-22. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-28. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

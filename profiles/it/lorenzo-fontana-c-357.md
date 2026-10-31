@@ -29,7 +29,7 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 14 Oct 2026 | present | LEGA (at the vote) | RIS 6-300 - Votazione Risoluzione 6\_00300 · bill's areas | marriage and family, tier 1 |
+| 14 Oct 2026 | present | LEGA (at the vote) | Risoluzione n. 6-00300 ZIELLO EDOARDO (M-FNVF) ed altri - Votazione Risoluzione 6\_00300 · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | absent | LEGA (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas | assisted dying, tier 1 |
 | 5 Aug 2026 | absent | LEGA (at the vote) | [ODG 9/3053/40 - Votazione Ordine del giorno 9/3053/40; on: Conversione in legge del decreto-legge 12 giugno 2026, n. 100, recante misure ur…](https://www.camera.it/leg19/126?leg=19&idDocumento=3053) · bill's areas | religious freedom, tier 1 |
 | 8 Jul 2026 | absent | LEGA (at the vote) | [EM 1.33 - Votazione; on: Disposizioni in materia di giovani e servizio civile universale e deleghe al Governo per il riordino della materia](https://www.camera.it/leg19/126?leg=19&idDocumento=2825) · bill's areas | parental rights and education, tier 1 |
@@ -63,7 +63,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 - **Plenary votes** (derived): cast a vote in 0 of 2419 recorded vote(s) (2394 absent, 25 present, not voting), 2025-11-11 to 2026-10-22.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-22. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-28. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

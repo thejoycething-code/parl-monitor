@@ -16,7 +16,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Party history
 
 - M5S: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: M5S (first 24 November 2022, last 14 October 2026).
+- Recorded at votes in the store: M5S (first 24 November 2022, last 28 October 2026).
 
 ## Votes on our ground (58)
 
@@ -53,9 +53,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 70 of 512 recorded vote(s) (307 excused or on leave, 135 present, not voting), 2025-10-22 to 2026-10-14.
+- **Plenary votes** (derived): cast a vote in 70 of 515 recorded vote(s) (310 excused or on leave, 135 present, not voting), 2025-10-29 to 2026-10-28.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-22. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-28. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

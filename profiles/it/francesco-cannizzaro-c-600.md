@@ -32,7 +32,7 @@ Group spells, as the source dates them: FORZA ITALIA - BERLUSCONI PRESIDENTE (27
 Recorded positions (403): “absent” 223, “no” 129, “aye” 50, “abstain” 1.
 By area (every vote): abortion: “absent” 11, “aye” 3, “no” 2; assisted dying: “no” 6, “absent” 4, “aye” 1; sex-based rights: “absent” 59, “no” 43, “aye” 30; parental rights and education: “absent” 47, “no” 38, “abstain” 1, “aye” 1; free speech and civil liberties: “absent” 15, “aye” 5, “no” 5; religious freedom: “absent” 26; marriage and family: “absent” 62, “no” 9, “aye” 4, “abstain” 1; surrogacy and embryology: “no” 34, “aye” 6, “absent” 5; prostitution and trafficking: “absent” 9, “aye” 5, “no” 5, “abstain” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 179 vote(s): with their party's majority 171, against it 8.
-With us or against us, on the 56 recorded vote(s) with a verdict: with us 53, against us 3 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 67 recorded vote(s) with a verdict: with us 62, against us 5.
 
 The latest 20:
 
@@ -63,9 +63,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1456 of 4097 recorded vote(s) (2641 absent), 2025-10-22 to 2026-07-23.
+- **Plenary votes** (derived): cast a vote in 1456 of 4053 recorded vote(s) (2597 absent), 2025-10-28 to 2026-07-23.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-22. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-28. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

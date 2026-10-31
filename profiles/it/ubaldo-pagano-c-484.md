@@ -33,7 +33,7 @@ Group spells, as the source dates them: PARTITO DEMOCRATICO (27 March 2018 to 12
 Recorded positions (361): “aye” 231, “absent” 112, “no” 12, “abstain” 5, “mission” 1.
 By area (every vote): abortion: “aye” 12, “absent” 3; assisted dying: “aye” 10, “absent” 1; sex-based rights: “aye” 69, “absent” 59, “abstain” 1, “no” 1; parental rights and education: “aye” 61, “absent” 13, “no” 4, “abstain” 1, “mission” 1; free speech and civil liberties: “aye” 17, “absent” 1, “no” 1; religious freedom: “aye” 7; marriage and family: “absent” 39, “aye” 19, “abstain” 4, “no” 3; surrogacy and embryology: “aye” 40, “no” 3, “absent” 1; prostitution and trafficking: “aye” 9, “absent” 7, “abstain” 1, “no” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 243 vote(s): with their party's majority 243, against it 0.
-With us or against us, on the 80 recorded vote(s) with a verdict: with us 7, against us 73 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 101 recorded vote(s) with a verdict: with us 12, against us 89 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -42,11 +42,11 @@ The latest 20:
 | 22 Jan 2026 | aye | PD-IDP (at the vote) | [EM 4.1000 - Votazione; on: Delega al Governo per il sostegno delle attività educative e ricreative non formali](https://www.camera.it/leg19/126?leg=19&idDocumento=1311) · bill's areas · their vote meant: to adopt amendment 4 to the text “Delega al Governo per il sostegno delle attività educative e ricreative non formali” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 21 Jan 2026 | aye | PD-IDP (at the vote) | RIS 6-234 - Votazione Risoluzione 6\_00234 · bill's areas | parental rights and education, tier 1 |
 | 21 Jan 2026 | aye | PD-IDP (at the vote) | RIS 6-229 NO CPV 9, 10, 11, 20 DISP - Votazione Risoluzione 6\_00229 · bill's areas | assisted dying, parental rights and education, tier 1 |
-| 29 Dec 2025 | aye | PD-IDP (at the vote) | [ODG 9/2750/141 - Votazione Ordine del giorno 9/2750/141; on: Bilancio di previsione dello Stato per l'anno finanziario 2026 e bilancio plur…](https://www.camera.it/leg19/126?leg=19&idDocumento=2750) · bill's areas · their vote meant: to adopt the order of the day 9 (a non-binding motion) on the text “Bilancio di previsione dello Stato per l'anno finanziario 2026 e bilancio pluriennale per…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 29 Dec 2025 | aye | PD-IDP (at the vote) | [ODG 9/2750/141 - Votazione Ordine del giorno 9/2750/141; on: Bilancio di previsione dello Stato per l'anno finanziario 2026 e bilancio plur…](https://www.camera.it/leg19/126?leg=19&idDocumento=2750) · bill's areas · **against us** (confirmed reading) · their vote meant: to adopt the order of the day 9 (a non-binding motion) on the text “Bilancio di previsione dello Stato per l'anno finanziario 2026 e bilancio pluriennale per…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 | 11 Dec 2025 | aye | PD-IDP (at the vote) | MOZ 1-526 RIF NO CPV 12 DIS, 6,16 P - Votazione · bill's areas | abortion, tier 1 |
-| 11 Dec 2025 | aye | PD-IDP (at the vote) | MOZ 1-529 - Votazione · bill's areas | free speech and civil liberties, tier 1 |
+| 11 Dec 2025 | aye | PD-IDP (at the vote) | MOZ 1-529 - Votazione · bill's areas · **with us** (confirmed reading) | free speech and civil liberties, tier 1 |
 | 11 Dec 2025 | no | PD-IDP (at the vote) | MOZ 1-524 - Votazione · bill's areas | free speech and civil liberties, tier 1 |
-| 11 Dec 2025 | aye | PD-IDP (at the vote) | MOZ 1-519 NF - Votazione · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 1 |
+| 11 Dec 2025 | aye | PD-IDP (at the vote) | MOZ 1-519 NF - Votazione · bill's areas · **with us** (confirmed reading) | free speech and civil liberties, tier 1 |
 | 9 Dec 2025 | aye | PD-IDP (at the vote) | [EM 1.199 - Votazione; on: Legge annuale per il mercato e la concorrenza per il 2025](https://www.camera.it/leg19/126?leg=19&idDocumento=2682) · bill's areas · their vote meant: to adopt amendment 1 to the text “Legge annuale per il mercato e la concorrenza per il 2025” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 3 Dec 2025 | absent | PD-IDP (at the vote) | [ODG 9/2574-A/3 - Votazione Ordine del giorno 9/2574-A/3; on: Delega al Governo per il recepimento delle direttive europee e l'attuazione di…](https://www.camera.it/leg19/126?leg=19&idDocumento=2574) · bill's areas | marriage and family, tier 1 |
 | 3 Dec 2025 | absent | PD-IDP (at the vote) | [ODG 9/2574-A/1 - Votazione Ordine del giorno 9/2574-A/1; on: Delega al Governo per il recepimento delle direttive europee e l'attuazione di…](https://www.camera.it/leg19/126?leg=19&idDocumento=2574) · bill's areas | abortion, tier 1 |
@@ -64,9 +64,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 976 of 1711 recorded vote(s) (735 absent), 2025-10-22 to 2026-01-29.
+- **Plenary votes** (derived): cast a vote in 976 of 1667 recorded vote(s) (691 absent), 2025-10-28 to 2026-01-29.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-22. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-28. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

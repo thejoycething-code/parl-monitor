@@ -30,7 +30,7 @@ Group spells, as the source dates them: LEGA - SALVINI PREMIER (27 March 2018 to
 Recorded positions (352): “mission” 146, “no” 83, “absent” 76, “aye” 46, “abstain” 1.
 By area (every vote): abortion: “absent” 5, “no” 4, “aye” 3, “mission” 2; assisted dying: “no” 7, “mission” 2, “absent” 1; sex-based rights: “mission” 46, “absent” 35, “aye” 27, “no” 22; parental rights and education: “mission” 57, “no” 16, “absent” 2, “abstain” 1, “aye” 1; free speech and civil liberties: “absent” 5, “no” 5, “aye” 4, “mission” 1; religious freedom: “aye” 5, “absent” 1, “mission” 1; marriage and family: “mission” 42, “no” 9, “absent” 8, “aye” 4, “abstain” 1; surrogacy and embryology: “no” 24, “absent” 18, “aye” 2; prostitution and trafficking: “mission” 7, “absent” 6, “no” 3, “abstain” 1, “aye” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 129 vote(s): with their party's majority 129, against it 0.
-With us or against us, on the 32 recorded vote(s) with a verdict: with us 29, against us 3 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 42 recorded vote(s) with a verdict: with us 38, against us 4.
 
 The latest 20:
 
@@ -61,9 +61,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1 of 862 recorded vote(s) (766 absent, 95 excused or on leave), 2025-10-22 to 2025-12-04.
+- **Plenary votes** (derived): cast a vote in 1 of 818 recorded vote(s) (722 absent, 95 excused or on leave), 2025-10-28 to 2025-12-04.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-22. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-28. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 
