@@ -186,7 +186,8 @@ ANNULLED = re.compile(r"Le vote n°\s*(\d+) est annulé")
 # (sitting 56/140, vote 4): the counts are printed, the names are not.
 NO_DETAIL = re.compile(r"détail du vote n'est pas disponible")
 HEADING = re.compile(r"\x01(.*?)\x02", re.S)
-DOC_REF = re.compile(r"\((\d{1,4})/([0-9][0-9 ,\-]*)\)")
+# "( 1990/7)" with a space after the bracket is printed too (sitting 54/165).
+DOC_REF = re.compile(r"\(\s*(\d{1,4})/([0-9][0-9 ,\-]*)\)")
 NL_WORDS = {"van", "het", "tot", "een", "over", "betreffende", "wetsontwerp", "wetsvoorstel",
             "voorstel", "geheel", "aangehouden", "moties", "ingediend", "aan", "vraag", "vragen",
             "houdende", "wijziging", "en", "op", "der", "inzake", "teneinde", "met"}
@@ -348,6 +349,24 @@ def _doc_refs(*texts):
     return refs
 
 
+def _dossier_of(legislature, headings, refs):
+    """The division's dossier key: the first document reference in a heading,
+    else the one dossier every reference in its subject lines names.
+
+    Legislatures 52-54 print no heading above a vote, only "Vote sur
+    l'amendement n° 32 ... (672/16)": taken from the heading alone, none of
+    their 5,665 divisions had a dossier (31 October 2026). Subject lines that
+    name two dossiers link to neither."""
+    for h in headings:
+        hit = DOC_REF.search(h or "")
+        if hit:
+            return "{0}/{1}".format(legislature, int(hit.group(1)))
+    numbers = {r.split("/")[0] for r in refs}
+    if len(numbers) == 1:
+        return "{0}/{1}".format(legislature, numbers.pop())
+    return None
+
+
 def parse_sitting(raw, legislature, number):
     """One plenary record -> {'date', 'divisions': [...], 'problems': [...]}.
 
@@ -429,12 +448,7 @@ def parse_sitting(raw, legislature, number):
                                  d["counts"].get("abstain"))
         subj_text = " ".join(s for pair in v["subjects"] for s in pair if s)
         refs = _doc_refs(v["heading_nl"], v["heading_fr"], subj_text)
-        dossier = None
-        for h in (v["heading_nl"], v["heading_fr"]):
-            hit = DOC_REF.search(h or "")
-            if hit:
-                dossier = "{0}/{1}".format(legislature, int(hit.group(1)))
-                break
+        dossier = _dossier_of(legislature, (v["heading_nl"], v["heading_fr"]), refs)
         divisions.append({
             "division_key": "{0}/{1}/{2}".format(legislature, number, vote_no),
             "vote_no": vote_no, "date": date, "dossier_key": dossier, "doc_refs": refs,
@@ -733,7 +747,13 @@ def index_stored(conn, legislature):
 
 def dossier_queue(conn, legislature, recent=()):
     """Dossier numbers to read pages for, in order: watched and voted dossiers
-    never read, then the week's recent documents, then the backlog newest first."""
+    never read, then the week's recent documents, then the backlog's dossiers
+    on our ground (the index titles matched an area), then the rest, each
+    newest first.
+
+    On our ground before the rest (31 October 2026): of ~11,800 unread pages
+    in legislatures 52-55 about 870 had an area, and they waited behind
+    ~10,000 off-topic ones at 400 pages a night."""
     watched = {int(k.split("/")[1]) for k in be_store.watchlist() if k.startswith(
         "{0}/".format(legislature))}
     voted = {int(k.split("/")[1]) for (k,) in conn.execute(
@@ -743,11 +763,16 @@ def dossier_queue(conn, legislature, recent=()):
         "SELECT number FROM be_dossiers WHERE legislature=? AND detail_read IS NULL", (legislature,))}
     stored = {n for (n,) in conn.execute(
         "SELECT number FROM be_dossiers WHERE legislature=?", (legislature,))}
+    ours = {n for (n,) in conn.execute(
+        "SELECT number FROM be_dossiers WHERE legislature=? AND detail_read IS NULL AND areas "
+        "IS NOT NULL AND areas NOT IN ('', '[]')", (legislature,))}
     # A watched dossier the index has not reached yet is still read first.
     first = sorted((watched | voted) & (unread | (watched - stored)), reverse=True)
     then = [n for n in sorted(set(recent), reverse=True) if n not in first]
-    rest = [n for n in sorted(unread, reverse=True) if n not in first and n not in then]
-    return first + then + rest
+    topical = [n for n in sorted(ours, reverse=True) if n not in first and n not in then]
+    rest = [n for n in sorted(unread, reverse=True)
+            if n not in first and n not in then and n not in ours]
+    return first + then + topical + rest
 
 
 def pull_dossiers(conn, client, today, legislature=CURRENT_LEGISLATURE, budget=None,
@@ -932,6 +957,39 @@ def reresolve(conn, legislature=None, log=print):
     return fixed, left
 
 
+def relink(conn, today, legislature=None, log=print):
+    """Offline: give every stored division without a dossier the one its
+    stored headings and subject lines name (_dossier_of), store the bare
+    dossier, and re-derive the division's areas with it. Returns the number
+    linked."""
+    sql = ("SELECT division_key, legislature, heading_nl, heading_fr, subjects, doc_refs "
+           "FROM be_divisions WHERE dossier_key IS NULL")
+    args = ()
+    if legislature is not None:
+        sql += " AND legislature=?"
+        args = (legislature,)
+    linked = 0
+    for key, leg, h_nl, h_fr, subjects, old_refs in conn.execute(sql, args).fetchall():
+        subj_text = " ".join(s for pair in json.loads(subjects or "[]") for s in pair if s)
+        refs = _doc_refs(h_nl, h_fr, subj_text)
+        dossier = _dossier_of(leg, (h_nl, h_fr), refs)
+        if be_store.dumps(refs) != (old_refs or "[]"):
+            conn.execute("UPDATE be_divisions SET doc_refs=? WHERE division_key=?",
+                         (be_store.dumps(refs), key))
+        if not dossier:
+            continue
+        _upsert_dossier(conn, leg, int(dossier.split("/")[1]), today)
+        areas, terms = division_areas(conn, dossier, h_nl, h_fr)
+        conn.execute("UPDATE be_divisions SET dossier_key=?, areas=?, matched_terms=? "
+                     "WHERE division_key=?",
+                     (dossier, be_store.dumps(areas), be_store.dumps(terms), key))
+        linked += 1
+    conn.commit()
+    if linked:
+        log("be-rollcalls: {0} stored division(s) linked to their dossier".format(linked))
+    return linked
+
+
 def reclassify(conn, log=print, wl_path=None):
     """Re-apply the taxonomies and config/watchlist-be.yaml to every stored
     dossier and division, offline."""
@@ -1053,6 +1111,9 @@ def main():
             _gap(conn, today, "sittings: {0}".format(exc))
             conn.commit()
             print("  [gap] sittings: {0}".format(str(exc)[:70]))
+    # Offline and cheap (only divisions still without one); before the
+    # dossier queue, which reads voted dossiers first.
+    relink(conn, today, leg)
     stored_index = 0 if leg == CURRENT_LEGISLATURE or args.reindex else index_stored(conn, leg)
     if stored_index:
         print("be-rollcalls: legislature {0}'s dossier index already stored ({1} dossier(s)); "

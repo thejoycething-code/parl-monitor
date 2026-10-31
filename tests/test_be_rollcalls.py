@@ -323,6 +323,47 @@ class StoreTests(unittest.TestCase):
             "SELECT DISTINCT dossier_key FROM be_divisions WHERE dossier_key IS NOT NULL")}
         self.assertTrue(voted <= set(queue[:len(voted) + len(be_store.watchlist())]))
         self.assertLess(queue.index(1338), queue.index(1751))
+        # Then the backlog on our ground, before the off-topic rest.
+        ours = {n for (n,) in conn.execute(
+            "SELECT number FROM be_dossiers WHERE detail_read IS NULL AND areas != '[]'")}
+        cut = len(queue) - len(set(queue) - ours - voted - {1751} - {
+            int(k.split("/")[1]) for k in be_store.watchlist()})
+        self.assertTrue(set(queue[cut:]).isdisjoint(ours))
+
+    def test_a_division_without_a_heading_takes_its_subject_lines_dossier(self):
+        self.assertEqual(ber._dossier_of(54, (None, None), ["672/16"]), "54/672")
+        self.assertEqual(ber._dossier_of(54, (None, None), ["672/16", "672/17"]), "54/672")
+        self.assertIsNone(ber._dossier_of(54, (None, None), ["672/16", "1478/2"]))
+        self.assertIsNone(ber._dossier_of(54, (None, None), []))
+        self.assertEqual(ber._dossier_of(55, ("Projet (3870/1-5)", None), ["9/1"]), "55/3870")
+        self.assertEqual(ber._doc_refs("aux demandes. ( 1990/7)"), ["1990/7"])
+
+    def test_relink_fills_stored_divisions_offline(self):
+        conn = store()
+        subjects = json.dumps([["Stemming over amendement nr. 9 op de verzoeken. ( 1990/7)",
+                                "Vote sur l'amendement n° 9 aux demandes. ( 1990/7)"]])
+        for key, subj in (("54/165/12", subjects), ("54/165/13", "[]")):
+            conn.execute("INSERT INTO be_divisions (division_key, legislature, sitting, vote_no, "
+                         "subjects, doc_refs) VALUES (?, 54, 165, ?, ?, '[]')",
+                         (key, int(key.split("/")[2]), subj))
+        self.assertEqual(ber.relink(conn, TODAY, 54, log=lambda *_: None), 1)
+        rows = dict(conn.execute("SELECT division_key, dossier_key FROM be_divisions"))
+        self.assertEqual(rows, {"54/165/12": "54/1990", "54/165/13": None})
+        self.assertEqual(conn.execute("SELECT doc_refs FROM be_divisions WHERE division_key="
+                                      "'54/165/12'").fetchone(), ('["1990/7"]',))
+        self.assertTrue(conn.execute("SELECT 1 FROM be_dossiers WHERE dossier_key='54/1990'"
+                                     ).fetchone())
+        self.assertEqual(ber.relink(conn, TODAY, 54, log=lambda *_: None), 0)
+        self.assertIn(1990, ber.dossier_queue(conn, 54)[:1])
+
+    def test_the_backlog_on_our_ground_comes_before_the_rest(self):
+        conn = store()
+        for n, areas in ((900, "[]"), (901, "[1]"), (902, "[]"), (903, "[2, 7]"), (904, None)):
+            conn.execute("INSERT INTO be_dossiers (dossier_key, legislature, number, areas) "
+                         "VALUES (?, 52, ?, ?)", ("52/{0}".format(n), n, areas))
+        conn.execute("INSERT INTO be_dossiers (dossier_key, legislature, number, areas, "
+                     "detail_read) VALUES ('52/905', 52, 905, '[1]', ?)", (TODAY,))
+        self.assertEqual(ber.dossier_queue(conn, 52), [903, 901, 904, 902, 900])
         read, g, _left = ber.pull_dossiers(conn, FakeClient(), TODAY, cap=10, log=lambda *_: None)
         self.assertEqual((read, g), (10, 0))
         eurovoc, status = conn.execute("SELECT eurovoc, status FROM be_dossiers WHERE "

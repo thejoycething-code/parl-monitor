@@ -96,7 +96,7 @@ SCHEMA = (
         sitting      INTEGER NOT NULL,
         vote_no      INTEGER NOT NULL,
         date         TEXT,
-        dossier_key  TEXT,               -- '56/1338', from the agenda heading; NULL for motions
+        dossier_key  TEXT,               -- '56/1338', from the agenda heading, else the one dossier the subject lines cite; NULL for motions
         doc_refs     TEXT,               -- JSON: every '1338/6' the heading and subject cite
         heading_nl   TEXT,
         heading_fr   TEXT,
