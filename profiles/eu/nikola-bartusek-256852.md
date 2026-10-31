@@ -19,16 +19,16 @@ Party spells, as the source dates them: Přísaha (PSH) (16 July 2024 to 22 Apri
 
 ## 5CA placement
 
-- Column: **-** (against us): from the roll calls on our ground a named person signed off.
-- The grid's comment: against us, defying their group, on Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2).
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- Column: **+** (with us): from the roll calls on our ground a named person signed off.
+- The grid's comment: MIXED RECORD: with us on Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2), Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2). Placed on the most recent, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column; against us, defying their group, on Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (571)
 
 Recorded positions (571): “favor” 328, “against” 204, “abstention” 39.
-By area (every vote): abortion: “favor” 90, “against” 59, “abstention” 15; assisted dying: “against” 1, “favor” 1; conversion practices: “favor” 33, “against” 15, “abstention” 5; sex-based rights: “favor” 86, “against” 33, “abstention” 14; parental rights and education: “favor” 38, “against” 17, “abstention” 5; free speech and civil liberties: “favor” 262, “against” 155, “abstention” 33; religious freedom: “favor” 95, “against” 62, “abstention” 4; marriage and family: “favor” 7, “against” 2, “abstention” 1; surrogacy and embryology: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 522 vote(s): with their party's majority 425, against it 97.
-With us or against us, on the 24 recorded vote(s) with a verdict: with us 8, against us 16 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+By area (every vote): abortion: “favor” 90, “against” 59, “abstention” 15; assisted dying: “against” 1, “favor” 1; conversion practices: “favor” 33, “against” 15, “abstention” 5; sex-based rights: “favor” 86, “against” 33, “abstention” 14; parental rights and education: “favor” 39, “against” 17, “abstention” 5; free speech and civil liberties: “favor” 263, “against” 155, “abstention” 33; religious freedom: “favor” 99, “against” 64, “abstention” 4; marriage and family: “favor” 7, “against” 2, “abstention” 1; surrogacy and embryology: “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 525 vote(s): with their party's majority 425, against it 100.
+With us or against us, on the 28 recorded vote(s) with a verdict: with us 11, against us 17 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -38,8 +38,8 @@ The latest 20:
 | 20 Oct 2026 | favor | ECR (on the day, dated spells) | [Transport: enforcement of passenger rights in the Union ∗∗∗I - A10-0136/2025 - Matteo Ricci - Accord provisoire - Am 172; on: Transport: en…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-20-RCV_EN.html) | free speech and civil liberties |
 | 20 Oct 2026 | favor | ECR (on the day, dated spells) | [Public interface connected to the Internal Market Information System for the declaration of posting of workers ∗∗∗I - A10-0162/2025 - Johan…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-20-RCV_EN.html) | free speech and civil liberties |
 | 20 Oct 2026 | favor | ECR (on the day, dated spells) | [Protection of adults: jurisdiction, applicable law, recognition and enforcement of measures and cooperation ∗∗∗I - A10-0128/2025 - Jana Too…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-20-RCV_EN.html) | free speech and civil liberties |
-| 8 Oct 2026 | against | ECR (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - § 3 - Am 32/…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
-| 8 Oct 2026 | favor | ECR (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Proposition…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
+| 8 Oct 2026 | against | ECR (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - § 3 - Am 32/…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) | free speech and civil liberties, tier 2 |
+| 8 Oct 2026 | favor | ECR (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Proposition…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) · **with us** (confirmed reading) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | favor | ECR (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Après le con…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | against | ECR (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Après le con…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | against | ECR (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Après le con…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
@@ -47,19 +47,20 @@ The latest 20:
 | 8 Oct 2026 | favor | ECR (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Après le con…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | favor | ECR (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Après le con…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | favor | ECR (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Après le con…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
-| 8 Oct 2026 | against | ECR (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
+| 8 Oct 2026 | against | ECR (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, religious freedom, tier 1 |
 | 8 Oct 2026 | favor | ECR (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | against | ECR (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
-| 8 Oct 2026 | against | ECR (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
+| 8 Oct 2026 | against | ECR (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 1 |
 | 8 Oct 2026 | favor | ECR (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Après le con…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | against | ECR (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | favor | ECR (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 
 551 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (2)
+## Committees and groups (4)
 
 - **Committees:** Civil Liberties, Justice and Home Affairs (LIBE) (Substitute, since 24 June 2026); Employment and Social Affairs (EMPL) (Member, since 6 July 2026).
+- **Cross-party groups:** **Intergroup on Christians in the Middle East (Member, since 20 February 2025)** (on our ground: the Intergroup on Christians in the Middle East); Intergroup on the Police (Member, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

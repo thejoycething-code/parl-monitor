@@ -19,16 +19,16 @@ Party spells, as the source dates them: Kereszténydemokrata Néppárt (KDNP) (1
 
 ## 5CA placement
 
-- Column: **-** (against us): from the roll calls on our ground a named person signed off.
-- The grid's comment: against us, defying their group, on ePrivacy scanning derogation: fast-track request.
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- Column: **+** (with us): from the roll calls on our ground a named person signed off.
+- The grid's comment: MIXED RECORD: with us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, European Democracy Shield: special committee report, Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2); against us on ePrivacy scanning derogation: fast-track request. Placed on the most recent, Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column; against us, defying their group, on ePrivacy scanning derogation: fast-track request.
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (429)
 
 Recorded positions (429): “against” 187, “favor” 181, “abstention” 61.
-By area (every vote): abortion: “against” 68, “favor” 52, “abstention” 14; conversion practices: “against” 33, “favor” 9, “abstention” 4; sex-based rights: “against” 40, “favor” 23, “abstention” 11; parental rights and education: “against” 34, “favor” 12, “abstention” 7; free speech and civil liberties: “against” 159, “favor” 148, “abstention” 53; religious freedom: “favor” 34, “against” 31, “abstention” 29.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 366 vote(s): with their party's majority 337, against it 29.
-With us or against us, on the 17 recorded vote(s) with a verdict: with us 16, against us 1 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+By area (every vote): abortion: “against” 68, “favor” 52, “abstention” 14; conversion practices: “against” 33, “favor” 9, “abstention” 4; sex-based rights: “against” 40, “favor” 23, “abstention” 11; parental rights and education: “against” 34, “favor” 12, “abstention” 7; free speech and civil liberties: “against” 159, “favor” 148, “abstention” 53; religious freedom: “favor” 37, “against” 32, “abstention” 30.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 367 vote(s): with their party's majority 347, against it 20.
+With us or against us, on the 20 recorded vote(s) with a verdict: with us 18, against us 2 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -37,7 +37,7 @@ The latest 20:
 | 20 Oct 2026 | favor | PfE (on the day, dated spells) | [Transport: enforcement of passenger rights in the Union ∗∗∗I - A10-0136/2025 - Matteo Ricci - Accord provisoire - Am 172; on: Transport: en…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-20-RCV_EN.html) | free speech and civil liberties |
 | 20 Oct 2026 | against | PfE (on the day, dated spells) | [Public interface connected to the Internal Market Information System for the declaration of posting of workers ∗∗∗I - A10-0162/2025 - Johan…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-20-RCV_EN.html) | free speech and civil liberties |
 | 20 Oct 2026 | against | PfE (on the day, dated spells) | [Protection of adults: jurisdiction, applicable law, recognition and enforcement of measures and cooperation ∗∗∗I - A10-0128/2025 - Jana Too…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-20-RCV_EN.html) | free speech and civil liberties |
-| 8 Oct 2026 | against | PfE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - § 3 - Am 32/…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
+| 8 Oct 2026 | against | PfE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - § 3 - Am 32/…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | favor | PfE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Après le § 2…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | favor | PfE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Après le § 2…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | against | PfE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - § 22 - Am 13…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
@@ -57,9 +57,10 @@ The latest 20:
 
 409 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Committees and groups (7)
 
 - **Committees:** Development (DEVE) (Member, since 19 July 2024); Environment, Climate and Food Safety (ENVI) (Substitute, since 20 January 2025); Security and Defence (SEDE) (Member, since 23 January 2025); Special Committee on the Housing Crisis in the European Union (HOUS) (Member, since 23 January 2025).
+- **Cross-party groups:** **Intergroup on Christians in the Middle East (Member, since 20 February 2025)** (on our ground: the Intergroup on Christians in the Middle East); Intergroup on European Cultural Heritage, Ways of Saint James and other European Cultural Routes (Member, since 29 January 2025); Intergroup on Traditional Minorities, National Communities and Languages (Member, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

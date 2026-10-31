@@ -20,14 +20,14 @@ Party spells, as the source dates them: PASOK-KINAL (KINAL) (16 July 2024 to now
 ## 5CA placement
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
-- The grid's comment: with us AGAINST their group on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor (7 of 124 Group of the Progressive Alliance of Socialists and Democrats in the European Parliament); against us, defying their group, on ePrivacy derogation: exclude end-to-end encryption (Am 30).
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution; against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed on the most recent, Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column; with us AGAINST their group on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor (7 of 124 Group of the Progressive Alliance of Socialists and Democrats in the European Parliament); against us, defying their group, on ePrivacy derogation: exclude end-to-end encryption (Am 30).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (612)
 
 Recorded positions (612): “favor” 315, “against” 274, “abstention” 23.
-By area (every vote): abortion: “favor” 142, “against” 36, “abstention” 3; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 50, “against” 3; sex-based rights: “favor” 96, “against” 36, “abstention” 5; parental rights and education: “favor” 58, “against” 3; free speech and civil liberties: “against” 229, “favor” 212, “abstention” 20; religious freedom: “against” 89, “favor” 75, “abstention” 8; marriage and family: “favor” 9, “against” 6; surrogacy and embryology: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 589 vote(s): with their party's majority 569, against it 20.
+By area (every vote): abortion: “favor” 142, “against” 36, “abstention” 3; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 50, “against” 3; sex-based rights: “favor” 96, “against” 36, “abstention” 5; parental rights and education: “favor” 58, “against” 3; free speech and civil liberties: “against” 230, “favor” 212, “abstention” 20; religious freedom: “against” 91, “favor” 75, “abstention” 8; marriage and family: “favor” 9, “against” 6; surrogacy and embryology: “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 589 vote(s): with their party's majority 568, against it 21.
 With us or against us, on the 37 recorded vote(s) with a verdict: with us 8, against us 29 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,9 +57,10 @@ The latest 20:
 
 592 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Committees and groups (7)
 
 - **Committees:** Agriculture and Rural Development (AGRI) (Substitute, since 19 July 2024); Environment, Climate and Food Safety (ENVI) (Member, since 20 January 2025); Fisheries (PECH) (Member, since 19 July 2024); Regional Development (REGI) (Substitute, since 19 July 2024).
+- **Cross-party groups:** Intergroup on Disability (Member, since 11 March 2025); Intergroup on Resilience, Disaster Management and Civil Protection (Member, since 1 October 2025); Intergroup on Seas, Rivers, Islands and Coastal Areas (SEARICA) (Member, since 4 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

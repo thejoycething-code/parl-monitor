@@ -20,13 +20,14 @@ Party spells, as the source dates them: Demokratikus Koalíció (DK) (16 July 20
 ## 5CA placement
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- The grid's comment: MIXED RECORD: with us on Nigeria: persecution of Christians resolution, ePrivacy derogation: exclude end-to-end encryption (Am 30); against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed on the most recent, Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column.
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (424)
 
 Recorded positions (424): “favor” 240, “against” 172, “abstention” 12.
-By area (every vote): abortion: “favor” 133, “against” 42, “abstention” 3; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 50, “against” 3; sex-based rights: “favor” 68, “against” 15, “abstention” 1; parental rights and education: “favor” 58, “against” 3; free speech and civil liberties: “favor” 151, “against” 120, “abstention” 9; religious freedom: “against” 78, “favor” 60, “abstention” 6; marriage and family: “against” 1; surrogacy and embryology: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 411 vote(s): with their party's majority 398, against it 13.
+By area (every vote): abortion: “favor” 133, “against” 42, “abstention” 3; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 50, “against” 3; sex-based rights: “favor” 68, “against” 15, “abstention” 1; parental rights and education: “favor” 58, “against” 3; free speech and civil liberties: “favor” 151, “against” 121, “abstention” 9; religious freedom: “against” 79, “favor” 60, “abstention” 6; marriage and family: “against” 1; surrogacy and embryology: “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 411 vote(s): with their party's majority 399, against it 12.
 With us or against us, on the 35 recorded vote(s) with a verdict: with us 9, against us 26 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,9 +57,10 @@ The latest 20:
 
 404 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (3)
+## Committees and groups (7)
 
 - **Committees:** Constitutional Affairs (AFCO) (Member, since 19 July 2024); Employment and Social Affairs (EMPL) (Substitute, since 19 July 2024); Regional Development (REGI) (Member, since 19 July 2024).
+- **Cross-party groups:** **Intergroup on LGBTIQ+ (Member, since 31 January 2025)** (on our ground: the Intergroup on LGBTIQ+); Intergroup on Anti-Corruption (Member, since 16 January 2025); Intergroup on the Future of Education and Skills for a Competitive Europe (Member, since 29 January 2025); Intergroup on Trade Unions (Member, since 31 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

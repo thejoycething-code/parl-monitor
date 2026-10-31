@@ -21,13 +21,13 @@ Party spells, as the source dates them: Partito Democratico (PD) (16 July 2024 t
 
 - Column: **--** (against us, strongly): from the roll calls on our ground a named person signed off.
 - The grid's comment: against us, defying their group, on ePrivacy scanning derogation: fast-track request.
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (464)
 
 Recorded positions (464): “favor” 263, “against” 199, “abstention” 2.
-By area (every vote): abortion: “favor” 137, “against” 43, “abstention” 2; conversion practices: “favor” 50, “against” 3; sex-based rights: “favor” 101, “against” 54; parental rights and education: “favor” 58, “against” 3; free speech and civil liberties: “favor” 177, “against” 163; religious freedom: “against” 85, “favor” 66, “abstention” 1; marriage and family: “favor” 6, “against” 4; surrogacy and embryology: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 461 vote(s): with their party's majority 458, against it 3.
+By area (every vote): abortion: “favor” 137, “against” 43, “abstention” 2; conversion practices: “favor” 50, “against” 3; sex-based rights: “favor” 101, “against” 54; parental rights and education: “favor” 58, “against” 4; free speech and civil liberties: “favor” 177, “against” 164; religious freedom: “against” 87, “favor” 66, “abstention” 1; marriage and family: “favor” 6, “against” 4; surrogacy and embryology: “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 462 vote(s): with their party's majority 457, against it 5.
 With us or against us, on the 28 recorded vote(s) with a verdict: with us 4, against us 24 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,9 +57,10 @@ The latest 20:
 
 444 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (3)
+## Committees and groups (6)
 
 - **Committees:** Civil Liberties, Justice and Home Affairs (LIBE) (Substitute, since 9 July 2026); Foreign Affairs (AFET) (Substitute, since 9 July 2026); Special Committee on the European Democracy Shield (EUDS) (Member, since 9 July 2026).
+- **Cross-party groups:** **Intergroup on Children’s Rights (Member, since 19 February 2025)** (on our ground: the Intergroup on Children's Rights); **Intergroup on LGBTIQ+ (Member, since 13 May 2026)** (on our ground: the Intergroup on LGBTIQ+); Intergroup on Cancer and Rare Diseases (Member, since 27 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

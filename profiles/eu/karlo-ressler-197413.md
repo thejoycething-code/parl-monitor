@@ -19,15 +19,15 @@ Party spells, as the source dates them: Hrvatska demokratska zajednica (HDZ) (16
 
 ## 5CA placement
 
-- Column: **-** (against us): from the roll calls on our ground a named person signed off.
-- The grid's comment: with us AGAINST their group on Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3) (9 of 135 Group of the European People's Party (Christian Democrats)); with us AGAINST their group on Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2) (23 of 137 Group of the European People's Party (Christian Democrats)).
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- Column: **+** (with us): from the roll calls on our ground a named person signed off.
+- The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2); against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report. Placed on the most recent, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2) (2026-09-17): read the acts, not the column; with us AGAINST their group on Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3) (9 of 135 Group of the European People's Party (Christian Democrats)); with us AGAINST their group on Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2) (23 of 137 Group of the European People's Party (Christian Democrats)).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (557)
 
 Recorded positions (557): “against” 334, “favor” 212, “abstention” 11.
-By area (every vote): abortion: “against” 80, “favor” 63, “abstention” 9; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 21, “favor” 12, “abstention” 2; sex-based rights: “against” 87, “favor” 46, “abstention” 3; parental rights and education: “against” 22, “favor” 18, “abstention” 3; free speech and civil liberties: “against” 262, “favor” 152, “abstention” 2; religious freedom: “against” 114, “favor” 57, “abstention” 1; marriage and family: “against” 3, “favor” 1; surrogacy and embryology: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 546 vote(s): with their party's majority 520, against it 26.
+By area (every vote): abortion: “against” 80, “favor” 63, “abstention” 9; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 21, “favor” 12, “abstention” 2; sex-based rights: “against” 87, “favor” 46, “abstention” 3; parental rights and education: “against” 23, “favor” 18, “abstention” 3; free speech and civil liberties: “against” 263, “favor” 152, “abstention” 2; religious freedom: “against” 116, “favor” 58, “abstention” 1; marriage and family: “against” 3, “favor” 1; surrogacy and embryology: “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 546 vote(s): with their party's majority 519, against it 27.
 With us or against us, on the 25 recorded vote(s) with a verdict: with us 16, against us 9 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,9 +57,10 @@ The latest 20:
 
 537 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (3)
+## Committees and groups (14)
 
 - **Committees:** Budgetary Control (CONT) (Substitute, since 19 July 2024); Budgets (BUDG) (Member, since 19 July 2024); Civil Liberties, Justice and Home Affairs (LIBE) (Substitute, since 19 July 2024).
+- **Cross-party groups:** **Intergroup on Christians in the Middle East (Member, since 20 February 2025)** (on our ground: the Intergroup on Christians in the Middle East); **Intergroup on Demography (Member, since 27 January 2025)** (on our ground: the Intergroup on Demography (family and birth-rate policy)); **Intergroup on Freedom of Religion, Belief and Conscience (Member, since 29 September 2025)** (on our ground: the Intergroup on Freedom of Religion, Belief and Conscience); Intergroup on Attracting Investment to Ensure a Competitive and Sustainable European Union (Member, since 31 January 2025); Intergroup on Cohesion Policy and Outermost Regions (Member, since 25 February 2025); Intergroup on Seas, Rivers, Islands and Coastal Areas (SEARICA) (Member, since 4 February 2025); Intergroup on Small and Medium-Sized Enterprises (SMEs) (Member, since 12 March 2025); Intergroup on the Future of Education and Skills for a Competitive Europe (Member, since 29 January 2025); Intergroup on the Police (Member, since 29 January 2025); Intergroup on the Social Economy and Services of General Interest (Member, since 30 January 2025); Intergroup on Traditional Minorities, National Communities and Languages (Member, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

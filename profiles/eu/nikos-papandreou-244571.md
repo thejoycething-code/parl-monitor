@@ -20,14 +20,14 @@ Party spells, as the source dates them: PASOK-KINAL (KINAL) (16 July 2024 to now
 ## 5CA placement
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
-- The grid's comment: with us AGAINST their group on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor (7 of 124 Group of the Progressive Alliance of Socialists and Democrats in the European Parliament); against us, defying their group, on ePrivacy derogation: exclude end-to-end encryption (Am 30).
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution; against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report. Placed on the most recent, European Democracy Shield: special committee report (2026-09-15): read the acts, not the column; with us AGAINST their group on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor (7 of 124 Group of the Progressive Alliance of Socialists and Democrats in the European Parliament); against us, defying their group, on ePrivacy derogation: exclude end-to-end encryption (Am 30).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (510)
 
 Recorded positions (510): “favor” 251, “against” 244, “abstention” 15.
-By area (every vote): abortion: “favor” 113, “against” 33, “abstention” 2; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 49, “against” 3; sex-based rights: “favor” 95, “against” 32, “abstention” 5; parental rights and education: “favor” 51, “against” 3; free speech and civil liberties: “against” 211, “favor” 188, “abstention” 13; religious freedom: “against” 77, “favor” 71, “abstention” 8; marriage and family: “favor” 4, “against” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 495 vote(s): with their party's majority 472, against it 23.
+By area (every vote): abortion: “favor” 113, “against” 33, “abstention” 2; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 49, “against” 3; sex-based rights: “favor” 95, “against” 32, “abstention” 5; parental rights and education: “favor” 51, “against” 3; free speech and civil liberties: “against” 211, “favor” 188, “abstention” 13; religious freedom: “against” 79, “favor” 71, “abstention” 8; marriage and family: “favor” 4, “against” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 495 vote(s): with their party's majority 471, against it 24.
 With us or against us, on the 28 recorded vote(s) with a verdict: with us 4, against us 24 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,6 +56,12 @@ The latest 20:
 | 7 Oct 2026 | favor | S&D (on the day, dated spells) | [Recommendation on EU-China political relations - A10-0237/2026 - Hilde Vautmans - § 1, point au/2: "et en achevant l’union européenne de la…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-07-RCV_EN.html) | free speech and civil liberties, religious freedom |
 
 490 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 9 Jun 2026 | [Religious freedom training for EU diplomats](https://www.europarl.europa.eu/doceo/document/E-10-2026-002353_EN.html) | E-10-2026-002353 | written question | religious freedom |
 
 ## Committees and groups (3)
 

@@ -20,12 +20,12 @@ Party spells, as the source dates them: PASOK-KINAL (KINAL) (16 July 2024 to now
 ## 5CA placement
 
 - Column: **--** (against us, strongly): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (394)
 
 Recorded positions (394): “favor” 200, “against” 181, “abstention” 13.
-By area (every vote): abortion: “favor” 65, “against” 3; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 50, “against” 3; sex-based rights: “favor” 91, “against” 29, “abstention” 6; parental rights and education: “favor” 52, “against” 3; free speech and civil liberties: “favor” 178, “against” 173, “abstention” 13; religious freedom: “against” 48, “favor” 30, “abstention” 6.
+By area (every vote): abortion: “favor” 65, “against” 3; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 50, “against” 3; sex-based rights: “favor” 91, “against” 29, “abstention” 6; parental rights and education: “favor” 52, “against” 4; free speech and civil liberties: “favor” 178, “against” 173, “abstention” 13; religious freedom: “against” 50, “favor” 30, “abstention” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 381 vote(s): with their party's majority 365, against it 16.
 With us or against us, on the 19 recorded vote(s) with a verdict: with us 0, against us 19 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -56,9 +56,10 @@ The latest 20:
 
 374 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (7)
+## Committees and groups (9)
 
 - **Committees:** Budgetary Control (CONT) (Substitute, since 19 May 2026); Foreign Affairs (AFET) (Substitute, since 19 July 2024); Industry, Research and Energy (ITRE) (Member, since 19 July 2024); Petitions (PETI) (Substitute, since 19 July 2024); Security and Defence (SEDE) (Substitute, since 23 January 2025); Special Committee on the Housing Crisis in the European Union (HOUS) (Substitute, since 23 January 2025); Transport and Tourism (TRAN) (Substitute, since 19 July 2024).
+- **Cross-party groups:** Intergroup on Disability (Member, since 11 March 2025); Intergroup on Seas, Rivers, Islands and Coastal Areas (SEARICA) (Member, since 4 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

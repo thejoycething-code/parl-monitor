@@ -19,14 +19,15 @@ Party spells, as the source dates them: FRATELLI D' ITALIA (FdL) (16 July 2024 t
 
 ## 5CA placement
 
-- Column: **++** (with us, strongly): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- Column: **+** (with us): from the roll calls on our ground a named person signed off.
+- The grid's comment: CAPPED at +: in the chamber on 2026-10-08 but cast no vote on the latest signed division (Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte), MTG-PL-2026-10-08-DEC-198051).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (542)
 
 Recorded positions (542): “favor” 249, “against” 199, “abstention” 94.
-By area (every vote): abortion: “against” 101, “favor” 54, “abstention” 29; assisted dying: “favor” 2, “abstention” 1; conversion practices: “against” 43, “abstention” 5, “favor” 5; sex-based rights: “against” 68, “favor” 59, “abstention” 27; parental rights and education: “against” 48, “favor” 7, “abstention” 5; free speech and civil liberties: “favor” 191, “against” 139, “abstention” 72; religious freedom: “favor” 90, “against” 60, “abstention” 17; marriage and family: “favor” 5, “against” 3, “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 448 vote(s): with their party's majority 432, against it 16.
+By area (every vote): abortion: “against” 101, “favor” 54, “abstention” 29; assisted dying: “favor” 2, “abstention” 1; conversion practices: “against” 43, “abstention” 5, “favor” 5; sex-based rights: “against” 68, “favor” 59, “abstention” 27; parental rights and education: “against” 48, “favor” 8, “abstention” 5; free speech and civil liberties: “favor” 192, “against” 139, “abstention” 72; religious freedom: “favor” 92, “against” 60, “abstention” 18; marriage and family: “favor” 5, “against” 3, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 447 vote(s): with their party's majority 436, against it 11.
 With us or against us, on the 25 recorded vote(s) with a verdict: with us 24, against us 1 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:

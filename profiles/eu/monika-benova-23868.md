@@ -19,14 +19,15 @@ Party spells, as the source dates them: SMER-Sociálna demokracia (SMER-SD) (16 
 
 ## 5CA placement
 
-- Column: **-** (against us): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- Column: **+** (with us): from the roll calls on our ground a named person signed off.
+- The grid's comment: MIXED RECORD: with us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, European Democracy Shield: special committee report; against us on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3). Placed on the most recent, European Democracy Shield: special committee report (2026-09-15): read the acts, not the column.
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (516)
 
 Recorded positions (516): “favor” 298, “against” 151, “abstention” 67.
-By area (every vote): abortion: “favor” 97, “against” 42, “abstention” 13; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 29, “against” 17, “abstention” 7; sex-based rights: “favor” 84, “against” 40, “abstention” 30; parental rights and education: “favor” 30, “against” 18, “abstention” 7; free speech and civil liberties: “favor” 234, “against” 134, “abstention” 59; religious freedom: “favor” 88, “against” 49, “abstention” 17; marriage and family: “favor” 8, “abstention” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 426 vote(s): with their party's majority 385, against it 41.
+By area (every vote): abortion: “favor” 97, “against” 42, “abstention” 13; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 29, “against” 17, “abstention” 7; sex-based rights: “favor” 84, “against” 40, “abstention” 30; parental rights and education: “favor” 31, “against” 18, “abstention” 7; free speech and civil liberties: “favor” 234, “against” 134, “abstention” 59; religious freedom: “favor” 90, “against” 49, “abstention” 18; marriage and family: “favor” 8, “abstention” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 438 vote(s): with their party's majority 393, against it 45.
 With us or against us, on the 18 recorded vote(s) with a verdict: with us 12, against us 6 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -44,7 +45,7 @@ The latest 20:
 | 7 Oct 2026 | favor | NI (on the day, dated spells) | [Recommendation on EU-China political relations - A10-0237/2026 - Hilde Vautmans - Après le considérant L - Am 9; on: Recommendation on EU-C…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-07-RCV_EN.html) | free speech and civil liberties, religious freedom |
 | 7 Oct 2026 | favor | NI (on the day, dated spells) | [Recommendation on EU-China political relations - A10-0237/2026 - Hilde Vautmans - Considérant I - Am 8; on: Recommendation on EU-China poli…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-07-RCV_EN.html) | free speech and civil liberties, religious freedom |
 | 7 Oct 2026 | against | NI (on the day, dated spells) | [Recommendation on EU-China political relations - A10-0237/2026 - Hilde Vautmans - Considérant H - Am 25; on: Recommendation on EU-China pol…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-07-RCV_EN.html) | free speech and civil liberties, religious freedom |
-| 7 Oct 2026 | against | NI (on the day, dated spells) | [Recommendation on EU-China political relations - A10-0237/2026 - Hilde Vautmans - Après le considérant G - Am 51; on: Recommendation on EU-…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-07-RCV_EN.html) | free speech and civil liberties, religious freedom |
+| 7 Oct 2026 | against | NI (on the day, dated spells) | [Recommendation on EU-China political relations - A10-0237/2026 - Hilde Vautmans - Après le considérant G - Am 51; on: Recommendation on EU-…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-07-RCV_EN.html) · **against their party's majority** (derived from the roll call) | free speech and civil liberties, religious freedom |
 | 7 Oct 2026 | favor | NI (on the day, dated spells) | [Recommendation on EU-China political relations - A10-0237/2026 - Hilde Vautmans - Après le considérant F - Am 5; on: Recommendation on EU-C…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-07-RCV_EN.html) | free speech and civil liberties, religious freedom |
 | 7 Oct 2026 | against | NI (on the day, dated spells) | [Recommendation on EU-China political relations - A10-0237/2026 - Hilde Vautmans - Considérant F/2; on: Recommendation on EU-China political…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-07-RCV_EN.html) | free speech and civil liberties, religious freedom |
 | 7 Oct 2026 | favor | NI (on the day, dated spells) | [Recommendation on EU-China political relations - A10-0237/2026 - Hilde Vautmans - Après le considérant A - Am 48; on: Recommendation on EU-…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-07-RCV_EN.html) | free speech and civil liberties, religious freedom |
@@ -56,9 +57,10 @@ The latest 20:
 
 496 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (3)
+## Committees and groups (4)
 
 - **Committees:** Industry, Research and Energy (ITRE) (Substitute, since 14 November 2024); Public Health (SANT) (Member, since 23 January 2025); Special Committee on the Housing Crisis in the European Union (HOUS) (Substitute, since 23 January 2025).
+- **Cross-party groups:** Intergroup on Cohesion Policy and Outermost Regions (Member, since 25 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

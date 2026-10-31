@@ -20,12 +20,12 @@ Party spells, as the source dates them: Partito Democratico (PD) (16 July 2024 t
 ## 5CA placement
 
 - Column: **--** (against us, strongly): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (500)
 
 Recorded positions (500): “favor” 272, “against” 219, “abstention” 9.
-By area (every vote): abortion: “favor” 140, “against” 38, “abstention” 2; assisted dying: “against” 1, “favor” 1; conversion practices: “favor” 47, “against” 3; sex-based rights: “favor” 77, “against” 45, “abstention” 1; parental rights and education: “favor” 54, “against” 3; free speech and civil liberties: “against” 181, “favor” 173, “abstention” 7; religious freedom: “against” 91, “favor” 68, “abstention” 7; surrogacy and embryology: “favor” 1.
+By area (every vote): abortion: “favor” 140, “against” 38, “abstention” 2; assisted dying: “against” 1, “favor” 1; conversion practices: “favor” 47, “against” 3; sex-based rights: “favor” 77, “against” 45, “abstention” 1; parental rights and education: “favor” 54, “against” 4; free speech and civil liberties: “against” 182, “favor” 173, “abstention” 7; religious freedom: “against” 94, “favor” 68, “abstention” 7; surrogacy and embryology: “favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 491 vote(s): with their party's majority 480, against it 11.
 With us or against us, on the 26 recorded vote(s) with a verdict: with us 4, against us 22 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -62,9 +62,10 @@ The latest 20:
 |---|---|---|---|---|
 | 1 Aug 2023 | [Legal protection of rainbow families in Italy](https://www.europarl.europa.eu/doceo/document/E-9-2023-002383_EN.html) | E-9-2023-002383 | written question | marriage and family |
 
-## Committees and groups (4)
+## Committees and groups (14)
 
 - **Committees:** Constitutional Affairs (AFCO) (Member, since 19 July 2024); Internal Market and Consumer Protection (IMCO) (Substitute, since 19 July 2024); International Trade (INTA) (Member, since 19 July 2024); Legal Affairs (JURI) (Substitute, since 19 July 2024).
+- **Cross-party groups:** **Intergroup on Children’s Rights (Chair vice, since 19 February 2025)** (on our ground: the Intergroup on Children's Rights); **Intergroup on LGBTIQ+ (Member, since 31 January 2025)** (on our ground: the Intergroup on LGBTIQ+); Intergroup on Anti-Corruption (Member, since 16 January 2025); Intergroup on Anti-Racism and Diversity (Member, since 14 February 2025); Intergroup on Disability (Member, since 11 March 2025); Intergroup on Fighting against Poverty (Member, since 20 February 2026); Intergroup on Mental Health (Member, since 5 February 2025); Intergroup on the Social Economy and Services of General Interest (Member, since 30 January 2025); Intergroup on the Two-State Solution for Israel and Palestine (Member, since 29 January 2025); Intergroup on the Welfare and Conservation of Animals (Member, since 8 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

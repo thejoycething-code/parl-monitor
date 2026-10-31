@@ -19,15 +19,15 @@ Party spells, as the source dates them: Solidarna Polska Zbigniewa Ziobro (SPZZ)
 
 ## 5CA placement
 
-- Column: **-** (against us): from the roll calls on our ground a named person signed off.
-- The grid's comment: against us, defying their group, on ePrivacy scanning derogation: fast-track request; against us, defying their group, on ePrivacy derogation: rejection proposal (Left, Greens, ESN).
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- Column: **+** (with us): from the roll calls on our ground a named person signed off.
+- The grid's comment: MIXED RECORD: with us on SDG resolution (2026 High-Level Political Forum), Nigeria: persecution of Christians resolution, ePrivacy derogation: exclude end-to-end encryption (Am 30), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2); against us on ePrivacy scanning derogation: fast-track request, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: final rejection proposal (Rule 68(4)). Placed on the most recent, Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column; against us, defying their group, on ePrivacy scanning derogation: fast-track request; against us, defying their group, on ePrivacy derogation: rejection proposal (Left, Greens, ESN).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (542)
 
 Recorded positions (542): “favor” 281, “against” 200, “abstention” 61.
-By area (every vote): abortion: “against” 95, “favor” 48, “abstention” 23; assisted dying: “abstention” 2, “favor” 1; conversion practices: “against” 39, “abstention” 5, “favor” 5; sex-based rights: “favor” 60, “against” 56, “abstention” 25; parental rights and education: “against” 44, “favor” 8, “abstention” 5; free speech and civil liberties: “favor” 220, “against” 131, “abstention” 49; religious freedom: “favor” 69, “against” 48, “abstention” 14; marriage and family: “against” 8, “favor” 7; surrogacy and embryology: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 480 vote(s): with their party's majority 473, against it 7.
+By area (every vote): abortion: “against” 95, “favor” 48, “abstention” 23; assisted dying: “abstention” 2, “favor” 1; conversion practices: “against” 39, “abstention” 5, “favor” 5; sex-based rights: “favor” 60, “against” 56, “abstention” 25; parental rights and education: “against” 44, “favor” 9, “abstention” 5; free speech and civil liberties: “favor” 221, “against” 131, “abstention” 49; religious freedom: “favor” 71, “against” 49, “abstention” 14; marriage and family: “against” 8, “favor” 7; surrogacy and embryology: “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 480 vote(s): with their party's majority 465, against it 15.
 With us or against us, on the 31 recorded vote(s) with a verdict: with us 25, against us 6 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:

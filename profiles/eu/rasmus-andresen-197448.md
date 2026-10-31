@@ -20,13 +20,14 @@ Party spells, as the source dates them: Bündnis 90/Die Grünen (GRÜNE.) (16 Ju
 ## 5CA placement
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- The grid's comment: MIXED RECORD: with us on ePrivacy scanning derogation: fast-track request, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)); against us on SDG resolution (2026 High-Level Political Forum), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed on the most recent, Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column.
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (522)
 
 Recorded positions (522): “favor” 277, “against” 233, “abstention” 12.
-By area (every vote): abortion: “favor” 125, “against” 34, “abstention” 3; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 49, “against” 2; sex-based rights: “favor” 84, “against” 45, “abstention” 2; parental rights and education: “favor” 56, “against” 3; free speech and civil liberties: “favor” 194, “against” 186, “abstention” 8; religious freedom: “against” 95, “favor” 69, “abstention” 9; marriage and family: “favor” 9, “against” 5, “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 507 vote(s): with their party's majority 500, against it 7.
+By area (every vote): abortion: “favor” 125, “against” 34, “abstention” 3; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 49, “against” 2; sex-based rights: “favor” 84, “against” 45, “abstention” 2; parental rights and education: “favor” 56, “against” 4; free speech and civil liberties: “favor” 194, “against” 187, “abstention” 8; religious freedom: “against” 97, “favor” 69, “abstention” 9; marriage and family: “favor” 9, “against” 5, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 508 vote(s): with their party's majority 500, against it 8.
 With us or against us, on the 32 recorded vote(s) with a verdict: with us 10, against us 22 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:

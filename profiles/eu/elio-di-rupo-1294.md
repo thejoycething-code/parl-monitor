@@ -21,13 +21,13 @@ Party spells, as the source dates them: Parti Socialiste (PS) (16 July 2024 to n
 ## 5CA placement
 
 - Column: **--** (against us, strongly): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (517)
 
 Recorded positions (517): “favor” 264, “against” 241, “abstention” 12.
-By area (every vote): abortion: “favor” 112, “against” 37, “abstention” 1; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 48, “against” 2; sex-based rights: “favor” 96, “against” 53, “abstention” 2; parental rights and education: “favor” 55, “against” 2; free speech and civil liberties: “against” 211, “favor” 200, “abstention” 11; religious freedom: “against” 85, “favor” 59, “abstention” 5; marriage and family: “against” 5, “favor” 5; surrogacy and embryology: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 505 vote(s): with their party's majority 474, against it 31.
+By area (every vote): abortion: “favor” 112, “against” 37, “abstention” 1; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 48, “against” 2; sex-based rights: “favor” 96, “against” 53, “abstention” 2; parental rights and education: “favor” 55, “against” 3; free speech and civil liberties: “against” 211, “favor” 200, “abstention” 11; religious freedom: “against” 87, “favor” 59, “abstention” 5; marriage and family: “against” 5, “favor” 5; surrogacy and embryology: “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 504 vote(s): with their party's majority 473, against it 31.
 With us or against us, on the 25 recorded vote(s) with a verdict: with us 2, against us 23 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:

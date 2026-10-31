@@ -20,14 +20,14 @@ Party spells, as the source dates them: Lietuvos socialdemokratų partija (LSDP)
 ## 5CA placement
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
-- The grid's comment: against us, defying their group, on ePrivacy derogation: exclude end-to-end encryption (Am 30).
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- The grid's comment: MIXED RECORD: with us on Nigeria: persecution of Christians resolution; against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed on the most recent, Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column; against us, defying their group, on ePrivacy derogation: exclude end-to-end encryption (Am 30).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (613)
 
 Recorded positions (613): “favor” 311, “against” 289, “abstention” 13.
-By area (every vote): abortion: “favor” 137, “against” 41, “abstention” 2; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 49, “against” 2; sex-based rights: “favor” 92, “against” 55, “abstention” 4; parental rights and education: “favor” 57, “against” 2; free speech and civil liberties: “against” 237, “favor” 213, “abstention” 11; religious freedom: “against” 103, “favor” 69, “abstention” 7; marriage and family: “favor” 9, “against” 6; surrogacy and embryology: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 600 vote(s): with their party's majority 588, against it 12.
+By area (every vote): abortion: “favor” 137, “against” 41, “abstention” 2; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 49, “against” 2; sex-based rights: “favor” 92, “against” 55, “abstention” 4; parental rights and education: “favor” 57, “against” 3; free speech and civil liberties: “against” 238, “favor” 213, “abstention” 11; religious freedom: “against” 106, “favor” 69, “abstention” 7; marriage and family: “favor” 9, “against” 6; surrogacy and embryology: “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 600 vote(s): with their party's majority 587, against it 13.
 With us or against us, on the 38 recorded vote(s) with a verdict: with us 8, against us 30 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,9 +57,10 @@ The latest 20:
 
 593 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (3)
+## Committees and groups (7)
 
 - **Committees:** Constitutional Affairs (AFCO) (Substitute, since 19 July 2024); Environment, Climate and Food Safety (ENVI) (Member, since 20 January 2025); Public Health (SANT) (Member, since 23 January 2025).
+- **Cross-party groups:** Intergroup on Cancer and Rare Diseases (Member, since 27 January 2025); Intergroup on Disability (Member, since 11 March 2025); Intergroup on Mental Health (Member, since 5 February 2025); Intergroup on Seas, Rivers, Islands and Coastal Areas (SEARICA) (Member, since 4 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

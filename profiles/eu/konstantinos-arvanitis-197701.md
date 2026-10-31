@@ -19,14 +19,14 @@ Party spells, as the source dates them: Coalition of the Radical Left (SYRIZA) (
 
 ## 5CA placement
 
-- Column: **+** (with us): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- Column: **++** (with us, strongly): from the roll calls on our ground a named person signed off.
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (428)
 
 Recorded positions (428): “favor” 206, “against” 193, “abstention” 29.
-By area (every vote): abortion: “favor” 113, “against” 38, “abstention” 3; assisted dying: “abstention” 1, “against” 1, “favor” 1; conversion practices: “favor” 46, “against” 4; sex-based rights: “favor” 66, “against” 38, “abstention” 12; parental rights and education: “favor” 47, “against” 4; free speech and civil liberties: “against” 153, “favor” 141, “abstention” 26; religious freedom: “against” 86, “favor” 55, “abstention” 12; marriage and family: “against” 5, “favor” 5; surrogacy and embryology: “against” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 398 vote(s): with their party's majority 391, against it 7.
+By area (every vote): abortion: “favor” 113, “against” 38, “abstention” 3; assisted dying: “abstention” 1, “against” 1, “favor” 1; conversion practices: “favor” 46, “against” 4; sex-based rights: “favor” 66, “against” 38, “abstention” 12; parental rights and education: “favor” 47, “against” 5; free speech and civil liberties: “against” 154, “favor” 141, “abstention” 26; religious freedom: “against” 87, “favor” 55, “abstention” 12; marriage and family: “against” 5, “favor” 5; surrogacy and embryology: “against” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 399 vote(s): with their party's majority 393, against it 6.
 With us or against us, on the 18 recorded vote(s) with a verdict: with us 2, against us 16 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,9 +62,10 @@ The latest 20:
 |---|---|---|---|---|
 | 4 Sep 2026 | [Possible designation of Spotify as a very large online platform under the Digital Services Act](https://www.europarl.europa.eu/doceo/document/E-10-2026-003512_EN.html) | E-10-2026-003512 | written question | free speech and civil liberties |
 
-## Committees and groups (4)
+## Committees and groups (6)
 
 - **Committees:** Agriculture and Rural Development (AGRI) (Substitute, since 1 June 2026); Civil Liberties, Justice and Home Affairs (LIBE) (Substitute, since 19 July 2024); Employment and Social Affairs (EMPL) (Member, since 19 July 2024); Special Committee on the European Democracy Shield (EUDS) (Member, since 23 January 2025).
+- **Cross-party groups:** Intergroup on the Welfare and Conservation of Animals (Member, since 8 January 2025); Intergroup on Trade Unions (Member, since 31 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

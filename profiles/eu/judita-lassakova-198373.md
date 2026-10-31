@@ -19,22 +19,22 @@ Party spells, as the source dates them: SMER-Sociálna demokracia (SMER-SD) (16 
 
 ## 5CA placement
 
-- Column: **-** (against us): from the roll calls on our ground a named person signed off.
-- The grid's comment: with us AGAINST their group on Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2) (7 of 21 Non-attached Members).
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- Column: **+** (with us): from the roll calls on our ground a named person signed off.
+- The grid's comment: MIXED RECORD: with us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2); against us on Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3). Placed on the most recent, Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column; with us AGAINST their group on Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2) (7 of 21 Non-attached Members).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (564)
 
 Recorded positions (564): “favor” 302, “against” 197, “abstention” 65.
-By area (every vote): abortion: “against” 71, “favor” 61, “abstention” 16; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 38, “favor” 7, “abstention” 4; sex-based rights: “against” 56, “favor” 56, “abstention” 38; parental rights and education: “against” 45, “favor” 8, “abstention” 4; free speech and civil liberties: “favor” 238, “against” 162, “abstention” 53; religious freedom: “favor” 94, “against” 56, “abstention” 16; marriage and family: “favor” 11, “abstention” 2, “against” 2; surrogacy and embryology: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 471 vote(s): with their party's majority 418, against it 53.
+By area (every vote): abortion: “against” 71, “favor” 61, “abstention” 16; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 38, “favor” 7, “abstention” 4; sex-based rights: “against” 56, “favor” 56, “abstention” 38; parental rights and education: “against” 45, “favor” 9, “abstention” 4; free speech and civil liberties: “favor” 238, “against” 162, “abstention” 53; religious freedom: “favor” 96, “against” 56, “abstention” 17; marriage and family: “favor” 11, “abstention” 2, “against” 2; surrogacy and embryology: “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 487 vote(s): with their party's majority 426, against it 61.
 With us or against us, on the 31 recorded vote(s) with a verdict: with us 27, against us 4 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 22 Oct 2026 | favor | NI (on the day, dated spells) | [Cohesion policy in the EU’s eastern border regions: strengthening territorial resilience and cross-border cooperation - A10-0264/2026 - Jac…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-22-RCV_EN.html) | surrogacy and embryology |
+| 22 Oct 2026 | favor | NI (on the day, dated spells) | [Cohesion policy in the EU’s eastern border regions: strengthening territorial resilience and cross-border cooperation - A10-0264/2026 - Jac…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-22-RCV_EN.html) · **against their party's majority** (derived from the roll call) | surrogacy and embryology |
 | 20 Oct 2026 | favor | NI (on the day, dated spells) | [Transport: enforcement of passenger rights in the Union ∗∗∗I - A10-0136/2025 - Matteo Ricci - Accord provisoire - Am 172; on: Transport: en…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-20-RCV_EN.html) | free speech and civil liberties |
 | 20 Oct 2026 | favor | NI (on the day, dated spells) | [Public interface connected to the Internal Market Information System for the declaration of posting of workers ∗∗∗I - A10-0162/2025 - Johan…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-20-RCV_EN.html) | free speech and civil liberties |
 | 20 Oct 2026 | favor | NI (on the day, dated spells) | [Protection of adults: jurisdiction, applicable law, recognition and enforcement of measures and cooperation ∗∗∗I - A10-0128/2025 - Jana Too…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-20-RCV_EN.html) | free speech and civil liberties |

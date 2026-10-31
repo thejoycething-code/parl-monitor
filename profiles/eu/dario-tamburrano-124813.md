@@ -21,14 +21,14 @@ Party spells, as the source dates them: Movimento 5 Stelle (M5S) (16 July 2024 t
 ## 5CA placement
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
-- The grid's comment: with us AGAINST their group on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor (13 of 29 The Left group in the European Parliament - GUE/NGL).
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- The grid's comment: MIXED RECORD: with us on ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report; against us on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed on the most recent, Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column; with us AGAINST their group on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor (13 of 29 The Left group in the European Parliament - GUE/NGL).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (586)
 
 Recorded positions (586): “favor” 265, “against” 261, “abstention” 60.
-By area (every vote): abortion: “favor” 116, “against” 38, “abstention” 8; assisted dying: “abstention” 1, “against” 1, “favor” 1; conversion practices: “favor” 49, “against” 4; sex-based rights: “favor” 91, “against” 38, “abstention” 23; parental rights and education: “favor” 56, “against” 5; free speech and civil liberties: “against” 214, “favor” 186, “abstention” 53; religious freedom: “against” 100, “favor” 68, “abstention” 12; marriage and family: “favor” 9, “against” 6; surrogacy and embryology: “against” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 523 vote(s): with their party's majority 506, against it 17.
+By area (every vote): abortion: “favor” 116, “against” 38, “abstention” 8; assisted dying: “abstention” 1, “against” 1, “favor” 1; conversion practices: “favor” 49, “against” 4; sex-based rights: “favor” 91, “against” 38, “abstention” 23; parental rights and education: “favor” 56, “against” 6; free speech and civil liberties: “against” 215, “favor” 186, “abstention” 53; religious freedom: “against” 102, “favor” 68, “abstention” 13; marriage and family: “favor” 9, “against” 6; surrogacy and embryology: “against” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 526 vote(s): with their party's majority 511, against it 15.
 With us or against us, on the 31 recorded vote(s) with a verdict: with us 10, against us 21 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:

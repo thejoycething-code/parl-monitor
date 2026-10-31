@@ -20,12 +20,13 @@ Party spells, as the source dates them: Fine Gael Party (FG) (16 July 2024 to no
 ## 5CA placement
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution; against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)). Placed on the most recent, ePrivacy derogation: final rejection proposal (Rule 68(4)) (2026-07-09): read the acts, not the column.
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (361)
 
 Recorded positions (361): “against” 218, “favor” 139, “abstention” 4.
-By area (every vote): abortion: “against” 50, “favor” 49; assisted dying: “favor” 2, “against” 1; sex-based rights: “against” 65, “favor” 36; parental rights and education: “favor” 1; free speech and civil liberties: “against” 163, “favor” 91, “abstention” 4; religious freedom: “against” 84, “favor” 41; marriage and family: “against” 7, “favor” 7, “abstention” 1.
+By area (every vote): abortion: “against” 50, “favor” 49; assisted dying: “favor” 2, “against” 1; sex-based rights: “against” 65, “favor” 36; parental rights and education: “against” 1, “favor” 1; free speech and civil liberties: “against” 163, “favor” 91, “abstention” 4; religious freedom: “against” 86, “favor” 41; marriage and family: “against” 7, “favor” 7, “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 357 vote(s): with their party's majority 343, against it 14.
 With us or against us, on the 13 recorded vote(s) with a verdict: with us 4, against us 9 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -56,9 +57,10 @@ The latest 20:
 
 341 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Committees and groups (12)
 
 - **Committees:** Agriculture and Rural Development (AGRI) (Member, since 19 July 2024); Civil Liberties, Justice and Home Affairs (LIBE) (Substitute, since 19 July 2024); Regional Development (REGI) (Substitute, since 19 July 2024); Women's Rights and Gender Equality (FEMM) (Member, since 7 October 2024).
+- **Cross-party groups:** **Intergroup on LGBTIQ+ (Chair vice, since 10 September 2025)** (on our ground: the Intergroup on LGBTIQ+); Intergroup on Disability (Member, since 11 March 2025); Intergroup on European Cultural Heritage, Ways of Saint James and other European Cultural Routes (Member, since 29 January 2025); Intergroup on Fighting against Poverty (Member, since 20 February 2026); Intergroup on Mental Health (Chair co, since 5 February 2025); Intergroup on the Future of Education and Skills for a Competitive Europe (Member, since 29 January 2025); Intergroup on the Two-State Solution for Israel and Palestine (Member, since 11 June 2025); Intergroup on Trade Unions (Member, since 31 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

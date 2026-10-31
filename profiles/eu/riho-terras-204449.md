@@ -19,14 +19,14 @@ Party spells, as the source dates them: Isamaa (PP) (16 July 2024 to now).
 
 ## 5CA placement
 
-- Column: **-** (against us): from the roll calls on our ground a named person signed off.
-- The grid's comment: with us AGAINST their group on ePrivacy derogation: rejection proposal (Left, Greens, ESN) (6 of 164 Group of the European People's Party (Christian Democrats)); with us AGAINST their group on ePrivacy derogation: exclude end-to-end encryption (Am 30) (7 of 163 Group of the European People's Party (Christian Democrats)); with us AGAINST their group on ePrivacy derogation: final rejection proposal (Rule 68(4)) (4 of 161 Group of the European People's Party (Christian Democrats)); with us AGAINST their group on Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2) (23 of 137 Group of the European People's Party (Christian Democrats)).
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- Column: **+** (with us): from the roll calls on our ground a named person signed off.
+- The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2); against us on European Democracy Shield: special committee report. Placed on the most recent, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2) (2026-09-17): read the acts, not the column; with us AGAINST their group on ePrivacy derogation: rejection proposal (Left, Greens, ESN) (6 of 164 Group of the European People's Party (Christian Democrats)); with us AGAINST their group on ePrivacy derogation: exclude end-to-end encryption (Am 30) (7 of 163 Group of the European People's Party (Christian Democrats)); with us AGAINST their group on ePrivacy derogation: final rejection proposal (Rule 68(4)) (4 of 161 Group of the European People's Party (Christian Democrats)); with us AGAINST their group on Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2) (23 of 137 Group of the European People's Party (Christian Democrats)).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (387)
 
 Recorded positions (387): “against” 236, “favor” 144, “abstention” 7.
-By area (every vote): abortion: “against” 9, “favor” 9; assisted dying: “against” 2, “favor” 1; sex-based rights: “against” 59, “favor” 31; parental rights and education: “against” 3, “abstention” 2, “favor” 2; free speech and civil liberties: “against” 205, “favor” 124, “abstention” 4; religious freedom: “against” 74, “favor” 30, “abstention” 1; marriage and family: “against” 3, “favor” 2; surrogacy and embryology: “favor” 1.
+By area (every vote): abortion: “against” 9, “favor” 9; assisted dying: “against” 2, “favor” 1; sex-based rights: “against” 59, “favor” 31; parental rights and education: “against” 4, “abstention” 2, “favor” 2; free speech and civil liberties: “against” 205, “favor” 124, “abstention” 4; religious freedom: “against” 77, “favor” 30, “abstention” 1; marriage and family: “against” 3, “favor” 2; surrogacy and embryology: “favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 380 vote(s): with their party's majority 362, against it 18.
 With us or against us, on the 13 recorded vote(s) with a verdict: with us 10, against us 3 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -57,9 +57,10 @@ The latest 20:
 
 367 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (2)
+## Committees and groups (4)
 
 - **Committees:** Foreign Affairs (AFET) (Member, since 19 July 2024); Security and Defence (SEDE) (Vice-Chair, since 27 January 2025).
+- **Cross-party groups:** Intergroup on Biodiversity, Hunting and Countryside (Chair vice, since 31 March 2025); Intergroup on Small and Medium-Sized Enterprises (SMEs) (Member, since 12 March 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

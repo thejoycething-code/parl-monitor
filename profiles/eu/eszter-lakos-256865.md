@@ -20,13 +20,14 @@ Party spells, as the source dates them: Tisztelet és Szabadság Párt (TISZA) (
 ## 5CA placement
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution; against us on ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed on the most recent, Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column.
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (571)
 
 Recorded positions (571): “against” 314, “favor” 226, “abstention” 31.
-By area (every vote): abortion: “favor” 99, “against” 61, “abstention” 23; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 33, “abstention” 15, “against” 5; sex-based rights: “favor” 71, “against” 68, “abstention” 16; parental rights and education: “favor” 41, “abstention” 15, “against” 5; free speech and civil liberties: “against” 250, “favor” 150, “abstention” 19; religious freedom: “against” 114, “favor” 53, “abstention” 7; marriage and family: “against” 7, “favor” 7, “abstention” 1; surrogacy and embryology: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 539 vote(s): with their party's majority 513, against it 26.
+By area (every vote): abortion: “favor” 99, “against” 61, “abstention” 23; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 33, “abstention” 15, “against” 5; sex-based rights: “favor” 71, “against” 68, “abstention” 16; parental rights and education: “favor” 42, “abstention” 15, “against” 5; free speech and civil liberties: “against” 251, “favor” 150, “abstention” 19; religious freedom: “against” 117, “favor” 53, “abstention” 7; marriage and family: “against” 7, “favor” 7, “abstention” 1; surrogacy and embryology: “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 540 vote(s): with their party's majority 514, against it 26.
 With us or against us, on the 28 recorded vote(s) with a verdict: with us 9, against us 19 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,9 +57,10 @@ The latest 20:
 
 551 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Committees and groups (7)
 
 - **Committees:** Foreign Affairs (AFET) (Substitute, since 19 July 2024); Industry, Research and Energy (ITRE) (Member, since 19 July 2024); Security and Defence (SEDE) (Substitute, since 23 January 2025); Special Committee on the European Democracy Shield (EUDS) (Substitute, since 23 January 2025).
+- **Cross-party groups:** Intergroup on Attracting Investment to Ensure a Competitive and Sustainable European Union (Member, since 31 January 2025); Intergroup on Small and Medium-Sized Enterprises (SMEs) (Member, since 12 March 2025); Intergroup on Traditional Minorities, National Communities and Languages (Member, since 12 January 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

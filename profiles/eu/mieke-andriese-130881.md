@@ -20,13 +20,13 @@ Party spells, as the source dates them: Partij voor de Vrijheid (PVV) (20 Novemb
 ## 5CA placement
 
 - Column: **++** (with us, strongly): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (525)
 
 Recorded positions (525): “against” 252, “favor” 236, “abstention” 37.
-By area (every vote): abortion: “against” 117, “favor” 50, “abstention” 17; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 48, “favor” 4, “abstention” 1; sex-based rights: “against” 82, “favor” 62, “abstention” 10; parental rights and education: “against” 54, “favor” 5, “abstention” 2; free speech and civil liberties: “favor” 174, “against” 173, “abstention” 23; religious freedom: “favor” 104, “against” 68, “abstention” 9; marriage and family: “against” 7, “favor” 6, “abstention” 2; surrogacy and embryology: “against” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 485 vote(s): with their party's majority 431, against it 54.
+By area (every vote): abortion: “against” 117, “favor” 50, “abstention” 17; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 48, “favor” 4, “abstention” 1; sex-based rights: “against” 82, “favor” 62, “abstention” 10; parental rights and education: “against” 54, “favor” 6, “abstention” 2; free speech and civil liberties: “favor” 175, “against” 173, “abstention” 23; religious freedom: “favor” 106, “against” 68, “abstention” 9; marriage and family: “against” 7, “favor” 6, “abstention” 2; surrogacy and embryology: “against” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 487 vote(s): with their party's majority 442, against it 45.
 With us or against us, on the 33 recorded vote(s) with a verdict: with us 30, against us 3 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:

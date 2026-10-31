@@ -19,15 +19,15 @@ Party spells, as the source dates them: Prawo i Sprawiedliwość (PiS) (16 July 
 
 ## 5CA placement
 
-- Column: **-** (against us): from the roll calls on our ground a named person signed off.
-- The grid's comment: with us AGAINST their group on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2) (16 of 35 European Conservatives and Reformists Group).
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- Column: **+** (with us): from the roll calls on our ground a named person signed off.
+- The grid's comment: MIXED RECORD: with us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Nigeria: persecution of Christians resolution, ePrivacy derogation: exclude end-to-end encryption (Am 30); against us on Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3). Placed on the most recent, ePrivacy derogation: exclude end-to-end encryption (Am 30) (2026-07-09): read the acts, not the column; with us AGAINST their group on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2) (16 of 35 European Conservatives and Reformists Group).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (444)
 
 Recorded positions (444): “favor” 237, “against” 165, “abstention” 42.
-By area (every vote): abortion: “against” 64, “favor” 50, “abstention” 15; assisted dying: “abstention” 2, “favor” 1; sex-based rights: “favor” 63, “against” 20, “abstention” 17; free speech and civil liberties: “favor” 172, “against” 94, “abstention” 32; religious freedom: “favor” 98, “against” 69, “abstention” 13; marriage and family: “against” 8, “favor” 7.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 401 vote(s): with their party's majority 392, against it 9.
+By area (every vote): abortion: “against” 64, “favor” 50, “abstention” 15; assisted dying: “abstention” 2, “favor” 1; sex-based rights: “favor” 63, “against” 20, “abstention” 17; parental rights and education: “favor” 1; free speech and civil liberties: “favor” 173, “against” 94, “abstention” 32; religious freedom: “favor” 99, “against” 70, “abstention” 13; marriage and family: “against” 8, “favor” 7.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 401 vote(s): with their party's majority 385, against it 16.
 With us or against us, on the 13 recorded vote(s) with a verdict: with us 9, against us 4 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 7 Oct 2026 | against | ECR (on the day, dated spells) | [Recommendation on EU-China political relations - A10-0237/2026 - Hilde Vautmans - § 1, point au/3: "ainsi qu’en mettant en œuvre une réform…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-07-RCV_EN.html) | free speech and civil liberties, religious freedom |
 | 7 Oct 2026 | against | ECR (on the day, dated spells) | [Recommendation on EU-China political relations - A10-0237/2026 - Hilde Vautmans - § 1, point au/2: "et en achevant l’union européenne de la…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-07-RCV_EN.html) | free speech and civil liberties, religious freedom |
 | 7 Oct 2026 | favor | ECR (on the day, dated spells) | [Recommendation on EU-China political relations - A10-0237/2026 - Hilde Vautmans - § 1, après le point aq - Am 31; on: Recommendation on EU-…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-07-RCV_EN.html) | free speech and civil liberties, religious freedom |
-| 7 Oct 2026 | favor | ECR (on the day, dated spells) | [Recommendation on EU-China political relations - A10-0237/2026 - Hilde Vautmans - § 1, après le point ao - Am 43; on: Recommendation on EU-…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-07-RCV_EN.html) | free speech and civil liberties, religious freedom |
+| 7 Oct 2026 | favor | ECR (on the day, dated spells) | [Recommendation on EU-China political relations - A10-0237/2026 - Hilde Vautmans - § 1, après le point ao - Am 43; on: Recommendation on EU-…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-07-RCV_EN.html) | free speech and civil liberties, religious freedom, tier 1 |
 | 7 Oct 2026 | favor | ECR (on the day, dated spells) | [Recommendation on EU-China political relations - A10-0237/2026 - Hilde Vautmans - § 1, après le point ao - Am 42; on: Recommendation on EU-…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-07-RCV_EN.html) | free speech and civil liberties, religious freedom |
 
 424 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.

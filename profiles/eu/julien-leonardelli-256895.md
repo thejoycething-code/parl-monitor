@@ -19,14 +19,15 @@ Party spells, as the source dates them: Rassemblement national (RN) (16 July 202
 
 ## 5CA placement
 
-- Column: **-** (against us): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- Column: **+** (with us): from the roll calls on our ground a named person signed off.
+- The grid's comment: MIXED RECORD: with us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report; against us on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3). Placed on the most recent, European Democracy Shield: special committee report (2026-09-15): read the acts, not the column.
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (572)
 
 Recorded positions (572): “favor” 338, “against” 155, “abstention” 79.
-By area (every vote): abortion: “favor” 107, “against” 44, “abstention” 30; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 24, “abstention” 14, “against” 13; sex-based rights: “favor” 90, “against” 40, “abstention” 23; parental rights and education: “favor” 25, “abstention” 19, “against” 14; free speech and civil liberties: “favor” 241, “against” 118, “abstention” 58; religious freedom: “favor” 92, “against” 30, “abstention” 16; marriage and family: “favor” 10, “against” 4, “abstention” 1; surrogacy and embryology: “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 491 vote(s): with their party's majority 474, against it 17.
+By area (every vote): abortion: “favor” 107, “against” 44, “abstention” 30; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 24, “abstention” 14, “against” 13; sex-based rights: “favor” 90, “against” 40, “abstention” 23; parental rights and education: “favor” 26, “abstention” 19, “against” 14; free speech and civil liberties: “favor” 242, “against” 118, “abstention” 58; religious freedom: “favor” 93, “against” 32, “abstention” 16; marriage and family: “favor” 10, “against” 4, “abstention” 1; surrogacy and embryology: “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 492 vote(s): with their party's majority 460, against it 32.
 With us or against us, on the 24 recorded vote(s) with a verdict: with us 13, against us 11 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,13 +53,14 @@ The latest 20:
 | 16 Sep 2026 | favor | PfE (on the day, dated spells) | [Gender inequalities in health, specifically as regards gender-specific conditions - A10-0200/2026 - Billy Kelleher - Recital AC/1: ‘whereas…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-16-RCV_EN.html) | abortion, conversion practices, sex-based rights, parental rights and education, free speech and civil liberties |
 | 16 Sep 2026 | abstention | PfE (on the day, dated spells) | [Gender inequalities in health, specifically as regards gender-specific conditions - A10-0200/2026 - Billy Kelleher - Recital AB; on: Gender…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-16-RCV_EN.html) | abortion, conversion practices, sex-based rights, parental rights and education, free speech and civil liberties |
 | 16 Sep 2026 | abstention | PfE (on the day, dated spells) | [Gender inequalities in health, specifically as regards gender-specific conditions - A10-0200/2026 - Billy Kelleher - Recital AA; on: Gender…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-16-RCV_EN.html) | abortion, conversion practices, sex-based rights, parental rights and education, free speech and civil liberties |
-| 16 Sep 2026 | favor | PfE (on the day, dated spells) | [Gender inequalities in health, specifically as regards gender-specific conditions - A10-0200/2026 - Billy Kelleher - Recital Z; on: Gender…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-16-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, conversion practices, sex-based rights, parental rights and education, free speech and civil liberties |
+| 16 Sep 2026 | favor | PfE (on the day, dated spells) | [Gender inequalities in health, specifically as regards gender-specific conditions - A10-0200/2026 - Billy Kelleher - Recital Z; on: Gender…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-16-RCV_EN.html) · **against their party's majority** (derived from the roll call) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, conversion practices, sex-based rights, parental rights and education, free speech and civil liberties |
 
 552 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (2)
+## Committees and groups (7)
 
 - **Committees:** Regional Development (REGI) (Substitute, since 19 July 2024); Transport and Tourism (TRAN) (Member, since 19 July 2024).
+- **Cross-party groups:** **Intergroup on Christians in the Middle East (Member, since 20 February 2025)** (on our ground: the Intergroup on Christians in the Middle East); **Intergroup on Demography (Member, since 27 January 2025)** (on our ground: the Intergroup on Demography (family and birth-rate policy)); Intergroup on Biodiversity, Hunting and Countryside (Member, since 4 February 2025); Intergroup on European Cultural Heritage, Ways of Saint James and other European Cultural Routes (Member, since 29 January 2025); Intergroup on Small and Medium-Sized Enterprises (SMEs) (Member, since 12 March 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -21,13 +21,13 @@ Party spells, as the source dates them: Partidul Social Democrat (PSD) (2 July 2
 
 - Column: **++** (with us, strongly): from the roll calls on our ground a named person signed off.
 - The grid's comment: with us AGAINST their group on ePrivacy derogation: final rejection proposal (Rule 68(4)) (28 of 58 European Conservatives and Reformists Group).
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (570)
 
 Recorded positions (570): “favor” 300, “against” 218, “abstention” 52.
-By area (every vote): abortion: “against” 96, “favor” 59, “abstention” 9; assisted dying: “favor” 2, “abstention” 1; conversion practices: “against” 43, “favor” 8, “abstention” 2; sex-based rights: “against” 70, “favor” 50, “abstention” 13; parental rights and education: “against” 50, “favor” 9, “abstention” 2; free speech and civil liberties: “favor” 230, “against” 161, “abstention” 44; religious freedom: “favor” 95, “against” 60, “abstention” 19; marriage and family: “favor” 11, “against” 3, “abstention” 1; surrogacy and embryology: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 516 vote(s): with their party's majority 445, against it 71.
+By area (every vote): abortion: “against” 96, “favor” 59, “abstention” 9; assisted dying: “favor” 2, “abstention” 1; conversion practices: “against” 43, “favor” 8, “abstention” 2; sex-based rights: “against” 70, “favor” 50, “abstention” 13; parental rights and education: “against” 50, “favor” 9, “abstention” 3; free speech and civil liberties: “favor” 231, “against” 161, “abstention” 44; religious freedom: “favor” 98, “against” 60, “abstention” 19; marriage and family: “favor” 11, “against” 3, “abstention” 1; surrogacy and embryology: “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 516 vote(s): with their party's majority 449, against it 67.
 With us or against us, on the 34 recorded vote(s) with a verdict: with us 31, against us 3 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -53,7 +53,7 @@ The latest 20:
 | 7 Oct 2026 | favor | ECR (on the day, dated spells) | [Recommendation on EU-China political relations - A10-0237/2026 - Hilde Vautmans - § 1, après le point aw - Am 22; on: Recommendation on EU-…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-07-RCV_EN.html) · **against their party's majority** (derived from the roll call) | free speech and civil liberties, religious freedom |
 | 7 Oct 2026 | against | ECR (on the day, dated spells) | [Recommendation on EU-China political relations - A10-0237/2026 - Hilde Vautmans - § 1, point au/3: "ainsi qu’en mettant en œuvre une réform…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-07-RCV_EN.html) | free speech and civil liberties, religious freedom |
 | 7 Oct 2026 | abstention | ECR (on the day, dated spells) | [Recommendation on EU-China political relations - A10-0237/2026 - Hilde Vautmans - § 1, point au/2: "et en achevant l’union européenne de la…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-07-RCV_EN.html) | free speech and civil liberties, religious freedom |
-| 7 Oct 2026 | favor | ECR (on the day, dated spells) | [Recommendation on EU-China political relations - A10-0237/2026 - Hilde Vautmans - § 1, après le point ao - Am 43; on: Recommendation on EU-…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-07-RCV_EN.html) | free speech and civil liberties, religious freedom |
+| 7 Oct 2026 | favor | ECR (on the day, dated spells) | [Recommendation on EU-China political relations - A10-0237/2026 - Hilde Vautmans - § 1, après le point ao - Am 43; on: Recommendation on EU-…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-07-RCV_EN.html) | free speech and civil liberties, religious freedom, tier 1 |
 
 550 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

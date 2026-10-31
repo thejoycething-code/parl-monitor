@@ -20,12 +20,13 @@ Party spells, as the source dates them: Forza Italia (FI) (16 July 2024 to now).
 ## 5CA placement
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution; against us on ePrivacy scanning derogation: fast-track request, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report. Placed on the most recent, European Democracy Shield: special committee report (2026-09-15): read the acts, not the column.
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (563)
 
 Recorded positions (563): “against” 318, “favor” 210, “abstention” 35.
-By area (every vote): abortion: “against” 69, “favor” 54, “abstention” 24; assisted dying: “against” 2, “favor” 1; conversion practices: “abstention” 19, “against” 16, “favor” 14; sex-based rights: “against” 83, “favor” 45, “abstention” 21; parental rights and education: “abstention” 21, “favor” 20, “against” 16; free speech and civil liberties: “against” 261, “favor” 167, “abstention” 26; religious freedom: “against” 107, “favor” 54, “abstention” 6; marriage and family: “against” 7, “favor” 7, “abstention” 1; surrogacy and embryology: “favor” 1.
+By area (every vote): abortion: “against” 69, “favor” 54, “abstention” 24; assisted dying: “against” 2, “favor” 1; conversion practices: “abstention” 19, “against” 16, “favor” 14; sex-based rights: “against” 83, “favor” 45, “abstention” 21; parental rights and education: “abstention” 21, “favor” 20, “against” 17; free speech and civil liberties: “against” 261, “favor” 167, “abstention” 26; religious freedom: “against” 108, “favor” 55, “abstention” 7; marriage and family: “against” 7, “favor” 7, “abstention” 1; surrogacy and embryology: “favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 528 vote(s): with their party's majority 508, against it 20.
 With us or against us, on the 17 recorded vote(s) with a verdict: with us 10, against us 7 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -56,9 +57,10 @@ The latest 20:
 
 543 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Committees and groups (8)
 
 - **Committees:** Agriculture and Rural Development (AGRI) (Member, since 19 July 2024); Constitutional Affairs (AFCO) (Member, since 19 July 2024); Internal Market and Consumer Protection (IMCO) (Substitute, since 19 July 2024); Security and Defence (SEDE) (Member, since 23 January 2025).
+- **Cross-party groups:** Intergroup on Biodiversity, Hunting and Countryside (Member, since 4 February 2025); Intergroup on Disability (Member, since 11 March 2025); Intergroup on Sustainable Livestock (Member, since 31 January 2025); Intergroup on Wine, Quality Foodstuffs and Spirits (Member, since 23 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

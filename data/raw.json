@@ -2459,7 +2459,7 @@
       "sha256": "bbae0eb2f554828fd809795fca8cd2de8bbb8a842d35c93b3c3c79cbdf79c891"
     },
     "2026-10-31": {
-      "bytes": 76678804,
+      "bytes": 78404036,
       "feeds": [
         "ar-agenda",
         "ar-rollcalls",
@@ -2520,6 +2520,8 @@
         "es-regional-agenda",
         "es-regions",
         "es-rollcalls",
+        "eu-amendment-text",
+        "eu-ministers",
         "fr-rollcalls",
         "gt-rollcalls",
         "hansard",
@@ -2561,10 +2563,10 @@
         "us-schedule",
         "uy-rollcalls"
       ],
-      "files": 3706,
+      "files": 4348,
       "published_by": "local",
-      "published_utc": "2026-10-31T10:24:16Z",
-      "sha256": "89d6f1c02e380a247b34056969bb6a75f76b7a1136785707f03f4344d8b6e0bb"
+      "published_utc": "2026-10-31T12:08:49Z",
+      "sha256": "89d697bea8699da82f02c44a34677a00bd07b4c4468a6d92e5fd5a3f8732bccf"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

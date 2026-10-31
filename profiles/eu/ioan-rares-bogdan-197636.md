@@ -20,13 +20,14 @@ Party spells, as the source dates them: Partidul Naţional Liberal (PNL) (16 Jul
 ## 5CA placement
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution; against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report. Placed on the most recent, European Democracy Shield: special committee report (2026-09-15): read the acts, not the column.
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (516)
 
 Recorded positions (516): “against” 304, “favor” 195, “abstention” 17.
-By area (every vote): abortion: “favor” 85, “against” 81, “abstention” 15; conversion practices: “favor” 28, “against” 13, “abstention” 11; sex-based rights: “against” 80, “favor” 60, “abstention” 12; parental rights and education: “favor” 30, “against” 13, “abstention” 11; free speech and civil liberties: “against” 230, “favor” 143, “abstention” 13; religious freedom: “against” 92, “favor” 30; marriage and family: “against” 3, “favor” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 498 vote(s): with their party's majority 485, against it 13.
+By area (every vote): abortion: “favor” 85, “against” 81, “abstention” 15; conversion practices: “favor” 28, “against” 13, “abstention” 11; sex-based rights: “against” 80, “favor” 60, “abstention” 12; parental rights and education: “favor” 30, “against” 14, “abstention” 11; free speech and civil liberties: “against” 231, “favor” 143, “abstention” 13; religious freedom: “against” 95, “favor” 30; marriage and family: “against” 3, “favor” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 499 vote(s): with their party's majority 487, against it 12.
 With us or against us, on the 26 recorded vote(s) with a verdict: with us 8, against us 18 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,9 +63,10 @@ The latest 20:
 |---|---|---|---|---|
 | 11 Aug 2026 | [Shortcomings in the application of the Digital Services Act in cases where disinformation goes viral pose a risk to citizens’ safety](https://www.europarl.europa.eu/doceo/document/E-10-2026-003251_EN.html) | E-10-2026-003251 | written question | free speech and civil liberties |
 
-## Committees and groups (6)
+## Committees and groups (7)
 
 - **Committees:** Civil Liberties, Justice and Home Affairs (LIBE) (Member, since 19 July 2024); Culture and Education (CULT) (Substitute, since 19 July 2024); Environment, Climate and Food Safety (ENVI) (Member, since 27 April 2026); Foreign Affairs (AFET) (Vice-Chair, since 23 July 2024); Petitions (PETI) (Substitute, since 19 July 2024); Special Committee on the European Democracy Shield (EUDS) (Member, since 23 January 2025).
+- **Cross-party groups:** **Intergroup on Children’s Rights (Member, since 19 February 2025)** (on our ground: the Intergroup on Children's Rights).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

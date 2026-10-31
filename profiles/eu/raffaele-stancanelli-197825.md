@@ -20,13 +20,13 @@ Party spells, as the source dates them: Lega (L) (16 July 2024 to now).
 ## 5CA placement
 
 - Column: **++** (with us, strongly): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (414)
 
 Recorded positions (414): “favor” 215, “against” 145, “abstention” 54.
-By area (every vote): abortion: “against” 32, “abstention” 12, “favor” 9; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 32, “abstention” 12, “favor” 9; sex-based rights: “favor” 55, “against” 46, “abstention” 22; parental rights and education: “against” 33, “abstention” 13, “favor” 9; free speech and civil liberties: “favor” 206, “against” 139, “abstention” 53; religious freedom: “favor” 63, “against” 19, “abstention” 3; marriage and family: “favor” 6, “against” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 359 vote(s): with their party's majority 334, against it 25.
+By area (every vote): abortion: “against” 32, “abstention” 12, “favor” 9; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 32, “abstention” 12, “favor” 9; sex-based rights: “favor” 55, “against” 46, “abstention” 22; parental rights and education: “against” 33, “abstention” 13, “favor” 10; free speech and civil liberties: “favor” 206, “against” 139, “abstention” 53; religious freedom: “favor” 66, “against” 19, “abstention” 3; marriage and family: “favor” 6, “against” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 360 vote(s): with their party's majority 342, against it 18.
 With us or against us, on the 14 recorded vote(s) with a verdict: with us 14, against us 0 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,9 +56,10 @@ The latest 20:
 
 394 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (3)
+## Committees and groups (6)
 
 - **Committees:** Agriculture and Rural Development (AGRI) (Member, since 19 July 2024); Industry, Research and Energy (ITRE) (Substitute, since 19 July 2024); Legal Affairs (JURI) (Substitute, since 19 July 2024).
+- **Cross-party groups:** **Intergroup on Christians in the Middle East (Member, since 20 February 2025)** (on our ground: the Intergroup on Christians in the Middle East); Intergroup on Biodiversity, Hunting and Countryside (Member, since 4 February 2025); Intergroup on Sustainable Livestock (Member, since 31 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

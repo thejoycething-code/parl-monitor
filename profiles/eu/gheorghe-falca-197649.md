@@ -20,12 +20,13 @@ Party spells, as the source dates them: Partidul Naţional Liberal (PNL) (16 Jul
 ## 5CA placement
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution; against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed on the most recent, Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column.
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (451)
 
 Recorded positions (451): “against” 275, “favor” 170, “abstention” 6.
-By area (every vote): abortion: “favor” 34, “against” 20, “abstention” 5; conversion practices: “favor” 24, “against” 11, “abstention” 4; sex-based rights: “against” 68, “favor” 56, “abstention” 5; parental rights and education: “favor” 31, “against” 11, “abstention” 4; free speech and civil liberties: “against” 254, “favor” 153, “abstention” 5; religious freedom: “against” 66, “favor” 22; marriage and family: “against” 7, “favor” 5, “abstention” 1; surrogacy and embryology: “favor” 1.
+By area (every vote): abortion: “favor” 34, “against” 20, “abstention” 5; conversion practices: “favor” 24, “against” 11, “abstention” 4; sex-based rights: “against” 68, “favor” 56, “abstention” 5; parental rights and education: “favor” 31, “against” 12, “abstention” 4; free speech and civil liberties: “against” 254, “favor” 153, “abstention” 5; religious freedom: “against” 69, “favor” 22; marriage and family: “against” 7, “favor” 5, “abstention” 1; surrogacy and embryology: “favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 445 vote(s): with their party's majority 437, against it 8.
 With us or against us, on the 21 recorded vote(s) with a verdict: with us 8, against us 13 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -56,9 +57,10 @@ The latest 20:
 
 431 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Committees and groups (6)
 
 - **Committees:** Employment and Social Affairs (EMPL) (Member, since 19 July 2024); Internal Market and Consumer Protection (IMCO) (Substitute, since 19 July 2024); Petitions (PETI) (Member, since 19 July 2024); Transport and Tourism (TRAN) (Member, since 19 July 2024).
+- **Cross-party groups:** Intergroup on Cohesion Policy and Outermost Regions (Member, since 25 February 2025); Intergroup on Small and Medium-Sized Enterprises (SMEs) (Member, since 12 March 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

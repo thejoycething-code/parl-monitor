@@ -20,14 +20,14 @@ Party spells, as the source dates them: Sozialdemokratische Partei Deutschlands 
 ## 5CA placement
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
-- The grid's comment: with us AGAINST their group on ePrivacy scanning derogation: fast-track request (39 of 119 Group of the Progressive Alliance of Socialists and Democrats in the European Parliament).
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- The grid's comment: MIXED RECORD: with us on ePrivacy scanning derogation: fast-track request, Nigeria: persecution of Christians resolution, ePrivacy derogation: exclude end-to-end encryption (Am 30); against us on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, ePrivacy derogation: rejection proposal (Left, Greens, ESN), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed on the most recent, Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column; with us AGAINST their group on ePrivacy scanning derogation: fast-track request (39 of 119 Group of the Progressive Alliance of Socialists and Democrats in the European Parliament).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (586)
 
 Recorded positions (586): “favor” 289, “against” 281, “abstention” 16.
-By area (every vote): abortion: “favor” 135, “against” 41, “abstention” 5; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 50, “against” 3; sex-based rights: “favor” 92, “against” 55, “abstention” 5; parental rights and education: “favor” 57, “against” 4; free speech and civil liberties: “against” 230, “favor” 194, “abstention” 11; religious freedom: “against” 107, “favor” 66, “abstention” 6; marriage and family: “favor” 4, “against” 1; surrogacy and embryology: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 570 vote(s): with their party's majority 559, against it 11.
+By area (every vote): abortion: “favor” 135, “against” 41, “abstention” 5; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 50, “against” 3; sex-based rights: “favor” 92, “against” 55, “abstention” 5; parental rights and education: “favor” 57, “against” 5; free speech and civil liberties: “against” 231, “favor” 194, “abstention” 11; religious freedom: “against” 110, “favor” 66, “abstention” 6; marriage and family: “favor” 4, “against” 1; surrogacy and embryology: “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 570 vote(s): with their party's majority 560, against it 10.
 With us or against us, on the 35 recorded vote(s) with a verdict: with us 9, against us 26 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,6 +62,14 @@ The latest 20:
 - **Committees:** Budgets (BUDG) (Member, since 15 December 2025); Economic and Monetary Affairs (ECON) (Substitute, since 19 July 2024); Industry, Research and Energy (ITRE) (Member, since 19 July 2024); Tax Matters (FISC) (Vice-Chair, since 23 July 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (1)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Declaration of awareness of a conflict of interest | Der Schattenberichterstatter ist seit Anfang 2025 Mitglied des Kuratoriums des Fraunhofer-Institut für Photonische Mikrosysteme (IPMS) in Dresden. Die Fraunhofer-Gesellschaft ist als gemeinnützig anerkannt und dient der angewandten Forschung und Entwicklung zum Nutzen und im Auftrag von Wirtschaft und Gesellschaft.\n\nDas Kuratorium berät als externer Fachbeirat in strategischen Fragen die Institutsleitung des Fraunhofer IPMS. Das Kuratorium trifft keinerlei Geschäfts-, Personal- oder sonstige operativen Entscheidungen. \n\nDie Kuratoriumsmitgliedschaft ist ehrenamtlich. Sie wird finanziell nicht vergolten und mit ihr sind keinerlei finanzielle Interessen verbunden. \n\nDie Mitgliedschaft im Kuratorium des Fraunhofer IPMS steht den Amtsträgerpflichten und der Ausübung des Verhandlungsmandats im öffentlichen Interesse nicht entgegen. ([statement](https://data.europarl.europa.eu/distribution/doc/DCI-237465-2026-09-18-588027_de.pdf), made public 18 September 2026) | Rapporteur shadow report, ITRE |  |  |
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

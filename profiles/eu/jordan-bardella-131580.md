@@ -19,14 +19,14 @@ Party spells, as the source dates them: Rassemblement national (RN) (16 July 202
 
 ## 5CA placement
 
-- Column: **+** (with us): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- Column: **++** (with us, strongly): from the roll calls on our ground a named person signed off.
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (412)
 
 Recorded positions (412): “favor” 246, “against” 109, “abstention” 57.
-By area (every vote): abortion: “favor” 90, “against” 40, “abstention” 31; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 23, “abstention” 15, “against” 14; sex-based rights: “favor” 72, “against” 29, “abstention” 23; parental rights and education: “favor” 23, “abstention” 16, “against” 14; free speech and civil liberties: “favor” 178, “against” 80, “abstention” 43; religious freedom: “favor” 108, “against” 35, “abstention” 17.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 354 vote(s): with their party's majority 343, against it 11.
+By area (every vote): abortion: “favor” 90, “against” 40, “abstention” 31; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 23, “abstention” 15, “against” 14; sex-based rights: “favor” 72, “against” 29, “abstention” 23; parental rights and education: “favor” 24, “abstention” 16, “against” 14; free speech and civil liberties: “favor” 179, “against” 80, “abstention” 43; religious freedom: “favor” 109, “against” 36, “abstention” 17.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 353 vote(s): with their party's majority 329, against it 24.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 5, against us 7 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,9 +56,10 @@ The latest 20:
 
 392 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (1)
+## Committees and groups (2)
 
 - **Committees:** Foreign Affairs (AFET) (Member, since 19 July 2024).
+- **Cross-party groups:** **Intergroup on Christians in the Middle East (Member, since 20 February 2025)** (on our ground: the Intergroup on Christians in the Middle East).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -20,7 +20,7 @@ Party spells, as the source dates them: Partidul Social Democrat (PSD) (2 July 2
 ## 5CA placement
 
 - Column: **--** (against us, strongly): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (26)
 
@@ -43,7 +43,7 @@ The latest 20:
 | 7 Jul 2026 | favor | S&D (on the day, dated spells) | [A new strategy for media literacy and digital learning - A10-0173/2026 - Marcos Ros Sempere - § 27/2: ‘calls on the Commission to strengthe…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-07-07-RCV_EN.html) | free speech and civil liberties |
 | 7 Jul 2026 | favor | S&D (on the day, dated spells) | [A new strategy for media literacy and digital learning - A10-0173/2026 - Marcos Ros Sempere - § 16/2: the words ‘and, where appropriate, pr…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-07-07-RCV_EN.html) | free speech and civil liberties |
 | 7 Jul 2026 | favor | S&D (on the day, dated spells) | [A new strategy for media literacy and digital learning - A10-0173/2026 - Marcos Ros Sempere - § 14; on: A new strategy for media literacy a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-07-07-RCV_EN.html) | free speech and civil liberties |
-| 7 Jul 2026 | against | S&D (on the day, dated spells) | [A new strategy for media literacy and digital learning - A10-0173/2026 - Marcos Ros Sempere - § 10 - Am 4; on: A new strategy for media lit…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-07-07-RCV_EN.html) | free speech and civil liberties |
+| 7 Jul 2026 | against | S&D (on the day, dated spells) | [A new strategy for media literacy and digital learning - A10-0173/2026 - Marcos Ros Sempere - § 10 - Am 4; on: A new strategy for media lit…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-07-07-RCV_EN.html) | free speech and civil liberties, tier 1 |
 | 7 Jul 2026 | favor | S&D (on the day, dated spells) | [A new strategy for media literacy and digital learning - A10-0173/2026 - Marcos Ros Sempere - § 9; on: A new strategy for media literacy an…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-07-07-RCV_EN.html) | free speech and civil liberties |
 | 7 Jul 2026 | against | S&D (on the day, dated spells) | [A new strategy for media literacy and digital learning - A10-0173/2026 - Marcos Ros Sempere - After § 6 - Am 3; on: A new strategy for medi…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-07-07-RCV_EN.html) | free speech and civil liberties |
 | 7 Jul 2026 | against | S&D (on the day, dated spells) | [A new strategy for media literacy and digital learning - A10-0173/2026 - Marcos Ros Sempere - § 6 - Am 2; on: A new strategy for media lite…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-07-07-RCV_EN.html) | free speech and civil liberties |
@@ -56,9 +56,10 @@ The latest 20:
 
 6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (2)
+## Committees and groups (3)
 
 - **Committees:** Budgetary Control (CONT) (Vice-Chair, since 23 July 2024); Foreign Affairs (AFET) (Member, since 19 July 2024).
+- **Cross-party groups:** Intergroup on the Future of Education and Skills for a Competitive Europe (Member, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

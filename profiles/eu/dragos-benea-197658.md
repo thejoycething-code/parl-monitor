@@ -20,12 +20,12 @@ Party spells, as the source dates them: Partidul Social Democrat (PSD) (2 July 2
 ## 5CA placement
 
 - Column: **--** (against us, strongly): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (308)
 
 Recorded positions (308): “favor” 159, “against” 138, “abstention” 11.
-By area (every vote): abortion: “favor” 81, “against” 37, “abstention” 5; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 35, “abstention” 2; sex-based rights: “favor” 52, “against” 12, “abstention” 4; parental rights and education: “favor” 36, “abstention” 2; free speech and civil liberties: “favor” 115, “against” 113, “abstention” 5; religious freedom: “favor” 34, “against” 32, “abstention” 4.
+By area (every vote): abortion: “favor” 81, “against” 37, “abstention” 5; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 35, “abstention” 2; sex-based rights: “favor” 52, “against” 12, “abstention” 4; parental rights and education: “favor” 36, “abstention” 2; free speech and civil liberties: “favor” 115, “against” 113, “abstention” 5; religious freedom: “against” 34, “favor” 34, “abstention” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 297 vote(s): with their party's majority 284, against it 13.
 With us or against us, on the 16 recorded vote(s) with a verdict: with us 0, against us 16 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -56,9 +56,10 @@ The latest 20:
 
 288 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (2)
+## Committees and groups (3)
 
 - **Committees:** Economic and Monetary Affairs (ECON) (Substitute, since 19 July 2024); Regional Development (REGI) (Chair, since 23 July 2024).
+- **Cross-party groups:** Intergroup on the Future of Education and Skills for a Competitive Europe (Member, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -20,13 +20,13 @@ Party spells, as the source dates them: Democratic Party (DI.KO.) (16 July 2024 
 ## 5CA placement
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
-- The grid's comment: with us AGAINST their group on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor (7 of 124 Group of the Progressive Alliance of Socialists and Democrats in the European Parliament).
-- From [the grid](../../briefs/eu-5ca.csv) over 12 signed reading(s) and 26 AUTOMATIC verdict(s).
+- The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor; against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), European Democracy Shield: special committee report. Placed on the most recent, European Democracy Shield: special committee report (2026-09-15): read the acts, not the column; with us AGAINST their group on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor (7 of 124 Group of the Progressive Alliance of Socialists and Democrats in the European Parliament).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
 
 ## Votes on our ground (452)
 
 Recorded positions (452): “favor” 241, “against” 187, “abstention” 24.
-By area (every vote): abortion: “favor” 98, “against” 36, “abstention” 1; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 42, “against” 6; sex-based rights: “favor” 95, “against” 28, “abstention” 15; parental rights and education: “favor” 44, “against” 6; free speech and civil liberties: “favor” 190, “against” 167, “abstention” 23; religious freedom: “favor” 66, “against” 55, “abstention” 8; surrogacy and embryology: “favor” 1.
+By area (every vote): abortion: “favor” 98, “against” 36, “abstention” 1; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 42, “against” 6; sex-based rights: “favor” 95, “against” 28, “abstention” 15; parental rights and education: “favor” 44, “against” 6; free speech and civil liberties: “favor” 190, “against” 167, “abstention” 23; religious freedom: “favor” 66, “against” 57, “abstention” 9; surrogacy and embryology: “favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 428 vote(s): with their party's majority 387, against it 41.
 With us or against us, on the 19 recorded vote(s) with a verdict: with us 2, against us 17 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -57,9 +57,10 @@ The latest 20:
 
 432 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (5)
+## Committees and groups (6)
 
 - **Committees:** Economic and Monetary Affairs (ECON) (Member, since 19 July 2024); Foreign Affairs (AFET) (Member, since 19 July 2024); International Trade (INTA) (Substitute, since 19 July 2024); Petitions (PETI) (Substitute, since 19 July 2024); Security and Defence (SEDE) (Member, since 23 January 2025).
+- **Cross-party groups:** Intergroup on Seas, Rivers, Islands and Coastal Areas (SEARICA) (Member, since 4 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
