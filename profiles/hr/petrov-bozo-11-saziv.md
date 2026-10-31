@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
-- MOST: 16 May 2024 to 30 September 2026 (the Sabor's transcripts, seen in debate 56 time(s))
+- MOST: 16 May 2024 to 20 October 2026 (the Sabor's transcripts, seen in debate 57 time(s))
 
 ## Votes on our ground (2)
 

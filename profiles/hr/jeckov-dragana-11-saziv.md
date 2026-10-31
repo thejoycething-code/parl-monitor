@@ -14,7 +14,9 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
+- marriage and family (Sabor): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; neutral (spoke, no stance)).
+- sex-based rights (Sabor): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), last week; neutral (spoke, no stance)).
+- From the sheets (data/5ca/hr-5ca-*.csv): 2 of these 2 rest on speech readings.
 
 ## Party history
 
@@ -33,9 +35,9 @@ Every vote:
 | 21 Jun 2024 | for | SDSS (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2022. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2022-godinu-4?t=146926&tid=212732) | sex-based rights, tier 2 |
 | 24 May 2024 | for | SDSS (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2022. GODINU - podnositeljica: pravobraniteljica za djecu](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-djecu-za-2022-godinu-podnositeljica-4?t=145970&tid=212661) | parental rights and education, tier 2 |
 
-## Committees and groups (2)
+## Committees and groups (3)
 
-- **Committees:** Odbor za ljudska prava i prava nacionalnih manjina (Članovi).
+- **Committees:** Odbor za ljudska prava i prava nacionalnih manjina (Članovi); Odbor za poljoprivredu (Potpredsjednica).
 - **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Bosna i Hercegovina (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

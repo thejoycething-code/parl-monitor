@@ -18,7 +18,7 @@ Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
-- MOST: 16 May 2024 to 2 October 2026 (the Sabor's transcripts, seen in debate 20 time(s))
+- MOST: 16 May 2024 to 22 October 2026 (the Sabor's transcripts, seen in debate 21 time(s))
 
 ## Votes on our ground (1)
 
@@ -31,9 +31,9 @@ Every vote:
 |---|---|---|---|---|
 | 21 Jun 2024 | against | MOST (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2022. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2022-godinu-4?t=146926&tid=212732) | sex-based rights, tier 2 |
 
-## Committees and groups (3)
+## Committees and groups (4)
 
-- **Committees:** Mandatno-imunitetno povjerenstvo (Članovi); Odbor za rad, mirovinski sustav i socijalno partnerstvo (Članovi).
+- **Committees:** Mandatno-imunitetno povjerenstvo (Članovi); Odbor za izbor, imenovanja i upravne poslove (Članovi); Odbor za rad, mirovinski sustav i socijalno partnerstvo (Članovi).
 - **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Gruzija (Voditelj).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

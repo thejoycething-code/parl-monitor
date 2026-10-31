@@ -13,11 +13,12 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
+- marriage and family (Sabor): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), last week; neutral (spoke, no stance)).
+- From the sheets (data/5ca/hr-5ca-*.csv): 1 of these 1 rest on speech readings.
 
 ## Party history
 
-- HDZ: 15 September 2026 to 13 October 2026 (the Sabor's transcripts, seen in debate 9 time(s))
+- HDZ: 15 September 2026 to 22 October 2026 (the Sabor's transcripts, seen in debate 10 time(s))
 
 ## Votes on our ground (1)
 

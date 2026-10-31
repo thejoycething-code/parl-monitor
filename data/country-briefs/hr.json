@@ -3,39 +3,42 @@
   "changelog": [
    "2026-10-17 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
-   "2026-10-24 tools/country_briefs.py refreshed by the builder"
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "ff55ce9887155235e81d2b46f6491774d667707ee84daecd697c3bb261d22ac4",
+  "content": "746a5d8d1187617e56ff0ab1848190ed24ab8d90dac95c8229af804cbfe1fb2a",
   "generated": "2026-10-17",
   "key": "11/273",
   "ready": false,
-  "sha": "ccbeab7f4538b5edc0e2776e7a70ded89daaa0ad61b6f4d6d477e093c486f071",
+  "sha": "ac4e879b9305793906a18f050ff9e270f390621b6915fd1378c0fbff904e5c60",
   "title": "PRIJEDLOG ZAKONA O DOPUNAMA ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 2022. O JEDINSTVENOM TRŽIŠTU DIGITALNIH USLUGA I IZMJENI DIREKTIVE 2000/31/EZ (AKT O DIGITALNIM USLUGAMA), prvo čitanje, P.Z. br. 273 - predlagateljica: zastupnica Marija Selak Raspudić"
  },
  "hr-prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-m-11-214": {
   "changelog": [
    "2026-10-17 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
-   "2026-10-24 tools/country_briefs.py refreshed by the builder"
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "39dec0a87a73be3de3664dc6ca69bcd73feb7770040ed8c022e69adf15e63035",
+  "content": "d101a1db0d439ed0e268d868b5fa81a02546d15d1d1527e63f3fba5586f3e548",
   "generated": "2026-10-17",
   "key": "11/214",
   "ready": false,
-  "sha": "2d84f34bed031e20f65acc9cb0406ffaef6eb33e2185231d4125925f1967fdb5",
+  "sha": "b696cae19ab884957018b73794ef062fe4c86d0f013bb1dd37554018692ecc33",
   "title": "PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O MEDICINSKI POMOGNUTOJ OPLODNJI, prvo čitanje, P.Z. br. 214 - predlagateljice: zastupnice Anka Mrak-Taritaš i Dalija Orešković"
  },
  "hr-prijedlog-zakona-o-prestanku-vazenja-zakona-o-po-11-41": {
   "changelog": [
    "2026-10-17 tools/country_briefs.py drafted every cell",
    "2026-10-21 tools/country_briefs.py refreshed by the builder",
-   "2026-10-24 tools/country_briefs.py refreshed by the builder"
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "b3a61ab20158bee4c7252c3fb305d12b4c4dc959662102e411f6b20d65796915",
+  "content": "7a42ccbd7490d6845b913914545922f10c9d10f894c0ceaee9f22efe413888cc",
   "generated": "2026-10-17",
   "key": "11/41",
   "ready": false,
-  "sha": "01768ed6f9b45c6d22a68409659f33de51111389eb11c5bb25db45b16954e77b",
+  "sha": "66ec115043bcdd5d720c4eaa44ef7d61cce15e81f566afd177e0a43de33dbddb",
   "title": "PRIJEDLOG ZAKONA O PRESTANKU VAŽENJA ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O SPREČAVANJU I BORBI PROTIV NASILJA NAD ŽENAMA I NASILJA U OBITELJI, prvo čitanje, P.Z. br. 41 - predlagatelj: zastupnik Marijan Pavliček"
  }
 }

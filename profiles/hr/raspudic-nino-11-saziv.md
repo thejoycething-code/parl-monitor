@@ -14,14 +14,15 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 ## 5CA placement
 
 - free speech and civil liberties (Sabor): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-10-11; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/hr-5ca-*.csv).
+- parental rights and education (Sabor): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), last week; neutral (spoke, no stance)).
+- From the sheets (data/5ca/hr-5ca-*.csv): 1 of these 2 rest on speech readings.
 
 ## Party history
 
 - Nezavisni: 16 May 2024 to 1 July 2026 (the Sabor's transcripts, seen in debate 75 time(s))
 - DRITO: 2 July 2026 to 2 July 2026 (the Sabor's transcripts, seen in debate 1 time(s))
 - Nezavisni: 2 July 2026 to 15 July 2026 (the Sabor's transcripts, seen in debate 5 time(s))
-- DRITO: 20 August 2026 to 15 October 2026 (the Sabor's transcripts, seen in debate 8 time(s))
+- DRITO: 20 August 2026 to 20 October 2026 (the Sabor's transcripts, seen in debate 9 time(s))
 
 ## Votes on our ground (7)
 
@@ -41,10 +42,10 @@ Every vote:
 | 11 Oct 2024 | for | Nezavisni (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 2022. O JEDINSTVENOM TRŽIŠTU DIGITALNIH US…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-provedbi-uredbe-eu-2022/2065-europskog-parlamenta-i-vijeca-od-19?t=149408&tid=212876) · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: voted to accept at first reading the government's bill implementing the EU Digital Services Act in Croatia (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 21 Jun 2024 | against | Nezavisni (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2022. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2022-godinu-4?t=146926&tid=212732) | sex-based rights, tier 2 |
 
-## Committees and groups (17)
+## Committees and groups (16)
 
 - **Committees:** Odbor za Hrvate izvan Republike Hrvatske (Članovi); Odbor za informiranje, informatizaciju i medije (Članovi); Odbor za predstavke i pritužbe (Članovi).
-- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Armenija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Bosna i Hercegovina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Bugarska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Finska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Italija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Japan (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Litva (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Mađarska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Malta (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Republika Koreja (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - San Marino (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Slovenija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Švicarska (Članovi).
+- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Armenija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Bosna i Hercegovina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Bugarska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Finska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Italija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Japan (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Litva (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Mađarska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Malta (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Republika Koreja (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - San Marino (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Slovenija (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

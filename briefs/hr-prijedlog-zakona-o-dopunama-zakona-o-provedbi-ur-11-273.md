@@ -33,13 +33,13 @@ Freedom
 
 ### 🔒 Background / Context
 
-What: PRIJEDLOG ZAKONA O DOPUNAMA ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 2022. O JEDINSTVENOM TRŽIŠTU DIGITALNIH USLUGA I IZMJENI DIREKTIVE 2000/31/EZ (AKT O DIGITALNIM USLUGAMA), prvo čitanje, P.Z. br. 273 - predlagateljica: zastupnica Marija Selak Raspudić. Who: [CAMPAIGNER: who brought it]. The decision lies with the Sabor. Where it stands: [CAMPAIGNER: the current stage] (last recorded event: 2026-10-24). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: PRIJEDLOG ZAKONA O DOPUNAMA ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 2022. O JEDINSTVENOM TRŽIŠTU DIGITALNIH USLUGA I IZMJENI DIREKTIVE 2000/31/EZ (AKT O DIGITALNIM USLUGAMA), prvo čitanje, P.Z. br. 273 - predlagateljica: zastupnica Marija Selak Raspudić. Who: [CAMPAIGNER: who brought it]. The decision lies with the Sabor. Where it stands: not yet debated (last recorded event: 2026-10-31). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: 75 with us, 56 against, 19 undecided or with no record (Sabor). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: PRIJEDLOG ZAKONA O DOPUNAMA ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 2022. O JEDINSTVENOM TRŽIŠTU DIGITALNIH USLUGA I IZMJENI DIREKTIVE 2000/31/EZ (AKT O DIGITALNIM USLUGAMA), prvo čitanje, P.Z. br. 273 - predlagateljica: zastupnica Marija Selak Raspudić (11/273)
 - Who: [CAMPAIGNER: who brought it]; Sabor
-- Stage: ? (2026-10-24)
+- Stage: not yet debated (2026-10-31)
 - Next date: none published
 - 5CA summary: 75 with us, 56 against, 19 undecided or with no record (Sabor).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
@@ -81,7 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Sabor (zastupnici).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 150; allies (++): 0; firm opponents (--): 0, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 32; allies (++): 75; firm opponents (--): 43, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -97,7 +97,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 150; al
 
 ### 🔒 What is happening that we are responding to?
 
-2026-10-24: PRIJEDLOG ZAKONA O DOPUNAMA ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 20..., stage '?'.
+2026-10-31: PRIJEDLOG ZAKONA O DOPUNAMA ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 20..., stage 'not yet debated'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -128,7 +128,7 @@ N/A: AA emails carry the generic monthly-donation footer only.
 
 ### 🔒 Which sources do you want to include? Please provide the titles plus URLs:
 
-- PRIJEDLOG ZAKONA O DOPUNAMA ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 2022. O JEDINSTVENOM TRŽIŠTU DIGITALNIH US... [Hrvatski sabor]: https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-dopunama-zakona-o-provedbi-uredbe-eu-2022/2065-europskog?t=161441&tid=214662
+- PRIJEDLOG ZAKONA O DOPUNAMA ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 2022. O JEDINSTVENOM TRŽIŠTU DIGITALNIH US... [Hrvatski sabor]: https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-dopunama-zakona-o-provedbi-uredbe-eu-2022/2065-europskog?t=162829&tid=214891
 - [CAMPAIGNER: a news report, in the list's language]
 - [CAMPAIGNER: the study or report behind the strongest argument]
 
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Sabor): ++ x0  + x75  0 x19  - x56  -- x0. Targets (Y): 150. The sheet is beside this file: hr-prijedlog-zakona-o-dopunama-zakona-o-provedbi-ur-11-273-5ca.csv.
+Five Column Analysis (Sabor): ++ x75  + x0  0 x19  - x13  -- x43. Targets (Y): 32. The sheet is beside this file: hr-prijedlog-zakona-o-dopunama-zakona-o-provedbi-ur-11-273-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -161,13 +161,13 @@ Left blank at build time (rulebook cell 35).
 ## Builder tab
 
 - Tier: B (open parliamentary data, the HR store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
-- Subject: tier 1 `11/273`, https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-dopunama-zakona-o-provedbi-uredbe-eu-2022/2065-europskog?t=161441&tid=214662, areas 7 (free speech and civil liberties).
-- Store takeaway: On the agenda of session 12, not yet debated; on 3 sessions' agendas of this Sabor so far.
-- Key dates: introduced 2026-10-24; last recorded event 2026-10-24; next none in the store (no Urgent proposed: news-only dates never trigger it).
+- Subject: tier 1 `11/273`, https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-dopunama-zakona-o-provedbi-uredbe-eu-2022/2065-europskog?t=162829&tid=214891, areas 7 (free speech and civil liberties).
+- Store takeaway: Put on the agenda of session 13
+- Key dates: introduced 2026-10-31; last recorded event 2026-10-31; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-21; delivery 2026-11-11 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `11/273`. Add a `bill_directions` line (direction with/against, why) to config/hr_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc hr --confirm-direction 11/273 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
-- 5CA: sabor free speech and civil liberties, from CONFIRMED readings only. Readings for area 7: 2 signed, 3 unsigned; 3 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- 5CA: sabor free speech and civil liberties, from CONFIRMED readings only. Readings for area 7: 3 signed, 2 unsigned; 2 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Croatian.
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Possible Survival: a free-speech or religious-freedom measure can reach CitizenGO itself; check before typing it Opportunity.
@@ -178,3 +178,4 @@ Changelog:
 - 2026-10-17 tools/country_briefs.py drafted every cell
 - 2026-10-21 tools/country_briefs.py refreshed by the builder
 - 2026-10-24 tools/country_briefs.py refreshed by the builder
+- 2026-10-31 tools/country_briefs.py refreshed by the builder
