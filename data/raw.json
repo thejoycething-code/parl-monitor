@@ -2459,7 +2459,7 @@
       "sha256": "bbae0eb2f554828fd809795fca8cd2de8bbb8a842d35c93b3c3c79cbdf79c891"
     },
     "2026-10-31": {
-      "bytes": 17224272,
+      "bytes": 17232954,
       "feeds": [
         "be-rollcalls",
         "hr-agenda",
@@ -2480,12 +2480,13 @@
         "it-regions",
         "it-rollcalls",
         "it-secleg",
-        "member-intel"
+        "member-intel",
+        "us-division-brief"
       ],
-      "files": 1712,
+      "files": 1713,
       "published_by": "local",
-      "published_utc": "2026-10-31T03:31:35Z",
-      "sha256": "b59efda6478dd1af6f046ffdb905a477b32958bcc0f053d080aa470797219e73"
+      "published_utc": "2026-10-31T03:37:52Z",
+      "sha256": "d71e7fea6027302bc67b3310c9600b3fcedaf31cbfc7b57df71a66794bfbdb26"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
