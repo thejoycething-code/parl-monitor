@@ -15,8 +15,9 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 - abortion (Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-04; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Kamer): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), last week; neutral (spoke, no stance)).
 - religious freedom (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/be-5ca-*.csv).
+- From the sheets (data/5ca/be-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Votes on our ground (12)
 
@@ -40,6 +41,14 @@ Every vote:
 | 18 Dec 2025 | yes | N-VA (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel teneinde vrouwenmoord in het Strafwetboek op te nemen (355/1-2…](https://www.lachambre.be/doc/PCRI/html/56/ip088x.html) | sex-based rights |
 | 4 Dec 2025 | yes | N-VA (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het Burgerlijk Wetboek, teneinde bij een echtscheiding de mogelijkheden tot toewijzing van de gezinswoning t…](https://www.lachambre.be/doc/PCRI/html/56/ip080x.html) | marriage and family |
 | 4 Dec 2025 | yes | N-VA (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Sociale Zaken, Werk en Pensioenen van het voorstel van resolutie betreffende de overdraagbaa…](https://www.lachambre.be/doc/PCRI/html/56/ip080x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+
+## Bills and items on our ground they authored or introduced (3)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 14 Jan 2026 | [Projet de loi modifiant la loi du 19 juillet 1991 relative aux registres de la population, aux cartes d'identité, aux cartes d'étranger et…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1295) | 56/1295 | author | free speech and civil liberties |
+| 9 Jan 2026 | [Proposition de résolution visant à déployer plus efficacement la police fédérale dans la lutte contre l'exploitation sexuelle des enfants s…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1274) | 56/1274 | author | prostitution and trafficking |
+| 30 Jun 2025 | [Proposition de loi modifiant le Code de la nationalité belge et la loi du 15 décembre 1980 sur l'accès au territoire, le séjour, l'établiss…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0959) | 56/959 | author | prostitution and trafficking |
 
 ## Committees and groups (9)
 
@@ -65,5 +74,5 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 
-- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored.
+- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored. Senators (stored since 28 October 2026) carry the party the Dutch Wikipedia's list of the 2024-2029 Senate prints, as listed; the Senate's own site refuses programs, and its rare votes are not read.
 - How these profiles are built, and what they never say: [the index's notes](index.md#notes).

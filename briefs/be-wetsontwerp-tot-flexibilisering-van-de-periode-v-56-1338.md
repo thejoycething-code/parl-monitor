@@ -1,6 +1,6 @@
 # Campaigns Brief (DRAFT): Wetsontwerp tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van palliatief verlof.
 
-> **NOT READY: awaiting sign-off. CitizenGO's position on this bill has not been confirmed by a named person yet. Readings of its votes awaiting confirmation: 2. Do not launch, target or recommend anything from this draft until they are confirmed.**
+> **NOT READY: awaiting sign-off. Readings of its votes awaiting confirmation: 1. Do not launch, target or recommend anything from this draft until they are confirmed.**
 
 > Draft generated on 2026-10-10 from the parliamentary record. The facts come from the record; [CAMPAIGNER: ...] marks what a campaigner writes. No AI model wrote any of it.
 
@@ -35,13 +35,13 @@ Life
 
 What: Wetsontwerp tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van palliatief verlof. Who: [CAMPAIGNER: who brought it]. The decision lies with the Kamer. Where it stands: ADOPTE CHAMBRE (last recorded event: 2026-10-08). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 1 with us, 133 against, 16 undecided or with no record (Kamer). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 0 with us, 134 against, 16 undecided or with no record (Kamer). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Wetsontwerp tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van palliatief verlof. (56/1338)
 - Who: [CAMPAIGNER: who brought it]; Kamer
 - Stage: ADOPTE CHAMBRE (2026-10-08)
 - Next date: none published
-- 5CA summary: 1 with us, 133 against, 16 undecided or with no record (Kamer).
+- 5CA summary: 0 with us, 134 against, 16 undecided or with no record (Kamer).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,17 +81,18 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Kamer (Kamerleden).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 149; allies (++): 0; firm opponents (--): 1, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 150; allies (++): 0; firm opponents (--): 0, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
 
-[CAMPAIGNER: the ask, once CitizenGO's position on this bill is confirmed]
+Vote against Wetsontwerp tot flexibilisering van de periode van rouwverlof in geval van geplande eut... at its next vote.
+Segment asks (if split): undecided: Vote against Wetsontwerp tot flexibilisering van de periode van rouwverlof in geval van geplande eut... at its next vote; allies: speak in the debate and use your constituents' numbers.
 
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 1 with us, 133 against, 16 undecided or with no record (Kamer).
+1. **Vote arithmetic:** 0 with us, 134 against, 16 undecided or with no record (Kamer).
 2. **Earlier votes:** 2026-10-08 'Aangehouden amendement en artikel van het wetsvoorstel tot flexibilisering van de perio...' (Ja / Oui 55, Nee / Non 75, Abst. 5); 2026-10-08 'Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval...' (Ja / Oui 134, Nee / Non 0, Abst. 1)
 3. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 4. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
@@ -99,7 +100,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 149; al
 ### 🔒 What is happening that we are responding to?
 
 2026-10-08: the Kamer voted on 'Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van...' (Ja / Oui 134, Nee / Non 0, Abst. 1).
-[CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
+Storytelling: villain = [CAMPAIGNER: the villain]; princess = the Kamerleden who have not yet decided; hero = the reader (a voter); helper = CitizenGO (carries the signatures to the Kamer).
 
 ### ✏️ What is the key point of injustice that is at stake here?
 
@@ -153,7 +154,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Kamer): ++ x0  + x1  0 x16  - x132  -- x1. Targets (Y): 149. The sheet is beside this file: be-wetsontwerp-tot-flexibilisering-van-de-periode-v-56-1338-5ca.csv.
+Five Column Analysis (Kamer): ++ x0  + x0  0 x16  - x134  -- x0. Targets (Y): 150. The sheet is beside this file: be-wetsontwerp-tot-flexibilisering-van-de-periode-v-56-1338-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -167,20 +168,20 @@ Left blank at build time (rulebook cell 35).
 - Store takeaway: Dossier 56/1338, proposition de loi
 - Key dates: introduced 2026-02-02; last recorded event 2026-10-08; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
-- SIGN-OFF: bill direction `56/1338` = against is a DRAFT (Bereavement leave around 'planned euthanasia' (and palliative leave). Adopted 8 October 2026, 134-0-1 (division 56/143/5): it treats euthanasia as a schedule...). Confirm with `python3 tools/country_5ca.py --cc be --confirm-direction 56/1338 --by NAME`; the ask, the storytelling line and the campaign name wait for it.
-- Readings of this bill's watched or tier-1 votes: 2 on file, 0 confirmed, 2 waiting.
+- SIGN-OFF: bill direction `56/1338` = against, confirmed by Christopher Joyce on 2026-10-28.
+- Readings of this bill's watched or tier-1 votes: 2 on file, 1 confirmed, 1 waiting.
   - `56/143/4` 2026-10-08 Aangehouden amendement en artikel van het wetsvoorstel tot flexibilisering va...: needs reading
-  - `56/143/5` 2026-10-08 Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof...: draft
 - Confirm in docs/5ca-be-readings.md (tick, then `python3 tools/country_5ca.py --cc be --sign-from-doc --by NAME`).
-- 5CA: kamer assisted dying, from CONFIRMED readings only. NO SIGNED READINGS for area 2: 2 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 1 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- 5CA: kamer assisted dying, from CONFIRMED readings only. Readings for area 2: 1 signed, 1 unsigned. Only signed readings place anyone; unsigned divisions appear in Comments as evidence.
 - Recorded votes on the bill (2), newest last:
   - 2026-10-08 kamer 'Aangehouden amendement en artikel van het wetsvoorstel tot flexibilisering van de perio...' Ja / Oui 55, Nee / Non 75, Abst. 5 rejected
   - 2026-10-08 kamer 'Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval...' Ja / Oui 134, Nee / Non 0, Abst. 1 adopted
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Dutch (Belgian).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
-- Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Main Purposes; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Why is it urgent that we take action now?; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
+- Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Main Purposes; Petitions related TIM project; Who is the petition addressed to?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Why is it urgent that we take action now?; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
 
 Changelog:
 
 - 2026-10-10 tools/country_briefs.py drafted every cell
 - 2026-10-24 tools/country_briefs.py refreshed by the builder
+- 2026-10-31 tools/country_briefs.py refreshed by the builder

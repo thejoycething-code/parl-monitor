@@ -35,6 +35,12 @@ Every vote:
 | 4 Dec 2025 | yes | Vooruit (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het Burgerlijk Wetboek, teneinde bij een echtscheiding de mogelijkheden tot toewijzing van de gezinswoning t…](https://www.lachambre.be/doc/PCRI/html/56/ip080x.html) | marriage and family |
 | 4 Dec 2025 | yes | Vooruit (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Sociale Zaken, Werk en Pensioenen van het voorstel van resolutie betreffende de overdraagbaa…](https://www.lachambre.be/doc/PCRI/html/56/ip080x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 22 May 2026 | [Proposition de loi modifiant l'ancien Code civil et le Code judiciaire en vue d'autoriser l'adoption plénière de personnes majeures dans de…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1573) | 56/1573 | author | marriage and family |
+
 ## Declared interests (8)
 
 | Category | Interest | Function | Paid | Period |
@@ -54,5 +60,5 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 
-- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored.
+- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored. Senators (stored since 28 October 2026) carry the party the Dutch Wikipedia's list of the 2024-2029 Senate prints, as listed; the Senate's own site refuses programs, and its rare votes are not read.
 - How these profiles are built, and what they never say: [the index's notes](index.md#notes).

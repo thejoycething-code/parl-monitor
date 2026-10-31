@@ -19,17 +19,17 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 - religious freedom (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/be-5ca-*.csv).
 
-## Votes on our ground (18)
+## Votes on our ground (40)
 
-Recorded positions (18): “no” 9, “yes” 9.
-By area (every vote): abortion: “yes” 1; assisted dying: “yes” 2, “no” 1; sex-based rights: “no” 3, “yes” 2; religious freedom: “yes” 1; marriage and family: “yes” 2, “no” 1; surrogacy and embryology: “no” 3, “yes” 1; prostitution and trafficking: “no” 1; organ donation: “no” 3, “yes” 1.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 1, against us 3 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (40): “yes” 23, “no” 15, “abstain” 2.
+By area (every vote): abortion: “yes” 3, “no” 1; assisted dying: “yes” 5, “no” 2, “abstain” 1; gender medicine and children: “yes” 1; sex-based rights: “no” 7, “yes” 5; religious freedom: “yes” 3; marriage and family: “yes” 6, “abstain” 1, “no” 1; surrogacy and embryology: “no” 3, “yes” 3, “abstain” 1; prostitution and trafficking: “no” 1; organ donation: “no” 3, “yes” 2.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 1, against us 3 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 8 Oct 2026 | yes | cd&v (as listed, not at the vote) | [Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van pallia…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole (by rule, from the vote's wording and the bill) | assisted dying |
+| 8 Oct 2026 | yes | cd&v (as listed, not at the vote) | [Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van pallia…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · **against us** (confirmed reading) · their vote meant: to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole (by rule, from the vote's wording and the bill) | assisted dying |
 | 8 Oct 2026 | no | cd&v (as listed, not at the vote) | [Aangehouden amendement en artikel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie e…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | assisted dying |
 | 25 Jun 2026 | yes | cd&v (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van de regelgeving met betrekking tot de vrijwil…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) · **watched** · **with us** (confirmed reading) · their vote meant: to reject 56/40 (Bill amending the abortion rules) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | abortion |
 | 25 Jun 2026 | no | cd&v (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp houdende de eerste aanpassing van de Algemene uitgavenbegroting voor het begrotings…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) | prostitution and trafficking |
@@ -47,20 +47,27 @@ Every vote:
 | 17 Feb 2022 | no | cd&v (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende bepalingen betreffende menselijk lichaamsmateriaal en embryo's en gamet…](https://www.lachambre.be/doc/PCRI/html/55/ip164x.html) | surrogacy and embryology, organ donation |
 | 17 Feb 2022 | no | cd&v (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende bepalingen betreffende menselijk lichaamsmateriaal en embryo's en gamet…](https://www.lachambre.be/doc/PCRI/html/55/ip164x.html) | surrogacy and embryology, organ donation |
 | 17 Feb 2022 | no | cd&v (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende bepalingen betreffende menselijk lichaamsmateriaal en embryo's en gamet…](https://www.lachambre.be/doc/PCRI/html/55/ip164x.html) | surrogacy and embryology, organ donation |
+| 9 Dec 2021 | yes | cd&v (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Grondwet en Institutionele Vernieuwing van het voorstel tot herziening van artikel 7bis van…](https://www.lachambre.be/doc/PCRI/html/55/ip146x.html) | religious freedom |
+| 28 Oct 2021 | yes | cd&v (as listed, not at the vote) | [Wetsontwerp houdende instemming met het Verdrag van de Raad van Europa tegen de handel in menselijke organen, gedaan te Santiago de Compost…](https://www.lachambre.be/doc/PCRI/html/55/ip137x.html) | organ donation |
 
-## Bills and items on our ground they authored or introduced (5)
+20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (7)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 7 Sep 2026 | [Proposition de loi modifiant le Code de droit économique en ce qui concerne la protection contre les hypertrucages.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1728) | 56/1728 | author | free speech and civil liberties |
 | 24 Jun 2025 | [Projet de loi modifiant la loi du 4 avril 2014 relative aux assurances en vue d'interdire l'exclusion de la tentative de suicide ou du suic…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0951) | 56/951 | author | assisted dying |
+| 3 Apr 2025 | [Proposition de loi accordant le droit au congé parental aux parents d'accueil dans le cadre du placement familial de longue durée.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0847) | 56/847 | author | marriage and family |
 | 9 Sep 2024 | [Proposition de loi modifiant l'ancien Code civil en ce qui concerne l'élargissement de la présomption de paternité et de comaternité aux co…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0204) | 56/204 | author | marriage and family, **watched** |
 | 28 Aug 2024 | [Proposition de loi modifiant diverses dispositions en vue d'améliorer la reconnaissance et le soutien des parents d'enfants nés sans vie et…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0170) | 56/170 | author | abortion, **watched** |
 | 27 Aug 2024 | [Proposition de loi modifiant la réglementation concernant les enfants nés sans vie.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0153) | 56/153 | author | abortion, **watched** |
 | 18 Jul 2024 | [Proposition de loi modifiant l'arrêté royal du 16 septembre 2013 fixant une intervention spécifique dans le coût des contraceptifs pour les…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0060) | 56/60 | author | abortion, **watched** |
 
-## Committees and groups (9)
+## Committees and groups (10)
 
 - **Committees:** BENELUX INTERPARLEMENTAIRE ASSEMBLEE (Vaste Leden); COMPTABILITEIT (Vaste Leden); FINANCIËN EN BEGROTING (Plaatsvervangers); JUSTITIE (Ondervoorzitters); JUSTITIE (Vaste Leden); LANDSVERDEDIGING (Plaatsvervangers); REKENHOF (Plaatsvervangers); WETENSCHAPPELIJKE EN TECHNOLOGISCHE VRAAGSTUKKEN (Plaatsvervangers).
+- **Cross-party groups:** Section bilatérale Italie, Malte (Vice-président(e)).
 - **Inquiries:** PARLEMENTAIRE ONDERZOEKSCOMMISSIE 'OPERATIE KELK' (Plaatsvervangers).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -83,5 +90,5 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 
-- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored.
+- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored. Senators (stored since 28 October 2026) carry the party the Dutch Wikipedia's list of the 2024-2029 Senate prints, as listed; the Senate's own site refuses programs, and its rare votes are not read.
 - How these profiles are built, and what they never say: [the index's notes](index.md#notes).

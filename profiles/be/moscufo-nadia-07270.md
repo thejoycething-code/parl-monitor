@@ -13,14 +13,16 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
+- conversion practices (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-20; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Kamer): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 2 years ago; neutral (spoke, no stance)).
 - religious freedom (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/be-5ca-*.csv).
+- From the sheets (data/5ca/be-5ca-*.csv): 1 of these 3 rest on speech readings.
 
-## Votes on our ground (28)
+## Votes on our ground (53)
 
-Recorded positions (28): “yes” 25, “abstain” 2, “no” 1.
-By area (every vote): abortion: “yes” 5; assisted dying: “yes” 3; conversion practices: “yes” 1; sex-based rights: “yes” 6; free speech and civil liberties: “yes” 2, “abstain” 1; religious freedom: “yes” 2; marriage and family: “yes” 4, “no” 1; surrogacy and embryology: “yes” 1; prostitution and trafficking: “abstain” 1, “yes” 1.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1.
+Recorded positions (53): “yes” 42, “no” 9, “abstain” 2.
+By area (every vote): abortion: “yes” 9; assisted dying: “yes” 4; gender medicine and children: “yes” 1; conversion practices: “yes” 1; sex-based rights: “yes” 12, “no” 7; free speech and civil liberties: “yes” 2, “abstain” 1; religious freedom: “yes” 3, “no” 1; marriage and family: “yes” 9, “no” 1; surrogacy and embryology: “yes” 4; prostitution and trafficking: “abstain” 1, “yes” 1; organ donation: “yes” 1.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -37,9 +39,9 @@ The latest 20:
 | 16 Nov 2023 | yes | PVDA-PTB (as listed, not at the vote) | [Geheel van het wetsontwerp tot wijziging van de wet van 21 augustus 2008 houdende oprichting en organisatie van het eHealth-platform en div…](https://www.lachambre.be/doc/PCRI/html/55/ip271x.html) | free speech and civil liberties |
 | 16 Nov 2023 | yes | PVDA-PTB (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp tot wijziging van de wet van 21 augustus 2008 houdende oprichting en organisatie va…](https://www.lachambre.be/doc/PCRI/html/55/ip271x.html) | free speech and civil liberties |
 | 16 Nov 2023 | abstain | PVDA-PTB (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp tot wijziging van de wet van 21 augustus 2008 houdende oprichting en organisatie va…](https://www.lachambre.be/doc/PCRI/html/55/ip271x.html) | free speech and civil liberties |
-| 9 Nov 2023 | yes | PVDA-PTB (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Binnenlandse Zaken, Veiligheid, Migratie en Bestuurszaken van het wetsvoorstel betreffende d…](https://www.lachambre.be/doc/PCRI/html/55/ip269x.html) | religious freedom |
+| 9 Nov 2023 | yes | PVDA-PTB (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Binnenlandse Zaken, Veiligheid, Migratie en Bestuurszaken van het wetsvoorstel betreffende d…](https://www.lachambre.be/doc/PCRI/html/55/ip269x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
 | 21 Sep 2023 | yes | PVDA-PTB (as listed, not at the vote) | [Voorstel van resolutie betreffende het veroordelen en het aanklagen van de door Hongarije genomen vrijheidsvernietigende en discriminerende…](https://www.lachambre.be/doc/PCRI/html/55/ip259x.html) | sex-based rights |
-| 20 Jul 2023 | yes | PVDA-PTB (as listed, not at the vote) | [Wetsontwerp tot wijziging van het Strafwetboek met het oog op het strafbaar stellen van conversie­praktijken (3429/3); on: Wetsontwerp tot…](https://www.lachambre.be/doc/PCRI/html/55/ip257x.html) | conversion practices |
+| 20 Jul 2023 | yes | PVDA-PTB (as listed, not at the vote) | [Wetsontwerp tot wijziging van het Strafwetboek met het oog op het strafbaar stellen van conversie­praktijken (3429/3); on: Wetsontwerp tot…](https://www.lachambre.be/doc/PCRI/html/55/ip257x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | conversion practices |
 | 6 Jul 2023 | yes | PVDA-PTB (as listed, not at the vote) | [Wetsontwerp tot wijziging van diverse bepalingen over de aanpassing van de geslachtsregistratie (3356/3); on: Wetsontwerp tot wijziging van…](https://www.lachambre.be/doc/PCRI/html/55/ip253x.html) | sex-based rights |
 | 29 Jun 2023 | yes | PVDA-PTB (as listed, not at the vote) | [Geheel van het wetsontwerp inzake de preventie en de bestrijding van feminicides, gendergerelateerde dodingen en het geweld dat daar aan vo…](https://www.lachambre.be/doc/PCRI/html/55/ip252x.html) | sex-based rights |
 | 29 Jun 2023 | yes | PVDA-PTB (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp inzake de preventie en de bestrijding van feminicides, gendergerelateerde dodinge…](https://www.lachambre.be/doc/PCRI/html/55/ip252x.html) | sex-based rights |
@@ -47,7 +49,7 @@ The latest 20:
 | 29 Jun 2023 | yes | PVDA-PTB (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp inzake de preventie en de bestrijding van feminicides, gendergerelateerde dodinge…](https://www.lachambre.be/doc/PCRI/html/55/ip252x.html) | sex-based rights |
 | 29 Jun 2023 | yes | PVDA-PTB (as listed, not at the vote) | [Wetsontwerp tot wijziging van de wet van 6 juli 2007 betreffende de medisch begeleide voortplanting en de bestemming van de overtallige emb…](https://www.lachambre.be/doc/PCRI/html/55/ip252x.html) | surrogacy and embryology |
 
-8 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+33 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 
@@ -77,5 +79,5 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 
-- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored.
+- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored. Senators (stored since 28 October 2026) carry the party the Dutch Wikipedia's list of the 2024-2029 Senate prints, as listed; the Senate's own site refuses programs, and its rare votes are not read.
 - How these profiles are built, and what they never say: [the index's notes](index.md#notes).

@@ -12,12 +12,15 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/be-5ca-*.csv).
+- conversion practices (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-20; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-21; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/be-5ca-*.csv).
 
-## Votes on our ground (23)
+## Votes on our ground (25)
 
-Recorded positions (23): “yes” 12, “no” 11.
-By area (every vote): abortion: “no” 4, “yes” 2; assisted dying: “yes” 2, “no” 1; conversion practices: “yes” 1; sex-based rights: “no” 3, “yes” 2; surrogacy and embryology: “no” 3, “yes” 3; prostitution and trafficking: “yes” 2; organ donation: “no” 3, “yes” 1.
+Recorded positions (25): “yes” 14, “no” 11.
+By area (every vote): abortion: “no” 4, “yes” 2; assisted dying: “yes” 2, “no” 1; conversion practices: “yes” 1; sex-based rights: “no” 3, “yes” 2; religious freedom: “yes” 1; surrogacy and embryology: “no” 3, “yes” 3; prostitution and trafficking: “yes” 2; organ donation: “no” 3, “yes” 2.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -25,9 +28,9 @@ The latest 20:
 |---|---|---|---|---|
 | 18 Apr 2024 | yes | not known (as listed, not at the vote) | [Geheel van het wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, wat de uitsluitingsgronden in de niet-v…](https://www.lachambre.be/doc/PCRI/html/55/ip300x.html) | assisted dying |
 | 18 Apr 2024 | no | not known (as listed, not at the vote) | [Aangehouden amendement en artikel van het wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, wat de uitsl…](https://www.lachambre.be/doc/PCRI/html/55/ip300x.html) | assisted dying |
-| 21 Mar 2024 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de arbeidswet van 16 maart 1971 en van de wet van 10 mei 2007 ter bestrijding van discriminatie tussen vrouw…](https://www.lachambre.be/doc/PCRI/html/55/ip295x.html) | surrogacy and embryology |
+| 21 Mar 2024 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de arbeidswet van 16 maart 1971 en van de wet van 10 mei 2007 ter bestrijding van discriminatie tussen vrouw…](https://www.lachambre.be/doc/PCRI/html/55/ip295x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | surrogacy and embryology |
 | 1 Feb 2024 | yes | not known (as listed, not at the vote) | [Voorstel van resolutie waarbij wordt opgeroepen de herinnering aan het lot van de lgbtqia+'ers in België tijdens de Tweede Wereldoorlog bet…](https://www.lachambre.be/doc/PCRI/html/55/ip288x.html) | sex-based rights |
-| 20 Jul 2023 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot wijziging van het Strafwetboek met het oog op het strafbaar stellen van conversie­praktijken (3429/3); on: Wetsontwerp tot…](https://www.lachambre.be/doc/PCRI/html/55/ip257x.html) | conversion practices |
+| 20 Jul 2023 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot wijziging van het Strafwetboek met het oog op het strafbaar stellen van conversie­praktijken (3429/3); on: Wetsontwerp tot…](https://www.lachambre.be/doc/PCRI/html/55/ip257x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | conversion practices |
 | 29 Jun 2023 | yes | not known (as listed, not at the vote) | [Geheel van het wetsontwerp inzake de preventie en de bestrijding van feminicides, gendergerelateerde dodingen en het geweld dat daar aan vo…](https://www.lachambre.be/doc/PCRI/html/55/ip252x.html) | sex-based rights |
 | 29 Jun 2023 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp inzake de preventie en de bestrijding van feminicides, gendergerelateerde dodinge…](https://www.lachambre.be/doc/PCRI/html/55/ip252x.html) | sex-based rights |
 | 29 Jun 2023 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp inzake de preventie en de bestrijding van feminicides, gendergerelateerde dodinge…](https://www.lachambre.be/doc/PCRI/html/55/ip252x.html) | sex-based rights |
@@ -44,9 +47,9 @@ The latest 20:
 | 17 Nov 2022 | yes | not known (as listed, not at the vote) | [Voorstel van resolutie betreffende de bestrijding van seksuele intimidatie en agressie in de trein (2508/4); on: Resolutie betreffende de b…](https://www.lachambre.be/doc/PCRI/html/55/ip215x.html) | prostitution and trafficking |
 | 17 Feb 2022 | yes | not known (as listed, not at the vote) | [Geheel van het wetsvoorstel houdende bepalingen betreffende menselijk lichaamsmateriaal en embryo's en gameten (nieuw opschrift) (112/11);…](https://www.lachambre.be/doc/PCRI/html/55/ip164x.html) | surrogacy and embryology, organ donation |
 
-3 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 
-- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored.
+- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored. Senators (stored since 28 October 2026) carry the party the Dutch Wikipedia's list of the 2024-2029 Senate prints, as listed; the Senate's own site refuses programs, and its rare votes are not read.
 - How these profiles are built, and what they never say: [the index's notes](index.md#notes).

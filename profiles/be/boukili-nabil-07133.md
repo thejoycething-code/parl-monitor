@@ -15,20 +15,22 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 - abortion (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-08; weak (automatic verdict, not signed off)).
+- conversion practices (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-20; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Kamer): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; thin (only 1 evidence item on record)).
 - marriage and family (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-04; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/be-5ca-*.csv).
+- From the sheets (data/5ca/be-5ca-*.csv): 1 of these 5 rest on speech readings.
 
-## Votes on our ground (42)
+## Votes on our ground (71)
 
-Recorded positions (42): “yes” 28, “no” 8, “abstain” 6.
-By area (every vote): abortion: “yes” 6, “no” 1; assisted dying: “yes” 3; conversion practices: “yes” 1; sex-based rights: “yes” 7, “abstain” 3, “no” 2; free speech and civil liberties: “yes” 2, “abstain” 1; marriage and family: “yes” 5, “abstain” 1, “no” 1; surrogacy and embryology: “no” 3, “yes” 2; prostitution and trafficking: “abstain” 1, “no” 1, “yes” 1; organ donation: “no” 3, “yes” 2.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 0, against us 3 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (71): “yes” 46, “no” 19, “abstain” 6.
+By area (every vote): abortion: “yes” 10, “no” 1; assisted dying: “yes” 5, “no” 3; gender medicine and children: “yes” 1; conversion practices: “yes” 1; sex-based rights: “yes” 12, “no” 10, “abstain” 3; free speech and civil liberties: “yes” 2, “abstain” 1; religious freedom: “yes” 2; marriage and family: “yes” 10, “abstain” 1, “no” 1; surrogacy and embryology: “yes” 5, “no” 3; prostitution and trafficking: “abstain” 1, “no” 1, “yes” 1; organ donation: “no” 3, “yes” 3.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 0, against us 4 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 8 Oct 2026 | yes | PVDA-PTB (as listed, not at the vote) | [Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van pallia…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole (by rule, from the vote's wording and the bill) | assisted dying |
+| 8 Oct 2026 | yes | PVDA-PTB (as listed, not at the vote) | [Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van pallia…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · **against us** (confirmed reading) · their vote meant: to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole (by rule, from the vote's wording and the bill) | assisted dying |
 | 8 Oct 2026 | yes | PVDA-PTB (as listed, not at the vote) | [Aangehouden amendement en artikel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie e…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · their vote meant: to adopt the amendment and article held over from the earlier vote to 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) (by rule, from the vote's wording and the bill) | assisted dying |
 | 25 Jun 2026 | no | PVDA-PTB (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van de regelgeving met betrekking tot de vrijwil…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) · **watched** · **against us** (confirmed reading) · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | abortion |
 | 25 Jun 2026 | no | PVDA-PTB (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp houdende de eerste aanpassing van de Algemene uitgavenbegroting voor het begrotings…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) | prostitution and trafficking |
@@ -49,11 +51,12 @@ The latest 20:
 | 16 Nov 2023 | abstain | PVDA-PTB (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp tot wijziging van de wet van 21 augustus 2008 houdende oprichting en organisatie va…](https://www.lachambre.be/doc/PCRI/html/55/ip271x.html) | free speech and civil liberties |
 | 26 Oct 2023 | yes | PVDA-PTB (as listed, not at the vote) | [Wetsontwerp tot wijziging van de wet van 13 juni 1986 betreffende het wegnemen en transplanteren van organen (3565/1); on: Wetsontwerp tot…](https://www.lachambre.be/doc/PCRI/html/55/ip268x.html) | organ donation |
 
-22 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+51 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (15)
+## Committees and groups (18)
 
 - **Committees:** BENELUX INTERPARLEMENTAIRE ASSEMBLEE (Vaste Leden); BINNENLANDSE ZAKEN, VEILIGHEID, MIGRATIE EN BESTUURSZAKEN (Plaatsvervangers); BUITENLANDSE BETREKKINGEN (Vaste Leden); COMPTABILITEIT (Plaatsvervangers); CONTROLE BETREFFENDE DE VERKIEZINGSUITGAVEN EN DE BOEKHOUDING VAN DE POLITIEKE PARTIJEN (Vaste Leden); EUROPESE AANGELEGENHEDEN (Plaatsvervangers); GRONDWET EN INSTITUTIONELE VERNIEUWING (Plaatsvervangers); JUSTITIE (Plaatsvervangers); LANDSVERDEDIGING (Vaste Leden); LEGERAANKOPEN EN -VERKOPEN (Vaste Leden); OPVOLGING VAN DE MILITAIRE MISSIES (Vaste Leden); PARLEMENTAIRE OVERLEGCOMMISSIE (Vaste Leden); PARLEMENTAIRE VERGADERING VAN DE ORGANISATIE VOOR DE VEILIGHEID EN DE SAMENWERKING IN EUROPA (Vaste Leden); REGLEMENT EN HERVORMING VAN DE PARLEMENTAIRE WERKZAAMHEDEN (Ondervoorzitters); REGLEMENT EN HERVORMING VAN DE PARLEMENTAIRE WERKZAAMHEDEN (Vaste Leden).
+- **Cross-party groups:** Section bilatérale Cuba (Président(e)); Section bilatérale Jordanie, Liban, Syrie (Président(e)); Section bilatérale Palestine (Vice-président(e)).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -72,5 +75,5 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 
-- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored.
+- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored. Senators (stored since 28 October 2026) carry the party the Dutch Wikipedia's list of the 2024-2029 Senate prints, as listed; the Senate's own site refuses programs, and its rare votes are not read.
 - How these profiles are built, and what they never say: [the index's notes](index.md#notes).

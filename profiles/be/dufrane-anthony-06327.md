@@ -19,17 +19,17 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 - religious freedom (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/be-5ca-*.csv).
 
-## Votes on our ground (14)
+## Votes on our ground (28)
 
-Recorded positions (14): “yes” 8, “no” 6.
-By area (every vote): abortion: “yes” 1; assisted dying: “yes” 2, “no” 1; sex-based rights: “no” 3, “yes” 2; religious freedom: “yes” 1; marriage and family: “yes” 2, “no” 1; prostitution and trafficking: “no” 1.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 1, against us 3 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (28): “yes” 21, “no” 7.
+By area (every vote): abortion: “yes” 1; assisted dying: “yes” 3, “no” 2; sex-based rights: “yes” 4, “no” 3; religious freedom: “yes” 1; marriage and family: “yes” 9, “no” 1; surrogacy and embryology: “yes” 1; prostitution and trafficking: “no” 1, “yes” 1; organ donation: “yes” 1.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 1, against us 3 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 8 Oct 2026 | yes | MR (as listed, not at the vote) | [Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van pallia…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole (by rule, from the vote's wording and the bill) | assisted dying |
+| 8 Oct 2026 | yes | MR (as listed, not at the vote) | [Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van pallia…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · **against us** (confirmed reading) · their vote meant: to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole (by rule, from the vote's wording and the bill) | assisted dying |
 | 8 Oct 2026 | no | MR (as listed, not at the vote) | [Aangehouden amendement en artikel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie e…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | assisted dying |
 | 25 Jun 2026 | yes | MR (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van de regelgeving met betrekking tot de vrijwil…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) · **watched** · **with us** (confirmed reading) · their vote meant: to reject 56/40 (Bill amending the abortion rules) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | abortion |
 | 25 Jun 2026 | no | MR (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp houdende de eerste aanpassing van de Algemene uitgavenbegroting voor het begrotings…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) | prostitution and trafficking |
@@ -43,6 +43,14 @@ Every vote:
 | 18 Dec 2025 | yes | MR (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel teneinde vrouwenmoord in het Strafwetboek op te nemen (355/1-2…](https://www.lachambre.be/doc/PCRI/html/56/ip088x.html) | sex-based rights |
 | 4 Dec 2025 | yes | MR (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het Burgerlijk Wetboek, teneinde bij een echtscheiding de mogelijkheden tot toewijzing van de gezinswoning t…](https://www.lachambre.be/doc/PCRI/html/56/ip080x.html) | marriage and family |
 | 4 Dec 2025 | yes | MR (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Sociale Zaken, Werk en Pensioenen van het voorstel van resolutie betreffende de overdraagbaa…](https://www.lachambre.be/doc/PCRI/html/56/ip080x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 29 Nov 2012 | yes | MR (as listed, not at the vote) | [Wetsontwerp tot wijziging van het Burgerlijk Wetboek, het Strafwetboek en het Gerechtelijk Wetboek met betrekking tot de onwaardigheid om t…](https://www.lachambre.be/doc/PCRI/html/53/ip117x.html) | marriage and family |
+| 5 Jul 2012 | yes | MR (as listed, not at the vote) | [Wetsontwerp houdende instemming met de (Herziene) Europese Overeenkomst inzake de adoptie van kinderen, gedaan te Straatsburg op 27 novembe…](https://www.lachambre.be/doc/PCRI/html/53/ip096x.html) | marriage and family |
+| 31 May 2012 | yes | MR (as listed, not at the vote) | [Wetsontwerp tot wijziging van de wet van 13 juni 1986 betreffende het wegnemen en transplanteren van organen en de wet van 19 december 2008…](https://www.lachambre.be/doc/PCRI/html/53/ip089x.html) | organ donation |
+| 31 May 2012 | yes | MR (as listed, not at the vote) | [Wetsontwerp tot wijziging van het Burgerlijk Wetboek teneinde de procedure bij landelijke of interlandelijke adoptie vanaf een tweede kind…](https://www.lachambre.be/doc/PCRI/html/53/ip089x.html) | marriage and family |
+| 3 May 2012 | yes | MR (as listed, not at the vote) | [Wetsontwerp betreffende het tijdelijk huisverbod ingeval van huiselijk geweld (nieuw opschrift) (1994/7)](https://www.lachambre.be/doc/PCRI/html/53/ip084x.html) | sex-based rights |
+| 3 May 2012 | yes | MR (as listed, not at the vote) | [Wetsontwerp tot bestraffing van de overtreding van het tijdelijk huisverbod en tot wijziging van de artikelen 594 en 627 van het Gerechteli…](https://www.lachambre.be/doc/PCRI/html/53/ip084x.html) | sex-based rights |
+
+8 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (11)
 
@@ -66,5 +74,5 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 
-- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored.
+- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored. Senators (stored since 28 October 2026) carry the party the Dutch Wikipedia's list of the 2024-2029 Senate prints, as listed; the Senate's own site refuses programs, and its rare votes are not read.
 - How these profiles are built, and what they never say: [the index's notes](index.md#notes).

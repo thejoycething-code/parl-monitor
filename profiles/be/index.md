@@ -1,271 +1,616 @@
 # Belgium: member profiles
 
-Store read 24 October 2026. 253 member(s) listed (sitting, or with a record), 253 with a record on our ground (a profile each); 49 vote(s) on our ground in the store.
+Store read 31 October 2026. 597 member(s) listed (sitting, or with a record), 537 with a record on our ground (a profile each); 220 vote(s) on our ground in the store.
+46 vote position(s) name someone not matched to exactly one listed member; they are shown under the printed name.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions | 5CA |
 |---|---|---|---|---|---|---|---|---|
-| [Aerts Staf](aerts-staf-07757.md) | Ecolo-Groen | Chambre / Kamer |  | in the source: legislature 56 | 12 | 5 |  | 3 area(s) (1 auto) |
-| [Almaci Meyrem](almaci-meyrem-01189.md) | Ecolo-Groen | Chambre / Kamer |  | in the source: legislature 52, 53, 54, 56 | 8 | 5 |  | 3 area(s) (1 auto) |
-| [Anseeuw Björn](anseeuw-bjorn-07508.md) |  | Chambre / Kamer |  |  | 30 |  |  |  |
-| [Aouasti Khalil](aouasti-khalil-07124.md) | PS | Chambre / Kamer |  | in the source: legislature 55, 56 | 47 | 5 |  | 4 area(s) (2 auto) |
-| [Arens Josy](arens-josy-00866.md) |  | Chambre / Kamer |  |  | 32 |  |  |  |
-| [Bacquelaine Daniel](bacquelaine-daniel-00757.md) | MR | Chambre / Kamer |  | in the source: legislature 48, 49, 50, 51, 52, 53, 54, 55, 56 | 45 | 3 |  | 3 area(s) (2 auto) |
-| [Bayet Hugues](bayet-hugues-07169.md) | PS | Chambre / Kamer |  | in the source: legislature 55, 56 | 41 |  |  | 3 area(s) (1 auto) |
-| [Beke Wouter](beke-wouter-01149.md) |  | Chambre / Kamer |  |  | 30 |  |  |  |
-| [Ben Achour Malik](ben-achour-malik-06733.md) |  | Chambre / Kamer |  |  | 33 |  |  |  |
-| [Bergers Jeroen](bergers-jeroen-08000.md) | N-VA | Chambre / Kamer |  | in the source: legislature 56 | 14 |  |  | 4 area(s) (2 auto) |
-| [Bertels Jan](bertels-jan-06172.md) | Vooruit | Chambre / Kamer |  | in the source: legislature 55, 56 | 14 |  |  | 4 area(s) (2 auto) |
-| [Bertrand Alexia](bertrand-alexia-07683.md) | Anders. | Chambre / Kamer |  | in the source: legislature 56 | 14 | 1 |  | 4 area(s) (2 auto) |
-| [Bihet Mathieu](bihet-mathieu-07254.md) |  | Chambre / Kamer |  | in the source: legislature 55, 56 | 29 |  |  |  |
+| [Aerts Staf](aerts-staf-07757.md) | Ecolo-Groen | Chambre / Kamer |  | in the source: legislature 56 | 12 | 7 |  | 3 area(s) (1 auto) |
+| Alice Bernard | PVDA-PTB | Sénat / Senaat | Door en uit het Parlement van de Franse Gemeenschap |  |  |  |  |  |
+| Allessia Claes | N-VA | Sénat / Senaat | Gecoöpteerd |  |  |  |  |  |
+| [Almaci Meyrem](almaci-meyrem-01189.md) | Ecolo-Groen | Chambre / Kamer |  | in the source: legislature 52, 53, 54, 56 | 115 | 7 |  | 3 area(s) (1 auto) |
+| An Capoen | N-VA | Sénat / Senaat | Gecoöpteerd |  |  |  |  |  |
+| Andries Gryffroy | N-VA | Sénat / Senaat | Door en uit het Vlaams Parlement |  |  |  |  |  |
+| Andy Pieters | N-VA | Sénat / Senaat | Door en uit het Vlaams Parlement |  |  |  |  |  |
+| Anke Van dermeersch | Vlaams Belang | Sénat / Senaat | Door en uit het Vlaams Parlement |  |  |  |  |  |
+| Anne Lambelin | PS | Sénat / Senaat | Door en uit het Waals Parlement |  |  |  |  |  |
+| Anne-Catherine Goffinet | Les Engagés | Sénat / Senaat | Door en uit het Waals Parlement |  |  |  |  |  |
+| Anne-Charlotte d'Ursel | MR | Sénat / Senaat | Door en uit de Franse taalgroep van het Brussels Hoofdstedelijk Parlement |  |  |  |  |  |
+| [Annemans Gerolf](annemans-gerolf-00219.md) |  | Chambre / Kamer |  |  | 63 |  |  |  |
+| [Anseeuw Björn](anseeuw-bjorn-07508.md) |  | Chambre / Kamer |  |  | 59 |  |  | 3 area(s) (3 auto) |
+| Antonio Cocciolo | PVDA-PTB | Sénat / Senaat | Gecoöpteerd |  |  |  |  |  |
+| [Aouasti Khalil](aouasti-khalil-07124.md) | PS | Chambre / Kamer |  | in the source: legislature 55, 56 | 74 | 8 |  | 8 area(s) (1 speech, 5 auto) |
+| [Arena Marie](arena-marie-01022.md) |  | Chambre / Kamer |  |  | 3 |  |  |  |
+| [Arens Josy](arens-josy-00866.md) |  | Chambre / Kamer |  |  | 128 |  |  | 2 area(s) (2 auto) |
+| Arnout Coel | N-VA | Sénat / Senaat | Door en uit het Vlaams Parlement |  |  |  |  |  |
+| [Avontroodt Yolande](avontroodt-yolande-00894.md) |  | Chambre / Kamer |  |  | 13 |  |  |  |
+| [Bacquelaine Daniel](bacquelaine-daniel-00757.md) | MR | Chambre / Kamer |  | in the source: legislature 48, 49, 50, 51, 52, 53, 54, 55, 56 | 124 | 3 |  | 6 area(s) (5 auto) |
+| [Baeselen Xavier](baeselen-xavier-01273.md) |  | Chambre / Kamer |  |  | 17 |  |  |  |
+| [Balcaen Ronny](balcaen-ronny-01300.md) |  | Chambre / Kamer |  |  | 53 |  |  |  |
+| [Bastin Christophe](bastin-christophe-06434.md) |  | Chambre / Kamer |  |  | 50 |  |  |  |
+| [Bayet Hugues](bayet-hugues-07169.md) | PS | Chambre / Kamer |  | in the source: legislature 55, 56 | 70 | 3 |  | 6 area(s) (4 auto) |
+| [Becq Sonja](becq-sonja-01190.md) |  | Chambre / Kamer |  |  | 131 |  |  |  |
+| [Beke Wouter](beke-wouter-01149.md) |  | Chambre / Kamer |  |  | 83 |  |  | 3 area(s) (3 auto) |
+| [Bellens Rita](bellens-rita-06592.md) |  | Chambre / Kamer |  |  | 63 |  |  |  |
+| [Bellot François](bellot-francois-00998.md) |  | Chambre / Kamer |  |  | 18 |  |  |  |
+| [Ben Achour Malik](ben-achour-malik-06733.md) |  | Chambre / Kamer |  |  | 55 |  |  | 3 area(s) (3 auto) |
+| [Ben Hamou Nawal](ben-hamou-nawal-06647.md) |  | Chambre / Kamer |  |  | 56 |  |  |  |
+| Benjamin Dalle | CD&V | Sénat / Senaat | Door het Vlaams Parlement uit de Nederlandse taalgroep van het Brussels Hoofdstedelijk Parlement |  |  |  |  |  |
+| [Bergers Jeroen](bergers-jeroen-08000.md) | N-VA | Chambre / Kamer |  | in the source: legislature 56 | 14 | 3 |  | 4 area(s) (2 auto) |
+| [Bertels Jan](bertels-jan-06172.md) | Vooruit | Chambre / Kamer |  | in the source: legislature 55, 56 | 34 |  |  | 4 area(s) (2 auto) |
+| [Bertrand Alexia](bertrand-alexia-07683.md) | Anders. | Chambre / Kamer |  | in the source: legislature 56 | 14 | 2 |  | 4 area(s) (2 auto) |
+| [Beuselinck Manu](beuselinck-manu-06087.md) |  | Chambre / Kamer |  |  | 15 |  |  |  |
+| Bianca Debaets | CD&V | Sénat / Senaat | Gecoöpteerd |  |  |  |  |  |
+| [Bihet Mathieu](bihet-mathieu-07254.md) |  | Chambre / Kamer |  | in the source: legislature 55, 56 | 36 |  |  | 4 area(s) (4 auto) |
 | [Bilmez Kemal](bilmez-kemal-07980.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 56 | 11 |  |  | 3 area(s) (1 auto) |
-| [Bogaert Hendrik](bogaert-hendrik-01039.md) |  | Chambre / Kamer |  |  | 11 |  |  |  |
-| [Bombled Christophe](bombled-christophe-06934.md) | MR | Chambre / Kamer |  | in the source: legislature 55, 56 | 49 |  |  | 4 area(s) (2 auto) |
-| [Bonaventure Chanelle](bonaventure-chanelle-07264.md) |  | Chambre / Kamer |  |  | 23 |  |  |  |
-| [Bouchez Georges-Louis](bouchez-georges-louis-07650.md) | MR | Chambre / Kamer |  | in the source: legislature 56 | 12 |  |  | 3 area(s) (2 auto) |
-| [Boukili Nabil](boukili-nabil-07133.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 55, 56 | 42 |  |  | 3 area(s) (2 auto) |
-| [Briers Jan](briers-jan-07346.md) |  | Chambre / Kamer |  |  | 28 |  |  |  |
-| [Bruyère Robin](bruyere-robin-07323.md) |  | Chambre / Kamer |  |  | 5 |  |  |  |
-| [Burton Emmanuel](burton-emmanuel-o1057.md) |  | Chambre / Kamer |  |  | 35 |  |  |  |
-| [Bury Katleen](bury-katleen-07425.md) | VB | Chambre / Kamer |  | in the source: legislature 55, 56 | 37 | 1 |  | 4 area(s) (2 auto) |
-| [Buysrogge Peter](buysrogge-peter-06030.md) | N-VA | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 47 |  |  | 4 area(s) (2 auto) |
-| [Buyst Kim](buyst-kim-07010.md) |  | Chambre / Kamer |  |  | 35 |  |  |  |
-| [Calvo Kristof](calvo-kristof-06128.md) |  | Chambre / Kamer |  |  | 32 | 2 |  |  |
-| [Chahid Ridouane](chahid-ridouane-08150.md) | PS | Chambre / Kamer |  | in the source: legislature 56 | 14 |  |  | 4 area(s) (2 auto) |
-| [Chanson Julie](chanson-julie-07245.md) |  | Chambre / Kamer |  |  | 21 |  |  |  |
-| [Claes Mieke](claes-mieke-06501.md) |  | Chambre / Kamer |  |  | 30 |  |  |  |
-| [Coenegrachts Steven](coenegrachts-steven-07688.md) | Anders. | Chambre / Kamer |  | in the source: legislature 56 | 9 | 1 |  | 2 area(s) (1 auto) |
-| [Cogolati Samuel](cogolati-samuel-07244.md) |  | Chambre / Kamer |  |  | 29 |  |  |  |
-| [Colebunders Gaby](colebunders-gaby-07271.md) |  | Chambre / Kamer |  |  | 33 |  |  |  |
-| [Cornet Cécile](cornet-cecile-06936.md) |  | Chambre / Kamer |  |  | 34 |  |  |  |
-| [Cornillie Hervé](cornillie-herve-06318.md) | MR | Chambre / Kamer |  | in the source: legislature 56 | 10 |  |  | 2 area(s) |
-| [Courard Philippe](courard-philippe-01142.md) | PS | Chambre / Kamer |  | in the source: legislature 53, 56 | 13 |  |  | 4 area(s) (2 auto) |
-| [Creemers Barbara](creemers-barbara-07199.md) |  | Chambre / Kamer |  |  | 34 |  |  |  |
-| [Creyelman Steven](creyelman-steven-06873.md) |  | Chambre / Kamer |  |  | 34 |  |  |  |
+| [Blanchart Philippe](blanchart-philippe-01288.md) |  | Chambre / Kamer |  |  | 58 |  |  |  |
+| Bob De Brabandere | Vlaams Belang | Sénat / Senaat | Door het Vlaams Parlement uit de Nederlandse taalgroep van het Brussels Hoofdstedelijk Parlement |  |  |  |  |  |
+| [Bogaert Hendrik](bogaert-hendrik-01039.md) |  | Chambre / Kamer |  |  | 95 |  |  | 1 area(s) (1 auto) |
+| [Bombled Christophe](bombled-christophe-06934.md) | MR | Chambre / Kamer |  | in the source: legislature 55, 56 | 64 | 1 |  | 7 area(s) (5 auto) |
+| [Bonaventure Chanelle](bonaventure-chanelle-07264.md) |  | Chambre / Kamer |  |  | 25 |  |  | 2 area(s) (2 auto) |
+| [Bonni Véronique](bonni-veronique-06390.md) |  | Chambre / Kamer |  |  | 26 |  |  |  |
+| [Bonte Hans](bonte-hans-00837.md) |  | Chambre / Kamer |  |  | 101 |  |  |  |
+| [Bouchez Georges-Louis](bouchez-georges-louis-07650.md) | MR | Chambre / Kamer |  | in the source: legislature 56 | 12 | 1 |  | 3 area(s) (2 auto) |
+| [Boukili Nabil](boukili-nabil-07133.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 55, 56 | 71 |  |  | 5 area(s) (1 speech, 3 auto) |
+| [Boulet Juliette](boulet-juliette-01191.md) |  | Chambre / Kamer |  |  | 56 |  |  |  |
+| [Bracke Siegfried](bracke-siegfried-06025.md) |  | Chambre / Kamer |  |  | 112 |  |  |  |
+| [Brems Eva](brems-eva-06344.md) |  | Chambre / Kamer |  |  | 41 |  |  |  |
+| [Briers Jan](briers-jan-07346.md) |  | Chambre / Kamer |  |  | 57 |  |  | 4 area(s) (4 auto) |
+| [Brotcorne Christian](brotcorne-christian-01094.md) |  | Chambre / Kamer |  |  | 114 |  |  |  |
+| [Bruyère Robin](bruyere-robin-07323.md) |  | Chambre / Kamer |  |  | 5 |  |  | 1 area(s) (1 auto) |
+| [Bultinck Koen](bultinck-koen-00911.md) |  | Chambre / Kamer |  |  | 18 |  |  |  |
+| [Burgeon Colette](burgeon-colette-00010.md) |  | Chambre / Kamer |  |  | 69 |  |  |  |
+| [Burton Emmanuel](burton-emmanuel-o1057.md) |  | Chambre / Kamer |  |  | 128 |  |  | 4 area(s) (4 auto) |
+| [Bury Katleen](bury-katleen-07425.md) | VB | Chambre / Kamer |  | in the source: legislature 55, 56 | 65 | 1 |  | 6 area(s) (4 auto) |
+| [Buysrogge Peter](buysrogge-peter-06030.md) | N-VA | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 140 |  |  | 6 area(s) (4 auto) |
+| [Buyst Kim](buyst-kim-07010.md) |  | Chambre / Kamer |  |  | 63 |  |  | 4 area(s) (4 auto) |
+| [Calomne Gautier](calomne-gautier-06620.md) |  | Chambre / Kamer |  |  | 47 |  |  |  |
+| [Calvo Kristof](calvo-kristof-06128.md) |  | Chambre / Kamer |  |  | 160 | 3 |  | 4 area(s) (1 speech, 3 auto) |
+| [Capoen An](capoen-an-06796.md) |  | Chambre / Kamer |  |  | 64 |  |  |  |
+| [Caprasse Véronique](caprasse-veronique-06627.md) |  | Chambre / Kamer |  |  | 58 |  |  |  |
+| [Carcaci Aldo](carcaci-aldo-06749.md) |  | Chambre / Kamer |  |  | 48 |  |  |  |
+| Caroline Desalle | Les Engagés | Sénat / Senaat | Door en uit het Parlement van de Franse Gemeenschap |  |  |  |  |  |
+| [Casier Youro](casier-youro-o1286.md) |  | Chambre / Kamer |  |  | 33 |  |  |  |
+| [Cassart-Mailleux Caroline](cassart-mailleux-caroline-06385.md) |  | Chambre / Kamer |  |  | 63 |  |  |  |
+| Celia Groothedde | Groen | Sénat / Senaat | Door het Vlaams Parlement uit de Nederlandse taalgroep van het Brussels Hoofdstedelijk Parlement |  |  |  |  |  |
+| [Ceysens Patricia](ceysens-patricia-o937.md) |  | Chambre / Kamer |  |  | 61 |  |  |  |
+| [Chabot Jacques](chabot-jacques-00902.md) |  | Chambre / Kamer |  |  | 34 |  |  |  |
+| [Chahid Ridouane](chahid-ridouane-08150.md) | PS | Chambre / Kamer |  | in the source: legislature 56 | 14 | 1 |  | 4 area(s) (2 auto) |
+| [Chanson Julie](chanson-julie-07245.md) |  | Chambre / Kamer |  |  | 48 |  |  | 2 area(s) (2 auto) |
+| [Chastel Olivier](chastel-olivier-00906.md) |  | Chambre / Kamer |  |  | 58 |  |  |  |
+| [Cheron Marcel](cheron-marcel-00623.md) |  | Chambre / Kamer |  |  | 63 |  |  |  |
+| [Claerhout Sarah](claerhout-sarah-06918.md) |  | Chambre / Kamer |  |  | 15 |  |  |  |
+| [Claes Ingrid](claes-ingrid-01277.md) |  | Chambre / Kamer |  |  | 18 |  |  |  |
+| [Claes Mieke](claes-mieke-06501.md) |  | Chambre / Kamer |  |  | 31 |  |  | 3 area(s) (3 auto) |
+| [Clarinval David](clarinval-david-01259.md) |  | Chambre / Kamer |  | in the source: legislature 52, 53, 54, 55, 56 | 142 |  |  |  |
+| [Clément Hélène](clement-helene-01287.md) |  | Chambre / Kamer |  |  | 1 |  |  |  |
+| [Clerfayt Bernard](clerfayt-bernard-01193.md) |  | Chambre / Kamer |  |  | 49 |  |  |  |
+| [Cocriamont Patrick](cocriamont-patrick-01125.md) |  | Chambre / Kamer |  |  | 18 |  |  |  |
+| [Coëme Guy](coeme-guy-00015.md) |  | Chambre / Kamer |  |  | 29 |  |  |  |
+| [Coenegrachts Steven](coenegrachts-steven-07688.md) | Anders. | Chambre / Kamer |  | in the source: legislature 56 | 9 | 3 |  | 2 area(s) (1 auto) |
+| [Cogolati Samuel](cogolati-samuel-07244.md) |  | Chambre / Kamer |  |  | 51 |  |  | 4 area(s) (4 auto) |
+| [Colebunders Gaby](colebunders-gaby-07271.md) |  | Chambre / Kamer |  |  | 61 |  |  | 3 area(s) (3 auto) |
+| [Colen Alexandra](colen-alexandra-00827.md) |  | Chambre / Kamer |  |  | 48 |  |  |  |
+| [Colinia Françoise](colinia-francoise-01100.md) |  | Chambre / Kamer |  |  | 4 |  |  |  |
+| [Collard Philippe](collard-philippe-00936.md) |  | Chambre / Kamer |  |  | 56 |  |  |  |
+| [Cornet Cécile](cornet-cecile-06936.md) |  | Chambre / Kamer |  |  | 42 |  |  | 4 area(s) (4 auto) |
+| [Cornil Jean](cornil-jean-01003.md) |  | Chambre / Kamer |  |  | 17 |  |  |  |
+| [Cornillie Hervé](cornillie-herve-06318.md) | MR | Chambre / Kamer |  | in the source: legislature 56 | 10 | 1 |  | 2 area(s) |
+| [Corthouts Michel](corthouts-michel-06540.md) |  | Chambre / Kamer |  |  | 30 |  |  |  |
+| [Coudyser Cathy](coudyser-cathy-06090.md) |  | Chambre / Kamer |  |  | 32 |  |  |  |
+| [Courard Philippe](courard-philippe-01142.md) | PS | Chambre / Kamer |  | in the source: legislature 53, 56 | 17 | 1 |  | 4 area(s) (2 auto) |
+| [Creemers Barbara](creemers-barbara-07199.md) |  | Chambre / Kamer |  |  | 63 |  |  | 3 area(s) (3 auto) |
+| [Creyelman Steven](creyelman-steven-06873.md) |  | Chambre / Kamer |  |  | 62 |  |  | 2 area(s) (2 auto) |
+| [Crombez John](crombez-john-01307.md) |  | Chambre / Kamer |  |  | 20 |  |  |  |
+| [Crucke Jean-Luc](crucke-jean-luc-01120.md) |  | Chambre / Kamer |  | in the source: legislature 51, 52, 56 | 13 |  |  |  |
+| [Crusnière Stéphane](crusniere-stephane-06536.md) |  | Chambre / Kamer |  |  | 34 |  |  |  |
 | [Cuylaerts Dorien](cuylaerts-dorien-07746.md) | N-VA | Chambre / Kamer |  | in the source: legislature 56 | 14 |  |  | 4 area(s) (2 auto) |
-| [D'Amico Roberto](d-amico-roberto-07182.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 55, 56 | 46 |  |  | 2 area(s) (1 auto) |
-| [D'Haese Christoph](d-haese-christoph-06907.md) | N-VA | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 49 | 1 |  | 4 area(s) (2 auto) |
-| [Daems Greet](daems-greet-07048.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 55, 56 | 39 | 1 |  | 2 area(s) (1 auto) |
+| [D'Amico Roberto](d-amico-roberto-07182.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 55, 56 | 71 | 1 |  | 5 area(s) (4 auto) |
+| [D'Haese Christoph](d-haese-christoph-06907.md) | N-VA | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 142 | 3 |  | 6 area(s) (4 auto) |
+| [D'haeseleer Guy](d-haeseleer-guy-00912.md) |  | Chambre / Kamer |  |  | 52 |  |  |  |
+| [Daems Greet](daems-greet-07048.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 55, 56 | 68 | 1 |  | 3 area(s) (2 auto) |
+| [Daems Hendrik](daems-hendrik-00450.md) |  | Chambre / Kamer |  |  | 18 |  |  |  |
 | [Daenen Nele](daenen-nele-07991.md) | Vooruit | Chambre / Kamer |  | in the source: legislature 56 | 14 |  |  | 4 area(s) (2 auto) |
-| [Daerden Frédéric](daerden-frederic-06731.md) | PS | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 13 |  |  | 3 area(s) (2 auto) |
-| [Dallemagne Georges](dallemagne-georges-00951.md) |  | Chambre / Kamer |  |  | 30 |  |  |  |
-| [De Block Maggie](de-block-maggie-00895.md) |  | Chambre / Kamer |  |  | 35 |  |  |  |
-| [De Caluwé Robby](de-caluwe-robby-07358.md) |  | Chambre / Kamer |  |  | 35 |  |  |  |
-| [De Jonge Tania](de-jonge-tania-07352.md) |  | Chambre / Kamer |  |  | 34 |  |  |  |
-| [De Knop Irina](de-knop-irina-06246.md) | Anders. | Chambre / Kamer |  | in the source: legislature 56 | 11 | 6 |  | 3 area(s) (1 auto) |
-| [de Laveleye Séverine](de-laveleye-severine-07111.md) |  | Chambre / Kamer |  |  | 32 |  |  |  |
-| [De Maegd Michel](de-maegd-michel-07122.md) | Les Engagés | Chambre / Kamer |  | in the source: legislature 55, 56 | 39 | 1 |  | 3 area(s) (1 auto) |
-| [De Roover Peter](de-roover-peter-06588.md) | N-VA | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 45 |  |  | 4 area(s) (2 auto) |
-| [De Smet François](de-smet-francois-07100.md) | DéFI | Chambre / Kamer |  | in the source: legislature 55, 56 | 48 | 5 |  | 4 area(s) (2 auto) |
-| [De Spiegeleer Pieter](de-spiegeleer-pieter-07339.md) |  | Chambre / Kamer |  |  | 29 |  |  |  |
-| [De Vreese Maaike](de-vreese-maaike-07655.md) | N-VA | Chambre / Kamer |  | in the source: legislature 56 | 12 |  |  | 3 area(s) (1 auto) |
-| [De Vriendt Joris](de-vriendt-joris-o975.md) |  | Chambre / Kamer |  |  | 18 |  |  |  |
-| [De Vriendt Wouter](de-vriendt-wouter-01199.md) |  | Chambre / Kamer |  |  | 34 | 1 |  |  |
-| [De Vuyst Steven](de-vuyst-steven-07399.md) |  | Chambre / Kamer |  |  | 35 |  |  |  |
-| [De Wit Sophie](de-wit-sophie-06141.md) | N-VA | Chambre / Kamer |  | in the source: legislature 53, 54, 55, 56 | 44 | 2 |  | 4 area(s) (2 auto) |
+| [Daerden Frédéric](daerden-frederic-06731.md) | PS | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 64 |  |  | 3 area(s) (2 auto) |
+| [Dallemagne Georges](dallemagne-georges-00951.md) |  | Chambre / Kamer |  |  | 166 | 1 |  | 1 area(s) (1 auto) |
+| [De Block Maggie](de-block-maggie-00895.md) |  | Chambre / Kamer |  |  | 77 |  |  | 4 area(s) (4 auto) |
+| [De Bont Rita](de-bont-rita-01194.md) |  | Chambre / Kamer |  |  | 59 |  |  |  |
+| [De Bue Valérie](de-bue-valerie-01055.md) |  | Chambre / Kamer |  |  | 68 |  |  |  |
+| [De Caluwé Robby](de-caluwe-robby-07358.md) |  | Chambre / Kamer |  |  | 64 |  |  | 4 area(s) (4 auto) |
+| [De Clerck Stefaan](de-clerck-stefaan-00605.md) |  | Chambre / Kamer |  |  | 27 |  |  |  |
+| [De Clercq Mathias](de-clercq-mathias-01262.md) |  | Chambre / Kamer |  |  | 63 |  |  |  |
+| [De Coninck Inez](de-coninck-inez-06842.md) |  | Chambre / Kamer |  |  | 64 |  |  |  |
+| [De Coninck Monica](de-coninck-monica-01183.md) |  | Chambre / Kamer |  |  | 60 |  |  |  |
+| [de Coster-Bauchau Sybille](de-coster-bauchau-sybille-06286.md) |  | Chambre / Kamer |  |  | 51 |  |  |  |
+| [De Crom Sandrine](de-crom-sandrine-06777.md) |  | Chambre / Kamer |  |  | 16 |  |  |  |
+| [De Croo Alexander](de-croo-alexander-06447.md) |  | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 1 |  |  |  |
+| [De Croo Herman](de-croo-herman-00113.md) |  | Chambre / Kamer |  |  | 69 |  |  |  |
+| [de Donnea François-Xavier](de-donnea-francois-xavier-00101.md) |  | Chambre / Kamer |  |  | 31 |  |  |  |
+| [De Groote Patrick](de-groote-patrick-01158.md) |  | Chambre / Kamer |  |  | 8 |  |  |  |
+| [De Jonge Tania](de-jonge-tania-07352.md) |  | Chambre / Kamer |  |  | 47 |  |  | 4 area(s) (4 auto) |
+| [De Knop Irina](de-knop-irina-06246.md) | Anders. | Chambre / Kamer |  | in the source: legislature 56 | 11 | 7 |  | 3 area(s) (1 auto) |
+| [de Lamotte Michel](de-lamotte-michel-o2028.md) |  | Chambre / Kamer |  |  | 58 |  |  |  |
+| [de Laveleye Séverine](de-laveleye-severine-07111.md) |  | Chambre / Kamer |  |  | 61 |  |  | 4 area(s) (4 auto) |
+| [De Maegd Michel](de-maegd-michel-07122.md) | Les Engagés | Chambre / Kamer |  | in the source: legislature 55, 56 | 64 | 1 |  | 6 area(s) (4 auto) |
+| [De Maght Martine](de-maght-martine-01197.md) |  | Chambre / Kamer |  |  | 10 |  |  |  |
+| [De Man Filip](de-man-filip-00630.md) |  | Chambre / Kamer |  |  | 57 |  |  |  |
+| [De Meulemeester Ingeborg](de-meulemeester-ingeborg-06028.md) |  | Chambre / Kamer |  |  | 40 |  |  |  |
+| [De Padt Guido](de-padt-guido-01033.md) |  | Chambre / Kamer |  |  | 9 |  |  |  |
+| [De Permentier Corinne](de-permentier-corinne-00907.md) |  | Chambre / Kamer |  |  | 59 |  |  |  |
+| [De Potter Jenne](de-potter-jenne-01270.md) |  | Chambre / Kamer |  |  | 59 |  |  |  |
+| [De Rammelaere Els](de-rammelaere-els-01198.md) |  | Chambre / Kamer |  |  | 18 |  |  |  |
+| [De Ridder Minneke](de-ridder-minneke-06146.md) |  | Chambre / Kamer |  |  | 12 |  |  |  |
+| [De Roover Peter](de-roover-peter-06588.md) | N-VA | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 133 |  |  | 7 area(s) (1 speech, 4 auto) |
+| [De Schamphelaere Mia](de-schamphelaere-mia-00956.md) |  | Chambre / Kamer |  |  | 18 |  |  |  |
+| [De Smet François](de-smet-francois-07100.md) | DéFI | Chambre / Kamer |  | in the source: legislature 55, 56 | 74 | 7 |  | 8 area(s) (1 speech, 5 auto) |
+| [De Spiegeleer Pieter](de-spiegeleer-pieter-07339.md) |  | Chambre / Kamer |  |  | 56 |  |  | 3 area(s) (3 auto) |
+| [De Vreese Maaike](de-vreese-maaike-07655.md) | N-VA | Chambre / Kamer |  | in the source: legislature 56 | 12 | 3 |  | 4 area(s) (1 speech, 1 auto) |
+| [De Vriendt Joris](de-vriendt-joris-o975.md) |  | Chambre / Kamer |  |  | 18 |  |  | 3 area(s) (3 auto) |
+| [De Vriendt Wouter](de-vriendt-wouter-01199.md) |  | Chambre / Kamer |  |  | 184 | 2 |  | 4 area(s) (1 speech, 3 auto) |
+| [De Vuyst Steven](de-vuyst-steven-07399.md) |  | Chambre / Kamer |  |  | 63 |  |  | 3 area(s) (3 auto) |
+| [De Wever Bart](de-wever-bart-01200.md) |  | Chambre / Kamer |  | in the source: legislature 52, 54, 56 | 54 |  |  |  |
+| [De Wit Sophie](de-wit-sophie-06141.md) | N-VA | Chambre / Kamer |  | in the source: legislature 53, 54, 55, 56 | 182 | 6 |  | 8 area(s) (2 speech, 4 auto) |
 | [De Witte Kim](de-witte-kim-07861.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 56 | 13 |  |  | 3 area(s) (2 auto) |
+| Debby Burssens | PVDA-PTB | Sénat / Senaat | Door en uit het Vlaams Parlement |  |  |  |  |  |
 | [Deborsu Charlotte](deborsu-charlotte-08138.md) | MR | Chambre / Kamer |  | in the source: legislature 56 | 1 |  |  |  |
-| [Dedecker Jean-Marie](dedecker-jean-marie-00954.md) | INDEP | Chambre / Kamer |  | in the source: legislature 52, 53, 55, 56 | 42 |  |  | 2 area(s) (2 auto) |
-| [Dedonder Ludivine](dedonder-ludivine-06336.md) | PS | Chambre / Kamer |  | in the source: legislature 55, 56 | 10 | 7 |  | 3 area(s) (2 auto) |
-| [Defossé Guillaume](defosse-guillaume-07115.md) |  | Chambre / Kamer |  |  | 28 |  |  |  |
-| [Delcourt Catherine](delcourt-catherine-08086.md) | MR | Chambre / Kamer |  | in the source: legislature 56 | 13 | 3 |  | 3 area(s) (2 auto) |
-| [Delizée Jean-Marc](delizee-jean-marc-00746.md) |  | Chambre / Kamer |  |  | 31 |  |  |  |
+| [Dedecker Jean-Marie](dedecker-jean-marie-00954.md) | INDEP | Chambre / Kamer |  | in the source: legislature 52, 53, 55, 56 | 129 |  |  | 4 area(s) (4 auto) |
+| [Dedecker Peter](dedecker-peter-06027.md) |  | Chambre / Kamer |  |  | 101 |  |  |  |
+| [Dedonder Ludivine](dedonder-ludivine-06336.md) | PS | Chambre / Kamer |  | in the source: legislature 55, 56 | 30 | 11 |  | 3 area(s) (2 auto) |
+| [Dedry Anne](dedry-anne-06813.md) |  | Chambre / Kamer |  |  | 63 |  |  |  |
+| [Defossé Guillaume](defosse-guillaume-07115.md) |  | Chambre / Kamer |  |  | 36 |  |  | 3 area(s) (3 auto) |
+| [Defreyne Roland](defreyne-roland-01290.md) |  | Chambre / Kamer |  |  | 13 |  |  |  |
+| [Degroote Koenraad](degroote-koenraad-06088.md) |  | Chambre / Kamer |  |  | 112 |  |  |  |
+| [Delacroix-Rolin Myriam](delacroix-rolin-myriam-06201.md) |  | Chambre / Kamer |  |  | 10 |  |  |  |
+| [Delannois Paul-Olivier](delannois-paul-olivier-o1846.md) |  | Chambre / Kamer |  |  | 64 |  |  |  |
+| [Delcourt Catherine](delcourt-catherine-08086.md) | MR | Chambre / Kamer |  | in the source: legislature 56 | 13 | 4 |  | 3 area(s) (2 auto) |
+| [Deleuze Olivier](deleuze-olivier-00424.md) |  | Chambre / Kamer |  |  | 7 |  |  |  |
+| [Delizée Jean-Marc](delizee-jean-marc-00746.md) |  | Chambre / Kamer |  |  | 159 | 1 |  | 2 area(s) (2 auto) |
+| [della Faille de Leverghem Katia](della-faille-de-leverghem-katia-01196.md) |  | Chambre / Kamer |  |  | 15 |  |  |  |
+| [Delpérée Francis](delperee-francis-01134.md) |  | Chambre / Kamer |  |  | 61 |  |  |  |
+| [Delvaux Bram](delvaux-bram-07419.md) |  | Chambre / Kamer |  |  | 6 |  |  |  |
 | [Demesmaeker Eva](demesmaeker-eva-07999.md) | N-VA | Chambre / Kamer |  | in the source: legislature 56 | 13 |  |  | 4 area(s) (2 auto) |
-| [Demon Franky](demon-franky-06805.md) | cd&v | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 43 | 4 |  | 2 area(s) (1 auto) |
-| [Depoorter Kathleen](depoorter-kathleen-07387.md) | N-VA | Chambre / Kamer |  | in the source: legislature 55, 56 | 42 | 1 |  | 4 area(s) (2 auto) |
-| [Depoortere Ortwin](depoortere-ortwin-01129.md) | VB | Chambre / Kamer |  | in the source: legislature 51, 55, 56 | 42 | 1 |  | 4 area(s) (2 auto) |
-| [Depraetere Melissa](depraetere-melissa-07494.md) |  | Chambre / Kamer |  | in the source: legislature 55, 56 | 31 |  |  |  |
-| [Dermagne Pierre-Yves](dermagne-pierre-yves-07674.md) | PS | Chambre / Kamer |  | in the source: legislature 56 | 10 | 6 |  | 3 area(s) (1 auto) |
-| [Désir Caroline](desir-caroline-01298.md) | PS | Chambre / Kamer |  | in the source: legislature 55, 56 | 9 | 8 |  | 4 area(s) (2 auto) |
-| [Dewael Patrick](dewael-patrick-00124.md) |  | Chambre / Kamer |  |  | 31 |  |  |  |
-| [Dewulf Nathalie](dewulf-nathalie-07477.md) |  | Chambre / Kamer |  |  | 33 |  |  |  |
+| [Demeyer Willy](demeyer-willy-06456.md) |  | Chambre / Kamer |  |  | 24 |  |  |  |
+| [Demir Zuhal](demir-zuhal-06142.md) |  | Chambre / Kamer |  |  | 71 |  |  |  |
+| [Demol Els](demol-els-04665.md) |  | Chambre / Kamer |  |  | 36 |  |  |  |
+| [Demon Franky](demon-franky-06805.md) | cd&v | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 114 | 5 |  | 6 area(s) (5 auto) |
+| [Déom Valérie](deom-valerie-01047.md) |  | Chambre / Kamer |  |  | 34 |  |  |  |
+| [Depoorter Kathleen](depoorter-kathleen-07387.md) | N-VA | Chambre / Kamer |  | in the source: legislature 55, 56 | 71 | 2 |  | 6 area(s) (4 auto) |
+| [Depoortere Ortwin](depoortere-ortwin-01129.md) | VB | Chambre / Kamer |  | in the source: legislature 51, 55, 56 | 71 | 3 |  | 6 area(s) (4 auto) |
+| [Depraetere Melissa](depraetere-melissa-07494.md) |  | Chambre / Kamer |  | in the source: legislature 55, 56 | 59 |  |  | 3 area(s) (3 auto) |
+| [Dermagne Pierre-Yves](dermagne-pierre-yves-07674.md) | PS | Chambre / Kamer |  | in the source: legislature 56 | 10 | 8 |  | 3 area(s) (1 auto) |
+| [Deseyn Roel](deseyn-roel-01030.md) |  | Chambre / Kamer |  |  | 97 |  |  |  |
+| [Désir Caroline](desir-caroline-01298.md) | PS | Chambre / Kamer |  | in the source: legislature 55, 56 | 9 | 12 |  | 4 area(s) (1 speech, 1 auto) |
+| [Destrebecq Olivier](destrebecq-olivier-01274.md) |  | Chambre / Kamer |  |  | 59 |  |  |  |
+| [Detiège Maya](detiege-maya-01067.md) |  | Chambre / Kamer |  |  | 99 |  |  |  |
+| [Devin Laurent](devin-laurent-06325.md) |  | Chambre / Kamer |  |  | 111 |  |  |  |
+| [Devlies Carl](devlies-carl-01041.md) |  | Chambre / Kamer |  |  | 47 |  |  |  |
+| [Dewael Patrick](dewael-patrick-00124.md) |  | Chambre / Kamer |  |  | 174 | 1 |  | 3 area(s) (1 speech, 2 auto) |
+| [Dewinter Filip](dewinter-filip-00472.md) |  | Chambre / Kamer |  |  | 52 |  |  |  |
+| [Dewulf Nathalie](dewulf-nathalie-07477.md) |  | Chambre / Kamer |  |  | 62 |  |  | 2 area(s) (2 auto) |
 | [Di Nunzio Sandro](di-nunzio-sandro-07901.md) | Anders. | Chambre / Kamer |  | in the source: legislature 56 | 14 |  |  | 4 area(s) (2 auto) |
-| [Dierick Leen](dierick-leen-01201.md) |  | Chambre / Kamer |  |  | 34 |  |  |  |
-| [Dillen Marijke](dillen-marijke-00636.md) | VB | Chambre / Kamer |  | in the source: legislature 48, 55, 56 | 49 | 1 |  | 4 area(s) (2 auto) |
-| [Donné Joy](donne-joy-07207.md) |  | Chambre / Kamer |  |  | 4 |  |  |  |
+| [Di Rupo Elio](di-rupo-elio-00439.md) |  | Chambre / Kamer |  |  | 54 |  |  |  |
+| [Dierick Leen](dierick-leen-01201.md) |  | Chambre / Kamer |  |  | 194 |  |  | 3 area(s) (3 auto) |
+| [Dieu Camille](dieu-camille-01048.md) |  | Chambre / Kamer |  |  | 17 |  |  |  |
+| [Dillen Marijke](dillen-marijke-00636.md) | VB | Chambre / Kamer |  | in the source: legislature 48, 55, 56 | 76 | 2 |  | 6 area(s) (4 auto) |
+| [Dispa Benoît](dispa-benoit-06435.md) |  | Chambre / Kamer |  |  | 64 |  |  |  |
+| [Dock Magali](dock-magali-07255.md) |  | Chambre / Kamer |  |  | 6 |  |  |  |
+| [Donné Joy](donne-joy-07207.md) |  | Chambre / Kamer |  |  | 24 |  |  |  |
+| [Doomst Michel](doomst-michel-01202.md) |  | Chambre / Kamer |  |  | 27 |  |  |  |
+| [Douifi Dalila](douifi-dalila-00944.md) |  | Chambre / Kamer |  |  | 16 |  |  |  |
+| [Drèze Benoît](dreze-benoit-01121.md) |  | Chambre / Kamer |  |  | 26 |  |  |  |
 | [Dubois Xavier](dubois-xavier-07794.md) | Les Engagés | Chambre / Kamer |  | in the source: legislature 56 | 14 |  |  | 4 area(s) (2 auto) |
-| [Ducarme Denis](ducarme-denis-01056.md) | MR | Chambre / Kamer |  | in the source: legislature 51, 52, 53, 54, 55, 56 | 43 | 5 |  | 3 area(s) (1 auto) |
-| [Dufrane Anthony](dufrane-anthony-06327.md) | MR | Chambre / Kamer |  | in the source: legislature 53, 56 | 14 |  |  | 4 area(s) (2 auto) |
+| [Ducarme Daniel](ducarme-daniel-00105.md) |  | Chambre / Kamer |  |  | 3 |  |  |  |
+| [Ducarme Denis](ducarme-denis-01056.md) | MR | Chambre / Kamer |  | in the source: legislature 51, 52, 53, 54, 55, 56 | 135 | 6 |  | 7 area(s) (1 speech, 4 auto) |
+| [Dufrane Anthony](dufrane-anthony-06327.md) | MR | Chambre / Kamer |  | in the source: legislature 53, 56 | 28 |  |  | 4 area(s) (2 auto) |
+| [Dumery Daphné](dumery-daphne-06086.md) |  | Chambre / Kamer |  |  | 90 |  |  |  |
+| [Eerdekens Claude](eerdekens-claude-00057.md) |  | Chambre / Kamer |  |  | 14 |  |  |  |
 | [Eggermont Natalie](eggermont-natalie-08040.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 56 | 14 | 2 |  | 4 area(s) (2 auto) |
-| [El Yakhloufi Achraf](el-yakhloufi-achraf-07733.md) | Vooruit | Chambre / Kamer |  | in the source: legislature 56 | 14 |  |  | 4 area(s) (2 auto) |
-| [Farih Nawal](farih-nawal-07192.md) | cd&v | Chambre / Kamer |  | in the source: legislature 55, 56 | 44 | 3 |  | 4 area(s) (2 auto) |
-| [Flahaut André](flahaut-andre-00761.md) |  | Chambre / Kamer |  |  | 20 |  |  |  |
-| [Fonck Catherine](fonck-catherine-01076.md) |  | Chambre / Kamer |  |  | 35 |  |  |  |
-| [Foret Gilles](foret-gilles-06712.md) | MR | Chambre / Kamer |  | in the source: legislature 54, 56 | 14 |  |  | 4 area(s) (2 auto) |
-| [Francken Theo](francken-theo-04666.md) |  | Chambre / Kamer |  | in the source: legislature 53, 54, 55, 56 | 26 |  |  |  |
+| [El Yakhloufi Achraf](el-yakhloufi-achraf-07733.md) | Vooruit | Chambre / Kamer |  | in the source: legislature 56 | 14 | 1 |  | 4 area(s) (2 auto) |
+| Elhadj Moussa Diallo | Les Engagés | Sénat / Senaat | Door het Parlement van de Franse Gemeenschap uit de Franse taalgroep van het Brussels Hoofdstedelijk Parlement |  |  |  |  |  |
+| [Emmery Isabelle](emmery-isabelle-06255.md) |  | Chambre / Kamer |  |  | 41 |  |  |  |
+| Eva Platteau | Groen | Sénat / Senaat | Door en uit het Vlaams Parlement |  |  |  |  |  |
+| [Farih Nawal](farih-nawal-07192.md) | cd&v | Chambre / Kamer |  | in the source: legislature 55, 56 | 73 | 6 |  | 7 area(s) (5 auto) |
+| Fatima Ahallouch | PS | Sénat / Senaat | Gecoöpteerd |  |  |  |  |  |
+| [Fernandez Fernandez Julie](fernandez-fernandez-julie-01279.md) |  | Chambre / Kamer |  |  | 106 |  |  |  |
+| [Flahaut André](flahaut-andre-00761.md) |  | Chambre / Kamer |  |  | 112 |  |  | 4 area(s) (4 auto) |
+| [Flahaux Jean-Jacques](flahaux-jean-jacques-01203.md) |  | Chambre / Kamer |  |  | 77 |  |  |  |
+| [Fonck Catherine](fonck-catherine-01076.md) |  | Chambre / Kamer |  |  | 175 | 3 |  | 3 area(s) (3 auto) |
+| [Foret Gilles](foret-gilles-06712.md) | MR | Chambre / Kamer |  | in the source: legislature 54, 56 | 77 |  |  | 4 area(s) (2 auto) |
+| [Francken Theo](francken-theo-04666.md) |  | Chambre / Kamer |  | in the source: legislature 53, 54, 55, 56 | 101 |  |  | 1 area(s) (1 auto) |
 | [Frank Luc](frank-luc-08097.md) | Les Engagés | Chambre / Kamer |  | in the source: legislature 56 | 14 | 1 |  | 4 area(s) (2 auto) |
-| [Freilich Michael](freilich-michael-07022.md) | N-VA | Chambre / Kamer |  | in the source: legislature 55, 56 | 42 |  |  | 3 area(s) (1 auto) |
-| [Gabriëls Katja](gabriels-katja-06885.md) | Anders. | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 46 | 6 |  | 2 area(s) (2 auto) |
-| [Gatelier Jean-François](gatelier-jean-francois-07817.md) | Les Engagés | Chambre / Kamer |  | in the source: legislature 56 | 14 | 1 |  | 4 area(s) (2 auto) |
-| [Geens Koen](geens-koen-06850.md) |  | Chambre / Kamer |  |  | 31 |  |  |  |
+| [Frédéric André](frederic-andre-00889.md) |  | Chambre / Kamer |  |  | 120 |  |  |  |
+| [Freilich Michael](freilich-michael-07022.md) | N-VA | Chambre / Kamer |  | in the source: legislature 55, 56 | 70 |  |  | 5 area(s) (3 auto) |
+| [Friart Benoît](friart-benoit-06663.md) |  | Chambre / Kamer |  |  | 68 |  |  |  |
+| [Gabriëls Katja](gabriels-katja-06885.md) | Anders. | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 131 | 8 |  | 6 area(s) (6 auto) |
+| Gaëtan Van Goidsenhoven | MR | Sénat / Senaat | Door en uit het Parlement van de Franse Gemeenschap |  |  |  |  |  |
+| [Galant Isabelle](galant-isabelle-06665.md) |  | Chambre / Kamer |  |  | 40 |  |  |  |
+| [Galant Jacqueline](galant-jacqueline-01057.md) |  | Chambre / Kamer |  |  | 68 |  |  |  |
+| [Gantois Rita](gantois-rita-06795.md) |  | Chambre / Kamer |  |  | 57 |  |  |  |
+| [Gatelier Jean-François](gatelier-jean-francois-07817.md) | Les Engagés | Chambre / Kamer |  | in the source: legislature 56 | 14 | 4 |  | 4 area(s) (2 auto) |
+| [Geens Koen](geens-koen-06850.md) |  | Chambre / Kamer |  |  | 40 |  |  | 4 area(s) (4 auto) |
+| [Geerts David](geerts-david-01127.md) |  | Chambre / Kamer |  |  | 114 |  |  |  |
+| [Gennez Caroline](gennez-caroline-01087.md) |  | Chambre / Kamer |  |  | 44 |  |  |  |
+| [Genot Zoé](genot-zoe-00940.md) |  | Chambre / Kamer |  |  | 58 |  |  |  |
+| [George Joseph](george-joseph-01243.md) |  | Chambre / Kamer |  |  | 64 |  |  |  |
+| [Gerkens Muriel](gerkens-muriel-00946.md) |  | Chambre / Kamer |  |  | 102 |  |  |  |
 | [Gielis Tine](gielis-tine-07772.md) | cd&v | Chambre / Kamer |  | in the source: legislature 56 | 14 | 3 |  | 4 area(s) (2 auto) |
-| [Gijbels Frieda](gijbels-frieda-06499.md) | N-VA | Chambre / Kamer |  | in the source: legislature 55, 56 | 48 | 2 |  | 4 area(s) (2 auto) |
-| [Gilissen Erik](gilissen-erik-07228.md) |  | Chambre / Kamer |  |  | 26 |  |  |  |
-| [Gilson Nathalie](gilson-nathalie-o599.md) |  | Chambre / Kamer |  |  | 5 |  |  |  |
-| [Goethals Sigrid](goethals-sigrid-06845.md) |  | Chambre / Kamer |  |  | 32 |  |  |  |
-| [Goffin Philippe](goffin-philippe-06383.md) | MR | Chambre / Kamer |  | in the source: legislature 53, 54, 55, 56 | 48 |  |  | 4 area(s) (2 auto) |
-| [Grillaert Leentje](grillaert-leentje-07950.md) | cd&v | Chambre / Kamer |  | in the source: legislature 56 | 14 | 4 |  | 4 area(s) (2 auto) |
+| [Giet Thierry](giet-thierry-00834.md) |  | Chambre / Kamer |  |  | 35 |  |  |  |
+| [Gijbels Frieda](gijbels-frieda-06499.md) | N-VA | Chambre / Kamer |  | in the source: legislature 55, 56 | 75 | 2 |  | 6 area(s) (4 auto) |
+| [Gilissen Erik](gilissen-erik-07228.md) |  | Chambre / Kamer |  |  | 55 |  |  | 2 area(s) (2 auto) |
+| [Gilkinet Georges](gilkinet-georges-01205.md) |  | Chambre / Kamer |  |  | 126 |  |  |  |
+| [Gilson Nathalie](gilson-nathalie-o599.md) |  | Chambre / Kamer |  |  | 19 |  |  |  |
+| [Goblet Marc](goblet-marc-07261.md) |  | Chambre / Kamer |  |  | 26 |  |  |  |
+| Goedele Liekens | Open Vld | Sénat / Senaat | Gecoöpteerd |  |  |  |  |  |
+| [Goethals Sigrid](goethals-sigrid-06845.md) |  | Chambre / Kamer |  |  | 41 |  |  | 2 area(s) (2 auto) |
+| [Goffin Philippe](goffin-philippe-06383.md) | MR | Chambre / Kamer |  | in the source: legislature 53, 54, 55, 56 | 171 | 2 |  | 6 area(s) (4 auto) |
+| [Goffinet Anne-Catherine](goffinet-anne-catherine-06512.md) |  | Chambre / Kamer |  |  | 30 |  |  |  |
+| [Goutry Luc](goutry-luc-00735.md) |  | Chambre / Kamer |  |  | 15 |  |  |  |
+| [Goyvaerts Hagen](goyvaerts-hagen-00913.md) |  | Chambre / Kamer |  |  | 61 |  |  |  |
+| Griet Vanryckegem | N-VA | Sénat / Senaat | Door en uit het Vlaams Parlement |  |  |  |  |  |
+| [Grillaert Leentje](grillaert-leentje-07950.md) | cd&v | Chambre / Kamer |  | in the source: legislature 56 | 14 | 6 |  | 4 area(s) (2 auto) |
+| [Grosemans Karolien](grosemans-karolien-04726.md) |  | Chambre / Kamer |  |  | 107 |  |  |  |
+| [Grovonius Gwenaëlle](grovonius-gwenaelle-06018.md) |  | Chambre / Kamer |  |  | 62 |  |  |  |
+| [Gustin Luc](gustin-luc-01123.md) |  | Chambre / Kamer |  |  | 94 |  |  |  |
+| Hajib El Hajjaji | Ecolo | Sénat / Senaat | Door en uit het Parlement van de Franse Gemeenschap |  |  |  |  |  |
+| [Hamal Olivier](hamal-olivier-01242.md) |  | Chambre / Kamer |  |  | 18 |  |  |  |
 | [Handichi Youssef](handichi-youssef-08141.md) | MR | Chambre / Kamer |  | in the source: legislature 56 | 11 |  |  | 2 area(s) (2 auto) |
-| [Hansez Isabelle](hansez-isabelle-08098.md) | Les Engagés | Chambre / Kamer |  | in the source: legislature 56 | 14 | 1 |  | 4 area(s) (2 auto) |
-| [Hanus Mélissa](hanus-melissa-07295.md) |  | Chambre / Kamer |  |  | 26 |  |  |  |
-| [Hedebouw Raoul](hedebouw-raoul-06759.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 40 | 1 |  | 4 area(s) (2 auto) |
-| [Hennuy Laurence](hennuy-laurence-06309.md) |  | Chambre / Kamer |  |  | 34 |  |  |  |
+| Hans Verreyt | Vlaams Belang | Sénat / Senaat | Gecoöpteerd |  |  |  |  |  |
+| [Hansez Isabelle](hansez-isabelle-08098.md) | Les Engagés | Chambre / Kamer |  | in the source: legislature 56 | 14 | 3 |  | 4 area(s) (2 auto) |
+| [Hanus Mélissa](hanus-melissa-07295.md) |  | Chambre / Kamer |  |  | 54 |  |  | 4 area(s) (4 auto) |
+| Hasan Koyuncu | PS | Sénat / Senaat | Door en uit de Franse taalgroep van het Brussels Hoofdstedelijk Parlement |  |  |  |  |  |
+| [Hedebouw Raoul](hedebouw-raoul-06759.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 108 | 1 |  | 8 area(s) (3 speech, 3 auto) |
+| [Heeren Veerle](heeren-veerle-o2321.md) |  | Chambre / Kamer |  |  | 61 |  |  |  |
+| [Hellings Benoit](hellings-benoit-01303.md) |  | Chambre / Kamer |  |  | 45 |  |  |  |
+| [Hennuy Laurence](hennuy-laurence-06309.md) |  | Chambre / Kamer |  |  | 61 |  |  | 4 area(s) (4 auto) |
+| [Henry Olivier](henry-olivier-06329.md) |  | Chambre / Kamer |  |  | 82 |  |  |  |
+| [Henry Philippe](henry-philippe-01206.md) |  | Chambre / Kamer |  |  | 13 |  |  |  |
 | [Hiligsmann Serge](hiligsmann-serge-08103.md) | Les Engagés | Chambre / Kamer |  | in the source: legislature 56 | 14 | 1 |  | 4 area(s) (2 auto) |
-| [Houtmeyers Katrien](houtmeyers-katrien-07417.md) |  | Chambre / Kamer |  |  | 32 |  |  |  |
-| [Hugon Lecharlier Claire](hugon-lecharlier-claire-07108.md) | Ecolo-Groen | Chambre / Kamer |  | in the source: legislature 55, 56 | 46 | 4 |  | 3 area(s) (1 auto) |
+| [Houtmeyers Katrien](houtmeyers-katrien-07417.md) |  | Chambre / Kamer |  |  | 56 |  |  | 2 area(s) (2 auto) |
+| [Hufkens Renate](hufkens-renate-06843.md) |  | Chambre / Kamer |  |  | 45 |  |  |  |
+| [Hugon Lecharlier Claire](hugon-lecharlier-claire-07108.md) | Ecolo-Groen | Chambre / Kamer |  | in the source: legislature 55, 56 | 54 | 5 |  | 4 area(s) (1 speech, 1 auto) |
 | [Huybrechts Britt](huybrechts-britt-07962.md) | VB | Chambre / Kamer |  | in the source: legislature 56 | 11 | 2 |  | 3 area(s) (1 auto) |
-| [Ingels Yngvild](ingels-yngvild-07481.md) |  | Chambre / Kamer |  |  | 31 |  |  |  |
+| Ine Tombeur | N-VA | Sénat / Senaat | Door en uit het Vlaams Parlement |  |  |  |  |  |
+| [Ingels Yngvild](ingels-yngvild-07481.md) |  | Chambre / Kamer |  |  | 60 |  |  | 3 area(s) (3 auto) |
+| [Jabour Mohammed](jabour-mohammed-06256.md) |  | Chambre / Kamer |  |  | 34 |  |  |  |
 | [Jacquet Farah](jacquet-farah-08131.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 56 | 12 | 2 |  | 3 area(s) (2 auto) |
-| [Jadin Kattrin](jadin-kattrin-01207.md) |  | Chambre / Kamer |  |  | 1 | 2 |  |  |
+| [Jadin Kattrin](jadin-kattrin-01207.md) |  | Chambre / Kamer |  |  | 138 | 2 |  |  |
+| [Jadot Eric](jadot-eric-01301.md) |  | Chambre / Kamer |  |  | 49 |  |  |  |
 | [Jadoul Pierre](jadoul-pierre-08142.md) | MR | Chambre / Kamer |  | in the source: legislature 56 | 14 |  |  | 4 area(s) (2 auto) |
-| [Jiroflée Karin](jiroflee-karin-01070.md) |  | Chambre / Kamer |  |  | 30 |  |  |  |
-| [Keuten Dieter](keuten-dieter-07847.md) | VB | Chambre / Kamer |  | in the source: legislature 56 | 14 | 1 |  | 4 area(s) (2 auto) |
-| [Kir Emir](kir-emir-06645.md) |  | Chambre / Kamer |  |  | 22 |  |  |  |
-| [Kitir Meryame](kitir-meryame-01209.md) |  | Chambre / Kamer |  |  | 17 |  |  |  |
+| [Jambon Jan](jambon-jan-01238.md) |  | Chambre / Kamer |  |  | 64 |  |  |  |
+| Jamila Ammi | PVDA-PTB | Sénat / Senaat | Door en uit het Waals Parlement |  |  |  |  |  |
+| [Janssen Werner](janssen-werner-06497.md) |  | Chambre / Kamer |  |  | 63 |  |  |  |
+| [Janssens Dirk](janssens-dirk-06824.md) |  | Chambre / Kamer |  |  | 62 |  |  |  |
+| Jasper Pillen | Open Vld | Sénat / Senaat | Door en uit het Vlaams Parlement |  |  |  |  |  |
+| Jean-Paul Wahl | MR | Sénat / Senaat | Door en uit het Parlement van de Franse Gemeenschap |  |  |  |  |  |
+| [Jeholet Pierre-Yves](jeholet-pierre-yves-01105.md) |  | Chambre / Kamer |  | in the source: legislature 51, 52, 56 | 11 |  |  |  |
+| [Jiroflée Karin](jiroflee-karin-01070.md) |  | Chambre / Kamer |  |  | 114 | 1 |  | 4 area(s) (4 auto) |
+| Johan Deckmyn | Vlaams Belang | Sénat / Senaat | Door en uit het Vlaams Parlement |  |  |  |  |  |
+| Karl Vanlouwe | N-VA | Sénat / Senaat | Door en uit het Vlaams Parlement |  |  |  |  |  |
+| Katia Segers | Vooruit | Sénat / Senaat | Door en uit het Vlaams Parlement |  |  |  |  |  |
+| Katrien Partyka | CD&V | Sénat / Senaat | Door en uit het Vlaams Parlement |  |  |  |  |  |
+| Kelly Van Tendeloo | Vooruit | Sénat / Senaat | Door en uit het Vlaams Parlement |  |  |  |  |  |
+| [Keuten Dieter](keuten-dieter-07847.md) | VB | Chambre / Kamer |  | in the source: legislature 56 | 14 | 1 |  | 6 area(s) (2 speech, 2 auto) |
+| [Khattabi Zakia](khattabi-zakia-01310.md) |  | Chambre / Kamer |  |  | 22 |  |  |  |
+| [Kherbache Yasmine](kherbache-yasmine-07062.md) |  | Chambre / Kamer |  |  | 1 |  |  |  |
+| [Kindermans Gerald](kindermans-gerald-01208.md) |  | Chambre / Kamer |  |  | 68 |  |  |  |
+| [Kir Emir](kir-emir-06645.md) |  | Chambre / Kamer |  |  | 86 |  |  | 1 area(s) (1 auto) |
+| [Kitir Meryame](kitir-meryame-01209.md) |  | Chambre / Kamer |  |  | 162 |  |  | 4 area(s) (4 auto) |
+| Klaas Slootmans | Vlaams Belang | Sénat / Senaat | Door en uit het Vlaams Parlement |  |  |  |  |  |
+| [Klaps Johan](klaps-johan-06593.md) |  | Chambre / Kamer |  |  | 47 |  |  |  |
 | [Kompany Pierre](kompany-pierre-08160.md) | Les Engagés | Chambre / Kamer |  | in the source: legislature 56 | 14 | 1 |  | 4 area(s) (2 auto) |
-| [Laaouej Ahmed](laaouej-ahmed-06461.md) |  | Chambre / Kamer |  |  | 34 |  |  |  |
-| [Lachaert Egbert](lachaert-egbert-06884.md) |  | Chambre / Kamer |  |  | 35 | 1 |  |  |
-| [Lacroix Christophe](lacroix-christophe-06389.md) | PS | Chambre / Kamer |  | in the source: legislature 53, 55, 56 | 41 | 4 |  | 3 area(s) (2 auto) |
+| Kris Verduyckt | Vooruit | Sénat / Senaat | Door en uit het Vlaams Parlement |  |  |  |  |  |
+| Kristof Slagmulder | Vlaams Belang | Sénat / Senaat | Door en uit het Vlaams Parlement |  |  |  |  |  |
+| [Laaouej Ahmed](laaouej-ahmed-06461.md) |  | Chambre / Kamer |  |  | 122 |  |  | 3 area(s) (1 speech, 2 auto) |
+| [Lachaert Egbert](lachaert-egbert-06884.md) |  | Chambre / Kamer |  |  | 119 | 2 |  | 4 area(s) (4 auto) |
+| [Lacroix Christophe](lacroix-christophe-06389.md) | PS | Chambre / Kamer |  | in the source: legislature 53, 55, 56 | 103 | 9 |  | 5 area(s) (4 auto) |
+| [Laeremans Bart](laeremans-bart-00806.md) |  | Chambre / Kamer |  |  | 17 |  |  |  |
+| [Lahaye-Battheu Sabien](lahaye-battheu-sabien-01032.md) |  | Chambre / Kamer |  |  | 105 |  |  |  |
+| [Lahssaini Fouad](lahssaini-fouad-01210.md) |  | Chambre / Kamer |  |  | 52 |  |  |  |
+| [Lalieux Karine](lalieux-karine-00988.md) |  | Chambre / Kamer |  |  | 128 |  |  |  |
 | [Lamarti Fatima](lamarti-fatima-07990.md) | Vooruit | Chambre / Kamer |  | in the source: legislature 56 | 14 |  |  | 4 area(s) (2 auto) |
-| [Lambrecht Annick](lambrecht-annick-06785.md) | Vooruit | Chambre / Kamer |  | in the source: legislature 54, 56 | 13 |  |  | 4 area(s) (2 auto) |
-| [Lanjri Nahima](lanjri-nahima-01042.md) | cd&v | Chambre / Kamer |  | in the source: legislature 51, 53, 54, 55, 56 | 46 | 3 |  | 3 area(s) (1 auto) |
-| [Lasseaux Stéphane](lasseaux-stephane-08126.md) | Les Engagés | Chambre / Kamer |  | in the source: legislature 56 | 14 | 1 |  | 4 area(s) (2 auto) |
+| [Lambert Marie-Claire](lambert-marie-claire-01049.md) |  | Chambre / Kamer |  |  | 64 |  |  |  |
+| [Lambrecht Annick](lambrecht-annick-06785.md) | Vooruit | Chambre / Kamer |  | in the source: legislature 54, 56 | 56 |  |  | 5 area(s) (1 speech, 2 auto) |
+| [Landuyt Renaat](landuyt-renaat-00639.md) |  | Chambre / Kamer |  |  | 66 |  |  |  |
+| [Lanjri Nahima](lanjri-nahima-01042.md) | cd&v | Chambre / Kamer |  | in the source: legislature 51, 53, 54, 55, 56 | 182 | 9 |  | 6 area(s) (4 auto) |
+| [Laruelle Sabine](laruelle-sabine-01058.md) |  | Chambre / Kamer |  |  | 4 |  |  |  |
+| [Lasseaux Stéphane](lasseaux-stephane-08126.md) | Les Engagés | Chambre / Kamer |  | in the source: legislature 56 | 14 | 2 |  | 4 area(s) (2 auto) |
+| [Lavaux David](lavaux-david-01177.md) |  | Chambre / Kamer |  |  | 16 |  |  |  |
+| [Lecomte Carine](lecomte-carine-01211.md) |  | Chambre / Kamer |  |  | 18 |  |  |  |
 | [Legasse Dimitri](legasse-dimitri-o1078.md) | PS | Chambre / Kamer |  | in the source: legislature 56 | 12 | 1 |  | 3 area(s) (2 auto) |
+| [Lejeune Josée](lejeune-josee-00908.md) |  | Chambre / Kamer |  |  | 18 |  |  |  |
 | [Lejeune Marc](lejeune-marc-08139.md) | Les Engagés | Chambre / Kamer |  | in the source: legislature 56 | 14 | 1 |  | 4 area(s) (2 auto) |
-| [Leoni Leslie](leoni-leslie-07172.md) |  | Chambre / Kamer |  |  | 34 |  |  |  |
-| [Leroy Marie-Colline](leroy-marie-colline-07153.md) |  | Chambre / Kamer |  |  | 11 |  |  |  |
-| [Leysen Christian](leysen-christian-07034.md) |  | Chambre / Kamer |  |  | 30 |  |  |  |
-| [Liekens Goedele](liekens-goedele-07448.md) |  | Chambre / Kamer |  |  | 27 |  |  |  |
-| [Loones Sander](loones-sander-06985.md) |  | Chambre / Kamer |  |  | 32 |  |  |  |
-| [Lutgen Benoît](lutgen-benoit-01145.md) | Les Engagés | Chambre / Kamer |  | in the source: legislature 53, 54, 56 | 5 |  |  | 2 area(s) (1 auto) |
+| [Leoni Leslie](leoni-leslie-07172.md) |  | Chambre / Kamer |  |  | 43 |  |  | 4 area(s) (4 auto) |
+| [Leroy Marie-Colline](leroy-marie-colline-07153.md) |  | Chambre / Kamer |  |  | 38 |  |  |  |
+| [Leterme Yves](leterme-yves-00875.md) |  | Chambre / Kamer |  |  | 3 |  |  |  |
+| [Leysen Christian](leysen-christian-07034.md) |  | Chambre / Kamer |  |  | 57 |  |  | 4 area(s) (4 auto) |
+| [Libert Eric](libert-eric-01108.md) |  | Chambre / Kamer |  |  | 5 |  |  |  |
+| [Liekens Goedele](liekens-goedele-07448.md) |  | Chambre / Kamer |  |  | 56 |  |  | 1 area(s) (1 auto) |
+| Liesa Scholzen | ProDG | Sénat / Senaat | Door en uit het Parlement van de Duitstalige Gemeenschap |  |  |  |  |  |
+| [Lijnen Nele](lijnen-nele-01179.md) |  | Chambre / Kamer |  |  | 61 |  |  |  |
+| [Logghe Peter](logghe-peter-01237.md) |  | Chambre / Kamer |  |  | 67 |  |  |  |
+| [Loones Sander](loones-sander-06985.md) |  | Chambre / Kamer |  |  | 61 |  |  | 3 area(s) (3 auto) |
+| [Louis Laurent](louis-laurent-06290.md) |  | Chambre / Kamer |  |  | 46 |  |  |  |
+| [Lutgen Benoît](lutgen-benoit-01145.md) | Les Engagés | Chambre / Kamer |  | in the source: legislature 53, 54, 56 | 93 |  |  | 2 area(s) (1 auto) |
+| [Luykx Peter](luykx-peter-01260.md) |  | Chambre / Kamer |  |  | 115 |  |  |  |
+| [Madrane Rachid](madrane-rachid-06254.md) |  | Chambre / Kamer |  |  | 15 |  |  |  |
+| [Maertens Bert](maertens-bert-06089.md) |  | Chambre / Kamer |  |  | 47 |  |  |  |
 | [Magnette Paul](magnette-paul-01266.md) | PS | Chambre / Kamer |  | in the source: legislature 56 | 10 | 5 |  | 2 area(s) (1 auto) |
-| [Mahdi Sammy](mahdi-sammy-07407.md) | cd&v | Chambre / Kamer |  | in the source: legislature 55, 56 | 9 | 2 |  | 4 area(s) (2 auto) |
-| [Maouane Rajae](maouane-rajae-08184.md) | Ecolo-Groen | Chambre / Kamer |  | in the source: legislature 56 | 10 | 5 |  | 3 area(s) (2 auto) |
-| [Marghem Marie-Christine](marghem-marie-christine-01059.md) |  | Chambre / Kamer |  |  | 32 |  |  |  |
-| [Mariage Louis](mariage-louis-07155.md) |  | Chambre / Kamer |  |  | 23 |  |  |  |
+| [Mahdi Sammy](mahdi-sammy-07407.md) | cd&v | Chambre / Kamer |  | in the source: legislature 55, 56 | 15 | 2 |  | 4 area(s) (2 auto) |
+| [Maingain Olivier](maingain-olivier-00682.md) |  | Chambre / Kamer |  |  | 108 |  |  |  |
+| Manu Diericx | N-VA | Sénat / Senaat | Door en uit het Vlaams Parlement |  |  |  |  |  |
+| [Maouane Rajae](maouane-rajae-08184.md) | Ecolo-Groen | Chambre / Kamer |  | in the source: legislature 56 | 10 | 7 |  | 3 area(s) (2 auto) |
+| Marc Hendrickx | N-VA | Sénat / Senaat | Door en uit het Vlaams Parlement |  |  |  |  |  |
+| [Marghem Marie-Christine](marghem-marie-christine-01059.md) |  | Chambre / Kamer |  |  | 81 |  |  | 2 area(s) (2 auto) |
+| [Mariage Louis](mariage-louis-07155.md) |  | Chambre / Kamer |  |  | 23 |  |  | 4 area(s) (4 auto) |
+| Marie-Claire Mvumbi | Les Engagés | Sénat / Senaat | Gecoöpteerd |  |  |  |  |  |
+| [Massin Eric](massin-eric-01050.md) |  | Chambre / Kamer |  |  | 29 |  |  |  |
 | [Matagne Julien](matagne-julien-07818.md) | Les Engagés | Chambre / Kamer |  | in the source: legislature 56 | 13 | 1 |  | 3 area(s) (2 auto) |
-| [Matheï Steven](mathei-steven-07193.md) | cd&v | Chambre / Kamer |  | in the source: legislature 55, 56 | 18 | 5 |  | 4 area(s) (2 auto) |
-| [Matz Vanessa](matz-vanessa-01281.md) |  | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 33 |  |  |  |
-| [Merckx Sofie](merckx-sofie-07181.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 55, 56 | 44 | 2 |  | 3 area(s) (1 auto) |
-| [Mertens Peter](mertens-peter-07047.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 55, 56 | 39 |  |  | 3 area(s) (2 auto) |
-| [Metsu Koen](metsu-koen-06591.md) | N-VA | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 47 |  |  | 4 area(s) (2 auto) |
+| [Matheï Steven](mathei-steven-07193.md) | cd&v | Chambre / Kamer |  | in the source: legislature 55, 56 | 40 | 7 |  | 4 area(s) (2 auto) |
+| [Mathot Alain](mathot-alain-01051.md) |  | Chambre / Kamer |  |  | 114 |  |  |  |
+| [Matz Vanessa](matz-vanessa-01281.md) |  | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 95 |  |  | 3 area(s) (3 auto) |
+| Mauro Michielsen | Vooruit | Sénat / Senaat | Gecoöpteerd |  |  |  |  |  |
+| [Mayeur Yvan](mayeur-yvan-00542.md) |  | Chambre / Kamer |  |  | 43 |  |  |  |
+| [Meire Laurence](meire-laurence-06333.md) |  | Chambre / Kamer |  |  | 35 |  |  |  |
+| [Merckx Sofie](merckx-sofie-07181.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 55, 56 | 72 | 2 |  | 5 area(s) (3 auto) |
+| [Mertens Peter](mertens-peter-07047.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 55, 56 | 67 |  |  | 7 area(s) (1 speech, 5 auto) |
+| [Metsu Koen](metsu-koen-06591.md) | N-VA | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 123 | 1 |  | 5 area(s) (3 auto) |
 | [Meuleman Brent](meuleman-brent-06898.md) | Vooruit | Chambre / Kamer |  | in the source: legislature 56 | 14 |  |  | 4 area(s) (2 auto) |
-| [Meunier Marie](meunier-marie-07810.md) | PS | Chambre / Kamer |  | in the source: legislature 56 | 6 | 6 |  | 2 area(s) (2 auto) |
+| [Meunier Marie](meunier-marie-07810.md) | PS | Chambre / Kamer |  | in the source: legislature 56 | 6 | 10 |  | 2 area(s) (2 auto) |
+| [Michel Charles](michel-charles-00909.md) |  | Chambre / Kamer |  |  | 33 |  |  |  |
 | [Michel Mathieu](michel-mathieu-07782.md) | MR | Chambre / Kamer |  | in the source: legislature 56 | 13 |  |  | 4 area(s) (2 auto) |
+| [Milcamps Guy](milcamps-guy-01302.md) |  | Chambre / Kamer |  |  | 4 |  |  |  |
+| [Miller Richard](miller-richard-06664.md) |  | Chambre / Kamer |  |  | 64 |  |  |  |
+| [Milquet Joëlle](milquet-joelle-00852.md) |  | Chambre / Kamer |  |  | 4 |  |  |  |
 | [Moons Kurt](moons-kurt-07963.md) | VB | Chambre / Kamer |  | in the source: legislature 56 | 13 | 1 |  | 4 area(s) (2 auto) |
-| [Moscufo Nadia](moscufo-nadia-07270.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 55, 56 | 28 | 2 |  | 1 area(s) |
-| [Moutquin Simon](moutquin-simon-06534.md) |  | Chambre / Kamer |  |  | 27 |  |  |  |
-| [Moyaers Bert](moyaers-bert-07220.md) |  | Chambre / Kamer |  |  | 6 |  |  |  |
-| [Mutyebele Ngoi Lydia](mutyebele-ngoi-lydia-08151.md) | PS | Chambre / Kamer |  | in the source: legislature 56 | 13 |  |  | 3 area(s) (2 auto) |
-| [Muylle Nathalie](muylle-nathalie-01130.md) | cd&v | Chambre / Kamer |  | in the source: legislature 51, 52, 53, 54, 55, 56 | 39 | 6 |  | 4 area(s) (2 auto) |
-| [Nuino Ismaël](nuino-ismael-08161.md) | Les Engagés | Chambre / Kamer |  | in the source: legislature 56 | 14 | 2 |  | 4 area(s) (2 auto) |
+| [Moriau Patrick](moriau-patrick-00786.md) |  | Chambre / Kamer |  |  | 21 |  |  |  |
+| [Mortelmans Jan](mortelmans-jan-00914.md) |  | Chambre / Kamer |  |  | 18 |  |  |  |
+| [Moscufo Nadia](moscufo-nadia-07270.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 55, 56 | 53 | 2 |  | 3 area(s) (1 speech, 1 auto) |
+| [Mouton Rosaline](mouton-rosaline-06108.md) |  | Chambre / Kamer |  |  | 34 |  |  |  |
+| [Moutquin Simon](moutquin-simon-06534.md) |  | Chambre / Kamer |  |  | 55 |  |  | 4 area(s) (4 auto) |
+| [Moyaers Bert](moyaers-bert-07220.md) |  | Chambre / Kamer |  |  | 14 |  |  |  |
+| [Musin Linda](musin-linda-01213.md) |  | Chambre / Kamer |  |  | 58 |  |  |  |
+| [Mutyebele Ngoi Lydia](mutyebele-ngoi-lydia-08151.md) | PS | Chambre / Kamer |  | in the source: legislature 56 | 13 | 2 |  | 3 area(s) (2 auto) |
+| [Muylle Nathalie](muylle-nathalie-01130.md) | cd&v | Chambre / Kamer |  | in the source: legislature 51, 52, 53, 54, 55, 56 | 175 | 7 |  | 7 area(s) (5 auto) |
+| [Mylle Gerda](mylle-gerda-06066.md) |  | Chambre / Kamer |  |  | 25 |  |  |  |
+| Nadia El Yousfi | PS | Sénat / Senaat | Door en uit het Parlement van de Franse Gemeenschap |  |  |  |  |  |
+| Nawal Maghroud | Vooruit | Sénat / Senaat | Door en uit het Vlaams Parlement |  |  |  |  |  |
+| [Nollet Jean-Marc](nollet-jean-marc-01016.md) |  | Chambre / Kamer |  |  | 75 |  |  |  |
+| [Nuino Ismaël](nuino-ismael-08161.md) | Les Engagés | Chambre / Kamer |  | in the source: legislature 56 | 14 | 5 |  | 4 area(s) (2 auto) |
+| [Nyanga-Lumbala Jeanne](nyanga-lumbala-jeanne-04530.md) |  | Chambre / Kamer |  |  | 30 |  |  |  |
+| [Nyssens Clotilde](nyssens-clotilde-00966.md) |  | Chambre / Kamer |  |  | 18 |  |  |  |
+| [Onkelinx Laurette](onkelinx-laurette-00476.md) |  | Chambre / Kamer |  |  | 68 |  |  |  |
 | [Orlians Arthur](orlians-arthur-07708.md) | Anders. | Chambre / Kamer |  | in the source: legislature 56 | 6 |  |  | 2 area(s) (1 auto) |
-| [Oru Funda](oru-funda-07869.md) | Vooruit | Chambre / Kamer |  | in the source: legislature 56 | 14 |  |  | 4 area(s) (2 auto) |
-| [Özen Özlem](ozen-ozlem-06326.md) |  | Chambre / Kamer |  |  | 26 |  |  |  |
-| [Parent Nicolas](parent-nicolas-07246.md) |  | Chambre / Kamer |  |  | 11 |  |  |  |
-| [Pas Barbara](pas-barbara-01236.md) | VB | Chambre / Kamer |  | in the source: legislature 52, 53, 54, 55, 56 | 41 | 2 |  | 4 area(s) (2 auto) |
+| [Oru Funda](oru-funda-07869.md) | Vooruit | Chambre / Kamer |  | in the source: legislature 56 | 14 | 3 |  | 6 area(s) (2 speech, 2 auto) |
+| [Otlet Jacques](otlet-jacques-01264.md) |  | Chambre / Kamer |  |  | 16 |  |  |  |
+| [Özen Özlem](ozen-ozlem-06326.md) |  | Chambre / Kamer |  |  | 134 |  |  | 3 area(s) (1 speech, 2 auto) |
+| Özlem Özen | PS | Sénat / Senaat | Door en uit het Parlement van de Franse Gemeenschap |  |  |  |  |  |
+| [Parent Nicolas](parent-nicolas-07246.md) |  | Chambre / Kamer |  |  | 18 |  |  |  |
+| [Partyka Katrien](partyka-katrien-01214.md) |  | Chambre / Kamer |  |  | 16 |  |  |  |
+| [Pas Barbara](pas-barbara-01236.md) | VB | Chambre / Kamer |  | in the source: legislature 52, 53, 54, 55, 56 | 189 | 5 |  | 7 area(s) (4 speech, 1 auto) |
+| Patricia Van Walle | PVDA-PTB | Sénat / Senaat | Door en uit het Parlement van de Franse Gemeenschap |  |  |  |  |  |
+| [Pécriaux Sophie](pecriaux-sophie-01052.md) |  | Chambre / Kamer |  |  | 13 |  |  |  |
+| [Peetermans Luc](peetermans-luc-01313.md) |  | Chambre / Kamer |  |  | 3 |  |  |  |
+| [Peeters Jan](peeters-jan-00644.md) |  | Chambre / Kamer |  |  | 17 |  |  |  |
 | [Peeters Lotte](peeters-lotte-07931.md) | N-VA | Chambre / Kamer |  | in the source: legislature 56 | 14 | 1 |  | 4 area(s) (2 auto) |
-| [Piedboeuf Benoît](piedboeuf-benoit-06423.md) | MR | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 49 | 1 |  | 4 area(s) (2 auto) |
-| [Pillen Jasper](pillen-jasper-07501.md) |  | Chambre / Kamer |  |  | 23 |  |  |  |
-| [Pirson Anne](pirson-anne-08125.md) | Les Engagés | Chambre / Kamer |  | in the source: legislature 56 | 14 | 2 |  | 4 area(s) (2 auto) |
-| [Pisman Kathleen](pisman-kathleen-06008.md) |  | Chambre / Kamer |  |  | 31 |  |  |  |
-| [Pivin Philippe](pivin-philippe-06618.md) |  | Chambre / Kamer |  |  | 34 | 2 |  |  |
-| [Platteau Eva](platteau-eva-07428.md) |  | Chambre / Kamer |  |  | 32 |  |  |  |
-| [Ponthier Annick](ponthier-annick-01292.md) | VB | Chambre / Kamer |  | in the source: legislature 52, 53, 55, 56 | 39 |  |  | 3 area(s) (2 auto) |
-| [Prévot Maxime](prevot-maxime-01216.md) |  | Chambre / Kamer |  | in the source: legislature 52, 55, 56 | 32 |  |  |  |
-| [Prévot Patrick](prevot-patrick-06967.md) | PS | Chambre / Kamer |  | in the source: legislature 55, 56 | 49 | 7 |  | 4 area(s) (2 auto) |
-| [Ramlot Carmen](ramlot-carmen-07288.md) | Les Engagés | Chambre / Kamer |  | in the source: legislature 56 | 13 | 1 |  | 4 area(s) (2 auto) |
-| [Raskin Wouter](raskin-wouter-06498.md) | N-VA | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 46 |  |  | 4 area(s) (2 auto) |
-| [Ravyts Kurt](ravyts-kurt-07485.md) | VB | Chambre / Kamer |  | in the source: legislature 55, 56 | 43 |  |  | 2 area(s) |
-| [Reuter Florence](reuter-florence-01217.md) | MR | Chambre / Kamer |  | in the source: legislature 52, 55, 56 | 46 | 1 |  | 4 area(s) (2 auto) |
-| [Reynaert Vicky](reynaert-vicky-07490.md) |  | Chambre / Kamer |  |  | 34 |  |  |  |
+| [Pehlivan Fatma](pehlivan-fatma-01002.md) |  | Chambre / Kamer |  |  | 39 |  |  |  |
+| [Penris Jan](penris-jan-06183.md) |  | Chambre / Kamer |  |  | 33 |  |  |  |
+| [Perpète André](perpete-andre-01053.md) |  | Chambre / Kamer |  |  | 53 |  |  |  |
+| Peter Van Rompuy | CD&V | Sénat / Senaat | Door en uit het Vlaams Parlement |  |  |  |  |  |
+| Philippe Dodrimont | MR | Sénat / Senaat | Door en uit het Waals Parlement |  |  |  |  |  |
+| [Piedboeuf Benoît](piedboeuf-benoit-06423.md) | MR | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 140 | 2 |  | 7 area(s) (5 auto) |
+| [Pillen Jasper](pillen-jasper-07501.md) |  | Chambre / Kamer |  |  | 31 |  |  | 1 area(s) (1 auto) |
+| [Pirlot Sébastian](pirlot-sebastian-o2516.md) |  | Chambre / Kamer |  |  | 25 |  |  |  |
+| [Pirson Anne](pirson-anne-08125.md) | Les Engagés | Chambre / Kamer |  | in the source: legislature 56 | 14 | 5 |  | 4 area(s) (1 speech, 1 auto) |
+| [Pisman Kathleen](pisman-kathleen-06008.md) |  | Chambre / Kamer |  |  | 32 |  |  | 4 area(s) (4 auto) |
+| [Pivin Philippe](pivin-philippe-06618.md) |  | Chambre / Kamer |  |  | 125 | 2 |  | 4 area(s) (1 speech, 3 auto) |
+| [Plasman Cathy](plasman-cathy-01293.md) |  | Chambre / Kamer |  |  | 5 |  |  |  |
+| [Platteau Eva](platteau-eva-07428.md) |  | Chambre / Kamer |  |  | 40 |  |  | 4 area(s) (4 auto) |
+| [Poncelet Isabelle](poncelet-isabelle-o2466.md) |  | Chambre / Kamer |  |  | 28 |  |  |  |
+| [Ponthier Annick](ponthier-annick-01292.md) | VB | Chambre / Kamer |  | in the source: legislature 52, 53, 55, 56 | 116 |  |  | 6 area(s) (5 auto) |
+| [Prévot Maxime](prevot-maxime-01216.md) |  | Chambre / Kamer |  | in the source: legislature 52, 55, 56 | 74 |  |  | 3 area(s) (3 auto) |
+| [Prévot Patrick](prevot-patrick-06967.md) | PS | Chambre / Kamer |  | in the source: legislature 55, 56 | 78 | 14 |  | 7 area(s) (5 auto) |
+| [Privé Isabelle](prive-isabelle-01289.md) |  | Chambre / Kamer |  |  | 2 |  |  |  |
+| [Raemaekers Magda](raemaekers-magda-01181.md) |  | Chambre / Kamer |  |  | 5 |  |  |  |
+| Raf Van Gestel | PVDA-PTB | Sénat / Senaat | Door en uit het Vlaams Parlement |  |  |  |  |  |
+| [Ramlot Carmen](ramlot-carmen-07288.md) | Les Engagés | Chambre / Kamer |  | in the source: legislature 56 | 13 | 4 |  | 4 area(s) (2 auto) |
+| [Raskin Wouter](raskin-wouter-06498.md) | N-VA | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 118 |  |  | 6 area(s) (4 auto) |
+| [Ravyts Kurt](ravyts-kurt-07485.md) | VB | Chambre / Kamer |  | in the source: legislature 55, 56 | 69 |  |  | 4 area(s) (2 auto) |
+| [Reuter Florence](reuter-florence-01217.md) | MR | Chambre / Kamer |  | in the source: legislature 52, 55, 56 | 84 | 2 |  | 7 area(s) (1 speech, 4 auto) |
+| [Reynaert Vicky](reynaert-vicky-07490.md) |  | Chambre / Kamer |  |  | 43 |  |  | 4 area(s) (4 auto) |
+| [Reynders Didier](reynders-didier-00742.md) |  | Chambre / Kamer |  |  | 3 |  |  |  |
 | [Ribaudo Julien](ribaudo-julien-08170.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 56 | 14 | 1 |  | 4 area(s) (2 auto) |
-| [Rigot Hervé](rigot-herve-07263.md) |  | Chambre / Kamer |  |  | 35 |  |  |  |
-| [Roggeman Tomas](roggeman-tomas-07369.md) |  | Chambre / Kamer |  |  | 34 |  |  |  |
-| [Rohonyi Sophie](rohonyi-sophie-07102.md) |  | Chambre / Kamer |  |  | 32 |  |  |  |
-| [Ronse Axel](ronse-axel-08058.md) | N-VA | Chambre / Kamer |  | in the source: legislature 56 | 14 | 1 |  | 4 area(s) (2 auto) |
-| [Safai Darya](safai-darya-07416.md) | N-VA | Chambre / Kamer |  | in the source: legislature 55, 56 | 44 |  |  | 4 area(s) (2 auto) |
+| [Rigot Hervé](rigot-herve-07263.md) |  | Chambre / Kamer |  |  | 64 |  |  | 4 area(s) (4 auto) |
+| [Roggeman Tomas](roggeman-tomas-07369.md) |  | Chambre / Kamer |  |  | 62 |  |  | 3 area(s) (3 auto) |
+| [Rohonyi Sophie](rohonyi-sophie-07102.md) |  | Chambre / Kamer |  |  | 61 |  |  | 2 area(s) (2 auto) |
+| [Ronse Axel](ronse-axel-08058.md) | N-VA | Chambre / Kamer |  | in the source: legislature 56 | 14 | 1 |  | 4 area(s) (1 speech, 1 auto) |
+| [Rutten Gwendolyn](rutten-gwendolyn-04677.md) |  | Chambre / Kamer |  |  | 38 |  |  |  |
+| [Safai Darya](safai-darya-07416.md) | N-VA | Chambre / Kamer |  | in the source: legislature 55, 56 | 70 | 1 |  | 5 area(s) (3 auto) |
 | [Salenbien Jessy](salenbien-jessy-08052.md) | Vooruit | Chambre / Kamer |  | in the source: legislature 56 | 2 |  |  | 1 area(s) (1 auto) |
-| [Samyn Ellen](samyn-ellen-07076.md) | VB | Chambre / Kamer |  | in the source: legislature 55, 56 | 35 | 3 |  | 3 area(s) (1 auto) |
-| [Schlitz Sarah](schlitz-sarah-06722.md) | Ecolo-Groen | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 35 | 5 |  | 4 area(s) (2 auto) |
-| [Scourneau Vincent](scourneau-vincent-06287.md) | MR | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 42 | 1 |  | 2 area(s) (1 auto) |
-| [Segers Ben](segers-ben-07063.md) |  | Chambre / Kamer |  |  | 35 |  |  |  |
-| [Senesael Daniel](senesael-daniel-06682.md) |  | Chambre / Kamer |  |  | 28 |  |  |  |
-| [Seuntjens Oskar](seuntjens-oskar-07732.md) | Vooruit | Chambre / Kamer |  | in the source: legislature 56 | 14 |  |  | 4 area(s) (2 auto) |
-| [Sneppe Dominiek](sneppe-dominiek-o1330.md) | VB | Chambre / Kamer |  | in the source: legislature 55, 56 | 44 | 2 |  | 2 area(s) (2 auto) |
+| [Salvi Véronique](salvi-veronique-01185.md) |  | Chambre / Kamer |  |  | 10 |  |  |  |
+| [Sampaoli Vincent](sampaoli-vincent-06017.md) |  | Chambre / Kamer |  |  | 33 |  |  |  |
+| [Samyn Ellen](samyn-ellen-07076.md) | VB | Chambre / Kamer |  | in the source: legislature 55, 56 | 58 | 6 |  | 5 area(s) (3 auto) |
+| [Schepmans Françoise](schepmans-francoise-01083.md) |  | Chambre / Kamer |  |  | 61 |  |  |  |
+| [Schiltz Willem-Frederik](schiltz-willem-frederik-01218.md) |  | Chambre / Kamer |  |  | 60 |  |  |  |
+| [Schlitz Sarah](schlitz-sarah-06722.md) | Ecolo-Groen | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 72 | 7 |  | 7 area(s) (2 speech, 3 auto) |
+| [Schoofs Bert](schoofs-bert-00915.md) |  | Chambre / Kamer |  |  | 60 |  |  |  |
+| [Schryvers Katrien](schryvers-katrien-01176.md) |  | Chambre / Kamer |  |  | 8 |  |  |  |
+| [Schyns Marie-Martine](schyns-marie-martine-01272.md) |  | Chambre / Kamer |  |  | 34 |  |  |  |
+| [Scourneau Vincent](scourneau-vincent-06287.md) | MR | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 125 | 1 |  | 6 area(s) (5 auto) |
+| [Segers Ben](segers-ben-07063.md) |  | Chambre / Kamer |  |  | 63 |  |  | 4 area(s) (4 auto) |
+| [Seminara Franco](seminara-franco-01186.md) |  | Chambre / Kamer |  |  | 51 |  |  |  |
+| [Senecaut Manuella](senecaut-manuella-06334.md) |  | Chambre / Kamer |  |  | 25 |  |  |  |
+| [Senesael Daniel](senesael-daniel-06682.md) |  | Chambre / Kamer |  |  | 101 | 1 |  | 3 area(s) (3 auto) |
+| [Seuntjens Oskar](seuntjens-oskar-07732.md) | Vooruit | Chambre / Kamer |  | in the source: legislature 56 | 14 | 1 |  | 4 area(s) (2 auto) |
+| [Sevenhans Luc](sevenhans-luc-00884.md) |  | Chambre / Kamer |  |  | 7 |  |  |  |
+| [Slegers Bercy](slegers-bercy-04872.md) |  | Chambre / Kamer |  |  | 49 |  |  |  |
+| [Smaers Griet](smaers-griet-06122.md) |  | Chambre / Kamer |  |  | 60 |  |  |  |
+| [Smeyers Sarah](smeyers-sarah-01219.md) |  | Chambre / Kamer |  |  | 116 |  |  |  |
+| [Sminate Nadia](sminate-nadia-06229.md) |  | Chambre / Kamer |  |  | 42 |  |  |  |
+| [Sneppe Dominiek](sneppe-dominiek-o1330.md) | VB | Chambre / Kamer |  | in the source: legislature 55, 56 | 72 | 2 |  | 5 area(s) (5 auto) |
+| [Snoy et d'Oppuers Thérèse](snoy-et-d-oppuers-therese-01220.md) |  | Chambre / Kamer |  |  | 63 |  |  |  |
 | [Soete Jeroen](soete-jeroen-08050.md) |  | Chambre / Kamer |  | in the source: legislature 56 | 11 |  |  | 3 area(s) (1 auto) |
-| [Somers Werner](somers-werner-07888.md) | VB | Chambre / Kamer |  | in the source: legislature 56 | 13 |  |  | 4 area(s) (2 auto) |
-| [Taquin Caroline](taquin-caroline-07162.md) |  | Chambre / Kamer |  |  | 34 |  |  |  |
+| [Somers Bart](somers-bart-00899.md) |  | Chambre / Kamer |  |  | 48 |  |  |  |
+| [Somers Ine](somers-ine-01284.md) |  | Chambre / Kamer |  |  | 102 |  |  |  |
+| [Somers Werner](somers-werner-07888.md) | VB | Chambre / Kamer |  | in the source: legislature 56 | 13 | 4 |  | 4 area(s) (2 auto) |
+| [Soors Jessika](soors-jessika-07410.md) |  | Chambre / Kamer |  |  | 14 |  |  |  |
+| [Spooren Jan](spooren-jan-06841.md) |  | Chambre / Kamer |  |  | 84 |  |  |  |
+| [Staelraeve Sofie](staelraeve-sofie-01275.md) |  | Chambre / Kamer |  |  | 18 |  |  |  |
+| [Steegen Bruno](steegen-bruno-01261.md) |  | Chambre / Kamer |  |  | 9 |  |  |  |
+| Stephanie D'Hose | Open Vld | Sénat / Senaat | Door en uit het Vlaams Parlement |  |  |  |  |  |
+| Stéphanie Thoron | MR | Sénat / Senaat | Door en uit het Waals Parlement |  |  |  |  |  |
+| [Stevenheydens Bruno](stevenheydens-bruno-01221.md) |  | Chambre / Kamer |  |  | 12 |  |  |  |
+| Stijn De Roo | CD&V | Sénat / Senaat | Door en uit het Vlaams Parlement |  |  |  |  |  |
+| [Taquin Caroline](taquin-caroline-07162.md) |  | Chambre / Kamer |  |  | 61 |  |  | 4 area(s) (4 auto) |
 | [Tas Niels](tas-niels-07921.md) | Vooruit | Chambre / Kamer |  | in the source: legislature 56 | 14 |  |  | 4 area(s) (2 auto) |
+| [Tasiaux-De Neys Isabelle](tasiaux-de-neys-isabelle-01295.md) |  | Chambre / Kamer |  |  | 4 |  |  |  |
 | [Taton Julie](taton-julie-07800.md) | MR | Chambre / Kamer |  | in the source: legislature 56 | 14 | 1 |  | 4 area(s) (2 auto) |
-| [Thémont Sophie](themont-sophie-07262.md) | PS | Chambre / Kamer |  | in the source: legislature 55, 56 | 49 | 6 |  | 4 area(s) (2 auto) |
-| [Thiébaut Éric](thiebaut-eric-01222.md) | PS | Chambre / Kamer |  | in the source: legislature 52, 53, 54, 55, 56 | 47 |  |  | 4 area(s) (2 auto) |
-| [Tillieux Eliane](tillieux-eliane-o2619.md) |  | Chambre / Kamer |  |  | 35 |  |  |  |
-| [Tonniau Robin](tonniau-robin-07911.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 56 | 12 |  |  | 3 area(s) (1 auto) |
-| [Tourneur Aurore](tourneur-aurore-07816.md) | Les Engagés | Chambre / Kamer |  | in the source: legislature 56 | 14 | 2 |  | 4 area(s) (2 auto) |
-| [Troosters Frank](troosters-frank-07227.md) | VB | Chambre / Kamer |  | in the source: legislature 55, 56 | 39 |  |  | 4 area(s) (2 auto) |
+| [Temmerman Karin](temmerman-karin-06047.md) |  | Chambre / Kamer |  |  | 100 |  |  |  |
+| [Terwingen Raf](terwingen-raf-01240.md) |  | Chambre / Kamer |  |  | 121 |  |  |  |
+| [Thémont Sophie](themont-sophie-07262.md) | PS | Chambre / Kamer |  | in the source: legislature 55, 56 | 77 | 11 |  | 7 area(s) (5 auto) |
+| [Thibaut Cécile](thibaut-cecile-01309.md) |  | Chambre / Kamer |  |  | 26 |  |  |  |
+| [Thiébaut Éric](thiebaut-eric-01222.md) | PS | Chambre / Kamer |  | in the source: legislature 52, 53, 54, 55, 56 | 201 | 1 |  | 8 area(s) (1 speech, 5 auto) |
+| Thierry Witsel | PS | Sénat / Senaat | Door en uit het Waals Parlement |  |  |  |  |  |
+| [Thiéry Damien](thiery-damien-06219.md) |  | Chambre / Kamer |  |  | 104 |  |  |  |
+| [Thoron Stéphanie](thoron-stephanie-06929.md) |  | Chambre / Kamer |  |  | 60 |  |  |  |
+| [Tillieux Eliane](tillieux-eliane-o2619.md) |  | Chambre / Kamer |  |  | 64 |  |  | 4 area(s) (4 auto) |
+| [Tison Philippe](tison-philippe-07171.md) |  | Chambre / Kamer |  |  | 12 |  |  |  |
+| [Tobback Bruno](tobback-bruno-01147.md) |  | Chambre / Kamer |  |  | 56 |  |  |  |
+| [Tommelein Bart](tommelein-bart-01037.md) |  | Chambre / Kamer |  |  | 13 |  |  |  |
+| [Tonniau Robin](tonniau-robin-07911.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 56 | 12 |  |  | 3 area(s) (1 speech) |
+| [Top Alain](top-alain-06109.md) |  | Chambre / Kamer |  |  | 58 |  |  |  |
+| [Tourneur Aurore](tourneur-aurore-07816.md) | Les Engagés | Chambre / Kamer |  | in the source: legislature 56 | 14 | 4 |  | 4 area(s) (2 auto) |
+| [Troosters Frank](troosters-frank-07227.md) | VB | Chambre / Kamer |  | in the source: legislature 55, 56 | 68 |  |  | 6 area(s) (4 auto) |
 | [Truyman Lieve](truyman-lieve-07932.md) | N-VA | Chambre / Kamer |  | in the source: legislature 56 | 14 |  |  | 4 area(s) (2 auto) |
-| [Vajda Olivier](vajda-olivier-07301.md) |  | Chambre / Kamer |  |  | 34 |  |  |  |
-| [Van Belleghem Francesca](van-belleghem-francesca-07887.md) | VB | Chambre / Kamer |  | in the source: legislature 56 | 14 |  |  | 4 area(s) (2 auto) |
-| [Van Bossuyt Anneleen](van-bossuyt-anneleen-07354.md) |  | Chambre / Kamer |  | in the source: legislature 55, 56 | 34 |  |  |  |
-| [Van Camp Yoleen](van-camp-yoleen-06590.md) |  | Chambre / Kamer |  |  | 12 |  |  |  |
-| [Van den Bergh Jef](van-den-bergh-jef-01131.md) |  | Chambre / Kamer |  |  | 30 | 1 |  |  |
+| [Turtelboom Annemie](turtelboom-annemie-01102.md) |  | Chambre / Kamer |  |  | 29 |  |  |  |
+| [Tuybens Bruno](tuybens-bruno-01178.md) |  | Chambre / Kamer |  |  | 63 |  |  |  |
+| [Uyttersprot Goedele](uyttersprot-goedele-o1388.md) |  | Chambre / Kamer |  |  | 60 |  |  |  |
+| [Uyttersprot Ilse](uyttersprot-ilse-01223.md) |  | Chambre / Kamer |  |  | 17 |  |  |  |
+| [Uyttersprot Karel](uyttersprot-karel-06026.md) |  | Chambre / Kamer |  |  | 44 |  |  |  |
+| [Vajda Olivier](vajda-olivier-07301.md) |  | Chambre / Kamer |  |  | 37 |  |  | 4 area(s) (4 auto) |
+| Valérie De Bue | MR | Sénat / Senaat | Door en uit het Waals Parlement |  |  |  |  |  |
+| [Valkeniers Bruno](valkeniers-bruno-01224.md) |  | Chambre / Kamer |  |  | 61 |  |  |  |
+| [Van Belleghem Francesca](van-belleghem-francesca-07887.md) | VB | Chambre / Kamer |  | in the source: legislature 56 | 14 | 2 |  | 4 area(s) (2 auto) |
+| [Van Biesen Luk](van-biesen-luk-01139.md) |  | Chambre / Kamer |  |  | 123 |  |  |  |
+| [Van Bossuyt Anneleen](van-bossuyt-anneleen-07354.md) |  | Chambre / Kamer |  | in the source: legislature 55, 56 | 63 |  |  | 2 area(s) (2 auto) |
+| [Van Broeckhoven Christine](van-broeckhoven-christine-01225.md) |  | Chambre / Kamer |  |  | 13 |  |  |  |
+| [Van Camp Yoleen](van-camp-yoleen-06590.md) |  | Chambre / Kamer |  |  | 102 | 1 |  |  |
+| [Van Campenhout Ludo](van-campenhout-ludo-00984.md) |  | Chambre / Kamer |  |  | 15 |  |  |  |
+| [Van Cauter Carina](van-cauter-carina-01230.md) |  | Chambre / Kamer |  |  | 127 |  |  |  |
+| [Van Daele Lieve](van-daele-lieve-01263.md) |  | Chambre / Kamer |  |  | 18 |  |  |  |
+| [Van de Velde Robert](van-de-velde-robert-01239.md) |  | Chambre / Kamer |  |  | 60 |  |  |  |
+| [Van den Bergh Jef](van-den-bergh-jef-01131.md) |  | Chambre / Kamer |  |  | 185 | 1 |  | 2 area(s) (2 auto) |
 | [Van den Bosch Annik](van-den-bosch-annik-08169.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 56 | 14 | 1 |  | 4 area(s) (2 auto) |
+| [Van den Bossche Freya](van-den-bossche-freya-01074.md) |  | Chambre / Kamer |  |  | 12 |  |  |  |
+| [Van Den Ende Annick](van-den-ende-annick-06421.md) |  | Chambre / Kamer |  |  | 7 |  |  |  |
+| [Van den Eynde Francis](van-den-eynde-francis-00658.md) |  | Chambre / Kamer |  |  | 13 |  |  |  |
 | [Van den Heuvel Koen](van-den-heuvel-koen-07771.md) | cd&v | Chambre / Kamer |  | in the source: legislature 56 | 14 | 2 |  | 4 area(s) (2 auto) |
-| [Van der Donckt Wim](van-der-donckt-wim-06595.md) | N-VA | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 40 |  |  | 4 area(s) (2 auto) |
-| [Van der Straeten Tinne](van-der-straeten-tinne-01226.md) |  | Chambre / Kamer |  | in the source: legislature 52, 55, 56 | 3 |  |  | 1 area(s) (1 auto) |
-| [Van Grieken Tom](van-grieken-tom-07075.md) |  | Chambre / Kamer |  |  | 30 |  |  |  |
-| [Van Hecke Stefaan](van-hecke-stefaan-01227.md) | Ecolo-Groen | Chambre / Kamer |  | in the source: legislature 52, 53, 54, 55, 56 | 49 | 8 |  | 4 area(s) (2 auto) |
-| [Van Hees Marco](van-hees-marco-06701.md) |  | Chambre / Kamer |  |  | 35 |  |  |  |
-| [Van Hoecke Alexander](van-hoecke-alexander-07889.md) | VB | Chambre / Kamer |  | in the source: legislature 56 | 14 | 1 |  | 4 area(s) (2 auto) |
-| [Van Hoof Els](van-hoof-els-06852.md) | cd&v | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 48 | 5 |  | 4 area(s) (2 auto) |
-| [Van Keymolen Phaedra](van-keymolen-phaedra-07951.md) | cd&v | Chambre / Kamer |  | in the source: legislature 56 | 14 |  |  | 4 area(s) (2 auto) |
-| [Van Langenhove Dries](van-langenhove-dries-07424.md) |  | Chambre / Kamer |  |  | 12 |  |  |  |
-| [Van Lommel Reccino](van-lommel-reccino-07077.md) | VB | Chambre / Kamer |  | in the source: legislature 55, 56 | 43 |  |  | 3 area(s) (1 auto) |
-| [Van Lysebettens Jeroen](van-lysebettens-jeroen-07941.md) | Ecolo-Groen | Chambre / Kamer |  | in the source: legislature 56 | 14 | 1 |  | 4 area(s) (2 auto) |
-| [Van Peel Valerie](van-peel-valerie-06589.md) |  | Chambre / Kamer |  |  | 29 |  |  |  |
-| [Van Quickenborne Vincent](van-quickenborne-vincent-00972.md) | Anders. | Chambre / Kamer |  | in the source: legislature 51, 52, 53, 54, 55, 56 | 20 | 1 |  | 2 area(s) (1 auto) |
+| [Van der Auwera Liesbeth](van-der-auwera-liesbeth-01043.md) |  | Chambre / Kamer |  |  | 61 |  |  |  |
+| [Van der Donckt Wim](van-der-donckt-wim-06595.md) | N-VA | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 97 | 3 |  | 7 area(s) (1 speech, 4 auto) |
+| [Van der Maelen Dirk](van-der-maelen-dirk-00565.md) |  | Chambre / Kamer |  |  | 102 |  |  |  |
+| [Van der Straeten Tinne](van-der-straeten-tinne-01226.md) |  | Chambre / Kamer |  | in the source: legislature 52, 55, 56 | 40 |  |  | 1 area(s) (1 auto) |
+| [Van Eetvelde Miranda](van-eetvelde-miranda-06029.md) |  | Chambre / Kamer |  |  | 49 |  |  |  |
+| [Van Esbroeck Jan](van-esbroeck-jan-06144.md) |  | Chambre / Kamer |  |  | 45 |  |  |  |
+| [Van Grieken Tom](van-grieken-tom-07075.md) |  | Chambre / Kamer |  |  | 55 |  |  | 3 area(s) (3 auto) |
+| [Van Grootenbrulle Bruno](van-grootenbrulle-bruno-00903.md) |  | Chambre / Kamer |  |  | 61 |  |  |  |
+| [Van Hecke Stefaan](van-hecke-stefaan-01227.md) | Ecolo-Groen | Chambre / Kamer |  | in the source: legislature 52, 53, 54, 55, 56 | 202 | 11 |  | 8 area(s) (1 speech, 5 auto) |
+| [Van Hees Marco](van-hees-marco-06701.md) |  | Chambre / Kamer |  |  | 128 |  |  | 3 area(s) (1 speech, 2 auto) |
+| [Van Hoecke Alexander](van-hoecke-alexander-07889.md) | VB | Chambre / Kamer |  | in the source: legislature 56 | 14 | 2 |  | 4 area(s) (2 auto) |
+| [Van Hoof Els](van-hoof-els-06852.md) | cd&v | Chambre / Kamer |  | in the source: legislature 54, 55, 56 | 135 | 11 |  | 10 area(s) (4 speech, 4 auto) |
+| [Van Keymolen Phaedra](van-keymolen-phaedra-07951.md) | cd&v | Chambre / Kamer |  | in the source: legislature 56 | 14 | 1 |  | 4 area(s) (2 auto) |
+| [Van Langenhove Dries](van-langenhove-dries-07424.md) |  | Chambre / Kamer |  |  | 41 |  |  |  |
+| [Van Lommel Reccino](van-lommel-reccino-07077.md) | VB | Chambre / Kamer |  | in the source: legislature 55, 56 | 65 |  |  | 5 area(s) (3 auto) |
+| [Van Lysebettens Jeroen](van-lysebettens-jeroen-07941.md) | Ecolo-Groen | Chambre / Kamer |  | in the source: legislature 56 | 14 | 3 |  | 4 area(s) (2 auto) |
+| [Van Mechelen Dirk](van-mechelen-dirk-00454.md) |  | Chambre / Kamer |  |  | 61 |  |  |  |
+| [Van Moer Reinilde](van-moer-reinilde-06143.md) |  | Chambre / Kamer |  |  | 33 |  |  |  |
+| [Van Noppen Flor](van-noppen-flor-01229.md) |  | Chambre / Kamer |  |  | 39 |  |  |  |
+| [Van Peel Valerie](van-peel-valerie-06589.md) |  | Chambre / Kamer |  |  | 117 | 2 |  | 3 area(s) (3 auto) |
+| [Van Peteghem Vincent](van-peteghem-vincent-06919.md) |  | Chambre / Kamer |  | in the source: legislature 54, 56 | 49 |  |  |  |
+| [Van Quickenborne Vincent](van-quickenborne-vincent-00972.md) | Anders. | Chambre / Kamer |  | in the source: legislature 51, 52, 53, 54, 55, 56 | 138 | 2 |  | 3 area(s) (2 auto) |
 | [van Riet Katrijn](van-riet-katrijn-07028.md) | N-VA | Chambre / Kamer |  | in the source: legislature 56 | 14 |  |  | 4 area(s) (2 auto) |
-| [Van Rooy Sam](van-rooy-sam-07695.md) | VB | Chambre / Kamer |  | in the source: legislature 56 | 12 | 1 |  | 3 area(s) (2 auto) |
+| [Van Rompuy Eric](van-rompuy-eric-00090.md) |  | Chambre / Kamer |  |  | 64 |  |  |  |
+| [Van Rompuy Herman](van-rompuy-herman-00487.md) |  | Chambre / Kamer |  |  | 9 |  |  |  |
+| [Van Rooy Sam](van-rooy-sam-07695.md) | VB | Chambre / Kamer |  | in the source: legislature 56 | 12 | 1 |  | 4 area(s) (1 speech, 2 auto) |
 | [Van Tigchelt Paul](van-tigchelt-paul-07686.md) |  | Chambre / Kamer |  | in the source: legislature 56 | 8 |  |  | 1 area(s) (1 auto) |
-| [Van Vaerenbergh Kristien](van-vaerenbergh-kristien-06230.md) | N-VA | Chambre / Kamer |  | in the source: legislature 53, 54, 55, 56 | 47 | 2 |  | 4 area(s) (2 auto) |
-| [Vanbesien Dieter](vanbesien-dieter-07411.md) | Ecolo-Groen | Chambre / Kamer |  | in the source: legislature 55, 56 | 48 | 5 |  | 4 area(s) (2 auto) |
+| [Van Vaerenbergh Kristien](van-vaerenbergh-kristien-06230.md) | N-VA | Chambre / Kamer |  | in the source: legislature 53, 54, 55, 56 | 185 | 5 |  | 9 area(s) (3 speech, 4 auto) |
+| [Vanackere Steven](vanackere-steven-01285.md) |  | Chambre / Kamer |  |  | 34 |  |  |  |
+| [Vanbesien Dieter](vanbesien-dieter-07411.md) | Ecolo-Groen | Chambre / Kamer |  | in the source: legislature 55, 56 | 77 | 7 |  | 7 area(s) (5 auto) |
+| [Vande Lanotte Johan](vande-lanotte-johan-00657.md) |  | Chambre / Kamer |  |  | 11 |  |  |  |
 | [Vandeberg Victoria](vandeberg-victoria-08087.md) | MR | Chambre / Kamer |  | in the source: legislature 56 | 14 | 1 |  | 4 area(s) (2 auto) |
-| [Vandemaele Matti](vandemaele-matti-08069.md) | Ecolo-Groen | Chambre / Kamer |  | in the source: legislature 56 | 14 | 5 |  | 4 area(s) (2 auto) |
-| [Vanden Burre Gilles](vanden-burre-gilles-06638.md) |  | Chambre / Kamer |  |  | 33 |  |  |  |
-| [Vandenbroucke Joris](vandenbroucke-joris-07366.md) |  | Chambre / Kamer |  | in the source: legislature 55, 56 | 32 |  |  |  |
-| [Vandenput Tim](vandenput-tim-06823.md) |  | Chambre / Kamer |  |  | 35 |  |  |  |
-| [Vandeput Steven](vandeput-steven-06400.md) | N-VA | Chambre / Kamer |  | in the source: legislature 53, 54, 56 | 14 |  |  | 4 area(s) (2 auto) |
-| [Vander Elst Kjell](vander-elst-kjell-07972.md) | Anders. | Chambre / Kamer |  | in the source: legislature 56 | 14 | 1 |  | 4 area(s) (2 auto) |
-| [Vanpeborgh Gitta](vanpeborgh-gitta-07064.md) |  | Chambre / Kamer |  |  | 32 |  |  |  |
-| [Vanrobaeys Anja](vanrobaeys-anja-06897.md) | Vooruit | Chambre / Kamer |  | in the source: legislature 55, 56 | 49 | 1 |  | 4 area(s) (2 auto) |
+| [Vandemaele Matti](vandemaele-matti-08069.md) | Ecolo-Groen | Chambre / Kamer |  | in the source: legislature 56 | 14 | 7 |  | 4 area(s) (2 auto) |
+| [Vanden Burre Gilles](vanden-burre-gilles-06638.md) |  | Chambre / Kamer |  |  | 111 | 1 |  | 3 area(s) (3 auto) |
+| [Vandenbroucke Joris](vandenbroucke-joris-07366.md) |  | Chambre / Kamer |  | in the source: legislature 55, 56 | 58 |  |  | 4 area(s) (4 auto) |
+| [Vandenhove Ludwig](vandenhove-ludwig-00983.md) |  | Chambre / Kamer |  |  | 18 |  |  |  |
+| [Vandenput Tim](vandenput-tim-06823.md) |  | Chambre / Kamer |  |  | 124 |  |  | 4 area(s) (4 auto) |
+| [Vandeput Steven](vandeput-steven-06400.md) | N-VA | Chambre / Kamer |  | in the source: legislature 53, 54, 56 | 74 |  |  | 4 area(s) (2 auto) |
+| [Vander Elst Kjell](vander-elst-kjell-07972.md) | Anders. | Chambre / Kamer |  | in the source: legislature 56 | 14 | 2 |  | 4 area(s) (2 auto) |
+| [Vandeurzen Jo](vandeurzen-jo-00743.md) |  | Chambre / Kamer |  |  | 4 |  |  |  |
+| [Vanhengel Guy](vanhengel-guy-01020.md) |  | Chambre / Kamer |  |  | 5 |  |  |  |
+| [Vanheste Ann](vanheste-ann-06106.md) |  | Chambre / Kamer |  |  | 72 |  |  |  |
+| [Vanhie Paul](vanhie-paul-01291.md) |  | Chambre / Kamer |  |  | 5 |  |  |  |
+| [Vanlerberghe Myriam](vanlerberghe-myriam-00504.md) |  | Chambre / Kamer |  |  | 16 |  |  |  |
+| [Vanpeborgh Gitta](vanpeborgh-gitta-07064.md) |  | Chambre / Kamer |  |  | 40 |  |  | 4 area(s) (4 auto) |
+| [Vanrobaeys Anja](vanrobaeys-anja-06897.md) | Vooruit | Chambre / Kamer |  | in the source: legislature 55, 56 | 78 | 5 |  | 7 area(s) (5 auto) |
+| [Vanvelthoven Peter](vanvelthoven-peter-00917.md) |  | Chambre / Kamer |  |  | 114 |  |  |  |
+| [Vautmans Hilde](vautmans-hilde-01038.md) |  | Chambre / Kamer |  |  | 18 |  |  |  |
 | [Verbelen Kristien](verbelen-kristien-08022.md) | VB | Chambre / Kamer |  | in the source: legislature 56 | 14 | 1 |  | 4 area(s) (2 auto) |
-| [Verduyckt Kris](verduyckt-kris-07219.md) |  | Chambre / Kamer |  |  | 33 |  |  |  |
+| [Vercamer Stefaan](vercamer-stefaan-01231.md) |  | Chambre / Kamer |  |  | 115 |  |  |  |
+| [Vercammen Jan](vercammen-jan-06794.md) |  | Chambre / Kamer |  |  | 48 |  |  |  |
+| [Verduyckt Kris](verduyckt-kris-07219.md) |  | Chambre / Kamer |  |  | 61 |  |  | 4 area(s) (4 auto) |
 | [Vereeck Lode](vereeck-lode-06487.md) | VB | Chambre / Kamer |  | in the source: legislature 56 | 11 |  |  | 3 area(s) (2 auto) |
-| [Verhaert Marianne](verhaert-marianne-07035.md) |  | Chambre / Kamer |  |  | 34 |  |  |  |
-| [Verhelst Kathleen](verhelst-kathleen-07502.md) |  | Chambre / Kamer |  |  | 30 |  |  |  |
-| [Verherstraeten Servais](verherstraeten-servais-00826.md) |  | Chambre / Kamer |  |  | 34 | 1 |  |  |
+| [Verhaegen Mark](verhaegen-mark-01044.md) |  | Chambre / Kamer |  |  | 17 |  |  |  |
+| [Verhaert Marianne](verhaert-marianne-07035.md) |  | Chambre / Kamer |  |  | 62 |  |  | 3 area(s) (3 auto) |
+| [Verhelst Kathleen](verhelst-kathleen-07502.md) |  | Chambre / Kamer |  |  | 49 |  |  | 4 area(s) (4 auto) |
+| [Verherstraeten Servais](verherstraeten-servais-00826.md) |  | Chambre / Kamer |  |  | 150 | 1 |  | 4 area(s) (1 speech, 3 auto) |
 | [Verkeyn Charlotte](verkeyn-charlotte-08059.md) | N-VA | Chambre / Kamer |  | in the source: legislature 56 | 14 |  |  | 4 area(s) (2 auto) |
-| [Vermeersch Wouter](vermeersch-wouter-07487.md) | VB | Chambre / Kamer |  | in the source: legislature 55, 56 | 47 |  |  | 4 area(s) (2 auto) |
-| [Verreyt Hans](verreyt-hans-07078.md) |  | Chambre / Kamer |  |  | 26 |  |  |  |
-| [Vicaire Albert](vicaire-albert-07154.md) |  | Chambre / Kamer |  |  | 35 |  |  |  |
-| [Vindevoghel Maria](vindevoghel-maria-07137.md) |  | Chambre / Kamer |  |  | 26 |  |  |  |
-| [Warmoes Thierry](warmoes-thierry-07322.md) |  | Chambre / Kamer |  |  | 22 |  |  |  |
+| [Vermeersch Wouter](vermeersch-wouter-07487.md) | VB | Chambre / Kamer |  | in the source: legislature 55, 56 | 76 |  |  | 6 area(s) (4 auto) |
+| [Vermeulen Brecht](vermeulen-brecht-06793.md) |  | Chambre / Kamer |  |  | 61 |  |  |  |
+| Véronique Durenne | MR | Sénat / Senaat | Door en uit het Parlement van de Franse Gemeenschap |  |  |  |  |  |
+| [Verreyt Hans](verreyt-hans-07078.md) |  | Chambre / Kamer |  |  | 52 |  |  | 3 area(s) (3 auto) |
+| [Versnick Geert](versnick-geert-00750.md) |  | Chambre / Kamer |  |  | 14 |  |  |  |
+| [Vervotte Inge](vervotte-inge-01045.md) |  | Chambre / Kamer |  |  | 20 |  |  |  |
+| [Veys Tanguy](veys-tanguy-06057.md) |  | Chambre / Kamer |  |  | 47 |  |  |  |
+| [Vicaire Albert](vicaire-albert-07154.md) |  | Chambre / Kamer |  |  | 60 |  |  | 4 area(s) (4 auto) |
+| [Vienne Christiane](vienne-christiane-01092.md) |  | Chambre / Kamer |  |  | 48 |  |  |  |
+| [Vijnck Dirk](vijnck-dirk-01233.md) |  | Chambre / Kamer |  |  | 17 |  |  |  |
+| Vincent Blondel | Les Engagés | Sénat / Senaat | Door en uit het Waals Parlement |  |  |  |  |  |
+| [Vindevoghel Maria](vindevoghel-maria-07137.md) |  | Chambre / Kamer |  |  | 55 |  |  | 3 area(s) (3 auto) |
+| [Vissers Linda](vissers-linda-01234.md) |  | Chambre / Kamer |  |  | 6 |  |  |  |
+| Viviane Teitelbaum | MR | Sénat / Senaat | Gecoöpteerd |  |  |  |  |  |
+| [Vuye Hendrik](vuye-hendrik-06840.md) |  | Chambre / Kamer |  |  | 64 |  |  |  |
+| [Warmoes Thierry](warmoes-thierry-07322.md) |  | Chambre / Kamer |  |  | 51 |  |  | 1 area(s) (1 auto) |
+| [Warzée-Caverenne Valérie](warzee-caverenne-valerie-06445.md) |  | Chambre / Kamer |  |  | 42 |  |  |  |
+| [Waterschoot Kristof](waterschoot-kristof-01294.md) |  | Chambre / Kamer |  |  | 46 |  |  |  |
+| [Waterschoot Véronique](waterschoot-veronique-06639.md) |  | Chambre / Kamer |  |  | 16 |  |  |  |
+| [Wathelet Melchior](wathelet-melchior-01079.md) |  | Chambre / Kamer |  |  | 11 |  |  |  |
+| [Werbrouck Ulla](werbrouck-ulla-01235.md) |  | Chambre / Kamer |  |  | 12 |  |  |  |
 | [Weydts Axel](weydts-axel-08051.md) | Vooruit | Chambre / Kamer |  | in the source: legislature 56 | 14 |  |  | 4 area(s) (2 auto) |
-| [Willaert Evita](willaert-evita-06861.md) |  | Chambre / Kamer |  |  | 4 | 3 |  |  |
-| [Wilmès Sophie](wilmes-sophie-06619.md) |  | Chambre / Kamer |  |  | 29 |  |  |  |
-| [Wollants Bert](wollants-bert-06147.md) | N-VA | Chambre / Kamer |  | in the source: legislature 53, 54, 55, 56 | 43 | 1 |  | 4 area(s) (2 auto) |
+| [Weyts Ben](weyts-ben-01283.md) |  | Chambre / Kamer |  |  | 55 |  |  |  |
+| [Wiaux Brigitte](wiaux-brigitte-01138.md) |  | Chambre / Kamer |  |  | 18 |  |  |  |
+| [Wierinck Lieve](wierinck-lieve-06244.md) |  | Chambre / Kamer |  |  | 44 |  |  |  |
+| [Willaert Evita](willaert-evita-06861.md) |  | Chambre / Kamer |  |  | 75 | 3 |  |  |
+| [Wilmès Sophie](wilmes-sophie-06619.md) |  | Chambre / Kamer |  |  | 37 |  |  | 3 area(s) (3 auto) |
+| [Wilrycx Frank](wilrycx-frank-04491.md) |  | Chambre / Kamer |  |  | 83 |  |  |  |
+| Wim Verheyden | Vlaams Belang | Sénat / Senaat | Door en uit het Vlaams Parlement |  |  |  |  |  |
+| [Winckel Fabienne](winckel-fabienne-06455.md) |  | Chambre / Kamer |  |  | 60 |  |  |  |
+| [Wollants Bert](wollants-bert-06147.md) | N-VA | Chambre / Kamer |  | in the source: legislature 53, 54, 55, 56 | 176 | 1 |  | 7 area(s) (1 speech, 4 auto) |
+| [Wouters Veerle](wouters-veerle-06401.md) |  | Chambre / Kamer |  |  | 112 |  |  |  |
+| [Yalçin Hilâl](yalcin-hilal-01241.md) |  | Chambre / Kamer |  |  | 8 |  |  |  |
 | [Yigit Ayse](yigit-ayse-07672.md) | PVDA-PTB | Chambre / Kamer |  | in the source: legislature 56 | 10 | 2 |  | 3 area(s) (2 auto) |
-| [Yzermans Alain](yzermans-alain-o2433.md) | Vooruit | Chambre / Kamer |  | in the source: legislature 56 | 7 |  |  | 2 area(s) (1 auto) |
-| [Zanchetta Laurence](zanchetta-laurence-07170.md) |  | Chambre / Kamer |  |  | 32 |  |  |  |
+| [Yüksel Veli](yuksel-veli-06022.md) |  | Chambre / Kamer |  |  | 55 |  |  |  |
+| Yves Buysse | Vlaams Belang | Sénat / Senaat | Door en uit het Vlaams Parlement |  |  |  |  |  |
+| [Yzermans Alain](yzermans-alain-o2433.md) | Vooruit | Chambre / Kamer |  | in the source: legislature 56 | 7 | 1 |  | 2 area(s) (1 auto) |
+| [Zanchetta Laurence](zanchetta-laurence-07170.md) |  | Chambre / Kamer |  |  | 60 |  |  | 3 area(s) (3 auto) |
+| [Somers](somers-name-somers.md) |  |  |  |  | 11 |  |  |  |
+| [Van Gool Dominica](van-gool-dominica-name-van-gool-dominica.md) |  |  |  |  | 35 |  |  |  |
 
 ## Notes
 
 - On our ground means what the Belgium edition shows: the collector's classification (taxonomy and watchlist), the edition's noise rules and mutes, and the session judge's score where it has read the vote. Titles are the source's own, verbatim.
-- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored.
+- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored. Senators (stored since 28 October 2026) carry the party the Dutch Wikipedia's list of the 2024-2029 Senate prints, as listed; the Senate's own site refuses programs, and its rare votes are not read.
 - In the vote table, the party's basis: 'at the vote' (the record names it), 'as listed, not at the vote' (X6: the record names none), 'group's vote, X5' (the position is DERIVED from the group's vote, never recorded per member), or the party-history source that covers the day.
 - Verdicts: a recorded Yes or No is marked with us or against us only where the vote has a verdict: a signed reading (5CA), or an AUTOMATIC verdict from our settled positions (src/vote_verdicts.py), which every line marks as automatic and not signed off. A DERIVED (X5) position is never marked.
 - 'Their vote meant' (watched and tier-1 votes) says what the member's Yes or No did, in English, by rule from the vote's wording and the bill, by the free session judge, or as a person wrote it in config/vote-meanings-be.yaml (which wins); it is what the vote did, never whose side it was on.
 - 5CA placement: the country's 5CA sheets (data/5ca/be-5ca-*.csv, src/country5ca.py), from votes a named person signed off; where none places the member, from SPEECH READINGS, the free session judge's reading of their own speeches and questions (src/stance_pass.py), and then from AUTOMATIC verdicts, neither signed off.
 - Length of service: the parliament's own record of each member's periods (src/member_service.py; be-legislatures read 17 October 2026: the Chamber's member list of each legislature from the 48th; no seat dates). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
-- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; be-commissies read 2026-10-24 (1067 row(s)); be-mandaten read 2026-10-24 (1066 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml).
+- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; be-commissies read 2026-10-31 (1067 row(s)); be-ipu-sections read 2026-10-31 (126 row(s)); be-mandaten read 2026-10-31 (1066 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml). 4 row(s) named no listed member and are not shown.
 - Generated by tools/member_profiles.py from the store each week; do not edit by hand.

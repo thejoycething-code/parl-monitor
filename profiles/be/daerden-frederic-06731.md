@@ -18,17 +18,17 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 - marriage and family (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-04; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/be-5ca-*.csv).
 
-## Votes on our ground (13)
+## Votes on our ground (64)
 
-Recorded positions (13): “yes” 7, “no” 6.
-By area (every vote): abortion: “no” 1; assisted dying: “yes” 3; sex-based rights: “no” 3, “yes” 2; marriage and family: “yes” 2, “no” 1; prostitution and trafficking: “no” 1.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 0, against us 3 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (64): “yes” 52, “no” 9, “abstain” 3.
+By area (every vote): abortion: “no” 2, “yes” 2; assisted dying: “yes” 14, “abstain” 1, “no” 1; gender medicine and children: “yes” 5; sex-based rights: “yes” 9, “no” 3; parental rights and education: “yes” 2; free speech and civil liberties: “yes” 1; religious freedom: “yes” 8, “abstain” 1; marriage and family: “yes” 21, “no” 2, “abstain” 1; prostitution and trafficking: “yes” 3, “no” 1; organ donation: “abstain” 1, “yes” 1.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 0, against us 3 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 8 Oct 2026 | yes | PS (as listed, not at the vote) | [Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van pallia…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole (by rule, from the vote's wording and the bill) | assisted dying |
+| 8 Oct 2026 | yes | PS (as listed, not at the vote) | [Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van pallia…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · **against us** (confirmed reading) · their vote meant: to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole (by rule, from the vote's wording and the bill) | assisted dying |
 | 8 Oct 2026 | yes | PS (as listed, not at the vote) | [Aangehouden amendement en artikel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie e…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · their vote meant: to adopt the amendment and article held over from the earlier vote to 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) (by rule, from the vote's wording and the bill) | assisted dying |
 | 25 Jun 2026 | no | PS (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van de regelgeving met betrekking tot de vrijwil…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) · **watched** · **against us** (confirmed reading) · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | abortion |
 | 25 Jun 2026 | no | PS (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp houdende de eerste aanpassing van de Algemene uitgavenbegroting voor het begrotings…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) | prostitution and trafficking |
@@ -41,6 +41,15 @@ Every vote:
 | 18 Dec 2025 | no | PS (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel teneinde vrouwenmoord in het Strafwetboek op te nemen (355/1-2…](https://www.lachambre.be/doc/PCRI/html/56/ip088x.html) | sex-based rights |
 | 4 Dec 2025 | yes | PS (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het Burgerlijk Wetboek, teneinde bij een echtscheiding de mogelijkheden tot toewijzing van de gezinswoning t…](https://www.lachambre.be/doc/PCRI/html/56/ip080x.html) | marriage and family |
 | 4 Dec 2025 | yes | PS (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Sociale Zaken, Werk en Pensioenen van het voorstel van resolutie betreffende de overdraagbaa…](https://www.lachambre.be/doc/PCRI/html/56/ip080x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 25 Apr 2019 | yes | PS (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
+| 25 Apr 2019 | yes | PS (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
+| 25 Apr 2019 | yes | PS (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
+| 25 Apr 2019 | yes | PS (as listed, not at the vote) | [Wetsvoorstel betreffende de handel in menselijke organen en betreffende het niet-bestraffingbeginsel voor slachtoffers van mensenhandel (ni…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | prostitution and trafficking, organ donation |
+| 25 Apr 2019 | abstain | PS (as listed, not at the vote) | [Geheel van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijziging van de wet van 28 mei 2002 be…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
+| 25 Apr 2019 | yes | PS (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
+| 25 Apr 2019 | yes | PS (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
+
+44 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 
@@ -70,5 +79,5 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 
-- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored.
+- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored. Senators (stored since 28 October 2026) carry the party the Dutch Wikipedia's list of the 2024-2029 Senate prints, as listed; the Senate's own site refuses programs, and its rare votes are not read.
 - How these profiles are built, and what they never say: [the index's notes](index.md#notes).

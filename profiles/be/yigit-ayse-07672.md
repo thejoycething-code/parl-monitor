@@ -22,13 +22,13 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 Recorded positions (10): “yes” 8, “no” 2.
 By area (every vote): assisted dying: “yes” 2; sex-based rights: “yes” 3, “no” 2; religious freedom: “yes” 1; marriage and family: “yes” 2.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 0, against us 3 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 0, against us 3 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 8 Oct 2026 | yes | PVDA-PTB (as listed, not at the vote) | [Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van pallia…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole (by rule, from the vote's wording and the bill) | assisted dying |
+| 8 Oct 2026 | yes | PVDA-PTB (as listed, not at the vote) | [Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van pallia…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · **against us** (confirmed reading) · their vote meant: to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole (by rule, from the vote's wording and the bill) | assisted dying |
 | 8 Oct 2026 | yes | PVDA-PTB (as listed, not at the vote) | [Aangehouden amendement en artikel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie e…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · their vote meant: to adopt the amendment and article held over from the earlier vote to 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) (by rule, from the vote's wording and the bill) | assisted dying |
 | 12 Mar 2026 | yes | PVDA-PTB (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van daders van seksuele mi…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | yes | PVDA-PTB (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
@@ -46,9 +46,10 @@ Every vote:
 | 25 Feb 2025 | [Proposition de loi modifiant, en ce qui concerne la gratuité des contraceptifs, l'arrêté royal du 16 septembre 2013 fixant une intervention…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0755) | 56/755 | author | abortion, **watched** |
 | 17 Jul 2024 | [Proposition de loi modifiant diverses dispositions légales en vue d'actualiser la législation relative à l'interruption volontaire de gross…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0042) | 56/42 | author | abortion, **watched** |
 
-## Committees and groups (7)
+## Committees and groups (8)
 
 - **Committees:** BENELUX INTERPARLEMENTAIRE ASSEMBLEE (Plaatsvervangers); BUITENLANDSE BETREKKINGEN (Vaste Leden); EUROPESE AANGELEGENHEDEN (Plaatsvervangers); GEZONDHEID EN GELIJKE KANSEN (Vaste Leden); MAATSCHAPPELIJKE EMANCIPATIE (Ondervoorzitters); MAATSCHAPPELIJKE EMANCIPATIE (Vaste Leden); NATURALISATIES (Vaste Leden).
+- **Cross-party groups:** Section bilatérale Brésil (Président(e)).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -66,5 +67,5 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 
-- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored.
+- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored. Senators (stored since 28 October 2026) carry the party the Dutch Wikipedia's list of the 2024-2029 Senate prints, as listed; the Senate's own site refuses programs, and its rare votes are not read.
 - How these profiles are built, and what they never say: [the index's notes](index.md#notes).

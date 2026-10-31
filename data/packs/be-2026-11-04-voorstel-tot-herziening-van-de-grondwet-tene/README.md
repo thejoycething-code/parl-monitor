@@ -1,6 +1,6 @@
 # Voorstel tot herziening van de Grondwet, teneinde er de academische vrijheid als grondrecht in te verankeren via de inv...
 
-Debate pack for Belgium, debate date 2026-11-04, built 2026-10-24 by
+Debate pack for Belgium, debate date 2026-11-04, built 2026-10-31 by
 tools/country_debate_pack.py from the store alone (no network, no AI call).
 
   pack.md       for campaigners, in Dutch: the item and its bill, the

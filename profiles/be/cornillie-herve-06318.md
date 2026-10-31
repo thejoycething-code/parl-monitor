@@ -38,6 +38,12 @@ Every vote:
 | 26 Feb 2026 | yes | MR (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Binnenlandse Zaken, Veiligheid, Migratie en Bestuurszaken van het wetsvoorstel betreffende d…](https://www.lachambre.be/doc/PCRI/html/56/ip095x.html) · **watched** · **against us** (confirmed reading) · their vote meant: to reject 56/149 (Ban on visible religious or philosophical symbols (signes convictionnels) for federal civil servants) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | religious freedom |
 | 18 Dec 2025 | yes | MR (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel teneinde vrouwenmoord in het Strafwetboek op te nemen (355/1-2…](https://www.lachambre.be/doc/PCRI/html/56/ip088x.html) | sex-based rights |
 
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 28 Apr 2026 | [Proposition de résolution visant à prendre les mesures politiques nécessaires, notamment à travers les instruments de la coopération au dév…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1517) | 56/1517 | author | sex-based rights |
+
 ## Committees and groups (11)
 
 - **Committees:** BUITENLANDSE BETREKKINGEN (Plaatsvervangers); COMPTABILITEIT (Ondervoorzitters); COMPTABILITEIT (Vaste Leden); ENERGIE, LEEFMILIEU EN KLIMAAT (Vaste Leden); GRONDWET EN INSTITUTIONELE VERNIEUWING (Plaatsvervangers); LANDSVERDEDIGING (Vaste Leden); LEGERAANKOPEN EN -VERKOPEN (Vaste Leden); MAATSCHAPPELIJKE EMANCIPATIE (Plaatsvervangers); NATURALISATIES (Vaste Leden); PARLEMENTAIRE OVERLEGCOMMISSIE (Vaste Leden); REKENHOF (Plaatsvervangers).
@@ -58,5 +64,5 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 
-- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored.
+- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored. Senators (stored since 28 October 2026) carry the party the Dutch Wikipedia's list of the 2024-2029 Senate prints, as listed; the Senate's own site refuses programs, and its rare votes are not read.
 - How these profiles are built, and what they never say: [the index's notes](index.md#notes).

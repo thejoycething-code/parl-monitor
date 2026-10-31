@@ -12,12 +12,15 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/be-5ca-*.csv).
+- conversion practices (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-20; weak (automatic verdict, not signed off)).
+- religious freedom (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-11-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/be-5ca-*.csv).
 
-## Votes on our ground (32)
+## Votes on our ground (81)
 
-Recorded positions (32): “yes” 17, “no” 11, “abstain” 4.
-By area (every vote): abortion: “no” 4, “yes” 2; assisted dying: “yes” 2, “no” 1; conversion practices: “yes” 1; sex-based rights: “no” 3, “yes” 3; free speech and civil liberties: “no” 2, “yes” 1; religious freedom: “yes” 1; marriage and family: “yes” 3, “no” 1; surrogacy and embryology: “abstain” 4, “yes” 1; prostitution and trafficking: “yes” 2; organ donation: “abstain” 4, “yes” 1.
+Recorded positions (81): “yes” 56, “no” 20, “abstain” 5.
+By area (every vote): abortion: “no” 4, “yes” 4; assisted dying: “no” 2, “yes” 2, “abstain” 1; gender medicine and children: “yes” 1; conversion practices: “yes” 1; sex-based rights: “yes” 7, “no” 3; parental rights and education: “yes” 3, “no” 1; free speech and civil liberties: “yes” 3, “no” 2; religious freedom: “yes” 2; marriage and family: “yes” 22, “no” 3; surrogacy and embryology: “abstain” 4, “yes” 3; prostitution and trafficking: “yes” 7; organ donation: “no” 5, “abstain” 4, “yes” 4.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -30,10 +33,10 @@ The latest 20:
 | 16 Nov 2023 | yes | not known (as listed, not at the vote) | [Geheel van het wetsontwerp tot wijziging van de wet van 21 augustus 2008 houdende oprichting en organisatie van het eHealth-platform en div…](https://www.lachambre.be/doc/PCRI/html/55/ip271x.html) | free speech and civil liberties |
 | 16 Nov 2023 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp tot wijziging van de wet van 21 augustus 2008 houdende oprichting en organisatie va…](https://www.lachambre.be/doc/PCRI/html/55/ip271x.html) | free speech and civil liberties |
 | 16 Nov 2023 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp tot wijziging van de wet van 21 augustus 2008 houdende oprichting en organisatie va…](https://www.lachambre.be/doc/PCRI/html/55/ip271x.html) | free speech and civil liberties |
-| 9 Nov 2023 | yes | not known (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Binnenlandse Zaken, Veiligheid, Migratie en Bestuurszaken van het wetsvoorstel betreffende d…](https://www.lachambre.be/doc/PCRI/html/55/ip269x.html) | religious freedom |
+| 9 Nov 2023 | yes | not known (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Binnenlandse Zaken, Veiligheid, Migratie en Bestuurszaken van het wetsvoorstel betreffende d…](https://www.lachambre.be/doc/PCRI/html/55/ip269x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
 | 26 Oct 2023 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot wijziging van de wet van 13 juni 1986 betreffende het wegnemen en transplanteren van organen (3565/1); on: Wetsontwerp tot…](https://www.lachambre.be/doc/PCRI/html/55/ip268x.html) | organ donation |
 | 21 Sep 2023 | yes | not known (as listed, not at the vote) | [Voorstel van resolutie betreffende het veroordelen en het aanklagen van de door Hongarije genomen vrijheidsvernietigende en discriminerende…](https://www.lachambre.be/doc/PCRI/html/55/ip259x.html) | sex-based rights |
-| 20 Jul 2023 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot wijziging van het Strafwetboek met het oog op het strafbaar stellen van conversie­praktijken (3429/3); on: Wetsontwerp tot…](https://www.lachambre.be/doc/PCRI/html/55/ip257x.html) | conversion practices |
+| 20 Jul 2023 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot wijziging van het Strafwetboek met het oog op het strafbaar stellen van conversie­praktijken (3429/3); on: Wetsontwerp tot…](https://www.lachambre.be/doc/PCRI/html/55/ip257x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | conversion practices |
 | 6 Jul 2023 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot wijziging van diverse bepalingen over de aanpassing van de geslachtsregistratie (3356/3); on: Wetsontwerp tot wijziging van…](https://www.lachambre.be/doc/PCRI/html/55/ip253x.html) | sex-based rights |
 | 29 Jun 2023 | yes | not known (as listed, not at the vote) | [Geheel van het wetsontwerp inzake de preventie en de bestrijding van feminicides, gendergerelateerde dodingen en het geweld dat daar aan vo…](https://www.lachambre.be/doc/PCRI/html/55/ip252x.html) | sex-based rights |
 | 29 Jun 2023 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp inzake de preventie en de bestrijding van feminicides, gendergerelateerde dodinge…](https://www.lachambre.be/doc/PCRI/html/55/ip252x.html) | sex-based rights |
@@ -44,9 +47,9 @@ The latest 20:
 | 15 Jun 2023 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 28 mei 2002 betreffende de euthanasie, wat de samenstelling van de Federale Controle- en Evaluati…](https://www.lachambre.be/doc/PCRI/html/55/ip248x.html) | assisted dying |
 | 15 Jun 2023 | yes | not known (as listed, not at the vote) | [Moties ingediend tot besluit van het debat over het verslag van de bijzondere commissie belast met de evaluatie van de wetgeving en het bel…](https://www.lachambre.be/doc/PCRI/html/55/ip248x.html) | prostitution and trafficking |
 
-12 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+61 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 
-- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored.
+- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored. Senators (stored since 28 October 2026) carry the party the Dutch Wikipedia's list of the 2024-2029 Senate prints, as listed; the Senate's own site refuses programs, and its rare votes are not read.
 - How these profiles are built, and what they never say: [the index's notes](index.md#notes).

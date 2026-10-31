@@ -18,17 +18,17 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 - religious freedom (Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/be-5ca-*.csv).
 
-## Votes on our ground (10)
+## Votes on our ground (30)
 
-Recorded positions (10): “yes” 5, “no” 4, “abstain” 1.
-By area (every vote): assisted dying: “abstain” 1, “yes” 1; sex-based rights: “no” 3, “yes” 2; religious freedom: “no” 1; marriage and family: “yes” 2.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (30): “yes” 17, “no” 12, “abstain” 1.
+By area (every vote): abortion: “yes” 3; assisted dying: “no” 3, “yes” 3, “abstain” 1; sex-based rights: “no” 8, “yes” 5; religious freedom: “no” 1, “yes” 1; marriage and family: “yes” 6; surrogacy and embryology: “yes” 3.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 8 Oct 2026 | yes | PS (as listed, not at the vote) | [Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van pallia…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole (by rule, from the vote's wording and the bill) | assisted dying |
+| 8 Oct 2026 | yes | PS (as listed, not at the vote) | [Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van pallia…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · **against us** (confirmed reading) · their vote meant: to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole (by rule, from the vote's wording and the bill) | assisted dying |
 | 8 Oct 2026 | abstain | PS (as listed, not at the vote) | [Aangehouden amendement en artikel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie e…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** | assisted dying |
 | 12 Mar 2026 | yes | PS (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van daders van seksuele mi…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | yes | PS (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
@@ -38,12 +38,28 @@ Every vote:
 | 18 Dec 2025 | no | PS (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel teneinde vrouwenmoord in het Strafwetboek op te nemen (355/1-2…](https://www.lachambre.be/doc/PCRI/html/56/ip088x.html) | sex-based rights |
 | 4 Dec 2025 | yes | PS (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het Burgerlijk Wetboek, teneinde bij een echtscheiding de mogelijkheden tot toewijzing van de gezinswoning t…](https://www.lachambre.be/doc/PCRI/html/56/ip080x.html) | marriage and family |
 | 4 Dec 2025 | yes | PS (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Sociale Zaken, Werk en Pensioenen van het voorstel van resolutie betreffende de overdraagbaa…](https://www.lachambre.be/doc/PCRI/html/56/ip080x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 16 Jul 2020 | yes | PS (as listed, not at the vote) | [Geheel van het wetsvoorstel tot wijziging van het koninklijk besluit van 16 september 2013 ter vaststelling van een specifieke tegemoetkomi…](https://www.lachambre.be/doc/PCRI/html/55/ip054x.html) | abortion |
+| 16 Jul 2020 | yes | PS (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel tot wijziging van het koninklijk besluit van 16 september 2013 ter vaststelling…](https://www.lachambre.be/doc/PCRI/html/55/ip054x.html) | abortion |
+| 16 Jul 2020 | yes | PS (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het koninklijk besluit van 16 september 2013 ter vaststelling van een specifieke tegemoetkoming in de kostpr…](https://www.lachambre.be/doc/PCRI/html/55/ip054x.html) | abortion |
+| 2 Jul 2020 | yes | PS (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende de zogenaamde LGBT-vrije zones in Polen (nieuw opschrift) (972/5); on: Resolutie betreffe…](https://www.lachambre.be/doc/PCRI/html/55/ip049x.html) | sex-based rights |
+| 2 Jul 2020 | no | PS (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de zogenaamde LGBT-vrije zones in Polen (nieuw opschrift) (972/1-6) Stem…](https://www.lachambre.be/doc/PCRI/html/55/ip049x.html) | sex-based rights |
+| 4 Jun 2020 | yes | PS (as listed, not at the vote) | [Wetsontwerp tot aanpassing van verscheidene belastingwetboeken aan de wet van 5 mei 2019 houdende diverse bepalingen in strafzaken en inzak…](https://www.lachambre.be/doc/PCRI/html/55/ip043x.html) | assisted dying, religious freedom |
+| 5 Mar 2020 | yes | PS (as listed, not at the vote) | [Geheel van het wetsvoorstel tot wijziging van de wetgeving betreffende de euthanasie (nieuw opschrift) (523/14); on: Wetsontwerp tot wijzig…](https://www.lachambre.be/doc/PCRI/html/55/ip026x.html) | assisted dying |
+| 5 Mar 2020 | no | PS (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel tot wijziging van de wetgeving betreffende de euthanasie (nieuw opschrift) (523/…](https://www.lachambre.be/doc/PCRI/html/55/ip026x.html) | assisted dying |
+| 5 Mar 2020 | no | PS (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel tot wijziging van de wetgeving betreffende de euthanasie (nieuw opschrift) (523/…](https://www.lachambre.be/doc/PCRI/html/55/ip026x.html) | assisted dying |
+| 5 Mar 2020 | no | PS (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel tot wijziging van de wetgeving betreffende de euthanasie (nieuw opschrift) (523/…](https://www.lachambre.be/doc/PCRI/html/55/ip026x.html) | assisted dying |
 
-## Bills and items on our ground they authored or introduced (7)
+10 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (11)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 6 Oct 2026 | [Proposition de résolution visant à renforcer l'accès effectif, inclusif et de qualité aux soins de santé pour les personnes LGBTQIA+ et à a…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1795) | 56/1795 | author | sex-based rights |
+| 29 Sep 2026 | [Proposition de loi modifiant la loi du 4 août 1996 relative au bien-être des travailleurs lors de l'exécution de leur travail afin d'inscri…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1768) | 56/1768 | author | sex-based rights |
+| 1 Apr 2026 | [Proposition de résolution relative à la protection des droits des personnes LGBTQIA+ dans les pays partenaires de la coopération belge au d…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1463) | 56/1463 | author | sex-based rights |
 | 20 Oct 2025 | [Proposition de révision visant à insérer un article 23bis protégeant les droits sexuels et reproductifs, en ce compris le droit à l'avortem…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1122) | 56/1122 | author | abortion, **watched** |
+| 1 Jul 2025 | [Proposition de loi visant à étendre le droit au congé parental aux parents d'accueil dans le cadre d'un placement familial de longue durée.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0964) | 56/964 | author | marriage and family |
 | 26 Mar 2025 | [Proposition de loi modifiant diverses dispositions législatives en vue d'assouplir les conditions pour recourir à l'interruption volontaire…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0822) | 56/822 | author | abortion, **watched** |
 | 24 Feb 2025 | [Proposition de loi modifiant l'arrêté royal du 16 septembre 2013 fixant une intervention spécifique dans le coût des contraceptifs pour les…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0749) | 56/749 | author | abortion, **watched** |
 | 11 Oct 2024 | [Proposition de loi modifiant la loi coordonnée du 10 mai 2015 relative à l'exercice des professions des soins de santé, afin de permettre l…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0368) | 56/368 | author | abortion, **watched** |
@@ -73,5 +89,5 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 
-- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored.
+- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored. Senators (stored since 28 October 2026) carry the party the Dutch Wikipedia's list of the 2024-2029 Senate prints, as listed; the Senate's own site refuses programs, and its rare votes are not read.
 - How these profiles are built, and what they never say: [the index's notes](index.md#notes).

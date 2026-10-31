@@ -15,14 +15,16 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 - abortion (Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-04; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-05-02; weak (automatic verdict, not signed off)).
 - religious freedom (Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-21; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/be-5ca-*.csv).
 
-## Votes on our ground (35)
+## Votes on our ground (58)
 
-Recorded positions (35): “yes” 17, “abstain” 9, “no” 9.
-By area (every vote): abortion: “no” 3, “abstain” 2, “yes” 1; assisted dying: “no” 1, “yes” 1; conversion practices: “abstain” 1; sex-based rights: “yes” 3, “abstain” 2, “no” 2; free speech and civil liberties: “abstain” 2, “yes” 1; religious freedom: “no” 2; marriage and family: “yes” 5, “abstain” 1, “no” 1; surrogacy and embryology: “yes” 4, “abstain” 1; prostitution and trafficking: “yes” 2; organ donation: “yes” 3, “abstain” 1.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (58): “yes” 34, “abstain” 13, “no” 11.
+By area (every vote): abortion: “no” 4, “yes” 4, “abstain” 2; assisted dying: “yes” 5, “abstain” 1, “no” 1; gender medicine and children: “abstain” 1; conversion practices: “abstain” 1; sex-based rights: “yes” 7, “abstain” 4, “no” 3; free speech and civil liberties: “abstain” 2, “yes” 1; religious freedom: “no” 2, “yes” 2; marriage and family: “yes” 9, “abstain” 2, “no” 1; surrogacy and embryology: “yes” 6, “abstain” 2; prostitution and trafficking: “yes” 2; organ donation: “yes” 4, “abstain” 1.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 3, against us 3 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -39,29 +41,33 @@ The latest 20:
 | 18 Dec 2025 | yes | VB (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel teneinde vrouwenmoord in het Strafwetboek op te nemen (355/1-2…](https://www.lachambre.be/doc/PCRI/html/56/ip088x.html) | sex-based rights |
 | 4 Dec 2025 | yes | VB (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het Burgerlijk Wetboek, teneinde bij een echtscheiding de mogelijkheden tot toewijzing van de gezinswoning t…](https://www.lachambre.be/doc/PCRI/html/56/ip080x.html) | marriage and family |
 | 4 Dec 2025 | no | VB (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Sociale Zaken, Werk en Pensioenen van het voorstel van resolutie betreffende de overdraagbaa…](https://www.lachambre.be/doc/PCRI/html/56/ip080x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
-| 2 May 2024 | yes | VB (as listed, not at the vote) | [Wetsontwerp houdende bepalingen betreffende sekswerk onder arbeidsovereenkomst (3926/3); on: Wetsontwerp houdende bepalingen betreffende se…](https://www.lachambre.be/doc/PCRI/html/55/ip304x.html) | prostitution and trafficking |
+| 2 May 2024 | yes | VB (as listed, not at the vote) | [Wetsontwerp houdende bepalingen betreffende sekswerk onder arbeidsovereenkomst (3926/3); on: Wetsontwerp houdende bepalingen betreffende se…](https://www.lachambre.be/doc/PCRI/html/55/ip304x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | prostitution and trafficking |
 | 18 Apr 2024 | yes | VB (as listed, not at the vote) | [Geheel van het wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, wat de uitsluitingsgronden in de niet-v…](https://www.lachambre.be/doc/PCRI/html/55/ip300x.html) | assisted dying |
 | 18 Apr 2024 | no | VB (as listed, not at the vote) | [Aangehouden amendement en artikel van het wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, wat de uitsl…](https://www.lachambre.be/doc/PCRI/html/55/ip300x.html) | assisted dying |
-| 21 Mar 2024 | yes | VB (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de arbeidswet van 16 maart 1971 en van de wet van 10 mei 2007 ter bestrijding van discriminatie tussen vrouw…](https://www.lachambre.be/doc/PCRI/html/55/ip295x.html) | surrogacy and embryology |
+| 21 Mar 2024 | yes | VB (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de arbeidswet van 16 maart 1971 en van de wet van 10 mei 2007 ter bestrijding van discriminatie tussen vrouw…](https://www.lachambre.be/doc/PCRI/html/55/ip295x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | surrogacy and embryology |
 | 1 Feb 2024 | abstain | VB (as listed, not at the vote) | [Voorstel van resolutie waarbij wordt opgeroepen de herinnering aan het lot van de lgbtqia+'ers in België tijdens de Tweede Wereldoorlog bet…](https://www.lachambre.be/doc/PCRI/html/55/ip288x.html) | sex-based rights |
 | 14 Dec 2023 | yes | VB (as listed, not at the vote) | [Geheel van het voorstel van resolutie met betrekking tot de verlenging van het geboorte­verlof voor vaders en co-ouders bij de zieken­huis­…](https://www.lachambre.be/doc/PCRI/html/55/ip276x.html) | marriage and family |
 | 14 Dec 2023 | abstain | VB (as listed, not at the vote) | [Aangehouden amendement op het voorstel van resolutie met betrekking tot de verlenging van het geboorteverlof voor vaders en co-ouders bij d…](https://www.lachambre.be/doc/PCRI/html/55/ip276x.html) | marriage and family |
 | 16 Nov 2023 | abstain | VB (as listed, not at the vote) | [Geheel van het wetsontwerp tot wijziging van de wet van 21 augustus 2008 houdende oprichting en organisatie van het eHealth-platform en div…](https://www.lachambre.be/doc/PCRI/html/55/ip271x.html) | free speech and civil liberties |
 | 16 Nov 2023 | yes | VB (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp tot wijziging van de wet van 21 augustus 2008 houdende oprichting en organisatie va…](https://www.lachambre.be/doc/PCRI/html/55/ip271x.html) | free speech and civil liberties |
 
-15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+38 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (3)
+## Bills and items on our ground they authored or introduced (6)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 1 Sep 2026 | [Proposition de loi modifiant la loi du 29 février 2024 introduisant le livre II du Code pénal en vue d'alourdir les peines applicables à la…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1716) | 56/1716 | author | marriage and family |
+| 1 Sep 2026 | [Proposition de loi modifiant le Code de la nationalité belge en vue d'instaurer la polygamie comme motif de déchéance de la nationalité bel…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1714) | 56/1714 | author | marriage and family |
 | 1 Sep 2026 | [Proposition de résolution relative à la lutte contre la persécution des chrétiens et la christianophobie dans le monde.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1713) | 56/1713 | author | religious freedom, **watched** |
+| 1 Sep 2026 | [Proposition de loi modifiant le Code de la nationalité belge en vue d'instaurer la polygamie comme condition d'irrecevabilité pour l'acquis…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1712) | 56/1712 | author | marriage and family |
 | 10 Oct 2024 | [Proposition de résolution visant à adopter une approche prudente en ce qui concerne la transition médicale des enfants présentant une dysph…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0335) | 56/335 | author | gender medicine and children, **watched** |
 | 4 Sep 2024 | [Proposition de résolution relative à la transmissibilité du congé parental au partenaire survivant.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0225) | 56/225 | author | marriage and family |
 
-## Committees and groups (12)
+## Committees and groups (14)
 
 - **Committees:** BUITENLANDSE BETREKKINGEN (Vaste Leden); EUROPESE AANGELEGENHEDEN (Plaatsvervangers); GEZONDHEID EN GELIJKE KANSEN (Plaatsvervangers); LANDSVERDEDIGING (Plaatsvervangers); MAATSCHAPPELIJKE EMANCIPATIE (Plaatsvervangers); NATURALISATIES (Plaatsvervangers); PARLEMENTAIRE VERGADERING VAN DE ORGANISATIE VOOR DE VEILIGHEID EN DE SAMENWERKING IN EUROPA (Vaste Leden); REGLEMENT EN HERVORMING VAN DE PARLEMENTAIRE WERKZAAMHEDEN (Plaatsvervangers); SOCIALE ZAKEN, WERK EN PENSIOENEN (Ondervoorzitters); SOCIALE ZAKEN, WERK EN PENSIOENEN (Vaste Leden); VERZOEKSCHRIFTEN (Plaatsvervangers).
+- **Cross-party groups:** Section bilatérale Argentine (Vice-président(e)); Section bilatérale États-Unis (Président(e)).
 - **Other bodies:** VERMOEDEN VAN FRAUDE BIJ HET OCMW VAN ANDERLECHT (Vaste Leden).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -82,5 +88,5 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 
-- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored.
+- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored. Senators (stored since 28 October 2026) carry the party the Dutch Wikipedia's list of the 2024-2029 Senate prints, as listed; the Senate's own site refuses programs, and its rare votes are not read.
 - How these profiles are built, and what they never say: [the index's notes](index.md#notes).

@@ -43,16 +43,28 @@
   "sha": "a2fc75ccc3045ccc01e17c6b25d81a55b990316dbc109c814de744ca5cf24e29",
   "title": "Voorstel (François De Smet) tot herziening van de Grondwet, teneinde er de academische vrijheid als grondrecht in te verankeren via de invoeging van een artikel 25bis, nr. 1520/1."
  },
+ "be-voorstel-francois-de-smet-tot-herziening-van-de-272095083-8": {
+  "changelog": [
+   "2026-10-31 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "0755031bdc2b82f1cbb898fed8abaad69cbb82aeaff211b88c6a46016e210c62",
+  "generated": "2026-10-31",
+  "key": "272095083-8",
+  "ready": false,
+  "sha": "4a626ac3d242559542b7a7f3b57998c802167b4e9ccb82b912715a8314aa83db",
+  "title": "Voorstel (François De Smet) tot herziening van de Grondwet, teneinde er de academische vrijheid als grondrecht in te verankeren via de invoeging van een artikel 25bis, nr. 1520/1."
+ },
  "be-voorstel-van-resolutie-betreffende-de-bestrijdin-56-1713": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell",
-   "2026-10-21 tools/country_briefs.py refreshed by the builder"
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "7dbfe8aba25aa7bf2de5a06c5a282325cb4b84b58083dfc228c0ab9f6717381b",
+  "content": "eaddf02a06644013df93db53c986e670e60ad9d854f1c9d36cdebe2b2438f8e5",
   "generated": "2026-10-10",
   "key": "56/1713",
   "ready": false,
-  "sha": "46a53c7641187c5043b5a14521dab3254da04d923eb0b6d8bb66956e42f67709",
+  "sha": "0e74e0434eb05f28e8a2d45af930f71773335661d2fd0a4a0ea6814c5c258f8b",
   "title": "Voorstel van resolutie betreffende de bestrijding van de wereldwijde christenvervolging en christenhaat."
  },
  "be-vraag-van-aurore-tourneur-les-engages-over-seksu-112440084-40": {
@@ -132,6 +144,17 @@
   "sha": "d77d591555c872e3c019baaa8ee57fa6c4229e90073680dc923e196bdc1cd025",
   "title": "Vraag van Frieda Gijbels (N-VA) over \"De toename van het aantal gevallen van euthanasie bij patiënten met polypathologie\" (56019937C)"
  },
+ "be-vraag-van-frieda-gijbels-n-va-over-de-toename-va-272094473-82": {
+  "changelog": [
+   "2026-10-31 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "da3969d5519cf5ef125e9614946bd3780b7c5eb6c5d6d7639122c4c99e28aa8d",
+  "generated": "2026-10-31",
+  "key": "272094473-82",
+  "ready": false,
+  "sha": "7f882e9992734f237e76afdbe2dc99e67f3a48bdb507013acf3ac1563e98ee6e",
+  "title": "Vraag van Frieda Gijbels (N-VA) over \"De toename van het aantal gevallen van euthanasie bij patiënten met polypathologie\" (56019937C)"
+ },
  "be-vraag-van-frieda-gijbels-n-va-over-de-toename-va-53410561-124": {
   "changelog": [
    "2026-10-17 tools/country_briefs.py drafted every cell"
@@ -152,6 +175,17 @@
   "key": "160014630-72",
   "ready": false,
   "sha": "f2274d4521d24cb09f17dbfbc4b28a670fca8e04974e6280dfdf84e22733d457",
+  "title": "Vraag van Irina De Knop (Anders.) over \"Het voorontwerp van wet inzake euthanasie bij verworven wilsonbekwaamheid\" (56019750C)"
+ },
+ "be-vraag-van-irina-de-knop-anders-over-het-voorontw-272094473-72": {
+  "changelog": [
+   "2026-10-31 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "5a214a497ebbc7f44963fd59a4639b41e2776faf452db64fa80e952d668649dd",
+  "generated": "2026-10-31",
+  "key": "272094473-72",
+  "ready": false,
+  "sha": "85f1c2a83a70479f4c7e0648eb03e52d5bd16d6f6a4467aaead005573ffc8c0b",
   "title": "Vraag van Irina De Knop (Anders.) over \"Het voorontwerp van wet inzake euthanasie bij verworven wilsonbekwaamheid\" (56019750C)"
  },
  "be-vraag-van-irina-de-knop-anders-over-het-voorontw-53410561-107": {
@@ -187,6 +221,28 @@
   "sha": "5e9a926c83204bb3d4e07c78d0e6a46b36838d8f60135d68cacb501bcaa5e8c7",
   "title": "Vraag van Jeroen Van Lysebettens (Ecolo-Groen) over \"Het donorschandaal en de Europese maatregelen\" (56018753C)"
  },
+ "be-vraag-van-jeroen-van-lysebettens-ecolo-groen-ove-272094473-3": {
+  "changelog": [
+   "2026-10-31 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "603280bc67bf37226333d47676bbe557c6761fc9f119eaba002662a336ad8748",
+  "generated": "2026-10-31",
+  "key": "272094473-3",
+  "ready": false,
+  "sha": "59578bfa3e6a53de219b1a148b7f5670656e4a4b9b81c9827301e96994fef599",
+  "title": "Vraag van Jeroen Van Lysebettens (Ecolo-Groen) over \"Het dalende aantal spermadonoren\" (56018752C)"
+ },
+ "be-vraag-van-jeroen-van-lysebettens-ecolo-groen-ove-272094473-4": {
+  "changelog": [
+   "2026-10-31 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "dc11a25e68ebd8c3960d9a5820bab5c8379e5e958439d67f6579e720af5930ed",
+  "generated": "2026-10-31",
+  "key": "272094473-4",
+  "ready": false,
+  "sha": "18fc9e94192ea6fa404116ab1610801dc55afd794072fa25df55658a01ddada8",
+  "title": "Vraag van Jeroen Van Lysebettens (Ecolo-Groen) over \"Het donorschandaal en de Europese maatregelen\" (56018753C)"
+ },
  "be-vraag-van-jeroen-van-lysebettens-ecolo-groen-ove-53410561-21": {
   "changelog": [
    "2026-10-17 tools/country_briefs.py drafted every cell"
@@ -209,6 +265,17 @@
   "sha": "5bc5147a08ec842954ceb60a815510e99da8d4df7f481c007f970ab387032630",
   "title": "Vraag van Sofie Merckx (PVDA-PTB) over \"De internationale dag voor veilige abortus\" (56019286C)"
  },
+ "be-vraag-van-sofie-merckx-pvda-ptb-over-de-internat-272094473-37": {
+  "changelog": [
+   "2026-10-31 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "e5fed5330a96e7dc144cce3dcff3d4267eaee9fd8604d810a367dc30214bc5e2",
+  "generated": "2026-10-31",
+  "key": "272094473-37",
+  "ready": false,
+  "sha": "38bd0c7d8bbdc79c8ac0450427bf7e985dae0162ac1fa9f92bc2cee2dfac8800",
+  "title": "Vraag van Sofie Merckx (PVDA-PTB) over \"De internationale dag voor veilige abortus\" (56019286C)"
+ },
  "be-vraag-van-sofie-merckx-pvda-ptb-over-de-internat-53410801-5": {
   "changelog": [
    "2026-10-17 tools/country_briefs.py drafted every cell"
@@ -223,13 +290,14 @@
  "be-wetsontwerp-tot-flexibilisering-van-de-periode-v-56-1338": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell",
-   "2026-10-24 tools/country_briefs.py refreshed by the builder"
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "08e4904288b23f88d6a96a1aa80234b203991838cb1bbde86abd5071f006225e",
+  "content": "a5db5a78c0c03fbbfc3c17161a60725e3912e74aa6f60619afefaeba2464cca7",
   "generated": "2026-10-10",
   "key": "56/1338",
   "ready": false,
-  "sha": "ac95b0ee6f291ee2e0a362a03b6b60d2b529d03b537d7defd33f3695c87fd542",
+  "sha": "49ed82468b819ea49c36591db51f8181415b986da79a858ccf9b366a8b9bb3e3",
   "title": "Wetsontwerp tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van palliatief verlof."
  }
 }

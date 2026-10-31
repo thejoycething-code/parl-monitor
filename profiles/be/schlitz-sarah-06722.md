@@ -15,21 +15,24 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 - abortion (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-08; weak (automatic verdict, not signed off)).
+- conversion practices (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-20; weak (automatic verdict, not signed off)).
 - marriage and family (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-04; weak (automatic verdict, not signed off)).
+- parental rights and education (Kamer): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 2 years ago; thin (only 1 evidence item on record)).
 - religious freedom (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/be-5ca-*.csv).
+- sex-based rights (Kamer): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 8 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/be-5ca-*.csv): 2 of these 7 rest on speech readings.
 
-## Votes on our ground (35)
+## Votes on our ground (72)
 
-Recorded positions (35): “yes” 23, “no” 12.
-By area (every vote): abortion: “no” 1, “yes” 1; assisted dying: “yes” 5, “no” 1; conversion practices: “yes” 1; sex-based rights: “yes” 7, “no” 5; free speech and civil liberties: “no” 2, “yes” 1; religious freedom: “yes” 2; marriage and family: “yes” 3, “no” 2; surrogacy and embryology: “yes” 1; prostitution and trafficking: “no” 1, “yes” 1; organ donation: “yes” 1.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 0, against us 4 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (72): “yes” 50, “no” 19, “abstain” 3.
+By area (every vote): abortion: “yes” 5, “no” 1; assisted dying: “yes” 15, “no” 4, “abstain” 1; conversion practices: “yes” 1; sex-based rights: “yes” 10, “no” 9; parental rights and education: “abstain” 1, “yes” 1; free speech and civil liberties: “no” 2, “yes” 1; religious freedom: “yes” 11, “abstain” 1; marriage and family: “yes” 11, “no” 2; surrogacy and embryology: “yes” 4; prostitution and trafficking: “yes” 2, “no” 1; organ donation: “yes” 2, “abstain” 1.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 1, against us 5 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 8 Oct 2026 | yes | Ecolo-Groen (as listed, not at the vote) | [Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van pallia…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole (by rule, from the vote's wording and the bill) | assisted dying |
+| 8 Oct 2026 | yes | Ecolo-Groen (as listed, not at the vote) | [Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van pallia…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · **against us** (confirmed reading) · their vote meant: to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole (by rule, from the vote's wording and the bill) | assisted dying |
 | 8 Oct 2026 | yes | Ecolo-Groen (as listed, not at the vote) | [Aangehouden amendement en artikel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie e…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · their vote meant: to adopt the amendment and article held over from the earlier vote to 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) (by rule, from the vote's wording and the bill) | assisted dying |
 | 25 Jun 2026 | no | Ecolo-Groen (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van de regelgeving met betrekking tot de vrijwil…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) · **watched** · **against us** (confirmed reading) · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | abortion |
 | 25 Jun 2026 | no | Ecolo-Groen (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp houdende de eerste aanpassing van de Algemene uitgavenbegroting voor het begrotings…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) | prostitution and trafficking |
@@ -50,21 +53,24 @@ The latest 20:
 | 14 Dec 2023 | no | Ecolo-Groen (as listed, not at the vote) | [Aangehouden amendement op het voorstel van resolutie met betrekking tot de verlenging van het geboorteverlof voor vaders en co-ouders bij d…](https://www.lachambre.be/doc/PCRI/html/55/ip276x.html) | marriage and family |
 | 16 Nov 2023 | yes | Ecolo-Groen (as listed, not at the vote) | [Geheel van het wetsontwerp tot wijziging van de wet van 21 augustus 2008 houdende oprichting en organisatie van het eHealth-platform en div…](https://www.lachambre.be/doc/PCRI/html/55/ip271x.html) | free speech and civil liberties |
 
-15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+52 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (5)
+## Bills and items on our ground they authored or introduced (7)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 13 May 2026 | [Proposition de loi modifiant le Code de droit économique et la loi du 29 février 2024 introduisant le livre II du Code pénal afin de renfor…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1540) | 56/1540 | author | free speech and civil liberties |
+| 1 Jul 2025 | [Proposition de loi modifiant la réglementation en vue d'ouvrir aux parents d'accueil le congé parental en cas d'accueil familial de longue…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0965) | 56/965 | author | marriage and family |
 | 22 Aug 2024 | [Proposition de loi modifiant l'arrêté royal du 16 septembre 2013 fixant une intervention spécifique dans le coût des contraceptifs pour les…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0133) | 56/133 | author | abortion, **watched** |
 | 19 Aug 2024 | [Proposition de loi portant exécution de l'article 433quater/8 du Code pénal en ce qui concerne l'évaluation du cadre législatif en matière…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0109) | 56/109 | author | prostitution and trafficking, **watched** |
 | 24 Jul 2024 | [Proposition de révision de l'article 150 de la Constitution en vue de poursuivre uniformément toutes les expressions punissables incitant à…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0063) | 56/63 | author | free speech and civil liberties, **watched** |
 | 17 Jul 2024 | [Projet de loi modifiant la réglementation relative à l'interruption volontaire de grossesse.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0040) | 56/40 | author | abortion, **watched** |
 | 15 Jul 2024 | [Proposition de révision de l'article 22 de la Constitution en vue de reconnaître le droit à l'interruption volontaire de grossesse.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0030) | 56/30 | author | abortion, **watched** |
 
-## Committees and groups (7)
+## Committees and groups (8)
 
 - **Committees:** CONTROLE BETREFFENDE DE VERKIEZINGSUITGAVEN EN DE BOEKHOUDING VAN DE POLITIEKE PARTIJEN (Plaatsvervangers); FINANCIËN EN BEGROTING (Plaatsvervangers); GRONDWET EN INSTITUTIONELE VERNIEUWING (Plaatsvervangers); MOBILITEIT, OVERHEIDSBEDRIJVEN EN FEDERALE INSTELLINGEN (Plaatsvervangers); REGLEMENT EN HERVORMING VAN DE PARLEMENTAIRE WERKZAAMHEDEN (Plaatsvervangers); SOCIALE ZAKEN, WERK EN PENSIOENEN (Vaste Leden).
+- **Cross-party groups:** Section bilatérale Nicaragua (Vice-président(e)).
 - **Inquiries:** PARLEMENTAIRE ONDERZOEKSCOMMISSIE 'OPERATIE KELK' (Plaatsvervangers).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -84,5 +90,5 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 
-- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored.
+- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored. Senators (stored since 28 October 2026) carry the party the Dutch Wikipedia's list of the 2024-2029 Senate prints, as listed; the Senate's own site refuses programs, and its rare votes are not read.
 - How these profiles are built, and what they never say: [the index's notes](index.md#notes).

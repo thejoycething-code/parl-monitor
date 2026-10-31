@@ -14,12 +14,12 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 Not placed on any 5CA sheet (data/5ca/be-5ca-*.csv).
 
-## Votes on our ground (4)
+## Votes on our ground (75)
 
-Recorded positions (4): “no” 3, “yes” 1.
-By area (every vote): surrogacy and embryology: “no” 3, “yes” 1; organ donation: “no” 3, “yes” 1.
+Recorded positions (75): “yes” 53, “no” 18, “abstain” 4.
+By area (every vote): abortion: “yes” 11, “no” 5, “abstain” 1; assisted dying: “yes” 13, “no” 3, “abstain” 1; gender medicine and children: “yes” 1; sex-based rights: “yes” 8, “no” 7; free speech and civil liberties: “yes” 1; religious freedom: “yes” 10, “abstain” 1; marriage and family: “yes” 16, “abstain” 1; surrogacy and embryology: “yes” 4, “no” 3; prostitution and trafficking: “yes” 2; organ donation: “no” 3, “yes” 2, “abstain” 1.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -27,6 +27,24 @@ Every vote:
 | 17 Feb 2022 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende bepalingen betreffende menselijk lichaamsmateriaal en embryo's en gamet…](https://www.lachambre.be/doc/PCRI/html/55/ip164x.html) | surrogacy and embryology, organ donation |
 | 17 Feb 2022 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende bepalingen betreffende menselijk lichaamsmateriaal en embryo's en gamet…](https://www.lachambre.be/doc/PCRI/html/55/ip164x.html) | surrogacy and embryology, organ donation |
 | 17 Feb 2022 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende bepalingen betreffende menselijk lichaamsmateriaal en embryo's en gamet…](https://www.lachambre.be/doc/PCRI/html/55/ip164x.html) | surrogacy and embryology, organ donation |
+| 9 Dec 2021 | yes | not known (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Grondwet en Institutionele Vernieuwing van het voorstel tot herziening van artikel 7bis van…](https://www.lachambre.be/doc/PCRI/html/55/ip146x.html) | religious freedom |
+| 22 Apr 2021 | yes | not known (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende het onderzoek naar de aanstelling van een Belgisch Speciaal Gezant voor vrouwenrechten, m…](https://www.lachambre.be/doc/PCRI/html/55/ip099x.html) | sex-based rights |
+| 22 Apr 2021 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en considerans G van het voorstel van resolutie betreffende het onderzoek naar de aanstelling van een Belgisch Spe…](https://www.lachambre.be/doc/PCRI/html/55/ip099x.html) | sex-based rights |
+| 22 Apr 2021 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en considerans G van het voorstel van resolutie betreffende het onderzoek naar de aanstelling van een Belgisch Spe…](https://www.lachambre.be/doc/PCRI/html/55/ip099x.html) | sex-based rights |
+| 22 Apr 2021 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en considerans G van het voorstel van resolutie betreffende het onderzoek naar de aanstelling van een Belgisch Spe…](https://www.lachambre.be/doc/PCRI/html/55/ip099x.html) | sex-based rights |
+| 4 Mar 2021 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot instemming met het samenwerkingsakkoord van 18 februari 2020 tot wijziging van het samenwerkingsakkoord van 12 december 200…](https://www.lachambre.be/doc/PCRI/html/55/ip090x.html) | marriage and family |
+| 14 Jan 2021 | yes | not known (as listed, not at the vote) | [Voorstel van resolutie om in de Raad van Europa op te komen voor de rechten van de lesbiennes, gays, biseksuelen, transgenders, queers en i…](https://www.lachambre.be/doc/PCRI/html/55/ip083x.html) | gender medicine and children, sex-based rights |
+| 16 Jul 2020 | yes | not known (as listed, not at the vote) | [Geheel van het wetsvoorstel tot wijziging van het koninklijk besluit van 16 september 2013 ter vaststelling van een specifieke tegemoetkomi…](https://www.lachambre.be/doc/PCRI/html/55/ip054x.html) | abortion |
+| 16 Jul 2020 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel tot wijziging van het koninklijk besluit van 16 september 2013 ter vaststelling…](https://www.lachambre.be/doc/PCRI/html/55/ip054x.html) | abortion |
+| 16 Jul 2020 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het koninklijk besluit van 16 september 2013 ter vaststelling van een specifieke tegemoetkoming in de kostpr…](https://www.lachambre.be/doc/PCRI/html/55/ip054x.html) | abortion |
+| 2 Jul 2020 | yes | not known (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende de zogenaamde LGBT-vrije zones in Polen (nieuw opschrift) (972/5); on: Resolutie betreffe…](https://www.lachambre.be/doc/PCRI/html/55/ip049x.html) | sex-based rights |
+| 2 Jul 2020 | no | not known (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de zogenaamde LGBT-vrije zones in Polen (nieuw opschrift) (972/1-6) Stem…](https://www.lachambre.be/doc/PCRI/html/55/ip049x.html) | sex-based rights |
+| 4 Jun 2020 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot aanpassing van verscheidene belastingwetboeken aan de wet van 5 mei 2019 houdende diverse bepalingen in strafzaken en inzak…](https://www.lachambre.be/doc/PCRI/html/55/ip043x.html) | assisted dying, religious freedom |
+| 5 Mar 2020 | yes | not known (as listed, not at the vote) | [Geheel van het wetsvoorstel tot wijziging van de wetgeving betreffende de euthanasie (nieuw opschrift) (523/14); on: Wetsontwerp tot wijzig…](https://www.lachambre.be/doc/PCRI/html/55/ip026x.html) | assisted dying |
+| 5 Mar 2020 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel tot wijziging van de wetgeving betreffende de euthanasie (nieuw opschrift) (523/…](https://www.lachambre.be/doc/PCRI/html/55/ip026x.html) | assisted dying |
+| 5 Mar 2020 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel tot wijziging van de wetgeving betreffende de euthanasie (nieuw opschrift) (523/…](https://www.lachambre.be/doc/PCRI/html/55/ip026x.html) | assisted dying |
+
+55 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (3)
 
@@ -38,5 +56,5 @@ Every vote:
 
 ## Notes
 
-- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored.
+- Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored. Senators (stored since 28 October 2026) carry the party the Dutch Wikipedia's list of the 2024-2029 Senate prints, as listed; the Senate's own site refuses programs, and its rare votes are not read.
 - How these profiles are built, and what they never say: [the index's notes](index.md#notes).

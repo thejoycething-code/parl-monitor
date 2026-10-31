@@ -1,6 +1,6 @@
 # Debatdossier: Voorstel tot herziening van de Grondwet, teneinde er de academische vrijheid als grondrecht in te verankeren via de inv...
 
-*Opgesteld op 2026-10-24 uit het bestand; er is niets opgehaald.*
+*Opgesteld op 2026-10-31 uit het bestand; er is niets opgehaald.*
 
 **Datum van het debat:** 2026-11-04  
 **Belgium**
@@ -17,6 +17,7 @@
 ## Op de agenda
 
 - 2026-11-04 13:30, Commissie voor Grondwet en Institutionele Vernieuwing: *Voorstel (François De Smet) tot herziening van de Grondwet, teneinde er de academische vrijheid als grondrecht in te verankeren via de invoeging van een artikel 25bis, nr. 1520/1.* https://www.lachambre.be/emeeting/?organ=comm_K220&status=final&number=1&date=2026-11-04
+- 2026-11-04 13:30, Commissie voor Grondwet en Institutionele Vernieuwing (wijziging 2, 2026-10-27): *Voorstel (François De Smet) tot herziening van de Grondwet, teneinde er de academische vrijheid als grondrecht in te verankeren via de invoeging van een artikel 25bis, nr. 1520/1.* https://www.lachambre.be/emeeting/?organ=comm_K220&status=final&number=1&date=2026-11-04
 
 ## Geregistreerde stemmingen over dit voorstel
 
