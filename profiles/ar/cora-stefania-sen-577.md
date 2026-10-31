@@ -9,7 +9,7 @@ Argentina, Senado. From the parliamentary monitor's store; positions are as the 
 
 ## Length of service
 
-- Not in the service source read (ar-roster, 24 October 2026: each sitting member's current mandate on the Senate and Diputados rosters (the member's own mandate dates); earlier mandates are not read): nothing is said about this member's service.
+- Not in the service source read (ar-roster, 31 October 2026: each sitting member's current mandate on the Senate and Diputados rosters (the member's own mandate dates); earlier mandates are not read): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -30,12 +30,6 @@ Every vote:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 21 Aug 2025 | NEGATIVO | UNIDAD CIUDADANA (at the vote) | [Decreto de Necesidad de Urgencia Nº 340/25 del Poder Ejecutivo Nacional, en los términos de la ley 26.122.; on: JEFATURA DE GABINETE: REMIT…](https://www.senado.gob.ar/votaciones/detalleActa/2568) · bill's areas | free speech and civil liberties |
-
-## Attendance
-
-- **Plenary votes** (derived): cast a vote in 14 of 14 recorded vote(s), 2025-10-02 to 2025-10-02.
-
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-09-24. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

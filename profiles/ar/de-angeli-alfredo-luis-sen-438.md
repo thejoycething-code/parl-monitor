@@ -9,7 +9,7 @@ Argentina, Senado. From the parliamentary monitor's store; positions are as the 
 
 ## Length of service
 
-- Not in the service source read (ar-roster, 24 October 2026: each sitting member's current mandate on the Senate and Diputados rosters (the member's own mandate dates); earlier mandates are not read): nothing is said about this member's service.
+- Not in the service source read (ar-roster, 31 October 2026: each sitting member's current mandate on the Senate and Diputados rosters (the member's own mandate dates); earlier mandates are not read): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -39,12 +39,6 @@ Every vote:
 | 18 Apr 2024 | AFIRMATIVO | FRENTE PRO (at the vote) | [Acuerdos internacionales relacionados con el Mercosur, servicios aéreos, asistencia jurídica y tratados de extradición. Establecimiento del…](https://www.senado.gob.ar/votaciones/detalleActa/2443) | religious freedom, tier 2 |
 | 28 Sep 2023 | AFIRMATIVO | FRENTE PRO (at the vote) | [Violencia digital hacia las mujeres. (ley Olimpia); on: PROYECTO DE LEY EN REVISION QUE MODIFICA SU SIMILAR 26.485 (PROTECCION INTEGRAL A L…](https://www.senado.gob.ar/votaciones/detalleActa/2429) · bill's areas | sex-based rights |
 | 28 Sep 2023 | AFIRMATIVO | FRENTE PRO (at the vote) | [Proyectos varios relacionados a la salud. (; on: CATALFAMO Y OTROS: PROYECTO DE LEY QUE CREA EL "PROGRAMA NACIONAL REMEDIAR".](https://www.senado.gob.ar/votaciones/detalleActa/2427) · bill's areas | abortion |
-
-## Attendance
-
-- **Plenary votes** (derived): cast a vote in 14 of 14 recorded vote(s), 2025-10-02 to 2025-10-02.
-
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-09-24. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

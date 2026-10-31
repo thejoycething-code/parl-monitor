@@ -3,6 +3,18 @@
  "history": [
   {
    "actas_listed": 0,
+   "date": "2026-10-31",
+   "divisions_stored": 0,
+   "formats": {},
+   "listing_status": "no listing link",
+   "member_by_member": null,
+   "newest_date": null,
+   "requests": 4,
+   "run_at": "2026-10-31T18:33Z",
+   "verdict": "not-found"
+  },
+  {
+   "actas_listed": 0,
    "date": "2026-10-29",
    "divisions_stored": 0,
    "formats": {},
@@ -41,22 +53,20 @@
  "latest": {
   "actas_listed": 0,
   "agenda": {
-   "ahead": 0,
-   "details_read": 0,
-   "meetings": 0,
-   "status": "agenda-unparsed",
+   "ahead": 2,
+   "details_read": 2,
+   "meetings": 2,
+   "status": "ok",
    "url": "https://www.hcdn.gob.ar/comisiones/agenda/",
-   "with_subject": 0
+   "with_subject": 2
   },
   "candidates": [],
-  "date": "2026-10-29",
+  "date": "2026-10-31",
   "divisions_stored": 0,
   "doc_hosts": {},
   "documents": [],
   "formats": {},
-  "gaps": [
-   "committee agenda: the page answered (29273 byte(s)) but no meeting was recognised; agenda-unparsed, the page is in the raw archive (ar-hcdn-actas_agenda) for the parser to be fitted"
-  ],
+  "gaps": [],
   "home_status": "ok",
   "host": "www.hcdn.gob.ar",
   "listing_source": null,
@@ -66,13 +76,21 @@
   "newest_date": null,
   "positions_stored": 0,
   "reader": "built blind on 21 October 2026 from hand-written fixtures; unmeasured until a run stores an acta",
-  "requests": 2,
+  "requests": 4,
   "robots": {
    "www.hcdn.gob.ar": {
     "asked": [
      {
       "allowed": true,
       "url": "https://www.hcdn.gob.ar/comisiones/agenda/"
+     },
+     {
+      "allowed": true,
+      "url": "https://www.hcdn.gob.ar/comisiones/agenda/reunion.html?reun=1388&prosecretaria=comisiones"
+     },
+     {
+      "allowed": true,
+      "url": "https://www.hcdn.gob.ar/comisiones/agenda/reunion.html?reun=1386&prosecretaria=comisiones"
      },
      {
       "allowed": true,
@@ -90,7 +108,7 @@
     ]
    }
   },
-  "run_at": "2026-10-29T20:15Z",
+  "run_at": "2026-10-31T18:33Z",
   "verdict": "not-found"
  }
 }

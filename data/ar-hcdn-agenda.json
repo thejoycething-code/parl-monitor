@@ -1,0 +1,40 @@
+{
+ "about": "The Cámara de Diputados' committee agenda (www.hcdn.gob.ar/comisiones/agenda/) as the scheduled Argentina monitor on the Mac Mini last read it (tools/ar_hcdn_actas.py, src/agendas/ar_hcdn.py; AR4). Read into country_agenda by src/agendas/ar.py fill_from_store.",
+ "details": {
+  "https://www.hcdn.gob.ar/comisiones/agenda/reunion.html?reun=1386&prosecretaria=comisiones": {
+   "read_on": "2026-10-31",
+   "room": "Sala 1 - Anexo \"A\"",
+   "subject": "Proyectos de resolución y declaración. A continuación, recibirán a referentes y representantes de organizaciones de productores, a fin de abordar: “Análisis de la asignación presupuestaria del Instituto Nacional de Tecnología Agropecuaria (INTA) y su impacto en el desarrollo regional.” Designación de autoridades. Declarase Lugar Histórico nacional a la “Casa museo Haroldo Conti”, ubicada en Tigre, provincia de Buenos Aires. Declárense Monumentos Históricos nacional a la Parroquia San Patricio, ubicada en la Ciudad Autónoma de Buenos Aires; a la Iglesia “San Francisco de Asís”, ubicada en la ciudad de La Plata, provincia de Buenos Aires; a la Ermita Monseñor Angelelli ubicada en la provincia de La Rioja; a distintos edificios ubicados en la provincia de Catamarca. Declarar Bien de Interés Histórico nacional a la librería y disquería Zivals ubicada en la Ciudad Autónoma de Buenos Aires; a los órganos y armonios ubicados en diferentes templos religiosos de la ciudad de Santiago del Estero. Declárense Patrimonio Cultural Inmaterial diferentes actividades religiosas, géneros musicales, artesanías autóctonas. Declárase la emergencia del sector editorial y librero. Proyectos de resolución y declaración.. Fueron invitados referentes quienes expondrán sobre los aspectos del Proyecto de Ley de Presupuesto General de la Administración nacional vinculados con los asuntos de la competencia de esta comisión. Fueron invitados representantes de distintas entidades a fin de abordar aspectos v"
+  },
+  "https://www.hcdn.gob.ar/comisiones/agenda/reunion.html?reun=1388&prosecretaria=comisiones": {
+   "read_on": "2026-10-31",
+   "room": "Sala 1 - Anexo \"A\"",
+   "subject": "Proyectos de resolución y declaración. A continuación, recibirán a referentes y representantes de organizaciones de productores, a fin de abordar: “Análisis de la asignación presupuestaria del Instituto Nacional de Tecnología Agropecuaria (INTA) y su impacto en el desarrollo regional.” Designación de autoridades. Declarase Lugar Histórico nacional a la “Casa museo Haroldo Conti”, ubicada en Tigre, provincia de Buenos Aires. Declárense Monumentos Históricos nacional a la Parroquia San Patricio, ubicada en la Ciudad Autónoma de Buenos Aires; a la Iglesia “San Francisco de Asís”, ubicada en la ciudad de La Plata, provincia de Buenos Aires; a la Ermita Monseñor Angelelli ubicada en la provincia de La Rioja; a distintos edificios ubicados en la provincia de Catamarca. Declarar Bien de Interés Histórico nacional a la librería y disquería Zivals ubicada en la Ciudad Autónoma de Buenos Aires; a los órganos y armonios ubicados en diferentes templos religiosos de la ciudad de Santiago del Estero. Declárense Patrimonio Cultural Inmaterial diferentes actividades religiosas, géneros musicales, artesanías autóctonas. Declárase la emergencia del sector editorial y librero. Proyectos de resolución y declaración.. Fueron invitados referentes quienes expondrán sobre los aspectos del Proyecto de Ley de Presupuesto General de la Administración nacional vinculados con los asuntos de la competencia de esta comisión. Fueron invitados representantes de distintas entidades a fin de abordar aspectos v"
+  }
+ },
+ "meetings": [
+  {
+   "committee": "REUNIÓN CONJUNTA",
+   "date": "2026-11-04",
+   "doc": "https://parlamentaria.hcdn.gob.ar/comisiones/reuniones/1388/archivo/FVC972T2EBTV45JH.pdf",
+   "id": "hcdn/2026-11-04/ca12ce8556",
+   "room": "Sala 7 - Anexo \"A\"",
+   "subject": "--> PREVENCION DE ADICCIONES Y CONTROL DEL NARCOTRAFICO, FAMILIAS, NIÑEZ Y JUVENTUDES Abordaje vinculado a consumos problemáticos en niños, niñas y adolescentes. --> ASUNTOS MUNICIPALES INVITADOS. TEMAS VARIOS. Régimen Federal de Áreas Metropolitanas. Proyectos de resolución y declaración. A continuación, recibirán funcionarios y referentes sanitarios a fin de analizar el estado del Programa Remediar, la coyuntura y reformulación del mismo. Además, concurrirán invitados y especialistas a fin de abordar Régimen de Áreas Metropolitanas. --> RELACIONES EXTERIORES Y CULTO TEMAS VARIOS. Proyectos de ley por el cual se concede autorización a las/os ciudadanas/os argentinas/os para desempeñar el cargo de cónsul o vicecónsul. Proyectos de resolución y declaración. Ampliación --> AGRICULTURA Y GANADERIA TEMAS VARIOS. Proyectos de declaración y resolución.",
+   "time": "10:30",
+   "url": "https://www.hcdn.gob.ar/comisiones/agenda/reunion.html?reun=1388&prosecretaria=comisiones"
+  },
+  {
+   "committee": "REUNIÓN CONJUNTA",
+   "date": "2026-11-04",
+   "doc": "https://parlamentaria.hcdn.gob.ar/comisiones/reuniones/1386/archivo/CPP3A977Q06H6X3C.pdf",
+   "id": "hcdn/2026-11-04/c97d6cb51b",
+   "room": "Sala 1 - Anexo \"A\"",
+   "subject": "--> MUJERES Y DIVERSIDAD, FAMILIAS, NIÑEZ Y JUVENTUDES, DE LAS PERSONAS MAYORES INVITADOS. Fueron invitados diferentes expositores a fin de abordar la iniciativa del “Acuerdo nacional por los Cuidados”, impulsada por la Mesa Intersectorial “La Cocina de los Cuidados” Salón Arturo Illia - Palacio Legislativo - --> BICAMERAL DE LA DEFENSORIA DEL PUEBLO Continuación del proceso de selección e integración del Comité nacional para la Prevención de la Tortura y otros Tratos –Ley 26.827–.",
+   "time": "15:00",
+   "url": "https://www.hcdn.gob.ar/comisiones/agenda/reunion.html?reun=1386&prosecretaria=comisiones"
+  }
+ ],
+ "read_on": "2026-10-31",
+ "status": "ok",
+ "url": "https://www.hcdn.gob.ar/comisiones/agenda/"
+}

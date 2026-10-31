@@ -19,7 +19,7 @@ Argentina, Senado. From the parliamentary monitor's store; positions are as the 
 
 ## Party history
 
-- Recorded at votes in the store: UCR - UNIÓN CÍVICA RADICAL (first 23 February 2024, last 24 September 2026).
+- Recorded at votes in the store: UCR - UNIÓN CÍVICA RADICAL (first 23 February 2024, last 29 October 2026).
 
 ## Votes on our ground (6)
 
@@ -69,9 +69,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 158 of 171 recorded vote(s) (13 absent), 2025-10-02 to 2026-09-24.
+- **Plenary votes** (derived): cast a vote in 170 of 183 recorded vote(s) (13 absent), 2025-12-26 to 2026-10-29.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-09-24. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-10-29. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

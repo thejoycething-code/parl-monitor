@@ -9,7 +9,7 @@ Argentina, Senado. From the parliamentary monitor's store; positions are as the 
 
 ## Length of service
 
-- Not in the service source read (ar-roster, 24 October 2026: each sitting member's current mandate on the Senate and Diputados rosters (the member's own mandate dates); earlier mandates are not read): nothing is said about this member's service.
+- Not in the service source read (ar-roster, 31 October 2026: each sitting member's current mandate on the Senate and Diputados rosters (the member's own mandate dates); earlier mandates are not read): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -57,12 +57,6 @@ Every vote:
 From the public part of the member's 2024 Declaración Jurada Patrimonial Integral (Ley 25.188), published by the Oficina Anticorrupción as open data; the family group's file is never read.
 
 The register's own words; nothing here is a judgement of the interest.
-
-## Attendance
-
-- **Plenary votes** (derived): cast a vote in 14 of 14 recorded vote(s), 2025-10-02 to 2025-10-02.
-
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-09-24. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 
