@@ -4,12 +4,12 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 
 - **Party:** PSD; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** Braga
-- **Status:** sitting, on the source's current list
+- **Status:** not on the source's current list
 - **Source id:** `9110`
 
 ## Length of service
 
-- **Serving since:** 25 October 2025 (Assembleia da República; legislature XVII; PSD; the current unbroken run of periods, as the source dates them)
+- **Periods:** 25 October 2025 to ? (Assembleia da República; legislature XVII; PSD)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
 Group spells, as the source dates them: PSD (3 June 2025 to 16 October 2026).
@@ -61,9 +61,8 @@ The latest 20:
 |---|---|---|---|---|
 | 6 Mar 2026 | [Altera o regime jurídico de mudança de sexo e de nome próprio no registo civil](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356298) | XVII/J/486 | author | sex-based rights, **watched** |
 
-## Committees and groups (5)
+## Committees and groups (1)
 
-- **Committees:** Comissão de Assuntos Europeus (Suplente, since 25 October 2025); Comissão de Cultura, Comunicação, Juventude e Desporto (Efetivo, since 26 February 2026); Comissão de Economia e Coesão Territorial (Efetivo, since 25 October 2025); Comissão Eventual para a Resiliência Nacional, Prevenção de Catástrofes Naturais e Acompanhamento do Portugal Transformação, Recuperação e Resiliência (PTRR) (Efetivo, since 27 May 2026).
 - **Cross-party groups:** Grupo Parlamentar de Amizade Portugal - Tailândia (Vice-Presidente, since 19 December 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

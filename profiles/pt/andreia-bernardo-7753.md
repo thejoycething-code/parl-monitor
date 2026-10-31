@@ -44,7 +44,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 20 of 21 sitting(s) (1 excused or with a reason given), 2025-07-02 to 2025-10-28.
+- **Plenary**: present at 26 of 27 sitting(s) (1 excused or with a reason given), 2025-06-03 to 2025-10-28.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

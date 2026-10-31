@@ -167,7 +167,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `XVII/R/874`. Add a `bill_directions` line (direction with/against, why) to config/pt_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc pt --confirm-direction XVII/R/874 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
-- 5CA: ar free speech and civil liberties, from CONFIRMED readings only. Readings for area 7: 6 signed, 1 unsigned. Only signed readings place anyone; unsigned divisions appear in Comments as evidence.
+- 5CA: ar free speech and civil liberties, from CONFIRMED readings only. Readings for area 7: 7 signed, 0 unsigned. Only signed readings place anyone; unsigned divisions appear in Comments as evidence.
 - Recorded votes on the bill (2), newest last:
   - 2026-06-12 ar 'Requerimento Baixa Comissão sem Votação (Generalidade): Requerimento, apresentado pelo...'  Aprovado
   - 2026-07-03 ar 'Votação Deliberação:'  Aprovado
@@ -180,3 +180,4 @@ Changelog:
 
 - 2026-10-10 tools/country_briefs.py drafted every cell
 - 2026-10-21 tools/country_briefs.py refreshed by the builder
+- 2026-10-31 tools/country_briefs.py refreshed by the builder

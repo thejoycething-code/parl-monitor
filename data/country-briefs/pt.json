@@ -47,13 +47,14 @@
  "pt-pela-garantia-do-acesso-efetivo-e-atempado-a-int-xvii-r-1202": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell",
-   "2026-10-21 tools/country_briefs.py refreshed by the builder"
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "36817d713b1f8077f0cba0b456572371c84d4690a5eee4bbd2bc5729f71dae62",
+  "content": "ea78fc3fb26b3abb5ca2ead781e10f5e5c4f9eba21c2746bde2a16e23d5a0e75",
   "generated": "2026-10-10",
   "key": "XVII/R/1202",
   "ready": false,
-  "sha": "b580267c8ebe2b2b102d5212ede3b39f8c1c3f85e98f45e69846d5b81e21f90c",
+  "sha": "c01678540fa4a6790b31f477fb080336673691990bcc4c47d7bf30dd97aea0e6",
   "title": "Pela garantia do acesso efetivo e atempado à interrupção voluntária da gravidez no Serviço Nacional de Saúde"
  },
  "pt-pela-isencao-de-irs-das-compensacoes-financeiras-xvii-r-835": {
@@ -71,13 +72,14 @@
  "pt-recomenda-ao-governo-a-autonomizacao-dos-crimes-xvii-r-874": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell",
-   "2026-10-21 tools/country_briefs.py refreshed by the builder"
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "a048bbfb4ee8e152754b7832ca15ff44a6fb1e4a04a5ed24be42b31f67119733",
+  "content": "6d2671ec9f5ece91b313521495062cb5103fb106fe49b5332f746e4b27db3cb7",
   "generated": "2026-10-10",
   "key": "XVII/R/874",
   "ready": false,
-  "sha": "66520ed5823b14797e4d46a1e1018f085b44a1b042cf27400da6ae52958f1698",
+  "sha": "4060c70181c886c3fbdb416df65f89618cbb533dc2aeb016d3dff2dc72ac97ee",
   "title": "Recomenda ao Governo a autonomização dos crimes de ódio no Relatório Anual de Segurança Interna"
  },
  "pt-recomenda-ao-governo-o-reforco-das-competencias-xvii-r-1294": {
@@ -107,25 +109,27 @@
  },
  "pt-recomenda-ao-governo-que-garanta-a-sustentabilid-xvii-r-1008": {
   "changelog": [
-   "2026-10-10 tools/country_briefs.py drafted every cell"
+   "2026-10-10 tools/country_briefs.py drafted every cell",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "381a9c401c27dfa3f1747157c16a7a7ee172349cf083095546b4cd12dd9db128",
+  "content": "cfcbfd6362ecd762c151f697b6964c6a61ed03aa7608abcbd7d76add610429f8",
   "generated": "2026-10-10",
   "key": "XVII/R/1008",
   "ready": false,
-  "sha": "159a5cbe764f82b6cdd0ffc0bd359e4dc8dc10016624ef790d1bd89c57f8808d",
+  "sha": "86cd0d6388efc4d4087b9a524ddaec936a0c10c972bd5a0f9bfd68e17d3af7a4",
   "title": "Recomenda ao Governo que garanta a sustentabilidade financeira e operacional das respostas de apoio a vítimas de violência doméstica e de tráfico de seres humanos"
  },
  "pt-recomenda-ao-governo-que-se-oponha-resolutamente-xvii-r-1144": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell",
-   "2026-10-21 tools/country_briefs.py refreshed by the builder"
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "f029a67e6086755a9401a1be8fa196f6236517de2e510ddd8f4a49142829928e",
+  "content": "957ca47642b16460d5591fad883403b853937877f4e4d134e3481d86244bfa97",
   "generated": "2026-10-10",
   "key": "XVII/R/1144",
   "ready": false,
-  "sha": "9305a96c455416de38220ad6fa75311ebcddd5066bf9c96e4d60f65c20e7fc9b",
+  "sha": "069001c2660f88de3724400e11aa7acd11729ea81a09f81fe009500e41e43b54",
   "title": "Recomenda ao Governo que se oponha resolutamente à adopção do European Democracy Shield"
  }
 }

@@ -1,6 +1,6 @@
 # Portugal: member profiles
 
-Store read 24 October 2026. 250 member(s) listed (sitting, or with a record), 248 with a record on our ground (a profile each); 94 vote(s) on our ground in the store.
+Store read 31 October 2026. 251 member(s) listed (sitting, or with a record), 249 with a record on our ground (a profile each); 94 vote(s) on our ground in the store.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions | 5CA |
 |---|---|---|---|---|---|---|---|---|
@@ -13,6 +13,7 @@ Store read 24 October 2026. 250 member(s) listed (sitting, or with a record), 24
 | [Almiro Moreira](almiro-moreira-8152.md) | PSD | Assembleia da República | Aveiro | serving since 26 March 2024 | 73 | 2 |  | 6 area(s) (1 auto) |
 | [Amílcar Almeida](amilcar-almeida-8157.md) | PSD | Assembleia da República | Vila Real | serving since 26 March 2024 | 73 | 1 |  | 6 area(s) (1 auto) |
 | [Ana Bernardo](ana-bernardo-7913.md) | PS | Assembleia da República | Lisboa | serving since 29 March 2022 | 74 | 1 |  | 7 area(s) (2 auto) |
+| [Ana Catarina Peixoto](ana-catarina-peixoto-9112.md) | PSD | Assembleia da República | Braga |  | 73 |  |  |  |
 | [Ana Gabriela Cabilhas](ana-gabriela-cabilhas-8179.md) | PSD | Assembleia da República | Porto | serving since 26 March 2024 | 73 | 1 |  | 6 area(s) (1 auto) |
 | [Ana Isabel Ferreira](ana-isabel-ferreira-9506.md) | PSD | Assembleia da República | Porto | serving since 3 June 2025 | 73 | 3 |  | 6 area(s) (1 auto) |
 | [Ana Martins](ana-martins-8196.md) | CH | Assembleia da República | Açores | serving since 3 June 2025 | 74 | 18 |  | 7 area(s) (2 auto) |
@@ -62,7 +63,7 @@ Store read 24 October 2026. 250 member(s) listed (sitting, or with a record), 24
 | [Eduardo Pinheiro](eduardo-pinheiro-7460.md) | PS | Assembleia da República | Porto | serving since 2 April 2024 | 74 | 1 |  | 7 area(s) (2 auto) |
 | [Eduardo Teixeira](eduardo-teixeira-2576.md) | CH | Assembleia da República | Viana do Castelo | serving since 26 March 2024; 2 earlier period(s) from 20 June 2011 | 74 | 18 |  | 7 area(s) (2 auto) |
 | [Eliseu Neves](eliseu-neves-8465.md) | CH | Assembleia da República | Coimbra | serving since 26 March 2024 | 74 | 18 |  | 7 area(s) (2 auto) |
-| [Elza Pais](elza-pais-4209.md) | PS | Assembleia da República | Viseu | serving since 26 March 2024; 2 earlier period(s) from 15 October 2009 | 74 | 5 |  | 7 area(s) (2 auto) |
+| [Elza Pais](elza-pais-4209.md) | PS | Assembleia da República | Viseu | serving since 26 March 2024; 2 earlier period(s) from 15 October 2009 | 74 | 5 |  | 8 area(s) (1 speech, 2 auto) |
 | [Emanuel Câmara](emanuel-camara-9389.md) | PS | Assembleia da República | Madeira | serving since 2 November 2025 | 64 |  |  | 6 area(s) (2 auto) |
 | [Emídio Guerreiro](emidio-guerreiro-2114.md) | PSD | Assembleia da República | Braga | serving since 26 March 2024; 2 earlier period(s) from 10 March 2005 | 73 |  |  | 6 area(s) (1 auto) |
 | [Eurico Brilhante Dias](eurico-brilhante-dias-5600.md) | PS | Assembleia da República | Leiria | serving since 29 March 2022; 2 earlier period(s) from 23 October 2015 | 74 | 2 |  | 7 area(s) (2 auto) |
@@ -116,7 +117,7 @@ Store read 24 October 2026. 250 member(s) listed (sitting, or with a record), 24
 | [João Lopes Aleixo](joao-lopes-aleixo-7589.md) | CH | Assembleia da República | Portalegre | serving since 3 June 2025 | 74 | 18 |  | 7 area(s) (2 auto) |
 | [João Paulo Graça](joao-paulo-graca-7358.md) | CH | Assembleia da República | Faro | serving since 26 March 2024 | 74 | 18 |  | 7 area(s) (2 auto) |
 | [João Pedro Louro](joao-pedro-louro-7408.md) | PSD | Assembleia da República | Lisboa | serving since 3 June 2025 | 73 | 1 |  | 6 area(s) (1 auto) |
-| [João Pinho de Almeida](joao-pinho-de-almeida-1657.md) | CDS-PP | Assembleia da República | Porto | serving since 6 June 2025; 4 earlier period(s) from 5 April 2002 | 74 | 7 |  | 6 area(s) (2 auto) |
+| [João Pinho de Almeida](joao-pinho-de-almeida-1657.md) | CDS-PP | Assembleia da República | Porto | serving since 6 June 2025; 4 earlier period(s) from 5 April 2002 | 74 | 7 |  | 7 area(s) (1 speech, 2 auto) |
 | [João Ribeiro](joao-ribeiro-8591.md) | CH | Assembleia da República | Castelo Branco | serving since 26 March 2024 | 74 | 18 |  | 7 area(s) (2 auto) |
 | [João Tilly](joao-tilly-8596.md) | CH | Assembleia da República | Viseu | serving since 26 March 2024 | 74 | 18 |  | 7 area(s) (2 auto) |
 | [João Torres](joao-torres-4405.md) | PS | Assembleia da República | Porto | serving since 31 March 2022; 2 earlier period(s) from 23 October 2015 | 74 | 1 |  | 7 area(s) (2 auto) |
@@ -135,7 +136,7 @@ Store read 24 October 2026. 250 member(s) listed (sitting, or with a record), 24
 | [José Luís Carneiro](jose-luis-carneiro-2105.md) | PS | Assembleia da República | Braga | serving since 2 April 2024; 3 earlier period(s) from 12 March 2005 | 74 |  |  | 7 area(s) (2 auto) |
 | [José Pedro Aguiar-Branco](jose-pedro-aguiar-branco-2061.md) | PSD | Assembleia da República | Viana do Castelo | serving since 26 March 2024; 2 earlier period(s) from 12 March 2005 | 73 |  |  | 6 area(s) (1 auto) |
 | [Júlia Rodrigues](julia-rodrigues-4551.md) | PS | Assembleia da República | Bragança | serving since 3 June 2025; 1 earlier period(s) from 27 November 2015 | 74 |  |  | 7 area(s) (2 auto) |
-| [Leandro Ferreira Luís](leandro-ferreira-luis-9110.md) | PSD | Assembleia da República | Braga | serving since 25 October 2025 | 63 | 1 |  | 5 area(s) (1 auto) |
+| [Leandro Ferreira Luís](leandro-ferreira-luis-9110.md) | PSD | Assembleia da República | Braga |  | 63 | 1 |  | 5 area(s) (1 auto) |
 | [Leonor Cipriano](leonor-cipriano-5595.md) | PSD | Assembleia da República | Castelo Branco | serving since 6 June 2025; 1 earlier period(s) from 3 June 2025 | 73 | 1 |  | 6 area(s) (1 auto) |
 | [Lia Ferreira](lia-ferreira-8387.md) | PS | Assembleia da República | Aveiro | last period ended 21 April 2026 | 24 | 1 |  | 3 area(s) (1 auto) |
 | [Liliana Fidalgo](liliana-fidalgo-7667.md) | PSD | Assembleia da República | Lisboa | serving since 3 November 2025 | 63 | 1 |  | 5 area(s) (1 auto) |
@@ -264,7 +265,7 @@ Store read 24 October 2026. 250 member(s) listed (sitting, or with a record), 24
 - 'Their vote meant' (watched and tier-1 votes) says what the member's Yes or No did, in English, by rule from the vote's wording and the bill, by the free session judge, or as a person wrote it in config/vote-meanings-pt.yaml (which wins); it is what the vote did, never whose side it was on.
 - 5CA placement: the country's 5CA sheets (data/5ca/pt-5ca-*.csv, src/country5ca.py), from votes a named person signed off; where none places the member, from SPEECH READINGS, the free session judge's reading of their own speeches and questions (src/stance_pass.py), and then from AUTOMATIC verdicts, neither signed off.
 - Length of service: the parliament's own record of each member's periods (src/member_service.py; pt-informacaobase read 17 October 2026: every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase)). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
-- DERIVED positions follow the record of who sat: where the parliament dates a member's seats and group, a member is given a group's vote only for a day they sat, and by the group they were in that day ('group's vote on the day'); 349 position(s) the store's derivation by today's group would have given were left out on that ground. A member without dated rows is derived by their latest group, as labelled.
-- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; pt-amizade read 2026-10-24 (310 row(s)); pt-ofertas read 2026-10-24 (85 row(s)); pt-orgaos read 2026-10-24 (1156 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml).
-- Attendance: sittings from the parliament's own open data (src/attendance.py; pt-plenario read 2026-10-24 (XVII legislature, 120 of 126 listed sittings stored; 6 left for later runs)). Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences.
+- DERIVED positions follow the record of who sat: where the parliament dates a member's seats and group, a member is given a group's vote only for a day they sat, and by the group they were in that day ('group's vote on the day'); 339 position(s) the store's derivation by today's group would have given were left out on that ground. A member without dated rows is derived by their latest group, as labelled.
+- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; pt-amizade read 2026-10-31 (310 row(s)); pt-ofertas read 2026-10-31 (87 row(s)); pt-orgaos read 2026-10-31 (1156 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml).
+- Attendance: sittings from the parliament's own open data (src/attendance.py; pt-plenario read 2026-10-31 (XVII legislature, 128 of 128 listed sittings stored)). Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences.
 - Generated by tools/member_profiles.py from the store each week; do not edit by hand.

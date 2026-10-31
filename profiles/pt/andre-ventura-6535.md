@@ -84,18 +84,20 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (2)
+## Declared interests (4)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
+| Ofertas | Camisola Principal Oficial 26 da Alemanha - Seleção da Alemanha de Futebol - Personalizada; Ofertante: Militante do Partido; Destino final: Devolução ao Deputado ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=6535&lg=XVII), made public 16 October 2026) |  | 170,00 € |  |
 | Ofertas | Cremes / maquilhagem diversa; Ofertante: Particular; Destino final: Devolução ao Deputado ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=6535&lg=XVII), made public 6 August 2025) |  | 100,00 € |  |
 | Ofertas | Perfumes diversos; Ofertante: Particular; Destino final: Devolução ao Deputado ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=6535&lg=XVII), made public 4 August 2025) |  | 300,00 € |  |
+| Ofertas | Sineta com cabo de madeira; Ofertante: International Club of Portugal; Destino final: Devolução ao Deputado ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=6535&lg=XVII), made public 22 October 2026) |  | 50,00 € |  |
 
 The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 85 of 111 sitting(s) (23 excused or with a reason given), 2025-07-02 to 2026-10-21.
+- **Plenary**: present at 93 of 119 sitting(s) (25 excused or with a reason given), 2025-06-03 to 2026-10-28.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

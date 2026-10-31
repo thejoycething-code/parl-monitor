@@ -169,7 +169,7 @@ Left blank at build time (rulebook cell 35).
 - SIGN-OFF: bill direction `XVII/R/1144` = with is a DRAFT (Opposition to the European Democracy Shield; rejected 25 September 2026.). Confirm with `python3 tools/country_5ca.py --cc pt --confirm-direction XVII/R/1144 --by NAME`; the ask, the storytelling line and the campaign name wait for it.
 - Readings of this bill's watched or tier-1 votes: 1 on file, 1 confirmed, 0 waiting.
 - Confirm in docs/5ca-pt-readings.md (tick, then `python3 tools/country_5ca.py --cc pt --sign-from-doc --by NAME`).
-- 5CA: ar free speech and civil liberties, from CONFIRMED readings only. Readings for area 7: 6 signed, 1 unsigned. Only signed readings place anyone; unsigned divisions appear in Comments as evidence.
+- 5CA: ar free speech and civil liberties, from CONFIRMED readings only. Readings for area 7: 7 signed, 0 unsigned. Only signed readings place anyone; unsigned divisions appear in Comments as evidence.
 - Recorded votes on the bill (1), newest last:
   - 2026-09-25 ar 'Votação final:'  Rejeitado
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Portuguese (Portugal).
@@ -181,3 +181,4 @@ Changelog:
 
 - 2026-10-10 tools/country_briefs.py drafted every cell
 - 2026-10-21 tools/country_briefs.py refreshed by the builder
+- 2026-10-31 tools/country_briefs.py refreshed by the builder

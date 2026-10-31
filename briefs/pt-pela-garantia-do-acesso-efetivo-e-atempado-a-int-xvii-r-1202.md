@@ -35,13 +35,13 @@ Life
 
 What: Pela garantia do acesso efetivo e atempado à interrupção voluntária da gravidez no Serviço Nacional de Saúde. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assembleia da República. Where it stands: Anúncio (last recorded event: 2026-08-18). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 58 with us, 159 against, 15 undecided or with no record (Assembleia da República). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 58 with us, 160 against, 14 undecided or with no record (Assembleia da República). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Pela garantia do acesso efetivo e atempado à interrupção voluntária da gravidez no Serviço Nacional de Saúde (XVII/R/1202)
 - Who: [CAMPAIGNER: who brought it]; Assembleia da República
 - Stage: Anúncio (2026-08-18)
 - Next date: none published
-- 5CA summary: 58 with us, 159 against, 15 undecided or with no record (Assembleia da República).
+- 5CA summary: 58 with us, 160 against, 14 undecided or with no record (Assembleia da República).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,7 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Assembleia da República (deputados).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 15; allies (++): 58; firm opponents (--): 159, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 14; allies (++): 58; firm opponents (--): 160, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 15; all
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 58 with us, 159 against, 15 undecided or with no record (Assembleia da República).
+1. **Vote arithmetic:** 58 with us, 160 against, 14 undecided or with no record (Assembleia da República).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Assembleia da República): ++ x58  + x0  0 x15  - x0  -- x159. Targets (Y): 15. The sheet is beside this file: pt-pela-garantia-do-acesso-efetivo-e-atempado-a-int-xvii-r-1202-5ca.csv.
+Five Column Analysis (Assembleia da República): ++ x58  + x0  0 x14  - x0  -- x160. Targets (Y): 14. The sheet is beside this file: pt-pela-garantia-do-acesso-efetivo-e-atempado-a-int-xvii-r-1202-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -177,3 +177,4 @@ Changelog:
 
 - 2026-10-10 tools/country_briefs.py drafted every cell
 - 2026-10-21 tools/country_briefs.py refreshed by the builder
+- 2026-10-31 tools/country_briefs.py refreshed by the builder
