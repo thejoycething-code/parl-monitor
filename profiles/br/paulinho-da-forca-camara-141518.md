@@ -20,13 +20,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: SD (first 25 October 2016, last 5 December 2018); SOLIDARIEDADE (first 12 February 2019, last 14 October 2026).
+- Recorded at votes in the store: PDT (first 7 December 2010, last 20 March 2012); SD (first 28 April 2015, last 5 December 2018); SOLIDARIEDADE (first 12 February 2019, last 14 October 2026).
 
-## Votes on our ground (49)
+## Votes on our ground (59)
 
-Recorded positions (49): “Sim” 27, “Não” 22.
-By area (every vote): abortion: “Sim” 7, “Não” 4; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 3, “Sim” 3; free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 9, “Não” 3; marriage and family: “Não” 8, “Sim” 2; gambling and betting: “Não” 4, “Sim” 4; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 9 vote(s): followed 8, differed 1.
+Recorded positions (59): “Sim” 35, “Não” 24.
+By area (every vote): abortion: “Sim” 7, “Não” 5; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 3, “Sim” 3; free speech and civil liberties: “Sim” 4; religious freedom: “Sim” 10, “Não” 4; marriage and family: “Não” 9, “Sim” 2; surrogacy and embryology: “Sim” 1; gambling and betting: “Sim” 7, “Não” 4; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 14 vote(s): followed 13, differed 1.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0.
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 24 Feb 2022 | Sim | SOLIDARIEDADE (at the vote) | [Mantido o texto. Sim: 327; não: 48; abstenção: 6; total: 377.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 | 24 Feb 2022 | Não | SOLIDARIEDADE (at the vote) | [Rejeitada a Emenda de Plenário nº 11. Sim: 166; não: 240; abstenção: 6; total: 412.; on: PL 2234/2022: Revoga os dispositivos legais que me…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 
-29 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+39 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 

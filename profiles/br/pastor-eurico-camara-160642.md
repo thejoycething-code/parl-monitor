@@ -20,13 +20,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PHS (first 25 October 2016, last 27 March 2018); PEN (first 10 April 2018, last 22 May 2018); PATRI (first 28 May 2018, last 28 May 2019); PATRIOTA (first 5 June 2019, last 29 March 2022); PSDB (first 11 December 2019, last 14 October 2026); PL (first 30 March 2022, last 8 April 2026).
+- Recorded at votes in the store: PSB (first 10 May 2011, last 21 October 2015); PHS (first 31 May 2016, last 27 March 2018); PEN (first 10 April 2018, last 22 May 2018); PATRI (first 28 May 2018, last 28 May 2019); PATRIOTA (first 5 June 2019, last 29 March 2022); PSDB (first 11 December 2019, last 14 October 2026); PL (first 30 March 2022, last 8 April 2026).
 
-## Votes on our ground (137)
+## Votes on our ground (149)
 
-Recorded positions (137): “Sim” 73, “Não” 64.
-By area (every vote): abortion: “Sim” 18, “Não” 13; sex-based rights: “Não” 2, “Sim” 2; parental rights and education: “Não” 12, “Sim” 9; free speech and civil liberties: “Não” 3, “Sim” 2; religious freedom: “Sim” 20, “Não” 15; marriage and family: “Sim” 13, “Não” 11; prostitution and trafficking: “Não” 1; gambling and betting: “Sim” 11, “Não” 8; drug decriminalisation: “Não” 2, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 104 vote(s): followed 90, differed 9, free vote 5.
+Recorded positions (149): “Sim” 82, “Não” 67.
+By area (every vote): abortion: “Sim” 21, “Não” 14; sex-based rights: “Não” 2, “Sim” 2; parental rights and education: “Não” 12, “Sim” 9; free speech and civil liberties: “Não” 4, “Sim” 4; religious freedom: “Sim” 22, “Não” 15; marriage and family: “Sim” 14, “Não” 12; surrogacy and embryology: “Não” 1, “Sim” 1; prostitution and trafficking: “Não” 1; gambling and betting: “Sim” 11, “Não” 8; drug decriminalisation: “Não” 2, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 114 vote(s): followed 97, differed 11, free vote 6.
 With us or against us, on the 13 recorded vote(s) with a verdict: with us 13, against us 0 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 8 Oct 2025 | Sim | PL (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 | 20 Aug 2025 | Sim | PL (at the vote) | [Aprovada a matéria destacada. Fica mantido o texto do Relator. Resultado: 27 votos "Sim", 18 votos "Não". Quórum de votação: 45 votos.; on:…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2428122) · bill's areas · party line: Sim | free speech and civil liberties, tier 2 |
 
-117 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+129 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (50)
 

@@ -22,12 +22,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PTN (first 25 October 2016, last 16 May 2017); PODE (first 23 May 2017, last 3 September 2019); PSC (first 4 September 2019, last 21 December 2022); REPUBLICANOS (first 14 March 2023, last 14 October 2026).
+- Recorded at votes in the store: PSDC (first 25 March 2015, last 20 October 2015); PTN (first 2 June 2016, last 16 May 2017); PODE (first 23 May 2017, last 3 September 2019); PSC (first 4 September 2019, last 21 December 2022); REPUBLICANOS (first 14 March 2023, last 14 October 2026).
 
-## Votes on our ground (102)
+## Votes on our ground (108)
 
-Recorded positions (102): “Sim” 53, “Não” 49.
-By area (every vote): abortion: “Sim” 11, “Não” 8; sex-based rights: “Não” 2, “Sim” 1; parental rights and education: “Não” 8, “Sim” 7; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 18, “Não” 13; marriage and family: “Não” 10, “Sim” 9; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 8, “Não” 6; drug decriminalisation: “Não” 1.
+Recorded positions (108): “Sim” 58, “Não” 50.
+By area (every vote): abortion: “Sim” 11, “Não” 8; sex-based rights: “Não” 2, “Sim” 1; parental rights and education: “Não” 8, “Sim” 7; free speech and civil liberties: “Sim” 5, “Não” 2; religious freedom: “Sim” 19, “Não” 13; marriage and family: “Não” 10, “Sim” 9; surrogacy and embryology: “Sim” 2, “Não” 1; gambling and betting: “Sim” 8, “Não” 6; drug decriminalisation: “Não” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 52 vote(s): followed 48, differed 4.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 9, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -56,7 +56,7 @@ The latest 20:
 | 28 May 2025 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 3.224, de 2024, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 16 Oct 2024 | Não | REPUBLICANOS (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 149; Não: 204; Total: 353.; on: PL 5010/2013: Dispõe sobre o controle de material genético animal…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=565397) · bill's areas | surrogacy and embryology, tier 2 |
 
-82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+88 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (46)
 

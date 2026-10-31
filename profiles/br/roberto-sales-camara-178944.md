@@ -4,6 +4,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** DEM; latest seen in the member list
 - **Constituency or region:** RJ
+- **Status:** not on the source's current list
 - **Source id:** `camara-178944`
 
 ## Length of service
@@ -16,12 +17,12 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PRB (first 25 October 2016, last 28 February 2018); DEM (first 10 April 2018, last 12 December 2018).
+- Recorded at votes in the store: PRB (first 12 August 2015, last 28 February 2018); DEM (first 10 April 2018, last 12 December 2018).
 
-## Votes on our ground (1)
+## Votes on our ground (4)
 
-Recorded positions (1): “Sim” 1.
-By area (every vote): parental rights and education: “Sim” 1.
+Recorded positions (4): “Sim” 3, “Não” 1.
+By area (every vote): parental rights and education: “Sim” 1; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 1 vote(s): followed 1.
 
 Every vote:
@@ -29,6 +30,9 @@ Every vote:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 15 Feb 2017 | Sim | PRB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 274; não: 15; abstenção: 1; total: 290.; on: PL 5850/2016: Altera a Lei nº 8.0…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2092189) · bill's areas · party line: Sim | parental rights and education, tier 2 |
+| 20 Oct 2015 | Não | PRB (at the vote) | [Mantida a expressão destacada. Sim: 273; não: 145; abstenção: 1; total: 419.; on: PL 3232/1992: Dispõe sobre a liberdade de imprensa, de op…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas | free speech and civil liberties, tier 2 |
+| 20 Oct 2015 | Sim | PRB (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 206; não: 219; abstenção: 1; total: 426 (votação nominal, de ofício); on: PL 3232/1992: Dispõe so…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas | free speech and civil liberties, tier 2 |
+| 12 Aug 2015 | Sim | PRB (at the vote) | [Aprovada a Emenda Aglutinativa nº 4. Sim: 362; não: 85; abstenção: 3; total: 450.; on: PL 2016/2015: Altera a Lei nº 12.850, de 2 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1514014) · bill's areas | religious freedom, tier 2 |
 
 ## Notes
 

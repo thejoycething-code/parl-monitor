@@ -17,12 +17,12 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PV (first 25 October 2016, last 10 April 2018); PPL (first 11 April 2018, last 2 April 2019); PROS (first 24 April 2019, last 31 March 2022); MDB (first 5 April 2022, last 21 December 2022).
+- Recorded at votes in the store: PTC (first 25 March 2015, last 20 October 2015); PV (first 31 May 2016, last 10 April 2018); PPL (first 11 April 2018, last 2 April 2019); PROS (first 24 April 2019, last 31 March 2022); MDB (first 5 April 2022, last 21 December 2022).
 
-## Votes on our ground (73)
+## Votes on our ground (79)
 
-Recorded positions (73): “Não” 42, “Sim” 31.
-By area (every vote): abortion: “Não” 11, “Sim” 5; sex-based rights: “Sim” 1; parental rights and education: “Não” 10, “Sim” 5; religious freedom: “Sim” 12, “Não” 11; marriage and family: “Não” 8, “Sim” 7; gambling and betting: “Não” 2, “Sim” 2.
+Recorded positions (79): “Não” 44, “Sim” 35.
+By area (every vote): abortion: “Não” 11, “Sim” 6; sex-based rights: “Sim” 1; parental rights and education: “Não” 10, “Sim” 5; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 13, “Não” 11; marriage and family: “Não” 8, “Sim” 7; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Não” 2, “Sim” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 55 vote(s): followed 48, differed 4, free vote 3.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -51,7 +51,7 @@ The latest 20:
 | 16 Feb 2022 | Não | PROS (at the vote) | [Rejeitado o destaque. Sim: 115; não: 244; abstenção: 1; total: 360.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 | 16 Feb 2022 | Não | PROS (at the vote) | [Rejeitado o destaque. Sim: 116; não: 258; abstenção: 1; total: 375.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 
-53 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+59 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

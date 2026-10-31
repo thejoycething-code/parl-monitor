@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 25 October 2016, last 10 April 2018); PMDB (first 11 April 2018, last 16 May 2018); MDB (first 22 May 2018, last 29 March 2022); REPUBLICANOS (first 30 March 2022, last 21 December 2022).
+- Recorded at votes in the store: PSD (first 16 April 2015, last 10 April 2018); PMDB (first 11 April 2018, last 16 May 2018); MDB (first 22 May 2018, last 29 March 2022); REPUBLICANOS (first 30 March 2022, last 21 December 2022).
 
-## Votes on our ground (63)
+## Votes on our ground (68)
 
-Recorded positions (63): “Sim” 33, “Não” 30.
-By area (every vote): abortion: “Não” 12, “Sim” 8; sex-based rights: “Não” 1; parental rights and education: “Sim” 3, “Não” 1; religious freedom: “Sim” 11, “Não” 6; marriage and family: “Sim” 8, “Não” 7; gambling and betting: “Sim” 5, “Não” 4.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 55 vote(s): followed 51, differed 1, free vote 3.
+Recorded positions (68): “Sim” 37, “Não” 31.
+By area (every vote): abortion: “Não” 12, “Sim” 9; sex-based rights: “Não” 1; parental rights and education: “Sim” 3, “Não” 1; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 12, “Não” 6; marriage and family: “Sim” 8, “Não” 7; surrogacy and embryology: “Sim” 1; gambling and betting: “Sim” 5, “Não” 4.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 60 vote(s): followed 55, differed 1, free vote 4.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 16 Feb 2022 | Não | MDB (at the vote) | [Rejeitado o Requerimento. Sim: 106; não: 267; abstenção: 1; total: 374.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, p…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 | 16 Feb 2022 | Não | MDB (at the vote) | [Rejeitado o Requerimento. Sim: 115; não: 286; abstenção: 1; total: 402.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, p…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 
-43 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+48 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

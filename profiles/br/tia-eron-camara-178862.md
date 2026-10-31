@@ -17,12 +17,12 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PRB (first 25 October 2016, last 11 December 2018); REPUBLICANOS (first 8 March 2021, last 30 March 2022).
+- Recorded at votes in the store: PRB (first 28 April 2015, last 11 December 2018); REPUBLICANOS (first 8 March 2021, last 30 March 2022).
 
-## Votes on our ground (49)
+## Votes on our ground (54)
 
-Recorded positions (49): “Sim” 25, “Não” 24.
-By area (every vote): abortion: “Não” 11, “Sim” 7; parental rights and education: “Sim” 3, “Não” 1; religious freedom: “Sim” 10, “Não” 8; gambling and betting: “Sim” 5, “Não” 4.
+Recorded positions (54): “Sim” 29, “Não” 25.
+By area (every vote): abortion: “Não” 11, “Sim” 7; parental rights and education: “Sim” 3, “Não” 1; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 11, “Não” 8; surrogacy and embryology: “Sim” 1; gambling and betting: “Sim” 5, “Não” 4.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 1 vote(s): followed 1.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -51,7 +51,7 @@ The latest 20:
 | 16 Dec 2021 | Sim | REPUBLICANOS (at the vote) | [Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 200, de 2016. Sim: 376; não: 30; abstenção: 5; total: 411.; on: PEC 200/…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
 | 16 Dec 2021 | Sim | REPUBLICANOS (at the vote) | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 200, de 2016. Sim: 393; não: 37; abstenção: 4; total: 434.; on: PEC 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
 
-29 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+34 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

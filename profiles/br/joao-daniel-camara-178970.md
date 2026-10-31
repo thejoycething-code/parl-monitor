@@ -21,13 +21,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 25 October 2016, last 14 October 2026).
+- Recorded at votes in the store: PT (first 25 March 2015, last 14 October 2026).
 
-## Votes on our ground (106)
+## Votes on our ground (113)
 
-Recorded positions (106): “Sim” 65, “Não” 35, “Obstrução” 5, “Abstenção” 1.
-By area (every vote): abortion: “Sim” 18, “Não” 6; sex-based rights: “Sim” 2; parental rights and education: “Sim” 11, “Não” 9, “Obstrução” 2, “Abstenção” 1; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 15, “Não” 9, “Obstrução” 3; marriage and family: “Sim” 7, “Não” 2; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 10, “Não” 7; drug decriminalisation: “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 102 vote(s): followed 98, differed 2, free vote 2.
+Recorded positions (113): “Sim” 70, “Não” 37, “Obstrução” 5, “Abstenção” 1.
+By area (every vote): abortion: “Sim” 19, “Não” 6; sex-based rights: “Sim” 2; parental rights and education: “Sim” 11, “Não” 9, “Obstrução” 2, “Abstenção” 1; free speech and civil liberties: “Sim” 6, “Não” 3; religious freedom: “Sim” 16, “Não” 9, “Obstrução” 3; marriage and family: “Sim” 7, “Não” 2; surrogacy and embryology: “Sim” 2, “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 10, “Não” 7; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 109 vote(s): followed 105, differed 2, free vote 2.
 With us or against us, on the 11 recorded vote(s) with a verdict: with us 0, against us 11 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 28 May 2025 | Sim | PT (at the vote) | [Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Sim | PT (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 3.224, de 2024, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-86 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+93 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (38)
 

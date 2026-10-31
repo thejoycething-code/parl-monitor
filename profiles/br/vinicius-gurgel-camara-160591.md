@@ -21,13 +21,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PR (first 25 October 2016, last 21 May 2019); PL (first 22 May 2019, last 14 October 2026).
+- Recorded at votes in the store: PR (first 20 March 2012, last 21 May 2019); PL (first 22 May 2019, last 14 October 2026).
 
-## Votes on our ground (94)
+## Votes on our ground (98)
 
-Recorded positions (94): “Sim” 50, “Não” 44.
-By area (every vote): abortion: “Sim” 15, “Não” 6; sex-based rights: “Sim” 2; parental rights and education: “Não” 9, “Sim” 7; free speech and civil liberties: “Não” 2, “Sim” 2; religious freedom: “Sim” 15, “Não” 13; marriage and family: “Sim” 10, “Não” 9; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 4, “Sim” 3; drug decriminalisation: “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 89 vote(s): followed 78, differed 6, free vote 5.
+Recorded positions (98): “Sim” 53, “Não” 45.
+By area (every vote): abortion: “Sim” 16, “Não” 6; sex-based rights: “Sim” 2; parental rights and education: “Não” 9, “Sim” 7; free speech and civil liberties: “Não” 3, “Sim” 3; religious freedom: “Sim” 16, “Não” 13; marriage and family: “Sim” 10, “Não” 9; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 4, “Sim” 3; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 91 vote(s): followed 80, differed 6, free vote 5.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 10, against us 0 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 27 Oct 2025 | Não | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 12 Aug 2025 | Sim | PL (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 
-74 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+78 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (7)
 

@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 25 October 2016, last 21 December 2022).
+- Recorded at votes in the store: DEM (first 10 May 2011, last 10 May 2011); PSD (first 20 March 2012, last 21 December 2022).
 
-## Votes on our ground (56)
+## Votes on our ground (65)
 
-Recorded positions (56): “Não” 31, “Sim” 25.
-By area (every vote): abortion: “Não” 8; parental rights and education: “Sim” 2, “Não” 1; religious freedom: “Sim” 13, “Não” 6; marriage and family: “Não” 11, “Sim” 5; gambling and betting: “Não” 5, “Sim” 5.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 54 vote(s): followed 50, differed 3, free vote 1.
+Recorded positions (65): “Não” 32, “Sim” 32, “Obstrução” 1.
+By area (every vote): abortion: “Não” 8, “Obstrução” 1, “Sim” 1; parental rights and education: “Sim” 2, “Não” 1; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 15, “Não” 6; marriage and family: “Não” 11, “Sim” 5, “Obstrução” 1; surrogacy and embryology: “Sim” 2; gambling and betting: “Não” 5, “Sim” 5.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 63 vote(s): followed 56, differed 5, free vote 2.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 16 Dec 2021 | Sim | PSD (at the vote) | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 200, de 2016. Sim: 393; não: 37; abstenção: 4; total: 434.; on: PEC 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
 | 30 Nov 2021 | Sim | PSD (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 1.749, de 2015, adotado pelo Relator da Comissão de Constituição e Justiça e de Cidadania. Sim…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1301128) · bill's areas · party line: Sim | religious freedom, tier 2 |
 
-36 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+45 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -20,13 +20,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PRB (first 12 February 2019, last 14 August 2019); REPUBLICANOS (first 20 August 2019, last 14 October 2026).
+- Recorded at votes in the store: DEM (first 7 December 2010, last 14 December 2010); PRB (first 12 February 2019, last 14 August 2019); REPUBLICANOS (first 20 August 2019, last 14 October 2026).
 
-## Votes on our ground (59)
+## Votes on our ground (62)
 
-Recorded positions (59): “Sim” 30, “Não” 29.
-By area (every vote): abortion: “Não” 2, “Sim” 1; sex-based rights: “Não” 2; parental rights and education: “Não” 8, “Sim” 4; free speech and civil liberties: “Não” 1; religious freedom: “Sim” 16, “Não” 7; marriage and family: “Não” 6, “Sim” 4; gambling and betting: “Sim” 5, “Não” 4; drug decriminalisation: “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 14 vote(s): followed 14.
+Recorded positions (62): “Sim” 32, “Não” 30.
+By area (every vote): abortion: “Não” 2, “Sim” 1; sex-based rights: “Não” 2; parental rights and education: “Não” 8, “Sim” 4; free speech and civil liberties: “Não” 1; religious freedom: “Sim” 16, “Não” 7; marriage and family: “Não” 6, “Sim” 4; gambling and betting: “Sim” 7, “Não” 5; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 17 vote(s): followed 16, differed 1.
 With us or against us, on the 11 recorded vote(s) with a verdict: with us 10, against us 1 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 18 May 2022 | Sim | REPUBLICANOS (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 3.179, de 2012, adotada pela Relatora da Comissão Especial, ressalvados os de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · their vote meant: to adopt the amendment or part put to the vote (“Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 3.179…”) on PL 1338/2022 (Home education (educação domiciliar)) (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 18 May 2022 | Não | REPUBLICANOS (at the vote) | [Rejeitado o Requerimento. Sim: 47; não: 275; abstenção: 2; total: 324.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 
-39 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+42 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (11)
 

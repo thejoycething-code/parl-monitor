@@ -17,15 +17,15 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 27 May 2020, last 10 December 2020).
+- Recorded at votes in the store: PMDB (first 7 December 2010, last 14 December 2010); MDB (first 27 May 2020, last 10 December 2020).
 
-## Votes on our ground (19)
+## Votes on our ground (21)
 
-Recorded positions (19): “Não” 11, “Sim” 8.
-By area (every vote): marriage and family: “Não” 11, “Sim” 8.
+Recorded positions (21): “Não” 12, “Sim” 9.
+By area (every vote): marriage and family: “Não” 11, “Sim” 8; gambling and betting: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 19 vote(s): followed 17, differed 2.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -48,6 +48,9 @@ Every vote:
 | 3 Dec 2020 | Não | MDB (at the vote) | [Rejeitada a Emenda de Comissão nº 137. Sim: 115; não: 242; abstenção: 1; total: 358.; on: MPV 996/2020: Institui o Programa Casa Verde e Am…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
 | 3 Dec 2020 | Não | MDB (at the vote) | [Rejeitada a Emenda de Comissão nº 408. Sim: 87; não: 220; abstenção: 1; total: 308.; on: MPV 996/2020: Institui o Programa Casa Verde e Ama…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
 | 3 Dec 2020 | Sim | MDB (at the vote) | [Mantido o texto. Sim: 224; não: 93; total: 317.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENTA: Institui o Program…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
+| 14 Dec 2010 | Não | PMDB (at the vote) | [Rejeitada a Subemenda Aglutinativa Global adotada pela Comissão de Finanças e Tributação. Sim: 144; não: 212; abstenção: 5; total: 361.; on…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=153275) · bill's areas | gambling and betting, tier 2 |
+
+1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

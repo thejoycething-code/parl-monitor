@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 25 October 2016, last 21 December 2022).
+- Recorded at votes in the store: PSDB (first 25 March 2015, last 21 December 2022).
 
-## Votes on our ground (46)
+## Votes on our ground (54)
 
-Recorded positions (46): “Sim” 27, “Não” 19.
-By area (every vote): abortion: “Sim” 6, “Não” 5; sex-based rights: “Sim” 1; parental rights and education: “Sim” 2; religious freedom: “Sim” 12, “Não” 3; marriage and family: “Não” 11, “Sim” 8; gambling and betting: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 43 vote(s): followed 43.
+Recorded positions (54): “Sim” 32, “Não” 22.
+By area (every vote): abortion: “Sim” 8, “Não” 5; sex-based rights: “Sim” 1; parental rights and education: “Sim” 2; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 12, “Não” 4; marriage and family: “Não” 11, “Sim” 8; surrogacy and embryology: “Sim” 2; gambling and betting: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 51 vote(s): followed 50, differed 1.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 6 Oct 2021 | Sim | PSDB (at the vote) | [Mantido o texto. Sim: 263; não: 116; total: 379.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para disciplinar as ativ…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Sim | abortion, tier 2 |
 | 6 Oct 2021 | Sim | PSDB (at the vote) | [Mantido o texto. Sim: 282; não: 108; total: 390.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para disciplinar as ativ…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Sim | abortion, tier 2 |
 
-26 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+34 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

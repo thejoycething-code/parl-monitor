@@ -21,13 +21,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 25 October 2016, last 22 February 2022); UNIÃO (first 23 February 2022, last 14 October 2026).
+- Recorded at votes in the store: DEM (first 16 April 2015, last 22 February 2022); UNIÃO (first 23 February 2022, last 14 October 2026).
 
-## Votes on our ground (100)
+## Votes on our ground (106)
 
-Recorded positions (100): “Sim” 54, “Não” 46.
-By area (every vote): abortion: “Sim” 10, “Não” 6; sex-based rights: “Sim” 2; parental rights and education: “Não” 12, “Sim” 5; free speech and civil liberties: “Sim” 4, “Não” 3; religious freedom: “Sim” 21, “Não” 8; marriage and family: “Não” 7, “Sim” 6; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 9, “Sim” 7; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 57 vote(s): followed 53, differed 3, free vote 1.
+Recorded positions (106): “Sim” 57, “Não” 49.
+By area (every vote): abortion: “Sim” 11, “Não” 6; sex-based rights: “Sim” 2; parental rights and education: “Não” 12, “Sim” 5; free speech and civil liberties: “Não” 5, “Sim” 5; religious freedom: “Sim” 21, “Não” 9; marriage and family: “Não” 7, “Sim” 6; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 9, “Sim” 7; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 63 vote(s): followed 57, differed 4, free vote 2.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 11, against us 1 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 5 Nov 2025 | Não | UNIÃO (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 4 Nov 2025 | Sim | UNIÃO (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
 
-80 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+86 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (16)
 

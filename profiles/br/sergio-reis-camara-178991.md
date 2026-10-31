@@ -4,6 +4,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** PRB; latest seen in the member list
 - **Constituency or region:** SP
+- **Status:** not on the source's current list
 - **Source id:** `camara-178991`
 
 ## Length of service
@@ -16,12 +17,12 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PRB (first 7 February 2017, last 5 December 2018).
+- Recorded at votes in the store: PRB (first 25 March 2015, last 5 December 2018).
 
-## Votes on our ground (1)
+## Votes on our ground (5)
 
-Recorded positions (1): “Sim” 1.
-By area (every vote): parental rights and education: “Sim” 1.
+Recorded positions (5): “Sim” 5.
+By area (every vote): abortion: “Sim” 1; parental rights and education: “Sim” 1; religious freedom: “Sim” 1; surrogacy and embryology: “Sim” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 1 vote(s): followed 1.
 
 Every vote:
@@ -29,6 +30,10 @@ Every vote:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 15 Feb 2017 | Sim | PRB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 274; não: 15; abstenção: 1; total: 290.; on: PL 5850/2016: Altera a Lei nº 8.0…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2092189) · bill's areas · party line: Sim | parental rights and education, tier 2 |
+| 12 Aug 2015 | Sim | PRB (at the vote) | [Aprovada a Emenda Aglutinativa nº 4. Sim: 362; não: 85; abstenção: 3; total: 450.; on: PL 2016/2015: Altera a Lei nº 12.850, de 2 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1514014) · bill's areas | religious freedom, tier 2 |
+| 28 Apr 2015 | Sim | PRB (at the vote) | [Aprovada a Subemenda Substitutiva Global oferecida pelo Relator da Comissão de Desenvolvimento Econômico, Indústria e Comércio ao Projeto d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=412728) · bill's areas | surrogacy and embryology, tier 2 |
+| 16 Apr 2015 | Sim | PRB (at the vote) | [Aprovado o Projeto de Lei Complementar nº 13 de 2015. Sim: 377; não: 10; total: 387.; on: PLP 13/2015: Altera a redação do art. 3.º da Lei…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=946620) · bill's areas | abortion, tier 2 |
+| 25 Mar 2015 | Sim | PRB (at the vote) | [Aprovado o Requerimento. Sim: 202; Não: 173; abstenção: 3; total: 377.; on: PL 34/2015: Altera e acresce dispositivos à Lei nº 11.105, de 2…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=412728) · bill's areas | surrogacy and embryology, tier 2 |
 
 ## Notes
 

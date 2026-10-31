@@ -20,12 +20,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PRB (first 25 October 2016, last 14 August 2019); REPUBLICANOS (first 20 August 2019, last 14 October 2026).
+- Recorded at votes in the store: PRB (first 25 March 2015, last 14 August 2019); REPUBLICANOS (first 20 August 2019, last 14 October 2026).
 
-## Votes on our ground (64)
+## Votes on our ground (70)
 
-Recorded positions (64): “Sim” 33, “Não” 26, “Artigo 17” 5.
-By area (every vote): abortion: “Não” 8, “Sim” 6; sex-based rights: “Não” 1; parental rights and education: “Sim” 5, “Artigo 17” 2, “Não” 2; free speech and civil liberties: “Não” 1; religious freedom: “Sim” 16, “Não” 11, “Artigo 17” 3; marriage and family: “Sim” 1; gambling and betting: “Não” 5, “Sim” 5.
+Recorded positions (70): “Sim” 38, “Não” 27, “Artigo 17” 5.
+By area (every vote): abortion: “Não” 8, “Sim” 6; sex-based rights: “Não” 1; parental rights and education: “Sim” 5, “Artigo 17” 2, “Não” 2; free speech and civil liberties: “Não” 2, “Sim” 2; religious freedom: “Sim” 17, “Não” 11, “Artigo 17” 3; marriage and family: “Sim” 1; surrogacy and embryology: “Sim” 2; gambling and betting: “Não” 5, “Sim” 5.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 7 vote(s): followed 7.
 With us or against us, on the 9 recorded vote(s) with a verdict: with us 8, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -54,7 +54,7 @@ The latest 20:
 | 24 Feb 2022 | Não | REPUBLICANOS (at the vote) | [Mantido o texto. Sim: 327; não: 48; abstenção: 6; total: 377.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 | 24 Feb 2022 | Não | REPUBLICANOS (at the vote) | [Rejeitada a Emenda de Plenário nº 11. Sim: 166; não: 240; abstenção: 6; total: 412.; on: PL 2234/2022: Revoga os dispositivos legais que me…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 
-44 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+50 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (5)
 

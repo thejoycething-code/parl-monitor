@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 25 October 2016, last 21 December 2022).
+- Recorded at votes in the store: PSB (first 25 March 2015, last 21 December 2022).
 
-## Votes on our ground (60)
+## Votes on our ground (68)
 
-Recorded positions (60): “Sim” 33, “Não” 20, “Abstenção” 5, “Obstrução” 2.
-By area (every vote): abortion: “Sim” 13, “Não” 5; parental rights and education: “Não” 7, “Sim” 4, “Abstenção” 2, “Obstrução” 1; religious freedom: “Sim” 8, “Não” 2, “Abstenção” 1, “Obstrução” 1; marriage and family: “Não” 5, “Sim” 4, “Abstenção” 1; gambling and betting: “Sim” 5, “Não” 2, “Abstenção” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 52 vote(s): followed 42, differed 6, free vote 4.
+Recorded positions (68): “Sim” 39, “Não” 22, “Abstenção” 5, “Obstrução” 2.
+By area (every vote): abortion: “Sim” 15, “Não” 5; parental rights and education: “Não” 7, “Sim” 4, “Abstenção” 2, “Obstrução” 1; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 9, “Não” 2, “Abstenção” 1, “Obstrução” 1; marriage and family: “Não” 5, “Sim” 4, “Abstenção” 1; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Sim” 5, “Não” 2, “Abstenção” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 60 vote(s): followed 47, differed 8, free vote 5.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 1, against us 3 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 24 Feb 2022 | Sim | PSB (at the vote) | [Mantido o texto. Sim: 355; não: 36; abstenção: 5; total: 396.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 | 24 Feb 2022 | Não | PSB (at the vote) | [Rejeitada a Emenda de Plenário nº 37. Sim: 162; não: 224; abstenção: 5; total: 391.; on: PL 2234/2022: Revoga os dispositivos legais que me…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 
-40 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+48 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

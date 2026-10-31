@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 25 October 2016, last 21 December 2022).
+- Recorded at votes in the store: PP (first 20 March 2012, last 21 December 2022).
 
-## Votes on our ground (45)
+## Votes on our ground (53)
 
-Recorded positions (45): “Sim” 24, “Não” 21.
-By area (every vote): abortion: “Não” 5, “Sim” 5; parental rights and education: “Não” 1; religious freedom: “Sim” 9, “Não” 6; marriage and family: “Sim” 7, “Não” 5; gambling and betting: “Sim” 5, “Não” 4.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 40 vote(s): followed 38, differed 2.
+Recorded positions (53): “Sim” 30, “Não” 23.
+By area (every vote): abortion: “Sim” 7, “Não” 5; parental rights and education: “Não” 1; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 11, “Não” 6; marriage and family: “Sim” 7, “Não” 5; surrogacy and embryology: “Sim” 1; gambling and betting: “Sim” 5, “Não” 4.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 42 vote(s): followed 39, differed 2, free vote 1.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 24 Nov 2021 | Sim | PP (at the vote) | [Aprovada Emenda do Senado Federal nº 5. Sim: 408; não: 21; abstenção: 1; total: 430.; on: PLP 134/2019: Estabelece as condições legais requ…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 24 Nov 2021 | Não | PP (at the vote) | [Rejeitada a Emenda do Senado Federal nº 1. Sim: 181; não: 258; total: 439.; on: PLP 134/2019: Estabelece as condições legais requeridas pel…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas · party line: Não | religious freedom, tier 2 |
 
-25 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+33 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -4,6 +4,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** DEM; latest seen in the member list
 - **Constituency or region:** PR
+- **Status:** not on the source's current list
 - **Source id:** `camara-180545`
 
 ## Length of service
@@ -16,19 +17,22 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 8 November 2016, last 21 November 2018).
+- Recorded at votes in the store: DEM (first 25 March 2015, last 21 November 2018).
 
-## Votes on our ground (1)
+## Votes on our ground (4)
 
-Recorded positions (1): “Sim” 1.
-By area (every vote): parental rights and education: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 1 vote(s): followed 1.
+Recorded positions (4): “Sim” 3, “Não” 1.
+By area (every vote): abortion: “Sim” 1; parental rights and education: “Sim” 1; surrogacy and embryology: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 4 vote(s): followed 4.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 15 Feb 2017 | Sim | DEM (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 274; não: 15; abstenção: 1; total: 290.; on: PL 5850/2016: Altera a Lei nº 8.0…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2092189) · bill's areas · party line: Sim | parental rights and education, tier 2 |
+| 28 Apr 2015 | Sim | DEM (at the vote) | [Aprovada a Subemenda Substitutiva Global oferecida pelo Relator da Comissão de Desenvolvimento Econômico, Indústria e Comércio ao Projeto d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=412728) · bill's areas · party line: Sim | surrogacy and embryology, tier 2 |
+| 16 Apr 2015 | Sim | DEM (at the vote) | [Aprovado o Projeto de Lei Complementar nº 13 de 2015. Sim: 377; não: 10; total: 387.; on: PLP 13/2015: Altera a redação do art. 3.º da Lei…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=946620) · bill's areas · party line: Sim | abortion, tier 2 |
+| 25 Mar 2015 | Não | DEM (at the vote) | [Aprovado o Requerimento. Sim: 202; Não: 173; abstenção: 3; total: 377.; on: PL 34/2015: Altera e acresce dispositivos à Lei nº 11.105, de 2…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=412728) · bill's areas · party line: Não | surrogacy and embryology, tier 2 |
 
 ## Notes
 

@@ -19,12 +19,12 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 7 August 2025, last 14 October 2026).
+- Recorded at votes in the store: PSB (first 8 December 2010, last 14 October 2026).
 
-## Votes on our ground (22)
+## Votes on our ground (24)
 
-Recorded positions (22): “Sim” 15, “Não” 7.
-By area (every vote): abortion: “Não” 3, “Sim” 2; sex-based rights: “Sim” 1; free speech and civil liberties: “Sim” 3, “Não” 2; religious freedom: “Sim” 7, “Não” 1; marriage and family: “Sim” 1; gambling and betting: “Não” 1; drug decriminalisation: “Sim” 2.
+Recorded positions (24): “Sim” 16, “Não” 8.
+By area (every vote): abortion: “Não” 3, “Sim” 2; sex-based rights: “Sim” 1; free speech and civil liberties: “Sim” 3, “Não” 2; religious freedom: “Sim” 7, “Não” 1; marriage and family: “Sim” 1; gambling and betting: “Não” 2, “Sim” 1; drug decriminalisation: “Sim” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 3 vote(s): followed 3.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -53,7 +53,7 @@ The latest 20:
 | 8 Oct 2025 | Não | PSB (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas · party line: Não | gambling and betting, tier 2 |
 | 20 Aug 2025 | Não | PSB (at the vote) | [Aprovado o Parecer, ressalvado(s) o(s) Destaque(s) com o seguinte resultado: 28 votos "Sim", 17 votos "Não". Quórum de votação: 45 votos, a…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2428122) · bill's areas | free speech and civil liberties, tier 2 |
 
-2 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+4 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (10)
 

@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 25 October 2016, last 22 February 2022); UNIÃO (first 23 February 2022, last 19 December 2024).
+- Recorded at votes in the store: DEM (first 25 March 2015, last 22 February 2022); UNIÃO (first 23 February 2022, last 19 December 2024).
 
-## Votes on our ground (78)
+## Votes on our ground (85)
 
-Recorded positions (78): “Não” 42, “Sim” 36.
-By area (every vote): abortion: “Não” 6, “Sim” 6; sex-based rights: “Não” 1; parental rights and education: “Não” 9, “Sim” 5; religious freedom: “Sim” 13, “Não” 10; marriage and family: “Não” 10, “Sim” 10; surrogacy and embryology: “Sim” 1; gambling and betting: “Não” 7, “Sim” 3.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 63 vote(s): followed 60, differed 2, free vote 1.
+Recorded positions (85): “Não” 44, “Sim” 41.
+By area (every vote): abortion: “Sim” 7, “Não” 6; sex-based rights: “Não” 1; parental rights and education: “Não” 9, “Sim” 5; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 14, “Não” 10; marriage and family: “Não” 10, “Sim” 10; surrogacy and embryology: “Sim” 2, “Não” 1; gambling and betting: “Não” 7, “Sim” 3.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 70 vote(s): followed 66, differed 2, free vote 2.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 5, against us 1 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 19 May 2022 | Não | UNIÃO (at the vote) | [Rejeitada a Emenda de Plenário n° 6. Sim: 111; não: 252: total: 363.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 19 May 2022 | Não | UNIÃO (at the vote) | [Rejeitada a Emenda de Plenário n° 4. Sim: 54; não: 271; total: 325.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 
-58 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+65 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (5)
 

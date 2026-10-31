@@ -17,16 +17,16 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PRB (first 25 October 2016, last 11 December 2018); REPUBLICANOS (first 15 December 2021, last 12 April 2022).
+- Recorded at votes in the store: PRB (first 16 April 2015, last 11 December 2018); REPUBLICANOS (first 15 December 2021, last 12 April 2022).
 
-## Votes on our ground (19)
+## Votes on our ground (24)
 
-Recorded positions (19): “Sim” 10, “Não” 9.
-By area (every vote): abortion: “Não” 4; parental rights and education: “Sim” 2, “Não” 1; religious freedom: “Sim” 2; gambling and betting: “Sim” 6, “Não” 4.
+Recorded positions (24): “Sim” 15, “Não” 9.
+By area (every vote): abortion: “Não” 4, “Sim” 1; parental rights and education: “Sim” 2, “Não” 1; free speech and civil liberties: “Sim” 2; religious freedom: “Sim” 3; surrogacy and embryology: “Sim” 1; gambling and betting: “Sim” 6, “Não” 4.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 1 vote(s): followed 1.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -49,6 +49,9 @@ Every vote:
 | 16 Dec 2021 | Sim | REPUBLICANOS (at the vote) | [Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 200, de 2016. Sim: 376; não: 30; abstenção: 5; total: 411.; on: PEC 200/…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
 | 16 Dec 2021 | Sim | REPUBLICANOS (at the vote) | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 200, de 2016. Sim: 393; não: 37; abstenção: 4; total: 434.; on: PEC 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
 | 15 Feb 2017 | Sim | PRB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 274; não: 15; abstenção: 1; total: 290.; on: PL 5850/2016: Altera a Lei nº 8.0…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2092189) · bill's areas · party line: Sim | parental rights and education, tier 2 |
+| 20 Oct 2015 | Sim | PRB (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 206; não: 219; abstenção: 1; total: 426 (votação nominal, de ofício); on: PL 3232/1992: Dispõe so…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas | free speech and civil liberties, tier 2 |
+
+4 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

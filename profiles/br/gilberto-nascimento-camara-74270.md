@@ -20,12 +20,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSC (first 25 October 2016, last 23 May 2023); PSD (first 24 May 2023, last 28 April 2026); PODE (first 6 May 2026, last 2 September 2026).
+- Recorded at votes in the store: PSC (first 16 April 2015, last 23 May 2023); PSD (first 24 May 2023, last 28 April 2026); PODE (first 6 May 2026, last 2 September 2026).
 
-## Votes on our ground (60)
+## Votes on our ground (66)
 
-Recorded positions (60): “Sim” 26, “Não” 23, “Artigo 17” 11.
-By area (every vote): abortion: “Sim” 6, “Não” 3, “Artigo 17” 1; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Sim” 4, “Artigo 17” 2, “Não” 2; free speech and civil liberties: “Não” 1; religious freedom: “Não” 9, “Sim” 8, “Artigo 17” 7; marriage and family: “Não” 6, “Sim” 5; gambling and betting: “Não” 3, “Sim” 2; drug decriminalisation: “Artigo 17” 1.
+Recorded positions (66): “Sim” 30, “Não” 25, “Artigo 17” 11.
+By area (every vote): abortion: “Sim” 7, “Não” 3, “Artigo 17” 1; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Sim” 4, “Artigo 17” 2, “Não” 2; free speech and civil liberties: “Não” 2, “Sim” 2; religious freedom: “Não” 10, “Sim” 8, “Artigo 17” 7; marriage and family: “Não” 6, “Sim” 5; surrogacy and embryology: “Sim” 1; gambling and betting: “Não” 3, “Sim” 2; drug decriminalisation: “Artigo 17” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 32 vote(s): followed 31, other 1.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -54,7 +54,7 @@ The latest 20:
 | 28 May 2025 | Sim | PSD (at the vote) | [Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Sim | PSD (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 3.224, de 2024, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-40 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+46 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (56)
 

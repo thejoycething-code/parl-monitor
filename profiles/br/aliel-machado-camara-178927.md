@@ -21,13 +21,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: REDE (first 8 November 2016, last 28 February 2018); PSB (first 13 March 2018, last 5 April 2022); PV (first 6 April 2022, last 14 October 2026).
+- Recorded at votes in the store: PCdoB (first 25 March 2015, last 12 August 2015); REDE (first 20 October 2015, last 28 February 2018); PSB (first 13 March 2018, last 5 April 2022); PV (first 6 April 2022, last 14 October 2026).
 
-## Votes on our ground (70)
+## Votes on our ground (77)
 
-Recorded positions (70): “Sim” 48, “Não” 19, “Obstrução” 3.
-By area (every vote): abortion: “Sim” 17, “Não” 4; sex-based rights: “Sim” 1; parental rights and education: “Sim” 6, “Não” 4, “Obstrução” 1; free speech and civil liberties: “Sim” 4; religious freedom: “Sim” 15, “Não” 4, “Obstrução” 2; marriage and family: “Sim” 3, “Não” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 6, “Não” 5.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 60 vote(s): followed 50, differed 7, free vote 3.
+Recorded positions (77): “Sim” 53, “Não” 21, “Obstrução” 3.
+By area (every vote): abortion: “Sim” 18, “Não” 4; sex-based rights: “Sim” 1; parental rights and education: “Sim” 6, “Não” 4, “Obstrução” 1; free speech and civil liberties: “Sim” 6, “Não” 1; religious freedom: “Sim” 16, “Não” 4, “Obstrução” 2; marriage and family: “Sim” 3, “Não” 2; surrogacy and embryology: “Não” 1, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 6, “Não” 5.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 67 vote(s): followed 57, differed 7, free vote 3.
 With us or against us, on the 8 recorded vote(s) with a verdict: with us 4, against us 4 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 21 Dec 2023 | Sim | PV (at the vote) | [Aprovadas as Emendas do Senado Federal nº 1 (na parte em que altera os arts. 1º e 14 do PL 3.626, de 2023); e das Emendas nºs 2, 4 a 7, 10…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · party line (Fdr PT-PCdoB-PV): Sim | gambling and betting, tier 2 |
 | 21 Dec 2023 | Não | PV (at the vote) | [Rejeitado o Requerimento. Sim: 100; não: 275; total: 375.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · party line (Fdr PT-PCdoB-PV): Não | gambling and betting, tier 2 |
 
-50 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+57 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (17)
 

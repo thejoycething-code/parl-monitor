@@ -20,13 +20,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 14 March 2023, last 7 April 2026).
+- Recorded at votes in the store: PP (first 7 December 2010, last 7 April 2026).
 
-## Votes on our ground (28)
+## Votes on our ground (32)
 
-Recorded positions (28): “Sim” 17, “Não” 11.
-By area (every vote): abortion: “Sim” 7, “Não” 2; parental rights and education: “Sim” 4, “Não” 2; free speech and civil liberties: “Sim” 2, “Não” 1; marriage and family: “Sim” 2; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 5, “Sim” 2; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 1 vote(s): followed 1.
+Recorded positions (32): “Sim” 18, “Não” 14.
+By area (every vote): abortion: “Sim” 7, “Não” 2; parental rights and education: “Sim” 4, “Não” 2; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 1; marriage and family: “Sim” 2; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 8, “Sim” 2; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 5 vote(s): followed 1, differed 3, free vote 1.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 21 Dec 2023 | Sim | PP (at the vote) | [Aprovadas as Emendas do Senado Federal nº 1 (na parte em que altera os arts. 1º e 14 do PL 3.626, de 2023); e das Emendas nºs 2, 4 a 7, 10…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 | 21 Dec 2023 | Não | PP (at the vote) | [Rejeitado o Requerimento. Sim: 100; não: 275; total: 375.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 
-8 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+12 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (29)
 

@@ -17,12 +17,12 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PRB (first 25 October 2016, last 12 December 2018); REPUBLICANOS (first 9 October 2019, last 30 November 2022).
+- Recorded at votes in the store: PRB (first 16 April 2015, last 12 December 2018); REPUBLICANOS (first 9 October 2019, last 30 November 2022).
 
-## Votes on our ground (12)
+## Votes on our ground (18)
 
-Recorded positions (12): “Não” 6, “Sim” 6.
-By area (every vote): abortion: “Sim” 2; parental rights and education: “Sim” 1; marriage and family: “Não” 6, “Sim” 5.
+Recorded positions (18): “Sim” 11, “Não” 7.
+By area (every vote): abortion: “Sim” 3; parental rights and education: “Sim” 1; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 1; marriage and family: “Não” 6, “Sim” 5; surrogacy and embryology: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 10 vote(s): followed 10.
 
 Every vote:
@@ -41,6 +41,12 @@ Every vote:
 | 3 Dec 2020 | Não | REPUBLICANOS (at the vote) | [Rejeitado o Requerimento. Sim: 4; não: 308; total: 312.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENTA: Institui o…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
 | 3 Dec 2020 | Não | REPUBLICANOS (at the vote) | [Rejeitado o Requerimento. Sim: 6; não: 280; total: 286.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENTA: Institui o…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
 | 15 Feb 2017 | Sim | PRB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 274; não: 15; abstenção: 1; total: 290.; on: PL 5850/2016: Altera a Lei nº 8.0…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2092189) · bill's areas · party line: Sim | parental rights and education, tier 2 |
+| 20 Oct 2015 | Não | PRB (at the vote) | [Mantida a expressão destacada. Sim: 273; não: 145; abstenção: 1; total: 419.; on: PL 3232/1992: Dispõe sobre a liberdade de imprensa, de op…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas | free speech and civil liberties, tier 2 |
+| 20 Oct 2015 | Sim | PRB (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 206; não: 219; abstenção: 1; total: 426 (votação nominal, de ofício); on: PL 3232/1992: Dispõe so…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas | free speech and civil liberties, tier 2 |
+| 20 Oct 2015 | Sim | PRB (at the vote) | [Aprovado o Projeto de Lei nº 6.446 de 2013, apensado, ressalvados os destaques. Sim: 318; não: 79; abstenção: 1; total: 398.; on: PL 3232/1…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas | free speech and civil liberties, tier 2 |
+| 12 Aug 2015 | Sim | PRB (at the vote) | [Aprovada a Emenda Aglutinativa nº 4. Sim: 362; não: 85; abstenção: 3; total: 450.; on: PL 2016/2015: Altera a Lei nº 12.850, de 2 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1514014) · bill's areas | religious freedom, tier 2 |
+| 28 Apr 2015 | Sim | PRB (at the vote) | [Aprovada a Subemenda Substitutiva Global oferecida pelo Relator da Comissão de Desenvolvimento Econômico, Indústria e Comércio ao Projeto d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=412728) · bill's areas | surrogacy and embryology, tier 2 |
+| 16 Apr 2015 | Sim | PRB (at the vote) | [Aprovado o Projeto de Lei Complementar nº 13 de 2015. Sim: 377; não: 10; total: 387.; on: PLP 13/2015: Altera a redação do art. 3.º da Lei…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=946620) · bill's areas | abortion, tier 2 |
 
 ## Notes
 

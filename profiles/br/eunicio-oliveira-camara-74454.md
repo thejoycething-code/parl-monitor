@@ -19,12 +19,12 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 14 March 2023, last 14 October 2026).
+- Recorded at votes in the store: PMDB (first 7 December 2010, last 14 December 2010); MDB (first 14 March 2023, last 14 October 2026).
 
-## Votes on our ground (35)
+## Votes on our ground (37)
 
-Recorded positions (35): “Sim” 21, “Abstenção” 10, “Não” 4.
-By area (every vote): abortion: “Sim” 4, “Abstenção” 1; sex-based rights: “Sim” 2; parental rights and education: “Sim” 5, “Abstenção” 1; free speech and civil liberties: “Sim” 4; religious freedom: “Abstenção” 6, “Sim” 1; marriage and family: “Abstenção” 1, “Sim” 1; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 4, “Não” 3, “Abstenção” 1; drug decriminalisation: “Sim” 2.
+Recorded positions (37): “Sim” 22, “Abstenção” 11, “Não” 4.
+By area (every vote): abortion: “Sim” 4, “Abstenção” 1; sex-based rights: “Sim” 2; parental rights and education: “Sim” 5, “Abstenção” 1; free speech and civil liberties: “Sim” 4; religious freedom: “Abstenção” 6, “Sim” 1; marriage and family: “Abstenção” 1, “Sim” 1; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 5, “Não” 3, “Abstenção” 2; drug decriminalisation: “Sim” 2.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 26 Nov 2024 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 355; Não: 35; Total: 390.; on: PL 3224/2024: Institui a Campanha Nacional de U…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 16 Oct 2024 | Não | MDB (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 149; Não: 204; Total: 353.; on: PL 5010/2013: Dispõe sobre o controle de material genético animal…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=565397) · bill's areas | surrogacy and embryology, tier 2 |
 
-15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+17 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (10)
 

@@ -17,12 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 14 March 2023, last 19 December 2024).
+- Recorded at votes in the store: PSDB (first 20 March 2012, last 20 March 2012); MDB (first 14 March 2023, last 19 December 2024).
 
-## Votes on our ground (11)
+## Votes on our ground (12)
 
-Recorded positions (11): “Sim” 7, “Não” 4.
-By area (every vote): abortion: “Sim” 2; sex-based rights: “Sim” 1; marriage and family: “Sim” 1; gambling and betting: “Não” 4, “Sim” 4.
+Recorded positions (12): “Sim” 7, “Não” 4, “Obstrução” 1.
+By area (every vote): abortion: “Sim” 2; sex-based rights: “Sim” 1; religious freedom: “Obstrução” 1; marriage and family: “Sim” 1; gambling and betting: “Não” 4, “Sim” 4.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 1 vote(s): followed 1.
 
 Every vote:
 
@@ -39,6 +40,7 @@ Every vote:
 | 8 Aug 2023 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 287; não: 95; abstenção: 1; total: 383.; on: PL 1246/2021: Dispõe sobre a cria…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2277019) · bill's areas | sex-based rights, tier 2 |
 | 14 Jun 2023 | Sim | MDB (at the vote) | [Aprovada a Medida Provisória nº 1.165 de 2023, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 353; não: 58; absten…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351990) · bill's areas | abortion, marriage and family, tier 2 |
 | 21 Mar 2023 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 397; não: 1 ; total: 398.; on: PRC 31/2023: Altera o Regimento Interno da Câma…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349730) · bill's areas | abortion, tier 2 |
+| 20 Mar 2012 | Obstrução | PSDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 307; não: 18; abstenção: 04; total: 329. DCD do dia 21/03/12 PÁG 7584 COL 02.;…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=343615) · bill's areas · party line: Obstrução | religious freedom, tier 2 |
 
 ## Committees and groups (7)
 

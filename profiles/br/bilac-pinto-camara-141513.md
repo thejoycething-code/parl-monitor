@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PR (first 25 October 2016, last 27 March 2018); DEM (first 10 April 2018, last 22 February 2022); UNIÃO (first 23 February 2022, last 21 December 2022).
+- Recorded at votes in the store: PR (first 7 December 2010, last 27 March 2018); DEM (first 10 April 2018, last 22 February 2022); UNIÃO (first 23 February 2022, last 21 December 2022).
 
-## Votes on our ground (70)
+## Votes on our ground (80)
 
-Recorded positions (70): “Não” 35, “Sim” 35.
-By area (every vote): abortion: “Sim” 5, “Não” 4; sex-based rights: “Não” 1; parental rights and education: “Não” 10, “Sim” 7; religious freedom: “Sim” 13, “Não” 10; marriage and family: “Sim” 8, “Não” 6; gambling and betting: “Não” 5, “Sim” 4.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 65 vote(s): followed 63, differed 1, free vote 1.
+Recorded positions (80): “Sim” 44, “Não” 36.
+By area (every vote): abortion: “Sim” 6, “Não” 4; sex-based rights: “Não” 1; parental rights and education: “Não” 10, “Sim” 7; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 14, “Não” 10; marriage and family: “Sim” 8, “Não” 6; surrogacy and embryology: “Sim” 2; gambling and betting: “Sim” 7, “Não” 5.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 75 vote(s): followed 73, differed 1, free vote 1.
 With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 24 Feb 2022 | Não | UNIÃO (at the vote) | [Rejeitada a Emenda de Plenário nº 7. Sim: 166; não: 255; abstenção: 6; total: 427.; on: PL 2234/2022: Revoga os dispositivos legais que men…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
 | 24 Feb 2022 | Não | UNIÃO (at the vote) | [Rejeitada a Emenda de Plenário nº 6. Sim: 129; não: 265; abstenção: 7; total: 401.; on: PL 2234/2022: Revoga os dispositivos legais que men…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
 
-50 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+60 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

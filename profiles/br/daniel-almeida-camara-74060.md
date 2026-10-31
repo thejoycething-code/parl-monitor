@@ -22,13 +22,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PCdoB (first 25 October 2016, last 14 October 2026).
+- Recorded at votes in the store: PCdoB (first 7 December 2010, last 14 October 2026).
 
-## Votes on our ground (97)
+## Votes on our ground (107)
 
-Recorded positions (97): “Sim” 61, “Não” 34, “Obstrução” 2.
-By area (every vote): abortion: “Sim” 16, “Não” 8; sex-based rights: “Sim” 3; parental rights and education: “Não” 10, “Sim” 9, “Obstrução” 1; free speech and civil liberties: “Sim” 5, “Não” 1; religious freedom: “Sim” 18, “Não” 5, “Obstrução” 1; marriage and family: “Sim” 5, “Não” 2; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 7, “Sim” 7; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 86 vote(s): followed 81, differed 4, free vote 1.
+Recorded positions (107): “Sim” 69, “Não” 36, “Obstrução” 2.
+By area (every vote): abortion: “Sim” 18, “Não” 9; sex-based rights: “Sim” 3; parental rights and education: “Não” 10, “Sim” 9, “Obstrução” 1; free speech and civil liberties: “Sim” 7, “Não” 1; religious freedom: “Sim” 20, “Não” 5, “Obstrução” 1; marriage and family: “Sim” 5, “Não” 3; surrogacy and embryology: “Não” 1, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 9, “Não” 7; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 92 vote(s): followed 87, differed 4, free vote 1.
 With us or against us, on the 11 recorded vote(s) with a verdict: with us 3, against us 8 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 12 Aug 2025 | Sim | PCdoB (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 | 28 May 2025 | Sim | PCdoB (at the vote) | [Suprimido o texto. Sim: 152; Não: 220; Abstenção: 1; Total: 373.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-77 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+87 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (48)
 

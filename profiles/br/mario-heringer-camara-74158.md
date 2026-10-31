@@ -21,13 +21,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 25 October 2016, last 14 October 2026).
+- Recorded at votes in the store: PDT (first 7 December 2010, last 14 October 2026).
 
-## Votes on our ground (97)
+## Votes on our ground (107)
 
-Recorded positions (97): “Sim” 64, “Não” 32, “Obstrução” 1.
-By area (every vote): abortion: “Sim” 20, “Não” 6; sex-based rights: “Sim” 2; parental rights and education: “Sim” 9, “Não” 8, “Obstrução” 1; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 17, “Não” 3; marriage and family: “Não” 7, “Sim” 7; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 9, “Não” 7; drug decriminalisation: “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 66 vote(s): followed 63, differed 2, free vote 1.
+Recorded positions (107): “Sim” 73, “Não” 33, “Obstrução” 1.
+By area (every vote): abortion: “Sim” 22, “Não” 6; sex-based rights: “Sim” 2; parental rights and education: “Sim” 9, “Não” 8, “Obstrução” 1; free speech and civil liberties: “Sim” 6, “Não” 2; religious freedom: “Sim” 18, “Não” 3; marriage and family: “Não” 7, “Sim” 7; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 12, “Não” 7; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 76 vote(s): followed 71, differed 2, free vote 3.
 With us or against us, on the 9 recorded vote(s) with a verdict: with us 3, against us 6 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 13 Sep 2023 | Sim | PDT (at the vote) | [Suprimido o texto. Sim: 222; não: 242; abstenção: 2; total: 466.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 | 8 Aug 2023 | Sim | PDT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 287; não: 95; abstenção: 1; total: 383.; on: PL 1246/2021: Dispõe sobre a cria…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2277019) · bill's areas | sex-based rights, tier 2 |
 
-77 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+87 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (40)
 

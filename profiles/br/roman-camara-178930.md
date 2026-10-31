@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 25 October 2016, last 16 April 2020); PATRIOTA (first 27 April 2020, last 16 March 2022); PP (first 22 March 2022, last 7 April 2022).
+- Recorded at votes in the store: PSD (first 25 March 2015, last 16 April 2020); PATRIOTA (first 27 April 2020, last 16 March 2022); PP (first 22 March 2022, last 7 April 2022).
 
-## Votes on our ground (60)
+## Votes on our ground (67)
 
-Recorded positions (60): “Não” 32, “Sim” 28.
-By area (every vote): abortion: “Sim” 6, “Não” 5; sex-based rights: “Não” 1; parental rights and education: “Sim” 2, “Não” 1; religious freedom: “Não” 10, “Sim” 9; marriage and family: “Não” 12, “Sim” 7; gambling and betting: “Não” 4, “Sim” 4.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 51 vote(s): followed 48, differed 2, free vote 1.
+Recorded positions (67): “Não” 34, “Sim” 33.
+By area (every vote): abortion: “Sim” 7, “Não” 5; sex-based rights: “Não” 1; parental rights and education: “Sim” 2, “Não” 1; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Não” 10, “Sim” 10; marriage and family: “Não” 12, “Sim” 7; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Não” 4, “Sim” 4.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 58 vote(s): followed 54, differed 2, free vote 2.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 24 Nov 2021 | Não | PATRIOTA (at the vote) | [Rejeitadas a Emenda do Senado Federal nº 4, com exceção do § 5º do art. 32, e a Emenda nº 6 ao Projeto de Lei Complementar nº 134, de 2019,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas · party line: Não | religious freedom, tier 2 |
 | 28 Oct 2021 | Não | PATRIOTA (at the vote) | [Rejeitada a Emenda de Plenário nº 6. Sim: 112; não: 221; abstenção: 1; total: 334.; on: PLP 134/2019: Estabelece as condições legais requer…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas · party line: Não | religious freedom, tier 2 |
 
-40 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+47 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

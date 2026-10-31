@@ -22,7 +22,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 25 October 2016, last 14 October 2026).
+- Recorded at votes in the store: PT (first 31 May 2016, last 14 October 2026).
 
 ## Votes on our ground (108)
 

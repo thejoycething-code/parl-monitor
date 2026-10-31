@@ -17,12 +17,12 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PR (first 25 October 2016, last 21 May 2019); PL (first 22 May 2019, last 24 March 2022); PP (first 11 December 2019, last 21 December 2022).
+- Recorded at votes in the store: PTN (first 25 March 2015, last 20 October 2015); PR (first 31 May 2016, last 21 May 2019); PL (first 22 May 2019, last 24 March 2022); PP (first 11 December 2019, last 21 December 2022).
 
-## Votes on our ground (87)
+## Votes on our ground (94)
 
-Recorded positions (87): “Não” 45, “Sim” 42.
-By area (every vote): abortion: “Não” 10, “Sim” 10; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Não” 11, “Sim” 5; religious freedom: “Sim” 13, “Não” 8; marriage and family: “Não” 11, “Sim” 9; gambling and betting: “Não” 5, “Sim” 5.
+Recorded positions (94): “Sim” 48, “Não” 46.
+By area (every vote): abortion: “Sim” 11, “Não” 10; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Não” 11, “Sim” 5; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 14, “Não” 8; marriage and family: “Não” 11, “Sim” 9; surrogacy and embryology: “Sim” 2; gambling and betting: “Não” 5, “Sim” 5.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 85 vote(s): followed 68, differed 8, free vote 9.
 With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -51,7 +51,7 @@ The latest 20:
 | 24 Feb 2022 | Não | PL (at the vote) | [Mantido o texto. Sim: 234; não: 175; abstenção: 9; total: 418.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Liberado | gambling and betting, tier 2 |
 | 24 Feb 2022 | Não | PL (at the vote) | [Rejeitada a Emenda de Plenário nº 6. Sim: 129; não: 265; abstenção: 7; total: 401.; on: PL 2234/2022: Revoga os dispositivos legais que men…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Liberado · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
 
-67 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+74 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

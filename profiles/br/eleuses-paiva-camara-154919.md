@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 26 April 2022, last 4 August 2022).
+- Recorded at votes in the store: DEM (first 10 May 2011, last 10 May 2011); PSD (first 20 March 2012, last 4 August 2022).
 
-## Votes on our ground (11)
+## Votes on our ground (13)
 
-Recorded positions (11): “Não” 6, “Sim” 5.
-By area (every vote): parental rights and education: “Não” 6, “Sim” 3; religious freedom: “Sim” 2.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 11 vote(s): followed 11.
+Recorded positions (13): “Não” 6, “Sim” 6, “Obstrução” 1.
+By area (every vote): abortion: “Obstrução” 1; parental rights and education: “Não” 6, “Sim” 3; religious freedom: “Sim” 3; marriage and family: “Obstrução” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 13 vote(s): followed 13.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
@@ -41,6 +41,8 @@ Every vote:
 | 18 May 2022 | Sim | PSD (at the vote) | [Aprovado o Requerimento. Sim: 290; não: 144; abstenção: 1; total: 435.; on: PL 2401/2019: Dispõe sobre o exercício do direito à educação do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2198615) · bill's areas · party line: Sim | parental rights and education, tier 2 |
 | 11 May 2022 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 334; não: 17; abstenção: 1; total: 352.; on: PL 4188/2020: Dispõe sobre as Gar…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2259975) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 4 May 2022 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; não: 32; abstenção: 1; total: 391.; on: PL 4606/2019: Veda qualquer alter…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2216376) · bill's areas · party line: Sim | religious freedom, tier 2 |
+| 20 Mar 2012 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 307; não: 18; abstenção: 04; total: 329. DCD do dia 21/03/12 PÁG 7584 COL 02.;…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=343615) · bill's areas · party line: Sim | religious freedom, tier 2 |
+| 10 May 2011 | Obstrução | DEM (at the vote) | [Rejeitado o Requerimento. Sim: 17; não: 263; abstenção: 04; total: 284.; on: MPV 521/2010: Altera a Lei nº 6.932, de 7 de julho de 1981, qu…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=490387) · bill's areas · party line: Obstrução | abortion, marriage and family, tier 2 |
 
 ## Notes
 

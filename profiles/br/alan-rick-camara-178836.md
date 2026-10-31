@@ -17,12 +17,12 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PRB (first 25 October 2016, last 11 July 2017); DEM (first 1 August 2017, last 22 February 2022); UNIÃO (first 7 July 2021, last 21 December 2022).
+- Recorded at votes in the store: PRB (first 16 April 2015, last 11 July 2017); DEM (first 1 August 2017, last 22 February 2022); UNIÃO (first 7 July 2021, last 21 December 2022).
 
-## Votes on our ground (86)
+## Votes on our ground (92)
 
-Recorded positions (86): “Não” 44, “Sim” 42.
-By area (every vote): abortion: “Não” 10, “Sim” 8; sex-based rights: “Não” 1; parental rights and education: “Sim” 9, “Não” 8; religious freedom: “Sim” 15, “Não” 10; marriage and family: “Não” 11, “Sim” 6; gambling and betting: “Não” 5, “Sim” 4.
+Recorded positions (92): “Sim” 47, “Não” 45.
+By area (every vote): abortion: “Não” 10, “Sim” 9; sex-based rights: “Não” 1; parental rights and education: “Sim” 9, “Não” 8; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 16, “Não” 10; marriage and family: “Não” 11, “Sim” 6; surrogacy and embryology: “Sim” 1; gambling and betting: “Não” 5, “Sim” 4.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 81 vote(s): followed 72, differed 8, free vote 1.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -51,7 +51,7 @@ The latest 20:
 | 24 Feb 2022 | Não | UNIÃO (at the vote) | [Mantido o texto. Sim: 234; não: 175; abstenção: 9; total: 418.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 | 24 Feb 2022 | Não | UNIÃO (at the vote) | [Rejeitada a Emenda de Plenário nº 6. Sim: 129; não: 265; abstenção: 7; total: 401.; on: PL 2234/2022: Revoga os dispositivos legais que men…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
 
-66 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+72 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

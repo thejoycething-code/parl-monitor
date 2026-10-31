@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 25 October 2016, last 22 February 2022); UNIÃO (first 7 July 2021, last 21 December 2022).
+- Recorded at votes in the store: DEM (first 10 May 2011, last 22 February 2022); UNIÃO (first 7 July 2021, last 21 December 2022).
 
-## Votes on our ground (60)
+## Votes on our ground (68)
 
-Recorded positions (60): “Sim” 36, “Não” 24.
-By area (every vote): abortion: “Sim” 9, “Não” 5; sex-based rights: “Sim” 1; parental rights and education: “Não” 4, “Sim” 3; religious freedom: “Sim” 16, “Não” 5; marriage and family: “Não” 7, “Sim” 4; gambling and betting: “Sim” 4, “Não” 3.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 55 vote(s): followed 40, differed 15.
+Recorded positions (68): “Sim” 42, “Não” 25, “Obstrução” 1.
+By area (every vote): abortion: “Sim” 11, “Não” 5, “Obstrução” 1; sex-based rights: “Sim” 1; parental rights and education: “Não” 4, “Sim” 3; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 17, “Não” 5; marriage and family: “Não” 7, “Sim” 4, “Obstrução” 1; surrogacy and embryology: “Sim” 1; gambling and betting: “Sim” 4, “Não” 3.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 63 vote(s): followed 45, differed 17, free vote 1.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 16 Dec 2021 | Sim | DEM (at the vote) | [Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 200, de 2016. Sim: 376; não: 30; abstenção: 5; total: 411.; on: PEC 200/…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
 | 16 Dec 2021 | Sim | DEM (at the vote) | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 200, de 2016. Sim: 393; não: 37; abstenção: 4; total: 434.; on: PEC 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
 
-40 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+48 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

@@ -21,13 +21,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 25 October 2016, last 18 October 2017); S.PART. (first 7 November 2017, last 6 December 2017); DEM (first 12 December 2017, last 10 April 2018); PSDB (first 11 April 2018, last 7 April 2022); UNIÃO (first 11 April 2022, last 25 March 2026); PP (first 7 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PMDB (first 20 March 2012, last 12 August 2015); PSB (first 20 October 2015, last 18 October 2017); S.PART. (first 7 November 2017, last 6 December 2017); DEM (first 12 December 2017, last 10 April 2018); PSDB (first 11 April 2018, last 7 April 2022); UNIÃO (first 11 April 2022, last 25 March 2026); PP (first 7 April 2026, last 14 October 2026).
 
-## Votes on our ground (60)
+## Votes on our ground (66)
 
-Recorded positions (60): “Sim” 36, “Não” 24.
-By area (every vote): abortion: “Sim” 14, “Não” 2; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Não” 7, “Sim” 4; free speech and civil liberties: “Sim” 4; religious freedom: “Sim” 8, “Não” 7; marriage and family: “Sim” 4; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 8, “Sim” 3; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 29 vote(s): followed 23, differed 6.
+Recorded positions (66): “Sim” 40, “Não” 26.
+By area (every vote): abortion: “Sim” 15, “Não” 2; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Não” 7, “Sim” 4; free speech and civil liberties: “Sim” 5; religious freedom: “Sim” 9, “Não” 8; marriage and family: “Sim” 4; surrogacy and embryology: “Não” 1, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 8, “Sim” 3; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 31 vote(s): followed 25, differed 6.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 3, against us 3 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 21 Dec 2023 | Sim | UNIÃO (at the vote) | [Aprovadas as Emendas do Senado Federal nº 1 (na parte em que altera os arts. 1º e 14 do PL 3.626, de 2023); e das Emendas nºs 2, 4 a 7, 10…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 | 21 Dec 2023 | Não | UNIÃO (at the vote) | [Rejeitado o Requerimento. Sim: 100; não: 275; total: 375.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 
-40 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+46 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (56)
 

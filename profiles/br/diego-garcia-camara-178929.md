@@ -21,13 +21,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PHS (first 25 October 2016, last 28 February 2018); S.PART. (first 13 March 2018, last 21 March 2018); PODE (first 27 March 2018, last 24 February 2022); REPUBLICANOS (first 7 July 2021, last 28 April 2026); UNIÃO (first 29 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PHS (first 25 March 2015, last 28 February 2018); S.PART. (first 13 March 2018, last 21 March 2018); PODE (first 27 March 2018, last 24 February 2022); REPUBLICANOS (first 7 July 2021, last 28 April 2026); UNIÃO (first 29 April 2026, last 14 October 2026).
 
-## Votes on our ground (130)
+## Votes on our ground (138)
 
-Recorded positions (130): “Sim” 67, “Não” 63.
-By area (every vote): abortion: “Não” 16, “Sim” 14; sex-based rights: “Sim” 3, “Não” 2; parental rights and education: “Não” 11, “Sim” 10; free speech and civil liberties: “Não” 3, “Sim” 3; religious freedom: “Sim” 18, “Não” 12; marriage and family: “Não” 10, “Sim” 10; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 9, “Não” 7; drug decriminalisation: “Não” 3, “Sim” 2.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 21 vote(s): followed 17, differed 4.
+Recorded positions (138): “Sim” 74, “Não” 64.
+By area (every vote): abortion: “Não” 16, “Sim” 16; sex-based rights: “Sim” 3, “Não” 2; parental rights and education: “Não” 11, “Sim” 10; free speech and civil liberties: “Sim” 5, “Não” 3; religious freedom: “Sim” 19, “Não” 12; marriage and family: “Sim” 11, “Não” 10; surrogacy and embryology: “Não” 2, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 9, “Não” 7; drug decriminalisation: “Não” 3, “Sim” 2.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 23 vote(s): followed 19, differed 4.
 With us or against us, on the 16 recorded vote(s) with a verdict: with us 16, against us 0 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 4 Nov 2025 | Sim | REPUBLICANOS (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 
-110 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+118 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (65)
 

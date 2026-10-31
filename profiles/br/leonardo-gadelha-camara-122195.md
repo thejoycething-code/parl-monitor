@@ -19,13 +19,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSC (first 31 March 2021, last 15 June 2022); PODE (first 19 June 2024, last 14 October 2026).
+- Recorded at votes in the store: PSC (first 20 March 2012, last 15 June 2022); PODE (first 19 June 2024, last 14 October 2026).
 
-## Votes on our ground (25)
+## Votes on our ground (27)
 
-Recorded positions (25): “Não” 13, “Sim” 12.
-By area (every vote): abortion: “Não” 6, “Sim” 2; parental rights and education: “Não” 2, “Sim” 2; religious freedom: “Sim” 3, “Não” 2; gambling and betting: “Sim” 5, “Não” 3.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 21 vote(s): followed 18, differed 3.
+Recorded positions (27): “Sim” 14, “Não” 13.
+By area (every vote): abortion: “Não” 6, “Sim” 3; parental rights and education: “Não” 2, “Sim” 2; religious freedom: “Sim” 4, “Não” 2; gambling and betting: “Sim” 5, “Não” 3.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 23 vote(s): followed 20, differed 3.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -53,7 +53,7 @@ The latest 20:
 | 16 Feb 2022 | Não | PSC (at the vote) | [Rejeitado o Requerimento. Sim: 115; não: 286; abstenção: 1; total: 402.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, p…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 | 16 Feb 2022 | Não | PSC (at the vote) | [Rejeitado o Requerimento. Sim: 113; não: 288; abstenção: 1; total: 402.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, p…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 
-5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+7 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

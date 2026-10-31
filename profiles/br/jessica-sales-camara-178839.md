@@ -17,12 +17,12 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 25 October 2016, last 16 May 2018); MDB (first 28 May 2018, last 19 October 2022).
+- Recorded at votes in the store: PMDB (first 25 March 2015, last 16 May 2018); MDB (first 28 May 2018, last 19 October 2022).
 
-## Votes on our ground (56)
+## Votes on our ground (60)
 
-Recorded positions (56): “Sim” 30, “Não” 26.
-By area (every vote): abortion: “Sim” 11, “Não” 2; sex-based rights: “Não” 1; parental rights and education: “Sim” 3, “Não” 1; religious freedom: “Não” 6, “Sim” 4; marriage and family: “Não” 13, “Sim” 7; gambling and betting: “Sim” 5, “Não” 4.
+Recorded positions (60): “Sim” 33, “Não” 27.
+By area (every vote): abortion: “Sim” 12, “Não” 2; sex-based rights: “Não” 1; parental rights and education: “Sim” 3, “Não” 1; free speech and civil liberties: “Sim” 1; religious freedom: “Não” 6, “Sim” 4; marriage and family: “Não” 13, “Sim” 7; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Sim” 5, “Não” 4.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 51 vote(s): followed 39, differed 11, free vote 1.
 
 The latest 20:
@@ -50,7 +50,7 @@ The latest 20:
 | 6 Oct 2021 | Não | MDB (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 2.058, de 2021, adotada pela relatora da Comissão de Defesa dos Direitos da M…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Sim | abortion, tier 2 |
 | 6 Oct 2021 | Não | MDB (at the vote) | [Rejeitado o Requerimento. Sim: 121; não: 318; total: 439.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para disciplina…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 
-36 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+40 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

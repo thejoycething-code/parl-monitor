@@ -22,13 +22,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 25 October 2016, last 5 April 2022); PSDB (first 6 April 2022, last 8 April 2026); PP (first 15 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PDT (first 7 December 2010, last 5 April 2022); PSDB (first 6 April 2022, last 8 April 2026); PP (first 15 April 2026, last 14 October 2026).
 
-## Votes on our ground (120)
+## Votes on our ground (128)
 
-Recorded positions (120): “Sim” 75, “Não” 43, “Obstrução” 2.
-By area (every vote): abortion: “Sim” 18, “Não” 10; sex-based rights: “Sim” 5; parental rights and education: “Sim” 14, “Não” 9; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 20, “Não” 9, “Obstrução” 2; marriage and family: “Sim” 9, “Não” 3; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 10, “Não” 8; drug decriminalisation: “Não” 2.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 67 vote(s): followed 56, differed 10, free vote 1.
+Recorded positions (128): “Sim” 81, “Não” 45, “Obstrução” 2.
+By area (every vote): abortion: “Sim” 18, “Não” 10; sex-based rights: “Sim” 5; parental rights and education: “Sim” 14, “Não” 9; free speech and civil liberties: “Sim” 5, “Não” 3; religious freedom: “Sim” 21, “Não” 9, “Obstrução” 2; marriage and family: “Sim” 9, “Não” 3; surrogacy and embryology: “Não” 1, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 13, “Não” 8; drug decriminalisation: “Não” 2.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 75 vote(s): followed 62, differed 10, free vote 3.
 With us or against us, on the 15 recorded vote(s) with a verdict: with us 2, against us 13 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 4 Nov 2025 | Sim | PSDB (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | PSDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 
-100 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+108 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (33)
 

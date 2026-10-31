@@ -22,13 +22,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 25 October 2016, last 28 April 2026); UNIÃO (first 29 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PMDB (first 7 December 2010, last 20 October 2015); PSDB (first 31 May 2016, last 28 April 2026); UNIÃO (first 29 April 2026, last 14 October 2026).
 
-## Votes on our ground (42)
+## Votes on our ground (53)
 
-Recorded positions (42): “Sim” 31, “Não” 11.
-By area (every vote): abortion: “Sim” 6, “Não” 3; sex-based rights: “Sim” 2; parental rights and education: “Sim” 6, “Não” 1; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 8, “Não” 1; marriage and family: “Sim” 2; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 4, “Sim” 4; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 2 vote(s): followed 2.
+Recorded positions (53): “Sim” 39, “Não” 14.
+By area (every vote): abortion: “Sim” 8, “Não” 3; sex-based rights: “Sim” 2; parental rights and education: “Sim” 6, “Não” 1; free speech and civil liberties: “Sim” 6, “Não” 1; religious freedom: “Sim” 10, “Não” 1; marriage and family: “Sim” 2; surrogacy and embryology: “Sim” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 7, “Sim” 4; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 4 vote(s): followed 4.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 5, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 8 Oct 2025 | Não | PSDB (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 | 12 Aug 2025 | Sim | PSDB (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 
-22 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+33 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (75)
 

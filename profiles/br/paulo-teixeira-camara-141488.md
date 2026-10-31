@@ -20,13 +20,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 25 October 2016, last 14 October 2026).
+- Recorded at votes in the store: PT (first 8 December 2010, last 14 October 2026).
 
-## Votes on our ground (86)
+## Votes on our ground (97)
 
-Recorded positions (86): “Sim” 45, “Não” 34, “Obstrução” 5, “Abstenção” 2.
-By area (every vote): abortion: “Sim” 12, “Não” 5; sex-based rights: “Não” 2, “Sim” 1; parental rights and education: “Não” 8, “Sim” 5, “Obstrução” 3; free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 14, “Não” 13, “Abstenção” 2, “Obstrução” 2; marriage and family: “Não” 3, “Sim” 3; gambling and betting: “Sim” 7, “Não” 2; drug decriminalisation: “Sim” 4, “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 86 vote(s): followed 78, differed 5, free vote 3.
+Recorded positions (97): “Sim” 51, “Não” 39, “Obstrução” 5, “Abstenção” 2.
+By area (every vote): abortion: “Sim” 14, “Não” 7; sex-based rights: “Não” 2, “Sim” 1; parental rights and education: “Não” 8, “Sim” 5, “Obstrução” 3; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 14, “Não” 13, “Abstenção” 2, “Obstrução” 2; marriage and family: “Não” 4, “Sim” 3; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Sim” 8, “Não” 3; drug decriminalisation: “Sim” 4, “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 97 vote(s): followed 87, differed 6, free vote 4.
 With us or against us, on the 9 recorded vote(s) with a verdict: with us 0, against us 9 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 18 May 2022 | Não | PT (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 3.179, de 2012, adotada pela Relatora da Comissão Especial, ressalvados os de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 18 May 2022 | Obstrução | PT (at the vote) | [Rejeitado o Requerimento. Sim: 47; não: 275; abstenção: 2; total: 324.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Obstrução | parental rights and education, tier 2 |
 
-66 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+77 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 

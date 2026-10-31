@@ -21,13 +21,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 25 October 2016, last 14 October 2026).
+- Recorded at votes in the store: PR (first 10 May 2011, last 10 May 2011); PSD (first 20 March 2012, last 14 October 2026).
 
-## Votes on our ground (72)
+## Votes on our ground (80)
 
-Recorded positions (72): “Sim” 44, “Não” 28.
-By area (every vote): abortion: “Sim” 9, “Não” 2; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Sim” 3, “Não” 1; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 16, “Não” 4; marriage and family: “Não” 13, “Sim” 8; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 5, “Não” 4; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 44 vote(s): followed 41, differed 1, free vote 2.
+Recorded positions (80): “Sim” 52, “Não” 28.
+By area (every vote): abortion: “Sim” 11, “Não” 2; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Sim” 3, “Não” 1; free speech and civil liberties: “Sim” 3, “Não” 2; religious freedom: “Sim” 18, “Não” 4; marriage and family: “Não” 13, “Sim” 9; surrogacy and embryology: “Sim” 2, “Não” 1; gambling and betting: “Sim” 5, “Não” 4; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 51 vote(s): followed 46, differed 2, free vote 3.
 With us or against us, on the 9 recorded vote(s) with a verdict: with us 9, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 16 Oct 2024 | Não | PSD (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 149; Não: 204; Total: 353.; on: PL 5010/2013: Dispõe sobre o controle de material genético animal…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=565397) · bill's areas | surrogacy and embryology, tier 2 |
 | 30 Oct 2023 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 401; não: 37; total: 438.; on: PL 2275/2022: Dispõe sobre medidas para prevenç…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2391621) · bill's areas | abortion, tier 2 |
 
-52 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+60 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (35)
 

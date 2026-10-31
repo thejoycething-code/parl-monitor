@@ -21,13 +21,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 25 October 2016, last 22 February 2022); UNIÃO (first 23 February 2022, last 25 March 2026); PSDB (first 8 April 2026, last 3 September 2026).
+- Recorded at votes in the store: PR (first 25 March 2015, last 20 October 2015); DEM (first 2 June 2016, last 22 February 2022); UNIÃO (first 23 February 2022, last 25 March 2026); PSDB (first 8 April 2026, last 3 September 2026).
 
-## Votes on our ground (61)
+## Votes on our ground (64)
 
-Recorded positions (61): “Sim” 36, “Não” 25.
-By area (every vote): abortion: “Sim” 10, “Não” 9; parental rights and education: “Não” 2, “Sim” 2; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 14, “Não” 6; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 8, “Não” 7; drug decriminalisation: “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 32 vote(s): followed 29, differed 3.
+Recorded positions (64): “Sim” 37, “Não” 26, “Abstenção” 1.
+By area (every vote): abortion: “Sim” 10, “Não” 9; parental rights and education: “Não” 2, “Sim” 2; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 14, “Não” 6; surrogacy and embryology: “Sim” 2, “Abstenção” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 8, “Não” 7; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 35 vote(s): followed 31, differed 4.
 With us or against us, on the 8 recorded vote(s) with a verdict: with us 8, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 16 Oct 2024 | Sim | UNIÃO (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 149; Não: 204; Total: 353.; on: PL 5010/2013: Dispõe sobre o controle de material genético animal…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=565397) · bill's areas | surrogacy and embryology, tier 2 |
 | 21 Dec 2023 | Não | UNIÃO (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 307; não: 115; abstenção: 1; total: 423.; on: PL 3626/2023: Altera a Medida Pr…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 
-41 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+44 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (9)
 

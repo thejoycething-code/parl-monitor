@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 24 November 2016, last 22 February 2022); UNIÃO (first 11 December 2019, last 21 December 2022).
+- Recorded at votes in the store: DEM (first 20 March 2012, last 22 February 2022); UNIÃO (first 11 December 2019, last 21 December 2022).
 
-## Votes on our ground (86)
+## Votes on our ground (92)
 
-Recorded positions (86): “Não” 48, “Sim” 38.
-By area (every vote): abortion: “Não” 12, “Sim” 8; sex-based rights: “Não” 1; parental rights and education: “Não” 7, “Sim” 6; religious freedom: “Sim” 13, “Não” 11; marriage and family: “Não” 13, “Sim” 9; gambling and betting: “Não” 5, “Sim” 4.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 82 vote(s): followed 77, differed 4, free vote 1.
+Recorded positions (92): “Não” 51, “Sim” 41.
+By area (every vote): abortion: “Não” 12, “Sim” 9; sex-based rights: “Não” 1; parental rights and education: “Não” 7, “Sim” 6; free speech and civil liberties: “Não” 1; religious freedom: “Sim” 14, “Não” 12; marriage and family: “Não” 13, “Sim” 9; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Não” 5, “Sim” 4.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 88 vote(s): followed 81, differed 5, free vote 2.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 24 Feb 2022 | Não | UNIÃO (at the vote) | [Rejeitada a Emenda de Plenário nº 6. Sim: 129; não: 265; abstenção: 7; total: 401.; on: PL 2234/2022: Revoga os dispositivos legais que men…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
 | 24 Feb 2022 | Sim | UNIÃO (at the vote) | [Mantido o texto. Sim: 355; não: 36; abstenção: 5; total: 396.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 
-66 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+72 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

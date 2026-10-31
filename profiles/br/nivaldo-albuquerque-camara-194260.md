@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PRP (first 25 October 2016, last 11 July 2018); PTB (first 30 October 2018, last 9 March 2022); REPUBLICANOS (first 15 March 2022, last 21 December 2022); UNIÃO (first 14 July 2026, last 1 September 2026).
+- Recorded at votes in the store: PRP (first 31 May 2016, last 11 July 2018); PTB (first 30 October 2018, last 9 March 2022); REPUBLICANOS (first 15 March 2022, last 21 December 2022); UNIÃO (first 14 July 2026, last 1 September 2026).
 
 ## Votes on our ground (61)
 

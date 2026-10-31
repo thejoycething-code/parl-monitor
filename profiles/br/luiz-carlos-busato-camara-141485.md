@@ -21,13 +21,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PTB (first 25 October 2016, last 14 December 2016); UNIÃO (first 14 March 2023, last 14 October 2026).
+- Recorded at votes in the store: PTB (first 7 December 2010, last 14 December 2016); UNIÃO (first 14 March 2023, last 14 October 2026).
 
-## Votes on our ground (40)
+## Votes on our ground (47)
 
-Recorded positions (40): “Sim” 27, “Não” 13.
-By area (every vote): abortion: “Sim” 5, “Não” 2; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Sim” 4, “Não” 2; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 8, “Não” 1; marriage and family: “Sim” 1; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 5, “Sim” 3; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 1 vote(s): followed 1.
+Recorded positions (47): “Sim” 34, “Não” 13.
+By area (every vote): abortion: “Sim” 6, “Não” 2; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Sim” 4, “Não” 2; free speech and civil liberties: “Sim” 7, “Não” 1; religious freedom: “Sim” 9, “Não” 1; marriage and family: “Sim” 1; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 5, “Sim” 5; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 3 vote(s): followed 3.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 4 Nov 2025 | Sim | UNIÃO (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
 | 8 Oct 2025 | Sim | UNIÃO (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 
-20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+27 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (32)
 

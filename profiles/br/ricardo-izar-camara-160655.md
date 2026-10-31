@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 25 October 2016, last 10 March 2022); REPUBLICANOS (first 10 March 2022, last 14 December 2022).
+- Recorded at votes in the store: PV (first 10 May 2011, last 10 May 2011); PSD (first 20 March 2012, last 20 October 2015); PP (first 31 May 2016, last 10 March 2022); REPUBLICANOS (first 10 March 2022, last 14 December 2022).
 
-## Votes on our ground (58)
+## Votes on our ground (66)
 
-Recorded positions (58): “Não” 32, “Sim” 26.
-By area (every vote): abortion: “Não” 10, “Sim” 4; parental rights and education: “Não” 7, “Sim” 5; religious freedom: “Sim” 11, “Não” 5; marriage and family: “Não” 4, “Sim” 1; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 5, “Sim” 5.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 42 vote(s): followed 39, differed 3.
+Recorded positions (66): “Não” 34, “Sim” 32.
+By area (every vote): abortion: “Não” 11, “Sim” 5; parental rights and education: “Não” 7, “Sim” 5; free speech and civil liberties: “Sim” 2; religious freedom: “Sim” 13, “Não” 5; marriage and family: “Não” 5, “Sim” 1; surrogacy and embryology: “Não” 2, “Sim” 1; gambling and betting: “Não” 5, “Sim” 5.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 49 vote(s): followed 42, differed 6, free vote 1.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 23 Feb 2022 | Não | PP (at the vote) | [Rejeitado o Requerimento. Sim: 211; não: 243; abstenção: 1; total: 455.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , ref…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
 | 17 Feb 2022 | Não | PP (at the vote) | [Rejeitada a Emenda de Plenário n° 14. Sim: 136; não: 310; abstenção: 1; total: 447.; on: PL 9432/2017: Altera dispositivos do Decreto-lei n…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2166877) · bill's areas · party line: Não | parental rights and education, tier 2 |
 
-38 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+46 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

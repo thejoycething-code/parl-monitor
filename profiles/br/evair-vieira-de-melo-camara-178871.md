@@ -21,13 +21,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PV (first 25 October 2016, last 27 March 2018); PP (first 10 April 2018, last 28 April 2026); REPUBLICANOS (first 29 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PV (first 25 March 2015, last 27 March 2018); PP (first 10 April 2018, last 28 April 2026); REPUBLICANOS (first 29 April 2026, last 14 October 2026).
 
-## Votes on our ground (117)
+## Votes on our ground (125)
 
-Recorded positions (117): “Não” 63, “Sim” 54.
-By area (every vote): abortion: “Não” 13, “Sim” 10; sex-based rights: “Não” 3; parental rights and education: “Não” 10, “Sim” 6; free speech and civil liberties: “Não” 4, “Sim” 2; religious freedom: “Sim” 14, “Não” 11; marriage and family: “Não” 12, “Sim” 10; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Não” 1; gambling and betting: “Sim” 10, “Não” 9; drug decriminalisation: “Não” 3, “Sim” 3.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 74 vote(s): followed 71, differed 2, free vote 1.
+Recorded positions (125): “Não” 65, “Sim” 60.
+By area (every vote): abortion: “Não” 13, “Sim” 11; sex-based rights: “Não” 3; parental rights and education: “Não” 10, “Sim” 6; free speech and civil liberties: “Sim” 5, “Não” 4; religious freedom: “Sim” 14, “Não” 12; marriage and family: “Não” 12, “Sim” 11; surrogacy and embryology: “Sim” 2, “Não” 1; prostitution and trafficking: “Não” 1; gambling and betting: “Sim” 10, “Não” 9; drug decriminalisation: “Não” 3, “Sim” 3.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 81 vote(s): followed 74, differed 6, free vote 1.
 With us or against us, on the 13 recorded vote(s) with a verdict: with us 12, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 27 Oct 2025 | Não | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 8 Oct 2025 | Sim | PP (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 
-97 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+105 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (68)
 

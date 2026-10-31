@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PRB (first 25 October 2016, last 14 August 2019); REPUBLICANOS (first 20 August 2019, last 21 December 2022).
+- Recorded at votes in the store: PSDB (first 7 December 2010, last 21 October 2015); PRB (first 2 June 2016, last 14 August 2019); REPUBLICANOS (first 20 August 2019, last 21 December 2022).
 
-## Votes on our ground (80)
+## Votes on our ground (91)
 
-Recorded positions (80): “Não” 43, “Sim” 36, “Abstenção” 1.
-By area (every vote): abortion: “Não” 9, “Sim” 9; sex-based rights: “Não” 2; parental rights and education: “Sim” 9, “Não” 8; religious freedom: “Sim” 10, “Não” 9; marriage and family: “Não” 13, “Sim” 6; gambling and betting: “Sim” 4, “Não” 2, “Abstenção” 1; drug decriminalisation: “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 22 vote(s): followed 21, differed 1.
+Recorded positions (91): “Não” 48, “Sim” 42, “Abstenção” 1.
+By area (every vote): abortion: “Sim” 12, “Não” 9; sex-based rights: “Não” 2; parental rights and education: “Sim” 9, “Não” 8; free speech and civil liberties: “Não” 2; religious freedom: “Sim” 11, “Não” 9; marriage and family: “Não” 13, “Sim” 6; surrogacy and embryology: “Sim” 2; gambling and betting: “Não” 5, “Sim” 4, “Abstenção” 1; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 33 vote(s): followed 30, differed 3.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 24 Feb 2022 | Sim | REPUBLICANOS (at the vote) | [Rejeitada a Emenda de Plenário nº 6. Sim: 129; não: 265; abstenção: 7; total: 401.; on: PL 2234/2022: Revoga os dispositivos legais que men…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · their vote meant: to adopt the amendment or part put to the vote (“Rejeitada a Emenda de Plenário nº 6. Sim: 129; não: 265; abstenção…”) on the text “Revoga os dispositivos legais que menciona , referentes à prática do " jogo do bicho "…” (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
 | 24 Feb 2022 | Sim | REPUBLICANOS (at the vote) | [Mantido o texto. Sim: 355; não: 36; abstenção: 5; total: 396.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 
-60 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+71 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

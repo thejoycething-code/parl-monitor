@@ -20,13 +20,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PR (first 25 October 2016, last 8 May 2019); PL (first 28 May 2019, last 12 November 2025); PSD (first 18 November 2025, last 14 October 2026).
+- Recorded at votes in the store: PR (first 10 May 2011, last 8 May 2019); PL (first 28 May 2019, last 12 November 2025); PSD (first 18 November 2025, last 14 October 2026).
 
-## Votes on our ground (111)
+## Votes on our ground (120)
 
-Recorded positions (111): “Sim” 63, “Não” 48.
-By area (every vote): abortion: “Não” 11, “Sim” 8; sex-based rights: “Sim” 3; parental rights and education: “Sim” 10, “Não” 8; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 22, “Não” 11; marriage and family: “Não” 11, “Sim” 6; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 13, “Não” 5; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 91 vote(s): followed 57, differed 21, free vote 13.
+Recorded positions (120): “Sim” 70, “Não” 50.
+By area (every vote): abortion: “Não” 12, “Sim” 10; sex-based rights: “Sim” 3; parental rights and education: “Sim” 10, “Não” 8; free speech and civil liberties: “Sim” 6, “Não” 3; religious freedom: “Sim” 23, “Não” 11; marriage and family: “Não” 12, “Sim” 6; surrogacy and embryology: “Sim” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 13, “Não” 5; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 98 vote(s): followed 64, differed 21, free vote 13.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 11, against us 1 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 28 May 2025 | Sim | PL (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 3.224, de 2024, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 26 Nov 2024 | Sim | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 357; Não: 56; Abstenção: 1; Total: 414.; on: PL 3821/2024: Altera o Decreto-Le…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2461213) · bill's areas · party line: Sim | free speech and civil liberties, prostitution and trafficking, tier 2 |
 
-91 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+100 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (22)
 

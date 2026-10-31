@@ -22,13 +22,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 2 August 2017, last 16 May 2018); MDB (first 22 May 2018, last 7 August 2025); PL (first 12 August 2025, last 14 October 2026).
+- Recorded at votes in the store: PMDB (first 7 December 2010, last 16 May 2018); MDB (first 22 May 2018, last 7 August 2025); PL (first 12 August 2025, last 14 October 2026).
 
-## Votes on our ground (82)
+## Votes on our ground (91)
 
-Recorded positions (82): “Sim” 43, “Não” 32, “Abstenção” 7.
-By area (every vote): abortion: “Sim” 16, “Não” 12; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 5, “Sim” 3; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 13, “Não” 7; marriage and family: “Sim” 4; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Abstenção” 7, “Sim” 4, “Não” 3; drug decriminalisation: “Não” 2, “Sim” 2.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 58 vote(s): followed 44, differed 11, free vote 3.
+Recorded positions (91): “Sim” 50, “Não” 34, “Abstenção” 7.
+By area (every vote): abortion: “Sim” 18, “Não” 13; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 5, “Sim” 3; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 15, “Não” 7; marriage and family: “Sim” 4, “Não” 1; surrogacy and embryology: “Não” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Abstenção” 7, “Sim” 7, “Não” 3; drug decriminalisation: “Não” 2, “Sim” 2.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 61 vote(s): followed 47, differed 11, free vote 3.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 28 May 2025 | Não | MDB (at the vote) | [Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Não | MDB (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 3.224, de 2024, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-62 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+71 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (49)
 

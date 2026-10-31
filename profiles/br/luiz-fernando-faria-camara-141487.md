@@ -22,12 +22,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 25 October 2016, last 11 December 2018); PSD (first 14 March 2023, last 7 April 2026); UNIÃO (first 8 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PP (first 25 March 2015, last 11 December 2018); PSD (first 14 March 2023, last 7 April 2026); UNIÃO (first 8 April 2026, last 14 October 2026).
 
-## Votes on our ground (37)
+## Votes on our ground (44)
 
-Recorded positions (37): “Sim” 29, “Não” 8.
-By area (every vote): abortion: “Sim” 8, “Não” 1; sex-based rights: “Sim” 2; parental rights and education: “Sim” 3; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 8, “Não” 1; marriage and family: “Sim” 2; gambling and betting: “Não” 4, “Sim” 3; drug decriminalisation: “Não” 1, “Sim” 1.
+Recorded positions (44): “Sim” 34, “Não” 10.
+By area (every vote): abortion: “Sim” 9, “Não” 1; sex-based rights: “Sim” 2; parental rights and education: “Sim” 3; free speech and civil liberties: “Sim” 6, “Não” 2; religious freedom: “Sim” 9, “Não” 1; marriage and family: “Sim” 2; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Não” 4, “Sim” 3; drug decriminalisation: “Não” 1, “Sim” 1.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 4 Nov 2025 | Sim | PSD (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 
-17 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (43)
 

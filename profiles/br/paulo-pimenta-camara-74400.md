@@ -20,13 +20,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 25 October 2016, last 14 October 2026).
+- Recorded at votes in the store: PT (first 14 December 2010, last 14 October 2026).
 
-## Votes on our ground (81)
+## Votes on our ground (90)
 
-Recorded positions (81): “Sim” 48, “Não” 29, “Abstenção” 4.
-By area (every vote): abortion: “Sim” 15, “Não” 9; sex-based rights: “Sim” 2; parental rights and education: “Não” 3, “Sim” 3; free speech and civil liberties: “Não” 2, “Sim” 2; religious freedom: “Sim” 14, “Não” 8, “Abstenção” 1; marriage and family: “Sim” 7, “Não” 5, “Abstenção” 1; gambling and betting: “Sim” 7, “Abstenção” 2, “Não” 2; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 79 vote(s): followed 72, differed 5, free vote 2.
+Recorded positions (90): “Sim” 55, “Não” 31, “Abstenção” 4.
+By area (every vote): abortion: “Sim” 17, “Não” 9; sex-based rights: “Sim” 2; parental rights and education: “Não” 3, “Sim” 3; free speech and civil liberties: “Sim” 4, “Não” 3; religious freedom: “Sim” 16, “Não” 8, “Abstenção” 1; marriage and family: “Sim” 7, “Não” 5, “Abstenção” 1; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 8, “Abstenção” 2, “Não” 2; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 88 vote(s): followed 80, differed 5, free vote 3.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 0, against us 3 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 30 Aug 2022 | Sim | PT (at the vote) | [Aprovada a Medida Provisória nº 1.116 de 2022, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 395; não: 7; total:…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas · party line: Sim | abortion, marriage and family, tier 2 |
 | 11 May 2022 | Sim | PT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 334; não: 17; abstenção: 1; total: 352.; on: PL 4188/2020: Dispõe sobre as Gar…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2259975) · bill's areas · party line: Sim | religious freedom, tier 2 |
 
-61 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+70 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (6)
 

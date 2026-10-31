@@ -21,12 +21,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 25 October 2016, last 16 May 2018); MDB (first 22 May 2018, last 14 October 2026).
+- Recorded at votes in the store: PMDB (first 25 March 2015, last 16 May 2018); MDB (first 22 May 2018, last 14 October 2026).
 
-## Votes on our ground (50)
+## Votes on our ground (55)
 
-Recorded positions (50): “Sim” 28, “Não” 22.
-By area (every vote): abortion: “Sim” 6, “Não” 2; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 9, “Sim” 3; free speech and civil liberties: “Sim” 3; religious freedom: “Sim” 11, “Não” 4; marriage and family: “Não” 3, “Sim” 3; gambling and betting: “Sim” 4, “Não” 3; drug decriminalisation: “Não” 1.
+Recorded positions (55): “Sim” 32, “Não” 23.
+By area (every vote): abortion: “Sim” 6, “Não” 2; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 9, “Sim” 3; free speech and civil liberties: “Sim” 6; religious freedom: “Sim” 12, “Não” 4; marriage and family: “Não” 3, “Sim” 3; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 4, “Não” 3; drug decriminalisation: “Não” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 25 vote(s): followed 20, differed 1, free vote 4.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 4, against us 6 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -55,7 +55,7 @@ The latest 20:
 | 13 Sep 2023 | Sim | MDB (at the vote) | [Suprimido o texto. Sim: 222; não: 242; abstenção: 2; total: 466.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 | 13 Sep 2023 | Não | MDB (at the vote) | [Rejeitada a Emenda de Plenário nº 26. Sim: 82; não: 342; abstenção: 8; total: 432.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-3…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 
-30 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+35 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (8)
 

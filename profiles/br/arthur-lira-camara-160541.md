@@ -19,13 +19,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 25 October 2016, last 2 September 2026).
+- Recorded at votes in the store: PP (first 10 May 2011, last 2 September 2026).
 
-## Votes on our ground (49)
+## Votes on our ground (55)
 
-Recorded positions (49): “Artigo 17” 46, “Sim” 3.
-By area (every vote): abortion: “Artigo 17” 3; sex-based rights: “Artigo 17” 1; parental rights and education: “Artigo 17” 13; free speech and civil liberties: “Artigo 17” 1; religious freedom: “Artigo 17” 11, “Sim” 2; marriage and family: “Artigo 17” 2; gambling and betting: “Artigo 17” 17, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 36 vote(s): followed 1, other 35.
+Recorded positions (55): “Artigo 17” 46, “Sim” 7, “Não” 2.
+By area (every vote): abortion: “Artigo 17” 3, “Sim” 2, “Não” 1; sex-based rights: “Artigo 17” 1; parental rights and education: “Artigo 17” 13; free speech and civil liberties: “Artigo 17” 1; religious freedom: “Artigo 17” 11, “Sim” 3; marriage and family: “Artigo 17” 2, “Não” 1; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Artigo 17” 17, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 38 vote(s): followed 3, other 35.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -53,7 +53,7 @@ The latest 20:
 | 19 May 2022 | Artigo 17 | PP (at the vote) | [Rejeitada a Emenda de Plenário n° 4. Sim: 54; não: 271; total: 325.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não | parental rights and education, tier 1 |
 | 19 May 2022 | Artigo 17 | PP (at the vote) | [Mantido o texto. Sim: 227; não: 105; total: 332.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Sim | parental rights and education, tier 2 |
 
-29 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+35 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 

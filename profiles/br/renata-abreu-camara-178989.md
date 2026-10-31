@@ -22,13 +22,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PTN (first 25 October 2016, last 16 May 2017); PODE (first 23 May 2017, last 3 June 2026).
+- Recorded at votes in the store: PTN (first 28 April 2015, last 16 May 2017); PODE (first 23 May 2017, last 3 June 2026).
 
-## Votes on our ground (100)
+## Votes on our ground (105)
 
-Recorded positions (100): “Sim” 56, “Não” 44.
-By area (every vote): abortion: “Não” 12, “Sim” 12; sex-based rights: “Sim” 2; parental rights and education: “Sim” 5, “Não” 2; free speech and civil liberties: “Sim” 3, “Não” 2; religious freedom: “Sim” 22, “Não” 6; marriage and family: “Não” 13, “Sim” 9; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 9, “Sim” 4.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 21 vote(s): followed 20, differed 1.
+Recorded positions (105): “Sim” 61, “Não” 44.
+By area (every vote): abortion: “Sim” 13, “Não” 12; sex-based rights: “Sim” 2; parental rights and education: “Sim” 5, “Não” 2; free speech and civil liberties: “Sim” 5, “Não” 2; religious freedom: “Sim” 23, “Não” 6; marriage and family: “Não” 13, “Sim” 9; surrogacy and embryology: “Sim” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 9, “Sim” 4.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 22 vote(s): followed 21, differed 1.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 26 Nov 2024 | Sim | PODE (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 357; Não: 56; Abstenção: 1; Total: 414.; on: PL 3821/2024: Altera o Decreto-Le…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2461213) · bill's areas | free speech and civil liberties, prostitution and trafficking, tier 2 |
 | 16 Oct 2024 | Sim | PODE (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 149; Não: 204; Total: 353.; on: PL 5010/2013: Dispõe sobre o controle de material genético animal…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=565397) · bill's areas | surrogacy and embryology, tier 2 |
 
-80 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+85 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (36)
 

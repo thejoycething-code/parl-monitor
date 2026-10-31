@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 25 October 2016, last 21 December 2022).
+- Recorded at votes in the store: PP (first 26 March 2013, last 21 December 2022).
 
-## Votes on our ground (63)
+## Votes on our ground (69)
 
-Recorded positions (63): “Não” 39, “Sim” 23, “Abstenção” 1.
-By area (every vote): abortion: “Não” 11, “Sim” 6; sex-based rights: “Não” 1; parental rights and education: “Não” 5, “Sim” 2, “Abstenção” 1; religious freedom: “Não” 12, “Sim” 7; marriage and family: “Não” 7, “Sim” 4; gambling and betting: “Sim” 5, “Não” 4.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 55 vote(s): followed 48, differed 6, free vote 1.
+Recorded positions (69): “Não” 41, “Sim” 27, “Abstenção” 1.
+By area (every vote): abortion: “Não” 11, “Sim” 7; sex-based rights: “Não” 1; parental rights and education: “Não” 5, “Sim” 2, “Abstenção” 1; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Não” 12, “Sim” 8; marriage and family: “Não” 7, “Sim” 4; surrogacy and embryology: “Sim” 1; gambling and betting: “Sim” 5, “Não” 4.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 56 vote(s): followed 49, differed 6, free vote 1.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 16 Feb 2022 | Não | PP (at the vote) | [Rejeitado o destaque. Sim: 115; não: 244; abstenção: 1; total: 360.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 | 16 Feb 2022 | Não | PP (at the vote) | [Rejeitado o destaque. Sim: 116; não: 258; abstenção: 1; total: 375.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 
-43 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+49 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

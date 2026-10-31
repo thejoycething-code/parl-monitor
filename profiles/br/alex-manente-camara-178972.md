@@ -20,13 +20,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PPS (first 8 November 2016, last 2 April 2019); CIDADANIA (first 7 May 2019, last 14 October 2026).
+- Recorded at votes in the store: PPS (first 25 March 2015, last 2 April 2019); CIDADANIA (first 7 May 2019, last 14 October 2026).
 
-## Votes on our ground (86)
+## Votes on our ground (92)
 
-Recorded positions (86): “Sim” 55, “Não” 31.
-By area (every vote): abortion: “Sim” 10, “Não” 4; sex-based rights: “Sim” 2; parental rights and education: “Sim” 9, “Não” 3; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 17, “Não” 9; marriage and family: “Sim” 7, “Não” 6; gambling and betting: “Sim” 9, “Não” 8; drug decriminalisation: “Sim” 3, “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 57 vote(s): followed 57.
+Recorded positions (92): “Sim” 58, “Não” 34.
+By area (every vote): abortion: “Sim” 10, “Não” 4; sex-based rights: “Sim” 2; parental rights and education: “Sim” 9, “Não” 3; free speech and civil liberties: “Não” 3, “Sim” 2; religious freedom: “Sim” 18, “Não” 9; marriage and family: “Sim” 7, “Não” 6; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Sim” 9, “Não” 8; drug decriminalisation: “Sim” 3, “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 63 vote(s): followed 63.
 With us or against us, on the 8 recorded vote(s) with a verdict: with us 6, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 30 Oct 2023 | Sim | CIDADANIA (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 401; não: 37; total: 438.; on: PL 2275/2022: Dispõe sobre medidas para prevenç…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2391621) · bill's areas | abortion, tier 2 |
 | 30 Oct 2023 | Sim | CIDADANIA (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; não: 55; total: 413.; on: PL 4968/2020: Altera a Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2305739) · bill's areas | abortion, tier 2 |
 
-66 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+72 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (13)
 

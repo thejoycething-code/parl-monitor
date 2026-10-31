@@ -21,13 +21,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 25 October 2016, last 14 October 2026).
+- Recorded at votes in the store: PSB (first 10 May 2011, last 20 March 2012); PROS (first 25 March 2015, last 20 October 2015); PSD (first 2 June 2016, last 14 October 2026).
 
-## Votes on our ground (67)
+## Votes on our ground (76)
 
-Recorded positions (67): “Sim” 45, “Não” 22.
-By area (every vote): abortion: “Sim” 12, “Não” 7; sex-based rights: “Sim” 2; parental rights and education: “Sim” 7, “Não” 3; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 16, “Não” 4; marriage and family: “Sim” 2; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 6, “Sim” 4; drug decriminalisation: “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 32 vote(s): followed 30, differed 1, free vote 1.
+Recorded positions (76): “Sim” 52, “Não” 24.
+By area (every vote): abortion: “Sim” 13, “Não” 8; sex-based rights: “Sim” 2; parental rights and education: “Sim” 7, “Não” 3; free speech and civil liberties: “Sim” 5, “Não” 2; religious freedom: “Sim” 18, “Não” 4; marriage and family: “Sim” 2, “Não” 1; surrogacy and embryology: “Sim” 3; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 6, “Sim” 4; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 39 vote(s): followed 37, differed 1, free vote 1.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 8 Oct 2025 | Não | PSD (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 | 28 May 2025 | Sim | PSD (at the vote) | [Suprimido o texto. Sim: 152; Não: 220; Abstenção: 1; Total: 373.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-47 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+56 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (32)
 

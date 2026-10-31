@@ -17,16 +17,16 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 25 October 2016, last 7 November 2017); S.PART. (first 21 November 2017, last 19 December 2017); DEM (first 19 February 2018, last 7 August 2019); PP (first 5 April 2022, last 21 December 2022).
+- Recorded at votes in the store: PSB (first 25 March 2015, last 7 November 2017); S.PART. (first 21 November 2017, last 19 December 2017); DEM (first 19 February 2018, last 7 August 2019); PP (first 5 April 2022, last 21 December 2022).
 
-## Votes on our ground (17)
+## Votes on our ground (25)
 
-Recorded positions (17): “Não” 9, “Sim” 8.
-By area (every vote): abortion: “Sim” 2; parental rights and education: “Não” 9, “Sim” 5; religious freedom: “Sim” 1; marriage and family: “Sim” 2.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 17 vote(s): followed 17.
+Recorded positions (25): “Sim” 13, “Não” 12.
+By area (every vote): abortion: “Sim” 3; parental rights and education: “Não” 9, “Sim” 5; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Não” 1, “Sim” 1; marriage and family: “Sim” 3; surrogacy and embryology: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 25 vote(s): followed 23, differed 1, free vote 1.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -47,6 +47,11 @@ Every vote:
 | 18 May 2022 | Sim | PP (at the vote) | [Aprovado o Requerimento. Sim: 290; não: 144; abstenção: 1; total: 435.; on: PL 2401/2019: Dispõe sobre o exercício do direito à educação do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2198615) · bill's areas · party line: Sim | parental rights and education, tier 2 |
 | 4 May 2022 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; não: 32; abstenção: 1; total: 391.; on: PL 4606/2019: Veda qualquer alter…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2216376) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 15 Feb 2017 | Sim | PSB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 274; não: 15; abstenção: 1; total: 290.; on: PL 5850/2016: Altera a Lei nº 8.0…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2092189) · bill's areas · party line: Sim | parental rights and education, tier 2 |
+| 20 Oct 2015 | Não | PSB (at the vote) | [Mantida a expressão destacada. Sim: 273; não: 145; abstenção: 1; total: 419.; on: PL 3232/1992: Dispõe sobre a liberdade de imprensa, de op…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Não | free speech and civil liberties, tier 2 |
+| 20 Oct 2015 | Sim | PSB (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 206; não: 219; abstenção: 1; total: 426 (votação nominal, de ofício); on: PL 3232/1992: Dispõe so…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Sim | free speech and civil liberties, tier 2 |
+| 20 Oct 2015 | Sim | PSB (at the vote) | [Aprovado o Projeto de Lei nº 6.446 de 2013, apensado, ressalvados os destaques. Sim: 318; não: 79; abstenção: 1; total: 398.; on: PL 3232/1…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Sim | free speech and civil liberties, tier 2 |
+
+5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

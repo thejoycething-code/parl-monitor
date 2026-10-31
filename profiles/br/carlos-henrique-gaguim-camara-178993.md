@@ -20,12 +20,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PTN (first 25 October 2016, last 17 May 2017); PODE (first 23 May 2017, last 27 March 2018); DEM (first 10 April 2018, last 22 February 2022); UNIÃO (first 23 February 2022, last 14 October 2026); REPUBLICANOS (first 8 March 2022, last 31 March 2022).
+- Recorded at votes in the store: PMDB (first 25 March 2015, last 20 October 2015); PTN (first 31 May 2016, last 17 May 2017); PODE (first 23 May 2017, last 27 March 2018); DEM (first 10 April 2018, last 22 February 2022); UNIÃO (first 23 February 2022, last 14 October 2026); REPUBLICANOS (first 8 March 2022, last 31 March 2022).
 
-## Votes on our ground (115)
+## Votes on our ground (122)
 
-Recorded positions (115): “Sim” 60, “Não” 55.
-By area (every vote): abortion: “Sim” 16, “Não” 11; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Não” 10, “Sim” 8; free speech and civil liberties: “Sim” 4; religious freedom: “Sim” 18, “Não” 12; marriage and family: “Não” 12, “Sim” 11; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 9, “Sim” 4; drug decriminalisation: “Não” 1, “Sim” 1.
+Recorded positions (122): “Sim” 66, “Não” 56.
+By area (every vote): abortion: “Sim” 17, “Não” 11; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Não” 10, “Sim” 8; free speech and civil liberties: “Sim” 7; religious freedom: “Sim” 19, “Não” 12; marriage and family: “Não” 12, “Sim” 11; surrogacy and embryology: “Não” 1, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 9, “Sim” 4; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 78 vote(s): followed 77, differed 1.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 9, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -54,7 +54,7 @@ The latest 20:
 | 26 Nov 2024 | Sim | UNIÃO (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 357; Não: 56; Abstenção: 1; Total: 414.; on: PL 3821/2024: Altera o Decreto-Le…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2461213) · bill's areas | free speech and civil liberties, prostitution and trafficking, tier 2 |
 | 27 Feb 2024 | Sim | UNIÃO (at the vote) | [Rejeitado o Requerimento. Sim: 237; não: 171; abstenção: 3; total: 411.; on: PL 5996/2023: Altera a Lei no 9.394, de 20 de dezembro de 1996…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2412941) · bill's areas | parental rights and education, tier 2 |
 
-95 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+102 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (86)
 

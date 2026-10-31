@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 25 October 2016, last 21 December 2022).
+- Recorded at votes in the store: PSDB (first 7 December 2010, last 21 December 2022).
 
-## Votes on our ground (93)
+## Votes on our ground (106)
 
-Recorded positions (93): “Sim” 49, “Não” 44.
-By area (every vote): abortion: “Não” 12, “Sim” 9; sex-based rights: “Não” 1; parental rights and education: “Sim” 9, “Não” 8; religious freedom: “Sim” 15, “Não” 8; marriage and family: “Não” 11, “Sim” 9; gambling and betting: “Sim” 6, “Não” 4; drug decriminalisation: “Sim” 3, “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 76 vote(s): followed 71, differed 5.
+Recorded positions (106): “Sim” 55, “Não” 50, “Obstrução” 1.
+By area (every vote): abortion: “Não” 12, “Sim” 11, “Obstrução” 1; sex-based rights: “Não” 1; parental rights and education: “Sim” 9, “Não” 8; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 15, “Não” 10; marriage and family: “Não” 11, “Sim” 9, “Obstrução” 1; surrogacy and embryology: “Sim” 2; gambling and betting: “Sim” 7, “Não” 6; drug decriminalisation: “Sim” 3, “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 89 vote(s): followed 81, differed 8.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 5, against us 2 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 24 Feb 2022 | Não | PSDB (at the vote) | [Rejeitada a Emenda de Plenário nº 11. Sim: 166; não: 240; abstenção: 6; total: 412.; on: PL 2234/2022: Revoga os dispositivos legais que me…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
 | 24 Feb 2022 | Sim | PSDB (at the vote) | [Rejeitada a Emenda de Plenário nº 7. Sim: 166; não: 255; abstenção: 6; total: 427.; on: PL 2234/2022: Revoga os dispositivos legais que men…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
 
-73 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+86 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -22,13 +22,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PRB (first 25 October 2016, last 14 August 2019); REPUBLICANOS (first 20 August 2019, last 30 May 2023); MDB (first 31 May 2023, last 14 October 2026).
+- Recorded at votes in the store: PRB (first 10 May 2011, last 14 August 2019); REPUBLICANOS (first 20 August 2019, last 30 May 2023); MDB (first 31 May 2023, last 14 October 2026).
 
-## Votes on our ground (121)
+## Votes on our ground (129)
 
-Recorded positions (121): “Sim” 73, “Não” 48.
-By area (every vote): abortion: “Sim” 17, “Não” 10; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Não” 11, “Sim” 11; free speech and civil liberties: “Sim” 5, “Não” 1; religious freedom: “Sim” 22, “Não” 5; marriage and family: “Não” 11, “Sim” 10; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 9, “Sim” 9; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 22 vote(s): followed 21, differed 1.
+Recorded positions (129): “Sim” 79, “Não” 50.
+By area (every vote): abortion: “Sim” 17, “Não” 11; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Não” 11, “Sim” 11; free speech and civil liberties: “Sim” 7, “Não” 2; religious freedom: “Sim” 24, “Não” 5; marriage and family: “Não” 12, “Sim” 10; surrogacy and embryology: “Sim” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 9, “Sim” 9; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 23 vote(s): followed 22, differed 1.
 With us or against us, on the 14 recorded vote(s) with a verdict: with us 12, against us 2 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 5 Nov 2025 | Não | MDB (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 4 Nov 2025 | Sim | MDB (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
 
-101 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+109 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (81)
 

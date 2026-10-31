@@ -21,13 +21,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 25 October 2016, last 14 March 2018); PR (first 27 March 2018, last 21 May 2019); PL (first 22 May 2019, last 14 October 2026).
+- Recorded at votes in the store: PR (first 25 March 2015, last 21 May 2019); PMDB (first 2 June 2016, last 14 March 2018); PL (first 22 May 2019, last 14 October 2026).
 
-## Votes on our ground (69)
+## Votes on our ground (71)
 
-Recorded positions (69): “Sim” 33, “Não” 32, “Artigo 17” 4.
-By area (every vote): abortion: “Sim” 10, “Não” 6, “Artigo 17” 3; sex-based rights: “Sim” 1; parental rights and education: “Sim” 3, “Não” 2; free speech and civil liberties: “Não” 2; religious freedom: “Sim” 15, “Não” 11; marriage and family: “Não” 4, “Sim” 2; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 6, “Sim” 5; drug decriminalisation: “Artigo 17” 1, “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 66 vote(s): followed 53, differed 1, free vote 8, other 4.
+Recorded positions (71): “Sim” 35, “Não” 32, “Artigo 17” 4.
+By area (every vote): abortion: “Sim” 10, “Não” 6, “Artigo 17” 3; sex-based rights: “Sim” 1; parental rights and education: “Sim” 3, “Não” 2; free speech and civil liberties: “Não” 2; religious freedom: “Sim” 15, “Não” 11; marriage and family: “Não” 4, “Sim” 2; surrogacy and embryology: “Sim” 2, “Não” 1; gambling and betting: “Não” 6, “Sim” 5; drug decriminalisation: “Artigo 17” 1, “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 68 vote(s): followed 55, differed 1, free vote 8, other 4.
 With us or against us, on the 8 recorded vote(s) with a verdict: with us 8, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 21 Dec 2023 | Não | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 307; não: 115; abstenção: 1; total: 423.; on: PL 3626/2023: Altera a Medida Pr…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · party line: Não | gambling and betting, tier 2 |
 | 21 Dec 2023 | Sim | PL (at the vote) | [Rejeitada a Emenda do Senado Federal nº 3. Sim: 120; não: 261; abstenção: 1; total: 382.; on: PL 3626/2023: Altera a Medida Provisória nº 2…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 
-49 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+51 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (30)
 

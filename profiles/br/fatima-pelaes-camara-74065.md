@@ -18,12 +18,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: REPUBLICANOS (first 14 October 2025, last 25 March 2026).
+- Recorded at votes in the store: PMDB (first 7 December 2010, last 20 March 2012); REPUBLICANOS (first 14 October 2025, last 25 March 2026).
 
-## Votes on our ground (9)
+## Votes on our ground (14)
 
-Recorded positions (9): “Sim” 7, “Não” 2.
-By area (every vote): abortion: “Sim” 4, “Não” 1; free speech and civil liberties: “Não” 1, “Sim” 1; marriage and family: “Sim” 1; drug decriminalisation: “Sim” 1.
+Recorded positions (14): “Sim” 9, “Não” 5.
+By area (every vote): abortion: “Sim” 4, “Não” 2; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 1; marriage and family: “Não” 1, “Sim” 1; gambling and betting: “Não” 2, “Sim” 1; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 2 vote(s): followed 2.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
@@ -39,6 +40,11 @@ Every vote:
 | 5 Nov 2025 | Não | REPUBLICANOS (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 4 Nov 2025 | Sim | REPUBLICANOS (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
+| 20 Mar 2012 | Sim | PMDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 307; não: 18; abstenção: 04; total: 329. DCD do dia 21/03/12 PÁG 7584 COL 02.;…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=343615) · bill's areas · party line: Sim | religious freedom, tier 2 |
+| 10 May 2011 | Não | PMDB (at the vote) | [Rejeitado o Requerimento. Sim: 17; não: 263; abstenção: 04; total: 284.; on: MPV 521/2010: Altera a Lei nº 6.932, de 7 de julho de 1981, qu…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=490387) · bill's areas · party line: Não | abortion, marriage and family, tier 2 |
+| 14 Dec 2010 | Não | PMDB (at the vote) | [Rejeitada a Subemenda Aglutinativa Global adotada pela Comissão de Finanças e Tributação. Sim: 144; não: 212; abstenção: 5; total: 361.; on…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=153275) · bill's areas | gambling and betting, tier 2 |
+| 8 Dec 2010 | Não | PMDB (at the vote) | [Aprovado o Requerimento de Urgência. Sim: 258; não: 98; abstenção: 3; total: 359.; on: PL 2944/2004: Institui normas sobre jogos de bingo e…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=153275) · bill's areas | gambling and betting, tier 2 |
+| 7 Dec 2010 | Sim | PMDB (at the vote) | [Rejeitado o Requerimento de urgência. Sim: 226; não: 120; abstenção: 1; total: 347; on: PL 2944/2004: Institui normas sobre jogos de bingo…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=153275) · bill's areas | gambling and betting, tier 2 |
 
 ## Attendance
 

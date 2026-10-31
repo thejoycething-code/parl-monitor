@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 10 April 2018, last 21 December 2022).
+- Recorded at votes in the store: PSDB (first 28 April 2015, last 21 December 2022).
 
-## Votes on our ground (31)
+## Votes on our ground (36)
 
-Recorded positions (31): “Sim” 18, “Não” 13.
-By area (every vote): abortion: “Não” 9, “Sim” 6; parental rights and education: “Sim” 3, “Não” 1; religious freedom: “Sim” 5; gambling and betting: “Sim” 4, “Não” 3.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 30 vote(s): followed 27, differed 3.
+Recorded positions (36): “Sim” 21, “Não” 15.
+By area (every vote): abortion: “Não” 9, “Sim” 6; parental rights and education: “Sim” 3, “Não” 1; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 6; surrogacy and embryology: “Sim” 1; gambling and betting: “Sim” 4, “Não” 3.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 35 vote(s): followed 32, differed 3.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 6 Oct 2021 | Sim | PSDB (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 2.058, de 2021, adotada pela relatora da Comissão de Defesa dos Direitos da M…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Sim | abortion, tier 2 |
 | 6 Oct 2021 | Não | PSDB (at the vote) | [Rejeitado o Requerimento. Sim: 105; não: 285; total: 390.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para disciplina…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 
-11 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+16 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

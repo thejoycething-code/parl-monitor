@@ -19,13 +19,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSOL (first 25 October 2016, last 25 March 2026).
+- Recorded at votes in the store: PSOL (first 7 December 2010, last 25 March 2026).
 
-## Votes on our ground (102)
+## Votes on our ground (114)
 
-Recorded positions (102): “Sim” 53, “Não” 45, “Obstrução” 4.
-By area (every vote): abortion: “Sim” 18, “Não” 10; conversion practices: “Sim” 1; sex-based rights: “Sim” 3; parental rights and education: “Não” 8, “Sim” 6, “Obstrução” 3; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Não” 14, “Sim” 8, “Obstrução” 1; marriage and family: “Não” 7, “Sim” 6; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Não” 1, “Sim” 1; gambling and betting: “Sim” 9, “Não” 5; drug decriminalisation: “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 99 vote(s): followed 97, differed 2.
+Recorded positions (114): “Sim” 59, “Não” 51, “Obstrução” 4.
+By area (every vote): abortion: “Sim” 20, “Não” 10; conversion practices: “Sim” 1; sex-based rights: “Sim” 3; parental rights and education: “Não” 8, “Sim” 6, “Obstrução” 3; free speech and civil liberties: “Sim” 6, “Não” 2; religious freedom: “Não” 15, “Sim” 9, “Obstrução” 1; marriage and family: “Não” 7, “Sim” 7; surrogacy and embryology: “Sim” 2, “Não” 1; prostitution and trafficking: “Não” 1, “Sim” 1; gambling and betting: “Sim” 9, “Não” 8; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 111 vote(s): followed 109, differed 2.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 0, against us 7 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -53,7 +53,7 @@ The latest 20:
 | 16 Oct 2024 | Sim | PSOL (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 149; Não: 204; Total: 353.; on: PL 5010/2013: Dispõe sobre o controle de material genético animal…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=565397) · bill's areas | surrogacy and embryology, tier 2 |
 | 13 Aug 2024 | Não | PSOL (at the vote) | [Rejeitado o Requerimento de Retirada de Pauta. Resultado: 2 votos "Sim", 9 votos "Não". Quórum de votação: 11 votos.; on: PL 580/2007: Alte…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=346155) · **watched** · bill's areas · party line (Fdr PSOL-REDE): Não · their vote meant: against the request (by rule, from the vote's wording and the bill) | marriage and family, tier 2 |
 
-82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+94 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (22)
 

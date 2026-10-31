@@ -19,13 +19,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 25 October 2016, last 14 October 2026).
+- Recorded at votes in the store: PT (first 10 May 2011, last 14 October 2026).
 
-## Votes on our ground (75)
+## Votes on our ground (83)
 
-Recorded positions (75): “Sim” 41, “Não” 29, “Abstenção” 2, “Artigo 17” 2, “Obstrução” 1.
-By area (every vote): abortion: “Sim” 10, “Não” 9, “Artigo 17” 2; sex-based rights: “Sim” 2; parental rights and education: “Sim” 3, “Não” 1; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 16, “Não” 8, “Abstenção” 2, “Obstrução” 1; marriage and family: “Sim” 7, “Não” 5; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 4, “Sim” 2; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 73 vote(s): followed 63, differed 6, free vote 2, other 2.
+Recorded positions (83): “Sim” 46, “Não” 32, “Abstenção” 2, “Artigo 17” 2, “Obstrução” 1.
+By area (every vote): abortion: “Sim” 12, “Não” 10, “Artigo 17” 2; sex-based rights: “Sim” 2; parental rights and education: “Sim” 3, “Não” 1; free speech and civil liberties: “Sim” 5, “Não” 3; religious freedom: “Sim” 18, “Não” 8, “Abstenção” 2, “Obstrução” 1; marriage and family: “Sim” 7, “Não” 6; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 4, “Sim” 2; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 81 vote(s): followed 71, differed 6, free vote 2, other 2.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 0, against us 5 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -53,7 +53,7 @@ The latest 20:
 | 27 Oct 2025 | Sim | PT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas · party line (Fdr PT-PCdoB-PV): Sim | abortion, tier 2 |
 | 8 Oct 2025 | Não | PT (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas · party line (Fdr PT-PCdoB-PV): Não | gambling and betting, tier 2 |
 
-55 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+63 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (54)
 

@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PROS (first 25 October 2016, last 9 November 2016); PR (first 12 February 2019, last 21 May 2019); PL (first 22 May 2019, last 30 October 2024).
+- Recorded at votes in the store: PROS (first 12 July 2016, last 9 November 2016); PR (first 12 February 2019, last 21 May 2019); PL (first 22 May 2019, last 30 October 2024).
 
 ## Votes on our ground (82)
 

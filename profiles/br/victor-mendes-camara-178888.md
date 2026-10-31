@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 25 October 2016, last 28 February 2018); PMDB (first 10 April 2018, last 16 May 2018); MDB (first 22 May 2018, last 14 July 2022).
+- Recorded at votes in the store: PV (first 25 March 2015, last 20 October 2015); PSD (first 2 June 2016, last 28 February 2018); PMDB (first 10 April 2018, last 16 May 2018); MDB (first 22 May 2018, last 14 July 2022).
 
-## Votes on our ground (13)
+## Votes on our ground (20)
 
-Recorded positions (13): “Não” 7, “Sim” 5, “Abstenção” 1.
-By area (every vote): parental rights and education: “Não” 7, “Sim” 4, “Abstenção” 1; religious freedom: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 11 vote(s): followed 8, differed 1, free vote 2.
+Recorded positions (20): “Sim” 11, “Não” 8, “Abstenção” 1.
+By area (every vote): abortion: “Sim” 1; parental rights and education: “Não” 7, “Sim” 4, “Abstenção” 1; free speech and civil liberties: “Sim” 3; religious freedom: “Sim” 2; surrogacy and embryology: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 18 vote(s): followed 14, differed 2, free vote 2.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 3, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
@@ -43,6 +43,13 @@ Every vote:
 | 18 May 2022 | Não | MDB (at the vote) | [Aprovado o Requerimento. Sim: 290; não: 144; abstenção: 1; total: 435.; on: PL 2401/2019: Dispõe sobre o exercício do direito à educação do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2198615) · bill's areas · party line: Liberado | parental rights and education, tier 2 |
 | 4 May 2022 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; não: 32; abstenção: 1; total: 391.; on: PL 4606/2019: Veda qualquer alter…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2216376) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 15 Feb 2017 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 274; não: 15; abstenção: 1; total: 290.; on: PL 5850/2016: Altera a Lei nº 8.0…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2092189) · bill's areas | parental rights and education, tier 2 |
+| 20 Oct 2015 | Sim | PV (at the vote) | [Mantida a expressão destacada. Sim: 273; não: 145; abstenção: 1; total: 419.; on: PL 3232/1992: Dispõe sobre a liberdade de imprensa, de op…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Sim | free speech and civil liberties, tier 2 |
+| 20 Oct 2015 | Sim | PV (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 206; não: 219; abstenção: 1; total: 426 (votação nominal, de ofício); on: PL 3232/1992: Dispõe so…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Não | free speech and civil liberties, tier 2 |
+| 20 Oct 2015 | Sim | PV (at the vote) | [Aprovado o Projeto de Lei nº 6.446 de 2013, apensado, ressalvados os destaques. Sim: 318; não: 79; abstenção: 1; total: 398.; on: PL 3232/1…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Sim | free speech and civil liberties, tier 2 |
+| 12 Aug 2015 | Sim | PV (at the vote) | [Aprovada a Emenda Aglutinativa nº 4. Sim: 362; não: 85; abstenção: 3; total: 450.; on: PL 2016/2015: Altera a Lei nº 12.850, de 2 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1514014) · bill's areas · party line: Sim | religious freedom, tier 2 |
+| 28 Apr 2015 | Não | PV (at the vote) | [Aprovada a Subemenda Substitutiva Global oferecida pelo Relator da Comissão de Desenvolvimento Econômico, Indústria e Comércio ao Projeto d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=412728) · bill's areas · party line: Não | surrogacy and embryology, tier 2 |
+| 16 Apr 2015 | Sim | PV (at the vote) | [Aprovado o Projeto de Lei Complementar nº 13 de 2015. Sim: 377; não: 10; total: 387.; on: PLP 13/2015: Altera a redação do art. 3.º da Lei…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=946620) · bill's areas · party line: Sim | abortion, tier 2 |
+| 25 Mar 2015 | Sim | PV (at the vote) | [Aprovado o Requerimento. Sim: 202; Não: 173; abstenção: 3; total: 377.; on: PL 34/2015: Altera e acresce dispositivos à Lei nº 11.105, de 2…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=412728) · bill's areas · party line: Sim | surrogacy and embryology, tier 2 |
 
 ## Notes
 

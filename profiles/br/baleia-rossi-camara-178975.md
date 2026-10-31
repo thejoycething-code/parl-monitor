@@ -20,12 +20,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 25 October 2016, last 16 May 2018); MDB (first 22 May 2018, last 14 October 2026).
+- Recorded at votes in the store: PMDB (first 25 March 2015, last 16 May 2018); MDB (first 22 May 2018, last 14 October 2026).
 
-## Votes on our ground (73)
+## Votes on our ground (80)
 
-Recorded positions (73): “Sim” 43, “Não” 30.
-By area (every vote): abortion: “Sim” 10, “Não” 7; sex-based rights: “Sim” 1; parental rights and education: “Sim” 5, “Não” 4; free speech and civil liberties: “Sim” 3; religious freedom: “Sim” 18, “Não” 5; marriage and family: “Não” 10, “Sim” 6; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 3, “Sim” 1; drug decriminalisation: “Sim” 1.
+Recorded positions (80): “Sim” 48, “Não” 32.
+By area (every vote): abortion: “Sim” 11, “Não” 7; sex-based rights: “Sim” 1; parental rights and education: “Sim” 5, “Não” 4; free speech and civil liberties: “Sim” 5, “Não” 1; religious freedom: “Sim” 19, “Não” 5; marriage and family: “Não” 10, “Sim” 6; surrogacy and embryology: “Não” 2, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 3, “Sim” 1; drug decriminalisation: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 45 vote(s): followed 39, differed 3, free vote 3.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 9, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -54,7 +54,7 @@ The latest 20:
 | 26 Nov 2024 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 357; Não: 56; Abstenção: 1; Total: 414.; on: PL 3821/2024: Altera o Decreto-Le…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2461213) · bill's areas | free speech and civil liberties, prostitution and trafficking, tier 2 |
 | 26 Nov 2024 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 355; Não: 35; Total: 390.; on: PL 3224/2024: Institui a Campanha Nacional de U…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-53 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+60 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (8)
 

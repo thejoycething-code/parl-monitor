@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 25 October 2016, last 21 December 2022).
+- Recorded at votes in the store: PT (first 25 March 2015, last 21 December 2022).
 
-## Votes on our ground (62)
+## Votes on our ground (70)
 
-Recorded positions (62): “Sim” 40, “Não” 17, “Obstrução” 5.
-By area (every vote): abortion: “Sim” 11, “Não” 3; sex-based rights: “Sim” 1; parental rights and education: “Não” 5, “Obstrução” 3, “Sim” 3; religious freedom: “Sim” 16, “Não” 7, “Obstrução” 2; marriage and family: “Sim” 3, “Não” 1; gambling and betting: “Sim” 8, “Não” 2.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 62 vote(s): followed 58, differed 1, free vote 3.
+Recorded positions (70): “Sim” 46, “Não” 19, “Obstrução” 5.
+By area (every vote): abortion: “Sim” 12, “Não” 3; sex-based rights: “Sim” 1; parental rights and education: “Não” 5, “Obstrução” 3, “Sim” 3; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 17, “Não” 7, “Obstrução” 2; marriage and family: “Sim” 4, “Não” 1; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Sim” 8, “Não” 2.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 70 vote(s): followed 66, differed 1, free vote 3.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 2, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 24 Feb 2022 | Sim | PT (at the vote) | [Rejeitada a Emenda de Plenário nº 37. Sim: 162; não: 224; abstenção: 5; total: 391.; on: PL 2234/2022: Revoga os dispositivos legais que me…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 | 23 Feb 2022 | Não | PT (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei 442, de 1991, adotada pelo relator da Comissão Especial, ressalvados os Destaque…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
 
-42 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+50 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 

@@ -21,13 +21,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PR (first 25 October 2016, last 21 May 2019); PL (first 22 May 2019, last 14 October 2026).
+- Recorded at votes in the store: PR (first 28 April 2015, last 21 May 2019); PL (first 22 May 2019, last 14 October 2026).
 
-## Votes on our ground (130)
+## Votes on our ground (135)
 
-Recorded positions (130): “Não” 68, “Sim” 62.
-By area (every vote): abortion: “Não” 15, “Sim” 14; sex-based rights: “Não” 2, “Sim” 1; parental rights and education: “Não” 12, “Sim” 9; free speech and civil liberties: “Não” 4; religious freedom: “Sim” 20, “Não” 13; marriage and family: “Não” 13, “Sim” 11; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Não” 1; gambling and betting: “Não” 9, “Sim” 9; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 122 vote(s): followed 103, differed 5, free vote 14.
+Recorded positions (135): “Não” 69, “Sim” 66.
+By area (every vote): abortion: “Não” 15, “Sim” 14; sex-based rights: “Não” 2, “Sim” 1; parental rights and education: “Não” 12, “Sim” 9; free speech and civil liberties: “Não” 5, “Sim” 2; religious freedom: “Sim” 21, “Não” 13; marriage and family: “Não” 13, “Sim” 11; surrogacy and embryology: “Não” 1, “Sim” 1; prostitution and trafficking: “Não” 1; gambling and betting: “Não” 9, “Sim” 9; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 127 vote(s): followed 108, differed 5, free vote 14.
 With us or against us, on the 14 recorded vote(s) with a verdict: with us 14, against us 0 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 8 Oct 2025 | Sim | PL (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 | 12 Aug 2025 | Não | PL (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 
-110 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+115 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (19)
 

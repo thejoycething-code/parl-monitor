@@ -4,6 +4,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** PR; latest seen in the member list
 - **Constituency or region:** SC
+- **Status:** not on the source's current list
 - **Source id:** `camara-160509`
 
 ## Length of service
@@ -16,19 +17,23 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PR (first 25 October 2016, last 5 December 2018).
+- Recorded at votes in the store: PSDB (first 10 May 2011, last 20 March 2012); PR (first 28 April 2015, last 5 December 2018).
 
-## Votes on our ground (1)
+## Votes on our ground (5)
 
-Recorded positions (1): “Sim” 1.
-By area (every vote): parental rights and education: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 1 vote(s): followed 1.
+Recorded positions (5): “Sim” 3, “Não” 1, “Obstrução” 1.
+By area (every vote): abortion: “Obstrução” 1; parental rights and education: “Sim” 1; religious freedom: “Não” 1, “Sim” 1; marriage and family: “Obstrução” 1; surrogacy and embryology: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 5 vote(s): followed 4, differed 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 15 Feb 2017 | Sim | PR (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 274; não: 15; abstenção: 1; total: 290.; on: PL 5850/2016: Altera a Lei nº 8.0…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2092189) · bill's areas · party line: Sim | parental rights and education, tier 2 |
+| 12 Aug 2015 | Sim | PR (at the vote) | [Aprovada a Emenda Aglutinativa nº 4. Sim: 362; não: 85; abstenção: 3; total: 450.; on: PL 2016/2015: Altera a Lei nº 12.850, de 2 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1514014) · bill's areas · party line: Sim | religious freedom, tier 2 |
+| 28 Apr 2015 | Sim | PR (at the vote) | [Aprovada a Subemenda Substitutiva Global oferecida pelo Relator da Comissão de Desenvolvimento Econômico, Indústria e Comércio ao Projeto d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=412728) · bill's areas · party line: Sim | surrogacy and embryology, tier 2 |
+| 20 Mar 2012 | Não | PSDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 307; não: 18; abstenção: 04; total: 329. DCD do dia 21/03/12 PÁG 7584 COL 02.;…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=343615) · bill's areas · party line: Obstrução | religious freedom, tier 2 |
+| 10 May 2011 | Obstrução | PSDB (at the vote) | [Rejeitado o Requerimento. Sim: 17; não: 263; abstenção: 04; total: 284.; on: MPV 521/2010: Altera a Lei nº 6.932, de 7 de julho de 1981, qu…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=490387) · bill's areas · party line: Obstrução | abortion, marriage and family, tier 2 |
 
 ## Notes
 

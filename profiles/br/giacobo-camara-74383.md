@@ -18,13 +18,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PR (first 25 October 2016, last 8 May 2019); PL (first 28 May 2019, last 17 March 2026).
+- Recorded at votes in the store: PR (first 7 December 2010, last 8 May 2019); PL (first 28 May 2019, last 17 March 2026).
 
-## Votes on our ground (74)
+## Votes on our ground (81)
 
-Recorded positions (74): “Não” 37, “Sim” 36, “Obstrução” 1.
-By area (every vote): abortion: “Não” 10, “Sim” 7; sex-based rights: “Não” 1; parental rights and education: “Não” 4, “Sim” 4; free speech and civil liberties: “Não” 1, “Obstrução” 1; religious freedom: “Sim” 12, “Não” 7; marriage and family: “Não” 7, “Sim” 7; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 7, “Não” 6.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 72 vote(s): followed 60, differed 2, free vote 10.
+Recorded positions (81): “Sim” 41, “Não” 38, “Artigo 17” 1, “Obstrução” 1.
+By area (every vote): abortion: “Não” 11, “Sim” 8, “Artigo 17” 1; sex-based rights: “Não” 1; parental rights and education: “Não” 4, “Sim” 4; free speech and civil liberties: “Não” 1, “Obstrução” 1; religious freedom: “Sim” 12, “Não” 7; marriage and family: “Não” 8, “Sim” 7; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Sim” 10, “Não” 6.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 77 vote(s): followed 64, differed 2, free vote 10, other 1.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 19 May 2022 | Sim | PL (at the vote) | [Mantido o texto. Sim: 206; não: 89; total: 295.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to keep the challenged part of PL 1338/2022 (Home education (educação domiciliar)) as drafted (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 18 May 2022 | Sim | PL (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 3.179, de 2012, adotada pela Relatora da Comissão Especial, ressalvados os de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Sim · their vote meant: to adopt the amendment or part put to the vote (“Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 3.179…”) on PL 1338/2022 (Home education (educação domiciliar)) (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 
-54 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+61 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (48)
 

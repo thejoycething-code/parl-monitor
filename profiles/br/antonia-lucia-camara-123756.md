@@ -22,12 +22,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: REPUBLICANOS (first 2 August 2022, last 8 April 2026); MDB (first 15 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PSC (first 26 March 2013, last 26 March 2013); REPUBLICANOS (first 2 August 2022, last 8 April 2026); MDB (first 15 April 2026, last 14 October 2026).
 
-## Votes on our ground (32)
+## Votes on our ground (33)
 
-Recorded positions (32): “Sim” 20, “Não” 12.
-By area (every vote): abortion: “Sim” 5, “Não” 1; sex-based rights: “Sim” 2; parental rights and education: “Sim” 2, “Não” 1; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Não” 4, “Sim” 4; marriage and family: “Não” 1; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 2, “Sim” 2; drug decriminalisation: “Não” 1, “Sim” 1.
+Recorded positions (33): “Sim” 21, “Não” 12.
+By area (every vote): abortion: “Sim” 6, “Não” 1; sex-based rights: “Sim” 2; parental rights and education: “Sim” 2, “Não” 1; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Não” 4, “Sim” 4; marriage and family: “Não” 1; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 2, “Sim” 2; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 1 vote(s): followed 1.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 3, against us 4 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +56,7 @@ The latest 20:
 | 27 Oct 2025 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 8 Oct 2025 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 
-12 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+13 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (47)
 

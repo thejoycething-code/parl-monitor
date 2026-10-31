@@ -19,12 +19,12 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PTdoB (first 25 October 2016, last 20 September 2017); AVANTE (first 26 September 2017, last 14 October 2026).
+- Recorded at votes in the store: PTdoB (first 10 May 2011, last 20 September 2017); AVANTE (first 26 September 2017, last 14 October 2026).
 
-## Votes on our ground (58)
+## Votes on our ground (65)
 
-Recorded positions (58): “Sim” 33, “Não” 25.
-By area (every vote): abortion: “Sim” 6, “Não” 2; sex-based rights: “Sim” 2; parental rights and education: “Não” 9, “Sim” 7; free speech and civil liberties: “Sim” 3; religious freedom: “Sim” 8, “Não” 5; marriage and family: “Sim” 4, “Não” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 7, “Sim” 3; drug decriminalisation: “Sim” 1.
+Recorded positions (65): “Sim” 37, “Não” 27, “Obstrução” 1.
+By area (every vote): abortion: “Sim” 7, “Não” 3; sex-based rights: “Sim” 2; parental rights and education: “Não” 9, “Sim” 7; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 9, “Não” 5, “Obstrução” 1; marriage and family: “Sim” 4, “Não” 3; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 7, “Sim” 3; drug decriminalisation: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 27 vote(s): followed 25, free vote 2.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -53,7 +53,7 @@ The latest 20:
 | 19 May 2022 | Não | AVANTE (at the vote) | [Rejeitada a Emenda de Plenário n° 5. Sim: 99; não: 229; total: 328.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 19 May 2022 | Não | AVANTE (at the vote) | [Rejeitada a Emenda de Plenário n° 12. Sim: 96; não: 197; total: 293.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 
-38 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+45 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (14)
 

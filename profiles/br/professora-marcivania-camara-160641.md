@@ -21,13 +21,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PCdoB (first 25 October 2016, last 14 October 2026).
+- Recorded at votes in the store: PT (first 10 May 2011, last 20 October 2015); PCdoB (first 31 May 2016, last 14 October 2026).
 
-## Votes on our ground (89)
+## Votes on our ground (96)
 
-Recorded positions (89): “Sim” 59, “Não” 28, “Obstrução” 2.
-By area (every vote): abortion: “Sim” 16, “Não” 9; sex-based rights: “Sim” 2; parental rights and education: “Não” 8, “Sim” 7, “Obstrução” 1; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 22, “Não” 3, “Obstrução” 1; marriage and family: “Sim” 6, “Não” 5; gambling and betting: “Sim” 6, “Não” 3.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 80 vote(s): followed 72, differed 8.
+Recorded positions (96): “Sim” 63, “Não” 31, “Obstrução” 2.
+By area (every vote): abortion: “Sim” 17, “Não” 10; sex-based rights: “Sim” 2; parental rights and education: “Não” 8, “Sim” 7, “Obstrução” 1; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 23, “Não” 3, “Obstrução” 1; marriage and family: “Não” 6, “Sim” 6; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Sim” 6, “Não” 3.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 87 vote(s): followed 79, differed 8.
 With us or against us, on the 13 recorded vote(s) with a verdict: with us 7, against us 6 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 30 Aug 2022 | Não | PCdoB (at the vote) | [Mantido o texto. Sim: 238; não:100; total: 338.; on: MPV 1116/2022: Institui o Programa Emprega + Mulheres e Jovens e altera a Lei nº 11.77…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas | abortion, marriage and family, tier 2 |
 | 30 Aug 2022 | Sim | PCdoB (at the vote) | [Aprovada a Medida Provisória nº 1.116 de 2022, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 395; não: 7; total:…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas | abortion, marriage and family, tier 2 |
 
-69 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+76 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (5)
 

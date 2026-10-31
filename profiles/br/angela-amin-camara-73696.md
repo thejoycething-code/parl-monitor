@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 13 February 2019, last 21 December 2022).
+- Recorded at votes in the store: PP (first 7 December 2010, last 21 December 2022).
 
-## Votes on our ground (84)
+## Votes on our ground (87)
 
-Recorded positions (84): “Não” 41, “Sim” 40, “Abstenção” 3.
-By area (every vote): abortion: “Não” 10, “Sim” 4, “Abstenção” 1; sex-based rights: “Sim” 3; parental rights and education: “Não” 7, “Sim” 4; religious freedom: “Sim” 13, “Não” 9, “Abstenção” 1; marriage and family: “Sim” 12, “Não” 10; gambling and betting: “Sim” 5, “Não” 3, “Abstenção” 1; drug decriminalisation: “Não” 2, “Sim” 2.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 75 vote(s): followed 66, differed 8, free vote 1.
+Recorded positions (87): “Não” 43, “Sim” 41, “Abstenção” 3.
+By area (every vote): abortion: “Não” 10, “Sim” 4, “Abstenção” 1; sex-based rights: “Sim” 3; parental rights and education: “Não” 7, “Sim” 4; religious freedom: “Sim” 13, “Não” 9, “Abstenção” 1; marriage and family: “Sim” 12, “Não” 10; gambling and betting: “Sim” 6, “Não” 5, “Abstenção” 1; drug decriminalisation: “Não” 2, “Sim” 2.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 78 vote(s): followed 67, differed 10, free vote 1.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 5, against us 1 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 23 Feb 2022 | Abstenção | PP (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei 442, de 1991, adotada pelo relator da Comissão Especial, ressalvados os Destaque…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 | 17 Feb 2022 | Não | PP (at the vote) | [Rejeitada a Emenda de Plenário n° 14. Sim: 136; não: 310; abstenção: 1; total: 447.; on: PL 9432/2017: Altera dispositivos do Decreto-lei n…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2166877) · bill's areas · party line: Não | parental rights and education, tier 2 |
 
-64 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+67 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

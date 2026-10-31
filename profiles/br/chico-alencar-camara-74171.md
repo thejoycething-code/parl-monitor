@@ -22,13 +22,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSOL (first 25 October 2016, last 14 October 2026).
+- Recorded at votes in the store: PSOL (first 7 December 2010, last 14 October 2026).
 
-## Votes on our ground (45)
+## Votes on our ground (59)
 
-Recorded positions (45): “Sim” 28, “Não” 17.
-By area (every vote): abortion: “Sim” 8, “Não” 4; sex-based rights: “Sim” 2; parental rights and education: “Sim” 4, “Não” 1; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Não” 5, “Sim” 4; marriage and family: “Sim” 2; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 5, “Sim” 4; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 40 vote(s): followed 39, free vote 1.
+Recorded positions (59): “Sim” 35, “Não” 24.
+By area (every vote): abortion: “Sim” 11, “Não” 5; sex-based rights: “Sim” 2; parental rights and education: “Sim” 4, “Não” 1; free speech and civil liberties: “Sim” 6, “Não” 2; religious freedom: “Não” 6, “Sim” 5; marriage and family: “Sim” 3; surrogacy and embryology: “Sim” 2, “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 8, “Sim” 4; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 54 vote(s): followed 53, free vote 1.
 With us or against us, on the 8 recorded vote(s) with a verdict: with us 0, against us 8 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 27 Oct 2025 | Sim | PSOL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas · party line (Fdr PSOL-REDE): Sim | abortion, tier 2 |
 | 8 Oct 2025 | Não | PSOL (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas · party line (Fdr PSOL-REDE): Não | gambling and betting, tier 2 |
 
-25 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+39 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (30)
 

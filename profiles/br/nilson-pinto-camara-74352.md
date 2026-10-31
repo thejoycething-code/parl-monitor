@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 25 October 2016, last 21 December 2022).
+- Recorded at votes in the store: PSDB (first 7 December 2010, last 21 December 2022).
 
-## Votes on our ground (63)
+## Votes on our ground (72)
 
-Recorded positions (63): “Não” 32, “Sim” 31.
-By area (every vote): abortion: “Não” 6, “Sim” 6; sex-based rights: “Sim” 1; parental rights and education: “Não” 7, “Sim” 6; religious freedom: “Sim” 12, “Não” 9; marriage and family: “Não” 9, “Sim” 6; gambling and betting: “Sim” 3, “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 50 vote(s): followed 46, differed 4.
+Recorded positions (72): “Sim” 38, “Não” 34.
+By area (every vote): abortion: “Sim” 7, “Não” 6; sex-based rights: “Sim” 1; parental rights and education: “Não” 7, “Sim” 6; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 13, “Não” 9; marriage and family: “Não” 9, “Sim” 6; surrogacy and embryology: “Sim” 2; gambling and betting: “Sim” 5, “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 59 vote(s): followed 55, differed 4.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 4, against us 2 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 17 Feb 2022 | Não | PSDB (at the vote) | [Mantido o texto. Sim: 291; não: 134; abstenção: 1; total: 426.; on: PL 9432/2017: Altera dispositivos do Decreto-lei nº 1.001, de 21 de out…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2166877) · bill's areas · party line: Não | parental rights and education, tier 2 |
 | 16 Feb 2022 | Não | PSDB (at the vote) | [Rejeitado o destaque. Sim: 128; não: 255; abstenção: 1; total: 384.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Não | abortion, tier 2 |
 
-43 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+52 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

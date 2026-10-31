@@ -17,12 +17,12 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 12 February 2019, last 21 December 2022).
+- Recorded at votes in the store: PSB (first 7 December 2010, last 21 December 2022).
 
-## Votes on our ground (76)
+## Votes on our ground (81)
 
-Recorded positions (76): “Sim” 47, “Não” 28, “Obstrução” 1.
-By area (every vote): abortion: “Sim” 13, “Não” 6; sex-based rights: “Sim” 1; parental rights and education: “Sim” 8, “Não” 7; religious freedom: “Sim” 14, “Não” 7, “Obstrução” 1; marriage and family: “Sim” 7, “Não” 5; gambling and betting: “Sim” 6, “Não” 4.
+Recorded positions (81): “Sim” 48, “Não” 32, “Obstrução” 1.
+By area (every vote): abortion: “Sim” 13, “Não” 7; sex-based rights: “Sim” 1; parental rights and education: “Sim” 8, “Não” 7; religious freedom: “Sim” 15, “Não” 7, “Obstrução” 1; marriage and family: “Sim” 7, “Não” 6; gambling and betting: “Não” 7, “Sim” 6.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 65 vote(s): followed 49, differed 10, free vote 6.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 2, against us 5 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -51,7 +51,7 @@ The latest 20:
 | 24 Feb 2022 | Não | PSB (at the vote) | [Mantido o texto. Sim: 234; não: 175; abstenção: 9; total: 418.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 | 24 Feb 2022 | Sim | PSB (at the vote) | [Rejeitada a Emenda de Plenário nº 6. Sim: 129; não: 265; abstenção: 7; total: 401.; on: PL 2234/2022: Revoga os dispositivos legais que men…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Liberado · their vote meant: to adopt the amendment or part put to the vote (“Rejeitada a Emenda de Plenário nº 6. Sim: 129; não: 265; abstenção…”) on the text “Revoga os dispositivos legais que menciona , referentes à prática do " jogo do bicho "…” (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
 
-56 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+61 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

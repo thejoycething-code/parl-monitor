@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 25 October 2016, last 21 December 2022).
+- Recorded at votes in the store: PDT (first 7 December 2010, last 21 December 2022).
 
-## Votes on our ground (55)
+## Votes on our ground (66)
 
-Recorded positions (55): “Sim” 33, “Não” 20, “Obstrução” 2.
-By area (every vote): abortion: “Sim” 11, “Não” 3; sex-based rights: “Sim” 1; parental rights and education: “Não” 8, “Sim” 5, “Obstrução” 1; religious freedom: “Sim” 15, “Não” 5, “Obstrução” 1; marriage and family: “Sim” 1; gambling and betting: “Não” 4, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 44 vote(s): followed 42, differed 1, free vote 1.
+Recorded positions (66): “Sim” 41, “Não” 23, “Obstrução” 2.
+By area (every vote): abortion: “Sim” 12, “Não” 4; sex-based rights: “Sim” 1; parental rights and education: “Não” 8, “Sim” 5, “Obstrução” 1; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 17, “Não” 5, “Obstrução” 1; marriage and family: “Não” 1, “Sim” 1; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Não” 4, “Sim” 3.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 55 vote(s): followed 51, differed 1, free vote 3.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 0, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 17 Feb 2022 | Sim | PDT (at the vote) | [Rejeitada a Emenda de Plenário n° 14. Sim: 136; não: 310; abstenção: 1; total: 447.; on: PL 9432/2017: Altera dispositivos do Decreto-lei n…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2166877) · bill's areas · party line: Sim | parental rights and education, tier 2 |
 | 17 Feb 2022 | Não | PDT (at the vote) | [Mantido o texto. Sim: 291; não: 134; abstenção: 1; total: 426.; on: PL 9432/2017: Altera dispositivos do Decreto-lei nº 1.001, de 21 de out…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2166877) · bill's areas · party line: Não | parental rights and education, tier 2 |
 
-35 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+46 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

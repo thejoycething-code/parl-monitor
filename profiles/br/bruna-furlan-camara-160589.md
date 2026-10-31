@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 25 October 2016, last 21 December 2022).
+- Recorded at votes in the store: PSDB (first 20 March 2012, last 21 December 2022).
 
-## Votes on our ground (50)
+## Votes on our ground (56)
 
-Recorded positions (50): “Sim” 24, “Não” 20, “Abstenção” 6.
-By area (every vote): abortion: “Não” 6, “Sim” 5; sex-based rights: “Sim” 1; parental rights and education: “Sim” 1; religious freedom: “Sim” 12, “Não” 4; marriage and family: “Não” 9, “Sim” 6; gambling and betting: “Abstenção” 6, “Não” 2, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 47 vote(s): followed 37, differed 10.
+Recorded positions (56): “Sim” 27, “Não” 22, “Abstenção” 6, “Obstrução” 1.
+By area (every vote): abortion: “Sim” 7, “Não” 6; sex-based rights: “Sim” 1; parental rights and education: “Sim” 1; free speech and civil liberties: “Não” 2; religious freedom: “Sim” 12, “Não” 4, “Obstrução” 1; marriage and family: “Não” 9, “Sim” 6; surrogacy and embryology: “Sim” 1; gambling and betting: “Abstenção” 6, “Não” 2, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 53 vote(s): followed 43, differed 10.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 24 Nov 2021 | Sim | PSDB (at the vote) | [Rejeitada a Emenda do Senado Federal nº 3. Sim: 178; não: 234; total: 412.; on: PLP 134/2019: Estabelece as condições legais requeridas pel…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 24 Nov 2021 | Sim | PSDB (at the vote) | [Rejeitada a Emenda do Senado Federal nº 2. Sim: 58; não: 269; total: 327.; on: PLP 134/2019: Estabelece as condições legais requeridas pelo…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas · party line: Sim | religious freedom, tier 2 |
 
-30 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+36 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

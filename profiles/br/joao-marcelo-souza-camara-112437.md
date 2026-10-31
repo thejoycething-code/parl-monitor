@@ -17,12 +17,12 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 25 October 2016, last 16 May 2018); MDB (first 22 May 2018, last 21 December 2022).
+- Recorded at votes in the store: PMDB (first 25 March 2015, last 16 May 2018); MDB (first 22 May 2018, last 21 December 2022).
 
-## Votes on our ground (50)
+## Votes on our ground (57)
 
-Recorded positions (50): “Não” 28, “Sim” 22.
-By area (every vote): abortion: “Não” 3, “Sim” 2; sex-based rights: “Não” 1; parental rights and education: “Sim” 3, “Não” 1; religious freedom: “Não” 9, “Sim” 7; marriage and family: “Não” 11, “Sim” 5; gambling and betting: “Sim” 5, “Não” 4.
+Recorded positions (57): “Não” 30, “Sim” 27.
+By area (every vote): abortion: “Não” 3, “Sim” 3; sex-based rights: “Não” 1; parental rights and education: “Sim” 3, “Não” 1; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Não” 9, “Sim” 8; marriage and family: “Não” 11, “Sim” 5; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Sim” 5, “Não” 4.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 45 vote(s): followed 42, free vote 3.
 
 The latest 20:
@@ -50,7 +50,7 @@ The latest 20:
 | 24 Nov 2021 | Sim | MDB (at the vote) | [Aprovadas as Emendas do Senado Federal nºs 1, 2, 3, 5 e o § 5º do art. 32 contido na Emenda nº 4 ao Projeto de Lei Complementar nº 134, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 5 Oct 2021 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 315; não: 97; total: 412.; on: PL 9432/2017: Altera dispositivos do Decreto-le…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2166877) · bill's areas · party line: Sim | parental rights and education, tier 2 |
 
-30 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+37 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

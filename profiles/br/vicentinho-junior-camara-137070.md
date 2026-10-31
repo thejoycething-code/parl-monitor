@@ -22,13 +22,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PR (first 25 October 2016, last 21 May 2019); PL (first 22 May 2019, last 22 March 2022); PSDB (first 11 December 2019, last 14 October 2026); PP (first 23 March 2022, last 5 March 2026).
+- Recorded at votes in the store: PSB (first 25 March 2015, last 20 October 2015); PR (first 31 May 2016, last 21 May 2019); PL (first 22 May 2019, last 22 March 2022); PSDB (first 11 December 2019, last 14 October 2026); PP (first 23 March 2022, last 5 March 2026).
 
-## Votes on our ground (98)
+## Votes on our ground (103)
 
-Recorded positions (98): “Sim” 58, “Não” 40.
-By area (every vote): abortion: “Sim” 16, “Não” 10; sex-based rights: “Sim” 2; parental rights and education: “Sim” 5, “Não” 2; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 18, “Não” 9; marriage and family: “Sim” 9, “Não” 7; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 10, “Sim” 8; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 63 vote(s): followed 53, differed 1, free vote 9.
+Recorded positions (103): “Sim” 62, “Não” 41.
+By area (every vote): abortion: “Sim” 17, “Não” 10; sex-based rights: “Sim” 2; parental rights and education: “Sim” 5, “Não” 2; free speech and civil liberties: “Sim” 5, “Não” 2; religious freedom: “Sim” 18, “Não” 9; marriage and family: “Sim” 9, “Não” 7; surrogacy and embryology: “Sim” 2, “Não” 1; gambling and betting: “Não” 10, “Sim” 8; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 68 vote(s): followed 54, differed 5, free vote 9.
 With us or against us, on the 9 recorded vote(s) with a verdict: with us 8, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 12 Aug 2025 | Sim | PP (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 | 26 Nov 2024 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 355; Não: 35; Total: 390.; on: PL 3224/2024: Institui a Campanha Nacional de U…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-78 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+83 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (76)
 

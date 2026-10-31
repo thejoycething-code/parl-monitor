@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 10 April 2018, last 21 December 2022).
+- Recorded at votes in the store: PSDB (first 25 March 2015, last 21 December 2022).
 
-## Votes on our ground (93)
+## Votes on our ground (100)
 
-Recorded positions (93): “Não” 51, “Sim” 42.
-By area (every vote): abortion: “Não” 14, “Sim” 6; sex-based rights: “Sim” 3; parental rights and education: “Sim” 9, “Não” 8; religious freedom: “Sim” 14, “Não” 10; marriage and family: “Não” 13, “Sim” 9; gambling and betting: “Não” 6, “Sim” 4.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 76 vote(s): followed 67, differed 9.
+Recorded positions (100): “Não” 53, “Sim” 47.
+By area (every vote): abortion: “Não” 14, “Sim” 7; sex-based rights: “Sim” 3; parental rights and education: “Sim” 9, “Não” 8; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 15, “Não” 10; marriage and family: “Não” 13, “Sim” 9; surrogacy and embryology: “Sim” 2; gambling and betting: “Não” 6, “Sim” 4.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 83 vote(s): followed 74, differed 9.
 With us or against us, on the 8 recorded vote(s) with a verdict: with us 1, against us 7 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 24 Feb 2022 | Não | PSDB (at the vote) | [Rejeitada a Emenda de Plenário nº 7. Sim: 166; não: 255; abstenção: 6; total: 427.; on: PL 2234/2022: Revoga os dispositivos legais que men…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
 | 24 Feb 2022 | Não | PSDB (at the vote) | [Mantido o texto. Sim: 234; não: 175; abstenção: 9; total: 418.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
 
-73 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+80 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

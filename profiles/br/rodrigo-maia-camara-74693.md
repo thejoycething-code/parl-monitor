@@ -17,15 +17,15 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 25 October 2016, last 16 June 2021); S.PART. (first 21 June 2021, last 19 October 2022); PSDB (first 7 December 2022, last 21 December 2022).
+- Recorded at votes in the store: DEM (first 20 March 2012, last 16 June 2021); S.PART. (first 21 June 2021, last 19 October 2022); PSDB (first 7 December 2022, last 21 December 2022).
 
-## Votes on our ground (13)
+## Votes on our ground (21)
 
-Recorded positions (13): “Sim” 5, “Artigo 17” 4, “Não” 4.
-By area (every vote): abortion: “Sim” 2; parental rights and education: “Artigo 17” 1; religious freedom: “Sim” 3, “Artigo 17” 2, “Não” 2; marriage and family: “Não” 2, “Artigo 17” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 10 vote(s): followed 7, other 3.
+Recorded positions (21): “Sim” 9, “Não” 7, “Artigo 17” 4, “Obstrução” 1.
+By area (every vote): abortion: “Sim” 4; parental rights and education: “Artigo 17” 1; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 3, “Artigo 17” 2, “Não” 2, “Obstrução” 1; marriage and family: “Não” 2, “Artigo 17” 1; surrogacy and embryology: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 18 vote(s): followed 14, free vote 1, other 3.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -42,6 +42,15 @@ Every vote:
 | 8 May 2019 | Artigo 17 | DEM (at the vote) | [Rejeitado o Requerimento. Sim: 1, não: 274; abstenção: 1; total: 276; on: PLP 55/2019: Altera a Lei Complementar 160 de 07 de agosto de 201…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · bill's areas · party line: Não | religious freedom, tier 2 |
 | 26 Mar 2019 | Artigo 17 | DEM (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 329; não: 47; abstenção: 4 ; total: 380.; on: PLP 55/2019: Altera a Lei Comple…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · bill's areas | religious freedom, tier 2 |
 | 15 Feb 2017 | Artigo 17 | DEM (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 274; não: 15; abstenção: 1; total: 290.; on: PL 5850/2016: Altera a Lei nº 8.0…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2092189) · bill's areas · party line: Sim | parental rights and education, tier 2 |
+| 20 Oct 2015 | Não | DEM (at the vote) | [Mantida a expressão destacada. Sim: 273; não: 145; abstenção: 1; total: 419.; on: PL 3232/1992: Dispõe sobre a liberdade de imprensa, de op…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Não | free speech and civil liberties, tier 2 |
+| 20 Oct 2015 | Sim | DEM (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 206; não: 219; abstenção: 1; total: 426 (votação nominal, de ofício); on: PL 3232/1992: Dispõe so…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Sim | free speech and civil liberties, tier 2 |
+| 20 Oct 2015 | Não | DEM (at the vote) | [Aprovado o Projeto de Lei nº 6.446 de 2013, apensado, ressalvados os destaques. Sim: 318; não: 79; abstenção: 1; total: 398.; on: PL 3232/1…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Liberado | free speech and civil liberties, tier 2 |
+| 28 Apr 2015 | Sim | DEM (at the vote) | [Aprovada a Subemenda Substitutiva Global oferecida pelo Relator da Comissão de Desenvolvimento Econômico, Indústria e Comércio ao Projeto d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=412728) · bill's areas · party line: Sim | surrogacy and embryology, tier 2 |
+| 16 Apr 2015 | Sim | DEM (at the vote) | [Aprovado o Projeto de Lei Complementar nº 13 de 2015. Sim: 377; não: 10; total: 387.; on: PLP 13/2015: Altera a redação do art. 3.º da Lei…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=946620) · bill's areas · party line: Sim | abortion, tier 2 |
+| 25 Mar 2015 | Não | DEM (at the vote) | [Aprovado o Requerimento. Sim: 202; Não: 173; abstenção: 3; total: 377.; on: PL 34/2015: Altera e acresce dispositivos à Lei nº 11.105, de 2…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=412728) · bill's areas · party line: Não | surrogacy and embryology, tier 2 |
+| 26 Mar 2013 | Sim | DEM (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 324; não: 1; total: 325. DCD de 27/03/13 PÁG 06752 COL 01.; on: PL 6903/2006:…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=320442) · bill's areas · party line: Sim | abortion, tier 2 |
+
+1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

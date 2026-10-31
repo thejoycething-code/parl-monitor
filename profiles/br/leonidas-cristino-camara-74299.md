@@ -18,13 +18,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 25 October 2016, last 25 March 2026).
+- Recorded at votes in the store: PROS (first 25 March 2015, last 20 October 2015); PDT (first 31 May 2016, last 25 March 2026).
 
-## Votes on our ground (95)
+## Votes on our ground (101)
 
-Recorded positions (95): “Sim” 58, “Não” 34, “Obstrução” 3.
-By area (every vote): abortion: “Sim” 18, “Não” 6; sex-based rights: “Sim” 2; parental rights and education: “Não” 10, “Sim” 10; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 18, “Não” 5, “Obstrução” 3; marriage and family: “Não” 5, “Sim” 3; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 7, “Não” 6; drug decriminalisation: “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 66 vote(s): followed 61, differed 5.
+Recorded positions (101): “Sim” 62, “Não” 36, “Obstrução” 3.
+By area (every vote): abortion: “Sim” 19, “Não” 6; sex-based rights: “Sim” 2; parental rights and education: “Não” 10, “Sim” 10; free speech and civil liberties: “Não” 3, “Sim” 3; religious freedom: “Sim” 19, “Não” 5, “Obstrução” 3; marriage and family: “Não” 5, “Sim” 3; surrogacy and embryology: “Sim” 2, “Não” 1; gambling and betting: “Sim” 7, “Não” 6; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 72 vote(s): followed 66, differed 6.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 2, against us 5 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 1 Aug 2023 | Sim | PDT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 328; não: 48; total: 376.; on: PL 1037/2023: Altera a Lei nº 8.036, de 11 de m…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2350875) · bill's areas | abortion, tier 2 |
 | 14 Jun 2023 | Sim | PDT (at the vote) | [Aprovada a Medida Provisória nº 1.165 de 2023, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 353; não: 58; absten…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351990) · bill's areas | abortion, marriage and family, tier 2 |
 
-75 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+81 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (29)
 

@@ -21,13 +21,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 25 October 2016, last 14 October 2026).
+- Recorded at votes in the store: DEM (first 7 December 2010, last 14 December 2010); PSD (first 20 March 2012, last 14 October 2026).
 
-## Votes on our ground (122)
+## Votes on our ground (133)
 
-Recorded positions (122): “Sim” 72, “Não” 50.
-By area (every vote): abortion: “Sim” 16, “Não” 6; sex-based rights: “Sim” 4; parental rights and education: “Sim” 12, “Não” 9; free speech and civil liberties: “Sim” 3, “Não” 2; religious freedom: “Sim” 24, “Não” 10; marriage and family: “Não” 13, “Sim” 10; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 10, “Sim” 7; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 81 vote(s): followed 76, differed 3, free vote 2.
+Recorded positions (133): “Sim” 80, “Não” 53.
+By area (every vote): abortion: “Sim” 17, “Não” 6; sex-based rights: “Sim” 4; parental rights and education: “Sim” 12, “Não” 9; free speech and civil liberties: “Sim” 5, “Não” 3; religious freedom: “Sim” 26, “Não” 10; marriage and family: “Não” 13, “Sim” 10; surrogacy and embryology: “Sim” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 12, “Sim” 8; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 92 vote(s): followed 84, differed 5, free vote 3.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 11, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 27 Oct 2025 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 8 Oct 2025 | Não | PSD (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 
-102 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+113 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (12)
 

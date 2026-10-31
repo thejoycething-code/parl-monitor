@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 12 February 2019, last 21 December 2022).
+- Recorded at votes in the store: PMDB (first 7 December 2010, last 26 March 2013); MDB (first 12 February 2019, last 21 December 2022).
 
-## Votes on our ground (80)
+## Votes on our ground (86)
 
-Recorded positions (80): “Sim” 42, “Não” 38.
-By area (every vote): abortion: “Sim” 7, “Não” 6; parental rights and education: “Sim” 8, “Não” 7; religious freedom: “Sim” 16, “Não” 7; marriage and family: “Não” 13, “Sim” 9; gambling and betting: “Não” 5, “Sim” 4.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 70 vote(s): followed 56, differed 9, free vote 5.
+Recorded positions (86): “Sim” 47, “Não” 39.
+By area (every vote): abortion: “Sim” 9, “Não” 6; parental rights and education: “Sim” 8, “Não” 7; religious freedom: “Sim” 17, “Não” 7; marriage and family: “Não” 13, “Sim” 10; gambling and betting: “Não” 6, “Sim” 6.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 73 vote(s): followed 58, differed 10, free vote 5.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 2, against us 5 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 24 Feb 2022 | Sim | MDB (at the vote) | [Mantido o texto. Sim: 234; não: 175; abstenção: 9; total: 418.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 | 24 Feb 2022 | Não | MDB (at the vote) | [Rejeitada a Emenda de Plenário nº 6. Sim: 129; não: 265; abstenção: 7; total: 401.; on: PL 2234/2022: Revoga os dispositivos legais que men…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
 
-60 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+66 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

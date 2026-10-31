@@ -20,16 +20,16 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 25 October 2016, last 12 December 2018); PL (first 25 March 2025, last 14 October 2026).
+- Recorded at votes in the store: PP (first 20 March 2012, last 20 October 2015); DEM (first 31 May 2016, last 12 December 2018); PL (first 25 March 2025, last 14 October 2026).
 
-## Votes on our ground (14)
+## Votes on our ground (21)
 
-Recorded positions (14): “Sim” 9, “Não” 5.
-By area (every vote): sex-based rights: “Sim” 1; parental rights and education: “Não” 2; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 6, “Não” 2; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 12 vote(s): followed 11, free vote 1.
+Recorded positions (21): “Sim” 14, “Não” 7.
+By area (every vote): abortion: “Sim” 2; sex-based rights: “Sim” 1; parental rights and education: “Não” 2; free speech and civil liberties: “Não” 4, “Sim” 1; religious freedom: “Sim” 8, “Não” 2; surrogacy and embryology: “Sim” 1; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 14 vote(s): followed 12, free vote 2.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -47,6 +47,14 @@ Every vote:
 | 3 Mar 2026 | Sim | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 317; Não: 117; Total: 434.; on: PL 4183/2024: Garante o internamento voluntári…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2466097) · bill's areas · party line: Sim | drug decriminalisation, tier 2 |
 | 28 May 2025 | Não | PL (at the vote) | [Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Não | PL (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 3.224, de 2024, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
+| 20 Oct 2015 | Não | PP (at the vote) | [Mantida a expressão destacada. Sim: 273; não: 145; abstenção: 1; total: 419.; on: PL 3232/1992: Dispõe sobre a liberdade de imprensa, de op…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas | free speech and civil liberties, tier 2 |
+| 20 Oct 2015 | Não | PP (at the vote) | [Aprovado o Projeto de Lei nº 6.446 de 2013, apensado, ressalvados os destaques. Sim: 318; não: 79; abstenção: 1; total: 398.; on: PL 3232/1…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas | free speech and civil liberties, tier 2 |
+| 12 Aug 2015 | Sim | PP (at the vote) | [Aprovada a Emenda Aglutinativa nº 4. Sim: 362; não: 85; abstenção: 3; total: 450.; on: PL 2016/2015: Altera a Lei nº 12.850, de 2 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1514014) · bill's areas | religious freedom, tier 2 |
+| 28 Apr 2015 | Sim | PP (at the vote) | [Aprovada a Subemenda Substitutiva Global oferecida pelo Relator da Comissão de Desenvolvimento Econômico, Indústria e Comércio ao Projeto d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=412728) · bill's areas | surrogacy and embryology, tier 2 |
+| 16 Apr 2015 | Sim | PP (at the vote) | [Aprovado o Projeto de Lei Complementar nº 13 de 2015. Sim: 377; não: 10; total: 387.; on: PLP 13/2015: Altera a redação do art. 3.º da Lei…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=946620) · bill's areas | abortion, tier 2 |
+| 26 Mar 2013 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 324; não: 1; total: 325. DCD de 27/03/13 PÁG 06752 COL 01.; on: PL 6903/2006:…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=320442) · bill's areas · party line: Sim | abortion, tier 2 |
+
+1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 

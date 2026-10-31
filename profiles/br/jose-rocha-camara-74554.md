@@ -20,13 +20,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PR (first 25 October 2016, last 21 May 2019); PL (first 28 May 2019, last 6 April 2022); UNIÃO (first 7 July 2021, last 2 September 2026).
+- Recorded at votes in the store: PR (first 7 December 2010, last 21 May 2019); PL (first 28 May 2019, last 6 April 2022); UNIÃO (first 7 July 2021, last 2 September 2026).
 
-## Votes on our ground (77)
+## Votes on our ground (86)
 
-Recorded positions (77): “Sim” 47, “Não” 30.
-By area (every vote): abortion: “Sim” 9, “Não” 8; sex-based rights: “Sim” 3; parental rights and education: “Sim” 6, “Não” 4; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 18, “Não” 3; marriage and family: “Não” 6, “Sim” 4; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 7, “Sim” 6; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 40 vote(s): followed 36, free vote 4.
+Recorded positions (86): “Sim” 55, “Não” 31.
+By area (every vote): abortion: “Sim” 10, “Não” 8; sex-based rights: “Sim” 3; parental rights and education: “Sim” 6, “Não” 4; free speech and civil liberties: “Sim” 6, “Não” 2; religious freedom: “Sim” 19, “Não” 3; marriage and family: “Não” 6, “Sim” 4; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 9, “Não” 7; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 48 vote(s): followed 44, free vote 4.
 With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 12 Aug 2025 | Sim | UNIÃO (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 | 28 May 2025 | Sim | UNIÃO (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 3.224, de 2024, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-57 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+66 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (62)
 

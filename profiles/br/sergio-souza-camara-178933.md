@@ -18,13 +18,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 25 October 2016, last 16 May 2018); MDB (first 22 May 2018, last 14 October 2026).
+- Recorded at votes in the store: PMDB (first 25 March 2015, last 16 May 2018); MDB (first 22 May 2018, last 14 October 2026).
 
-## Votes on our ground (100)
+## Votes on our ground (108)
 
-Recorded positions (100): “Sim” 54, “Não” 46.
-By area (every vote): abortion: “Sim” 14, “Não” 7; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Não” 10, “Sim” 6; free speech and civil liberties: “Sim” 3, “Não” 2; religious freedom: “Sim” 14, “Não” 7; marriage and family: “Não” 11, “Sim” 7; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 10, “Não” 8; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 61 vote(s): followed 58, free vote 3.
+Recorded positions (108): “Sim” 60, “Não” 48.
+By area (every vote): abortion: “Sim” 16, “Não” 7; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Não” 10, “Sim” 6; free speech and civil liberties: “Sim” 5, “Não” 3; religious freedom: “Sim” 15, “Não” 7; marriage and family: “Não” 11, “Sim” 7; surrogacy and embryology: “Não” 2, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 10, “Não” 8; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 62 vote(s): followed 59, free vote 3.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 9, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 27 Feb 2024 | Não | MDB (at the vote) | [Rejeitado o Requerimento. Sim: 237; não: 171; abstenção: 3; total: 411.; on: PL 5996/2023: Altera a Lei no 9.394, de 20 de dezembro de 1996…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2412941) · bill's areas | parental rights and education, tier 2 |
 | 21 Dec 2023 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 307; não: 115; abstenção: 1; total: 423.; on: PL 3626/2023: Altera a Medida Pr…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 
-80 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+88 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (16)
 

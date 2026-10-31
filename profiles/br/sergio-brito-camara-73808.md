@@ -20,13 +20,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 25 October 2016, last 14 October 2026).
+- Recorded at votes in the store: PSC (first 7 December 2010, last 14 December 2010); PSD (first 20 March 2012, last 14 October 2026).
 
-## Votes on our ground (63)
+## Votes on our ground (74)
 
-Recorded positions (63): “Sim” 38, “Não” 25.
-By area (every vote): abortion: “Não” 4, “Sim” 2; sex-based rights: “Sim” 3; parental rights and education: “Não” 7, “Sim” 6; free speech and civil liberties: “Sim” 3; religious freedom: “Sim” 15, “Não” 7; marriage and family: “Sim” 7, “Não” 6; gambling and betting: “Sim” 3, “Não” 1; drug decriminalisation: “Sim” 2.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 47 vote(s): followed 43, differed 2, free vote 2.
+Recorded positions (74): “Sim” 45, “Não” 29.
+By area (every vote): abortion: “Não” 4, “Sim” 3; sex-based rights: “Sim” 3; parental rights and education: “Não” 7, “Sim” 6; free speech and civil liberties: “Sim” 5, “Não” 1; religious freedom: “Sim” 17, “Não” 7; marriage and family: “Sim” 7, “Não” 6; surrogacy and embryology: “Sim” 2; gambling and betting: “Não” 4, “Sim” 3; drug decriminalisation: “Sim” 2.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 58 vote(s): followed 48, differed 4, free vote 6.
 With us or against us, on the 11 recorded vote(s) with a verdict: with us 7, against us 4 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 19 May 2022 | Não | PSD (at the vote) | [Rejeitado o Requerimento. Sim: 29; não: 228; abstenção: 1; total: 258.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: against the request (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 18 May 2022 | Sim | PSD (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 3.179, de 2012, adotada pela Relatora da Comissão Especial, ressalvados os de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Sim · their vote meant: to adopt the amendment or part put to the vote (“Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 3.179…”) on PL 1338/2022 (Home education (educação domiciliar)) (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 
-43 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+54 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 

@@ -22,12 +22,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 2 August 2017, last 2 August 2017); PSD (first 17 April 2018, last 30 March 2022); PP (first 7 July 2021, last 28 April 2026); UNIÃO (first 29 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PMDB (first 25 March 2015, last 2 August 2017); PSD (first 17 April 2018, last 30 March 2022); PP (first 7 July 2021, last 28 April 2026); UNIÃO (first 29 April 2026, last 14 October 2026).
 
-## Votes on our ground (102)
+## Votes on our ground (109)
 
-Recorded positions (102): “Sim” 58, “Não” 44.
-By area (every vote): abortion: “Sim” 13, “Não” 8; sex-based rights: “Sim” 3; parental rights and education: “Não” 12, “Sim” 7; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 18, “Não” 5; marriage and family: “Não” 9, “Sim” 8; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 8, “Sim” 7; drug decriminalisation: “Sim” 1.
+Recorded positions (109): “Sim” 63, “Não” 46.
+By area (every vote): abortion: “Sim” 14, “Não” 8; sex-based rights: “Sim” 3; parental rights and education: “Não” 12, “Sim” 7; free speech and civil liberties: “Sim” 6, “Não” 3; religious freedom: “Sim” 19, “Não” 5; marriage and family: “Não” 9, “Sim” 8; surrogacy and embryology: “Não” 1, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 8, “Sim” 7; drug decriminalisation: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 67 vote(s): followed 58, differed 7, free vote 2.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 9, against us 1 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -56,7 +56,7 @@ The latest 20:
 | 26 Nov 2024 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 355; Não: 35; Total: 390.; on: PL 3224/2024: Institui a Campanha Nacional de U…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 27 Feb 2024 | Não | PP (at the vote) | [Rejeitado o Requerimento. Sim: 237; não: 171; abstenção: 3; total: 411.; on: PL 5996/2023: Altera a Lei no 9.394, de 20 de dezembro de 1996…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2412941) · bill's areas | parental rights and education, tier 2 |
 
-82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+89 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (33)
 

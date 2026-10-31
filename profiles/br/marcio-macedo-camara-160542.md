@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 27 April 2022, last 21 December 2022).
+- Recorded at votes in the store: PT (first 10 May 2011, last 21 December 2022).
 
-## Votes on our ground (2)
+## Votes on our ground (4)
 
-Recorded positions (2): “Não” 1, “Sim” 1.
-By area (every vote): parental rights and education: “Não” 1; religious freedom: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 2 vote(s): followed 2.
+Recorded positions (4): “Não” 2, “Sim” 2.
+By area (every vote): abortion: “Não” 1, “Sim” 1; parental rights and education: “Não” 1; religious freedom: “Sim” 1; marriage and family: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 4 vote(s): followed 4.
 
 Every vote:
 
@@ -31,6 +31,8 @@ Every vote:
 |---|---|---|---|---|
 | 18 May 2022 | Não | PT (at the vote) | [Aprovado o Requerimento. Sim: 290; não: 144; abstenção: 1; total: 435.; on: PL 2401/2019: Dispõe sobre o exercício do direito à educação do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2198615) · bill's areas · party line: Não | parental rights and education, tier 2 |
 | 11 May 2022 | Sim | PT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 334; não: 17; abstenção: 1; total: 352.; on: PL 4188/2020: Dispõe sobre as Gar…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2259975) · bill's areas · party line: Sim | religious freedom, tier 2 |
+| 26 Mar 2013 | Sim | PT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 324; não: 1; total: 325. DCD de 27/03/13 PÁG 06752 COL 01.; on: PL 6903/2006:…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=320442) · bill's areas · party line: Sim | abortion, tier 2 |
+| 10 May 2011 | Não | PT (at the vote) | [Rejeitado o Requerimento. Sim: 17; não: 263; abstenção: 04; total: 284.; on: MPV 521/2010: Altera a Lei nº 6.932, de 7 de julho de 1981, qu…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=490387) · bill's areas · party line: Não | abortion, marriage and family, tier 2 |
 
 ## Notes
 

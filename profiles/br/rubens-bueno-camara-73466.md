@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PPS (first 25 October 2016, last 2 April 2019); CIDADANIA (first 23 April 2019, last 21 December 2022).
+- Recorded at votes in the store: PPS (first 20 March 2012, last 2 April 2019); CIDADANIA (first 23 April 2019, last 21 December 2022).
 
-## Votes on our ground (93)
+## Votes on our ground (101)
 
-Recorded positions (93): “Sim” 49, “Não” 43, “Abstenção” 1.
-By area (every vote): abortion: “Sim” 13, “Não” 7; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Não” 9, “Sim” 6; religious freedom: “Sim” 16, “Não” 9, “Abstenção” 1; marriage and family: “Não” 13, “Sim” 9; gambling and betting: “Não” 5, “Sim” 5.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 79 vote(s): followed 58, differed 21.
+Recorded positions (101): “Sim” 54, “Não” 46, “Abstenção” 1.
+By area (every vote): abortion: “Sim” 14, “Não” 7; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Não” 9, “Sim” 6; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 18, “Não” 9, “Abstenção” 1; marriage and family: “Não” 13, “Sim” 9; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Não” 5, “Sim” 5.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 86 vote(s): followed 65, differed 21.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 0, against us 6 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 24 Feb 2022 | Não | CIDADANIA (at the vote) | [Rejeitada a Emenda de Plenário nº 6. Sim: 129; não: 265; abstenção: 7; total: 401.; on: PL 2234/2022: Revoga os dispositivos legais que men…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
 | 24 Feb 2022 | Sim | CIDADANIA (at the vote) | [Mantido o texto. Sim: 355; não: 36; abstenção: 5; total: 396.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 
-73 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+81 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

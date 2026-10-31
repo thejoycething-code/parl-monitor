@@ -4,6 +4,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** PODE; latest seen in the member list
 - **Constituency or region:** RS
+- **Status:** not on the source's current list
 - **Source id:** `camara-194261`
 
 ## Length of service
@@ -16,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PR (first 25 October 2016, last 4 October 2017); PODE (first 17 October 2017, last 12 December 2018).
+- Recorded at votes in the store: PR (first 31 May 2016, last 4 October 2017); PODE (first 17 October 2017, last 12 December 2018).
 
 ## Votes on our ground (1)
 

@@ -19,12 +19,12 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 12 February 2019, last 14 October 2026).
+- Recorded at votes in the store: PSB (first 7 December 2010, last 14 October 2026).
 
-## Votes on our ground (97)
+## Votes on our ground (100)
 
-Recorded positions (97): “Sim” 52, “Não” 42, “Obstrução” 3.
-By area (every vote): abortion: “Sim” 13, “Não” 7; sex-based rights: “Sim” 3; parental rights and education: “Não” 9, “Sim” 9, “Obstrução” 1; free speech and civil liberties: “Sim” 4, “Não” 3; religious freedom: “Sim” 19, “Não” 11, “Obstrução” 2; marriage and family: “Sim” 4, “Não” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 9, “Sim” 2; drug decriminalisation: “Não” 1, “Sim” 1.
+Recorded positions (100): “Sim” 53, “Não” 44, “Obstrução” 3.
+By area (every vote): abortion: “Sim” 13, “Não” 7; sex-based rights: “Sim” 3; parental rights and education: “Não” 9, “Sim” 9, “Obstrução” 1; free speech and civil liberties: “Sim” 4, “Não” 3; religious freedom: “Sim” 19, “Não” 11, “Obstrução” 2; marriage and family: “Sim” 4, “Não” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 11, “Sim” 3; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 52 vote(s): followed 46, differed 3, free vote 3.
 With us or against us, on the 13 recorded vote(s) with a verdict: with us 2, against us 11 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -53,7 +53,7 @@ The latest 20:
 | 4 Nov 2025 | Sim | PSB (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · party line: Sim | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | PSB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 
-77 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+80 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (63)
 

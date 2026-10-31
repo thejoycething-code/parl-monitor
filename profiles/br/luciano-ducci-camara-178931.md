@@ -20,13 +20,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 25 October 2016, last 14 October 2026).
+- Recorded at votes in the store: PSB (first 25 March 2015, last 14 October 2026).
 
-## Votes on our ground (109)
+## Votes on our ground (117)
 
-Recorded positions (109): “Sim” 70, “Não” 39.
-By area (every vote): abortion: “Sim” 14, “Não” 8; sex-based rights: “Sim” 3; parental rights and education: “Sim” 8, “Não” 3; free speech and civil liberties: “Sim” 5; religious freedom: “Sim” 21, “Não” 7; marriage and family: “Sim” 10, “Não” 9; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 12, “Sim” 7; drug decriminalisation: “Sim” 4, “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 70 vote(s): followed 44, differed 20, free vote 6.
+Recorded positions (117): “Sim” 76, “Não” 41.
+By area (every vote): abortion: “Sim” 15, “Não” 9; sex-based rights: “Sim” 3; parental rights and education: “Sim” 8, “Não” 3; free speech and civil liberties: “Sim” 8; religious freedom: “Sim” 22, “Não” 7; marriage and family: “Sim” 10, “Não” 9; surrogacy and embryology: “Sim” 2, “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 12, “Sim” 7; drug decriminalisation: “Sim” 4, “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 78 vote(s): followed 49, differed 22, free vote 7.
 With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 28 May 2025 | Não | PSB (at the vote) | [Rejeitado o Requerimento. Sim: 64; Não: 197; Abstenção: 1; Total: 262.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consci…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 26 Nov 2024 | Sim | PSB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 357; Não: 56; Abstenção: 1; Total: 414.; on: PL 3821/2024: Altera o Decreto-Le…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2461213) · bill's areas | free speech and civil liberties, prostitution and trafficking, tier 2 |
 
-89 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+97 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (59)
 

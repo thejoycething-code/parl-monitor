@@ -13,35 +13,38 @@
  },
  "br-altera-a-da-lei-n-13-756-de-12-de-dezembro-de-20-camara-83120-9": {
   "changelog": [
-   "2026-10-29 tools/country_briefs.py drafted every cell"
+   "2026-10-29 tools/country_briefs.py drafted every cell",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "a29f60df0798cc7aa98d9552015f74649309426ae078ab5a598df5da5e68acd4",
+  "content": "34e5804660768c14f9c9490516a9dedd7d0375501d8618e8614a8ecfd3674147",
   "generated": "2026-10-29",
   "key": "camara-83120-9",
   "ready": false,
-  "sha": "41ff422a963bb178dec2f84b517cf29ff1a1e200531807a1eb150b1aca22ec4f",
+  "sha": "0f64e739c99b4a5ebdf5279ea8e4a344b2c7abcae2a8ff2a4f805bc241f6e61f",
   "title": "Altera a da Lei nº 13.756, de 12 de dezembro de 2018, para destinar percentual do produto da arrecadação dos operadores da loteria de apostas de quota fixa para o Fundo Nacional de Assistência Social - FNAS."
  },
  "br-altera-a-lei-n-11-343-2006-lei-de-drogas-para-cr-camara-83054-2": {
   "changelog": [
-   "2026-10-29 tools/country_briefs.py drafted every cell"
+   "2026-10-29 tools/country_briefs.py drafted every cell",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "600d272bb8214c1f55ddbc4a909f099144a4d2c8dbceefdf7c250fd60ad9927b",
+  "content": "4f918a59c47a7870c0df239a89512a8192a22bd62e3e53fed9b5aeb380a3d7b3",
   "generated": "2026-10-29",
   "key": "camara-83054-2",
   "ready": false,
-  "sha": "64d935ce4f4a290298731c32e5505454061d2d28364f087720be49c77d4e42e9",
+  "sha": "81e6a1495e098c15a9051597db1f7780a3f54dc9e0b5a12782b637400830dccc",
   "title": "Altera a Lei n. 11.343/2006, Lei de Drogas, para criar causa de aumento de pena, quando o delito é praticado por meio de fraude, dissimulação ou qualquer outro ardil, com o fim de atribuir a responsabilidade pelo delito a terceiro inocente, estabelecendo-se que, no concurso entre causas de aumento no dispositivo previstas, aplicar-se-ão estas conjuntamente."
  },
  "br-altera-a-lei-n-14-597-de-14-de-junho-de-2023-lei-camara-83131-3": {
   "changelog": [
-   "2026-10-29 tools/country_briefs.py drafted every cell"
+   "2026-10-29 tools/country_briefs.py drafted every cell",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "ceddf26f13463669c65924ae4fec9bc826ae097d57cf80e00d3b16345d5b3fdb",
+  "content": "275276acd987f7ad9847e1c44e5bddc133de1b27b95327118bd61174f560a0f0",
   "generated": "2026-10-29",
   "key": "camara-83131-3",
   "ready": false,
-  "sha": "1e5df8a0774a8a7c1d9fedf4f11b30e70ea0223d4016403d230476ef9fe57da6",
+  "sha": "f136a4a3c1c29a4e4878c50bad5cc16cef034c3d76d91ba3f53e90874aa7a174",
   "title": "Altera a Lei nº 14.597, de 14 de junho de 2023, Lei Geral do Esporte, para dispor sobre a prevenção e o enfrentamento ao abuso, ao assédio e à exploração sexual no esporte."
  },
  "br-altera-a-lei-n-14-597-de-14-de-junho-de-2023-par-camara-83045-3": {

@@ -21,13 +21,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 9 November 2016, last 11 April 2018); PP (first 17 April 2018, last 14 October 2026).
+- Recorded at votes in the store: DEM (first 7 December 2010, last 11 April 2018); PP (first 17 April 2018, last 14 October 2026).
 
-## Votes on our ground (115)
+## Votes on our ground (121)
 
-Recorded positions (115): “Sim” 73, “Não” 41, “Abstenção” 1.
-By area (every vote): abortion: “Sim” 16, “Não” 5; sex-based rights: “Sim” 4, “Abstenção” 1; parental rights and education: “Sim” 9, “Não” 7; free speech and civil liberties: “Sim” 7; religious freedom: “Sim” 21, “Não” 9, “Abstenção” 1; marriage and family: “Não” 11, “Sim” 11; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 8, “Sim” 8; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 67 vote(s): followed 65, differed 1, free vote 1.
+Recorded positions (121): “Sim” 77, “Não” 42, “Abstenção” 1, “Obstrução” 1.
+By area (every vote): abortion: “Sim” 17, “Não” 5, “Obstrução” 1; sex-based rights: “Sim” 4, “Abstenção” 1; parental rights and education: “Sim” 9, “Não” 7; free speech and civil liberties: “Sim” 7; religious freedom: “Sim” 22, “Não” 9, “Abstenção” 1; marriage and family: “Não” 11, “Sim” 11, “Obstrução” 1; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 9, “Sim” 9; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 73 vote(s): followed 71, differed 1, free vote 1.
 With us or against us, on the 13 recorded vote(s) with a verdict: with us 11, against us 2 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 4 Nov 2025 | Sim | PP (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 
-95 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+101 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (31)
 

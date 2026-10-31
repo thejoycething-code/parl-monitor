@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SD (first 25 October 2016, last 5 December 2018); SOLIDARIEDADE (first 12 February 2019, last 5 April 2022); PL (first 6 April 2022, last 21 December 2022).
+- Recorded at votes in the store: PMDB (first 10 May 2011, last 26 March 2013); SD (first 25 March 2015, last 5 December 2018); SOLIDARIEDADE (first 12 February 2019, last 5 April 2022); PL (first 6 April 2022, last 21 December 2022).
 
-## Votes on our ground (64)
+## Votes on our ground (71)
 
-Recorded positions (64): “Não” 32, “Sim” 32.
-By area (every vote): abortion: “Não” 8, “Sim” 8; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Não” 1, “Sim” 1; religious freedom: “Sim” 11, “Não” 8; marriage and family: “Não” 11, “Sim” 8; gambling and betting: “Não” 4, “Sim” 4.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 19 vote(s): followed 18, differed 1.
+Recorded positions (71): “Sim” 36, “Não” 35.
+By area (every vote): abortion: “Não” 9, “Sim” 9; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Não” 1, “Sim” 1; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 13, “Não” 8; marriage and family: “Não” 12, “Sim” 8; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 4, “Sim” 4.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 22 vote(s): followed 21, differed 1.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 16 Dec 2021 | Sim | SOLIDARIEDADE (at the vote) | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 200, de 2016. Sim: 393; não: 37; abstenção: 4; total: 434.; on: PEC 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080470) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
 | 24 Nov 2021 | Sim | SOLIDARIEDADE (at the vote) | [Aprovada Emenda do Senado Federal nº 5. Sim: 408; não: 21; abstenção: 1; total: 430.; on: PLP 134/2019: Estabelece as condições legais requ…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas | religious freedom, tier 2 |
 
-44 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+51 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

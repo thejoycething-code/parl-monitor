@@ -21,12 +21,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 25 October 2016, last 7 April 2026); PSB (first 8 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PP (first 25 March 2015, last 7 April 2026); PSB (first 8 April 2026, last 14 October 2026).
 
-## Votes on our ground (108)
+## Votes on our ground (115)
 
-Recorded positions (108): “Não” 54, “Sim” 54.
-By area (every vote): abortion: “Não” 13, “Sim” 12; sex-based rights: “Sim” 3; parental rights and education: “Não” 11, “Sim” 9; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 17, “Não” 10; marriage and family: “Não” 9, “Sim” 7; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 8, “Sim” 4; drug decriminalisation: “Sim” 2.
+Recorded positions (115): “Sim” 60, “Não” 55.
+By area (every vote): abortion: “Não” 13, “Sim” 13; sex-based rights: “Sim” 3; parental rights and education: “Não” 11, “Sim” 9; free speech and civil liberties: “Sim” 7, “Não” 2; religious freedom: “Sim” 18, “Não” 10; marriage and family: “Não” 9, “Sim” 7; surrogacy and embryology: “Não” 2, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 8, “Sim” 4; drug decriminalisation: “Sim” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 68 vote(s): followed 67, free vote 1.
 With us or against us, on the 13 recorded vote(s) with a verdict: with us 11, against us 2 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -55,7 +55,7 @@ The latest 20:
 | 27 Oct 2025 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 8 Oct 2025 | Não | PP (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 
-88 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+95 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (11)
 

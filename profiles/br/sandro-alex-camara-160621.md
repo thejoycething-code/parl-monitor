@@ -20,13 +20,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 25 October 2016, last 14 October 2026).
+- Recorded at votes in the store: PPS (first 10 May 2011, last 20 October 2015); PSD (first 31 May 2016, last 14 October 2026).
 
-## Votes on our ground (23)
+## Votes on our ground (32)
 
-Recorded positions (23): “Sim” 14, “Não” 9.
-By area (every vote): abortion: “Sim” 1; sex-based rights: “Sim” 1; parental rights and education: “Não” 6, “Sim” 4; free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 8, “Não” 2; marriage and family: “Sim” 1; drug decriminalisation: “Não” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 12 vote(s): followed 11, differed 1.
+Recorded positions (32): “Sim” 20, “Não” 12.
+By area (every vote): abortion: “Sim” 3, “Não” 1; sex-based rights: “Sim” 1; parental rights and education: “Não” 6, “Sim” 4; free speech and civil liberties: “Não” 2, “Sim” 2; religious freedom: “Sim” 10, “Não” 2; marriage and family: “Não” 1, “Sim” 1; surrogacy and embryology: “Sim” 1; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 18 vote(s): followed 17, differed 1.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 18 May 2022 | Não | PSD (at the vote) | [Rejeitado o Requerimento. Sim: 47; não: 275; abstenção: 2; total: 324.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: against the request (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 18 May 2022 | Sim | PSD (at the vote) | [Aprovado o Requerimento. Sim: 290; não: 144; abstenção: 1; total: 435.; on: PL 2401/2019: Dispõe sobre o exercício do direito à educação do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2198615) · bill's areas · party line: Sim | parental rights and education, tier 2 |
 
-3 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+12 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 

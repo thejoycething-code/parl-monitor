@@ -21,13 +21,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 25 October 2016, last 14 October 2026).
+- Recorded at votes in the store: PDT (first 10 May 2011, last 14 October 2026).
 
-## Votes on our ground (109)
+## Votes on our ground (112)
 
-Recorded positions (109): “Sim” 75, “Não” 33, “Obstrução” 1.
-By area (every vote): abortion: “Sim” 18, “Não” 6; sex-based rights: “Sim” 3; parental rights and education: “Sim” 11, “Não” 9; free speech and civil liberties: “Sim” 4; religious freedom: “Sim” 25, “Não” 4, “Obstrução” 1; marriage and family: “Sim” 7, “Não” 6; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 9, “Sim” 9; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 64 vote(s): followed 61, differed 2, free vote 1.
+Recorded positions (112): “Sim” 77, “Não” 34, “Obstrução” 1.
+By area (every vote): abortion: “Sim” 18, “Não” 7; sex-based rights: “Sim” 3; parental rights and education: “Sim” 11, “Não” 9; free speech and civil liberties: “Sim” 4; religious freedom: “Sim” 27, “Não” 4, “Obstrução” 1; marriage and family: “Não” 7, “Sim” 7; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 9, “Sim” 9; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 67 vote(s): followed 64, differed 2, free vote 1.
 With us or against us, on the 13 recorded vote(s) with a verdict: with us 7, against us 6 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 16 Oct 2024 | Sim | PDT (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 149; Não: 204; Total: 353.; on: PL 5010/2013: Dispõe sobre o controle de material genético animal…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=565397) · bill's areas | surrogacy and embryology, tier 2 |
 | 27 Feb 2024 | Não | PDT (at the vote) | [Rejeitado o Requerimento. Sim: 237; não: 171; abstenção: 3; total: 411.; on: PL 5996/2023: Altera a Lei no 9.394, de 20 de dezembro de 1996…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2412941) · bill's areas | parental rights and education, tier 2 |
 
-89 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+92 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (74)
 

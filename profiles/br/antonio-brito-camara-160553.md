@@ -21,12 +21,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 25 October 2016, last 14 October 2026).
+- Recorded at votes in the store: PTB (first 10 May 2011, last 20 October 2015); PSD (first 31 May 2016, last 14 October 2026).
 
-## Votes on our ground (67)
+## Votes on our ground (76)
 
-Recorded positions (67): “Sim” 42, “Não” 25.
-By area (every vote): abortion: “Sim” 8, “Não” 4; parental rights and education: “Não” 5, “Sim” 4; free speech and civil liberties: “Sim” 2; religious freedom: “Sim” 21, “Não” 5; marriage and family: “Não” 8, “Sim” 6; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 3, “Sim” 2.
+Recorded positions (76): “Sim” 49, “Não” 27.
+By area (every vote): abortion: “Sim” 9, “Não” 5; parental rights and education: “Não” 5, “Sim” 4; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 23, “Não” 5; marriage and family: “Não” 9, “Sim” 6; surrogacy and embryology: “Sim” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 3, “Sim” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 47 vote(s): followed 46, differed 1.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 11, against us 1 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -55,7 +55,7 @@ The latest 20:
 | 30 Aug 2022 | Sim | PSD (at the vote) | [Aprovada a Medida Provisória nº 1.116 de 2022, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 395; não: 7; total:…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas · party line: Sim | abortion, marriage and family, tier 2 |
 | 19 May 2022 | Sim | PSD (at the vote) | [Mantido o texto. Sim: 206; não: 89; total: 295.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to keep the challenged part of PL 1338/2022 (Home education (educação domiciliar)) as drafted (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 
-47 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+56 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (53)
 

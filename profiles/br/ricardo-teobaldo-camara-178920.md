@@ -17,12 +17,12 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PTN (first 25 October 2016, last 26 April 2017); PODE (first 23 May 2017, last 21 December 2022).
+- Recorded at votes in the store: PTB (first 25 March 2015, last 20 October 2015); PTN (first 31 May 2016, last 26 April 2017); PODE (first 23 May 2017, last 21 December 2022).
 
-## Votes on our ground (70)
+## Votes on our ground (74)
 
-Recorded positions (70): “Sim” 37, “Não” 33.
-By area (every vote): abortion: “Não” 10, “Sim” 6; sex-based rights: “Sim” 1; parental rights and education: “Não” 10, “Sim” 6; religious freedom: “Sim” 14, “Não” 3; marriage and family: “Não” 8, “Sim” 5; gambling and betting: “Sim” 7, “Não” 2.
+Recorded positions (74): “Sim” 41, “Não” 33.
+By area (every vote): abortion: “Não” 10, “Sim” 7; sex-based rights: “Sim” 1; parental rights and education: “Não” 10, “Sim” 6; free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 14, “Não” 3; marriage and family: “Não” 8, “Sim” 5; surrogacy and embryology: “Sim” 2; gambling and betting: “Sim” 7, “Não” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 13 vote(s): followed 12, differed 1.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 5, against us 1 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -51,7 +51,7 @@ The latest 20:
 | 24 Feb 2022 | Sim | PODE (at the vote) | [Rejeitada a Emenda de Plenário nº 7. Sim: 166; não: 255; abstenção: 6; total: 427.; on: PL 2234/2022: Revoga os dispositivos legais que men…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 | 24 Feb 2022 | Não | PODE (at the vote) | [Mantido o texto. Sim: 234; não: 175; abstenção: 9; total: 418.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 
-50 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+54 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

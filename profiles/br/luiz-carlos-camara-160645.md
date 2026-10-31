@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 12 February 2019, last 21 December 2022).
+- Recorded at votes in the store: PSDB (first 20 March 2012, last 21 December 2022).
 
-## Votes on our ground (38)
+## Votes on our ground (40)
 
-Recorded positions (38): “Não” 21, “Sim” 17.
-By area (every vote): abortion: “Sim” 3; sex-based rights: “Sim” 1; parental rights and education: “Não” 8, “Sim” 4; religious freedom: “Não” 4, “Sim” 3; marriage and family: “Não” 9, “Sim” 7.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 26 vote(s): followed 26.
+Recorded positions (40): “Não” 21, “Sim” 18, “Obstrução” 1.
+By area (every vote): abortion: “Sim” 4; sex-based rights: “Sim” 1; parental rights and education: “Não” 8, “Sim” 4; religious freedom: “Não” 4, “Sim” 3, “Obstrução” 1; marriage and family: “Não” 9, “Sim” 7.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 28 vote(s): followed 28.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 4 May 2021 | Não | PSDB (at the vote) | [Rejeitada a Emenda de Plenário nº 2. Sim 63; não: 383; abstenção: 1; total: 447.; on: PL 2462/1991: Define os crimes contra o Estado Democr…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=18156) · bill's areas · party line: Não | religious freedom, tier 2 |
 | 4 May 2021 | Não | PSDB (at the vote) | [Rejeitado o Requerimento. Sim: 62; não: 338; abstenção: 1; total: 401.; on: PL 2462/1991: Define os crimes contra o Estado Democrático de D…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=18156) · bill's areas | religious freedom, tier 2 |
 
-18 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

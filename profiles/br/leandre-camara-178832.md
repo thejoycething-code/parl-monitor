@@ -20,13 +20,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PV (first 25 October 2016, last 10 March 2022); PSD (first 7 July 2021, last 14 October 2026).
+- Recorded at votes in the store: PV (first 25 March 2015, last 10 March 2022); PSD (first 7 July 2021, last 14 October 2026).
 
-## Votes on our ground (67)
+## Votes on our ground (74)
 
-Recorded positions (67): “Sim” 42, “Não” 25.
-By area (every vote): abortion: “Sim” 9, “Não” 7; sex-based rights: “Sim” 2; parental rights and education: “Sim” 7, “Não” 4; free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 18, “Não” 8; marriage and family: “Não” 4, “Sim” 4; gambling and betting: “Sim” 5, “Não” 2.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 28 vote(s): followed 21, differed 7.
+Recorded positions (74): “Sim” 47, “Não” 27.
+By area (every vote): abortion: “Sim” 9, “Não” 7; sex-based rights: “Sim” 2; parental rights and education: “Sim” 7, “Não” 4; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 19, “Não” 8; marriage and family: “Sim” 5, “Não” 4; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Sim” 5, “Não” 2.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 34 vote(s): followed 27, differed 7.
 With us or against us, on the 9 recorded vote(s) with a verdict: with us 5, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 18 May 2022 | Não | PSD (at the vote) | [Aprovado o Requerimento. Sim: 290; não: 144; abstenção: 1; total: 435.; on: PL 2401/2019: Dispõe sobre o exercício do direito à educação do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2198615) · bill's areas · party line: Sim | parental rights and education, tier 2 |
 | 24 Feb 2022 | Sim | PV (at the vote) | [Mantido o texto. Sim: 327; não: 48; abstenção: 6; total: 377.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 
-47 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+54 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (5)
 

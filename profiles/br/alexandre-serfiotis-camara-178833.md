@@ -17,15 +17,15 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 25 October 2016, last 27 March 2018); PSD (first 10 April 2018, last 22 December 2020).
+- Recorded at votes in the store: PSD (first 25 March 2015, last 22 December 2020); PMDB (first 31 May 2016, last 27 March 2018).
 
-## Votes on our ground (18)
+## Votes on our ground (25)
 
-Recorded positions (18): “Sim” 10, “Não” 8.
-By area (every vote): sex-based rights: “Não” 1; parental rights and education: “Sim” 1; religious freedom: “Não” 2, “Sim” 2; marriage and family: “Sim” 7, “Não” 6.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 17 vote(s): followed 10, differed 6, free vote 1.
+Recorded positions (25): “Sim” 14, “Não” 11.
+By area (every vote): abortion: “Sim” 1; sex-based rights: “Não” 1; parental rights and education: “Sim” 1; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Não” 3, “Sim” 2; marriage and family: “Sim” 7, “Não” 6; surrogacy and embryology: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 24 vote(s): followed 14, differed 8, free vote 2.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -47,6 +47,10 @@ Every vote:
 | 8 May 2019 | Não | PSD (at the vote) | [Rejeitado o Requerimento. Sim: 5; não: 260; abstenção: 3; total: 268.; on: PLP 55/2019: Altera a Lei Complementar 160 de 07 de agosto de 20…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · bill's areas · party line: Não | religious freedom, tier 2 |
 | 26 Mar 2019 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 329; não: 47; abstenção: 4 ; total: 380.; on: PLP 55/2019: Altera a Lei Comple…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · bill's areas | religious freedom, tier 2 |
 | 15 Feb 2017 | Sim | PMDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 274; não: 15; abstenção: 1; total: 290.; on: PL 5850/2016: Altera a Lei nº 8.0…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2092189) · bill's areas · party line: Sim | parental rights and education, tier 2 |
+| 20 Oct 2015 | Sim | PSD (at the vote) | [Mantida a expressão destacada. Sim: 273; não: 145; abstenção: 1; total: 419.; on: PL 3232/1992: Dispõe sobre a liberdade de imprensa, de op…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Sim | free speech and civil liberties, tier 2 |
+| 20 Oct 2015 | Não | PSD (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 206; não: 219; abstenção: 1; total: 426 (votação nominal, de ofício); on: PL 3232/1992: Dispõe so…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Não | free speech and civil liberties, tier 2 |
+
+5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

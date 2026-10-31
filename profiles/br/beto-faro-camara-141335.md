@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 25 October 2016, last 21 December 2022).
+- Recorded at votes in the store: PT (first 7 December 2010, last 21 December 2022).
 
-## Votes on our ground (67)
+## Votes on our ground (79)
 
-Recorded positions (67): “Sim” 38, “Não” 23, “Obstrução” 6.
-By area (every vote): abortion: “Sim” 14, “Não” 5; sex-based rights: “Sim” 1; parental rights and education: “Não” 8, “Sim” 6, “Obstrução” 3; religious freedom: “Sim” 11, “Não” 6, “Obstrução” 3; marriage and family: “Sim” 6, “Não” 4; gambling and betting: “Sim” 2.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 67 vote(s): followed 63, differed 1, free vote 3.
+Recorded positions (79): “Sim” 46, “Não” 27, “Obstrução” 6.
+By area (every vote): abortion: “Sim” 15, “Não” 6; sex-based rights: “Sim” 1; parental rights and education: “Não” 8, “Sim” 6, “Obstrução” 3; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 13, “Não” 6, “Obstrução” 3; marriage and family: “Sim” 6, “Não” 5; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Sim” 4, “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 79 vote(s): followed 74, differed 1, free vote 4.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 0, against us 5 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 17 Feb 2022 | Não | PT (at the vote) | [Mantido o texto. Sim: 291; não: 134; abstenção: 1; total: 426.; on: PL 9432/2017: Altera dispositivos do Decreto-lei nº 1.001, de 21 de out…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2166877) · bill's areas · party line: Não | parental rights and education, tier 2 |
 | 16 Feb 2022 | Sim | PT (at the vote) | [Rejeitado o destaque. Sim: 115; não: 244; abstenção: 1; total: 360.; on: PL 2058/2021: Altera a Lei nº 14.151, de 12 de maio de 2021, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285889) · bill's areas · party line: Sim | abortion, tier 2 |
 
-47 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+59 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

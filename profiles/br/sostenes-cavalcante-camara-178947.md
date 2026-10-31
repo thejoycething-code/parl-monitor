@@ -20,13 +20,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 25 October 2016, last 22 February 2022); UNIÃO (first 23 February 2022, last 16 March 2022); PL (first 22 March 2022, last 14 October 2026).
+- Recorded at votes in the store: PSD (first 25 March 2015, last 21 October 2015); DEM (first 2 June 2016, last 22 February 2022); UNIÃO (first 23 February 2022, last 16 March 2022); PL (first 22 March 2022, last 14 October 2026).
 
-## Votes on our ground (88)
+## Votes on our ground (97)
 
-Recorded positions (88): “Sim” 48, “Não” 40.
-By area (every vote): abortion: “Sim” 11, “Não” 6; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 10, “Sim” 8; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 15, “Não” 7; marriage and family: “Não” 7, “Sim” 3; gambling and betting: “Sim” 8, “Não” 6; drug decriminalisation: “Não” 3, “Sim” 2.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 81 vote(s): followed 65, differed 11, free vote 5.
+Recorded positions (97): “Sim” 54, “Não” 43.
+By area (every vote): abortion: “Sim” 13, “Não” 6; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 10, “Sim” 8; free speech and civil liberties: “Sim” 3, “Não” 2; religious freedom: “Sim” 15, “Não” 8; marriage and family: “Não” 7, “Sim” 4; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Sim” 8, “Não” 6; drug decriminalisation: “Não” 3, “Sim” 2.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 90 vote(s): followed 71, differed 13, free vote 6.
 With us or against us, on the 13 recorded vote(s) with a verdict: with us 13, against us 0 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 27 Feb 2024 | Não | PL (at the vote) | [Rejeitado o Requerimento. Sim: 237; não: 171; abstenção: 3; total: 411.; on: PL 5996/2023: Altera a Lei no 9.394, de 20 de dezembro de 1996…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2412941) · bill's areas · party line: Não | parental rights and education, tier 2 |
 | 21 Dec 2023 | Não | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 307; não: 115; abstenção: 1; total: 423.; on: PL 3626/2023: Altera a Medida Pr…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · party line: Não | gambling and betting, tier 2 |
 
-68 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+77 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (57)
 

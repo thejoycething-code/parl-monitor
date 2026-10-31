@@ -4,6 +4,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** PSDB; latest seen in the member list
 - **Constituency or region:** PE
+- **Status:** not on the source's current list
 - **Source id:** `camara-194259`
 
 ## Length of service
@@ -16,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 7 February 2017, last 7 November 2017).
+- Recorded at votes in the store: PSDB (first 31 May 2016, last 7 November 2017).
 
 ## Votes on our ground (1)
 

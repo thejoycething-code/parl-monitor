@@ -21,13 +21,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSOL (first 25 October 2016, last 14 October 2026).
+- Recorded at votes in the store: PSB (first 20 March 2012, last 12 August 2015); PSOL (first 24 September 2015, last 14 October 2026).
 
-## Votes on our ground (103)
+## Votes on our ground (113)
 
-Recorded positions (103): “Sim” 53, “Não” 42, “Obstrução” 7, “Abstenção” 1.
-By area (every vote): abortion: “Sim” 17, “Não” 8; sex-based rights: “Sim” 2; parental rights and education: “Não” 11, “Sim” 9, “Obstrução” 3; free speech and civil liberties: “Sim” 3, “Abstenção” 1; religious freedom: “Não” 13, “Sim” 9, “Obstrução” 4; marriage and family: “Sim” 7, “Não” 4; prostitution and trafficking: “Abstenção” 1; gambling and betting: “Sim” 9, “Não” 6.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 99 vote(s): followed 96, differed 2, free vote 1.
+Recorded positions (113): “Sim” 59, “Não” 46, “Obstrução” 7, “Abstenção” 1.
+By area (every vote): abortion: “Sim” 19, “Não” 8; sex-based rights: “Sim” 2; parental rights and education: “Não” 11, “Sim” 9, “Obstrução” 3; free speech and civil liberties: “Sim” 5, “Abstenção” 1, “Não” 1; religious freedom: “Não” 14, “Sim” 10, “Obstrução” 4; marriage and family: “Sim” 7, “Não” 5; surrogacy and embryology: “Não” 1, “Sim” 1; prostitution and trafficking: “Abstenção” 1; gambling and betting: “Sim” 9, “Não” 6.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 107 vote(s): followed 102, differed 3, free vote 2.
 With us or against us, on the 9 recorded vote(s) with a verdict: with us 0, against us 9 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 21 Dec 2023 | Sim | PSOL (at the vote) | [Aprovadas as Emendas do Senado Federal nº 1 (na parte em que altera os arts. 1º e 14 do PL 3.626, de 2023); e das Emendas nºs 2, 4 a 7, 10…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · party line (Fdr PSOL-REDE): Sim | gambling and betting, tier 2 |
 | 21 Dec 2023 | Não | PSOL (at the vote) | [Rejeitado o Requerimento. Sim: 100; não: 275; total: 375.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · party line (Fdr PSOL-REDE): Não | gambling and betting, tier 2 |
 
-83 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+93 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (15)
 

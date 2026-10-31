@@ -4,6 +4,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** PTB; latest seen in the member list
 - **Constituency or region:** BA
+- **Status:** not on the source's current list
 - **Source id:** `camara-74535`
 
 ## Length of service
@@ -16,18 +17,20 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PTB (first 25 October 2016, last 12 December 2018).
+- Recorded at votes in the store: PTB (first 12 August 2015, last 12 December 2018).
 
-## Votes on our ground (1)
+## Votes on our ground (3)
 
-Recorded positions (1): “Sim” 1.
-By area (every vote): parental rights and education: “Sim” 1.
+Recorded positions (3): “Sim” 3.
+By area (every vote): parental rights and education: “Sim” 1; free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 15 Feb 2017 | Sim | PTB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 274; não: 15; abstenção: 1; total: 290.; on: PL 5850/2016: Altera a Lei nº 8.0…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2092189) · bill's areas | parental rights and education, tier 2 |
+| 20 Oct 2015 | Sim | PTB (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 206; não: 219; abstenção: 1; total: 426 (votação nominal, de ofício); on: PL 3232/1992: Dispõe so…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas | free speech and civil liberties, tier 2 |
+| 12 Aug 2015 | Sim | PTB (at the vote) | [Aprovada a Emenda Aglutinativa nº 4. Sim: 362; não: 85; abstenção: 3; total: 450.; on: PL 2016/2015: Altera a Lei nº 12.850, de 2 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1514014) · bill's areas | religious freedom, tier 2 |
 
 ## Notes
 

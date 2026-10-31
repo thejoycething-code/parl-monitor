@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 25 October 2016, last 21 December 2022).
+- Recorded at votes in the store: PT (first 16 April 2015, last 21 December 2022).
 
-## Votes on our ground (72)
+## Votes on our ground (77)
 
-Recorded positions (72): “Sim” 43, “Não” 26, “Obstrução” 3.
-By area (every vote): abortion: “Sim” 14, “Não” 6; sex-based rights: “Sim” 1; parental rights and education: “Não” 8, “Sim” 6, “Obstrução” 3; religious freedom: “Sim” 13, “Não” 6; marriage and family: “Sim” 6, “Não” 4; gambling and betting: “Sim” 5, “Não” 3.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 72 vote(s): followed 70, free vote 2.
+Recorded positions (77): “Sim” 46, “Não” 28, “Obstrução” 3.
+By area (every vote): abortion: “Sim” 15, “Não” 6; sex-based rights: “Sim” 1; parental rights and education: “Não” 8, “Sim” 6, “Obstrução” 3; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 14, “Não” 6; marriage and family: “Sim” 6, “Não” 4; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 5, “Não” 3.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 77 vote(s): followed 75, free vote 2.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 2, against us 5 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 24 Feb 2022 | Não | PT (at the vote) | [Mantido o texto. Sim: 234; não: 175; abstenção: 9; total: 418.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
 | 24 Feb 2022 | Sim | PT (at the vote) | [Rejeitada a Emenda de Plenário nº 6. Sim: 129; não: 265; abstenção: 7; total: 401.; on: PL 2234/2022: Revoga os dispositivos legais que men…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim · their vote meant: to adopt the amendment or part put to the vote (“Rejeitada a Emenda de Plenário nº 6. Sim: 129; não: 265; abstenção…”) on the text “Revoga os dispositivos legais que menciona , referentes à prática do " jogo do bicho "…” (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
 
-52 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+57 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

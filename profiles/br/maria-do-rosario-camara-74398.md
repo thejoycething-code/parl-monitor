@@ -22,13 +22,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 25 October 2016, last 14 October 2026).
+- Recorded at votes in the store: PT (first 7 December 2010, last 14 October 2026).
 
-## Votes on our ground (91)
+## Votes on our ground (99)
 
-Recorded positions (91): “Sim” 51, “Não” 35, “Artigo 17” 3, “Obstrução” 2.
-By area (every vote): abortion: “Sim” 18, “Não” 9; sex-based rights: “Sim” 4, “Não” 1; parental rights and education: “Não” 7, “Sim” 7, “Artigo 17” 2, “Obstrução” 1; free speech and civil liberties: “Sim” 3, “Artigo 17” 1, “Não” 1; religious freedom: “Sim” 9, “Não” 8, “Obstrução” 1; marriage and family: “Não” 5, “Sim” 4; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Artigo 17” 1; gambling and betting: “Sim” 7, “Não” 4; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 87 vote(s): followed 80, differed 3, free vote 1, other 3.
+Recorded positions (99): “Sim” 55, “Não” 39, “Artigo 17” 3, “Obstrução” 2.
+By area (every vote): abortion: “Sim” 18, “Não” 10; sex-based rights: “Sim” 4, “Não” 1; parental rights and education: “Não” 7, “Sim” 7, “Artigo 17” 2, “Obstrução” 1; free speech and civil liberties: “Sim” 4, “Não” 2, “Artigo 17” 1; religious freedom: “Sim” 10, “Não” 8, “Obstrução” 1; marriage and family: “Não” 6, “Sim” 4; surrogacy and embryology: “Sim” 2, “Não” 1; prostitution and trafficking: “Artigo 17” 1; gambling and betting: “Sim” 8, “Não” 4; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 95 vote(s): followed 87, differed 4, free vote 1, other 3.
 With us or against us, on the 9 recorded vote(s) with a verdict: with us 1, against us 8 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 12 Aug 2025 | Sim | PT (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 | 28 May 2025 | Sim | PT (at the vote) | [Suprimido o texto. Sim: 152; Não: 220; Abstenção: 1; Total: 373.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-71 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+79 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (73)
 

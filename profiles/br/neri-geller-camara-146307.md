@@ -17,13 +17,13 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 12 February 2019, last 21 December 2022).
+- Recorded at votes in the store: PP (first 10 May 2011, last 21 December 2022).
 
-## Votes on our ground (28)
+## Votes on our ground (29)
 
-Recorded positions (28): “Sim” 15, “Não” 12, “Abstenção” 1.
-By area (every vote): abortion: “Sim” 2; religious freedom: “Sim” 8, “Não” 5, “Abstenção” 1; marriage and family: “Não” 7, “Sim” 4; gambling and betting: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 22 vote(s): followed 22.
+Recorded positions (29): “Sim” 15, “Não” 13, “Abstenção” 1.
+By area (every vote): abortion: “Sim” 2, “Não” 1; religious freedom: “Sim” 8, “Não” 5, “Abstenção” 1; marriage and family: “Não” 8, “Sim” 4; gambling and betting: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 23 vote(s): followed 23.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 3 Dec 2020 | Não | PP (at the vote) | [Rejeitado o Requerimento. Sim: 3; não: 269; abstenção: 1; total: 273.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMEN…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
 | 3 Dec 2020 | Não | PP (at the vote) | [Rejeitado o Requerimento. Sim: 3; não: 328; total: 331.; on: MPV 996/2020: Institui o Programa Casa Verde e Amarela NOVA EMENTA: Institui o…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260971) · bill's areas · party line: Não | marriage and family, tier 2 |
 
-8 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+9 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

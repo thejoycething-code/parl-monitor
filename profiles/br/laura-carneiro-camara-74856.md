@@ -21,7 +21,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 25 October 2016, last 28 February 2018); DEM (first 13 March 2018, last 23 June 2021); PSD (first 14 March 2023, last 14 October 2026).
+- Recorded at votes in the store: PMDB (first 31 May 2016, last 28 February 2018); DEM (first 13 March 2018, last 23 June 2021); PSD (first 14 March 2023, last 14 October 2026).
 
 ## Votes on our ground (47)
 

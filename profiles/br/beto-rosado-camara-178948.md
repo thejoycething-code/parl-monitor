@@ -17,12 +17,12 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 25 October 2016, last 21 December 2022).
+- Recorded at votes in the store: PP (first 25 March 2015, last 21 December 2022).
 
-## Votes on our ground (58)
+## Votes on our ground (65)
 
-Recorded positions (58): “Não” 29, “Sim” 29.
-By area (every vote): abortion: “Não” 9, “Sim” 6; sex-based rights: “Sim” 1; parental rights and education: “Não” 10, “Sim” 6; religious freedom: “Sim” 10, “Não” 5; marriage and family: “Sim” 4, “Não” 1; gambling and betting: “Não” 4, “Sim” 4.
+Recorded positions (65): “Sim” 35, “Não” 30.
+By area (every vote): abortion: “Não” 9, “Sim” 7; sex-based rights: “Sim” 1; parental rights and education: “Não” 10, “Sim” 6; free speech and civil liberties: “Sim” 3; religious freedom: “Sim” 11, “Não” 5; marriage and family: “Sim” 4, “Não” 1; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Não” 4, “Sim” 4.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 54 vote(s): followed 52, differed 1, free vote 1.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -51,7 +51,7 @@ The latest 20:
 | 24 Feb 2022 | Sim | PP (at the vote) | [Mantido o texto. Sim: 355; não: 36; abstenção: 5; total: 396.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
 | 24 Feb 2022 | Não | PP (at the vote) | [Rejeitada a Emenda de Plenário nº 37. Sim: 162; não: 224; abstenção: 5; total: 391.; on: PL 2234/2022: Revoga os dispositivos legais que me…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
 
-38 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+45 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 
