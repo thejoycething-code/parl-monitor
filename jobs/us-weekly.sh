@@ -202,6 +202,17 @@ python3 tools/us_rollcalls.py --congress "$CONGRESS" --budget-seconds 2700 "${SE
   | tee "$LOG/us-rollcalls.log" \
   || echo "  [gap] Congress step ended with gaps; what it stored stands"
 
+# Senate roll calls senate.gov did not give (30 October 2026): it refuses
+# the Mini and, since 24 October, challenges GitHub's runners too, so the
+# Senate half above can fail or come back empty. The Congressional Record on
+# govinfo prints every roll call with every senator's vote and answers the
+# Mini (tools/us_senate_record.py). It reads only the days since the last
+# stored Senate vote, and a day whose votes are all held costs two requests,
+# so it runs every week; a 'crec' row is replaced when senate.gov answers.
+python3 tools/us_senate_record.py --budget-seconds "$(bash tools/collector_budget.sh 900 "$SECONDS")" \
+  | tee "$LOG/us-senate-record.log" \
+  || echo "  [gap] the Senate's votes from the Congressional Record ended with gaps; what it stored stands"
+
 # What an amendment vote is ON (19 October 2026, tools/amendment_text.py,
 # src/amendtext_us.py): each amendment's stated purpose and its text in the
 # Congressional Record (Congress.gov API, the repo's congress_api_key), and the

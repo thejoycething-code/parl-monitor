@@ -555,6 +555,16 @@ def resolve_senators(d, lis_map):
     return [p["lis_id"] for p in unknown]
 
 
+def drop_record_copy(conn, key):
+    """Remove a vote stored from the Congressional Record, and its positions,
+    before senate.gov's own file is stored in its place: store_division's
+    upsert keeps an old row's question and description."""
+    if conn.execute("SELECT 1 FROM us_divisions WHERE division_key=? AND record_source='crec'",
+                    (key,)).fetchone():
+        conn.execute("DELETE FROM us_votes WHERE division_key=?", (key,))
+        conn.execute("DELETE FROM us_divisions WHERE division_key=?", (key,))
+
+
 def pull_senate(conn, client, today, congress=None, tax=None, wl=None,
                 log=print, limit=None, budget=None, sleep=None):
     """Every Senate vote of the Congress not yet stored. Returns (stored, ours, gaps)."""
@@ -582,9 +592,11 @@ def pull_senate(conn, client, today, congress=None, tax=None, wl=None,
                 "it answers CI)".format(congress, session, str(exc)[:60]))
             gaps += 1
             continue
+        # A vote read from the Congressional Record (tools/us_senate_record.py,
+        # record_source 'crec') is not held: senate.gov's own file replaces it.
         have = {r for (r,) in conn.execute(
-            "SELECT roll FROM us_divisions WHERE chamber='senate' AND congress=? AND session=?",
-            (congress, session))}
+            "SELECT roll FROM us_divisions WHERE chamber='senate' AND congress=? AND session=? "
+            "AND record_source IS NULL", (congress, session))}
         for n in sorted(n for n in numbers if n not in have):
             if limit is not None and stored >= limit:
                 log("  fetch cap ({0}) reached; the rest lands on the next run "
@@ -613,6 +625,7 @@ def pull_senate(conn, client, today, congress=None, tax=None, wl=None,
                 _gap(conn, today, "senate {0}-{1} vote {2}: no Bioguide for {3}".format(
                     congress, session, n, ", ".join(unknown)))
                 gaps += 1
+            drop_record_copy(conn, division_key(d))
             _key, areas = store_division(conn, d, tax, wl, today)
             conn.commit()
             stored += 1

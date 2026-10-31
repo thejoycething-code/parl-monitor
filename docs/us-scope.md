@@ -531,6 +531,31 @@ the crosswalk (all 100 carry one), former senators from the historical
 crosswalk, fetched only when an unknown ID appears. An ID nobody knows is
 dropped and recorded as a gap, never stored under a guess.
 
+### Senate roll calls from the Congressional Record (30 October 2026)
+
+senate.gov now answers GitHub's runners with a bot challenge as well (probe
+of 30 October: a challenge at `vote_menu_119_2.xml`; GovTrack challenges
+too), so the Senate half the Mini asks GitHub for has failed daily since 24
+October and the store's last Senate vote was roll 256 of 30 September.
+Never worked around.
+
+`tools/us_senate_record.py` reads the same roll calls from the Congressional
+Record on www.govinfo.gov, keyless and readable from the Mini. Each roll
+call is printed in full in the granule where it happened ("[Rollcall Vote
+No. 253 Leg.]", YEAS--53 and the surnames, NAYS--47 and the surnames), and
+the Daily Digest's Senate section says how many were taken that day, the
+last one's number and their pages ("Record Votes: Four record votes were
+taken today. (Total--256) Pages S5199-S5200, S5241"). So a day costs the
+MODS and the Digest, plus the granules on those pages when a vote is
+missing. A roll call is stored only when every list holds the number its
+heading gives and the yeas and nays match the clerk's tally; each surname
+must match one senator (the state is printed where two share it, "Scott
+(FL)"), else that name is a gap. Rows carry `record_source = 'crec'`, the
+same division key as senate.gov's, and the Record's own words for the
+question and result; `pull_senate` replaces them with senate.gov's file
+when that answers again. Runs in `jobs/us-weekly.sh` every week after the
+Congress step. Fixtures: `tests/fixtures/us_senate_record/`.
+
 ### Senate amendment purposes: the House rule, both chambers (9 October 2026)
 
 A Senate amendment vote names its amendment's purpose in the vote file

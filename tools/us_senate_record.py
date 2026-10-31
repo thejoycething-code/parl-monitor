@@ -1,0 +1,493 @@
+#!/usr/bin/env python3
+"""US Senate roll calls from the Congressional Record, when senate.gov will not answer.
+
+    python3 tools/us_senate_record.py                  # every day since the last stored vote
+    python3 tools/us_senate_record.py --since 2026-09-30 --until 2026-10-02
+    python3 tools/us_senate_record.py --db /tmp/us.db  # anywhere but the store
+
+WHY (30 October 2026). senate.gov's vote files are the Senate's own record
+and stay the first source (tools/us_rollcalls.py pull_senate). They refuse
+the Mac Mini; the GitHub half the Mini asks for has failed since 24 October,
+and on 30 October senate.gov answered GitHub's runners with a bot challenge.
+The store's last Senate vote was then roll 256 of 30 September. GovTrack challenges GitHub as
+well. Never worked around: a challenge is a refusal.
+
+The Congressional Record on www.govinfo.gov (GPO, keyless, read from the
+Mini by tools/us_record.py since 21 October) prints every Senate roll call
+in full, in the granule where it happened:
+
+    The yeas and nays resulted--yeas 53, nays 47, as follows:
+                      [Rollcall Vote No. 253 Leg.]
+                                YEAS--53
+    Armstrong
+    ...
+                                NAYS--47
+    ...
+    The PRESIDING OFFICER (Mr. Ricketts). On this vote, the yeas are 53,
+    and the nays are 47.
+    ...
+    The motion was rejected.
+
+("Ex." in place of "Leg." in executive session.) Names are surnames, with
+the state in brackets only where two senators share one ("Scott (FL)").
+
+WHAT IS STORED, AND HOW IT IS CHECKED. One us_divisions row per roll call,
+keyed exactly as senate.gov's would be ('senate-119-2-253'), with
+record_source 'crec', and one us_votes row per senator. Nothing is stored
+for a roll call whose lists do not add up: each list must hold the number
+its heading gives, and the yeas and nays must equal the clerk's tally line.
+A surname is matched to ONE senator of the roster (the senators of the
+latest stored Senate vote, then every senator the store knows), on the
+accent-stripped end of the official name and the state when one is printed;
+a name that matches nobody or more than one is a gap, never a guess.
+
+The question, the result sentence and the bill are the Record's words
+("The question is, Is it the sense of the Senate that debate on ... shall be
+brought to a close?"; "The motion was rejected."), not senate.gov's
+headings. A cloture motion's object ("the motion to proceed to Calendar
+No. 548, H.R. 7008, a bill to ...") is the description, which the taxonomy
+reads with the question; the bill is the one the question names.
+Nominations carry no PN number here (legis_num NULL).
+
+SENATE.GOV STILL WINS. tools/us_rollcalls.py pull_senate treats a 'crec'
+row as not yet held: when senate.gov answers again it replaces the row and
+its votes with its own file (amendment purpose, party at the vote, LIS IDs).
+
+READING A DAY. The day's Daily Digest (one granule) says how many roll
+calls the Senate took, the last one's number and their pages. A day with
+none, or with all of them stored, costs the MODS and the Digest; otherwise
+the Senate granules on those pages are read, and every Senate granule of a
+class that can hold a roll call (SKIP_CLASSES below, from the classes of 30
+September 2026) only when those pages do not give every vote counted.
+
+Separation guarantee: writes us_divisions, us_votes, us_members (via
+us_rollcalls.store_division) and the shared gaps table. ONE WRITER AT A
+TIME on the store.
+"""
+
+from __future__ import annotations
+
+import argparse
+import datetime
+import os
+import re
+import sys
+import unicodedata
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+from src import db, drain, filter as filt, us_store  # noqa: E402
+from src.http import FetchError, HttpClient  # noqa: E402
+from src.robots_guard import guard  # noqa: E402
+import us_record as rec  # noqa: E402  (the Record's MODS, sitemap and page readers)
+import us_rollcalls as usr  # noqa: E402  (store_division, the classifier)
+
+FEED = "us-senate-record"
+SOURCE = "crec"
+BUDGET_S = 900.0
+# Senate granule classes that never hold a roll call: front matter, prayers,
+# tributes, texts submitted for the Record, calendars and lists. Everything
+# else (ALLOTHER, SCLOTURE, SLEGISLATIVE, SCONSENTAGREE, ...) is read.
+SKIP_CLASSES = frozenset({
+    "FRONTMATTER", "CALLTOORDER", "PRAYER", "PLEDGE", "ADJOURNMENT", "TRIBUTETO",
+    "RECOGNIZING", "HONORING", "COMMENDING", "DESIGNATING", "SRESOLUTION", "SADDITIONAL",
+    "MSGPRESIDENT", "SMSGEXEC", "SMSGHOUSE", "SMEASUREDCAL", "EXECUTIVECOMM", "SPETANDMEM",
+    "SEXECREPORT", "SCOMMREPORT", "SINTROBILLS", "SSUBMISSION", "SCOSPONSORS", "SSTATEMENTS",
+    "SSTATEMENTSIND", "SAMENDMENTSSUB", "SAMENDMENTTEXT", "SAMENDMENTTEXTIND", "SAUTHORITY",
+    "SPRIVILEGES", "AUTHORIZEROTUNDA", "SNOMINATIONS", "SCONFIRMATIONS", "SWITHDRAWAL",
+    "SEXECCAL", "SREFERRED", "SDISCHARGED", "VOTEEXPLAIN", "PERSONALEXPLAIN"})
+
+VOTE_HEAD = re.compile(r"\[Rollcall Vote No\. (\d+) (Leg|Ex)\.\]")
+TALLY = re.compile(r"(?:resulted|announced)--yeas (\d+), nays (\d+)")
+LIST_HEAD = re.compile(r'^\s*(YEAS|NAYS|NOT VOTING|PRESENT|ANSWERED "PRESENT")--(\d+)\s*$')
+POSITION = {"YEAS": "Yea", "NAYS": "Nay", "NOT VOTING": "Not Voting",
+            "PRESENT": "Present", 'ANSWERED "PRESENT"': "Present"}
+_WORD = r"[A-Z](?:[^\W\d_]|['\-])*"
+NAME = re.compile(r"^({0}(?: {0})?)(?: \(([A-Z]{{2}})\))?$".format(_WORD))
+QUESTION = re.compile(r"The question is,?\s+(.*?)(?=\s+The (?:yeas and nays|clerk will|result|"
+                      r"PRESIDING|ACTING PRESIDENT)|\s+Is there a sufficient second|$)", re.S)
+OUTCOME = re.compile(r"(The [^.]{0,200}? (?:was|is|were|are) (?:not )?(?:agreed to|rejected|"
+                     r"confirmed|passed|adopted|sustained|ratified|tabled|withdrawn|"
+                     r"invoked|overridden|defeated)[^.]*\.)")
+# The motion's object ends at the first full stop that ends a line: "No. 548"
+# inside it never does; the signers follow on the next lines.
+CLOTURE_ON = re.compile(r"bring to a close debate on (.*?)\.[ \t]*\n", re.S)
+BILL = re.compile(r"(?<![A-Za-z.])(H\.R\.|H\.\s?J\.\s?Res\.|S\.\s?J\.\s?Res\.|H\.\s?Con\.\s?Res\.|"
+                  r"S\.\s?Con\.\s?Res\.|H\.\s?Res\.|S\.\s?Res\.|S\.)\s?(\d+)")
+AMENDMENT = re.compile(r"amendment No\. (\d+)", re.I)
+
+
+def flat(text):
+    return " ".join((text or "").split())
+
+
+def fold(text):
+    """Accent-stripped, lower case: 'Luján' -> 'lujan'."""
+    return "".join(c for c in unicodedata.normalize("NFKD", text or "")
+                   if not unicodedata.combining(c)).lower()
+
+
+def bare_name(name):
+    """'Angus S. King, Jr.' -> 'angus s. king': suffixes are never printed in a list."""
+    return re.sub(r",?\s+(?:jr|sr|ii|iii|iv)\.?$", "", fold(" ".join((name or "").split())))
+
+
+def legis_num(text):
+    """The first bill the text names, as senate.gov writes it: 'S.J.Res. 197'."""
+    hit = BILL.search(text or "")
+    if not hit:
+        return None
+    return "{0} {1}".format(hit.group(1).replace(" ", ""), hit.group(2))
+
+
+def _names(lines, i, want):
+    """Read `want` names from lines[i:]; returns (names, next index) or (None, i)."""
+    out = []
+    while i < len(lines):
+        line = lines[i]
+        if not line.strip():
+            i += 1
+            if out and len(out) >= want:
+                break
+            continue
+        pieces = [p for p in re.split(r"\s{2,}", line.strip()) if p]
+        hits = [NAME.match(p) for p in pieces]
+        if not all(hits) or LIST_HEAD.match(line):
+            break
+        out += [(h.group(1), h.group(2)) for h in hits]
+        i += 1
+    return out, i
+
+
+def parse_record_votes(text):
+    """Every roll call printed in one granule's text -> [vote dict]; a roll
+    call whose lists do not add up comes back with 'error' set and no
+    positions. The dict has us_rollcalls.parse_senate_vote's keys, positions
+    holding printed names (name, state) to resolve."""
+    out = []
+    heads = list(VOTE_HEAD.finditer(text))
+    for k, head in enumerate(heads):
+        start = heads[k - 1].end() if k else 0
+        end = heads[k + 1].start() if k + 1 < len(heads) else len(text)
+        before, after = text[start:head.start()], text[head.end():end]
+        roll = int(head.group(1))
+        d = {"chamber": "senate", "roll": roll, "executive": head.group(2) == "Ex",
+             "error": None, "lists": {}}
+        lines = after.split("\n")
+        i, last = 0, 0
+        while i < len(lines):
+            m = LIST_HEAD.match(lines[i])
+            if not m:
+                i += 1
+                continue
+            label, want = m.group(1), int(m.group(2))
+            names, i = _names(lines, i + 1, want)
+            if len(names) != want:
+                d["error"] = "{0} lists {1} name(s), heading says {2}".format(
+                    label, len(names), want)
+            d["lists"][label] = names
+            last = i
+        tail = flat("\n".join(lines[last:]))
+        tally = list(TALLY.finditer(before))
+        yeas, nays = len(d["lists"].get("YEAS", [])), len(d["lists"].get("NAYS", []))
+        if not d["lists"]:
+            d["error"] = d["error"] or "no lists after the heading"
+        elif tally and (int(tally[-1].group(1)), int(tally[-1].group(2))) != (yeas, nays):
+            d["error"] = d["error"] or "tally line says {0}-{1}, lists give {2}-{3}".format(
+                tally[-1].group(1), tally[-1].group(2), yeas, nays)
+        questions = list(QUESTION.finditer(flat(before)))
+        question = flat(questions[-1].group(1)) if questions else None
+        cloture = list(CLOTURE_ON.finditer(before))
+        motion = flat(cloture[-1].group(1)) if cloture else None
+        outcome = OUTCOME.search(tail)
+        amend = AMENDMENT.search(question or "")
+        low = tail.lower()
+        d.update({
+            "question": question,
+            "description": "Cloture: {0}".format(motion) if motion else None,
+            "legis_num": legis_num(question) or legis_num(motion),
+            "result": outcome.group(1) if outcome else None,
+            "vote_type": "3/5" if "three-fifths" in low else "2/3" if "two-thirds" in low else "1/2",
+            "amendment_num": "S.Amdt. {0}".format(amend.group(1)) if amend else None,
+            "yeas": yeas, "nays": nays,
+            "present": (len(d["lists"].get("PRESENT", [])) +
+                        len(d["lists"].get('ANSWERED "PRESENT"', []))) or None,
+            "not_voting": len(d["lists"].get("NOT VOTING", [])) or None,
+        })
+        out.append(d)
+    return out
+
+
+class Roster:
+    """Printed surname (and state) -> one senator. The senators of the latest
+    stored Senate vote first; then every senator the store knows."""
+
+    def __init__(self, conn, congress):
+        latest = conn.execute(
+            "SELECT division_key FROM us_divisions WHERE chamber='senate' AND congress<=? "
+            "ORDER BY congress DESC, date DESC, roll DESC LIMIT 1", (congress,)).fetchone()
+        self.pools = []
+        if latest:
+            self.pools.append(conn.execute(
+                "SELECT v.bioguide, m.name, v.state, v.party, m.lis_id FROM us_votes v "
+                "JOIN us_members m USING (bioguide) WHERE v.division_key=?", latest).fetchall())
+        self.pools.append(conn.execute(
+            "SELECT bioguide, name, state, party, lis_id FROM us_members "
+            "WHERE chamber='senate' AND name IS NOT NULL").fetchall())
+
+    def find(self, surname, state=None):
+        want = fold(surname)
+        for pool in self.pools:
+            hits = {r[0]: r for r in pool
+                    if (bare_name(r[1]) == want or bare_name(r[1]).endswith(" " + want))
+                    and (state is None or r[2] == state)}
+            if len(hits) == 1:
+                return next(iter(hits.values()))
+            if len(hits) > 1:
+                return None
+        return None
+
+
+def resolve(d, roster):
+    """Fill d['positions'] from the printed lists. Returns the names nobody
+    (or more than one senator) answers to: those are left out."""
+    d["positions"], unknown = [], []
+    for label, names in d["lists"].items():
+        for surname, state in names:
+            row = roster.find(surname, state)
+            if row is None:
+                unknown.append(surname + (" ({0})".format(state) if state else ""))
+                continue
+            bioguide, name, st, party, lis = row
+            d["positions"].append({"lis_id": lis, "bioguide": bioguide, "name": name,
+                                   "party": party, "state": st, "position": POSITION[label]})
+    return unknown
+
+
+def _gap(conn, today, detail):
+    conn.execute("INSERT OR IGNORE INTO gaps (edition, feed, detail) VALUES (?,?,?)",
+                 (today, FEED, detail))
+
+
+def store_vote(conn, d, date, roster, tax, wl, today):
+    """One parsed roll call into the store. Returns (stored, areas, gap detail)."""
+    congress, session = us_store.congress_on(date), us_store.session_on(date)
+    key = "senate-{0}-{1}-{2}".format(congress, session, d["roll"])
+    if d["error"]:
+        return False, [], "{0}: {1}; nothing stored".format(key, d["error"])
+    if conn.execute("SELECT 1 FROM us_divisions WHERE division_key=?", (key,)).fetchone():
+        return False, [], None
+    unknown = resolve(d, roster)
+    row = dict(d, congress=congress, session=session, date=date, amendment_author=None,
+               amendment_text=None, amendment_key=usr.senate_amendment_key(
+                   congress, d["amendment_num"]), purpose_source=None)
+    _key, areas = usr.store_division(conn, row, tax, wl, today)
+    conn.execute("UPDATE us_divisions SET record_source=? WHERE division_key=?", (SOURCE, key))
+    gap = "{0}: no senator for {1}".format(key, ", ".join(unknown)) if unknown else None
+    return True, areas, gap
+
+
+def days_to_read(conn, client, today, since=None, until=None):
+    """The Record's days from the day of the last stored Senate vote (read
+    again: a day's later votes) to today."""
+    if since is None:
+        row = conn.execute("SELECT MAX(date) FROM us_divisions WHERE chamber='senate'").fetchone()
+        since = row[0] if row and row[0] else (
+            datetime.date.fromisoformat(today) - datetime.timedelta(days=14)).isoformat()
+    until = until or today
+    return sorted(rec.list_days_sitemap(client, since, until), key=lambda p: p["dateIssued"])
+
+
+_COUNT = {"no": 0, "one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6,
+          "seven": 7, "eight": 8, "nine": 9, "ten": 10, "eleven": 11, "twelve": 12,
+          "thirteen": 13, "fourteen": 14, "fifteen": 15, "sixteen": 16, "seventeen": 17,
+          "eighteen": 18, "nineteen": 19, "twenty": 20}
+RECORD_VOTES = re.compile(r"Record Votes?: (\w+) record votes? (?:was|were) taken today\."
+                          r"(?: \(Total--(\d+)\))?\s*(Pages? [S\d, -]+)?", re.I)
+_PAGE_RUN = re.compile(r"S(\d+)(?:-S?(\d+))?")
+
+
+def expand_pages(text):
+    """'Pages S5199-S5200, S5241' -> {5199, 5200, 5241}; 'S5301-11' -> 5301..5311."""
+    out = set()
+    for a, b in _PAGE_RUN.findall(text or ""):
+        lo = hi = int(a)
+        if b:
+            # 'S5301-11': the end gives only its last digits.
+            hi = int(a[:len(a) - len(b)] + b) if len(b) < len(a) else int(b)
+        out.update(range(lo, max(lo, hi) + 1))
+    return out
+
+
+def parse_digest(text):
+    """The Daily Digest's Senate chamber line -> (votes, total, pages), or
+    None when it has none. 'Record Votes: Four record votes were taken today.
+    (Total--256) Pages S5199-S5200, S5241' -> (4, 256, {5199, 5200, 5241})."""
+    hit = RECORD_VOTES.search(flat((text or "").replace("\x00", "")))
+    if not hit:
+        return None
+    word = hit.group(1).lower()
+    n = int(word) if word.isdigit() else _COUNT.get(word)
+    if n is None:
+        return None
+    return n, int(hit.group(2)) if hit.group(2) else None, expand_pages(hit.group(3))
+
+
+def start_page(granule_id):
+    hit = re.search(r"-PgS(\d+)", granule_id or "")
+    return int(hit.group(1)) if hit else None
+
+
+def granules_to_read(granules, pages=None):
+    """The Senate granules that can hold a roll call; given the Digest's
+    pages, only those starting on one of them or running onto one (the last
+    granule starting before it)."""
+    senate = [g for g in granules if g["granule_class"] == "SENATE"
+              and (g["sub_class"] or "") not in SKIP_CLASSES and start_page(g["granule_id"])]
+    if not pages:
+        return senate
+    keep = set()
+    for p in pages:
+        before = [g["granule_id"] for g in senate if start_page(g["granule_id"]) < p]
+        keep.update(g["granule_id"] for g in senate if start_page(g["granule_id"]) == p)
+        keep.update(before[-1:])
+    return [g for g in senate if g["granule_id"] in keep]
+
+
+def read_digest(client, pid, granules):
+    """The day's (votes, total, pages) from its Daily Digest, or None."""
+    for g in granules:
+        if g["granule_class"] == "DAILYDIGEST" and g["sub_class"] == "DDSCHAMBER":
+            try:
+                return parse_digest(rec.page_text(client.get_bytes(
+                    rec.PAGE.format(pid, g["granule_id"]), FEED, g["granule_id"])))
+            except FetchError:
+                return None
+    return None
+
+
+def held(conn, date, rolls):
+    """True when every roll call numbered is already stored."""
+    if not rolls:
+        return False
+    n = conn.execute("SELECT COUNT(*) FROM us_divisions WHERE chamber='senate' AND congress=? "
+                     "AND session=? AND roll IN ({0})".format(",".join("?" * len(rolls))),
+                     (us_store.congress_on(date), us_store.session_on(date), *rolls)).fetchone()[0]
+    return n == len(rolls)
+
+
+def read_day(conn, client, pkg, roster, tax, wl, today, log=print, budget=None):
+    """(stored, ours, gaps) for one day's Record.
+
+    The Daily Digest says how many roll calls the day had, the last one's
+    number and their pages: a day with none, or with all of them stored,
+    costs two requests, and otherwise only the granules on those pages are
+    read. Without a Digest line, or when those pages do not give every vote
+    it counts, every Senate granule that can hold a roll call is read."""
+    pid, date = pkg["packageId"], pkg["dateIssued"]
+    try:
+        granules = rec.parse_mods(client.get_bytes(rec.MODS.format(pid), FEED,
+                                                   "mods-{0}".format(pid)))
+    except (FetchError, ValueError) as exc:
+        _gap(conn, today, "{0} MODS: {1}".format(pid, exc))
+        conn.commit()
+        return 0, 0, 1
+    dd = read_digest(client, pid, granules)
+    if dd is not None:
+        n, total, _pages = dd
+        if n == 0 or (total and held(conn, date, list(range(total - n + 1, total + 1)))):
+            return 0, 0, 0
+    first = granules_to_read(granules, dd[2] if dd else None)
+    stored, ours, gaps, found = _read_granules(conn, client, pid, date, first, roster, tax, wl,
+                                               today, log, budget)
+    if dd is not None and len(found) < dd[0]:
+        rest = [g for g in granules_to_read(granules) if g not in first]
+        s, o, g, more = _read_granules(conn, client, pid, date, rest, roster, tax, wl, today,
+                                       log, budget)
+        stored, ours, gaps, found = stored + s, ours + o, gaps + g, found | more
+        if len(found) < dd[0] and not (budget is not None and budget.exhausted()):
+            detail = "{0}: the Digest counts {1} roll call(s), the Record printed {2}".format(
+                pid, dd[0], len(found))
+            _gap(conn, today, detail)
+            log("  [gap] " + detail)
+            gaps += 1
+    conn.commit()
+    return stored, ours, gaps
+
+
+def _read_granules(conn, client, pid, date, todo, roster, tax, wl, today, log, budget):
+    """(stored, ours, gaps, roll numbers printed) for these granules."""
+    stored = ours = gaps = 0
+    found = set()
+    for g in todo:
+        if budget is not None and budget.exhausted():
+            log(budget.disclose("Senate Record granules", stored))
+            break
+        try:
+            text = rec.page_text(client.get_bytes(rec.PAGE.format(pid, g["granule_id"]), FEED,
+                                                  g["granule_id"]))
+        except FetchError as exc:
+            _gap(conn, today, "{0}: {1}".format(g["granule_id"], exc))
+            conn.commit()
+            gaps += 1
+            continue
+        for d in parse_record_votes(text):
+            found.add(d["roll"])
+            ok, areas, gap = store_vote(conn, d, date, roster, tax, wl, today)
+            if gap:
+                _gap(conn, today, gap)
+                log("  [gap] " + gap)
+                gaps += 1
+            if ok:
+                stored += 1
+                ours += usr.on_our_ground(areas)
+                log("  {0} vote {1}: {2}-{3}, {4}".format(date, d["roll"], d["yeas"], d["nays"],
+                                                         (d["question"] or "")[:70]))
+            conn.commit()
+    return stored, ours, gaps, found
+
+
+def pull(conn, client, today, since=None, until=None, tax=None, wl=None, log=print,
+         budget=None):
+    tax = tax if tax is not None else filt.load_taxonomy(usr.TAXONOMY)
+    wl = wl if wl is not None else usr.empty_watchlist()
+    try:
+        days = days_to_read(conn, client, today, since, until)
+    except FetchError as exc:
+        _gap(conn, today, "CREC sitemap: {0}".format(exc))
+        conn.commit()
+        log("  [gap] the Record's sitemap did not answer: {0}".format(str(exc)[:80]))
+        return 0, 0, 1
+    roster = Roster(conn, us_store.congress_on(today))
+    stored = ours = gaps = 0
+    for pkg in days:
+        s, o, g = read_day(conn, client, pkg, roster, tax, wl, today, log=log, budget=budget)
+        stored, ours, gaps = stored + s, ours + o, gaps + g
+        if budget is not None and budget.exhausted():
+            break
+    return stored, ours, gaps
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__,
+                                 formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
+    ap.add_argument("--since", help="first Record day (default: the last stored Senate vote's)")
+    ap.add_argument("--until", help="last Record day (default: today)")
+    ap.add_argument("--budget-seconds", type=float, default=BUDGET_S)
+    args = ap.parse_args()
+    today = datetime.date.today().isoformat()
+    client = guard(HttpClient(raw_dir=os.path.join(ROOT, "data", "raw")), FEED)
+    conn = db.init_db(db.connect(args.db))
+    stored, ours, gaps = pull(conn, client, today, since=args.since, until=args.until,
+                              budget=drain.Budget(args.budget_seconds))
+    print("us-senate-record: {0} new Senate vote(s) from the Congressional Record, "
+          "{1} on our ground, {2} gap(s)".format(stored, ours, gaps))
+    conn.close()
+    return 1 if gaps else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
