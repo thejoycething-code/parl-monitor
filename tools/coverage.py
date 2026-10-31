@@ -1594,6 +1594,10 @@ ON_DEMAND = {
     "Canada backfill": "run by hand on the Mac Mini (jobs/ca-backfill.sh): "
                        "earlier sessions, the Gazette, federal backfills and "
                        "repairs; the Tuesday weekly does the routine reads.",
+    "Canada Zenodo backfill": "run by hand on the Mac Mini "
+                              "(jobs/ca-zenodo-backfill.sh, 31 October 2026): "
+                              "the House's history before 2010 from Zenodo "
+                              "record 21502545; survey first, no store writes yet.",
     "Amendment text backfill": "run by hand on the Mac Mini "
                                "(jobs/amendtext-backfill.sh, 16 October 2026): "
                                "the stored backlog of country votes whose "
