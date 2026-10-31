@@ -23,7 +23,7 @@ Group spells, as the source dates them: Écolo (26 June 2012 to 19 May 2016); NI
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 29 October 2026).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 30 October 2026).
 
 ## Votes on our ground (15)
 

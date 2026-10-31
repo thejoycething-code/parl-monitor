@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 58 of 99 sitting(s) (1 excused or with a reason given), 2025-06-16 to 2026-10-28.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 58 of 100 sitting(s) (1 excused or with a reason given), 2025-06-16 to 2026-10-29.
 - **Commission des affaires culturelles et de l'éducation**: attended 41 of 73 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2025-09-24.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 5 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 7 of 45 sitting(s), 2026-02-11 to 2026-07-01.

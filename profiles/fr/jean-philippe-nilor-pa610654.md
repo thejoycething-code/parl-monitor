@@ -61,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (6)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 28 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** **Commission des affaires sociales (Membre, since 30 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Mission d'information sur la stratégie de développement économique des outre-mer (Co-rapporteur, since 2 April 2026); Mission d'information sur la stratégie de développement économique des outre-mer (Membre, since 2 April 2026).
 
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires sociales**: attended 38 of 174 sitting(s) (126 excused or with a reason given), 2024-07-20 to 2026-10-28.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 5 of 45 sitting(s), 2025-07-09 to 2025-11-27.
 - **Délégation aux outre-mer**: attended 10 of 23 sitting(s), 2024-10-02 to 2026-10-29.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 11 sitting(s) (3 excused or with a reason given), 2025-02-19 to 2026-10-28.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 12 sitting(s) (4 excused or with a reason given), 2025-02-19 to 2026-10-29.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 8 sitting(s), 2024-10-21 to 2026-10-26.
 - **Commission des affaires étrangères**: attended 0 of 7 sitting(s) (6 excused or with a reason given), 2025-10-22 to 2026-02-04.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 6 sitting(s) (2 excused or with a reason given), 2024-10-09 to 2025-03-26.

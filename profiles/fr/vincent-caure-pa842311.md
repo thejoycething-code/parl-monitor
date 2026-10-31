@@ -23,7 +23,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EPR (1
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 9 October 2024, last 30 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (483)
 
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 139 of 168 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 140 of 169 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-10-29.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 3 of 55 sitting(s) (1 excused or with a reason given), 2026-01-27 to 2026-07-01.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 10 of 43 sitting(s), 2024-12-19 to 2025-05-28.
 - **Commission des affaires sociales**: attended 4 of 10 sitting(s) (1 excused or with a reason given), 2025-04-11 to 2026-04-29.

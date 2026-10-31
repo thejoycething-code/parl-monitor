@@ -63,9 +63,9 @@ The latest 20:
 |---|---|---|---|---|
 | 12 Jan 2026 | [Garantir l'intégrité de l'information sur le changement climatique face à la désinformation climatique et aux ingérences étrangères](https://www.assemblee-nationale.fr/dyn/17/dossiers/garantir_integrite_information_changement_climatique_desinformation_climatique_ingerences_etrangeres) | DLR5L17N52803 | first author (initiator of the dossier) | free speech and civil liberties |
 
-## Committees and groups (7)
+## Committees and groups (8)
 
-- **Committees:** Commission des affaires européennes (Membre, since 29 October 2026); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 29 October 2026).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 30 October 2026); Commission des affaires culturelles et de l'éducation (Vice-président, since 30 October 2026); Commission des affaires européennes (Membre, since 29 October 2026).
 - **Cross-party groups:** Cinéma et production audiovisuelle (Membre, since 6 January 2025); Cinéma et production audiovisuelle (Vice-Président, since 14 March 2025).
 - **Other bodies:** Conseil d'administration de l'Institut national de l'audiovisuel (INA) (Membre titulaire, since 6 November 2024); Mission d'information : Arcom : nouveaux usages, nouveaux enjeux (Membre, since 24 June 2026); Mission d'information : Arcom : nouveaux usages, nouveaux enjeux (Rapporteur, since 24 June 2026).
 

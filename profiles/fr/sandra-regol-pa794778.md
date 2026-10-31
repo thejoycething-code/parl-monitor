@@ -26,7 +26,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 30 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (520)
 
@@ -89,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 113 of 182 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 113 of 183 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-10-29.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 4 of 44 sitting(s), 2024-10-02 to 2026-10-27.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 12 of 12 sitting(s), 2024-10-18 to 2026-10-26.
 - **Commission des affaires sociales**: attended 7 of 9 sitting(s), 2025-02-19 to 2026-10-14.

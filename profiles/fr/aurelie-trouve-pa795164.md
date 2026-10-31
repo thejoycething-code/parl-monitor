@@ -25,7 +25,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 30 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (84)
 
@@ -63,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (1)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 29 October 2026).
+- **Committees:** Commission des affaires économiques (Membre, since 30 October 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

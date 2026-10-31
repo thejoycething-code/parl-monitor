@@ -26,7 +26,7 @@ Group spells, as the source dates them: NI (22 October 2024 to 22 October 2024);
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 22 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 22 October 2024, last 30 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (447)
 

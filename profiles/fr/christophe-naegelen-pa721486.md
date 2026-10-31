@@ -102,7 +102,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 26 of 29 sitting(s) (1 excused or with a reason given), 2025-03-05 to 2025-07-02.
 - **Commission des affaires sociales**: attended 17 of 21 sitting(s), 2025-01-22 to 2026-10-12.
 - **Commission des affaires culturelles et de l'éducation**: attended 13 of 19 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-06-24.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 16 sitting(s) (7 excused or with a reason given), 2025-04-09 to 2026-10-28.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 17 sitting(s) (7 excused or with a reason given), 2025-04-09 to 2026-10-29.
 - **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 14 of 14 sitting(s), 2026-07-21 to 2026-10-27.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 9 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 6 sitting(s), 2025-02-05 to 2026-10-21.

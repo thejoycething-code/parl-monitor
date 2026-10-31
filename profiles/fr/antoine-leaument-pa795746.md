@@ -26,7 +26,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 30 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (192)
 
@@ -64,7 +64,7 @@ The latest 20:
 
 ## Committees and groups (6)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 28 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 30 October 2026).
 - **Cross-party groups:** Jeu vidéo (Membre, since 30 January 2025); Réseaux sociaux (Membre, since 19 December 2024); Réseaux sociaux (Président, since 28 January 2025).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Mission d'information sur l’évaluation de la mise en œuvre de la loi n° 2025-532 du 13 juin 2025 visant à sortir la France du piège du narcotrafic (Membre, since 8 January 2026).
 
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 101 of 169 sitting(s), 2024-07-20 to 2026-10-28.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 101 of 170 sitting(s), 2024-07-20 to 2026-10-29.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 44 sitting(s) (5 excused or with a reason given), 2024-10-31 to 2026-10-19.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 43 of 43 sitting(s), 2024-12-19 to 2025-05-28.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 5 sitting(s) (3 excused or with a reason given), 2026-06-03 to 2026-10-06.

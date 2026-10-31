@@ -25,7 +25,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 30 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (588)
 

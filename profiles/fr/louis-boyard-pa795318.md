@@ -72,7 +72,7 @@ The latest 20:
 
 ## Committees and groups (6)
 
-- **Committees:** Commission des affaires économiques (Membre, since 29 October 2026).
+- **Committees:** **Commission des affaires sociales (Membre, since 30 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Cross-party groups:** Amiante (Membre, since 11 September 2025); Amiante (Président, since 11 September 2025); Autisme (Membre, since 19 January 2026).
 - **Delegations:** **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes (Membre, since 15 October 2024)** (on our ground: the women's rights delegation).
 - **Inquiries:** Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul (Membre, since 23 September 2026).

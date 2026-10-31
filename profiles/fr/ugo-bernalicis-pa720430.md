@@ -63,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (12)
 
-- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Comité d'évaluation et de contrôle des politiques publiques (Vice-Président, since 3 October 2024); Commission des affaires culturelles et de l'éducation (Membre, since 28 October 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 30 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Comité d'évaluation et de contrôle des politiques publiques (Vice-Président, since 3 October 2024); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** Filière brassicole (Membre, since 14 January 2025); Filière brassicole (Vice-Président, since 18 February 2025); Jeu vidéo (Membre, since 14 January 2025); Jeu vidéo (Vice-Président, since 12 February 2025); Prisons et conditions carcérales (Membre, since 14 January 2025); Prisons et conditions carcérales (Vice-Président, since 11 February 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
 

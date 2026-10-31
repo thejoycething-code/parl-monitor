@@ -25,7 +25,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 30 October 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
 ## Votes on our ground (325)
 
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 105 of 196 sitting(s) (27 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 105 of 197 sitting(s) (27 excused or with a reason given), 2024-07-20 to 2026-10-29.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 3 of 54 sitting(s) (21 excused or with a reason given), 2025-06-18 to 2025-11-27.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 19 of 33 sitting(s) (2 excused or with a reason given), 2025-01-14 to 2025-06-10.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 1 of 31 sitting(s) (19 excused or with a reason given), 2024-11-06 to 2026-10-13.

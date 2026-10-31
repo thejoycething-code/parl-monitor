@@ -63,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (4)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 29 October 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 30 October 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Delegations:** **Délégation aux droits des enfants (Membre, since 12 February 2026)** (on our ground: the children's rights delegation); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

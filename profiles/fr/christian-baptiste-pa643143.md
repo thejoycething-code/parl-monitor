@@ -61,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (6)
 
-- **Committees:** Commission des affaires étrangères (Membre, since 29 October 2026).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 30 October 2026).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024); Délégation aux outre-mer (Secrétaire, since 2 October 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
 

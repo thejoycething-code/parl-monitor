@@ -2,13 +2,14 @@
  "fr-autoriser-le-diagnostic-preimplantatoire-des-ane-dlr5l17n55079": {
   "changelog": [
    "2026-10-17 tools/country_briefs.py drafted every cell",
-   "2026-10-19 tools/country_briefs.py refreshed by the builder"
+   "2026-10-19 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "c8c86f0e43a7f5995a79b7f27ea5bafdfd69dfe125dbbcd71cbfc0d8da68ad4c",
+  "content": "668d1d85a21cf53b71d09d26e9b96e10190cff1ce0e3a967e45feba4a9c5096f",
   "generated": "2026-10-17",
   "key": "DLR5L17N55079",
   "ready": false,
-  "sha": "b72a1bf6c20ea5e3554d665f8df051dd7f5b35526e35c1445c3ea23f6248d3a4",
+  "sha": "a5dd54508ac14ad2eb3b70f522faaef61c19c4d7da11aeadd28b19d07ae4f1bd",
   "title": "Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation"
  },
  "fr-examen-du-texte-ruanr5l17s2027idc461417pt37880": {
@@ -66,25 +67,27 @@
    "2026-10-10 tools/country_briefs.py drafted every cell",
    "2026-10-17 tools/country_briefs.py refreshed by the builder",
    "2026-10-19 tools/country_briefs.py refreshed by the builder",
-   "2026-10-24 tools/country_briefs.py refreshed by the builder"
+   "2026-10-24 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "0fcde7ab829717bbe12611b0a3b9ab6fb0b80ac6d847e978b0a2cec2c5a21faa",
+  "content": "e1a051ae282c686fc8d097454eecf6b7927adf90a9a7f18520bda2a21c10454c",
   "generated": "2026-10-10",
   "key": "DLR5L17N54708",
   "ready": false,
-  "sha": "c919b0b765355c7c4ea972e69a659c38a6db656c4152a09b6a45bf4c4976d926",
+  "sha": "24410e27e349aed1f98e12fbbf7975f109d0ff7c15747264d8b9a3a1489cdc6f",
   "title": "Protéger les mineurs contre les dangers des réseaux sociaux"
  },
  "fr-rapport-d-information-depose-en-application-de-l-dlr5l17n55019": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell",
-   "2026-10-17 tools/country_briefs.py refreshed by the builder"
+   "2026-10-17 tools/country_briefs.py refreshed by the builder",
+   "2026-10-31 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "3da126b3ab81ac724e643869bf7484047d3258c701fe54db7d85caaf6b747fc8",
+  "content": "32275277ff28778623ec7c7e4bd7703d35d4bbfbda9ade7e2b0ed3d2ac7c06c4",
   "generated": "2026-10-10",
   "key": "DLR5L17N55019",
   "ready": false,
-  "sha": "02c809c11035e538f419791c8fd815bcd356b624f76c1fd5a7321895e7ea28b8",
+  "sha": "2198d15a3a1fca506c457202393224d9316f87967d745be0d54dd6e57bf54abc",
   "title": "Rapport d'information déposé en application de l'article 145 du règlement, par la commission des affaires culturelles et de l'éducation, en conclusion des travaux d'une mission d'information sur l’instruction en famille"
  },
  "fr-supprimer-la-clause-de-conscience-specifique-en-dlr5l17n54992": {

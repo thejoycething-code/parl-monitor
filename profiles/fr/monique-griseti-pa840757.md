@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 88 of 192 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 89 of 193 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-10-29.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 2 sitting(s), 2025-02-19 to 2025-02-19.
 - **Commission des affaires étrangères**: attended 0 of 2 sitting(s), 2024-12-04 to 2024-12-04.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer la sécurité, la rétention administrative et la prévention des risques d'attentat**: attended 0 of 1 sitting(s), 2026-06-04 to 2026-06-04.

@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 119 of 188 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 119 of 189 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-10-29.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 1 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 14 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 26 of 44 sitting(s), 2026-01-22 to 2026-06-09.

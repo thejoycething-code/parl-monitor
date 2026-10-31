@@ -92,7 +92,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 84 of 122 sitting(s) (1 excused or with a reason given), 2024-12-10 to 2026-10-28.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 84 of 123 sitting(s) (1 excused or with a reason given), 2024-12-10 to 2026-10-29.
 - **Commission des affaires sociales**: attended 43 of 54 sitting(s), 2025-02-05 to 2026-02-05.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 34 of 52 sitting(s) (2 excused or with a reason given), 2025-06-24 to 2026-02-11.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 1 of 33 sitting(s), 2026-01-06 to 2026-06-02.

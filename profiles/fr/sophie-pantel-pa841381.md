@@ -61,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (18)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 29 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 30 October 2026).
 - **Cross-party groups:** Antisémitisme (Membre, since 13 January 2025); Commerce, artisanat et métiers d'art (Membre, since 13 January 2025); Déserts médicaux et accès aux soins (Membre, since 13 January 2025); Élevage et pastoralisme (Membre, since 13 January 2025); Élevage et pastoralisme (Secrétaire, since 4 March 2025); Logement et écoconstruction (Membre, since 13 January 2025); Montagne (Membre, since 13 January 2025); Ruralité (Membre, since 13 January 2025); Santé mentale (Membre, since 13 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Co-Président, since 28 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 13 January 2025); Thermalisme (Membre, since 13 January 2025); Tourisme et patrimoine (Membre, since 13 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 13 January 2025).
 - **Delegations:** Délégation aux collectivités territoriales et à la décentralisation (Membre, since 20 September 2024).
 - **Other bodies:** Comité des finances locales (Membre titulaire, since 6 November 2024); Mission d'information sur le maillage scolaire à l'épreuve du défi démographique (Membre, since 26 May 2026).
@@ -125,10 +125,10 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 4 of 33 sitting(s) (9 excused or with a reason given), 2026-01-06 to 2026-06-02.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 3 of 32 sitting(s) (18 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 12 sitting(s) (4 excused or with a reason given), 2026-06-09 to 2026-10-28.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 6 sitting(s), 2025-03-03 to 2026-10-29.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 3 of 6 sitting(s), 2025-03-26 to 2026-10-08.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 5 sitting(s) (1 excused or with a reason given), 2024-11-06 to 2026-10-21.
 - **Commission des affaires sociales**: attended 2 of 5 sitting(s), 2025-02-19 to 2026-10-13.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 5 sitting(s), 2025-03-03 to 2026-07-21.
 - **Commission des affaires étrangères**: attended 1 of 4 sitting(s) (1 excused or with a reason given), 2025-02-12 to 2026-04-14.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 1 of 3 sitting(s), 2025-07-02 to 2025-12-10.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 0 of 1 sitting(s), 2024-10-03 to 2024-10-03.

@@ -100,7 +100,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires culturelles et de l'éducation**: attended 126 of 203 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-21.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 9 of 31 sitting(s) (1 excused or with a reason given), 2024-11-06 to 2026-10-13.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 9 of 20 sitting(s), 2026-09-07 to 2026-10-01.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 10 sitting(s), 2024-11-26 to 2026-10-28.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 11 sitting(s), 2024-11-26 to 2026-10-29.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 7 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 8 of 8 sitting(s), 2026-03-24 to 2026-04-08.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 5 sitting(s), 2025-03-26 to 2025-11-07.

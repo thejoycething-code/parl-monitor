@@ -25,7 +25,7 @@ Group spells, as the source dates them: Écolo (26 June 2012 to 19 May 2016); NI
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 30 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (193)
 
@@ -63,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (8)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 29 October 2026).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 30 October 2026).
 - **Cross-party groups:** **Discriminations et LGBTQI-phobies (Membre, since 4 February 2025)** (on our ground: the study group on LGBTQI discrimination); **Discriminations et LGBTQI-phobies (Vice-Président, since 11 March 2025)** (on our ground: the study group on LGBTQI discrimination); **Prostitution (Membre, since 4 February 2025)** (on our ground: the study group on prostitution); **Prostitution (Vice-Président, since 18 February 2025)** (on our ground: the study group on prostitution); Antisémitisme (Membre, since 22 January 2025); Antisémitisme (Vice-Président, since 11 February 2025).
 - **Other bodies:** Conseil de surveillance du Fonds de réserve pour les retraites (Membre titulaire, since 27 November 2024).
 

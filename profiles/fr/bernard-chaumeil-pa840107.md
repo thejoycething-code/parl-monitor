@@ -67,7 +67,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 15 of 47 sitting(s), 2026-04-27 to 2026-10-28.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 16 of 48 sitting(s), 2026-04-27 to 2026-10-29.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 7 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2026-06-03 to 2026-10-13.
 - **Commission des affaires étrangères**: attended 0 of 2 sitting(s), 2026-06-10 to 2026-06-10.

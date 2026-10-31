@@ -26,7 +26,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 30 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (453)
 
@@ -64,7 +64,7 @@ The latest 20:
 
 ## Committees and groups (23)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 28 October 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer le parcours inclusif des enfants à besoins éducatifs particuliers (Membre titulaire, since 26 June 2025).
+- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 30 October 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer le parcours inclusif des enfants à besoins éducatifs particuliers (Membre titulaire, since 26 June 2025).
 - **Cross-party groups:** Déserts médicaux et accès aux soins (Membre, since 4 February 2025); Eau et biodiversité (Membre, since 4 February 2025); Handicap et inclusion (Membre, since 4 February 2025); Handicap et inclusion (Vice-Président, since 5 March 2025); Impact des changements climatiques (Membre, since 6 January 2025); Impact des changements climatiques (Président, since 28 January 2025); Kurdes (Membre, since 4 February 2025); Langues et cultures régionales (Membre, since 5 January 2025); Langues et cultures régionales (Vice-Président, since 12 February 2025); Littoral (Membre, since 4 February 2025); Logement et écoconstruction (Membre, since 4 February 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 4 February 2025); Ruralité (Membre, since 4 February 2025); Santé mentale (Membre, since 4 February 2025).
 - **Delegations:** Délégation française à l'Assemblée parlementaire de l'OTAN (Membre suppléant, since 15 October 2024).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Conseil d'administration du Conservatoire de l'espace littoral et des rivages lacustres (Membre suppléant, since 6 November 2024); Conseil supérieur des prestations sociales agricoles (Membre titulaire, since 6 November 2024); Mission d'information sur le maillage scolaire à l'épreuve du défi démographique (Membre, since 26 May 2026).

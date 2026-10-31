@@ -23,7 +23,7 @@ Group spells, as the source dates them: UMP (17 December 2012 to 1 June 2015); L
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 14 October 2024, last 28 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: HOR (first 14 October 2024, last 30 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (232)
 
@@ -99,7 +99,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission du développement durable et de l'aménagement du territoire**: attended 51 of 76 sitting(s), 2024-07-20 to 2025-11-12.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 26 of 52 sitting(s), 2026-03-30 to 2026-10-28.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 26 of 53 sitting(s), 2026-03-30 to 2026-10-29.
 - **Commission des affaires étrangères**: attended 22 of 33 sitting(s), 2025-11-19 to 2026-03-25.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 17 sitting(s), 2024-10-03 to 2026-10-13.
 - **Commission des affaires économiques**: attended 4 of 13 sitting(s), 2026-02-24 to 2026-06-16.

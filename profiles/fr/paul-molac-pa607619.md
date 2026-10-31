@@ -87,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 93 of 179 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 93 of 180 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-10-29.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 0 of 20 sitting(s) (2 excused or with a reason given), 2025-07-02 to 2025-12-10.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 0 of 19 sitting(s), 2026-09-16 to 2026-10-01.
 - **Commission des affaires culturelles et de l'éducation**: attended 5 of 9 sitting(s), 2024-10-22 to 2026-07-01.

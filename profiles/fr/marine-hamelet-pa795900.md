@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 16 April 2026).
+- Recorded at votes in the store: RN (first 9 October 2024, last 30 October 2026); PO0 (first 2 December 2024, last 16 April 2026).
 
 ## Votes on our ground (1110)
 

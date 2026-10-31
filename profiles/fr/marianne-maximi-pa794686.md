@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 30 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (230)
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (7)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 28 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Rapporteur, since 23 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026).
+- **Committees:** **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Rapporteur, since 23 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 30 October 2026).
 - **Delegations:** **Délégation aux droits des enfants (Membre, since 20 September 2024)** (on our ground: the children's rights delegation).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 

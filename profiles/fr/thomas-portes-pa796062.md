@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 52 of 161 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 52 of 162 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-10-29.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 16 sitting(s), 2024-10-16 to 2026-07-15.
 - **Commission des affaires culturelles et de l'éducation**: attended 6 of 12 sitting(s), 2024-10-02 to 2026-10-06.
 - **Commission des affaires sociales**: attended 4 of 11 sitting(s), 2025-04-02 to 2026-05-19.

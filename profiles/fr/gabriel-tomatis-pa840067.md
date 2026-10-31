@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (22 April 2026 to 22 April 2026); RN 
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 4 May 2026, last 29 October 2026).
+- Recorded at votes in the store: RN (first 4 May 2026, last 30 October 2026).
 
 ## Votes on our ground (100)
 
@@ -68,7 +68,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 23 of 48 sitting(s), 2026-04-27 to 2026-10-28.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 23 of 49 sitting(s), 2026-04-27 to 2026-10-29.
 - **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 0 of 12 sitting(s), 2026-06-09 to 2026-10-28.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 2 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 2 sitting(s), 2026-06-16 to 2026-07-07.

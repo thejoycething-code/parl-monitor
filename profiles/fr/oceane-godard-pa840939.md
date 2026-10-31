@@ -61,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (9)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 29 October 2026).
+- **Committees:** **Commission des affaires sociales (Membre, since 30 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Cross-party groups:** Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 13 January 2025); Insertion professionnelle des jeunes (Membre, since 13 January 2025); Vigne, vin et œnologie (Membre, since 13 January 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Conseil d'orientation pour l'emploi (Membre titulaire, since 27 November 2024); Mission d’information sur l’impact de l’intelligence artificielle sur le modèle social français (Membre, since 27 May 2026); Mission d’information sur l’impact de l’intelligence artificielle sur le modèle social français (Rapporteur, since 27 May 2026).
 

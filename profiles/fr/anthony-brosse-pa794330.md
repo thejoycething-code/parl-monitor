@@ -95,7 +95,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission du développement durable et de l'aménagement du territoire**: attended 24 of 90 sitting(s) (48 excused or with a reason given), 2024-07-20 to 2026-07-15.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 30 sitting(s) (3 excused or with a reason given), 2026-04-28 to 2026-10-28.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 31 sitting(s) (3 excused or with a reason given), 2026-04-28 to 2026-10-29.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 12 sitting(s) (2 excused or with a reason given), 2025-04-09 to 2026-10-21.
 - **Commission des affaires économiques**: attended 2 of 6 sitting(s), 2024-10-23 to 2025-06-11.
 - **PO853879**: attended 0 of 5 sitting(s) (3 excused or with a reason given), 2024-12-17 to 2025-06-24.

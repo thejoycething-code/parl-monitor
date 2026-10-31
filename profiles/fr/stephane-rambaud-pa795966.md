@@ -23,7 +23,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 15 October 2024, last 29 October 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 15 October 2024, last 30 October 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (260)
 
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **Commission des affaires étrangères**: attended 84 of 149 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-05-11.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 9 of 47 sitting(s), 2026-02-18 to 2026-07-08.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 20 of 45 sitting(s) (1 excused or with a reason given), 2024-12-02 to 2026-10-28.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 20 of 46 sitting(s) (1 excused or with a reason given), 2024-12-02 to 2026-10-29.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 9 of 43 sitting(s), 2024-12-19 to 2025-05-28.
 - **Commission des affaires européennes**: attended 16 of 36 sitting(s), 2025-07-02 to 2026-10-28.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 4 of 23 sitting(s), 2025-04-08 to 2026-10-14.

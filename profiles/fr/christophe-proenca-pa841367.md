@@ -63,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (14)
 
-- **Committees:** Commission chargée de l'application de l'article 26 de la Constitution (Membre suppléant, since 9 October 2026); Commission des affaires culturelles et de l'éducation (Membre, since 29 October 2026).
+- **Committees:** Commission chargée de l'application de l'article 26 de la Constitution (Membre suppléant, since 9 October 2026); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 30 October 2026).
 - **Cross-party groups:** Aéronautique et espace (Membre, since 23 January 2025); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 23 January 2025); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Vice-Président, since 2 April 2025); Chasse et pêche (Membre, since 23 January 2025); Élevage et pastoralisme (Membre, since 23 January 2025); Énergies durables et hydrogène (Membre, since 23 January 2025); Énergies durables et hydrogène (Secrétaire, since 5 March 2025); Groupe d'études à vocation internationale sur les Iles du Pacifique (Membre, since 24 January 2025); Tourisme et patrimoine (Membre, since 23 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 12 February 2025).
 - **Other bodies:** Mission d'information sur le maillage scolaire à l'épreuve du défi démographique (Membre, since 26 May 2026); Mission d'information sur le maillage scolaire à l'épreuve du défi démographique (Vice-Président, since 9 June 2026).
 

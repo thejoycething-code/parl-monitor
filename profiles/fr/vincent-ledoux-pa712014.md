@@ -24,7 +24,7 @@ Group spells, as the source dates them: Les Républicains (21 March 2016 to 20 J
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 6 February 2025, last 29 October 2026).
+- Recorded at votes in the store: EPR (first 6 February 2025, last 30 October 2026).
 
 ## Votes on our ground (53)
 

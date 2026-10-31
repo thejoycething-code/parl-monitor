@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 29 October 2026).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 30 October 2026).
 
 ## Votes on our ground (113)
 
@@ -89,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 0 of 46 sitting(s), 2026-01-22 to 2026-05-21.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 43 of 43 sitting(s), 2025-03-20 to 2025-07-09.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 17 of 33 sitting(s), 2024-10-29 to 2026-10-08.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 11 of 13 sitting(s), 2026-04-15 to 2026-10-28.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 11 of 14 sitting(s), 2026-04-15 to 2026-10-29.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 5 sitting(s), 2024-11-27 to 2025-03-26.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 2 of 2 sitting(s), 2025-05-06 to 2025-05-14.

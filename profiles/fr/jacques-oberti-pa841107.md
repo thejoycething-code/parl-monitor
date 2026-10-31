@@ -64,7 +64,7 @@ The latest 20:
 
 ## Committees and groups (9)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 29 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 30 October 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** Économie, sécurité et souveraineté numériques (Membre, since 18 February 2025); Économie, sécurité et souveraineté numériques (Vice-Président, since 18 February 2025); Illettrisme et illectronisme (Membre, since 21 December 2024); Illettrisme et illectronisme (Vice-Président, since 19 February 2025); Réseaux sociaux (Membre, since 21 December 2024).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission supérieure du numérique et des postes (Membre titulaire, since 27 November 2024).
 

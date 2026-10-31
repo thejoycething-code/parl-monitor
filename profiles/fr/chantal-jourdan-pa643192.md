@@ -25,7 +25,7 @@ Group spells, as the source dates them: SOC (3 August 2020 to 21 June 2022); NI 
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 28 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 30 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (522)
 

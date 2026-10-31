@@ -21,7 +21,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 8 October 2024, last 27 October 2026).
+- Recorded at votes in the store: LIOT (first 8 October 2024, last 30 October 2026).
 
 ## Votes on our ground (19)
 

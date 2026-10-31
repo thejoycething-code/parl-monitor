@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 8 October 2024, last 29 October 2026).
+- Recorded at votes in the store: EPR (first 8 October 2024, last 30 October 2026).
 
 ## Votes on our ground (125)
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (16)
 
-- **Committees:** Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 20 October 2026).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 30 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026).
 - **Cross-party groups:** Aéronautique et espace (Membre, since 2 February 2025); Attractivité économique et export (Membre, since 2 February 2025); Chasse et pêche (Membre, since 2 February 2025); Déserts médicaux et accès aux soins (Membre, since 2 February 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 30 January 2025); Groupe d'études à vocation internationale Taïwan (Membre, since 2 February 2025); Groupe d'études à vocation internationale Taïwan (Secrétaire, since 19 February 2025); Industries de défense (Membre, since 2 February 2025); Industries du luxe (Membre, since 2 February 2025); Logement et écoconstruction (Membre, since 2 February 2025); Ruralité (Membre, since 2 February 2025); Simplification administrative (Membre, since 2 February 2025); Vigne, vin et œnologie (Membre, since 2 February 2025).
 - **Inquiries:** Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Membre, since 12 June 2026).
 

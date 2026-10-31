@@ -23,7 +23,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LR (2
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 22 October 2024, last 28 October 2026).
+- Recorded at votes in the store: DR (first 22 October 2024, last 30 October 2026).
 
 ## Votes on our ground (700)
 

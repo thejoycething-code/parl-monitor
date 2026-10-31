@@ -96,7 +96,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires sociales**: attended 43 of 121 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-06-24.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 21 of 84 sitting(s) (1 excused or with a reason given), 2025-10-02 to 2026-10-28.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 21 of 85 sitting(s) (1 excused or with a reason given), 2025-10-02 to 2026-10-29.
 - **PO847238**: attended 0 of 33 sitting(s), 2024-10-09 to 2026-07-08.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 2 of 17 sitting(s), 2024-10-03 to 2026-10-13.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 2 of 7 sitting(s), 2024-11-05 to 2024-11-19.

@@ -69,7 +69,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 46 of 100 sitting(s), 2025-10-02 to 2026-10-28.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 46 of 101 sitting(s), 2025-10-02 to 2026-10-29.
 - **Commission des affaires étrangères**: attended 24 of 52 sitting(s), 2025-02-12 to 2025-09-30.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 10 of 52 sitting(s), 2025-06-24 to 2026-02-11.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 3 of 23 sitting(s), 2025-04-08 to 2026-10-14.

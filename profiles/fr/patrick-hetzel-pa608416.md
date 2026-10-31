@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 67 of 148 sitting(s) (1 excused or with a reason given), 2024-09-04 to 2026-10-28.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 67 of 149 sitting(s) (1 excused or with a reason given), 2024-09-04 to 2026-10-29.
 - **Commission des affaires sociales**: attended 45 of 54 sitting(s), 2025-02-19 to 2026-06-10.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 0 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 3 sitting(s), 2024-07-20 to 2025-05-28.

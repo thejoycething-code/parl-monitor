@@ -25,7 +25,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 9 October 2024, last 30 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (420)
 
@@ -61,9 +61,9 @@ The latest 20:
 
 400 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (11)
+## Committees and groups (12)
 
-- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des affaires européennes (Membre, since 16 July 2026); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 29 October 2026).
+- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des affaires culturelles et de l'éducation (Membre, since 30 October 2026); Commission des affaires culturelles et de l'éducation (Vice-président, since 30 October 2026); Commission des affaires européennes (Membre, since 16 July 2026).
 - **Cross-party groups:** Antisémitisme (Membre, since 21 January 2025); Cinéma et production audiovisuelle (Membre, since 20 January 2025); Commerce, artisanat et métiers d'art (Membre, since 20 January 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 21 January 2025); Jeu vidéo (Membre, since 20 January 2025); Réseaux sociaux (Membre, since 20 January 2025); Spectacle vivant (Membre, since 20 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 20 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

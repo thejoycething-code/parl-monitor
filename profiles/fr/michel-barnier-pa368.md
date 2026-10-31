@@ -20,7 +20,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 22 October 2025, last 27 October 2026).
+- Recorded at votes in the store: DR (first 22 October 2025, last 30 October 2026).
 
 ## Votes on our ground (29)
 

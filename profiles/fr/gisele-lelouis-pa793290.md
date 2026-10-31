@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission de la défense nationale et des forces armées**: attended 54 of 90 sitting(s), 2024-07-20 to 2025-09-30.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 33 of 76 sitting(s) (1 excused or with a reason given), 2025-03-05 to 2026-10-28.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 33 of 77 sitting(s) (1 excused or with a reason given), 2025-03-05 to 2026-10-29.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 9 of 44 sitting(s), 2024-10-02 to 2026-10-27.
 - **Commission des affaires étrangères**: attended 14 of 24 sitting(s), 2025-02-18 to 2025-12-17.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 5 sitting(s), 2024-10-18 to 2026-05-13.

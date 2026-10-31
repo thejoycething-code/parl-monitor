@@ -26,7 +26,7 @@ Group spells, as the source dates them: GDR (26 June 2012 to 20 June 2017); NI (
 
 ## Party history
 
-- Recorded at votes in the store: GDR (first 8 October 2024, last 29 October 2026).
+- Recorded at votes in the store: GDR (first 8 October 2024, last 30 October 2026).
 
 ## Votes on our ground (348)
 

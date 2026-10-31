@@ -61,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (7)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 28 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 30 October 2026).
 - **Cross-party groups:** **Enseignement privé (Membre, since 20 February 2025)** (on our ground: the study group on independent schools); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 20 February 2025); Insertion professionnelle des jeunes (Membre, since 20 February 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 20 February 2025).
 - **Delegations:** **Délégation aux droits des enfants (Membre, since 20 September 2024)** (on our ground: the children's rights delegation).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 21 of 27 sitting(s), 2024-10-31 to 2025-04-01.
 - **Commission des affaires sociales**: attended 4 of 9 sitting(s) (1 excused or with a reason given), 2025-01-29 to 2026-10-19.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 7 sitting(s), 2024-10-29 to 2026-10-20.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 4 sitting(s), 2025-06-12 to 2026-10-28.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 5 sitting(s), 2025-06-12 to 2026-10-29.
 - **Commission des affaires étrangères**: attended 1 of 2 sitting(s), 2024-10-09 to 2024-10-09.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 1 sitting(s), 2025-10-02 to 2025-10-02.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2025-03-12 to 2025-03-12.

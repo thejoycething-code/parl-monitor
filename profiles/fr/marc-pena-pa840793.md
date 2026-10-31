@@ -61,7 +61,7 @@ The latest 20:
 
 ## Committees and groups (2)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 29 October 2026).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 30 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
 - **Other bodies:** Conseil d'administration du Centre national des oeuvres universitaires et scolaires (Membre titulaire, since 6 November 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

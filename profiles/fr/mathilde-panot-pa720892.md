@@ -70,7 +70,7 @@ The latest 20:
 
 ## Committees and groups (1)
 
-- **Committees:** Commission des affaires économiques (Membre, since 28 October 2026).
+- **Committees:** Commission des affaires étrangères (Membre, since 30 October 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

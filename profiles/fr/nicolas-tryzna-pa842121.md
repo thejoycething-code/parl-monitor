@@ -25,7 +25,7 @@ Group spells, as the source dates them: NI (13 November 2025 to 13 November 2025
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 13 November 2025, last 29 October 2026).
+- Recorded at votes in the store: DR (first 13 November 2025, last 30 October 2026).
 
 ## Votes on our ground (90)
 

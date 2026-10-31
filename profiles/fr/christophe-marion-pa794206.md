@@ -92,7 +92,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires culturelles et de l'éducation**: attended 71 of 164 sitting(s) (29 excused or with a reason given), 2024-07-20 to 2026-06-23.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 36 of 53 sitting(s) (1 excused or with a reason given), 2025-03-03 to 2026-10-28.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 37 of 54 sitting(s) (1 excused or with a reason given), 2025-03-03 to 2026-10-29.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 7 of 32 sitting(s) (4 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Commission des affaires sociales**: attended 4 of 5 sitting(s), 2024-10-09 to 2026-04-15.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 5 sitting(s), 2025-03-26 to 2025-11-09.

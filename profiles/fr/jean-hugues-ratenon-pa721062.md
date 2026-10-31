@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 30 October 2026).
 
 ## Votes on our ground (312)
 
@@ -62,7 +62,7 @@ The latest 20:
 
 ## Committees and groups (6)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 29 October 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** **Commission des affaires sociales (Membre, since 30 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024); Délégation aux outre-mer (Vice-Président, since 2 October 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
 - **Inquiries:** Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul (Membre, since 20 July 2026).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024).
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires économiques**: attended 3 of 12 sitting(s) (2 excused or with a reason given), 2024-12-04 to 2026-10-19.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 11 sitting(s) (1 excused or with a reason given), 2024-11-04 to 2026-10-13.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 6 sitting(s) (3 excused or with a reason given), 2024-11-27 to 2025-02-12.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 2 sitting(s), 2025-02-19 to 2025-02-19.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 3 sitting(s), 2025-02-19 to 2026-10-29.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 1 sitting(s), 2025-06-04 to 2025-06-04.
 - **Commission des affaires étrangères**: attended 0 of 1 sitting(s) (1 excused or with a reason given), 2026-10-21 to 2026-10-21.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 1 sitting(s) (1 excused or with a reason given), 2026-05-20 to 2026-05-20.

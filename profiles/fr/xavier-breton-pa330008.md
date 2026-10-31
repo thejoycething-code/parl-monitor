@@ -101,7 +101,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 16 of 17 sitting(s), 2025-10-15 to 2025-12-10.
 - **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 9 of 12 sitting(s), 2026-06-09 to 2026-10-28.
 - **Commission des affaires sociales**: attended 4 of 9 sitting(s) (3 excused or with a reason given), 2025-03-26 to 2026-04-10.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 7 of 8 sitting(s), 2025-01-22 to 2026-05-27.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 9 sitting(s), 2025-01-22 to 2026-10-29.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 3 sitting(s) (1 excused or with a reason given), 2025-05-21 to 2025-06-18.
 - **Groupe d'études à vocation internationale France-Syrie**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-10-07.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.

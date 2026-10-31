@@ -95,7 +95,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 90 of 184 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-10-28.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 90 of 185 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-10-29.
 - **Commission des affaires étrangères**: attended 5 of 6 sitting(s), 2024-10-09 to 2026-01-22.
 - **Commission des affaires européennes**: attended 1 of 2 sitting(s), 2025-12-17 to 2026-01-07.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 2 sitting(s) (1 excused or with a reason given), 2026-06-02 to 2026-06-03.

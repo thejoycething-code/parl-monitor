@@ -23,7 +23,7 @@ Group spells, as the source dates them: NI (8 April 2026 to 8 April 2026); LFI-N
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 April 2026, last 29 October 2026).
+- Recorded at votes in the store: LFI-NFP (first 8 April 2026, last 30 October 2026).
 
 ## Votes on our ground (5)
 
@@ -44,7 +44,7 @@ Every vote:
 
 ## Committees and groups (2)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 29 October 2026).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 30 October 2026).
 - **Inquiries:** Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Membre, since 26 May 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

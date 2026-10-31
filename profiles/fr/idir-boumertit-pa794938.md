@@ -24,7 +24,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 29 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 30 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (172)
 
@@ -68,7 +68,7 @@ The latest 20:
 
 ## Committees and groups (8)
 
-- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 29 October 2026).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 30 October 2026).
 - **Cross-party groups:** **Racisme et discriminations raciales ou religieuses (Membre, since 19 December 2024)** (on our ground: the study group on racial and religious discrimination); Amiante (Membre, since 15 July 2025); Insertion professionnelle des jeunes (Membre, since 11 February 2025); Logement et écoconstruction (Membre, since 11 February 2025); Vie associative, éducation populaire et bénévolat (Membre, since 19 December 2024); Villes et banlieues (Membre, since 19 December 2024).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024).
 

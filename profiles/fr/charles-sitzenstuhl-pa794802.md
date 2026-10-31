@@ -65,7 +65,7 @@ The latest 20:
 
 ## Committees and groups (8)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 29 October 2026); Commission des affaires européennes (Membre, since 29 October 2026).
+- **Committees:** Commission des affaires européennes (Membre, since 29 October 2026); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 30 October 2026).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 15 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 23 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); Vigne, vin et œnologie (Membre, since 15 January 2025).
 - **Delegations:** Délégation française à l'Assemblée parlementaire de l'OTAN (Membre suppléant, since 13 May 2026); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).

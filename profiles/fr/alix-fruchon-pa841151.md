@@ -2,7 +2,7 @@
 
 France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
 
-- **Party:** DR; latest seen in the member list
+- **Party:** LIOT; latest seen in the member list
 - **Constituency or region:** Indre, circonscription 2
 - **Status:** sitting, on the source's current list
 - **Source id:** `PA841151`

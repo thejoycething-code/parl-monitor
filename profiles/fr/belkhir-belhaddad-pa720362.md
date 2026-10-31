@@ -26,7 +26,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 6 February 2025); NI (first 10 February 2025, last 8 September 2025); SOC (first 15 October 2025, last 29 October 2026).
+- Recorded at votes in the store: EPR (first 9 October 2024, last 6 February 2025); NI (first 10 February 2025, last 8 September 2025); SOC (first 15 October 2025, last 30 October 2026).
 
 ## Votes on our ground (141)
 
