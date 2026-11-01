@@ -5,16 +5,19 @@ El Salvador. From the parliamentary monitor's store; positions are as the record
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (4)
+## Votes on our ground (7)
 
-Recorded positions (4): “SI” 4.
-By area (every vote): assisted dying: “SI” 2; free speech and civil liberties: “SI” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
+Recorded positions (7): “SI” 7.
+By area (every vote): assisted dying: “SI” 2; free speech and civil liberties: “SI” 4; religious freedom: “SI” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 21 Oct 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/ED14CBA1-3013-4DC8-99CA-15A213D9A8D0.pdf) | free speech and civil liberties, tier 2 |
+| 21 Oct 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/ECD91536-B8F3-4E36-BF1B-A41382C6DF49.pdf) | free speech and civil liberties, tier 2 |
+| 21 Oct 2026 | SI | NUEVAS IDEAS (at the vote) | [COMISION DE HACIENDA Y ESPECIAL DEL PRESUPUESTO DICTAMEN #274 FAVORABLE: a la iniciativa de diputados del Grupo Parlamentario de Nuevas Ide…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/5019FAA9-E916-4231-862C-BD54483FA14D.pdf) | religious freedom, tier 2 |
 | 26 Aug 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/CD11AFD8-7EB3-479C-90D9-B3BD832FB026.pdf) | free speech and civil liberties, tier 2 |
 | 26 Aug 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/B729159B-6CAE-4E42-B7F7-AED2853433FE.pdf) | free speech and civil liberties, tier 2 |
 | 10 Sep 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 2A FS: Solicitud de la diputada Marcela Villatoro, en el sentido se emita pronunciamiento público, por conmemorarse el 10 de septiemb…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/A00CEFB6-952E-4F43-87EE-7B8DF3DF9DA1.pdf) | assisted dying, tier 2 |

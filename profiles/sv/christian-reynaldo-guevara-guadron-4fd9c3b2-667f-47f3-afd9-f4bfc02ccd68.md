@@ -9,13 +9,13 @@ El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; posit
 
 ## Party history
 
-- Recorded at votes in the store: NUEVAS IDEAS (first 9 May 2024, last 22 January 2025); NUEVAS IDEAS (first 23 July 2025, last 14 October 2026).
+- Recorded at votes in the store: NUEVAS IDEAS (first 9 May 2024, last 22 January 2025); NUEVAS IDEAS (first 23 July 2025, last 28 October 2026).
 
-## Votes on our ground (31)
+## Votes on our ground (36)
 
-Recorded positions (31): “SI” 29, “No Votado” 2.
-By area (every vote): abortion: “SI” 2; sex-based rights: “SI” 3; free speech and civil liberties: “SI” 21, “No Votado” 1; religious freedom: “SI” 1; marriage and family: “SI” 2, “No Votado” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 29 vote(s): with their party's majority 29, against it 0.
+Recorded positions (36): “SI” 34, “No Votado” 2.
+By area (every vote): abortion: “SI” 2; sex-based rights: “SI” 3; free speech and civil liberties: “SI” 26, “No Votado” 1; religious freedom: “SI” 1; marriage and family: “SI” 2, “No Votado” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 34 vote(s): with their party's majority 34, against it 0.
 
 The latest 20:
 
@@ -42,7 +42,7 @@ The latest 20:
 | 25 Nov 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 4A DT: Solicitud de la diputada Suecy Callejas, en el sentido se emita pronunciamiento público por conmemorarse el 25 de noviembre de…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/5B1CCF7B-E9CA-42D3-9924-138890DB3067.pdf) | sex-based rights, tier 2 |
 | 25 Nov 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/3B47C23A-2903-4B9C-8239-9AEFCA04ECB7.pdf) | free speech and civil liberties, tier 2 |
 
-11 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+16 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

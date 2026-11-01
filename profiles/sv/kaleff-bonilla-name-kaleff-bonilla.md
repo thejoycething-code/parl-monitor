@@ -1,15 +1,15 @@
-# KALEFF BONILLA
+# Kaleff Bonilla
 
 El Salvador. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [El Salvador members](index.md).
 
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (13)
+## Votes on our ground (15)
 
-Recorded positions (13): “SI” 10, “No Votado” 3.
-By area (every vote): free speech and civil liberties: “SI” 10, “No Votado” 2; marriage and family: “No Votado” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 10 vote(s): with their party's majority 10, against it 0.
+Recorded positions (15): “SI” 12, “No Votado” 3.
+By area (every vote): free speech and civil liberties: “SI” 12, “No Votado” 2; marriage and family: “No Votado” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 12 vote(s): with their party's majority 12, against it 0.
 
 Every vote:
 
@@ -28,6 +28,8 @@ Every vote:
 | 29 Oct 2025 | No Votado | NUEVAS IDEAS (at the vote) | [PIEZA 2A DT: Iniciativa del presidente de la República, por medio del ministro de Trabajo, en el sentido se apruebe “Disposiciones especial…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/4836076A-792F-410D-8091-A92DD5B529D7.pdf) | marriage and family, tier 2 |
 | 1 Oct 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/52612DDD-AA15-464D-8973-51365D628A5B.pdf) | free speech and civil liberties, tier 2 |
 | 1 Oct 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/3F351F39-B17B-46AA-B15D-E293DCE9D7EF.pdf) | free speech and civil liberties, tier 2 |
+| 5 Jan 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/E3F0E9D8-B2A7-499C-9694-56DD5804C0E5.pdf) | free speech and civil liberties, tier 2 |
+| 5 Jan 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS REGIMEN DE EXCEPCION: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/7C258E64-5243-4965-8645-F2A6120385BD.pdf) | free speech and civil liberties, tier 2 |
 
 ## Notes
 

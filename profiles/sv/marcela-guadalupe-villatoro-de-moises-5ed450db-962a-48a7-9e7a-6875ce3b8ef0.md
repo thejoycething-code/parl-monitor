@@ -9,17 +9,18 @@ El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; posit
 
 ## Party history
 
-- Recorded at votes in the store: ARENA (first 9 May 2024, last 22 January 2025); ARENA (first 23 July 2025, last 21 October 2026).
+- Recorded at votes in the store: ARENA (first 9 May 2024, last 22 January 2025); ARENA (first 23 July 2025, last 28 October 2026).
 
-## Votes on our ground (15)
+## Votes on our ground (23)
 
-Recorded positions (15): “No Votado” 9, “SI” 6.
-By area (every vote): abortion: “No Votado” 2; assisted dying: “SI” 2; sex-based rights: “No Votado” 2, “SI” 1; free speech and civil liberties: “No Votado” 4; religious freedom: “SI” 1; marriage and family: “SI” 2, “No Votado” 1.
+Recorded positions (23): “No Votado” 11, “SI” 9, “ABST” 3.
+By area (every vote): abortion: “No Votado” 2; assisted dying: “SI” 2; sex-based rights: “No Votado” 2, “SI” 1; free speech and civil liberties: “No Votado” 6, “ABST” 3; religious freedom: “SI” 4; marriage and family: “SI” 2, “No Votado” 1.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 21 Oct 2026 | SI | ARENA (at the vote) | [COMISION DE HACIENDA Y ESPECIAL DEL PRESUPUESTO DICTAMEN #274 FAVORABLE: a la iniciativa de diputados del Grupo Parlamentario de Nuevas Ide…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/5019FAA9-E916-4231-862C-BD54483FA14D.pdf) | religious freedom, tier 2 |
 | 14 Oct 2026 | No Votado | ARENA (at the vote) | [COMISION DE HACIENDA Y ESPECIAL DEL PRESUPUESTO DICTAMEN #269 FAVORABLE: a la solicitud del ministro de Hacienda, en el sentido se apruebe…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/2A187655-09C6-481D-A56C-40343FBE9B3E.pdf) | abortion, tier 2 |
 | 9 Sep 2026 | No Votado | ARENA (at the vote) | [COMISION DE HACIENDA Y ESPECIAL DEL PRESUPUESTO DICTAMEN #256 FAVORABLE: a la iniciativa del presidente de la República por medio del minis…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/DA184906-F98B-4B28-80FF-0C7E00269FD5.pdf) | abortion, tier 2 |
 | 7 May 2026 | No Votado | ARENA (at the vote) | [COMISION DE NIÑEZ E INTEGRACION SOCIAL DICTAMEN #34 FAVORABLE: a la iniciativa del presidente de la República por medio del ministro de Sal…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/852EC018-B0F9-4E59-9040-645A3F846ABC.pdf) | marriage and family, tier 2 |
@@ -35,6 +36,12 @@ Every vote:
 | 10 Sep 2025 | SI | ARENA (at the vote) | [PIEZA 2A DT: Solicitud de la diputada Marcela Villatoro, en el sentido se emita pronunciamiento público, por conmemorarse el 10 de septiemb…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/5DB318B3-FE47-470A-A6F9-75ECE44C9787.pdf) | assisted dying, tier 2 |
 | 31 Jul 2025 | No Votado | ARENA (at the vote) | [PIEZA 3A DT REGIMEN DE EXCEPCION: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/F2DCBAF1-B8B8-45D1-81E8-66BF6BFB59B0.pdf) | free speech and civil liberties, tier 2 |
 | 31 Jul 2025 | No Votado | ARENA (at the vote) | [PIEZA 3A FS REGIMEN DE EXCEPCION: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/02BB21CE-AFF1-452D-9E5A-D9C7D4527D7D.pdf) | free speech and civil liberties, tier 2 |
+| 5 Jan 2025 | No Votado | ARENA (at the vote) | [PIEZA 1A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/E3F0E9D8-B2A7-499C-9694-56DD5804C0E5.pdf) | free speech and civil liberties, tier 2 |
+| 5 Jan 2025 | ABST | ARENA (at the vote) | [PIEZA 1A FS REGIMEN DE EXCEPCION: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/7C258E64-5243-4965-8645-F2A6120385BD.pdf) | free speech and civil liberties, tier 2 |
+| 5 Dec 2024 | ABST | ARENA (at the vote) | [PIEZA 1A FONDO DE LO SOLICITADO REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se pro…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/DF5897A6-12CB-44C0-B022-24A14C2347F8.pdf) | free speech and civil liberties, tier 2 |
+| 5 Dec 2024 | SI | ARENA (at the vote) | [PIEZA 5A DT: Solicitud de diputados del grupo parlamentario Nuevas Ideas, en el sentido se emita pronunciamiento público en el marco de cel…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/940FB044-DFF4-457B-B715-08833AAA9698.pdf) | religious freedom, tier 2 |
+
+3 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

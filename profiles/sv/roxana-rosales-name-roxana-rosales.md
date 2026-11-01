@@ -1,15 +1,15 @@
-# ROXANA ROSALES
+# Roxana Rosales
 
 El Salvador. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [El Salvador members](index.md).
 
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (6)
+## Votes on our ground (10)
 
-Recorded positions (6): “SI” 6.
-By area (every vote): free speech and civil liberties: “SI” 6.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 6, against it 0.
+Recorded positions (10): “SI” 10.
+By area (every vote): free speech and civil liberties: “SI” 8; religious freedom: “SI” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 10 vote(s): with their party's majority 10, against it 0.
 
 Every vote:
 
@@ -21,6 +21,10 @@ Every vote:
 | 28 Jul 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/222FAE41-79F2-4AEB-827E-1BF6C4A93B8C.pdf) | free speech and civil liberties, tier 2 |
 | 29 Jan 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/8225EAD2-9A3F-4549-B709-8085F0EB2D50.pdf) | free speech and civil liberties, tier 2 |
 | 29 Jan 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/2075D82B-64B8-4078-914E-5A3C9EFA71E7.pdf) | free speech and civil liberties, tier 2 |
+| 5 Jan 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/E3F0E9D8-B2A7-499C-9694-56DD5804C0E5.pdf) | free speech and civil liberties, tier 2 |
+| 5 Jan 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS REGIMEN DE EXCEPCION: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/7C258E64-5243-4965-8645-F2A6120385BD.pdf) | free speech and civil liberties, tier 2 |
+| 5 Dec 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 5A DT: Solicitud de diputados del grupo parlamentario Nuevas Ideas, en el sentido se emita pronunciamiento público en el marco de cel…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/940FB044-DFF4-457B-B715-08833AAA9698.pdf) | religious freedom, tier 2 |
+| 5 Dec 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 5A FS: Solicitud de diputados del grupo parlamentario Nuevas Ideas, en el sentido se emita pronunciamiento público en el marco de cel…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/08C88344-8D71-4E80-B231-CA361931B1C6.pdf) | religious freedom, tier 2 |
 
 ## Notes
 

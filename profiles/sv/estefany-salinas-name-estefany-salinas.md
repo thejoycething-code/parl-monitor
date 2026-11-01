@@ -1,15 +1,15 @@
-# ESTEFANY SALINAS
+# Estefany Salinas
 
 El Salvador. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [El Salvador members](index.md).
 
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (9)
+## Votes on our ground (10)
 
-Recorded positions (9): “SI” 8, “No Votado” 1.
-By area (every vote): free speech and civil liberties: “SI” 6; religious freedom: “SI” 1; marriage and family: “No Votado” 1, “SI” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
+Recorded positions (10): “SI” 9, “No Votado” 1.
+By area (every vote): free speech and civil liberties: “SI” 7; religious freedom: “SI” 1; marriage and family: “No Votado” 1, “SI” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 9, against it 0.
 
 Every vote:
 
@@ -24,6 +24,7 @@ Every vote:
 | 1 Oct 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/52612DDD-AA15-464D-8973-51365D628A5B.pdf) | free speech and civil liberties, tier 2 |
 | 1 Oct 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/3F351F39-B17B-46AA-B15D-E293DCE9D7EF.pdf) | free speech and civil liberties, tier 2 |
 | 1 Oct 2025 | SI | NUEVAS IDEAS (at the vote) | [COMISION DE HACIENDA DICTAMEN #139 FAVORABLE: a la iniciativa del diputado Saúl Mancía, en el sentido se exonere a Misión Iglesia Bautista…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/13209E12-8650-4FB2-B702-7BB1F2795C61.pdf) | religious freedom, tier 2 |
+| 5 Dec 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/8A34D993-D9BC-4E5C-8CE3-2C3D51CBC6A3.pdf) | free speech and civil liberties, tier 2 |
 
 ## Notes
 
