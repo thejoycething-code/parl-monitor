@@ -2600,14 +2600,25 @@
       "sha256": "0a4184dfa2f3ae51983e17e1d494e303b278f93efa12235bf8d13fd5dc3dae64"
     },
     "2026-11-01": {
-      "bytes": 7271852,
+      "bytes": 15734289,
       "feeds": [
-        "be-rollcalls"
+        "be-rollcalls",
+        "bills",
+        "committee",
+        "committees",
+        "consultation",
+        "division",
+        "edm",
+        "hansard",
+        "pq",
+        "si",
+        "whatson",
+        "wms"
       ],
-      "files": 809,
+      "files": 3313,
       "published_by": "local",
-      "published_utc": "2026-11-01T02:02:03Z",
-      "sha256": "38d58f7db57fdb4395506bf23dfc8674e3a6ac74f568aac49bd0841d948116ac"
+      "published_utc": "2026-11-01T04:35:13Z",
+      "sha256": "a0a7702d81eb397013e370b8da477c9c3af521869261bde9b7706d1367dbdd90"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
