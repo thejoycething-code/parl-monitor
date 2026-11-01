@@ -2600,7 +2600,7 @@
       "sha256": "0a4184dfa2f3ae51983e17e1d494e303b278f93efa12235bf8d13fd5dc3dae64"
     },
     "2026-11-01": {
-      "bytes": 39126012,
+      "bytes": 42551943,
       "feeds": [
         "be-rollcalls",
         "bills",
@@ -2625,10 +2625,10 @@
         "whatson",
         "wms"
       ],
-      "files": 4701,
+      "files": 5101,
       "published_by": "local",
-      "published_utc": "2026-11-01T07:07:53Z",
-      "sha256": "b21c9df183c2936724973c81603d6636c80a44cfb66b04543d1192bf556a7593"
+      "published_utc": "2026-11-01T08:05:27Z",
+      "sha256": "79f257746cb604850e696d428bde0f823b8f30be8c20f605e3f34cfda8b5f35e"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

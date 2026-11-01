@@ -1,13 +1,13 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.db.gz",
-  "bytes": 3257798656,
-  "gz_bytes": 640949917,
-  "gz_sha256": "14ec80b1fa1ec38c7fc04dc14c045daf9e0af0b1e56b2b9524baa77109faa306",
+  "bytes": 3257892864,
+  "gz_bytes": 640975670,
+  "gz_sha256": "e099e2482b7d9a3701ba2c245c39da2373d4e1a5ebe583d7c22a8bb8c2c5e7de",
   "note": "Derived state; the bytes live as a gzipped release asset. See tools/db_state.py.",
   "published_at": "local",
-  "published_utc": "2026-11-01T07:14:13Z",
-  "sha256": "524982a602c35ca5450febf1d9dfc0552e1f74958805c741aa4ccaff1f167d4b",
+  "published_utc": "2026-11-01T08:11:48Z",
+  "sha256": "6b99e78809338beadb2c1fb6d2f4a7a6d82e8b7c186718fbfd0311276a2f6145",
   "tables": {
     "amendment_text": 59284,
     "api_spend": 5416,
