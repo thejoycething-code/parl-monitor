@@ -14,7 +14,7 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 ## 5CA placement
 
-- abortion (Sejm): **+** (with us): from votes or bills a named person signed off (a vote, 23 months ago; strong (recorded vote, signed reading)).
+- abortion (Sejm): **+** (with us): from votes or bills a named person signed off (a vote, 24 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Sejm): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - marriage and family (Sejm): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - religious freedom (Sejm): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
@@ -30,7 +30,7 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 Recorded positions (411): “ABSENT” 348, “NO” 31, “YES” 29, “ABSTAIN” 3.
 By area (every vote): abortion: “ABSENT” 16, “YES” 5, “NO” 4; conversion practices: “ABSENT” 6; sex-based rights: “ABSENT” 13; parental rights and education: “ABSENT” 103, “NO” 20, “YES” 6, “ABSTAIN” 2; free speech and civil liberties: “ABSENT” 122, “YES” 9, “NO” 4; religious freedom: “ABSENT” 7, “YES” 7, “NO” 1; marriage and family: “ABSENT” 109, “YES” 10, “NO” 3, “ABSTAIN” 1; surrogacy and embryology: “ABSENT” 5, “YES” 1; organ donation: “ABSENT” 1; watched only: “ABSENT” 7.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 60 vote(s): with their party's majority 60, against it 0.
-With us or against us, on the 8 recorded vote(s) with a verdict: with us 8, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 9, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

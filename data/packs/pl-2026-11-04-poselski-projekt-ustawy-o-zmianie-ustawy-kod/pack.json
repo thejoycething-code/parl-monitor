@@ -1,0 +1,56 @@
+{
+ "cc": "pl",
+ "date": "2026-11-04",
+ "built": "2026-11-01",
+ "sample": false,
+ "subject": "10/2212",
+ "title": "Poselski projekt ustawy o zmianie ustawy - Kodeks karny oraz ustawy - Kodeks wykroczeń",
+ "ids": [
+  "10/2081",
+  "10/2210",
+  "10/2212",
+  "agenda:kom-NKK01S-27"
+ ],
+ "areas": [
+  8,
+  9
+ ],
+ "chamber": null,
+ "bill_votes": [],
+ "decisive": [],
+ "topic_votes": [
+  "pl-10-65-11",
+  "pl-10-65-10",
+  "pl-10-58-63",
+  "pl-10-58-62",
+  "pl-10-58-54",
+  "pl-10-58-103"
+ ],
+ "own_votes": [],
+ "agenda": [
+  "kom-NKK01S-27"
+ ],
+ "agenda_state": "collected",
+ "confirmed_readings": 62,
+ "members": 460,
+ "watch": [
+  "10/180",
+  "10/18",
+  "10/267",
+  "10/120",
+  "10/390",
+  "10/139",
+  "10/326",
+  "10/240",
+  "10/351",
+  "10/171"
+ ],
+ "speakers": [],
+ "attendance": [],
+ "auto": {
+  "reason": "watched_unread",
+  "score": null,
+  "where": "SEJM",
+  "matched_by": "10/2212"
+ }
+}

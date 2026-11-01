@@ -31,7 +31,7 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 Recorded positions (60): “YES” 22, “ABSENT” 21, “NO” 17.
 By area (every vote): abortion: “NO” 5, “YES” 3; sex-based rights: “ABSENT” 2; parental rights and education: “YES” 6, “ABSENT” 2, “NO” 2; free speech and civil liberties: “ABSENT” 8, “YES” 8, “NO” 6; religious freedom: “NO” 5, “ABSENT” 3, “YES” 1; marriage and family: “NO” 7, “YES” 5, “ABSENT” 2; surrogacy and embryology: “ABSENT” 5, “NO” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 39 vote(s): with their party's majority 39, against it 0.
-With us or against us, on the 10 recorded vote(s) with a verdict: with us 2, against us 8 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 2, against us 9 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

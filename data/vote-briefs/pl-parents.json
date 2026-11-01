@@ -184,6 +184,7 @@
 "10/326": "10/326",
 "10/3267": "10/3267",
 "10/3268": "10/3268",
+"10/3278": "10/3278",
 "10/343": "10/343",
 "10/376": "10/319",
 "10/384": "10/384",
@@ -1721,6 +1722,17 @@
 "term": 10,
 "tier": 2,
 "title": "Poselski projekt ustawy o zmianie ustawy - Kodeks karny"
+},
+{
+"areas": "[6]",
+"document_type": "projekt ustawy",
+"matched_terms": "[\"system* oświaty\"]",
+"number": "3278",
+"process_key": "10/3278",
+"start_date": "2026-10-28",
+"term": 10,
+"tier": 2,
+"title": "Rządowy projekt ustawy zmieniającej ustawę o zmianie ustawy o systemie oświaty oraz niektórych innych ustaw oraz ustawę o rynku pracy i służbach zatrudnienia"
 }
 ]
 }

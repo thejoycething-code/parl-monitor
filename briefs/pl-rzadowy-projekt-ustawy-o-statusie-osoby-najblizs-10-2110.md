@@ -1,6 +1,6 @@
 # Campaigns Brief (DRAFT): Rządowy projekt ustawy o statusie osoby najbliższej w związku i umowie o wspólnym pożyciu
 
-> **NOT READY: awaiting sign-off. CitizenGO's position on this bill has not been confirmed by a named person yet. Readings of its votes awaiting confirmation: 4. Do not launch, target or recommend anything from this draft until they are confirmed.**
+> **NOT READY: awaiting sign-off. CitizenGO's position on this bill has not been confirmed by a named person yet. Do not launch, target or recommend anything from this draft until they are confirmed.**
 
 > Draft generated on 2026-10-11 from the parliamentary record. The facts come from the record; [CAMPAIGNER: ...] marks what a campaigner writes. No AI model wrote any of it.
 
@@ -168,13 +168,9 @@ Left blank at build time (rulebook cell 35).
 - Key dates: introduced 2025-12-30; last recorded event 2026-09-17; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: bill direction `10/2110` = against is a DRAFT (O statusie osoby najbliższej (government): registered cohabitation contracts. Passed 29 May 2026 (230 to 198); the President asked the Sejm to reconsider it.). Confirm with `python3 tools/country_5ca.py --cc pl --confirm-direction 10/2110 --by NAME`; the ask, the storytelling line and the campaign name wait for it.
-- Readings of this bill's watched or tier-1 votes: 12 on file, 8 confirmed, 4 waiting.
-  - `pl-10-58-1` 2026-05-27 wniosek o uzupełnienie porządku dziennego oraz wniosek o skrócenie terminu, o...: draft
-  - `pl-10-58-59` 2026-05-29 poprawka 12: needs reading
-  - `pl-10-58-60` 2026-05-29 poprawka 15: draft
-  - `pl-10-58-61` 2026-05-29 poprawka 39: draft
+- Readings of this bill's watched or tier-1 votes: 12 on file, 12 confirmed, 0 waiting.
 - Confirm in docs/5ca-pl-readings.md (tick, then `python3 tools/country_5ca.py --cc pl --sign-from-doc --by NAME`).
-- 5CA: sejm marriage and family, from CONFIRMED readings only. Readings for area 9: 60 signed, 14 unsigned; 2 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- 5CA: sejm marriage and family, from CONFIRMED readings only. Readings for area 9: 72 signed, 2 unsigned; 2 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Recorded votes on the bill (12), newest last:
   - 2026-05-29 sejm 'wniosek mniejszości 2' Za 5, Przeciw 421, Abst. 1
   - 2026-05-29 sejm 'poprawka 12' Za 227, Przeciw 199, Abst. 1
@@ -192,3 +188,4 @@ Changelog:
 - 2026-10-18 tools/country_briefs.py refreshed by the builder
 - 2026-10-21 tools/country_briefs.py refreshed by the builder
 - 2026-10-25 tools/country_briefs.py refreshed by the builder
+- 2026-11-01 tools/country_briefs.py refreshed by the builder
