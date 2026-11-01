@@ -2600,14 +2600,14 @@
       "sha256": "0a4184dfa2f3ae51983e17e1d494e303b278f93efa12235bf8d13fd5dc3dae64"
     },
     "2026-11-01": {
-      "bytes": 3684053,
+      "bytes": 7271852,
       "feeds": [
         "be-rollcalls"
       ],
-      "files": 409,
+      "files": 809,
       "published_by": "local",
-      "published_utc": "2026-11-01T01:05:58Z",
-      "sha256": "c7c598adc405fa9b081634e4faa1ad3383c786d93086c8584fbc9c5f20a0160c"
+      "published_utc": "2026-11-01T02:02:03Z",
+      "sha256": "38d58f7db57fdb4395506bf23dfc8674e3a6ac74f568aac49bd0841d948116ac"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
