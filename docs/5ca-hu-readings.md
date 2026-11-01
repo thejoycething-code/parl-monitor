@@ -42,13 +42,13 @@ Counts: 0 proposed, 0 procedural (evidence only), 16 need reading, 18 confirmed 
   - Meaning: **Igen** = to adopt a minority amendment (rejected in committee, kept to a vote by its author) to T/122 (Hate-inciting political advertising; enacted as Act XX of 2026); **Nem** = against adopting it. _(by rule, from the vote's wording and the bill)_
 - `2026.06.23.10:40:39` 2026-06-23 túlterjeszkedő módosító javaslat elfogadva [amendment]: An amendment, an article or one point ('túlterjeszkedő módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - **Read, side unclear:** Official motion text on parlament.hu could not be read because the site showed a bot check, so the amendment content is unknown.
-  - Meaning: **Igen** = to adopt the amendment or part put to the vote (“túlterjeszkedő módosító javaslat elfogadva”) on T/122 (Hate-inciting political advertising; enacted as Act XX of 2026); **Nem** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Igen** = to adopt the amendment, going beyond the scope of the bill, to the bill on curbing hate-inciting political advertising; **Nem** = to reject that amendment, leaving the bill on hate-inciting political advertising as it stood without it. _(read by the free session judge)_
 - `2026.06.23.10:40:01` 2026-06-23 bizottsági javaslat túlterjeszkedő módosító javaslat tárgyalására elfogadva [amendment]: An amendment, an article or one point ('bizottsági javaslat túlterjeszkedő módosító javaslat tárgyalására elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - **Read, side unclear:** Official motion text on parlament.hu could not be read because the site showed a bot check, so the amendment content is unknown.
-  - Meaning: **Igen** = to adopt the amendment or part put to the vote (“bizottsági javaslat túlterjeszkedő módosító javaslat tárgyalására…”) on T/122 (Hate-inciting political advertising; enacted as Act XX of 2026); **Nem** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Igen** = to accept the committee's proposal to debate an amendment that goes beyond the scope of the bill on curbing hate-inciting political advertising; **Nem** = to reject the committee's proposal to debate the amendment that goes beyond the scope of the political advertising bill. _(read by the free session judge)_
 - `2026.06.23.10:39:06` 2026-06-23 túlterjeszkedő módosító javaslat szabályszerű [amendment]: An amendment, an article or one point ('túlterjeszkedő módosító javaslat szabályszerű'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - **Read, side unclear:** Official motion text on parlament.hu could not be read because the site showed a bot check, so the amendment content is unknown.
-  - Meaning: **Igen** = to adopt the amendment or part put to the vote (“túlterjeszkedő módosító javaslat szabályszerű”) on T/122 (Hate-inciting political advertising; enacted as Act XX of 2026); **Nem** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Igen** = to rule that an amendment going beyond the scope of the bill on curbing hate-inciting political advertising was in order under parliamentary procedure; **Nem** = to rule that the amendment going beyond the scope of the political advertising bill was not in order under parliamentary procedure. _(read by the free session judge)_
 
 ## Confirmed
 
@@ -109,10 +109,12 @@ Counts: 0 proposed, 0 procedural (evidence only), 16 need reading, 18 confirmed 
 ### [x] `2026.06.22.16:43:58` Országgyűlés az interpellációs választ elfogadta
 
 - out of play: A migration interpellation (area 11): migration is never scored (settled positions, area 11 none).; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Igen** = to accept the government's answer to a parliamentary question asking whether it rejects the migration demands of Amnesty International and the Helsinki Committee; **Nem** = to reject the government's answer to the parliamentary question on the migration demands of Amnesty International and the Helsinki Committee. _(read by the free session judge)_
 
 ### [x] `2026.06.22.16:07:12` Országgyűlés az interpellációs választ elfogadta
 
 - Igen -1 / Nem +1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Igen** = to accept the government's answer to a parliamentary question asking whether it will make the abortion pill accessible; **Nem** = to reject the government's answer to the parliamentary question on making the abortion pill accessible. _(read by the free session judge)_
 
 ### [x] `2026.06.15.17:20:04` önálló indítvány minősített többséget igénylő része elfogadva
 
@@ -127,14 +129,17 @@ Counts: 0 proposed, 0 procedural (evidence only), 16 need reading, 18 confirmed 
 ### [x] `2026.06.08.16:04:34` Országgyűlés az interpellációs választ elfogadta
 
 - Igen -1 / Nem +1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Igen** = to accept the government's answer to a parliamentary question asking what the Tisza government thinks about same-sex marriage; **Nem** = to reject the government's answer to the parliamentary question on its view of same-sex marriage. _(read by the free session judge)_
 
 ### [x] `2026.06.01.16:02:22` Országgyűlés az interpellációs választ elfogadta
 
 - Igen -1 / Nem +1; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Igen** = to accept the government's answer to a parliamentary question asking who will protect parents' rights in their children's sex education; **Nem** = to reject the government's answer to the parliamentary question on protecting parents' rights in children's sex education. _(read by the free session judge)_
 
 ### [x] `2026.05.26.15:52:39` Országgyűlés az interpellációs választ elfogadta
 
 - out of play: A migration interpellation (area 11): migration is never scored (settled positions, area 11 none).; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Igen** = to accept the government's answer to a parliamentary question asking what its plan is regarding the EU Migration Pact; **Nem** = to reject the government's answer to the parliamentary question on its plan regarding the EU Migration Pact. _(read by the free session judge)_
 
 ## Bill directions on file (inputs to the drafts; they place nobody)
 

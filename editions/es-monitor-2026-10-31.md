@@ -31,7 +31,7 @@ _Congreso de los Diputados. Edition 7, covering 25 October 2026 to 31 October 20
 |---|---|---|---|---|---|
 | 15/102/000001 | - | none set | abortion | Proyecto de reforma del artículo 43 de la Constitución: the Government's bill to write abortion into the Constitution. | no change |
 
-> **How to read this edition.** Items come from the Spain store, classified by taxonomy-es v0.6 (approved without a native read, X4) and config/watchlist-es.yaml. The AI judge is off (X16): nothing has been read for relevance by a model, items are ordered by tier (watched and tier 1 first), and a tier-2 match can still be noise. Titles are the source's own Spanish, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Member positions are the Congreso's own, by name, with the parliamentary group printed in each vote file, so a member against their group's majority is named. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-es.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Spain store, classified by taxonomy-es v0.6 (approved without a native read, X4) and config/watchlist-es.yaml. 1 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Spanish, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Member positions are the Congreso's own, by name, with the parliamentary group printed in each vote file, so a member against their group's majority is named. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-es.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
@@ -42,6 +42,7 @@ _Congreso de los Diputados. Edition 7, covering 25 October 2026 to 31 October 20
 - **Court ruling** · es:STC61/2026 · 21 Sep · marriage and family · tier 2
   *Sala Segunda. Sentencia 61/2026, de 21 de septiembre de 2026. Recurso de amparo 8648-2024. Promovido por doña Aloña Barrutia Errazquin en relación con las resoluciones administrativas y judiciales que desestimaron su petición de revisión y ampliación de la prestación por nacimiento y cuidado de hijo menor, como madre biológica de familia monoparental. Vulneración del derecho a la igualdad ante la…*
   Ruling of the Tribunal Constitucional, case STC 61/2026, Recurso de amparo 8648-2024, Sala Segunda.
+  _Judge 2/3: The Constitutional Court held that denying single biological mothers the extra birth leave breached equality, applying its earlier STC 140/2024. Birth leave for single-parent families now extends, which bears on family policy._
   [Source](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-22712)
 
 ### Regional parliaments

@@ -1320,7 +1320,14 @@ divisions:
     reasoning: "Area 9. Bill direction drafted: passing it is WITH us. A statistic on child marriages in Austria, to see and end them: with us (area 9). Flag: no signed line on child marriage. Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris')."
 
   - key: "XXVII/A/1600@XXVII/NRSITZ/111#RU_247710"
-    status: needs_reading
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-01"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    yea: -2
+    nay: 2
+    why_yea: "Voted Dafür on XXVII/A/1600 (Konversionstherapien stoppen – einstimmigen Entschließungsantrag aus 2019 endlich umsetzen): for passing it, against CitizenGO's position."
+    why_nay: "Voted Dagegen on XXVII/A/1600 (Konversionstherapien stoppen – einstimmigen Entschließungsantrag aus 2019 endlich umsetzen): against passing it, with CitizenGO's position."
     title: "Unselbständiger Entschließungsantrag der Abgeordneten Nico Marchetti, Dr. Ewa Ernst-Dziedzic, Kolleginnen und Kollegen betreffend Schutz der LGBTIQ-Rechte in Europa (557/UEA)"
     "on": "Konversionstherapien stoppen – einstimmigen Entschließungsantrag aus 2019 endlich umsetzen"
     dated: "2021-06-16"
@@ -1330,12 +1337,18 @@ divisions:
     result: "angenommen"
     lobbies: "Dafür: ÖVP 42, SPÖ 21, GRÜNE 13, NEOS 8. Dagegen: FPÖ 20 (counts include members DERIVED from their group's vote, X5)"
     vote_kind: "final"
-    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/A/1600: CitizenGO's position on 'Konversionstherapien stoppen – einstimmigen Entschließungsantrag aus 2019 endlich umsetzen' needs a human reading. Add a `bill_directions` line or write yea/nay here."
-    reasoning: "Area 4 (conversion practices). Direction unclear from the store: nothing proposed."
+    reasoning: "Area 4 (conversion practices). Bill direction on file for XXVII/A/1600 (a draft): passing it is AGAINST us -- Konversionstherapien stoppen – einstimmigen Entschließungsantrag aus 2019 endlich umsetzen: A conversion-practices ban: against us (area 4; 'Conversion practice bans will harm parental rights and free. This vote is a vote on the whole text or the motion itself, so Dafür is against us."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
 
   - key: "XXVII/A/1600@XXVII/NRSITZ/111#RU_247730"
-    status: needs_reading
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-01"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    yea: -2
+    nay: 2
+    why_yea: "Voted Dafür on XXVII/A/1600 (Konversionstherapien stoppen – einstimmigen Entschließungsantrag aus 2019 endlich umsetzen): for passing it, against CitizenGO's position."
+    why_nay: "Voted Dagegen on XXVII/A/1600 (Konversionstherapien stoppen – einstimmigen Entschließungsantrag aus 2019 endlich umsetzen): against passing it, with CitizenGO's position."
     title: "Unselbständiger Entschließungsantrag der Abgeordneten Mag. Yannick Shetty, Kolleginnen und Kollegen betreffend Angriffe auf LGBTIQ-Rechte in Ungarn aufs Schärfste verurteilen (558/UEA)"
     "on": "Konversionstherapien stoppen – einstimmigen Entschließungsantrag aus 2019 endlich umsetzen"
     dated: "2021-06-16"
@@ -1345,8 +1358,7 @@ divisions:
     result: "abgelehnt"
     lobbies: "Dafür: SPÖ 21, NEOS 8. Dagegen: ÖVP 42, FPÖ 20, GRÜNE 13 (counts include members DERIVED from their group's vote, X5)"
     vote_kind: "final"
-    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/A/1600: CitizenGO's position on 'Konversionstherapien stoppen – einstimmigen Entschließungsantrag aus 2019 endlich umsetzen' needs a human reading. Add a `bill_directions` line or write yea/nay here."
-    reasoning: "Area 4 (conversion practices). Direction unclear from the store: nothing proposed."
+    reasoning: "Area 4 (conversion practices). Bill direction on file for XXVII/A/1600 (a draft): passing it is AGAINST us -- Konversionstherapien stoppen – einstimmigen Entschließungsantrag aus 2019 endlich umsetzen: A conversion-practices ban: against us (area 4; 'Conversion practice bans will harm parental rights and free. This vote is a vote on the whole text or the motion itself, so Dafür is against us."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
 
   - key: "XXVII/A/1600@XXVII/NRSITZ/111#Seite_0229.html"
@@ -2741,7 +2753,14 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
 
   - key: "XXIV/A/1953@NR/2013-02-27#1"
-    status: needs_reading
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-01"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    yea: 2
+    nay: -2
+    why_yea: "Voted Dafür on XXIV/A/1953 (Erhaltung des Klosters Mor Gabriel und Unterstützung der Rechte der christlichen Minderhei): for passing it, with CitizenGO's position."
+    why_nay: "Voted Dagegen on XXIV/A/1953 (Erhaltung des Klosters Mor Gabriel und Unterstützung der Rechte der christlichen Minderhei): against passing it, against CitizenGO's position."
     title: "Unselbständiger Entschließungsantrag der Abgeordneten Josef A. Riemer, Kolleginnen und Kollegen betreffend Weltkulturerbe Kloster Mor Gabriel (997/UEA)"
     "on": "Erhaltung des Klosters Mor Gabriel und Unterstützung der Rechte der christlichen Minderheit in der Türkei (ÖVP, SPÖ)"
     dated: "2013-02-27"
@@ -2751,8 +2770,7 @@ divisions:
     result: "abgelehnt"
     lobbies: "Dafür: FPÖ 11. Dagegen: ÖVP 8, SPÖ 4, GRÜNE 1 (counts include members DERIVED from their group's vote, X5)"
     vote_kind: "final"
-    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXIV/A/1953: CitizenGO's position on 'Erhaltung des Klosters Mor Gabriel und Unterstützung der Rechte der christlichen Minderheit in der Türkei (ÖVP, SPÖ)' needs a human reading. Add a `bill_directions` line or write yea/nay here."
-    reasoning: "Area 8 (religious freedom). Direction unclear from the store: nothing proposed."
+    reasoning: "Area 8 (religious freedom). Bill direction on file for XXIV/A/1953 (a draft): passing it is WITH us -- Erhaltung des Klosters Mor Gabriel und Unterstützung der Rechte der christlichen Minderheit in der Türkei (ÖVP, SPÖ): Supports the Mor Gabriel monastery and the Christian minority in Turkey: with us (. This vote is a vote on the whole text or the motion itself, so Dafür is with us."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
 
   - key: "XXIV/A/1953@NR/2013-02-27#2"
@@ -2934,7 +2952,14 @@ divisions:
     reasoning: "Area 5. Technical civil-status change: no settled position. Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris')."
 
   - key: "XXV/I/445@XXV/NRSITZ/59#Seite_0072.html"
-    status: needs_reading
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-01"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    yea: -2
+    nay: 2
+    why_yea: "Voted Dafür on XXV/I/445 (Fortpflanzungsmedizinrechts-Änderungsgesetz 2015 (FMedRÄG 2015): The 2015 reproductive-med): for passing it, against CitizenGO's position."
+    why_nay: "Voted Dagegen on XXV/I/445 (Fortpflanzungsmedizinrechts-Änderungsgesetz 2015 (FMedRÄG 2015): The 2015 reproductive-med): against passing it, with CitizenGO's position."
     title: "Unselbständiger Entschließungsantrag der Abgeordneten Dr. Marcus Franz, Kolleginnen und Kollegen betreffend \"Definition des Embryo ab dem Zeitpunkt der Befruchtung der Eizelle\" (321/UEA)"
     "on": "Fortpflanzungsmedizinrechts-Änderungsgesetz 2015 (FMedRÄG 2015)"
     dated: "2015-01-21"
@@ -2944,12 +2969,18 @@ divisions:
     result: "abgelehnt"
     lobbies: "Dafür: FPÖ 13. Dagegen: ÖVP 14, SPÖ 7, GRÜNE 2, NEOS 2 (counts include members DERIVED from their group's vote, X5)"
     vote_kind: "final"
-    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXV/I/445: CitizenGO's position on 'Fortpflanzungsmedizinrechts-Änderungsgesetz 2015 (FMedRÄG 2015)' needs a human reading. Add a `bill_directions` line or write yea/nay here."
-    reasoning: "Area 10 (surrogacy and embryology). Direction unclear from the store: nothing proposed."
+    reasoning: "Area 10 (surrogacy and embryology). Bill direction on file for XXV/I/445 (a draft): passing it is AGAINST us -- Fortpflanzungsmedizinrechts-Änderungsgesetz 2015 (FMedRÄG 2015): The 2015 reproductive-medicine law: opens IVF to lesbian couples and allows egg donation and preimplantation diagnosis: against us (are. This vote is a vote on the whole text or the motion itself, so Dafür is against us."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
 
   - key: "XXV/I/445@XXV/NRSITZ/59#Seite_0082.html"
-    status: needs_reading
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-01"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    yea: -2
+    nay: 2
+    why_yea: "Voted Dafür on XXV/I/445 (Fortpflanzungsmedizinrechts-Änderungsgesetz 2015 (FMedRÄG 2015): The 2015 reproductive-med): for passing it, against CitizenGO's position."
+    why_nay: "Voted Dagegen on XXV/I/445 (Fortpflanzungsmedizinrechts-Änderungsgesetz 2015 (FMedRÄG 2015): The 2015 reproductive-med): against passing it, with CitizenGO's position."
     title: "Unselbständiger Entschließungsantrag der Abgeordneten Erwin Spindelberger, Dorothea Schittenhelm, Dr. Eva Mückstein, Kolleginnen und Kollegen betreffend vereinfachte Auskunftsmöglichkeiten der Kinder (322/UEA)"
     "on": "Fortpflanzungsmedizinrechts-Änderungsgesetz 2015 (FMedRÄG 2015)"
     dated: "2015-01-21"
@@ -2959,8 +2990,7 @@ divisions:
     result: "angenommen"
     lobbies: "Dafür: ÖVP 14, SPÖ 7, GRÜNE 2, NEOS 2. Dagegen: FPÖ 13 (counts include members DERIVED from their group's vote, X5)"
     vote_kind: "final"
-    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXV/I/445: CitizenGO's position on 'Fortpflanzungsmedizinrechts-Änderungsgesetz 2015 (FMedRÄG 2015)' needs a human reading. Add a `bill_directions` line or write yea/nay here."
-    reasoning: "Area 10 (surrogacy and embryology). Direction unclear from the store: nothing proposed."
+    reasoning: "Area 10 (surrogacy and embryology). Bill direction on file for XXV/I/445 (a draft): passing it is AGAINST us -- Fortpflanzungsmedizinrechts-Änderungsgesetz 2015 (FMedRÄG 2015): The 2015 reproductive-medicine law: opens IVF to lesbian couples and allows egg donation and preimplantation diagnosis: against us (are. This vote is a vote on the whole text or the motion itself, so Dafür is against us."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
 
   - key: "XXV/I/445@XXV/NRSITZ/59#Seite_0110.html"
@@ -3148,7 +3178,14 @@ divisions:
     reasoning: "Area 1. Bill direction drafted: with. Anonymous abortion statistics and research into motives: with us (area 1). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris')."
 
   - key: "XXV/I/1586@XXV/NRSITZ/179#Seite_0208.html"
-    status: needs_reading
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-01"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    yea: 2
+    nay: -2
+    why_yea: "Voted Dafür on XXV/I/1586 (Integrationsgesetz, Anti-Gesichtsverhüllungsgesetz): for passing it, with CitizenGO's position."
+    why_nay: "Voted Dagegen on XXV/I/1586 (Integrationsgesetz, Anti-Gesichtsverhüllungsgesetz): against passing it, against CitizenGO's position."
     title: "Unselbständiger Entschließungsantrag der Abgeordneten Heinz-Christian Strache, Kolleginnen und Kollegen betreffend Kopftuchverbot in Kindergärten, Schulen, Universitäten, im öffentlichen Dienst und öffentlichen Gebäuden (858/UEA)"
     "on": "Integrationsgesetz, Anti-Gesichtsverhüllungsgesetz; Niederlassungs- und Aufenthaltsgesetz, Asylgesetz u.a., Änderung"
     dated: "2017-05-16"
@@ -3158,12 +3195,18 @@ divisions:
     result: "abgelehnt"
     lobbies: "Dafür: FPÖ 13. Dagegen: ÖVP 14, SPÖ 7, NEOS 3, GRÜNE 2 (counts include members DERIVED from their group's vote, X5)"
     vote_kind: "final"
-    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXV/I/1586: CitizenGO's position on 'Integrationsgesetz, Anti-Gesichtsverhüllungsgesetz; Niederlassungs- und Aufenthaltsgesetz, Asylgesetz u.a., Änderung' needs a human reading. Add a `bill_directions` line or write yea/nay here."
-    reasoning: "Area 8 (religious freedom). Direction unclear from the store: nothing proposed."
+    reasoning: "Area 8 (religious freedom). Bill direction on file for XXV/I/1586 (a draft): passing it is WITH us -- Integrationsgesetz, Anti-Gesichtsverhüllungsgesetz; Niederlassungs- und Aufenthaltsgesetz, Asylgesetz u.a., Änderung: The 2017 face-veil ban (with the integration law): religious-symbol bans are with . This vote is a vote on the whole text or the motion itself, so Dafür is with us."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
 
   - key: "XXV/I/1586@XXV/NRSITZ/179#Seite_0222.html"
-    status: needs_reading
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-01"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    yea: 2
+    nay: -2
+    why_yea: "Voted Dafür on XXV/I/1586 (Integrationsgesetz, Anti-Gesichtsverhüllungsgesetz): for passing it, with CitizenGO's position."
+    why_nay: "Voted Dagegen on XXV/I/1586 (Integrationsgesetz, Anti-Gesichtsverhüllungsgesetz): against passing it, against CitizenGO's position."
     title: "Unselbständiger Entschließungsantrag der Abgeordneten Heinz-Christian Strache, Kolleginnen und Kollegen betreffend Umsetzung der Ankündigungspolitik von Bundesminister Kurz (859/UEA)"
     "on": "Integrationsgesetz, Anti-Gesichtsverhüllungsgesetz; Niederlassungs- und Aufenthaltsgesetz, Asylgesetz u.a., Änderung"
     dated: "2017-05-16"
@@ -3173,8 +3216,7 @@ divisions:
     result: "abgelehnt"
     lobbies: "Dafür: FPÖ 13. Dagegen: ÖVP 14, SPÖ 7, NEOS 3, GRÜNE 2 (counts include members DERIVED from their group's vote, X5)"
     vote_kind: "final"
-    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXV/I/1586: CitizenGO's position on 'Integrationsgesetz, Anti-Gesichtsverhüllungsgesetz; Niederlassungs- und Aufenthaltsgesetz, Asylgesetz u.a., Änderung' needs a human reading. Add a `bill_directions` line or write yea/nay here."
-    reasoning: "Area 8 (religious freedom). Direction unclear from the store: nothing proposed."
+    reasoning: "Area 8 (religious freedom). Bill direction on file for XXV/I/1586 (a draft): passing it is WITH us -- Integrationsgesetz, Anti-Gesichtsverhüllungsgesetz; Niederlassungs- und Aufenthaltsgesetz, Asylgesetz u.a., Änderung: The 2017 face-veil ban (with the integration law): religious-symbol bans are with . This vote is a vote on the whole text or the motion itself, so Dafür is with us."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
 
   - key: "XXV/I/1586@XXV/NRSITZ/179#Seite_0238.html"
@@ -3363,7 +3405,14 @@ divisions:
     reasoning: "Area 2. Bill direction drafted: against. Petition to examine decriminalising assisted suicide: against us (area 2). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris')."
 
   - key: "XXVI/A/605@XXVI/NRSITZ/66#Seite_0223.html"
-    status: needs_reading
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-11-01"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    yea: 2
+    nay: -2
+    why_yea: "Voted Dafür on XXVI/A/605 (entschlossene Bekämpfung von Schlepperei und Menschenhandel (ÖVP, FPÖ): Fighting people-sm): for passing it, with CitizenGO's position."
+    why_nay: "Voted Dagegen on XXVI/A/605 (entschlossene Bekämpfung von Schlepperei und Menschenhandel (ÖVP, FPÖ): Fighting people-sm): against passing it, against CitizenGO's position."
     title: "Unselbständiger Entschließungsantrag der Abgeordneten Dr. Alma Zadić, LL.M., Kolleginnen und Kollegen betreffend Kooperation zwischen EU und Libyen im Bereich Grenzschutz und Migrationsmanagement sowie die aktuelle Menschenrechtssituation i"
     "on": "entschlossene Bekämpfung von Schlepperei und Menschenhandel (ÖVP, FPÖ)"
     dated: "2019-03-27"
@@ -3373,8 +3422,7 @@ divisions:
     result: "abgelehnt"
     lobbies: "Dafür: SPÖ 14, NEOS 4. Dagegen: ÖVP 30, FPÖ 24 (counts include members DERIVED from their group's vote, X5)"
     vote_kind: "final"
-    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVI/A/605: CitizenGO's position on 'entschlossene Bekämpfung von Schlepperei und Menschenhandel (ÖVP, FPÖ)' needs a human reading. Add a `bill_directions` line or write yea/nay here."
-    reasoning: "Area 12 (prostitution and trafficking). Direction unclear from the store: nothing proposed."
+    reasoning: "Area 12 (prostitution and trafficking). Bill direction on file for XXVI/A/605 (a draft): passing it is WITH us -- entschlossene Bekämpfung von Schlepperei und Menschenhandel (ÖVP, FPÖ): Fighting people-smuggling and trafficking: with us (area 12). This vote is a vote on the whole text or the motion itself, so Dafür is with us."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-24"
 
   - key: "XXVI/A/605@XXVI/NRSITZ/66#Seite_0231.html"

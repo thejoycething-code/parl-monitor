@@ -28789,3 +28789,60 @@ divisions:
     read_first: "An amendment, an article or one point ('l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au p'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
     reasoning: "Area 12 (prostitution and trafficking)."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  # --- drafted 2026-11-01 by tools/country_5ca.py (rules, no AI) ---
+  - key: "an-17-1620"
+    status: needs_reading
+    title: "l'amendement n° 134 de M. Hetzel et l'amendement identique suivant à l'article premier de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première lecture)."
+    dated: "2025-05-12"
+    chamber: "an"
+    areas: [2]
+    tier: 1
+    result: "rejeté; Pour 76, Contre 89, Abstain 7"
+    lobbies: "Pour: RN 52, DR 11, UDR 9, EPR 2, DEM 1, HOR 1. Contre: SOC 22, EPR 18, LFI-NFP 14, DEM 13, HOR 9, ECOS 8, GDR 3, NI 1, LIOT 1. Abstain: RN 6, SOC 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 134 de M. Hetzel et l'amendement identique suivant à l'article premier de la proposition de loi relative'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-01"
+
+  - key: "an-17-1641"
+    status: needs_reading
+    title: "l'amendement n° 139 de M. Hetzel à l'article 4 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première lecture)."
+    dated: "2025-05-13"
+    chamber: "an"
+    areas: [2]
+    tier: 1
+    result: "rejeté; Pour 62, Contre 95, Abstain 1"
+    lobbies: "Pour: RN 40, DR 11, UDR 8, EPR 1, LIOT 1, DEM 1. Contre: EPR 25, SOC 21, LFI-NFP 19, HOR 11, ECOS 8, GDR 6, DEM 3, LIOT 1, NI 1. Abstain: RN 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 139 de M. Hetzel à l'article 4 de la proposition de loi relative à l'accompagnement et aux soins palliat'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-01"
+
+  - key: "an-17-1732"
+    status: needs_reading
+    title: "l'amendement n° 225 de Mme Corneloup et les amendements identiques suivants à l'article 10 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première lecture)."
+    dated: "2025-05-16"
+    chamber: "an"
+    areas: [2]
+    tier: 1
+    result: "rejeté; Pour 28, Contre 66, Abstain 3"
+    lobbies: "Pour: RN 19, DR 4, UDR 4, NI 1. Contre: LFI-NFP 22, EPR 13, SOC 8, DEM 7, ECOS 6, HOR 5, RN 2, LIOT 2, GDR 1. Abstain: DR 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 225 de Mme Corneloup et les amendements identiques suivants à l'article 10 de la proposition de loi rela'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-01"
+
+  - key: "an-17-1763"
+    status: needs_reading
+    title: "l'amendement n° 69 de Mme Dombre Coste à l'article 16 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première lecture)."
+    dated: "2025-05-16"
+    chamber: "an"
+    areas: [2]
+    tier: 1
+    result: "adopté; Pour 33, Contre 26, Abstain 25"
+    lobbies: "Pour: LFI-NFP 17, SOC 8, ECOS 4, GDR 2, LIOT 1, DEM 1. Contre: EPR 10, DR 7, HOR 4, DEM 4, SOC 1. Abstain: RN 25"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 69 de Mme Dombre Coste à l'article 16 de la proposition de loi relative à l'accompagnement et aux soins '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-01"

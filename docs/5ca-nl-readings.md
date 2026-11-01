@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc nl --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/nl_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 0 proposed, 9 procedural (evidence only), 275 need reading, 82 confirmed (63 automatically). 514 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 0 proposed, 9 procedural (evidence only), 282 need reading, 82 confirmed (63 automatically). 514 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Procedural (evidence only once confirmed)
 
@@ -19,25 +19,25 @@ Counts: 0 proposed, 9 procedural (evidence only), 275 need reading, 82 confirmed
 ### [ ] `d18f4e65-0df2-43e8-9b99-9a0feb36c483` Amendement: Amendement van het lid Ceder over het behouden van de mogelijkheid van een bij ministeriële regeling gelijkgestelde pedagogen en psychologen met een
 
 - 2026-04-07; Not scored (amendment reading, 2026-10-12): Keeps the option of equivalent non-university educators issuing exemption statements; administrative, no clear CitizenGO stake.
-- Meaning: **Voor** = to adopt the amendment or part put to the vote (“Amendement: Amendement van het lid Ceder over het behouden van de…”) on 36663 (enforcement of compulsory schooling, watched for its reach into exemptions and home education. 22 matched…); **Tegen** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = adopted the amendment keeping the option for a ministerial regulation to treat degree-level educationalists and psychologists as qualified under the school absence law; **Tegen** = rejected the amendment, removing that option from the bill. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `b9de8bb2-282f-4460-953d-99f557287f93` Amendement: Amendement van het lid Ceder over een beperkte tussentijdse evaluatie drie jaar na inwerkingtreding
 
 - 2026-04-07; Not scored (amendment reading, 2026-10-12): Adds an interim evaluation of the truancy law after three years; procedural, no CitizenGO stake.
-- Meaning: **Voor** = to adopt the amendment or part put to the vote (“Amendement: Amendement van het lid Ceder over een beperkte…”) on 36663 (enforcement of compulsory schooling, watched for its reach into exemptions and home education. 22 matched…); **Tegen** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = adopted the amendment adding a limited interim evaluation of the school absence law three years after it takes effect; **Tegen** = rejected the amendment, so no interim evaluation at three years would be written in. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `b0673bed-112a-4e70-8634-64ec39340ab6` Amendement: Amendement van het lid Stoffer over een register van artsen, pedagogen en psychologen met specifieke bekwaamheid op het terrein van kinderen en onde
 
 - 2026-04-07; Not scored (amendment reading, 2026-10-12): Creates a register of qualified doctors, educators and psychologists for assessing school-attendance exemptions; technical, no clear CitizenGO stake.
-- Meaning: **Voor** = to adopt the amendment or part put to the vote (“Amendement: Amendement van het lid Stoffer over een register van…”) on 36663 (enforcement of compulsory schooling, watched for its reach into exemptions and home education. 22 matched…); **Tegen** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = adopted the amendment creating a register of doctors, educationalists and psychologists with specific expertise in children and education, under the school absence law; **Tegen** = rejected the amendment, so no such register would be created. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `4032c64f-eb75-4d40-bc86-987bedb807e7` Amendement: Amendement van het lid Ceder over een verplichting om in het verzuimbeleid ook duidelijk te maken hoe langdurig verzuim wordt tegengegaan
 
 - 2026-04-07; Not scored (amendment reading, 2026-10-12): Requires absence policy to state how long-term absence is tackled; administrative, no CitizenGO stake.
-- Meaning: **Voor** = to adopt the amendment or part put to the vote (“Amendement: Amendement van het lid Ceder over een verplichting om in…”) on 36663 (enforcement of compulsory schooling, watched for its reach into exemptions and home education. 22 matched…); **Tegen** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = adopted the amendment requiring school absence policy to also state how long-term absence is tackled; **Tegen** = rejected the amendment, leaving school absence policy without that extra requirement. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `3787e385-452e-4d24-b632-6549362616c7` Amendement: Gewijzigd amendement van het lid Ceder ter vervanging van nr. 13 over het uiterlijk na drie jaar vernietigen van de persoonsgegevens
@@ -49,13 +49,13 @@ Counts: 0 proposed, 9 procedural (evidence only), 275 need reading, 82 confirmed
 ### [ ] `16305e24-21be-4d20-b687-6b27a9f17cb4` Amendement: Amendement van het lid Stoffer over het beperken van de registratieplicht tot grotere scholen
 
 - 2026-04-07; Not scored (amendment reading, 2026-10-12): Limits the pupil registration duty to schools with at least 150 pupils; an administrative burden question with no clear CitizenGO stake.
-- Meaning: **Voor** = to adopt the amendment or part put to the vote (“Amendement: Amendement van het lid Stoffer over het beperken van de…”) on 36663 (enforcement of compulsory schooling, watched for its reach into exemptions and home education. 22 matched…); **Tegen** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = adopted the amendment limiting the school absence law's registration duty to larger schools only; **Tegen** = rejected the amendment, so the registration duty applies to schools of every size. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `1431ea25-d907-49fe-896a-03ec8f065291` Amendement: Amendement van de leden Ceder en Westerveld over een voorhang bij de inwerkingtredingsbepaling
 
 - 2026-04-07; Not scored (amendment reading, 2026-10-12): Parliamentary pre-approval (voorhang) before the truancy law enters into force; procedural, no direct CitizenGO stake.
-- Meaning: **Voor** = to adopt the amendment or part put to the vote (“Amendement: Amendement van de leden Ceder en Westerveld over een…”) on 36663 (enforcement of compulsory schooling, watched for its reach into exemptions and home education. 22 matched…); **Tegen** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = adopted the amendment requiring the draft order bringing the school absence law into force to be put before parliament in advance; **Tegen** = rejected the amendment, so the school absence law could come into force without that advance parliamentary step. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `51531803-37ed-4021-90e1-929e8a2a752b` Amendement: Amendement van de leden Bikker en Diederik van Dijk ter vervanging van nr. 15 over inwerkingtreding gelijktijdig met de Wijziging van de Embryowet n
@@ -66,13 +66,27 @@ Counts: 0 proposed, 9 procedural (evidence only), 275 need reading, 82 confirmed
 
 ## Needs reading (no box: write the values first)
 
+- `fec0f537-1610-4f62-aab7-40ea761089dc` 2026-10-27 Motie: Motie van het lid Vliegenthart over het organiseren van een landelijke ondersteuningsroute voor donorki [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 2026Z22215, 30486: CitizenGO's position on '["Evaluatie Embryowet"]' needs a human reading. Add a `bill_directions` line or write yea/na
+  - Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Vliegenthart over het organiseren van een landelijke…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- `bd5ac4d5-9e37-4f28-8a78-a9d0021c6f2e` 2026-10-27 Motie: Motie van het lid Bikker over stoppen met de verruiming rondom het zonder medische indicatie abortus ui [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 2026Z22495, 37020-XVI: CitizenGO's position on '["Vaststelling van de begrotingsstaten van het Ministerie van Volksgezondheid, Welzijn e
+  - Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Bikker over stoppen met de verruiming rondom het zonder medische…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- `8fb1d920-3b7c-448b-8913-93f7b76078f8` 2026-10-27 Motie: Motie van het lid Vliegenthart over een wetsvoorstel om spermadonatie buiten de kliniek te begrenzen [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 2026Z22214, 30486: CitizenGO's position on '["Evaluatie Embryowet"]' needs a human reading. Add a `bill_directions` line or write yea/na
+  - Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Vliegenthart over een wetsvoorstel om spermadonatie buiten de…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- `873edab1-beb6-4dc1-b8c0-ccd6f903c8cf` 2026-10-27 Motie: Motie van het lid Bikker over het gebruik van sperma uit het buitenland via fertiliteitsklinieken verbi [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 2026Z22211, 30486: CitizenGO's position on '["Evaluatie Embryowet"]' needs a human reading. Add a `bill_directions` line or write yea/na
+  - Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Bikker over het gebruik van sperma uit het buitenland via…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- `721c8571-14ec-4884-93c4-b28a7bfc836c` 2026-10-27 Motie: Motie van het lid Diederik van Dijk over afkeuring uitspreken over het beleid van de regering inzake de [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 2026Z22489, 37020-XVI: CitizenGO's position on '["Vaststelling van de begrotingsstaten van het Ministerie van Volksgezondheid, Welzijn e
+  - Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Diederik van Dijk over afkeuring uitspreken over het beleid van…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- `37356e48-27e6-4dc4-9875-f8fd0d714445` 2026-10-27 Motie: Motie van het lid Poortman c.s. over onderzoek naar een wettelijke grens aan massadonatie door een sper [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 2026Z22209, 30486: CitizenGO's position on '["Evaluatie Embryowet"]' needs a human reading. Add a `bill_directions` line or write yea/na
+  - Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Poortman c.s. over onderzoek naar een wettelijke grens aan…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- `1a2cf652-52f5-4b89-b7d8-3555d866b3bb` 2026-10-27 Motie: Motie van het lid Vliegenthart c.s. over pal voor het recht op en de toegang tot abortus staan [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 2026Z22471, 37020-XVI: CitizenGO's position on '["Vaststelling van de begrotingsstaten van het Ministerie van Volksgezondheid, Welzijn e
+  - Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Vliegenthart c.s. over pal voor het recht op en de toegang tot…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
 - `4053c9c9-bd3b-4faa-b0fc-560970fd4b3a` 2026-10-14 Motie: Gewijzigde motie van het lid Dassen over bij de Europese Commissie aandringen op stevigere handhaving v [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 2026Z22281: CitizenGO's position on '[]' needs a human reading. Add a `bill_directions` line or write yea/nay here.
   - Meaning: **Voor** = to adopt the motion “Motie: Gewijzigde motie van het lid Dassen over bij de Europese Commissie aandringen op…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
 - `0e8ac16c-af58-46ee-ace2-1ce4cff49464` 2026-10-13 Amendement: Amendement van het lid El Abassi over expliciteren dat overtuigingen niet kwalificeren als gedragi [amendment]: An amendment, an article or one point ('Amendement: Amendement van het lid El Abassi over expliciteren dat overtuigingen niet kwalificeren als gedragingen noch '): which side is ours depends on its text, which the store 
   - Meaning: **Voor** = to adopt the amendment or part put to the vote (“Amendement: Amendement van het lid El Abassi over expliciteren dat…”) on the text “["Wijziging van de Tijdelijke wet bestuurlijke maatregelen terrorismebestrijding in…”; **Tegen** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `3d25b030-97a4-470f-b995-995a515f73a4` 2026-10-06 Amendement: Amendement van het lid Faber over mensensmokkel ongeacht het motief strafbaar stellen [amendment]: An amendment, an article or one point ('Amendement: Amendement van het lid Faber over mensensmokkel ongeacht het motief strafbaar stellen'): which side is ours depends on its text, which the store does not hold. Read it,
   - **Read, side unclear:** Criminalises people smuggling regardless of humanitarian or ideal motive; this is a migration measure that pulls both ways on charity and church help versus anti-trafficking. (text: https://www.tweedekamer.nl/kamerstukken/amendementen/detail?id=2026Z19550)
-  - Meaning: **Voor** = to adopt the amendment or part put to the vote (“Amendement: Amendement van het lid Faber over mensensmokkel ongeacht…”) on the text “["Implementatie van Richtlijn (EU) 2024/1712 van het Europees Parlement en de Raad van 13…”; **Tegen** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Voor** = to adopt an amendment making people smuggling a criminal offence whatever the smuggler's motive, within the human trafficking bill; **Tegen** = against adopting that amendment, leaving the bill's text as it stood. _(read by the free session judge)_
 - `111360c7-7eec-4831-ae9b-edae78c5da2a` 2026-10-06 Motie: Motie van het lid Podt over totstandkoming van Europese wetgeving die minimumvoorschriften vaststelt vo [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 2026Z20617, 30420: CitizenGO's position on '["Emancipatiebeleid"]' needs a human reading. Add a `bill_directions` line or write yea/nay 
   - Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Podt over totstandkoming van Europese wetgeving die…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
 - `b71a979e-4662-4084-a00c-1a19352befa8` 2026-06-23 Motie: Motie van de leden Kostić en Zalinyan over zich met medestanders in de EU inzetten voor een verbod op p [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 2026Z13568, 28089: CitizenGO's position on '["Gezondheid en milieu"]' needs a human reading. Add a `bill_directions` line or write yea/n
@@ -83,7 +97,7 @@ Counts: 0 proposed, 9 procedural (evidence only), 275 need reading, 82 confirmed
   - Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Flach over een brede agenda voor de toekomst van onze…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
 - `ee12c14f-66c0-40ef-a616-c27095202707` 2026-06-02 Amendement: Amendement van het lid Diederik van Dijk over een onderscheid tussen embryo's en embryoachtige ent [amendment]: An amendment, an article or one point ('Amendement: Amendement van het lid Diederik van Dijk over een onderscheid tussen embryo's en embryoachtige entiteiten'): which side is ours depends on its text, which the store doe
   - **Read, side unclear:** Creates a separate category of embryo-like entities treated like embryos unless stated otherwise; protective in application but removes them from the embryo definition, so it pulls both ways. (text: https://www.tweedekamer.nl/kamerstukken/amendementen/detail?id=2026Z07871)
-  - Meaning: **Voor** = to adopt the amendment or part put to the vote (“Amendement: Amendement van het lid Diederik van Dijk over een…”) on 36677 (the vehicle for amendments on creating embryos and on IVG gametes (17 matched items this Kamer)); **Tegen** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Voor** = adopted the amendment to the Embryo Act revision that distinguishes embryos from embryo-like entities; **Tegen** = rejected the amendment, leaving the Embryo Act revision without that distinction. _(read by the free session judge)_
 - `0002070a-63dc-4e8e-a8c0-e81eacad230a` 2026-06-02 Amendement: Gewijzigd amendement van het lid Claassen ter vervanging van nr. 17 over modelembryo's onderbrenge [amendment]: An amendment, an article or one point ('Amendement: Gewijzigd amendement van het lid Claassen ter vervanging van nr. 17 over modelembryo's onderbrengen onder de'): which side is ours depends on its text, which the store 
   - **Read, side unclear:** Narrows the embryo definition to naturally formed gametes and moves embryo models to the body-material law while keeping core bans; protective intent but removes models from the Embryowet, so it pulls both ways. (text: https://www.tweedekamer.nl/kamerstukken/amendementen/detail?id=2026Z10184)
   - Meaning: **Voor** = to adopt amendment 17 to 36677 (the vehicle for amendments on creating embryos and on IVG gametes (17 matched items this Kamer)); **Tegen** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
@@ -630,162 +644,162 @@ Counts: 0 proposed, 9 procedural (evidence only), 275 need reading, 82 confirmed
 ### [x] `dea0c3a9-7670-4310-92d3-2ce955370f5a` Motie: Motie van de leden Diederik van Dijk en Bikker over een integraal actieplan tegen seksualisering in de samenleving
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van de leden Diederik van Dijk en Bikker over een integraal actieplan tegen…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt a motion calling for a comprehensive action plan against the sexualisation of society; **Tegen** = against adopting that motion. _(read by the free session judge)_
 
 ### [x] `cd0dd87e-561e-4898-9209-88c3bb946a6d` Motie: Motie van het lid Van Houwelingen over uitspreken dat in sommige gevallen voor kinderen thuisonderwijs de meest passende vorm van onderwijs is
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Van Houwelingen over uitspreken dat in sommige gevallen voor…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt a motion stating that, for some children, home education is the most suitable form of education, in the debate on inclusive education; **Tegen** = against adopting that motion. _(read by the free session judge)_
 
 ### [x] `be0c784e-4eff-4589-b988-12d5f62574ae` Amendement: Nader gewijzigd amendement van de leden Faber en Diederik van Dijk ter vervanging van nr. 24 over het trapsgewijs verhogen van de leeftijd voor pros
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt amendment 24 to the text “["Implementatie van Richtlijn (EU) 2024/1712 van het Europees Parlement en de Raad van 13…”; **Tegen** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt an amendment raising the minimum age for prostitution in steps from 18 to 21; **Tegen** = against adopting that amendment, leaving the minimum age as the bill had it. _(read by the free session judge)_
 
 ### [x] `a889171b-546c-4176-82ce-b537c9881ff4` Amendement: Amendement van de leden Faber en Diederik van Dijk over expliciteren dat ook commercieel draagmoederschap tussen particulieren verboden is
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the amendment or part put to the vote (“Amendement: Amendement van de leden Faber en Diederik van Dijk over…”) on the text “["Implementatie van Richtlijn (EU) 2024/1712 van het Europees Parlement en de Raad van 13…”; **Tegen** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt an amendment making explicit that commercial surrogacy between private individuals is also prohibited; **Tegen** = against adopting that amendment, leaving the bill's text as it stood. _(read by the free session judge)_
 
 ### [x] `a77a8f88-5161-436c-b882-108589699648` Amendement: Gewijzigd amendement van het lid Faber ter vervanging van nr. 8 over het met het oog op verkrijgen van asiel vooruitsturen van minderjarige kinderen
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt amendment 8 to the text “["Implementatie van Richtlijn (EU) 2024/1712 van het Europees Parlement en de Raad van 13…”; **Tegen** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt an amendment treating it as exploitation when parents send minor children ahead in order to obtain asylum; **Tegen** = against adopting that amendment, leaving the bill's text as it stood. _(read by the free session judge)_
 
 ### [x] `9e23d9da-8587-4356-9717-452bd456a227` Motie: Motie van de leden Kröger en Vliegenthart over de beschikbaarheid van abortuszorg en noodanticonceptie waarborgen in conflictgebieden
 
 - Voor -2 / Tegen +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van de leden Kröger en Vliegenthart over de beschikbaarheid van abortuszorg…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt a motion asking the government to guarantee access to abortion care and emergency contraception in conflict zones, under the foreign trade and aid strategy; **Tegen** = against adopting that motion. _(read by the free session judge)_
 
 ### [x] `98cbb7b7-3433-484d-95b7-21f4684d83c4` Amendement: Nader gewijzigd amendement van het lid Boomsma c.s. ter vervanging van nr. 23 over het expliciteren van relationele uitbuiting als vorm van mensenha
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt amendment 23 to the text “["Implementatie van Richtlijn (EU) 2024/1712 van het Europees Parlement en de Raad van 13…”; **Tegen** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt an amendment spelling out relational exploitation (exploitation within a manipulated relationship) as a form of human trafficking in the bill; **Tegen** = against adopting that amendment, leaving the bill's text as it stood. _(read by the free session judge)_
 
 ### [x] `82c2a55c-f5d1-4db3-abf6-13d4a4340b62` Motie: Motie van de leden Diederik van Dijk en Bikker over waarborgen dat contractuele afspraken waar draagmoeders op terugkomen nooit mogen leiden tot feitelij
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van de leden Diederik van Dijk en Bikker over waarborgen dat contractuele…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt a motion asking for guarantees that surrogate mothers who go back on contract terms never face actual coercion or separation from their child; **Tegen** = against adopting that motion. _(read by the free session judge)_
 
 ### [x] `69dedf01-f60c-4e9e-b609-e22cb9e57f18` Amendement: Amendement van de leden Boomsma en Bikker over het introduceren van een meld- en informatieplicht voor online platforms met seksadvertenties
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the amendment or part put to the vote (“Amendement: Amendement van de leden Boomsma en Bikker over het…”) on the text “["Implementatie van Richtlijn (EU) 2024/1712 van het Europees Parlement en de Raad van 13…”; **Tegen** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt an amendment requiring online platforms carrying sex adverts to report and share information about suspected exploitation; **Tegen** = against adopting that amendment, leaving the bill's text as it stood. _(read by the free session judge)_
 
 ### [x] `667ca506-d259-4884-9956-b220432f4262` Amendement: Nader gewijzigd amendement van de leden Faber en Diederik van Dijk ter vervanging van nr. 27 over het schrappen van 'oogmerk' als bestanddeel van de
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt amendment 27 to the text “["Implementatie van Richtlijn (EU) 2024/1712 van het Europees Parlement en de Raad van 13…”; **Tegen** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt an amendment removing the element of intent ("oogmerk") from the legal definition of human trafficking in the bill; **Tegen** = against adopting that amendment, leaving the definition as the bill had it. _(read by the free session judge)_
 
 ### [x] `5416a403-cc30-48f3-a092-b9781ce6b303` Motie: Motie van het lid Bikker c.s. over terugdringing van de vraag naar diensten van slachtoffers van mensenhandel als thema opnemen in de voortzetting van he
 
 - Voor +2 / Tegen -2; confirmed by Christopher Joyce on 2026-10-28
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Bikker c.s. over terugdringing van de vraag naar diensten van…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt a motion asking that reducing demand for the services of trafficking victims be a theme in the continued "Together against trafficking" programme; **Tegen** = against adopting that motion. _(read by the free session judge)_
 
 ### [x] `5154f09b-7e72-40c1-843c-4df884e51752` Motie: Gewijzigde motie van het lid Bikker c.s. over wettelijke verankering van het Nationaal Verwijsmechanisme (t.v.v. 36835-19)
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Gewijzigde motie van het lid Bikker c.s. over wettelijke verankering van het…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt a motion asking for the National Referral Mechanism for trafficking victims to be set out in law; **Tegen** = against adopting that motion. _(read by the free session judge)_
 
 ### [x] `2d5c9c42-272a-4de5-b34d-81ca4306fd86` Wetgeving: Implementatie van Richtlijn (EU) 2024/1712 van het Europees Parlement en de Raad van 13 juni 2024 tot wijziging van Richtlijn 2011/36/EU inzake de vo
 
 - Voor +2 / Tegen -2; confirmed by Christopher Joyce on 2026-10-28
-- Meaning: **Voor** = to pass the text “["Implementatie van Richtlijn (EU) 2024/1712 van het Europees Parlement en de Raad van 13…” as a whole; **Tegen** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to pass, as a whole, the Dutch bill implementing the revised EU directive on preventing and combating human trafficking; **Tegen** = against passing that bill. _(read by the free session judge)_
 
 ### [x] `1dde8cc9-9219-4968-907e-7b8cec1e3f1a` Amendement: Gewijzigd amendement van het lid Faber ter vervanging van nr. 13 over het behulpzaam zijn bij mensenhandel ongeacht het motief strafbaar stellen
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt amendment 13 to the text “["Implementatie van Richtlijn (EU) 2024/1712 van het Europees Parlement en de Raad van 13…”; **Tegen** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt an amendment making it a criminal offence to help with human trafficking whatever the helper's motive; **Tegen** = against adopting that amendment, leaving the bill's text as it stood. _(read by the free session judge)_
 
 ### [x] `1c22e792-8fdf-4a33-ad1c-d6c4f30be509` Amendement: Gewijzigd amendement van het lid Faber ter vervanging van nr. 11 over uitbuiting begaan door een ambtenaar als specifieke strafverzwarende omstandig
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt amendment 11 to the text “["Implementatie van Richtlijn (EU) 2024/1712 van het Europees Parlement en de Raad van 13…”; **Tegen** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt an amendment to the Dutch human trafficking bill making exploitation by a public official a specific aggravating circumstance; **Tegen** = against adopting that amendment, leaving the bill's text as it stood. _(read by the free session judge)_
 
 ### [x] `0a84bedd-8776-456c-84cc-d416ef56b401` Motie: Motie van het lid Boomsma c.s. over een pilot met België en Duitsland gericht op gezamenlijke signalering en doorverwijzing van jonge slachtoffers van me
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Boomsma c.s. over een pilot met België en Duitsland gericht op…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt a motion asking for a pilot with Belgium and Germany on jointly spotting and referring young victims of human trafficking; **Tegen** = against adopting that motion. _(read by the free session judge)_
 
 ### [x] `c9eb8823-d284-4a23-9765-d6563c37d4f7` Motie: Motie van de leden Belhirch en Bikkers over bezien welke aanvullende inzet nodig is tegen illegaliteit en uitbuiting binnen sekswerk
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van de leden Belhirch en Bikkers over bezien welke aanvullende inzet nodig…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt a motion asking the government to consider what extra effort is needed against illegal working and exploitation within sex work; **Tegen** = against adopting that motion. _(read by the free session judge)_
 
 ### [x] `ac4cd044-c6dc-457d-aeda-d8c7938a60c1` Motie: Motie van het lid Mohandis over onafhankelijk onderzoek naar de effecten van een verhoging van de minimumleeftijd voor sekswerk naar 21 jaar
 
 - Voor -2 / Tegen +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Mohandis over onafhankelijk onderzoek naar de effecten van een…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt a motion asking for independent research into the effects of raising the minimum age for sex work to 21; **Tegen** = against adopting that motion. _(read by the free session judge)_
 
 ### [x] `945c669f-c08d-4467-83a9-b643f4a3ea77` Motie: Motie van de leden Bikker en Boomsma over de invulling van de taak als nationaal coördinator mensenhandel ook cijfermatig onderbouwen
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van de leden Bikker en Boomsma over de invulling van de taak als nationaal…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt a motion asking that the national anti-trafficking coordinator's work also be backed up with figures; **Tegen** = against adopting that motion. _(read by the free session judge)_
 
 ### [x] `8e51a39c-31f9-41e7-a8df-0cf8131dad7c` Motie: Motie van het lid Boomsma c.s. over een afzonderlijke route voor minderjarige slachtoffers in het nationaal verwijzingsmechanisme
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Boomsma c.s. over een afzonderlijke route voor minderjarige…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt a motion asking for a separate route for child victims within the national referral mechanism for trafficking victims; **Tegen** = against adopting that motion. _(read by the free session judge)_
 
 ### [x] `80790582-ded3-450a-ba38-5c2db40d7382` Motie: Gewijzigde motie van het lid Ceder over inventariseren welke aanvullende maatregelen nodig zijn om de signalering, registratie, bescherming van slachtoff
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Gewijzigde motie van het lid Ceder over inventariseren welke aanvullende…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt a motion asking the government to list what extra measures are needed to improve spotting, registration, victim protection and prosecution of trafficking on the Caribbean islands; **Tegen** = against adopting that motion. _(read by the free session judge)_
 
 ### [x] `724c7991-2907-4dab-a2eb-0f7e761a1965` Motie: Motie van het lid Faber over verplichten dat een sekswerker in loondienst is of werkt als zzp'er
 
 - Voor -2 / Tegen +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Faber over verplichten dat een sekswerker in loondienst is of…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt a motion requiring every sex worker to be either an employee or a registered self-employed worker; **Tegen** = against adopting that motion. _(read by the free session judge)_
 
 ### [x] `714640ac-f7b8-4297-8f79-6d1c16cf5b93` Motie: Motie van de leden Boomsma en Bikker over in ieder geval dit jaar nog een nieuwe actiedag met lokprofielen op onlineplatforms organiseren
 
 - Voor +2 / Tegen -2; confirmed by Christopher Joyce on 2026-10-28
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van de leden Boomsma en Bikker over in ieder geval dit jaar nog een nieuwe…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt a motion asking for at least one more action day this year using decoy profiles on online platforms to catch trafficking; **Tegen** = against adopting that motion. _(read by the free session judge)_
 
 ### [x] `6f7d5d9e-e487-4785-99cc-da14a0905280` Motie: Motie van het lid Belhirch over de opting-inregeling voor sekswerkers herzien
 
 - Voor -2 / Tegen +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Belhirch over de opting-inregeling voor sekswerkers herzien”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt a motion asking the government to revise the opt-in scheme for sex workers; **Tegen** = against adopting that motion. _(read by the free session judge)_
 
 ### [x] `5da71df8-46a3-4fe6-9a1a-9a21a6f3f239` Motie: Gewijzigde motie van het lid Bikker c.s. over alles op alles zetten om minderjarige slachtoffers van mensenhandel voldoende passende hulp en opvang te ge
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Gewijzigde motie van het lid Bikker c.s. over alles op alles zetten om…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt a motion asking the government to do everything possible to give child victims of human trafficking enough suitable help and shelter; **Tegen** = against adopting that motion. _(read by the free session judge)_
 
 ### [x] `54eb8375-3cf8-4da8-b6df-67a3ea0aa3e8` Motie: Motie van het lid Tijs van den Brink over de minimumleeftijd ook voor sekswerk verhogen naar 21 jaar
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Tijs van den Brink over de minimumleeftijd ook voor sekswerk…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt a motion raising the minimum age for sex work to 21; **Tegen** = against adopting that motion. _(read by the free session judge)_
 
 ### [x] `2f39fc12-c53b-42f8-bc88-a8a4ca292781` Motie: Motie van de leden Boomsma en Bikker over ook voor klanten van prostitutie een wettelijke minimumleeftijd van in ieder geval 18 jaar vaststellen
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van de leden Boomsma en Bikker over ook voor klanten van prostitutie een…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt a motion setting a legal minimum age of at least 18 for clients of prostitution; **Tegen** = against adopting that motion. _(read by the free session judge)_
 
 ### [x] `0aeafe65-0b06-42e6-a6ff-d87d09b3c91e` Motie: Motie van het lid Faber over opbrengsten van opgelegde boetes en afgenomen verdiensten uitkeren aan het betreffende slachtoffer
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Faber over opbrengsten van opgelegde boetes en afgenomen…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt a motion asking that money from fines and confiscated earnings in trafficking cases be paid out to the victim concerned; **Tegen** = against adopting that motion. _(read by the free session judge)_
 
 ### [x] `98b7ea91-7600-4791-a8d2-7b1544cccd03` Motie: Motie van het lid Clemminck over geen steun geven aan bindende EU-verplichtingen op het terrein van onderwijs, gezinsbeleid en familierecht die verder ga
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Clemminck over geen steun geven aan bindende EU-verplichtingen…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt the motion asking the government not to back binding EU obligations on education, family policy and family law that go beyond what the EU treaties allow; **Tegen** = to reject the motion on withholding support from binding EU obligations on education, family policy and family law beyond the treaties. _(read by the free session judge)_
 
 ### [x] `506b27d1-a7de-4ecd-b615-5802d9b3ae37` Motie: Motie van het lid Podt c.s. over signalen van discriminerende lhbtiq+-content door grote onlineplatforms betrekken bij het toezicht op de naleving van de
 
 - Voor -2 / Tegen +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Podt c.s. over signalen van discriminerende lhbtiq+-content door…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt the motion asking that reports of discriminatory LGBTIQ+ content on large online platforms be taken into account when supervising compliance with the Digital Services Act; **Tegen** = to reject the motion on taking reports of discriminatory LGBTIQ+ content on large online platforms into account in Digital Services Act supervision. _(read by the free session judge)_
 
 ### [x] `0d48a664-8d9d-49ff-b7cd-7509faf14ef1` Motie: Motie van de leden Ceder en Stoffer over zich actief inzetten voor verbetering van de positie van religieuze minderheden in Egypte
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van de leden Ceder en Stoffer over zich actief inzetten voor verbetering van…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt the motion asking the government to work actively to improve the position of religious minorities in Egypt; **Tegen** = to reject the motion asking the government to work actively to improve the position of religious minorities in Egypt. _(read by the free session judge)_
 
 ### [x] `fd44bdac-3416-4671-b83e-5c7e3cf10451` Motie: Motie van het lid Diederik van Dijk over verkennen bij welke wetgeving er een nadere weging noodzakelijk is om de fundamentele rechten van moeders en hun
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Diederik van Dijk over verkennen bij welke wetgeving er een…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt the motion asking the government to explore which laws need closer weighing to safeguard the fundamental rights of mothers and their unborn children; **Tegen** = to reject the motion asking which laws need closer weighing to safeguard the fundamental rights of mothers and their unborn children. _(read by the free session judge)_
 
 ### [x] `f7a92313-659d-4066-9fdf-86c2a9862fb4` Motie: Motie van het lid Vliegenthart over de Embryowet binnen twee jaar evalueren en daarbij expliciet de toekomstbestendigheid meenemen
 
@@ -810,7 +824,7 @@ Counts: 0 proposed, 9 procedural (evidence only), 275 need reading, 82 confirmed
 ### [x] `bc4292cf-fbc0-4999-8bff-f273fa9894f1` Amendement: Amendement van de leden Bikker en Diederik van Dijk over een verbod of het bevorderen van verboden handelingen
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the amendment or part put to the vote (“Amendement: Amendement van de leden Bikker en Diederik van Dijk over…”) on 36677 (the vehicle for amendments on creating embryos and on IVG gametes (17 matched items this Kamer)); **Tegen** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = adopted the amendment to the Embryo Act revision creating a ban on, or on promoting, the prohibited acts the Act lists; **Tegen** = rejected the amendment, leaving the Embryo Act revision as drafted on prohibited acts. _(read by the free session judge)_
 
 ### [x] `ba6e2dfc-ab90-47d3-b071-a2238a16ea94` Motie: Motie van het lid Bikker over een ethische reflectie door de Gezondheidsraad op nieuwe technieken om een embryo tot stand te brengen
 
@@ -840,27 +854,27 @@ Counts: 0 proposed, 9 procedural (evidence only), 275 need reading, 82 confirmed
 ### [x] `4df30700-56ad-45bb-a916-167b6541228a` Amendement: Amendement van de leden Bikker en Diederik van Dijk over een verbod op het speciaal tot stand brengen van ELS
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the amendment or part put to the vote (“Amendement: Amendement van de leden Bikker en Diederik van Dijk over…”) on 36677 (the vehicle for amendments on creating embryos and on IVG gametes (17 matched items this Kamer)); **Tegen** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = adopted the amendment banning the deliberate creation of embryo-like structures (ELS) in the revision of the Dutch Embryo Act; **Tegen** = rejected the amendment, leaving the Embryo Act revision without that ban. _(read by the free session judge)_
 
 ### [x] `3d482c1d-5a9c-4b42-9bab-09988f57997d` Motie: Motie van de leden Kostić en Mutluer over no-regretstappen verkennen voor praktische implementatie van meerouderschap
 
 - Voor -2 / Tegen +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van de leden Kostić en Mutluer over no-regretstappen verkennen voor…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt the motion asking the government to explore low-risk first steps towards putting legal recognition of more than two parents into practice; **Tegen** = to reject the motion asking the government to explore low-risk first steps towards putting legal recognition of more than two parents into practice. _(read by the free session judge)_
 
 ### [x] `42e7902b-cea5-4fca-abb4-efce6b2c36ae` Motie: Motie van het lid El Abassi over uitspreken dat ongefundeerde beschuldigingen van antisemitisme leiden tot zelfcensuur, polarisatie en aantasting van de 
 
 - out of play: No CitizenGO stake (Chris, 12 Oct 2026): a declaration in the Israel-Gaza campus-antisemitism debate, no measure; confirmed by Christopher Joyce on 2026-10-12
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid El Abassi over uitspreken dat ongefundeerde beschuldigingen van…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt the motion stating that unfounded accusations of antisemitism lead to self-censorship, polarisation and damage to academic freedom; **Tegen** = to reject the motion stating that unfounded accusations of antisemitism lead to self-censorship, polarisation and damage to academic freedom. _(read by the free session judge)_
 
 ### [x] `1e80a454-c86b-47a3-ba42-b3011cbf3462` Motie: Motie van de leden Abdi en Rooderkerk over in het brede onderzoek naar academische vrijheid institutionele autonomie meenemen als factor van belang
 
 - out of play: No CitizenGO stake (Chris, 12 Oct 2026): incidental to the area; confirmed by Christopher Joyce on 2026-10-12
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van de leden Abdi en Rooderkerk over in het brede onderzoek naar academische…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = adopts a motion asking that the wider inquiry into academic freedom treat the institutional autonomy of universities as an important factor; **Tegen** = rejects the motion to include institutional autonomy as a factor in the inquiry into academic freedom. _(read by the free session judge)_
 
 ### [x] `f7f12681-e8da-47a9-80a4-dd96ee6bb78b` Motie: Motie van het lid Faber over geen transgender vrouwen plaatsen in de vrouwengevangenis
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Faber over geen transgender vrouwen plaatsen in de…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = adopts a motion asking the government not to place transgender women in women's prisons; **Tegen** = rejects the motion not to place transgender women in women's prisons. _(read by the free session judge)_
 
 ### [x] `c0087829-a008-41cf-91b0-8c4dfc3e12e5` Motie: Motie van het lid Ceder over jaarlijks in beeld brengen hoeveel kinderen en jongeren geen of geen volwaardig onderwijs krijgen
 
@@ -890,7 +904,7 @@ Counts: 0 proposed, 9 procedural (evidence only), 275 need reading, 82 confirmed
 ### [x] `9a875c28-9d55-43ea-b17c-e8f8a4aa4967` Motie: Motie van de leden Ceder en Stoffer over een ambitieuze invulling van de rol van de speciaal gezant voor godsdienstvrijheid
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van de leden Ceder en Stoffer over een ambitieuze invulling van de rol van…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = adopts a motion asking the government to give the special envoy for freedom of religion an ambitious role; **Tegen** = rejects the motion calling for an ambitious role for the special envoy for freedom of religion. _(read by the free session judge)_
 
 ### [x] `85b66610-96c3-4a17-861b-5496a98a6799` Motie: Motie van het lid Ceder over beter borgen dat er effectief actie wordt ondernomen bij geoorloofd verzuim door ziekte
 
@@ -905,12 +919,12 @@ Counts: 0 proposed, 9 procedural (evidence only), 275 need reading, 82 confirmed
 ### [x] `7e84b94a-c15f-429f-b1d6-429c5e21655e` Motie: Motie van het lid Ceulemans over erkennen van de islam als prominente factor bij de wereldwijde christenvervolging
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Ceulemans over erkennen van de islam als prominente factor bij…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = adopts a motion asking the government to recognise Islam as a prominent factor in the worldwide persecution of Christians; **Tegen** = rejects the motion to recognise Islam as a prominent factor in worldwide persecution of Christians. _(read by the free session judge)_
 
 ### [x] `6ba4be32-fa6c-4267-a9d1-6e6542740001` Motie: Motie van de leden Stoffer en Ceulemans over best practices in de aanpak van wereldwijde christenvervolging actief uitwisselen met de VS
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van de leden Stoffer en Ceulemans over best practices in de aanpak van…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = adopts a motion asking the government to actively exchange best practice with the United States on tackling worldwide persecution of Christians; **Tegen** = rejects the motion to exchange best practice with the United States on tackling persecution of Christians. _(read by the free session judge)_
 
 ### [x] `46085a3e-ec40-488f-8dec-a2c33ee7180a` Motie: Motie van de leden Westerveld en Ceder over in de route naar inclusief onderwijs specifiek de rol en functie van samenwerkingsverbanden tegen het licht h
 
@@ -920,52 +934,52 @@ Counts: 0 proposed, 9 procedural (evidence only), 275 need reading, 82 confirmed
 ### [x] `38a608e0-64b5-4ee4-b8b7-4a7e788917e6` Motie: Motie van de leden Ceder en Ceulemans over maatregelen tegen landen waar de doodstraf op godslastering of afvalligheid staat in kaart brengen
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van de leden Ceder en Ceulemans over maatregelen tegen landen waar de…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = adopts a motion asking the government to map possible measures against countries that punish blasphemy or apostasy with the death penalty; **Tegen** = rejects the motion to map measures against countries with the death penalty for blasphemy or apostasy. _(read by the free session judge)_
 
 ### [x] `1741f199-43c8-4e70-bae1-ebe4d80d6231` Motie: Gewijzigde motie van de leden Stoffer en Ceder over inzet in EU-verband voor verankering van het recht op geloofsvrijheid in de Syrische grondwet (t.v.v.
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Gewijzigde motie van de leden Stoffer en Ceder over inzet in EU-verband voor…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = adopts an amended motion asking the government to work through the EU to get the right to freedom of religion written into Syria's constitution; **Tegen** = rejects the motion to push, through the EU, for freedom of religion in Syria's constitution. _(read by the free session judge)_
 
 ### [x] `13c68a78-c990-482c-b375-f2aa815520b3` Motie: Motie van de leden Stöteler en Wilders over erkennen dat de islam de voornaamste oorzaak is achter de wereldwijde christenvervolging
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van de leden Stöteler en Wilders over erkennen dat de islam de voornaamste…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = adopts a motion asking the government to recognise Islam as the main cause of the persecution of Christians worldwide; **Tegen** = rejects the motion to recognise Islam as the main cause of worldwide persecution of Christians. _(read by the free session judge)_
 
 ### [x] `95432988-c1b4-4bca-b10c-394a05c78b5a` Motie: Motie van het lid Kostić c.s. over oplossingen voor het op korte termijn verkorten van de wachtlijsten in de transgenderzorg
 
 - Voor -2 / Tegen +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Kostić c.s. over oplossingen voor het op korte termijn verkorten…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = adopting a motion asking for solutions to shorten the waiting lists for transgender healthcare in the short term; **Tegen** = rejecting the motion asking for short-term solutions to shorten waiting lists for transgender healthcare. _(read by the free session judge)_
 
 ### [x] `69c4c53b-5a7b-4857-9427-391d419a81c9` Motie: Motie van het lid Claassen over de academische vrijheid versterken
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Claassen over de academische vrijheid versterken”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = adopting a motion calling for academic freedom in Dutch universities and research to be strengthened; **Tegen** = rejecting the motion calling for academic freedom to be strengthened. _(read by the free session judge)_
 
 ### [x] `a8ecc608-dc13-4114-8baf-aeb048d794b2` Motie: Motie van het lid Diederik van Dijk c.s. over de DUUP-middelen exclusief inzetten voor mensen die de prostitutie willen verlaten
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Diederik van Dijk c.s. over de DUUP-middelen exclusief inzetten…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = adopting a motion to use the DUUP funds only for people who want to leave prostitution; **Tegen** = rejecting the motion to use the DUUP funds only for people who want to leave prostitution. _(read by the free session judge)_
 
 ### [x] `7897707c-7445-48fa-9fbc-8ff013295af4` Motie: Motie van de leden Diederik van Dijk en Coenradie over in de aanpak van seksueel grensoverschrijdend gedrag en seksueel geweld expliciet aandacht bestede
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van de leden Diederik van Dijk en Coenradie over in de aanpak van seksueel…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = adopting a motion that the approach to sexual misconduct and sexual violence should explicitly address violence against women in prostitution; **Tegen** = rejecting the motion that the approach to sexual misconduct and violence should explicitly address violence against women in prostitution. _(read by the free session judge)_
 
 ### [x] `636f9946-cd09-483f-a216-ccf02e9fca94` Motie: Gewijzigde motie van het lid Stoffer c.s. over onverminderd prioriteit geven aan godsdienstvrijheid en het tegengaan van geweld tegen christenen (t.v.v. 
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Gewijzigde motie van het lid Stoffer c.s. over onverminderd prioriteit geven aan…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = adopting a motion to keep giving full priority to religious freedom and to countering violence against Christians; **Tegen** = rejecting the motion to keep giving full priority to religious freedom and countering violence against Christians. _(read by the free session judge)_
 
 ### [x] `554deeee-73fc-4ade-8444-bc1f8e94d870` Motie: Motie van het lid Ceder c.s. over voldoende structurele middelen voor de functie van speciaal gezant voor vrijheid van religie en levensovertuiging
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Ceder c.s. over voldoende structurele middelen voor de functie…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = adopting a motion for enough permanent funding for the special envoy for freedom of religion and belief; **Tegen** = rejecting the motion for enough permanent funding for the special envoy for freedom of religion and belief. _(read by the free session judge)_
 
 ### [x] `0a233239-c68b-4f50-a94f-440ffc86a67e` Motie: Motie van het lid Stoffer over uitspreken dat de behandeling van het wetsvoorstel inzake draagmoederschap pas voortgezet dient te worden nadat de Nationa
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the motion “Motie: Motie van het lid Stoffer over uitspreken dat de behandeling van het wetsvoorstel…”; **Tegen** = against adopting the motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = adopting a motion that the surrogacy bill should only continue once the national coordinators on violence against women and trafficking have given their views on risks to women and children; **Tegen** = rejecting the motion to hold up the surrogacy bill until the national coordinators on violence against women and human trafficking have given their views. _(read by the free session judge)_
 
 ### [x] `6e41ea31-2a9d-43d6-bf62-95abf4300314` Initiatiefwetgeving: Voorstel van wet van de leden Paternotte en Bevers tot wijziging van de Embryowet in verband met de afschaffing van het tijdelijk verbod op
 
@@ -975,7 +989,7 @@ Counts: 0 proposed, 9 procedural (evidence only), 275 need reading, 82 confirmed
 ### [x] `f021ab1c-04f9-4756-857a-81dea3193cdb` Amendement: Amendement van het lid Hertzberger over geslachtsceldonatie ten behoeve van het in kweek brengen van embryonale cellen niet invoeren
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the amendment or part put to the vote (“Amendement: Amendement van het lid Hertzberger over…”) on 36416 (Initiative bill (Paternotte, Bevers) lifting the temporary ban on creating embryos for research); **Tegen** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = adopted the amendment not to introduce donation of sex cells for growing embryonic cells, in the bill lifting the ban on creating research embryos; **Tegen** = rejected the amendment, leaving that bill without this restriction. _(read by the free session judge)_
 
 ### [x] `ee2bfbb5-52f5-4f28-96f6-955d65c0edbe` Motie: Motie van de leden Bikker en Diederik van Dijk over in evaluaties van de Embryowet expliciet aandacht besteden aan de maatschappelijke opinie
 
@@ -1000,12 +1014,12 @@ Counts: 0 proposed, 9 procedural (evidence only), 275 need reading, 82 confirmed
 ### [x] `3bb6432b-6612-45b2-9958-8b967faa1e59` Amendement: Gewijzigd amendement van het lid Ergin ter vervanging van nr. 19 over expliciteren dat de kerndoelen in overeenstemming met artikel 23 Grondwet word
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt amendment 19 to the text “["Wijziging van de Wet op het primair onderwijs, de Wet op het primair onderwijs BES, de…”; **Tegen** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = to adopt an amendment to the school core objectives bill making explicit that the objectives must be worked out in line with article 23 of the Constitution (freedom of education); **Tegen** = to reject that amendment, leaving the core objectives bill as drafted. _(read by the free session judge)_
 
 ### [x] `396dc9cd-a32a-4910-b636-71ce268ada79` Amendement: Amendement van het lid Hertzberger over een verbod op met IVG tot stand gebracht embryo's voor zwangerschap
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the amendment or part put to the vote (“Amendement: Amendement van het lid Hertzberger over een verbod op met…”) on 36416 (Initiative bill (Paternotte, Bevers) lifting the temporary ban on creating embryos for research); **Tegen** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = adopted the amendment banning embryos made by in vitro gametogenesis (lab-made egg or sperm cells) from being used for pregnancy, in the bill lifting the ban on creating research embryos; **Tegen** = rejected the amendment, leaving that bill without this ban. _(read by the free session judge)_
 
 ### [x] `308c6fcb-4a64-424f-9e9f-eb6f13eae1d5` Motie: Motie van het lid Diederik van Dijk over de maatschappelijke dialoog over (on)vruchtbaarheid bevorderen
 
@@ -1015,7 +1029,7 @@ Counts: 0 proposed, 9 procedural (evidence only), 275 need reading, 82 confirmed
 ### [x] `20eb0979-56ef-4e39-a448-fa60a64939b8` Amendement: Amendement van het lid Krul over een grondslag om bij algemene maatregel van bestuur regels te stellen over de CCMO-rapportages
 
 - Voor +2 / Tegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Voor** = to adopt the amendment or part put to the vote (“Amendement: Amendement van het lid Krul over een grondslag om bij…”) on 36416 (Initiative bill (Paternotte, Bevers) lifting the temporary ban on creating embryos for research); **Tegen** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Voor** = adopted the amendment letting the government set rules by order on the research ethics committee (CCMO) reports, in the bill lifting the ban on creating embryos for research; **Tegen** = rejected the amendment, leaving that bill without the power to set such rules. _(read by the free session judge)_
 
 ### [x] `1f870bad-d142-455d-8fb2-7e99a5db09e3` Motie: Motie van de leden Bikker en Diederik van Dijk over voorkomen dat Nederlandse kennis en technologie over kiembaanmodificatie worden ingezet in het buiten
 

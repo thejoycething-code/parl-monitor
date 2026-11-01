@@ -1784,6 +1784,14 @@
    "sha256": "c8c04d15549adf840331ecbb0e47e2dc9e5bca8e278679e38ee04fe0d625419f",
    "bytes": 3426
   },
+  "9112": {
+   "file": "a0b8caec4de6f549.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9112&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9112",
+   "fetched": "2026-11-01",
+   "sha256": "3b26cc2b171783a900e54147f4c3fb64c6a204e3bab48e2a61207a4d310d55be",
+   "bytes": 2237
+  },
   "9149": {
    "file": "d9c850842221aa8b.jpg",
    "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9149&type=deputado",

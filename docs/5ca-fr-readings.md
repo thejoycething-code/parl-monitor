@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc fr --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/fr_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 12 proposed, 81 procedural (evidence only), 43 need reading, 1010 confirmed (910 automatically). 3 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 12 proposed, 81 procedural (evidence only), 47 need reading, 1010 confirmed (910 automatically). 3 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Proposed readings
 
@@ -69,7 +69,7 @@ Counts: 12 proposed, 81 procedural (evidence only), 43 need reading, 1010 confir
 - **When / result:** 2026-02-17; Assemblée nationale; adopté; Pour 188, Contre 0, Abstain 11
 - **On:** Soins palliatifs et d’accompagnement
 - **Lobbies:** Pour: RN 54, SOC 28, EPR 26, LFI-NFP 25, HOR 14, ECOS 12, DEM 10, LIOT 6, NI 4, UDDPLR 4, GDR 3, DR 2. Abstain: DR 10, DEM 1
-- Meaning: **Pour** = to adopt the amendment or part put to the vote (“l'article premier de la proposition de loi visant à garantir l'égal…”) on DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May…; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Pour** = adopted the first article of the bill guaranteeing equal access to palliative and supportive care, at second reading; **Contre** = rejected the first article of the palliative care bill at second reading. _(read by the free session judge)_
 - **Proposed direction:** Pour +2 (Voted Pour on amendment an-17-5446 (Vote on article 1 of the palliative care bill, which defines and secures palliative care a): for adopting it, with CitizenGO's position.); Contre -2 (Voted Contre on amendment an-17-5446 (Vote on article 1 of the palliative care bill, which defines and secures palliative care a): for rejecting it, against CitizenGO's position.)
 - **Reasoning:** Area 2 (assisted dying). Amendment reading on file: adopting it is WITH us -- Vote on article 1 of the palliative care bill, which defines and secures palliative care as a right and priority; adopting it is with CitizenGO. A Pour here adopts it, so Pour is with us.
 - **Amendment reading:** adopting it is with CitizenGO (Vote on article 1 of the palliative care bill, which defines and secures palliative care as a right and priority; adopting it is with CitizenGO.); text read: https://www.assemblee-nationale.fr/dyn/17/scrutins/5446
@@ -79,7 +79,7 @@ Counts: 12 proposed, 81 procedural (evidence only), 43 need reading, 1010 confir
 
 - **When / result:** 2025-12-18; Assemblée nationale; adopté; Pour 93, Contre 0
 - **Lobbies:** Pour: LFI-NFP 21, SOC 16, EPR 15, ECOS 11, DR 7, DEM 7, HOR 6, RN 5, UDDPLR 2, LIOT 2, NI 1
-- Meaning: **Pour** = to pass the text “l'ensemble de la proposition de loi visant à reconnaître le préjudice subi par les…” as a whole; **Contre** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Pour** = to pass, as a whole, the bill recognising the harm done to women convicted under the old abortion ban, and to all women, before the 1975 abortion law; **Contre** = to reject that bill as a whole. _(read by the free session judge)_
 - **Proposed direction:** Pour -2 (Voted Pour on an-17-4839 (Officially recognises as a wrong the convictions and harm under France's pre-1975 abortion): for passing it, against CitizenGO's position.); Contre +2 (Voted Contre on an-17-4839 (Officially recognises as a wrong the convictions and harm under France's pre-1975 abortion): against passing it, with CitizenGO's position.)
 - **Reasoning:** Area 1 (abortion). Bill direction on file for an-17-4839 (CONFIRMED): passing it is AGAINST us -- Officially recognises as a wrong the convictions and harm under France's pre-1975 abortion ban, framing legal protection of the unborn as injustice; passing it is against CitizenGO. This vote is a vote on the whole text or the motion itself, so Pour is against us.
 - **Auto-check:** left for a person: not placeable (unanimous (Pour 93, Contre 0): it tells nobody apart)
@@ -88,7 +88,7 @@ Counts: 12 proposed, 81 procedural (evidence only), 43 need reading, 1010 confir
 
 - **When / result:** 2025-12-18; Assemblée nationale; adopté; Pour 71, Contre 0
 - **Lobbies:** Pour: LFI-NFP 17, SOC 13, EPR 11, ECOS 8, DEM 7, DR 4, HOR 4, RN 2, UDDPLR 2, LIOT 2, NI 1
-- Meaning: **Pour** = to adopt the amendment or part put to the vote (“l'article premier de la proposition de loi visant à reconnaître le…”) on the text “l'article premier de la proposition de loi visant à reconnaître le préjudice subi par les…”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Pour** = adopting article 1 of the bill recognising the harm suffered by people convicted under the abortion laws, and by all women, before the 1975 law legalising abortion; **Contre** = rejecting article 1 of the bill recognising the harm suffered by people convicted under the pre-1975 abortion laws, and by all women. _(read by the free session judge)_
 - **Proposed direction:** Pour -2 (Voted Pour on amendment an-17-4837 (Article 1 has the Nation recognise that abortion bans harmed women and those convicted): for adopting it, against CitizenGO's position.); Contre +2 (Voted Contre on amendment an-17-4837 (Article 1 has the Nation recognise that abortion bans harmed women and those convicted): for rejecting it, with CitizenGO's position.)
 - **Reasoning:** Area 1 (abortion). Amendment reading on file: adopting it is AGAINST us -- Article 1 has the Nation recognise that abortion bans harmed women and those convicted; adopting it advances an abortion-rights framing, so it is against CitizenGO. A Pour here adopts it, so Pour is against us.
 - **Amendment reading:** adopting it is against CitizenGO (Article 1 has the Nation recognise that abortion bans harmed women and those convicted; adopting it advances an abortion-rights framing, so it is against CitizenGO.); text read: https://www.assemblee-nationale.fr/dyn/17/textes/l17t0205_texte-adopte-provisoire
@@ -120,7 +120,7 @@ Counts: 12 proposed, 81 procedural (evidence only), 43 need reading, 1010 confir
 - **When / result:** 2025-05-15; Assemblée nationale; adopté; Pour 56, Contre 0
 - **On:** Lutter contre la pédocriminalité
 - **Lobbies:** Pour: LIOT 13, RN 10, DEM 7, SOC 6, LFI-NFP 5, HOR 4, GDR 3, ECOS 3, EPR 2, PO847173 2, DR 1
-- Meaning: **Pour** = to pass the text “l'ensemble de la proposition de loi visant à lutter contre la pédocriminalité (première…” as a whole; **Contre** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Pour** = voted to pass, as a whole and at first reading, the bill to combat the sexual abuse of children; **Contre** = voted against passing that bill to combat the sexual abuse of children. _(read by the free session judge)_
 - **Proposed direction:** Pour +2 (Voted Pour on DLR5L17N50627 (Strengthens criminal law against child sexual abuse and exploitation): for passing it, with CitizenGO's position.); Contre -2 (Voted Contre on DLR5L17N50627 (Strengthens criminal law against child sexual abuse and exploitation): against passing it, against CitizenGO's position.)
 - **Reasoning:** Area 12 (prostitution and trafficking). Bill direction on file for DLR5L17N50627 (CONFIRMED): passing it is WITH us -- Strengthens criminal law against child sexual abuse and exploitation; passing it protects children and fits CitizenGO's anti-exploitation stance. This vote is a vote on the whole text or the motion itself, so Pour is with us.
 - **Auto-check:** left for a person: not placeable (unanimous (Pour 56, Contre 0): it tells nobody apart)
@@ -130,7 +130,7 @@ Counts: 12 proposed, 81 procedural (evidence only), 43 need reading, 1010 confir
 - **When / result:** 2025-03-20; Sénat; Pour 340, Contre 0, Abstain 1
 - **On:** Proposition de loi visant à reconnaître le préjudice subi par les personnes condamnées sur le fondement de la législation pénalisant l’avortement, et par toutes les femmes, avant la loi n° 75-17 du 17
 - **Lobbies:** Pour: Les Républicains 130, SER 65, UCI 58, RDPI 19, Les Indépendants 18, CRCE-K 17, RDSE 17, GEST 16. Abstain: UCI 1
-- Meaning: **Pour** = to pass the text “Proposition de loi visant à reconnaître le préjudice subi par les personnes condamnées…” as a whole; **Contre** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Pour** = voted to pass the bill recognising the harm done to people convicted under abortion bans, and to all women, before the 1975 law legalising abortion; **Contre** = voted against passing that bill recognising the harm caused by the pre-1975 abortion bans. _(read by the free session judge)_
 - **Proposed direction:** Pour -2 (Voted Pour on DLR5L17N51351 (Senate version of the bill recognising as a wrong the harm suffered by women convicted und): for passing it, against CitizenGO's position.); Contre +2 (Voted Contre on DLR5L17N51351 (Senate version of the bill recognising as a wrong the harm suffered by women convicted und): against passing it, with CitizenGO's position.)
 - **Reasoning:** Area 1 (abortion). Bill direction on file for DLR5L17N51351 (CONFIRMED): passing it is AGAINST us -- Senate version of the bill recognising as a wrong the harm suffered by women convicted under France's pre-1975 abortion ban; passing it treats protection of the unborn as injustice. This vote is a vote on the whole text or the motion itself, so Pour is against us.
 - **Auto-check:** left for a person: not placeable (unanimous (Pour 340, Contre 0): it tells nobody apart)
@@ -642,7 +642,7 @@ Counts: 12 proposed, 81 procedural (evidence only), 43 need reading, 1010 confir
 - `an-17-8542` 2026-10-06 l'amendement n° 728 de Mme de Pélichy et les amendements identiques suivants après l'article 17 de la proposit [amendment]: An amendment, an article or one point ('l'amendement n° 728 de Mme de Pélichy et les amendements identiques suivants après l'article 17 de la proposition de loi'): which side is ours depends on its text, which the store 
   - Meaning: **Pour** = to adopt amendment 728 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `senat-2025-328` 2026-07-07 sur la motion n° 2, présentée par Mme Christine Bonfanti-Dossat au nom de la commission des affaires sociales, [other]: The kind of vote could not be read from its wording ('sur la motion n° 2, présentée par Mme Christine Bonfanti-Dossat au nom de la commission des affaires sociales, tendant à'): read the question put, then write yea/nay.
-  - Meaning: **Pour** = to reject the text “sur la motion n° 2, présentée par Mme Christine Bonfanti-Dossat au nom de la commission…” without further debate (a motion opposing the question préalable or the exception); **Contre** = against the motion, so the debate goes on. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Pour** = to declare there is no need to debate the assisted dying bill at this new reading, so the Senate ends its consideration of it without examining the articles; **Contre** = to refuse that motion, so the Senate goes on to debate and vote on the assisted dying bill at its new reading. _(read by the free session judge)_
 - `an-17-7934` 2026-07-02 l'amendement n° 310 de M. Molac à l'article 3 du projet de loi sur la justice criminelle et le respect des vic [amendment]: An amendment, an article or one point ('l'amendement n° 310 de M. Molac à l'article 3 du projet de loi sur la justice criminelle et le respect des victimes (pre'): which side is ours depends on its text, which the store 
   - Meaning: **Pour** = to adopt amendment 310 to the text “Projet de loi sur la justice criminelle et le respect des victimes”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `an-17-7216` 2026-06-01 l'amendement n° 117 de M. Tesson à l'article 4 de la proposition de loi visant à protéger les enfants et à lut [amendment]: An amendment, an article or one point ('l'amendement n° 117 de M. Tesson à l'article 4 de la proposition de loi visant à protéger les enfants et à lutter contre'): which side is ours depends on its text, which the store 
@@ -650,11 +650,11 @@ Counts: 12 proposed, 81 procedural (evidence only), 43 need reading, 1010 confir
 - `an-17-7215` 2026-06-01 l'amendement n° 184 du Gouvernement à l'article 3 de la proposition de loi visant à protéger les enfants et à  [amendment]: An amendment, an article or one point ('l'amendement n° 184 du Gouvernement à l'article 3 de la proposition de loi visant à protéger les enfants et à lutter con'): which side is ours depends on its text, which the store 
   - Meaning: **Pour** = to adopt amendment 184 to the text “Protéger les enfants et lutter contre les violences en milieu scolaire”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `senat-2025-236` 2026-05-05 sur la motion n° 6, présentée par M. Guillaume Gontard et plusieurs de ses collègues, tendant au renvoi en com [other]: The kind of vote could not be read from its wording ('sur la motion n° 6, présentée par M. Guillaume Gontard et plusieurs de ses collègues, tendant au renvoi en commission de'): read the question put, then write yea/nay.
-  - Meaning: **Pour** = to send the text “Proposition de loi visant à lutter contre l’entrisme islamiste en France” back to committee; **Contre** = against sending it back. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Pour** = to send the bill against Islamist entryism back to committee for further work; **Contre** = to refuse to send the bill against Islamist entryism back to committee, so the Senate carries on with it. _(read by the free session judge)_
 - `senat-2025-235` 2026-05-05 sur la motion n° 1, présentée par M. Ian Brossat et les membres du groupe Communiste Républicain Citoyen et Éc [other]: The kind of vote could not be read from its wording ('sur la motion n° 1, présentée par M. Ian Brossat et les membres du groupe Communiste Républicain Citoyen et Écologiste -'): read the question put, then write yea/nay.
-  - Meaning: **Pour** = to reject the text “sur la motion n° 1, présentée par M. Ian Brossat et les membres du groupe Communiste…” without further debate (a motion opposing the question préalable or the exception); **Contre** = against the motion, so the debate goes on. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Pour** = to declare there is no need to debate the bill against Islamist entryism, so the Senate ends its consideration without examining the articles; **Contre** = to refuse that motion, so the Senate goes on to debate the bill against Islamist entryism. _(read by the free session judge)_
 - `senat-2025-234` 2026-05-05 sur la motion n° 3, présentée par M. Patrick Kanner et les membres du groupe Socialiste, Écologiste et Républi [other]: The kind of vote could not be read from its wording ('sur la motion n° 3, présentée par M. Patrick Kanner et les membres du groupe Socialiste, Écologiste et Républicain, tend'): read the question put, then write yea/nay.
-  - Meaning: **Pour** = to reject the text “sur la motion n° 3, présentée par M. Patrick Kanner et les membres du groupe Socialiste…” without further debate (a motion opposing the question préalable or the exception); **Contre** = against the motion, so the debate goes on. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Pour** = to declare the bill against Islamist entryism inadmissible, so the Senate drops it without debating its articles; **Contre** = to refuse that motion, so the Senate goes on to debate the bill against Islamist entryism. _(read by the free session judge)_
 - `an-17-5096` 2026-01-22 l'amendement n° 4 de M. Le Gall et l'amendement identique suivant à l'article unique de la proposition de réso [amendment]: An amendment, an article or one point ('l'amendement n° 4 de M. Le Gall et l'amendement identique suivant à l'article unique de la proposition de résolution eur'): which side is ours depends on its text, which the store 
   - Meaning: **Pour** = to adopt amendment 4 to the text “Inscrire la mouvance des frères musulmans sur la liste européenne des organisations…”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `an-17-5094` 2026-01-22 l'amendement n° 3 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrir [amendment]: An amendment, an article or one point ('l'amendement n° 3 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouva'): which side is ours depends on its text, which the store 
@@ -671,8 +671,12 @@ Counts: 12 proposed, 81 procedural (evidence only), 43 need reading, 1010 confir
   - Meaning: **Pour** = to adopt amendment 1676 to the text “Projet de loi de financement de la sécurité sociale pour 2026”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `an-17-1769` 2025-05-16 l'amendement n° 655 de M. Clouet à l'article 19 de la proposition de loi relative à l'accompagnement et aux so [amendment]: An amendment, an article or one point ('l'amendement n° 655 de M. Clouet à l'article 19 de la proposition de loi relative à l'accompagnement et aux soins pallia'): which side is ours depends on its text, which the store 
   - Meaning: **Pour** = to adopt amendment 655 to the text “l'amendement n° 655 de M. Clouet à l'article 19 de la proposition de loi relative à…”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `an-17-1763` 2025-05-16 l'amendement n° 69 de Mme Dombre Coste à l'article 16 de la proposition de loi relative à l'accompagnement et  [amendment]: An amendment, an article or one point ('l'amendement n° 69 de Mme Dombre Coste à l'article 16 de la proposition de loi relative à l'accompagnement et aux soins '): which side is ours depends on its text, which the store 
+  - Meaning: **Pour** = to adopt amendment 69 to the text “l'amendement n° 69 de Mme Dombre Coste à l'article 16 de la proposition de loi relative à…”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `an-17-1734` 2025-05-16 l'amendement n° 519 de Mme Pollet à l'article 10 de la proposition de loi relative à l'accompagnement et aux s [amendment]: An amendment, an article or one point ('l'amendement n° 519 de Mme Pollet à l'article 10 de la proposition de loi relative à l'accompagnement et aux soins palli'): which side is ours depends on its text, which the store 
   - Meaning: **Pour** = to adopt amendment 519 to the text “l'amendement n° 519 de Mme Pollet à l'article 10 de la proposition de loi relative à…”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `an-17-1732` 2025-05-16 l'amendement n° 225 de Mme Corneloup et les amendements identiques suivants à l'article 10 de la proposition d [amendment]: An amendment, an article or one point ('l'amendement n° 225 de Mme Corneloup et les amendements identiques suivants à l'article 10 de la proposition de loi rela'): which side is ours depends on its text, which the store 
+  - Meaning: **Pour** = to adopt amendment 225 to the text “l'amendement n° 225 de Mme Corneloup et les amendements identiques suivants à l'article…”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `an-17-1728` 2025-05-16 l'amendement n° 592 de M. Gernigon à l'article 10 de la proposition de loi relative à l'accompagnement et aux  [amendment]: An amendment, an article or one point ('l'amendement n° 592 de M. Gernigon à l'article 10 de la proposition de loi relative à l'accompagnement et aux soins pall'): which side is ours depends on its text, which the store 
   - Meaning: **Pour** = to adopt amendment 592 to the text “l'amendement n° 592 de M. Gernigon à l'article 10 de la proposition de loi relative à…”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `an-17-1670` 2025-05-14 l'amendement n° 316 de M. Le Fur et les amendements identiques suivants à l'article 8 de la proposition de loi [amendment]: An amendment, an article or one point ('l'amendement n° 316 de M. Le Fur et les amendements identiques suivants à l'article 8 de la proposition de loi relative '): which side is ours depends on its text, which the store 
@@ -681,6 +685,10 @@ Counts: 12 proposed, 81 procedural (evidence only), 43 need reading, 1010 confir
   - Meaning: **Pour** = to adopt amendment 395 to the text “l'amendement n° 395 de M. Bentz à l'article 5 de la proposition de loi relative à…”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `an-17-1653` 2025-05-14 l'amendement n° 394 de M. Bentz à l'article 5 de la proposition de loi relative à l'accompagnement et aux soin [amendment]: An amendment, an article or one point ('l'amendement n° 394 de M. Bentz à l'article 5 de la proposition de loi relative à l'accompagnement et aux soins palliati'): which side is ours depends on its text, which the store 
   - Meaning: **Pour** = to adopt amendment 394 to the text “l'amendement n° 394 de M. Bentz à l'article 5 de la proposition de loi relative à…”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `an-17-1641` 2025-05-13 l'amendement n° 139 de M. Hetzel à l'article 4 de la proposition de loi relative à l'accompagnement et aux soi [amendment]: An amendment, an article or one point ('l'amendement n° 139 de M. Hetzel à l'article 4 de la proposition de loi relative à l'accompagnement et aux soins palliat'): which side is ours depends on its text, which the store 
+  - Meaning: **Pour** = to adopt amendment 139 to the text “l'amendement n° 139 de M. Hetzel à l'article 4 de la proposition de loi relative à…”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `an-17-1620` 2025-05-12 l'amendement n° 134 de M. Hetzel et l'amendement identique suivant à l'article premier de la proposition de lo [amendment]: An amendment, an article or one point ('l'amendement n° 134 de M. Hetzel et l'amendement identique suivant à l'article premier de la proposition de loi relative'): which side is ours depends on its text, which the store 
+  - Meaning: **Pour** = to adopt amendment 134 to the text “l'amendement n° 134 de M. Hetzel et l'amendement identique suivant à l'article premier de…”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `an-17-1614` 2025-05-12 l'amendement n° 434 de Mme Besse à l'article premier de la proposition de loi relative à l'accompagnement et a [amendment]: An amendment, an article or one point ('l'amendement n° 434 de Mme Besse à l'article premier de la proposition de loi relative à l'accompagnement et aux soins p'): which side is ours depends on its text, which the store 
   - Meaning: **Pour** = to adopt amendment 434 to the text “l'amendement n° 434 de Mme Besse à l'article premier de la proposition de loi relative à…”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `an-17-1592` 2025-05-07 le sous-amendement n° 74 de M. Boyard à l'amendement n° 46 de M. Henriet à l'article 3 (supprimé) de la propos [amendment]: An amendment, an article or one point ('le sous-amendement n° 74 de M. Boyard à l'amendement n° 46 de M. Henriet à l'article 3 (supprimé) de la proposition de l'): which side is ours depends on its text, which the store 
@@ -2541,7 +2549,7 @@ Counts: 12 proposed, 81 procedural (evidence only), 43 need reading, 1010 confir
 ### [x] `an-17-7437` l'article premier de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
 
 - Pour -2 / Contre +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Pour** = to adopt the amendment or part put to the vote (“l'article premier de la proposition de loi relative au droit à l'aide…”) on DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Pour** = adopted the first article of the assisted dying bill at new reading, which sets out the principle of a right to assisted dying; **Contre** = rejected the first article of the assisted dying bill at new reading. _(read by the free session judge)_
 
 ### [x] `an-17-7436` l'amendement n° 1073 de M. Bentz à l'article premier de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).
 
@@ -2571,12 +2579,12 @@ Counts: 12 proposed, 81 procedural (evidence only), 43 need reading, 1010 confir
 ### [x] `senat-2025-313` sur l'ensemble de la proposition de loi visant à réparer les préjudices causés par la transplantation de mineurs de La Réunion en France hexagonale de 1962 à 19
 
 - out of play: No CitizenGO stake (Chris, 12 Oct 2026): taxonomy misfile: 'transplantation' of children, not organs; confirmed by Christopher Joyce on 2026-10-12
-- Meaning: **Pour** = to pass the text “Réparer les préjudices causés par la transplantation de mineurs de La Réunion en France…” as a whole; **Contre** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Pour** = to pass as a whole the bill providing redress for the harm caused by moving minors from La Réunion to mainland France between 1962 and 1984; **Contre** = to reject the bill providing redress for the harm caused by moving minors from La Réunion to mainland France between 1962 and 1984. _(read by the free session judge)_
 
 ### [x] `senat-2025-294` sur l'ensemble de la proposition de loi visant à garantir la neutralité financière du don d'organes et d'autres éléments et produits du corps humain par les viv
 
 - out of play: No CitizenGO stake (Chris, 12 Oct 2026): organ donation: not contested ground; no stated position on donor cost neutrality; confirmed by Christopher Joyce on 2026-10-12
-- Meaning: **Pour** = to pass the text “Proposition de loi visant à garantir la neutralité financière du don d'organes par les…” as a whole; **Contre** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Pour** = to pass as a whole the bill ensuring that living donors of organs and other body materials are not left out of pocket by donating; **Contre** = to reject the bill ensuring that living donors of organs and other body materials are not left out of pocket by donating. _(read by the free session judge)_
 
 ### [x] `senat-2025-265` sur l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture)
 
@@ -2656,12 +2664,12 @@ Counts: 12 proposed, 81 procedural (evidence only), 43 need reading, 1010 confir
 ### [x] `senat-2025-238` sur l'ensemble de la proposition de loi visant à lutter contre l'entrisme islamiste en France
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Pour** = to pass the text “Proposition de loi visant à lutter contre l’entrisme islamiste en France” as a whole; **Contre** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Pour** = to pass the bill against Islamist entryism in France as a whole; **Contre** = to reject the bill against Islamist entryism in France as a whole. _(read by the free session judge)_
 
 ### [x] `senat-2025-237` sur les amendements identiques n° 7, présenté par Mme Corinne Narassiguin et les membres du groupe Socialiste, Écologiste et Républicain, n° 25, présenté par Mm
 
 - Pour -1 / Contre +1; confirmed by Christopher Joyce on 2026-10-28
-- Meaning: **Pour** = to adopt amendment 7 to the text “Proposition de loi visant à lutter contre l’entrisme islamiste en France”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Pour** = to adopt the identical amendments that delete article 1 of the bill against Islamist entryism; **Contre** = to reject the amendments, keeping article 1 in the bill against Islamist entryism. _(read by the free session judge)_
 
 ### [x] `senat-2025-219` sur l'amendement n° 32, présenté par le Gouvernement, à l'article 1er de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'u
 
@@ -3741,7 +3749,7 @@ Counts: 12 proposed, 81 procedural (evidence only), 43 need reading, 1010 confir
 ### [x] `an-17-5513` l'article premier de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).
 
 - Pour -2 / Contre +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Pour** = to adopt the amendment or part put to the vote (“l'article premier de la proposition de loi relative au droit à l'aide…”) on DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Pour** = adopted the first article of the assisted dying bill at second reading, which sets out the principle of a right to assisted dying; **Contre** = rejected the first article of the assisted dying bill at second reading. _(read by the free session judge)_
 
 ### [x] `an-17-5512` l'amendement n° 511 de Mme Mansouri à l'article premier de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).
 
@@ -3991,22 +3999,22 @@ Counts: 12 proposed, 81 procedural (evidence only), 43 need reading, 1010 confir
 ### [x] `senat-2025-189` sur l'amendement n° 9 rectifié, présenté par Mme Monique de Marco et les membres du groupe Écologiste - Solidarité et Territoires, à l'article 4 de la propositi
 
 - out of play: Not placeable: Academic freedom bill: a group-only amendment (GEST 16) whose text was not read; no side is ours.; confirmed by Christopher Joyce on 2026-10-28
-- Meaning: **Pour** = to adopt amendment 9 to the text “Proposition de loi visant à mieux reconnaître et protéger la liberté académique des…”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Pour** = adopting the Ecologist group's amendment 9 to article 4 of the bill on recognising and protecting the academic freedom of university staff, teachers and researchers; **Contre** = rejecting amendment 9 to article 4 of the academic freedom bill, leaving that article as it stood. _(read by the free session judge)_
 
 ### [x] `senat-2025-188` sur l'amendement n° 5 rectifié quinquies, présenté par M. Max Brisson et plusieurs de ses collègues, tendant à supprimer l'article 2 de la proposition de loi vi
 
 - out of play: Not placeable: Academic freedom bill: deleting article 2 as redundant; no free-speech stake either way.; confirmed by Christopher Joyce on 2026-10-28
-- Meaning: **Pour** = to adopt amendment 5 to the text “Proposition de loi visant à mieux reconnaître et protéger la liberté académique des…”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Pour** = adopting amendment 5, which deletes article 2 from the bill on recognising and protecting the academic freedom of university staff, teachers and researchers; **Contre** = rejecting amendment 5, so article 2 stays in the academic freedom bill. _(read by the free session judge)_
 
 ### [x] `senat-2025-187` sur l'amendement n° 8 rectifié, présenté par Mme Monique de Marco et les membres du groupe Écologiste - Solidarité et Territoires, à l'article 1er de la proposi
 
 - out of play: Not placeable: Academic freedom bill: a group-only amendment (GEST 16) whose text was not read; no side is ours.; confirmed by Christopher Joyce on 2026-10-28
-- Meaning: **Pour** = to adopt amendment 8 to the text “Proposition de loi visant à mieux reconnaître et protéger la liberté académique des…”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Pour** = adopting the Ecologist group's amendment 8 to article 1 of the bill on recognising and protecting the academic freedom of university staff, teachers and researchers; **Contre** = rejecting amendment 8 to article 1 of the academic freedom bill, leaving that article as it stood. _(read by the free session judge)_
 
 ### [x] `senat-2025-185` sur l'ensemble de la proposition de loi visant à prohiber l'achat de services sexuels virtuels personnalisés et à lutter contre le proxénétisme en ligne
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Pour** = to pass the text “sur l'ensemble de la proposition de loi visant à prohiber l'achat de services sexuels…” as a whole; **Contre** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Pour** = passing the whole bill that bans buying personalised virtual sexual services and tackles online pimping; **Contre** = voting against the whole bill that bans buying personalised virtual sexual services and tackles online pimping. _(read by the free session judge)_
 
 ### [x] `senat-2025-170` sur l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs
 
@@ -4021,7 +4029,7 @@ Counts: 12 proposed, 81 procedural (evidence only), 43 need reading, 1010 confir
 ### [x] `an-17-5244` l'ensemble de la proposition de loi visant à réparer les préjudices causés par la transplantation de mineurs de La Réunion en France hexagonale de 1962 à 1984 (
 
 - out of play: No CitizenGO stake (Chris, 12 Oct 2026): taxonomy misfile: 'transplantation' of children, not organs; confirmed by Christopher Joyce on 2026-10-12
-- Meaning: **Pour** = to pass the text “Réparer les préjudices causés par la transplantation de mineurs de La Réunion en France…” as a whole; **Contre** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Pour** = passing at first reading the whole bill to make amends for the harm done by moving children from Réunion to mainland France between 1962 and 1984; **Contre** = voting against the whole bill to make amends for the harm done by moving children from Réunion to mainland France from 1962 to 1984. _(read by the free session judge)_
 
 ### [x] `senat-2025-168` sur les amendements identiques n° 78 rectifié, présenté par Mme Jocelyne Antoine et plusieurs de ses collègues, et n° 108 rectifié bis, présenté par M. Daniel G
 
@@ -4071,7 +4079,7 @@ Counts: 12 proposed, 81 procedural (evidence only), 43 need reading, 1010 confir
 ### [x] `an-17-5167` l'article premier de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (première lecture).
 
 - Pour -2 / Contre +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Pour** = to adopt the amendment or part put to the vote (“l'article premier de la proposition de loi visant à protéger les…”) on DLR5L17N53187 (the under-15 social media rule and age checks); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Pour** = adopted the first article of the bill protecting minors from social media risks (the under-15 rules), at first reading; **Contre** = rejected the first article of the bill protecting minors from social media risks. _(read by the free session judge)_
 
 ### [x] `an-17-5166` l'amendement n° 43 de M. Pérez à l'article premier de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des rése
 
@@ -4186,7 +4194,7 @@ Counts: 12 proposed, 81 procedural (evidence only), 43 need reading, 1010 confir
 ### [x] `an-17-4838` l'article 2 de la proposition de loi visant à reconnaître le préjudice subi par les personnes condamnées sur le fondement de la législation pénalisant l'avortem
 
 - Pour -2 / Contre +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Pour** = to adopt article 2 of the text “l'article 2 de la proposition de loi visant à reconnaître le préjudice subi par les…”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Pour** = to adopt article 2 of the bill recognising the harm done to women convicted under the old abortion ban, and to all women, before the 1975 abortion law; **Contre** = to reject article 2 of that bill, leaving it out of the text. _(read by the free session judge)_
 
 ### [x] `an-17-2107` l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).
 
@@ -5736,7 +5744,7 @@ Counts: 12 proposed, 81 procedural (evidence only), 43 need reading, 1010 confir
 ### [x] `an-17-1774` l'article premier de la proposition de loi relative au droit à l'aide à mourir (première lecture).
 
 - Pour -2 / Contre +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Pour** = to adopt the amendment or part put to the vote (“l'article premier de la proposition de loi relative au droit à l'aide…”) on DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Pour** = adopted the first article of the assisted dying bill at first reading, which sets out the principle of a right to assisted dying; **Contre** = rejected the first article of the assisted dying bill at first reading. _(read by the free session judge)_
 
 ### [x] `an-17-1773` l'amendement n° 3 de M. Sitzenstuhl et les amendements identiques suivants de suppression de l'article premier de la proposition de loi relative au droit à l'ai
 
@@ -5746,17 +5754,17 @@ Counts: 12 proposed, 81 procedural (evidence only), 43 need reading, 1010 confir
 ### [x] `senat-2024-199` sur l'ensemble de la proposition de loi visant à assurer le respect du principe de laïcité dans le sport
 
 - Pour +2 / Contre -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Pour** = to pass the text “Proposition de loi visant à assurer le respect du principe de laïcité dans le sport” as a whole; **Contre** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Pour** = voted to pass, as a whole, the bill on upholding the principle of secularism in sport; **Contre** = voted against passing the bill on upholding the principle of secularism in sport. _(read by the free session judge)_
 
 ### [x] `senat-2024-198` sur l'article 1er de la proposition de loi visant à assurer le respect du principe de laïcité dans le sport
 
 - Pour +2 / Contre -2; confirmed by Christopher Joyce on 2026-10-28
-- Meaning: **Pour** = to adopt article 1er of the text “Proposition de loi visant à assurer le respect du principe de laïcité dans le sport”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Pour** = voted to adopt article 1 of the bill on upholding the principle of secularism in sport; **Contre** = voted against adopting article 1 of the bill on upholding the principle of secularism in sport. _(read by the free session judge)_
 
 ### [x] `senat-2024-197` sur les amendements identiques n° 4, présenté par Mme Sylvie Robert et les membres du groupe Socialiste, Écologiste et Républicain, n° 9, présenté par Mme Mathi
 
 - Pour -2 / Contre +2; confirmed by Christopher Joyce on 2026-10-28
-- Meaning: **Pour** = to adopt amendment 4 to the text “Proposition de loi visant à assurer le respect du principe de laïcité dans le sport”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Pour** = voted to adopt the identical amendments deleting article 1 of the bill on upholding the principle of secularism in sport; **Contre** = voted against deleting article 1, leaving that article of the secularism in sport bill in place. _(read by the free session judge)_
 
 ### [x] `senat-2023-204` sur l'ensemble de la proposition de loi visant à encadrer les pratiques médicales mises en œuvre dans la prise en charge des mineurs en questionnement de genre
 

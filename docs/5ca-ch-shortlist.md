@@ -1,12 +1,8 @@
 # Switzerland 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-10-25, by rules, no AI call. **This list confirms nothing.** It ranks the 78 readings waiting in `config/ch_stance.yaml` (0 proposed, 27 procedural, 51 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-ch-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-11-01, by rules, no AI call. **This list confirms nothing.** It ranks the 35 readings waiting in `config/ch_stance.yaml` (0 proposed, 0 procedural, 35 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-ch-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
-
-**All the proposed ones below in one go**, once each is read and agreed (leave out any you do not accept):
-
-    python3 tools/country_5ca.py --cc ch --confirm nr-33382 sr-8156 --by 'Christopher Joyce'
 
 ## Top 20
 
@@ -130,91 +126,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Entrer en matière'): read the question put, then write yea/nay.))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `nr-23557` in config/ch_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ch --confirm nr-23557 --by 'Christopher Joyce'`
 
-### 11. `sr-7403` Art. 33b DBG (ebenso Art. 35 Abs. 1 Bst. a und b, Abs. 4, Art. 36 Abs. 2bis DBG sowie Art. 9a StHG)
-
-- **Why first (40 points):** amendment-level (lower); watched bill 24.026; close: 22-23; meaning line ready.
-- **When / result:** 2025-06-03; Ständerat; Nein; Ja 22, Nein 23
-- **On:** «Für eine zivilstandsunabhängige Individualbesteuerung (Steuergerechtigkeits-Initiative)». Volksinitiative und indirekter Gegenvorschlag (Bundesgesetz über die Individualbesteuerung)
-- **Area:** marriage and family
-- **Lobbies:** Ja: M-E 15, V 7. Nein: RL 11, S 8, G 3, GL 1
-- Meaning: **Ja** = for the committee majority's proposal (to hold to it) on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (as the National Council decided). _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: An amendment, an article or one point ('Art. 33b DBG (ebenso Art. 35 Abs. 1 Bst. a und b, Abs. 4, Art. 36 Abs. 2bis DBG sowie Art. 9a StHG)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (amendment read, side unclear: Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read )
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `sr-7403` in config/ch_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ch --confirm sr-7403 --by 'Christopher Joyce'`
-
-### 12. `sr-7404` Art. 36 Abs. 1 DBG (ebenso Art. 205g Abs. 3)
-
-- **Why first (40 points):** amendment-level (lower); watched bill 24.026; close: 23-22; meaning line ready.
-- **When / result:** 2025-06-03; Ständerat; Ja; Ja 23, Nein 22
-- **On:** «Für eine zivilstandsunabhängige Individualbesteuerung (Steuergerechtigkeits-Initiative)». Volksinitiative und indirekter Gegenvorschlag (Bundesgesetz über die Individualbesteuerung)
-- **Area:** marriage and family
-- **Lobbies:** Ja: RL 11, S 8, G 3, GL 1. Nein: M-E 15, V 7
-- Meaning: **Ja** = for the committee majority's proposal on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (gem. BR). _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: An amendment, an article or one point ('Art. 36 Abs. 1 DBG (ebenso Art. 205g Abs. 3)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (amendment read, side unclear: Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read )
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `sr-7404` in config/ch_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ch --confirm sr-7404 --by 'Christopher Joyce'`
-
-### 13. `sr-7405` Art. 110 Abs. 2 und 3 DGB (gilt auch für Art. 114 Abs. 1, 132a, 140a, 147 Abs. 1 Einleitungssatz, Bst. d, Abs. 2 zweiter Satz, 151 Abs. 3 DB
-
-- **Why first (40 points):** amendment-level (lower); watched bill 24.026; close: 22-23; meaning line ready.
-- **When / result:** 2025-06-03; Ständerat; Nein; Ja 22, Nein 23
-- **On:** «Für eine zivilstandsunabhängige Individualbesteuerung (Steuergerechtigkeits-Initiative)». Volksinitiative und indirekter Gegenvorschlag (Bundesgesetz über die Individualbesteuerung)
-- **Area:** marriage and family
-- **Lobbies:** Ja: M-E 15, V 7. Nein: RL 11, S 8, G 3, GL 1
-- Meaning: **Ja** = for the committee's proposal (to hold to it) on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for a member's proposal (as the National Council decided). _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: An amendment, an article or one point ('Art. 110 Abs. 2 und 3 DGB (gilt auch für Art. 114 Abs. 1, 132a, 140a, 147 Abs. 1 Einleitungssatz, Bst. d, Abs. 2 zweiter'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
-- **Auto-check:** left for a person: needs reading (amendment read, side unclear: Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read )
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `sr-7405` in config/ch_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ch --confirm sr-7405 --by 'Christopher Joyce'`
-
-### 14. `nr-34361` Art. 36 Abs. 1 (gilt auch für Art. 205g Abs. 3)
-
-- **Why first (40 points):** amendment-level (lower); watched bill 24.026; close: 101-95; meaning line ready.
-- **When / result:** 2025-05-07; Nationalrat; Ja 101, Nein 95
-- **On:** «Für eine zivilstandsunabhängige Individualbesteuerung (Steuergerechtigkeits-Initiative)». Volksinitiative und indirekter Gegenvorschlag (Bundesgesetz über die Individualbesteuerung)
-- **Area:** marriage and family
-- **Lobbies:** Ja: S 41, RL 26, G 23, GL 11. Nein: V 66, M-E 29
-- Meaning: **Ja** = for the committee majority's proposal (streichen) on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (to hold to it). _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: An amendment, an article or one point ('Art. 36 Abs. 1 (gilt auch für Art. 205g Abs. 3)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (amendment read, side unclear: Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read )
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `nr-34361` in config/ch_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ch --confirm nr-34361 --by 'Christopher Joyce'`
-
-### 15. `sr-7279` Art. 36 Abs. 1 DBG
-
-- **Why first (40 points):** amendment-level (lower); watched bill 24.026; close: 22-23; meaning line ready.
-- **When / result:** 2025-03-10; Ständerat; Nein; Ja 22, Nein 23
-- **On:** «Für eine zivilstandsunabhängige Individualbesteuerung (Steuergerechtigkeits-Initiative)». Volksinitiative und indirekter Gegenvorschlag (Bundesgesetz über die Individualbesteuerung)
-- **Area:** marriage and family
-- **Lobbies:** Ja: M-E 15, V 7. Nein: RL 11, S 8, G 3, GL 1
-- Meaning: **Ja** = for the committee majority's proposal (gemäss BR) on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for a member's proposal. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: An amendment, an article or one point ('Art. 36 Abs. 1 DBG'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (amendment read, side unclear: Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read )
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `sr-7279` in config/ch_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ch --confirm sr-7279 --by 'Christopher Joyce'`
-
-### 16. `sr-7254` Art. 33 Abs. 3bis DBG
-
-- **Why first (40 points):** amendment-level (lower); watched bill 24.026; close: 23-21; meaning line ready.
-- **When / result:** 2025-03-04; Ständerat; Ja; Ja 23, Nein 21, Abstain 1
-- **On:** «Für eine zivilstandsunabhängige Individualbesteuerung (Steuergerechtigkeits-Initiative)». Volksinitiative und indirekter Gegenvorschlag (Bundesgesetz über die Individualbesteuerung)
-- **Area:** marriage and family
-- **Lobbies:** Ja: RL 10, S 9, G 3, GL 1. Nein: M-E 14, V 7. Abstain: M-E 1
-- Meaning: **Ja** = for the committee majority's proposal on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (Hegglin). _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: An amendment, an article or one point ('Art. 33 Abs. 3bis DBG'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (amendment read, side unclear: Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read )
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `sr-7254` in config/ch_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ch --confirm sr-7254 --by 'Christopher Joyce'`
-
-### 17. `nr-33382` Ziffer römisch II Abs. 1 bis 3
-
-- **Why first (38 points):** amendment-level (lower); watched bill 24.026; close: 99-94; split V (1 against their group); meaning line ready.
-- **When / result:** 2024-09-25; Nationalrat; Ja 99, Nein 94
-- **On:** «Für eine zivilstandsunabhängige Individualbesteuerung (Steuergerechtigkeits-Initiative)». Volksinitiative und indirekter Gegenvorschlag (Bundesgesetz über die Individualbesteuerung)
-- **Area:** marriage and family
-- **Lobbies:** Ja: S 39, RL 28, G 22, GL 9, V 1. Nein: V 63, M-E 31
-- Meaning: **Ja** = for the committee majority's proposal on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (gemäss BR). _(by rule, from the vote's wording and the bill)_
-- **Proposed:** procedural: evidence only, places nobody (Not scored (amendment reading, 2026-10-12): Concerns the entry-into-force and transitional paragraphs of the individual taxation bill; a drafting and timing mat)
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-- **Sign:** `python3 tools/country_5ca.py --cc ch --confirm nr-33382 --by 'Christopher Joyce'`
-
-### 18. `nr-31644` Eintreten
+### 11. `nr-31644` Eintreten
 
 - **Why first (38 points):** a vote on the whole text; tier 1; meaning line quotes the source.
 - **When / result:** 2023-12-19; Nationalrat; Ja 126, Nein 65, Abstain 1
@@ -226,7 +138,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 21.504: CitizenGO's position on 'Bei häuslicher Gewalt d))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `nr-31644` in config/ch_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ch --confirm nr-31644 --by 'Christopher Joyce'`
 
-### 19. `sr-6406` Abstimmung über Punkt 1 der Motion
+### 12. `sr-6406` Abstimmung über Punkt 1 der Motion
 
 - **Why first (37 points):** tier 1; close: 22-21; split M-E, RL (7 against their group); meaning line quotes the source.
 - **When / result:** 2024-03-13; Ständerat; Ja; Ja 22, Nein 21, Abstain 2
@@ -238,29 +150,113 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Abstimmung über Punkt 1 der Motion'): read the question put, then write yea/nay.))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `sr-6406` in config/ch_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ch --confirm sr-6406 --by 'Christopher Joyce'`
 
-### 20. `sr-8156` Abstimmung über alle noch offenen Bestimmungen
+### 13. `nr-35936` Proposition de la commission (ne pas donner suite)
 
-- **Why first (36 points):** amendment-level (lower); tier 1; contested: 25-17; split M-E, S, V (9 against their group); meaning line ready; this year.
-- **When / result:** 2026-03-16; Ständerat; ja; Ja 25, Nein 17
-- **On:** Schweizerisches Zivilgesetzbuch (Doppelnamen bei der Eheschliessung)
+- **Why first (30 points):** amendment-level (lower); tier 1; split G, M-E, S, V (31 against their group); meaning line quotes the source; this year.
+- **When / result:** 2026-03-20; Nationalrat; Ja 108, Nein 33, Abstain 40
+- **On:** Annexion von Bergkarabach. Freilassung der politischen Gefangenen in Aserbaidschan
+- **Area:** free speech and civil liberties
+- **Lobbies:** Ja: S 32, V 21, M-E 21, RL 20, GL 10, G 4. Nein: V 23, S 6, M-E 3, G 1. Abstain: V 17, G 15, RL 5, M-E 3
+- Meaning: **Ja** = for the committee's proposal (ne pas donner suite) on the text “Annexion von Bergkarabach. Freilassung der politischen Gefangenen in Aserbaidschan”; **Nein** = for the CN Vontobel's proposal (donner suite). _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('Proposition de la commission (ne pas donner suite)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Proposition de la commission (ne pas donner suite)'): which side is ours depends on its text, which ))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `nr-35936` in config/ch_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ch --confirm nr-35936 --by 'Christopher Joyce'`
+
+### 14. `nr-28996` Antrag der Mehrheit (keine Folge geben)
+
+- **Why first (27 points):** tier 1; close-ish: 104-86; split M-E (4 against their group); meaning line quotes the source.
+- **When / result:** 2022-06-16; Nationalrat; Ja 104, Nein 86, Abstain 1
+- **On:** Entschädigung für Opfer von Menschenhandel (Art. 182 StGB)
+- **Area:** prostitution and trafficking
+- **Lobbies:** Ja: V 54, RL 26, M-E 24. Nein: S 38, G 28, GL 15, M-E 4, - 1. Abstain: RL 1
+- Meaning: **Ja** = for the committee majority's proposal (keine Folge geben) on the text “Entschädigung für Opfer von Menschenhandel (Art. 182 StGB)”; **Nein** = for the committee minority's proposal (Folge geben). _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: The kind of vote could not be read from its wording ('Antrag der Mehrheit (keine Folge geben)'): read the question put, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Antrag der Mehrheit (keine Folge geben)'): read the question put, then write yea/nay.))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `nr-28996` in config/ch_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ch --confirm nr-28996 --by 'Christopher Joyce'`
+
+### 15. `nr-36318` Proposition de la majorité (donner suite à l'initiative)
+
+- **Why first (26 points):** tier 1; split M-E, V (4 against their group); meaning line quotes the source; this year.
+- **When / result:** 2026-06-09; Nationalrat; Ja 124, Nein 62, Abstain 6
+- **On:** Übergangsregelung zur Verlängerung der Lagerfrist für kryokonservierte Eizellen
+- **Area:** surrogacy and embryology
+- **Lobbies:** Ja: S 39, RL 27, M-E 25, G 23, GL 9, V 1. Nein: V 59, M-E 3. Abstain: V 4, M-E 2
+- Meaning: **Ja** = for the committee majority's proposal (donner suite à l'initiative) on the text “Übergangsregelung zur Verlängerung der Lagerfrist für kryokonservierte Eizellen”; **Nein** = for the committee minority's proposal (ne pas donner suite à l'initiative). _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: The kind of vote could not be read from its wording ('Proposition de la majorité (donner suite à l'initiative)'): read the question put, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Proposition de la majorité (donner suite à l'initiative)'): read the question put, the))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `nr-36318` in config/ch_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ch --confirm nr-36318 --by 'Christopher Joyce'`
+
+### 16. `nr-32003` (gilt auch für 22.311 Kt. Iv. BS)
+
+- **Why first (26 points):** tier 1; contested: 77-99; split M-E, RL (8 against their group); meaning line quotes the source.
+- **When / result:** 2024-03-05; Nationalrat; Ja 77, Nein 99, Abstain 13
+- **On:** Verbot von Konversionstherapien
+- **Area:** conversion practices, sex-based rights
+- **Lobbies:** Ja: S 38, G 21, GL 10, RL 5, M-E 3. Nein: V 61, M-E 23, RL 15. Abstain: RL 7, M-E 4, V 2
+- Meaning: **Ja** = for the committee majority's proposal (Folge geben) on the text “Verbot von Konversionstherapien”; **Nein** = for the committee minority's proposal (keine Folge geben). _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: The kind of vote could not be read from its wording ('(gilt auch für 22.311 Kt. Iv. BS)'): read the question put, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('(gilt auch für 22.311 Kt. Iv. BS)'): read the question put, then write yea/nay.))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `nr-32003` in config/ch_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ch --confirm nr-32003 --by 'Christopher Joyce'`
+
+### 17. `nr-33335` Antrag der Mehrheit (Abschreibung)
+
+- **Why first (25 points):** tier 1; contested: 110-77; split M-E, V (7 against their group); meaning line quotes the source.
+- **When / result:** 2024-09-24; Nationalrat; Ja 110, Nein 77, Abstain 3
+- **On:** Für eine Übernahme der Arztkosten bei Schwangerschaftsabbrüchen vor der dreizehnten Woche
+- **Area:** abortion
+- **Lobbies:** Ja: V 58, RL 27, M-E 25. Nein: S 38, G 23, GL 9, M-E 4, V 3. Abstain: V 1, M-E 1, RL 1
+- Meaning: **Ja** = for the committee majority's proposal (Abschreibung) on the text “Für eine Übernahme der Arztkosten bei Schwangerschaftsabbrüchen vor der dreizehnten Woche”; **Nein** = for the committee minority's proposal (keine Abschreibung). _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: The kind of vote could not be read from its wording ('Antrag der Mehrheit (Abschreibung)'): read the question put, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Antrag der Mehrheit (Abschreibung)'): read the question put, then write yea/nay.))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `nr-33335` in config/ch_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ch --confirm nr-33335 --by 'Christopher Joyce'`
+
+### 18. `sr-6450` Art. 8 Ziff. 47quinquies
+
+- **Why first (25 points):** amendment-level (lower); tier 1; close: 22-20; split G, V (2 against their group); meaning line quotes the source.
+- **When / result:** 2024-05-27; Ständerat; Ja; Ja 22, Nein 20
+- **On:** Legislaturplanung 2023-2027
 - **Area:** marriage and family
-- **Lobbies:** Ja: RL 11, M-E 7, G 3, S 2, GL 1, V 1. Nein: V 6, M-E 6, S 5
-- Meaning: **Ja** = backing the committee majority's wording, matching the National Council, for the remaining provisions of the double-surname marriage law; **Nein** = backing the alternative wording proposed by the Sommaruga minority for the remaining provisions of the double-surname marriage law. _(read by the free session judge)_
-- **Proposed:** procedural: evidence only, places nobody (Not scored (amendment reading, 2026-10-12): Procedural or detail vote on the double-surname law for spouses and children; naming rules have no CitizenGO stake.)
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-- **Sign:** `python3 tools/country_5ca.py --cc ch --confirm sr-8156 --by 'Christopher Joyce'`
+- **Lobbies:** Ja: RL 10, S 8, G 2, GL 1, V 1. Nein: M-E 13, V 6, G 1
+- Meaning: **Ja** = for the committee majority's proposal on the text “Legislaturplanung 2023-2027”; **Nein** = for the committee minority's proposal (Binder). _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('Art. 8 Ziff. 47quinquies'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Art. 8 Ziff. 47quinquies'): which side is ours depends on its text, which the store does not hold. R))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `sr-6450` in config/ch_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ch --confirm sr-6450 --by 'Christopher Joyce'`
+
+### 19. `nr-24345` Proposition de la majorité (entrer en matière)
+
+- **Why first (24 points):** tier 1; split M-E, V (34 against their group); meaning line quotes the source.
+- **When / result:** 2020-06-11; Nationalrat; Ja 152, Nein 39, Abstain 4
+- **On:** Ehe für alle
+- **Area:** conversion practices, sex-based rights, marriage and family, migration
+- **Lobbies:** Ja: S 39, G 29, RL 27, V 24, M-E 16, GL 16, - 1. Nein: V 29, M-E 10. Abstain: M-E 3, V 1
+- Meaning: **Ja** = for the committee majority's proposal (entrer en matière) on the text “Ehe für alle”; **Nein** = for the committee minority's proposal (ne pas entrer en matière). _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: The kind of vote could not be read from its wording ('Proposition de la majorité (entrer en matière)'): read the question put, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Proposition de la majorité (entrer en matière)'): read the question put, then write ye))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `nr-24345` in config/ch_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ch --confirm nr-24345 --by 'Christopher Joyce'`
+
+### 20. `nr-24416` Art. 2
+
+- **Why first (21 points):** amendment-level (lower); tier 1; contested: 114-76; split GL, M-E, RL (13 against their group); meaning line quotes the source.
+- **When / result:** 2020-06-17; Nationalrat; Ja 114, Nein 76, Abstain 3
+- **On:** Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag
+- **Area:** religious freedom
+- **Lobbies:** Ja: S 36, G 28, RL 25, GL 14, M-E 10, - 1. Nein: V 53, M-E 20, RL 2, GL 1. Abstain: S 2, GL 1
+- Meaning: **Ja** = for the committee majority's proposal (to reject) on the text “Ja zum Verhüllungsverbot. Volksinitiative und indirekter Gegenvorschlag”; **Nein** = for the committee minority's proposal (recommandation d'accepter l'iv.pop.). _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('Art. 2'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Art. 2'): which side is ours depends on its text, which the store does not hold. Read it, then write))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `nr-24416` in config/ch_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ch --confirm nr-24416 --by 'Christopher Joyce'`
 
 ## By area (rank in the whole list)
 
-- **abortion** (13 waiting): #8 `sr-6341` 2024-02-28, 52 pts; #18 `nr-31644` 2023-12-19, 38 pts; #34 `nr-33335` 2024-09-24, 25 pts
-- **conversion practices** (8 waiting): #3 `nr-25923` 2020-12-18, 64 pts; #7 `nr-24348` 2020-06-11, 54 pts; #32 `nr-32003` 2024-03-05, 26 pts
+- **abortion** (7 waiting): #8 `sr-6341` 2024-02-28, 52 pts; #11 `nr-31644` 2023-12-19, 38 pts; #17 `nr-33335` 2024-09-24, 25 pts
+- **conversion practices** (8 waiting): #3 `nr-25923` 2020-12-18, 64 pts; #7 `nr-24348` 2020-06-11, 54 pts; #16 `nr-32003` 2024-03-05, 26 pts
 - **sex-based rights** (14 waiting): #2 `nr-38765` 2026-09-22, 66 pts; #3 `nr-25923` 2020-12-18, 64 pts; #7 `nr-24348` 2020-06-11, 54 pts
-- **free speech and civil liberties** (3 waiting): #9 `sr-7179` 2024-12-18, 44 pts; #24 `nr-35936` 2026-03-20, 30 pts; #63 `nr-31475` 2023-12-06, 8 pts
+- **free speech and civil liberties** (3 waiting): #9 `sr-7179` 2024-12-18, 44 pts; #13 `nr-35936` 2026-03-20, 30 pts; #27 `nr-31475` 2023-12-06, 8 pts
 - **religious freedom** (8 waiting): #1 `nr-24487` 2020-06-19, 71 pts; #5 `nr-24486` 2020-06-19, 61 pts; #6 `nr-23561` 2019-12-12, 61 pts
-- **marriage and family** (50 waiting): #3 `nr-25923` 2020-12-18, 64 pts; #4 `nr-36346` 2026-06-11, 62 pts; #7 `nr-24348` 2020-06-11, 54 pts
-- **surrogacy and embryology** (1 waiting): #31 `nr-36318` 2026-06-09, 26 pts
+- **marriage and family** (13 waiting): #3 `nr-25923` 2020-12-18, 64 pts; #4 `nr-36346` 2026-06-11, 62 pts; #7 `nr-24348` 2020-06-11, 54 pts
+- **surrogacy and embryology** (1 waiting): #15 `nr-36318` 2026-06-09, 26 pts
 - **migration** (12 waiting): #2 `nr-38765` 2026-09-22, 66 pts; #3 `nr-25923` 2020-12-18, 64 pts; #4 `nr-36346` 2026-06-11, 62 pts
-- **prostitution and trafficking** (4 waiting): #8 `sr-6341` 2024-02-28, 52 pts; #18 `nr-31644` 2023-12-19, 38 pts; #19 `sr-6406` 2024-03-13, 37 pts
+- **prostitution and trafficking** (4 waiting): #8 `sr-6341` 2024-02-28, 52 pts; #11 `nr-31644` 2023-12-19, 38 pts; #12 `sr-6406` 2024-03-13, 37 pts
 
 ## How the points work
 

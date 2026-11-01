@@ -5,6 +5,14 @@
 
 *Sitting this week:* House sitting (plenary Thu 29, Fri 30, Mon 2, Tue 3, Wed 4, Thu 5 and Fri 6 Nov) · Senate sitting (plenary Tue 3 Nov)
 
+## Big dates
+
+> **BIG DATE** · **Tuesday 3 November** · SENATE · assisted dying · parental rights and education · free speech and civil liberties
+>
+> **[Resuming debate on the motion of the Honourable Senator Wallin, seconded by the Honourable Senator Quinn, for the second reading of Bill S-231, An Act to amend the Criminal Code. -](https://sencanada.ca/en/content/sen/chamber/451/orderpaper/099op_2026-11-03-e)**, Senate (Order Paper); also on the agenda: Second reading of Bill S-240, An Act to amend the Criminal Code of the Charter; Second reading of Bill S-252, An Act to amend the Criminal Code. -.
+>
+> *Context:* Senate debate on second reading of Bill S-231, which amends the Criminal Code on medical assistance in dying, may resume, and the bill bears on the legal rules for assisted dying.
+
 ## This week · Thu 29 October to Sun 8 November
 
 | When | Where | What | Issue |
@@ -12,7 +20,7 @@
 | Fri 30 Oct | HOUSE | [C-41, Medical Assistance in Dying Safeguards Act: Second reading (first time debated)](https://www.ourcommons.ca/DocumentViewer/en/house/latest/projected-business), House of Commons | assisted dying |
 | Mon 2 Nov | SENATE | [Bill S-235, An Act respecting the National Strategy to Combat Human Trafficking](https://sencanada.ca/en/committees/RIDR/noticeofmeeting/708165/45-1), Human Rights | prostitution and trafficking |
 | Tue 3 Nov | SENATE | [Case of privilege concerning the leak of information relating to the first report of the Special Joint Committee on Medical Assistance in Dying; Pursuant to rule 12-7, consideration of possible amendments to the Rules](https://sencanada.ca/en/committees/RPRD/noticeofmeeting/708724/45-1), Rules, Procedures and the Rights of Parliament | assisted dying |
-| Tue 3 Nov | SENATE | [Resuming debate on the motion of the Honourable Senator Wallin, seconded by the Honourable Senator Quinn, for the second reading of Bill S-231, An Act to amend the Criminal Code. -](https://sencanada.ca/en/content/sen/chamber/451/orderpaper/099op_2026-11-03-e), Senate (Order Paper); also on the agenda: Second reading of Bill S-240, An Act to amend the Criminal Code of the Charter; Second reading of Bill S-252, An Act to amend the Criminal Code. -. *Watched: Senate MAID bill.* | assisted dying · parental rights and education · free speech and civil liberties |
+| **Tue 3 Nov · BIG DATE** | SENATE | **[Resuming debate on the motion of the Honourable Senator Wallin, seconded by the Honourable Senator Quinn, for the second reading of Bill S-231, An Act to amend the Criminal Code. -](https://sencanada.ca/en/content/sen/chamber/451/orderpaper/099op_2026-11-03-e)**, Senate (Order Paper); also on the agenda: Second reading of Bill S-240, An Act to amend the Criminal Code of the Charter; Second reading of Bill S-252, An Act to amend the Criminal Code. -. *Senate debate on second reading of Bill S-231, which amends the Criminal Code on medical assistance in dying, may resume, and the bill bears on the legal rules for assisted dying.* | assisted dying · parental rights and education · free speech and civil liberties |
 
 ## Further afield · Mon 9 November to 3 January
 
@@ -117,6 +125,8 @@
 |---|---|---|---|---|
 | [C-41](https://www.parl.ca/legisinfo/en/bill/45-1/c-41) Medical Assistance in Dying Safeguards Act | Assisted dying | Government Bill | At second reading in the House of Commons (last stage: First reading in the House of Commons, 2026-10-27) | Sean Fraser |
 
+- *C-41, judge 3/3: A government bill amending the Criminal Code on assisted dying, now at second reading. Its safeguards will set the terms of Canada's regime, so it is a live trigger for our opposition work.*
+
 ### Live bills (11)
 
 *Bills of the 45th Parliament, 1st session, on our ground, without Royal Assent and not defeated. Ordered by how far through, then by date. 'Outside the Order of Precedence' is a private member's bill not yet drawn for debate.*
@@ -150,16 +160,32 @@
 
 - **House**, [2026-10-23](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-154/hansard): Canadian Space Launch Act (C-28). 1 speech(es) by Dean Allison (CPC 1). *Areas: Free speech, privacy and civil liberties.*
   - *Source: openparliament.ca (republishing House of Commons data).*
+  - Dean Allison (CPC): Dean Allison said the Conservatives do not oppose developing a space industry but object to the government's poor record on transparency in how it handles bills.
 - **House**, [2026-10-23](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-154/hansard): Patrick Beatty. 1 speech(es) by Sandra Cobena (CPC 1). *Areas: Organ donation and transplant ethics.*
   - *Source: openparliament.ca (republishing House of Commons data).*
+  - Sandra Cobena (CPC): Sandra Cobena paid tribute to Patrick Beatty, a friend and long-time Conservative activist who died in a car accident, and offered condolences to the Beatty family.
 - **House**, [2026-10-27](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-156/hansard): Medical Assistance in Dying Safeguards Act (C-41). 1 speech(es) by Hon. Sean Fraser (Lib 1). *Areas: Assisted dying.*
+  - Hon. Sean Fraser (Lib): The Minister of Justice moved for leave to introduce Bill C-41, which amends the Criminal Code, including its medical assistance in dying provisions, and makes related amendments to other Acts.
 - **House**, [2026-10-27](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-156/hansard): Business of Supply - Opposition Motion-Appearance of the Prime Minister before the Standi…. 1 speech(es) by Alexis Brunelle-Duceppe (BQ 1). *Areas: Free speech, privacy and civil liberties.*
+  - Alexis Brunelle-Duceppe (BQ): The member argued the government is setting aside its principles and values under the pretext of a trade war, and asked whether Canada shares values with Turkey and Saudi Arabia.
 - **House**, [2026-10-27](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-156/hansard): Business of the House. 1 speech(es) by Hon. Kevin Lamoureux (Lib 1). *Areas: Parental rights education, Free speech, privacy and civil liberties.*
+  - Hon. Kevin Lamoureux (Lib): The member moved that on Wednesday 28 October the House sit until midnight solely to debate Bill C-34, which would enact the Digital Safety Act and a Digital Safety Commission.
 - **House**, [2026-10-27](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-156/hansard): Concurrence in Committee Reports - Human Resources, Skills and Social Development and the…. 1 speech(es) by Frank Caputo (CPC 1). *Areas: Freedom of religion.*
+  - Frank Caputo (CPC): The member argued the attestation of belief required for the Canada summer jobs grant was unconstitutional and offended freedom of conscience and religion, and asked another member to renounce it.
 - **Senate**, [2026-10-28](https://sencanada.ca/en/content/sen/chamber/451/debates/097db_2026-10-28-e): International Trade - Trade Diversification. 3 speech(es) by Hon. Leo Housakos, Hon. Pierre Moreau, Senator Moreau. *Areas: Free speech, privacy and civil liberties, Freedom of religion.*
+  - Hon. Leo Housakos: The member said trade diversification is understood but criticised the Prime Minister meeting President Erdoğan over Türkiye's human rights record, asking if small trade gains justify it.
+  - Hon. Pierre Moreau: The member said the government raises human rights issues, including labour rights and freedom of expression, with all trading partners including Türkiye, and disagreed with the figures given.
+  - Senator Moreau: The member said the global economic order has changed and requires adaptation, but the government will not waver on human rights, which it raises with every trading partner.
 - **House**, [2026-10-28](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-157/hansard): Points of Order - Bill C-41-Proposal to Apply Standing Order 69.1. 1 speech(es) by Andrew Lawton (CPC 1). *Areas: Assisted dying.*
+  - Andrew Lawton (CPC): The member asked the Speaker to divide Bill C-41 for voting, arguing it holds two separate principles: halting MAID expansion for mental illness alone, and allowing advance requests.
 - **House**, [2026-10-28](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-157/hansard): Safe Social Media Act (C-34). 39 speech(es) by Hon. Kevin Lamoureux, Melissa Lantsman, Helena Konanz, Hon. Karina Gould, Connie Cody and 20 more (Lib 15, CPC 12, GP 2). *Areas: Assisted dying, Parental rights education, Free speech, privacy and civil liberties.*
+  - Hon. Kevin Lamoureux: The member said Bill C-34 would create a digital safety act regulating major social media services, AI chat services and some other online services, enforced by a safety commission.
+  - Melissa Lantsman (CPC): The member said children are being harmed online by algorithms, bullying and predators, and that Bill C-34 should be judged on whether it actually keeps people safe.
+  - Helena Konanz (CPC): The member said social media has created serious mental health and addiction challenges for children and teens, and said smartphones, algorithms and AI models have worsened the problem.
 - **House**, [2026-10-28](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-157/hansard): Protecting Young Persons from Exposure to Pornography Act (S-209). 6 speech(es) by Alexis Deschênes, Jeremy Patzer, Louis Villeneuve, Eric Melillo, Jessica Fancy and 1 more (CPC 3, Lib 2, BQ 1). *Areas: Parental rights education, Free speech, privacy and civil liberties.*
+  - Alexis Deschênes (BQ): The member said the Bloc Québécois supports Bill S-209 because online activity should be regulated more and children's exposure to pornography can harm healthy sexual development.
+  - Jeremy Patzer (CPC): The member backed the Senate bill on children accessing pornography online, saying parents want to keep children away from anything harmful to their development.
+  - Louis Villeneuve (Lib): The member said Bill S-209 addresses children's online safety, citing a relative who became addicted to pornography at 10, and said people want government measures to protect young people.
 
 ### Committees: witnesses on our ground (none this week; last 30 days: 3 testimony)
 
@@ -207,9 +233,9 @@
 - Countdown: the tables read the shared agenda (country_agenda, src/agendas/ca.py: the House's committee notices, Projected Order of Business and sitting calendar; the Senate's committee schedule and Order Paper), 4 row(s) on our ground or watched to Sun 3 Jan; agenda read Thu 29 Oct (agenda run 2026-10-29), 149 point(s), 6 on our ground or watched.
 - The agenda's own state: House committees: 36 meeting(s) noticed to 2026-11-17; the House's Projected Order of Business covers sitting 159 (2026-10-30) only; the House sits on 27 day(s) to 2026-12-31; Senate committees: 30 meeting(s) scheduled; the Senate's Order Paper for 2026-11-03: 50 bill item(s) that may be called.
 - Left out of the tables: 1 item the judge scored 0.
-- Big dates are rows the free session judge scored 3 (0 of 4 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Big dates are rows the free session judge scored 3 (3 of 4 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - **Secondary legislation:** Canada Gazette Parts I and II (mirrored) and the Scrutiny of Regulations committee's minutes: read 2026-10-29, 391 in the window, 8 on our ground (gap: www.parl.ca refuses our address (403 since 21 October 2026), so the Scrutiny of Regulations committee's minutes are not asked for; no committee step is recorded).
-- **Collected:** 4136 House and 404 Senate divisions (154 on our ground, members' votes with their caucus at the vote), 2905 bills (196 this session), 1811 House and 1177 Senate sittings read, 4015 committee meetings read, House and Senate (7535 witness testimonies on our ground; 89 committee reports), 6376 petitions (1673 judged), 1524 Gazette issues, 1013 Supreme Court judgments and 158 leave decisions. Last pull: 2026-10-27.
+- **Collected:** 4136 House and 404 Senate divisions (154 on our ground, members' votes with their caucus at the vote), 2905 bills (196 this session), 1811 House and 1177 Senate sittings read, 4015 committee meetings read, House and Senate (7535 witness testimonies on our ground; 89 committee reports), 6376 petitions (1673 judged), 1524 Gazette issues, 1013 Supreme Court judgments and 158 leave decisions. Last pull: 2026-10-29.
 - **Read with a lag:** the Debates (Hansard) are read when the House publishes them, so the last sitting or two of a week can arrive next week; the Supreme Court's pages stop at Lexum's bot check and resume next run.
 - **Not collected:** the full House Order Paper (only the next sitting's Projected Order of Business), bill texts (PDF), the text of written-question responses, provincial legislatures and courts (CanLII needs a key).
 - **Unscored:** testimony, committee reports and the Gazette. The judge scores petitions and Supreme Court judgments (tools/ca_triage.py) and, since 22 October 2026, divisions, bills, debates and written questions (tools/edition_judge.py).

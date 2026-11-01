@@ -2,9 +2,15 @@
 
 _Nationalrat and Ständerat. Edition 7, covering 25 October 2026 to 31 October 2026. Weekly, to Chris by DM._
 
-*Sitting this week:* Federal Assembly: nothing on the published agenda; no sittings ahead in the open data (the councils sit only in session) · Canton Zh: on its agenda Mon 2, Tue 3, Thu 5 and Fri 6 Nov · Canton Vd: on its agenda Tue 3 Nov · Canton So: on its agenda Tue 3 Nov · Canton Ge: on its agenda Thu 5 Nov · Canton Bl: on its agenda Thu 5 Nov
+*Sitting this week:* Federal Assembly: nothing on the published agenda; no sittings ahead in the open data (the councils sit only in session) · Canton Zh: on its agenda Mon 2, Tue 3, Thu 5 and Fri 6 Nov · Canton So: on its agenda Tue 3 Nov · Canton Ge: on its agenda Thu 5 Nov · Canton Bl: on its agenda Thu 5 Nov
 
 ## Big dates
+
+> **BIG DATE** · **Monday 2 November** · CANTON ZH · conversion practices
+>
+> **[Standesinitiative: Konversionsmassnahmen wirksam verbieten (Reduzierte Debatte)](https://parlzhcdws.cmicloud.ch/parlzh3/cdws/Files/baef93ec4f4c4de5942fe6d56d780a95-332/1/pdf)**, debate, Kantonsrat.
+>
+> *Why it matters:* The Zurich cantonal council holds a shortened debate on a cantonal initiative calling for an effective ban on conversion practices, which bears on how such practices are regulated.
 
 > **BIG DATE** · **Monday 30 November** · CANTON SG · assisted dying
 >
@@ -17,19 +23,18 @@ _Nationalrat and Ständerat. Edition 7, covering 25 October 2026 to 31 October 2
 | When | Where | What | Issue |
 |---|---|---|---|
 | Mon 2 Nov | CANTON ZH | [Lernen aus Femiziden: Standardisierte indikatorengestütztes Monitoring und interdisziplinäre Reviews](https://parlzhcdws.cmicloud.ch/parlzh3/cdws/Files/baef93ec4f4c4de5942fe6d56d780a95-332/1/pdf), chamber business, Kantonsrat | sex-based rights |
-| Mon 2 Nov | CANTON ZH | [Standesinitiative: Konversionsmassnahmen wirksam verbieten (Reduzierte Debatte)](https://parlzhcdws.cmicloud.ch/parlzh3/cdws/Files/baef93ec4f4c4de5942fe6d56d780a95-332/1/pdf), debate, Kantonsrat | conversion practices |
-| Tue 3 Nov | CANTON VD | [EMPL modifiant : - la loi du 4 juillet 2006 sur l'exécution des condamnations pénales - la loi du 7 novembre 2006 sur l'exécution de la détention avant jugement](https://www.vd.ch/gc/seances-du-grand-conseil/point-seance/point/cf87006a-94a7-4f34-983c-158e5604b2b0/meeting/1033714), chamber business, Grand Conseil | sex-based rights |
+| **Mon 2 Nov · BIG DATE** | CANTON ZH | **[Standesinitiative: Konversionsmassnahmen wirksam verbieten (Reduzierte Debatte)](https://parlzhcdws.cmicloud.ch/parlzh3/cdws/Files/baef93ec4f4c4de5942fe6d56d780a95-332/1/pdf)**, debate, Kantonsrat. *The Zurich cantonal council holds a shortened debate on a cantonal initiative calling for an effective ban on conversion practices, which bears on how such practices are regulated.* | conversion practices |
 | Tue 3 Nov | CANTON SO | [Interpellation André Wyss (EVP, Rohr): Ausstieg aus der Prostitution/Sexarbeit und berufliche Neuorientierung](https://ratsinfo.so.ch/sessionen/2), questions, Kantonsrat | prostitution and trafficking |
 | Tue 3 Nov | CANTON SO | [Petition «Aufforderung zur gesetzlichen Verankerung der vollständigen Freiwilligkeit, Gleichbehandlung und Kostenfreiheit der E-ID»](https://ratsinfo.so.ch/sessionen/2), petition, Kantonsrat | free speech and civil liberties |
-| Thu 5 Nov | CANTON GE | [Initiative populaire cantonale « Pour une contraception gratuite »](https://ge.ch/grandconseil/sessions/seances-odj-lion/115/?session=154), chamber business, Grand Conseil | abortion |
+| Thu 5 Nov | CANTON GE | [Initiative populaire cantonale « Pour une contraception gratuite »](https://ge.ch/grandconseil/sessions/seances-odj-lion/115/?session=154), chamber business, Grand Conseil. *Geneva Grand Council takes up a cantonal popular initiative titled "For free contraception", which relates to reproductive health policy.* | abortion |
 | Thu 5 Nov | CANTON BL | [Perspektive Berufsbildung: Geschlechtergerechte MINT-Förderung ab Kindergartenbeginn](https://baselland.talus.ch/de/politik/cdws/sitzung.php?gid=9f426350842b4bd4a7b1b097bebc88a7), chamber business, Landrat; also on the agenda: Verbindlicher Deutscherwerb für Eltern schulpflichtiger Kinder und Einschränkung des | sex-based rights · parental rights and education |
-| Thu 5 Nov | CANTON GE | [Rapport de la commission de la santé chargée d'étudier la proposition de résolution de Céline Bartolomucci, Sophie Bobillier, David Martin, Emilie Fernandez, Marjorie de Chastonay, Julien Nicolet-dit-Félix](https://ge.ch/grandconseil/sessions/seances-odj-lion/115/?session=154), motion, Grand Conseil; also on the agenda: Rapport du Conseil d'Etat au Grand Conseil sur la motion de Léna Strasser | marriage and family · surrogacy and embryology |
+| Thu 5 Nov | CANTON GE | [Rapport de la commission de la santé chargée d'étudier la proposition de résolution de Céline Bartolomucci, Sophie Bobillier, David Martin, Emilie Fernandez, Marjorie de Chastonay, Julien Nicolet-dit-Félix](https://ge.ch/grandconseil/sessions/seances-odj-lion/115/?session=154), motion, Grand Conseil; also on the agenda: Rapport du Conseil d'Etat au Grand Conseil sur la motion de Léna Strasser. *Geneva Grand Council considers a health committee report on a resolution asking the Federal Assembly to allow single women access to medically assisted reproduction, which concerns assisted reproduction and family law.* | marriage and family · surrogacy and embryology |
 
 ## Further afield · Mon 9 November to 3 January
 
 | When | Where | What | Issue |
 |---|---|---|---|
-| Wed 11 Nov | CANTON BS | [Gesichtserkennungs-Software für Kantonspolizei und Staatsanwaltschaft](https://grosserrat.bs.ch/ratsbetrieb/ratsprotokolle), chamber business, Grosser Rat, then Wed 18 Nov | free speech and civil liberties |
+| Wed 11 Nov | CANTON BS | [Gesichtserkennungs-Software für Kantonspolizei und Staatsanwaltschaft](https://grosserrat.bs.ch/ratsbetrieb/ratsprotokolle), chamber business, Grosser Rat, then Wed 18 Nov. *The cantonal Grosser Rat takes up facial recognition software for the cantonal police and public prosecutor, which concerns surveillance and civil liberties.* | free speech and civil liberties |
 | Wed 11 Nov | CANTON VS | [Interpellation Rahel Zimmermann, PS, Lisa Salamin, PS, und Noémie Constantin, PS: Deepfakes, pornografische Inhalte und digitale sexualisierte Gewalt im Kanton Wallis 2026.05.137](https://parlement.vs.ch/app/de/search/parl_session/280737), questions, Grand Conseil. *The Valais Grand Council hears an interpellation from three Socialist members on deepfakes, pornographic content and digital sexualised violence in the canton, which bears on online content and sexual exploitation.* | free speech and civil liberties · prostitution and trafficking |
 | Thu 12 Nov | CANTON VS | [Motion Marie-Claude Schöpfer-Pfaffen, neo - Die sozialliberale Mitte, Caroline Kreuzer-Pfammatter, neo - Die sozialliberale Mitte, Philipp Loretan, neo - Die sozialliberale Mitte, und Marco Wenger, neo](https://parlement.vs.ch/app/de/search/parl_session/280737), motion, Grand Conseil; also on the agenda: Motion Sarah Constantin, PS, Françoise Métrailler, Le Centre, und Urs Juon. *The Valais Grand Council takes a motion from four members of the neo group to introduce individual taxation in the canton, which bears on how couples and families are taxed.* | sex-based rights · marriage and family |
 | Mon 23 Nov | CANTON BE | [Lernen aus Femiziden: standardisiertes, indikatorengestütztes Monitoring und interdisziplinäre Reviews](https://www.gr.be.ch/de/start/sessionen/sessionen-auswahl/sessionsdetail.html?guid=c65135376a4343ff9cc3deef915ba552), chamber business, Grosser Rat; also on the agenda: Restkostenfinanzierung der spezialisierten Palliativpflege: Abbildung; «Deepfakes im Klassenzimmer?» - Umgang mit digitaler und KI-generierter sexualisierter | assisted dying · sex-based rights · free speech and civil liberties |
@@ -74,16 +79,12 @@ _Nationalrat and Ständerat. Edition 7, covering 25 October 2026 to 31 October 2
 | ge/M3087 | - | none set | gender medicine and children | Geneva motion to put gender-transition care ('soins de transition de genre') into highly specialised medicine; noted 4 September 2026. | no change |
 | ge/M3137 | - | none set | gender medicine and children | Geneva motion for a moratorium on gender reassignment ('réassignation/conversion sexuelle') for minors; refused 23 January 2026. | no change |
 
-> **How to read this edition.** Items come from the Switzerland store, classified by taxonomy-atch v0.3, taxonomy-fr v0.4 (approved without a native read, X4) and config/watchlist-ch.yaml. 1 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own German or French, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Both councils record every member's position, with the Fraktion at the vote; the Nationalrat's tallies are counted from those positions. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-ch.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Switzerland store, classified by taxonomy-atch v0.3, taxonomy-fr v0.4 (approved without a native read, X4) and config/watchlist-ch.yaml. 2 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own German or French, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Both councils record every member's position, with the Fraktion at the vote; the Nationalrat's tallies are counted from those positions. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-ch.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
-**6 item(s) on our ground**: 1 new item, 3 stage moves, 2 court rulings; none watched.
+**5 item(s) on our ground**: 1 new item, 3 stage moves, 1 court ruling; none watched.
 Plus **5 item(s) in the Cantons**: 1 recorded vote, 1 new item, 3 stage moves; none watched (their own section below).
-
-Leading:
-- Court ruling: *1C_428/2026: Massnahmen nach Gewaltschutzgesetz* (sex-based rights)
-- Court ruling: *2C_210/2026: Erteilung einer Kurzaufenthaltsbewilligung zwecks Eheschliessung; vorsorgliche Massnahmen* (marriage and family)
 
 ### New on our ground
 
@@ -117,11 +118,8 @@ Leading:
 - **Court ruling** · ch:1C_428/2026 · 2 Oct · sex-based rights · tier 1
   *1C_428/2026: Massnahmen nach Gewaltschutzgesetz*
   Ruling of the Bundesgericht, case 1C_428/2026, Strafprozess.
+  _Judge 1/3: The Federal Supreme Court ruled on protection measures under a domestic violence law. The summary gives no detail linking it to sex-based rights, so it is background on a routine individual case._
   [Source](https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza://02-10-2026-1C_428-2026&lang=de&zoom=&type=show_document)
-- **Court ruling** · ch:2C_210/2026 · 17 Sep · marriage and family · tier 1
-  *2C_210/2026: Erteilung einer Kurzaufenthaltsbewilligung zwecks Eheschliessung; vorsorgliche Massnahmen*
-  Ruling of the Bundesgericht, case 2C_210/2026, Bürgerrecht und Ausländerrecht.
-  [Source](https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza://17-09-2026-2C_210-2026&lang=de&zoom=&type=show_document)
 
 ### Watchlist
 
@@ -156,11 +154,11 @@ The cantonal parliaments' own business on our ground: Zürich, Bern, Geneva, Vau
 
 ### Coverage
 
-- Countdown: the tables read the latest agenda run (country_agenda), 14 row(s) on our ground or watched to Sun 3 Jan; the collector reads 63 days ahead where the source publishes that far.
+- Countdown: the tables read the latest agenda run (country_agenda), 13 row(s) on our ground or watched to Sun 3 Jan; the collector reads 63 days ahead where the source publishes that far.
 - Cantonal agendas marked be, bl, bs, sg, so: Source: OpenParlData.ch (https://openparldata.ch), CC BY 4.0.
 - Secondary legislation: Bundesrat and departmental ordinances (AS) and draft ordinances in Vernehmlassung (mirrored from gov docs): read 2026-10-31, 0 in the window, 0 on our ground (gov docs last read 2026-10-31: as 127 listed, 1 on our ground; nsb 499 listed, 2 on our ground; vl 39 listed, 0 on our ground).
-- Left out of the tables: 1 item the judge scored 0.
-- Big dates are rows the free session judge scored 3 (8 of 14 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Left out of the tables: 2 items the judge scored 0.
+- Big dates are rows the free session judge scored 3 (10 of 13 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - Key questions: none on our ground scored 2 or 3 (or tier 1 while unread) in the last three weeks.
 - Store last read 31 October 2026.
 - Businesses and Nationalrat votes come from the Parliament's OData service; Ständerat votes from its session spreadsheets.
@@ -177,6 +175,6 @@ The cantonal parliaments' own business on our ground: Zürich, Bern, Geneva, Vau
 - Lucerne, Valais and the other sixteen cantons' business is not read yet ([scope](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/switzerland-cantons-scope.md)); their recorded votes (totals as published) are read from OpenParlData.ch since 23 October 2026, as are Zürich's, Ticino's, Vaud's and Geneva's.
 - Cantonal titles are matched in their own language (taxonomy-atch, taxonomy-fr, taxonomy-it for Ticino); Geneva is read through its keyword search, Vaud from its lists of pending objects, Ticino from the order of the day. Basel-Stadt, Thurgau and Basel-Landschaft fall back to their parliaments' own pages (Basel-Landschaft: its newest documents on baselland.talus.ch) if their exports and APIs fail (a gap line says so).
 - Week ahead (the Parliament Webservices' Meeting and Subject records): read 31 October 2026, 0 point(s), 0 on our ground or watched. no sittings ahead in the open data (the councils sit only in session).
-- **Left out by the noise filters** (config/edition-noise-ch.yaml, config/edition-mute-ch.yaml; never a watched item): nothing.
+- **Left out by the noise filters** (config/edition-noise-ch.yaml, config/edition-mute-ch.yaml; never a watched item): 1 item the judge scored 0.
 - Decisions: [docs/country-decisions-2026-10-10.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md).
 

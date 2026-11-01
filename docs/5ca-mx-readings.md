@@ -14,7 +14,7 @@ Counts: 1 proposed, 5 procedural (evidence only), 0 need reading, 0 confirmed (0
 
 - **When / result:** 2026-03-03; Cámara de Diputados; A favor 463, En contra 0
 - **Lobbies:** A favor: MORENA 233, PAN 67, PVEM 59, PT 42, PRI 34, MC 27, IND 1
-- Meaning: **A favor** = to approve the text “DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE TURISMO, EN…” in general and in its articles, in one vote; **En contra** = against approving it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **A favor** = to approve 66/1952 (Adds provisions to the General Tourism Law on human trafficking, strengthening anti-trafficking measures in…) in general and in its articles, in one vote; **En contra** = against approving it. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** A favor +2 (Voted A favor on 66/1952 (Adds provisions to the General Tourism Law on human trafficking, strengthening anti-traffi): for passing it, with CitizenGO's position.); En contra -2 (Voted En contra on 66/1952 (Adds provisions to the General Tourism Law on human trafficking, strengthening anti-traffi): against passing it, against CitizenGO's position.)
 - **Reasoning:** Area 12 (prostitution and trafficking). Bill direction on file for 66/1952 (CONFIRMED): passing it is WITH us -- Adds provisions to the General Tourism Law on human trafficking, strengthening anti-trafficking measures in the tourism sector. This vote is a vote on the whole text or the motion itself, so A favor is with us.
 - **Auto-check:** left for a person: not placeable (unanimous (A favor 463, En contra 0): it tells nobody apart)
@@ -24,16 +24,19 @@ Counts: 1 proposed, 5 procedural (evidence only), 0 need reading, 0 confirmed (0
 ### [ ] `dip-66-316` DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA PREVENIR, SANCIONAR Y ERRADICAR LOS DELITOS EN MATERIA DE TRATA DE PERS
 
 - 2026-10-20; Unanimous: a vote everyone cast the same way tells no member apart.
+- Meaning: **A favor** = to approve the text “DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA…” in general and in its articles, in one vote; **En contra** = against approving it. _(by rule, from the vote's wording and the bill)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `dip-66-283` DECRETO POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 199 OCTIES Y 199 NONIES DEL CÓDIGO PENAL FEDERAL Y 16 LA LEY GENERAL PARA PREVENIR, SANCIONAR Y ERRADIC
 
 - 2026-04-29; Unanimous: a vote everyone cast the same way tells no member apart.
+- Meaning: **A favor** = to approve the text “DECRETO POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 199 OCTIES Y 199 NONIES DEL…” in general (its broad terms, before the articles); **En contra** = against approving it in general. _(by rule, from the vote's wording and the bill)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `dip-66-280` DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES, EN MATERIA DE PROTECCIÓN A E
 
 - 2026-04-29; Unanimous: a vote everyone cast the same way tells no member apart.
+- Meaning: **A favor** = to approve 66/1483 (Lead initiative of the April 2026 reform of the Ley General de los Derechos de Niñas, Niños y Adolescentes…) in general and in its articles, in one vote; **En contra** = against approving it. _(by rule, from the vote's wording and the bill)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `dip-66-200` DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA LA IGUALDAD ENTRE MUJERES Y HOMBRES; DE LA LEY GENERAL DE ACCE

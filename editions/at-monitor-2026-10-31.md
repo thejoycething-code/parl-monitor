@@ -30,10 +30,9 @@ _Nationalrat and Bundesrat. Edition 6, covering 25 October 2026 to 31 October 20
 
 | Date | Where | Question | Asked / why it matters |
 |---|---|---|---|
-| Tue 27 Oct | NATIONALRAT | [XXVIII/J/7431](https://www.parlament.gv.at/gegenstand/XXVIII/J/7431): *Vollzug des Anti-Gesichtsverhüllungsgesetzes in Wien - Frist für die Beantwortung 27.12.2026 (FPÖ)* | no answer yet, due 27 Dec |
-| Fri 23 Oct | NATIONALRAT | [XXVIII/AB/6202](https://www.parlament.gv.at/gegenstand/XXVIII/AB/6202): *Bundesweite Schutzzonen vor Einrichtungen, in denen Schwangerschaftsabbrüche durchgeführt werden - Datengrundlage* | - |
-| Fri 23 Oct | NATIONALRAT | [XXVIII/AB/6203](https://www.parlament.gv.at/gegenstand/XXVIII/AB/6203): *Sexualpädagogik - Transparenz, Elternrechte und wissenschaftliche Grundlagen* | - |
-| Fri 23 Oct | NATIONALRAT | [XXVIII/AB/6208](https://www.parlament.gv.at/gegenstand/XXVIII/AB/6208): *Bundesweite Schutzzonen vor Einrichtungen, in denen Schwangerschaftsabbrüche durchgeführt werden - Datengrundlage* | - |
+| Fri 23 Oct | NATIONALRAT | [XXVIII/AB/6202](https://www.parlament.gv.at/gegenstand/XXVIII/AB/6202): *Bundesweite Schutzzonen vor Einrichtungen, in denen Schwangerschaftsabbrüche durchgeführt werden - Datengrundlage* | This is a concluded answer to a written question on the data basis for nationwide protection zones around facilities that carry out abortions; the record does not say who asked, whom, or what the answer said. It bears on proposals to restrict activity near abortion facilities. |
+| Fri 23 Oct | NATIONALRAT | [XXVIII/AB/6203](https://www.parlament.gv.at/gegenstand/XXVIII/AB/6203): *Sexualpädagogik - Transparenz, Elternrechte und wissenschaftliche Grundlagen* | This is a concluded answer to a written question on sex education, covering transparency, parents' rights and scientific foundations; the record does not say who asked, whom, or what the answer said. It bears on the role of parents in sex education. |
+| Fri 23 Oct | NATIONALRAT | [XXVIII/AB/6208](https://www.parlament.gv.at/gegenstand/XXVIII/AB/6208): *Bundesweite Schutzzonen vor Einrichtungen, in denen Schwangerschaftsabbrüche durchgeführt werden - Datengrundlage* | This is a concluded answer to a written question on the data basis for nationwide protection zones around facilities that carry out abortions; the record does not say who asked, whom, or what the answer said. It bears on proposals to restrict activity near abortion facilities. |
 | Fri 16 Oct | NATIONALRAT | [XXVIII/J/7312](https://www.parlament.gv.at/gegenstand/XXVIII/J/7312): *Inkonsequente Vollziehung des Anti-Gesichtsverhüllungsgesetzes - Frist für die Beantwortung 16.12.2026 (FPÖ)* | The FPÖ submitted a written question on inconsistent enforcement of the law banning face coverings; no answer is recorded, and the deadline for one is 16 December 2026. The law bears on religious dress such as face veils. |
 
 ## Petitions
@@ -88,21 +87,19 @@ _Nationalrat and Bundesrat. Edition 6, covering 25 October 2026 to 31 October 20
 | wien/201628 | - | none set | religious freedom | Wien: putting the school headscarf ban (Kopftuchverbot) into effect in Vienna's schools. | no change |
 | wien/201766 | - | none set | religious freedom | Wien: the Kopftuchverbot for under-14s from school year 2026/27 and parents' duty to comply. | no change |
 
-> **How to read this edition.** Items come from the Austria store, classified by taxonomy-atch v0.3 (approved without a native read, X4) and config/watchlist-at.yaml. The AI judge is off (X16): nothing has been read for relevance by a model, items are ordered by tier (watched and tier 1 first), and a tier-2 match can still be noise. Titles are the source's own German, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Votes are recorded by Klub only; member positions shown are DERIVED from the Klub vote (X5), with the Klub at the member's latest sighting. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-at.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Austria store, classified by taxonomy-atch v0.3 (approved without a native read, X4) and config/watchlist-at.yaml. 1 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own German, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Votes are recorded by Klub only; member positions shown are DERIVED from the Klub vote (X5), with the Klub at the member's latest sighting. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-at.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
 **1 item(s) on our ground**: 1 question; none watched.
 Plus **1 item(s) in the Landtage**: 1 new item; none watched (their own section below).
 
-Leading:
-- Question: *Vollzug des Anti-Gesichtsverhüllungsgesetzes in Wien - Frist für die Beantwortung 27.12.2026 (FPÖ)* (religious freedom)
-
 ### Questions
 
 - **Question** · XXVIII/J/7431 · 27 Oct · religious freedom · tier 1
   *Vollzug des Anti-Gesichtsverhüllungsgesetzes in Wien - Frist für die Beantwortung 27.12.2026 (FPÖ)*
   Written question (schriftliche Anfrage), 7431/J; in progress (stage 3 of 5).
+  _Judge 1/3: An FPÖ question on how the face covering ban is enforced in Vienna. It tests an existing law's impact on religious dress, but no change is proposed, so it is background._
   No answer yet (due 27 Dec).
   [Source](https://www.parlament.gv.at/gegenstand/XXVIII/J/7431)
 
@@ -124,7 +121,7 @@ The Land parliaments' own documents on our ground: seven of the nine Landtage, e
 - Countdown: the tables read the latest agenda run (country_agenda), 3 row(s) on our ground or watched to Sun 3 Jan; the collector reads 63 days ahead where the source publishes that far.
 - Government publications (gov_docs): nothing on our ground in the window.
 - Secondary legislation: Bundesgesetzblatt Teil II Verordnungen (RIS OGD, BgblAuth, with their texts): read 2026-10-31, 88 in the window, 1 on our ground (gap: 48 Verordnung text(s) not read this run (at most 40 a run); the next run lists these days again and reads on); Verordnungen: drafts in Begutachtung and the BGBl (mirrored from gov docs): read 2026-10-31, 0 in the window, 0 on our ground (gov docs last read 2026-10-31: begut 9 listed, 0 on our ground; bgbl 19 listed, 0 on our ground; bka 69 listed, 1 on our ground; me 25 listed, 0 on our ground; mr 104 listed, 1 on our ground; soz 24 listed, 0 on our ground).
-- Big dates are rows the free session judge scored 3 (2 of 3 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Big dates are rows the free session judge scored 3 (3 of 3 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - Store last read 31 October 2026.
 - Votes are read from the history pages of items on our ground; a namentliche Abstimmung's member names (phase 1b) are not read yet.
 - Classification is on titles only (taxonomy-atch); the Parliament's Schlagworte are stored, not matched.

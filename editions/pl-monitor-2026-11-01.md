@@ -4,25 +4,30 @@ _Sejm. Edition 5, covering 26 October 2026 to 1 November 2026. Weekly, to Chris 
 
 *Sitting this week:* Sejm sitting (plenary Thu 5 and Fri 6 Nov)
 
+## Big dates
+
+> **BIG DATE** · **Sunday 29 November** · GOVT · religious freedom
+>
+> **[Poselski projekt ustawy o zmianie niektórych ustaw w celu likwidacji Funduszu Kościelnego](https://api.sejm.gov.pl/sejm/term10/bills/RPW%2F36623%2F2026)**, consultation closes.
+>
+> *Why it matters:* Consultation closes on an MPs' bill to abolish the Church Fund and end its use to pay social insurance contributions for clergy, which bears on public funding arrangements for religious ministers.
+
 ## This week · Sun 1 to Sun 8 November
 
 | When | Where | What | Issue |
 |---|---|---|---|
-| Wed 4 Nov | SEJM | [Rozpatrzenie petycji w sprawie zmiany ustawy z dnia 26 marca 1982 r. o Trybunale Stanu (Dz.U. z 2022 r. poz. 762 ze zm.) (BKSP-153-X-1003/26)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=PET), Komisja do Spraw Petycji | free speech and civil liberties · marriage and family |
-| Wed 4 Nov | SEJM | [Pierwsze czytanie poselskiego projektu ustawy o utworzeniu Akademii Włocławskiej (druk nr 3235)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=ENM), Komisja Edukacji i Nauki | parental rights and education |
-| Wed 4 Nov | SEJM | [Rozpatrzenie poselskiego projektu ustawy o zmianie ustawy - Kodeks karny (druk nr 2210) - kontynuacja.](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=NKK), Komisja Nadzwyczajna do spraw zmian w kodyfikacjach, subcommittee. *Watched: Kodeks karny: new offence of persistently obstructing a parent's contact with a child (art. 209a).* | religious freedom · marriage and family |
-| Thu 5 Nov | SEJM | [Informacja na temat roli kultury, mediów i edukacji kulturalnej w przeciwdziałaniu mowie nienawiści oraz budowaniu odpowiedzialnej debaty publicznej](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=KSP), Komisja Kultury, Dziedzictwa Narodowego i Środków Przekazu | free speech and civil liberties |
-| Thu 5 Nov | SEJM | [Pierwsze czytanie rządowego projektu ustawy o zmianie ustawy - Prawo o szkolnictwie wyższym i nauce oraz niektórych innych ustaw (druk nr 3231)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=ENM), Komisja Edukacji i Nauki | marriage and family |
-| Thu 5 Nov | SEJM | [Informacja Ministra Cyfryzacji na temat stanu i odporności infrastruktury naziemnego nadawania programów radiowych oraz telewizyjnych w Polsce, możliwości rozwoju niezależnych sieci nadawczych DVB-T2, FM i DAB+](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=KSP), Komisja Kultury, Dziedzictwa Narodowego i Środków Przekazu, subcommittee | free speech and civil liberties |
+| Wed 4 Nov | SEJM | [Rozpatrzenie poselskiego projektu ustawy o zmianie ustawy - Kodeks karny (druk nr 2210) - kontynuacja.](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=NKK), Komisja Nadzwyczajna do spraw zmian w kodyfikacjach, subcommittee. *Sejm codification subcommittee continues examining bills amending the Criminal Code, including a new offence of persistently obstructing a parent's contact with a child, which concerns family relations.* | religious freedom · marriage and family |
+| Thu 5 Nov | SEJM | [Informacja na temat roli kultury, mediów i edukacji kulturalnej w przeciwdziałaniu mowie nienawiści oraz budowaniu odpowiedzialnej debaty publicznej](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=KSP), Komisja Kultury, Dziedzictwa Narodowego i Środków Przekazu. *Sejm culture committee hears the Culture and Digital ministers on the role of culture, media and cultural education in countering hate speech, which bears on speech regulation.* | free speech and civil liberties |
+| Thu 5 Nov | SEJM | [Informacja Ministra Cyfryzacji na temat stanu i odporności infrastruktury naziemnego nadawania programów radiowych oraz telewizyjnych w Polsce, możliwości rozwoju niezależnych sieci nadawczych DVB-T2, FM i DAB+](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=KSP), Komisja Kultury, Dziedzictwa Narodowego i Środków Przekazu, subcommittee. *Sejm culture subcommittee hears the Digital Minister, the electronic communications regulator and the broadcasting council chair on terrestrial radio and television infrastructure, competition and security, which bears on media pluralism.* | free speech and civil liberties |
 | Thu 5 Nov | SEJM | [Pierwsze czytanie poselskiego projektu ustawy o zmianie ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta (druk nr 2621)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=ZDR), Komisja Zdrowia | assisted dying |
-| Thu 5 Nov | SEJM | [Rozpatrzenie Informacji Najwyższej Izby Kontroli o wynikach kontroli „Opieka paliatywna i hospicyjna finansowana ze środków publicznych”](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=PSN), Komisja Polityki Senioralnej | assisted dying |
+| Thu 5 Nov | SEJM | [Rozpatrzenie Informacji Najwyższej Izby Kontroli o wynikach kontroli „Opieka paliatywna i hospicyjna finansowana ze środków publicznych”](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=PSN), Komisja Polityki Senioralnej. *Sejm senior policy committee considers a Supreme Audit Office report on publicly funded palliative and hospice care, which concerns end-of-life care.* | assisted dying |
 | Sat 7 Nov | GOVT | Sejm, [Poselski projekt ustawy o zmianie ustawy - Kodeks karny](https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3268), consultation closes. *Consultation closes on 7 November on a bill amending the Criminal Code to widen liability for using digital techniques, including artificial intelligence, to make pornographic content or harm people shown in intimate situations.* | free speech and civil liberties |
 
 ## Further afield · Mon 9 November to 3 January
 
 | When | Where | What | Issue |
 |---|---|---|---|
-| Sun 29 Nov | GOVT | Sejm, [Poselski projekt ustawy o zmianie niektórych ustaw w celu likwidacji Funduszu Kościelnego](https://api.sejm.gov.pl/sejm/term10/bills/RPW%2F36623%2F2026), consultation closes | religious freedom |
+| **Sun 29 Nov · BIG DATE** | GOVT | Sejm, **[Poselski projekt ustawy o zmianie niektórych ustaw w celu likwidacji Funduszu Kościelnego](https://api.sejm.gov.pl/sejm/term10/bills/RPW%2F36623%2F2026)**, consultation closes. *Consultation closes on an MPs' bill to abolish the Church Fund and end its use to pay social insurance contributions for clergy, which bears on public funding arrangements for religious ministers.* | religious freedom |
 
 ## Key questions
 
@@ -30,7 +35,7 @@ _Sejm. Edition 5, covering 26 October 2026 to 1 November 2026. Weekly, to Chris 
 
 | Date | Where | Question | Asked / why it matters |
 |---|---|---|---|
-| Mon 26 Oct | SEJM | [I 10/20691](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=20691), Maria Kurowska and 2 other(s) (PiS): *Interpelacja w sprawie stanowiska Ministerstwa Sprawiedliwości i skutków prawnych ustaw liberalizujących przepisy dotyczące aborcji* | to minister sprawiedliwości; no answer yet, due 16 Nov |
+| Mon 26 Oct | SEJM | [I 10/20691](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=20691), Maria Kurowska and 2 other(s) (PiS): *Interpelacja w sprawie stanowiska Ministerstwa Sprawiedliwości i skutków prawnych ustaw liberalizujących przepisy dotyczące aborcji* | Maria Kurowska and two other PiS members asked the Minister of Justice in an interpellation for the ministry's position on, and the legal effects of, laws liberalising abortion rules, and no answer is recorded. It bears on the legal framework for abortion. |
 
 ## Consultations
 
@@ -109,7 +114,7 @@ _Sejm. Edition 5, covering 26 October 2026 to 1 November 2026. Weekly, to Chris 
 | sk/XXVII/369/20 | - | none set | sex-based rights | Świętokrzyskie, December 2020: petition to repeal the position adopted by X/125/19. | no change |
 | sk/XXXV/486/21 | - | none set | sex-based rights | Świętokrzyskie, 22 September 2021: the position 'w sprawie poszanowania wielowiekowej tradycji i kultury Rzeczypospolitej Polskiej oraz równouprawnienia i sprawiedliwego traktowania', adopted when th… | no change |
 
-> **How to read this edition.** Items come from the Poland store, classified by taxonomy-pl v0.3 (approved without a native read, X4) and config/watchlist-pl.yaml. 1 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Polish, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every deputy's position on every vote is stored, with the club at the vote. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-pl.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Poland store, classified by taxonomy-pl v0.3 (approved without a native read, X4) and config/watchlist-pl.yaml. 3 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Polish, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every deputy's position on every vote is stored, with the club at the vote. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-pl.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
@@ -128,6 +133,14 @@ Leading:
 
 ### Petitions and consultations
 
+- **Petition or consultation** · konsultacje:RPW/36623/2026 · 30 Oct · religious freedom · tier 1
+  *Poselski projekt ustawy o zmianie niektórych ustaw w celu likwidacji Funduszu Kościelnego*
+  Consultation (Sejm): new in this edition. Status: “konsultacje publiczne (ACTIVE)”.
+  _Judge 3/3: The public consultation on abolishing the Church Fund is open until 29 November. Supporters can respond now, which makes this a direct campaign opportunity on church funding._
+  Dates: opened 30 October 2026, closes 29 November 2026.
+  In its own words: “uregulowania zasad podlegania ubezpieczeniom społecznym oraz udziału środków publicznych w finansowaniu składek na ubezpieczenia społeczne opłacanych za duchownych poprzez odejście od finansowania tych składek z Funduszu Kościelnego”
+  For campaigns: open, on our ground, still taking responses.
+  [Source](https://api.sejm.gov.pl/sejm/term10/bills/RPW%2F36623%2F2026)
 - **Petition or consultation** · konsultacje:RPW/33663/2026 · 1 Nov · free speech and civil liberties · tier 2
   *Poselski projekt ustawy o zmianie ustawy - Kodeks karny*
   Consultation (Sejm): closes 7 Nov. Status: “konsultacje publiczne (ACTIVE)”.
@@ -136,19 +149,13 @@ Leading:
   In its own words: “rozszerzenia i doprecyzowania zakresu odpowiedzialności karnej za nadużycia związane z wykorzystaniem technik cyfrowych, w szczególności sztucznej inteligencji do produkcji treści o charakterze pornograficznym, a także używanych w celu pokrzywdzenia indywidua…”
   For campaigns: open, on our ground, closes in 6 days, still taking responses.
   [Source](https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3268)
-- **Petition or consultation** · konsultacje:RPW/36623/2026 · 30 Oct · religious freedom · tier 1
-  *Poselski projekt ustawy o zmianie niektórych ustaw w celu likwidacji Funduszu Kościelnego*
-  Consultation (Sejm): new in this edition. Status: “konsultacje publiczne (ACTIVE)”.
-  Dates: opened 30 October 2026, closes 29 November 2026.
-  In its own words: “uregulowania zasad podlegania ubezpieczeniom społecznym oraz udziału środków publicznych w finansowaniu składek na ubezpieczenia społeczne opłacanych za duchownych poprzez odejście od finansowania tych składek z Funduszu Kościelnego”
-  For campaigns: open, on our ground, still taking responses.
-  [Source](https://api.sejm.gov.pl/sejm/term10/bills/RPW%2F36623%2F2026)
 
 ### Questions
 
 - **Question** · I 10/20691 · 26 Oct · abortion · tier 1
   *Interpelacja w sprawie stanowiska Ministerstwa Sprawiedliwości i skutków prawnych ustaw liberalizujących przepisy dotyczące aborcji*
   Interpellation from Maria Kurowska and 2 other(s) (PiS) to minister sprawiedliwości; no answer recorded yet.
+  _Judge 2/3: PiS MPs press the Justice Ministry on the legal effects of abortion liberalisation bills. The answer will show how far the government is willing to go, so track it for the edition._
   No answer yet (due 16 Nov).
   [Source](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=20691)
 - **Question** · I 10/20779 · 29 Oct · marriage and family · tier 2
@@ -193,10 +200,10 @@ None of the 46 watched item(s) moved in this edition's period.
 
 ### Coverage
 
-- Countdown: the tables read the latest agenda run (country_agenda), 10 row(s) on our ground or watched to Sun 3 Jan; the collector reads 63 days ahead where the source publishes that far.
+- Countdown: the tables read the latest agenda run (country_agenda), 7 row(s) on our ground or watched to Sun 3 Jan; the collector reads 63 days ahead where the source publishes that far.
 - Secondary legislation: Dziennik Ustaw rozporządzenia and the government's draft regulations (mirrored from gov docs): read 2026-11-01, 1 in the window, 1 on our ground.
-- Left out of the tables: 2 items the judge scored 0.
-- Big dates are rows the free session judge scored 3 (1 of 10 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Left out of the tables: 5 items the judge scored 0.
+- Big dates are rows the free session judge scored 3 (4 of 7 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - Store last read 1 November 2026.
 - The Senate is not collected (PL2: the gap is accepted).
 - The week ahead is the Sejm's agenda for its next sittings: a point is dated to its sitting's first day, and points the Marshal may add are marked.

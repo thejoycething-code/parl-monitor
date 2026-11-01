@@ -52,3 +52,51 @@ bill_directions:
     drafted: "Claude, 30 October 2026, from config/watchlist-co.yaml"
 
 divisions:
+
+  # --- drafted 2026-11-01 by tools/country_5ca.py (rules, no AI) ---
+  - key: "senado-2017-06-14-7d9591ad12"
+    status: needs_reading
+    title: "Proyecto de Ley número 044 de 2015 Senado, 180 de 2015 Cámara"
+    "on": "Plasmar voluntad de ser donante de órganos Por medio de la cual se ordena a la Registraduría nacional del estado civil y al ministerio de transporte, plasmar la voluntad de ser donante de órganos, de"
+    dated: "2017-06-14"
+    chamber: "senado"
+    areas: [13]
+    tier: 1
+    result: "Sí 51, No 0"
+    lobbies: "Sí: ? 51"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de Ley número 044 de 2015 Senado, 180 de 2015 Cámara'): read the question put, then write yea/nay."
+    reasoning: "Area 13 (organ donation). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-01"
+
+  - key: "senado-2018-03-20-1929cb8288"
+    status: needs_reading
+    title: "Proyecto de Ley número 123 de 2016 Senado, 082 de 2015 Cámara"
+    "on": "Infertilidad Por medio de la cual se reconoce la infertilidad como una enfermedad, se autoriza su inclusión en el plan de beneficios y se dictan otras disposiciones"
+    dated: "2018-03-20"
+    chamber: "senado"
+    areas: [10]
+    tier: 2
+    watched: "senado/2016/123"
+    result: "Sí 75, No 16"
+    lobbies: "Sí: ? 75. No: ? 16"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de Ley número 123 de 2016 Senado, 082 de 2015 Cámara'): read the question put, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-01"
+
+  - key: "senado-2023-11-22-66ac9c6d57"
+    status: needs_reading
+    title: "Proyecto de Ley número 064 de 2023 Senado"
+    "on": "DIVORCIO POR MEDIO DE LA CUAL SE PERMITE EL DIVORCIO POR LA SOLA VOLUNTAD DE CUALQUIERA DE LOS DOS CONYUGES Y SE DICTAN OTRAS DISPOSICIONES"
+    dated: "2023-11-22"
+    chamber: "senado"
+    areas: [9]
+    tier: 2
+    watched: "senado/2023/64"
+    result: "Sí 59, No 11"
+    lobbies: "Sí: ? 59. No: ? 11"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de Ley número 064 de 2023 Senado'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-01"

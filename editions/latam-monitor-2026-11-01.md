@@ -4,9 +4,9 @@ _Edition 2, covering 13 October 2026 to 1 November 2026. Monthly, to Chris by DM
 
 > **How to read this edition.** Each country's items come from its own store, classified by the shared Spanish taxonomy (taxonomy-es v0.6, country-tagged terms, approved without a native read, X4) and the country's watchlist. The AI judge is off (X16), so nothing has been read for relevance by a model: items are ordered by tier (watched and tier 1 first) and a tier-2 match can still be noise. Titles are the source's own Spanish, verbatim; the English around them is ours. Tallies, results and party splits are the record; whether a vote helped or hurt is a human call and is never made here. Migration is matched and stored but not shown. Procedural votes, the patterns in config/latam-noise.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 >
-> **The session judge.** 27 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. Items without a score are ordered by tier as above.
+> **The session judge.** 37 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. Items without a score are ordered by tier as above.
 
-*Sitting this week:* Colombia, Cámara: nothing on the published agenda this week (published to Thu 29 Oct) · Colombia, Senado: nothing on the published agenda this week (published to Thu 29 Oct) · Peru, Cámara: no plenary on the published agenda this week (published to Thu 29 Oct) · Peru, Senado: no plenary on the published agenda this week (published to Thu 29 Oct) · Dominican Republic, Cámara: nothing on the published agenda; no order of the day posted from 2026-10-18 (it is posted the afternoon before a sitting) · Panama, Asamblea: no order of the day posted for this week yet (latest Thu 29 Oct) · Honduras, Congreso: no plenary on the published schedule this week (latest session Wed 23 Sep, schedule read Sun 25 Oct)
+*Sitting this week:* Colombia, Cámara: nothing on the published agenda this week (published to Thu 29 Oct) · Colombia, Senado: nothing on the published agenda this week (published to Thu 29 Oct) · Peru, Cámara: no plenary on the published agenda this week (published to Thu 29 Oct) · Peru, Senado: no plenary on the published agenda this week (published to Thu 29 Oct) · Dominican Republic, Cámara: nothing on the published agenda; no order of the day posted from 2026-10-18 (it is posted the afternoon before a sitting) · Panama, Asamblea: no order of the day posted for this week yet (latest Thu 29 Oct) · Honduras, Congreso: no plenary on the published schedule this week (latest session Wed 23 Sep, schedule read Sun 1 Nov)
 
 ## This week · Sun 1 to Sun 8 November
 
@@ -37,15 +37,15 @@ _Edition 2, covering 13 October 2026 to 1 November 2026. Monthly, to Chris by DM
 
 ### This month
 
-**36 item(s) on our ground in 10 countries**, 1 of them watched.
+**39 item(s) on our ground in 10 countries**, 1 of them watched.
 
 | Country | On our ground | Watched |
 |---|---|---|
 | [Dominican Republic](#dominican-republic) | 5 new bills, 5 stage moves | 1 |
-| [El Salvador](#el-salvador) | 4 recorded votes, 2 committee reports | - |
+| [Honduras](#honduras) | 8 press items | - |
 | [Peru](#peru) | 4 new bills, 1 regional norm | - |
+| [El Salvador](#el-salvador) | 4 recorded votes, 1 committee report | - |
 | [Colombia](#colombia) | 4 petitions and consultations | - |
-| [Honduras](#honduras) | 4 press items | - |
 | [Chile](#chile) | 1 new bill, 1 recorded vote | - |
 | [Uruguay](#uruguay) | 2 pedidos | - |
 | [Bolivia](#bolivia) | 1 written question | - |
@@ -69,9 +69,11 @@ _Congreso Nacional. 5 new bills, 5 stage moves. Store last read 1 November 2026.
 - **New bill** · 06574-2024-2028-CD · 31 Oct · abortion · tier 2
   *Proyecto de ley orgánica que modifica el artículo 31 de la Ley núm. 44-26, del 27 de julio de 2026, que modifica varias disposiciones de la Ley Orgánica que instituye el Código Penal de la República Dominicana, núm. 74-25, del 3 de agosto de 2025.*
   Status: “Depositado”.
+  _Judge 2/3: A new organic bill amends article 31 of the freshly amended Penal Code. The title does not mention abortion, so check the text, since the Code's abortion provisions are the live fight in the Dominican Republic._
 - **Stage move** · 06384-2024-2028-CD · 29 Oct · marriage and family · tier 2
   *Proyecto de ley del Código Civil de la República Dominicana.*
   Moved: “Enviado a Comisión”.
+  _Judge 2/3: A new Civil Code bill goes to committee in the Dominican Republic. Civil codes govern marriage, filiation and family law, so the text needs checking before it moves further._
 - **Stage move** · 05587-2024-2028-CD · 28 Oct · parental rights and education · tier 2
   *Proyecto de resolución de la Cámara de Diputados mediante la cual solicita al presidente de la República instruir al Ministerio de Educación (MINERD) para la evaluación de la implementación de las normativas de convivencia escolar y el fortalecimiento de la autoridad docente en el sistema educativo dominicano. TÍTULO MODIFICADO: Resolución núm. 00377-06, del 16 de septiembre de 2026, de la Cámara…*
   Moved: “Aprobado en única lectura”.
@@ -95,6 +97,34 @@ _Congreso Nacional. 5 new bills, 5 stage moves. Store last read 1 November 2026.
   *Resolución que aprueba el Segundo Protocolo Adicional al Convenio del Consejo de Europa sobre la Ciberdelincuencia, relativo a la cooperación reforzada y la divulgación de pruebas electrónicas, firmado el 12 de mayo de 2022.*
   Status: “Enviado a Comisión”.
   _Judge 1/3: Ratifying the cybercrime protocol on cross-border electronic evidence would widen state access to online data, which is background on civil liberties and surveillance, now sent to committee._
+
+### Honduras
+
+_Congreso Nacional. 8 press items. Store last read 1 November 2026._
+
+- **Congress press item** · press-6ae2aaf623e815b86fb5dd57 · 29 Oct · abortion, parental rights and education · tier 1
+  *CN declara que Ley de Prevención al Embarazo Adolescente no cumplió procedimiento constitucional*
+  _Judge 3/3: Congress declared the adolescent pregnancy prevention education law invalid for skipping the post-veto procedure. The sex education measure loses legal force, and expect pressure to revive it, so prepare to defend parental rights._
+- **Congress press item** · press-6ae2c75b0174ce8e89e66c6f · 29 Oct · free speech and civil liberties · tier 2
+  *Proyecto de Ley de Protección de Datos busca frenar uso indiscriminado de información personal*
+  _Judge 1/3: A data protection bill would regulate how personal data is handled. It is a privacy measure, not speech regulation, so it is background unless amendments add content controls or platform duties._
+- **Congress press item** · press-6ae3af440174ce8e89e67476 · 29 Oct · sex-based rights · tier 2
+  *Congreso aprueba 15 millones de lempiras para construir casas refugio en Colón y Santa Bárbara*
+  _Judge 1/3: Honduras funds women's refuges for survivors of violence in two departments. A routine funding line, so background only for the Latam monitor._
+- **Congress press item** · press-6adfad45e87b2068fcee9e4e · 26 Oct · abortion · tier 2
+  *Zambrano impulsará derogación de ley sobre embarazo adolescente y pide investigar su publicación en La Gaceta*
+- **Congress press item** · press-6ada883af02476394a001a06 · 22 Oct · sex-based rights · tier 2
+  *Vicepresidenta del CN participa en Primer Encuentro Presencial de Red Iberoamericana de Mujeres en Política*
+  _Judge 1/3: A networking event for women legislators with gender parity language. It signals the regional gender agenda but carries no bill or vote, so background only._
+- **Congress press item** · press-6ad8febff02476394a00059c · 21 Oct · religious freedom · tier 2
+  *Presidente de Confraternidad Evangélica exhorta a diputados a defender siempre la Constitución*
+  _Judge 1/3: Evangelical leaders addressed Honduran deputies at a prayer session. It shows faith voices have access to Congress, but there is no legislation or restriction, so background only._
+- **Congress press item** · press-6ad7a43af02476394afff8b8 · 20 Oct · assisted dying · tier 2
+  *Comisión de Finanzas del CN analizará continuidad del apoyo estatal a centro de cuidados paliativos*
+  _Judge 1/3: Honduran legislators review continued state funding for a palliative care centre. It is a routine funding line, but palliative care is the alternative we promote to assisted dying, so note it as background._
+- **Congress press item** · press-6ad7e2c510111506d4a8f50c · 20 Oct · sex-based rights, prostitution and trafficking · tier 2
+  *Comisión legislativa y sociedad civil entregan dictamen de ley contra violencia política hacia mujeres*
+  _Judge 1/3: A committee opinion on political violence against women is worth watching for imported gender ideology definitions in the final text, but the excerpt shows none yet, so it is background._
 
 ### Peru
 
@@ -140,12 +170,23 @@ _Asamblea Nacional. 1 recorded vote. Store last read 31 October 2026._
   By party on the current roster (for-against): Acción Democrática Nacional (ADN) 51-0, Revolución Ciudadana 48-0, unknown 26-0, Pachakutik 7-0, 26 4-0, 15 3-0, Partido Social Cristiano 3-0, 16 2-0
   144 member positions stored.
 
+### Guatemala
+
+_Congreso de la República. 1 new bill. Store last read 31 October 2026._
+
+- **New bill** · Iniciativa 6875 · 27 Oct · free speech and civil liberties · tier 2
+  *Iniciativa que dispone aprobar El Convenio sobre la Ciberdelincuencia.*
+  Status: “Plenary took notice”.
+  _Judge 2/3: Initiative 6875 would approve the Budapest Convention on Cybercrime. Ratification brings online content and surveillance powers that can be stretched, so it belongs in the Latam monitor as a free speech and online safety watch item._
+  [Source](https://www.congreso.gob.gt/assets/uploads/info_legislativo/iniciativas/57af7-6875.pdf)
+
 ### El Salvador
 
-_Asamblea Legislativa. 4 recorded votes, 2 committee reports. Store last read 1 November 2026._
+_Asamblea Legislativa. 4 recorded votes, 1 committee report. Store last read 1 November 2026._
 
 - **Recorded vote** · sv-5019FAA9-E916-4231-862C-BD54483FA14D · 21 Oct · religious freedom · tier 2
   *COMISION DE HACIENDA Y ESPECIAL DEL PRESUPUESTO DICTAMEN #274 FAVORABLE: a la iniciativa de diputados del Grupo Parlamentario de Nuevas Ideas, en el sentido se exonere a la Iglesia Adventista del Séptimo Día, Misión Occidental Salvadoreña, del pago de impuestos por la introducción al país de un donativo consistente en un lote de medicamentos, procedente de los Estados Unidos de América, los cuale…*
+  _Judge 1/3: El Salvador's Assembly voted 58 to 0 to waive import tax on a church's donated medicines. A routine tax exemption, so background only._
   Tally: 58 for, 0 against
   By party (for-against): NUEVAS IDEAS 53-0, ARENA 2-0, PCN 2-0, PDC 1-0
   60 member positions stored.
@@ -169,10 +210,6 @@ _Asamblea Legislativa. 4 recorded votes, 2 committee reports. Store last read 1 
   By party (for-against): NUEVAS IDEAS 53-0, PCN 2-0, PDC 1-0
   60 member positions stored.
   [Source](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/2A187655-09C6-481D-A56C-40343FBE9B3E.pdf)
-- **Committee report** · Dictamen 2024-2027/97/274 · 21 Oct · religious freedom · tier 2
-  *a la iniciativa de diputados del Grupo Parlamentario de Nuevas Ideas, en el sentido se exonere a la Iglesia Adventista del Séptimo Día, Misión Occidental Salvadoreña, del pago de impuestos por la introducción al país de un donativo consistente en un lote de medicamentos, procedente de los Estados Unidos de América, los cuales serán utilizados para apoyar en jornadas médicas en favor de la poblaci…*
-  Committee: “Hacienda y Especial del Presupuesto, Favorable”.
-  [Source](https://www.asamblea.gob.sv/sites/default/files/documents/dictamenes/F12ECDA3-6908-44BD-8EE3-AA696559ABDF.pdf)
 - **Committee report** · Dictamen 2024-2027/97/269 · 14 Oct · abortion · tier 2
   *a la solicitud del ministro de Hacienda, en el sentido se apruebe Contrato de Préstamo suscrito con la Corporación Andina de Fomento (CAF), por un monto de hasta SETENTA Y CINCO MILLONES DE DÓLARES DE LOS ESTADOS UNIDOS DE AMÉRICA (US$75,000,000.00), para financiar el “Proyecto de equipamiento del Centro de Maternidad Nacer con Cariño El Nido y fortalecimiento de la Red Nido”.*
   Committee: “Hacienda y Especial del Presupuesto, Favorable”.
@@ -211,23 +248,6 @@ _Congreso de la República. 4 petitions and consultations. Store last read 22 Oc
   Dates: opened 29 September 2026, closed 14 October 2026.
   In its own words: “Organización, funcionamiento, implementación, coordinación, seguimiento y evaluación del Sistema Nacional de Alertas Tempranas para la Prevención de la Violencia Sexual contra Niñas, Niños, Adolescentes y Mujeres (SNAT); su estructura de coordinación interins…”
   [Source](https://www.sucop.gov.co/entidades/minjusticia/Normativa?IDNorma=33498)
-
-### Honduras
-
-_Congreso Nacional. 4 press items. Store last read 25 October 2026._
-
-- **Congress press item** · press-6ada883af02476394a001a06 · 22 Oct · sex-based rights · tier 2
-  *Vicepresidenta del CN participa en Primer Encuentro Presencial de Red Iberoamericana de Mujeres en Política*
-  _Judge 1/3: A networking event for women legislators with gender parity language. It signals the regional gender agenda but carries no bill or vote, so background only._
-- **Congress press item** · press-6ad8febff02476394a00059c · 21 Oct · religious freedom · tier 2
-  *Presidente de Confraternidad Evangélica exhorta a diputados a defender siempre la Constitución*
-  _Judge 1/3: Evangelical leaders addressed Honduran deputies at a prayer session. It shows faith voices have access to Congress, but there is no legislation or restriction, so background only._
-- **Congress press item** · press-6ad7a43af02476394afff8b8 · 20 Oct · assisted dying · tier 2
-  *Comisión de Finanzas del CN analizará continuidad del apoyo estatal a centro de cuidados paliativos*
-  _Judge 1/3: Honduran legislators review continued state funding for a palliative care centre. It is a routine funding line, but palliative care is the alternative we promote to assisted dying, so note it as background._
-- **Congress press item** · press-6ad7e2c510111506d4a8f50c · 20 Oct · sex-based rights, prostitution and trafficking · tier 2
-  *Comisión legislativa y sociedad civil entregan dictamen de ley contra violencia política hacia mujeres*
-  _Judge 1/3: A committee opinion on political violence against women is worth watching for imported gender ideology definitions in the final text, but the excerpt shows none yet, so it is background._
 
 ### Chile
 
@@ -271,40 +291,28 @@ _Asamblea Legislativa Plurinacional. 1 written question. Store last read 1 Novem
   No answer yet.
   [Source](https://apisi.senado.gob.bo/images/a306fda9-774e-4267-a2e3-7aea2d59ac3d_1792504208.pdf)
 
-### Guatemala
-
-_Congreso de la República. 1 new bill. Store last read 31 October 2026._
-
-- **New bill** · Iniciativa 6875 · 27 Oct · free speech and civil liberties · tier 2
-  *Iniciativa que dispone aprobar El Convenio sobre la Ciberdelincuencia.*
-  Status: “Plenary took notice”.
-  [Source](https://www.congreso.gob.gt/assets/uploads/info_legislativo/iniciativas/57af7-6875.pdf)
-
 ### Venezuela (monthly note)
 
 _Asamblea Nacional. No recorded votes are published and the bill register stopped in 2022, so this is a keyword note on the Assembly's Legislativa news feed (tools/ve_news.py), not a parliamentary section (VE1-VE3)._
 
 - **Watched by hand: Reform of the Ley Constitucional contra el Odio.** Status as of 9 October 2026, by hand: “Special committee of 11 deputies drafting the reform; no text published”. 3 news item(s) this month mention it.
-- 27 news item(s) read this month; 5 on our ground:
+- 27 news item(s) read this month; 3 on our ground:
 
 - **Assembly news item** · https://www.asambleanacional.gob.ve/noticias/tsj-declaro-co… · 29 Oct · free speech and civil liberties · tier 1 · **watched**
   *TSJ declaró constitucionalidad de Reforma de Ley contra el Odio*
   Watched: Reform of the Ley Constitucional contra el Odio, por la Convivencia Pacífica y la Tolerancia (2017), the law used to prosecute journalists and social-media users.
+  _Judge 3/3: The Supreme Court has cleared the hate law reform, so the Assembly can now pass it. Speech and religious expression face wider penalties, which makes this a clear trigger for the Latam monitor._
   [Source](https://www.asambleanacional.gob.ve/noticias/tsj-declaro-constitucionalidad-de-reforma-de-ley-contra-el-odio)
 - **Assembly news item** · https://www.asambleanacional.gob.ve/noticias/diputado-nicol… · 25 Oct · free speech and civil liberties · tier 1 · **watched**
   *Diputado Nicolás Maduro Guerra: Ley contra el Odio nunca debió existir*
   Watched: Reform of the Ley Constitucional contra el Odio, por la Convivencia Pacífica y la Tolerancia (2017), the law used to prosecute journalists and social-media users.
+  _Judge 2/3: A governing-party deputy is criticising the hate law while its reform proceeds. Commentary only, but it shows the debate around speech limits and is useful context for the edition._
   [Source](https://www.asambleanacional.gob.ve/noticias/diputado-nicolas-maduro-guerra-ley-contra-el-odio-nunca-debio-existir)
 - **Assembly news item** · https://www.asambleanacional.gob.ve/noticias/an-remite-al-m… · 13 Oct · free speech and civil liberties · tier 1 · **watched**
   *AN remite al Máximo Tribunal el Proyecto de Reforma Parcial de la Ley contra el Odio*
   Watched: Reform of the Ley Constitucional contra el Odio, por la Convivencia Pacífica y la Tolerancia (2017), the law used to prosecute journalists and social-media users.
+  _Judge 2/3: The Assembly sent its hate law reform to the Supreme Court, the first step in a tightening of speech rules. Superseded by the later ruling, but it belongs in the edition's timeline._
   [Source](https://www.asambleanacional.gob.ve/noticias/an-remite-al-maximo-tribunal-el-proyecto-de-reforma-parcial-de-la-ley-contra-el-odio)
-- **Assembly news item** · https://www.asambleanacional.gob.ve/noticias/an-sanciona-le… · 22 Oct · religious freedom · tier 1
-  *AN sanciona Ley Aprobatoria sobre fundación de la EU-LAC*
-  [Source](https://www.asambleanacional.gob.ve/noticias/an-sanciona-ley-aprobatoria-sobre-fundacion-de-la-eu-lac)
-- **Assembly news item** · https://www.asambleanacional.gob.ve/noticias/an-aprueba-en-… · 13 Oct · religious freedom · tier 1
-  *AN aprueba en primera discusión Ley Aprobatoria del Acuerdo Constitutivo de la Fundación EU-LAC*
-  [Source](https://www.asambleanacional.gob.ve/noticias/an-aprueba-en-primera-discusion-ley-aprobatoria-del-acuerdo-constitutivo-de-la-fundacion-eu-lac)
 
 ### Nicaragua (La Gaceta)
 
@@ -325,7 +333,7 @@ _No parliamentary section (NI1). La Gaceta, the official gazette, is read for re
 - **Uruguay:** store last read 1 November 2026.
 - **Guatemala:** store last read 31 October 2026.
 - **Panama:** store last read 31 October 2026.
-- **Honduras:** store last read 25 October 2026.
+- **Honduras:** store last read 1 November 2026.
 - **El Salvador:** store last read 1 November 2026.
 - **Dominican Republic:** store last read 1 November 2026.
 - **Costa Rica, Paraguay:** no collector (CR1, PY1).
@@ -334,5 +342,5 @@ _No parliamentary section (NI1). La Gaceta, the official gazette, is read for re
 - **Guatemala** is collected fortnightly on GitHub (X9), so a month holds two pulls.
 - **Peru's regions** (PE4): the 25 regional governments' and Lima Metropolitana's ordenanzas, acuerdos and decretos, from El Peruano's Normas Legales and gob.pe, read weekly with the Peru collector; last read 31 October 2026, 1443 norm(s) held.
 - Stage moves for Colombia, Chile, Peru, Ecuador, Guatemala, Uruguay and El Salvador come from the alert pass, which sees a watched bill's status change between collections; their stores keep no change dates.
-- **Left out by the noise filters** (config/latam-noise.yaml, config/latam-mute.yaml; never a watched item): Colombia 1 (1 item the judge scored 0); Peru 1 (1 item the judge scored 0); Honduras 3 (3 items the judge scored 0); Dominican Republic 1 (1 excluded title).
+- **Left out by the noise filters** (config/latam-noise.yaml, config/latam-mute.yaml; never a watched item): Colombia 1 (1 item the judge scored 0); Peru 1 (1 item the judge scored 0); Honduras 3 (3 items the judge scored 0); El Salvador 1 (1 item the judge scored 0); Dominican Republic 1 (1 excluded title); Venezuela 2 (2 items the judge scored 0).
 - Specification and decisions: [docs/country-decisions-2026-10-10.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md).

@@ -403,12 +403,12 @@ Counts: 0 proposed, 0 procedural (evidence only), 0 need reading, 206 confirmed 
 ### [x] `pl-10-58-2` wniosek o uzupełnienie porządku dziennego oraz wniosek o skrócenie terminu, o którym mowa w art. 44 ust. 3 regulaminu Sejmu w sprawie sprawozdania z druku nr 25
 
 - out of play: Not scored (amendment reading, 2026-10-12): Procedural motion to add the committee report to the agenda and shorten the deadline; not an amendment to the text.; confirmed by Christopher Joyce on 2026-10-28
-- Meaning: **Za** = to adopt the amendment or part put to the vote (“wniosek o uzupełnienie porządku dziennego oraz wniosek o skrócenie…”) on 10/2111 (Implementing act for 10/2110); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Za** = added the committee report on print 2594, the act implementing the cohabitation contracts law, to the Sejm agenda and shortened the usual waiting period; **Przeciw** = refused to add the report to the agenda or shorten the waiting period. _(read by the free session judge)_
 
 ### [x] `pl-10-58-1` wniosek o uzupełnienie porządku dziennego oraz wniosek o skrócenie terminu, o którym mowa w art. 44 ust. 3 regulaminu Sejmu w sprawie sprawozdania z druku nr 25
 
 - out of play: Not scored (amendment reading, 2026-10-12): Procedural motion to add the committee report to the agenda and shorten the deadline; not an amendment to the text.; confirmed by Christopher Joyce on 2026-10-28
-- Meaning: **Za** = to adopt the amendment or part put to the vote (“wniosek o uzupełnienie porządku dziennego oraz wniosek o skrócenie…”) on 10/2110 (registered cohabitation contracts); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Za** = added the committee report on print 2593, the registered cohabitation contracts bill, to the Sejm agenda and shortened the usual waiting period; **Przeciw** = refused to add the report to the agenda or shorten the waiting period. _(read by the free session judge)_
 
 ### [x] `pl-10-57-91` głosowanie nad całością projektu.
 
@@ -508,46 +508,47 @@ Counts: 0 proposed, 0 procedural (evidence only), 0 need reading, 206 confirmed 
 ### [x] `pl-10-53-66` głosowanie nad całością projektu.
 
 - Za -2 / Przeciw +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Za** = to pass the text “Pkt. 2 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy - Kodeks…” as a whole; **Przeciw** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Za** = passing the government bill amending the Family and Guardianship Code and related laws as a whole; **Przeciw** = voting against passing the government bill amending the Family and Guardianship Code and related laws as a whole. _(read by the free session judge)_
 
 ### [x] `pl-10-53-65` poprawka 3
 
 - Za +2 / Przeciw -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Za** = to adopt amendment 3 to the text “Pkt. 2 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy - Kodeks…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Za** = adopting amendment 3 to the government bill amending the Family and Guardianship Code, changing the bill's text; **Przeciw** = rejecting amendment 3, leaving that part of the Family and Guardianship Code bill as it stood. _(read by the free session judge)_
 
 ### [x] `pl-10-53-64` poprawka 2
 
 - out of play: Not scored (amendment reading, 2026-10-12): KO technical amendment aligning the registrar's notice about criminal liability for false statements in the non-court divorce procedure; drafting only.; confirmed by Christopher Joyce on 2026-10-28
-- Meaning: **Za** = to adopt amendment 2 to the text “Pkt. 2 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy - Kodeks…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Za** = adopting amendment 2 to the government bill amending the Family and Guardianship Code, changing the bill's text; **Przeciw** = rejecting amendment 2, leaving that part of the Family and Guardianship Code bill as it stood. _(read by the free session judge)_
 
 ### [x] `pl-10-53-63` poprawka 1
 
 - out of play: Not scored (amendment reading, 2026-10-12): KO technical amendment changing "zapewnienie" to plural in the non-court divorce provision; no substantive effect on CitizenGO's stake.; confirmed by Christopher Joyce on 2026-10-28
-- Meaning: **Za** = to adopt amendment 1 to the text “Pkt. 2 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy - Kodeks…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Za** = adopting amendment 1 to the government bill amending the Family and Guardianship Code, changing the bill's text; **Przeciw** = rejecting amendment 1, leaving that part of the Family and Guardianship Code bill as it stood. _(read by the free session judge)_
 
 ### [x] `pl-10-53-62` wniosek o odrzucenie w całości projektu.
 
 - Za +2 / Przeciw -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Za** = to reject the text “Pkt. 2 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy - Kodeks…” outright at this stage (a motion to reject); **Przeciw** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Za** = rejecting the whole government bill amending the Family and Guardianship Code and related laws, so it would go no further; **Przeciw** = refusing to reject the government bill amending the Family and Guardianship Code, so it continues through the Sejm. _(read by the free session judge)_
 
 ### [x] `pl-10-52-78` głosowanie nad przyjęciem wniosku z druków.
 
 - out of play: The membership of a special committee: procedure.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Za** = to approve the membership of the special committee that will examine bills on the status of a closest person in a relationship and on cohabitation agreements; **Przeciw** = to reject the proposed membership of that special committee on closest-person status and cohabitation agreements. _(read by the free session judge)_
 
 ### [x] `pl-10-51-79` głosowanie nad całością projektu.
 
 - out of play: No CitizenGO stake (Chris, 12 Oct 2026): Procedural: creates the committee for 10/2110 and 10/2111 (both against us); confirmed by Christopher Joyce on 2026-10-12
-- Meaning: **Za** = to pass the text “Pkt. 29 Pierwsze czytanie poselskiego projektu uchwały w sprawie powołania Komisji…” as a whole; **Przeciw** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Za** = passing the resolution as a whole to set up an extraordinary committee for laws on the legal status of close persons; **Przeciw** = voting against the resolution to set up an extraordinary committee for laws on the legal status of close persons. _(read by the free session judge)_
 
 ### [x] `pl-10-51-78` wniosek o przystąpienie do drugiego czytania bez kierowania projektu do komisji
 
 - out of play: Procedural (wniosek o przystąpienie do drugiego czytania bez kierowania projektu do komisji): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our g; confirmed by Christopher Joyce on 2026-10-28
-- Meaning: **Za** = to agree the procedural motion (“wniosek o przystąpienie do drugiego czytania bez kierowania…”) on the text “Pkt. 29 Pierwsze czytanie poselskiego projektu uchwały w sprawie powołania Komisji…”: the handling, not the substance; **Przeciw** = against that procedural motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Za** = moving straight to the second reading of the resolution setting up the extraordinary committee on the status of close persons, without first sending it to a committee; **Przeciw** = opposing a straight move to second reading, so the resolution setting up the committee on the status of close persons would first go to a committee. _(read by the free session judge)_
 
 ### [x] `pl-10-51-77` wniosek o odrzucenie projektu uchwały w pierwszym czytaniu
 
 - out of play: No CitizenGO stake (Chris, 12 Oct 2026): Procedural: creates the committee for 10/2110 and 10/2111 (both against us); confirmed by Christopher Joyce on 2026-10-12
-- Meaning: **Za** = to reject the text “Pkt. 29 Pierwsze czytanie poselskiego projektu uchwały w sprawie powołania Komisji…” outright at this stage (a motion to reject); **Przeciw** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Za** = rejecting at first reading the draft resolution to set up an extraordinary committee for laws on the legal status of close persons, so it would go no further; **Przeciw** = refusing to reject the draft resolution setting up an extraordinary committee on the status of close persons, so it continues. _(read by the free session judge)_
 
 ### [x] `pl-10-51-73` wniosek o odrzucenie projektu w pierwszym czytaniu.
 
@@ -562,7 +563,7 @@ Counts: 0 proposed, 0 procedural (evidence only), 0 need reading, 206 confirmed 
 ### [x] `pl-10-50-105` wniosek o odrzucenie projektu w pierwszym czytaniu.
 
 - Za +2 / Przeciw -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Za** = to reject the text “Pkt. 24 Pierwsze czytanie rządowego projektu ustawy o zmianie ustawy - Kodeks rodzinny i…” outright at this stage (a motion to reject); **Przeciw** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Za** = rejecting at first reading the government bill amending the Family and Guardianship Code and related laws, so it would go no further; **Przeciw** = refusing to reject the government bill amending the Family and Guardianship Code at first reading, so it continues through the Sejm. _(read by the free session judge)_
 
 ### [x] `pl-10-48-56` poprawki nr 38-39
 
@@ -857,12 +858,12 @@ Counts: 0 proposed, 0 procedural (evidence only), 0 need reading, 206 confirmed 
 ### [x] `pl-10-38-35` poprawka
 
 - out of play: Migration (area 11): never scored (settled positions, area 11 none).; confirmed by Christopher Joyce on 2026-10-28
-- Meaning: **Za** = to adopt the amendment or part put to the vote (“poprawka”) on 10/1043 (Resolution against implementing the EU Pact on Migration and Asylum (passed, M.P. 2025 poz. 683)); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Za** = adopted an amendment (text not given) to the committee report on draft resolutions against implementing the EU Pact on Migration and Asylum; **Przeciw** = rejected that amendment, leaving the committee report as it stood. _(read by the free session judge)_
 
 ### [x] `pl-10-35-52` wniosek o uzupełnienie porządku dziennego.
 
 - out of play: Procedural (wniosek o uzupełnienie porządku dziennego.): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.; confirmed by Christopher Joyce on 2026-10-28
-- Meaning: **Za** = to change the order of business to take the text “Rozstrzygnięcie przez Sejm wniosku o uzupełnienie porządku dziennego o punkt: Informacja…”; **Przeciw** = against that change to the order of business. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Za** = voted to add to the agenda an item on the Prime Minister's briefing about Poland's part in the solidarity mechanism of the EU migration pact; **Przeciw** = voted against adding that briefing on the migration pact solidarity mechanism to the agenda. _(read by the free session judge)_
 
 ### [x] `pl-10-30-16` głosowanie nad całością projektu.
 
@@ -897,17 +898,17 @@ Counts: 0 proposed, 0 procedural (evidence only), 0 need reading, 206 confirmed 
 ### [x] `pl-10-21-83` głosowanie nad całością projektu
 
 - out of play: No CitizenGO stake (Chris, 12 Oct 2026): Procedural: committee membership only; confirmed by Christopher Joyce on 2026-10-12
-- Meaning: **Za** = to pass the text “Pkt. 28 Pierwsze czytanie przedstawionego przez Prezydium Sejmu projektu uchwały o…” as a whole; **Przeciw** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Za** = voted to pass, as a whole, the draft resolution changing the membership of the special committee examining the bills on the right to abortion; **Przeciw** = voted against passing that draft resolution on the special committee examining the abortion bills. _(read by the free session judge)_
 
 ### [x] `pl-10-21-82` wniosek o przejście do drugiego czytania bez kierowania do komisji
 
 - out of play: Procedural (wniosek o przejście do drugiego czytania bez kierowania do komisji): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.; confirmed by Christopher Joyce on 2026-10-28
-- Meaning: **Za** = to agree the procedural motion (“wniosek o przejście do drugiego czytania bez kierowania do…”) on the text “Pkt. 28 Pierwsze czytanie przedstawionego przez Prezydium Sejmu projektu uchwały o…”: the handling, not the substance; **Przeciw** = against that procedural motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Za** = voted to go straight to second reading, without sending to committee, the draft resolution changing the membership of the special committee on abortion bills; **Przeciw** = voted against skipping committee, so the draft resolution on that special committee would be referred to a committee first. _(read by the free session judge)_
 
 ### [x] `pl-10-21-81` wniosek o skrócenie terminu, o którym mowa w art. 37 ust. 4 regulaminu Sejmu w sprawie przedłożenia z druku nr 789
 
 - out of play: Not scored (amendment reading, 2026-10-12): Procedural motion to shorten a deadline for a resolution changing the membership of the abortion law special committee; not a vote on substance.; confirmed by Christopher Joyce on 2026-10-28
-- Meaning: **Za** = to adopt the amendment or part put to the vote (“wniosek o skrócenie terminu, o którym mowa w art. 37 ust. 4…”) on the text “Wniosek o skrócenie terminu, o którym mowa w art. 37 ust. 4 regulaminu Sejmu w sprawie…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Za** = voted to shorten the waiting period required by the Sejm's rules before the proposal in paper 789, on the committee for abortion bills, could be taken up; **Przeciw** = voted against shortening that waiting period, so the normal delay would apply to paper 789. _(read by the free session judge)_
 
 ### [x] `pl-10-21-38` wniosek o odrzucenie projektu w pierwszym czytaniu.
 
@@ -917,32 +918,32 @@ Counts: 0 proposed, 0 procedural (evidence only), 0 need reading, 206 confirmed 
 ### [x] `pl-10-16-81` głosowanie nad całością projektu.
 
 - out of play: No CitizenGO stake (Chris, 12 Oct 2026): NIK audit of KRRiT 2016-2024, a coalition-versus-PiS fight over regulators; confirmed by Christopher Joyce on 2026-10-12
-- Meaning: **Za** = to pass the text “Pkt. 31 Sprawozdanie Komisji o poselskim projekcie uchwały w sprawie zlecenia Najwyższej…” as a whole; **Przeciw** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Za** = to pass the resolution as a whole, asking the Supreme Audit Office to inspect the work of the national broadcasting regulator; **Przeciw** = to reject the resolution as a whole that asks the Supreme Audit Office to inspect the national broadcasting regulator. _(read by the free session judge)_
 
 ### [x] `pl-10-16-80` poprawka 4
 
 - out of play: No CitizenGO stake (Chris, 12 Oct 2026): NIK audit of KRRiT 2016-2024, a coalition-versus-PiS fight over regulators; confirmed by Christopher Joyce on 2026-10-12
-- Meaning: **Za** = to adopt amendment 4 to the text “Pkt. 31 Sprawozdanie Komisji o poselskim projekcie uchwały w sprawie zlecenia Najwyższej…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Za** = to adopt amendment 4 to the draft resolution asking the audit office to inspect the broadcasting regulator; **Przeciw** = to reject amendment 4, leaving the draft resolution on the audit office inspecting the broadcasting regulator as it stood. _(read by the free session judge)_
 
 ### [x] `pl-10-16-79` poprawka 3
 
 - out of play: No CitizenGO stake (Chris, 12 Oct 2026): NIK audit of KRRiT 2016-2024, a coalition-versus-PiS fight over regulators; confirmed by Christopher Joyce on 2026-10-12
-- Meaning: **Za** = to adopt amendment 3 to the text “Pkt. 31 Sprawozdanie Komisji o poselskim projekcie uchwały w sprawie zlecenia Najwyższej…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Za** = to adopt amendment 3 to the draft resolution asking the audit office to inspect the broadcasting regulator; **Przeciw** = to reject amendment 3, leaving the draft resolution on the audit office inspecting the broadcasting regulator as it stood. _(read by the free session judge)_
 
 ### [x] `pl-10-16-78` poprawka 2
 
 - out of play: No CitizenGO stake (Chris, 12 Oct 2026): NIK audit of KRRiT 2016-2024, a coalition-versus-PiS fight over regulators; confirmed by Christopher Joyce on 2026-10-12
-- Meaning: **Za** = to adopt amendment 2 to the text “Pkt. 31 Sprawozdanie Komisji o poselskim projekcie uchwały w sprawie zlecenia Najwyższej…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Za** = to adopt amendment 2 to the draft resolution asking the audit office to inspect the broadcasting regulator; **Przeciw** = to reject amendment 2, leaving the draft resolution on the audit office inspecting the broadcasting regulator as it stood. _(read by the free session judge)_
 
 ### [x] `pl-10-16-77` poprawka 1
 
 - out of play: No CitizenGO stake (Chris, 12 Oct 2026): NIK audit of KRRiT 2016-2024, a coalition-versus-PiS fight over regulators; confirmed by Christopher Joyce on 2026-10-12
-- Meaning: **Za** = to adopt amendment 1 to the text “Pkt. 31 Sprawozdanie Komisji o poselskim projekcie uchwały w sprawie zlecenia Najwyższej…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Za** = to adopt amendment 1 to the draft resolution asking the audit office to inspect the broadcasting regulator; **Przeciw** = to reject amendment 1, leaving the draft resolution on the audit office inspecting the broadcasting regulator as it stood. _(read by the free session judge)_
 
 ### [x] `pl-10-16-76` wniosek o przystąpienie do głosowania nad projektem bez odsyłania go do komisji
 
 - out of play: No CitizenGO stake (Chris, 12 Oct 2026): NIK audit of KRRiT 2016-2024, a coalition-versus-PiS fight over regulators; confirmed by Christopher Joyce on 2026-10-12
-- Meaning: **Za** = to agree the procedural motion (“wniosek o przystąpienie do głosowania nad projektem bez…”) on the text “Pkt. 31 Sprawozdanie Komisji o poselskim projekcie uchwały w sprawie zlecenia Najwyższej…”: the handling, not the substance; **Przeciw** = against that procedural motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Za** = to vote straight away on the draft resolution asking the audit office to inspect the broadcasting regulator, without sending it back to committee; **Przeciw** = to refuse to vote straight away on that draft resolution, so it could be sent back to committee first. _(read by the free session judge)_
 
 ### [x] `pl-10-15-9` głosowanie nad całością projektu.
 
@@ -972,11 +973,12 @@ Counts: 0 proposed, 0 procedural (evidence only), 0 need reading, 206 confirmed 
 ### [x] `pl-10-9-39` głosowanie nad całością projektu.
 
 - out of play: No CitizenGO stake (Chris, 12 Oct 2026): Procedural: creates the committee that handles abortion bills; confirmed by Christopher Joyce on 2026-10-12
-- Meaning: **Za** = to pass the text “Pkt. 21 Pierwsze czytanie przedstawionego przez Prezydium Sejmu projektu uchwały w…” as a whole; **Przeciw** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Za** = to pass the resolution setting up and choosing the members of a special committee to examine the bills on abortion law; **Przeciw** = to reject the resolution setting up a special committee to examine the bills on abortion law. _(read by the free session judge)_
 
 ### [x] `pl-10-9-38` wniosek o niezwłoczne przystąpienie do drugiego czytania projektu ustawy
 
 - out of play: Moving a committee-composition resolution straight to second reading: procedure.; confirmed by Christopher Joyce on 2026-10-28
+- Meaning: **Za** = to move straight to the second reading of the resolution setting up a special committee to examine bills on the right to abortion; **Przeciw** = to refuse an immediate second reading of the resolution setting up a special committee on abortion bills. _(read by the free session judge)_
 
 ### [x] `pl-10-9-31` wniosek o odrzucenie projektu z druku nr 224 w pierwszym czytaniu.
 

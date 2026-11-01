@@ -10662,3 +10662,64 @@ divisions:
     reason: "Not placeable: Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical change)."
     reasoning: "Areas [2]. Outside CitizenGO's settled positions, or no direction on our issues (text read: housing, health, budget, Ukraine, justice, violence against women, family-benefit design, or a technical change). Claude for Chris, 29 October 2026 (Italy readings: 'Have Claude score them')."
 
+
+  # --- drafted 2026-11-01 by tools/country_5ca.py (rules, no AI) ---
+  - key: "camera-vs19_726_020"
+    status: needs_reading
+    title: "Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789"
+    "on": "Riconoscimento e tutela delle persone che assistono e si prendono cura dei propri cari"
+    dated: "2026-10-13"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 50, M5S 30, AVS 8, APERRE 6, IV-CR 6, M-+E-S 2, M-MIN 1, M-ALT 1. Contrario: FDI 85, FI-PPE 32, LEGA 28, M-FNVF 9, NM-M-C 4, M-SCN 2. Abstain: M-MIN 3, M-ALT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-01"
+
+  - key: "camera-vs19_734_029"
+    status: needs_reading
+    title: "EM 3.16 - Votazione"
+    "on": "Delega al Governo in materia di professioni sanitarie e disposizioni relative alla responsabilità professionale degli esercenti le professioni sanitarie"
+    dated: "2026-10-27"
+    chamber: "camera"
+    areas: [7]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 52, M5S 39, AVS 9, M-+E-S 2, M-ALT 2. Contrario: FDI 76, FI-PPE 35, LEGA 27, M-FNVF 7, NM-M-C 2, M-MIN 1, M-ALT 1, M-SCN 1. Abstain: IV-CR 6, APERRE 5, M-MIN 2, PD-IDP 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 3.16 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-01"
+
+  - key: "camera-vs19_734_058"
+    status: needs_reading
+    title: "EM 3.52 - Votazione"
+    "on": "Delega al Governo in materia di professioni sanitarie e disposizioni relative alla responsabilità professionale degli esercenti le professioni sanitarie"
+    dated: "2026-10-27"
+    chamber: "camera"
+    areas: [7]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 52, M5S 37, AVS 9, IV-CR 6, APERRE 5, M-+E-S 2, M-ALT 2. Contrario: FDI 74, FI-PPE 35, LEGA 28, M-FNVF 7, NM-M-C 4, M-SCN 1. Abstain: M-MIN 3, M-ALT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EM 3.52 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-01"
+
+  - key: "camera-vs19_735_007"
+    status: needs_reading
+    title: "ODG 9/2700-A/34 - Votazione Ordine del giorno 9/2700-A/34"
+    "on": "Delega al Governo in materia di professioni sanitarie e disposizioni relative alla responsabilità professionale degli esercenti le professioni sanitarie"
+    dated: "2026-10-28"
+    chamber: "camera"
+    areas: [7]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 56, M5S 37, AVS 8, APERRE 7, IV-CR 5, M-+E-S 2, M-ALT 2. Contrario: FDI 75, FI-PPE 34, LEGA 28, M-FNVF 9, NM-M-C 3, M-SCN 1. Abstain: M-MIN 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/2700-A/34 - Votazione Ordine del giorno 9/2700-A/34'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-11-01"

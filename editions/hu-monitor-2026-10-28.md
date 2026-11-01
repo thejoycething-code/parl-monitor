@@ -83,5 +83,5 @@ _Országgyűlés (its W-API) and the Magyar Közlöny. Edition 4, covering 22 Oc
 
 - Countdown: the tables read the latest agenda run (country_agenda), 3 row(s) on our ground or watched to Sun 3 Jan; the collector reads 63 days ahead where the source publishes that far.
 - Secondary legislation: Draft decrees in social consultation (mirrored from gov docs): read 2026-10-28, 21 in the window, 21 on our ground; Magyar Közlöny decrees (mirrored from the gazette collector): read 2026-10-28, 264 in the window, 13 on our ground.
-- Big dates are rows the free session judge scored 3 (0 of 3 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Big dates are rows the free session judge scored 3 (3 of 3 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 

@@ -1,12 +1,12 @@
 # Brazil 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-10-25, by rules, no AI call. **This list confirms nothing.** It ranks the 36 readings waiting in `config/br_stance.yaml` (0 proposed, 11 procedural, 25 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-br-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-11-01, by rules, no AI call. **This list confirms nothing.** It ranks the 35 readings waiting in `config/br_stance.yaml` (0 proposed, 11 procedural, 24 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-br-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
 **All the proposed ones below in one go**, once each is read and agreed (leave out any you do not accept):
 
-    python3 tools/country_5ca.py --cc br --confirm camara-2310837-8 camara-2482078-49 camara-2482078-54 --by 'Christopher Joyce'
+    python3 tools/country_5ca.py --cc br --confirm camara-2310837-8 camara-2482078-49 camara-2482078-54 camara-2351506-95 --by 'Christopher Joyce'
 
 ## Top 20
 
@@ -57,19 +57,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Votação da Emenda nº 142 - PLEN ao Projeto de Lei nº 2.630, de 2020, destacada.'): which side is our))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `senado-6148` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm senado-6148 --by 'Christopher Joyce'`
 
-### 5. `camara-543252-60` Aprovado o Parecer com o seguinte resultado: 35 votos "Sim", 15 votos "Não". Quórum de votação: 50 votos, apresentou voto em separado o Depu
-
-- **Why first (44 points):** watched bill PEC 164/2012; split MDB, PSD, PT, UNIÃO (4 against their group); meaning line ready.
-- **When / result:** 2024-11-27; Câmara; approved; Sim 35, Não 15
-- **On:** Dá nova redação ao caput do art. 5º da Constituição Federal.
-- **Area:** abortion
-- **Lobbies:** Sim: PL 12, UNIÃO 8, REPUBLICANOS 4, PSD 4, MDB 3, PODE 2, NOVO 1, PT 1. Não: PT 6, PCdoB 2, PSOL 2, UNIÃO 1, PV 1, MDB 1, PSD 1, AVANTE 1
-- Meaning: **Sim** = to approve the committee's opinion on a constitutional amendment rewording the opening paragraph of article 5, which concerns protecting the right to life from conception; **Não** = to reject that committee opinion on the constitutional amendment, so the committee would not adopt the opinion as its position. _(read by the free session judge)_
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('Aprovado o Parecer com o seguinte resultado: 35 votos "Sim", 15 votos "Não". Quórum de votação: 50 votos, apresentou vot'): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Aprovado o Parecer com o seguinte resultado: 35 votos "Sim", 15 votos "Não". Quórum de))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-543252-60` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm camara-543252-60 --by 'Christopher Joyce'`
-
-### 6. `camara-2553457-17` Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313; Não: 119; Abstenção: 1; Total: 433.
+### 5. `camara-2553457-17` Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313; Não: 119; Abstenção: 1; Total: 433.
 
 - **Why first (41 points):** amendment-level (lower); watched bill PDL 3/2025; split AVANTE, PDT, PODE, PP and 5 more (16 against their group); meaning line quotes the source; this year.
 - **When / result:** 2025-11-05; Câmara; approved; Sim 313, Não 119, Abstain 1
@@ -81,7 +69,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313; Não: 119; Abstenção: 1; Total: 433))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-2553457-17` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm camara-2553457-17 --by 'Christopher Joyce'`
 
-### 7. `camara-534328-180` Mantido o texto. Sim: 227; não: 105; total: 332.
+### 6. `camara-534328-180` Mantido o texto. Sim: 227; não: 105; total: 332.
 
 - **Why first (40 points):** amendment-level (lower); watched bill PL 1338/2022; split AVANTE, CIDADANIA, MDB, PDT and 7 more (26 against their group); meaning line ready.
 - **When / result:** 2022-05-19; Câmara; Sim 227, Não 105, Abstain 1
@@ -92,7 +80,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Mantido o texto. Sim: 227; não: 105; total: 332.'): which side is ours depends on its text, which th))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-534328-180` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm camara-534328-180 --by 'Christopher Joyce'`
 
-### 8. `camara-534328-197` Mantido o texto. Sim: 206; não: 89; total: 295.
+### 7. `camara-534328-197` Mantido o texto. Sim: 206; não: 89; total: 295.
 
 - **Why first (39 points):** amendment-level (lower); watched bill PL 1338/2022; split AVANTE, MDB, PL, PSD and 2 more (19 against their group); meaning line ready.
 - **When / result:** 2022-05-19; Câmara; Sim 206, Não 89, Abstain 1
@@ -103,7 +91,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Mantido o texto. Sim: 206; não: 89; total: 295.'): which side is ours depends on its text, which the))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-534328-197` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm camara-534328-197 --by 'Christopher Joyce'`
 
-### 9. `senado-6149` Votação do Art. 10 do Substitutivo ao Projeto de Lei nº 2.630, de 2020, destacado.
+### 8. `senado-6149` Votação do Art. 10 do Substitutivo ao Projeto de Lei nº 2.630, de 2020, destacado.
 
 - **Why first (39 points):** amendment-level (lower); watched bill PL 2630/2020; contested: 40-32; split CIDADANIA, DEM, MDB, PL and 6 more (16 against their group); meaning line quotes the source.
 - **When / result:** 2020-06-30; Senado; A; Sim 40, Não 32, Abstain 9
@@ -115,7 +103,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Votação do Art. 10 do Substitutivo ao Projeto de Lei nº 2.630, de 2020, destacado.'): which side is ))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `senado-6149` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm senado-6149 --by 'Christopher Joyce'`
 
-### 10. `camara-534328-184` Rejeitada a Emenda de Plenário n° 4. Sim: 54; não: 271; total: 325.
+### 9. `camara-534328-184` Rejeitada a Emenda de Plenário n° 4. Sim: 54; não: 271; total: 325.
 
 - **Why first (33 points):** amendment-level (lower); watched bill PL 1338/2022; split AVANTE, MDB, PL, PSC and 4 more (34 against their group); meaning line quotes the source.
 - **When / result:** 2022-05-19; Câmara; rejected; Sim 54, Não 271, Abstain 1
@@ -126,7 +114,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Rejeitada a Emenda de Plenário n° 4. Sim: 54; não: 271; total: 325.'): which side is ours depends on))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-534328-184` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm camara-534328-184 --by 'Christopher Joyce'`
 
-### 11. `camara-534328-187` Rejeitada a Emenda de Plenário n° 6. Sim: 111; não: 252: total: 363.
+### 10. `camara-534328-187` Rejeitada a Emenda de Plenário n° 6. Sim: 111; não: 252: total: 363.
 
 - **Why first (33 points):** amendment-level (lower); watched bill PL 1338/2022; split AVANTE, CIDADANIA, MDB, PDT and 8 more (30 against their group); meaning line quotes the source.
 - **When / result:** 2022-05-19; Câmara; rejected; Sim 111, Não 252, Abstain 1
@@ -137,7 +125,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Rejeitada a Emenda de Plenário n° 6. Sim: 111; não: 252: total: 363.'): which side is ours depends o))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-534328-187` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm camara-534328-187 --by 'Christopher Joyce'`
 
-### 12. `camara-534328-190` Rejeitada a Emenda de Plenário n° 14. Sim: 123; não: 220; total: 343.
+### 11. `camara-534328-190` Rejeitada a Emenda de Plenário n° 14. Sim: 123; não: 220; total: 343.
 
 - **Why first (33 points):** amendment-level (lower); watched bill PL 1338/2022; split AVANTE, CIDADANIA, MDB, PATRIOTA and 6 more (29 against their group); meaning line quotes the source.
 - **When / result:** 2022-05-19; Câmara; rejected; Sim 123, Não 220, Abstain 1
@@ -148,7 +136,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Rejeitada a Emenda de Plenário n° 14. Sim: 123; não: 220; total: 343.'): which side is ours depends ))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-534328-190` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm camara-534328-190 --by 'Christopher Joyce'`
 
-### 13. `camara-534328-194` Rejeitada a Emenda de Plenário n° 3. Sim: 47; não: 283; total: 330.
+### 12. `camara-534328-194` Rejeitada a Emenda de Plenário n° 3. Sim: 47; não: 283; total: 330.
 
 - **Why first (33 points):** amendment-level (lower); watched bill PL 1338/2022; split AVANTE, MDB, PL, PP and 6 more (40 against their group); meaning line quotes the source.
 - **When / result:** 2022-05-19; Câmara; rejected; Sim 47, Não 283, Abstain 1
@@ -159,7 +147,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Rejeitada a Emenda de Plenário n° 3. Sim: 47; não: 283; total: 330.'): which side is ours depends on))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-534328-194` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm camara-534328-194 --by 'Christopher Joyce'`
 
-### 14. `camara-534328-200` Rejeitada a Emenda de Plenário n° 12. Sim: 96; não: 197; total: 293.
+### 13. `camara-534328-200` Rejeitada a Emenda de Plenário n° 12. Sim: 96; não: 197; total: 293.
 
 - **Why first (33 points):** amendment-level (lower); watched bill PL 1338/2022; split AVANTE, MDB, PDT, PL and 4 more (25 against their group); meaning line quotes the source.
 - **When / result:** 2022-05-19; Câmara; rejected; Sim 96, Não 197, Abstain 1
@@ -170,7 +158,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Rejeitada a Emenda de Plenário n° 12. Sim: 96; não: 197; total: 293.'): which side is ours depends o))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-534328-200` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm camara-534328-200 --by 'Christopher Joyce'`
 
-### 15. `camara-534328-203` Rejeitada a Emenda de Plenário n° 5. Sim: 99; não: 229; total: 328.
+### 14. `camara-534328-203` Rejeitada a Emenda de Plenário n° 5. Sim: 99; não: 229; total: 328.
 
 - **Why first (33 points):** amendment-level (lower); watched bill PL 1338/2022; split AVANTE, MDB, PDT, PL and 4 more (23 against their group); meaning line quotes the source.
 - **When / result:** 2022-05-19; Câmara; rejected; Sim 99, Não 229, Abstain 1
@@ -181,7 +169,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Rejeitada a Emenda de Plenário n° 5. Sim: 99; não: 229; total: 328.'): which side is ours depends on))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-534328-203` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm camara-534328-203 --by 'Christopher Joyce'`
 
-### 16. `camara-534328-167` Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 3.179, de 2012, adotada pela Relatora da Comissão Especial, ressalvados os des
+### 15. `camara-534328-167` Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 3.179, de 2012, adotada pela Relatora da Comissão Especial, ressalvados os des
 
 - **Why first (33 points):** amendment-level (lower); watched bill PL 1338/2022; split AVANTE, CIDADANIA, MDB, PL and 8 more (44 against their group); meaning line quotes the source.
 - **When / result:** 2022-05-18; Câmara; approved; Sim 264, Não 144, Abstain 3
@@ -192,7 +180,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 3.179, de 2012, adotada pela Relatora ))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-534328-167` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm camara-534328-167 --by 'Christopher Joyce'`
 
-### 17. `camara-2374400-58` Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367.
+### 16. `camara-2374400-58` Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367.
 
 - **Why first (31 points):** amendment-level (lower); tier 1; contested: 203-164; split CIDADANIA, MDB, PATRIOTA, PDT and 8 more (38 against their group); meaning line quotes the source.
 - **When / result:** 2023-09-13; Câmara; approved; Sim 203, Não 164, Abstain 1
@@ -204,7 +192,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367.'): which side is ours depends o))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-2374400-58` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm camara-2374400-58 --by 'Christopher Joyce'`
 
-### 18. `camara-534328-177` Rejeitada a Emenda de Plenário n° 11. Sim: 42; não: 231; abstenção: 2; total: 275.
+### 17. `camara-534328-177` Rejeitada a Emenda de Plenário n° 11. Sim: 42; não: 231; abstenção: 2; total: 275.
 
 - **Why first (31 points):** amendment-level (lower); watched bill PL 1338/2022; split CIDADANIA, MDB, PDT, PL and 4 more (16 against their group); meaning line quotes the source.
 - **When / result:** 2022-05-19; Câmara; rejected; Sim 42, Não 231, Abstain 47
@@ -215,7 +203,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Rejeitada a Emenda de Plenário n° 11. Sim: 42; não: 231; abstenção: 2; total: 275.'): which side is ))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camara-534328-177` in config/br_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc br --confirm camara-534328-177 --by 'Christopher Joyce'`
 
-### 19. `camara-2482078-49` Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.
+### 18. `camara-2482078-49` Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.
 
 - **Why first (30 points):** procedural (lower); watched bill PDL 3/2025; split AVANTE, MDB, PDT, PL and 7 more (24 against their group); meaning line ready; this year.
 - **When / result:** 2025-11-05; Câmara; rejected; Sim 124, Não 297, Abstain 1
@@ -227,7 +215,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 - **Sign:** `python3 tools/country_5ca.py --cc br --confirm camara-2482078-49 --by 'Christopher Joyce'`
 
-### 20. `camara-2482078-54` Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.
+### 19. `camara-2482078-54` Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.
 
 - **Why first (30 points):** procedural (lower); watched bill PDL 3/2025; split AVANTE, MDB, PDT, PL and 7 more (20 against their group); meaning line ready; this year.
 - **When / result:** 2025-11-05; Câmara; approved; Sim 310, Não 120, Abstain 2
@@ -239,15 +227,27 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 - **Sign:** `python3 tools/country_5ca.py --cc br --confirm camara-2482078-54 --by 'Christopher Joyce'`
 
+### 20. `camara-2351506-95` Rejeitado o Requerimento. Sim: 102; Não: 322; Abstenção: 1; Total: 425.
+
+- **Why first (27 points):** procedural (lower); watched bill PEC 5/2023; split MDB, PDT, PL, PP and 3 more (15 against their group); meaning line ready; this year.
+- **When / result:** 2026-05-28; Câmara; rejected; Sim 102, Não 322, Abstain 2
+- **On:** Acrescenta § 4º-A ao art. 150 da Constituição Federal, para dispor sobre a imunidade tributária de que tratam as suas alíneas “b” e “c” do inciso VI.
+- **Area:** religious freedom
+- **Lobbies:** Sim: PT 57, PSOL 12, PCdoB 10, PV 5, PSB 3, PP 3, PSD 3, REDE 2, PDT 2, MDB 2, PL 1, REPUBLICANOS 1, MISSÃO 1. Não: PL 87, PSD 39, REPUBLICANOS 38, UNIÃO 37, PP 28, MDB 25, PODE 23, PSDB 17, PSB 9, SOLIDARIEDADE 5, AVANTE 5, NOVO 4, PDT 3, CIDADANIA 1, PRD 1. Abstain: MDB 1
+- Meaning: **Sim** = to approve a procedural request (requerimento) on PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)); **Não** = against the request. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** procedural: evidence only, places nobody (Procedural (Rejeitado o Requerimento. Sim: 102; Não: 322; Abstenção: 1; Total: 425.): it decides the timetable or the handling, not the substance, so neither lo)
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+- **Sign:** `python3 tools/country_5ca.py --cc br --confirm camara-2351506-95 --by 'Christopher Joyce'`
+
 ## By area (rank in the whole list)
 
-- **abortion** (7 waiting): #1 `camara-2482078-57` 2025-11-05, 100 pts; #5 `camara-543252-60` 2024-11-27, 44 pts; #6 `camara-2553457-17` 2025-11-05, 41 pts
-- **parental rights and education** (12 waiting): #7 `camara-534328-180` 2022-05-19, 40 pts; #8 `camara-534328-197` 2022-05-19, 39 pts; #10 `camara-534328-184` 2022-05-19, 33 pts
+- **abortion** (6 waiting): #1 `camara-2482078-57` 2025-11-05, 100 pts; #5 `camara-2553457-17` 2025-11-05, 41 pts; #18 `camara-2482078-49` 2025-11-05, 30 pts
+- **parental rights and education** (12 waiting): #6 `camara-534328-180` 2022-05-19, 40 pts; #7 `camara-534328-197` 2022-05-19, 39 pts; #9 `camara-534328-184` 2022-05-19, 33 pts
 - **free speech and civil liberties** (4 waiting): #2 `camara-2310837-8` 2023-04-25, 48 pts; #3 `senado-6147` 2020-06-30, 46 pts; #4 `senado-6148` 2020-06-30, 46 pts
-- **religious freedom** (4 waiting): #21 `camara-2351506-95` 2026-05-28, 27 pts; #31 `camara-2351506-102` 2026-05-28, 0 pts; #35 `camara-2351506-34` 2023-09-19, -17 pts
-- **marriage and family** (4 waiting): #23 `camara-346155-112` 2023-10-10, 25 pts; #28 `senado-4758` 2010-07-07, 12 pts; #29 `camara-597005-101` 2015-09-24, 8 pts
-- **prostitution and trafficking** (1 waiting): #34 `senado-5692` 2017-04-19, -10 pts
-- **gambling and betting** (4 waiting): #17 `camara-2374400-58` 2023-09-13, 31 pts; #22 `senado-6797` 2023-12-12, 27 pts; #24 `camara-15460-176` 2022-02-24, 23 pts
+- **religious freedom** (4 waiting): #20 `camara-2351506-95` 2026-05-28, 27 pts; #30 `camara-2351506-102` 2026-05-28, 0 pts; #34 `camara-2351506-34` 2023-09-19, -17 pts
+- **marriage and family** (4 waiting): #22 `camara-346155-112` 2023-10-10, 25 pts; #27 `senado-4758` 2010-07-07, 12 pts; #28 `camara-597005-101` 2015-09-24, 8 pts
+- **prostitution and trafficking** (1 waiting): #33 `senado-5692` 2017-04-19, -10 pts
+- **gambling and betting** (4 waiting): #16 `camara-2374400-58` 2023-09-13, 31 pts; #21 `senado-6797` 2023-12-12, 27 pts; #23 `camara-15460-176` 2022-02-24, 23 pts
 
 ## How the points work
 

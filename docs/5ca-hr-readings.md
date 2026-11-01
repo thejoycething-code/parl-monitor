@@ -14,7 +14,7 @@ Counts: 2 proposed, 0 procedural (evidence only), 0 need reading, 6 confirmed (0
 
 - **When / result:** 2025-03-28; Sabor; Zakon je donesen na 5. sjednici, 28. ožujka 2025. (107 glasova "za", 9 "suzdržanih").; Za 107, Protiv 0, Abstain 9
 - **Lobbies:** Za: HDZ 56, SDP 22, NZ 9, DP 7, Možemo! 2, HSLS 2, NPS 1, HSU 1, stranka Nezavisni 1, GLAS 1, DO i SIP 1, Centar 1, SDSS 1, HNS 1, HDS 1. Abstain: Možemo! 7, NZ 1, Most 1
-- Meaning: **Za** = to pass the text “KONAČNI PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA…” at second (final) reading; **Protiv** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Za** = voted to pass at final reading the government's law implementing the EU Digital Services Act in Croatia; **Protiv** = voted against passing the law implementing the EU Digital Services Act in Croatia. _(read by the free session judge)_
 - **Proposed direction:** Za -2 (Voted Za on 11/53 (Implements the EU Digital Services Act in Croatia, naming the coordinator and powers over ): for passing it, against CitizenGO's position.); Protiv +2 (Voted Protiv on 11/53 (Implements the EU Digital Services Act in Croatia, naming the coordinator and powers over ): against passing it, with CitizenGO's position.)
 - **Reasoning:** Area 7 (free speech and civil liberties). Bill direction on file for 11/53 (CONFIRMED): passing it is AGAINST us -- Implements the EU Digital Services Act in Croatia, naming the coordinator and powers over illegal-content takedowns; consistent with Poland's DSA bills, it extends state-backed content moderation. This vote is a vote on the whole text or the motion itself, so Za is against us.
 - **Auto-check:** left for a person: not placeable (unanimous (Za 107, Protiv 0): it tells nobody apart)
@@ -23,7 +23,7 @@ Counts: 2 proposed, 0 procedural (evidence only), 0 need reading, 6 confirmed (0
 
 - **When / result:** 2024-10-11; Sabor; Na 3. sjednici, 11. listopada 2024. donesen je zaključak da se prihvaća Prijedlog zakona. Sve primjedbe, prijedlozi i mi; Za 116, Protiv 0, Abstain 14
 - **Lobbies:** Za: HDZ 56, SDP 27, NZ 8, DP 8, NPS 2, DOMINO 2, HSLS 2, Centar 2, Drito 2, HSU 1, stranka Nezavisni 1, GLAS 1, DO i SIP 1, IDS 1, HNS 1, HDS 1. Abstain: Možemo! 10, Most 3, NZ 1
-- Meaning: **Za** = to accept the text “PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19.…” at first reading; **Protiv** = against accepting it at first reading. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Za** = voted to accept at first reading the government's bill implementing the EU Digital Services Act in Croatia; **Protiv** = voted against accepting at first reading the bill implementing the EU Digital Services Act in Croatia. _(read by the free session judge)_
 - **Proposed direction:** Za -2 (Voted Za on 11/53 (Implements the EU Digital Services Act in Croatia, naming the coordinator and powers over ): for passing it, against CitizenGO's position.); Protiv +2 (Voted Protiv on 11/53 (Implements the EU Digital Services Act in Croatia, naming the coordinator and powers over ): against passing it, with CitizenGO's position.)
 - **Reasoning:** Area 7 (free speech and civil liberties). Bill direction on file for 11/53 (CONFIRMED): passing it is AGAINST us -- Implements the EU Digital Services Act in Croatia, naming the coordinator and powers over illegal-content takedowns; consistent with Poland's DSA bills, it extends state-backed content moderation. This vote is a vote on the whole text or the motion itself, so Za is against us.
 - **Auto-check:** left for a person: not placeable (unanimous (Za 116, Protiv 0): it tells nobody apart)
@@ -33,7 +33,7 @@ Counts: 2 proposed, 0 procedural (evidence only), 0 need reading, 6 confirmed (0
 ### [x] `hr-11-214348` PRIJEDLOG ZAKONA O DOPUNI OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 244 - predlagatelj: Klub zastupnika SDP-a
 
 - Za +2 / Protiv -2; confirmed by Christopher Joyce on 2026-10-28
-- Meaning: **Za** = to accept 11/244 (Amendment to the Family Act (Obiteljski zakon), SDP club) at first reading; **Protiv** = against accepting it at first reading. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Za** = to reject 11/244 (Amendment to the Family Act (Obiteljski zakon), SDP club) (the record says a Yes here rejects it); **Protiv** = against rejecting it. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `hr-11-214240` PRIJEDLOG ODLUKE O OSNIVANJU ISTRAŽNOG POVJERENSTVA ZA UTVRĐIVANJE INSTITUCIONALNIH PROPUSTA U SUSTAVU ZAŠTITE OD NASILJA NAD ŽENAMA KOJI REZULTIRAJU VELIKIM BR
 
@@ -43,22 +43,22 @@ Counts: 2 proposed, 0 procedural (evidence only), 0 need reading, 6 confirmed (0
 ### [x] `hr-11-214304` KONAČNI PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2024/1083 O USPOSTAVI ZAJEDNIČKOG OKVIRA ZA MEDIJSKE USLUGE NA UNUTARNJEM TRŽIŠTU I IZMJENI DIREKTIVE 2010/13/EU
 
 - out of play: No CitizenGO stake (Chris, 12 Oct 2026): EU Media Freedom Act implementation; no content powers; confirmed by Christopher Joyce on 2026-10-12
-- Meaning: **Za** = to pass the text “KONAČNI PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2024/1083 O USPOSTAVI ZAJEDNIČKOG OKVIRA…” at second (final) reading; **Protiv** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Za** = passing at second reading the government law that implements the EU European Media Freedom Act in Croatia; **Protiv** = voting against passing the government law that implements the EU European Media Freedom Act in Croatia. _(read by the free session judge)_
 
 ### [x] `hr-11-214147` PRIJEDLOG ZAKONA O DIGITALNOJ ZAŠTITI DJECE, prvo čitanje, P.Z. br. 213 - predlagatelj: Klub zastupnika Možemo!
 
 - Za +2 / Protiv -2; confirmed by Christopher Joyce on 2026-10-28
-- Meaning: **Za** = to accept 11/213 (Digital Protection of Children Act (Zakon o digitalnoj zastiti djece), Mozemo! club) at first reading; **Protiv** = against accepting it at first reading. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Za** = to reject 11/213 (Digital Protection of Children Act (Zakon o digitalnoj zastiti djece), Mozemo! club) (the record says a Yes here rejects it); **Protiv** = against rejecting it. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `hr-11-214089` PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2024/1083 O USPOSTAVI ZAJEDNIČKOG OKVIRA ZA MEDIJSKE USLUGE NA UNUTARNJEM TRŽIŠTU I IZMJENI DIREKTIVE 2010/13/EU (EUROPS
 
 - out of play: No CitizenGO stake (Chris, 12 Oct 2026): EU Media Freedom Act implementation; no content powers; confirmed by Christopher Joyce on 2026-10-12
-- Meaning: **Za** = to accept the text “PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2024/1083 O USPOSTAVI ZAJEDNIČKOG OKVIRA ZA…” at first reading; **Protiv** = against accepting it at first reading. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Za** = to accept at first reading the government's bill implementing the EU European Media Freedom Act in Croatia; **Protiv** = to reject that bill at first reading. _(read by the free session judge)_
 
 ### [x] `hr-11-213747` PRIJEDLOG ZAKONA O IZMJENI I DOPUNI ZAKONA O RAVNOPRAVNOSTI SPOLOVA, prvo čitanje, P.Z. br. 169 - predlagateljice: zastupnice Anka Mrak-Taritaš i Dalija Oreškov
 
 - out of play: No CitizenGO stake (Chris, 12 Oct 2026): Electoral list quotas; not a sex-based-rights issue in CitizenGO's sense; confirmed by Christopher Joyce on 2026-10-12
-- Meaning: **Za** = to accept 11/169 (Amendment to the Gender Equality Act (Zakon o ravnopravnosti spolova), Mrak-Taritas and Oreskovic) at first reading; **Protiv** = against accepting it at first reading. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Za** = to reject 11/169 (Amendment to the Gender Equality Act (Zakon o ravnopravnosti spolova), Mrak-Taritas and Oreskovic) (the record says a Yes here rejects it); **Protiv** = against rejecting it. _(by rule, from the vote's wording and the bill)_
 
 ## Collated only (an area excluded from the 5CA; places nobody, needs no one)
 

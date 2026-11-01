@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc at --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/at_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirmed (11 automatically). 7 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 53 proposed, 97 procedural (evidence only), 12 need reading, 21 confirmed (19 automatically). 7 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Proposed readings
 
@@ -15,6 +15,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2025-12-18; Bundesrat; abgelehnt
 - **On:** Kopftuchverbot für Lehrerinnen und Schulpersonal
 - **Lobbies:** Dafür: FPÖ 16. Dagegen: ÖVP 22, SPÖ 18 (counts include members DERIVED from their group's vote, X5)
+- Meaning: **Dafür** = to support a motion on a headscarf ban for female teachers and other school staff; **Dagegen** = to oppose the motion on a headscarf ban for female teachers and other school staff. _(read by the free session judge)_
 - **Proposed direction:** Dafür +2 (Voted Dafür (for passing it) on 'Kopftuchverbot für Lehrerinnen und Schulpersonal': with CitizenGO's position.); Dagegen -2 (Voted Dagegen on 'Kopftuchverbot für Lehrerinnen und Schulpersonal': against CitizenGO's position.)
 - **Reasoning:** Area 8. Bill direction drafted: passing it is WITH us. A headscarf ban: religious-symbol bans are with us, veils included (Chris, 12 October 2026). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies); 1 more
@@ -24,6 +25,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2025-07-17; Bundesrat; abgelehnt
 - **On:** Kopftuchverbot an Österreichs Schulen
 - **Lobbies:** Dafür: FPÖ 16. Dagegen: ÖVP 22, SPÖ 18 (counts include members DERIVED from their group's vote, X5)
+- Meaning: **Dafür** = to support a motion on a headscarf ban in Austrian schools; **Dagegen** = to oppose the motion on a headscarf ban in Austrian schools. _(read by the free session judge)_
 - **Proposed direction:** Dafür +2 (Voted Dafür (for passing it) on 'Kopftuchverbot an Österreichs Schulen': with CitizenGO's position.); Dagegen -2 (Voted Dagegen on 'Kopftuchverbot an Österreichs Schulen': against CitizenGO's position.)
 - **Reasoning:** Area 8. Bill direction drafted: passing it is WITH us. A headscarf ban: religious-symbol bans are with us, veils included (Chris, 12 October 2026). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies); 1 more
@@ -33,7 +35,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2024-04-17; Nationalrat; abgelehnt
 - **On:** Verbot von Off-Label-Verschreibung von "Pubertätsblockern"
 - **Lobbies:** Dafür: FPÖ 23. Dagegen: ÖVP 44, SPÖ 23, GRÜNE 13, NEOS 8 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Verbot von Off-Label-Verschreibung von "Pubertätsblockern"”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXVII/UEA/1219 (Verbot von Off-Label-Verschreibung von "Pubertätsblockern": Bans off-label puberty blockers: with us (area 3)); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür +2 (Voted Dafür (for passing it) on 'Verbot von Off-Label-Verschreibung von "Pubertätsblockern"': with CitizenGO's position.); Dagegen -2 (Voted Dagegen on 'Verbot von Off-Label-Verschreibung von "Pubertätsblockern"': against CitizenGO's position.)
 - **Reasoning:** Area 3. Bill direction drafted: passing it is WITH us. Bans off-label puberty blockers: with us (area 3). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -43,7 +45,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2023-12-20; Bundesrat; angenommen
 - **On:** Personenstandsgesetz, Änderung
 - **Lobbies:** Dafür: ÖVP 17, SPÖ 7. Dagegen: FPÖ 9 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to raise no objection to the text “Antrag, keinen Einspruch zu erheben”, letting the law proceed; **Dagegen** = for objecting to it, sending it back to the Nationalrat. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to raise no objection to XXVII/I/2354 (Personenstandsgesetz, Änderung: The civil-status change tied to the 2023 parentage law ('removing unequal…), letting the law proceed; **Dagegen** = for objecting to it, sending it back to the Nationalrat. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür -2 (Voted Dafür (for passing it) on 'Personenstandsgesetz, Änderung': against CitizenGO's position.); Dagegen +2 (Voted Dagegen on 'Personenstandsgesetz, Änderung': with CitizenGO's position.)
 - **Reasoning:** Area 5. Bill direction drafted: passing it is AGAINST us. The civil-status change tied to the 2023 parentage law ('removing unequal treatment in parenthood'): against us (areas 9 and 10). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -53,7 +55,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2023-12-20; Bundesrat; angenommen
 - **On:** Abstammungsrechts-Anpassungsgesetz 2023 – AbAG 2023
 - **Lobbies:** Dafür: ÖVP 17, SPÖ 7. Dagegen: FPÖ 9 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to raise no objection to the text “Abstammungsrechts-Anpassungsgesetz 2023 - AbAG 2023”, letting the law proceed; **Dagegen** = for objecting to it, sending it back to the Nationalrat. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to raise no objection to XXVII/A/3754 (Abstammungsrechts-Anpassungsgesetz 2023 - AbAG 2023: Parentage law adjusted so a mother's female partner…), letting the law proceed; **Dagegen** = for objecting to it, sending it back to the Nationalrat. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür -2 (Voted Dafür (for passing it) on 'Abstammungsrechts-Anpassungsgesetz 2023 – AbAG 2023': against CitizenGO's position.); Dagegen +2 (Voted Dagegen on 'Abstammungsrechts-Anpassungsgesetz 2023 – AbAG 2023': with CitizenGO's position.)
 - **Reasoning:** Area 10. Bill direction drafted: passing it is AGAINST us. Parentage law adjusted so a mother's female partner becomes the child's second parent after donor conception: against us (areas 9 and 10). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -72,7 +74,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2023-12-15; Nationalrat; abgelehnt
 - **On:** Den Digital Services Act in der Praxis zum Leben erwecken
 - **Lobbies:** Dafür: SPÖ 23. Dagegen: ÖVP 44, FPÖ 23, GRÜNE 13, NEOS 8 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Den Digital Services Act in der Praxis zum Leben erwecken”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXVII/UEA/1176 (Den Digital Services Act in der Praxis zum Leben erwecken: SPÖ call to enforce the Digital Services Act…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür -2 (Voted Dafür (for passing it) on 'Den Digital Services Act in der Praxis zum Leben erwecken': against CitizenGO's position.); Dagegen +2 (Voted Dagegen on 'Den Digital Services Act in der Praxis zum Leben erwecken': with CitizenGO's position.)
 - **Reasoning:** Area 7. Bill direction drafted: passing it is AGAINST us. SPÖ call to enforce the Digital Services Act harder against platforms: against us (area 7, online-speech overreach). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -82,7 +84,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2023-12-15; Nationalrat; angenommen
 - **On:** Personenstandsgesetz, Änderung
 - **Lobbies:** Dafür: ÖVP 44, SPÖ 23, GRÜNE 13, NEOS 8. Dagegen: FPÖ 23 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to pass the text “Gesetzesvorschlag in dritter Lesung” at third reading; **Dagegen** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to pass XXVII/I/2354 (Personenstandsgesetz, Änderung: The civil-status change tied to the 2023 parentage law ('removing unequal…) at third reading; **Dagegen** = against passing it. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür -2 (Voted Dafür (for passing it) on 'Personenstandsgesetz, Änderung': against CitizenGO's position.); Dagegen +2 (Voted Dagegen on 'Personenstandsgesetz, Änderung': with CitizenGO's position.)
 - **Reasoning:** Area 5. Bill direction drafted: passing it is AGAINST us. The civil-status change tied to the 2023 parentage law ('removing unequal treatment in parenthood'): against us (areas 9 and 10). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -92,7 +94,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2023-12-15; Nationalrat; angenommen
 - **On:** Personenstandsgesetz, Änderung
 - **Lobbies:** Dafür: ÖVP 44, SPÖ 23, GRÜNE 13, NEOS 8. Dagegen: FPÖ 23 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to pass the text “Gesetzesvorschlag in zweiter Lesung” at second reading; **Dagegen** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to pass XXVII/I/2354 (Personenstandsgesetz, Änderung: The civil-status change tied to the 2023 parentage law ('removing unequal…) at second reading; **Dagegen** = against passing it. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür -2 (Voted Dafür (for passing it) on 'Personenstandsgesetz, Änderung': against CitizenGO's position.); Dagegen +2 (Voted Dagegen on 'Personenstandsgesetz, Änderung': with CitizenGO's position.)
 - **Reasoning:** Area 5. Bill direction drafted: passing it is AGAINST us. The civil-status change tied to the 2023 parentage law ('removing unequal treatment in parenthood'): against us (areas 9 and 10). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -102,7 +104,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2023-12-15; Nationalrat; angenommen
 - **On:** Einrichtung eines zentralen Registers über Samen- und Eizellspenden
 - **Lobbies:** Dafür: ÖVP 44, FPÖ 23, GRÜNE 13, NEOS 8. Dagegen: SPÖ 23 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Einrichtung eines zentralen Registers über Samen- und Eizellspenden”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXVII/A/3755 (Einrichtung eines zentralen Registers über Samen- und Eizellspenden: A central register of sperm and egg…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür +2 (Voted Dafür (for passing it) on 'Einrichtung eines zentralen Registers über Samen- und Eizellspenden': with CitizenGO's position.); Dagegen -2 (Voted Dagegen on 'Einrichtung eines zentralen Registers über Samen- und Eizellspenden': against CitizenGO's position.)
 - **Reasoning:** Area 10. Bill direction drafted: passing it is WITH us. A central register of sperm and egg donations, so donor-conceived children can learn their origins: with us (area 10: it regulates rather than eases IVF). Flag for Chris. Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -112,7 +114,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2023-12-15; Nationalrat; angenommen
 - **On:** Einrichtung eines zentralen Registers über Samen- und Eizellspenden
 - **Lobbies:** Dafür: ÖVP 44, FPÖ 23, GRÜNE 13, NEOS 8. Dagegen: SPÖ 23 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Einrichtung eines zentralen Registers über Samen- und Eizellspenden”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXVII/A/3755 (Einrichtung eines zentralen Registers über Samen- und Eizellspenden: A central register of sperm and egg…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür +2 (Voted Dafür (for passing it) on 'Einrichtung eines zentralen Registers über Samen- und Eizellspenden': with CitizenGO's position.); Dagegen -2 (Voted Dagegen on 'Einrichtung eines zentralen Registers über Samen- und Eizellspenden': against CitizenGO's position.)
 - **Reasoning:** Area 10. Bill direction drafted: passing it is WITH us. A central register of sperm and egg donations, so donor-conceived children can learn their origins: with us (area 10: it regulates rather than eases IVF). Flag for Chris. Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -121,7 +123,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 
 - **When / result:** 2023-12-15; Nationalrat; angenommen; Dafür 129, Dagegen 25
 - **On:** Abstammungsrechts-Anpassungsgesetz 2023 – AbAG 2023
-- Meaning: **Dafür** = to pass the text “Abstammungsrechts-Anpassungsgesetz 2023 - AbAG 2023” at third reading; **Dagegen** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to pass XXVII/A/3754 (Abstammungsrechts-Anpassungsgesetz 2023 - AbAG 2023: Parentage law adjusted so a mother's female partner…) at third reading; **Dagegen** = against passing it. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür -2 (Voted Dafür (for passing it) on 'Abstammungsrechts-Anpassungsgesetz 2023 – AbAG 2023': against CitizenGO's position.); Dagegen +2 (Voted Dagegen on 'Abstammungsrechts-Anpassungsgesetz 2023 – AbAG 2023': with CitizenGO's position.)
 - **Reasoning:** Area 10. Bill direction drafted: passing it is AGAINST us. Parentage law adjusted so a mother's female partner becomes the child's second parent after donor conception: against us (areas 9 and 10). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -131,7 +133,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2023-12-15; Nationalrat; angenommen
 - **On:** Abstammungsrechts-Anpassungsgesetz 2023 – AbAG 2023
 - **Lobbies:** Dafür: ÖVP 44, SPÖ 23, GRÜNE 13, NEOS 8. Dagegen: FPÖ 23 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to pass the text “Abstammungsrechts-Anpassungsgesetz 2023 - AbAG 2023” at second reading; **Dagegen** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to pass XXVII/A/3754 (Abstammungsrechts-Anpassungsgesetz 2023 - AbAG 2023: Parentage law adjusted so a mother's female partner…) at second reading; **Dagegen** = against passing it. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür -2 (Voted Dafür (for passing it) on 'Abstammungsrechts-Anpassungsgesetz 2023 – AbAG 2023': against CitizenGO's position.); Dagegen +2 (Voted Dagegen on 'Abstammungsrechts-Anpassungsgesetz 2023 – AbAG 2023': with CitizenGO's position.)
 - **Reasoning:** Area 10. Bill direction drafted: passing it is AGAINST us. Parentage law adjusted so a mother's female partner becomes the child's second parent after donor conception: against us (areas 9 and 10). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -141,7 +143,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2023-12-07; Bundesrat; angenommen
 - **On:** Meldegesetz, Personenstandsgesetz u.a., Änderung
 - **Lobbies:** Dafür: ÖVP 17. Dagegen: FPÖ 9, SPÖ 7 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to raise no objection to the text “Meldegesetz, Personenstandsgesetz u.a., Änderung”, letting the law proceed; **Dagegen** = for objecting to it, sending it back to the Nationalrat. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to raise no objection to XXVII/I/2202 (Meldegesetz, Personenstandsgesetz u.a., Änderung: Moves civil-status and registration procedures onto the…), letting the law proceed; **Dagegen** = for objecting to it, sending it back to the Nationalrat. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür -2 (Voted Dafür (for passing it) on 'Meldegesetz, Personenstandsgesetz u.a., Änderung': against CitizenGO's position.); Dagegen +2 (Voted Dagegen on 'Meldegesetz, Personenstandsgesetz u.a., Änderung': with CitizenGO's position.)
 - **Reasoning:** Area 5. Bill direction drafted: passing it is AGAINST us. Moves civil-status and registration procedures onto the E-ID (ID Austria) framework: against us (area 7, 'against Digital ID', Chris, 20 October 2026). Flag: the rest of the bill is technical. Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -151,7 +153,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2023-11-24; Nationalrat; angenommen
 - **On:** Meldegesetz, Personenstandsgesetz u.a., Änderung
 - **Lobbies:** Dafür: ÖVP 44, GRÜNE 13. Dagegen: FPÖ 23, SPÖ 23, NEOS 8 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to pass the text “Meldegesetz, Personenstandsgesetz u.a., Änderung” at third reading; **Dagegen** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to pass XXVII/I/2202 (Meldegesetz, Personenstandsgesetz u.a., Änderung: Moves civil-status and registration procedures onto the…) at third reading; **Dagegen** = against passing it. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür -2 (Voted Dafür (for passing it) on 'Meldegesetz, Personenstandsgesetz u.a., Änderung': against CitizenGO's position.); Dagegen +2 (Voted Dagegen on 'Meldegesetz, Personenstandsgesetz u.a., Änderung': with CitizenGO's position.)
 - **Reasoning:** Area 5. Bill direction drafted: passing it is AGAINST us. Moves civil-status and registration procedures onto the E-ID (ID Austria) framework: against us (area 7, 'against Digital ID', Chris, 20 October 2026). Flag: the rest of the bill is technical. Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -161,7 +163,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2023-11-24; Nationalrat; angenommen
 - **On:** Meldegesetz, Personenstandsgesetz u.a., Änderung
 - **Lobbies:** Dafür: ÖVP 44, GRÜNE 13. Dagegen: FPÖ 23, SPÖ 23, NEOS 8 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to pass the text “Meldegesetz, Personenstandsgesetz u.a., Änderung” at second reading; **Dagegen** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to pass XXVII/I/2202 (Meldegesetz, Personenstandsgesetz u.a., Änderung: Moves civil-status and registration procedures onto the…) at second reading; **Dagegen** = against passing it. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür -2 (Voted Dafür (for passing it) on 'Meldegesetz, Personenstandsgesetz u.a., Änderung': against CitizenGO's position.); Dagegen +2 (Voted Dagegen on 'Meldegesetz, Personenstandsgesetz u.a., Änderung': with CitizenGO's position.)
 - **Reasoning:** Area 5. Bill direction drafted: passing it is AGAINST us. Moves civil-status and registration procedures onto the E-ID (ID Austria) framework: against us (area 7, 'against Digital ID', Chris, 20 October 2026). Flag: the rest of the bill is technical. Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -171,7 +173,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2023-07-05; Nationalrat; angenommen
 - **On:** ORF ohne Genderideologie
 - **Lobbies:** Dafür: ÖVP 43, SPÖ 23, GRÜNE 13, NEOS 8. Dagegen: FPÖ 23 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to reject the text “Antrag, den ablehnenden Ausschussbericht zur Kenntnis zu nehmen” outright at this stage (a motion to reject); **Dagegen** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to reject XXVII/A/1910 (ORF ohne Genderideologie: FPÖ motion to keep gender ideology out of the ORF: with us (area 5)) outright at this stage (a motion to reject); **Dagegen** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür -2 (Voted Dafür (to reject it) on 'ORF ohne Genderideologie': against CitizenGO's position.); Dagegen +2 (Voted Dagegen on 'ORF ohne Genderideologie': with CitizenGO's position.)
 - **Reasoning:** Area 5. Bill direction drafted: passing it is WITH us. FPÖ motion to keep gender ideology out of the ORF: with us (area 5). A motion to reject the text, so the sides are swapped. Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -181,7 +183,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2023-03-01; Nationalrat; abgelehnt
 - **On:** Konversionstherapien stoppen
 - **Lobbies:** Dafür: SPÖ 22, FPÖ 21, NEOS 8. Dagegen: ÖVP 43, GRÜNE 13 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Unselbständiger Entschließungsantrag”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXVII/UEA/1024 (Konversionstherapien stoppen: A conversion-practices ban: against us (area 4; 'Conversion practice bans will…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür -2 (Voted Dafür (for passing it) on 'Konversionstherapien stoppen': against CitizenGO's position.); Dagegen +2 (Voted Dagegen on 'Konversionstherapien stoppen': with CitizenGO's position.)
 - **Reasoning:** Area 4. Bill direction drafted: passing it is AGAINST us. A conversion-practices ban: against us (area 4; 'Conversion practice bans will harm parental rights and free speech', Chris, 20 October 2026). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -191,7 +193,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2023-03-01; Nationalrat; abgelehnt
 - **On:** endlich qualitätsvolle sexuelle Bildung garantieren
 - **Lobbies:** Dafür: SPÖ 22, NEOS 8. Dagegen: ÖVP 43, FPÖ 21, GRÜNE 13 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to adopt the resolution motion on the text “endlich qualitätsvolle sexuelle Bildung garantieren”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXVII/UEA/1023 (endlich qualitätsvolle sexuelle Bildung garantieren: SPÖ-NEOS call to guarantee 'quality sexual education'…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür -2 (Voted Dafür (for passing it) on 'endlich qualitätsvolle sexuelle Bildung garantieren': against CitizenGO's position.); Dagegen +2 (Voted Dagegen on 'endlich qualitätsvolle sexuelle Bildung garantieren': with CitizenGO's position.)
 - **Reasoning:** Area 6. Bill direction drafted: passing it is AGAINST us. SPÖ-NEOS call to guarantee 'quality sexual education' (outside sex-ed associations in schools): against us (area 6). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -201,7 +203,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2022-12-15; Nationalrat; angenommen
 - **On:** Schutz ethnischer, kultureller und religiöser Minderheiten vor Verfolgung
 - **Lobbies:** Dafür: ÖVP 43, SPÖ 22, GRÜNE 13, NEOS 8. Dagegen: FPÖ 21 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Schutz ethnischer, kultureller und religiöser Minderheiten vor Verfolgung”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXVII/A/2824 (Schutz ethnischer, kultureller und religiöser Minderheiten vor Verfolgung: Protection of ethnic, cultural and…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür +2 (Voted Dafür (for passing it) on 'Schutz ethnischer, kultureller und religiöser Minderheiten vor Verfolgung': with CitizenGO's position.); Dagegen -2 (Voted Dagegen on 'Schutz ethnischer, kultureller und religiöser Minderheiten vor Verfolgung': against CitizenGO's position.)
 - **Reasoning:** Area 8. Bill direction drafted: passing it is WITH us. Protection of ethnic, cultural and religious minorities from persecution: with us (area 8). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -211,7 +213,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2022-12-15; Nationalrat; angenommen
 - **On:** Schutz ethnischer, kultureller und religiöser Minderheiten vor Verfolgung
 - **Lobbies:** Dafür: ÖVP 43, SPÖ 22, GRÜNE 13, NEOS 8. Dagegen: FPÖ 21 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Schutz ethnischer, kultureller und religiöser Minderheiten vor Verfolgung”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXVII/A/2824 (Schutz ethnischer, kultureller und religiöser Minderheiten vor Verfolgung: Protection of ethnic, cultural and…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür +2 (Voted Dafür (for passing it) on 'Schutz ethnischer, kultureller und religiöser Minderheiten vor Verfolgung': with CitizenGO's position.); Dagegen -2 (Voted Dagegen on 'Schutz ethnischer, kultureller und religiöser Minderheiten vor Verfolgung': against CitizenGO's position.)
 - **Reasoning:** Area 8. Bill direction drafted: passing it is WITH us. Protection of ethnic, cultural and religious minorities from persecution: with us (area 8). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -221,7 +223,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2021-12-22; Bundesrat; angenommen
 - **On:** Sterbeverfügungsgesetz; Suchtmittelgesetz, Strafgesetzbuch, Änderung
 - **Lobbies:** Dafür: ÖVP 10, SPÖ 2. Dagegen: FPÖ 7 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to raise no objection to the text “Sterbeverfügungsgesetz; Suchtmittelgesetz, Strafgesetzbuch, Änderung”, letting the law proceed; **Dagegen** = for objecting to it, sending it back to the Nationalrat. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to raise no objection to XXVII/I/1177 (Sterbeverfügungsgesetz; Suchtmittelgesetz, Strafgesetzbuch, Änderung: The 2021 law that legalised assisted…), letting the law proceed; **Dagegen** = for objecting to it, sending it back to the Nationalrat. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür -2 (Voted Dafür (for passing it) on 'Sterbeverfügungsgesetz; Suchtmittelgesetz, Strafgesetzbuch, Änderung': against CitizenGO's position.); Dagegen +2 (Voted Dagegen on 'Sterbeverfügungsgesetz; Suchtmittelgesetz, Strafgesetzbuch, Änderung': with CitizenGO's position.)
 - **Reasoning:** Area 2. Bill direction drafted: passing it is AGAINST us. The 2021 law that legalised assisted suicide in Austria: against us (area 2). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -231,7 +233,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2021-12-16; Nationalrat; angenommen
 - **On:** Sterbeverfügungsgesetz; Suchtmittelgesetz, Strafgesetzbuch, Änderung
 - **Lobbies:** Dafür: ÖVP 43, SPÖ 21, GRÜNE 13, NEOS 8. Dagegen: FPÖ 20 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to pass the text “Sterbeverfügungsgesetz; Suchtmittelgesetz, Strafgesetzbuch, Änderung” at third reading; **Dagegen** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to pass XXVII/I/1177 (Sterbeverfügungsgesetz; Suchtmittelgesetz, Strafgesetzbuch, Änderung: The 2021 law that legalised assisted…) at third reading; **Dagegen** = against passing it. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür -2 (Voted Dafür (for passing it) on 'Sterbeverfügungsgesetz; Suchtmittelgesetz, Strafgesetzbuch, Änderung': against CitizenGO's position.); Dagegen +2 (Voted Dagegen on 'Sterbeverfügungsgesetz; Suchtmittelgesetz, Strafgesetzbuch, Änderung': with CitizenGO's position.)
 - **Reasoning:** Area 2. Bill direction drafted: passing it is AGAINST us. The 2021 law that legalised assisted suicide in Austria: against us (area 2). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -241,7 +243,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2021-12-16; Nationalrat; angenommen
 - **On:** Sterbeverfügungsgesetz; Suchtmittelgesetz, Strafgesetzbuch, Änderung
 - **Lobbies:** Dafür: ÖVP 43, SPÖ 21, GRÜNE 13, NEOS 8. Dagegen: FPÖ 20 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to pass the text “Sterbeverfügungsgesetz; Suchtmittelgesetz, Strafgesetzbuch, Änderung” at second reading; **Dagegen** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to pass XXVII/I/1177 (Sterbeverfügungsgesetz; Suchtmittelgesetz, Strafgesetzbuch, Änderung: The 2021 law that legalised assisted…) at second reading; **Dagegen** = against passing it. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür -2 (Voted Dafür (for passing it) on 'Sterbeverfügungsgesetz; Suchtmittelgesetz, Strafgesetzbuch, Änderung': against CitizenGO's position.); Dagegen +2 (Voted Dagegen on 'Sterbeverfügungsgesetz; Suchtmittelgesetz, Strafgesetzbuch, Änderung': with CitizenGO's position.)
 - **Reasoning:** Area 2. Bill direction drafted: passing it is AGAINST us. The 2021 law that legalised assisted suicide in Austria: against us (area 2). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -251,7 +253,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2021-11-19; Nationalrat; angenommen
 - **On:** Angriff auf Meinungsfreiheit und LGTBIQ-Rechte in Polen
 - **Lobbies:** Dafür: ÖVP 42, SPÖ 21, GRÜNE 13, NEOS 8. Dagegen: FPÖ 20 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Angriff auf Meinungsfreiheit und LGTBIQ-Rechte in Polen”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXVII/UEA/706 (Angriff auf Meinungsfreiheit und LGTBIQ-Rechte in Polen: Condemns Poland over 'LGBT-free zones' and related…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür -2 (Voted Dafür (for passing it) on 'Angriff auf Meinungsfreiheit und LGTBIQ-Rechte in Polen': against CitizenGO's position.); Dagegen +2 (Voted Dagegen on 'Angriff auf Meinungsfreiheit und LGTBIQ-Rechte in Polen': with CitizenGO's position.)
 - **Reasoning:** Area 7. Bill direction drafted: passing it is AGAINST us. Condemns Poland over 'LGBT-free zones' and related measures: against us (areas 5 and 9). FPÖ alone opposed. Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -261,7 +263,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2021-06-16; Nationalrat; angenommen
 - **On:** Konversionstherapien stoppen – einstimmigen Entschließungsantrag aus 2019 endlich umsetzen
 - **Lobbies:** Dafür: ÖVP 42, GRÜNE 13. Dagegen: SPÖ 21, FPÖ 20, NEOS 8 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to reject the text “Konversionstherapien stoppen - einstimmigen Entschließungsantrag aus 2019 endlich umsetzen” outright at this stage (a motion to reject); **Dagegen** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to reject XXVII/A/1600 (Konversionstherapien stoppen - einstimmigen Entschließungsantrag aus 2019 endlich umsetzen: A…) outright at this stage (a motion to reject); **Dagegen** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür +2 (Voted Dafür (to reject it) on 'Konversionstherapien stoppen – einstimmigen Entschließungsantrag aus 2019 endlich umsetzen': with CitizenGO's position.); Dagegen -2 (Voted Dagegen on 'Konversionstherapien stoppen – einstimmigen Entschließungsantrag aus 2019 endlich umsetzen': against CitizenGO's position.)
 - **Reasoning:** Area 4. Bill direction drafted: passing it is AGAINST us. A conversion-practices ban: against us (area 4; 'Conversion practice bans will harm parental rights and free speech', Chris, 20 October 2026). A motion to reject the text, so the sides are swapped. Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -271,7 +273,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2021-03-25; Nationalrat; abgelehnt
 - **On:** Erstellung einer Statistik über Kinderehen in Österreich
 - **Lobbies:** Dafür: FPÖ 20, NEOS 8. Dagegen: ÖVP 42, SPÖ 19, GRÜNE 13 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Erstellung einer Statistik über Kinderehen in Österreich”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXVII/UEA/496 (Erstellung einer Statistik über Kinderehen in Österreich: A statistic on child marriages in Austria, to see…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür +2 (Voted Dafür (for passing it) on 'Erstellung einer Statistik über Kinderehen in Österreich': with CitizenGO's position.); Dagegen -2 (Voted Dagegen on 'Erstellung einer Statistik über Kinderehen in Österreich': against CitizenGO's position.)
 - **Reasoning:** Area 9. Bill direction drafted: passing it is WITH us. A statistic on child marriages in Austria, to see and end them: with us (area 9). Flag: no signed line on child marriage. Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -281,7 +283,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2020-12-10; Nationalrat; angenommen
 - **On:** Kommunikationsplattformen-Gesetz; KommAustria-Gesetz, Änderung
 - **Lobbies:** Dafür: ÖVP 42, GRÜNE 13. Dagegen: FPÖ 20, SPÖ 18, NEOS 8 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to pass the text “Kommunikationsplattformen-Gesetz; KommAustria-Gesetz, Änderung” at third reading; **Dagegen** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to pass XXVII/I/463 (Kommunikationsplattformen-Gesetz; KommAustria-Gesetz, Änderung: The 'Hass im Netz' platforms law: platforms…) at third reading; **Dagegen** = against passing it. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür -2 (Voted Dafür (for passing it) on 'Kommunikationsplattformen-Gesetz; KommAustria-Gesetz, Änderung': against CitizenGO's position.); Dagegen +2 (Voted Dagegen on 'Kommunikationsplattformen-Gesetz; KommAustria-Gesetz, Änderung': with CitizenGO's position.)
 - **Reasoning:** Area 7. Bill direction drafted: passing it is AGAINST us. The 'Hass im Netz' platforms law: platforms must take down reported content within 24 hours to 7 days on pain of fines, which is online-speech overreach: against us (area 7). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -291,7 +293,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2020-12-10; Nationalrat; angenommen
 - **On:** Kommunikationsplattformen-Gesetz; KommAustria-Gesetz, Änderung
 - **Lobbies:** Dafür: ÖVP 42, GRÜNE 13. Dagegen: FPÖ 20, SPÖ 18, NEOS 8 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to pass the text “Kommunikationsplattformen-Gesetz; KommAustria-Gesetz, Änderung” at second reading; **Dagegen** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to pass XXVII/I/463 (Kommunikationsplattformen-Gesetz; KommAustria-Gesetz, Änderung: The 'Hass im Netz' platforms law: platforms…) at second reading; **Dagegen** = against passing it. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür -2 (Voted Dafür (for passing it) on 'Kommunikationsplattformen-Gesetz; KommAustria-Gesetz, Änderung': against CitizenGO's position.); Dagegen +2 (Voted Dagegen on 'Kommunikationsplattformen-Gesetz; KommAustria-Gesetz, Änderung': with CitizenGO's position.)
 - **Reasoning:** Area 7. Bill direction drafted: passing it is AGAINST us. The 'Hass im Netz' platforms law: platforms must take down reported content within 24 hours to 7 days on pain of fines, which is online-speech overreach: against us (area 7). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -301,7 +303,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2020-11-20; Nationalrat; angenommen
 - **On:** Sicherstellung einer weltanschaulich neutralen Sexualerziehung
 - **Lobbies:** Dafür: ÖVP 42, SPÖ 18, GRÜNE 13, NEOS 8. Dagegen: FPÖ 20 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to reject the text “Sicherstellung einer weltanschaulich neutralen Sexualerziehung” outright at this stage (a motion to reject); **Dagegen** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to reject XXVII/A/927 (Sicherstellung einer weltanschaulich neutralen Sexualerziehung: ÖVP-FPÖ line that school sex education be…) outright at this stage (a motion to reject); **Dagegen** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür -2 (Voted Dafür (to reject it) on 'Sicherstellung einer weltanschaulich neutralen Sexualerziehung': against CitizenGO's position.); Dagegen +2 (Voted Dagegen on 'Sicherstellung einer weltanschaulich neutralen Sexualerziehung': with CitizenGO's position.)
 - **Reasoning:** Area 6. Bill direction drafted: passing it is WITH us. ÖVP-FPÖ line that school sex education be ideologically neutral and given by teachers, not outside associations: with us (area 6, parental rights). Flag: the 2019 trigger was criticism of the Christian group TeenSTAR, so Chris may read it otherwise. A motion to reject the text, so the sides are swapped. Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -311,7 +313,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2020-06-17; Nationalrat; abgelehnt
 - **On:** 3. Geschlechtseintrag – VfGH-Erkenntnis endlich umsetzen!
 - **Lobbies:** Dafür: SPÖ 18, NEOS 8. Dagegen: ÖVP 42, FPÖ 20, GRÜNE 13 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to adopt the resolution motion on the text “3. Geschlechtseintrag - VfGH-Erkenntnis endlich umsetzen!”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXVII/UEA/223 (3); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür -2 (Voted Dafür (for passing it) on '3. Geschlechtseintrag – VfGH-Erkenntnis endlich umsetzen!': against CitizenGO's position.); Dagegen +2 (Voted Dagegen on '3. Geschlechtseintrag – VfGH-Erkenntnis endlich umsetzen!': with CitizenGO's position.)
 - **Reasoning:** Area 5. Bill direction drafted: passing it is AGAINST us. Asks to implement a third gender entry: against us (area 5, sex-based rights). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -321,7 +323,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2020-04-28; Nationalrat; angenommen
 - **On:** Meinungsfreiheit statt schleichender Zensur
 - **Lobbies:** Dafür: ÖVP 42, SPÖ 18, GRÜNE 13. Dagegen: FPÖ 20, NEOS 8 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to reject the text “Antrag, den ablehnenden Ausschussbericht zur Kenntnis zu nehmen” outright at this stage (a motion to reject); **Dagegen** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to reject XXVII/A/476 (Meinungsfreiheit statt schleichender Zensur: FPÖ motion against creeping censorship: with us (area 7, free…) outright at this stage (a motion to reject); **Dagegen** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür -2 (Voted Dafür (to reject it) on 'Meinungsfreiheit statt schleichender Zensur': against CitizenGO's position.); Dagegen +2 (Voted Dagegen on 'Meinungsfreiheit statt schleichender Zensur': with CitizenGO's position.)
 - **Reasoning:** Area 7. Bill direction drafted: passing it is WITH us. FPÖ motion against creeping censorship: with us (area 7, free speech). A motion to reject the text, so the sides are swapped. Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -331,7 +333,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2019-07-03; Nationalrat; angenommen
 - **On:** Sicherstellung einer weltanschaulich neutralen Sexualerziehung (ÖVP, FPÖ)
 - **Lobbies:** Dafür: ÖVP 32, FPÖ 25. Dagegen: SPÖ 15, NEOS 4 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Sicherstellung einer weltanschaulich neutralen Sexualerziehung (ÖVP, FPÖ)”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXVI/A/911 (Sicherstellung einer weltanschaulich neutralen Sexualerziehung (ÖVP, FPÖ): ÖVP-FPÖ line that school sex…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür +2 (Voted Dafür (for passing it) on 'Sicherstellung einer weltanschaulich neutralen Sexualerziehung (ÖVP, FPÖ)': with CitizenGO's position.); Dagegen -2 (Voted Dagegen on 'Sicherstellung einer weltanschaulich neutralen Sexualerziehung (ÖVP, FPÖ)': against CitizenGO's position.)
 - **Reasoning:** Area 6. Bill direction drafted: passing it is WITH us. ÖVP-FPÖ line that school sex education be ideologically neutral and given by teachers, not outside associations: with us (area 6, parental rights). Flag: the 2019 trigger was criticism of the Christian group TeenSTAR, so Chris may read it otherwise. Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -341,7 +343,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2019-07-03; Nationalrat; angenommen
 - **On:** Sicherstellung einer weltanschaulich neutralen Sexualerziehung (ÖVP, FPÖ)
 - **Lobbies:** Dafür: ÖVP 32, FPÖ 25. Dagegen: SPÖ 15, NEOS 4 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Sicherstellung einer weltanschaulich neutralen Sexualerziehung (ÖVP, FPÖ)”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXVI/A/911 (Sicherstellung einer weltanschaulich neutralen Sexualerziehung (ÖVP, FPÖ): ÖVP-FPÖ line that school sex…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür +2 (Voted Dafür (for passing it) on 'Sicherstellung einer weltanschaulich neutralen Sexualerziehung (ÖVP, FPÖ)': with CitizenGO's position.); Dagegen -2 (Voted Dagegen on 'Sicherstellung einer weltanschaulich neutralen Sexualerziehung (ÖVP, FPÖ)': against CitizenGO's position.)
 - **Reasoning:** Area 6. Bill direction drafted: passing it is WITH us. ÖVP-FPÖ line that school sex education be ideologically neutral and given by teachers, not outside associations: with us (area 6, parental rights). Flag: the 2019 trigger was criticism of the Christian group TeenSTAR, so Chris may read it otherwise. Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -351,7 +353,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2019-05-15; Nationalrat; angenommen
 - **On:** Zeitgemäße Sexualpädagogik im Schulunterricht! (SPÖ)
 - **Lobbies:** Dafür: ÖVP 30, FPÖ 24. Dagegen: SPÖ 14, NEOS 4 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to reject the text “Zeitgemäße Sexualpädagogik im Schulunterricht! (SPÖ)” outright at this stage (a motion to reject); **Dagegen** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to reject XXVI/A/708 (Zeitgemäße Sexualpädagogik im Schulunterricht! (SPÖ): SPÖ call for 'modern sexual pedagogy' in schools…) outright at this stage (a motion to reject); **Dagegen** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür +2 (Voted Dafür (to reject it) on 'Zeitgemäße Sexualpädagogik im Schulunterricht! (SPÖ)': with CitizenGO's position.); Dagegen -2 (Voted Dagegen on 'Zeitgemäße Sexualpädagogik im Schulunterricht! (SPÖ)': against CitizenGO's position.)
 - **Reasoning:** Area 6. Bill direction drafted: passing it is AGAINST us. SPÖ call for 'modern sexual pedagogy' in schools: against us (area 6). A motion to reject the text, so the sides are swapped. Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -361,7 +363,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2019-04-24; Nationalrat; abgelehnt
 - **On:** Frauen*Volksbegehren 2.0 - Durchführung von Schwangerschaftsabbrüchen in öffentlichen Krankenhäusern (SPÖ)
 - **Lobbies:** Dafür: SPÖ 14, NEOS 4. Dagegen: ÖVP 30, FPÖ 24 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Frauen*Volksbegehren 2.0 - Durchführung von Schwangerschaftsabbrüchen in öffentlichen…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXVI/UEA/208 (Frauen*Volksbegehren 2.0 - Durchführung von Schwangerschaftsabbrüchen in öffentlichen Krankenhäusern (SPÖ)…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür -2 (Voted Dafür (for passing it) on 'Frauen*Volksbegehren 2.0 - Durchführung von Schwangerschaftsabbrüchen in öffentlichen Kran': against CitizenGO's position.); Dagegen +2 (Voted Dagegen on 'Frauen*Volksbegehren 2.0 - Durchführung von Schwangerschaftsabbrüchen in öffentlichen Kran': with CitizenGO's position.)
 - **Reasoning:** Area 1. Bill direction drafted: passing it is AGAINST us. Abortions in public hospitals: against us (area 1). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -371,7 +373,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2017-06-28; Nationalrat; abgelehnt
 - **On:** Erstellung einer Statistik über Kinderehen in Österreich (FPÖ)
 - **Lobbies:** Dafür: FPÖ 13, NEOS 3, GRÜNE 2. Dagegen: ÖVP 14, SPÖ 7 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Erstellung einer Statistik über Kinderehen in Österreich (FPÖ)”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXV/UEA/910 (Erstellung einer Statistik über Kinderehen in Österreich (FPÖ): A statistic on child marriages in Austria, to…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür +2 (Voted Dafür (for passing it) on 'Erstellung einer Statistik über Kinderehen in Österreich (FPÖ)': with CitizenGO's position.); Dagegen -2 (Voted Dagegen on 'Erstellung einer Statistik über Kinderehen in Österreich (FPÖ)': against CitizenGO's position.)
 - **Reasoning:** Area 9. Bill direction drafted: passing it is WITH us. A statistic on child marriages in Austria, to see and end them: with us (area 9). Flag: no signed line on child marriage. Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -381,7 +383,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2017-06-07; Nationalrat; abgelehnt
 - **On:** Erhebung anonymisierter statistischer Daten in Zusammenhang mit Schwangerschaftsabbrüchen (FPÖ)
 - **Lobbies:** Dafür: FPÖ 13. Dagegen: ÖVP 14, SPÖ 7, NEOS 3, GRÜNE 2 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Erhebung anonymisierter statistischer Daten in Zusammenhang mit Schwangerschaftsabbrüchen…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXV/UEA/891 (Erhebung anonymisierter statistischer Daten in Zusammenhang mit Schwangerschaftsabbrüchen (FPÖ): Anonymous…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür +2 (Voted Dafür (for passing it) on 'Erhebung anonymisierter statistischer Daten in Zusammenhang mit Schwangerschaftsabbrüchen ': with CitizenGO's position.); Dagegen -2 (Voted Dagegen on 'Erhebung anonymisierter statistischer Daten in Zusammenhang mit Schwangerschaftsabbrüchen ': against CitizenGO's position.)
 - **Reasoning:** Area 1. Bill direction drafted: passing it is WITH us. Anonymous abortion statistics and research into motives: with us (area 1). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -399,7 +401,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2017-05-16; Nationalrat; abgelehnt
 - **On:** Kopftuchverbot in Kindergärten, Schulen, Universitäten, im öffentlichen Dienst und öffentlichen Gebäuden (FPÖ)
 - **Lobbies:** Dafür: FPÖ 13. Dagegen: ÖVP 14, SPÖ 7, NEOS 3, GRÜNE 2 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Kopftuchverbot in Kindergärten, Schulen, Universitäten, im öffentlichen Dienst und…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXV/UEA/858 (Kopftuchverbot in Kindergärten, Schulen, Universitäten, im öffentlichen Dienst und öffentlichen Gebäuden…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür +2 (Voted Dafür (for passing it) on 'Kopftuchverbot in Kindergärten, Schulen, Universitäten, im öffentlichen Dienst und öffentl': with CitizenGO's position.); Dagegen -2 (Voted Dagegen on 'Kopftuchverbot in Kindergärten, Schulen, Universitäten, im öffentlichen Dienst und öffentl': against CitizenGO's position.)
 - **Reasoning:** Area 8. Bill direction drafted: passing it is WITH us. A headscarf ban: religious-symbol bans are with us, veils included (Chris, 12 October 2026). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -409,7 +411,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2017-05-16; Nationalrat; angenommen
 - **On:** Integrationsgesetz, Anti-Gesichtsverhüllungsgesetz; Niederlassungs- und Aufenthaltsgesetz, Asylgesetz u.a., Änderung
 - **Lobbies:** Dafür: ÖVP 14, SPÖ 7. Dagegen: FPÖ 13, NEOS 3, GRÜNE 2 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to pass the text “Integrationsgesetz, Anti-Gesichtsverhüllungsgesetz; Niederlassungs- und…” at third reading; **Dagegen** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to pass XXV/I/1586 (Integrationsgesetz, Anti-Gesichtsverhüllungsgesetz; Niederlassungs- und Aufenthaltsgesetz, Asylgesetz u.a.…) at third reading; **Dagegen** = against passing it. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür +2 (Voted Dafür (for passing it) on 'Integrationsgesetz, Anti-Gesichtsverhüllungsgesetz; Niederlassungs- und Aufenthaltsgesetz,': with CitizenGO's position.); Dagegen -2 (Voted Dagegen on 'Integrationsgesetz, Anti-Gesichtsverhüllungsgesetz; Niederlassungs- und Aufenthaltsgesetz,': against CitizenGO's position.)
 - **Reasoning:** Area 8. Bill direction drafted: passing it is WITH us. The 2017 face-veil ban (with the integration law): religious-symbol bans are with us, veils included (Chris, 12 October 2026). Flag: the bill also carried integration and asylum measures (area 11, not scored). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -419,7 +421,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2016-09-13; Nationalrat; abgelehnt
 - **On:** Kopftuchverbot an Schulen, Universitäten und im öffentlichen Dienst (FPÖ)
 - **Lobbies:** Dafür: FPÖ 13. Dagegen: ÖVP 14, SPÖ 7, GRÜNE 2 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Kopftuchverbot an Schulen, Universitäten und im öffentlichen Dienst (FPÖ)”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXV/UEA/747 (Kopftuchverbot an Schulen, Universitäten und im öffentlichen Dienst (FPÖ): A headscarf ban: religious-symbol…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür +2 (Voted Dafür (for passing it) on 'Kopftuchverbot an Schulen, Universitäten und im öffentlichen Dienst (FPÖ)': with CitizenGO's position.); Dagegen -2 (Voted Dagegen on 'Kopftuchverbot an Schulen, Universitäten und im öffentlichen Dienst (FPÖ)': against CitizenGO's position.)
 - **Reasoning:** Area 8. Bill direction drafted: passing it is WITH us. A headscarf ban: religious-symbol bans are with us, veils included (Chris, 12 October 2026). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -429,7 +431,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2015-06-08; Nationalrat; abgelehnt
 - **On:** Ablehnung der Ermächtigung zur Sammlung von Fingerabdrücken und IP-Adressen im Finanzstrafgesetz sowie der Vorratsdatenspeicherung (GRÜNE)
 - **Lobbies:** Dafür: FPÖ 13, GRÜNE 2, NEOS 2. Dagegen: ÖVP 14, SPÖ 7 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Ablehnung der Ermächtigung zur Sammlung von Fingerabdrücken und IP-Adressen im…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXV/UEA/449 (Ablehnung der Ermächtigung zur Sammlung von Fingerabdrücken und IP-Adressen im Finanzstrafgesetz sowie der…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür +2 (Voted Dafür (for passing it) on 'Ablehnung der Ermächtigung zur Sammlung von Fingerabdrücken und IP-Adressen im Finanzstraf': with CitizenGO's position.); Dagegen -2 (Voted Dagegen on 'Ablehnung der Ermächtigung zur Sammlung von Fingerabdrücken und IP-Adressen im Finanzstraf': against CitizenGO's position.)
 - **Reasoning:** Area 7. Bill direction drafted: passing it is WITH us. Against fingerprint and IP-address collection in the fiscal penal code and against data retention: with us (area 7, privacy). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -439,7 +441,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2015-06-08; Nationalrat; abgelehnt
 - **On:** keine Neuauflage der Vorratsdatenspeicherung (NEOS)
 - **Lobbies:** Dafür: FPÖ 13, GRÜNE 2, NEOS 2. Dagegen: ÖVP 14, SPÖ 7 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to adopt the resolution motion on the text “keine Neuauflage der Vorratsdatenspeicherung (NEOS)”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXV/UEA/448 (keine Neuauflage der Vorratsdatenspeicherung (NEOS): No return of data retention: with us (area 7, privacy)); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür +2 (Voted Dafür (for passing it) on 'keine Neuauflage der Vorratsdatenspeicherung (NEOS)': with CitizenGO's position.); Dagegen -2 (Voted Dagegen on 'keine Neuauflage der Vorratsdatenspeicherung (NEOS)': against CitizenGO's position.)
 - **Reasoning:** Area 7. Bill direction drafted: passing it is WITH us. No return of data retention: with us (area 7, privacy). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -449,7 +451,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2015-03-26; Nationalrat; abgelehnt
 - **On:** Schaffung von Beratungsstellen für ungewollt Schwangere und statistische Erfassung von Schwangerschaftsabbrüchen (STRONACH)
 - **Lobbies:** Dafür: FPÖ 13. Dagegen: ÖVP 14, SPÖ 7, GRÜNE 2, NEOS 2 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Schaffung von Beratungsstellen für ungewollt Schwangere und statistische Erfassung von…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXV/UEA/364 (Schaffung von Beratungsstellen für ungewollt Schwangere und statistische Erfassung von…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür +2 (Voted Dafür (for passing it) on 'Schaffung von Beratungsstellen für ungewollt Schwangere und statistische Erfassung von Sch': with CitizenGO's position.); Dagegen -2 (Voted Dagegen on 'Schaffung von Beratungsstellen für ungewollt Schwangere und statistische Erfassung von Sch': against CitizenGO's position.)
 - **Reasoning:** Area 1. Bill direction drafted: passing it is WITH us. Counselling centres for women with unplanned pregnancies and abortion statistics: with us (area 1). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -466,7 +468,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 
 - **When / result:** 2015-01-21; Nationalrat; angenommen; Dafür 113, Dagegen 48
 - **On:** Fortpflanzungsmedizinrechts-Änderungsgesetz 2015 (FMedRÄG 2015)
-- Meaning: **Dafür** = to pass the text “Fortpflanzungsmedizinrechts-Änderungsgesetz 2015 (FMedRÄG 2015)” at third reading; **Dagegen** = against passing it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to pass XXV/I/445 (Fortpflanzungsmedizinrechts-Änderungsgesetz 2015 (FMedRÄG 2015): The 2015 reproductive-medicine law: opens…) at third reading; **Dagegen** = against passing it. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür -2 (Voted Dafür (for passing it) on 'Fortpflanzungsmedizinrechts-Änderungsgesetz 2015 (FMedRÄG 2015)': against CitizenGO's position.); Dagegen +2 (Voted Dagegen on 'Fortpflanzungsmedizinrechts-Änderungsgesetz 2015 (FMedRÄG 2015)': with CitizenGO's position.)
 - **Reasoning:** Area 10. Bill direction drafted: passing it is AGAINST us. The 2015 reproductive-medicine law: opens IVF to lesbian couples and allows egg donation and preimplantation diagnosis: against us (area 10). Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -476,7 +478,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2013-05-23; Nationalrat; angenommen
 - **On:** Einführung eines Straftatbestandes "Zwangsehe" (FPÖ)
 - **Lobbies:** Dafür: ÖVP 8, SPÖ 4, GRÜNE 1. Dagegen: FPÖ 12 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to reject the text “Einführung eines Straftatbestandes "Zwangsehe" (FPÖ)” outright at this stage (a motion to reject); **Dagegen** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to reject XXIV/A/1632 (Einführung eines Straftatbestandes "Zwangsehe" (FPÖ): A criminal offence of forced marriage: with us (area 12)) outright at this stage (a motion to reject); **Dagegen** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür -2 (Voted Dafür (to reject it) on 'Einführung eines Straftatbestandes "Zwangsehe" (FPÖ)': against CitizenGO's position.); Dagegen +2 (Voted Dagegen on 'Einführung eines Straftatbestandes "Zwangsehe" (FPÖ)': with CitizenGO's position.)
 - **Reasoning:** Area 12. Bill direction drafted: passing it is WITH us. A criminal offence of forced marriage: with us (area 12). Flag: no signed line on forced marriage. A motion to reject the text, so the sides are swapped. Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -486,7 +488,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2012-01-19; Nationalrat; angenommen
 - **On:** Erstellung einer Studie zum Thema Zwangsverheiratung (FPÖ)
 - **Lobbies:** Dafür: ÖVP 8, SPÖ 4. Dagegen: FPÖ 11, GRÜNE 1 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to reject the text “Erstellung einer Studie zum Thema Zwangsverheiratung (FPÖ)” outright at this stage (a motion to reject); **Dagegen** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to reject XXIV/A/1785 (Erstellung einer Studie zum Thema Zwangsverheiratung (FPÖ): A study on forced marriage, to fight it: with us…) outright at this stage (a motion to reject); **Dagegen** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür -2 (Voted Dafür (to reject it) on 'Erstellung einer Studie zum Thema Zwangsverheiratung (FPÖ)': against CitizenGO's position.); Dagegen +2 (Voted Dagegen on 'Erstellung einer Studie zum Thema Zwangsverheiratung (FPÖ)': with CitizenGO's position.)
 - **Reasoning:** Area 12. Bill direction drafted: passing it is WITH us. A study on forced marriage, to fight it: with us (area 12). Flag: no signed line on forced marriage. A motion to reject the text, so the sides are swapped. Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -496,7 +498,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2011-12-06; Nationalrat; angenommen
 - **On:** besseren Schutz der Opfer von Menschenhandel und effizientere Verfolgung von Menschenhändlern (GRÜNE)
 - **Lobbies:** Dafür: FPÖ 11, ÖVP 8, SPÖ 4. Dagegen: GRÜNE 1 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to reject the text “besseren Schutz der Opfer von Menschenhandel und effizientere Verfolgung von…” outright at this stage (a motion to reject); **Dagegen** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to reject XXIV/A/1665 (besseren Schutz der Opfer von Menschenhandel und effizientere Verfolgung von Menschenhändlern (GRÜNE): Better…) outright at this stage (a motion to reject); **Dagegen** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür -2 (Voted Dafür (to reject it) on 'besseren Schutz der Opfer von Menschenhandel und effizientere Verfolgung von Menschenhändl': against CitizenGO's position.); Dagegen +2 (Voted Dagegen on 'besseren Schutz der Opfer von Menschenhandel und effizientere Verfolgung von Menschenhändl': with CitizenGO's position.)
 - **Reasoning:** Area 12. Bill direction drafted: passing it is WITH us. Better protection of trafficking victims and prosecution of traffickers: with us (area 12). A motion to reject the text, so the sides are swapped. Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -506,7 +508,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2011-11-18; Nationalrat; abgelehnt
 - **On:** Bereitstellung von Budgetmitteln für eine Studie zum Thema "Zwangsverheiratung" (FPÖ)
 - **Lobbies:** Dafür: FPÖ 11, GRÜNE 1. Dagegen: ÖVP 8, SPÖ 4 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Bereitstellung von Budgetmitteln für eine Studie zum Thema "Zwangsverheiratung" (FPÖ)”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXIV/UEA/736 (Bereitstellung von Budgetmitteln für eine Studie zum Thema "Zwangsverheiratung" (FPÖ): A study on forced…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür +2 (Voted Dafür (for passing it) on 'Bereitstellung von Budgetmitteln für eine Studie zum Thema "Zwangsverheiratung" (FPÖ)': with CitizenGO's position.); Dagegen -2 (Voted Dagegen on 'Bereitstellung von Budgetmitteln für eine Studie zum Thema "Zwangsverheiratung" (FPÖ)': against CitizenGO's position.)
 - **Reasoning:** Area 12. Bill direction drafted: passing it is WITH us. A study on forced marriage, to fight it: with us (area 12). Flag: no signed line on forced marriage. Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -516,7 +518,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2011-07-08; Nationalrat; angenommen
 - **On:** "JA zum Leben" konsequent stärken - Ausweitung der Spendenabsetzbarkeit auf Lebensschutzorganisationen (FPÖ)
 - **Lobbies:** Dafür: ÖVP 7, SPÖ 4, GRÜNE 1. Dagegen: FPÖ 11 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to reject the text “"JA zum Leben" konsequent stärken - Ausweitung der Spendenabsetzbarkeit auf…” outright at this stage (a motion to reject); **Dagegen** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to reject XXIV/A/1421 ("JA zum Leben" konsequent stärken - Ausweitung der Spendenabsetzbarkeit auf Lebensschutzorganisationen (FPÖ)…) outright at this stage (a motion to reject); **Dagegen** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür -2 (Voted Dafür (to reject it) on '"JA zum Leben" konsequent stärken - Ausweitung der Spendenabsetzbarkeit auf Lebensschutzor': against CitizenGO's position.); Dagegen +2 (Voted Dagegen on '"JA zum Leben" konsequent stärken - Ausweitung der Spendenabsetzbarkeit auf Lebensschutzor': with CitizenGO's position.)
 - **Reasoning:** Area 1. Bill direction drafted: passing it is WITH us. FPÖ motion to make donations to pro-life organisations tax-deductible: with us (area 1). A motion to reject the text, so the sides are swapped. Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -526,7 +528,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 - **When / result:** 2011-07-06; Nationalrat; angenommen
 - **On:** Verfolgung von religiösen Minderheiten in Afghanistan und notwendigen Einsatz der EU für Minderheitenschutz (GRÜNE)
 - **Lobbies:** Dafür: ÖVP 7, SPÖ 4. Dagegen: FPÖ 11, GRÜNE 1 (counts include members DERIVED from their group's vote, X5)
-- Meaning: **Dafür** = to reject the text “Verfolgung von religiösen Minderheiten in Afghanistan und notwendigen Einsatz der EU für…” outright at this stage (a motion to reject); **Dagegen** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to reject XXIV/A/1261 (Verfolgung von religiösen Minderheiten in Afghanistan und notwendigen Einsatz der EU für Minderheitenschutz…) outright at this stage (a motion to reject); **Dagegen** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Dafür -2 (Voted Dafür (to reject it) on 'Verfolgung von religiösen Minderheiten in Afghanistan und notwendigen Einsatz der EU für M': against CitizenGO's position.); Dagegen +2 (Voted Dagegen on 'Verfolgung von religiösen Minderheiten in Afghanistan und notwendigen Einsatz der EU für M': with CitizenGO's position.)
 - **Reasoning:** Area 8. Bill direction drafted: passing it is WITH us. Against the persecution of religious minorities in Afghanistan: with us (area 8). A motion to reject the text, so the sides are swapped. Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris').
 - **Auto-check:** left for a person: direction not settled (no bill direction applies)
@@ -547,12 +549,13 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 ### [ ] `XXVIII/A/295@XXVIII/NRSITZ/83#2.7` Antrag des Abgeordneten David Stögmüller auf Fristsetzung zur Berichterstattung durch den Gleichbehandlungsausschuss (855/GO)
 
 - 2026-06-11; Procedural (Antrag des Abgeordneten David Stögmüller auf Fristsetzung zur Berichterstattung durch den Gleichbehandlungsausschuss (85): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
-- Meaning: **Dafür** = to agree the procedural motion (“Antrag des Abgeordneten David Stögmüller auf Fristsetzung…”) on the text “Konversionsmaßnahmen-Schutz-Gesetz - Konv-Sch-G”: the handling, not the substance; **Dagegen** = against that procedural motion. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to set a deadline for the Equal Treatment Committee to report on the bill protecting people from conversion measures, so it can reach a vote; **Dagegen** = to refuse to set that deadline, leaving the committee to report on the conversion measures protection bill in its own time. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `BR/UEA-BR/771@BR/BRSITZ/981#45.5` Antrag
 
 - 2025-10-09; Not placeable: Outside CitizenGO's settled positions: gun storage rules.
+- Meaning: **Dafür** = to support a motion calling for clear laws on safe storage of weapons, to protect against suicides and the killing of women; **Dagegen** = to oppose the motion calling for clear laws on safe storage of weapons. _(read by the free session judge)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVII/UEA/1237@XXVII/NRSITZ/266#TEXTOBJ_325496` Unselbständiger Entschließungsantrag
@@ -575,7 +578,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 ### [ ] `XXVII/UEA/989@XXVII/NRSITZ/191#TEXTOBJ_286874` Unselbständiger Entschließungsantrag
 
 - 2022-12-15; Unanimous: a vote everyone cast the same way tells no member apart (as the Bundesrat Sterbeverfügung vote, Chris, 28 October 2026).
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Unselbständiger Entschließungsantrag”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXVII/UEA/989 (Auftreten gegen Christenverfolgung: Against the persecution of Christians: with us (area 8)); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVII/UEA/985@XXVII/NRSITZ/191#TEXTOBJ_287070` Unselbständiger Entschließungsantrag
@@ -587,7 +590,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 ### [ ] `XXVII/A/2824@XXVII/NRSITZ/191#RU_286853` Unselbständiger Entschließungsantrag der Abgeordneten Dr. Susanne Fürst, Kolleginnen und Kollegen betreffend Auftreten gegen Christenverfolgung (989/UEA)
 
 - 2022-12-15; Unanimous: a vote everyone cast the same way tells no member apart (as the Bundesrat Sterbeverfügung vote, Chris, 28 October 2026).
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Schutz ethnischer, kultureller und religiöser Minderheiten vor Verfolgung”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXVII/A/2824 (Schutz ethnischer, kultureller und religiöser Minderheiten vor Verfolgung: Protection of ethnic, cultural and…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVII/PET/60@NR/2022-10-13#1` Antrag, den Ausschussbericht zur Kenntnis zu nehmen
@@ -654,31 +657,31 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 ### [ ] `XXVII/A/724@XXVII/NRSITZ/47#TEXTOBJ_223045+2` Entschließungsantrag
 
 - 2020-07-09; Unanimous: a vote everyone cast the same way tells no member apart (as the Bundesrat Sterbeverfügung vote, Chris, 28 October 2026).
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Entschließungsantrag”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXVII/A/724 (Maßnahmen zur Bekämpfung des Menschenhandels: Measures against human trafficking: with us (area 12)); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVII/A/724@XXVII/NRSITZ/47#TEXTOBJ_223045` Entschließungsantrag
 
 - 2020-07-09; Unanimous: a vote everyone cast the same way tells no member apart (as the Bundesrat Sterbeverfügung vote, Chris, 28 October 2026).
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Entschließungsantrag”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXVII/A/724 (Maßnahmen zur Bekämpfung des Menschenhandels: Measures against human trafficking: with us (area 12)); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVII/A/721@XXVII/NRSITZ/45#Seite_0278.html+2` Entschließungsantrag
 
 - 2020-07-08; Unanimous: a vote everyone cast the same way tells no member apart (as the Bundesrat Sterbeverfügung vote, Chris, 28 October 2026).
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Sonderbeauftragter der Europäischen Kommission für Religionsfreiheit”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXVII/A/721 (Sonderbeauftragter der Europäischen Kommission für Religionsfreiheit: Promotes freedom of religion or belief…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVII/A/721@XXVII/NRSITZ/45#Seite_0278.html` Entschließungsantrag
 
 - 2020-07-08; Unanimous: a vote everyone cast the same way tells no member apart (as the Bundesrat Sterbeverfügung vote, Chris, 28 October 2026).
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Sonderbeauftragter der Europäischen Kommission für Religionsfreiheit”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXVII/A/721 (Sonderbeauftragter der Europäischen Kommission für Religionsfreiheit: Promotes freedom of religion or belief…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVII/UEA/42@XXVII/NRSITZ/12#Seite_0127.html` Unselbständiger Entschließungsantrag
 
 - 2020-02-27; Unanimous: a vote everyone cast the same way tells no member apart (as the Bundesrat Sterbeverfügung vote, Chris, 28 October 2026).
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Achtung, Schutz und Gewährleistung der Presse- und Meinungsfreiheit in Europa”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXVII/UEA/42 (Achtung, Schutz und Gewährleistung der Presse- und Meinungsfreiheit in Europa: Calls for press freedom and…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVI/AA/154@XXVI/NRSITZ/89#Seite_0226.html` Antrag
@@ -770,19 +773,19 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 ### [ ] `XXVI/A/558@XXVI/NRSITZ/84#Seite_0175.html+2` Entschließungsantrag
 
 - 2019-07-02; Unanimous: a vote everyone cast the same way tells no member apart (as the Bundesrat Sterbeverfügung vote, Chris, 28 October 2026).
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Entschließungsantrag”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXVI/A/558 (Konversionstherapien stoppen (SPÖ): A conversion-practices ban: against us (area 4; 'Conversion practice bans…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVI/A/558@XXVI/NRSITZ/84#Seite_0175.html` Entschließungsantrag
 
 - 2019-07-02; Unanimous: a vote everyone cast the same way tells no member apart (as the Bundesrat Sterbeverfügung vote, Chris, 28 October 2026).
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Entschließungsantrag”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXVI/A/558 (Konversionstherapien stoppen (SPÖ): A conversion-practices ban: against us (area 4; 'Conversion practice bans…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVI/A/558@XXVI/NRSITZ/84#Seite_0172.html` Abänderungsantrag der Abgeordneten Mario Lindner, Gabriela Schwarz, Kolleginnen und Kollegen (AA-99)
 
 - 2019-07-02; Unanimous: a vote everyone cast the same way tells no member apart (as the Bundesrat Sterbeverfügung vote, Chris, 28 October 2026).
-- Meaning: **Dafür** = to adopt the amendment moved by Mario Lindner and others to the text “Abänderungsantrag der Abgeordneten Mario Lindner, Gabriela Schwarz, Kolleginnen und…”; **Dagegen** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the amendment moved by Mario Lindner and others to XXVI/A/558 (Konversionstherapien stoppen (SPÖ): A conversion-practices ban: against us (area 4; 'Conversion practice bans…); **Dagegen** = against adopting it. _(by rule, from the vote's wording and the bill)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVI/BI/55@XXVI/NRSITZ/76#Seite_0227.html` Antrag, den Ausschussbericht zur Kenntnis zu nehmen
@@ -793,13 +796,13 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 ### [ ] `XXVI/A/605@XXVI/NRSITZ/66#Seite_0231.html+2` Entschließungsantrag
 
 - 2019-03-27; Unanimous: a vote everyone cast the same way tells no member apart (as the Bundesrat Sterbeverfügung vote, Chris, 28 October 2026).
-- Meaning: **Dafür** = to adopt the resolution motion on the text “entschlossene Bekämpfung von Schlepperei und Menschenhandel (ÖVP, FPÖ)”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXVI/A/605 (entschlossene Bekämpfung von Schlepperei und Menschenhandel (ÖVP, FPÖ): Fighting people-smuggling and…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVI/A/605@XXVI/NRSITZ/66#Seite_0231.html` Entschließungsantrag
 
 - 2019-03-27; Unanimous: a vote everyone cast the same way tells no member apart (as the Bundesrat Sterbeverfügung vote, Chris, 28 October 2026).
-- Meaning: **Dafür** = to adopt the resolution motion on the text “entschlossene Bekämpfung von Schlepperei und Menschenhandel (ÖVP, FPÖ)”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXVI/A/605 (entschlossene Bekämpfung von Schlepperei und Menschenhandel (ÖVP, FPÖ): Fighting people-smuggling and…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVI/PET/14@XXVI/NRSITZ/63#Seite_0270.html` Antrag, den Ausschussbericht zur Kenntnis zu nehmen
@@ -810,25 +813,25 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 ### [ ] `XXVI/A/403@XXVI/NRSITZ/45#Seite_0090.html+2` Entschließungsantrag
 
 - 2018-10-25; Unanimous: a vote everyone cast the same way tells no member apart (as the Bundesrat Sterbeverfügung vote, Chris, 28 October 2026).
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Fortführung des Einsatzes für die Rechte von verfolgten Christen in aller Welt (ÖVP, FPÖ)”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXVI/A/403 (Fortführung des Einsatzes für die Rechte von verfolgten Christen in aller Welt (ÖVP, FPÖ): For persecuted…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVI/A/403@XXVI/NRSITZ/45#Seite_0090.html` Entschließungsantrag
 
 - 2018-10-25; Unanimous: a vote everyone cast the same way tells no member apart (as the Bundesrat Sterbeverfügung vote, Chris, 28 October 2026).
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Fortführung des Einsatzes für die Rechte von verfolgten Christen in aller Welt (ÖVP, FPÖ)”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXVI/A/403 (Fortführung des Einsatzes für die Rechte von verfolgten Christen in aller Welt (ÖVP, FPÖ): For persecuted…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVI/A/100@XXVI/NRSITZ/15#Seite_0166.html+2` Entschließungsantrag
 
 - 2018-03-21; Unanimous: a vote everyone cast the same way tells no member apart (as the Bundesrat Sterbeverfügung vote, Chris, 28 October 2026).
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Verfolgung religiöser Minderheiten wie Christen und Bahá‘í im Jemen und das religiös…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXVI/A/100 (Verfolgung religiöser Minderheiten wie Christen und Bahá‘í im Jemen und das religiös motivierte Todesurteil…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVI/A/100@XXVI/NRSITZ/15#Seite_0166.html` Entschließungsantrag
 
 - 2018-03-21; Unanimous: a vote everyone cast the same way tells no member apart (as the Bundesrat Sterbeverfügung vote, Chris, 28 October 2026).
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Verfolgung religiöser Minderheiten wie Christen und Bahá‘í im Jemen und das religiös…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXVI/A/100 (Verfolgung religiöser Minderheiten wie Christen und Bahá‘í im Jemen und das religiös motivierte Todesurteil…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXVI/BI/10@XXVI/NRSITZ/11#Seite_0053.html` Antrag, den Ausschussbericht zur Kenntnis zu nehmen
@@ -905,13 +908,13 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 ### [ ] `XXIV/A/1953@NR/2013-02-27#3` Entschließungsantrag
 
 - 2013-02-27; Unanimous: a vote everyone cast the same way tells no member apart (as the Bundesrat Sterbeverfügung vote, Chris, 28 October 2026).
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Erhaltung des Klosters Mor Gabriel und Unterstützung der Rechte der christlichen…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXIV/A/1953 (Erhaltung des Klosters Mor Gabriel und Unterstützung der Rechte der christlichen Minderheit in der Türkei…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/A/1953@NR/2013-02-27#2` Entschließungsantrag
 
 - 2013-02-27; Unanimous: a vote everyone cast the same way tells no member apart (as the Bundesrat Sterbeverfügung vote, Chris, 28 October 2026).
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Erhaltung des Klosters Mor Gabriel und Unterstützung der Rechte der christlichen…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXIV/A/1953 (Erhaltung des Klosters Mor Gabriel und Unterstützung der Rechte der christlichen Minderheit in der Türkei…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/AEA/77@NR/2013-01-31#1` Antrag
@@ -972,7 +975,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 ### [ ] `XXIV/UEA/671@NR/2011-07-06#1` Unselbständiger Entschließungsantrag
 
 - 2011-07-06; Unanimous: a vote everyone cast the same way tells no member apart (as the Bundesrat Sterbeverfügung vote, Chris, 28 October 2026).
-- Meaning: **Dafür** = to adopt the resolution motion on the text “humanitäre Situation in Syrien, Lage der syrischen Flüchtlinge und Schutz von Mitgliedern…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXIV/UEA/671 (humanitäre Situation in Syrien, Lage der syrischen Flüchtlinge und Schutz von Mitgliedern religiöser…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/UEA/640@NR/2011-04-28#1` Unselbständiger Entschließungsantrag
@@ -990,7 +993,7 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 ### [ ] `XXIV/UEA/501@NR/2010-11-18#1` Unselbständiger Entschließungsantrag
 
 - 2010-11-18; Unanimous: a vote everyone cast the same way tells no member apart (as the Bundesrat Sterbeverfügung vote, Chris, 28 October 2026).
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Durchsetzung der Religionsfreiheit als elementares Menschenrecht (SPÖ, ÖVP)”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXIV/UEA/501 (Durchsetzung der Religionsfreiheit als elementares Menschenrecht (SPÖ, ÖVP): Promotes freedom of religion or…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/BI/18@NR/2010-04-22#1` Antrag, den Ausschussbericht zur Kenntnis zu nehmen
@@ -1001,13 +1004,13 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 ### [ ] `XXIV/A/773@NR/2009-11-19#2` Entschließungsantrag
 
 - 2009-11-19; Unanimous: a vote everyone cast the same way tells no member apart (as the Bundesrat Sterbeverfügung vote, Chris, 28 October 2026).
-- Meaning: **Dafür** = to adopt the resolution motion on the text “weltweite Unterstützung von Meinungsfreiheit und Menschenrechtsverteidigern/innen (ÖVP…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXIV/A/773 (weltweite Unterstützung von Meinungsfreiheit und Menschenrechtsverteidigern/innen (ÖVP, SPÖ): Support for…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/A/773@NR/2009-11-19#1` Entschließungsantrag
 
 - 2009-11-19; Unanimous: a vote everyone cast the same way tells no member apart (as the Bundesrat Sterbeverfügung vote, Chris, 28 October 2026).
-- Meaning: **Dafür** = to adopt the resolution motion on the text “weltweite Unterstützung von Meinungsfreiheit und Menschenrechtsverteidigern/innen (ÖVP…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt the resolution motion on XXIV/A/773 (weltweite Unterstützung von Meinungsfreiheit und Menschenrechtsverteidigern/innen (ÖVP, SPÖ): Support for…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ### [ ] `XXIV/AA/17@NR/2009-03-11#1` Antrag
@@ -1087,34 +1090,18 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 
 - `XXVII/AA/364@XXVII/NRSITZ/247#TEXTOBJ_313433` 2023-12-15 Antrag [other]: The kind of vote could not be read from its wording ('Antrag'): read the question put, then write yea/nay.
 - `XXVII/A/3754@XXVII/NRSITZ/247#RU_313394` 2023-12-15 Abänderungsantrag der Abgeordneten Mag. Michaela Steinacker, Mag. Agnes Sirkka Prammer, Kolleginnen und Kolleg [amendment]: An amendment, an article or one point ('Abänderungsantrag der Abgeordneten Mag. Michaela Steinacker, Mag. Agnes Sirkka Prammer, Kolleginnen und Kollegen (AA-364'): which side is ours depends on its text, which the store 
-  - Meaning: **Dafür** = to adopt the amendment moved by Mag. Michaela Steinacker and others to the text “Abstammungsrechts-Anpassungsgesetz 2023 - AbAG 2023”; **Dagegen** = against adopting it. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Dafür** = to adopt the amendment moved by Mag. Michaela Steinacker and others to XXVII/A/3754 (Abstammungsrechts-Anpassungsgesetz 2023 - AbAG 2023: Parentage law adjusted so a mother's female partner…); **Dagegen** = against adopting it. _(by rule, from the vote's wording and the bill)_
 - `XXVII/I/2202@XXVII/NRSITZ/241#RU_310845` 2023-11-24 Abänderungsantrag der Abgeordneten Dr. Christian Stocker, Mag. Georg Bürstmayr, Kolleginnen und Kollegen (AA-3 [amendment]: An amendment, an article or one point ('Abänderungsantrag der Abgeordneten Dr. Christian Stocker, Mag. Georg Bürstmayr, Kolleginnen und Kollegen (AA-350)'): which side is ours depends on its text, which the store does no
-  - Meaning: **Dafür** = to adopt the amendment moved by Dr. Christian Stocker and others to the text “Meldegesetz, Personenstandsgesetz u.a., Änderung”; **Dagegen** = against adopting it. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Dafür** = to adopt the amendment moved by Dr. Christian Stocker and others to XXVII/I/2202 (Meldegesetz, Personenstandsgesetz u.a., Änderung: Moves civil-status and registration procedures onto the…); **Dagegen** = against adopting it. _(by rule, from the vote's wording and the bill)_
 - `XXVII/AA/350@XXVII/NRSITZ/241#TEXTOBJ_310825` 2023-11-24 Antrag [other]: The kind of vote could not be read from its wording ('Antrag'): read the question put, then write yea/nay.
 - `XXVII/A/943@XXVII/NRSITZ/139#Seite_0298.html` 2022-01-20 Antrag der Abgeordneten Mag. Meri Disoski, Nico Marchetti, Kolleginnen und Kollegen auf Rückverweisung an den  [other]: The kind of vote could not be read from its wording ('Antrag der Abgeordneten Mag. Meri Disoski, Nico Marchetti, Kolleginnen und Kollegen auf Rückverweisung an den Gleichbeha'): read the question put, then write yea/nay.
 - `XXVII/I/1177@XXVII/NRSITZ/137#RU_259075` 2021-12-16 Abänderungsantrag der Abgeordneten Mag. Michaela Steinacker, Mag. Agnes Sirkka Prammer, Kolleginnen und Kolleg [amendment]: An amendment, an article or one point ('Abänderungsantrag der Abgeordneten Mag. Michaela Steinacker, Mag. Agnes Sirkka Prammer, Kolleginnen und Kollegen (AA-204'): which side is ours depends on its text, which the store 
-  - Meaning: **Dafür** = to adopt the amendment moved by Mag. Michaela Steinacker and others to the text “Sterbeverfügungsgesetz; Suchtmittelgesetz, Strafgesetzbuch, Änderung”; **Dagegen** = against adopting it. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Dafür** = to adopt the amendment moved by Mag. Michaela Steinacker and others to XXVII/I/1177 (Sterbeverfügungsgesetz; Suchtmittelgesetz, Strafgesetzbuch, Änderung: The 2021 law that legalised assisted…); **Dagegen** = against adopting it. _(by rule, from the vote's wording and the bill)_
 - `XXVII/AA/204@XXVII/NRSITZ/137#TEXTOBJ_259177` 2021-12-16 Antrag [other]: The kind of vote could not be read from its wording ('Antrag'): read the question put, then write yea/nay.
-- `XXVII/A/1600@XXVII/NRSITZ/111#RU_247730` 2021-06-16 Unselbständiger Entschließungsantrag der Abgeordneten Mag. Yannick Shetty, Kolleginnen und Kollegen betreffend [final]: A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/A/1600: CitizenGO's position on 'Konversionstherapien stoppen – einstimmigen Entschließungsantrag aus 2019 endlich umsetzen' needs
-  - Meaning: **Dafür** = to adopt the resolution motion on the text “Konversionstherapien stoppen - einstimmigen Entschließungsantrag aus 2019 endlich umsetzen”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
-- `XXVII/A/1600@XXVII/NRSITZ/111#RU_247710` 2021-06-16 Unselbständiger Entschließungsantrag der Abgeordneten Nico Marchetti, Dr. Ewa Ernst-Dziedzic, Kolleginnen und  [final]: A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/A/1600: CitizenGO's position on 'Konversionstherapien stoppen – einstimmigen Entschließungsantrag aus 2019 endlich umsetzen' needs
-  - Meaning: **Dafür** = to adopt the resolution motion on the text “Konversionstherapien stoppen - einstimmigen Entschließungsantrag aus 2019 endlich umsetzen”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - `XXVII/I/463@XXVII/NRSITZ/69#RU_231547` 2020-12-10 Abänderungsantrag der Abgeordneten Eva-Maria Himmelbauer, BSc, Mag. Agnes Sirkka Prammer, Kolleginnen und Koll [amendment]: An amendment, an article or one point ('Abänderungsantrag der Abgeordneten Eva-Maria Himmelbauer, BSc, Mag. Agnes Sirkka Prammer, Kolleginnen und Kollegen (AA-9'): which side is ours depends on its text, which the store 
-  - Meaning: **Dafür** = to adopt the amendment moved by Eva-Maria Himmelbauer and others to the text “Kommunikationsplattformen-Gesetz; KommAustria-Gesetz, Änderung”; **Dagegen** = against adopting it. _(by rule, from the vote's wording and the bill)_
+  - Meaning: **Dafür** = to adopt the amendment moved by Eva-Maria Himmelbauer and others to XXVII/I/463 (Kommunikationsplattformen-Gesetz; KommAustria-Gesetz, Änderung: The 'Hass im Netz' platforms law: platforms…); **Dagegen** = against adopting it. _(by rule, from the vote's wording and the bill)_
 - `XXVII/AA/91@XXVII/NRSITZ/69#TEXTOBJ_231604` 2020-12-10 Antrag [other]: The kind of vote could not be read from its wording ('Antrag'): read the question put, then write yea/nay.
-- `XXVI/A/605@XXVI/NRSITZ/66#Seite_0223.html` 2019-03-27 Unselbständiger Entschließungsantrag der Abgeordneten Dr. Alma Zadić, LL.M., Kolleginnen und Kollegen betreffe [final]: A vote on the whole text or the motion itself, but no bill direction is on file for XXVI/A/605: CitizenGO's position on 'entschlossene Bekämpfung von Schlepperei und Menschenhandel (ÖVP, FPÖ)' needs a human reading. Add 
-  - Meaning: **Dafür** = to adopt the resolution motion on the text “entschlossene Bekämpfung von Schlepperei und Menschenhandel (ÖVP, FPÖ)”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
-- `XXV/I/1586@XXV/NRSITZ/179#Seite_0222.html` 2017-05-16 Unselbständiger Entschließungsantrag der Abgeordneten Heinz-Christian Strache, Kolleginnen und Kollegen betref [final]: A vote on the whole text or the motion itself, but no bill direction is on file for XXV/I/1586: CitizenGO's position on 'Integrationsgesetz, Anti-Gesichtsverhüllungsgesetz; Niederlassungs- und Aufenthaltsgesetz, Asylgese
-  - Meaning: **Dafür** = to adopt the resolution motion on the text “Integrationsgesetz, Anti-Gesichtsverhüllungsgesetz; Niederlassungs- und…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
-- `XXV/I/1586@XXV/NRSITZ/179#Seite_0208.html` 2017-05-16 Unselbständiger Entschließungsantrag der Abgeordneten Heinz-Christian Strache, Kolleginnen und Kollegen betref [final]: A vote on the whole text or the motion itself, but no bill direction is on file for XXV/I/1586: CitizenGO's position on 'Integrationsgesetz, Anti-Gesichtsverhüllungsgesetz; Niederlassungs- und Aufenthaltsgesetz, Asylgese
-  - Meaning: **Dafür** = to adopt the resolution motion on the text “Integrationsgesetz, Anti-Gesichtsverhüllungsgesetz; Niederlassungs- und…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - `XXV/I/445@BR/BRSITZ/838#Seite_0065.html` 2015-02-05 Antrag der Bundesräte Monika Mühlwerth, Kolleginnen und Kollegen , Einspruch zu erheben (787/GO-BR/2015) [other]: The kind of vote could not be read from its wording ('Antrag der Bundesräte Monika Mühlwerth, Kolleginnen und Kollegen , Einspruch zu erheben (787/GO-BR/2015)'): read the question put, then write yea/nay.
-- `XXV/I/445@XXV/NRSITZ/59#Seite_0082.html` 2015-01-21 Unselbständiger Entschließungsantrag der Abgeordneten Erwin Spindelberger, Dorothea Schittenhelm, Dr. Eva Mück [final]: A vote on the whole text or the motion itself, but no bill direction is on file for XXV/I/445: CitizenGO's position on 'Fortpflanzungsmedizinrechts-Änderungsgesetz 2015 (FMedRÄG 2015)' needs a human reading. Add a `bill_
-  - Meaning: **Dafür** = to adopt the resolution motion on the text “Fortpflanzungsmedizinrechts-Änderungsgesetz 2015 (FMedRÄG 2015)”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
-- `XXV/I/445@XXV/NRSITZ/59#Seite_0072.html` 2015-01-21 Unselbständiger Entschließungsantrag der Abgeordneten Dr. Marcus Franz, Kolleginnen und Kollegen betreffend "D [final]: A vote on the whole text or the motion itself, but no bill direction is on file for XXV/I/445: CitizenGO's position on 'Fortpflanzungsmedizinrechts-Änderungsgesetz 2015 (FMedRÄG 2015)' needs a human reading. Add a `bill_
-  - Meaning: **Dafür** = to adopt the resolution motion on the text “Fortpflanzungsmedizinrechts-Änderungsgesetz 2015 (FMedRÄG 2015)”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
-- `XXIV/A/1953@NR/2013-02-27#1` 2013-02-27 Unselbständiger Entschließungsantrag der Abgeordneten Josef A. Riemer, Kolleginnen und Kollegen betreffend Wel [final]: A vote on the whole text or the motion itself, but no bill direction is on file for XXIV/A/1953: CitizenGO's position on 'Erhaltung des Klosters Mor Gabriel und Unterstützung der Rechte der christlichen Minderheit in der
-  - Meaning: **Dafür** = to adopt the resolution motion on the text “Erhaltung des Klosters Mor Gabriel und Unterstützung der Rechte der christlichen…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - `XXIV/I/2086@NR/2013-01-31#1` 2013-01-31 Abstimmung über die dem Auschussbericht beigedruckten Entschließung 77/AEA [other]: The kind of vote could not be read from its wording ('Abstimmung über die dem Auschussbericht beigedruckten Entschließung 77/AEA'): read the question put, then write yea/nay.
 - `XXIV/BI/37@NR/2013-01-31#1` 2013-01-31 Abstimmung über die dem Auschussbericht beigedruckten Entschließung 77/AEA [other]: The kind of vote could not be read from its wording ('Abstimmung über die dem Auschussbericht beigedruckten Entschließung 77/AEA'): read the question put, then write yea/nay.
 
@@ -1143,37 +1130,37 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 ### [x] `XXVIII/A/507@XXVIII/NRSITZ/81#112.1` Antrag, den ablehnenden Ausschussbericht zur Kenntnis zu nehmen
 
 - Dafür -2 / Dagegen +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Dafür** = to reject the text “Schutz des Frauensports - Teilnahmepflicht nach dem biologischen Geschlecht” outright at this stage (a motion to reject); **Dagegen** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to accept the committee's negative report on the motion to protect women's sport by requiring participation by biological sex, so the motion is not taken forward; **Dagegen** = to refuse to accept the committee's negative report, keeping the motion on protecting women's sport by biological sex alive. _(read by the free session judge)_
 
 ### [x] `XXVIII/A/506@XXVIII/NRSITZ/81#112.2` Antrag, den ablehnenden Ausschussbericht zur Kenntnis zu nehmen
 
 - Dafür -2 / Dagegen +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Dafür** = to reject the text “Schutz des Frauensports - Teilnahmepflicht nach dem biologischen Geschlecht” outright at this stage (a motion to reject); **Dagegen** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to accept the committee's negative report on the motion to protect women's sport by requiring participation by biological sex, so the motion is not taken forward; **Dagegen** = to refuse to accept the committee's negative report, keeping the motion on protecting women's sport by biological sex alive. _(read by the free session judge)_
 
 ### [x] `XXVIII/UEA/177@XXVIII/NRSITZ/73#76.2` Unselbständiger Entschließungsantrag
 
 - Dafür -2 / Dagegen +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Wirksame Schutzzonen vor Abtreibungsgegner:innen jetzt!”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = adopts a non-binding resolution calling for effective protection zones shielding people from anti-abortion protesters; **Dagegen** = rejects the non-binding resolution calling for protection zones against anti-abortion protesters. _(read by the free session judge)_
 
 ### [x] `XXVIII/UEA/158@XXVIII/NRSITZ/57#37.2` Unselbständiger Entschließungsantrag
 
 - Dafür +2 / Dagegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Kopftuchverbot für Lehrerinnen und Schulpersonal”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt a resolution calling for a headscarf ban for female teachers and other school staff; **Dagegen** = to reject that resolution. _(read by the free session judge)_
 
 ### [x] `XXVIII/UEA/139@XXVIII/NRSITZ/44#214.2` Unselbständiger Entschließungsantrag
 
 - Dafür +2 / Dagegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Schutz des Frauensports - Teilnahmepflicht nach dem biologischen Geschlecht”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt a resolution calling for women's sport to be protected by requiring participants to compete according to their biological sex; **Dagegen** = to reject that resolution. _(read by the free session judge)_
 
 ### [x] `XXVIII/UEA/121@XXVIII/NRSITZ/41#121.7` Unselbständiger Entschließungsantrag
 
 - out of play: No CitizenGO stake (Chris, 12 Oct 2026): taxonomy misfile: area 5 tagged on a weapons motion; confirmed by Christopher Joyce on 2026-10-12
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Waffen sichern - Leben schützen. Klare Gesetze für Waffenverwahrung zum Schutz vor…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = to adopt a resolution calling for clear laws on the safe storage of weapons, to protect against suicides and the killing of women; **Dagegen** = to reject that resolution. _(read by the free session judge)_
 
 ### [x] `XXVIII/UEA/117@XXVIII/NRSITZ/39#85` Unselbständiger Entschließungsantrag
 
 - Dafür +2 / Dagegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
-- Meaning: **Dafür** = to adopt the resolution motion on the text “Unselbständiger Entschließungsantrag”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+- Meaning: **Dafür** = voted to adopt the non-binding resolution motion on the subject of a headscarf ban in Austrian schools; **Dagegen** = voted against adopting that resolution motion on a headscarf ban in Austrian schools. _(read by the free session judge)_
 
 ### [x] `XXVIII/UEA/106@XXVIII/NRSITZ/37#175` Unselbständiger Entschließungsantrag
 
@@ -1184,6 +1171,46 @@ Counts: 53 proposed, 97 procedural (evidence only), 20 need reading, 13 confirme
 
 - Dafür +2 / Dagegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
 - Meaning: **Dafür** = to adopt the resolution motion on XXVIII/UEA/26 (Schutz der biologischen Geschlechter vor woker Genderideologie (motion)); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XXVII/A/1600@XXVII/NRSITZ/111#RU_247730` Unselbständiger Entschließungsantrag der Abgeordneten Mag. Yannick Shetty, Kolleginnen und Kollegen betreffend Angriffe auf LGBTIQ-Rechte in Ungarn aufs Schärfs
+
+- Dafür -2 / Dagegen +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-01 (auto-checks v1 (2026-10-11))
+- Meaning: **Dafür** = to adopt the resolution motion on XXVII/A/1600 (Konversionstherapien stoppen - einstimmigen Entschließungsantrag aus 2019 endlich umsetzen: A…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XXVII/A/1600@XXVII/NRSITZ/111#RU_247710` Unselbständiger Entschließungsantrag der Abgeordneten Nico Marchetti, Dr. Ewa Ernst-Dziedzic, Kolleginnen und Kollegen betreffend Schutz der LGBTIQ-Rechte in Eu
+
+- Dafür -2 / Dagegen +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-01 (auto-checks v1 (2026-10-11))
+- Meaning: **Dafür** = to adopt the resolution motion on XXVII/A/1600 (Konversionstherapien stoppen - einstimmigen Entschließungsantrag aus 2019 endlich umsetzen: A…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XXVI/A/605@XXVI/NRSITZ/66#Seite_0223.html` Unselbständiger Entschließungsantrag der Abgeordneten Dr. Alma Zadić, LL.M., Kolleginnen und Kollegen betreffend Kooperation zwischen EU und Libyen im Bereich G
+
+- Dafür +2 / Dagegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-01 (auto-checks v1 (2026-10-11))
+- Meaning: **Dafür** = to adopt the resolution motion on XXVI/A/605 (entschlossene Bekämpfung von Schlepperei und Menschenhandel (ÖVP, FPÖ): Fighting people-smuggling and…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XXV/I/1586@XXV/NRSITZ/179#Seite_0222.html` Unselbständiger Entschließungsantrag der Abgeordneten Heinz-Christian Strache, Kolleginnen und Kollegen betreffend Umsetzung der Ankündigungspolitik von Bundesm
+
+- Dafür +2 / Dagegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-01 (auto-checks v1 (2026-10-11))
+- Meaning: **Dafür** = to adopt the resolution motion on XXV/I/1586 (Integrationsgesetz, Anti-Gesichtsverhüllungsgesetz; Niederlassungs- und Aufenthaltsgesetz, Asylgesetz u.a.…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XXV/I/1586@XXV/NRSITZ/179#Seite_0208.html` Unselbständiger Entschließungsantrag der Abgeordneten Heinz-Christian Strache, Kolleginnen und Kollegen betreffend Kopftuchverbot in Kindergärten, Schulen, Univ
+
+- Dafür +2 / Dagegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-01 (auto-checks v1 (2026-10-11))
+- Meaning: **Dafür** = to adopt the resolution motion on XXV/I/1586 (Integrationsgesetz, Anti-Gesichtsverhüllungsgesetz; Niederlassungs- und Aufenthaltsgesetz, Asylgesetz u.a.…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XXV/I/445@XXV/NRSITZ/59#Seite_0082.html` Unselbständiger Entschließungsantrag der Abgeordneten Erwin Spindelberger, Dorothea Schittenhelm, Dr. Eva Mückstein, Kolleginnen und Kollegen betreffend vereinf
+
+- Dafür -2 / Dagegen +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-01 (auto-checks v1 (2026-10-11))
+- Meaning: **Dafür** = to adopt the resolution motion on XXV/I/445 (Fortpflanzungsmedizinrechts-Änderungsgesetz 2015 (FMedRÄG 2015): The 2015 reproductive-medicine law: opens…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XXV/I/445@XXV/NRSITZ/59#Seite_0072.html` Unselbständiger Entschließungsantrag der Abgeordneten Dr. Marcus Franz, Kolleginnen und Kollegen betreffend "Definition des Embryo ab dem Zeitpunkt der Befrucht
+
+- Dafür -2 / Dagegen +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-01 (auto-checks v1 (2026-10-11))
+- Meaning: **Dafür** = to adopt the resolution motion on XXV/I/445 (Fortpflanzungsmedizinrechts-Änderungsgesetz 2015 (FMedRÄG 2015): The 2015 reproductive-medicine law: opens…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
+
+### [x] `XXIV/A/1953@NR/2013-02-27#1` Unselbständiger Entschließungsantrag der Abgeordneten Josef A. Riemer, Kolleginnen und Kollegen betreffend Weltkulturerbe Kloster Mor Gabriel (997/UEA)
+
+- Dafür +2 / Dagegen -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-11-01 (auto-checks v1 (2026-10-11))
+- Meaning: **Dafür** = to adopt the resolution motion on XXIV/A/1953 (Erhaltung des Klosters Mor Gabriel und Unterstützung der Rechte der christlichen Minderheit in der Türkei…); **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 
 ## Collated only (an area excluded from the 5CA; places nobody, needs no one)
 

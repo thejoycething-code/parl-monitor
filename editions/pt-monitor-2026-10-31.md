@@ -18,9 +18,9 @@ _Assembleia da República. Edition 6, covering 25 October 2026 to 31 October 202
 
 | Date | Where | Question | Asked / why it matters |
 |---|---|---|---|
-| Tue 27 Oct | ASSEMBLEIA DA REPÚBLICA | [XVII/2/P/275, XVII/2/P/276](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalhePerguntaRequerimento.aspx?BID=231909), Fabian Figueiredo (BE): *Diminuição na identificação de vítimas e na resposta ao tráfico de seres humanos, exploração laboral de trabalhadores imigrantes e proteção das vítimas* | to Ministro da Administração Interna; no answer yet, due 26 Nov |
-| Mon 19 Oct | ASSEMBLEIA DA REPÚBLICA | [XVII/2/P/243](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalhePerguntaRequerimento.aspx?BID=231873), Fabian Figueiredo (BE): *solvência da clínica de fertilidade Ovomcare e a desproteção dos pacientes e do seu material genético* | to Ministra da Saúde; no answer yet, due 18 Nov |
-| Thu 15 Oct | ASSEMBLEIA DA REPÚBLICA | [XVII/2/P/203](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalhePerguntaRequerimento.aspx?BID=231833), Fabian Figueiredo (BE): *Duas jurisdições, uma criança: articulação entre o processo penal e a regulação das responsabilidades parentais quando um progenitor é arguido ou acusado de* | to Ministra da Justiça; no answer yet, due 14 Nov |
+| Tue 27 Oct | ASSEMBLEIA DA REPÚBLICA | [XVII/2/P/276](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalhePerguntaRequerimento.aspx?BID=231910), Fabian Figueiredo (BE): *Diminuição na identificação de vítimas e na resposta ao tráfico de seres humanos, exploração laboral de trabalhadores imigrantes e proteção das vítimas* | Fabian Figueiredo (BE) asked the Minister of Labour, Solidarity and Social Security about the fall in identification of trafficking victims and the response to it, labour exploitation of immigrant workers and victim protection, and no answer is recorded. It bears on how human trafficking is detected and victims are protected. |
+| Mon 19 Oct | ASSEMBLEIA DA REPÚBLICA | [XVII/2/P/243](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalhePerguntaRequerimento.aspx?BID=231873), Fabian Figueiredo (BE): *solvência da clínica de fertilidade Ovomcare e a desproteção dos pacientes e do seu material genético* | Fabian Figueiredo (BE) asked the Minister of Health about the solvency of the Ovomcare fertility clinic and the lack of protection for its patients and their genetic material, and no answer is recorded. It bears on the oversight of fertility treatment and the storage of embryos and gametes. |
+| Thu 15 Oct | ASSEMBLEIA DA REPÚBLICA | [XVII/2/P/203](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalhePerguntaRequerimento.aspx?BID=231833), Fabian Figueiredo (BE): *Duas jurisdições, uma criança: articulação entre o processo penal e a regulação das responsabilidades parentais quando um progenitor é arguido ou acusado de* | Fabian Figueiredo (BE) asked the Minister of Justice how criminal proceedings and the regulation of parental responsibilities are coordinated when a parent is a defendant or accused, and no answer is recorded. It bears on parental responsibility in cases involving a child. |
 
 ## Petitions
 
@@ -93,14 +93,11 @@ _Assembleia da República. Edition 6, covering 25 October 2026 to 31 October 202
 | XVII/R/557 | - | none set | prostitution and trafficking | National plan to help women leave prostitution. | no change |
 | XVII/R/897 | - | none set | surrogacy and embryology | IL resolution calling on the Government to regulate surrogacy (gestacao de substituicao) under the existing law. | no change |
 
-> **How to read this edition.** Items come from the Portugal store, classified by taxonomy-pt v0.2 (approved without a native read, X4) and config/watchlist-pt.yaml. 1 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Portuguese, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Portugal votes by group: the record names a deputy only when they broke from their group, so member positions shown are DERIVED from the group vote (X5), with the deputy's latest group, and labelled as derived. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-pt.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Portugal store, classified by taxonomy-pt v0.2 (approved without a native read, X4) and config/watchlist-pt.yaml. 2 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Portuguese, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Portugal votes by group: the record names a deputy only when they broke from their group, so member positions shown are DERIVED from the group vote (X5), with the deputy's latest group, and labelled as derived. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-pt.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
 **2 item(s) on our ground**: 1 stage move, 1 question; none watched.
-
-Leading:
-- Question: *Diminuição na identificação de vítimas e na resposta ao tráfico de seres humanos, exploração laboral de trabalhadores i…* (prostitution and trafficking)
 
 ### Stage moves
 
@@ -115,6 +112,7 @@ Leading:
 - **Question** · XVII/2/P/275 · 27 Oct · prostitution and trafficking · tier 1
   *Diminuição na identificação de vítimas e na resposta ao tráfico de seres humanos, exploração laboral de trabalhadores imigrantes e proteção das vítimas*
   Written question from Fabian Figueiredo (BE) to Ministro da Administração Interna; no answer recorded yet.
+  _Judge 1/3: A Left Bloc question asks why trafficking victim identification has fallen. No answer yet and it is mostly labour exploitation and migration, so it is background only._
   No answer yet (due 26 Nov).
   1 more with the same title: XVII/2/P/276.
   [Source](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalhePerguntaRequerimento.aspx?BID=231909)
