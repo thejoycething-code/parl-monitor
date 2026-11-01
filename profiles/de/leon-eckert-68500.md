@@ -36,24 +36,25 @@ Every vote:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (12)
+## Declared interests (13)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
 |  | 3. Bürgermeister (bis 30.04.2026), Gemeinde Eching |  |  |  |
+|  | Kommunalreferent (Tätigkeit vor Mitgliedschaft im Bundestag), GRIBS- Grüne und Alternativen in Bayerns Städten und Gemeinden e.V. |  |  |  |
 |  | Mitglied der Verbandsversammlung, von Amts wegen (bis 30.04.2026), Zweckverband Stadt- und Kreissparkasse Freising Moosburg |  |  |  |
 |  | Mitglied des Aufsichtsrates, Bürger Energie Genossenschaft Freisinger Land eG |  |  |  |
-|  | Mitglied des Beirates (ab 11.09.2025), Zukunftsforum Öffentliche Sicherheit e.V. (ZOES) |  |  |  |
+|  | Mitglied des Beirates (11.09.2025 bis 13.10.2026), Zukunftsforum Öffentliche Sicherheit e.V. (ZOES) |  |  |  |
 |  | Mitglied des Gemeinderates (bis 30.04.2026), Gemeinde Eching |  |  |  |
 |  | Mitglied des Kreistages, Landkreis Freising |  |  |  |
 |  | Mitglied des Kreisvorstandes, Bayerisches Rotes Kreuz Kreisverband Freising |  |  |  |
 |  | Mitglied des Steuerungskreises, Forschungsforum Öffentliche Sicherheit an der Freien Universität Berlin |  |  |  |
 |  | Stellv. Mitglied der Verbandsversammlung, von Amts wegen (ab 11.05.2026), Zweckverband für Rettungsdienst und Feuerwehralarmierung Erding |  |  |  |
 |  | Stellv. Mitglied des Verwaltungsrates (bis 30.04.2026), Sparkasse Freising Moosburg |  |  |  |
-|  | Vorsitzender des Beirates (bis 10.09.2025), Zukunftsforum Öffentliche Sicherheit e.V. (ZOES) |  |  |  |
+|  | Vorsitzender des Beirates (ab 14.10.2026), Zukunftsforum Öffentliche Sicherheit e.V. (ZOES) |  |  |  |
 |  | Vorsitzender, Deutsches Komitee Katastrophenvorsorge e.V. (DKKV) |  |  |  |
 
-Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 9 September 2026.
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 30 October 2026.
 
 The register's own words; nothing here is a judgement of the interest.
 

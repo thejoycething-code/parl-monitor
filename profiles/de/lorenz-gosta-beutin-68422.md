@@ -30,13 +30,14 @@ Every vote:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (1)
+## Declared interests (2)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
 |  | Wissenschaftlicher Mitarbeiter (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Cornelia Möhring, MdB |  |  |  |
+| Einkommen im Jahr 2026 | Einsatz eines Stipendiaten der Stiftung (Zuwendung fließt direkt an Stipendiaten), Wilhelm und Else Heraeus-Stiftung |  | income level 3 |  |
 
-Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 27 October 2025.
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 30 October 2026.
 
 The register's own words; nothing here is a judgement of the interest.
 

@@ -1,6 +1,6 @@
 # Debattenmappe: TOP 14: Beratung der Beschlussempfehlung und des Berichts des Ausschusses für Bildung, Familie, Senioren, Frauen und Ju...
 
-*Erstellt am 2026-10-25 aus dem Datenbestand; nichts wurde abgerufen.*
+*Erstellt am 2026-11-01 aus dem Datenbestand; nichts wurde abgerufen.*
 
 **Datum der Debatte:** 2026-11-05  
 **Germany**

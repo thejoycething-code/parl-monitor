@@ -48,7 +48,7 @@ Every vote:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (9)
+## Declared interests (13)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
@@ -61,8 +61,12 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 005, Stuttgart, Rechtsanwalt - freiberuflich |  | income level 1 |  |
 | Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 006, Tuttlingen, Rechtsanwalt - freiberuflich |  | income level 1 |  |
 | Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 007, Immendingen, Rechtsanwalt - freiberuflich |  | income level 1 |  |
+| Einkommen im Jahr 2026 | Mitglied des Verwaltungsrates, Kreissparkasse Tuttlingen |  |  |  |
+| Einkommen im Jahr 2026 | Rechtsanwalt - Mandant 008, Schorndorf, Rechtsanwalt - freiberuflich |  | income level 1 |  |
+| Einkommen im Jahr 2026 | Rechtsanwalt - Mandant 009, Singen, Rechtsanwalt - freiberuflich |  | income level 1 |  |
+| Einkommen im Jahr 2026 | Rechtsanwalt - Mandant 010, Wurmlingen, Rechtsanwalt - freiberuflich |  | income level 2 |  |
 
-Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 30 January 2026.
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 30 October 2026.
 
 The register's own words; nothing here is a judgement of the interest.
 

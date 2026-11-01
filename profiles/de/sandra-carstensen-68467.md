@@ -32,7 +32,7 @@ Every vote:
 
 ## Committees and groups (3)
 
-- **Committees:** Ausschuss für Arbeit und Soziales (ordentliches Mitglied); Ausschuss für Landwirtschaft, Ernährung und Heimat (stellvertretendes Mitglied); Petitionsausschuss (stellvertretendes Mitglied).
+- **Committees:** Ausschuss für Arbeit und Soziales (ordentliches Mitglied); Ausschuss für Landwirtschaft, Ernährung und Heimat (stellvertretendes Mitglied); Petitionsausschuss (ordentliches Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

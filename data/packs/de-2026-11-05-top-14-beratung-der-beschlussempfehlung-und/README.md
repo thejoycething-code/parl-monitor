@@ -1,6 +1,6 @@
 # TOP 14: Beratung der Beschlussempfehlung und des Berichts des Ausschusses für Bildung, Familie, Senioren, Frauen und Ju...
 
-Debate pack for Germany, debate date 2026-11-05, built 2026-10-25 by
+Debate pack for Germany, debate date 2026-11-05, built 2026-11-01 by
 tools/country_debate_pack.py from the store alone (no network, no AI call).
 
   pack.md       for campaigners, in German: the item and its bill, the

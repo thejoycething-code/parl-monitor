@@ -32,7 +32,7 @@ Every vote:
 
 ## Committees and groups (4)
 
-- **Committees:** Ausschuss für Landwirtschaft, Ernährung und Heimat (ordentliches Mitglied); Ausschuss für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (ordentliches Mitglied); Ausschuss für Wohnen, Stadtentwicklung, Bauwesen und Kommunen (stellvertretendes Mitglied); Petitionsausschuss (ordentliches Mitglied).
+- **Committees:** Ausschuss für Landwirtschaft, Ernährung und Heimat (ordentliches Mitglied); Ausschuss für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (ordentliches Mitglied); Ausschuss für Wohnen, Stadtentwicklung, Bauwesen und Kommunen (stellvertretendes Mitglied); Petitionsausschuss (stellvertretendes Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

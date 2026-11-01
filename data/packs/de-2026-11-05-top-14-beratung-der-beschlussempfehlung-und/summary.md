@@ -23,6 +23,6 @@
 
 Work through the checklist (checklist.md): write yes or no on each ONSIDE line. Blank is not agreement. Add the speakers once the list is published (tools/country_debate_pack.py --speakers).
 
-Built 2026-10-25 by the Germany weekly (tools/country_debate_packs.py) from the store alone: nothing fetched, no AI called, nothing sent.
+Built 2026-11-01 by the Germany weekly (tools/country_debate_packs.py) from the store alone: nothing fetched, no AI called, nothing sent.
 
 On the staff site: /de/debate-packs/de-2026-11-05-top-14-beratung-der-beschlussempfehlung-und.html
