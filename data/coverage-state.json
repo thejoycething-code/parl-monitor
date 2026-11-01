@@ -1,22 +1,7 @@
 {
-  "empty:ch_committee_releases": {
-    "first": "2026-10-30",
-    "reported": "2026-10-30",
-    "reported_age": null
-  },
-  "empty:ch_seat_events": {
-    "first": "2026-10-30",
-    "reported": "2026-10-30",
-    "reported_age": null
-  },
   "empty:cl_resolutions": {
     "first": "2026-10-24",
     "reported": "2026-10-24",
-    "reported_age": null
-  },
-  "empty:latam_gov_posts": {
-    "first": "2026-10-30",
-    "reported": "2026-10-30",
     "reported_age": null
   },
   "feed:pa_bills": {
