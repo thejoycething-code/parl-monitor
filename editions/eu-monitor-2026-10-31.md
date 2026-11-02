@@ -4,16 +4,30 @@
 
 *Sitting this week:* European Parliament: no plenary on the published agenda this week, next plenary Wed 11 Nov · EP committees: committees meeting Tue 3, Wed 4 and Thu 5 Nov
 
+## Big dates
+
+> **BIG DATE** · **Wednesday 4 November** · EP COMMITTEE · surrogacy and embryology
+>
+> **[Petition No 0763/2022by Marie-Josèphe Devillers (F on behalf of CIAMS (Coalition Internationa de la Maternité de Substitution), on combating against women and banning surrogacy as reproductive exploitation](https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/PETI(2026)1104_1)**, Committee PETI.
+>
+> *Context:* The Petitions Committee debates a petition to ban surrogacy as reproductive exploitation. It is a rare EU platform on our core surrogacy position, so brief MEPs and mobilise supporters now.
+
+> **BIG DATE** · **Wednesday 4 November** · EP COMMITTEE · parental rights and education · free speech and civil liberties
+>
+> **[Combating the sexual abuse and sexual exploitation of children and child sexual abuse material and replacing Council Framework Decision 2004/68/JHA (recast)](https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/LIBE(2026)1104_1)**, Committee LIBE; also on the agenda: The Commission’s Rule of Law report - annual report 2026.
+>
+> *Context:* LIBE votes on the recast child sexual abuse directive. The text shapes online safety duties and criminal rules, so check for surveillance or speech overreach before the vote locks in Parliament's position.
+
 ## This week · Sat 31 October to Sun 8 November
 
 | When | Where | What | Issue |
 |---|---|---|---|
-| Wed 4 Nov | EP COMMITTEE | [Exchange of views with the participants of the Youth Forum on Online Safety](https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/CULT(2026)1104_1), Committee CULT | free speech and civil liberties |
-| Wed 4 Nov | EP COMMITTEE | [Petition No 0763/2022by Marie-Josèphe Devillers (F on behalf of CIAMS (Coalition Internationa de la Maternité de Substitution), on combating against women and banning surrogacy as reproductive exploitation](https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/PETI(2026)1104_1), Committee PETI; also on the agenda: Petition No 2649/2025 by Eve Steinbach,” on alleged non-compliance by Me Digital Services | free speech and civil liberties · surrogacy and embryology |
+| Wed 4 Nov | EP COMMITTEE | [Exchange of views with the participants of the Youth Forum on Online Safety](https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/CULT(2026)1104_1), Committee CULT. *MEPs hear young people on online safety. A discussion, not legislation, but it shows what pressure is building for age checks and content rules that could restrict speech.* | free speech and civil liberties |
+| **Wed 4 Nov · BIG DATE** | EP COMMITTEE | **[Petition No 0763/2022by Marie-Josèphe Devillers (F on behalf of CIAMS (Coalition Internationa de la Maternité de Substitution), on combating against women and banning surrogacy as reproductive exploitation](https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/PETI(2026)1104_1)**, Committee PETI. *The Petitions Committee debates a petition to ban surrogacy as reproductive exploitation. It is a rare EU platform on our core surrogacy position, so brief MEPs and mobilise supporters now.* | surrogacy and embryology |
 | Wed 4 Nov | EP COMMITTEE | [Gender mainstreaming in the European Parliament - annual report 2025](https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/BUDG(2026)1104_1), Committee BUDG | sex-based rights |
 | Wed 4 Nov | EP COMMITTEE | [Public hearing addressing human rights in the Horn of Africa with a focus on gender-based violence(see separate draft programme)](https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/DROI(2026)1104_1), Committee DROI | sex-based rights |
 | Wed 4 Nov | EP COMMITTEE | [Public hearing on Women in rural areas and the “right to stay” in the context of demographic change: challenges and opportunities](https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/REGI(2026)1104_1), Committee REGI | marriage and family |
-| Wed 4 Nov | EP COMMITTEE | [The Commission’s Rule of Law report - annual report 2026](https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/LIBE(2026)1104_1), Committee LIBE; also on the agenda: Combating the sexual abuse and sexual exploitation of children | parental rights and education · free speech and civil liberties |
+| **Wed 4 Nov · BIG DATE** | EP COMMITTEE | **[Combating the sexual abuse and sexual exploitation of children and child sexual abuse material and replacing Council Framework Decision 2004/68/JHA (recast)](https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/LIBE(2026)1104_1)**, Committee LIBE; also on the agenda: The Commission’s Rule of Law report - annual report 2026. *LIBE votes on the recast child sexual abuse directive. The text shapes online safety duties and criminal rules, so check for surveillance or speech overreach before the vote locks in Parliament's position.* | parental rights and education · free speech and civil liberties |
 | Thu 5 Nov | EP COMMITTEE | [Digital and AI opportunities, challenges for gender equality and gender-based violence including AI-generated contents](https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/FEMM(2026)1104_1), Committee FEMM; also on the agenda: Gender mainstreaming in the European Parliament - annual report 2025 | sex-based rights |
 
 ## Further afield · Mon 9 November to 3 January
@@ -726,4 +740,5 @@ Secondary legislation: Delegated acts and RPS measures: the EP's procedures and 
 ### Coverage notes
 
 - Countdown: the tables read the shared agenda (country_agenda, src/agendas/eu.py: the European Parliament's foreseen plenary activities (Open Data API) and its committees' meetings (eMeeting), read by tools/eu_agenda.py and tools/eu_committees.py), 7 row(s) on our ground or watched to Sun 3 Jan; agenda read Sat 31 Oct (agenda run 2026-10-31), 369 point(s), 10 on our ground or watched.
-- Big dates are rows the free session judge scored 3 (2 of 7 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Left out of the tables: 1 item the judge scored 0.
+- Big dates are rows the free session judge scored 3 (5 of 7 row(s) read so far); a row it has not read shows on its tier and is never a big date.
