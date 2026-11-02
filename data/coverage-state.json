@@ -4,10 +4,25 @@
     "reported": "2026-10-24",
     "reported_age": null
   },
+  "feed:hu_committees": {
+    "first": "2026-11-02",
+    "reported": "2026-11-02",
+    "reported_age": 12
+  },
   "feed:pa_bills": {
     "first": "2026-10-23",
     "reported": "2026-10-30",
     "reported_age": 19
+  },
+  "feed:sd_items": {
+    "first": "2026-11-02",
+    "reported": "2026-11-02",
+    "reported_age": 12
+  },
+  "feed:uss_sessions": {
+    "first": "2026-11-02",
+    "reported": "2026-11-02",
+    "reported_age": 12
   },
   "lost:Panama weekly:pa_bills": {
     "first": "2026-10-22",
