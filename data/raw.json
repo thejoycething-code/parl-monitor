@@ -2649,18 +2649,21 @@
       "sha256": "164896997cdfa0c96d6c4ef527bcc995e203a260cf1b621c3aa588bf02389327"
     },
     "2026-11-02": {
-      "bytes": 5447723,
+      "bytes": 6415519,
       "feeds": [
         "be-rollcalls",
         "bills",
+        "igov",
         "members",
+        "pga",
         "scotland",
+        "uncal",
         "whatson"
       ],
-      "files": 745,
+      "files": 778,
       "published_by": "local",
-      "published_utc": "2026-11-02T04:34:54Z",
-      "sha256": "0bd2c71b6d97bcab81f6e3506c168b95e68f9ac7dbfa2728db9ab5408ca23830"
+      "published_utc": "2026-11-02T08:32:34Z",
+      "sha256": "3b94e82899e678ee0dafe9006eb35c3c4b7fee0498433e8139d961eedf6345ba"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
