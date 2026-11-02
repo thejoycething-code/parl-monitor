@@ -2648,6 +2648,16 @@
       "published_utc": "2026-11-01T21:38:58Z",
       "sha256": "164896997cdfa0c96d6c4ef527bcc995e203a260cf1b621c3aa588bf02389327"
     },
+    "2026-11-02": {
+      "bytes": 1959813,
+      "feeds": [
+        "be-rollcalls"
+      ],
+      "files": 409,
+      "published_by": "local",
+      "published_utc": "2026-11-02T00:43:14Z",
+      "sha256": "09ef998deb33b8050a0b5510ba1bb6502b948723bc1c4f46643b235ccb237a65"
+    },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
       "feeds": [
