@@ -52,7 +52,15 @@ hr { border: 0; border-top: 1px solid #EEEEEE; margin: 2rem 0; }
 nav { margin: .8rem 0 1.6rem; font-size: .9em; }
 ul { padding-left: 1.3rem; }
 li { margin: .45rem 0; }
-</style><style>.side, .cgo-burger { --blue:#4285f4; --blue-d:#2F6FDB; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --card:#FFFFFF; --line:#EEF1F6;
+</style><style>
+/* src/brand.py: the shared 5CA page header (20 October 2026); scoped under .b-head so it wins over a page's own h1 rules */
+body.brand { background:#F4F7FC !important; }
+.b-head { margin:0 0 1rem; }
+.b-head .b-ey { font:700 12px/1.4 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:.14em; text-transform:uppercase; color:#4285f4; }
+.b-head .b-h1 { font:900 34px/1.1 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:-.01em; color:#20242a; margin:.3rem 0 .8rem; border:0; padding:0; }
+@media (max-width: 760px) { .b-head .b-h1 { font-size:26px; } }
+</style>
+<style>.side, .cgo-burger { --blue:#4285f4; --blue-d:#2F6FDB; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --card:#FFFFFF; --line:#EEF1F6;
         --red:#DB544F; --green:#55B159; --green-d:#2E8B3A; --amber:#FFEBAD; --amber-d:#B07F00; --violet:#7B61C9; --side:#FFFFFF; }
 /* ---------- sidebar ---------- */
 .side { background:var(--side); border-right:1px solid #E3E8F0; position:sticky; top:0; height:100vh; overflow-y:auto; display:flex; flex-direction:column; }
@@ -121,9 +129,9 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
   </details>
   <div class="nav">
     <a href="/eu/" class=""><span class="nic">◉</span>Home</a><a href="/eu/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a>
-    <h6>Tools</h6><a href="/eu-votes.html" class=""><span class="nic">✓</span>How did they vote?</a><a href="/eu/5ca-sheets-ep.html" class=""><span class="nic">◐</span>5CA sheets and matrix</a><a href="/eu/edition.html" class="on"><span class="nic">▤</span>This week&#x27;s edition</a><a href="/eu/petitions.html" class=""><span class="nic">✎</span>Petitions</a><a href="/eu/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/eu/members/index.html" class=""><span class="nic">☺</span>Member profiles</a><a href="/votes-countries.html" class=""><span class="nic">≣</span>Votes in every country</a><a href="/bill-timelines.html#eu" class=""><span class="nic">⇢</span>Bill timelines</a><a href="/eu/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a>
+    <h6>Tools</h6><a href="/eu-votes.html" class=""><span class="nic">✓</span>How did they vote?</a><a href="/eu/members/index.html" class=""><span class="nic">☺</span>Member profiles</a><a href="/eu/elections.html" class=""><span class="nic">☑</span>Elections</a><a href="/eu/5ca-sheets-ep.html" class=""><span class="nic">◐</span>5CA sheets and matrix</a><a href="/eu/petitions.html" class=""><span class="nic">✎</span>Petitions</a><a href="/eu/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/eu/vote-briefs.html" class=""><span class="nic">⚑</span>Vote briefs</a><a href="/eu/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a><a href="/eu/edition.html" class="on"><span class="nic">▤</span>This week&#x27;s edition</a><a href="/votes-countries.html" class=""><span class="nic">≣</span>Votes in every country</a><h6>Parliament &amp; Government</h6><a href="/eu/bills.html" class=""><span class="nic">§</span>Bills</a><a href="/bill-timelines.html#eu" class=""><span class="nic">⇢</span>Bill timelines</a><a href="/eu/committees.html" class=""><span class="nic">▤</span>Committees</a><a href="/eu/ministers.html" class=""><span class="nic">♔</span>Ministers &amp; departments</a><a href="/eu/courts.html" class=""><span class="nic">⚖</span>Courts &amp; judgments</a><a href="/eu/sittings.html" class=""><span class="nic">▥</span>Sitting calendar</a>
   </div>
-  <div class="foot"><a href="/site-index.html">Index</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>
+  <div class="foot"><a href="/site-index.html">Index</a> · <a href="/eu/coverage.html">Data health</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>
 </nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--gbar--><style>
 .gbar { position:relative; z-index:60; display:flex; align-items:center; gap:.8rem; padding:.55rem 2rem; background:#4285f4;
   font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
@@ -218,9 +226,10 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
   document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== box && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); box.focus(); } });
 })();</script><!--/gbar--><div class="cgo-page">
 <div class="masthead"><img class="logo" src="/brand/citizengo-logo.png" width="600" height="198" alt="CitizenGO"><span class="product">Parliamentary Monitor</span></div>
-<h1>Edition archive: European Union</h1>
+<header class="b-head"><div class="b-ey">Edition archive · European Union</div><h1 class="b-h1">Every past edition</h1></header>
 <nav><a href="/eu/">Home</a> | <a href="/eu/edition.html">This week's edition</a></nav>
 <ul>
+<li><a href="/eu/archive/2026-10-31.html">Edition of 2026-10-31</a></li>
 <li><a href="/eu/archive/2026-10-24.html">Edition of 2026-10-24</a></li>
 <li><a href="/eu/archive/2026-10-21.html">Edition of 2026-10-21</a></li>
 <li><a href="/eu/archive/2026-10-17.html">Edition of 2026-10-17</a></li>

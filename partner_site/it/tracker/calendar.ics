@@ -4,28 +4,28 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:it-row-5f4ad013a3-20261027@parl-monitor
-DTSTAMP:20261026T060000Z
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261028
-SUMMARY:Date: Seguito dell’esame della proposta di legge n. 218 e abbinate - Interventi per la prevenzione e la lotta contro il virus dell’immunodeficienza umana\, la sindrome da immunodeficienza acquisita
-CATEGORIES:Sex based rights
-DESCRIPTION:A public health bill on HIV and sexually transmitted infections. It touches none of our campaign areas directly\, so it is background only unless amendments on sex education appear.
-URL:https://www.camera.it/leg19/proxy19/calendari_assemblea?file=lavori.vigente.20261022
+UID:it-row-4e465287b1-20261103@parl-monitor
+DTSTAMP:20261102T060000Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:Date: In merito alle carenze e sull'attivazione urgente del servizio di procurement per la donazione di organi e tessuti presso presidi periferici e garanzia dell'uniforme applicazione dei LEA sul territorio regionale
+CATEGORIES:Organ donation and transplant ethics
+DESCRIPTION:The Tuscany regional council takes up shortcomings in\, and urgent activation of\, the organ and tissue procurement service at peripheral hospitals\, which bears on organ donation provision across the region.
+URL:https://www.consiglio.regione.toscana.it/default.aspx?nome=odg_seduta
 END:VEVENT
 BEGIN:VEVENT
-UID:it-row-7c5c98c320-20261030@parl-monitor
-DTSTAMP:20261026T060000Z
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261031
-SUMMARY:Date: Discussione sulle linee generali della proposta di legge n. 2562 e abbinate - Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso
-CATEGORIES:Freedom of religion
-DESCRIPTION:The Chamber of Deputies opens its general debate on bill 2562 and related bills amending the penal code to counter religious fundamentalism\, which bears on how the law treats religious groups.
-URL:https://www.camera.it/leg19/proxy19/calendari_assemblea?file=lavori.vigente.20261022
+UID:it-row-612e11555d-20261105@parl-monitor
+DTSTAMP:20261102T060000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:Date: Proposta di Legge n.89/13^ di iniziativa del Consigliere R. MADEO recante: "Disposizioni per il coordinamento della rete regionale di contrasto alla tratta di esseri umani
+CATEGORIES:Prostitution\, trafficking and sexual exploitation
+DESCRIPTION:Calabria regional bill coordinates anti-trafficking services and victim support. Regional and administrative\, and trafficking is outside our core campaign areas\, so background only.
+URL:https://www.consiglioregionale.calabria.it/portale/Istituzione/Commissioni/VisualizzaOdG?Comm=Terza&IdPunti=4525&leg=13&NumSeduta=0&DataSeduta=05/11/2026&OraSeduta=11:00
 END:VEVENT
 BEGIN:VEVENT
 UID:it-row-350ed9890d-20261208@parl-monitor
-DTSTAMP:20261026T060000Z
+DTSTAMP:20261102T060000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Closes: PMA PER TUTTE PIÙ DIRITTI PIÙ MAMME
@@ -35,7 +35,7 @@ URL:https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/6800002
 END:VEVENT
 BEGIN:VEVENT
 UID:it-row-0d48cfcb61-20261212@parl-monitor
-DTSTAMP:20261026T060000Z
+DTSTAMP:20261102T060000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Closes: Disposizioni per l’introduzione del congedo paritario obbligatorio tra madre e padre: Per il superamento delle disuguaglianze di genere\, la redistribuzione del lavoro di cura

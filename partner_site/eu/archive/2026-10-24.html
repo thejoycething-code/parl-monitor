@@ -52,7 +52,15 @@ hr { border: 0; border-top: 1px solid #EEEEEE; margin: 2rem 0; }
 nav { margin: .8rem 0 1.6rem; font-size: .9em; }
 ul { padding-left: 1.3rem; }
 li { margin: .45rem 0; }
-</style><style>.side, .cgo-burger { --blue:#4285f4; --blue-d:#2F6FDB; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --card:#FFFFFF; --line:#EEF1F6;
+</style><style>
+/* src/brand.py: the shared 5CA page header (20 October 2026); scoped under .b-head so it wins over a page's own h1 rules */
+body.brand { background:#F4F7FC !important; }
+.b-head { margin:0 0 1rem; }
+.b-head .b-ey { font:700 12px/1.4 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:.14em; text-transform:uppercase; color:#4285f4; }
+.b-head .b-h1 { font:900 34px/1.1 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:-.01em; color:#20242a; margin:.3rem 0 .8rem; border:0; padding:0; }
+@media (max-width: 760px) { .b-head .b-h1 { font-size:26px; } }
+</style>
+<style>.side, .cgo-burger { --blue:#4285f4; --blue-d:#2F6FDB; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --card:#FFFFFF; --line:#EEF1F6;
         --red:#DB544F; --green:#55B159; --green-d:#2E8B3A; --amber:#FFEBAD; --amber-d:#B07F00; --violet:#7B61C9; --side:#FFFFFF; }
 /* ---------- sidebar ---------- */
 .side { background:var(--side); border-right:1px solid #E3E8F0; position:sticky; top:0; height:100vh; overflow-y:auto; display:flex; flex-direction:column; }
@@ -121,9 +129,9 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
   </details>
   <div class="nav">
     <a href="/eu/" class=""><span class="nic">◉</span>Home</a><a href="/eu/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a>
-    <h6>Tools</h6><a href="/eu-votes.html" class=""><span class="nic">✓</span>How did they vote?</a><a href="/eu/5ca-sheets-ep.html" class=""><span class="nic">◐</span>5CA sheets and matrix</a><a href="/eu/edition.html" class="on"><span class="nic">▤</span>This week&#x27;s edition</a><a href="/eu/petitions.html" class=""><span class="nic">✎</span>Petitions</a><a href="/eu/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/eu/members/index.html" class=""><span class="nic">☺</span>Member profiles</a><a href="/votes-countries.html" class=""><span class="nic">≣</span>Votes in every country</a><a href="/bill-timelines.html#eu" class=""><span class="nic">⇢</span>Bill timelines</a><a href="/eu/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a>
+    <h6>Tools</h6><a href="/eu-votes.html" class=""><span class="nic">✓</span>How did they vote?</a><a href="/eu/members/index.html" class=""><span class="nic">☺</span>Member profiles</a><a href="/eu/elections.html" class=""><span class="nic">☑</span>Elections</a><a href="/eu/5ca-sheets-ep.html" class=""><span class="nic">◐</span>5CA sheets and matrix</a><a href="/eu/petitions.html" class=""><span class="nic">✎</span>Petitions</a><a href="/eu/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/eu/vote-briefs.html" class=""><span class="nic">⚑</span>Vote briefs</a><a href="/eu/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a><a href="/eu/edition.html" class="on"><span class="nic">▤</span>This week&#x27;s edition</a><a href="/votes-countries.html" class=""><span class="nic">≣</span>Votes in every country</a><h6>Parliament &amp; Government</h6><a href="/eu/bills.html" class=""><span class="nic">§</span>Bills</a><a href="/bill-timelines.html#eu" class=""><span class="nic">⇢</span>Bill timelines</a><a href="/eu/committees.html" class=""><span class="nic">▤</span>Committees</a><a href="/eu/ministers.html" class=""><span class="nic">♔</span>Ministers &amp; departments</a><a href="/eu/courts.html" class=""><span class="nic">⚖</span>Courts &amp; judgments</a><a href="/eu/sittings.html" class=""><span class="nic">▥</span>Sitting calendar</a>
   </div>
-  <div class="foot"><a href="/site-index.html">Index</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>
+  <div class="foot"><a href="/site-index.html">Index</a> · <a href="/eu/coverage.html">Data health</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>
 </nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--gbar--><style>
 .gbar { position:relative; z-index:60; display:flex; align-items:center; gap:.8rem; padding:.55rem 2rem; background:#4285f4;
   font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
@@ -218,7 +226,7 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
   document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== box && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); box.focus(); } });
 })();</script><!--/gbar--><div class="cgo-page">
 <div class="masthead"><img class="logo" src="/brand/citizengo-logo.png" width="600" height="198" alt="CitizenGO"><span class="product">Parliamentary Monitor</span></div>
-<h1>EU Monitor - week commencing 2026-10-24</h1>
+<header class="b-head"><div class="b-ey">Edition archive · European Union</div><h1 class="b-h1">EU Monitor - week commencing 2026-10-24</h1></header>
 <blockquote class="banner"><p><strong>CitizenGO staff edition</strong>, prepared from Parliament's open data feeds. Priority tags reflect CitizenGO's own campaign assessment. Please do not circulate. Commission initiatives open for public feedback on the Better Regulation portal, classified with taxonomy v1.5. Generated by tools/eu_monitor.py; feedback windows are open to anyone, so every item here is actionable by definition. An on-our-ground consultation generates a Campaigns Brief draft through the normal generator, gated by its Asana approval task; good ones are passed to team members by hand.</p></blockquote>
 <p><em>Sitting this week:</em> European Parliament: no plenary on the published agenda this week · EP committees: nothing on the published agenda this week</p>
 <h2>This week · Sat 24 October to Sun 1 November</h2>
@@ -226,7 +234,7 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <h2>Further afield · Mon 2 November to 27 December</h2>
 <div class="tablewrap"><table>
 <tr><th>When</th><th>Where</th><th>What</th><th>Issue</th></tr>
-<tr><td>Wed 4 Nov</td><td>EP COMMITTEE</td><td><a href="https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/LIBE(2026">Exchange of views with relevant experts on an evidence-based assessment of the events in Ceuta, including the role of social media platforms and disinformation.</a>1104_1), Committee LIBE; also on the agenda: The Commission’s Rule of Law report - annual report 2026; Combating the sexual abuse and sexual exploitation of children</td><td>parental rights and education · free speech and civil liberties</td></tr>
+<tr><td>Wed 4 Nov</td><td>EP COMMITTEE</td><td><a href="https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/LIBE(2026">Exchange of views with relevant experts on an evidence-based assessment of the events in Ceuta, including the role of social media platforms and disinformation.</a>1104_1), Committee LIBE; also on the agenda: Combating the sexual abuse and sexual exploitation of children; The Commission’s Rule of Law report - annual report 2026. <em>The EU civil liberties committee will examine social media and disinformation over events in Ceuta. This feeds the case for platform controls on speech, so expect it to be cited in online safety debates.</em></td><td>parental rights and education · free speech and civil liberties</td></tr>
 <tr><td>Wed 4 Nov</td><td>EP COMMITTEE</td><td><a href="https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/DROI(2026">Public hearing addressing human rights in the Horn of Africa with a focus on gender-based violence(see separate draft programme)</a>1104_1), Committee DROI</td><td>sex-based rights</td></tr>
 </table></div>
 <h2>Key questions · Written questions on our ground</h2>
@@ -239,8 +247,6 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 </table></div>
 <p class="key">Other recent questions on our ground:</p>
 <ul>
-<li><strong>2026-10-14</strong> Written question from Eric SARGIACOMO: <em>Using interest paid by the ECB at deposit facility rates to support the green and social transition</em> https://www.europarl.europa.eu/doceo/document/E-10-2026-004167_EN.html</li>
-<li>No answer yet.</li>
 <li><strong>2026-10-06</strong> Written question from Sigrid FRIIS: <em>Detention of LGBTIQ+ human rights defenders in Türkiye</em> https://www.europarl.europa.eu/doceo/document/E-10-2026-004024_EN.html</li>
 <li>No answer yet.</li>
 <li><strong>2026-10-01</strong> Written question from Stanisław TYSZKA: <em>European Democracy Shield and free speech</em> https://www.europarl.europa.eu/doceo/document/E-10-2026-003976_EN.html</li>
@@ -254,6 +260,8 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <li><strong>2026-09-28</strong> Priority question from Anouk VAN BRUG: <em>Legislative proposal to combat hate speech and hate offences against the LGBTI community</em> https://www.europarl.europa.eu/doceo/document/P-10-2026-003877_EN.html</li>
 <li>No answer yet.</li>
 <li><strong>2026-09-23</strong> Written question from Virginie JORON: <em>Prostitution of minors online from Switzerland: what are Brussels and Paris doing about it?</em> https://www.europarl.europa.eu/doceo/document/E-10-2026-003821_EN.html</li>
+<li>No answer yet.</li>
+<li><strong>2026-09-23</strong> Written question from Adam BIELAN: <em>Risk of extraterritorial application of the Digital Services Act because of VPN use</em> https://www.europarl.europa.eu/doceo/document/E-10-2026-003800_EN.html</li>
 <li>No answer yet.</li>
 </ul>
 <h2>Petitions · Citizens' initiatives on our ground</h2>
@@ -279,10 +287,6 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 </table></div>
 <h3>Plenary divisions on our ground (last 60 days)</h3>
 <ul>
-<li><strong>2026-10-22</strong> - Cohesion policy in the EU’s eastern border regions: strengthening territorial resilience and cross-border cooperation — A10-0264/2026 - Jacek Protas - Proposition de résolution - 414-79-90 (583 recorded positions) - Surrogacy embryology</li>
-<li><strong>2026-10-20</strong> - Transport: enforcement of passenger rights in the Union ***I — A10-0136/2025 - Matteo Ricci - Accord provisoire - Am 172 - 652-2-8 (662 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2026-10-20</strong> - Public interface connected to the Internal Market Information System for the declaration of posting of workers ***I — A10-0162/2025 - Johan Danielsson, Andreas Schwab - Accord provisoire - Am 65 - 558-93-18 (669 recorded positions) - Free speech, privacy and civil liberties</li>
-<li><strong>2026-10-20</strong> - Protection of adults: jurisdiction, applicable law, recognition and enforcement of measures and cooperation ***I — A10-0128/2025 - Jana Toom - Accord provisoire - Am 140 - 531-93-41 (665 recorded positions) - Free speech, privacy and civil liberties</li>
 <li><strong>2026-10-08</strong> - The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network — B10-0424/2026 - Après le § 6 - Am 95 - 188-392-5 (585 recorded positions) - Free speech, privacy and civil liberties - <strong>Why it matters:</strong> Vote record on amendment to the Islamist entryism resolution shows which MEPs back or resist scrutiny of religious extremism and cohesion risks. (score 2)</li>
 <li><strong>2026-10-08</strong> - The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network — B10-0424/2026 - § 6 - Am 10 - 184-384-11 (579 recorded positions) - Free speech, privacy and civil liberties - <strong>Why it matters:</strong> EU strategy on Islamist entryism touches religious freedom and community cohesion debates central to migration integration concerns. (score 2)</li>
 <li><strong>2026-10-08</strong> - The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network — B10-0424/2026 - § 3 - Am 128 - 186-381-12 (579 recorded positions) - Free speech, privacy and civil liberties - <strong>Why it matters:</strong> Vote shapes EU response to religious extremism infiltration, relevant to monitoring religious freedom and cohesion impacts. (score 2)</li>
@@ -768,15 +772,11 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <li><strong>2026-05-21</strong> - Advancing towards a care society: addressing the gender care gap — A10-0083/2026 – Eleonora Meleti, Rosa Estaràs Ferragut – § 22 - 321-118-102 (541 recorded positions) - Abortion - <strong>Why it matters:</strong> EU report frames abortion access as a care-gap and family planning solution, normalising abortion within gender equality policy across member states. (score 2)</li>
 <li><strong>2026-05-21</strong> - Advancing towards a care society: addressing the gender care gap — A10-0083/2026 – Eleonora Meleti, Rosa Estaràs Ferragut – § 58 - 507-3-16 (526 recorded positions) - Abortion - <strong>Why it matters:</strong> EU report frames abortion access as a care-gap and family planning solution, normalising abortion within gender equality policy across member states. (score 2)</li>
 </ul>
-<p>Tallies are favor-against-abstention. 488 of 912 stored divisions shown (signed, or judge score 2+ or not yet scored).</p>
-<p><strong>476 division(s) await a verdict.</strong> Until a meaning is signed off they render on the MEP page without judgement, so the 5CA cannot use them: Cohesion policy in the EU’: A10-0264/2026 - Jacek Protas - Propositi; Transport: enforcement of: A10-0136/2025 - Matteo Ricci - Accord pr; Public interface connected: A10-0162/2025 - Johan Danielsson, Andrea; Protection of adults: juri: A10-0128/2025 - Jana Toom - Accord provi; The need for an EU strateg: B10-0424/2026 - Après le § 6 - Am 95; The need for an EU strateg: B10-0424/2026 - § 6 - Am 10</p>
+<p>Tallies are favor-against-abstention. 484 of 912 stored divisions shown (signed, or judge score 2+ or not yet scored).</p>
+<p><strong>472 division(s) await a verdict.</strong> Until a meaning is signed off they render on the MEP page without judgement, so the 5CA cannot use them: The need for an EU strateg: B10-0424/2026 - Après le § 6 - Am 95; The need for an EU strateg: B10-0424/2026 - § 6 - Am 10; The need for an EU strateg: B10-0424/2026 - § 3 - Am 128; The need for an EU strateg: B10-0424/2026 - Considérant H; The need for an EU strateg: B10-0424/2026 - § 2 - Am 127; The need for an EU strateg: B10-0424/2026 - Visa 3 - Am 113</p>
 <h3>Adopted by the Parliament (last 60 days)</h3>
 <ul>
-<li><strong>2026-10-22</strong> - Cohesion policy in the EU’s eastern border regions: strengthening territorial resilience and cross-border cooperation (TA-10-2026-0364) - Surrogacy embryology</li>
-<li><strong>2026-10-21</strong> - Amendments to the draft general budget of the European Union for the financial year 2027 (TA-10-2026-10-21-ANN01) - Free speech, privacy and civil liberties</li>
-<li><strong>2026-10-20</strong> - Transport: enforcement of passenger rights in the Union (TA-10-2026-0347) - Free speech, privacy and civil liberties</li>
-<li><strong>2026-10-20</strong> - Public interface connected to the Internal Market Information System for the declaration of posting of workers (TA-10-2026-0346) - Free speech, privacy and civil liberties</li>
-<li><strong>2026-10-20</strong> - Protection of adults: jurisdiction, applicable law, recognition and enforcement of measures and cooperation (TA-10-2026-0348) - Free speech, privacy and civil liberties</li>
+<li><strong>2026-10-21</strong> - Amendments to the draft general budget of the European Union for the financial year 2027 (TA-10-2026-10-21-ANN01) - Free speech, privacy and civil liberties - <strong>Why it matters:</strong> A 2027 budget amendment frames user-controlled moderation as the answer to free speech tensions. Worth tracking as EU money could shape online moderation rules. (score 2)</li>
 <li><strong>2026-10-08</strong> - The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network (TA-10-2026-0342) - Abortion, Sex based rights, Free speech, privacy and civil liberties, Freedom of religion - <strong>Why it matters:</strong> Parliament names Islamist entryism a threat to democratic institutions, touching religious freedom, migration integrity and community cohesion directly. (score 3)</li>
 <li><strong>2026-10-07</strong> - Recommendation on EU-China political relations (TA-10-2026-0334) - Free speech, privacy and civil liberties, Freedom of religion - <strong>Why it matters:</strong> Parliament condemning China's repression of religious minorities and forced labour engages freedom of religion and organ trafficking concerns CitizenGO monitors. (score 2)</li>
 <li><strong>2026-09-17</strong> - Impact of social media and the online environment on young people (TA-10-2026-0313) - Abortion, Sex based rights, Parental rights education, Free speech, privacy and civil liberties - <strong>Why it matters:</strong> Age verification rules for minors online could expand into broader speech and platform controls, affecting parental rights and free expression frameworks CitizenGO monitors closely. (score 2)</li>
@@ -798,7 +798,7 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <li><strong>2026-05-21</strong> - Repression and execution of protesters, dissidents, political prisoners and religious minorities in Iran (TA-10-2026-0185) - Freedom of religion - <strong>Why it matters:</strong> Parliament condemns Iran's persecution of religious minorities and dissidents, reinforcing the case for robust international protection of religious freedom. (score 2)</li>
 <li><strong>2026-05-21</strong> - Advancing towards a care society: addressing the gender care gap (TA-10-2026-0190) - Abortion - <strong>Why it matters:</strong> EU report frames abortion access as a care-gap and family planning solution, normalising abortion within gender equality policy across member states. (score 2)</li>
 </ul>
-<p>54 of 195 adopted texts in the window matched the taxonomy; 25 shown (judge score 2+ or not yet scored).</p>
+<p>54 of 195 adopted texts in the window matched the taxonomy; 21 shown (judge score 2+ or not yet scored).</p>
 <h3>Court judgments on our ground (Court of Justice, General Court, ECtHR; last 90 days)</h3>
 <p class="key">One entry per case: the court, the case number, the date and one line. Titles are the courts' own; a Luxembourg title is often only the formation and the date, and the case is at the link.</p>
 <ul>
@@ -907,7 +907,7 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <h3>Coverage notes</h3>
 <ul>
 <li>Countdown: the tables read the shared agenda (country_agenda, src/agendas/eu.py: the European Parliament's foreseen plenary activities (Open Data API) and its committees' meetings (eMeeting), read by tools/eu_agenda.py and tools/eu_committees.py), 2 row(s) on our ground or watched to Sun 27 Dec; agenda read Sat 24 Oct (agenda run 2026-10-24), 86 point(s), 4 on our ground or watched.</li>
-<li>Big dates are rows the free session judge scored 3 (0 of 2 row(s) read so far); a row it has not read shows on its tier and is never a big date.</li>
+<li>Big dates are rows the free session judge scored 3 (2 of 2 row(s) read so far); a row it has not read shows on its tier and is never a big date.</li>
 </ul>
 </div></div></div><script>
 document.addEventListener('click', e => { const d = document.querySelector('.edition'); if (d && d.open && !d.contains(e.target)) d.open = false; });

@@ -3,4 +3,44 @@ VERSION:2.0
 PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
+BEGIN:VEVENT
+UID:hu-row-5c29227238-20261103@parl-monitor
+DTSTAMP:20261102T060000Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:Closes: Társadalmi egyeztetés a szociális és családügyi miniszter által adományozható elismerésekről
+CATEGORIES:Marriage family
+DESCRIPTION:Consultation closes on honours the social and family minister may award. It is ceremonial\, not policy\, so it is background on how the new ministry operates\, not a trigger.
+URL:https://kormany.hu/dokumentumtar/tarsadalmi-egyeztetes-a-szocialis-es-csaladugyi-miniszter-altal-adomanyozhato-elismeresekrol
+END:VEVENT
+BEGIN:VEVENT
+UID:hu-row-7a0f694793-20261104@parl-monitor
+DTSTAMP:20261102T060000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Closes: Társadalmi egyeztetés a Szociális és Gyermekvédelmi Főigazgatóságról szóló 316/2012. (XI. 13.) Korm. rendelet módosításáról
+CATEGORIES:Parental rights education
+DESCRIPTION:Consultation closes on amending the decree governing Hungary's social and child protection directorate. An administrative reorganisation\, so background only.
+URL:https://kormany.hu/dokumentumtar/tarsadalmi-egyeztetes-a-szocialis-es-gyermekvedelmi-foigazgatosagrol-szolo-316-2012-xi-13-korm-rendelet-modositasarol
+END:VEVENT
+BEGIN:VEVENT
+UID:hu-row-aaba3ac563-20261104@parl-monitor
+DTSTAMP:20261102T060000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Closes: Társadalmi egyeztetés az esélyegyenlőséggel foglalkozó szervekre vonatkozó\, a (EU) 2024/1499 és a (EU) 2024/1500 irányelvek átültetéséhez szükséges jogszabályok módosításáról
+CATEGORIES:Sex based rights
+DESCRIPTION:Consultation closes on transposing the EU equality body directives. Background only\, but the scope of "equal treatment" duties in Hungarian law is worth watching for gender identity language.
+URL:https://kormany.hu/dokumentumtar/tarsadalmi-egyeztetes-az-eselyegyenloseggel-foglalkozo-szervekre-vonatkozo-a-eu-2024-1499-es-a-eu-2024-1500-iranyelvek-atultetesehez-szukseges-jogszabalyok-modositasarol
+END:VEVENT
+BEGIN:VEVENT
+UID:hu-doc-b3f19f7425-20261104@parl-monitor
+DTSTAMP:20261102T060000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Closes: Társadalmi egyeztetés az esélyegyenlőséggel foglalkozó szervekre vonatkozó\, a (EU) 2024/1499 és a (EU) 2024/1500 irányelvek átültetéséhez szükséges jogszabályok módosításáról
+CATEGORIES:Sex based rights
+DESCRIPTION:Open
+URL:https://kormany.hu/dokumentumtar/tarsadalmi-egyeztetes-az-eselyegyenloseggel-foglalkozo-szervekre-vonatkozo-a-eu-2024-1499-es-a-eu-2024-1500-iranyelvek-atultetesehez-szukseges-jogszabalyok-modositasarol
+END:VEVENT
 END:VCALENDAR

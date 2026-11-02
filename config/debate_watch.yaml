@@ -130,6 +130,12 @@ watches:
   note: 'same-day: 9 speakers by the net; Online Safety Act; online safety'
   source: same-day
   min_speakers: 8
+- date: '2026-11-02'
+  house: Joint
+  term: Draft Conversion Practices Bill (Joint Committee)
+  area: 4
+  note: 'auto: Oral evidence; conversion practices; Conversion Practices Bill'
+  source: auto
 - date: '2026-11-03'
   house: Commons
   term: Immigration and Asylum Bill
@@ -154,6 +160,18 @@ watches:
   source: bill
   bill: 4124
   min_speakers: 8
+- date: '2026-11-10'
+  house: Lords
+  term: Courts and Tribunals Bill – committee stage (day one) - part
+  area: 6
+  note: 'auto: Legislation; Courts and Tribunals Bill'
+  source: auto
+- date: '2026-11-10'
+  house: Lords
+  term: Tobacco and Vapes Act 2026 (Display of Tobacco Products) (Co
+  area: 7
+  note: 'auto: Orders and regulations; age verification'
+  source: auto
 - date: '2026-11-11'
   house: Lords
   term: Health Bill

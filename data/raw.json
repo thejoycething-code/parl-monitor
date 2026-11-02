@@ -2649,14 +2649,18 @@
       "sha256": "164896997cdfa0c96d6c4ef527bcc995e203a260cf1b621c3aa588bf02389327"
     },
     "2026-11-02": {
-      "bytes": 5190036,
+      "bytes": 5447723,
       "feeds": [
-        "be-rollcalls"
+        "be-rollcalls",
+        "bills",
+        "members",
+        "scotland",
+        "whatson"
       ],
-      "files": 639,
+      "files": 745,
       "published_by": "local",
-      "published_utc": "2026-11-02T02:50:54Z",
-      "sha256": "886f523b4d4c3aa9cc0d8148aaa27e69b2d1ef42180ffd4f64623ad9d9d4fafd"
+      "published_utc": "2026-11-02T04:34:54Z",
+      "sha256": "0bd2c71b6d97bcab81f6e3506c168b95e68f9ac7dbfa2728db9ab5408ca23830"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

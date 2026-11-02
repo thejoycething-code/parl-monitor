@@ -2,7 +2,7 @@
 <html lang="en-GB"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Slovakia Monitor - 2026-10-21</title>
+<title>Slovakia Monitor - 2026-10-27</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -52,7 +52,15 @@ hr { border: 0; border-top: 1px solid #EEEEEE; margin: 2rem 0; }
 nav { margin: .8rem 0 1.6rem; font-size: .9em; }
 ul { padding-left: 1.3rem; }
 li { margin: .45rem 0; }
-</style><style>.side, .cgo-burger { --blue:#4285f4; --blue-d:#2F6FDB; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --card:#FFFFFF; --line:#EEF1F6;
+</style><style>
+/* src/brand.py: the shared 5CA page header (20 October 2026); scoped under .b-head so it wins over a page's own h1 rules */
+body.brand { background:#F4F7FC !important; }
+.b-head { margin:0 0 1rem; }
+.b-head .b-ey { font:700 12px/1.4 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:.14em; text-transform:uppercase; color:#4285f4; }
+.b-head .b-h1 { font:900 34px/1.1 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:-.01em; color:#20242a; margin:.3rem 0 .8rem; border:0; padding:0; }
+@media (max-width: 760px) { .b-head .b-h1 { font-size:26px; } }
+</style>
+<style>.side, .cgo-burger { --blue:#4285f4; --blue-d:#2F6FDB; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --card:#FFFFFF; --line:#EEF1F6;
         --red:#DB544F; --green:#55B159; --green-d:#2E8B3A; --amber:#FFEBAD; --amber-d:#B07F00; --violet:#7B61C9; --side:#FFFFFF; }
 /* ---------- sidebar ---------- */
 .side { background:var(--side); border-right:1px solid #E3E8F0; position:sticky; top:0; height:100vh; overflow-y:auto; display:flex; flex-direction:column; }
@@ -121,9 +129,9 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
   </details>
   <div class="nav">
     <a href="/sk/" class=""><span class="nic">◉</span>Home</a><a href="/sk/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a>
-    <h6>Tools</h6><a href="/sk-votes.html" class=""><span class="nic">✓</span>How did they vote?</a><a href="/5ca-countries.html#cc-sk" class=""><span class="nic">◐</span>5CA tracker</a><a href="/sk/5ca-sheets-nrsr.html" class=""><span class="nic">◐</span>5CA sheets and matrix</a><a href="/sk/edition.html" class="on"><span class="nic">▤</span>This week&#x27;s edition</a><a href="/sk/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/sk/members/index.html" class=""><span class="nic">☺</span>Member profiles</a><a href="/votes-countries.html" class=""><span class="nic">≣</span>Votes in every country</a><a href="/bill-timelines.html#sk" class=""><span class="nic">⇢</span>Bill timelines</a><a href="/sk/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a>
+    <h6>Tools</h6><a href="/sk-votes.html" class=""><span class="nic">✓</span>How did they vote?</a><a href="/sk/members/index.html" class=""><span class="nic">☺</span>Member profiles</a><a href="/sk/elections.html" class=""><span class="nic">☑</span>Elections</a><a href="/5ca-countries.html#cc-sk" class=""><span class="nic">◐</span>5CA tracker</a><a href="/sk/5ca-sheets-nrsr.html" class=""><span class="nic">◐</span>5CA sheets and matrix</a><a href="/sk/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/sk/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a><a href="/sk/edition.html" class="on"><span class="nic">▤</span>This week&#x27;s edition</a><a href="/votes-countries.html" class=""><span class="nic">≣</span>Votes in every country</a><h6>Parliament &amp; Government</h6><a href="/sk/bills.html" class=""><span class="nic">§</span>Bills</a><a href="/bill-timelines.html#sk" class=""><span class="nic">⇢</span>Bill timelines</a><a href="/sk/consultations.html" class=""><span class="nic">✉</span>Consultations</a><a href="/sk/statements.html" class=""><span class="nic">❝</span>Statements &amp; publications</a><a href="/sk/courts.html" class=""><span class="nic">⚖</span>Courts &amp; judgments</a><a href="/sk/sittings.html" class=""><span class="nic">▥</span>Sitting calendar</a>
   </div>
-  <div class="foot"><a href="/site-index.html">Index</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>
+  <div class="foot"><a href="/site-index.html">Index</a> · <a href="/sk/coverage.html">Data health</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>
 </nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--gbar--><style>
 .gbar { position:relative; z-index:60; display:flex; align-items:center; gap:.8rem; padding:.55rem 2rem; background:#4285f4;
   font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
@@ -218,22 +226,29 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
   document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== box && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); box.focus(); } });
 })();</script><!--/gbar--><div class="cgo-page">
 <div class="masthead"><img class="logo" src="/brand/citizengo-logo.png" width="600" height="198" alt="CitizenGO"><span class="product">Parliamentary Monitor</span></div>
-<h1>Slovakia Monitor - 21 October 2026 to 21 October 2026</h1>
-<nav>Archive: <a href="/sk/archive/">all editions</a> | <a href="/sk/archive/2026-10-21.html">2026-10-21</a> | <a href="/sk/archive/2026-10-20.html">2026-10-20</a> | <a href="/sk/archive/2026-10-13.html">2026-10-13</a> | <a href="/sk/archive/2026-10-12.html">2026-10-12</a></nav>
+<header class="b-head"><div class="b-ey">This week's edition · Slovakia</div><h1 class="b-h1">Slovakia Monitor - 22 October 2026 to 27 October 2026</h1>
+<nav>Archive: <a href="/sk/archive/">all editions</a> | <a href="/sk/archive/2026-10-27.html">2026-10-27</a> | <a href="/sk/archive/2026-10-21.html">2026-10-21</a> | <a href="/sk/archive/2026-10-20.html">2026-10-20</a> | <a href="/sk/archive/2026-10-13.html">2026-10-13</a> | <a href="/sk/archive/2026-10-12.html">2026-10-12</a></nav></header>
 <blockquote class="banner"><p><strong>CitizenGO staff edition</strong>, prepared from Parliament's open data feeds. Priority tags reflect CitizenGO's own campaign assessment. Please do not circulate.</p></blockquote>
-<p>_Národná rada Slovenskej republiky. Edition 4, covering 21 October 2026 to 21 October 2026. Weekly, to Chris by DM._</p>
-<p><em>Sitting this week:</em> Národná rada sitting (plenary Wed 21 Oct)</p>
-<h2>This week · Wed 21 October to Sun 1 November</h2>
-<div class="tablewrap"><table>
-<tr><th>When</th><th>Where</th><th>What</th><th>Issue</th></tr>
-<tr><td>Wed 21 Oct</td><td>NÁRODNÁ RADA</td><td><a href="https://www.nrsr.sk/web/Default.aspx?sid=schodze/program&amp;CisSchodze=61">Návrh poslankyne Národnej rady Slovenskej republiky Jany BITTÓ CIGÁNIKOVEJ na prijatie uznesenia Národnej rady Slovenskej republiky k potrebe otvorenia rokovaní so Svätou stolicou o úprave Zmluvy medzi Slovenskou</a>, Plenary, 61. schôdza (open since 2026-09-15); also on the agenda: Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej; Návrh poslancov Národnej rady Slovenskej republiky Andrey TURČANOVEJ, Mariána ČAUČÍKA; Návrh poslancov Národnej rady Slovenskej republiky Beáty JURÍK, Zuzany ŠTEVULOVEJ and 12 more on our issues</td><td>sex-based rights · parental rights and education · free speech and civil liberties · religious freedom · marriage and family · surrogacy and embryology · prostitution and trafficking</td></tr>
-<tr><td>Mon 26 Oct</td><td>GOVT</td><td>Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky, <a href="https://www.slov-lex.sk/elegislativa/legislativne-procesy/SK/LP/2026/531">Stratégia rozvoja ľudských zdrojov v nových demografických, technologických a environmentálnych podmienkach do roku 2050</a>, consultation closes</td><td>marriage and family</td></tr>
-</table></div>
-<h2>Further afield · Mon 2 November to 27 December</h2>
+<p>_Národná rada Slovenskej republiky. Edition 5, covering 22 October 2026 to 27 October 2026. Weekly, to Chris by DM._</p>
+<p class="key">www.nrsr.sk has refused automated reading since 20 October 2026 (a bot check, never worked around), so nothing newer from the Národná rada itself (votes, readings, the agenda) can be read. Bills on our ground as Slov-Lex (the Ministry of Justice's legislative portal) records them (a government bill's stage; for an MP's bill, the government's opinion on it): 3.</p>
+<ul>
+<li>Tlač 1490: Návrh poslancov Národnej rady Slovenskej republiky Ľubice LAŠŠÁKOVEJ, Aleny NOVÁKOVEJ, Zdenky MAČICOVEJ a Jozefa CECHA na vydanie zákona, ktorým sa mení a dopĺ… The government's opinion (§ 70(2)): Vyhodnotenie pripomienkového konania (the comments being evaluated), since 15 October 2026 (marriage and family)</li>
+<li>Tlač 1254: Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine a o zmene a dop… The government's opinion (§ 70(2)): Proces ukončený (the opinion round is over), since 5 October 2026 (marriage and family)</li>
+<li>Tlač 1252: Návrh poslancov Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ, Ľubice LAŠŠÁKOVEJ, Aleny NOVÁKOVEJ, Jozefa CECHA a Zdenky MAČICOVEJ na vydanie zákona, kto… The government's opinion (§ 70(2)): Proces ukončený (the opinion round is over), since 21 September 2026 (marriage and family)</li>
+</ul>
+<p><em>Sitting this week:</em> Národná rada: no plenary on the published agenda this week</p>
+<h2>This week · Tue 27 October to Sun 8 November</h2>
 <div class="tablewrap"><table>
 <tr><th>When</th><th>Where</th><th>What</th><th>Issue</th></tr>
 <tr><td>Mon 2 Nov</td><td>GOVT</td><td>Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky, <a href="https://www.slov-lex.sk/elegislativa/legislativne-procesy/SK/LP/2026/511">Návrh Opatrenia Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky o ustanovení súm rodičovského príspevku</a>, comment period closes</td><td>marriage and family</td></tr>
 </table></div>
+<h2>Further afield · Mon 9 November to 3 January</h2>
+<p class="key">Nothing on our issues in the published agendas yet.</p>
+<h2>Government publications</h2>
+<p class="key">Slovakia government and agency publications on our issues from this edition's window (titles verbatim).</p>
+<ul>
+<li>27 Oct · <a href="https://www.slov-lex.sk/elegislativa/legislativne-procesy/SK/LP/2026/531">Stratégia rozvoja ľudských zdrojov v nových demografických, technologických a environmentálnych podmienkach do roku 2050</a> (Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky, consultation) · marriage and family</li>
+</ul>
 <h2>Secondary legislation</h2>
 <p class="key">Regulations and decrees on our issues: none moved in this edition's window, then those still live (a comment or scrutiny period running, or a step in the last 92 days), each followed through its recorded stages (titles verbatim; deadlines are also rows of the tables above).</p>
 <div class="tablewrap"><table>
@@ -247,19 +262,18 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 <tr><td>9/733</td><td>-</td><td>none set</td><td>sex-based rights · parental rights and education · marriage and family · surrogacy and embryology</td><td>Government constitutional amendment, adopted 26 September 2025 (vote 56965: 90 for, 7 against).</td><td>no change</td></tr>
 </table></div>
 <h3>In brief</h3>
-<p><strong>A quiet week.</strong> Nothing on our ground in the Národná rada Slovenskej republiky between 21 October 2026 and 21 October 2026.</p>
+<p><strong>A quiet week.</strong> Nothing on our ground in the Národná rada Slovenskej republiky between 22 October 2026 and 27 October 2026.</p>
 <ul>
 <li>Watchlist: 1 item(s), none moved.</li>
-<li>Store last read 21 October 2026.</li>
+<li>Store last read 27 October 2026.</li>
 <li>Left out by the noise filters: nothing.</li>
-<li>Week ahead (the Národná rada's open data, Meetings and MeetingProgram): read 21 October 2026, 224 point(s), 21 on our ground or watched; the agenda reaches 21 October 2026. The 61. schôdza last sat on 2026-10-16; the open data does not say whether it has closed, so only its points not yet voted are listed.</li>
+<li>Week ahead (the Národná rada's open data, Meetings and MeetingProgram): read 27 October 2026, 0 point(s), 0 on our ground or watched. No sitting is convened yet; the next appears about a week before it opens.</li>
 </ul>
 <h3>Coverage notes</h3>
 <ul>
-<li>Countdown: the tables read the latest agenda run (country_agenda), 3 row(s) on our ground or watched to Sun 27 Dec; the collector reads 63 days ahead where the source publishes that far.</li>
-<li>Government publications (gov_docs): nothing on our ground in the window.</li>
-<li>Secondary legislation: Government regulations and ministerial decrees through Slov-Lex (mirrored from gov docs): read 2026-10-21, 1 in the window, 1 on our ground.</li>
-<li>Big dates are rows the free session judge scored 3 (2 of 3 row(s) read so far); a row it has not read shows on its tier and is never a big date.</li>
+<li>Countdown: the tables read the latest agenda run (country_agenda), 1 row(s) on our ground or watched to Sun 3 Jan; the collector reads 63 days ahead where the source publishes that far.</li>
+<li>Secondary legislation: Government regulations and ministerial decrees through Slov-Lex (mirrored from gov docs): read 2026-10-27, 1 in the window, 1 on our ground.</li>
+<li>Big dates are rows the free session judge scored 3 (1 of 1 row(s) read so far); a row it has not read shows on its tier and is never a big date.</li>
 <li>Key questions: none on our ground scored 2 or 3 (or tier 1 while unread) in the last three weeks.</li>
 </ul>
 </div></div></div><script>

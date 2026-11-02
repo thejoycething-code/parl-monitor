@@ -3,4 +3,54 @@ VERSION:2.0
 PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
+BEGIN:VEVENT
+UID:ar-row-af30c992ed-20261104@parl-monitor
+DTSTAMP:20261102T060000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Date: REUNIÓN CONJUNTA
+CATEGORIES:Freedom of religion
+DESCRIPTION:A joint committee meeting covers addictions among minors and municipal topics. The religious freedom match is spurious\, so this is family and youth background only\, with no campaign trigger visible.
+URL:https://www.hcdn.gob.ar/comisiones/agenda/reunion.html?reun=1388&prosecretaria=comisiones
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-row-fd5202063e-20261104@parl-monitor
+DTSTAMP:20261102T060000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Date: Proyecto de declaración: De beneplácito al libro "olivia michi y el respeto"\, de paula mercogliano\, que busca la lectura guiada y compartida de adultos/as y niños/as para aportar sobre el respeto\, las diversidades
+CATEGORIES:Sex based rights
+DESCRIPTION:The culture committee of the Buenos Aires legislature considers a draft declaration welcoming a book by Paula Mercogliano for shared reading by adults and children on respect\, diversity\, inclusion and empathy.
+URL:https://intranet.hcdiputados-ba.gov.ar/reuniones/OD_ASUNTOS_CULTURALES_10787.pdf?x=1938922242
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-row-04e8288db5-20261104@parl-monitor
+DTSTAMP:20261102T060000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Date: Proyecto de declaración: De beneplácito por el récord histórico alcanzado en materia de donación de órganos durante mayo del 2026
+CATEGORIES:Organ donation and transplant ethics
+DESCRIPTION:The public health committee of the Buenos Aires legislature considers a draft declaration welcoming the record level of organ donation reached in May 2026\, which bears on organ donation policy.
+URL:https://intranet.hcdiputados-ba.gov.ar/reuniones/OD_SALUD_PUBLICA_10782.pdf?x=2065639240
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-row-56d190ebc5-20261104@parl-monitor
+DTSTAMP:20261102T060000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Date: Proyecto de ley: Reproducción. garantizando la cobertura gratuita e integral de la cirugía plástica reparadora de las secuelas físicas sufridas por personas víctimas de violencia de género
+CATEGORIES:Abortion\,Sex based rights\,Organ donation and transplant ethics
+DESCRIPTION:Buenos Aires committee considers free reconstructive surgery for victims of gender violence. A health coverage measure with no bearing on sex-based rights or gender medicine. Background only.
+URL:https://intranet.hcdiputados-ba.gov.ar/reuniones/OD_SALUD_PUBLICA_10782.pdf?x=2065639240
+END:VEVENT
+BEGIN:VEVENT
+UID:ar-row-59196037da-20261105@parl-monitor
+DTSTAMP:20261102T060000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:Date: Proyecto de declaración: De beneplácito por conmemorarse un nuevo aniversario de la sanción de la ley de paridad de género
+CATEGORIES:Sex based rights\,Marriage family
+DESCRIPTION:A legislature women's committee considers a draft declaration marking the anniversary of the gender parity law\, which relates to sex-based rights.
+URL:https://intranet.hcdiputados-ba.gov.ar/reuniones/OD_MUJER_10790.pdf?x=505761264
+END:VEVENT
 END:VCALENDAR

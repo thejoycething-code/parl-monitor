@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
 UID:nl-36390-20261214@parl-monitor
-DTSTAMP:20261026T060000Z
+DTSTAMP:20261102T060000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Plenary: Wijziging van Boek 1 en Boek 10 van het Burgerlijk : 36390
@@ -14,7 +14,7 @@ DESCRIPTION:Plenary: Wijziging van Boek 1 en Boek 10 van het Burgerlijk Wetboek 
 END:VEVENT
 BEGIN:VEVENT
 UID:nl-36663-20261210@parl-monitor
-DTSTAMP:20261026T060000Z
+DTSTAMP:20261102T060000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:vaste commissie voor Onderwijs\, Cultuur en Wetenschap: RSJ-a: Wijziging van de Leerplichtwet 1969 en enige andere onderwijswetten in verband met het voorkomen en het terugdringen van verzuim in het funderend onderwijs en het beroepsonderwijs (Wet te
@@ -22,38 +22,8 @@ CATEGORIES:Parental rights education
 DESCRIPTION:vaste commissie voor Onderwijs\, Cultuur en Wetenschap: RSJ-advies Strafrechtelij
 END:VEVENT
 BEGIN:VEVENT
-UID:nl-row-6376f37ab9-20261027@parl-monitor
-DTSTAMP:20261026T060000Z
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261028
-SUMMARY:Date: Moties ingediend bij het tweeminutendebat Maximumaantal kinderen per spermadonor volgens het CBO-advies
-CATEGORIES:Surrogacy embryology
-DESCRIPTION:MPs vote on motions capping children per sperm donor. It is donor conception rules\, adjacent to our surrogacy and family work\, but not a core trigger\, so background only.
-URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=9a8f8d2c-4094-474e-a627-88b6a819eed4
-END:VEVENT
-BEGIN:VEVENT
-UID:nl-row-d661af0e9f-20261028@parl-monitor
-DTSTAMP:20261026T060000Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-SUMMARY:Big date: Kabinetsreactie advies Gezondheidsraad Transgenderzorg voor Jongeren
-CATEGORIES:Abortion\,Assisted dying\,Gender medicine children\,Sex based rights\,Surrogacy embryology
-DESCRIPTION:The Dutch parliament's health committee holds a procedure meeting with the cabinet's response to the Health Council's advice on transgender care for young people on its agenda\, alongside an abortion law report.
-URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=a7e8c8fe-da9b-4d0d-a00c-ce0f602b7c52
-END:VEVENT
-BEGIN:VEVENT
-UID:nl-row-2152cbff3b-20261029@parl-monitor
-DTSTAMP:20261026T060000Z
-DTSTART;VALUE=DATE:20261029
-DTEND;VALUE=DATE:20261030
-SUMMARY:Date: Gesprek over medische desinformatie
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:The Dutch parliament's health committee holds a discussion on medical disinformation\, with a position paper from Rutgers among the documents\, an item listed under free speech and civil liberties.
-URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=251f43d4-967f-4e3d-8455-209051797d6f
-END:VEVENT
-BEGIN:VEVENT
 UID:nl-row-a9f092d3f2-20261103@parl-monitor
-DTSTAMP:20261026T060000Z
+DTSTAMP:20261102T060000Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:Date: Verzoek SKB tot aanbieding petitie m.b.t. gelijke kansen in Nederland d.d. 3 november 2026
@@ -63,7 +33,7 @@ URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/detai
 END:VEVENT
 BEGIN:VEVENT
 UID:nl-row-e463297b03-20261104@parl-monitor
-DTSTAMP:20261026T060000Z
+DTSTAMP:20261102T060000Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:Date: Reactie op motie van de leden Diederik van Dijk en Bikker over waarborgen dat contractuele afspraken waar draagmoeders op terugkomen nooit mogen leiden tot feitelijke dwang of scheiding van moeder en kind
@@ -73,7 +43,7 @@ URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/detai
 END:VEVENT
 BEGIN:VEVENT
 UID:nl-row-84a556cf6e-20261104@parl-monitor
-DTSTAMP:20261026T060000Z
+DTSTAMP:20261102T060000Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:Closes: Ontwerpregeling gender- en lhbtiq+-gelijkheid 2027-2032
@@ -83,7 +53,7 @@ URL:https://www.tweedekamer.nl/kamerstukken/detail?id=2026Z19937
 END:VEVENT
 BEGIN:VEVENT
 UID:nl-row-7f8e9b02f4-20261105@parl-monitor
-DTSTAMP:20261026T060000Z
+DTSTAMP:20261102T060000Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:Date: Onderzoeksrapport “Een Onmenselijke Wet: Getuigenissen van schade en leed veroorzaakt door de voorwaarden in de wet op de wijziging van geslachtsregistratie in Nederland 1985-2014”
@@ -93,7 +63,7 @@ URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/detai
 END:VEVENT
 BEGIN:VEVENT
 UID:nl-row-7741265eb7-20261105@parl-monitor
-DTSTAMP:20261026T060000Z
+DTSTAMP:20261102T060000Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:Date: Besluit tijdelijke commissie Grondrechten en Constitutionele toetsing om een adviestraject te starten voor het Voorstel van wet van de leden Flach en Eerdmans tot wijziging van de Wet openbare manifestaties
@@ -102,18 +72,8 @@ DESCRIPTION:The Dutch Interior Affairs committee holds a procedural meeting on 5
 URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=4b00e48f-05c1-4edc-81e4-41875a9ac8c1
 END:VEVENT
 BEGIN:VEVENT
-UID:nl-row-493b81ac7f-20261105@parl-monitor
-DTSTAMP:20261026T060000Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-SUMMARY:Date: Transgenderzorg
-CATEGORIES:Gender medicine children\,Sex based rights
-DESCRIPTION:The Dutch health committee holds a round-table discussion on transgender care on 5 November\, a subject that bears on gender medicine.
-URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=94c43a16-8fa0-42b2-857b-4f29a281d0d6
-END:VEVENT
-BEGIN:VEVENT
 UID:nl-row-f9e2778bfb-20261118@parl-monitor
-DTSTAMP:20261026T060000Z
+DTSTAMP:20261102T060000Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:Big date: Antwoorden op vragen commissie over de Kabinetsreactie op mededeling Europese Commissie inzake abortuszorg (Kamerstuk 32 279-292)
@@ -123,7 +83,7 @@ URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/detai
 END:VEVENT
 BEGIN:VEVENT
 UID:nl-row-e6fd7c3769-20261118@parl-monitor
-DTSTAMP:20261026T060000Z
+DTSTAMP:20261102T060000Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:Date: Plan tegen huwelijkse gevangenschap van Nederlanders in het buitenland
@@ -133,7 +93,7 @@ URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/detai
 END:VEVENT
 BEGIN:VEVENT
 UID:nl-row-a4a770c7d6-20261123@parl-monitor
-DTSTAMP:20261026T060000Z
+DTSTAMP:20261102T060000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Date: Rectificatie Lhbtiqa+-monitor 2024
@@ -143,7 +103,7 @@ URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/detai
 END:VEVENT
 BEGIN:VEVENT
 UID:nl-row-63e840d984-20261202@parl-monitor
-DTSTAMP:20261026T060000Z
+DTSTAMP:20261102T060000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Date: Rapport wetsevaluatie verduidelijking wettelijke burgerschapsopdracht
@@ -152,8 +112,18 @@ DESCRIPTION:The Dutch education committee debates school quality\, curriculum an
 URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=ed850fd8-dac1-4438-afad-e76fd6c3c678
 END:VEVENT
 BEGIN:VEVENT
+UID:nl-row-798243e883-20261202@parl-monitor
+DTSTAMP:20261102T060000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Date: Kabinetsreactie advies Gezondheidsraad Transgenderzorg voor Jongeren
+CATEGORIES:Gender medicine children\,Sex based rights
+DESCRIPTION:The Health\, Welfare and Sport committee takes written input on the cabinet's response to the Health Council's advice on transgender care for young people\, which concerns gender medicine for children.
+URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=fe5b3cf9-8e2b-4ddf-8775-2c5f32692891
+END:VEVENT
+BEGIN:VEVENT
 UID:nl-row-8c37db403c-20261207@parl-monitor
-DTSTAMP:20261026T060000Z
+DTSTAMP:20261102T060000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Date: Wijziging van de Wet gelijke behandeling van mannen en vrouwen en enige andere wetten in verband met de implementatie van Richtlijn 2023/970 ter versterking van de toepassing van het beginsel van gelijke beloning van
@@ -163,7 +133,7 @@ URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/detai
 END:VEVENT
 BEGIN:VEVENT
 UID:nl-row-2924e60be9-20261208@parl-monitor
-DTSTAMP:20261026T060000Z
+DTSTAMP:20261102T060000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Date: Reactie op verzoek commissie over de brand brief van Privacy First over verplichtstelling Europese digitale identiteit bij banken
@@ -173,7 +143,7 @@ URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/detai
 END:VEVENT
 BEGIN:VEVENT
 UID:nl-row-268d3aa407-20261209@parl-monitor
-DTSTAMP:20261026T060000Z
+DTSTAMP:20261102T060000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Date: Beleidsreactie op de bevindingen uit het onderzoeksrapport: 'Femicide in de Nederlandse rechtspraktijk: juridische erkenning en straftoemeting'
@@ -183,7 +153,7 @@ URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/detai
 END:VEVENT
 BEGIN:VEVENT
 UID:nl-row-b8374c6d2a-20261210@parl-monitor
-DTSTAMP:20261026T060000Z
+DTSTAMP:20261102T060000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Date: RSJ-advies Strafrechtelijke aanpak van schoolverzuim
@@ -193,7 +163,7 @@ URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/detai
 END:VEVENT
 BEGIN:VEVENT
 UID:nl-row-05ed468390-20261214@parl-monitor
-DTSTAMP:20261026T060000Z
+DTSTAMP:20261102T060000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Big date: Wijziging van Boek 1 en Boek 10 van het Burgerlijk Wetboek en enige andere wetten in verband met de introductie van onder meer een regeling voor draagmoederschap en de versterking van het recht van het kind op
@@ -203,7 +173,7 @@ URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/detai
 END:VEVENT
 BEGIN:VEVENT
 UID:nl-row-afa1ea2349-20261216@parl-monitor
-DTSTAMP:20261026T060000Z
+DTSTAMP:20261102T060000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Date: Fiche: Aanbeveling gemeenschappelijk kader leeftijdsverificatie

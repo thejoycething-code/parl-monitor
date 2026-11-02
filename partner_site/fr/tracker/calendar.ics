@@ -4,33 +4,33 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:fr-row-dedcb7f084-20261028@parl-monitor
-DTSTAMP:20261026T060000Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-SUMMARY:Date: Examen du texte
-CATEGORIES:Parental rights education\,Free speech\, privacy and civil liberties
-DESCRIPTION:A possible European affairs committee text review with no subject given. The match comes only through a dossier\, so this is background until the text is identified.
-URL:https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461417
+UID:fr-row-468b6cf6b8-20261104@parl-monitor
+DTSTAMP:20261102T060000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Date: réunion de travail\, non ouverte la presse\, autour de la synthèse établie à la suite du cycle d’auditions sur la prostitution des mineurs.
+CATEGORIES:Prostitution\, trafficking and sexual exploitation
+DESCRIPTION:Closed-door meeting of the National Assembly's children's rights delegation on its summary of hearings about the prostitution of minors\, which concerns prostitution and trafficking.
+URL:https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461551
 END:VEVENT
 BEGIN:VEVENT
-UID:fr-row-f2c856af2f-20261118@parl-monitor
-DTSTAMP:20261026T060000Z
+UID:fr-row-613f1fbbb3-20261118@parl-monitor
+DTSTAMP:20261102T060000Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
-SUMMARY:Date: Proposition de résolution européenne de Mme Constance Le Grip et plusieurs de ses collègues sur la nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des
+SUMMARY:Date: Nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des Frères musulmans : examen de la proposition de résolution européenne \;
 CATEGORIES:Freedom of religion
 DESCRIPTION:A non-binding European resolution on Islamist entryism\, provisionally scheduled. It concerns security and community cohesion more than religious freedom\, so it is background unless the text targets worship generally.
 URL:https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461513
 END:VEVENT
 BEGIN:VEVENT
 UID:fr-row-cc206f34bc-20261125@parl-monitor
-DTSTAMP:20261026T060000Z
+DTSTAMP:20261102T060000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Date: Examen du texte
 CATEGORIES:Parental rights education\,Free speech\, privacy and civil liberties
-DESCRIPTION:Commission des affaires européennes
+DESCRIPTION:A possible European affairs committee review of an unnamed text. Nothing identifies the subject or any effect on our areas\, so it is background until the text is known.
 URL:https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461514
 END:VEVENT
 END:VCALENDAR

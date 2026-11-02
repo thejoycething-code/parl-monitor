@@ -2,7 +2,7 @@
 <html lang="en-GB"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Croatia Monitor - 2026-10-24</title>
+<title>Croatia Monitor - 2026-10-31</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -52,7 +52,15 @@ hr { border: 0; border-top: 1px solid #EEEEEE; margin: 2rem 0; }
 nav { margin: .8rem 0 1.6rem; font-size: .9em; }
 ul { padding-left: 1.3rem; }
 li { margin: .45rem 0; }
-</style><style>.side, .cgo-burger { --blue:#4285f4; --blue-d:#2F6FDB; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --card:#FFFFFF; --line:#EEF1F6;
+</style><style>
+/* src/brand.py: the shared 5CA page header (20 October 2026); scoped under .b-head so it wins over a page's own h1 rules */
+body.brand { background:#F4F7FC !important; }
+.b-head { margin:0 0 1rem; }
+.b-head .b-ey { font:700 12px/1.4 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:.14em; text-transform:uppercase; color:#4285f4; }
+.b-head .b-h1 { font:900 34px/1.1 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:-.01em; color:#20242a; margin:.3rem 0 .8rem; border:0; padding:0; }
+@media (max-width: 760px) { .b-head .b-h1 { font-size:26px; } }
+</style>
+<style>.side, .cgo-burger { --blue:#4285f4; --blue-d:#2F6FDB; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --card:#FFFFFF; --line:#EEF1F6;
         --red:#DB544F; --green:#55B159; --green-d:#2E8B3A; --amber:#FFEBAD; --amber-d:#B07F00; --violet:#7B61C9; --side:#FFFFFF; }
 /* ---------- sidebar ---------- */
 .side { background:var(--side); border-right:1px solid #E3E8F0; position:sticky; top:0; height:100vh; overflow-y:auto; display:flex; flex-direction:column; }
@@ -121,9 +129,9 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
   </details>
   <div class="nav">
     <a href="/hr/" class=""><span class="nic">◉</span>Home</a><a href="/hr/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a>
-    <h6>Tools</h6><a href="/hr-votes.html" class=""><span class="nic">✓</span>How did they vote?</a><a href="/5ca-countries.html" class=""><span class="nic">◐</span>5CA tracker</a><a href="/hr/edition.html" class="on"><span class="nic">▤</span>This week&#x27;s edition</a><a href="/hr/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/hr/members/index.html" class=""><span class="nic">☺</span>Member profiles</a><a href="/votes-countries.html" class=""><span class="nic">≣</span>Votes in every country</a><a href="/bill-timelines.html#hr" class=""><span class="nic">⇢</span>Bill timelines</a><a href="/hr/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a>
+    <h6>Tools</h6><a href="/hr-votes.html" class=""><span class="nic">✓</span>How did they vote?</a><a href="/hr/members/index.html" class=""><span class="nic">☺</span>Member profiles</a><a href="/hr/elections.html" class=""><span class="nic">☑</span>Elections</a><a href="/5ca-countries.html#cc-hr" class=""><span class="nic">◐</span>5CA tracker</a><a href="/hr/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/hr/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a><a href="/hr/edition.html" class="on"><span class="nic">▤</span>This week&#x27;s edition</a><a href="/votes-countries.html" class=""><span class="nic">≣</span>Votes in every country</a><h6>Parliament &amp; Government</h6><a href="/hr/bills.html" class=""><span class="nic">§</span>Bills</a><a href="/bill-timelines.html#hr" class=""><span class="nic">⇢</span>Bill timelines</a><a href="/hr/statements.html" class=""><span class="nic">❝</span>Statements &amp; publications</a><a href="/hr/ministers.html" class=""><span class="nic">♔</span>Ministers &amp; departments</a><a href="/hr/sittings.html" class=""><span class="nic">▥</span>Sitting calendar</a>
   </div>
-  <div class="foot"><a href="/site-index.html">Index</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>
+  <div class="foot"><a href="/site-index.html">Index</a> · <a href="/hr/coverage.html">Data health</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>
 </nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--gbar--><style>
 .gbar { position:relative; z-index:60; display:flex; align-items:center; gap:.8rem; padding:.55rem 2rem; background:#4285f4;
   font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
@@ -218,57 +226,99 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
   document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== box && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); box.focus(); } });
 })();</script><!--/gbar--><div class="cgo-page">
 <div class="masthead"><img class="logo" src="/brand/citizengo-logo.png" width="600" height="198" alt="CitizenGO"><span class="product">Parliamentary Monitor</span></div>
-<h1>Croatia Monitor - 22 October 2026 to 24 October 2026</h1>
-<nav>Archive: <a href="/hr/archive/">all editions</a> | <a href="/hr/archive/2026-10-24.html">2026-10-24</a> | <a href="/hr/archive/2026-10-21.html">2026-10-21</a> | <a href="/hr/archive/2026-10-17.html">2026-10-17</a> | <a href="/hr/archive/2026-10-10.html">2026-10-10</a></nav>
+<header class="b-head"><div class="b-ey">This week's edition · Croatia</div><h1 class="b-h1">Croatia Monitor - week to 31 October 2026</h1>
+<nav>Archive: <a href="/hr/archive/">all editions</a> | <a href="/hr/archive/2026-10-31.html">2026-10-31</a> | <a href="/hr/archive/2026-10-24.html">2026-10-24</a> | <a href="/hr/archive/2026-10-21.html">2026-10-21</a> | <a href="/hr/archive/2026-10-17.html">2026-10-17</a> | <a href="/hr/archive/2026-10-10.html">2026-10-10</a></nav></header>
 <blockquote class="banner"><p><strong>CitizenGO staff edition</strong>, prepared from Parliament's open data feeds. Priority tags reflect CitizenGO's own campaign assessment. Please do not circulate.</p></blockquote>
-<p>_Hrvatski sabor. Edition 4, covering 22 October 2026 to 24 October 2026. Weekly, to Chris by DM._</p>
-<p><em>Sitting this week:</em> Sabor sitting (plenary Tue 27, Wed 28, Thu 29 and Fri 30 Oct)</p>
-<h2>This week · Sat 24 October to Sun 1 November</h2>
+<p>_Hrvatski sabor. Edition 5, covering 25 October 2026 to 31 October 2026. Weekly, to Chris by DM._</p>
+<p><em>Sitting this week:</em> Sabor: no plenary on the published agenda this week, next plenary Tue 10 Nov</p>
+<h2>This week · Sat 31 October to Sun 8 November</h2>
 <div class="tablewrap"><table>
 <tr><th>When</th><th>Where</th><th>What</th><th>Issue</th></tr>
-<tr><td>This session</td><td>SABOR</td><td><a href="https://www.sabor.hr/hr/sjednice-sabora/interpelacija-o-radu-vlade-republike-hrvatske-na-podrucju-reproduktivnih-prava-zena?t=161341&amp;tid=214612">INTERPELACIJA O RADU VLADE REPUBLIKE HRVATSKE NA PODRUČJU REPRODUKTIVNIH PRAVA ŽENA - podnositelji: 16 zastupnika u Hrvatskome saboru</a>, on the agenda of session 12, not yet debated, not yet dated. <em>Sixteen members have tabled an interpellation, a formal challenge to the Government, on its work on women's reproductive rights, which bears on abortion policy.</em></td><td>abortion</td></tr>
-<tr><td>This session</td><td>SABOR</td><td><a href="https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-djecu-za-2024-godinu-podnositeljica?t=161515&amp;tid=214699">IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2024. GODINU - podnositeljica: pravobraniteljica za djecu</a>, on the agenda of session 12, not yet debated, not yet dated</td><td>parental rights and education</td></tr>
-<tr><td>This session</td><td>SABOR</td><td><a href="https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-djecu-za-2025-godinu-podnositeljica?t=161499&amp;tid=214691">IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2025. GODINU - podnositeljica: pravobraniteljica za djecu</a>, on the agenda of session 12, not yet debated, not yet dated. <em>The Sabor has before it the Children's Ombudsperson's report on the office's work in 2025, a review of children's rights relevant to parents and schools.</em></td><td>parental rights and education</td></tr>
-<tr><td>This session</td><td>SABOR</td><td><a href="https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2024-godinu?t=161513&amp;tid=214698">IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2024. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova</a>, on the agenda of session 12, not yet debated, not yet dated</td><td>sex-based rights</td></tr>
-<tr><td>This session</td><td>SABOR</td><td><a href="https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2025-godinu?t=161501&amp;tid=214692">IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2025. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova</a>, on the agenda of session 12, not yet debated, not yet dated</td><td>sex-based rights</td></tr>
-<tr><td>This session</td><td>SABOR</td><td><a href="https://www.sabor.hr/hr/sjednice-sabora/prijedlog-deklaracije-o-ocuvanju-suvereniteta-nad-hrvatskim-zdravstvom-i-odbijanju?t=161475&amp;tid=214679">PRIJEDLOG DEKLARACIJE O OČUVANJU SUVERENITETA NAD HRVATSKIM ZDRAVSTVOM I ODBIJANJU SVAKOG SPORAZUMA SA SVJETSKOM ZDRAVSTVENOM ORGANIZACIJOM KOJIM BI SE NARUŠIO SUVERENITET REPUBLIKE HRVATSKE</a>, on the agenda of session 12, not yet debated, not yet dated</td><td>free speech and civil liberties</td></tr>
-<tr><td>This session</td><td>SABOR</td><td><a href="https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-dopunama-zakona-o-provedbi-uredbe-eu-2022/2065-europskog?t=161441&amp;tid=214662">PRIJEDLOG ZAKONA O DOPUNAMA ZAKONA O PROVEDBI UREDBE 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 2022. O JEDINSTVENOM TRŽIŠTU DIGITALNIH USLUGA I IZMJENI DIREKTIVE 2000/31/EZ, prvo čitanje, P.Z. br. 273</a>, on the agenda of session 12, not yet debated; on 3 sessions' agendas of this Sabor so far, not yet dated. <em>Marija Selak Raspudić's bill to amend the law implementing the EU Digital Services Act, which sets rules for online services, awaits first reading in the Sabor, with bearing on online speech rules.</em></td><td>free speech and civil liberties</td></tr>
-<tr><td>This session</td><td>SABOR</td><td><a href="https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-dopuni-zakona-o-odgoju-i-obrazovanju-u-osnovnoj-i-srednjoj-31?t=161355&amp;tid=214619">PRIJEDLOG ZAKONA O DOPUNI ZAKONA O ODGOJU I OBRAZOVANJU U OSNOVNOJ I SREDNJOJ ŠKOLI, prvo čitanje, P.Z. br. 173 - predlagateljica: zastupnica Marija Selak Raspudić</a>, on the agenda of session 12, not yet debated; on 6 sessions' agendas of this Sabor so far, not yet dated. <em>A bill by MP Marija Selak Raspudić to amend the Act on Education in Primary and Secondary Schools is on the Sabor's agenda for first reading but has not yet been debated.</em></td><td>parental rights and education</td></tr>
-<tr><td>This session</td><td>SABOR</td><td><a href="https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-dopuni-zakona-o-rodiljnim-i-roditeljskim-potporama-prvo-4?t=161451&amp;tid=214667">PRIJEDLOG ZAKONA O DOPUNI ZAKONA O RODILJNIM I RODITELJSKIM POTPORAMA, prvo čitanje, P.Z. br. 12 - predlagateljica: zastupnica Marija Selak Raspudić</a>, on the agenda of session 12, not yet debated; on 10 sessions' agendas of this Sabor so far, not yet dated. <em>A bill by MP Marija Selak Raspudić to amend the Act on Maternity and Parental Benefits is on the Sabor's agenda for first reading but has not yet been debated.</em></td><td>marriage and family</td></tr>
-<tr><td>This session</td><td>SABOR</td><td><a href="https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-medicinski-pomognutoj-oplodnji-prvo?t=161363&amp;tid=214623">PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O MEDICINSKI POMOGNUTOJ OPLODNJI, prvo čitanje, P.Z. br. 214 - predlagateljice: zastupnice Anka Mrak-Taritaš i Dalija Orešković</a>, on the agenda of session 12, not yet debated; on 5 sessions' agendas of this Sabor so far, not yet dated. <em>A bill by MPs Anka Mrak-Taritaš and Dalija Orešković to amend the Medically Assisted Reproduction Act is on the Sabor's agenda for first reading but has not yet been debated.</em></td><td>surrogacy and embryology</td></tr>
-<tr><td>This session</td><td>SABOR</td><td><a href="https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-zakona-o-doplatku-za-djecu-prvo-citanje-pz-br-32?t=161431&amp;tid=214657">PRIJEDLOG ZAKONA O IZMJENAMA ZAKONA O DOPLATKU ZA DJECU, prvo čitanje, P.Z. br. 32 - predlagatelj: Klub zastupnika Mosta</a>, on the agenda of session 12, not yet debated; on 10 sessions' agendas of this Sabor so far, not yet dated</td><td>marriage and family</td></tr>
-<tr><td>This session</td><td>SABOR</td><td><a href="https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-prestanku-vazenja-zakona-o-potvrdivanju-konvencije-vijeca-europe?t=161439&amp;tid=214661">PRIJEDLOG ZAKONA O PRESTANKU VAŽENJA ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O SPREČAVANJU I BORBI PROTIV NASILJA NAD ŽENAMA I NASILJA U OBITELJI, prvo čitanje, P.Z. br. 41 - predlagatelj</a>, on the agenda of session 12, not yet debated; on 10 sessions' agendas of this Sabor so far, not yet dated. <em>Marijan Pavliček's bill would repeal the law ratifying the Council of Europe convention on preventing violence against women and domestic violence, which would withdraw Croatia from the Istanbul Convention.</em></td><td>sex-based rights · marriage and family</td></tr>
+<tr><td>This session</td><td>SABOR</td><td><a href="https://www.sabor.hr/hr/sjednice-sabora/interpelacija-o-radu-vlade-republike-hrvatske-na-podrucju-reproduktivnih-prava-zena?t=162725&amp;tid=214841">INTERPELACIJA O RADU VLADE REPUBLIKE HRVATSKE NA PODRUČJU REPRODUKTIVNIH PRAVA ŽENA - podnositelji: 16 zastupnika u Hrvatskome saboru</a>, on the agenda of session 13, not yet debated, not yet dated. <em>The Croatian parliament has on its agenda an interpellation by 16 members on the government's work on women's reproductive rights, not yet debated, which concerns abortion policy.</em></td><td>abortion</td></tr>
+<tr><td>This session</td><td>SABOR</td><td><a href="https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-djecu-za-2024-godinu-podnositeljica?t=162903&amp;tid=214928">IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2024. GODINU - podnositeljica: pravobraniteljica za djecu</a>, on the agenda of session 13, not yet debated, not yet dated. <em>The Sabor has the Ombudsperson for Children's report for 2024 on the agenda of session 13, not yet debated, which falls under parental rights and education.</em></td><td>parental rights and education</td></tr>
+<tr><td>This session</td><td>SABOR</td><td><a href="https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-djecu-za-2025-godinu-podnositeljica?t=162887&amp;tid=214920">IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2025. GODINU - podnositeljica: pravobraniteljica za djecu</a>, on the agenda of session 13, not yet debated, not yet dated</td><td>parental rights and education</td></tr>
+<tr><td>This session</td><td>SABOR</td><td><a href="https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2024-godinu?t=162901&amp;tid=214927">IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2024. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova</a>, on the agenda of session 13, not yet debated, not yet dated. <em>The Sabor has the Gender Equality Ombudsperson's report for 2024 on the agenda of session 13, not yet debated, which bears on sex-based rights.</em></td><td>sex-based rights</td></tr>
+<tr><td>This session</td><td>SABOR</td><td><a href="https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2025-godinu?t=162889&amp;tid=214921">IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2025. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova</a>, on the agenda of session 13, not yet debated, not yet dated. <em>The Croatian parliament has on its agenda the 2025 report of the gender equality ombudsperson, not yet debated, which concerns sex-based equality policy.</em></td><td>sex-based rights</td></tr>
+<tr><td>This session</td><td>SABOR</td><td><a href="https://www.sabor.hr/hr/sjednice-sabora/prijedlog-deklaracije-o-ocuvanju-suvereniteta-nad-hrvatskim-zdravstvom-i-odbijanju?t=162863&amp;tid=214908">PRIJEDLOG DEKLARACIJE O OČUVANJU SUVERENITETA NAD HRVATSKIM ZDRAVSTVOM I ODBIJANJU SVAKOG SPORAZUMA SA SVJETSKOM ZDRAVSTVENOM ORGANIZACIJOM KOJIM BI SE NARUŠIO SUVERENITET REPUBLIKE HRVATSKE</a>, on the agenda of session 13, not yet debated, not yet dated</td><td>free speech and civil liberties</td></tr>
+<tr><td>This session</td><td>SABOR</td><td><a href="https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-dopunama-zakona-o-provedbi-uredbe-eu-2022/2065-europskog?t=162829&amp;tid=214891">PRIJEDLOG ZAKONA O DOPUNAMA ZAKONA O PROVEDBI UREDBE 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 2022. O JEDINSTVENOM TRŽIŠTU DIGITALNIH USLUGA I IZMJENI DIREKTIVE 2000/31/EZ, prvo čitanje, P.Z. br. 273</a>, on the agenda of session 13, not yet debated; on 4 sessions' agendas of this Sabor so far, not yet dated. <em>Marija Selak Raspudić's bill to amend the law implementing the EU Digital Services Act, which sets rules for online services, awaits first reading in the Sabor, with bearing on online speech rules.</em></td><td>free speech and civil liberties</td></tr>
+<tr><td>This session</td><td>SABOR</td><td><a href="https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-dopuni-zakona-o-odgoju-i-obrazovanju-u-osnovnoj-i-srednjoj-31?t=162739&amp;tid=214848">PRIJEDLOG ZAKONA O DOPUNI ZAKONA O ODGOJU I OBRAZOVANJU U OSNOVNOJ I SREDNJOJ ŠKOLI, prvo čitanje, P.Z. br. 173 - predlagateljica: zastupnica Marija Selak Raspudić</a>, on the agenda of session 13, not yet debated; on 7 sessions' agendas of this Sabor so far, not yet dated. <em>A bill by MP Marija Selak Raspudić to amend the Act on Education in Primary and Secondary Schools is on the Sabor's agenda for first reading but has not yet been debated.</em></td><td>parental rights and education</td></tr>
+<tr><td>This session</td><td>SABOR</td><td><a href="https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-dopuni-zakona-o-rodiljnim-i-roditeljskim-potporama-prvo-4?t=162839&amp;tid=214896">PRIJEDLOG ZAKONA O DOPUNI ZAKONA O RODILJNIM I RODITELJSKIM POTPORAMA, prvo čitanje, P.Z. br. 12 - predlagateljica: zastupnica Marija Selak Raspudić</a>, on the agenda of session 13, not yet debated; on 11 sessions' agendas of this Sabor so far, not yet dated. <em>A bill by MP Marija Selak Raspudić to amend the Act on Maternity and Parental Benefits is on the Sabor's agenda for first reading but has not yet been debated.</em></td><td>marriage and family</td></tr>
+<tr><td>This session</td><td>SABOR</td><td><a href="https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-medicinski-pomognutoj-oplodnji-prvo?t=162747&amp;tid=214852">PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O MEDICINSKI POMOGNUTOJ OPLODNJI, prvo čitanje, P.Z. br. 214 - predlagateljice: zastupnice Anka Mrak-Taritaš i Dalija Orešković</a>, on the agenda of session 13, not yet debated; on 6 sessions' agendas of this Sabor so far, not yet dated. <em>A bill by MPs Anka Mrak-Taritaš and Dalija Orešković to amend the Medically Assisted Reproduction Act is on the Sabor's agenda for first reading but has not yet been debated.</em></td><td>surrogacy and embryology</td></tr>
+<tr><td>This session</td><td>SABOR</td><td><a href="https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-zakona-o-doplatku-za-djecu-prvo-citanje-pz-br-32?t=162819&amp;tid=214886">PRIJEDLOG ZAKONA O IZMJENAMA ZAKONA O DOPLATKU ZA DJECU, prvo čitanje, P.Z. br. 32 - predlagatelj: Klub zastupnika Mosta</a>, on the agenda of session 13, not yet debated; on 11 sessions' agendas of this Sabor so far, not yet dated</td><td>marriage and family</td></tr>
+<tr><td>This session</td><td>SABOR</td><td><a href="https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-prestanku-vazenja-zakona-o-potvrdivanju-konvencije-vijeca-europe?t=162827&amp;tid=214890">PRIJEDLOG ZAKONA O PRESTANKU VAŽENJA ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O SPREČAVANJU I BORBI PROTIV NASILJA NAD ŽENAMA I NASILJA U OBITELJI, prvo čitanje, P.Z. br. 41 - predlagatelj</a>, on the agenda of session 13, not yet debated; on 11 sessions' agendas of this Sabor so far, not yet dated. <em>Marijan Pavliček's bill would repeal the law ratifying the Council of Europe convention on preventing violence against women and domestic violence, which would withdraw Croatia from the Istanbul Convention.</em></td><td>sex-based rights · marriage and family</td></tr>
 </table></div>
-<h2>Further afield · Mon 2 November to 27 December</h2>
+<h2>Further afield · Mon 9 November to 3 January</h2>
 <p class="key">Nothing on our issues in the published agendas yet.</p>
 <h2>Reference</h2>
 <h3>Bills we track</h3>
 <div class="tablewrap"><table>
 <tr><th>Bill or item</th><th>Where</th><th>Next</th><th>Issue</th><th>Why we track it</th><th>Movement</th></tr>
-<tr><td>11/214</td><td>SABOR</td><td>This session, on the agenda of session 12, not yet debated; on 5 sessions' agendas of this Sabor so far, not yet dated</td><td>surrogacy and embryology</td><td>Amendment to the Medically Assisted Reproduction Act (Zakon o medicinski pomognutoj oplodnji), Mrak-Taritas and Oreskovic.</td><td>no change</td></tr>
-<tr><td>11/41</td><td>SABOR</td><td>This session, on the agenda of session 12, not yet debated; on 10 sessions' agendas of this Sabor so far, not yet dated</td><td>sex-based rights</td><td>Withdrawal from the Istanbul Convention (repeal of the ratification act).</td><td>no change</td></tr>
-<tr><td>item:214612</td><td>SABOR</td><td>This session, on the agenda of session 12, not yet debated, not yet dated</td><td>abortion</td><td>Interpellation on the Government's record on women's reproductive rights (16 members), 12th session appearance.</td><td>no change</td></tr>
+<tr><td>11/214</td><td>SABOR</td><td>This session, on the agenda of session 13, not yet debated; on 6 sessions' agendas of this Sabor so far, not yet dated</td><td>surrogacy and embryology</td><td>Amendment to the Medically Assisted Reproduction Act (Zakon o medicinski pomognutoj oplodnji), Mrak-Taritas and Oreskovic.</td><td>no change</td></tr>
+<tr><td>11/41</td><td>SABOR</td><td>This session, on the agenda of session 13, not yet debated; on 11 sessions' agendas of this Sabor so far, not yet dated</td><td>sex-based rights</td><td>Withdrawal from the Istanbul Convention (repeal of the ratification act).</td><td>no change</td></tr>
 <tr><td>11/169</td><td>-</td><td>none set</td><td>sex-based rights</td><td>Amendment to the Gender Equality Act (Zakon o ravnopravnosti spolova), Mrak-Taritas and Oreskovic.</td><td>no change</td></tr>
 <tr><td>11/213</td><td>-</td><td>none set</td><td>parental rights and education · free speech and civil liberties</td><td>Digital Protection of Children Act (Zakon o digitalnoj zastiti djece), Mozemo!</td><td>no change</td></tr>
 <tr><td>11/244</td><td>-</td><td>none set</td><td>marriage and family</td><td>Amendment to the Family Act (Obiteljski zakon), SDP club.</td><td>no change</td></tr>
 <tr><td>item:214240</td><td>-</td><td>none set</td><td>sex-based rights</td><td>Proposal to set up an inquiry into institutional failures in protecting women from violence, 'resulting in a large number of femicides'.</td><td>no change</td></tr>
 <tr><td>item:214529</td><td>-</td><td>none set</td><td>abortion</td><td>The same interpellation, 10th session appearance.</td><td>no change</td></tr>
+<tr><td>item:214612</td><td>-</td><td>none set</td><td>abortion</td><td>Interpellation on the Government's record on women's reproductive rights (16 members), 12th session appearance.</td><td>no change</td></tr>
 </table></div>
+<blockquote class="banner"><p><strong>How to read this edition.</strong> Items come from the Croatia store, classified by taxonomy-hr v0.2 (approved without a native read, X4) and config/watchlist-hr.yaml. The AI judge is off (X16): nothing has been read for relevance by a model, items are ordered by tier (watched and tier 1 first), and a tier-2 match can still be noise. Titles are the source's own Croatian, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every recorded vote states the question put: on a conclusion not to accept a bill, “Za” is a vote to reject it. Party splits use the party in the member list when the vote was collected, not party at the vote (X6), so no member-level claims are made. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-hr.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.</p></blockquote>
 <h3>In brief</h3>
-<p><strong>A quiet week.</strong> Nothing on our ground in the Hrvatski sabor between 22 October 2026 and 24 October 2026.</p>
+<p><strong>6 item(s) on our ground</strong>: 6 new items; none watched.</p>
+<h3>New on our ground</h3>
 <ul>
-<li>Watchlist: 8 item(s), none moved.</li>
-<li>Store last read 24 October 2026.</li>
-<li>Left out by the noise filters: nothing.</li>
-<li>Week ahead (the Sabor's announcements (Najave) and the plenary's agenda): read 24 October 2026, 24 point(s), 0 on our ground or watched; the agenda reaches 30 October 2026; next sitting 27 October 2026. 12 committee sitting(s) announced.</li>
+<li><strong>New item</strong> · item:214841 · 31 Oct · abortion · tier 2</li>
 </ul>
-<h3>Coverage notes</h3>
+<p class="key">INTERPELACIJA O RADU VLADE REPUBLIKE HRVATSKE NA PODRUČJU REPRODUKTIVNIH PRAVA ŽENA - podnositelji: 16 zastupnika u Hrvatskome saboru</p>
+<p>Put on the agenda of session 13. Status: “not yet debated”.</p>
+<p><a href="https://www.sabor.hr/hr/sjednice-sabora/interpelacija-o-radu-vlade-republike-hrvatske-na-podrucju-reproduktivnih-prava-zena?t=162725&amp;tid=214841">Source</a></p>
 <ul>
-<li>Countdown: the tables read the latest agenda run (country_agenda), 12 row(s) on our ground or watched to Sun 27 Dec; the collector reads 63 days ahead where the source publishes that far.</li>
+<li><strong>New item</strong> · item:214908 · 31 Oct · free speech and civil liberties · tier 2</li>
+</ul>
+<p class="key">PRIJEDLOG DEKLARACIJE O OČUVANJU SUVERENITETA NAD HRVATSKIM ZDRAVSTVOM I ODBIJANJU SVAKOG SPORAZUMA SA SVJETSKOM ZDRAVSTVENOM ORGANIZACIJOM KOJIM BI SE NARUŠIO SUVERENITET REPUBLIKE HRVATSKE, GRUBO POVRIJEDILA TEMELJNA PRAVA GRAĐANA I KOJIM SPORAZUMOM BI SE DOVELO U UGROZU ZDRAVLJE NARODA - predlagatelj: zastupnik Marin Miletić</p>
+<p>Put on the agenda of session 13. Status: “not yet debated”.</p>
+<p><a href="https://www.sabor.hr/hr/sjednice-sabora/prijedlog-deklaracije-o-ocuvanju-suvereniteta-nad-hrvatskim-zdravstvom-i-odbijanju?t=162863&amp;tid=214908">Source</a></p>
+<ul>
+<li><strong>New item</strong> · item:214920 · 31 Oct · parental rights and education · tier 2</li>
+</ul>
+<p class="key">IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2025. GODINU - podnositeljica: pravobraniteljica za djecu</p>
+<p>Put on the agenda of session 13. Status: “not yet debated”.</p>
+<p><a href="https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-djecu-za-2025-godinu-podnositeljica?t=162887&amp;tid=214920">Source</a></p>
+<ul>
+<li><strong>New item</strong> · item:214921 · 31 Oct · sex-based rights · tier 2</li>
+</ul>
+<p class="key">IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2025. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova</p>
+<p>Put on the agenda of session 13. Status: “not yet debated”.</p>
+<p><a href="https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2025-godinu?t=162889&amp;tid=214921">Source</a></p>
+<ul>
+<li><strong>New item</strong> · item:214927 · 31 Oct · sex-based rights · tier 2</li>
+</ul>
+<p class="key">IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2024. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova</p>
+<p>Put on the agenda of session 13. Status: “not yet debated”.</p>
+<p><a href="https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2024-godinu?t=162901&amp;tid=214927">Source</a></p>
+<ul>
+<li><strong>New item</strong> · item:214928 · 31 Oct · parental rights and education · tier 2</li>
+</ul>
+<p class="key">IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2024. GODINU - podnositeljica: pravobraniteljica za djecu</p>
+<p>Put on the agenda of session 13. Status: “not yet debated”.</p>
+<p><a href="https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-djecu-za-2024-godinu-podnositeljica?t=162903&amp;tid=214928">Source</a></p>
+<h3>Watchlist</h3>
+<p>None of the 8 watched item(s) moved in this edition's period.</p>
+<h3>Coverage</h3>
+<ul>
+<li>Countdown: the tables read the latest agenda run (country_agenda), 12 row(s) on our ground or watched to Sun 3 Jan; the collector reads 63 days ahead where the source publishes that far.</li>
 <li>Government publications (gov_docs): nothing on our ground in the window.</li>
-<li>Secondary legislation: Narodne novine uredbe and pravilnici, and draft regulations on e-Savjetovanja (mirrored from gov docs): read 2026-10-24, 1 in the window, 1 on our ground.</li>
-<li>Big dates are rows the free session judge scored 3 (12 of 12 row(s) read so far); a row it has not read shows on its tier and is never a big date.</li>
+<li>Secondary legislation: Narodne novine uredbe and pravilnici, and draft regulations on e-Savjetovanja (mirrored from gov docs): read 2026-10-31, 1 in the window, 1 on our ground.</li>
+<li>Big dates are rows the free session judge scored 3 (9 of 12 row(s) read so far); a row it has not read shows on its tier and is never a big date.</li>
 <li>Key questions: none on our ground scored 2 or 3 (or tier 1 while unread) in the last three weeks.</li>
+<li>Store last read 31 October 2026.</li>
+<li>Classification reads agenda titles only: Criminal Code and Health Care Act amendments are title-blind, and opposition bills are scanned PDFs (OCR is a later phase, X7).</li>
+<li>Amendments are not voted by roll call in the Sabor's service; items voted with no recorded vote (mostly unanimous) carry no positions.</li>
+<li>The week ahead is the current session's agenda: items on our ground not yet voted.</li>
+<li>Questions: 1 batch(es) read in the window, 19 questions in them, 2 on our ground.</li>
+<li>Week ahead (the Sabor's announcements (Najave) and the plenary's agenda): read 31 October 2026, 22 point(s), 0 on our ground or watched; the agenda reaches 15 December 2026; next sitting 10 November 2026. 1 committee sitting(s) announced.</li>
+<li><strong>Left out by the noise filters</strong> (config/edition-noise-hr.yaml, config/edition-mute-hr.yaml; never a watched item): nothing.</li>
+<li>Decisions: <a href="https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md">docs/country-decisions-2026-10-10.md</a>.</li>
 </ul>
 </div></div></div><script>
 document.addEventListener('click', e => { const d = document.querySelector('.edition'); if (d && d.open && !d.contains(e.target)) d.open = false; });

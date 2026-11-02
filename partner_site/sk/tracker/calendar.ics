@@ -4,33 +4,13 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:sk-row-d949a03904-20261026@parl-monitor
-DTSTAMP:20261026T060000Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-SUMMARY:Closes: Stratégia rozvoja ľudských zdrojov v nových demografických\, technologických a environmentálnych podmienkach do roku 2050
-CATEGORIES:Marriage family
-DESCRIPTION:A broad human resources strategy to 2050 mentions demography only in passing. Its consultation closes on 26 October\, so it is background on workforce planning\, not a family policy trigger.
-URL:https://www.slov-lex.sk/elegislativa/legislativne-procesy/SK/LP/2026/531
-END:VEVENT
-BEGIN:VEVENT
 UID:sk-row-3aba33f0e5-20261102@parl-monitor
-DTSTAMP:20261026T060000Z
+DTSTAMP:20261102T060000Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:Closes: Návrh Opatrenia Ministerstva práce\, sociálnych vecí a rodiny Slovenskej republiky o ustanovení súm rodičovského príspevku
 CATEGORIES:Marriage family
 DESCRIPTION:A routine ministry measure setting parental allowance amounts\, open for comment until 2 November. It is a funding line affecting families\, so background only unless the sums change sharply.
 URL:https://www.slov-lex.sk/elegislativa/legislativne-procesy/SK/LP/2026/511
-END:VEVENT
-BEGIN:VEVENT
-UID:sk-doc-e37d4855af-20261026@parl-monitor
-DTSTAMP:20261026T060000Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-SUMMARY:Closes: Stratégia rozvoja ľudských zdrojov v nových demografických\, technologických a environmentálnych podmienkach do roku 2050
-CATEGORIES:Marriage family
-DESCRIPTION:Open
-URL:https://www.slov-lex.sk/elegislativa/legislativne-procesy/SK/LP/2026/531
 END:VEVENT
 END:VCALENDAR

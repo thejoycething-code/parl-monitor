@@ -4,13 +4,83 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:br-row-43811b57a5-20261028@parl-monitor
-DTSTAMP:20261026T060000Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-SUMMARY:Date: Dispõe sobre medidas de prevenção\, combate e responsabilização relacionadas à criação e disseminação de manipulação digital de conteúdo sexual
+UID:br-row-967263ad66-20261103@parl-monitor
+DTSTAMP:20261102T060000Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:Big date: PL 657/2007: Determina que os hospitais estaduais implantem programa de informação e orientação à gestante sobre efeitos e métodos utilizados no aborto\, na hipótese de autorização legal.
+CATEGORIES:Abortion\,Assisted dying\,Sex based rights\,Freedom of religion\,Surrogacy embryology\,Prostitution\, trafficking and sexual exploitation\,14\,15
+DESCRIPTION:São Paulo state assembly plenary takes up a bill requiring state hospitals to give pregnant women information on the effects and methods of abortion where legally authorised\, which concerns abortion policy.
+URL:https://www.al.sp.gov.br/sessao-plenaria/24192/ordem-do-dia
+END:VEVENT
+BEGIN:VEVENT
+UID:br-row-93b4a1f69e-20261104@parl-monitor
+DTSTAMP:20261102T060000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Date: Altera a Lei nº 9.263\, de 12 de janeiro de 1996\, a Lei nº 11.664\, de 29 de abril de 2008\, e a Lei nº 9.656\, de 3 de junho de 1998
+CATEGORIES:Abortion\,Surrogacy embryology
+DESCRIPTION:Brazilian Chamber health committee considers an opinion to approve\, with a substitute text\, a bill guaranteeing egg freezing for women in cancer treatment at risk of losing fertility\, which concerns assisted reproduction policy.
+URL:https://www.camara.leg.br/evento-legislativo/83117
+END:VEVENT
+BEGIN:VEVENT
+UID:br-row-3004f20629-20261104@parl-monitor
+DTSTAMP:20261102T060000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Date: Dispõe sobre normas de prevenção\, proteção\, responsabilização civil e educação digital para o enfrentamento à misoginia em aplicações de internet.
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:Chamber of Deputies education committee considers the rapporteur's opinion backing\, with a substitute text\, a bill on preventing misogyny on internet applications and on civil liability for it\, which bears on free speech.
+URL:https://www.camara.leg.br/evento-legislativo/82780
+END:VEVENT
+BEGIN:VEVENT
+UID:br-row-24a36def77-20261104@parl-monitor
+DTSTAMP:20261102T060000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Date: Dá nova redação ao art. 8º da Lei nº 14.620\, de 13 de julho de 2023\, para incluir líderes religiosos com reconhecida atuação comunitária entre os grupos prioritários de atendimento no Programa Minha Casa\, Minha Vida.
+CATEGORIES:Freedom of religion
+DESCRIPTION:Brazilian Chamber committee considers an opinion to approve a bill adding religious leaders with recognised community work to priority groups in the Minha Casa\, Minha Vida housing programme\, which concerns religious communities.
+URL:https://www.camara.leg.br/evento-legislativo/83112
+END:VEVENT
+BEGIN:VEVENT
+UID:br-row-20ed0d65bb-20261104@parl-monitor
+DTSTAMP:20261102T060000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Date: Altera a Lei nº 14.597\, de 14 de junho de 2023\, Lei Geral do Esporte\, para dispor sobre a prevenção e o enfrentamento ao abuso\, ao assédio e à exploração sexual no esporte.
 CATEGORIES:Prostitution\, trafficking and sexual exploitation
-DESCRIPTION:The Chamber's education committee considers the rapporteur's opinion\, recommending approval with amendments\, of a bill on preventing and penalising sexual deepfakes and other technology misuse against the sexual dignity of children and adolescents.
-URL:https://www.camara.leg.br/evento-legislativo/83091
+DESCRIPTION:A sports safeguarding bill against abuse and sexual exploitation\, heading for committee approval. It is child protection rather than trafficking policy\, so it is background for us.
+URL:https://www.camara.leg.br/evento-legislativo/83131
+END:VEVENT
+BEGIN:VEVENT
+UID:br-row-9d729383b3-20261104@parl-monitor
+DTSTAMP:20261102T060000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Date: Moção 128/2024: Repudia a participação do Sr. Cláudio Aparecido da Silva\, Ouvidor das Polícias do Estado de São Paulo\, em um evento com aparente consumo de drogas ilícitas.
+CATEGORIES:Abortion\,15
+DESCRIPTION:São Paulo assembly public security committee considers a motion repudiating the state police ombudsman's attendance at an event with apparent illegal drug use\, which concerns drug policy.
+URL:https://www.al.sp.gov.br/comissao/reuniao/1100000047
+END:VEVENT
+BEGIN:VEVENT
+UID:br-row-0128a87032-20261104@parl-monitor
+DTSTAMP:20261102T060000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Date: PL 1682/2023: Institui o "Dia Estadual da Visibilidade Travesti e Transexual"\, incluindo-o no Calendário Oficial do Estado.
+CATEGORIES:Sex based rights
+DESCRIPTION:São Paulo assembly constitution and justice committee considers bills creating a state day for transvestite and transsexual visibility and a day for the LGBT+ Pride Parade\, which concern official recognition of transgender people.
+URL:https://www.al.sp.gov.br/comissao/reuniao/1100000024
+END:VEVENT
+BEGIN:VEVENT
+UID:br-row-ab48e001fd-20261104@parl-monitor
+DTSTAMP:20261102T060000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Date: PL 519/2024: Estabelece a aplicação de multa por porte e consumo de drogas ilícitas em ambientes públicos\, no Estado.
+CATEGORIES:15
+DESCRIPTION:São Paulo assembly public security committee takes up a bill to fine people for carrying and using illegal drugs in public places in the state\, which bears on drug penalties.
+URL:https://www.al.sp.gov.br/comissao/reuniao/1100000047
 END:VEVENT
 END:VCALENDAR
