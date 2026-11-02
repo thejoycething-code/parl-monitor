@@ -2649,10 +2649,11 @@
       "sha256": "164896997cdfa0c96d6c4ef527bcc995e203a260cf1b621c3aa588bf02389327"
     },
     "2026-11-02": {
-      "bytes": 6415519,
+      "bytes": 6415638,
       "feeds": [
         "be-rollcalls",
         "bills",
+        "division",
         "igov",
         "members",
         "pga",
@@ -2660,10 +2661,10 @@
         "uncal",
         "whatson"
       ],
-      "files": 778,
+      "files": 780,
       "published_by": "local",
-      "published_utc": "2026-11-02T08:32:34Z",
-      "sha256": "3b94e82899e678ee0dafe9006eb35c3c4b7fee0498433e8139d961eedf6345ba"
+      "published_utc": "2026-11-02T19:00:10Z",
+      "sha256": "b77fb88a59e3616384c2c223536928e763a38806edc04b666ec535247a549a2c"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
