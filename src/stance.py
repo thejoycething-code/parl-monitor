@@ -381,9 +381,14 @@ def build_text_map(raw_dir, since_days=None):
                     continue
             try:
                 with gzip.open(path, "rb") as handle:
-                    yield json.loads(handle.read().decode("utf-8"))
+                    payload = json.loads(handle.read().decode("utf-8"))
             except Exception:
                 continue  # a truncated archive file must not stop scoring
+            # Other files share these prefixes: since 2026-10-26 the sitting
+            # calendar and debate trees are hansard_*.json.gz bare lists,
+            # with no contribution text to read.
+            if isinstance(payload, dict):
+                yield payload
 
     for payload in each("pq_*.json.gz"):
         # Two payload shapes share this glob: the search list

@@ -209,11 +209,14 @@ mkdir -p "$RUNNER/breaker"
 export PM_HOST_BREAKER="$RUNNER/breaker/$JOB.json"
 rm -f "$PM_HOST_BREAKER"
 
-# 3. The job, under a time limit (perl alarm: macOS ships no timeout(1)).
-# Its output also goes to logs/<job>.last, whose tail the failure DM quotes.
+# 3. The job, under a time limit (tools/timelimit.pl: macOS ships no
+# timeout(1)). At the limit the job's whole process group is killed, not just
+# its bash: a survivor holding the pipe into tee kept the lock for nine hours
+# on 29 October 2026. Its output also goes to logs/<job>.last, whose tail the
+# failure DM quotes.
 STAGE="jobs/$JOB.sh"
 JOBLOG="$RUNNER/logs/$JOB.last"
-perl -e 'alarm shift; exec @ARGV' "$JOB_TIMEOUT" bash "jobs/$JOB.sh" 2>&1 | tee "$JOBLOG"
+perl tools/timelimit.pl "$JOB_TIMEOUT" bash "jobs/$JOB.sh" 2>&1 | tee "$JOBLOG"
 rc=${PIPESTATUS[0]}
 job_failed=
 [ "$rc" -eq 142 ] && job_failed="timed out after ${JOB_TIMEOUT}s"

@@ -43,6 +43,7 @@ shift; shift; shift 2>/dev/null
 TOOL_ARGS=("$@")                     # e.g. --db for a test store
 MODEL="${CLAUDE_MODEL:-sonnet}"
 ROUND_TIMEOUT="${CLAUDE_ROUND_TIMEOUT:-900}"
+TIMELIMIT="$(cd "$(dirname "$0")" && pwd)/timelimit.pl"   # absolute: each session cds away
 [[ "$MAX" =~ ^[0-9]+$ && "$CHUNK" =~ ^[1-9][0-9]*$ ]] || { echo "max and chunk must be numbers"; exit 2; }
 WORKERS="${JUDGE_WORKERS:-1}"
 [[ "$WORKERS" =~ ^[1-9][0-9]*$ ]] || { echo "JUDGE_WORKERS must be a number from 1"; exit 2; }
@@ -107,7 +108,7 @@ while [ "$offered" -lt "$MAX" ]; do
     else
       echo "  round $round: $m item(s) to claude ($MODEL)"
     fi
-    ( cd "$WORK" && printf '%s' "$PROMPT" | perl -e 'alarm shift; exec @ARGV' "$ROUND_TIMEOUT" \
+    ( cd "$WORK" && printf '%s' "$PROMPT" | perl "$TIMELIMIT" "$ROUND_TIMEOUT" \
         claude "${FLAGS[@]}" ) > "$TMP/claude.$k.log" 2>&1 &
     pids+=($!)
   done

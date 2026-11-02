@@ -303,3 +303,12 @@ hu:
     (tools/hu_chamber.py); www.parlament.hu sits behind a CAPTCHA for anyone
     but the Mac Mini, and the video's reuse terms were not looked for. Not
     built.
+
+mx:
+  status: not-built
+  source: "Canal del Congreso (canaldelcongreso.gob.mx)"
+  terms: >-
+    Cámara de Diputados speeches are collected from 29 October 2026 from the
+    Crónica's versiones estenográficas and the Diario de los Debates
+    (tools/mx_chamber.py, on GitHub's runners); the video's reuse terms were
+    not looked for. Not built.
