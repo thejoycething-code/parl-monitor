@@ -2649,7 +2649,7 @@
       "sha256": "164896997cdfa0c96d6c4ef527bcc995e203a260cf1b621c3aa588bf02389327"
     },
     "2026-11-02": {
-      "bytes": 9559826,
+      "bytes": 9568508,
       "feeds": [
         "ar-agenda",
         "ar-rollcalls",
@@ -2691,13 +2691,14 @@
         "scotland",
         "sk-rollcalls",
         "uncal",
+        "us-division-brief",
         "us-schedule",
         "whatson"
       ],
-      "files": 980,
+      "files": 981,
       "published_by": "local",
-      "published_utc": "2026-11-02T22:04:31Z",
-      "sha256": "06fc28fa84d65a29a982e29df28e3b0b9d69372aa4b8e09e1ac5e4f304b73489"
+      "published_utc": "2026-11-02T22:40:07Z",
+      "sha256": "5f2268f7b16e7d7d507a2654744f9eb84c3d758fc27fc79392863474bb8be796"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
