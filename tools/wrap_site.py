@@ -53,8 +53,13 @@ def wrap_site(site_dir):
 # 1 GB of source on Pro (100 MB on Hobby). The member profile pages added some
 # 8,800 files and 99 MB, so every wrap reports the site's size and warns well
 # before the file limit. The ignore list is the CLI's defaults that apply here.
-FILE_LIMIT = 15000
-WARN_FILES = 13000
+#
+# SIZE ONLY (3 November 2026). Since 25 October the deploy uploads one archive
+# (jobs/deploy-tracker.sh, --archive=tgz), which has no file count: 20,753
+# files deployed that day, and the old 13,000-file warning fired on every wrap
+# while warning about nothing. The file count is still printed; the 1 GB of
+# source is the limit left, so the warning is 800 MB.
+SIZE_LIMIT = 10 ** 9
 WARN_BYTES = 800 * 10 ** 6
 _IGNORED = (".vercel", ".git", "node_modules", "__pycache__")
 
@@ -74,9 +79,9 @@ def site_size(site_dir):
 
 def size_line(site_dir):
     files, size = site_size(site_dir)
-    line = "deploy size: {0:,} file(s), {1:.1f} MB (Vercel CLI limit {2:,} files)".format(
-        files, size / 1e6, FILE_LIMIT)
-    if files >= WARN_FILES or size >= WARN_BYTES:
+    line = "deploy size: {0:,} file(s), {1:.1f} MB (Vercel limit {2:,.0f} MB of source on Pro)".format(
+        files, size / 1e6, SIZE_LIMIT / 1e6)
+    if size >= WARN_BYTES:
         line = "[gap] " + line + ": near the limit, see src/country_pages.py PROFILE_PAGES"
     return line
 
