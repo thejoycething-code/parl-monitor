@@ -4,9 +4,34 @@
     "reported": "2026-10-24",
     "reported_age": null
   },
+  "feed:co_bills": {
+    "first": "2026-11-03",
+    "reported": "2026-11-03",
+    "reported_age": 12
+  },
+  "feed:co_divisions": {
+    "first": "2026-11-03",
+    "reported": "2026-11-03",
+    "reported_age": 12
+  },
+  "feed:co_members": {
+    "first": "2026-11-03",
+    "reported": "2026-11-03",
+    "reported_age": 12
+  },
+  "feed:co_rulings": {
+    "first": "2026-11-03",
+    "reported": "2026-11-03",
+    "reported_age": 12
+  },
   "feed:hu_committees": {
     "first": "2026-11-02",
     "reported": "2026-11-02",
+    "reported_age": 12
+  },
+  "feed:member_aliases": {
+    "first": "2026-11-03",
+    "reported": "2026-11-03",
     "reported_age": 12
   },
   "feed:pa_bills": {
@@ -14,9 +39,39 @@
     "reported": "2026-10-30",
     "reported_age": 19
   },
+  "feed:sd_agenda": {
+    "first": "2026-11-03",
+    "reported": "2026-11-03",
+    "reported_age": 12
+  },
+  "feed:sd_bills": {
+    "first": "2026-11-03",
+    "reported": "2026-11-03",
+    "reported_age": 12
+  },
+  "feed:sd_committees": {
+    "first": "2026-11-03",
+    "reported": "2026-11-03",
+    "reported_age": 12
+  },
+  "feed:sd_divisions": {
+    "first": "2026-11-03",
+    "reported": "2026-11-03",
+    "reported_age": 12
+  },
+  "feed:sd_events": {
+    "first": "2026-11-03",
+    "reported": "2026-11-03",
+    "reported_age": 12
+  },
   "feed:sd_items": {
     "first": "2026-11-02",
     "reported": "2026-11-02",
+    "reported_age": 12
+  },
+  "feed:sd_members": {
+    "first": "2026-11-03",
+    "reported": "2026-11-03",
     "reported_age": 12
   },
   "feed:uss_sessions": {
@@ -28,5 +83,20 @@
     "first": "2026-10-22",
     "reported": "2026-10-30",
     "reported_age": 19
+  },
+  "pipeline:Chile weekly": {
+    "first": "2026-11-03",
+    "reported": "2026-11-03",
+    "reported_age": 12
+  },
+  "pipeline:Colombia weekly": {
+    "first": "2026-11-03",
+    "reported": "2026-11-03",
+    "reported_age": 12
+  },
+  "pipeline:Senedd weekly": {
+    "first": "2026-11-03",
+    "reported": "2026-11-03",
+    "reported_age": 12
   }
 }
