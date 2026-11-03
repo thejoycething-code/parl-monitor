@@ -2701,7 +2701,7 @@
       "sha256": "5f2268f7b16e7d7d507a2654744f9eb84c3d758fc27fc79392863474bb8be796"
     },
     "2026-11-03": {
-      "bytes": 4355932,
+      "bytes": 7594221,
       "feeds": [
         "be-rollcalls",
         "sk-agenda",
@@ -2712,10 +2712,10 @@
         "sk-slovlex",
         "us-division-brief"
       ],
-      "files": 616,
+      "files": 1016,
       "published_by": "local",
-      "published_utc": "2026-11-03T02:12:04Z",
-      "sha256": "d0d8a04039b35d76b24dfff33ff5a1ac075e48667e71704cdc3c4f969d7bf81d"
+      "published_utc": "2026-11-03T02:54:12Z",
+      "sha256": "2c05b69dd89c3d0fd767d6d8f0a23e2d149b9be96c08a59b4b23202db431a4ae"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
