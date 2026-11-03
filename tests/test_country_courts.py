@@ -308,6 +308,8 @@ class ReaderTests(unittest.TestCase):
         self.assertIn("Gerard Hogan", h["summary"])
         self.assertNotIn("ie:2026_IESC_40", by)                     # 30 July: out of the window
         self.assertFalse([g for g in gaps if "nothing newer" in g])  # 20 Oct is within 21 days
+        self.assertEqual([u for u in client.asked if "case-reports" in u],
+                         [ie.IL_LIST, ie.IL_LIST + "?page=2"])     # never page 1 twice
         _rows, stale = ie.read(client, "2026-11-20", "2026-11-25")
         self.assertTrue([g for g in stale if "nothing newer than 2026-10-20" in g])
 

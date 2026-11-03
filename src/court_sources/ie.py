@@ -176,7 +176,8 @@ def read(client, since, today, log=print, out_of_time=lambda: False, known=None)
     # BAILII does not have yet.
     reports, page = [], 0
     while page < MAX_IL_PAGES:
-        url = IL_LIST if page == 0 else "{0}?page={1}".format(IL_LIST, page)
+        # "?page=1" is the first page again; the second is "?page=2".
+        url = IL_LIST if page == 0 else "{0}?page={1}".format(IL_LIST, page + 1)
         try:
             got, oldest = parse_il_list(client.get_text(url, "ie-courts",
                                                         "il-case-reports-{0}-{1}".format(today, page),
