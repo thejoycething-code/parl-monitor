@@ -1,14 +1,57 @@
 {
- "agenda": null,
+ "agenda": [],
  "cc": "it",
- "date": "2026-10-30",
- "debates": [],
+ "date": "2026-11-03",
+ "debates": [
+  {
+   "agenda_point": false,
+   "areas": [
+    6,
+    7,
+    12
+   ],
+   "chamber": null,
+   "debate_id": "0073e912c785",
+   "speakers": 6,
+   "speeches": 6,
+   "tier": 1,
+   "title": "Esame e votazione delle questioni pregiudiziali riferite al disegno di legge: Conversione in legge del decreto-legge 22 ottobre 2026, n. 190, recante disposizioni urgenti in materia di sicurezza pubblica e contrasto alla criminalità minorile (A.C. 3159 ​)",
+   "url": "https://www.camera.it/leg19/410?idSeduta=0737&tipo=stenografico#sed0737.stenografico.tit00130.int00280"
+  },
+  {
+   "agenda_point": false,
+   "areas": [
+    9
+   ],
+   "chamber": null,
+   "debate_id": "f49008f5cc67",
+   "speakers": 3,
+   "speeches": 3,
+   "tier": 1,
+   "title": "Per richiami al Regolamento e sull'ordine dei lavori",
+   "url": "https://www.camera.it/leg19/410?idSeduta=0737&tipo=stenografico#sed0737.stenografico.tit00080.int00440"
+  }
+ ],
  "documents": 1,
  "gaps": [],
- "key": null,
+ "key": {
+  "agenda_point": false,
+  "areas": [
+   6,
+   7,
+   12
+  ],
+  "chamber": null,
+  "debate_id": "0073e912c785",
+  "speakers": 6,
+  "speeches": 6,
+  "tier": 1,
+  "title": "Esame e votazione delle questioni pregiudiziali riferite al disegno di legge: Conversione in legge del decreto-legge 22 ottobre 2026, n. 190, recante disposizioni urgenti in materia di sicurezza pubblica e contrasto alla criminalità minorile (A.C. 3159 ​)",
+  "url": "https://www.camera.it/leg19/410?idSeduta=0737&tipo=stenografico#sed0737.stenografico.tit00130.int00280"
+ },
  "key_speakers": 5,
  "live": false,
  "published": true,
- "read_at": "2026-10-30T18:46",
+ "read_at": "2026-11-03T19:20",
  "source": "resoconto stenografico (Camera dei deputati)"
 }

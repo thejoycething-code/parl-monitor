@@ -1,14 +1,25 @@
 {
- "agenda": null,
+ "agenda": [
+  {
+   "areas": [
+    12
+   ],
+   "body": "Senate committee: Human Rights",
+   "time": "16:00",
+   "title": "Bill S-235, An Act respecting the National Strategy to Combat Human Trafficking",
+   "url": "https://sencanada.ca/en/committees/RIDR/noticeofmeeting/708165/45-1",
+   "watched": false
+  }
+ ],
  "cc": "ca",
- "date": "2026-10-29",
+ "date": "2026-11-02",
  "debates": [],
- "documents": 1,
+ "documents": 0,
  "gaps": [],
  "key": null,
  "key_speakers": 5,
  "live": false,
- "published": true,
- "read_at": "2026-10-30T18:46",
+ "published": false,
+ "read_at": "2026-11-03T19:20",
  "source": "Journals of the Senate (unrevised), and the Senate Debates once out (sencanada.ca)"
 }

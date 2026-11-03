@@ -1,28 +1,36 @@
 {
  "agenda": null,
  "cc": "nl",
- "date": "2026-10-29",
+ "date": "2026-11-03",
  "debates": [
   {
    "agenda_point": false,
-   "areas": [
-    7
-   ],
+   "areas": [],
    "chamber": null,
-   "debate_id": "b1888a9304b0",
-   "speakers": 2,
-   "speeches": 3,
+   "debate_id": "c3eae50e771f",
+   "speakers": 7,
+   "speeches": 10,
    "tier": 1,
-   "title": "Begroting Onderwijs, Cultuur en Wetenschap (37020-VIII) (voortzetting)",
-   "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Verslag(4104588c-5c38-4735-8978-9a9937a1594f)/resource"
+   "title": "Vragenuur",
+   "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Verslag(9d4885b0-a4bf-4b82-91f9-d3dcf9422b77)/resource"
   }
  ],
  "documents": 1,
  "gaps": [],
- "key": null,
+ "key": {
+  "agenda_point": false,
+  "areas": [],
+  "chamber": null,
+  "debate_id": "c3eae50e771f",
+  "speakers": 7,
+  "speeches": 10,
+  "tier": 1,
+  "title": "Vragenuur",
+  "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Verslag(9d4885b0-a4bf-4b82-91f9-d3dcf9422b77)/resource"
+ },
  "key_speakers": 5,
  "live": true,
  "published": true,
- "read_at": "2026-10-29T22:10",
+ "read_at": "2026-11-03T19:13",
  "source": "Handelingen (Tweede Kamer open data, Verslag)"
 }
