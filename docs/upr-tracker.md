@@ -2,7 +2,7 @@
 
 Universal Periodic Review recommendations touching our issues, all areas. Source: UPR Info. "Noted" is the diplomatic form of refusal and is counted as such.
 
-4400 recommendations, 193 states reviewed, 163 states recommending.
+4694 recommendations, 193 states reviewed, 165 states recommending.
 
 ### By state under review — who was asked, and who agreed
 
@@ -10,284 +10,287 @@ Universal Periodic Review recommendations touching our issues, all areas. Source
 |---|---:|---:|---:|---:|
 | Pakistan | 89 | 45 | 44 | 49% |
 | Myanmar | 71 | 38 | 33 | 46% |
-| Malaysia | 61 | 18 | 43 | 70% |
-| Indonesia | 58 | 38 | 20 | 34% |
+| Malaysia | 64 | 21 | 43 | 67% |
+| Indonesia | 60 | 38 | 22 | 37% |
 | Germany | 57 | 46 | 11 | 19% |
-| India | 54 | 27 | 27 | 50% |
-| China | 53 | 31 | 22 | 42% |
-| Ghana | 53 | 31 | 22 | 42% |
-| France | 52 | 30 | 22 | 42% |
+| India | 55 | 28 | 27 | 49% |
+| Ghana | 55 | 33 | 22 | 40% |
+| Romania | 55 | 35 | 20 | 36% |
+| France | 54 | 32 | 22 | 41% |
+| China | 54 | 32 | 22 | 41% |
+| Malawi | 54 | 34 | 20 | 37% |
 | Iran, Islamic Republic of | 51 | 11 | 40 | 78% |
-| Malawi | 51 | 33 | 18 | 35% |
-| Romania | 51 | 34 | 17 | 33% |
+| Georgia | 51 | 47 | 4 | 8% |
 | Bangladesh | 50 | 27 | 23 | 46% |
-| Georgia | 50 | 46 | 4 | 8% |
-| Türkiye | 49 | 28 | 21 | 43% |
+| Türkiye | 50 | 28 | 22 | 44% |
+| El Salvador | 47 | 15 | 32 | 68% |
+| Eritrea | 45 | 22 | 23 | 51% |
 | Israel | 45 | 24 | 21 | 47% |
-| Eritrea | 44 | 21 | 23 | 52% |
-| El Salvador | 43 | 11 | 32 | 74% |
+| Cameroon | 45 | 29 | 16 | 36% |
+| Maldives | 44 | 14 | 30 | 68% |
+| Malta | 43 | 20 | 23 | 53% |
+| Peru | 43 | 33 | 10 | 23% |
 | Korea, Republic of | 42 | 12 | 30 | 71% |
-| Cameroon | 41 | 25 | 16 | 39% |
-| United Kingdom of Great Britain and Northern Ireland | 41 | 25 | 16 | 39% |
-| Maldives | 40 | 10 | 30 | 75% |
+| United Kingdom of Great Britain and Northern Ireland | 42 | 25 | 17 | 40% |
+| Poland | 41 | 17 | 24 | 59% |
+| Viet Nam | 41 | 30 | 11 | 27% |
 | Nigeria | 40 | 24 | 16 | 40% |
+| Chile | 40 | 28 | 12 | 30% |
+| Albania | 40 | 35 | 5 | 12% |
+| Lithuania | 40 | 38 | 2 | 5% |
 | Ireland | 39 | 15 | 24 | 62% |
-| Malta | 39 | 18 | 21 | 54% |
 | Nicaragua | 39 | 18 | 21 | 54% |
-| Viet Nam | 39 | 28 | 11 | 28% |
-| Peru | 39 | 29 | 10 | 26% |
+| Slovakia | 39 | 27 | 12 | 31% |
 | Serbia | 39 | 32 | 7 | 18% |
-| Poland | 38 | 16 | 22 | 58% |
-| Slovakia | 38 | 27 | 11 | 29% |
-| Uzbekistan | 37 | 27 | 10 | 27% |
-| Lithuania | 37 | 35 | 2 | 5% |
-| Dominican Republic | 34 | 24 | 10 | 29% |
-| Senegal | 34 | 25 | 9 | 26% |
+| Uzbekistan | 38 | 28 | 10 | 26% |
+| Burkina Faso | 36 | 32 | 4 | 11% |
+| Dominican Republic | 35 | 25 | 10 | 29% |
+| Senegal | 35 | 26 | 9 | 26% |
 | Netherlands, Kingdom of the | 33 | 21 | 12 | 36% |
+| Sweden | 33 | 23 | 10 | 30% |
 | Zimbabwe | 33 | 28 | 5 | 15% |
-| Mexico | 32 | 32 | 0 | 0% |
-| Costa Rica | 31 | 18 | 13 | 42% |
-| Sweden | 31 | 22 | 9 | 29% |
+| Yemen | 33 | 29 | 4 | 12% |
+| Mexico | 33 | 33 | 0 | 0% |
+| Uganda | 32 | 5 | 27 | 84% |
+| Bhutan | 32 | 13 | 19 | 59% |
+| Costa Rica | 32 | 19 | 13 | 41% |
+| Honduras | 32 | 26 | 6 | 19% |
+| Canada | 32 | 29 | 3 | 9% |
+| Jordan | 31 | 10 | 21 | 68% |
+| Argentina | 31 | 24 | 7 | 23% |
 | Luxembourg | 31 | 26 | 5 | 16% |
-| Albania | 31 | 26 | 5 | 16% |
-| Jordan | 30 | 9 | 21 | 70% |
-| Burkina Faso | 30 | 26 | 4 | 13% |
-| Canada | 30 | 27 | 3 | 10% |
-| Uganda | 29 | 4 | 25 | 86% |
+| Zambia | 30 | 21 | 9 | 30% |
+| Mali | 30 | 21 | 9 | 30% |
+| Sri Lanka | 29 | 16 | 13 | 45% |
 | Austria | 29 | 20 | 9 | 31% |
-| Mali | 29 | 20 | 9 | 31% |
-| Honduras | 29 | 25 | 4 | 14% |
-| Sri Lanka | 28 | 15 | 13 | 46% |
-| Zambia | 28 | 19 | 9 | 32% |
-| Argentina | 28 | 21 | 7 | 25% |
 | Switzerland | 27 | 16 | 11 | 41% |
-| Latvia | 26 | 17 | 9 | 35% |
+| United States of America | 27 | 18 | 9 | 33% |
+| Latvia | 27 | 18 | 9 | 33% |
+| Belize | 26 | 17 | 9 | 35% |
 | Liechtenstein | 26 | 18 | 8 | 31% |
 | Denmark | 26 | 18 | 8 | 31% |
+| Paraguay | 26 | 19 | 7 | 27% |
 | Togo | 26 | 20 | 6 | 23% |
+| Mozambique | 26 | 20 | 6 | 23% |
+| Kyrgyzstan | 26 | 23 | 3 | 12% |
 | Czechia | 26 | 23 | 3 | 12% |
-| Bhutan | 25 | 11 | 14 | 56% |
+| Kenya | 25 | 15 | 10 | 40% |
 | Belgium | 25 | 17 | 8 | 32% |
 | Benin | 25 | 19 | 6 | 24% |
-| Kyrgyzstan | 25 | 22 | 3 | 12% |
+| Ecuador | 25 | 22 | 3 | 12% |
 | Tajikistan | 24 | 8 | 16 | 67% |
-| Kenya | 24 | 14 | 10 | 42% |
-| Belize | 24 | 16 | 8 | 33% |
-| Paraguay | 24 | 17 | 7 | 29% |
-| Mozambique | 24 | 18 | 6 | 25% |
+| Hungary | 24 | 10 | 14 | 58% |
+| Greece | 24 | 21 | 3 | 12% |
+| North Macedonia | 24 | 21 | 3 | 12% |
+| Lao People's Democratic Republic | 24 | 22 | 2 | 8% |
+| Niger | 24 | 23 | 1 | 4% |
+| Cyprus | 24 | 23 | 1 | 4% |
+| Uruguay | 24 | 23 | 1 | 4% |
 | Mauritania | 23 | 9 | 14 | 61% |
-| Hungary | 23 | 9 | 14 | 61% |
 | Iraq | 23 | 16 | 7 | 30% |
-| Greece | 23 | 20 | 3 | 13% |
-| North Macedonia | 23 | 20 | 3 | 13% |
+| Bulgaria | 23 | 19 | 4 | 17% |
 | Moldova, Republic of | 23 | 21 | 2 | 9% |
-| Niger | 23 | 22 | 1 | 4% |
 | Norway | 23 | 22 | 1 | 4% |
 | Portugal | 23 | 22 | 1 | 4% |
+| Italy | 23 | 23 | 0 | 0% |
 | Japan | 22 | 3 | 19 | 86% |
-| Chile | 22 | 10 | 12 | 55% |
+| Guatemala | 22 | 6 | 16 | 73% |
+| Finland | 22 | 11 | 11 | 50% |
 | Algeria | 22 | 12 | 10 | 45% |
-| United States of America | 22 | 14 | 8 | 36% |
+| Turkmenistan | 22 | 12 | 10 | 45% |
 | Russian Federation | 22 | 14 | 8 | 36% |
+| Guyana | 22 | 17 | 5 | 23% |
 | Nepal | 22 | 17 | 5 | 23% |
-| Bulgaria | 22 | 18 | 4 | 18% |
-| Lao People's Democratic Republic | 22 | 20 | 2 | 9% |
-| Uruguay | 22 | 21 | 1 | 5% |
-| Italy | 22 | 22 | 0 | 0% |
-| Yemen | 22 | 22 | 0 | 0% |
+| Spain | 22 | 21 | 1 | 5% |
+| Brazil | 22 | 22 | 0 | 0% |
 | Central African Republic | 22 | 22 | 0 | 0% |
-| Finland | 21 | 11 | 10 | 48% |
+| Botswana | 21 | 9 | 12 | 57% |
+| Kazakhstan | 21 | 14 | 7 | 33% |
 | Bolivia, Plurinational State of | 21 | 15 | 6 | 29% |
 | Somalia | 21 | 16 | 5 | 24% |
-| Spain | 21 | 20 | 1 | 5% |
+| Gambia | 21 | 20 | 1 | 5% |
+| Djibouti | 21 | 20 | 1 | 5% |
+| Gabon | 21 | 20 | 1 | 5% |
+| Montenegro | 21 | 21 | 0 | 0% |
 | Tanzania, United Republic of | 20 | 6 | 14 | 70% |
-| Kazakhstan | 20 | 13 | 7 | 35% |
-| Ecuador | 20 | 17 | 3 | 15% |
-| Gambia | 20 | 19 | 1 | 5% |
-| Gabon | 20 | 19 | 1 | 5% |
-| Brazil | 20 | 20 | 0 | 0% |
+| Barbados | 20 | 7 | 13 | 65% |
+| Comoros | 20 | 11 | 9 | 45% |
+| Sierra Leone | 20 | 14 | 6 | 30% |
+| Panama | 20 | 15 | 5 | 25% |
+| Guinea-Bissau | 20 | 18 | 2 | 10% |
 | Afghanistan | 20 | 20 | 0 | 0% |
 | Lebanon | 19 | 4 | 15 | 79% |
 | Saint Lucia | 19 | 6 | 13 | 68% |
-| Turkmenistan | 19 | 10 | 9 | 47% |
-| Comoros | 19 | 10 | 9 | 47% |
 | Saudi Arabia | 19 | 12 | 7 | 37% |
-| Sierra Leone | 19 | 13 | 6 | 32% |
-| Guyana | 19 | 14 | 5 | 26% |
-| Panama | 19 | 14 | 5 | 26% |
-| Djibouti | 19 | 18 | 1 | 5% |
-| Montenegro | 19 | 19 | 0 | 0% |
-| Guatemala | 18 | 4 | 14 | 78% |
+| Colombia | 19 | 16 | 3 | 16% |
+| Armenia | 19 | 18 | 1 | 5% |
 | Trinidad and Tobago
  | 18 | 5 | 13 | 72% |
-| Botswana | 18 | 6 | 12 | 67% |
+| Solomon Islands | 18 | 6 | 12 | 67% |
+| Azerbaijan | 18 | 10 | 8 | 44% |
+| Fiji | 18 | 11 | 7 | 39% |
+| Namibia | 18 | 13 | 5 | 28% |
 | Sudan | 18 | 13 | 5 | 28% |
-| Colombia | 18 | 15 | 3 | 17% |
+| Lesotho | 18 | 14 | 4 | 22% |
 | Croatia | 18 | 16 | 2 | 11% |
-| Guinea-Bissau | 18 | 16 | 2 | 11% |
+| Cambodia | 18 | 18 | 0 | 0% |
+| Saint Kitts and Nevis | 17 | 1 | 16 | 94% |
 | Rwanda | 17 | 3 | 14 | 82% |
-| Azerbaijan | 17 | 9 | 8 | 47% |
-| Fiji | 17 | 10 | 7 | 41% |
-| Namibia | 17 | 12 | 5 | 29% |
+| Liberia | 17 | 10 | 7 | 41% |
+| Morocco | 17 | 11 | 6 | 35% |
 | Ethiopia | 17 | 12 | 5 | 29% |
 | Estonia | 17 | 13 | 4 | 24% |
-| Armenia | 17 | 16 | 1 | 6% |
+| Brunei Darussalam | 16 | 2 | 14 | 88% |
 | Jamaica | 16 | 5 | 11 | 69% |
+| Tuvalu | 16 | 7 | 9 | 56% |
 | Vanuatu | 16 | 8 | 8 | 50% |
-| Morocco | 16 | 10 | 6 | 38% |
+| Kiribati | 16 | 10 | 6 | 38% |
 | Egypt | 16 | 12 | 4 | 25% |
-| Cambodia | 16 | 16 | 0 | 0% |
+| Mongolia | 16 | 15 | 1 | 6% |
 | Antigua and Barbuda | 15 | 1 | 14 | 93% |
-| Brunei Darussalam | 15 | 2 | 13 | 87% |
-| Barbados | 15 | 3 | 12 | 80% |
-| Solomon Islands | 15 | 5 | 10 | 67% |
 | Tunisia | 15 | 8 | 7 | 47% |
 | Ukraine | 15 | 8 | 7 | 47% |
+| Bahamas | 15 | 9 | 6 | 40% |
+| New Zealand | 15 | 9 | 6 | 40% |
 | Madagascar | 15 | 10 | 5 | 33% |
-| Mongolia | 15 | 14 | 1 | 7% |
+| Mauritius | 15 | 10 | 5 | 33% |
+| Thailand | 15 | 10 | 5 | 33% |
+| Guinea | 15 | 14 | 1 | 7% |
+| Dominica | 14 | 1 | 13 | 93% |
 | Andorra | 14 | 2 | 12 | 86% |
-| Liberia | 14 | 8 | 6 | 43% |
-| Bahamas | 14 | 8 | 6 | 43% |
-| New Zealand | 14 | 8 | 6 | 43% |
-| Mauritius | 14 | 9 | 5 | 36% |
-| Lesotho | 14 | 10 | 4 | 29% |
-| Thailand | 14 | 10 | 4 | 29% |
+| Grenada | 14 | 4 | 10 | 71% |
+| Tonga | 14 | 4 | 10 | 71% |
 | South Sudan | 14 | 12 | 2 | 14% |
-| Guinea | 14 | 13 | 1 | 7% |
-| Tonga | 13 | 3 | 10 | 77% |
-| Angola | 13 | 13 | 0 | 0% |
-| Monaco | 12 | 4 | 8 | 67% |
-| Burundi | 12 | 7 | 5 | 42% |
-| Suriname | 12 | 9 | 3 | 25% |
+| Monaco | 13 | 5 | 8 | 62% |
+| Timor-Leste | 13 | 8 | 5 | 38% |
+| Burundi | 13 | 8 | 5 | 38% |
+| Suriname | 13 | 10 | 3 | 23% |
+| Equatorial Guinea | 13 | 10 | 3 | 23% |
 | Bosnia and Herzegovina
- | 12 | 10 | 2 | 17% |
-| Cyprus | 12 | 12 | 0 | 0% |
+ | 13 | 11 | 2 | 15% |
+| Angola | 13 | 13 | 0 | 0% |
+| Philippines | 12 | 6 | 6 | 50% |
+| Venezuela, Bolivarian Republic of | 12 | 9 | 3 | 25% |
 | Slovenia | 12 | 12 | 0 | 0% |
-| Saint Kitts and Nevis | 11 | 1 | 10 | 91% |
-| Philippines | 11 | 5 | 6 | 55% |
+| Chad | 12 | 12 | 0 | 0% |
+| Saint Vincent and the Grenadines | 11 | 1 | 10 | 91% |
+| United Arab Emirates | 11 | 4 | 7 | 64% |
 | Belarus | 11 | 5 | 6 | 55% |
-| Timor-Leste | 11 | 6 | 5 | 45% |
+| Cote d'Ivoire | 11 | 5 | 6 | 55% |
 | South Africa | 11 | 10 | 1 | 9% |
-| Chad | 11 | 11 | 0 | 0% |
-| Saint Vincent and the Grenadines | 10 | 0 | 10 | 100% |
+| Seychelles | 11 | 11 | 0 | 0% |
+| Eswatini | 10 | 3 | 7 | 70% |
 | Bahrain | 10 | 3 | 7 | 70% |
-| Tuvalu | 10 | 3 | 7 | 70% |
-| Kiribati | 10 | 4 | 6 | 60% |
-| Cote d'Ivoire | 10 | 4 | 6 | 60% |
-| Grenada | 9 | 2 | 7 | 78% |
-| Eswatini | 9 | 2 | 7 | 78% |
-| United Arab Emirates | 9 | 2 | 7 | 78% |
 | Qatar | 9 | 3 | 6 | 67% |
 | Kuwait | 9 | 4 | 5 | 56% |
 | Singapore | 9 | 4 | 5 | 56% |
+| Republic of Congo | 9 | 5 | 4 | 44% |
+| Samoa | 9 | 5 | 4 | 44% |
 | Libya | 9 | 6 | 3 | 33% |
-| Seychelles | 9 | 9 | 0 | 0% |
-| Dominica | 8 | 0 | 8 | 100% |
-| Republic of Congo | 8 | 4 | 4 | 50% |
-| Samoa | 8 | 4 | 4 | 50% |
+| Cuba | 9 | 7 | 2 | 22% |
+| Congo, Democratic Republic of the | 9 | 8 | 1 | 11% |
+| Korea, Democratic People's Republic of | 8 | 2 | 6 | 75% |
 | Syrian Arab Republic | 8 | 5 | 3 | 38% |
-| Venezuela, Bolivarian Republic of | 8 | 5 | 3 | 38% |
-| Cuba | 8 | 6 | 2 | 25% |
 | Australia | 8 | 7 | 1 | 12% |
-| Equatorial Guinea | 8 | 7 | 1 | 12% |
 | San Marino | 7 | 0 | 7 | 100% |
 | Papua New Guinea | 7 | 3 | 4 | 57% |
 | Iceland | 7 | 6 | 1 | 14% |
+| Haiti | 7 | 6 | 1 | 14% |
+| Nauru | 6 | 2 | 4 | 67% |
 | Cape Verde | 6 | 3 | 3 | 50% |
-| Haiti | 6 | 5 | 1 | 17% |
 | Oman | 5 | 0 | 5 | 100% |
-| Korea, Democratic People's Republic of | 5 | 0 | 5 | 100% |
-| Nauru | 5 | 2 | 3 | 60% |
 | Palau | 4 | 0 | 4 | 100% |
 | Sao Tome & Principe | 4 | 3 | 1 | 25% |
-| Congo, Democratic Republic of the | 4 | 3 | 1 | 25% |
+| Micronesia, Federated States of | 4 | 3 | 1 | 25% |
 | Marshall Islands | 4 | 4 | 0 | 0% |
-| Micronesia, Federated States of | 3 | 2 | 1 | 33% |
 
 ### By recommending state — who does the asking
 
 | State | Recommendations | Supported | Refused | Refusal rate |
 |---|---:|---:|---:|---:|
-| Iceland | 252 | 126 | 126 | 50% |
-| Canada | 174 | 99 | 75 | 43% |
-| Italy | 169 | 111 | 58 | 34% |
-| France | 154 | 73 | 81 | 53% |
-| Spain | 130 | 65 | 65 | 50% |
-| Netherlands, Kingdom of the | 128 | 52 | 76 | 59% |
-| Mexico | 120 | 67 | 53 | 44% |
-| Australia | 119 | 65 | 54 | 45% |
-| United States of America | 112 | 45 | 67 | 60% |
-| Argentina | 109 | 65 | 44 | 40% |
-| Norway | 96 | 45 | 51 | 53% |
-| Germany | 96 | 51 | 45 | 47% |
-| Uruguay | 91 | 51 | 40 | 44% |
-| Slovenia | 89 | 42 | 47 | 53% |
-| Chile | 80 | 48 | 32 | 40% |
-| Belgium | 74 | 45 | 29 | 39% |
-| Sweden | 70 | 30 | 40 | 57% |
-| Brazil | 66 | 39 | 27 | 41% |
-| United Kingdom of Great Britain and Northern Ireland | 65 | 42 | 23 | 35% |
+| Iceland | 285 | 150 | 135 | 47% |
+| Canada | 178 | 103 | 75 | 42% |
+| Italy | 171 | 112 | 59 | 35% |
+| France | 163 | 80 | 83 | 51% |
+| Mexico | 139 | 82 | 57 | 41% |
+| Netherlands, Kingdom of the | 138 | 57 | 81 | 59% |
+| Spain | 135 | 70 | 65 | 48% |
+| Australia | 122 | 67 | 55 | 45% |
+| United States of America | 113 | 45 | 68 | 60% |
+| Argentina | 111 | 67 | 44 | 40% |
+| Germany | 103 | 54 | 49 | 48% |
+| Uruguay | 103 | 62 | 41 | 40% |
+| Slovenia | 100 | 52 | 48 | 48% |
+| Norway | 99 | 48 | 51 | 52% |
+| Belgium | 82 | 49 | 33 | 40% |
+| Chile | 82 | 49 | 33 | 40% |
+| Sweden | 73 | 32 | 41 | 56% |
+| United Kingdom of Great Britain and Northern Ireland | 69 | 46 | 23 | 33% |
+| Brazil | 67 | 40 | 27 | 40% |
+| Austria | 62 | 34 | 28 | 45% |
 | Ireland | 58 | 31 | 27 | 47% |
-| Austria | 56 | 28 | 28 | 50% |
-| Israel | 55 | 39 | 16 | 29% |
-| Denmark | 52 | 22 | 30 | 58% |
+| Portugal | 56 | 33 | 23 | 41% |
+| Israel | 56 | 40 | 16 | 29% |
+| Denmark | 55 | 24 | 31 | 56% |
+| Malaysia | 54 | 43 | 11 | 20% |
+| Costa Rica | 53 | 42 | 11 | 21% |
+| Czechia | 52 | 26 | 26 | 50% |
+| Luxembourg | 52 | 27 | 25 | 48% |
 | Sierra Leone | 52 | 39 | 13 | 25% |
-| Czechia | 50 | 24 | 26 | 52% |
-| Portugal | 49 | 27 | 22 | 45% |
-| Holy See | 49 | 29 | 20 | 41% |
-| Finland | 48 | 35 | 13 | 27% |
-| Costa Rica | 47 | 37 | 10 | 21% |
-| Switzerland | 46 | 22 | 24 | 52% |
+| Estonia | 51 | 37 | 14 | 27% |
+| Finland | 51 | 37 | 14 | 27% |
+| Holy See | 50 | 30 | 20 | 40% |
+| Switzerland | 47 | 23 | 24 | 51% |
+| Pakistan | 46 | 38 | 8 | 17% |
 | Poland | 45 | 34 | 11 | 24% |
-| Malaysia | 45 | 36 | 9 | 20% |
-| Pakistan | 45 | 37 | 8 | 18% |
-| Luxembourg | 41 | 21 | 20 | 49% |
+| New Zealand | 41 | 25 | 16 | 39% |
 | Iran, Islamic Republic of | 41 | 33 | 8 | 20% |
-| Malta | 38 | 22 | 16 | 42% |
-| New Zealand | 37 | 21 | 16 | 43% |
-| Estonia | 37 | 25 | 12 | 32% |
-| Indonesia | 35 | 26 | 9 | 26% |
+| Malta | 39 | 23 | 16 | 41% |
+| Panama | 39 | 28 | 11 | 28% |
+| Indonesia | 37 | 26 | 11 | 30% |
 | Egypt | 33 | 27 | 6 | 18% |
 | Türkiye | 30 | 19 | 11 | 37% |
-| Panama | 30 | 21 | 9 | 30% |
+| Honduras | 28 | 18 | 10 | 36% |
 | Slovakia | 27 | 18 | 9 | 33% |
-| Honduras | 25 | 15 | 10 | 40% |
-| Greece | 25 | 19 | 6 | 24% |
+| Greece | 27 | 21 | 6 | 22% |
+| Tunisia | 26 | 25 | 1 | 4% |
+| Colombia | 25 | 17 | 8 | 32% |
+| Thailand | 25 | 20 | 5 | 20% |
+| South Africa | 24 | 13 | 11 | 46% |
 | Croatia | 24 | 13 | 11 | 46% |
 | Ghana | 24 | 16 | 8 | 33% |
 | Namibia | 24 | 20 | 4 | 17% |
+| Bangladesh | 24 | 21 | 3 | 12% |
 | Korea, Republic of | 23 | 17 | 6 | 26% |
+| Libya | 23 | 18 | 5 | 22% |
 | Bahrain | 23 | 19 | 4 | 17% |
-| Bangladesh | 23 | 20 | 3 | 13% |
-| Libya | 22 | 17 | 5 | 23% |
-| South Africa | 21 | 13 | 8 | 38% |
+| Azerbaijan | 22 | 20 | 2 | 9% |
+| Montenegro | 21 | 15 | 6 | 29% |
 | Latvia | 21 | 15 | 6 | 29% |
-| Thailand | 21 | 16 | 5 | 24% |
 | Venezuela, Bolivarian Republic of | 21 | 17 | 4 | 19% |
 | Iraq | 21 | 19 | 2 | 10% |
-| Azerbaijan | 21 | 19 | 2 | 10% |
+| India | 20 | 15 | 5 | 25% |
+| Fiji | 20 | 16 | 4 | 20% |
 | Ecuador | 20 | 17 | 3 | 15% |
-| Colombia | 19 | 11 | 8 | 42% |
-| Montenegro | 19 | 15 | 4 | 21% |
-| Tunisia | 19 | 18 | 1 | 5% |
-| Ukraine | 18 | 14 | 4 | 22% |
-| India | 18 | 14 | 4 | 22% |
+| Peru | 19 | 13 | 6 | 32% |
+| Ukraine | 19 | 15 | 4 | 21% |
+| Gambia | 18 | 15 | 3 | 17% |
 | Burkina Faso | 18 | 17 | 1 | 6% |
 | Saudi Arabia | 17 | 7 | 10 | 59% |
-| Peru | 17 | 12 | 5 | 29% |
 | Jordan | 17 | 13 | 4 | 24% |
-| Algeria | 16 | 13 | 3 | 19% |
-| Maldives | 16 | 16 | 0 | 0% |
+| Algeria | 17 | 14 | 3 | 18% |
+| Maldives | 17 | 17 | 0 | 0% |
 | Russian Federation | 15 | 10 | 5 | 33% |
 | Kenya | 15 | 10 | 5 | 33% |
-| Gambia | 15 | 13 | 2 | 13% |
-| Liechtenstein | 14 | 10 | 4 | 29% |
+| Liechtenstein | 15 | 11 | 4 | 27% |
+| Philippines | 15 | 13 | 2 | 13% |
+| Zambia | 15 | 13 | 2 | 13% |
 | Paraguay | 14 | 11 | 3 | 21% |
+| Afghanistan | 14 | 12 | 2 | 14% |
 | Cyprus | 14 | 12 | 2 | 14% |
-| Philippines | 14 | 12 | 2 | 14% |
-| Zambia | 14 | 12 | 2 | 14% |
 | Sudan | 13 | 9 | 4 | 31% |
-| Afghanistan | 13 | 11 | 2 | 15% |
+| Botswana | 13 | 10 | 3 | 23% |
+| Angola | 13 | 12 | 1 | 8% |
 | Myanmar | 13 | 12 | 1 | 8% |
 | United Arab Emirates | 13 | 12 | 1 | 8% |
 | Haiti | 12 | 7 | 5 | 42% |
@@ -296,43 +299,42 @@ Universal Periodic Review recommendations touching our issues, all areas. Source
 | Romania | 12 | 11 | 1 | 8% |
 | Belarus | 12 | 11 | 1 | 8% |
 | Dominican Republic | 11 | 3 | 8 | 73% |
-| Botswana | 11 | 8 | 3 | 27% |
 | Nepal | 11 | 9 | 2 | 18% |
-| Angola | 11 | 10 | 1 | 9% |
+| Nigeria | 11 | 10 | 1 | 9% |
 | Armenia | 11 | 10 | 1 | 9% |
-| Fiji | 10 | 7 | 3 | 30% |
 | Cape Verde | 10 | 8 | 2 | 20% |
-| Nigeria | 10 | 9 | 1 | 10% |
+| Moldova, Republic of | 10 | 10 | 0 | 0% |
 | Hungary | 9 | 5 | 4 | 44% |
 | Morocco | 9 | 6 | 3 | 33% |
 | Lebanon | 9 | 8 | 1 | 11% |
-| Moldova, Republic of | 9 | 9 | 0 | 0% |
+| Japan | 9 | 9 | 0 | 0% |
 | Georgia | 9 | 9 | 0 | 0% |
 | Lithuania | 8 | 3 | 5 | 62% |
 | Albania | 8 | 5 | 3 | 38% |
 | Timor-Leste | 8 | 5 | 3 | 38% |
+| Cuba | 8 | 6 | 2 | 25% |
+| Palestine, State of | 8 | 6 | 2 | 25% |
+| Malawi | 8 | 7 | 1 | 12% |
 | Gabon | 8 | 7 | 1 | 12% |
 | Kazakhstan | 8 | 8 | 0 | 0% |
 | Kyrgyzstan | 8 | 8 | 0 | 0% |
-| Japan | 8 | 8 | 0 | 0% |
 | Solomon Islands | 7 | 4 | 3 | 43% |
 | Qatar | 7 | 4 | 3 | 43% |
-| Cuba | 7 | 5 | 2 | 29% |
-| Palestine, State of | 7 | 5 | 2 | 29% |
+| Mauritius | 7 | 6 | 1 | 14% |
 | China | 7 | 6 | 1 | 14% |
 | Viet Nam | 7 | 7 | 0 | 0% |
 | Rwanda | 7 | 7 | 0 | 0% |
 | Uganda | 7 | 7 | 0 | 0% |
-| Mauritius | 6 | 5 | 1 | 17% |
-| Malawi | 6 | 5 | 1 | 17% |
+| Serbia | 6 | 4 | 2 | 33% |
 | Bulgaria | 6 | 6 | 0 | 0% |
 | Sri Lanka | 6 | 6 | 0 | 0% |
-| Serbia | 5 | 3 | 2 | 40% |
 | Syrian Arab Republic | 5 | 4 | 1 | 20% |
 | Marshall Islands | 5 | 4 | 1 | 20% |
 | Cote d'Ivoire | 5 | 5 | 0 | 0% |
 | Chad | 5 | 5 | 0 | 0% |
 | Uzbekistan | 5 | 5 | 0 | 0% |
+| Bahamas | 5 | 5 | 0 | 0% |
+| Lesotho | 5 | 5 | 0 | 0% |
 | Mozambique | 4 | 3 | 1 | 25% |
 | Djibouti | 4 | 3 | 1 | 25% |
 | Zimbabwe | 4 | 3 | 1 | 25% |
@@ -340,14 +342,14 @@ Universal Periodic Review recommendations touching our issues, all areas. Source
 | Cambodia | 4 | 4 | 0 | 0% |
 | Ethiopia | 4 | 4 | 0 | 0% |
 | Bhutan | 4 | 4 | 0 | 0% |
-| Bahamas | 4 | 4 | 0 | 0% |
 | Senegal | 3 | 2 | 1 | 33% |
 | Benin | 3 | 2 | 1 | 33% |
 | Nicaragua | 3 | 2 | 1 | 33% |
 | Kuwait | 3 | 2 | 1 | 33% |
 | Madagascar | 3 | 2 | 1 | 33% |
 | Cameroon | 3 | 3 | 0 | 0% |
-| Lesotho | 3 | 3 | 0 | 0% |
+| Trinidad and Tobago
+ | 3 | 3 | 0 | 0% |
 | Guyana | 2 | 1 | 1 | 50% |
 | North Macedonia | 2 | 1 | 1 | 50% |
 | Republic of Congo | 2 | 1 | 1 | 50% |
@@ -421,4 +423,4 @@ Universal Periodic Review recommendations touching our issues, all areas. Source
 - **Austria** declined Iceland's recommendation (Noted): "Ensure the equal rights of people by legally recognizing same-sex marriage" [source](https://upr-info-database.uwazi.io/entity/kau6dri3wj)
 - **Azerbaijan** declined United States of America's recommendation (Noted): "Immediately and unconditionally release all individuals in custody for exercising their fundamental freedoms, including the rights to freedom of expression, association, assembly and religion" [source](https://upr-info-database.uwazi.io/entity/cewgv1trnp)
 
-_...and 1591 more._
+_...and 1652 more._
