@@ -14,7 +14,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-- marriage and family (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 weeks ago; strong (recorded vote, signed reading)).
+- marriage and family (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 weeks ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/sk-5ca-*.csv).
 
 ## Party history
@@ -26,7 +26,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 Recorded positions (12): “Z (za)” 8, “P (proti)” 3, “? (zdržal sa)” 1.
 By area (every vote): parental rights and education: “Z (za)” 2, “? (zdržal sa)” 1, “P (proti)” 1; free speech and civil liberties: “Z (za)” 1; marriage and family: “Z (za)” 7, “P (proti)” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 11 vote(s): with their party's majority 11, against it 0.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0.
 
 Every vote:
 
@@ -39,7 +39,7 @@ Every vote:
 | 23 Sep 2026 | P (proti) | SNS (at the vote) | [Hlasovanie o návrhu posl. Kosovej vrátiť návrh zákona na dopracovanie. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 600/2003 Z. z.…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58349) · bill's areas | parental rights and education, marriage and family |
 | 23 Sep 2026 | Z (za) | SNS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 600/2003 Z. z. o…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58350) · bill's areas | parental rights and education, marriage and family |
 | 23 Sep 2026 | Z (za) | SNS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 305/2005 Z. z. o…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58347) | parental rights and education, marriage and family, tier 2 |
-| 16 Sep 2026 | Z (za) | SNS (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. P. Puškárová. Návrh poslankyne Národnej rady Slovenskej republiky Pau…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58270) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the amendments put forward in the debate by deputy Puškárová to the bill amending Slovakia's Family Act (read by the free session judge) | marriage and family, tier 1 |
+| 16 Sep 2026 | Z (za) | SNS (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. P. Puškárová. Návrh poslankyne Národnej rady Slovenskej republiky Pau…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58270) · their vote meant: to adopt the amendments put forward in the debate by deputy Puškárová to the bill amending Slovakia's Family Act (read by the free session judge) | marriage and family, tier 1 |
 | 16 Sep 2026 | Z (za) | SNS (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydanie zákona, ktorým sa m…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58272) · **with us** (confirmed reading) · their vote meant: to pass, as a whole, the bill amending Slovakia's Family Act (print 1254) at third reading (read by the free session judge) | marriage and family, tier 1 |
 | 15 Sep 2026 | P (proti) | SNS (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Plaváková. Návrh poslancov Národnej rady Slovenskej republiky Pauly P…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58250) · their vote meant: against adopting those amendments, leaving the bill's text as it stood (read by the free session judge) | marriage and family, tier 1 |
 | 15 Sep 2026 | Z (za) | SNS (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Puškárová. Návrh poslancov Národnej rady Slovenskej republiky Pauly P…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58251) · their vote meant: to adopt the amendments put forward in the debate by deputy Puškárová to the Family Act amendment bill (print 1252) (read by the free session judge) | marriage and family, tier 1 |

@@ -14,7 +14,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-- marriage and family (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 weeks ago; strong (recorded vote, signed reading)).
+- marriage and family (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 weeks ago; strong (recorded vote, signed reading)).
 - parental rights and education (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 23 months ago; strong (recorded vote, signed reading)).
 - sex-based rights (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
@@ -23,7 +23,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## Party history
 
-- Recorded at votes in the store: SMER - SD (first 8 December 2023, last 15 October 2026).
+- Recorded at votes in the store: SMER - SD (first 14 November 2023, last 15 October 2026).
 
 ## Votes on our ground (778)
 

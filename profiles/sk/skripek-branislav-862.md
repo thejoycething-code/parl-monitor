@@ -14,7 +14,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-- abortion (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
+- abortion (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 19 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 23 months ago; strong (recorded vote, signed reading)).
@@ -24,13 +24,13 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## Party history
 
-- Recorded at votes in the store: KDH (first 8 December 2023, last 15 October 2026).
+- Recorded at votes in the store: OĽaNO (first 2 May 2012, last 27 June 2014); KDH (first 14 November 2023, last 15 October 2026).
 
-## Votes on our ground (778)
+## Votes on our ground (825)
 
-Recorded positions (778): “0 (neprítomný)” 492, “Z (za)” 114, “? (zdržal sa)” 100, “P (proti)” 66, “N (nehlasoval)” 6.
-By area (every vote): abortion: “0 (neprítomný)” 16, “? (zdržal sa)” 14, “Z (za)” 13; sex-based rights: “? (zdržal sa)” 13, “Z (za)” 13, “0 (neprítomný)” 12, “P (proti)” 5; parental rights and education: “Z (za)” 62, “? (zdržal sa)” 47, “0 (neprítomný)” 36, “P (proti)” 14, “N (nehlasoval)” 2; free speech and civil liberties: “P (proti)” 46, “Z (za)” 13, “? (zdržal sa)” 11, “0 (neprítomný)” 5, “N (nehlasoval)” 3; religious freedom: “0 (neprítomný)” 26, “Z (za)” 15, “? (zdržal sa)” 9, “N (nehlasoval)” 1, “P (proti)” 1; marriage and family: “0 (neprítomný)” 450, “Z (za)” 69, “? (zdržal sa)” 55, “P (proti)” 15, “N (nehlasoval)” 4; surrogacy and embryology: “Z (za)” 8, “? (zdržal sa)” 7, “P (proti)” 3, “0 (neprítomný)” 1; prostitution and trafficking: “? (zdržal sa)” 3, “Z (za)” 1; organ donation: “? (zdržal sa)” 11, “0 (neprítomný)” 6, “Z (za)” 6, “P (proti)” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 185 vote(s): with their party's majority 181, against it 4.
+Recorded positions (825): “0 (neprítomný)” 501, “Z (za)” 139, “? (zdržal sa)” 109, “P (proti)” 70, “N (nehlasoval)” 6.
+By area (every vote): abortion: “0 (neprítomný)” 16, “? (zdržal sa)” 14, “Z (za)” 13, “P (proti)” 1; sex-based rights: “? (zdržal sa)” 16, “Z (za)” 15, “0 (neprítomný)” 13, “P (proti)” 5; parental rights and education: “Z (za)” 70, “? (zdržal sa)” 52, “0 (neprítomný)” 39, “P (proti)” 16, “N (nehlasoval)” 2; free speech and civil liberties: “P (proti)” 46, “Z (za)” 13, “? (zdržal sa)” 11, “0 (neprítomný)” 5, “N (nehlasoval)” 3; religious freedom: “0 (neprítomný)” 26, “Z (za)” 15, “? (zdržal sa)” 9, “N (nehlasoval)” 1, “P (proti)” 1; marriage and family: “0 (neprítomný)” 455, “Z (za)” 84, “? (zdržal sa)” 56, “P (proti)” 16, “N (nehlasoval)” 4; surrogacy and embryology: “Z (za)” 8, “? (zdržal sa)” 7, “P (proti)” 3, “0 (neprítomný)” 1; prostitution and trafficking: “? (zdržal sa)” 3, “Z (za)” 1; organ donation: “? (zdržal sa)” 11, “0 (neprítomný)” 6, “Z (za)” 6, “P (proti)” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 214 vote(s): with their party's majority 209, against it 5.
 With us or against us, on the 9 recorded vote(s) with a verdict: with us 8, against us 1.
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 9 Jun 2026 | ? (zdržal sa) | KDH (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Svoboda. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 355/20…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58144) · bill's areas | marriage and family |
 | 9 Jun 2026 | P (proti) | KDH (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. A. Lučanský. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 35…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58145) · bill's areas | marriage and family |
 
-758 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+805 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

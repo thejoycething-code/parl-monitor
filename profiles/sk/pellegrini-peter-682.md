@@ -18,13 +18,13 @@ Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: HLAS - SD (first 8 December 2023, last 27 February 2024).
+- Recorded at votes in the store: SMER - SD (first 20 January 2010, last 12 February 2016); SMER - SD (first 24 March 2020, last 7 July 2020); HLAS - SD (first 14 November 2023, last 28 February 2024).
 
-## Votes on our ground (436)
+## Votes on our ground (663)
 
-Recorded positions (436): “P (proti)” 413, “Z (za)” 15, “? (zdržal sa)” 4, “0 (neprítomný)” 3, “N (nehlasoval)” 1.
-By area (every vote): sex-based rights: “? (zdržal sa)” 1; parental rights and education: “? (zdržal sa)” 1; religious freedom: “P (proti)” 14, “Z (za)” 4, “0 (neprítomný)” 1; marriage and family: “P (proti)” 399, “Z (za)” 11, “? (zdržal sa)” 3, “0 (neprítomný)” 2, “N (nehlasoval)” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 429 vote(s): with their party's majority 429, against it 0.
+Recorded positions (663): “P (proti)” 430, “Z (za)” 113, “? (zdržal sa)” 84, “0 (neprítomný)” 34, “N (nehlasoval)” 2.
+By area (every vote): abortion: “? (zdržal sa)” 19, “Z (za)” 19, “0 (neprítomný)” 9; sex-based rights: “? (zdržal sa)” 7, “Z (za)” 6, “0 (neprítomný)” 2; parental rights and education: “Z (za)” 46, “? (zdržal sa)” 41, “P (proti)” 12, “0 (neprítomný)” 7; free speech and civil liberties: “Z (za)” 3; religious freedom: “P (proti)” 14, “0 (neprítomný)” 6, “Z (za)” 4; marriage and family: “P (proti)” 406, “Z (za)” 35, “? (zdržal sa)” 17, “0 (neprítomný)” 11, “N (nehlasoval)” 2; prostitution and trafficking: “Z (za)” 1; organ donation: “Z (za)” 3, “? (zdržal sa)” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 479 vote(s): with their party's majority 478, against it 1.
 
 The latest 20:
 
@@ -51,7 +51,7 @@ The latest 20:
 | 8 Feb 2024 | Z (za) | HLAS - SD (at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 1 až 9, 11 až 22, 24 až 31, 33 až 36, 38, 40 až 48, 51, 53, 55 až 63…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=52983) · bill's areas | marriage and family |
 | 8 Feb 2024 | P (proti) | HLAS - SD (at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 10, 23, 32, 37, 39, 49, 50, 52, 54, 64, 71, 81, 87 a 88. Vládny návr…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=52984) · bill's areas | marriage and family |
 
-416 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+643 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

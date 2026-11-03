@@ -18,7 +18,7 @@ Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SMER - SD (first 8 December 2023, last 27 June 2024).
+- Recorded at votes in the store: SMER - SD (first 14 November 2023, last 28 June 2024).
 
 ## Votes on our ground (460)
 

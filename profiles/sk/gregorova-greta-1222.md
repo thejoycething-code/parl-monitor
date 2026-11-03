@@ -15,7 +15,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 ## 5CA placement
 
 - marriage and family (Národná rada): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- prostitution and trafficking (Národná rada): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; neutral (spoke, no stance)).
+- prostitution and trafficking (Národná rada): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/sk-5ca-*.csv): 1 of these 2 rest on speech readings.
 
 ## Party history

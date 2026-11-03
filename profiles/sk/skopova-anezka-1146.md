@@ -24,14 +24,14 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## Party history
 
-- Recorded at votes in the store: SLOVENSKO (first 8 December 2023, last 17 September 2026); SLOVENSKO - ZA ĽUDÍ (first 23 September 2026, last 15 October 2026).
+- Recorded at votes in the store: SLOVENSKO (first 14 November 2023, last 17 September 2026); SLOVENSKO - ZA ĽUDÍ (first 23 September 2026, last 15 October 2026).
 
 ## Votes on our ground (778)
 
 Recorded positions (778): “Z (za)” 503, “? (zdržal sa)” 129, “P (proti)” 84, “0 (neprítomný)” 46, “N (nehlasoval)” 16.
 By area (every vote): abortion: “? (zdržal sa)” 26, “Z (za)” 14, “0 (neprítomný)” 3; sex-based rights: “? (zdržal sa)” 28, “N (nehlasoval)” 7, “Z (za)” 4, “0 (neprítomný)” 3, “P (proti)” 1; parental rights and education: “Z (za)” 68, “? (zdržal sa)” 57, “P (proti)” 22, “0 (neprítomný)” 7, “N (nehlasoval)” 7; free speech and civil liberties: “P (proti)” 50, “? (zdržal sa)” 16, “Z (za)” 11, “0 (neprítomný)” 1; religious freedom: “Z (za)” 26, “? (zdržal sa)” 13, “0 (neprítomný)” 9, “P (proti)” 3, “N (nehlasoval)” 1; marriage and family: “Z (za)” 446, “? (zdržal sa)” 77, “0 (neprítomný)” 32, “P (proti)” 25, “N (nehlasoval)” 13; surrogacy and embryology: “N (nehlasoval)” 7, “? (zdržal sa)” 6, “Z (za)” 3, “0 (neprítomný)” 2, “P (proti)” 1; prostitution and trafficking: “? (zdržal sa)” 4; organ donation: “? (zdržal sa)” 9, “0 (neprítomný)” 6, “Z (za)” 6, “N (nehlasoval)” 2, “P (proti)” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 602 vote(s): with their party's majority 594, against it 8.
-With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1.
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 8, against us 1.
 
 The latest 20:
 

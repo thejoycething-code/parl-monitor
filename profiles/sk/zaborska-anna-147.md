@@ -14,7 +14,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-- abortion (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
+- abortion (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 19 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 16 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 16 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 23 months ago; strong (recorded vote, signed reading)).
@@ -24,14 +24,14 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## Party history
 
-- Recorded at votes in the store: SLOVENSKO (first 8 December 2023, last 17 June 2025).
+- Recorded at votes in the store: OĽANO (first 24 March 2020, last 5 July 2023); SLOVENSKO (first 14 November 2023, last 17 June 2025).
 
-## Votes on our ground (665)
+## Votes on our ground (812)
 
-Recorded positions (665): “0 (neprítomný)” 346, “Z (za)” 191, “P (proti)” 65, “? (zdržal sa)” 60, “N (nehlasoval)” 3.
-By area (every vote): abortion: “Z (za)” 12, “? (zdržal sa)” 8, “0 (neprítomný)” 4; sex-based rights: “Z (za)” 10, “? (zdržal sa)” 8, “P (proti)” 4, “0 (neprítomný)” 3; parental rights and education: “Z (za)” 54, “? (zdržal sa)” 32, “P (proti)” 15, “0 (neprítomný)” 13; free speech and civil liberties: “P (proti)” 48, “Z (za)” 5, “0 (neprítomný)” 4, “? (zdržal sa)” 4; religious freedom: “0 (neprítomný)” 23, “Z (za)” 15, “? (zdržal sa)” 13; marriage and family: “0 (neprítomný)” 313, “Z (za)” 153, “? (zdržal sa)” 27, “P (proti)” 10, “N (nehlasoval)” 1; surrogacy and embryology: “Z (za)” 10, “? (zdržal sa)” 4, “P (proti)” 4; organ donation: “? (zdržal sa)” 9, “Z (za)” 6, “N (nehlasoval)” 2, “0 (neprítomný)” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 256 vote(s): with their party's majority 252, against it 4.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0.
+Recorded positions (812): “0 (neprítomný)” 360, “Z (za)” 258, “P (proti)” 103, “? (zdržal sa)” 86, “N (nehlasoval)” 5.
+By area (every vote): abortion: “P (proti)” 30, “Z (za)” 25, “? (zdržal sa)” 9, “0 (neprítomný)” 6; sex-based rights: “? (zdržal sa)” 13, “Z (za)” 12, “P (proti)” 5, “0 (neprítomný)” 4; parental rights and education: “Z (za)” 90, “? (zdržal sa)” 48, “0 (neprítomný)” 23, “P (proti)” 18, “N (nehlasoval)” 1; free speech and civil liberties: “P (proti)” 48, “Z (za)” 8, “0 (neprítomný)” 4, “? (zdržal sa)” 4; religious freedom: “0 (neprítomný)” 23, “Z (za)” 18, “? (zdržal sa)” 14; marriage and family: “0 (neprítomný)” 314, “Z (za)” 161, “? (zdržal sa)” 35, “P (proti)” 14, “N (nehlasoval)” 1; surrogacy and embryology: “Z (za)” 10, “? (zdržal sa)” 4, “P (proti)” 4; organ donation: “? (zdržal sa)” 9, “Z (za)” 9, “N (nehlasoval)” 3, “0 (neprítomný)” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 363 vote(s): with their party's majority 356, against it 7.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 8, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -58,7 +58,7 @@ The latest 20:
 | 5 Jun 2025 | ? (zdržal sa) | SLOVENSKO (at the vote) | [Hlasovanie o pozmeňujúcom návrhu zo spoločnej správy výborov - bod 2. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z.…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=56583) | parental rights and education, tier 2 |
 | 5 Jun 2025 | P (proti) | SLOVENSKO (at the vote) | [Hlasovanie o 2. námietke posl. P. Puškárová. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z. o výchove a vzdelávaní (š…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=56584) | parental rights and education, tier 2 |
 
-645 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+792 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

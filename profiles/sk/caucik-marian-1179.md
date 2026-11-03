@@ -24,14 +24,14 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## Party history
 
-- Recorded at votes in the store: KDH (first 8 December 2023, last 15 October 2026).
+- Recorded at votes in the store: KDH (first 14 November 2023, last 15 October 2026).
 
 ## Votes on our ground (778)
 
 Recorded positions (778): “Z (za)” 277, “0 (neprítomný)” 183, “? (zdržal sa)” 176, “P (proti)” 82, “N (nehlasoval)” 60.
 By area (every vote): abortion: “? (zdržal sa)” 24, “Z (za)” 19; sex-based rights: “? (zdržal sa)” 22, “Z (za)” 14, “P (proti)” 5, “0 (neprítomný)” 2; parental rights and education: “Z (za)” 80, “? (zdržal sa)” 56, “P (proti)” 19, “0 (neprítomný)” 6; free speech and civil liberties: “P (proti)” 49, “Z (za)” 13, “? (zdržal sa)” 11, “0 (neprítomný)” 5; religious freedom: “Z (za)” 27, “? (zdržal sa)” 16, “0 (neprítomný)” 5, “P (proti)” 4; marriage and family: “Z (za)” 213, “0 (neprítomný)” 169, “? (zdržal sa)” 125, “N (nehlasoval)” 60, “P (proti)” 26; surrogacy and embryology: “Z (za)” 9, “? (zdržal sa)” 7, “P (proti)” 3; prostitution and trafficking: “? (zdržal sa)” 3, “Z (za)” 1; organ donation: “? (zdržal sa)” 14, “Z (za)” 6, “0 (neprítomný)” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 362 vote(s): with their party's majority 360, against it 2.
-With us or against us, on the 10 recorded vote(s) with a verdict: with us 8, against us 2.
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 9, against us 2.
 
 The latest 20:
 

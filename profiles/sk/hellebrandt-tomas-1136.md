@@ -18,7 +18,7 @@ Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PS (first 8 December 2023, last 26 January 2024).
+- Recorded at votes in the store: PS (first 14 November 2023, last 31 January 2024).
 
 ## Votes on our ground (25)
 

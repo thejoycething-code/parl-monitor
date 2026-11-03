@@ -19,7 +19,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## Party history
 
-- Recorded at votes in the store: HLAS - SD (first 8 December 2023, last 10 December 2024).
+- Recorded at votes in the store: HLAS - SD (first 14 November 2023, last 10 December 2024).
 
 ## Votes on our ground (556)
 

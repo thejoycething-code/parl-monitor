@@ -20,7 +20,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## Party history
 
-- Recorded at votes in the store: SNS (first 8 December 2023, last 3 October 2024).
+- Recorded at votes in the store: SNS (first 14 November 2023, last 22 October 2024).
 
 ## Votes on our ground (556)
 

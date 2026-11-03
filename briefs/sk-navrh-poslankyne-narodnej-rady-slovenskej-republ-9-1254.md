@@ -1,6 +1,6 @@
 # Campaigns Brief (DRAFT): Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine a o zmene a doplnení niektorých zákonov v znení neskorších predpisov
 
-> **NOT READY: awaiting sign-off. Readings of its votes awaiting confirmation: 4. Do not launch, target or recommend anything from this draft until they are confirmed.**
+> **READY: CitizenGO's position on this bill and every reading of its votes have been confirmed (Christopher Joyce; auto-check on delegation (Chris Joyce, 11 Oct 2026)).**
 
 > Draft generated on 2026-10-12 from the parliamentary record. The facts come from the record; [CAMPAIGNER: ...] marks what a campaigner writes. No AI model wrote any of it.
 
@@ -14,7 +14,7 @@
 | Urgency | Non-Urgent |
 | List | SK |
 | Sub-List |  |
-| Notes | Drafted with brief builder, see Builder tab · NOT READY: awaiting sign-off |
+| Notes | Drafted with brief builder, see Builder tab |
 | Approval Date |  |
 
 ## General information
@@ -168,13 +168,9 @@ Left blank at build time (rulebook cell 35).
 - Key dates: introduced 2026-10-05; last recorded event 2026-10-05; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-15; delivery 2026-11-05 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: bill direction `9/1254` = with, confirmed by Christopher Joyce on 2026-10-12.
-- Readings of this bill's watched or tier-1 votes: 6 on file, 2 confirmed, 4 waiting.
-  - `57920` 2026-05-06 Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydan...: draft
-  - `58269` 2026-09-16 Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydan...: draft
-  - `58270` 2026-09-16 Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydan...: draft
-  - `58271` 2026-09-16 Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydan...: draft
+- Readings of this bill's watched or tier-1 votes: 6 on file, 6 confirmed, 0 waiting.
 - Confirm in docs/5ca-sk-readings.md (tick, then `python3 tools/country_5ca.py --cc sk --sign-from-doc --by NAME`).
-- 5CA: nrsr marriage and family, from CONFIRMED readings only. Readings for area 9: 13 signed, 20 unsigned; 2 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- 5CA: nrsr marriage and family, from CONFIRMED readings only. Readings for area 9: 33 signed, 77 unsigned. Only signed readings place anyone; unsigned divisions appear in Comments as evidence.
 - Recorded votes on the bill (6), newest last:
   - 2026-05-06 nrsr 'Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydanie zákona,...' Za 76, Proti 38, Abst. 20 Návrh prešiel
   - 2026-05-06 nrsr 'Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydanie zákona,...' Za 76, Proti 37, Abst. 23 Návrh prešiel
@@ -192,3 +188,4 @@ Changelog:
 - 2026-10-13 tools/country_briefs.py refreshed by the builder
 - 2026-10-20 tools/country_briefs.py refreshed by the builder
 - 2026-10-27 tools/country_briefs.py refreshed by the builder
+- 2026-11-03 tools/country_briefs.py refreshed by the builder; now READY (stances confirmed)
