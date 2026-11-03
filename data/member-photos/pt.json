@@ -2088,6 +2088,16 @@
    "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9110",
    "fetched": "2026-10-22",
    "bytes": 4623,
+   "sitting": false
+  },
+  "9112": {
+   "name": "Ana Catarina Peixoto",
+   "route": "assembleia-da-republica",
+   "file": "6d4df664ef9696b5.jpg",
+   "image_url": "https://app.parlamento.pt/webutils/getimage.aspx?id=9112&type=deputado",
+   "page_url": "https://www.parlamento.pt/DeputadoGP/Paginas/Biografia.aspx?BID=9112",
+   "fetched": "2026-11-03",
+   "bytes": 2847,
    "sitting": true
   },
   "9149": {

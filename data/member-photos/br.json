@@ -4718,7 +4718,7 @@
    "page_url": "https://www.camara.leg.br/deputados/74140",
    "fetched": "2026-10-22",
    "bytes": 4727,
-   "sitting": true
+   "sitting": false
   },
   "camara-74156": {
    "name": "Leonardo Monteiro",
@@ -5038,6 +5038,16 @@
    "page_url": "https://www.camara.leg.br/deputados/74858",
    "fetched": "2026-10-22",
    "bytes": 4183,
+   "sitting": true
+  },
+  "camara-80815": {
+   "name": "Leo Prates",
+   "route": "camara-dos-deputados-and-senado-federal",
+   "file": "c1e75929fd988623.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/80815.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/80815",
+   "fetched": "2026-11-03",
+   "bytes": 4768,
    "sitting": true
   },
   "camara-81055": {

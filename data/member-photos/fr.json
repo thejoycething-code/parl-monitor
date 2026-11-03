@@ -352,22 +352,6 @@
    "source_file": "Sophie Primas 2024.jpg",
    "wikidata": "Q3491023"
   },
-  "11110B": {
-   "name": "Frédérique Espagnac",
-   "route": "senat-wikimedia-commons",
-   "file": "7298bccfd32831d3.jpg",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Fr%C3%A9d%C3%A9rique_Espagnac.jpg/250px-Fr%C3%A9d%C3%A9rique_Espagnac.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Fr%C3%A9d%C3%A9rique_Espagnac.jpg",
-   "fetched": "2026-10-24",
-   "bytes": 5966,
-   "sitting": true,
-   "credit": "LSN3, CC0, via Wikimedia Commons",
-   "licence": "CC0",
-   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "author": "LSN3",
-   "source_file": "Frédérique Espagnac.jpg",
-   "wikidata": "Q3090373"
-  },
   "12016W": {
    "name": "Victorin Lurel",
    "route": "senat-wikimedia-commons",
@@ -2784,22 +2768,6 @@
    "source_file": "2024-375-020-CL (cropped).jpg",
    "wikidata": "Q62078160"
   },
-  "21088Q": {
-   "name": "Ian Brossat",
-   "route": "senat-wikimedia-commons",
-   "file": "419023cff6d95527.jpg",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Ian_BROSSAT_2017_%28cropped%29_%28cropped%29.jpg/250px-Ian_BROSSAT_2017_%28cropped%29_%28cropped%29.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Ian_BROSSAT_2017_(cropped)_(cropped).jpg",
-   "fetched": "2026-10-24",
-   "bytes": 4162,
-   "sitting": true,
-   "credit": "Ismaelelhajri, CC BY-SA 4.0, via Wikimedia Commons",
-   "licence": "CC BY-SA 4.0",
-   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "author": "Ismaelelhajri",
-   "source_file": "Ian BROSSAT 2017 (cropped) (cropped).jpg",
-   "wikidata": "Q3147241"
-  },
   "21090J": {
    "name": "Marie-Claire Carrère-Gée",
    "route": "senat-wikimedia-commons",
@@ -4182,6 +4150,12 @@
     "senat-wikimedia-commons": "2026-10-23"
    }
   },
+  "11110B": {
+   "why": "no freely licensed photo listed now",
+   "checked_by": {
+    "senat-wikimedia-commons": "2026-11-03"
+   }
+  },
   "11115U": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
@@ -4744,6 +4718,12 @@
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
     "senat-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "21088Q": {
+   "why": "no freely licensed photo listed now",
+   "checked_by": {
+    "senat-wikimedia-commons": "2026-11-03"
    }
   },
   "21089R": {

@@ -288,22 +288,6 @@
    "source_file": "Cefin Campbell MS, official portrait 2026.jpg",
    "wikidata": "Q106766510"
   },
-  "uk.org.publicwhip/person/26243": {
-   "name": "Mabon ap Gwynfor",
-   "route": "senedd-cymru-wikimedia-commons",
-   "file": "778e07339ed1bb47.jpg",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Mabon-ap-gwynfor.jpg/250px-Mabon-ap-gwynfor.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Mabon-ap-gwynfor.jpg",
-   "fetched": "2026-10-24",
-   "bytes": 5407,
-   "sitting": true,
-   "credit": "Senedd Cymru - Welsh Parliament, CC BY 4.0, via Wikimedia Commons",
-   "licence": "CC BY 4.0",
-   "licence_url": "https://creativecommons.org/licenses/by/4.0",
-   "author": "Senedd Cymru - Welsh Parliament",
-   "source_file": "Mabon-ap-gwynfor.jpg",
-   "wikidata": "Q13129862"
-  },
   "uk.org.publicwhip/person/26244": {
    "name": "Siân Gwenllian",
    "route": "senedd-cymru-wikimedia-commons",
@@ -1496,6 +1480,12 @@
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
     "senedd-cymru-wikimedia-commons": "2026-10-24"
+   }
+  },
+  "uk.org.publicwhip/person/26243": {
+   "why": "no freely licensed photo listed now",
+   "checked_by": {
+    "senedd-cymru-wikimedia-commons": "2026-11-03"
    }
   }
  },
