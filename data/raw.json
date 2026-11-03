@@ -2701,21 +2701,29 @@
       "sha256": "5f2268f7b16e7d7d507a2654744f9eb84c3d758fc27fc79392863474bb8be796"
     },
     "2026-11-03": {
-      "bytes": 11388297,
+      "bytes": 12408361,
       "feeds": [
         "be-rollcalls",
+        "bills",
+        "committee",
+        "committees",
+        "edm",
+        "hansard",
+        "si",
         "sk-agenda",
         "sk-govdocs",
         "sk-petitions",
         "sk-pq-answers",
         "sk-rollcalls",
         "sk-slovlex",
-        "us-division-brief"
+        "us-division-brief",
+        "whatson",
+        "wms"
       ],
-      "files": 1487,
+      "files": 1898,
       "published_by": "local",
-      "published_utc": "2026-11-03T04:04:11Z",
-      "sha256": "e15b602893d1432387e0543687b65753d3392ab2792d17fc81a349ba7acd51a5"
+      "published_utc": "2026-11-03T04:35:37Z",
+      "sha256": "c9ff833d4075996aac92817f6fca6ff42afad81ae676207760f2a311ad0e370a"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
