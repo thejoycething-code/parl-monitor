@@ -183,12 +183,14 @@ class DeploySize(unittest.TestCase):
             write(os.path.join(tmp, ".vercel", "project.json"), "{}")     # never uploaded
             self.assertEqual(tool.site_size(tmp), (1, 10))
             self.assertTrue(tool.size_line(tmp).startswith("deploy size: 1 file(s)"))
-            old = tool.WARN_FILES
-            tool.WARN_FILES = 1
+            # The file count never warns: the deploy uploads one archive.
+            self.assertFalse(hasattr(tool, "WARN_FILES"))
+            old = tool.WARN_BYTES
+            tool.WARN_BYTES = 10
             try:
                 self.assertTrue(tool.size_line(tmp).startswith("[gap] deploy size"))
             finally:
-                tool.WARN_FILES = old
+                tool.WARN_BYTES = old
         finally:
             shutil.rmtree(tmp, ignore_errors=True)
 
