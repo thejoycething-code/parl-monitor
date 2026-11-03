@@ -46,7 +46,7 @@ COUNTRIES = {
     "hr": "hr",     # Ustavni sud: decisions in the Narodne novine (official part)
     "be": "be",     # Cour constitutionnelle: its judgments page (Nuxt payload)
     "ch": "ch",     # Bundesgericht: its daily lists of new judgments
-    "ie": "ie",     # Supreme Court, Court of Appeal: courts.ie judgments
+    "ie": "ie",     # Supreme Court, Court of Appeal: BAILII list + Irish Legal News (interim)
     "br": "br",     # Supremo Tribunal Federal: the weekly Informativo STF
     "ar": "ar",     # Corte Suprema: the Secretaría de Jurisprudencia's Novedades
     "mx": "mx",     # Suprema Corte: its comunicados (headlines only)
