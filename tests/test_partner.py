@@ -269,6 +269,21 @@ class SiteTests(unittest.TestCase):
         with open(os.path.join(tmp, "index.html")) as handle:
             self.assertEqual(handle.read(), edition)
 
+    def test_favicon_is_committed_and_outside_the_password_gate(self):
+        # Chris, 3 November 2026: the "Chamber" icon. Browsers fetch
+        # /favicon.ico on their own, so no page needs a <link>; the gate must
+        # let it through or the tab shows the password page's blank icon.
+        ico = os.path.join(ROOT, "partner_site", "favicon.ico")
+        with open(ico, "rb") as handle:
+            head = handle.read(6)
+        self.assertEqual(head[:4], b"\x00\x00\x01\x00")  # ICO magic
+        self.assertGreaterEqual(int.from_bytes(head[4:6], "little"), 2)  # 16 and 32 px at least
+        self.assertTrue(os.path.exists(os.path.join(ROOT, "partner_site", "brand", "favicon.svg")))
+        tmp = tempfile.mkdtemp()
+        partner._write_scaffold(tmp)
+        with open(os.path.join(tmp, "middleware.js")) as handle:
+            self.assertIn('matcher: ["/((?!favicon.ico).*)"]', handle.read())
+
     def test_the_tracker_is_the_home_page(self):
         # Christopher, 19 October 2026: "It should be the home of the
         # parliamentary monitor". The edition moves to /edition.html.
