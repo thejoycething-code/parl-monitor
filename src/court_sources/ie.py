@@ -1,6 +1,25 @@
 """Ireland: judgments of the Supreme Court and the Court of Appeal, from
 courts.ie (parity package 6, 21 October 2026).
 
+PAUSED SINCE 28 OCTOBER 2026: the Courts Service replaced the old
+Judgments and Determinations site with https://judgments.courts.ie/ ; the
+old URLs no longer work, and www.courts.ie/judgments now answers a 301 to
+judgments.courts.ie/judgments. That host's robots.txt (probed 3 November
+2026 from Chris's MacBook; Last-Modified 2 November) is "User-agent: *
+Disallow: /" with "X-Robots-Tag: noindex, nofollow, noarchive", so the
+guard refuses every page and read() records one gap naming the move. No
+judgment has been stored since 21 October. Conor of the Courts Service
+(reply to Chris, forwarded 3 November) says they are "reviewing how best
+to support automated access" and plan an API giving judgment details and
+document links, with no date yet. The way back is one of: (1) that API, as
+a new read() here; (2) written permission for judgments.courts.ie, a grant
+in docs/robots-runtime.md and new parsers for the new pages; (3) robots.txt
+opening up (it changed on 2 November; worth re-asking). parse_list and
+parse_detail below parse the OLD site's pages and are kept only for their
+tests; nothing calls them while the source is paused.
+
+THE OLD SITE, as read until 28 October 2026:
+
 THE SOURCE: the Courts Service's "Recently Uploaded Judgments",
 https://www.courts.ie/judgments (robots.txt: Crawl-delay 10, which the
 guard applies; /docs/, /search/ and the like disallowed; /judgments,
@@ -55,7 +74,11 @@ from src.http import FetchError
 COURT = "Supreme Court and Court of Appeal of Ireland"
 SOURCE = "courts.ie (Recently Uploaded Judgments)"
 BASE = "https://www.courts.ie"
-LIST = BASE + "/judgments"
+LIST = BASE + "/judgments"          # now a 301 to judgments.courts.ie/judgments
+NEW_HOST = "judgments.courts.ie"
+MOVED = ("the Courts Service moved judgments to https://judgments.courts.ie/ on 28 October "
+         "2026 and its robots.txt disallows all crawling; paused until written permission "
+         "or the planned API (src/court_sources/ie.py)")
 COURTS = ("Supreme Court", "Court of Appeal")
 MAX_DETAIL = 8
 OPENING_CHARS = 2500
@@ -119,6 +142,8 @@ def read(client, since, today, log=print, out_of_time=lambda: False, known=None)
     try:
         html = client.get_text(LIST, "ie-courts", "judgments-" + today, archive=False)
     except FetchError as exc:
+        if NEW_HOST in str(exc) and "robots.txt" in str(exc):
+            return [], [MOVED]
         return [], ["courts.ie judgments page unreadable: {0}".format(str(exc)[:140])]
     if "<tbody>" not in html:
         return [], ["courts.ie's judgments page has no table (an interstitial, or its markup "

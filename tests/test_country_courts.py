@@ -280,6 +280,16 @@ class ReaderTests(unittest.TestCase):
         self.assertIn("_summary.pdf", summ)
         self.assertTrue(full.endswith("2026_IESC_44.pdf/pdf"))
 
+    def test_ie_paused_after_move_to_judgments_courts_ie(self):
+        from src.court_sources import ie
+        from src.http import RobotsRefused
+        refused = RobotsRefused(ie.LIST, "ie-courts", "x",
+                                "robots.txt disallows https://judgments.courts.ie/judgments "
+                                "(redirected from https://www.courts.ie/judgments); not fetched")
+        rows, gaps = ie.read(FakeClient([("courts.ie", refused)]), "2026-10-28", TODAY)
+        self.assertEqual(rows, [])
+        self.assertEqual(gaps, [ie.MOVED])
+
     def test_br_informativo(self):
         from src.court_sources import br
         self.assertEqual(br.latest_number(text("br_index.html")), 1233)
