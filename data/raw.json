@@ -2701,7 +2701,7 @@
       "sha256": "5f2268f7b16e7d7d507a2654744f9eb84c3d758fc27fc79392863474bb8be796"
     },
     "2026-11-03": {
-      "bytes": 19791425,
+      "bytes": 21407385,
       "feeds": [
         "ar-agenda",
         "ar-rollcalls",
@@ -2753,10 +2753,10 @@
         "whatson",
         "wms"
       ],
-      "files": 2644,
+      "files": 2844,
       "published_by": "local",
-      "published_utc": "2026-11-03T07:27:15Z",
-      "sha256": "3894039e7f5c2b2fa22b5586370479a485e4ddbcb8e0d54aa529f1415cd6af48"
+      "published_utc": "2026-11-03T07:46:26Z",
+      "sha256": "a31e4e3a0fa05fc82f5a5bddeaa4c08c20932bd89698e0fc2c77f8b7edf5aeaf"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
