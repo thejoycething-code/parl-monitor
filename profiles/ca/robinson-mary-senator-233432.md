@@ -80,7 +80,7 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **The Standing Senate Committee on Human Rights**: attended 15 sitting(s) as a member (absences not recorded), 2025-10-20 to 2026-10-19.
+- **The Standing Senate Committee on Human Rights**: attended 16 sitting(s) as a member (absences not recorded), 2025-10-20 to 2026-10-26.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 

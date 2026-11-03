@@ -55,17 +55,17 @@ The edition's debates on our ground where the record names them as a speaker: a 
 |---|---|---|---|---|
 | 15 Jun 2023 | [Substantive Equality of Canada’s Official Languages Bill - Bill to Amend - Third Reading (Bill C-13)](https://sencanada.ca/en/content/sen/chamber/441/debates/135db_2023-06-15-e) | Senate | 1 | free speech and civil liberties |
 
-## Committees and groups (10)
+## Committees and groups (9)
 
-- **Committees:** Standing Committee on Ethics and Conflict of Interest for Senators (Member); Standing Senate Committee on Social Affairs, Science and Technology (Member).
+- **Committees:** Standing Committee on Ethics and Conflict of Interest for Senators (Member).
 - **Cross-party groups:** Canada-Europe Parliamentary Association (Member); Canada-United Kingdom Inter-Parliamentary Association (Member); Canada-United States Inter-Parliamentary Group (Member); Canadian Branch of the Commonwealth Parliamentary Association (Members); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Member); Canadian NATO Parliamentary Association (Member); Canadian Section of ParlAmericas (Counsellors).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 56 of 76 sitting(s) (14 excused or with a reason given), 2025-05-26 to 2026-05-28.
-- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 27 of 45 sitting(s), 2025-10-01 to 2026-10-22.
+- **Plenary**: present at 56 of 78 sitting(s) (16 excused or with a reason given), 2025-05-26 to 2026-09-29.
+- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 27 sitting(s) as a member (absences not recorded), 2025-10-01 to 2026-10-22.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 1 sitting(s) (not a member), 2025-12-11 to 2025-12-11.
 - **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 1 sitting(s) as a member (absences not recorded), 2026-10-05 to 2026-10-05.
 

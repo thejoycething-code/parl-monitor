@@ -62,12 +62,13 @@ The latest 20:
 
 24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (6)
+## Debates on our ground they spoke in (7)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 29 Oct 2026 | [Safe Social Media Act (Bill C-34)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-158/hansard) | House of Commons | 2 | free speech and civil liberties |
 | 7 May 2024 | [Budget Implementation Act, 2024, No. 1 (Bill C-69)](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-310/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 19 Mar 2024 | [Petitions - Medical Assistance in Dying](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-291/hansard) | House of Commons | 1 | assisted dying |
 | 14 Feb 2024 | [Subject Matter of Bill C-62](https://www.ourcommons.ca/DocumentViewer/en/44-1/HESA/meeting-102/evidence) | House of Commons committee HESA | 3 | assisted dying |

@@ -50,12 +50,13 @@ Every vote:
 | 23 Mar 2026 | Yea | Liberal (at the vote) | [Concurrence at report stage of Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural…](https://www.ourcommons.ca/members/en/votes/45/1/86) · **watched** · **against us** (confirmed reading) · their vote meant: to approve Bill C-9 (hate propaganda, hate crime and access to religious or cultural places) at report stage, as amended so far, so it goes to third reading (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 | 10 Mar 2026 | Yea | Liberal (at the vote) | [Government Business No. 6 (Proceedings on Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious…](https://www.ourcommons.ca/members/en/votes/45/1/84) | free speech and civil liberties, religious freedom, tier 2 |
 
-## Debates on our ground they spoke in (4)
+## Debates on our ground they spoke in (5)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 29 Oct 2026 | [Safe Social Media Act (Bill C-34)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-158/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 22 Oct 2026 | [Business of Supply - Opposition Motion - Funding of the Cultural Sector](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-153/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 23 Mar 2026 | [Combatting Hate Act - Motions in Amendment](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-97/hansard) | House of Commons | 4 | free speech and civil liberties, religious freedom |
 | 23 Sep 2025 | [Business of Supply - Opposition Motion - Constitutional Powers of Quebec and the Provinces](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-27/hansard) | House of Commons | 3 | free speech and civil liberties, religious freedom |

@@ -37,9 +37,9 @@ Every vote:
 | 4 Jun 2026 | Yea | Canadian Senators Group (at the vote) | [Combatting Hate Act - C-9 - Third Reading - Amendment (Sen. Martin); on: An Act to amend the Criminal Code (hate propaganda, hate crime and…](https://sencanada.ca/en/in-the-chamber/votes/details/700344/45-1) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt Senator Martin's amendment to Bill C-9 (Combatting Hate Act) at third reading (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 | 3 Jun 2026 | Nay | Canadian Senators Group (at the vote) | [Combatting Hate Act - C-9 - RIDR No. 3 - Report on bill with amendments and observations - Adoption of Committee Report; on: An Act to amen…](https://sencanada.ca/en/in-the-chamber/votes/details/699935/45-1) · **watched** · their vote meant: against adopting the report (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 
-## Committees and groups (18)
+## Committees and groups (19)
 
-- **Committees:** Committee of Selection (Member); Standing Committee on Ethics and Conflict of Interest for Senators (Member); Standing Committee on Internal Economy, Budgets and Administration (Member); Standing Senate Committee on National Finance (Member); Standing Senate Committee on Transport and Communications (Member).
+- **Committees:** Committee of Selection (Member); Standing Committee on Ethics and Conflict of Interest for Senators (Member); Standing Committee on Internal Economy, Budgets and Administration (Member); Standing Senate Committee on National Finance (Member); Standing Senate Committee on National Security, Defence and Veterans Affairs (Member); Standing Senate Committee on Transport and Communications (Member).
 - **Cross-party groups:** Canada-Africa Parliamentary Association (Member); Canada-China Legislative Association (Member); Canada-Europe Parliamentary Association (Member); Canada-France Inter-Parliamentary Association (Member); Canada-Japan Inter-Parliamentary Group (Co-Chairs); Canada-United Kingdom Inter-Parliamentary Association (Member); Canada-United States Inter-Parliamentary Group (Member); Canadian Branch of the Assemblée parlementaire de la Francophonie (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Member); Canadian NATO Parliamentary Association (Member); Canadian Section of ParlAmericas (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -62,7 +62,7 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 4 sitting(s) as a member (absences not recorded), 2026-03-23 to 2026-06-10.
+- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 4 of 25 sitting(s), 2025-10-20 to 2026-10-26.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 2 sitting(s) as a member (absences not recorded), 2026-04-23 to 2026-06-03.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.

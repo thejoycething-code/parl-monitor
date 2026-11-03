@@ -85,9 +85,9 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 2 earlier debate(s) are in the store.
 
-## Committees and groups (4)
+## Committees and groups (3)
 
-- **Committees:** Standing Senate Committee on Energy, the Environment and Natural Resources (Chair); Standing Senate Committee on Foreign Affairs and International Trade (Member).
+- **Committees:** Standing Senate Committee on Energy, the Environment and Natural Resources (Chair).
 - **Cross-party groups:** Canada-United Kingdom Inter-Parliamentary Association (Member); Canadian Group of the Inter-Parliamentary Union (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -108,7 +108,7 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 78 of 86 sitting(s) (5 excused or with a reason given), 2025-05-26 to 2026-06-18.
+- **Plenary**: present at 80 of 88 sitting(s) (5 excused or with a reason given), 2025-05-26 to 2026-09-29.
 - **The Standing Senate Committee on Human Rights**: attended 6 sitting(s) as a member (absences not recorded), 2025-10-20 to 2025-12-08.
 - **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 2 sitting(s) as a member (absences not recorded), 2025-11-17 to 2025-11-18.
 

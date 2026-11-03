@@ -45,17 +45,17 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 21 May 2026 | [Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural places)](https://sencanada.ca/en/content/sen/committee/451/ridr/19ev-57706-e) | Senate committee RIDR | 5 | free speech and civil liberties, religious freedom |
 | 20 May 2026 | [Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural places)](https://sencanada.ca/en/content/sen/committee/451/ridr/18ev-57705-e) | Senate committee RIDR | 21 | free speech and civil liberties, religious freedom |
 
-## Committees and groups (14)
+## Committees and groups (13)
 
-- **Committees:** Standing Senate Committee on National Security, Defence and Veterans Affairs (Deputy Chair); Subcommittee on Diversity (Member).
+- **Committees:** Subcommittee on Diversity (Member).
 - **Cross-party groups:** Canada-Africa Parliamentary Association (Member); Canada-China Legislative Association (Member); Canada-Europe Parliamentary Association (Member); Canada-France Inter-Parliamentary Association (Member); Canada-Japan Inter-Parliamentary Group (Member); Canada-United Kingdom Inter-Parliamentary Association (Member); Canada-United States Inter-Parliamentary Group (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Member); Canadian NATO Parliamentary Association (Member); Canadian Section of ParlAmericas (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 64 of 86 sitting(s) (10 excused or with a reason given), 2025-05-26 to 2026-06-18.
-- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 15 of 25 sitting(s), 2025-10-20 to 2026-10-26.
+- **Plenary**: present at 66 of 88 sitting(s) (10 excused or with a reason given), 2025-05-26 to 2026-09-29.
+- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 15 sitting(s) as a member (absences not recorded), 2025-10-20 to 2026-10-26.
 - **The Standing Senate Committee on Human Rights**: attended 5 sitting(s) as a member (absences not recorded), 2026-05-04 to 2026-05-28.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.

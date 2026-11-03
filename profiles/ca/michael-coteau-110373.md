@@ -17,7 +17,7 @@ Party spells, as the source dates them: Liberal (20 September 2021 to now).
 ## 5CA placement
 
 - Abortion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
-- Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 24 months ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
 - Parental rights education (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).

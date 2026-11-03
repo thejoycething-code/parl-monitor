@@ -94,7 +94,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 ## Committees and groups (3)
 
-- **Committees:** Standing Committee on Public Safety and National Security (Member, present at meeting 50 (7 October 2026); derived from the evidence).
+- **Committees:** Standing Committee on Public Safety and National Security (Member, present at meeting 51 (21 October 2026); derived from the evidence).
 - **Cross-party groups:** Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian NATO Parliamentary Association (Counsellors).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

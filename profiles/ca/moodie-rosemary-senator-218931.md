@@ -78,9 +78,9 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 11 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/027db_2021-02-11-e) | Senate | 2 | assisted dying |
 | 10 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/026db_2021-02-10-e) | Senate | 1 | assisted dying, organ donation |
 
-## Committees and groups (7)
+## Committees and groups (8)
 
-- **Committees:** Standing Senate Committee on Social Affairs, Science and Technology (Chair); Subcommittee on Diversity (Chair).
+- **Committees:** Standing Committee on Internal Economy, Budgets and Administration (Member); Standing Senate Committee on Social Affairs, Science and Technology (Chair); Subcommittee on Diversity (Chair).
 - **Cross-party groups:** Canada-CARICOM Parliamentary Friendship Group (Chair or contact); Canada-Europe Parliamentary Association (Member); Canadian Branch of the Commonwealth Parliamentary Association (Vice-Chairs); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

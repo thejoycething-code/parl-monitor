@@ -19,7 +19,7 @@ Party spells, as the source dates them: Conservative (28 April 2025 to now).
 - Assisted dying (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 weeks ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
-- Sex based rights (House of Commons): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, not signed off), 3 weeks ago; thin (only 1 evidence item on record)).
+- Sex based rights (House of Commons): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, not signed off), 4 weeks ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
@@ -83,7 +83,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 ## Committees and groups (10)
 
-- **Committees:** Special Joint Committee on Medical Assistance in Dying (Member, present at meeting 7 (5 May 2026); derived from the evidence); Standing Committee on Canadian Heritage (Member, present at meeting 46 (8 October 2026); derived from the evidence); Standing Committee on Justice and Human Rights (Member, present at meeting 39 (8 October 2026); derived from the evidence).
+- **Committees:** Special Joint Committee on Medical Assistance in Dying (Member, present at meeting 7 (5 May 2026); derived from the evidence); Standing Committee on Canadian Heritage (Member, present at meeting 46 (8 October 2026); derived from the evidence); Standing Committee on Justice and Human Rights (Member, present at meeting 40 (22 October 2026); derived from the evidence).
 - **Cross-party groups:** Canada-Europe Parliamentary Association (Member); Canada-Japan Inter-Parliamentary Group (Members); Canada-United Kingdom Inter-Parliamentary Association (Member); Canada-United States Inter-Parliamentary Group (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian NATO Parliamentary Association (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

@@ -80,7 +80,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 ## Committees and groups (3)
 
-- **Committees:** Standing Committee on Health (Vice-Chair, present at meeting 37 (7 October 2026); derived from the evidence).
+- **Committees:** Standing Committee on Health (Vice-Chair, present at meeting 38 (21 October 2026); derived from the evidence).
 - **Cross-party groups:** Canada-Japan Inter-Parliamentary Group (Member); Canadian NATO Parliamentary Association (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

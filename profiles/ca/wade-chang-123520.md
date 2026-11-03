@@ -69,7 +69,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 ## Committees and groups (8)
 
-- **Committees:** Standing Committee on Access to Information, Privacy and Ethics (Member, present at meeting 49 (7 July 2026); derived from the evidence); Standing Committee on Justice and Human Rights (Member, present at meeting 39 (8 October 2026); derived from the evidence).
+- **Committees:** Standing Committee on Access to Information, Privacy and Ethics (Member, present at meeting 49 (7 July 2026); derived from the evidence); Standing Committee on Justice and Human Rights (Member, present at meeting 40 (22 October 2026); derived from the evidence).
 - **Cross-party groups:** Canada-Africa Parliamentary Association (Member); Canada-Europe Parliamentary Association (Member); Canada-Japan Inter-Parliamentary Group (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

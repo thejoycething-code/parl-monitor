@@ -99,9 +99,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 42 earlier debate(s) are in the store.
 
-## Committees and groups (10)
+## Committees and groups (8)
 
-- **Committees:** Standing Committee on Justice and Human Rights (Member, present at meeting 39 (8 October 2026); derived from the evidence); Standing Committee on Public Safety and National Security (Member, present at meeting 50 (7 October 2026); derived from the evidence).
 - **Cross-party groups:** Canada-Australia-New Zealand Parliamentary Friendship Group (Chair or contact); Canada-Europe Parliamentary Association (Member); Canada-United Kingdom Inter-Parliamentary Association (Member); Canada-United States Inter-Parliamentary Group (Vice-Chairs); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Member); Canadian NATO Parliamentary Association (Member); Canadian Section of ParlAmericas (Counsellors).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

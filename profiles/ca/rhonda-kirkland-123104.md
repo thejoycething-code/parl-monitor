@@ -51,12 +51,13 @@ Every vote:
 | 10 Mar 2026 | Nay | Conservative (at the vote) | [Government Business No. 6 (Proceedings on Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious…](https://www.ourcommons.ca/members/en/votes/45/1/84) | free speech and civil liberties, religious freedom, tier 2 |
 | 24 Sep 2025 | Yea | Conservative (at the vote) | [Opposition Motion (Constitutional powers of Quebec and the provinces)](https://www.ourcommons.ca/members/en/votes/45/1/38) · bill's areas · their vote meant: to adopt the opposition day motion (Constitutional powers of Quebec and the provinces) (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 
-## Debates on our ground they spoke in (4)
+## Debates on our ground they spoke in (5)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 29 Oct 2026 | [Safe Social Media Act (Bill C-34)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-158/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 15 Jun 2026 | [Combatting Hate Act - Bill C-9 - Time Allocation Motion](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-136/hansard) | House of Commons | 1 | free speech and civil liberties, religious freedom |
 | 7 May 2026 | [Bill C-22, An Act respecting lawful access](https://www.ourcommons.ca/DocumentViewer/en/45-1/SECU/meeting-37/evidence) | House of Commons committee SECU | 1 | free speech and civil liberties |
 | 25 Nov 2025 | [Bill C-12](https://www.ourcommons.ca/DocumentViewer/en/45-1/SECU/meeting-15/evidence) | House of Commons committee SECU | 1 | organ donation |
@@ -64,7 +65,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 ## Committees and groups (7)
 
-- **Committees:** Standing Committee on Public Safety and National Security (Member, present at meeting 50 (7 October 2026); derived from the evidence).
+- **Committees:** Standing Committee on Public Safety and National Security (Member, present at meeting 51 (21 October 2026); derived from the evidence).
 - **Cross-party groups:** Canada-Europe Parliamentary Association (Member); Canada-United Kingdom Inter-Parliamentary Association (Member); Canada-United States Inter-Parliamentary Group (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian NATO Parliamentary Association (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

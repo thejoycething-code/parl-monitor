@@ -86,7 +86,7 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 80 of 86 sitting(s), 2025-05-26 to 2026-06-18.
+- **Plenary**: present at 82 of 88 sitting(s), 2025-05-26 to 2026-09-29.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 

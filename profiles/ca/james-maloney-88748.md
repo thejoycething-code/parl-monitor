@@ -93,9 +93,9 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 26 earlier debate(s) are in the store.
 
-## Committees and groups (8)
+## Committees and groups (9)
 
-- **Committees:** Special Joint Committee on Medical Assistance in Dying (Member, present at meeting 7 (5 May 2026); derived from the evidence).
+- **Committees:** Special Joint Committee on Medical Assistance in Dying (Member, present at meeting 7 (5 May 2026); derived from the evidence); Standing Committee on Justice and Human Rights (Member, present at meeting 40 (22 October 2026); derived from the evidence).
 - **Cross-party groups:** Canada-Europe Parliamentary Association (President); Canada-United Kingdom Inter-Parliamentary Association (Members); Canada-United States Inter-Parliamentary Group (Vice-Chairs); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Member); Canadian NATO Parliamentary Association (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

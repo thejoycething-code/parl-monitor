@@ -63,12 +63,13 @@ The latest 20:
 
 36 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (25)
+## Debates on our ground they spoke in (26)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 30 Oct 2026 | [Medical Assistance in Dying Safeguards Act (Bill C-41)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-159/hansard) | House of Commons | 4 | assisted dying |
 | 7 May 2026 | [Main Estimates 2026-27](https://www.ourcommons.ca/DocumentViewer/en/45-1/ETHI/meeting-41/evidence) | House of Commons committee ETHI | 1 | free speech and civil liberties |
 | 26 Jan 2026 | [Challenges Posed by Artificial Intelligence and its Regulation](https://www.ourcommons.ca/DocumentViewer/en/45-1/ETHI/meeting-24/evidence) | House of Commons committee ETHI | 1 | free speech and civil liberties |
 | 31 Oct 2025 | [Citizenship Act (Bill C-3)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-48/hansard) | House of Commons | 1 | free speech and civil liberties |
@@ -88,9 +89,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 15 Dec 2021 | [Petitions - Human Organ Trafficking](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-18/hansard) | House of Commons | 1 | organ donation |
 | 11 May 2021 | [Canadian Heritage](https://www.ourcommons.ca/DocumentViewer/en/43-2/house/sitting-99/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 23 Feb 2021 | [Criminal Code](https://www.ourcommons.ca/DocumentViewer/en/43-2/house/sitting-64/hansard) | House of Commons | 1 | assisted dying |
-| 30 Nov 2020 | [Criminal Code (Bill C-7)](https://www.ourcommons.ca/DocumentViewer/en/43-2/house/sitting-39/hansard) | House of Commons | 3 | assisted dying |
 
-5 earlier debate(s) are in the store.
+6 earlier debate(s) are in the store.
 
 ## Committees and groups (5)
 

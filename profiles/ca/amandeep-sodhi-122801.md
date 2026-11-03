@@ -53,7 +53,7 @@ Every vote:
 
 ## Committees and groups (1)
 
-- **Committees:** Standing Committee on Public Safety and National Security (Member, present at meeting 50 (7 October 2026); derived from the evidence).
+- **Committees:** Standing Committee on Public Safety and National Security (Member, present at meeting 51 (21 October 2026); derived from the evidence).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

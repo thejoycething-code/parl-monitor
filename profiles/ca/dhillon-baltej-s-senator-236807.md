@@ -45,17 +45,18 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 8 Oct 2025 | [Bill S-209, An Act to restrict young persons’ online access to pornographic material](https://sencanada.ca/en/content/sen/committee/451/lcjc/06ev-57246-e) | Senate committee LCJC | 1 | free speech and civil liberties |
 | 1 Oct 2025 | [Bill S-209, An Act to restrict young persons’ online access to pornographic material](https://sencanada.ca/en/content/sen/committee/451/lcjc/04ev-57219-e) | Senate committee LCJC | 1 | free speech and civil liberties |
 
-## Committees and groups (5)
+## Committees and groups (6)
 
-- **Committees:** Standing Senate Committee on Fisheries and Oceans (Deputy Chair); Standing Senate Committee on Legal and Constitutional Affairs (Member).
+- **Committees:** Standing Senate Committee on Fisheries and Oceans (Deputy Chair); Standing Senate Committee on Legal and Constitutional Affairs (Member); Standing Senate Committee on National Security, Defence and Veterans Affairs (Member).
 - **Cross-party groups:** Canada-United States Inter-Parliamentary Group (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian NATO Parliamentary Association (Counsellors).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 71 of 86 sitting(s) (11 excused or with a reason given), 2025-05-26 to 2026-06-18.
+- **Plenary**: present at 73 of 88 sitting(s) (11 excused or with a reason given), 2025-05-26 to 2026-09-29.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 38 of 56 sitting(s), 2025-09-24 to 2026-10-22.
+- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 0 of 25 sitting(s), 2025-10-20 to 2026-10-26.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 

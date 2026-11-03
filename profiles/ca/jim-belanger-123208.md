@@ -50,12 +50,13 @@ Every vote:
 | 23 Mar 2026 | Nay | Conservative (at the vote) | [Concurrence at report stage of Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural…](https://www.ourcommons.ca/members/en/votes/45/1/86) · **watched** · **with us** (confirmed reading) · their vote meant: against approving it at report stage (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 | 10 Mar 2026 | Nay | Conservative (at the vote) | [Government Business No. 6 (Proceedings on Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious…](https://www.ourcommons.ca/members/en/votes/45/1/84) | free speech and civil liberties, religious freedom, tier 2 |
 
-## Debates on our ground they spoke in (1)
+## Debates on our ground they spoke in (2)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 29 Oct 2026 | [Safe Social Media Act (Bill C-34)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-158/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 26 Mar 2026 | [Petitions - Medical Assistance in Dying](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-100/hansard) | House of Commons | 1 | assisted dying |
 
 ## Notes

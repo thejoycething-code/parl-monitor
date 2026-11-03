@@ -73,7 +73,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 ## Attendance
 
-- **Plenary**: present at 84 of 86 sitting(s) (2 excused or with a reason given), 2025-05-26 to 2026-06-18.
+- **Plenary**: present at 86 of 88 sitting(s) (2 excused or with a reason given), 2025-05-26 to 2026-09-29.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 

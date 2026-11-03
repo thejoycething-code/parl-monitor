@@ -62,12 +62,13 @@ The latest 20:
 
 24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (10)
+## Debates on our ground they spoke in (11)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 29 Oct 2026 | [Safe Social Media Act (Bill C-34)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-158/hansard) | House of Commons | 1 | parental rights and education, free speech and civil liberties |
 | 23 Mar 2026 | [Combatting Hate Act - Motions in Amendment](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-97/hansard) | House of Commons | 4 | free speech and civil liberties, religious freedom |
 | 10 Mar 2026 | [Government Business No. 6 - Proceedings on Bill C-9 - Motion That Debate Be Not Further Adjourned (Bill C-9)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-93/hansard) | House of Commons | 2 | abortion, free speech and civil liberties, religious freedom |
 | 10 Dec 2024 | [Scholars at Risk](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-386/hansard) | House of Commons | 1 | free speech and civil liberties |

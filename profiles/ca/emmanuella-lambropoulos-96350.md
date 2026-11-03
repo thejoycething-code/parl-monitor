@@ -17,7 +17,7 @@ Party spells, as the source dates them: Liberal (3 April 2017 to now).
 ## 5CA placement
 
 - Abortion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
-- Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 24 months ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, human-confirmed reading)).
 - Conversion practices (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
@@ -83,7 +83,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 ## Committees and groups (2)
 
-- **Committees:** Standing Committee on the Status of Women (Member, present at meeting 47 (23 September 2026); derived from the evidence).
+- **Committees:** Standing Committee on the Status of Women (Vice-Chair, present at meeting 50 (21 October 2026); derived from the evidence).
 - **Cross-party groups:** Canada-Greece Friendship Group (Chair or contact).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

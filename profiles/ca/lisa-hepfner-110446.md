@@ -62,12 +62,13 @@ The latest 20:
 
 24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (19)
+## Debates on our ground they spoke in (20)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 22 Oct 2026 | [Bill C-223, An Act to amend the Divorce Act; Committee Business](https://www.ourcommons.ca/DocumentViewer/en/45-1/JUST/meeting-40/evidence) | House of Commons committee JUST | 1 | conversion practices |
 | 11 Jun 2026 | [Combatting Hate Act (Bill C-9)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-134/hansard) | House of Commons | 1 | free speech and civil liberties, religious freedom |
 | 23 Oct 2025 | [Keeping Children Safe Act (Bill C-223)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-42/hansard) | House of Commons | 1 | conversion practices |
 | 16 Dec 2024 | [Hate Motivated Violence Targeting the 2SLGBTQI+ Community](https://www.ourcommons.ca/DocumentViewer/en/44-1/FEWO/meeting-139/evidence) | House of Commons committee FEWO | 2 | free speech and civil liberties |

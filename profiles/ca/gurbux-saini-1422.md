@@ -59,6 +59,12 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 21 Sep 2026 | [Islamophobia](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-140/hansard) | House of Commons | 1 | free speech and civil liberties, religious freedom |
 | 1 Jun 2026 | [Homelessness in Canada](https://www.ourcommons.ca/DocumentViewer/en/45-1/HUMA/meeting-39/evidence) | House of Commons committee HUMA | 1 | marriage and family |
 
+## Committees and groups (1)
+
+- **Committees:** Standing Committee on Human Resources, Skills and Social Development and the Status of Persons with Disabilities (Member, present at meeting 50 (22 October 2026); derived from the evidence).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Declared interests (34)
 
 | Category | Interest | Function | Paid | Period |

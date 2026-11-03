@@ -64,12 +64,13 @@ The latest 20:
 
 58 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (5)
+## Debates on our ground they spoke in (6)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 30 Oct 2026 | [Medical Assistance in Dying Safeguards Act (Bill C-41)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-159/hansard) | House of Commons | 5 | assisted dying |
 | 17 Apr 2024 | [Paul Brisson](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-301/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 13 Feb 2024 | [Government Business No. 34 - Proceedings on Bill C-62 - Proceedings on Bill C-62](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-281/hansard) | House of Commons | 1 | assisted dying |
 | 10 May 2022 | [Business of Supply - Opposition Motion - Change to Standing Order 30 Regarding the Prayer](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-68/hansard) | House of Commons | 1 | abortion |

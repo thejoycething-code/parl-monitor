@@ -100,8 +100,9 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 548 earlier debate(s) are in the store.
 
-## Committees and groups (4)
+## Committees and groups (5)
 
+- **Committees:** Standing Committee on Human Resources, Skills and Social Development and the Status of Persons with Disabilities (Member, present at meeting 50 (22 October 2026); derived from the evidence).
 - **Cross-party groups:** **Canada-Holy See Parliamentary Friendship Group (Chair or contact)** (on our ground: the Canada-Holy See Parliamentary Friendship Group); Canada-Africa Parliamentary Association (Vice-Chairs); Canada-Uyghur Parliamentary Friendship Group (Chair or contact); Canadian Group of the Inter-Parliamentary Union (Members).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

@@ -62,12 +62,13 @@ The latest 20:
 
 81 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (101)
+## Debates on our ground they spoke in (102)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 30 Oct 2026 | [Medical Assistance in Dying Safeguards Act (Bill C-41)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-159/hansard) | House of Commons | 1 | assisted dying |
 | 28 Oct 2026 | [Safe Social Media Act (Bill C-34)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-157/hansard) | House of Commons | 2 | parental rights and education, free speech and civil liberties |
 | 16 Jun 2026 | [Combatting Hate Act (Bill C-9)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-137/hansard) | House of Commons | 3 | free speech and civil liberties, religious freedom |
 | 15 Jun 2026 | [Combatting Hate Act - Bill C-9 - Time Allocation Motion](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-136/hansard) | House of Commons | 1 | free speech and civil liberties, religious freedom |
@@ -87,9 +88,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 19 Oct 2023 | [Bill S-12, An Act to amend the Criminal Code](https://www.ourcommons.ca/DocumentViewer/en/44-1/JUST/meeting-78/evidence) | House of Commons committee JUST | 5 | abortion, free speech and civil liberties |
 | 16 Oct 2023 | [Former Parliamentarians](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-232/hansard) | House of Commons | 1 | abortion |
 | 20 Sep 2023 | [Criminal Code](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-221/hansard) | House of Commons | 1 | abortion |
-| 20 Jun 2023 | [Online News Act (Bill C-18)](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-217/hansard) | House of Commons | 1 | free speech and civil liberties |
 
-81 earlier debate(s) are in the store.
+82 earlier debate(s) are in the store.
 
 ## Declared interests (8)
 

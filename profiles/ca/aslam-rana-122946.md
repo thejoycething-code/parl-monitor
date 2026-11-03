@@ -59,6 +59,12 @@ The edition's debates on our ground where the record names them as a speaker: a 
 |---|---|---|---|---|
 | 5 Dec 2025 | [Criminal Code](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-68/hansard) | House of Commons | 1 | abortion, assisted dying |
 
+## Committees and groups (1)
+
+- **Committees:** Standing Committee on Health (Member, present at meeting 38 (21 October 2026); derived from the evidence).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Declared interests (14)
 
 | Category | Interest | Function | Paid | Period |

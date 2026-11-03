@@ -5,13 +5,14 @@
    "2026-10-22 tools/country_briefs.py refreshed by the builder",
    "2026-10-23 tools/country_briefs.py refreshed by the builder",
    "2026-10-27 tools/country_briefs.py refreshed by the builder",
-   "2026-10-29 tools/country_briefs.py refreshed by the builder"
+   "2026-10-29 tools/country_briefs.py refreshed by the builder",
+   "2026-11-03 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "0ab00d9cda515fd6fc389c9964bb3ccf1c2ae07d01054538424547ee64cd3f02",
+  "content": "100ea68248c14dbbd2561135afdbba0767be379dabb696eeb479cfe41c403650",
   "generated": "2026-10-21",
   "key": "45-1/S-240",
   "ready": false,
-  "sha": "c88b5a30683cc3974d76b480e26a395bc0fc237231678ea0079d3b278ded7dac",
+  "sha": "8cfa24d12808ac23a854e9b734ab86155284fe725cf9238875b28179bb35b9ca",
   "title": "An Act to amend the Criminal Code (declaration of exception pursuant to subsection 33(1) of the Charter for mandatory minimum sentences for child sexual abuse and exploitation material offences)"
  },
  "ca-an-act-to-amend-the-criminal-code-medical-assist-45-1-c-218": {
@@ -33,24 +34,37 @@
    "2026-10-22 tools/country_briefs.py refreshed by the builder",
    "2026-10-23 tools/country_briefs.py refreshed by the builder",
    "2026-10-27 tools/country_briefs.py refreshed by the builder",
-   "2026-10-29 tools/country_briefs.py refreshed by the builder"
+   "2026-10-29 tools/country_briefs.py refreshed by the builder",
+   "2026-11-03 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "dce22430b32d2215ae53ed032ce95570b6afd8ce8d62d59751f70d2ec85bd346",
+  "content": "4dff17b32ab6535e889528dd2f4d847b30d50a2deb4ac338fbee9fc2a8ec652d",
   "generated": "2026-10-21",
   "key": "45-1/S-231",
   "ready": false,
-  "sha": "4114f4888c3f163509e1c927a5e75843501d490c3569ada0bdafc9c37427eeb7",
+  "sha": "f1176b228e588e97598f387a54fe84d650b8058394f8ebdca15ba36baf5feafa",
   "title": "An Act to amend the Criminal Code (medical assistance in dying)"
  },
  "ca-medical-assistance-in-dying-safeguards-act-45-1-c-41": {
   "changelog": [
-   "2026-10-29 tools/country_briefs.py drafted every cell"
+   "2026-10-29 tools/country_briefs.py drafted every cell",
+   "2026-11-03 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "57c7e5d6cdc3d5e16a04a0952b889cc8501c6d4b22a319d7979f901cbb35350d",
+  "content": "0ce0c3af045cfb1f2ae3afe0ef0c07ef3f2c7340283496ed2988ae11d6a8cdce",
   "generated": "2026-10-29",
   "key": "45-1/C-41",
   "ready": false,
-  "sha": "3321c9d076059e6b813be77680ebe6401c95ed88a1885055224740a54a85ae8d",
+  "sha": "4f3618a80d2bb4aaf697982ac554b84a0e62373d4322b7667cf0c71baefebaa1",
   "title": "Medical Assistance in Dying Safeguards Act"
+ },
+ "ca-safe-social-media-act-45-1-c-34": {
+  "changelog": [
+   "2026-11-03 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "7744a5bd6972fb6939e346e6a1949f70009bfd8332a93bf08f4bdd801b05620f",
+  "generated": "2026-11-03",
+  "key": "45-1/C-34",
+  "ready": false,
+  "sha": "1d5a1e3afd82bf53c2b3142c864a59ab192ba27637d365fd6cca9320143a3c74",
+  "title": "Safe Social Media Act"
  }
 }

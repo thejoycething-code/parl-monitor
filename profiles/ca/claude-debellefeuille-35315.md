@@ -96,7 +96,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 ## Committees and groups (4)
 
-- **Committees:** Standing Committee on Public Safety and National Security (Vice-Chair, present at meeting 50 (7 October 2026); derived from the evidence); Standing Joint Committee for the Scrutiny of Regulations (Member, present at meeting 6 (25 May 2026); derived from the minutes).
+- **Committees:** Standing Committee on Public Safety and National Security (Vice-Chair, present at meeting 51 (21 October 2026); derived from the evidence); Standing Joint Committee for the Scrutiny of Regulations (Member, present at meeting 6 (25 May 2026); derived from the minutes).
 - **Cross-party groups:** Canada-France Inter-Parliamentary Association (Members); Canadian Branch of the Assemblée parlementaire de la Francophonie (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

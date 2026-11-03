@@ -63,12 +63,14 @@ The latest 20:
 
 80 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (29)
+## Debates on our ground they spoke in (31)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 30 Oct 2026 | [Medical Assistance in Dying](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-159/hansard) | House of Commons | 1 | assisted dying |
+| 30 Oct 2026 | [Medical Assistance in Dying Safeguards Act (Bill C-41)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-159/hansard) | House of Commons | 1 | assisted dying |
 | 9 Dec 2024 | [Freedom of Religion](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-385/hansard) | House of Commons | 1 | religious freedom |
 | 18 Sep 2024 | [Canadian Transplant Society](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-338/hansard) | House of Commons | 1 | organ donation |
 | 6 Nov 2023 | [Petitions - Falun Gong](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-247/hansard) | House of Commons | 1 | organ donation |
@@ -87,10 +89,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 4 Dec 2017 | [Middle Eastern Christians](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-244/hansard) | House of Commons | 1 | religious freedom |
 | 31 May 2016 | [Petitions - Falun Gong](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-62/hansard) | House of Commons | 1 | organ donation |
 | 3 May 2016 | [Criminal Code (Bill C-14)](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-47/hansard) | House of Commons | 1 | assisted dying |
-| 24 Feb 2015 | [Business of Supply - Opposition Motion - Special Committee on Physician-Assisted Dying](https://www.ourcommons.ca/DocumentViewer/en/41-2/house/sitting-178/hansard) | House of Commons | 1 | assisted dying |
-| 4 Nov 2014 | [Falun Gong and Falun Dafa](https://www.ourcommons.ca/DocumentViewer/en/41-2/house/sitting-138/hansard) | House of Commons | 1 | organ donation |
 
-9 earlier debate(s) are in the store.
+11 earlier debate(s) are in the store.
 
 ## Committees and groups (9)
 

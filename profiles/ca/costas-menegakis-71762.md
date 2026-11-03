@@ -63,12 +63,14 @@ The latest 20:
 
 15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (6)
+## Debates on our ground they spoke in (8)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 30 Oct 2026 | [Medical Assistance in Dying Safeguards Act (Bill C-41)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-159/hansard) | House of Commons | 6 | assisted dying |
+| 29 Oct 2026 | [Religious Freedom](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-158/hansard) | House of Commons | 1 | religious freedom |
 | 16 Jun 2026 | [Combatting Hate Act (Bill C-9)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-137/hansard) | House of Commons | 2 | free speech and civil liberties, religious freedom |
 | 1 Oct 2025 | [Combatting Hate Act (Bill C-9)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-31/hansard) | House of Commons | 1 | free speech and civil liberties, religious freedom |
 | 5 May 2015 | [Iran Accountability Week](https://www.ourcommons.ca/DocumentViewer/en/41-2/house/sitting-207/hansard) | House of Commons | 1 | free speech and civil liberties |

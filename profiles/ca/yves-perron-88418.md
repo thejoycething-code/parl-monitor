@@ -63,12 +63,13 @@ The latest 20:
 
 35 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (20)
+## Debates on our ground they spoke in (21)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 30 Oct 2026 | [Medical Assistance in Dying Safeguards Act (Bill C-41)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-159/hansard) | House of Commons | 10 | assisted dying |
 | 11 Jun 2026 | [Combatting Hate Act (Bill C-9)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-134/hansard) | House of Commons | 1 | free speech and civil liberties, religious freedom |
 | 9 Dec 2024 | [Business of Supply - Opposition Motion - Federal Sales Tax on New Homes](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-385/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 23 Sep 2024 | [Online Harms Act (Bill C-63)](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-341/hansard) | House of Commons | 1 | parental rights and education, free speech and civil liberties |
@@ -88,7 +89,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 27 Oct 2020 | [Criminal Code (Bill C-6)](https://www.ourcommons.ca/DocumentViewer/en/43-2/house/sitting-20/hansard) | House of Commons | 1 | conversion practices |
 | 26 Oct 2020 | [Criminal Code](https://www.ourcommons.ca/DocumentViewer/en/43-2/house/sitting-19/hansard) | House of Commons | 1 | conversion practices |
 | 13 May 2020 | [Canadian Dairy Commission Act](https://www.ourcommons.ca/DocumentViewer/en/43-1/house/sitting-36/hansard) | House of Commons | 1 | assisted dying |
-| 27 Feb 2020 | [Criminal Code (Bill C-7)](https://www.ourcommons.ca/DocumentViewer/en/43-1/house/sitting-25/hansard) | House of Commons | 3 | assisted dying |
+
+1 earlier debate(s) are in the store.
 
 ## Committees and groups (5)
 

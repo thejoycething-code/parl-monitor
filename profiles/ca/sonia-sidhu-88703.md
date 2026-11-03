@@ -85,8 +85,9 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 31 May 2016 | [Criminal Code](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-62/hansard) | House of Commons | 1 | assisted dying |
 | 17 Feb 2016 | [Committee Business](https://www.ourcommons.ca/DocumentViewer/en/42-1/HESA/meeting-2/evidence) | House of Commons committee HESA | 1 | organ donation |
 
-## Committees and groups (8)
+## Committees and groups (9)
 
+- **Committees:** Standing Committee on Health (Member, present at meeting 38 (21 October 2026); derived from the evidence).
 - **Cross-party groups:** Canada-Africa Parliamentary Association (Member); Canada-Europe Parliamentary Association (Member); Canada-Nepal Parliamentary Friendship Group (Chair or contact); Canada-United States Inter-Parliamentary Group (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian NATO Parliamentary Association (Member); Canadian Section of ParlAmericas (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

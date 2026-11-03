@@ -61,7 +61,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 ## Committees and groups (1)
 
-- **Committees:** Standing Committee on Human Resources, Skills and Social Development and the Status of Persons with Disabilities (Member, present at meeting 49 (20 October 2026); derived from the evidence).
+- **Committees:** Standing Committee on Human Resources, Skills and Social Development and the Status of Persons with Disabilities (Member, present at meeting 50 (22 October 2026); derived from the evidence).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

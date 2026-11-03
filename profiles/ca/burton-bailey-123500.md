@@ -70,6 +70,12 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 9 Oct 2025 | [Briefing by the Minister of Health on her Mandate Letter](https://www.ourcommons.ca/DocumentViewer/en/45-1/HESA/meeting-5/evidence) | House of Commons committee HESA | 1 | free speech and civil liberties |
 | 19 Jun 2012 | [Privacy and social media; Committee Business](https://www.ourcommons.ca/DocumentViewer/en/41-1/ETHI/meeting-46/evidence) | House of Commons committee ETHI | 1 | free speech and civil liberties |
 
+## Committees and groups (1)
+
+- **Committees:** Standing Committee on Health (Member, present at meeting 38 (21 October 2026); derived from the evidence).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Declared interests (3)
 
 | Category | Interest | Function | Paid | Period |

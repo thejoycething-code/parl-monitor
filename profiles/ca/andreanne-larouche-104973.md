@@ -94,7 +94,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 ## Committees and groups (3)
 
-- **Committees:** Standing Committee on Human Resources, Skills and Social Development and the Status of Persons with Disabilities (Vice-Chair, present at meeting 49 (20 October 2026); derived from the evidence); Standing Committee on the Status of Women (Vice-Chair, present at meeting 47 (23 September 2026); derived from the evidence).
+- **Committees:** Standing Committee on Human Resources, Skills and Social Development and the Status of Persons with Disabilities (Vice-Chair, present at meeting 50 (22 October 2026); derived from the evidence); Standing Committee on the Status of Women (Vice-Chair, present at meeting 50 (21 October 2026); derived from the evidence).
 - **Cross-party groups:** Canadian Group of the Inter-Parliamentary Union (Second Vice-President).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

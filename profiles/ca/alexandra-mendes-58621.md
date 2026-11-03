@@ -79,11 +79,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (5)
+## Declared interests (4)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
-| Gift or other benefit | 2 tickets to attend the 5th Edition of the Mother's Day Luncheon Benefit Event Montreal Diet Dispensary: Mr. Sean Finn, Executive Vice-President, Corporate Services and Chief Legal Officer of CN ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=00f2e3ad-373a-e711-ae68-000e1e0776f0), made public 16 May 2017) | Invited in my capacity as Member of Parliament |  | 2017-05-12 to now |
 | Gift or other benefit | Two tickets for the Coppélia Shanghai ballet: The Consulate General of the People's Republic of China in Montreal and les Grands Ballets Canadiens de Montréal ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=e61c3b69-0cc5-e511-aefb-002655368060), made public 29 January 2016) | Offered as a normal expression of courtesy that normally accompanies the Member's position |  | 2016-01-25 to now |
 | Gift or other benefit | Two tickets to the Three Star Gala of the McGill University Health Centre Foundation: Ms. Susannah Tam, Canada China Heart-to-Heart Foundation ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=ddd25f83-ab18-e811-8337-000e1e0776f0), made public 22 February 2018) | Offered in my role as Member of Parliament |  |  |
 | Liabilities | Mortgage with Scotiabank, with another individual |  |  |  |

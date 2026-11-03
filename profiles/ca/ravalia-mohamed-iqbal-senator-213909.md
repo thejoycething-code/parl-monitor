@@ -75,9 +75,9 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 8 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/024db_2021-02-08-e) | Senate | 1 | assisted dying |
 | 28 May 2019 | [Maternal, Newborn and Child Health Week](https://sencanada.ca/en/content/sen/chamber/421/debates/292db_2019-05-28-e) | Senate | 1 | abortion |
 
-## Committees and groups (13)
+## Committees and groups (12)
 
-- **Committees:** Standing Senate Committee on Foreign Affairs and International Trade (Member); Standing Senate Committee on National Security, Defence and Veterans Affairs (Member).
+- **Committees:** Standing Senate Committee on Foreign Affairs and International Trade (Member).
 - **Cross-party groups:** Canada-Africa Parliamentary Association (Member); Canada-China Legislative Association (Member); Canada-Europe Parliamentary Association (Member); Canada-Japan Inter-Parliamentary Group (Member); Canada-United Kingdom Inter-Parliamentary Association (Members); Canada-United States Inter-Parliamentary Group (Member); Canada-Venezuela Parliamentary Friendship Group (Chair or contact); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Members); Canadian NATO Parliamentary Association (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -100,7 +100,7 @@ The register's own words; nothing here is a judgment of the interest.
 ## Attendance
 
 - **Plenary**: present at 82 of 86 sitting(s) (4 excused or with a reason given), 2025-05-26 to 2026-06-18.
-- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 3 of 25 sitting(s), 2025-10-20 to 2026-10-26.
+- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 3 sitting(s) as a member (absences not recorded), 2026-06-09 to 2026-10-26.
 - **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 1 sitting(s) (not a member), 2026-10-21 to 2026-10-21.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.

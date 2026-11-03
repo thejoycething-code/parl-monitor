@@ -79,8 +79,9 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 7 Jun 2021 | [Canadian Multiculturalism Act (Bill C-226)](https://www.ourcommons.ca/DocumentViewer/en/43-2/house/sitting-112/hansard) | House of Commons | 1 | religious freedom |
 | 7 Jun 2021 | [Committee Business; Statutory Review - Medical Assistance in Dying](https://www.parl.ca/DocumentViewer/en/43-2/AMAD/meeting-2/evidence) | House of Commons committee AMAD | 3 | assisted dying |
 
-## Committees and groups (14)
+## Committees and groups (15)
 
+- **Committees:** Standing Committee on Human Resources, Skills and Social Development and the Status of Persons with Disabilities (Member, present at meeting 50 (22 October 2026); derived from the evidence).
 - **Cross-party groups:** Canada-Africa Parliamentary Association (Member); Canada-China Legislative Association (Member); Canada-Europe Parliamentary Association (Member); Canada-France Inter-Parliamentary Association (Member); Canada-Greece Friendship Group (Chair or contact); Canada-Japan Inter-Parliamentary Group (Member); Canada-United Kingdom Inter-Parliamentary Association (Member); Canada-United States Inter-Parliamentary Group (Member); Canadian Branch of the Assemblée parlementaire de la Francophonie (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Member); Canadian NATO Parliamentary Association (Member); Canadian Section of ParlAmericas (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

@@ -75,9 +75,9 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 26 Mar 2015 | [Military Contribution Against ISIL](https://www.ourcommons.ca/DocumentViewer/en/41-2/house/sitting-190/hansard) | House of Commons | 1 | free speech and civil liberties, religious freedom |
 | 20 Apr 2010 | [Criminal Code (Bill C-384)](https://www.ourcommons.ca/DocumentViewer/en/40-3/house/sitting-29/hansard) | House of Commons | 1 | assisted dying |
 
-## Committees and groups (1)
+## Committees and groups (3)
 
-- **Cross-party groups:** Parliamentary Friends of the Ismaili Imamat (Chair or contact).
+- **Cross-party groups:** Canada-Europe Parliamentary Association (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Parliamentary Friends of the Ismaili Imamat (Chair or contact).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

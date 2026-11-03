@@ -95,7 +95,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 ## Committees and groups (5)
 
-- **Cross-party groups:** Canada-France Inter-Parliamentary Association (Member); Canada-Japan Inter-Parliamentary Group (Member); Canada-United States Inter-Parliamentary Group (Member); Canadian Branch of the Assemblée parlementaire de la Francophonie (Member); Canadian Group of the Inter-Parliamentary Union (Member).
+- **Cross-party groups:** Canada-France Inter-Parliamentary Association (Member); Canada-Japan Inter-Parliamentary Group (Members); Canada-United States Inter-Parliamentary Group (Member); Canadian Branch of the Assemblée parlementaire de la Francophonie (Member); Canadian Group of the Inter-Parliamentary Union (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

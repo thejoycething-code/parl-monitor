@@ -49,16 +49,16 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 25 May 2026 | [Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural places)](https://sencanada.ca/en/content/sen/committee/451/ridr/20ev-57708-e) | Senate committee RIDR | 1 | free speech and civil liberties, religious freedom |
 | 27 Oct 2025 | [Examine and report on antisemitism in Canada; Examine and report on aging out of foster care](https://sencanada.ca/en/content/sen/committee/451/ridr/04ev-57287-e) | Senate committee RIDR | 1 | free speech and civil liberties |
 
-## Committees and groups (2)
+## Committees and groups (3)
 
-- **Committees:** Standing Senate Committee on Human Rights (Member); Standing Senate Committee on Indigenous Peoples (Member).
+- **Committees:** Standing Senate Committee on Foreign Affairs and International Trade (Member); Standing Senate Committee on Human Rights (Member); Standing Senate Committee on Indigenous Peoples (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
 - **Plenary**: present at 57 of 83 sitting(s) (12 excused or with a reason given), 2025-05-29 to 2026-06-18.
-- **The Standing Senate Committee on Human Rights**: attended 16 of 23 sitting(s), 2025-10-20 to 2026-10-19.
+- **The Standing Senate Committee on Human Rights**: attended 17 of 24 sitting(s), 2025-10-20 to 2026-10-26.
 - **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 1 sitting(s) as a member (absences not recorded), 2026-02-05 to 2026-02-05.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.

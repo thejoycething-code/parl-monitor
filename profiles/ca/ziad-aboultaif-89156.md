@@ -69,12 +69,13 @@ The latest 20:
 |---|---|---|---|---|
 |  | [Canadian Organ Donor Registry Act](https://www.parl.ca/legisinfo/en/bill/42-1/c-223) | 42-1/C-223 | sponsor | organ donation |
 
-## Debates on our ground they spoke in (34)
+## Debates on our ground they spoke in (35)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 30 Oct 2026 | [Medical Assistance in Dying Safeguards Act (Bill C-41)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-159/hansard) | House of Commons | 3 | assisted dying |
 | 25 Mar 2026 | [Combatting Hate Act (Bill C-9)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-99/hansard) | House of Commons | 6 | free speech and civil liberties, religious freedom |
 | 23 Mar 2026 | [Combatting Hate Act - Motions in Amendment](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-97/hansard) | House of Commons | 1 | free speech and civil liberties, religious freedom |
 | 9 Mar 2026 | [Petitions - Religious Freedom](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-92/hansard) | House of Commons | 1 | free speech and civil liberties, religious freedom |
@@ -94,9 +95,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 19 Mar 2019 | [Petitions - Human Organ Trafficking](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-392/hansard) | House of Commons | 1 | organ donation |
 | 27 Nov 2018 | [Bill C-316; Committee Business](https://www.ourcommons.ca/DocumentViewer/en/42-1/HESA/meeting-125/evidence) | House of Commons committee HESA | 2 | organ donation |
 | 20 Sep 2018 | [Petitions - Human Organ Trafficking](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-322/hansard) | House of Commons | 1 | organ donation |
-| 9 May 2018 | [Organ Donation](https://www.ourcommons.ca/DocumentViewer/en/42-1/HESA/meeting-105/evidence) | House of Commons committee HESA | 2 | organ donation |
 
-14 earlier debate(s) are in the store.
+15 earlier debate(s) are in the store.
 
 ## Committees and groups (9)
 

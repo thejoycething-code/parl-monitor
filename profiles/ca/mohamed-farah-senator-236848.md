@@ -45,9 +45,9 @@ The edition's debates on our ground where the record names them as a speaker: a 
 |---|---|---|---|---|
 | 16 Jun 2026 | [Strong and Free Elections Act - Bill to Amend - Second Reading (Bill C-25)](https://sencanada.ca/en/content/sen/chamber/451/debates/084db_2026-06-16-e) | Senate | 1 | free speech and civil liberties |
 
-## Committees and groups (9)
+## Committees and groups (8)
 
-- **Committees:** Special Senate Committee on the Building Canada Strong Act (Member); Standing Senate Committee on Foreign Affairs and International Trade (Member); Standing Senate Committee on Transport and Communications (Member); Subcommittee on the Senate Estimates (Member).
+- **Committees:** Special Senate Committee on the Building Canada Strong Act (Member); Standing Senate Committee on Transport and Communications (Member); Subcommittee on the Senate Estimates (Member).
 - **Cross-party groups:** Canada-Africa Parliamentary Association (Directors); Canada-Europe Parliamentary Association (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Members).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

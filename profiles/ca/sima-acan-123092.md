@@ -60,9 +60,9 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 26 Mar 2026 | [An Act Respecting Cyber Security - Speaker's Ruling](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-100/hansard) | House of Commons | 2 | free speech and civil liberties |
 | 9 Dec 2025 | [Bill C-9, Combatting Hate Act](https://www.ourcommons.ca/DocumentViewer/en/45-1/JUST/meeting-14/evidence) | House of Commons committee JUST | 1 | free speech and civil liberties, religious freedom |
 
-## Committees and groups (9)
+## Committees and groups (8)
 
-- **Committees:** Standing Committee on Public Safety and National Security (Member, present at meeting 50 (7 October 2026); derived from the evidence); Standing Joint Committee for the Scrutiny of Regulations (Member, present at meeting 6 (25 May 2026); derived from the minutes).
+- **Committees:** Standing Joint Committee for the Scrutiny of Regulations (Member, present at meeting 6 (25 May 2026); derived from the minutes).
 - **Cross-party groups:** Canada-Europe Parliamentary Association (Members); Canada-United Kingdom Inter-Parliamentary Association (Member); Canada-United States Inter-Parliamentary Group (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian Group of the Inter-Parliamentary Union (Member); Canadian NATO Parliamentary Association (Counsellors).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

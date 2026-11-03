@@ -65,7 +65,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 ## Committees and groups (1)
 
-- **Committees:** Standing Committee on Health (Member, present at meeting 37 (7 October 2026); derived from the evidence).
+- **Committees:** Standing Committee on Health (Member, present at meeting 38 (21 October 2026); derived from the evidence).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

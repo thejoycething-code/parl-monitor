@@ -88,14 +88,13 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (13)
+## Declared interests (12)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
 | Activities | Director, Carvings Nunavut Inc |  |  |  |
 | Activities | Director, Nunavut Holdings Inc |  |  |  |
 | Assets | Sole ownership of two residential rental units in Iqaluit, Nunavut |  |  |  |
-| Gift or other benefit | Services of a non-partisan paid intern working in my Member's office from November 15, 2021 to March 18, 2022: Canadian Political Science Association ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=841cc1d7-daee-46bd-8e69-a2bcc28b3235), made public 20 January 2022) | Through the Parliamentary Internship Programme, interns interview the MP they choose to work with. The interns are university graduates who were trained by the House of Commons prior to working in Members' office |  | 2021-11-15 to now |
 | Investment in Private Corporations | Sole ownership of Carvings Nunavut Inc, a retail art gallery in Iqaluit, Nunavut |  |  |  |
 | Investment in Private Corporations | Sole ownership of Nunavut Holdings Inc, a construction and renovations company in Iqaluit, Nunavut |  |  |  |
 | Liabilities | Credit card with the Royal Bank of Canada |  |  |  |

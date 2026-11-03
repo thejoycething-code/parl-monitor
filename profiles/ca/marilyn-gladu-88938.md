@@ -70,12 +70,13 @@ The latest 20:
 |---|---|---|---|---|
 |  | [Framework on Palliative Care in Canada Act](https://www.parl.ca/legisinfo/en/bill/42-1/c-277) | 42-1/C-277 | sponsor | assisted dying |
 
-## Debates on our ground they spoke in (60)
+## Debates on our ground they spoke in (61)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 29 Oct 2026 | [Safe Social Media Act (Bill C-34)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-158/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 23 Mar 2026 | [Combatting Hate Act - Motions in Amendment](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-97/hansard) | House of Commons | 1 | free speech and civil liberties, religious freedom |
 | 10 Mar 2026 | [Government Business No. 6 - Proceedings on Bill C-9 - Motion That Debate Be Not Further Adjourned (Bill C-9)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-93/hansard) | House of Commons | 4 | free speech and civil liberties, religious freedom |
 | 12 Feb 2026 | [Petitions - Religious Freedom](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-85/hansard) | House of Commons | 1 | free speech and civil liberties, religious freedom |
@@ -95,13 +96,12 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 9 Feb 2023 | [Business of Supply - Opposition Motion - Use of the Notwithstanding Clause](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-157/hansard) | House of Commons | 1 | free speech and civil liberties, religious freedom |
 | 13 Dec 2022 | [Online News Act (Bill C-18)](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-147/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 21 Nov 2022 | [Fall Economic Statement Implementation Act, 2022 (Bill C-32)](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-131/hansard) | House of Commons | 1 | free speech and civil liberties |
-| 18 Nov 2022 | [Freedoms in Canada](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-130/hansard) | House of Commons | 1 | free speech and civil liberties, religious freedom |
 
-40 earlier debate(s) are in the store.
+41 earlier debate(s) are in the store.
 
-## Committees and groups (6)
+## Committees and groups (5)
 
-- **Committees:** Standing Committee on Justice and Human Rights (Member, present at meeting 39 (8 October 2026); derived from the evidence); Standing Committee on the Status of Women (Vice-Chair, present at meeting 47 (23 September 2026); derived from the evidence).
+- **Committees:** Standing Committee on Justice and Human Rights (Member, present at meeting 40 (22 October 2026); derived from the evidence).
 - **Cross-party groups:** Canada-France Inter-Parliamentary Association (Member); Canada-United Kingdom Inter-Parliamentary Association (Member); Canada-United States Inter-Parliamentary Group (Member); Canadian NATO Parliamentary Association (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

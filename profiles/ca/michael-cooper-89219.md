@@ -64,12 +64,13 @@ The latest 20:
 
 63 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (116)
+## Debates on our ground they spoke in (117)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 30 Oct 2026 | [Medical Assistance in Dying Safeguards Act (Bill C-41)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-159/hansard) | House of Commons | 1 | assisted dying |
 | 23 Sep 2026 | [Criminal Code (Bill C-218)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-142/hansard) | House of Commons | 1 | assisted dying |
 | 10 Jun 2026 | [Strong and Free Elections Act (Bill C-25)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-133/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 5 May 2026 | [Eligibility of Persons Whose Sole Underlying Medical Condition is a Mental Illness](https://www.parl.ca/DocumentViewer/en/45-1/AMAD/meeting-7/evidence) | House of Commons committee AMAD | 4 | assisted dying |
@@ -89,9 +90,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 13 Feb 2024 | [Government Business No. 34 - Proceedings on Bill C-62 - Motion That Debate Be Not Further Adjourned (Bill C-62)](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-281/hansard) | House of Commons | 1 | assisted dying |
 | 12 Feb 2024 | [Government Business No. 34 - Proceedings on Bill C-62 (Bill C-62)](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-280/hansard) | House of Commons | 1 | assisted dying |
 | 7 Feb 2024 | [Criminal Code](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-277/hansard) | House of Commons | 4 | assisted dying |
-| 7 Dec 2023 | [Medical Assistance in Dying](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-264/hansard) | House of Commons | 1 | assisted dying |
 
-96 earlier debate(s) are in the store.
+97 earlier debate(s) are in the store.
 
 ## Committees and groups (6)
 

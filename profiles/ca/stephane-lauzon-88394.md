@@ -64,12 +64,13 @@ The latest 20:
 
 62 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (1)
+## Debates on our ground they spoke in (2)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 30 Oct 2026 | [Medical Assistance in Dying Safeguards Act (Bill C-41)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-159/hansard) | House of Commons | 6 | assisted dying |
 | 19 Oct 2020 | [Criminal Code (Bill C-7)](https://www.ourcommons.ca/DocumentViewer/en/43-2/house/sitting-14/hansard) | House of Commons | 3 | assisted dying |
 
 ## Declared interests (1)

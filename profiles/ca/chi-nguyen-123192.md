@@ -62,7 +62,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 ## Committees and groups (8)
 
-- **Committees:** Standing Committee on the Status of Women (Member, present at meeting 47 (23 September 2026); derived from the evidence).
+- **Committees:** Standing Committee on the Status of Women (Member, present at meeting 50 (21 October 2026); derived from the evidence).
 - **Cross-party groups:** Canada-China Legislative Association (Member); Canada-Europe Parliamentary Association (Member); Canada-Japan Inter-Parliamentary Group (Member); Canada-United Kingdom Inter-Parliamentary Association (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Delegation to the Organization for Security and Co-operation in Europe Parliamentary Assembly (Member); Canadian NATO Parliamentary Association (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

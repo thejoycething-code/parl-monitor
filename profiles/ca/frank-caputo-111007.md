@@ -62,12 +62,13 @@ The latest 20:
 
 24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (19)
+## Debates on our ground they spoke in (20)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 29 Oct 2026 | [Safe Social Media Act (Bill C-34)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-158/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 27 Oct 2026 | [Concurrence in Committee Reports - Human Resources, Skills and Social Development and the Status of Persons with Disabilities](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-156/hansard) | House of Commons | 1 | religious freedom |
 | 15 Jun 2026 | [Combatting Hate Act - Bill C-9 - Time Allocation Motion](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-136/hansard) | House of Commons | 2 | free speech and civil liberties, religious freedom |
 | 15 Jun 2026 | [Combatting Hate Act (Bill C-9)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-136/hansard) | House of Commons | 2 | free speech and civil liberties, religious freedom |
@@ -90,7 +91,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 ## Committees and groups (1)
 
-- **Committees:** Standing Committee on Public Safety and National Security (Vice-Chair, present at meeting 50 (7 October 2026); derived from the evidence).
+- **Committees:** Standing Committee on Public Safety and National Security (Vice-Chair, present at meeting 51 (21 October 2026); derived from the evidence).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

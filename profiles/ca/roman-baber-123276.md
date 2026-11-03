@@ -80,9 +80,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 2 earlier debate(s) are in the store.
 
-## Committees and groups (2)
+## Committees and groups (1)
 
-- **Committees:** Standing Committee on Justice and Human Rights (Member, present at meeting 39 (8 October 2026); derived from the evidence).
 - **Cross-party groups:** Canada-United States Inter-Parliamentary Group (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

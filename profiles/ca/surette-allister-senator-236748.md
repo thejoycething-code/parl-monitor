@@ -37,9 +37,9 @@ Every vote:
 | 4 Jun 2026 | Nay | Independent Senators Group (at the vote) | [Combatting Hate Act - C-9 - Third Reading - Amendment (Sen. Martin); on: An Act to amend the Criminal Code (hate propaganda, hate crime and…](https://sencanada.ca/en/in-the-chamber/votes/details/700344/45-1) · **watched** · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 | 3 Jun 2026 | Nay | Independent Senators Group (at the vote) | [Combatting Hate Act - C-9 - RIDR No. 3 - Report on bill with amendments and observations - Adoption of Committee Report; on: An Act to amen…](https://sencanada.ca/en/in-the-chamber/votes/details/699935/45-1) · **watched** · **against their party's majority** (derived from the roll call) · their vote meant: against adopting the report (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 
-## Committees and groups (5)
+## Committees and groups (6)
 
-- **Committees:** Standing Committee on Rules, Procedures and the Rights of Parliament (Member); Standing Senate Committee on Fisheries and Oceans (Member); Standing Senate Committee on Official Languages (Chair).
+- **Committees:** Standing Committee on Rules, Procedures and the Rights of Parliament (Member); Standing Senate Committee on Fisheries and Oceans (Member); Standing Senate Committee on Official Languages (Chair); Standing Senate Committee on Transport and Communications (Member).
 - **Cross-party groups:** Canada-France Inter-Parliamentary Association (Member); Canadian Branch of the Assemblée parlementaire de la Francophonie (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

@@ -64,12 +64,13 @@ The latest 20:
 
 62 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (15)
+## Debates on our ground they spoke in (16)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 30 Oct 2026 | [Medical Assistance in Dying Safeguards Act (Bill C-41)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-159/hansard) | House of Commons | 3 | assisted dying |
 | 16 Jun 2026 | [Combatting Hate Act (Bill C-9)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-137/hansard) | House of Commons | 1 | free speech and civil liberties, religious freedom |
 | 26 Oct 2022 | [Petitions - Human Organ Trafficking](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-118/hansard) | House of Commons | 1 | organ donation |
 | 31 May 2021 | [Criminal Code (Bill C-6)](https://www.ourcommons.ca/DocumentViewer/en/43-2/house/sitting-107/hansard) | House of Commons | 5 | assisted dying, gender medicine and children, conversion practices, sex-based rights, religious freedom |

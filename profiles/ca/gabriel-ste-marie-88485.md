@@ -81,7 +81,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 ## Committees and groups (6)
 
-- **Cross-party groups:** Canada-China Legislative Association (Member); Canada-Cuba Interparliamentary Group (Chair or contact); Canada-United States Inter-Parliamentary Group (Member); Canadian Branch of the Assemblée parlementaire de la Francophonie (Member); Canadian NATO Parliamentary Association (Member); Canadian Section of ParlAmericas (Counsellors).
+- **Cross-party groups:** Canada-China Legislative Association (Vice-Chairs); Canada-Cuba Interparliamentary Group (Chair or contact); Canada-United States Inter-Parliamentary Group (Member); Canadian Branch of the Assemblée parlementaire de la Francophonie (Member); Canadian NATO Parliamentary Association (Member); Canadian Section of ParlAmericas (Counsellors).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

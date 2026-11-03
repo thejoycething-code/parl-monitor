@@ -84,9 +84,9 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 7 May 2019 | [Criminal Code - Bill to Amend - Second Reading - Debate Adjourned (Bill S-260)](https://sencanada.ca/en/content/sen/chamber/421/debates/284db_2019-05-07-e) | Senate | 3 | conversion practices, sex-based rights |
 | 21 Mar 2019 | [Accessible Canada Bill - Second Reading (Bill C-81)](https://sencanada.ca/en/content/sen/chamber/421/debates/273db_2019-03-21-e) | Senate | 1 | free speech and civil liberties |
 
-## Committees and groups (9)
+## Committees and groups (8)
 
-- **Committees:** Standing Senate Committee on Official Languages (Member); Standing Senate Committee on Transport and Communications (Member).
+- **Committees:** Standing Senate Committee on Official Languages (Member).
 - **Cross-party groups:** Canada-Africa Parliamentary Association (Member); Canada-China Legislative Association (Member); Canada-France Inter-Parliamentary Association (Member); Canada-Japan Inter-Parliamentary Group (Member); Canadian Branch of the Assemblée parlementaire de la Francophonie (Member); Canadian Branch of the Commonwealth Parliamentary Association (Member); Canadian Section of ParlAmericas (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -103,7 +103,7 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 86 of 86 sitting(s), 2025-05-26 to 2026-06-18.
+- **Plenary**: present at 88 of 88 sitting(s), 2025-05-26 to 2026-09-29.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 

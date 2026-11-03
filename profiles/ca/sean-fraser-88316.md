@@ -72,12 +72,14 @@ The latest 20:
 | 9 Dec 2025 | [Protecting Victims Act](https://www.parl.ca/legisinfo/en/bill/45-1/c-16) | 45-1/C-16 | sponsor | sex-based rights, parental rights and education |
 | 19 Sep 2025 | [Combatting Hate Act](https://www.parl.ca/legisinfo/en/bill/45-1/c-9) | 45-1/C-9 | sponsor | free speech and civil liberties, religious freedom, **watched** |
 
-## Debates on our ground they spoke in (18)
+## Debates on our ground they spoke in (20)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 30 Oct 2026 | [Medical Assistance in Dying](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-159/hansard) | House of Commons | 1 | assisted dying |
+| 30 Oct 2026 | [Medical Assistance in Dying Safeguards Act (Bill C-41)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-159/hansard) | House of Commons | 7 | assisted dying, free speech and civil liberties |
 | 27 Oct 2026 | [Medical Assistance in Dying Safeguards Act (Bill C-41)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-156/hansard) | House of Commons | 1 | assisted dying |
 | 7 Oct 2026 | [Justice](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-147/hansard) | House of Commons | 2 | assisted dying |
 | 29 Jun 2026 | [Nomination of the Honourable Glenn D. Joyal to the Supreme Court of Canada](https://www.ourcommons.ca/DocumentViewer/en/45-1/JUST/meeting-36/evidence) | House of Commons committee JUST | 1 | free speech and civil liberties |

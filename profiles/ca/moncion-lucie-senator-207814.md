@@ -86,7 +86,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 ## Committees and groups (5)
 
-- **Committees:** Committee of Selection (Member); Standing Committee on Internal Economy, Budgets and Administration (Member); Standing Senate Committee on Official Languages (Member); Subcommittee on Human Resources (Member).
+- **Committees:** Committee of Selection (Member); Standing Senate Committee on Official Languages (Member); Standing Senate Committee on Social Affairs, Science and Technology (Member); Subcommittee on Human Resources (Member).
 - **Cross-party groups:** Canadian Branch of the Assemblée parlementaire de la Francophonie (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -107,8 +107,8 @@ The register's own words; nothing here is a judgment of the interest.
 ## Attendance
 
 - **Plenary**: present at 79 of 86 sitting(s) (2 excused or with a reason given), 2025-05-26 to 2026-06-18.
+- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 5 of 45 sitting(s), 2025-10-01 to 2026-10-22.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 8 sitting(s) as a member (absences not recorded), 2026-02-12 to 2026-06-16.
-- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 5 sitting(s) as a member (absences not recorded), 2026-04-29 to 2026-10-22.
 - **The Standing Senate Committee on Human Rights**: attended 1 sitting(s) as a member (absences not recorded), 2026-06-01 to 2026-06-01.
 - **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 1 sitting(s) (not a member), 2026-02-09 to 2026-02-09.
 

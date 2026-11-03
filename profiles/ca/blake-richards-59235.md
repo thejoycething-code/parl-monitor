@@ -84,12 +84,6 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 29 Oct 2012 | [Preventing Persons from Concealing Their Identity during Riots and Unlawful Assemblies Act (Bill C-309)](https://www.ourcommons.ca/DocumentViewer/en/41-1/house/sitting-171/hansard) | House of Commons | 2 | free speech and civil liberties |
 | 21 Apr 2010 | [Petitions - Assisted Suicide](https://www.ourcommons.ca/DocumentViewer/en/40-3/house/sitting-30/hansard) | House of Commons | 1 | assisted dying |
 
-## Committees and groups (1)
-
-- **Committees:** Standing Committee on Public Safety and National Security (Member, present at meeting 50 (7 October 2026); derived from the evidence).
-
-As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
-
 ## Declared interests (8)
 
 | Category | Interest | Function | Paid | Period |
