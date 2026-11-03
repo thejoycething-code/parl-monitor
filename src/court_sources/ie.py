@@ -1,187 +1,230 @@
-"""Ireland: judgments of the Supreme Court and the Court of Appeal, from
-courts.ie (parity package 6, 21 October 2026).
+"""Ireland: judgments of the Supreme Court and the Court of Appeal.
 
-PAUSED SINCE 28 OCTOBER 2026: the Courts Service replaced the old
-Judgments and Determinations site with https://judgments.courts.ie/ ; the
-old URLs no longer work, and www.courts.ie/judgments now answers a 301 to
-judgments.courts.ie/judgments. That host's robots.txt (probed 3 November
-2026 from Chris's MacBook; Last-Modified 2 November) is "User-agent: *
-Disallow: /" with "X-Robots-Tag: noindex, nofollow, noarchive", so the
-guard refuses every page and read() records one gap naming the move. No
-judgment has been stored since 21 October. Conor of the Courts Service
-(reply to Chris, forwarded 3 November) says they are "reviewing how best
-to support automated access" and plan an API giving judgment details and
-document links, with no date yet. The way back is one of: (1) that API, as
-a new read() here; (2) written permission for judgments.courts.ie, a grant
-in docs/robots-runtime.md and new parsers for the new pages; (3) robots.txt
-opening up (it changed on 2 November; worth re-asking). parse_list and
-parse_detail below parse the OLD site's pages and are kept only for their
-tests; nothing calls them while the source is paused.
+WHY NOT courts.ie (3 November 2026): the Courts Service replaced its
+Judgments and Determinations site with https://judgments.courts.ie/ on 28
+October 2026 (judgments were taken down on 21 October); www.courts.ie/
+judgments now answers a 301 there, and that host's robots.txt (Last-Modified
+2 November) is "User-agent: * Disallow: /" with "X-Robots-Tag: noindex,
+nofollow, noarchive". Conor O'Reilly (Courts Service, Org ICT) told Chris
+on 30 October that an API is planned (no date) and that they are reviewing
+how to support automated access; on 3 November we asked him for the API
+and for written permission. Until one arrives this reader does not touch
+judgments.courts.ie, nor its other hosts (www2, ww2, highcourtsearch):
+going round the block is out of bounds. When the API or a permission
+comes, it replaces read() below; ruling keys ('ie:2026_IESC_44') stay.
 
-THE OLD SITE, as read until 28 October 2026:
+THE INTERIM SOURCES (probed 3 November 2026 from Chris's MacBook, honest UA):
 
-THE SOURCE: the Courts Service's "Recently Uploaded Judgments",
-https://www.courts.ie/judgments (robots.txt: Crawl-delay 10, which the
-guard applies; /docs/, /search/ and the like disallowed; /judgments,
-/view/judgments and the /acc/alfresco/ files allowed). Fifty rows across
-every court, newest first, about four weeks. But any query string (?page=1, a court filter) is answered by a
-"Proceed with caution!" interstitial pointing at www2.courts.ie, a
-separate system whose lists are ordered differently (probed 21 October
-2026), so the reader reads the first page only: about four weeks, the
-weekly window. A run missed for more than four weeks loses what scrolled
-off. The court filter is a POST form, so the reader keeps the Supreme
-Court and Court of Appeal rows itself. Each row: date delivered, the case
-title linked to its view page, the court, the judge.
+  * BAILII's "Recent Decisions (Ireland)",
+    https://www.bailii.org/recent-decisions-ie.html (robots.txt disallows
+    /ie, never asked; this page sits at the root and is allowed): twenty
+    rows a court, newest first, each "Title (Approved) [2026] IESC 44 (20
+    October 2026)". The complete list, but fed by the Courts Service, so it
+    stops when they stop: on 3 November its newest was 20 October. A list
+    whose newest Supreme Court or Court of Appeal row is older than
+    STALE_DAYS is reported as a gap, the sign that courts.ie is still not
+    publishing. Rows link to BAILII's judgment page, for people; the reader
+    never fetches it (robots.txt).
+  * Irish Legal News case reports,
+    https://www.irishlegal.com/category/case-reports (robots.txt allows
+    everything; no feed): about one report a working day across the Irish
+    courts, a selection, not every judgment. The reader keeps the headlines
+    that begin "Supreme Court:" or "Court of Appeal:", reads each report (at
+    most MAX_DETAIL a run, THROTTLE apart) for its "About this case" box
+    (Citation, Court, Judge) and its standfirst and opening paragraphs, which
+    are the text classified (never shown in an edition). The box's judgment
+    link points at www2.courts.ie and is never followed.
 
-For a judgment not yet read (at most MAX_DETAIL a run, ten seconds apart):
+A judgment in both is one row, keyed on its neutral citation, with BAILII's
+title, date and link and the report's text. A report alone gives the
+report's date (the judgment's own date replaces it when BAILII lists it)
+and links to the report. A report without a citation (a determination on
+leave to appeal, usually) is keyed on its slug.
 
-  * its view page, /view/judgments/<id>/<id>/<file>/pdf: Neutral
-    Citation ('[2026] IESC 44'), Record Number, Result and Overall Result
-    ('Dismiss Appeal'), Composition of the Court;
-  * the text to classify: for a Supreme Court judgment, the Court's own
-    plain-language summary when it publishes one (an "Associated document"
-    named *_summary.pdf); otherwise the first two pages of the judgment
-    itself (its introduction: who appeals what, and the issue). Never the
-    whole judgment, which cites everything it leans on (the Canadian
-    lesson, tools/ca_courts.py).
-
-A judgment whose detail could not be read this run is stored from its row
-and read next week.
-
-THE PDFs ARE REFUSED (21 October 2026): /acc/alfresco/ on www.courts.ie is
-allowed, but every PDF redirects to www2.courts.ie, whose robots.txt
-allows /judgments, /view/judgments and a few other listings and then says
-"Disallow: /"; the guard asks every hop, so no summary and no judgment
-text is read, and a judgment is classified on its title and its Result
-alone. That is thin (a case title rarely names the issue): a written
-permission for www2.courts.ie/acc/alfresco/ would open the plain-language
-summaries the Supreme Court publishes for its judgments. One to two Supreme Court and one to three Court of
-Appeal judgments a week.
-
-WHAT IS CLASSIFIED: the case title, the summary or opening pages, and the
-result; with the English list, as the Irish edition.
+WHAT IS CLASSIFIED: the case title, the report's text, and the result where
+known; with the English list, as the Irish edition.
 """
 
 from __future__ import annotations
 
+import datetime
 import html as htmllib
 import re
-from urllib.parse import quote
 
 from src import courts
 from src.http import FetchError
 
 COURT = "Supreme Court and Court of Appeal of Ireland"
-SOURCE = "courts.ie (Recently Uploaded Judgments)"
-BASE = "https://www.courts.ie"
-LIST = BASE + "/judgments"          # now a 301 to judgments.courts.ie/judgments
-NEW_HOST = "judgments.courts.ie"
-MOVED = ("the Courts Service moved judgments to https://judgments.courts.ie/ on 28 October "
-         "2026 and its robots.txt disallows all crawling; paused until written permission "
-         "or the planned API (src/court_sources/ie.py)")
-COURTS = ("Supreme Court", "Court of Appeal")
+SOURCE = "BAILII recent decisions (Ireland); Irish Legal News case reports"
+BAILII = "https://www.bailii.org"
+BAILII_LIST = BAILII + "/recent-decisions-ie.html"
+IL_LIST = "https://www.irishlegal.com/category/case-reports"
+THROTTLE = {"www.bailii.org": 5.0, "www.irishlegal.com": 5.0}
+COURTS = {"IESC": "Supreme Court", "IECA": "Court of Appeal"}
+IL_PREFIXES = ("Supreme Court", "Court of Appeal")
 MAX_DETAIL = 8
+MAX_IL_PAGES = 3
+STALE_DAYS = 21
 OPENING_CHARS = 2500
-ROW = re.compile(r"<tr>\s*<td>(\d{2})/(\d{2})/(\d{4})</td>\s*<td><a href='([^']+)'>(.*?)</a></td>"
-                 r".*?<td>(Supreme Court|Court of Appeal|[^<]{3,60})</td>\s*<td>(.*?)</td>", re.S)
-CELL = re.compile(r'<span class="cell-title">(.*?)</span>(.*?)</div>', re.S)
-CITATION = re.compile(r"\[?(\d{4})\]?[_ ](IESC|IECA)[_ ](\d+)")
+MONTHS = {m: i for i, m in enumerate(("january february march april may june july august "
+                                      "september october november december").split(), 1)}
+BAILII_ROW = re.compile(r'<li><a href="(/ie/cases/(IESC|IECA)/(\d{4})/\d{4}(?:IESC|IECA)(\d+)[^"]*)">'
+                        r'(.*?)</a></li>', re.S)
+BAILII_TAIL = re.compile(r"\s*\((Approved|Unapproved)\)\s*\[\d{4}\]\s*IE(?:SC|CA)\s*\d+\s*"
+                         r"\((\d{1,2}) (\w+) (\d{4})\)\s*$")
+IL_ROW = re.compile(r'<div class="sfn-news-box__content">.*?<time datetime="(\d{4}-\d{2}-\d{2})"'
+                    r'.*?<h3>\s*<a href="(https://www\.irishlegal\.com/articles/[^"]+)">(.*?)</a>', re.S)
+IL_FIELD = re.compile(r'<li><span class="text-uppercase">([^<:]+):?</span><div>(.*?)</div></li>', re.S)
+CITATION = re.compile(r"\[(\d{4})\]\s*(IESC|IECA)\s*(\d+)")
 
 
 def _plain(fragment):
     return re.sub(r"\s+", " ", htmllib.unescape(re.sub(r"<[^>]+>", " ", fragment or ""))).strip()
 
 
-def parse_list(page_html):
-    rows = []
-    for d, m, y, href, title, court, judge in ROW.findall(page_html or ""):
-        court = _plain(court)
-        if court not in COURTS:
+def _key(year, court, num):
+    return "ie:{0}_{1}_{2}".format(year, court, int(num))
+
+
+def parse_bailii(page_html):
+    """BAILII's recent Irish list -> rows for the Supreme Court and the Court of
+    Appeal, one per citation (a case with a judgment per judge is listed once
+    per judge). The citation comes from the link, not the text, which has
+    typos ('2026IESC32.html ... [2026] IESC 33')."""
+    rows = {}
+    for href, court, year, num, text in BAILII_ROW.findall(page_html or ""):
+        text = _plain(text)
+        tail = BAILII_TAIL.search(text)
+        title = text[:tail.start()].strip() if tail else text
+        date = None
+        if tail and tail.group(3).lower() in MONTHS:
+            date = "{0}-{1:02d}-{2:02d}".format(tail.group(4), MONTHS[tail.group(3).lower()],
+                                                 int(tail.group(2)))
+        key = _key(year, court, num)
+        if key in rows:
             continue
-        cit = CITATION.search(href)
-        key = "ie:{0}_{1}_{2}".format(*cit.groups()) if cit else "ie:" + href.split("/")[3][:36]
-        rows.append({
+        rows[key] = {
             "ruling_key": key,
             "kind": "ruling",
-            "case_no": "[{0}] {1} {2}".format(*cit.groups()) if cit else None,
-            "date": "{0}-{1}-{2}".format(y, m, d),
-            "title": _plain(title),
+            "case_no": "[{0}] {1} {2}".format(year, court, int(num)),
+            "date": date,
+            "title": title,
             "summary": None,
             "decision": None,
-            "formation": court,
-            # File names may carry spaces and brackets ("[2026] IESC 43 signed
-            # judgment.pdf"): quoted, or urllib refuses the URL.
-            "url": BASE + quote(htmllib.unescape(href), safe="/:%"),
-            "_judge": _plain(judge),
-        })
-    return rows
+            "formation": COURTS[court],
+            "url": BAILII + href,
+            "_status": tail.group(1) if tail else None,
+        }
+    return list(rows.values())
 
 
-def parse_detail(page_html):
-    """({label: value}, summary-pdf path or None, judgment-pdf path or None)."""
-    fields = {_plain(k): _plain(v) for k, v in CELL.findall(page_html or "")}
-    summ = re.search(r'href="(/acc/alfresco/[^"#]*_summary\.pdf[^"#]*)', page_html or "")
-    pdfs = re.findall(r'(/acc/alfresco/[^"#\s<]*?\.pdf/pdf)', page_html or "")
-    full = [p for p in pdfs if "_summary" not in p and "_memo" not in p]
-    return fields, (summ.group(1) if summ else None), (full[0] if full else None)
+def parse_il_list(page_html):
+    """Irish Legal News case reports -> [(date, url, headline)] for the
+    Supreme Court and the Court of Appeal, newest first, and the oldest date
+    on the page (to know whether the next page is needed)."""
+    got, dates = [], []
+    for date, url, headline in IL_ROW.findall(page_html or ""):
+        headline = _plain(headline)
+        dates.append(date)
+        court = headline.split(":", 1)[0].strip()
+        if ":" in headline and court in IL_PREFIXES:
+            got.append((date, url, headline))
+    return got, (min(dates) if dates else None)
 
 
-def _pdf_text(client, path, slug, pages=None):
-    from src import prov_fetch
-    raw = client.get_bytes(BASE + quote(htmllib.unescape(path), safe="/:%"), "ie-courts", slug,
-                           archive=False)
-    try:
-        return re.sub(r"\s+", " ", prov_fetch.pdf_text(raw, pages=pages)).strip()
-    except prov_fetch.Unreadable:
-        return ""
+def parse_il_article(page_html):
+    """A report -> ({field: value} from "About this case", text to classify)."""
+    page_html = page_html or ""
+    fields = {_plain(k).title(): _plain(v) for k, v in IL_FIELD.findall(page_html)}
+    desc = re.search(r'<meta name="description" content="([^"]*)"', page_html)
+    lead = _plain(htmllib.unescape(desc.group(1))) if desc else ""
+    box = page_html.find("About this case")
+    body = page_html[box:] if box >= 0 else ""
+    paras = [_plain(p) for p in re.findall(r"<p>(.*?)</p>", body, re.S)[:6]]
+    text = " ".join([lead] + [p for p in paras if p])
+    return fields, courts.clip(text.strip(), OPENING_CHARS)
 
 
 def read(client, since, today, log=print, out_of_time=lambda: False, known=None):
     known = known or {}
     rows, gaps = {}, []
+    # 1. BAILII: the complete list, while the Courts Service feeds it.
     try:
-        html = client.get_text(LIST, "ie-courts", "judgments-" + today, archive=False)
+        # BAILII declares UTF-8 and serves Windows-1252 (the "O'" of a name).
+        listed = parse_bailii(client.get_text(BAILII_LIST, "ie-courts", "bailii-recent-" + today,
+                                              archive=False, fallback_encoding="cp1252"))
     except FetchError as exc:
-        if NEW_HOST in str(exc) and "robots.txt" in str(exc):
-            return [], [MOVED]
-        return [], ["courts.ie judgments page unreadable: {0}".format(str(exc)[:140])]
-    if "<tbody>" not in html:
-        return [], ["courts.ie's judgments page has no table (an interstitial, or its markup "
-                    "changed)"]
-    for r in parse_list(html):
-        if since <= r["date"] <= today:
-            rows.setdefault(r["ruling_key"], r)
-    details = 0
-    pdf_refused = None
-    for r in sorted(rows.values(), key=lambda r: r["date"], reverse=True):
-        judge = r.pop("_judge", "")
-        if r["ruling_key"] in known:
-            continue                          # read before: its stored text stands
-        if details >= MAX_DETAIL or out_of_time():
-            continue
+        listed = []
+        gaps.append("BAILII's recent Irish decisions unreadable: {0}".format(str(exc)[:140]))
+    else:
+        if not listed:
+            gaps.append("BAILII's recent Irish decisions: no Supreme Court or Court of Appeal "
+                        "row (its markup changed?)")
+        else:
+            newest = max(r["date"] or "" for r in listed)
+            limit = (datetime.date.fromisoformat(today)
+                     - datetime.timedelta(days=STALE_DAYS)).isoformat()
+            if newest < limit:
+                gaps.append("BAILII's Irish list has nothing newer than {0}: the Courts Service "
+                            "is not publishing to it (judgments.courts.ie); Irish Legal News "
+                            "reports only".format(newest))
+    for r in listed:
+        r.pop("_status", None)
+        if r["date"] and since <= r["date"] <= today:
+            rows[r["ruling_key"]] = r
+    # 2. Irish Legal News: the text for those it reports, and the judgments
+    # BAILII does not have yet.
+    reports, page = [], 0
+    while page < MAX_IL_PAGES:
+        url = IL_LIST if page == 0 else "{0}?page={1}".format(IL_LIST, page)
         try:
-            fields, summ, full = parse_detail(client.get_text(r["url"], "ie-courts",
-                                                              r["ruling_key"][3:], archive=False))
-        except (FetchError, ValueError) as exc:
-            gaps.append("{0} unreadable: {1}".format(r["url"], str(exc)[:100]))
+            got, oldest = parse_il_list(client.get_text(url, "ie-courts",
+                                                        "il-case-reports-{0}-{1}".format(today, page),
+                                                        archive=False))
+        except FetchError as exc:
+            gaps.append("Irish Legal News case reports unreadable: {0}".format(str(exc)[:140]))
+            break
+        if oldest is None:
+            if page == 0:
+                gaps.append("Irish Legal News case reports: no report on the page (its markup "
+                            "changed?)")
+            break
+        reports += [g for g in got if since <= g[0] <= today]
+        if oldest < since or out_of_time():
+            break
+        page += 1
+    details = 0
+    for date, url, headline in reports:
+        if details >= MAX_DETAIL or out_of_time():
+            gaps.append("Irish Legal News: {0} report(s) left for the next run".format(
+                len(reports) - details))
+            break
+        try:
+            fields, text = parse_il_article(client.get_text(url, "ie-courts",
+                                                            "il-" + url.rsplit("/", 1)[-1][:60],
+                                                            archive=False))
+        except FetchError as exc:
+            gaps.append("{0} unreadable: {1}".format(url, str(exc)[:100]))
             continue
         details += 1
-        text = ""
-        if pdf_refused is None and (summ or full):
-            try:
-                if summ:
-                    text = _pdf_text(client, summ, r["ruling_key"][3:] + "-summary")
-                else:
-                    text = _pdf_text(client, full, r["ruling_key"][3:] + "-judgment", pages=[0, 1])
-            except (FetchError, ValueError) as exc:
-                # The PDFs redirect to www2.courts.ie, whose robots.txt allows
-                # only its listings: one refusal stands for every PDF this run.
-                pdf_refused = str(exc)[:160]
-        result = fields.get("Overall Result") or fields.get("Result")
-        r["case_no"] = fields.get("Neutral Citation") or r["case_no"]
-        r["decision"] = result or None
-        r["summary"] = courts.clip(text, OPENING_CHARS) or "(judgment by {0}; result: {1}; no text " \
-            "read)".format(fields.get("Judgment By") or judge or "?", result or "not given")
-    if pdf_refused:
-        gaps.append("judgment PDFs not read (classified on title and result only): " + pdf_refused)
+        court, title = [x.strip() for x in headline.split(":", 1)]
+        cit = CITATION.search(fields.get("Citation", ""))
+        key = _key(*cit.groups()) if cit else "ie:il-" + url.rsplit("/", 1)[-1][:60]
+        row = rows.get(key)
+        if row is None:
+            row = rows[key] = {
+                "ruling_key": key,
+                "kind": "ruling",
+                "case_no": "[{0}] {1} {2}".format(cit.group(1), cit.group(2), int(cit.group(3)))
+                if cit else None,
+                "date": known.get(key) or date,
+                "title": title,
+                "summary": None,
+                "decision": None,
+                "formation": fields.get("Court") or court,
+                "url": url,
+            }
+        judge = fields.get("Judge")
+        row["summary"] = text + (" (Judgment by {0}.)".format(judge) if judge else "") \
+            if text else row["summary"]
     return list(rows.values()), gaps

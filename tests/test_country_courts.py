@@ -269,26 +269,47 @@ class ReaderTests(unittest.TestCase):
         self.assertTrue(r["formation"].startswith("Droit des contrats"))
         self.assertNotIn("Droit des contrats", r["summary"])      # the area label is not classified
 
-    def test_ie_list_and_detail(self):
+    def test_ie_bailii_and_irish_legal(self):
         from src.court_sources import ie
-        rows = ie.parse_list(text("ie_list.html"))
-        self.assertTrue(rows)
-        self.assertTrue(all(r["formation"] in ie.COURTS for r in rows))
-        self.assertEqual(rows[0]["ruling_key"], "ie:2026_IESC_44")
-        fields, summ, full = ie.parse_detail(text("ie_detail.html"))
-        self.assertEqual(fields["Overall Result"], "Dismiss Appeal")
-        self.assertIn("_summary.pdf", summ)
-        self.assertTrue(full.endswith("2026_IESC_44.pdf/pdf"))
+        listed = ie.parse_bailii(text("ie_bailii_recent.html"))
+        keys = [r["ruling_key"] for r in listed]
+        self.assertEqual(keys[0], "ie:2026_IESC_44")
+        self.assertEqual(keys.count("ie:2026_IESC_41"), 1)          # one row per citation
+        self.assertIn("ie:2026_IESC_32", keys)                      # from the link, not the typo
+        self.assertTrue(all(r["formation"] in ie.COURTS.values() for r in listed))
+        harte = listed[0]
+        self.assertEqual((harte["date"], harte["title"]), ("2026-10-20", "Harte v Bank of Ireland"))
+        self.assertEqual(harte["url"], "https://www.bailii.org/ie/cases/IESC/2026/2026IESC44.html")
+        got, oldest = ie.parse_il_list(text("ie_il_case_reports.html"))
+        self.assertTrue(got and all(h.split(":")[0] in ie.IL_PREFIXES for _d, _u, h in got))
+        self.assertLess(oldest, got[0][0])
+        fields, body = ie.parse_il_article(text("ie_il_article.html"))
+        self.assertEqual(fields["Citation"], "[2026] IESC 44")
+        self.assertEqual(fields["Court"], "Supreme Court")
+        self.assertIn("interest rate variation clause", body)
+        self.assertNotIn("www2.courts.ie", body)
 
-    def test_ie_paused_after_move_to_judgments_courts_ie(self):
+    def test_ie_read_merges_on_citation_and_never_asks_courts_ie(self):
         from src.court_sources import ie
-        from src.http import RobotsRefused
-        refused = RobotsRefused(ie.LIST, "ie-courts", "x",
-                                "robots.txt disallows https://judgments.courts.ie/judgments "
-                                "(redirected from https://www.courts.ie/judgments); not fetched")
-        rows, gaps = ie.read(FakeClient([("courts.ie", refused)]), "2026-10-28", TODAY)
-        self.assertEqual(rows, [])
-        self.assertEqual(gaps, [ie.MOVED])
+        harte = ("https://www.irishlegal.com/articles/supreme-court-bank-of-ireland-prevails-"
+                 "in-interest-rate-variation-clause-challenge")
+        client = FakeClient([("bailii.org/recent-decisions-ie", text("ie_bailii_recent.html")),
+                             ("category/case-reports?page=", "<html></html>"),
+                             ("category/case-reports", text("ie_il_case_reports.html")),
+                             (harte, text("ie_il_article.html")),
+                             ("irishlegal.com/articles/", "<html></html>")])
+        rows, gaps = ie.read(client, "2026-10-01", "2026-11-03")
+        self.assertFalse([u for u in client.asked if "courts.ie" in u])
+        by = {r["ruling_key"]: r for r in rows}
+        h = by["ie:2026_IESC_44"]
+        self.assertEqual(h["date"], "2026-10-20")                   # BAILII's date, not the report's
+        self.assertIn("bailii.org", h["url"])
+        self.assertIn("EURIBOR", h["summary"])
+        self.assertIn("Gerard Hogan", h["summary"])
+        self.assertNotIn("ie:2026_IESC_40", by)                     # 30 July: out of the window
+        self.assertFalse([g for g in gaps if "nothing newer" in g])  # 20 Oct is within 21 days
+        _rows, stale = ie.read(client, "2026-11-20", "2026-11-25")
+        self.assertTrue([g for g in stale if "nothing newer than 2026-10-20" in g])
 
     def test_br_informativo(self):
         from src.court_sources import br
