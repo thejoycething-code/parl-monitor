@@ -2774,7 +2774,7 @@
       "sha256": "286b548b4db7e56d0a8eb7fab119670d49ce7bf2c4687a96a3087d623fd96bd9"
     },
     "2026-11-04": {
-      "bytes": 15062053,
+      "bytes": 15066248,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -2805,6 +2805,7 @@
         "hu-gazette",
         "hu-govdocs",
         "hu-ministers",
+        "ie-rollcalls",
         "it-agenda",
         "it-rollcalls",
         "nl-agenda",
@@ -2825,10 +2826,10 @@
         "whatson",
         "wms"
       ],
-      "files": 794,
+      "files": 797,
       "published_by": "local",
-      "published_utc": "2026-11-04T07:18:09Z",
-      "sha256": "5ef2427eb1848294bfe60ef78c707b19172006b60d304ce2cdc3c51ff894507c"
+      "published_utc": "2026-11-04T07:50:10Z",
+      "sha256": "6ed39c562d57e9a963fe39fa6b54c0d37391f809e31890e1f5e798c605d3b5f8"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
