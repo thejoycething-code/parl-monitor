@@ -3,7 +3,7 @@
 
 > **How to read this edition.** Areas come from the shared taxonomy (v1.32), with Canadian names it cannot read added by key (config/watchlist-ca.yaml); its Canadian terms have not yet been reviewed by anyone who campaigns in Canada. Bills are matched on their long and short titles. A division can take its bill's areas, so every division says whether its **own** text matched or only its **bill** did. Results, tallies and party splits are the record; whether a vote helped or hurt is a human call and is never made here. Scores [0-3] and why-lines on petitions and Supreme Court judgments come from the judge (tools/ca_triage.py, Canadian frame); on divisions, bills, debates and written questions from the free session judge (tools/edition_judge.py). Testimony, committee reports and the Gazette are unscored.
 
-*Sitting this week:* House sitting (plenary Tue 3, Wed 4, Thu 5 and Fri 6 Nov) · Senate sitting (plenary Tue 3 Nov)
+*Sitting this week:* House sitting (plenary Tue 3, Wed 4, Thu 5 and Fri 6 Nov) · Senate sitting (plenary Tue 3 Nov) · Ontario Legislature: on its agenda Tue 3, Wed 4 and Thu 5 Nov · Saskatchewan Legislature: on its agenda Tue 3, Wed 4, Thu 5, Mon 9 and Tue 10 Nov
 
 ## Big dates
 
@@ -20,6 +20,8 @@
 | Tue 3 Nov | SENATE | [Case of privilege concerning the leak of information relating to the first report of the Special Joint Committee on Medical Assistance in Dying; Pursuant to rule 12-7, consideration of possible amendments to the Rules](https://sencanada.ca/en/committees/RPRD/noticeofmeeting/708724/45-1), Rules, Procedures and the Rights of Parliament | assisted dying |
 | Tue 3 Nov | HOUSE | [C-41, Medical Assistance in Dying Safeguards Act: Second reading (resuming debate)](https://www.ourcommons.ca/DocumentViewer/en/house/latest/projected-business), House of Commons | assisted dying |
 | **Tue 3 Nov · BIG DATE** | SENATE | **[Resuming debate on the motion of the Honourable Senator Wallin, seconded by the Honourable Senator Quinn, for the second reading of Bill S-231, An Act to amend the Criminal Code. -](https://sencanada.ca/en/content/sen/chamber/451/orderpaper/099op_2026-11-03-e)**, Senate (Order Paper); also on the agenda: Second reading of Bill S-240, An Act to amend the Criminal Code of the Charter; Second reading of Bill S-252, An Act to amend the Criminal Code. -. *Senate debate on second reading of Bill S-231, which amends the Criminal Code on medical assistance in dying, may resume, and the bill bears on the legal rules for assisted dying.* | assisted dying · parental rights and education · free speech and civil liberties |
+| Wed 4 Nov | ONTARIO LEGISLATURE | [Second Reading: Bill 132, An Act to provide for the development of a provincial paediatric hospice palliative care strategy](https://www.ola.org/en/legislative-business/house-documents/parliament-44/session-1/2026-11-04/orders-notices), bill stage, Legislative Assembly; also on the agenda: Second Reading: Bill 137, An Act to create a committee respecting the online safety of; Second Reading: Bill 15, An Act to proclaim the month of October as Kids’ Online Safety | assisted dying · free speech and civil liberties |
+| Wed 4 Nov | SASKATCHEWAN LEGISLATURE | [Second Readings: Bill No. 65 - The Protection From Human Trafficking Amendment Act, 2026](https://docs.legassembly.sk.ca/legdocs/Assembly/Orders/30L3S/20261104Orders-HTML.htm), bill stage, Legislative Assembly | prostitution and trafficking |
 
 ## Further afield · Mon 16 November to 10 January
 
@@ -29,8 +31,8 @@
 
 *Presented to the House this week, or opened for signature. One line per text: a drive presented by many members is one line. The takeaway is the judge's why-line where scored. Presenting a petition does not mean a member endorses it.*
 
-- · [451-01332](https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=451-01332) (11 copies), paper petition, 462 signature(s): *Unscored.* WHEREAS: • Canadians are concerned that amendments to Bill C-9 supported by the Liberal Party and the Bloc Québécois could be used to criminalize passages from… *Presented by Sukhman Gill. Areas: Free speech, privacy and civil liberties, Freedom of religion.*
-- · [451-01343](https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=451-01343) (2 copies), paper petition, 60 signature(s): *Unscored.* WHEREAS • Canadians with mental illness should have access to appropriate treatment and support; • Mental illness is complex and may include suicidal thoughts… *Presented by Sukhman Gill. Areas: Assisted dying.*
+- **[3]** [451-01332](https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=451-01332) (11 copies), paper petition, 462 signature(s): Petitioners say C-9 amendments could criminalise sacred texts. Repeated filings show a mobilised base and a live bill, so this is a clear trigger for a religious freedom and free speech campaign. *Presented by Sukhman Gill. Areas: Free speech, privacy and civil liberties, Freedom of religion.*
+- **[2]** [451-01343](https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=451-01343) (2 copies), paper petition, 60 signature(s): A second identical petition backs C-218 and a halt to MAID for mental illness alone. Repeated filings show organised public pressure on our core issue, so it belongs in the weekly edition. *Presented by Sukhman Gill. Areas: Assisted dying.*
 
 ## Decisions needed
 
@@ -218,12 +220,12 @@
 
 ### Coverage
 
-- Countdown: the tables read the shared agenda (country_agenda, src/agendas/ca.py: the House's committee notices, Projected Order of Business and sitting calendar; the Senate's committee schedule and Order Paper), 3 row(s) on our ground or watched to Sun 10 Jan; agenda read Tue 3 Nov (agenda run 2026-11-03), 127 point(s), 5 on our ground or watched.
+- Countdown: the tables read the shared agenda (country_agenda, src/agendas/ca.py: the House's committee notices, Projected Order of Business and sitting calendar; the Senate's committee schedule and Order Paper), 5 row(s) on our ground or watched to Sun 10 Jan; agenda read Tue 3 Nov (agenda run 2026-11-03), 127 point(s), 5 on our ground or watched.
 - The agenda's own state: House committees: 24 meeting(s) noticed to 2026-11-17; the House's Projected Order of Business covers sitting 161 (2026-11-03) only; the House sits on 24 day(s) to 2027-01-05; Senate committees: 22 meeting(s) scheduled; the Senate's Order Paper for 2026-11-03: 50 bill item(s) that may be called.
 - Left out of the tables: 1 item the judge scored 0.
-- Big dates are rows the free session judge scored 3 (2 of 3 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Big dates are rows the free session judge scored 3 (2 of 5 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - **Secondary legislation:** Canada Gazette Parts I and II (mirrored) and the Scrutiny of Regulations committee's minutes: read 2026-11-03, 392 in the window, 8 on our ground (gap: www.parl.ca refuses our address (403 since 21 October 2026), so the Scrutiny of Regulations committee's minutes are not asked for; no committee step is recorded).
-- **Collected:** 4136 House and 404 Senate divisions (154 on our ground, members' votes with their caucus at the vote), 2905 bills (196 this session), 1814 House and 1178 Senate sittings read, 4020 committee meetings read, House and Senate (7535 witness testimonies on our ground; 90 committee reports), 6376 petitions (1673 judged), 1525 Gazette issues, 1015 Supreme Court judgments and 158 leave decisions. Last pull: 2026-10-29.
+- **Collected:** 4136 House and 404 Senate divisions (154 on our ground, members' votes with their caucus at the vote), 2905 bills (196 this session), 1814 House and 1178 Senate sittings read, 4020 committee meetings read, House and Senate (7535 witness testimonies on our ground; 90 committee reports), 6376 petitions (1689 judged), 1525 Gazette issues, 1015 Supreme Court judgments and 158 leave decisions. Last pull: 2026-11-03.
 - **Read with a lag:** the Debates (Hansard) are read when the House publishes them, so the last sitting or two of a week can arrive next week; the Supreme Court's pages stop at Lexum's bot check and resume next run.
 - **Not collected:** the full House Order Paper (only the next sitting's Projected Order of Business), bill texts (PDF), the text of written-question responses, provincial legislatures and courts (CanLII needs a key).
 - **Unscored:** testimony, committee reports and the Gazette. The judge scores petitions and Supreme Court judgments (tools/ca_triage.py) and, since 22 October 2026, divisions, bills, debates and written questions (tools/edition_judge.py).
