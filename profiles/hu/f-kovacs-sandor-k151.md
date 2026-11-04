@@ -12,14 +12,18 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Serving since:** 8 May 2018 (Országgyűlés; term 41, 42, 43; Fidesz; the current unbroken run of periods, as the source dates them)
 - **First elected:** 2018 (the first mandate in the record, from 8 May 2018; term 41)
 - **Terms served:** 3 (term 41, 42, 43)
-- **Years of service:** 8.5 (the days of every mandate added up, to 28 October 2026)
+- **Years of service:** 8.5 (the days of every mandate added up, to 4 November 2026)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 2 May 1990), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
 Group spells, as the source dates them: Fidesz (8 May 2018 to now).
 
 ## 5CA placement
 
+- abortion (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Országgyűlés): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
 
 ## Party history
@@ -31,7 +35,7 @@ Group spells, as the source dates them: Fidesz (8 May 2018 to now).
 Recorded positions (75): “nem” 41, “bejelentett\_hianyzo” 12, “igen” 11, “tartozkodott” 6, “nem\_szavazott” 5.
 By area (every vote): abortion: “nem” 2; parental rights and education: “nem” 6, “tartozkodott” 4, “igen” 1; free speech and civil liberties: “nem” 23, “igen” 9, “bejelentett\_hianyzo” 8, “tartozkodott” 1; religious freedom: “nem” 1; marriage and family: “nem” 6, “igen” 1, “tartozkodott” 1; prostitution and trafficking: “bejelentett\_hianyzo” 4, “nem” 1; watched only: “nem\_szavazott” 5, “nem” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 52 vote(s): with their party's majority 52, against it 0.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 2, against us 3 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 5, against us 3 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

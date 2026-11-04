@@ -12,14 +12,18 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Serving since:** 9 May 2026 (Országgyűlés; term 43; TISZA; the current unbroken run of periods, as the source dates them)
 - **First elected:** 2026 (the first mandate in the record, from 9 May 2026; term 43)
 - **Terms served:** 1 (term 43)
-- **Years of service:** 0.5 (the days of every mandate added up, to 28 October 2026)
+- **Years of service:** 0.5 (the days of every mandate added up, to 4 November 2026)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 2 May 1990), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
 Group spells, as the source dates them: TISZA (9 May 2026 to now).
 
 ## 5CA placement
 
+- abortion (Országgyűlés): **-** (against us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Országgyűlés): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Országgyűlés): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Országgyűlés): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Országgyűlés): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
 
 ## Party history
@@ -31,7 +35,7 @@ Group spells, as the source dates them: TISZA (9 May 2026 to now).
 Recorded positions (75): “igen” 62, “nem” 10, “tartozkodott” 2, “jelen\_nem\_szavazott” 1.
 By area (every vote): abortion: “igen” 1, “jelen\_nem\_szavazott” 1; parental rights and education: “igen” 10, “nem” 1; free speech and civil liberties: “igen” 35, “nem” 4, “tartozkodott” 2; religious freedom: “igen” 1; marriage and family: “igen” 8; prostitution and trafficking: “igen” 3, “nem” 2; watched only: “igen” 5, “nem” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 72 vote(s): with their party's majority 72, against it 0.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 3, against us 2 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 4, against us 5 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -45,7 +49,7 @@ The latest 20:
 | 13 Oct 2026 | nem | TISZA (at the vote) | [önálló indítvány elutasítva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjának megválasztásáról](https://www.parlament.hu/irom43/00831/00831.pdf) | free speech and civil liberties, tier 2 |
 | 13 Oct 2026 | tartozkodott | TISZA (at the vote) | [önálló indítvány elutasítva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjának megválasztásáról](https://www.parlament.hu/irom43/00831/00831.pdf) | free speech and civil liberties, tier 2 |
 | 13 Oct 2026 | igen | TISZA (at the vote) | [önálló indítvány elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjának megválasztásáról](https://www.parlament.hu/irom43/00831/00831.pdf) | free speech and civil liberties, tier 2 |
-| 13 Oct 2026 | igen | TISZA (at the vote) | [önálló indítvány elfogadva; on: A Szuverenitásvédelmi Hivatal megszüntetéséhez kapcsolódó előirányzat-átcsoportosításról](https://www.parlament.hu/irom43/00638/00638.pdf) · their vote meant: to pass the text “A Szuverenitásvédelmi Hivatal megszüntetéséhez kapcsolódó előirányzat-átcsoportosításról” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 13 Oct 2026 | igen | TISZA (at the vote) | [önálló indítvány elfogadva; on: A Szuverenitásvédelmi Hivatal megszüntetéséhez kapcsolódó előirányzat-átcsoportosításról](https://www.parlament.hu/irom43/00638/00638.pdf) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “A Szuverenitásvédelmi Hivatal megszüntetéséhez kapcsolódó előirányzat-átcsoportosításról” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 13 Oct 2026 | igen | TISZA (at the vote) | [összegző módosító javaslat elfogadva; on: A Szuverenitásvédelmi Hivatal megszüntetéséhez kapcsolódó előirányzat-átcsoportosításról](https://www.parlament.hu/irom43/00638/00638.pdf) · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “A Szuverenitásvédelmi Hivatal megszüntetéséhez kapcsolódó előirányzat-átcsoportosításról” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 13 Oct 2026 | nem | TISZA (at the vote) | [módosító javaslat fenntartása elutasítva; on: A Szuverenitásvédelmi Hivatal megszüntetéséhez kapcsolódó előirányzat-átcsoportosításról](https://www.parlament.hu/irom43/00638/00638.pdf) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 22 Sep 2026 | igen | TISZA (at the vote) | [önálló indítvány elfogadva; on: Egyes törvényeknek a javítóintézetek gyermekvédelmi rendszerbe történő visszaintegrálásával összefüggő módo…](https://www.parlament.hu/irom43/00666/00666.pdf) | parental rights and education, tier 2 |

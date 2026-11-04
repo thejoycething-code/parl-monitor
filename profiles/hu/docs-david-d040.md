@@ -12,16 +12,19 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Serving since:** 2 May 2022 (Országgyűlés; term 42, 43; Mi Hazánk; the current unbroken run of periods, as the source dates them)
 - **First elected:** 2022 (the first mandate in the record, from 2 May 2022; term 42)
 - **Terms served:** 2 (term 42, 43)
-- **Years of service:** 4.5 (the days of every mandate added up, to 28 October 2026)
+- **Years of service:** 4.5 (the days of every mandate added up, to 4 November 2026)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 2 May 1990), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
 Group spells, as the source dates them: Mi Hazánk (2 May 2022 to now).
 
 ## 5CA placement
 
+- abortion (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Országgyűlés): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Országgyűlés): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), this week; neutral (spoke, no stance)).
-- From the sheets (data/5ca/hu-5ca-*.csv): 1 of these 2 rest on speech readings.
+- marriage and family (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/hu-5ca-*.csv).
 
 ## Party history
 
@@ -32,7 +35,7 @@ Group spells, as the source dates them: Mi Hazánk (2 May 2022 to now).
 Recorded positions (75): “igen” 33, “nem” 21, “tartozkodott” 19, “jelen\_nem\_szavazott” 2.
 By area (every vote): abortion: “nem” 2; parental rights and education: “igen” 5, “nem” 3, “tartozkodott” 2, “jelen\_nem\_szavazott” 1; free speech and civil liberties: “igen” 22, “tartozkodott” 12, “nem” 7; religious freedom: “nem” 1; marriage and family: “nem” 4, “tartozkodott” 3, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “nem” 3, “igen” 2; watched only: “igen” 4, “nem” 2, “tartozkodott” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 54 vote(s): with their party's majority 54, against it 0.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 3, against us 2.
 
 The latest 20:
 

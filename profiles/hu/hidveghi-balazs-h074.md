@@ -12,7 +12,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Serving since:** 30 September 2024 (Országgyűlés; term 42, 43; Fidesz; the current unbroken run of periods, as the source dates them)
 - **First elected:** 2013 (the first mandate in the record, from 5 July 2013; term 39)
 - **Terms served:** 3 (term 39, 42, 43)
-- **Years of service:** 2.9 (the days of every mandate added up, to 28 October 2026)
+- **Years of service:** 2.9 (the days of every mandate added up, to 4 November 2026)
 - **Earlier periods:** 5 July 2013 to 5 May 2014 (term 39; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 2 May 1990), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -21,8 +21,9 @@ Group spells, as the source dates them: Fidesz (5 July 2013 to 5 May 2014); Fide
 ## 5CA placement
 
 - free speech and civil liberties (Országgyűlés): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- sex-based rights (Országgyűlés): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), this week; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/hu-5ca-*.csv): 1 of these 2 rest on speech readings.
+- marriage and family (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- sex-based rights (Országgyűlés): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), last week; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/hu-5ca-*.csv): 1 of these 3 rest on speech readings.
 
 ## Party history
 
@@ -33,7 +34,7 @@ Group spells, as the source dates them: Fidesz (5 July 2013 to 5 May 2014); Fide
 Recorded positions (75): “bejelentett\_hianyzo” 26, “nem” 22, “igen” 16, “nem\_szavazott” 5, “tartozkodott” 4, “jelen\_nem\_szavazott” 2.
 By area (every vote): abortion: “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; parental rights and education: “nem” 6, “tartozkodott” 3, “igen” 1, “jelen\_nem\_szavazott” 1; free speech and civil liberties: “bejelentett\_hianyzo” 22, “igen” 12, “nem” 7; religious freedom: “bejelentett\_hianyzo” 1; marriage and family: “nem” 4, “bejelentett\_hianyzo” 2, “igen” 1, “tartozkodott” 1; prostitution and trafficking: “igen” 2, “nem” 2, “jelen\_nem\_szavazott” 1; watched only: “nem\_szavazott” 5, “nem” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 38 vote(s): with their party's majority 38, against it 0.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 0, against us 3 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 1, against us 4 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -47,7 +48,7 @@ The latest 20:
 | 13 Oct 2026 | igen | Fidesz (at the vote) | [önálló indítvány elutasítva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjának megválasztásáról](https://www.parlament.hu/irom43/00831/00831.pdf) | free speech and civil liberties, tier 2 |
 | 13 Oct 2026 | igen | Fidesz (at the vote) | [önálló indítvány elutasítva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjának megválasztásáról](https://www.parlament.hu/irom43/00831/00831.pdf) | free speech and civil liberties, tier 2 |
 | 13 Oct 2026 | igen | Fidesz (at the vote) | [önálló indítvány elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjának megválasztásáról](https://www.parlament.hu/irom43/00831/00831.pdf) | free speech and civil liberties, tier 2 |
-| 13 Oct 2026 | nem | Fidesz (at the vote) | [önálló indítvány elfogadva; on: A Szuverenitásvédelmi Hivatal megszüntetéséhez kapcsolódó előirányzat-átcsoportosításról](https://www.parlament.hu/irom43/00638/00638.pdf) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 13 Oct 2026 | nem | Fidesz (at the vote) | [önálló indítvány elfogadva; on: A Szuverenitásvédelmi Hivatal megszüntetéséhez kapcsolódó előirányzat-átcsoportosításról](https://www.parlament.hu/irom43/00638/00638.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 13 Oct 2026 | nem | Fidesz (at the vote) | [összegző módosító javaslat elfogadva; on: A Szuverenitásvédelmi Hivatal megszüntetéséhez kapcsolódó előirányzat-átcsoportosításról](https://www.parlament.hu/irom43/00638/00638.pdf) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 13 Oct 2026 | igen | Fidesz (at the vote) | [módosító javaslat fenntartása elutasítva; on: A Szuverenitásvédelmi Hivatal megszüntetéséhez kapcsolódó előirányzat-átcsoportosításról](https://www.parlament.hu/irom43/00638/00638.pdf) · their vote meant: to adopt a minority amendment (rejected in committee, kept to a vote by its author) to the text “A Szuverenitásvédelmi Hivatal megszüntetéséhez kapcsolódó előirányzat-átcsoportosításról” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 22 Sep 2026 | nem | Fidesz (at the vote) | [önálló indítvány elfogadva; on: Egyes törvényeknek a javítóintézetek gyermekvédelmi rendszerbe történő visszaintegrálásával összefüggő módo…](https://www.parlament.hu/irom43/00666/00666.pdf) | parental rights and education, tier 2 |

@@ -12,14 +12,16 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Serving since:** 14 May 2010 (Országgyűlés; term 39, 40, 41, 42, 43; KDNP; the current unbroken run of periods, as the source dates them)
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 5 (term 39, 40, 41, 42, 43)
-- **Years of service:** 16.5 (the days of every mandate added up, to 28 October 2026)
+- **Years of service:** 16.5 (the days of every mandate added up, to 4 November 2026)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 2 May 1990), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
 Group spells, as the source dates them: KDNP (14 May 2010 to now).
 
 ## 5CA placement
 
+- abortion (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Országgyűlés): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
 
 ## Party history
@@ -31,7 +33,7 @@ Group spells, as the source dates them: KDNP (14 May 2010 to now).
 Recorded positions (75): “nem” 35, “bejelentett\_hianyzo” 16, “nem\_szavazott” 11, “igen” 5, “tartozkodott” 5, “jelen\_nem\_szavazott” 3.
 By area (every vote): abortion: “jelen\_nem\_szavazott” 1, “nem” 1; parental rights and education: “tartozkodott” 4, “nem\_szavazott” 3, “nem” 2, “igen” 1, “jelen\_nem\_szavazott” 1; free speech and civil liberties: “nem” 24, “bejelentett\_hianyzo” 7, “nem\_szavazott” 7, “igen” 2, “tartozkodott” 1; religious freedom: “nem” 1; marriage and family: “nem” 4, “igen” 2, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; prostitution and trafficking: “bejelentett\_hianyzo” 4, “jelen\_nem\_szavazott” 1; watched only: “bejelentett\_hianyzo” 5, “nem” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 40 vote(s): with their party's majority 40, against it 0.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 2, against us 3 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 4, against us 3 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

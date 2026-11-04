@@ -11,7 +11,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 20 August 2026
 - **First elected:** 2002 (the first mandate in the record, from 15 May 2002; term 37)
 - **Terms served:** 7 (term 37, 38, 39, 40, 41, 42, 43)
-- **Years of service:** 24.3 (the days of every mandate added up, to 28 October 2026)
+- **Years of service:** 24.3 (the days of every mandate added up, to 4 November 2026)
 - **Periods:** 15 May 2002 to 20 August 2026 (Országgyűlés; term 37, 38, 39, 40, 41, 42, 43; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 2 May 1990), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 

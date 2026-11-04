@@ -2774,15 +2774,18 @@
       "sha256": "286b548b4db7e56d0a8eb7fab119670d49ce7bf2c4687a96a3087d623fd96bd9"
     },
     "2026-11-04": {
-      "bytes": 1341943,
+      "bytes": 3859202,
       "feeds": [
         "be-rollcalls",
+        "hu-gazette",
+        "hu-govdocs",
+        "hu-ministers",
         "us-division-brief"
       ],
-      "files": 205,
+      "files": 219,
       "published_by": "local",
-      "published_utc": "2026-11-04T02:34:32Z",
-      "sha256": "5544c01d46cbd6f3b103d890aca04bfe6280290c2a8443dabc11517cfff8c803"
+      "published_utc": "2026-11-04T03:00:50Z",
+      "sha256": "406b9e2390aba846fd790e32dd5d5bd3157b9b6d1483dd350bf64f00ea0b1649"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

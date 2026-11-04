@@ -12,7 +12,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Serving since:** 2 May 2022 (Országgyűlés; term 42, 43; Mi Hazánk; the current unbroken run of periods, as the source dates them)
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 4 (term 39, 40, 42, 43)
-- **Years of service:** 10.8 (the days of every mandate added up, to 28 October 2026)
+- **Years of service:** 10.8 (the days of every mandate added up, to 4 November 2026)
 - **Earlier periods:** 14 May 2010 to 31 August 2016 (term 39, 40; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 2 May 1990), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -20,7 +20,11 @@ Group spells, as the source dates them: Jobbik (14 May 2010 to 31 August 2016); 
 
 ## 5CA placement
 
+- abortion (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Országgyűlés): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
 
 ## Party history
@@ -32,7 +36,7 @@ Group spells, as the source dates them: Jobbik (14 May 2010 to 31 August 2016); 
 Recorded positions (75): “igen” 35, “nem” 22, “tartozkodott” 17, “jelen\_nem\_szavazott” 1.
 By area (every vote): abortion: “nem” 2; parental rights and education: “igen” 6, “nem” 3, “tartozkodott” 2; free speech and civil liberties: “igen” 23, “tartozkodott” 10, “nem” 7, “jelen\_nem\_szavazott” 1; religious freedom: “nem” 1; marriage and family: “nem” 5, “tartozkodott” 3; prostitution and trafficking: “nem” 3, “igen” 2; watched only: “igen” 4, “nem” 2, “tartozkodott” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 57 vote(s): with their party's majority 57, against it 0.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 3, against us 2.
 
 The latest 20:
 
