@@ -2774,7 +2774,7 @@
       "sha256": "286b548b4db7e56d0a8eb7fab119670d49ce7bf2c4687a96a3087d623fd96bd9"
     },
     "2026-11-04": {
-      "bytes": 16412833,
+      "bytes": 21155139,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -2788,6 +2788,7 @@
         "br-rollcalls",
         "ca-agenda",
         "ca-chamber",
+        "ca-regional-agenda",
         "ch-agenda",
         "ch-rollcalls",
         "cl-rollcalls",
@@ -2818,6 +2819,13 @@
         "pl-agenda",
         "pl-chamber",
         "pl-rollcalls",
+        "prov-ab-speeches",
+        "prov-bc",
+        "prov-bc-speeches",
+        "prov-mb-speeches",
+        "prov-nl-speeches",
+        "prov-on-speeches",
+        "prov-sk-speeches",
         "pt-govdocs",
         "pt-rollcalls",
         "si",
@@ -2829,10 +2837,10 @@
         "whatson",
         "wms"
       ],
-      "files": 892,
+      "files": 917,
       "published_by": "local",
-      "published_utc": "2026-11-04T08:33:08Z",
-      "sha256": "e998605f9e592825af11e764177761573afe9a1eb81ed6cb5c1a3e6d04010b3a"
+      "published_utc": "2026-11-04T11:23:33Z",
+      "sha256": "6d9d664ea4f031f71f99a0eb8b14699094464214376a359c1c4d1385b14d0a86"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
