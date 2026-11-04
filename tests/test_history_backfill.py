@@ -217,6 +217,18 @@ class RunTests(unittest.TestCase):
         self.assertEqual({k[2]: v["status"] for k, v in rows.items()},
                          {"t9": "partial", "t8": "partial", "t7": "partial"})
 
+    def test_a_drained_legislature_is_done(self):
+        # 4 November 2026: "0 left for later runs" kept a drained legislature
+        # partial for ever; be_rollcalls now says "none left".
+        self.p = plan([(9, "2019-11-12", "2023-11-12"), (8, "2015-11-12", "2019-11-11")],
+                      drain_cap=450)
+        r = Runner([(0, "be-rollcalls: 0 dossier page(s) read, none left, 0 gap(s)\n"),
+                    (0, "be-rollcalls: 95 dossier page(s) read, none left, 0 gap(s)\n")])
+        self.assertEqual(self.run_(r), hb.EXIT_OK)
+        rows = hb.progress(self.conn)
+        self.assertEqual({k[2]: v["status"] for k, v in rows.items()},
+                         {"t9": "done", "t8": "done"})
+
     def test_a_drain_plan_stops_quietly_at_its_request_cap(self):
         self.p = plan([(9, "2019-11-12", "2023-11-12"), (8, "2015-11-12", "2019-11-11"),
                        (7, "2011-11-08", "2015-11-11")], drain_cap=450)
