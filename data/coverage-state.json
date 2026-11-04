@@ -4,6 +4,16 @@
     "reported": "2026-10-24",
     "reported_age": null
   },
+  "feed:cl_bills": {
+    "first": "2026-11-04",
+    "reported": "2026-11-04",
+    "reported_age": 12
+  },
+  "feed:cl_members": {
+    "first": "2026-11-04",
+    "reported": "2026-11-04",
+    "reported_age": 12
+  },
   "feed:co_bills": {
     "first": "2026-11-03",
     "reported": "2026-11-03",
@@ -78,6 +88,21 @@
     "first": "2026-11-02",
     "reported": "2026-11-02",
     "reported_age": 12
+  },
+  "lost:Hungary weekly:hu_members": {
+    "first": "2026-11-04",
+    "reported": "2026-11-04",
+    "reported_age": 11
+  },
+  "lost:Hungary weekly:hu_papers": {
+    "first": "2026-11-04",
+    "reported": "2026-11-04",
+    "reported_age": 11
+  },
+  "lost:Hungary weekly:hu_sittings": {
+    "first": "2026-11-04",
+    "reported": "2026-11-04",
+    "reported_age": 11
   },
   "lost:Panama weekly:pa_bills": {
     "first": "2026-10-22",
