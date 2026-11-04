@@ -40,6 +40,10 @@ request passes:
     sent. Any answer from the host (a 2xx, a 404, a 5xx, a timeout) resets
     the count: only refusals in a row close a host, so a single forbidden
     document among good ones never does.
+  * A firewall's "Request Rejected" page (REJECTION_PAGE) is a refusal too,
+    though it comes with HTTP 200: www.lachambre.be's firewall answered 46
+    pages in a row with one on 3 November 2026 and none was counted. It is
+    counted as a 403, raised as a FetchError and never archived.
   * A robots.txt read is a request like any other: its 403 counts as one
     refusal (src/prov_fetch.read_robots still reads a 401/403 robots.txt as
     "no rules", RFC 9309, and a 429 as "back off this run"), so a host that
@@ -446,6 +450,24 @@ class Pacing:
             with open(tmp, "w") as fh:
                 json.dump(data, fh)
             os.replace(tmp, self.counts_file)
+
+
+# A web application firewall's refusal page, answered with HTTP 200 (3
+# November 2026: www.lachambre.be's F5 firewall answered 46 dossier pages in
+# a row with it, 10:12-10:16 UTC, and the breaker never counted one because
+# the status was 200). Its fixed wording, on a small page only, so a real
+# document quoting the phrase is never mistaken for one.
+REJECTION_PAGE = re.compile(
+    rb"<title>\s*Request Rejected\s*</title>|The requested URL was rejected\. "
+    rb"Please consult with your administrator\.", re.I)
+REJECTION_PAGE_MAX_BYTES = 4096
+
+
+def rejection_page(body):
+    """True when `body` is a firewall's 'Request Rejected' page."""
+    if not isinstance(body, (bytes, bytearray)) or len(body) > REJECTION_PAGE_MAX_BYTES:
+        return False
+    return bool(REJECTION_PAGE.search(body))
 
 
 def refusal_status(exc):
@@ -1171,6 +1193,13 @@ class HttpClient:
         except FetchError as exc:
             self._breaker_count(url, exc)
             raise
+        if rejection_page(out):
+            # A firewall's refusal sent as a 200 (module docstring, 3 Nov):
+            # counted as a 403 and never archived as the page asked for.
+            exc = FetchError(url, feed, slug, 1, "HTTP 403: the host's firewall answered "
+                             "its 'Request Rejected' page")
+            self._breaker_count(url, exc)
+            raise exc
         self._breaker_count(url, None)
         return out
 

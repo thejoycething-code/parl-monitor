@@ -98,6 +98,35 @@ class BreakerTests(unittest.TestCase):
             "(HTTP 403); 181 request(s) not sent"])
         self.assertIn("[breaker] www.ourcommons.ca", out.getvalue())
 
+    def test_a_firewall_rejection_page_is_a_refusal_and_never_archived(self):
+        # 3 November 2026: www.lachambre.be's firewall answered 46 dossier
+        # pages in a row with this page and HTTP 200; none was counted.
+        page = (b"<html><head><title>Request Rejected</title></head><body>The requested "
+                b"URL was rejected. Please consult with your administrator.<br><br>Your "
+                b"support ID is: 1234<br><br><a href='javascript:history.back();'>[Go Back]"
+                b"</a></body></html>")
+        opener = HostOpener({"www.lachambre.be": [page]})
+        client = client_for(self.tmp, opener)
+        with redirect_stdout(io.StringIO()):
+            for n in range(10):
+                with self.assertRaises(http.FetchError) as cm:
+                    client.get_bytes("https://www.lachambre.be/d/{0}".format(n), "be-rollcalls",
+                                     "dossier-55-{0}".format(n))
+        self.assertIsInstance(cm.exception, http.HostClosed)
+        self.assertEqual(len(opener.sent), 3)
+        self.assertIn("refused 3 request(s) in a row (HTTP 403)", client.breaker_lines()[0])
+        self.assertEqual([f for _, _, fs in os.walk(self.tmp) for f in fs], [])
+
+    def test_a_long_document_quoting_the_rejection_wording_is_an_answer(self):
+        doc = b"<html><body>" + b"x" * 5000 + (b"The requested URL was rejected. Please "
+                                              b"consult with your administrator.</body></html>")
+        opener = HostOpener({"www.lachambre.be": [doc]})
+        client = client_for(self.tmp, opener)
+        for n in range(4):
+            self.assertEqual(client.get_bytes("https://www.lachambre.be/d/{0}".format(n), "f",
+                                              "s{0}".format(n)), doc)
+        self.assertEqual(client.breaker_lines(), [])
+
     def test_an_answer_between_refusals_resets_the_count(self):
         # 403, 403, 404 (an answer), 403, 403: never three in a row
         opener = HostOpener({"www.ourcommons.ca": [403, 403, 404, 403, 403, b"x"]})

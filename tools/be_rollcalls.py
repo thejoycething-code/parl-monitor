@@ -1206,8 +1206,11 @@ def main():
         read, g, left = pull_dossiers(conn, client, today, leg, budget=budget,
                                       cap=args.dossier_cap)
         gaps += g
-        print("be-rollcalls: {0} dossier page(s) read, {1} left for later runs, {2} gap(s)".format(
-            read, left, g))
+        # "left for later" keeps the history backfill's period partial
+        # (src/history_backfill.UNFINISHED), so it is said only when pages
+        # are left: with none, the legislature's drain is done.
+        print("be-rollcalls: {0} dossier page(s) read, {1}, {2} gap(s)".format(
+            read, "{0} left for later runs".format(left) if left else "none left", g))
     summary(conn)
     conn.close()
     return GAPS_EXIT if gaps else 0
