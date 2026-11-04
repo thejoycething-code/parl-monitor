@@ -2773,6 +2773,16 @@
       "published_utc": "2026-11-03T22:50:09Z",
       "sha256": "286b548b4db7e56d0a8eb7fab119670d49ce7bf2c4687a96a3087d623fd96bd9"
     },
+    "2026-11-04": {
+      "bytes": 8682,
+      "feeds": [
+        "us-division-brief"
+      ],
+      "files": 1,
+      "published_by": "local",
+      "published_utc": "2026-11-04T01:40:13Z",
+      "sha256": "55bf2395da9f3cc301c9c41c6a895814fbe9aa2e084de7d905a13b32fd8eab8a"
+    },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
       "feeds": [
