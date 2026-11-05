@@ -20,9 +20,9 @@ Every vote:
 | 14 Apr 2021 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 012 de 2020 Senado, 587 de 2021 Cámara: ACCESO PRIORITARIO VIVIENDA Por medio de la cual se dictan disposiciones de… | sex-based rights, tier 2 |
 | 9 Jul 2019 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 231 de 2018 Senado, 025 de 2017 Cámara: COMISIÓN DE LA MUJER “POR MEDIO DEL CUAL SE MODIFICA LA LEY 136 DE 1994, EL… | sex-based rights, tier 2 |
 
-## Committees and groups (4)
+## Committees and groups (3)
 
-- **Committees:** Comisión Especial Vigilancia de Organismos Control Público (Integrante); Comisión Legal para la Equidad de la Mujer (Integrante); Comisión Legal para la Equidad de la Mujer del Congreso (Integrante); Comisión Séptima (Vicepresidente).
+- **Committees:** Comisión Legal para la Equidad de la Mujer (Integrante); Comisión Legal para la Equidad de la Mujer del Congreso (Integrante); Comisión Séptima (Vicepresidente).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

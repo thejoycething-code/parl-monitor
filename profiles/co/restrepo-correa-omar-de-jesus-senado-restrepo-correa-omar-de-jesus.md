@@ -14,7 +14,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 22 Nov 2023 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 064 de 2023 Senado: DIVORCIO POR MEDIO DE LA CUAL SE PERMITE EL DIVORCIO POR LA SOLA VOLUNTAD DE CUALQUIERA DE LOS D… | marriage and family, tier 2 |
+| 22 Nov 2023 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 064 de 2023 Senado: DIVORCIO POR MEDIO DE LA CUAL SE PERMITE EL DIVORCIO POR LA SOLA VOLUNTAD DE CUALQUIERA DE LOS D… · **watched** | marriage and family, tier 1 |
 | 29 Apr 2021 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 173 de 2020 Senado, 618 de 2021 Cámara: PROTECCIÓN Y CUIDADO NIÑEZ POR MEDIO DE LA CUAL SE ESTABLECEN PARÁMETROS PAR… | assisted dying, tier 2 |
 | 14 Apr 2021 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 129 de 2019 Senado: LACTANCIA MATERNA Por medio de la cual se protege y se incentiva la lactancia materna y las prác… | abortion, marriage and family, tier 2 |
 | 14 Apr 2021 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 012 de 2020 Senado, 587 de 2021 Cámara: ACCESO PRIORITARIO VIVIENDA Por medio de la cual se dictan disposiciones de… | sex-based rights, tier 2 |

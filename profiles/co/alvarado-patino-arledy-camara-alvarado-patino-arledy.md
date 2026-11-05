@@ -16,9 +16,9 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 |  | LEY ÉL ES ÉL Y ELLA ES ELLA | camara/2026/367 | author | sex-based rights, parental rights and education, **watched** |
 |  | SALUD PARA PERSONAS HABITANTES DE LA CALLE | camara/2026/141 | author | marriage and family |
 
-## Committees and groups (5)
+## Committees and groups (4)
 
-- **Committees:** Comisión Especial Vigilancia de Organismos Control Público (Integrante); Comisión Legal Acreditación Documental (Presidenta); Comisión Legal para la Equidad de la Mujer (Integrante); Comisión Legal para la Equidad de la Mujer del Congreso (Integrante); Comisión Séptima (Integrante).
+- **Committees:** Comisión Legal Acreditación Documental (Presidenta); Comisión Legal para la Equidad de la Mujer (Integrante); Comisión Legal para la Equidad de la Mujer del Congreso (Integrante); Comisión Séptima (Integrante).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

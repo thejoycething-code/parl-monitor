@@ -12,9 +12,9 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 |---|---|---|---|---|
 | 16 Sep 2025 | REFORMA A INJURIAS Y CALUMNIAS | camara/2025/346 | author | free speech and civil liberties |
 
-## Committees and groups (6)
+## Committees and groups (5)
 
-- **Committees:** Comisión de Paz y Posconflicto (Vicepresidente); Comisión Especial Vigilancia de Organismos Control Público (Integrante); Comisión Legal de Cuentas (Integrante); Comisión Legal para la Equidad de la Mujer (Integrante); Comisión Legal para la Equidad de la Mujer del Congreso (Integrante); Comisión Quinta (Integrante).
+- **Committees:** Comisión de Paz y Posconflicto (Vicepresidente); Comisión Legal de Cuentas (Integrante); Comisión Legal para la Equidad de la Mujer (Integrante); Comisión Legal para la Equidad de la Mujer del Congreso (Integrante); Comisión Quinta (Integrante).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

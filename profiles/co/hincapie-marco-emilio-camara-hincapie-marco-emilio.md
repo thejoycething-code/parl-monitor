@@ -13,9 +13,9 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 | 20 Jul 2026 | REFORMA POLÍTICA | camara/2026/22 | author | sex-based rights |
 | 20 Jul 2026 | AMPLIACIÓN DE LA LICENCIA DE PATERNIDAD | camara/2026/14 | author | abortion, marriage and family |
 
-## Committees and groups (1)
+## Committees and groups (2)
 
-- **Committees:** Comisión Cuarta (Integrante).
+- **Committees:** Comisión Cuarta (Integrante); Comisión Especial Vigilancia de Organismos Control Público (Integrante).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

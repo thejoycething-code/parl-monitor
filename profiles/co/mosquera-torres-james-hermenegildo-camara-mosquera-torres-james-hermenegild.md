@@ -13,9 +13,9 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 | 12 Aug 2025 | PROTECCIÓN DE DATOS PERSONALES | camara/2025/214 | author | free speech and civil liberties |
 | 20 Jul 2025 | DERECHO A LA MUERTE DIGNA | camara/2025/6 | author | assisted dying |
 
-## Committees and groups (3)
+## Committees and groups (4)
 
-- **Committees:** Comisión de Paz y Posconflicto (Integrante); Comisión Legal para la Protección de los Derechos de las Comunidades Negras o Población Afrocolombiana. (Integrante); Comisión Primera (Integrante).
+- **Committees:** Comisión de Paz y Posconflicto (Integrante); Comisión Especial Vigilancia de Organismos Control Público (Presidente); Comisión Legal para la Protección de los Derechos de las Comunidades Negras o Población Afrocolombiana. (Integrante); Comisión Primera (Integrante).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

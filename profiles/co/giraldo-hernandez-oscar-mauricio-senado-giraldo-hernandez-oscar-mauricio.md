@@ -14,7 +14,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 22 Nov 2023 | no | not known (as listed, not at the vote) | Proyecto de Ley número 064 de 2023 Senado: DIVORCIO POR MEDIO DE LA CUAL SE PERMITE EL DIVORCIO POR LA SOLA VOLUNTAD DE CUALQUIERA DE LOS D… | marriage and family, tier 2 |
+| 22 Nov 2023 | no | not known (as listed, not at the vote) | Proyecto de Ley número 064 de 2023 Senado: DIVORCIO POR MEDIO DE LA CUAL SE PERMITE EL DIVORCIO POR LA SOLA VOLUNTAD DE CUALQUIERA DE LOS D… · **watched** | marriage and family, tier 1 |
 
 ## Bills and items on our ground they authored or introduced (3)
 

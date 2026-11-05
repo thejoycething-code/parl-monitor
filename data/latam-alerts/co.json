@@ -1,9 +1,25 @@
 {
  "cc": "co",
  "held": {},
- "moves": [],
+ "moves": [
+  {
+   "areas": [
+    1,
+    8
+   ],
+   "cc": "co",
+   "date": "2026-11-05",
+   "key": "senado/2026/158",
+   "new": "PENDIENTE DISCUTIR PONENCIA PARA PRIMER DEBATE EN SENADO",
+   "old": "PENDIENTE RENDIR PONENCIA PARA PRIMER DEBATE EN SENADO",
+   "title": "POR MEDIO DE LA CUAL SE PROTEGE Y REGULA LA OBJECIÓN DE CONCIENCIA PARA PROFESIONALES DEL SECTOR SALUD Y SE DICTAN OTRAS DISPOSICIONES",
+   "url": "https://leyes.senado.gov.co/api/get_detalle_pdly.php?id=10081"
+  }
+ ],
  "seeded": "2026-10-11",
- "sent": {},
+ "sent": {
+  "co|moved|senado/2026/158|PENDIENTE RENDIR PONENCIA PARA PRIMER DEBATE EN SENADO → PENDIENTE DISCUTIR PONENCIA PARA PRIMER DEBATE EN SENADO": "2026-11-05"
+ },
  "status": {
   "camara/2026/114": "Trámite en Comisión",
   "camara/2026/215": "Trámite en Comisión",
@@ -13,7 +29,7 @@
   "camara/2026/52": "Retirado",
   "camara/2026/53": "Trámite en Comisión",
   "senado/2026/156": "ARCHIVADO POR RETIRO DEL AUTOR",
-  "senado/2026/158": "PENDIENTE RENDIR PONENCIA PARA PRIMER DEBATE EN SENADO",
+  "senado/2026/158": "PENDIENTE DISCUTIR PONENCIA PARA PRIMER DEBATE EN SENADO",
   "senado/2026/211": "PENDIENTE DISCUTIR PONENCIA PARA PRIMER DEBATE EN SENADO"
  }
 }

@@ -18,7 +18,7 @@ Every vote:
 | 29 Apr 2021 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 173 de 2020 Senado, 618 de 2021 Cámara: PROTECCIÓN Y CUIDADO NIÑEZ POR MEDIO DE LA CUAL SE ESTABLECEN PARÁMETROS PAR… | assisted dying, tier 2 |
 | 14 Apr 2021 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 129 de 2019 Senado: LACTANCIA MATERNA Por medio de la cual se protege y se incentiva la lactancia materna y las prác… | abortion, marriage and family, tier 2 |
 | 14 Apr 2021 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 012 de 2020 Senado, 587 de 2021 Cámara: ACCESO PRIORITARIO VIVIENDA Por medio de la cual se dictan disposiciones de… | sex-based rights, tier 2 |
-| 20 Mar 2018 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 123 de 2016 Senado, 082 de 2015 Cámara: Infertilidad Por medio de la cual se reconoce la infertilidad como una enfer… | surrogacy and embryology, tier 2 |
+| 20 Mar 2018 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 123 de 2016 Senado, 082 de 2015 Cámara: Infertilidad Por medio de la cual se reconoce la infertilidad como una enfer… · **watched** | surrogacy and embryology, tier 1 |
 | 14 Jun 2017 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 044 de 2015 Senado, 180 de 2015 Cámara: Plasmar voluntad de ser donante de órganos Por medio de la cual se ordena a… | organ donation, tier 1 |
 
 ## Notes

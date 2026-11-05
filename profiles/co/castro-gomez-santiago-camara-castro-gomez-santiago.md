@@ -13,9 +13,9 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 | 13 Sep 2026 | LEY OLIMPIA COLOMBIA | camara/2026/217 | author | sex-based rights |
 |  | LEY POR ALLÁ SÍ VOY | camara/2026/430 | author | free speech and civil liberties |
 
-## Committees and groups (2)
+## Committees and groups (3)
 
-- **Committees:** Comisión Especial Ordenamiento Territorial (Integrante); Comisión Tercera (Integrante).
+- **Committees:** Comisión Especial Ordenamiento Territorial (Integrante); Comisión Especial Vigilancia de Organismos Control Público (Integrante); Comisión Tercera (Integrante).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

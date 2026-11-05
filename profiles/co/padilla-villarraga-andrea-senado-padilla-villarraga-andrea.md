@@ -14,7 +14,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 22 Nov 2023 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 064 de 2023 Senado: DIVORCIO POR MEDIO DE LA CUAL SE PERMITE EL DIVORCIO POR LA SOLA VOLUNTAD DE CUALQUIERA DE LOS D… | marriage and family, tier 2 |
+| 22 Nov 2023 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 064 de 2023 Senado: DIVORCIO POR MEDIO DE LA CUAL SE PERMITE EL DIVORCIO POR LA SOLA VOLUNTAD DE CUALQUIERA DE LOS D… · **watched** | marriage and family, tier 1 |
 
 ## Bills and items on our ground they authored or introduced (5)
 
@@ -26,9 +26,9 @@ Every vote:
 | 20 Jul 2025 | LEY SIMONA | camara/2025/1 | author | marriage and family |
 |  | PARIDAD DE GÉNERO EN LAS ALTAS CORTES | camara/2026/428 | author | sex-based rights |
 
-## Committees and groups (4)
+## Committees and groups (3)
 
-- **Committees:** Comisión Especial Vigilancia de Organismos Control Público (Integrante); Comisión Legal para la Equidad de la Mujer (Integrante); Comisión Legal para la Equidad de la Mujer del Congreso (Integrante); Comisión Tercera (Integrante).
+- **Committees:** Comisión Legal para la Equidad de la Mujer (Integrante); Comisión Legal para la Equidad de la Mujer del Congreso (Integrante); Comisión Tercera (Integrante).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -12,9 +12,9 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 |---|---|---|---|---|
 |  | LEY POR ALLÁ SÍ VOY | camara/2026/430 | author | free speech and civil liberties |
 
-## Committees and groups (1)
+## Committees and groups (2)
 
-- **Committees:** Comisión Primera (Integrante).
+- **Committees:** Comisión Especial Vigilancia de Organismos Control Público (Integrante); Comisión Primera (Integrante).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

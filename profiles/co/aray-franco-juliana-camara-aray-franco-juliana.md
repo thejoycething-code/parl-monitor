@@ -17,9 +17,9 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 | 20 Aug 2025 | EXPLOTACIÓN SEXUAL INFANTIL | camara/2025/255 | author | prostitution and trafficking |
 | 20 Aug 2025 | LEY GABRIEL ESTEBAN | camara/2025/254 | author | sex-based rights, marriage and family |
 
-## Committees and groups (1)
+## Committees and groups (2)
 
-- **Committees:** Comisión Tercera (Integrante).
+- **Committees:** Comisión Especial Vigilancia de Organismos Control Público (Vicepresidenta); Comisión Tercera (Integrante).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

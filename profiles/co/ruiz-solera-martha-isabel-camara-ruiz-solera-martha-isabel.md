@@ -13,9 +13,9 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 | 28 Jul 2026 | PROTECCIÓN CONSTITUCIONAL DE LA VIDA EN GESTACIÓN | camara/2026/114 | author | abortion, **watched** |
 |  | PARIDAD DE GÉNERO EN LAS ALTAS CORTES | camara/2026/428 | author | sex-based rights |
 
-## Committees and groups (1)
+## Committees and groups (2)
 
-- **Committees:** Comisión Primera (Integrante).
+- **Committees:** Comisión Especial Vigilancia de Organismos Control Público (Integrante); Comisión Primera (Integrante).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
