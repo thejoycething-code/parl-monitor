@@ -10,6 +10,17 @@
   "sha": "0aa18765cb0f5d0f7ee72920bd24021e2d5837f1884b51fb0c6e932781598a81",
   "title": "Antwoorden op vragen commissie inzake Maximumaantal kinderen per spermadonor volgens het CBO-advies (20486-42)"
  },
+ "nl-antwoorden-op-vragen-commissie-over-o-a-inwerkin-2025p16766": {
+  "changelog": [
+   "2026-11-05 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "605001033cb03456abd1685fccd3e29c12e704a9c614700387bdcc851783c999",
+  "generated": "2026-11-05",
+  "key": "2025P16766",
+  "ready": false,
+  "sha": "40bbbc86bb9b719e047c6a3eee9ff67b96a52cb5b0e51e277e09de70193fa797",
+  "title": "Antwoorden op vragen commissie over o.a. Inwerkingtreding Wdkb en overschrijding beroepsrichtlijn (Kamerstuk 30486-38)"
+ },
  "nl-appreciatie-van-het-amendement-van-de-leden-fabe-2026p16137": {
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell",
@@ -22,6 +33,17 @@
   "sha": "796e0cfb6cea2259a00ec6e728162f0e395f46ce6d5440fd402ff9379e792b7e",
   "title": "Appreciatie van het amendement van de leden Faber en Diederik van Dijk over het schrappen van 'oogmerk' als bestanddeel van de delictsomschrijving van mensenhandel (Kamerstuk 36835-30)"
  },
+ "nl-beleidsreactie-op-de-evaluatie-van-de-subsidiere-2025p12935": {
+  "changelog": [
+   "2026-11-05 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "df91889f7c4ea8497dba1f8d74d45f51cb6d054af592e3e0e7a122c97c3aa163",
+  "generated": "2026-11-05",
+  "key": "2025P12935",
+  "ready": false,
+  "sha": "cc520f16806b86c752b461199dff3bde66e0d01cc62c36014e612e4b51c509c8",
+  "title": "Beleidsreactie op de evaluatie van de Subsidieregeling abortusklinieken en de Subsidieregeling opleiding abortusartsen"
+ },
  "nl-igj-jaarrapportage-2025-wet-afbreking-zwangersch-2026p16709": {
   "changelog": [
    "2026-10-15 tools/country_briefs.py drafted every cell",
@@ -33,6 +55,50 @@
   "ready": false,
   "sha": "ec89e2e7389906eb2f0567b54e595abaeb4ce7fc7c597504a46dfc91eb060308",
   "title": "IGJ Jaarrapportage 2025 Wet afbreking zwangerschap (Wafz)"
+ },
+ "nl-incident-toewijzing-donororganen-bij-eurotranspl-2025p06543": {
+  "changelog": [
+   "2026-11-05 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "7df9208bc74c7366eb36d3be3dc5d57147341cc0a9925e60e9400e5ffc762b01",
+  "generated": "2026-11-05",
+  "key": "2025P06543",
+  "ready": false,
+  "sha": "e1ba9a6e2ff548c918843e8489b07f089a2b3c50370d278565c2cd7a4b0eb582",
+  "title": "Incident toewijzing donororganen bij Eurotransplant"
+ },
+ "nl-inwerkingtreding-wdkb-en-overschrijding-beroepsr-2025p07038": {
+  "changelog": [
+   "2026-11-05 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "61f687448bd16e63b252f5b797ef1a42f2766b26662c821db0822f308c596607",
+  "generated": "2026-11-05",
+  "key": "2025P07038",
+  "ready": false,
+  "sha": "19ee0508b947559b1a23de12207e0031a0a9f2f4f8ad381c519c1d580d2d8511",
+  "title": "Inwerkingtreding Wdkb en overschrijding beroepsrichtlijn"
+ },
+ "nl-jaarverslag-2024-van-de-beoordelingscommissie-la-2025p19411": {
+  "changelog": [
+   "2026-11-05 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "cca6e57c60404aed2c80b1ed2d8998e42ede1b17d8fd32f97458b0e3eea8b51d",
+  "generated": "2026-11-05",
+  "key": "2025P19411",
+  "ready": false,
+  "sha": "5328ab5d7c9369be1aa0ed9d25170164a91a1e4c2e2f944eaae55fb8cc8584da",
+  "title": "Jaarverslag 2024 van de Beoordelingscommissie late zwangerschapsafbreking en levensbeëindiging bij pasgeborenen en kinderen van 1 tot 12 jaar"
+ },
+ "nl-jaarverslag-2024-van-de-regionale-toetsingscommi-2025p05473": {
+  "changelog": [
+   "2026-11-05 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "0e693efaf3dd2a0c97c27e58acef0a5fd37b7cfe622ee652275ebe91f0da499e",
+  "generated": "2026-11-05",
+  "key": "2025P05473",
+  "ready": false,
+  "sha": "6364fd397d90d9538b4bdf04e8a5547bca7ce70b7167a35ce080095e47a14cdd",
+  "title": "Jaarverslag 2024 van de Regionale Toetsingscommissies Euthanasie (RTE)"
  },
  "nl-kabinetsreactie-advies-gezondheidsraad-transgend-2026p16916": {
   "changelog": [
@@ -71,25 +137,49 @@
  "nl-onderzoeksrapport-een-onmenselijke-wet-getuigeni-2026p16521": {
   "changelog": [
    "2026-10-22 tools/country_briefs.py drafted every cell",
-   "2026-10-29 tools/country_briefs.py refreshed by the builder"
+   "2026-10-29 tools/country_briefs.py refreshed by the builder",
+   "2026-11-05 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "4416ced4f2660cfaab4714279c21a7206b9df27794d654cdf2d7cb03f5e2d906",
+  "content": "41c8a6bf6d1d338c44ed0425d821c1b0a6034acd4498b0907cc23102af187641",
   "generated": "2026-10-22",
   "key": "2026P16521",
   "ready": false,
-  "sha": "113200f00ab0008c03361f6cf138c4362081bc4f3635887724cc814415c9cb0b",
+  "sha": "08d83e9ba491931561d476aec47777b39b743bc9411aaea7ae93fd5333d85eb1",
   "title": "Onderzoeksrapport “Een Onmenselijke Wet: Getuigenissen van schade en leed veroorzaakt door de voorwaarden in de wet op de wijziging van geslachtsregistratie in Nederland 1985-2014”"
+ },
+ "nl-ontwikkelingen-op-het-gebied-van-lichaamsmateria-2025p12811": {
+  "changelog": [
+   "2026-11-05 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "89e14e116a6ed0fa9902edff375a6d98ba544ed813d4211d8ab6e1130bd2f240",
+  "generated": "2026-11-05",
+  "key": "2025P12811",
+  "ready": false,
+  "sha": "f021ba28a0de70816faf63edffc980b8c31ba9d135aba6f4fe25dd92e23a117b",
+  "title": "Ontwikkelingen op het gebied van lichaamsmateriaal"
+ },
+ "nl-proces-onderzoek-leeftijdsgrens-van-16-jaar-in-d-2025p06580": {
+  "changelog": [
+   "2026-11-05 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "c366b8072e7005249629645ae79a2e69e8208d242de330c5677b7dd1d4289a9b",
+  "generated": "2026-11-05",
+  "key": "2025P06580",
+  "ready": false,
+  "sha": "626db7398ec6702ff74a55a87457325fa44faca6b945235aba75d76607a5b11d",
+  "title": "Proces onderzoek leeftijdsgrens van 16 jaar in de Wet Donorgegevens Kunstmatige Bevruchting"
  },
  "nl-reactie-op-een-burgerbrief-over-thuisonderwijs-2026p17054": {
   "changelog": [
    "2026-10-22 tools/country_briefs.py drafted every cell",
-   "2026-10-29 tools/country_briefs.py refreshed by the builder"
+   "2026-10-29 tools/country_briefs.py refreshed by the builder",
+   "2026-11-05 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "e475ed942e79145346cdca029d968173a8a80f899e7f0fe62ddaac9117f74089",
+  "content": "accab507356b06442defcaa11312449e390375cdd4b7500ef8b19c3f85bac600",
   "generated": "2026-10-22",
   "key": "2026P17054",
   "ready": false,
-  "sha": "447231d0d104bcd7e0f422ed9744ff6846bb15d189669f13fe684adf0791aea1",
+  "sha": "e9eff0a071ca9659dd877de6461037a22133e9afa9ee7a500e13827846096753",
   "title": "Reactie op een burgerbrief over thuisonderwijs"
  },
  "nl-reactie-op-motie-van-de-leden-diederik-van-dijk-2026p16138": {

@@ -25,11 +25,11 @@ Group spells, as the source dates them: PVV (12 November 2025 to 19 January 2026
 - surrogacy and embryology (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (189)
+## Votes on our ground (190)
 
-Recorded positions (12): “Voor” 6, “Niet deelgenomen” 4, “Tegen” 2.
+Recorded positions (13): “Voor” 6, “Niet deelgenomen” 5, “Tegen” 2.
 DERIVED positions (177, from the group's vote, X5; not recorded per member): “Voor” 114, “Tegen” 63.
-By area (every vote): abortion: “Niet deelgenomen” 3, “Tegen” 3, “Voor” 3; assisted dying: “Voor” 3; gender medicine and children: “Tegen” 1, “Voor” 1; sex-based rights: “Voor” 10, “Tegen” 7, “Niet deelgenomen” 1; parental rights and education: “Voor” 15, “Tegen” 14; free speech and civil liberties: “Voor” 16, “Tegen” 13; religious freedom: “Tegen” 19, “Voor” 14; marriage and family: “Voor” 12, “Tegen” 4; surrogacy and embryology: “Voor” 24, “Tegen” 7; prostitution and trafficking: “Voor” 29, “Tegen” 2.
+By area (every vote): abortion: “Niet deelgenomen” 3, “Tegen” 3, “Voor” 3; assisted dying: “Voor” 3, “Niet deelgenomen” 1; gender medicine and children: “Tegen” 1, “Voor” 1; sex-based rights: “Voor” 10, “Tegen” 7, “Niet deelgenomen” 1; parental rights and education: “Voor” 15, “Tegen” 14; free speech and civil liberties: “Voor” 16, “Tegen” 13; religious freedom: “Tegen” 19, “Voor” 14; marriage and family: “Voor” 12, “Tegen” 4; surrogacy and embryology: “Voor” 24, “Tegen” 7; prostitution and trafficking: “Voor” 29, “Tegen” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0.
 
@@ -37,6 +37,7 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 3 Nov 2026 | Niet deelgenomen | Groep Markuszower (at the vote) | [Motie van het lid Maeijer over geen financiële drempels opwerpen die het onmogelijk maken om thuis of in een hospice te sterven](https://www.tweedekamer.nl/zoeken?qry=2026Z22476) | assisted dying, tier 2 |
 | 27 Oct 2026 | Niet deelgenomen | Groep Markuszower (at the vote) | [Motie van het lid Bikker over stoppen met de verruiming rondom het zonder medische indicatie abortus uitvoeren bij 22 of 23 weken zwangersc…](https://www.tweedekamer.nl/zoeken?qry=2026Z22495) | abortion, tier 1 |
 | 27 Oct 2026 | Niet deelgenomen | Groep Markuszower (at the vote) | [Motie van het lid Diederik van Dijk over afkeuring uitspreken over het beleid van de regering inzake de pilot die abortussen vanaf 22 weken…](https://www.tweedekamer.nl/zoeken?qry=2026Z22489) | abortion, tier 1 |
 | 27 Oct 2026 | Niet deelgenomen | Groep Markuszower (at the vote) | [Motie van het lid Vliegenthart c.s. over pal voor het recht op en de toegang tot abortus staan](https://www.tweedekamer.nl/zoeken?qry=2026Z22471) | abortion, tier 1 |
@@ -56,9 +57,8 @@ The latest 20:
 | 13 Oct 2026 | Voor (DERIVED) | Groep Markuszower (group's vote on the day, X5) | [Motie van het lid Clemminck over een uitvoeringsplan voor het ondersteunen van benadeelden bij het verhalen van schade door geweld en verni…](https://www.tweedekamer.nl/zoeken?qry=2026Z21296) · bill's areas | free speech and civil liberties, tier 2 |
 | 13 Oct 2026 | Voor (DERIVED) | Groep Markuszower (group's vote on the day, X5) | [Motie van het lid Sneller over zorgen voor een verbeterde incidentregistratie](https://www.tweedekamer.nl/zoeken?qry=2026Z21294) · bill's areas | free speech and civil liberties, tier 2 |
 | 13 Oct 2026 | Voor (DERIVED) | Groep Markuszower (group's vote on the day, X5) | [Motie van het lid Martens-America over de wijziging van de Wet openbare manifestaties versneld naar de Kamer sturen](https://www.tweedekamer.nl/zoeken?qry=2026Z21292) | free speech and civil liberties, tier 2 |
-| 13 Oct 2026 | Voor (DERIVED) | Groep Markuszower (group's vote on the day, X5) | [Motie van het lid Abdi over onderzoeken hoe de veiligheid van journalisten op demonstraties beter beschermd kan worden](https://www.tweedekamer.nl/zoeken?qry=2026Z21290) · bill's areas | free speech and civil liberties, tier 2 |
 
-169 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+170 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (7)
 
@@ -77,8 +77,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **vaste commissie voor Justitie en Veiligheid**: took part in 3 of 31 debate(s), 2026-03-11 to 2026-10-15.
-- **vaste commissie voor Asiel en Migratie**: took part in 5 of 11 debate(s), 2026-03-03 to 2026-10-08.
+- **vaste commissie voor Justitie en Veiligheid**: took part in 4 of 33 debate(s), 2026-03-11 to 2026-11-04.
+- **vaste commissie voor Asiel en Migratie**: took part in 5 of 12 debate(s), 2026-03-03 to 2026-10-29.
 - **vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking**: took part in 2 debate(s) (not a member), 2026-04-01 to 2026-04-09.
 - **vaste commissie voor Binnenlandse Zaken**: took part in 1 debate(s) (not a member), 2025-12-17 to 2025-12-17.
 

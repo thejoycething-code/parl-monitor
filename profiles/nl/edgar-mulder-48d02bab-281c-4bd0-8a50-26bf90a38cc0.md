@@ -23,25 +23,26 @@ Group spells, as the source dates them: PVV (23 March 2017 to now).
 - parental rights and education (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-10-06; derived (group vote, confirmed reading; not the member's own record)).
 - prostitution and trafficking (Tweede Kamer): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-10-06; derived (group vote, confirmed reading; not the member's own record)).
 - religious freedom (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-06-11; derived (group vote, confirmed reading; not the member's own record)).
-- sex-based rights (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 weeks ago; strong (recorded vote, signed reading)).
+- sex-based rights (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 weeks ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Tweede Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (764)
+## Votes on our ground (765)
 
-Recorded positions (25): “Voor” 16, “Tegen” 9.
+Recorded positions (26): “Voor” 17, “Tegen” 9.
 DERIVED positions (739, from the group's vote, X5; not recorded per member): “Voor” 414, “Tegen” 325.
-By area (every vote): abortion: “Voor” 42, “Tegen” 40; assisted dying: “Voor” 30, “Tegen” 9; gender medicine and children: “Voor” 14, “Tegen” 9; conversion practices: “Voor” 4, “Tegen” 2; sex-based rights: “Voor” 46, “Tegen” 45; parental rights and education: “Tegen” 47, “Voor” 40; free speech and civil liberties: “Voor” 62, “Tegen” 54; religious freedom: “Tegen” 58, “Voor” 36; marriage and family: “Voor” 60, “Tegen” 29; surrogacy and embryology: “Voor” 39, “Tegen” 12; prostitution and trafficking: “Voor” 82, “Tegen” 46; organ donation: “Voor” 6, “Tegen” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 25 vote(s): with their party's majority 24, against it 1.
-With us or against us, on the 16 recorded vote(s) with a verdict: with us 11, against us 5 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+By area (every vote): abortion: “Voor” 42, “Tegen” 40; assisted dying: “Voor” 31, “Tegen” 9; gender medicine and children: “Voor” 14, “Tegen” 9; conversion practices: “Voor” 4, “Tegen” 2; sex-based rights: “Voor” 46, “Tegen” 45; parental rights and education: “Tegen” 47, “Voor” 40; free speech and civil liberties: “Voor” 62, “Tegen” 54; religious freedom: “Tegen” 58, “Voor” 36; marriage and family: “Voor” 60, “Tegen” 29; surrogacy and embryology: “Voor” 39, “Tegen” 12; prostitution and trafficking: “Voor” 82, “Tegen” 46; organ donation: “Voor” 6, “Tegen” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 26 vote(s): with their party's majority 25, against it 1.
+With us or against us, on the 19 recorded vote(s) with a verdict: with us 14, against us 5 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 27 Oct 2026 | Voor | PVV (at the vote) | [Motie van het lid Bikker over stoppen met de verruiming rondom het zonder medische indicatie abortus uitvoeren bij 22 of 23 weken zwangersc…](https://www.tweedekamer.nl/zoeken?qry=2026Z22495) · their vote meant: to adopt the motion “Motie: Motie van het lid Bikker over stoppen met de verruiming rondom het zonder medische…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 27 Oct 2026 | Voor | PVV (at the vote) | [Motie van het lid Diederik van Dijk over afkeuring uitspreken over het beleid van de regering inzake de pilot die abortussen vanaf 22 weken…](https://www.tweedekamer.nl/zoeken?qry=2026Z22489) · their vote meant: to adopt the motion “Motie: Motie van het lid Diederik van Dijk over afkeuring uitspreken over het beleid van…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 27 Oct 2026 | Tegen | PVV (at the vote) | [Motie van het lid Vliegenthart c.s. over pal voor het recht op en de toegang tot abortus staan](https://www.tweedekamer.nl/zoeken?qry=2026Z22471) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 3 Nov 2026 | Voor | PVV (at the vote) | [Motie van het lid Maeijer over geen financiële drempels opwerpen die het onmogelijk maken om thuis of in een hospice te sterven](https://www.tweedekamer.nl/zoeken?qry=2026Z22476) | assisted dying, tier 2 |
+| 27 Oct 2026 | Voor | PVV (at the vote) | [Motie van het lid Bikker over stoppen met de verruiming rondom het zonder medische indicatie abortus uitvoeren bij 22 of 23 weken zwangersc…](https://www.tweedekamer.nl/zoeken?qry=2026Z22495) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the motion “Motie: Motie van het lid Bikker over stoppen met de verruiming rondom het zonder medische…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 27 Oct 2026 | Voor | PVV (at the vote) | [Motie van het lid Diederik van Dijk over afkeuring uitspreken over het beleid van de regering inzake de pilot die abortussen vanaf 22 weken…](https://www.tweedekamer.nl/zoeken?qry=2026Z22489) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the motion “Motie: Motie van het lid Diederik van Dijk over afkeuring uitspreken over het beleid van…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 27 Oct 2026 | Tegen | PVV (at the vote) | [Motie van het lid Vliegenthart c.s. over pal voor het recht op en de toegang tot abortus staan](https://www.tweedekamer.nl/zoeken?qry=2026Z22471) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 27 Oct 2026 | Voor (DERIVED) | PVV (group's vote on the day, X5) | [Motie van het lid Van Houwelingen over wet- en regelgeving zo wijzigen dat Kamerleden, uitsluitend op verzoek van ouders, aanwezig mogen zi…](https://www.tweedekamer.nl/zoeken?qry=2026Z22262) | parental rights and education, tier 2 |
 | 27 Oct 2026 | Voor (DERIVED) | PVV (group's vote on the day, X5) | [Motie van het lid Vliegenthart over in overleg treden over verder onderzoek naar vroege prenatale screening](https://www.tweedekamer.nl/zoeken?qry=2026Z22229) | abortion, tier 2 |
 | 27 Oct 2026 | Tegen (DERIVED) | PVV (group's vote on the day, X5) | [Motie van het lid Vliegenthart over het organiseren van een landelijke ondersteuningsroute voor donorkinderen en ouders](https://www.tweedekamer.nl/zoeken?qry=2026Z22215) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
@@ -58,9 +59,8 @@ The latest 20:
 | 13 Oct 2026 | Voor (DERIVED) | PVV (group's vote on the day, X5) | [Motie van het lid Clemminck over een uitvoeringsplan voor het ondersteunen van benadeelden bij het verhalen van schade door geweld en verni…](https://www.tweedekamer.nl/zoeken?qry=2026Z21296) · bill's areas | free speech and civil liberties, tier 2 |
 | 13 Oct 2026 | Voor (DERIVED) | PVV (group's vote on the day, X5) | [Motie van het lid Sneller over zorgen voor een verbeterde incidentregistratie](https://www.tweedekamer.nl/zoeken?qry=2026Z21294) · bill's areas | free speech and civil liberties, tier 2 |
 | 13 Oct 2026 | Voor (DERIVED) | PVV (group's vote on the day, X5) | [Motie van het lid Martens-America over de wijziging van de Wet openbare manifestaties versneld naar de Kamer sturen](https://www.tweedekamer.nl/zoeken?qry=2026Z21292) | free speech and civil liberties, tier 2 |
-| 13 Oct 2026 | Voor (DERIVED) | PVV (group's vote on the day, X5) | [Motie van het lid Abdi over onderzoeken hoe de veiligheid van journalisten op demonstraties beter beschermd kan worden](https://www.tweedekamer.nl/zoeken?qry=2026Z21290) · bill's areas | free speech and civil liberties, tier 2 |
 
-744 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+745 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (8)
 
@@ -71,7 +71,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 ## Attendance
 
 - **vaste commissie voor Infrastructuur en Waterstaat**: took part in 0 of 28 debate(s), 2026-01-29 to 2026-10-15.
-- **vaste commissie voor Financiën**: took part in 0 of 21 debate(s), 2025-11-19 to 2026-10-26.
+- **vaste commissie voor Financiën**: took part in 0 of 22 debate(s), 2025-11-19 to 2026-11-04.
 - **vaste commissie voor Onderwijs, Cultuur en Wetenschap**: took part in 1 of 21 debate(s), 2025-12-15 to 2026-10-14.
 - **vaste commissie voor Sociale Zaken en Werkgelegenheid**: took part in 12 of 19 debate(s), 2025-12-17 to 2026-10-14.
 - **vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur**: took part in 0 of 10 debate(s), 2026-03-25 to 2026-10-15.

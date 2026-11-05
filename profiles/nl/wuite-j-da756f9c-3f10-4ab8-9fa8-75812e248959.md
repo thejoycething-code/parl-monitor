@@ -7,7 +7,7 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 ## Length of service
 
-- Not in the service source read (nl-fractiezetels, 29 October 2026: every Tweede Kamer fractie seat the gegevensmagazijn records (the earliest from 1 November 1977)): nothing is said about this member's service.
+- Not in the service source read (nl-fractiezetels, 5 November 2026: every Tweede Kamer fractie seat the gegevensmagazijn records (the earliest from 1 November 1977)): nothing is said about this member's service.
 
 ## 5CA placement
 
