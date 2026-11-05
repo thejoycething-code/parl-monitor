@@ -2845,7 +2845,7 @@
       "sha256": "20a2679593439fa01e9ebcba76247f66da3c3382070a3a5509c0a9ef352bc226"
     },
     "2026-11-05": {
-      "bytes": 13460188,
+      "bytes": 13692431,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -2888,6 +2888,7 @@
         "legislation-gov-uk",
         "member-intel",
         "member-service",
+        "niassembly",
         "nl-agenda",
         "nl-chamber",
         "nl-courts",
@@ -2914,10 +2915,10 @@
         "whatson",
         "wms"
       ],
-      "files": 967,
+      "files": 973,
       "published_by": "local",
-      "published_utc": "2026-11-05T09:35:01Z",
-      "sha256": "002f8b0549d6e643d085f6b378298df163b75edc95bd94bdc19c68beb8ad0bf2"
+      "published_utc": "2026-11-05T12:45:48Z",
+      "sha256": "f1846dd3ce8999649024991d201c5ca76ad6b9f3499248bd68472dd8b6234856"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
