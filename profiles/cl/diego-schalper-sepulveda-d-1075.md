@@ -16,20 +16,21 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 - RN (Renovación Nacional): 11 March 2022 to 10 March 2026 (the Cámara's militancias)
 - RN (Renovación Nacional): 11 March 2026 to 10 March 2030 (the Cámara's militancias)
 
-## Votes on our ground (95)
+## Votes on our ground (96)
 
-Recorded positions (95): “No Vota” 49, “En Contra” 24, “Afirmativo” 15, “Abstención” 7.
-By area (every vote): gender medicine and children: “Afirmativo” 3, “No Vota” 1; sex-based rights: “Afirmativo” 6, “Abstención” 4; parental rights and education: “No Vota” 38, “En Contra” 19, “Afirmativo” 3; free speech and civil liberties: “Abstención” 2, “Afirmativo” 1, “En Contra” 1; religious freedom: “Abstención” 1, “Afirmativo” 1; marriage and family: “En Contra” 3, “Afirmativo” 2, “Abstención” 1, “No Vota” 1; surrogacy and embryology: “Afirmativo” 2; prostitution and trafficking: “No Vota” 9, “Afirmativo” 2, “En Contra” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 38 vote(s): with their party's majority 38, against it 0.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (96): “No Vota” 49, “En Contra” 25, “Afirmativo” 15, “Abstención” 7.
+By area (every vote): gender medicine and children: “Afirmativo” 3, “No Vota” 1; sex-based rights: “Afirmativo” 6, “Abstención” 4; parental rights and education: “No Vota” 38, “En Contra” 19, “Afirmativo” 3; free speech and civil liberties: “Abstención” 2, “En Contra” 2, “Afirmativo” 1; religious freedom: “Abstención” 1, “Afirmativo” 1; marriage and family: “En Contra” 3, “Afirmativo” 2, “Abstención” 1, “No Vota” 1; surrogacy and embryology: “Afirmativo” 2; prostitution and trafficking: “No Vota” 9, “Afirmativo” 2, “En Contra” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 39 vote(s): with their party's majority 39, against it 0.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 2, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 27 Oct 2026 | En Contra | RN (on the day, militancias) | Boletín N° 18643-05 Votación de la indicación renovada de las diputadas Hassler y Serrano, para intercalar un nuevo numeral al artículo déc… | free speech and civil liberties, tier 2 |
 | 20 Oct 2026 | En Contra | RN (on the day, militancias) | Boletín N° 17535-25 Artículo 46 quinquies contenido en el numeral 8 del artículo 2 del proyecto con la indicación parlamentaria que agrega… | marriage and family, tier 2 |
 | 6 Oct 2026 | En Contra | RN (on the day, militancias) | Boletín N° 16948-07 Indicación renovada del diputado Marcos Barraza para agregar un inciso final nuevo al artículo 411 bis A del Código Pen… | prostitution and trafficking, tier 2 |
-| 23 Sep 2026 | En Contra | RN (on the day, militancias) | Boletín N° 18584-25 Indicación renovada de la diputada Schneider y los diputados Salinas, Pinilla y Araya, Jaime, para agregar un inciso fi… · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 23 Sep 2026 | En Contra | RN (on the day, militancias) | Boletín N° 18584-25 Indicación renovada de la diputada Schneider y los diputados Salinas, Pinilla y Araya, Jaime, para agregar un inciso fi… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 8 Sep 2026 | Afirmativo | RN (on the day, militancias) | Boletín N° 16709-11 | parental rights and education, surrogacy and embryology |
 | 7 Sep 2026 | Afirmativo | RN (on the day, militancias) | Boletín N° 16708-11 | surrogacy and embryology |
 | 7 Jul 2026 | En Contra | RN (on the day, militancias) | Boletín N° 16743-04 Indicación renovada, de la diputada Emilia Schneider, que agrega el siguiente número 4 nuevo al artículo primero del pr… · their vote meant: to reject that amendment, leaving the bill on creating new schools without the added article on demand estimates (read by the free session judge) | marriage and family, tier 1 |
@@ -46,9 +47,8 @@ The latest 20:
 | 21 Apr 2026 | En Contra | RN (on the day, militancias) | Boletín N° 18156-04 Indicación renovada que reemplaza el numeral 2) del artículo 5 del proyecto, por uno del siguiente tenor: “2) Incorpóre… | parental rights and education, tier 2 |
 | 21 Apr 2026 | En Contra | RN (on the day, militancias) | Boletín N° 18156-04 Artículo 87 ter, incorporado por el artículo 2 del proyecto, con la indicación renovada, que agrega un nuevo inciso seg… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education, tier 2 |
 | 21 Apr 2026 | En Contra | RN (on the day, militancias) | Boletín N° 18156-04 Indicación renovada que sustituye el inciso final del artículo 16 J incorporado por el artículo 1 del proyecto, por uno… | marriage and family, tier 2 |
-| 26 Jan 2026 | No Vota | RN (on the day, militancias) | Boletín N° 16781-04 Proposición de la Comisión Mixta recaída en el proyecto de ley, originado en mociones y mensaje, “Sobre convivencia, bu… | parental rights and education |
 
-75 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+76 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (4)
 
@@ -78,7 +78,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 92 of 101 sitting(s) (8 excused or with a reason given), 2026-01-05 to 2026-10-21.
+- **Plenary**: present at 99 of 109 sitting(s) (8 excused or with a reason given), 2026-01-05 to 2026-11-04.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

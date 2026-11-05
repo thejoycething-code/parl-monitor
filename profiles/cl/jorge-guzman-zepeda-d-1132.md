@@ -15,19 +15,20 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 - EVOP (Evolución Política): 11 March 2022 to 10 March 2026 (the Cámara's militancias)
 - EVOP (Evolución Política): 11 March 2026 to 10 March 2030 (the Cámara's militancias)
 
-## Votes on our ground (102)
+## Votes on our ground (103)
 
-Recorded positions (102): “Afirmativo” 46, “En Contra” 36, “Abstención” 17, “No Vota” 3.
-By area (every vote): gender medicine and children: “Afirmativo” 4, “En Contra” 2, “No Vota” 1; sex-based rights: “Afirmativo” 7, “Abstención” 4, “En Contra” 1, “No Vota” 1; parental rights and education: “Afirmativo” 26, “En Contra” 24, “Abstención” 10; free speech and civil liberties: “Afirmativo” 2, “Abstención” 1, “En Contra” 1; religious freedom: “Abstención” 1, “No Vota” 1; marriage and family: “En Contra” 3, “Abstención” 2, “Afirmativo” 2; surrogacy and embryology: “Afirmativo” 2; prostitution and trafficking: “Afirmativo” 7, “En Contra” 5, “Abstención” 1.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 3, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (103): “Afirmativo” 46, “En Contra” 37, “Abstención” 17, “No Vota” 3.
+By area (every vote): gender medicine and children: “Afirmativo” 4, “En Contra” 2, “No Vota” 1; sex-based rights: “Afirmativo” 7, “Abstención” 4, “En Contra” 1, “No Vota” 1; parental rights and education: “Afirmativo” 26, “En Contra” 24, “Abstención” 10; free speech and civil liberties: “Afirmativo” 2, “En Contra” 2, “Abstención” 1; religious freedom: “Abstención” 1, “No Vota” 1; marriage and family: “En Contra” 3, “Abstención” 2, “Afirmativo” 2; surrogacy and embryology: “Afirmativo” 2; prostitution and trafficking: “Afirmativo” 7, “En Contra” 5, “Abstención” 1.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 3, against us 2 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 27 Oct 2026 | En Contra | EVOP (on the day, militancias) | Boletín N° 18643-05 Votación de la indicación renovada de las diputadas Hassler y Serrano, para intercalar un nuevo numeral al artículo déc… | free speech and civil liberties, tier 2 |
 | 20 Oct 2026 | En Contra | EVOP (on the day, militancias) | Boletín N° 17535-25 Artículo 46 quinquies contenido en el numeral 8 del artículo 2 del proyecto con la indicación parlamentaria que agrega… | marriage and family, tier 2 |
 | 6 Oct 2026 | En Contra | EVOP (on the day, militancias) | Boletín N° 16948-07 Indicación renovada del diputado Marcos Barraza para agregar un inciso final nuevo al artículo 411 bis A del Código Pen… | prostitution and trafficking, tier 2 |
-| 23 Sep 2026 | En Contra | EVOP (on the day, militancias) | Boletín N° 18584-25 Indicación renovada de la diputada Schneider y los diputados Salinas, Pinilla y Araya, Jaime, para agregar un inciso fi… · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 23 Sep 2026 | En Contra | EVOP (on the day, militancias) | Boletín N° 18584-25 Indicación renovada de la diputada Schneider y los diputados Salinas, Pinilla y Araya, Jaime, para agregar un inciso fi… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 8 Sep 2026 | Afirmativo | EVOP (on the day, militancias) | Boletín N° 16709-11 | parental rights and education, surrogacy and embryology |
 | 7 Sep 2026 | Afirmativo | EVOP (on the day, militancias) | Boletín N° 16708-11 | surrogacy and embryology |
 | 7 Jul 2026 | En Contra | EVOP (on the day, militancias) | Boletín N° 16743-04 Indicación renovada, de la diputada Emilia Schneider, que agrega el siguiente número 4 nuevo al artículo primero del pr… · their vote meant: to reject that amendment, leaving the bill on creating new schools without the added article on demand estimates (read by the free session judge) | marriage and family, tier 1 |
@@ -44,9 +45,8 @@ The latest 20:
 | 21 Apr 2026 | En Contra | EVOP (on the day, militancias) | Boletín N° 18156-04 Indicación renovada que reemplaza el numeral 2) del artículo 5 del proyecto, por uno del siguiente tenor: “2) Incorpóre… | parental rights and education, tier 2 |
 | 21 Apr 2026 | En Contra | EVOP (on the day, militancias) | Boletín N° 18156-04 Artículo 87 ter, incorporado por el artículo 2 del proyecto, con la indicación renovada, que agrega un nuevo inciso seg… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education, tier 2 |
 | 21 Apr 2026 | En Contra | EVOP (on the day, militancias) | Boletín N° 18156-04 Indicación renovada que sustituye el inciso final del artículo 16 J incorporado por el artículo 1 del proyecto, por uno… | marriage and family, tier 2 |
-| 26 Jan 2026 | Afirmativo | EVOP (on the day, militancias) | Boletín N° 16781-04 Proposición de la Comisión Mixta recaída en el proyecto de ley, originado en mociones y mensaje, “Sobre convivencia, bu… | parental rights and education |
 
-82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+83 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 
@@ -56,7 +56,7 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary**: present at 100 of 101 sitting(s), 2026-01-05 to 2026-10-21.
+- **Plenary**: present at 108 of 109 sitting(s), 2026-01-05 to 2026-11-04.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

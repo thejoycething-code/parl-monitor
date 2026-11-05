@@ -14,16 +14,17 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 - IND (Independientes): 11 March 2026 to 10 March 2030 (the Cámara's militancias)
 
-## Votes on our ground (19)
+## Votes on our ground (20)
 
-Recorded positions (19): “Afirmativo” 17, “No Vota” 2.
-By area (every vote): parental rights and education: “Afirmativo” 3, “No Vota” 1; free speech and civil liberties: “No Vota” 1; marriage and family: “Afirmativo” 3; surrogacy and embryology: “Afirmativo” 1, “No Vota” 1; prostitution and trafficking: “Afirmativo” 10.
+Recorded positions (20): “Afirmativo” 18, “No Vota” 2.
+By area (every vote): parental rights and education: “Afirmativo” 3, “No Vota” 1; free speech and civil liberties: “Afirmativo” 1, “No Vota” 1; marriage and family: “Afirmativo” 3; surrogacy and embryology: “Afirmativo” 1, “No Vota” 1; prostitution and trafficking: “Afirmativo” 10.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 27 Oct 2026 | Afirmativo | IND (on the day, militancias) | Boletín N° 18643-05 Votación de la indicación renovada de las diputadas Hassler y Serrano, para intercalar un nuevo numeral al artículo déc… | free speech and civil liberties, tier 2 |
 | 20 Oct 2026 | Afirmativo | IND (on the day, militancias) | Boletín N° 17535-25 Artículo 46 quinquies contenido en el numeral 8 del artículo 2 del proyecto con la indicación parlamentaria que agrega… | marriage and family, tier 2 |
 | 6 Oct 2026 | Afirmativo | IND (on the day, militancias) | Boletín N° 16948-07 Indicación renovada del diputado Marcos Barraza para agregar un inciso final nuevo al artículo 411 bis A del Código Pen… | prostitution and trafficking, tier 2 |
 | 23 Sep 2026 | No Vota | IND (on the day, militancias) | Boletín N° 18584-25 Indicación renovada de la diputada Schneider y los diputados Salinas, Pinilla y Araya, Jaime, para agregar un inciso fi… | free speech and civil liberties, tier 1 |
@@ -46,7 +47,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 78 of 83 sitting(s) (4 excused or with a reason given), 2026-03-11 to 2026-10-21.
+- **Plenary**: present at 86 of 91 sitting(s) (4 excused or with a reason given), 2026-03-11 to 2026-11-04.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

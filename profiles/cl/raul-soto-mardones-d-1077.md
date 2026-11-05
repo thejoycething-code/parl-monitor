@@ -17,10 +17,10 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 - PPD (Partido Por la Democracia): 11 March 2022 to 10 March 2026 (the Cámara's militancias)
 - PPD (Partido Por la Democracia): 11 March 2026 to 10 March 2030 (the Cámara's militancias)
 
-## Votes on our ground (95)
+## Votes on our ground (96)
 
-Recorded positions (95): “No Vota” 43, “Afirmativo” 40, “Abstención” 8, “En Contra” 4.
-By area (every vote): gender medicine and children: “No Vota” 3, “Abstención” 1, “En Contra” 1; sex-based rights: “Afirmativo” 6, “En Contra” 3, “No Vota” 2; parental rights and education: “No Vota” 38, “Afirmativo” 22; free speech and civil liberties: “Afirmativo” 2, “No Vota” 1; religious freedom: “No Vota” 1; marriage and family: “Afirmativo” 4, “En Contra” 2, “Abstención” 1; surrogacy and embryology: “Afirmativo” 2; prostitution and trafficking: “Abstención” 6, “Afirmativo” 5, “No Vota” 1.
+Recorded positions (96): “No Vota” 44, “Afirmativo” 40, “Abstención” 8, “En Contra” 4.
+By area (every vote): gender medicine and children: “No Vota” 3, “Abstención” 1, “En Contra” 1; sex-based rights: “Afirmativo” 6, “En Contra” 3, “No Vota” 2; parental rights and education: “No Vota” 38, “Afirmativo” 22; free speech and civil liberties: “Afirmativo” 2, “No Vota” 2; religious freedom: “No Vota” 1; marriage and family: “Afirmativo” 4, “En Contra” 2, “Abstención” 1; surrogacy and embryology: “Afirmativo” 2; prostitution and trafficking: “Abstención” 6, “Afirmativo” 5, “No Vota” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 11 vote(s): with their party's majority 11, against it 0.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -28,6 +28,7 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 27 Oct 2026 | No Vota | PPD (on the day, militancias) | Boletín N° 18643-05 Votación de la indicación renovada de las diputadas Hassler y Serrano, para intercalar un nuevo numeral al artículo déc… | free speech and civil liberties, tier 2 |
 | 20 Oct 2026 | Afirmativo | PPD (on the day, militancias) | Boletín N° 17535-25 Artículo 46 quinquies contenido en el numeral 8 del artículo 2 del proyecto con la indicación parlamentaria que agrega… | marriage and family, tier 2 |
 | 6 Oct 2026 | No Vota | PPD (on the day, militancias) | Boletín N° 16948-07 Indicación renovada del diputado Marcos Barraza para agregar un inciso final nuevo al artículo 411 bis A del Código Pen… | prostitution and trafficking, tier 2 |
 | 23 Sep 2026 | No Vota | PPD (on the day, militancias) | Boletín N° 18584-25 Indicación renovada de la diputada Schneider y los diputados Salinas, Pinilla y Araya, Jaime, para agregar un inciso fi… | free speech and civil liberties, tier 1 |
@@ -47,9 +48,8 @@ The latest 20:
 | 21 Apr 2026 | Afirmativo | PPD (on the day, militancias) | Boletín N° 18156-04 Indicación renovada que reemplaza el numeral 2) del artículo 5 del proyecto, por uno del siguiente tenor: “2) Incorpóre… | parental rights and education, tier 2 |
 | 21 Apr 2026 | Afirmativo | PPD (on the day, militancias) | Boletín N° 18156-04 Artículo 87 ter, incorporado por el artículo 2 del proyecto, con la indicación renovada, que agrega un nuevo inciso seg… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education, tier 2 |
 | 21 Apr 2026 | Afirmativo | PPD (on the day, militancias) | Boletín N° 18156-04 Indicación renovada que sustituye el inciso final del artículo 16 J incorporado por el artículo 1 del proyecto, por uno… | marriage and family, tier 2 |
-| 26 Jan 2026 | Afirmativo | PPD (on the day, militancias) | Boletín N° 16781-04 Proposición de la Comisión Mixta recaída en el proyecto de ley, originado en mociones y mensaje, “Sobre convivencia, bu… | parental rights and education |
 
-75 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+76 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 
@@ -59,7 +59,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 90 of 101 sitting(s) (11 excused or with a reason given), 2026-01-05 to 2026-10-21.
+- **Plenary**: present at 97 of 109 sitting(s) (12 excused or with a reason given), 2026-01-05 to 2026-11-04.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

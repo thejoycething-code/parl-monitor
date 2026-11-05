@@ -14,20 +14,21 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 - PDG (Partido de la Gente): 11 March 2026 to 10 March 2030 (the Cámara's militancias)
 
-## Votes on our ground (19)
+## Votes on our ground (20)
 
-Recorded positions (19): “Afirmativo” 10, “En Contra” 9.
-By area (every vote): parental rights and education: “Afirmativo” 3, “En Contra” 1; free speech and civil liberties: “Afirmativo” 1; marriage and family: “En Contra” 2, “Afirmativo” 1; surrogacy and embryology: “Afirmativo” 2; prostitution and trafficking: “En Contra” 6, “Afirmativo” 4.
+Recorded positions (20): “Afirmativo” 11, “En Contra” 9.
+By area (every vote): parental rights and education: “Afirmativo” 3, “En Contra” 1; free speech and civil liberties: “Afirmativo” 2; marriage and family: “En Contra” 2, “Afirmativo” 1; surrogacy and embryology: “Afirmativo” 2; prostitution and trafficking: “En Contra” 6, “Afirmativo” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 19 vote(s): with their party's majority 19, against it 0.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 27 Oct 2026 | Afirmativo | PDG (on the day, militancias) | Boletín N° 18643-05 Votación de la indicación renovada de las diputadas Hassler y Serrano, para intercalar un nuevo numeral al artículo déc… | free speech and civil liberties, tier 2 |
 | 20 Oct 2026 | En Contra | PDG (on the day, militancias) | Boletín N° 17535-25 Artículo 46 quinquies contenido en el numeral 8 del artículo 2 del proyecto con la indicación parlamentaria que agrega… | marriage and family, tier 2 |
 | 6 Oct 2026 | En Contra | PDG (on the day, militancias) | Boletín N° 16948-07 Indicación renovada del diputado Marcos Barraza para agregar un inciso final nuevo al artículo 411 bis A del Código Pen… | prostitution and trafficking, tier 2 |
-| 23 Sep 2026 | Afirmativo | PDG (on the day, militancias) | Boletín N° 18584-25 Indicación renovada de la diputada Schneider y los diputados Salinas, Pinilla y Araya, Jaime, para agregar un inciso fi… · their vote meant: to adopt the amendment or part put to the vote (“Boletín N° 18584-25 Indicación renovada de la diputada Schneider y…”) on the text “Modifica el Código Penal para ampliar el ámbito de aplicación del delito de interrupción…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 23 Sep 2026 | Afirmativo | PDG (on the day, militancias) | Boletín N° 18584-25 Indicación renovada de la diputada Schneider y los diputados Salinas, Pinilla y Araya, Jaime, para agregar un inciso fi… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the amendment or part put to the vote (“Boletín N° 18584-25 Indicación renovada de la diputada Schneider y…”) on the text “Modifica el Código Penal para ampliar el ámbito de aplicación del delito de interrupción…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 8 Sep 2026 | Afirmativo | PDG (on the day, militancias) | Boletín N° 16709-11 | parental rights and education, surrogacy and embryology |
 | 7 Sep 2026 | Afirmativo | PDG (on the day, militancias) | Boletín N° 16708-11 | surrogacy and embryology |
 | 7 Jul 2026 | En Contra | PDG (on the day, militancias) | Boletín N° 16743-04 Indicación renovada, de la diputada Emilia Schneider, que agrega el siguiente número 4 nuevo al artículo primero del pr… · their vote meant: to reject that amendment, leaving the bill on creating new schools without the added article on demand estimates (read by the free session judge) | marriage and family, tier 1 |
@@ -47,7 +48,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 82 of 83 sitting(s), 2026-03-11 to 2026-10-21.
+- **Plenary**: present at 90 of 91 sitting(s), 2026-03-11 to 2026-11-04.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

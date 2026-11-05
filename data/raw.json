@@ -2845,7 +2845,7 @@
       "sha256": "20a2679593439fa01e9ebcba76247f66da3c3382070a3a5509c0a9ef352bc226"
     },
     "2026-11-05": {
-      "bytes": 9919127,
+      "bytes": 10342613,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -2862,6 +2862,10 @@
         "ca-chamber",
         "ch-agenda",
         "ch-rollcalls",
+        "cl-agenda",
+        "cl-bcn",
+        "cl-govdocs",
+        "cl-resolutions",
         "cl-rollcalls",
         "committee",
         "committees",
@@ -2906,10 +2910,10 @@
         "whatson",
         "wms"
       ],
-      "files": 816,
+      "files": 882,
       "published_by": "local",
-      "published_utc": "2026-11-05T08:33:30Z",
-      "sha256": "9cc5c4a2eb365193e789252b74755b19623855d3c0106be4e20d876e8ffb234f"
+      "published_utc": "2026-11-05T09:25:39Z",
+      "sha256": "804905ff5574a04c5062b8bbc524b5d1ee8c6fd3cdafb11b2fe6a7de34834385"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
