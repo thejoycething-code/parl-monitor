@@ -4,6 +4,11 @@
     "reported": "2026-10-24",
     "reported_age": null
   },
+  "feed:bill_amendments": {
+    "first": "2026-11-05",
+    "reported": "2026-11-05",
+    "reported_age": 11
+  },
   "feed:cl_bills": {
     "first": "2026-11-04",
     "reported": "2026-11-04",
@@ -34,9 +39,29 @@
     "reported": "2026-11-03",
     "reported_age": 12
   },
+  "feed:hr_members": {
+    "first": "2026-11-05",
+    "reported": "2026-11-05",
+    "reported_age": 12
+  },
   "feed:hu_committees": {
     "first": "2026-11-02",
     "reported": "2026-11-02",
+    "reported_age": 12
+  },
+  "feed:hu_members": {
+    "first": "2026-11-05",
+    "reported": "2026-11-05",
+    "reported_age": 12
+  },
+  "feed:hu_papers": {
+    "first": "2026-11-05",
+    "reported": "2026-11-05",
+    "reported_age": 12
+  },
+  "feed:hu_sittings": {
+    "first": "2026-11-05",
+    "reported": "2026-11-05",
     "reported_age": 12
   },
   "feed:member_aliases": {
@@ -48,6 +73,16 @@
     "first": "2026-10-23",
     "reported": "2026-10-30",
     "reported_age": 19
+  },
+  "feed:petition_snapshots": {
+    "first": "2026-11-05",
+    "reported": "2026-11-05",
+    "reported_age": 11
+  },
+  "feed:petitions": {
+    "first": "2026-11-05",
+    "reported": "2026-11-05",
+    "reported_age": 11
   },
   "feed:sd_agenda": {
     "first": "2026-11-03",
@@ -83,6 +118,26 @@
     "first": "2026-11-03",
     "reported": "2026-11-03",
     "reported_age": 12
+  },
+  "feed:stats_releases": {
+    "first": "2026-11-05",
+    "reported": "2026-11-05",
+    "reported_age": 11
+  },
+  "feed:uk_petition_counts": {
+    "first": "2026-11-05",
+    "reported": "2026-11-05",
+    "reported_age": 11
+  },
+  "feed:uk_petitions": {
+    "first": "2026-11-05",
+    "reported": "2026-11-05",
+    "reported_age": 11
+  },
+  "feed:uss_people": {
+    "first": "2026-11-05",
+    "reported": "2026-11-05",
+    "reported_age": 15
   },
   "feed:uss_sessions": {
     "first": "2026-11-02",
@@ -123,5 +178,10 @@
     "first": "2026-11-03",
     "reported": "2026-11-03",
     "reported_age": 12
+  },
+  "pipeline:Sunday pull": {
+    "first": "2026-11-05",
+    "reported": "2026-11-05",
+    "reported_age": 11
   }
 }
