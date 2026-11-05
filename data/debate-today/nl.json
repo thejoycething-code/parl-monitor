@@ -1,36 +1,86 @@
 {
- "agenda": null,
- "cc": "nl",
- "date": "2026-11-03",
- "debates": [
+ "agenda": [
   {
-   "agenda_point": false,
-   "areas": [],
-   "chamber": null,
-   "debate_id": "c3eae50e771f",
-   "speakers": 7,
-   "speeches": 10,
-   "tier": 1,
-   "title": "Vragenuur",
-   "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Verslag(9d4885b0-a4bf-4b82-91f9-d3dcf9422b77)/resource"
+   "areas": [
+    5
+   ],
+   "body": "vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+   "time": "10:15",
+   "title": "Lhbtiqa+-monitor 2026",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=cf30a47c-938d-4d2a-b2b8-d83150a8f265",
+   "watched": false
+  },
+  {
+   "areas": [
+    6
+   ],
+   "body": "vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+   "time": "10:15",
+   "title": "Wijziging van de Wet educatie en beroepsonderwijs in verband met de uitwerking van de burgerschapsopdracht voor instellingen die beroepsonderwijs of een opleiding voortgezet algemeen volwassenenonderwijs verzorgen (Wet uitwerking burgerschapsopdracht WEB)",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=cf30a47c-938d-4d2a-b2b8-d83150a8f265",
+   "watched": false
+  },
+  {
+   "areas": [
+    5
+   ],
+   "body": "vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+   "time": "10:15",
+   "title": "Onderzoeksrapport “Een Onmenselijke Wet: Getuigenissen van schade en leed veroorzaakt door de voorwaarden in de wet op de wijziging van geslachtsregistratie in Nederland 1985-2014”",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=cf30a47c-938d-4d2a-b2b8-d83150a8f265",
+   "watched": false
+  },
+  {
+   "areas": [
+    9
+   ],
+   "body": "vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+   "time": "10:15",
+   "title": "Appreciatie moties van de leden Dobbe en Mutluer over de financiering van sleutelpersonen bij de preventie van en nazorg bij vrouwelijke genitale verminking structureel maken en van het lid Dobbe over onderzoeken hoe ouderschapsverlof kan worden uitgebreid en welk effect dit heeft op de loonkloof",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=cf30a47c-938d-4d2a-b2b8-d83150a8f265",
+   "watched": false
+  },
+  {
+   "areas": [
+    6
+   ],
+   "body": "vaste commissie voor Onderwijs, Cultuur en Wetenschap",
+   "time": "10:15",
+   "title": "Reactie op een burgerbrief over thuisonderwijs",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=cf30a47c-938d-4d2a-b2b8-d83150a8f265",
+   "watched": false
+  },
+  {
+   "areas": [
+    7
+   ],
+   "body": "vaste commissie voor Binnenlandse Zaken",
+   "time": "11:30",
+   "title": "Besluit tijdelijke commissie Grondrechten en Constitutionele toetsing om een adviestraject te starten voor het Voorstel van wet van de leden Flach en Eerdmans tot wijziging van de Wet openbare manifestaties in verband met het beperken van versterkte gebedsoproepen (36728)",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=4b00e48f-05c1-4edc-81e4-41875a9ac8c1",
+   "watched": false
+  },
+  {
+   "areas": [
+    3,
+    5
+   ],
+   "body": "vaste commissie voor Volksgezondheid, Welzijn en Sport",
+   "time": "14:00",
+   "title": "Transgenderzorg",
+   "url": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=94c43a16-8fa0-42b2-857b-4f29a281d0d6",
+   "watched": false
   }
  ],
- "documents": 1,
+ "cc": "nl",
+ "date": "2026-11-05",
+ "debates": [],
+ "documents": 0,
  "gaps": [],
- "key": {
-  "agenda_point": false,
-  "areas": [],
-  "chamber": null,
-  "debate_id": "c3eae50e771f",
-  "speakers": 7,
-  "speeches": 10,
-  "tier": 1,
-  "title": "Vragenuur",
-  "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Verslag(9d4885b0-a4bf-4b82-91f9-d3dcf9422b77)/resource"
- },
+ "key": null,
  "key_speakers": 5,
  "live": true,
- "published": true,
- "read_at": "2026-11-03T19:13",
+ "published": false,
+ "read_at": "2026-11-05T01:05",
  "source": "Handelingen (Tweede Kamer open data, Verslag)"
 }
