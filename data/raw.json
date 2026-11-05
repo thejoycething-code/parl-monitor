@@ -2845,7 +2845,7 @@
       "sha256": "20a2679593439fa01e9ebcba76247f66da3c3382070a3a5509c0a9ef352bc226"
     },
     "2026-11-05": {
-      "bytes": 8789083,
+      "bytes": 8794791,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -2873,6 +2873,7 @@
         "hansard",
         "hn-rollcalls",
         "hr-rollcalls",
+        "ie-rollcalls",
         "it-agenda",
         "it-rollcalls",
         "legislation-gov-uk",
@@ -2901,10 +2902,10 @@
         "whatson",
         "wms"
       ],
-      "files": 776,
+      "files": 779,
       "published_by": "local",
-      "published_utc": "2026-11-05T07:39:14Z",
-      "sha256": "f51d71498f0bc918eab48d8e292937ebaae03b1cd7bac58520bccae14af8d29e"
+      "published_utc": "2026-11-05T07:50:10Z",
+      "sha256": "d7bab601c57ac49eb6f3cf57e4af39da250830b9fdfad916921b060ff96ce4fb"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
