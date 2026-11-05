@@ -74,13 +74,27 @@
  ],
  "cc": "nl",
  "date": "2026-11-05",
- "debates": [],
- "documents": 0,
+ "debates": [
+  {
+   "agenda_point": false,
+   "areas": [
+    7
+   ],
+   "chamber": null,
+   "debate_id": "a571c35f16d6",
+   "speakers": 2,
+   "speeches": 2,
+   "tier": 1,
+   "title": "Begroting Binnenlandse Zaken (37 020-VII) (voortzetting)",
+   "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Verslag(c103eeb6-434f-43b7-8bee-df2a8387cf32)/resource"
+  }
+ ],
+ "documents": 1,
  "gaps": [],
  "key": null,
  "key_speakers": 5,
  "live": true,
- "published": false,
- "read_at": "2026-11-05T01:05",
+ "published": true,
+ "read_at": "2026-11-05T18:34",
  "source": "Handelingen (Tweede Kamer open data, Verslag)"
 }

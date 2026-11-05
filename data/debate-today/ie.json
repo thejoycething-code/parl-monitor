@@ -14,12 +14,12 @@
  "cc": "ie",
  "date": "2026-11-05",
  "debates": [],
- "documents": 0,
+ "documents": 1,
  "gaps": [],
  "key": null,
  "key_speakers": 5,
  "live": true,
- "published": false,
- "read_at": "2026-11-05T01:11",
+ "published": true,
+ "read_at": "2026-11-05T18:40",
  "source": "Dáil and Seanad debate record (data.oireachtas.ie, unrevised)"
 }
