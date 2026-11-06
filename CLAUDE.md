@@ -58,9 +58,10 @@ what ran where, what failed, what is overdue, and GitHub's minutes.
   VERCEL_TOKEN from ~/runner/env). To deploy mid-week, on the Mini:
   `tools/mini_run.sh deploy-tracker`; GitHub's deploy-tracker.yml is the
   manual fallback only.
-- **GitHub Actions has no schedules** except the US division watch's Senate
-  half, which only GitHub can read (22 October 2026, repo going private on the
-  free plan's minutes). Every other workflow is workflow_dispatch only: the
+- **GitHub Actions has no schedules** (22 October 2026, repo going private on
+  the free plan's minutes; the last, the US division watch's Senate half,
+  went on 6 November 2026: the Mini briefs Senate votes from the
+  Congressional Record). Every other workflow is workflow_dispatch only: the
   Mini's launchd slots are the clock, and its failure DMs are the alerts
   (alert.yml is gone). Mexico, Guatemala and the US/Brazil GitHub halves are
   dispatched by the Mini jobs, which wait for them and fail if they fail.

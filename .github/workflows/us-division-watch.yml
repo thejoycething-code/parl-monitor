@@ -14,7 +14,15 @@ name: US division watch
 # minutes after the gavel; the crawler, not the Clerk, is the limit). So
 # three slots: 22:40 London Mon-Fri, 01:40 and 04:40 London Tue-Sat.
 #
-# THE SENATE HALF RUNS HERE ONLY. senate.gov refuses the Mac Mini's network
+# THE SENATE CRON IS GONE (6 November 2026: Chris, "Yes"). senate.gov has
+# refused GitHub's runners too since late October (403, then a bot
+# challenge), so the Senate job failed every morning from 27 October. The
+# Mini now briefs Senate votes from the Congressional Record after the House
+# half (jobs/us-division-watch.sh, tools/us_division_brief.py --source
+# record). The `senate` job stays for a hand dispatch, should senate.gov
+# answer GitHub again. What follows is the history.
+#
+# The Senate half ran here only. senate.gov refuses the Mac Mini's network
 # (403, 9 October 2026) and answers GitHub's runners, so the `senate` job is
 # not gated: it is the only reader. Two slots after the Senate's evening
 # votes (the vote files of the fixtures were modified 50 minutes to hours
@@ -26,8 +34,6 @@ name: US division watch
 # crons went; the Senate half has no other reader and no other clock, and
 # with the Failure alert workflow gone it DMs its own failure (last step).
 on:
-  schedule:
-    - cron: "50 0,3 * * 2-6"       # Senate: GitHub only
   workflow_dispatch:
     inputs:
       since:
