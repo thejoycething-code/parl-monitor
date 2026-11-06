@@ -2922,7 +2922,7 @@
       "sha256": "001aabe1df1fb70dd1b5cbd971a29f6ae398fc44c14f2497ee0528dce9be7233"
     },
     "2026-11-06": {
-      "bytes": 5799926,
+      "bytes": 5995676,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -2956,9 +2956,11 @@
         "fr-rollcalls",
         "hansard",
         "hn-rollcalls",
+        "holyrood",
         "hr-rollcalls",
         "it-agenda",
         "it-rollcalls",
+        "legislation-gov-uk",
         "nl-agenda",
         "nl-chamber",
         "nl-rollcalls",
@@ -2976,10 +2978,10 @@
         "whatson",
         "wms"
       ],
-      "files": 756,
+      "files": 770,
       "published_by": "local",
-      "published_utc": "2026-11-06T07:19:02Z",
-      "sha256": "091cebfde52a1702c05fd12019043483bca33fc78df431ee941efd366e6458af"
+      "published_utc": "2026-11-06T07:36:43Z",
+      "sha256": "c83a80333cbc39e1c327d51ad893a65b93cdd8a9dc075727302fc0225197f6e7"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
