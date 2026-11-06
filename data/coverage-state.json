@@ -1,43 +1,8 @@
 {
-  "empty:cl_resolutions": {
-    "first": "2026-10-24",
-    "reported": "2026-10-24",
-    "reported_age": null
-  },
   "feed:bill_amendments": {
     "first": "2026-11-05",
     "reported": "2026-11-05",
     "reported_age": 11
-  },
-  "feed:cl_bills": {
-    "first": "2026-11-04",
-    "reported": "2026-11-04",
-    "reported_age": 12
-  },
-  "feed:cl_members": {
-    "first": "2026-11-04",
-    "reported": "2026-11-04",
-    "reported_age": 12
-  },
-  "feed:co_bills": {
-    "first": "2026-11-03",
-    "reported": "2026-11-03",
-    "reported_age": 12
-  },
-  "feed:co_divisions": {
-    "first": "2026-11-03",
-    "reported": "2026-11-03",
-    "reported_age": 12
-  },
-  "feed:co_members": {
-    "first": "2026-11-03",
-    "reported": "2026-11-03",
-    "reported_age": 12
-  },
-  "feed:co_rulings": {
-    "first": "2026-11-03",
-    "reported": "2026-11-03",
-    "reported_age": 12
   },
   "feed:hr_members": {
     "first": "2026-11-05",
@@ -64,15 +29,10 @@
     "reported": "2026-11-05",
     "reported_age": 12
   },
-  "feed:member_aliases": {
-    "first": "2026-11-03",
-    "reported": "2026-11-03",
-    "reported_age": 12
-  },
   "feed:pa_bills": {
     "first": "2026-10-23",
-    "reported": "2026-10-30",
-    "reported_age": 19
+    "reported": "2026-11-06",
+    "reported_age": 26
   },
   "feed:petition_snapshots": {
     "first": "2026-11-05",
@@ -83,41 +43,6 @@
     "first": "2026-11-05",
     "reported": "2026-11-05",
     "reported_age": 11
-  },
-  "feed:sd_agenda": {
-    "first": "2026-11-03",
-    "reported": "2026-11-03",
-    "reported_age": 12
-  },
-  "feed:sd_bills": {
-    "first": "2026-11-03",
-    "reported": "2026-11-03",
-    "reported_age": 12
-  },
-  "feed:sd_committees": {
-    "first": "2026-11-03",
-    "reported": "2026-11-03",
-    "reported_age": 12
-  },
-  "feed:sd_divisions": {
-    "first": "2026-11-03",
-    "reported": "2026-11-03",
-    "reported_age": 12
-  },
-  "feed:sd_events": {
-    "first": "2026-11-03",
-    "reported": "2026-11-03",
-    "reported_age": 12
-  },
-  "feed:sd_items": {
-    "first": "2026-11-02",
-    "reported": "2026-11-02",
-    "reported_age": 12
-  },
-  "feed:sd_members": {
-    "first": "2026-11-03",
-    "reported": "2026-11-03",
-    "reported_age": 12
   },
   "feed:stats_releases": {
     "first": "2026-11-05",
@@ -161,23 +86,8 @@
   },
   "lost:Panama weekly:pa_bills": {
     "first": "2026-10-22",
-    "reported": "2026-10-30",
-    "reported_age": 19
-  },
-  "pipeline:Chile weekly": {
-    "first": "2026-11-03",
-    "reported": "2026-11-03",
-    "reported_age": 12
-  },
-  "pipeline:Colombia weekly": {
-    "first": "2026-11-03",
-    "reported": "2026-11-03",
-    "reported_age": 12
-  },
-  "pipeline:Senedd weekly": {
-    "first": "2026-11-03",
-    "reported": "2026-11-03",
-    "reported_age": 12
+    "reported": "2026-11-06",
+    "reported_age": 26
   },
   "pipeline:Sunday pull": {
     "first": "2026-11-05",
