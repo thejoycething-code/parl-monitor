@@ -12,25 +12,27 @@
  },
  "ie-harassment-harmful-communications-and-related-of-2026-13": {
   "changelog": [
-   "2026-10-30 tools/country_briefs.py drafted every cell"
+   "2026-10-30 tools/country_briefs.py drafted every cell",
+   "2026-11-06 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "4a08a7ca571781400ac691b0f05a2c0d39a2a943d088a061d62ea5b45e48f7bb",
+  "content": "34e19be43fa6124f28eb87a77a15d50353b70d1390686b4d517690e500735b11",
   "generated": "2026-10-30",
   "key": "2026/13",
   "ready": false,
-  "sha": "ce22abac0635d292200b39dc20cbc729737aa4bf6d0aa21bd0075d8ac167d7c5",
+  "sha": "4a187c51e0314501d98cc9502685344ad685e4d3266d8f2c463a2b7a2dc32979",
   "title": "Harassment, Harmful Communications and Related Offences (Amendment) (No. 2) Bill 2026"
  },
  "ie-media-regulation-bill-2026-2026-19": {
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell",
-   "2026-10-30 tools/country_briefs.py refreshed by the builder"
+   "2026-10-30 tools/country_briefs.py refreshed by the builder",
+   "2026-11-06 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "dea657919dc147e39ef578ae53bb7fb5abf9c4c22afec94bb0603e7c79fea601",
+  "content": "ec412a1ddac40b9482050305118ccb0e80a853583dcc7ec31357fcd4672cc0d4",
   "generated": "2026-10-21",
   "key": "2026/19",
   "ready": false,
-  "sha": "f6d0574a30e9d29112e7c5231b9631abe926297912565b8301e86f6c9f0f162f",
+  "sha": "b5e684ab8ca2faa4a29b3337e4ec91265ec13e4a75614251afb04c94835bea6a",
   "title": "Media Regulation Bill 2026"
  },
  "ie-non-binary-and-intersex-recognition-bill-2026-2026-92": {
@@ -48,13 +50,14 @@
  "ie-strategic-lawsuits-against-public-participation-2026-76": {
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell",
-   "2026-10-30 tools/country_briefs.py refreshed by the builder"
+   "2026-10-30 tools/country_briefs.py refreshed by the builder",
+   "2026-11-06 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "ae410c9710a47d51d91cc4464a5bb7e3849e6a2b115030d47403ba1763e73b1e",
+  "content": "a78295ddabcbed92511b50d4e750fda517d26af543d1376b8bd31fca9cc2a785",
   "generated": "2026-10-21",
   "key": "2026/76",
   "ready": false,
-  "sha": "a976b67a7876d3cfa8d9b052ca56ccd85fbfd05555e76a3691914dc8ba3c6159",
+  "sha": "870dbe551d46ae1beb370865ebcd082063795b4c566f00fedc42d1ea51cc779a",
   "title": "Strategic Lawsuits against Public Participation Bill 2026"
  }
 }
