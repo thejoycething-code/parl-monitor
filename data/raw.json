@@ -2922,7 +2922,7 @@
       "sha256": "001aabe1df1fb70dd1b5cbd971a29f6ae398fc44c14f2497ee0528dce9be7233"
     },
     "2026-11-06": {
-      "bytes": 9093747,
+      "bytes": 15285860,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -2969,6 +2969,7 @@
         "it-rollcalls",
         "legislation-gov-uk",
         "member-intel",
+        "member-service",
         "nl-agenda",
         "nl-chamber",
         "nl-rollcalls",
@@ -2983,15 +2984,23 @@
         "si",
         "sk-rollcalls",
         "uncal",
+        "us-courts",
         "us-division-brief",
+        "us-elections",
+        "us-federal-register",
+        "us-ministers",
+        "us-record",
+        "us-regional-agenda",
         "us-schedule",
+        "us-seats",
+        "us-senate-record",
         "whatson",
         "wms"
       ],
-      "files": 829,
+      "files": 1077,
       "published_by": "local",
-      "published_utc": "2026-11-06T09:38:21Z",
-      "sha256": "1f6589ebf0ecedc868abae5a788f8ec7076d3e88bfbc916752cfe2cf530912e8"
+      "published_utc": "2026-11-06T10:31:42Z",
+      "sha256": "ab232b01681ad0837d7d8426c351ec3749786a52d4c3e6e797232b3c41200565"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
