@@ -2922,7 +2922,7 @@
       "sha256": "001aabe1df1fb70dd1b5cbd971a29f6ae398fc44c14f2497ee0528dce9be7233"
     },
     "2026-11-06": {
-      "bytes": 15830142,
+      "bytes": 15830261,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -2950,6 +2950,7 @@
         "committee",
         "committees",
         "de-agenda",
+        "division",
         "do-rollcalls",
         "ec-rollcalls",
         "edm",
@@ -2998,10 +2999,10 @@
         "whatson",
         "wms"
       ],
-      "files": 1086,
+      "files": 1088,
       "published_by": "local",
-      "published_utc": "2026-11-06T12:45:49Z",
-      "sha256": "96a935987c6ca3e8d066f5c953c4b3818ca0e5a9f02e8605f3c618ca71a00ccc"
+      "published_utc": "2026-11-06T14:00:08Z",
+      "sha256": "03d17ce225d22d74fa8278247c6ea6c93036acf392d3bd122485605af321629b"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
