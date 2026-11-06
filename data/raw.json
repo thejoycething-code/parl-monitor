@@ -2922,14 +2922,24 @@
       "sha256": "001aabe1df1fb70dd1b5cbd971a29f6ae398fc44c14f2497ee0528dce9be7233"
     },
     "2026-11-06": {
-      "bytes": 8682,
+      "bytes": 1445146,
       "feeds": [
+        "au-agenda",
+        "au-committees",
+        "au-elections",
+        "au-govdocs",
+        "au-ministers",
+        "au-regional-agenda",
+        "au-rollcalls",
+        "au-schedule",
+        "au-seat-results",
+        "au-states",
         "us-division-brief"
       ],
-      "files": 1,
+      "files": 139,
       "published_by": "local",
-      "published_utc": "2026-11-06T01:40:12Z",
-      "sha256": "53bdadf40dfb26d4372fa11391d3d335f8cd1bdb3d172aea4ae0b75803bec80a"
+      "published_utc": "2026-11-06T02:23:50Z",
+      "sha256": "08d08dbcf4eb8e8217cd20f9873995aa4655a8c71ef9fa5eaa2f8bd4567b7271"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
