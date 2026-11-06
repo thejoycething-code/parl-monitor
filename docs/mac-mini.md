@@ -436,7 +436,7 @@ Christopher: "start the same-day vote briefs" for the US, Ireland and Australia,
 | Job | Mini (London, launchd) | GitHub backup (UTC, gated by `mini-check`) | Why (measured 9 October 2026) |
 |---|---|---|---|
 | `us-division-watch` (House) | 22:40 Mon-Fri; 01:40 and 04:40 Tue-Sat | `40 21 * * 1-5`, `40 0,3 * * 2-6` (`US_DIVISION_WATCH`) | the last House vote of a 2026 sitting day fell 21:00-01:00 London on 45 of 72 days, 15:00-16:00 on getaway days, 02:00-04:00 on 5; the Clerk's file is up within the hour |
-| US Senate half | none: senate.gov refuses the Mini | `50 0,3 * * 2-6`, ungated (`senate` job) | the only network that can read senate.gov; about ten minutes a week |
+| US Senate half | the Mini, from the Congressional Record, after the House half (`jobs/us-division-watch.sh`) | none since 6 November 2026; the `senate` job is a hand dispatch | senate.gov refuses GitHub too since late October |
 | `ie-division-watch` | 22:50 Tue-Thu; 07:50 Wed-Fri | `50 21 * * 2-4`, `50 6 * * 3-5` (`IE_DIVISION_WATCH`) | Wednesday deferred divisions 19:00-19:40, late nights to 23:30; the API's lag is unmeasured (no per-division stamp), so an evening and a next-morning slot |
 | `au-division-watch` | 01:20 and 06:20 Tue-Fri | `20 0,5 * * 2-5` (`AU_DIVISION_WATCH`) | OpenAustralia posts a sitting day at 09:05 Canberra the next morning: 22:05-00:05 London by season |
 
@@ -803,7 +803,7 @@ Chris, "go ahead with 1-3": the repo goes private, and the free plan allows 2,00
 
 ### No schedules on GitHub
 
-- Every `schedule:` trigger went, keeping `workflow_dispatch` so each can be started by hand, **except the US division watch's Senate cron** (`50 0,3 * * 2-6`): senate.gov answers only GitHub, and nothing on the Mini starts that half. Its job DMs its own failure now.
+- Every `schedule:` trigger went, keeping `workflow_dispatch` so each can be started by hand, **except the US division watch's Senate cron** (`50 0,3 * * 2-6`): senate.gov answers only GitHub, and nothing on the Mini starts that half. Its job DMs its own failure now. That cron went too on 6 November 2026 (Chris, "Yes"): senate.gov refused GitHub as well from late October, so the job failed every morning; the Mini now briefs Senate votes from the Congressional Record after the House half (`tools/us_division_brief.py --chamber senate --source record`, a day late, senators named from congress-legislators).
 - Mexico and Guatemala are dispatched by their Mini jobs (`from_mini=true`), and the US Senate/states and Santa Catarina halves by `tools/github_half.sh`: the Mini is their clock and waits for them, so GitHub's crons were only backups. The mini-check gates stay: a hand dispatch still runs unless the Mini is writing the store at that moment.
 - The Monday publish's `push:` trigger (the old cloud routine's `claude/monday-publish*` branches) and the Costa Rica probe's `push:` trigger went too.
 - **`alert.yml` ("Failure alert") is gone.** The Mini's own failure DMs (`mini_run.sh` -> `tools/alert_failure.py`) cover every scheduled job; a dispatched GitHub half that fails makes its Mini job fail (Mexico, Guatemala, the US catch-up) or log a `[gap]` line (the US and Brazil halves); the daily health summary lists every failed GitHub run of the last 24 hours; and a hand dispatch is watched by whoever started it.

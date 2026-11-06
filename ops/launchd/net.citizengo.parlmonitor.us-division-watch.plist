@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<!-- US division watch on the Mac Mini (House roll calls; the Senate half runs on GitHub,
-     senate.gov refuses this network): 22:40 London Mon-Fri, 01:40 and 04:40 London
+<!-- US division watch on the Mac Mini (House roll calls, then Senate votes from the
+     Congressional Record since 6 November 2026; senate.gov refuses this network): 22:40 London Mon-Fri, 01:40 and 04:40 London
      Tue-Sat. The GitHub crons (40 21 * * 1-5, 40 0,3 * * 2-6) were set in BST for these
      London hours; launchd keeps London time, so the Mini holds them all year.
      Install: cp to ~/Library/LaunchAgents, then

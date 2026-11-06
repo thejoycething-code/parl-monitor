@@ -179,7 +179,7 @@ with a public JSON API. No search form, POST or postback is involved.
   app's bundle, not probed). Toscana's written answers (`RISPOSTA_SCRITTA`),
   `PDR`, the act documents (`/api/public/documenti/...`) and the sittings
   (`/api/public/sedute`). Neither API carries a roll call.
-- A term the new titles suggest, NOT applied (taxonomy changes are Chris's):
+- A term the new titles suggest (APPLIED 6 November 2026, Chris: "Yes"):
   Toscana's mozione 243 'Istituzione della "Culla per la Vita"' does not
   match, because area 1 tier 2 has only the plural "culle per la vita". The
   singular "culla per la vita" would catch it.

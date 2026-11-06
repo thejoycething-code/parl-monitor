@@ -20,10 +20,10 @@ import yaml
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WORKFLOWS = os.path.join(ROOT, ".github", "workflows")
 
-# The only crons left, and why: senate.gov refuses the Mini's network, the
-# Senate half of the US division watch has no Mini job, and nothing on the
-# Mini dispatches it, so GitHub's cron is its only clock.
-GITHUB_ONLY_SCHEDULES = {"us-division-watch.yml": ["50 0,3 * * 2-6"]}
+# No crons left (6 November 2026). The last, the US division watch's Senate
+# half, went when senate.gov began refusing GitHub's runners too: the Mini
+# now briefs Senate votes from the Congressional Record after the House half.
+GITHUB_ONLY_SCHEDULES = {}
 
 
 def _triggers(path):
