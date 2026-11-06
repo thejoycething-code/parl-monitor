@@ -152,7 +152,7 @@ _...and 77 more._
 
 #### Nothing on our ground this week (2 day(s) of the Record read); the latest
 
-- · **Raul Ruiz (D-CA)**, Extensions of Remarks, 2026-10-29: "She became the number one graduate of her undergraduate physical therapy program at Texas Tech. She went on to earn her Doctorate in Physical Therapy from Boston University as a D…" [172 Cong. Rec. E1134](https://www.govinfo.gov/app/details/CREC-2026-10-29/CREC-2026-10-29-pt1-PgE1134-4). *Areas: Parental rights education (matched on own words).*
+- **[0]** **Raul Ruiz (D-CA)**, Extensions of Remarks, 2026-10-29: A tribute to a physical therapist. The home schooling match is incidental, and nothing here touches parental rights or any other campaign area. Ignore it. [172 Cong. Rec. E1134](https://www.govinfo.gov/app/details/CREC-2026-10-29/CREC-2026-10-29-pt1-PgE1134-4). *Areas: Parental rights education (matched on own words).*
 
 #### Most often on our ground on the floor, 119th Congress
 
@@ -175,7 +175,8 @@ _...and 77 more._
 
 #### New on our ground this week (1)
 
-- · **Final rule**, 2026-11-03: [Nondiscrimination on the Basis of Disability in Programs or Activities Receiving Federal Financial Assistance](https://www.federalregister.gov/documents/2026/11/03/2026-22380/nondiscrimination-on-the-basis-of-disability-in-programs-or-activities-receiving-federal-financial). *Office of the Secretary; areas: Gender medicine children, Parental rights education.*
+- **[2]** **Final rule**, 2026-11-03: [Nondiscrimination on the Basis of Disability in Programs or Activities Receiving Federal Financial Assistance](https://www.federalregister.gov/documents/2026/11/03/2026-22380/nondiscrimination-on-the-basis-of-disability-in-programs-or-activities-receiving-federal-financial). *Office of the Secretary; areas: Gender medicine children, Parental rights education.*
+  - *HHS rules that gender dysphoria is not a protected disability under section 504. Final rule, so no comment window, but it shapes the sex-based rights and gender medicine debate in federally funded care.*
 
 #### Open for comment (1)
 
@@ -218,7 +219,7 @@ _...and 77 more._
 - Countdown: the tables read the shared agenda (country_agenda, src/agendas/us.py: the House's committee calendar, the Clerk's next sitting, the Senate's committee and floor schedules and the Congressional Record's next Senate meeting, read by tools/us_schedule.py), 1 row(s) on our ground or watched to Sun 10 Jan; agenda read Fri 6 Nov (agenda run 2026-11-06), 7 point(s), 0 on our ground or watched.
 - Big dates are rows the free session judge scored 3 (1 of 1 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - **Secondary legislation:** Federal Register rules and Congressional Review Act resolutions (mirrored): read 2026-11-06, 3221 in the window, 24 on our ground.
-- **Collected:** 39141 bills and resolutions (1603 on our ground), 1917 House and 915 Senate roll calls, every member's position on each, every cosponsorship. Last pull: 2026-10-30.
+- **Collected:** 39141 bills and resolutions (1603 on our ground), 1917 House and 915 Senate roll calls, every member's position on each, every cosponsorship. Last pull: 2026-11-06.
 - **The week ahead** (tools/us_schedule.py): the House floor list, House and Senate committee hearings and markups, and the Senate's next sitting, keyed on bill numbers.
 - **House amendment purposes** come first from the BILLSTATUS bulk files (keyless, a few days behind the floor), then from Congress.gov for what they have not explained (with a key): 637 of 637 House amendment votes carry one (0 from Congress.gov). A Senate amendment vote carries its purpose in the vote file (170 of 171). An amendment vote without one, or with only "In the nature of a substitute", still takes its bill's areas.
 - **Executive and Court:** 8303 Federal Register documents since 20 January 2025 (65 on our ground); 141 Supreme Court opinions and 119 certiorari grants (23 on our ground).
