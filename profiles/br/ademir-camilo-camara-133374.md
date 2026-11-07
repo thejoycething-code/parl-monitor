@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 7 December 2010, last 10 May 2011); PSD (first 20 March 2012, last 26 March 2013); PROS (first 25 March 2015, last 20 October 2015); PTN (first 31 May 2016, last 16 May 2017); PODE (first 23 May 2017, last 27 March 2018); MDB (first 7 November 2018, last 12 December 2018).
+- Recorded at votes in the store: PDT (first 7 December 2010, last 10 May 2011); PSD (first 20 March 2012, last 26 March 2013); PROS (first 25 March 2015, last 2 March 2016); PTN (first 9 March 2016, last 16 May 2017); PODE (first 23 May 2017, last 27 March 2018); MDB (first 7 November 2018, last 12 December 2018).
 
 ## Votes on our ground (11)
 

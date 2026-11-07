@@ -16,6 +16,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
+- parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
@@ -57,9 +58,10 @@ The latest 20:
 
 74 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Committees and groups (5)
 
 - **Committees:** Comissão de Ciência, Tecnologia e Inovação (Titular, since 3 February 2026); Comissão de Saúde (Suplente, since 3 February 2026); Comissão Especial sobre Maioridade Penal (PEC 032/15) (Suplente, since 12 August 2026); Comissão Mista de Orçamento (Titular, since 15 June 2026).
+- **Cross-party groups:** Frente Parlamentar Mista Brasil - Espanha (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -104,11 +106,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
-- **Comissão de Saúde**: attended 5 of 43 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
-- **Comissão de Ciência, Tecnologia e Inovação**: attended 9 of 15 sitting(s), 2026-02-03 to 2026-08-12.
-- **Comissão Mista de Orçamento**: attended 7 of 8 sitting(s), 2026-06-16 to 2026-08-18.
-- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 2 of 2 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-09-01.
+- **Plenary**: present at 78 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Comissão de Saúde**: attended 5 of 44 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-04.
+- **Comissão de Ciência, Tecnologia e Inovação**: attended 10 of 16 sitting(s), 2026-02-03 to 2026-11-04.
+- **Comissão Mista de Orçamento**: attended 8 of 9 sitting(s), 2026-06-16 to 2026-11-03.
+- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 2 of 3 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-11-04.
 - **Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19)**: attended 1 sitting(s) (not a member), 2026-04-13 to 2026-04-13.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

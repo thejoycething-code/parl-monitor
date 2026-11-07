@@ -14,7 +14,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
-- abortion (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
+- abortion (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 23 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
@@ -57,10 +57,10 @@ The latest 20:
 
 31 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (13)
+## Committees and groups (16)
 
 - **Committees:** Comissão de Constituição e Justiça e de Cidadania (Titular, since 9 February 2026); Comissão Especial sobre Agentes de Saúde e de Combate às Endemias (PEC 014/21) (Suplente, since 21 May 2025); Comissão Especial sobre Direito Digital (Titular, since 7 February 2024); Comissão Especial sobre o Sistema Portuário Brasileiro (PL 0733/25) (Suplente, since 7 July 2025).
-- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Coordenador); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil - ASEAN (Coordenador); Frente Parlamentar Brasil-América Latina, Caribe e África. (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar Mista da Indústria de Máquinas e Equipamentos - FPMaq (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista para a Defesa e Valorização das Polícias Institucionais (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -92,8 +92,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 41 of 43 sitting(s), 2026-02-10 to 2026-09-01.
+- **Plenary**: present at 78 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 43 of 45 sitting(s), 2026-02-10 to 2026-11-04.
 - **Comissão de Administração e Serviço Público**: attended 16 sitting(s) (not a member), 2026-02-04 to 2026-06-09.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

@@ -58,10 +58,10 @@ The latest 20:
 
 35 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (16)
+## Committees and groups (20)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Titular, since 3 February 2026); Comissão de Constituição e Justiça e de Cidadania (Suplente, since 9 February 2026); Comissão de Relações Exteriores e de Defesa Nacional (Titular, since 3 February 2026); Comissão Especial da Lei de Incentivo ao Esporte (PLP 234/24) (Suplente, since 8 May 2025); Subcomissão Especial Direito de Propriedade (CAPADR/SUBPROP) (Suplente, since 24 March 2026).
-- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Tecnologia e Atividades Nucleares (FPN) (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar por Melhorias da Rodovia Federal BR-153 (Membro).
 - **Other bodies:** Representação Brasileira no Parlamento do Mercosul (Titular, since 10 April 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -100,10 +100,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 21 of 54 sitting(s), 2026-02-04 to 2026-09-02.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 32 of 43 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-09-01.
-- **Comissão de Relações Exteriores e de Defesa Nacional**: attended 25 of 28 sitting(s), 2026-02-03 to 2026-08-12.
+- **Plenary**: present at 78 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 22 of 56 sitting(s), 2026-02-04 to 2026-11-04.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 34 of 45 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-11-04.
+- **Comissão de Relações Exteriores e de Defesa Nacional**: attended 26 of 29 sitting(s), 2026-02-03 to 2026-11-04.
 - **Representação Brasileira no Parlamento do Mercosul**: attended 4 sitting(s) (not a member), 2026-04-29 to 2026-08-11.
 - **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 2 sitting(s) (not a member), 2026-02-03 to 2026-05-12.
 - **Comissão de Trabalho**: attended 1 sitting(s) (not a member), 2026-07-01 to 2026-07-01.

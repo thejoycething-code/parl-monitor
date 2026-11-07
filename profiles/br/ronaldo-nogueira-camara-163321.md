@@ -54,15 +54,15 @@ The latest 20:
 
 10 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Committees and groups (8)
 
-- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista para a Defesa e Valorização das Polícias Institucionais (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 2 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Plenary**: present at 2 of 78 sitting(s), 2026-02-02 to 2026-11-05.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

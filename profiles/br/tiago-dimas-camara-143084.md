@@ -16,6 +16,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
+- parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
@@ -57,10 +58,10 @@ The latest 20:
 
 82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (7)
+## Committees and groups (8)
 
 - **Committees:** **Comissão de Direitos Humanos, Minorias e Igualdade Racial (Suplente, since 4 February 2026)** (on our ground: the human rights committee); Comissão de Defesa do Consumidor (Titular, since 4 February 2026); Comissão de Finanças e Tributação (Suplente, since 18 March 2026); Comissão de Minas e Energia (Suplente, since 3 February 2026); Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21) (Titular, since 29 April 2026); Comissão Mista de Orçamento (Titular, since 15 June 2026).
-- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -85,13 +86,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
-- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 0 of 52 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
-- **Comissão de Minas e Energia**: attended 1 of 31 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-10-28.
-- **Comissão de Finanças e Tributação**: attended 2 of 28 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-10-28.
-- **Comissão de Defesa do Consumidor**: attended 4 of 25 sitting(s), 2026-02-04 to 2026-09-02.
+- **Plenary**: present at 77 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 0 of 53 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-04.
+- **Comissão de Minas e Energia**: attended 1 of 33 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-11-04.
+- **Comissão de Finanças e Tributação**: attended 3 of 29 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-11-04.
+- **Comissão de Defesa do Consumidor**: attended 5 of 26 sitting(s), 2026-02-04 to 2026-11-04.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 3 of 12 sitting(s), 2026-04-29 to 2026-07-08.
-- **Comissão Mista de Orçamento**: attended 5 of 8 sitting(s), 2026-06-16 to 2026-08-18.
+- **Comissão Mista de Orçamento**: attended 6 of 9 sitting(s), 2026-06-16 to 2026-11-03.
 - **Comissão de Desenvolvimento Econômico**: attended 2 sitting(s) (not a member), 2026-07-01 to 2026-07-01.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

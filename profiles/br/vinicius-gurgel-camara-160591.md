@@ -16,6 +16,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
+- parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
@@ -57,10 +58,10 @@ The latest 20:
 
 78 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (7)
+## Committees and groups (10)
 
 - **Committees:** Comissão de Comunicação (Suplente, since 3 February 2026); Comissão de Saúde (Titular, since 3 February 2026).
-- **Cross-party groups:** Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro).
+- **Cross-party groups:** Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista em Apoio ao Bambu - Frente do Bambu (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Prol da Saúde 4.0 e do Acesso e Uso Racional de Equipamentos e Dispositivos Médicos - FPMedTEC (Membro); Frente Parlamentar para o Fortalecimento do Nordeste (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -83,8 +84,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
-- **Comissão de Saúde**: attended 25 of 43 sitting(s), 2026-02-04 to 2026-10-28.
+- **Plenary**: present at 77 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Comissão de Saúde**: attended 26 of 44 sitting(s), 2026-02-04 to 2026-11-04.
 - **Comissão de Comunicação**: attended 9 of 20 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-08-12.
 - **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 1 sitting(s) (not a member), 2026-06-09 to 2026-06-09.
 - **Comissão do Esporte**: attended 1 sitting(s) (not a member), 2026-02-04 to 2026-02-04.

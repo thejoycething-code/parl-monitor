@@ -43,7 +43,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 47 of 53 sitting(s), 2026-04-08 to 2026-10-28.
+- **Plenary**: present at 47 of 56 sitting(s), 2026-04-08 to 2026-11-05.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 5 sitting(s) (not a member), 2026-05-13 to 2026-08-12.
 - **Comissão de Comunicação**: attended 2 sitting(s) (not a member), 2026-05-20 to 2026-08-12.
 - **Comissão de Defesa do Consumidor**: attended 2 sitting(s) (not a member), 2026-08-12 to 2026-08-12.

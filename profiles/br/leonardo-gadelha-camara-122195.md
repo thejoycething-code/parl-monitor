@@ -4,18 +4,18 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** PODE; latest seen in the member list
 - **Constituency or region:** PB
-- **Status:** sitting, on the source's current list
+- **Status:** not on the source's current list
 - **Source id:** `camara-122195`
 
 ## Length of service
 
-- **Serving since:** 9 July 2026 (Câmara dos Deputados; legislature 57; PODE; the current unbroken run of periods, as the source dates them)
-- **Earlier periods:** 18 June 2024 to 16 October 2024 (legislature 57; PODE); 23 December 2021 to 17 June 2022 (legislature 56; PSC); 31 March 2021 to 7 August 2021 (legislature 56; PSC); 23 December 2011 to 24 March 2014 (legislature 54; PSC)
+- **Periods:** 9 July 2026 to ? (Câmara dos Deputados; legislature 57; PODE); 18 June 2024 to 16 October 2024 (Câmara dos Deputados; legislature 57; PODE); 23 December 2021 to 17 June 2022 (Câmara dos Deputados; legislature 56; PSC); 31 March 2021 to 7 August 2021 (Câmara dos Deputados; legislature 56; PSC); 23 December 2011 to 24 March 2014 (Câmara dos Deputados; legislature 54; PSC)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- parental rights and education (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
@@ -57,7 +57,7 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary**: present at 15 of 15 sitting(s), 2026-07-14 to 2026-10-28.
+- **Plenary**: present at 18 of 18 sitting(s), 2026-07-14 to 2026-11-05.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

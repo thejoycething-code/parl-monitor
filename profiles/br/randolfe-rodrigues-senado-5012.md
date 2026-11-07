@@ -20,7 +20,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSOL (first 8 February 2011, last 10 December 2014); REDE (first 11 May 2016, last 20 December 2023); S/Partido (first 20 February 2024, last 10 July 2024); PT (first 13 August 2024, last 15 October 2026).
+- Recorded at votes in the store: PSOL (first 8 February 2011, last 10 December 2014); REDE (first 11 May 2016, last 20 December 2023); S/Partido (first 20 February 2024, last 10 July 2024); PT (first 13 August 2024, last 3 November 2026).
 
 ## Votes on our ground (15)
 

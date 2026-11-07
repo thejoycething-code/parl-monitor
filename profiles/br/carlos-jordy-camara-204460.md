@@ -17,6 +17,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
+- parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
@@ -58,10 +59,10 @@ The latest 20:
 
 121 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (23)
+## Committees and groups (28)
 
 - **Committees:** Comissão de Constituição e Justiça e de Cidadania (Titular, since 9 February 2026); Comissão de Fiscalização Financeira e Controle (Suplente, since 10 February 2026); Comissão de Minas e Energia (Suplente, since 22 April 2026); Comissão Especial sobre Inteligência Artificial (PL 2338/23) (Suplente, since 29 April 2025); Comissão Especial sobre Maioridade Penal (PEC 032/15) (Suplente, since 11 August 2026).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar de Combate à Ludopatia e de Proteção de Crianças e Adolescentes contra os Riscos das Apostas e Jogos de Azar. (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar Mista da Indústria de Máquinas e Equipamentos - FPMaq (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Sistema Penitenciário (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista para a Defesa e Valorização das Polícias Institucionais (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -80,11 +81,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 43 of 43 sitting(s), 2026-02-10 to 2026-09-01.
-- **Comissão de Fiscalização Financeira e Controle**: attended 2 of 24 sitting(s) as a substitute (Suplente), 2026-02-11 to 2026-09-02.
-- **Comissão de Minas e Energia**: attended 4 of 18 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-10-28.
-- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 2 of 2 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-09-01.
+- **Plenary**: present at 78 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 45 of 45 sitting(s), 2026-02-10 to 2026-11-04.
+- **Comissão de Fiscalização Financeira e Controle**: attended 3 of 25 sitting(s) as a substitute (Suplente), 2026-02-11 to 2026-11-04.
+- **Comissão de Minas e Energia**: attended 5 of 20 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-11-04.
+- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 2 of 3 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-11-04.
+- **Comissão Externa sobre Prevenção e Enfrentamento da Violência Sexual Infantojuvenil**: attended 1 sitting(s) (not a member), 2026-11-04 to 2026-11-04.
 - **Conselho de Ética e Decoro Parlamentar**: attended 1 sitting(s) (not a member), 2026-05-05 to 2026-05-05.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSL (first 25 March 2015, last 12 August 2015); PP (first 7 June 2016, last 21 November 2018).
+- Recorded at votes in the store: PSL (first 25 March 2015, last 15 March 2016); PMB (first 24 November 2015, last 24 November 2015); PP (first 16 March 2016, last 21 November 2018).
 
 ## Votes on our ground (3)
 

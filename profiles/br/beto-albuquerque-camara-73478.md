@@ -4,6 +4,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** PSB; latest seen in the member list
 - **Constituency or region:** RS
+- **Status:** not on the source's current list
 - **Source id:** `camara-73478`
 
 ## Length of service
@@ -33,7 +34,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 0 of 33 sitting(s), 2026-05-19 to 2026-10-28.
+- **Plenary**: present at 0 of 36 sitting(s), 2026-05-19 to 2026-11-05.
 - **Comissão de Saúde**: attended 1 sitting(s) (not a member), 2026-05-19 to 2026-05-19.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

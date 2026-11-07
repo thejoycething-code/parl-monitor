@@ -57,10 +57,10 @@ The latest 20:
 
 79 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (12)
+## Committees and groups (15)
 
 - **Committees:** Comissão de Desenvolvimento Econômico (Titular, since 28 April 2026); Comissão de Turismo (Suplente, since 28 April 2026).
-- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Apoio aos Consórcios Públicos (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
+- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar em Defesa dos Direitos dos Idosos (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Apoio aos Consórcios Públicos (Membro); Frente Parlamentar Mista em Defesa da Criança, do Adolescentes e dos Conselhos Tutelares (Membro); Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil (Membro); Frente Parlamentar Mista em Defesa das APAES (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -93,9 +93,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 71 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Plenary**: present at 74 of 78 sitting(s), 2026-02-02 to 2026-11-05.
 - **Comissão de Turismo**: attended 7 of 24 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-10-28.
-- **Comissão de Desenvolvimento Econômico**: attended 5 of 19 sitting(s), 2026-04-29 to 2026-10-28.
+- **Comissão de Desenvolvimento Econômico**: attended 5 of 21 sitting(s), 2026-04-29 to 2026-11-04.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 8 sitting(s) (not a member), 2026-02-24 to 2026-04-15.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

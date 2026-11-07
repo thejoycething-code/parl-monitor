@@ -42,7 +42,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 0 of 44 sitting(s), 2026-04-29 to 2026-10-28.
+- **Plenary**: present at 0 of 47 sitting(s), 2026-04-29 to 2026-11-05.
 - **Representação Brasileira no Parlamento do Mercosul**: attended 1 sitting(s) (not a member), 2026-04-29 to 2026-04-29.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

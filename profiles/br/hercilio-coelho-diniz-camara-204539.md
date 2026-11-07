@@ -56,10 +56,10 @@ The latest 20:
 
 68 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (18)
+## Committees and groups (26)
 
 - **Committees:** Comissão de Saúde (Titular, since 3 February 2026).
-- **Cross-party groups:** Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil-América Latina, Caribe e África. (Membro); Frente Parlamentar Brasil-China (Membro); Frente Parlamentar contra os Juros Abusivos (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Combate ao Câncer Infantil (Membro); Frente Parlamentar do Café (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa do Pantanal (Membro); Frente Parlamentar em Defesa dos Animais (Membro); Frente Parlamentar em Defesa dos Conselheiros Tutelares (Membro); Frente Parlamentar Mista da Mineração Sustentável (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa das APAES (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa dos Fretadores - FrenFret (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 - **Other bodies:** Representação Brasileira no Parlamento do Mercosul (Suplente, since 29 August 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -102,19 +102,19 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 66 of 75 sitting(s), 2026-02-02 to 2026-10-28.
-- **Comissão de Saúde**: attended 23 of 43 sitting(s), 2026-02-04 to 2026-10-28.
-- **Comissão de Relações Exteriores e de Defesa Nacional**: attended 10 sitting(s) (not a member), 2026-03-25 to 2026-08-12.
+- **Plenary**: present at 69 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Comissão de Saúde**: attended 23 of 44 sitting(s), 2026-02-04 to 2026-11-04.
+- **Comissão de Relações Exteriores e de Defesa Nacional**: attended 11 sitting(s) (not a member), 2026-03-25 to 2026-11-04.
+- **Comissão de Cultura**: attended 2 sitting(s) (not a member), 2026-11-04 to 2026-11-04.
+- **Comissão de Desenvolvimento Econômico**: attended 2 sitting(s) (not a member), 2026-10-28 to 2026-11-04.
 - **Comissão de Finanças e Tributação**: attended 2 sitting(s) (not a member), 2026-09-02 to 2026-10-28.
 - **Comissão de Viação e Transportes**: attended 2 sitting(s) (not a member), 2026-09-02 to 2026-10-28.
 - **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 1 sitting(s) (not a member), 2026-10-27 to 2026-10-27.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 1 sitting(s) (not a member), 2026-09-02 to 2026-09-02.
 - **Comissão de Defesa do Consumidor**: attended 1 sitting(s) (not a member), 2026-09-02 to 2026-09-02.
-- **Comissão de Desenvolvimento Econômico**: attended 1 sitting(s) (not a member), 2026-10-28 to 2026-10-28.
 - **Comissão de Desenvolvimento Urbano**: attended 1 sitting(s) (not a member), 2026-10-28 to 2026-10-28.
-- **Comissão de Fiscalização Financeira e Controle**: attended 1 sitting(s) (not a member), 2026-09-02 to 2026-09-02.
-- **Comissão de Indústria, Comércio e Serviços**: attended 1 sitting(s) (not a member), 2026-10-27 to 2026-10-27.
-- 2 more body(ies) in the store.
+- **Comissão de Educação**: attended 1 sitting(s) (not a member), 2026-11-04 to 2026-11-04.
+- 7 more body(ies) in the store.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

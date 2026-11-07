@@ -15,6 +15,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
+- parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
@@ -78,10 +79,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 56 of 56 sitting(s), 2026-03-25 to 2026-10-28.
-- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 4 of 17 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-10-28.
-- **Comissão de Saúde**: attended 1 of 11 sitting(s) as a substitute (Suplente), 2026-06-10 to 2026-10-28.
-- **Comissão Mista de Orçamento**: attended 3 of 8 sitting(s), 2026-06-16 to 2026-08-18.
+- **Plenary**: present at 59 of 59 sitting(s), 2026-03-25 to 2026-11-05.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 4 of 18 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-11-04.
+- **Comissão de Saúde**: attended 1 of 12 sitting(s) as a substitute (Suplente), 2026-06-10 to 2026-11-04.
+- **Comissão Mista de Orçamento**: attended 4 of 9 sitting(s), 2026-06-16 to 2026-11-03.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

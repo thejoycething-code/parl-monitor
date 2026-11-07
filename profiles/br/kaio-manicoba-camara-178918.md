@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PHS (first 28 April 2015, last 20 October 2015); PMDB (first 31 May 2016, last 18 October 2017); SD (first 10 April 2018, last 12 December 2018).
+- Recorded at votes in the store: PHS (first 28 April 2015, last 17 March 2016); PMDB (first 22 March 2016, last 18 October 2017); SD (first 10 April 2018, last 12 December 2018).
 
 ## Votes on our ground (5)
 

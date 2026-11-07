@@ -20,7 +20,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 7 August 2012, last 19 December 2018); PP (first 11 May 2016, last 4 April 2018); PL (first 8 February 2023, last 15 October 2026).
+- Recorded at votes in the store: DEM (first 7 August 2012, last 19 December 2018); PP (first 11 May 2016, last 4 April 2018); PL (first 8 February 2023, last 3 November 2026).
 
 ## Votes on our ground (9)
 

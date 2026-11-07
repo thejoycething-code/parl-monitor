@@ -15,6 +15,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
+- parental rights and education (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
@@ -56,10 +57,10 @@ The latest 20:
 
 88 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (12)
 
 - **Committees:** **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família (Suplente, since 7 April 2026)** (on our ground: the Câmara's family committee (CPASF)); Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Suplente, since 22 April 2026); Comissão de Defesa dos Direitos da Pessoa Idosa (Titular, since 7 April 2026).
-- **Cross-party groups:** Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro).
+- **Cross-party groups:** Frente Parlamentar Brasil-América Latina, Caribe e África. (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar de Combate à Ludopatia e de Proteção de Crianças e Adolescentes contra os Riscos das Apostas e Jogos de Azar. (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro).
 - **Other bodies:** Bancada do Partido União Brasil (Titular, since 16 December 2024); SECRETARIA DA MULHER (Titular, since 17 July 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -79,9 +80,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 4 of 45 sitting(s) as a substitute (Suplente), 2026-04-25 to 2026-09-02.
-- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 13 of 20 sitting(s) as a substitute (Suplente), 2026-04-07 to 2026-10-28.
+- **Plenary**: present at 78 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 4 of 47 sitting(s) as a substitute (Suplente), 2026-04-25 to 2026-11-04.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 14 of 21 sitting(s) as a substitute (Suplente), 2026-04-07 to 2026-11-04.
 - **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 10 of 15 sitting(s), 2026-04-08 to 2026-10-28.
 - **Comissão Externa sobre Prevenção e Enfrentamento da Violência Sexual Infantojuvenil**: attended 1 sitting(s) (not a member), 2026-10-14 to 2026-10-14.
 - **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 1 sitting(s) (not a member), 2026-03-17 to 2026-03-17.

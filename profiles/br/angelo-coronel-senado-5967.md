@@ -20,7 +20,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 26 February 2019, last 25 February 2026); REPUBLICANOS (first 24 March 2026, last 15 October 2026).
+- Recorded at votes in the store: PSD (first 26 February 2019, last 25 February 2026); REPUBLICANOS (first 24 March 2026, last 3 November 2026).
 
 ## Votes on our ground (13)
 

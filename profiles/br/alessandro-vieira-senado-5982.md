@@ -20,7 +20,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: CIDADANIA (first 26 February 2019, last 16 March 2022); PSDB (first 22 March 2022, last 20 June 2023); MDB (first 21 June 2023, last 15 October 2026).
+- Recorded at votes in the store: CIDADANIA (first 26 February 2019, last 16 March 2022); PSDB (first 22 March 2022, last 20 June 2023); MDB (first 21 June 2023, last 3 November 2026).
 
 ## Votes on our ground (13)
 

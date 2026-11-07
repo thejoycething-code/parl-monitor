@@ -56,17 +56,17 @@ The latest 20:
 
 21 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (17)
+## Committees and groups (25)
 
 - **Committees:** Comissão de Saúde (Titular, since 3 February 2026); Comissão de Segurança Pública e Combate ao Crime Organizado (Suplente, since 3 February 2026); Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25) (2º Vice-Presidente, since 9 September 2025); Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25) (Titular, since 3 September 2025); Comissão Externa sobre Propostas para Análise do Enfrentamento da Tuberculose (Titular, since 5 September 2023).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa dos Animais (Membro); Frente Parlamentar em Defesa dos Direitos dos Idosos (Membro); Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA (Membro); Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Indústria de Máquinas e Equipamentos - FPMaq (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa das APAES (Membro); Frente Parlamentar Mista em Defesa dos Institutos Federais de Educação, Ciência e Tecnologia (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em Prol da Saúde 4.0 e do Acesso e Uso Racional de Equipamentos e Dispositivos Médicos - FPMedTEC (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 70 of 75 sitting(s), 2026-02-02 to 2026-10-28.
-- **Comissão de Saúde**: attended 36 of 43 sitting(s), 2026-02-04 to 2026-10-28.
+- **Plenary**: present at 73 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Comissão de Saúde**: attended 38 of 44 sitting(s), 2026-02-04 to 2026-11-04.
 - **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 1 of 29 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-10-27.
 - **Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25)**: attended 0 of 1 sitting(s), 2026-03-04 to 2026-03-04.
 

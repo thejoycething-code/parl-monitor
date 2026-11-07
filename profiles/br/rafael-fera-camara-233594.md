@@ -61,11 +61,11 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 73 of 75 sitting(s), 2026-02-02 to 2026-10-28.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 0 of 53 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-09-02.
-- **Comissão de Viação e Transportes**: attended 30 of 45 sitting(s), 2026-02-03 to 2026-10-28.
-- **Comissão de Saúde**: attended 0 of 43 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
-- **Comissão de Minas e Energia**: attended 5 of 31 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-10-28.
+- **Plenary**: present at 76 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 0 of 55 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-11-04.
+- **Comissão de Viação e Transportes**: attended 31 of 46 sitting(s), 2026-02-03 to 2026-11-04.
+- **Comissão de Saúde**: attended 0 of 44 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-04.
+- **Comissão de Minas e Energia**: attended 6 of 33 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-11-04.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

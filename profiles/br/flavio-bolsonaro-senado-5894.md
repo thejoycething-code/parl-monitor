@@ -20,7 +20,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSL (first 26 February 2019, last 19 November 2019); S/Partido (first 4 December 2019, last 27 May 2021); PATRIOTA (first 8 June 2021, last 24 November 2021); PL (first 30 November 2021, last 15 October 2026).
+- Recorded at votes in the store: PSL (first 26 February 2019, last 19 November 2019); S/Partido (first 4 December 2019, last 27 May 2021); PATRIOTA (first 8 June 2021, last 24 November 2021); PL (first 30 November 2021, last 3 November 2026).
 
 ## Votes on our ground (13)
 

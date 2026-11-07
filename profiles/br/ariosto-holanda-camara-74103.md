@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 7 December 2010, last 26 March 2013); PROS (first 20 October 2015, last 20 October 2015); PDT (first 7 February 2017, last 27 March 2018).
+- Recorded at votes in the store: PSB (first 7 December 2010, last 26 March 2013); PROS (first 6 October 2015, last 15 March 2016); PDT (first 16 March 2016, last 27 March 2018).
 
 ## Votes on our ground (9)
 

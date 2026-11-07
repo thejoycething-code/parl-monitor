@@ -16,12 +16,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
+- parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PRB (first 25 March 2015, last 20 October 2015); PP (first 31 May 2016, last 14 October 2026).
+- Recorded at votes in the store: PRB (first 25 March 2015, last 23 February 2016); PP (first 25 February 2016, last 14 October 2026).
 
 ## Votes on our ground (83)
 
@@ -83,9 +84,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 0 of 54 sitting(s), 2026-02-04 to 2026-09-02.
-- **Comissão de Minas e Energia**: attended 0 of 31 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-10-28.
+- **Plenary**: present at 78 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 0 of 56 sitting(s), 2026-02-04 to 2026-11-04.
+- **Comissão de Minas e Energia**: attended 0 of 33 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-11-04.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

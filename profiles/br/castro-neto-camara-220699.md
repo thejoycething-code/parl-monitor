@@ -56,10 +56,10 @@ The latest 20:
 
 17 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (13)
+## Committees and groups (14)
 
 - **Committees:** **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família (Suplente, since 20 May 2026)** (on our ground: the Câmara's family committee (CPASF)); Comissão de Cultura (Suplente, since 23 April 2026); Comissão de Defesa dos Direitos da Pessoa Idosa (Titular, since 22 April 2026); Comissão de Indústria, Comércio e Serviços (Titular, since 20 May 2026); Conselho de Ética e Decoro Parlamentar (Titular, since 1 July 2025).
-- **Cross-party groups:** Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro).
+- **Cross-party groups:** Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa do profissional Nutricionista (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -80,12 +80,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 73 of 75 sitting(s), 2026-02-02 to 2026-10-28.
-- **Comissão de Cultura**: attended 9 of 22 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-10-28.
+- **Plenary**: present at 76 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Comissão de Cultura**: attended 9 of 24 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-11-04.
 - **Conselho de Ética e Decoro Parlamentar**: attended 11 of 14 sitting(s), 2026-02-03 to 2026-08-11.
 - **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 11 of 13 sitting(s), 2026-04-29 to 2026-10-28.
-- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 9 of 12 sitting(s) as a substitute (Suplente), 2026-05-20 to 2026-10-28.
-- **Comissão de Indústria, Comércio e Serviços**: attended 6 of 10 sitting(s), 2026-05-26 to 2026-10-27.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 9 of 13 sitting(s) as a substitute (Suplente), 2026-05-20 to 2026-11-04.
+- **Comissão de Indústria, Comércio e Serviços**: attended 7 of 11 sitting(s), 2026-05-26 to 2026-11-03.
 - **Comissão de Trabalho**: attended 1 sitting(s) (not a member), 2026-05-27 to 2026-05-27.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

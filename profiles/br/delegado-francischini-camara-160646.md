@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 20 March 2012, last 20 March 2012); SD (first 12 August 2015, last 21 March 2018); PSL (first 27 March 2018, last 12 December 2018).
+- Recorded at votes in the store: PSDB (first 20 March 2012, last 20 March 2012); SD (first 26 May 2015, last 21 March 2018); PSL (first 27 March 2018, last 12 December 2018).
 
 ## Votes on our ground (2)
 

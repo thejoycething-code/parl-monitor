@@ -54,10 +54,10 @@ The latest 20:
 
 15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (23)
+## Committees and groups (31)
 
-- **Committees:** Comissão de Saúde (Suplente, since 4 February 2026); Comissão de Segurança Pública e Combate ao Crime Organizado (Titular, since 3 February 2026); Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19) (Suplente, since 29 April 2026); Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais (Titular, since 7 February 2024); Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde (Suplente, since 7 February 2024); Comissão Mista de Orçamento (Suplente, since 15 June 2026); Conselho de Ética e Decoro Parlamentar (Titular, since 1 July 2025).
-- **Cross-party groups:** Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Apoio aos Consórcios Públicos (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
+- **Committees:** Comissão de Saúde (Suplente, since 4 February 2026); Comissão de Segurança Pública e Combate ao Crime Organizado (Titular, since 3 February 2026); Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais (Titular, since 7 February 2024); Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde (Suplente, since 7 February 2024); Comissão Mista de Orçamento (Suplente, since 15 June 2026); Conselho de Ética e Decoro Parlamentar (Titular, since 1 July 2025).
+- **Cross-party groups:** Frente Parlamentar Brasil-América Latina, Caribe e África. (Membro); Frente Parlamentar Brasil-China (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa das Guardas Municipais (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa do Futebol Feminino (Membro); Frente Parlamentar em Defesa dos Direitos dos Idosos (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista Brasil - Portugal (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista do Biodiesel - FPBio (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Apoio aos Consórcios Públicos (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista para a Defesa e Valorização das Polícias Institucionais (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -76,15 +76,15 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
-- **Comissão de Saúde**: attended 7 of 43 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
+- **Plenary**: present at 78 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Comissão de Saúde**: attended 7 of 44 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-04.
 - **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 21 of 29 sitting(s), 2026-02-03 to 2026-10-27.
-- **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 6 of 15 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-05-27.
 - **Conselho de Ética e Decoro Parlamentar**: attended 13 of 14 sitting(s), 2026-02-03 to 2026-08-11.
+- **Comissão Mista de Orçamento**: attended 4 of 9 sitting(s) as a substitute (Suplente), 2026-06-16 to 2026-11-03.
 - **Comissão de Fiscalização Financeira e Controle**: attended 9 sitting(s) (not a member), 2026-02-11 to 2026-06-17.
-- **Comissão Mista de Orçamento**: attended 3 of 8 sitting(s) as a substitute (Suplente), 2026-06-16 to 2026-08-18.
+- **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 6 sitting(s) (not a member), 2026-05-05 to 2026-05-27.
+- **Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde**: attended 0 of 3 sitting(s) as a substitute (Suplente), 2026-02-25 to 2026-11-03.
 - **Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais**: attended 1 of 2 sitting(s), 2026-03-04 to 2026-07-14.
-- **Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde**: attended 0 of 2 sitting(s) as a substitute (Suplente), 2026-02-25 to 2026-09-02.
 - **Comissão de Finanças e Tributação**: attended 2 sitting(s) (not a member), 2026-05-05 to 2026-06-17.
 - **Comissão Externa sobre os impactos das chuvas intensas ocorridas na Zona da Mata - MG**: attended 1 sitting(s) (not a member), 2026-03-04 to 2026-03-04.
 - **Subcomissão Especial da Segurança Privada e Bombeiros Civis (CSPCCO/SUBSPBC)**: attended 1 sitting(s) (not a member), 2026-04-08 to 2026-04-08.

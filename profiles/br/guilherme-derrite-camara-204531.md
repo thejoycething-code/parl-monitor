@@ -15,7 +15,9 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
+- religious freedom (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-16; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
@@ -64,10 +66,10 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 47 of 75 sitting(s), 2026-02-02 to 2026-10-28.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 0 of 43 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-09-01.
+- **Plenary**: present at 50 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 0 of 45 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-11-04.
 - **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 6 of 29 sitting(s), 2026-02-03 to 2026-10-27.
-- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 2 of 2 sitting(s), 2026-08-12 to 2026-09-01.
+- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 3 of 3 sitting(s), 2026-08-12 to 2026-11-04.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

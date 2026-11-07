@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSOL (first 25 March 2015, last 28 April 2015); S.PART. (first 12 August 2015, last 20 October 2015); PTdoB (first 31 May 2016, last 20 September 2017); AVANTE (first 26 September 2017, last 11 April 2018); PEN (first 24 April 2018, last 22 May 2018); PATRI (first 28 May 2018, last 12 December 2018).
+- Recorded at votes in the store: PSOL (first 25 March 2015, last 14 May 2015); S.PART. (first 20 May 2015, last 17 March 2016); PTdoB (first 21 March 2016, last 20 September 2017); AVANTE (first 26 September 2017, last 11 April 2018); PEN (first 24 April 2018, last 22 May 2018); PATRI (first 28 May 2018, last 12 December 2018).
 
 ## Votes on our ground (8)
 

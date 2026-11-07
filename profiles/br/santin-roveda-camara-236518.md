@@ -30,15 +30,15 @@ Every vote:
 |---|---|---|---|---|
 | 1 Jul 2026 | Não | UNIÃO (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 293; Não: 158; Abstenção: 3; Total: 454.; on: PL 896/2023: Altera a Lei nº 7.7…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612930) · bill's areas | free speech and civil liberties, religious freedom, tier 2 |
 
-## Committees and groups (1)
+## Committees and groups (2)
 
-- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front).
+- **Cross-party groups:** **Frente Parlamentar Católica Apostólica Romana (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil-China (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 15 of 23 sitting(s), 2026-06-10 to 2026-10-28.
+- **Plenary**: present at 15 of 26 sitting(s), 2026-06-10 to 2026-11-05.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 1 sitting(s) (not a member), 2026-07-01 to 2026-07-01.
 - **Comissão de Minas e Energia**: attended 1 sitting(s) (not a member), 2026-07-01 to 2026-07-01.
 - **Comissão de Turismo**: attended 1 sitting(s) (not a member), 2026-07-15 to 2026-07-15.

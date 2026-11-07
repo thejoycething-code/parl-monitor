@@ -18,7 +18,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 7 December 2010, last 7 July 2026); PSD (first 20 March 2012, last 20 October 2015); PR (first 31 May 2016, last 12 December 2018); DC (first 14 July 2026, last 14 October 2026).
+- Recorded at votes in the store: PDT (first 7 December 2010, last 7 July 2026); PSD (first 20 March 2012, last 9 March 2016); PR (first 10 March 2016, last 12 December 2018); DC (first 14 July 2026, last 14 October 2026).
 
 ## Votes on our ground (11)
 
@@ -44,7 +44,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 18 of 20 sitting(s), 2026-06-30 to 2026-10-28.
+- **Plenary**: present at 18 of 23 sitting(s), 2026-06-30 to 2026-11-05.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

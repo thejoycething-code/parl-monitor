@@ -15,6 +15,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
+- parental rights and education (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
@@ -56,10 +57,10 @@ The latest 20:
 
 107 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (11)
 
 - **Committees:** Comissão de Desenvolvimento Urbano (Suplente, since 4 February 2026); Comissão de Finanças e Tributação (Titular, since 18 March 2026); Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde (Titular, since 7 February 2024).
-- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista para a Defesa e Valorização das Polícias Institucionais (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -76,10 +77,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 73 of 75 sitting(s), 2026-02-02 to 2026-10-28.
-- **Comissão de Finanças e Tributação**: attended 17 of 28 sitting(s), 2026-03-19 to 2026-10-28.
-- **Comissão de Desenvolvimento Urbano**: attended 15 of 26 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
-- **Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde**: attended 0 of 2 sitting(s), 2026-02-25 to 2026-09-02.
+- **Plenary**: present at 76 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Comissão de Finanças e Tributação**: attended 18 of 29 sitting(s), 2026-03-19 to 2026-11-04.
+- **Comissão de Desenvolvimento Urbano**: attended 16 of 27 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-04.
+- **Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde**: attended 0 of 3 sitting(s), 2026-02-25 to 2026-11-03.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

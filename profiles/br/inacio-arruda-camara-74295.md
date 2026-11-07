@@ -65,12 +65,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 51 of 51 sitting(s), 2026-04-14 to 2026-10-28.
-- **Comissão Mista de Orçamento**: attended 5 of 8 sitting(s), 2026-06-16 to 2026-08-18.
-- **Comissão de Desenvolvimento Urbano**: attended 5 of 8 sitting(s), 2026-06-24 to 2026-10-28.
+- **Plenary**: present at 54 of 54 sitting(s), 2026-04-14 to 2026-11-05.
+- **Comissão Mista de Orçamento**: attended 6 of 9 sitting(s), 2026-06-16 to 2026-11-03.
+- **Comissão de Desenvolvimento Urbano**: attended 5 of 9 sitting(s), 2026-06-24 to 2026-11-04.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 3 sitting(s) (not a member), 2026-05-25 to 2026-05-27.
+- **Comissão de Ciência, Tecnologia e Inovação**: attended 3 of 3 sitting(s) as a substitute (Suplente), 2026-07-01 to 2026-11-04.
 - **CENTRO DE ESTUDOS E DEBATES ESTRATÉGICOS**: attended 2 sitting(s) (not a member), 2026-05-19 to 2026-06-17.
-- **Comissão de Ciência, Tecnologia e Inovação**: attended 2 of 2 sitting(s) as a substitute (Suplente), 2026-07-01 to 2026-08-12.
 - **Representação Brasileira no Parlamento do Mercosul**: attended 1 sitting(s) (not a member), 2026-08-11 to 2026-08-11.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

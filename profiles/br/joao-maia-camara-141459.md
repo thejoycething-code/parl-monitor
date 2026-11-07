@@ -15,6 +15,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
+- parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
@@ -56,10 +57,10 @@ The latest 20:
 
 89 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (14)
+## Committees and groups (18)
 
 - **Committees:** Comissão de Administração e Serviço Público (Suplente, since 4 February 2026); Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Suplente, since 3 February 2026); Comissão de Integração Nacional e Desenvolvimento Regional (Titular, since 3 February 2026); Comissão Mista de Orçamento (Suplente, since 15 June 2026).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC (Membro); Frente Parlamentar de Combate ao Câncer Infantil (Membro); Frente Parlamentar de Infraestrutura Logística (Membro); Frente Parlamentar em Defesa das Guardas Municipais (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento (Membro); Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento (Membro); Frente Parlamentar Mista em Defesa das APAES (Membro); Frente Parlamentar Mista em Defesa dos Institutos Federais de Educação, Ciência e Tecnologia (Membro); Frente Parlamentar Mista em Prol do Semiárido (Membro); Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -93,11 +94,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 11 of 54 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-09-02.
+- **Plenary**: present at 78 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 12 of 56 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-04.
 - **Comissão de Administração e Serviço Público**: attended 16 of 27 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-08-04.
 - **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 21 of 27 sitting(s), 2026-02-04 to 2026-10-28.
-- **Comissão Mista de Orçamento**: attended 7 of 8 sitting(s) as a substitute (Suplente), 2026-06-16 to 2026-08-18.
+- **Comissão Mista de Orçamento**: attended 8 of 9 sitting(s) as a substitute (Suplente), 2026-06-16 to 2026-11-03.
 - **Comissão de Desenvolvimento Econômico**: attended 1 sitting(s) (not a member), 2026-10-28 to 2026-10-28.
 - **Comissão de Finanças e Tributação**: attended 1 sitting(s) (not a member), 2026-06-17 to 2026-06-17.
 - **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 1 sitting(s) (not a member), 2026-07-09 to 2026-07-09.

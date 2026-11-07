@@ -58,8 +58,8 @@ The latest 20:
 
 ## Committees and groups (15)
 
-- **Committees:** Comissão da Amazônia e dos Povos Originários e Tradicionais (Titular, since 27 October 2026); Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (1º Vice-Presidente, since 6 May 2026); Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Titular, since 3 February 2026); Comissão de Ciência, Tecnologia e Inovação (Suplente, since 9 March 2026); Comissão de Comunicação (Suplente, since 4 February 2026); Comissão de Desenvolvimento Econômico (Titular, since 3 February 2026); Comissão de Finanças e Tributação (Suplente, since 18 March 2026); Comissão de Minas e Energia (Suplente, since 3 February 2026); Comissão de Segurança Pública e Combate ao Crime Organizado (Suplente, since 3 February 2026); Comissão Especial da Imunidade sobre IPVA de Veículos Específicos (PEC 072/23) (Titular, since 20 October 2025); Comissão Especial sobre a 1ª Infância Direitos Garantias Constitucionais (PEC 034/24) (Titular, since 14 October 2025); Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19) (Titular, since 29 April 2026); Conselho de Ética e Decoro Parlamentar (Suplente, since 1 July 2025).
-- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro).
+- **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (1º Vice-Presidente, since 6 May 2026); Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Titular, since 3 February 2026); Comissão de Ciência, Tecnologia e Inovação (Suplente, since 9 March 2026); Comissão de Comunicação (Suplente, since 4 February 2026); Comissão de Desenvolvimento Econômico (Titular, since 3 February 2026); Comissão de Finanças e Tributação (Suplente, since 18 March 2026); Comissão de Minas e Energia (Suplente, since 3 February 2026); Comissão de Segurança Pública e Combate ao Crime Organizado (Suplente, since 3 February 2026); Comissão Especial da Imunidade sobre IPVA de Veículos Específicos (PEC 072/23) (Titular, since 20 October 2025); Comissão Especial sobre a 1ª Infância Direitos Garantias Constitucionais (PEC 034/24) (Titular, since 14 October 2025); Conselho de Ética e Decoro Parlamentar (Suplente, since 1 July 2025).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -84,18 +84,18 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 69 of 75 sitting(s), 2026-02-02 to 2026-10-28.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 16 of 54 sitting(s), 2026-02-04 to 2026-09-02.
-- **Comissão de Desenvolvimento Econômico**: attended 19 of 31 sitting(s), 2026-02-04 to 2026-10-28.
-- **Comissão de Minas e Energia**: attended 15 of 31 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-10-28.
+- **Plenary**: present at 72 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 18 of 56 sitting(s), 2026-02-04 to 2026-11-04.
+- **Comissão de Desenvolvimento Econômico**: attended 20 of 33 sitting(s), 2026-02-04 to 2026-11-04.
+- **Comissão de Minas e Energia**: attended 16 of 33 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-11-04.
+- **Comissão de Finanças e Tributação**: attended 18 of 29 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-11-04.
 - **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 21 of 29 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-10-27.
-- **Comissão de Finanças e Tributação**: attended 17 of 28 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-10-28.
 - **Comissão de Comunicação**: attended 13 of 20 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-08-12.
-- **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 9 of 15 sitting(s), 2026-04-29 to 2026-05-27.
+- **Comissão de Ciência, Tecnologia e Inovação**: attended 11 of 14 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-11-04.
 - **Conselho de Ética e Decoro Parlamentar**: attended 12 of 14 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-08-11.
-- **Comissão de Ciência, Tecnologia e Inovação**: attended 10 of 13 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-08-12.
+- **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 9 sitting(s) (not a member), 2026-04-29 to 2026-05-27.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 4 sitting(s) (not a member), 2026-04-14 to 2026-06-16.
-- **Comissão de Indústria, Comércio e Serviços**: attended 3 sitting(s) (not a member), 2026-04-14 to 2026-08-11.
+- **Comissão de Indústria, Comércio e Serviços**: attended 4 sitting(s) (not a member), 2026-04-14 to 2026-11-03.
 - 7 more body(ies) in the store.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

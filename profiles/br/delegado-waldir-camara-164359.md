@@ -13,11 +13,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
+- religious freedom (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-16; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 25 March 2015, last 21 October 2015); PR (first 31 May 2016, last 21 March 2018); PSL (first 27 March 2018, last 22 February 2022); UNIÃO (first 23 February 2022, last 21 December 2022).
+- Recorded at votes in the store: PSDB (first 25 March 2015, last 10 March 2016); PR (first 17 March 2016, last 21 March 2018); PSL (first 27 March 2018, last 22 February 2022); UNIÃO (first 23 February 2022, last 21 December 2022).
 
 ## Votes on our ground (90)
 

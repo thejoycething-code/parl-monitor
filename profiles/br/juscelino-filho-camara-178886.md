@@ -16,12 +16,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
+- parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PRP (first 25 March 2015, last 21 October 2015); DEM (first 31 May 2016, last 22 February 2022); UNIÃO (first 23 February 2022, last 25 March 2026); PSDB (first 7 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PRP (first 25 March 2015, last 17 November 2015); PMB (first 24 November 2015, last 2 March 2016); DEM (first 9 March 2016, last 22 February 2022); UNIÃO (first 23 February 2022, last 25 March 2026); PSDB (first 7 April 2026, last 14 October 2026).
 
 ## Votes on our ground (82)
 
@@ -93,8 +94,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 62 of 75 sitting(s), 2026-02-02 to 2026-10-28.
-- **Comissão de Saúde**: attended 0 of 24 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-10-28.
+- **Plenary**: present at 65 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Comissão de Saúde**: attended 0 of 25 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-11-04.
 - **Comissão de Comunicação**: attended 0 of 12 sitting(s), 2026-04-29 to 2026-08-12.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 1 sitting(s) (not a member), 2026-02-10 to 2026-02-10.
 

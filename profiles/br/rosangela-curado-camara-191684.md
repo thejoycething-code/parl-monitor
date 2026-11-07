@@ -4,6 +4,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** PDT; latest seen in the member list
 - **Constituency or region:** MA
+- **Status:** not on the source's current list
 - **Source id:** `camara-191684`
 
 ## Length of service
@@ -16,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 20 October 2015, last 20 October 2015).
+- Recorded at votes in the store: PDT (first 9 September 2015, last 15 December 2015).
 
 ## Votes on our ground (3)
 

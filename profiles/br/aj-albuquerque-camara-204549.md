@@ -15,6 +15,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
+- parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
@@ -56,10 +57,10 @@ The latest 20:
 
 100 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (14)
+## Committees and groups (17)
 
 - **Committees:** Comissão de Educação (Suplente, since 10 March 2026); Comissão de Viação e Transportes (Titular, since 3 February 2026); Comissão Especial da Imunidade sobre IPVA de Veículos Específicos (PEC 072/23) (Suplente, since 20 October 2025); Comissão Especial sobre Inteligência Artificial (PL 2338/23) (Suplente, since 29 April 2025); Comissão Mista de Orçamento (Titular, since 15 June 2026); Conselho de Ética e Decoro Parlamentar (Titular, since 5 May 2026).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE (Membro)** (on our ground: free speech); Frente Parlamentar Brasil-China (Membro); Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Combate à Ludopatia e de Proteção de Crianças e Adolescentes contra os Riscos das Apostas e Jogos de Azar. (Membro); Frente Parlamentar Mista em Defesa da Advocacia (Membro); Frente Parlamentar Mista em Defesa do profissional Nutricionista (Membro); Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 - **Other bodies:** CENTRO DE ESTUDOS E DEBATES ESTRATÉGICOS (Titular, since 7 February 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -92,19 +93,19 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
-- **Comissão de Educação**: attended 4 of 50 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-10-28.
-- **Comissão de Viação e Transportes**: attended 35 of 45 sitting(s), 2026-02-03 to 2026-10-28.
-- **Comissão Mista de Orçamento**: attended 5 of 8 sitting(s), 2026-06-16 to 2026-08-18.
+- **Plenary**: present at 77 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Comissão de Educação**: attended 5 of 52 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-11-04.
+- **Comissão de Viação e Transportes**: attended 36 of 46 sitting(s), 2026-02-03 to 2026-11-04.
+- **Comissão Mista de Orçamento**: attended 6 of 9 sitting(s), 2026-06-16 to 2026-11-03.
 - **Conselho de Ética e Decoro Parlamentar**: attended 5 of 6 sitting(s), 2026-05-05 to 2026-08-11.
 - **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 3 sitting(s) (not a member), 2026-07-01 to 2026-08-12.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 3 sitting(s) (not a member), 2026-07-08 to 2026-08-12.
+- **Comissão de Saúde**: attended 3 sitting(s) (not a member), 2026-07-01 to 2026-11-04.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 2 sitting(s) (not a member), 2026-07-01 to 2026-08-12.
-- **Comissão de Saúde**: attended 2 sitting(s) (not a member), 2026-07-01 to 2026-08-12.
-- **Comissão de Desenvolvimento Urbano**: attended 1 sitting(s) (not a member), 2026-07-01 to 2026-07-01.
-- **Comissão de Finanças e Tributação**: attended 1 sitting(s) (not a member), 2026-07-07 to 2026-07-07.
-- **Comissão de Fiscalização Financeira e Controle**: attended 1 sitting(s) (not a member), 2026-08-12 to 2026-08-12.
-- 2 more body(ies) in the store.
+- **Comissão de Finanças e Tributação**: attended 2 sitting(s) (not a member), 2026-07-07 to 2026-11-04.
+- **Comissão de Minas e Energia**: attended 2 sitting(s) (not a member), 2026-07-08 to 2026-11-04.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 1 sitting(s) (not a member), 2026-11-04 to 2026-11-04.
+- 3 more body(ies) in the store.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

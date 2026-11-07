@@ -13,6 +13,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
+- parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
@@ -56,7 +57,7 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary**: present at 45 of 73 sitting(s), 2026-02-09 to 2026-10-28.
+- **Plenary**: present at 45 of 76 sitting(s), 2026-02-09 to 2026-11-05.
 - **Comissão de Fiscalização Financeira e Controle**: attended 12 sitting(s) (not a member), 2026-02-11 to 2026-05-27.
 - **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 10 sitting(s) (not a member), 2026-04-08 to 2026-06-10.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 5 sitting(s) (not a member), 2026-05-12 to 2026-05-27.

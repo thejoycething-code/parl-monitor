@@ -37,9 +37,9 @@ Every vote:
 | 13 Sep 2023 | Não | PL (at the vote) | [Suprimido o texto. Sim: 222; não: 242; abstenção: 2; total: 466.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · party line: Não | gambling and betting, tier 2 |
 | 1 Aug 2023 | Sim | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 328; não: 48; total: 376.; on: PL 1037/2023: Altera a Lei nº 8.036, de 11 de m…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2350875) · bill's areas · party line: Sim | abortion, tier 2 |
 
-## Committees and groups (9)
+## Committees and groups (10)
 
-- **Committees:** **Comissão de Defesa dos Direitos da Mulher (Titular, since 12 August 2026)** (on our ground: the women's rights committee, where abortion bills are read); **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família (Suplente, since 17 August 2026)** (on our ground: the Câmara's family committee (CPASF)); Comissão de Educação (Suplente, since 12 August 2026); Comissão de Finanças e Tributação (Suplente, since 12 August 2026); Comissão de Saúde (Titular, since 12 August 2026).
+- **Committees:** **Comissão de Defesa dos Direitos da Mulher (Titular, since 12 August 2026)** (on our ground: the women's rights committee, where abortion bills are read); **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família (Suplente, since 17 August 2026)** (on our ground: the Câmara's family committee (CPASF)); Comissão de Cultura (Titular, since 4 November 2026); Comissão de Educação (Suplente, since 12 August 2026); Comissão de Finanças e Tributação (Suplente, since 12 August 2026); Comissão de Saúde (Titular, since 12 August 2026).
 - **Cross-party groups:** Frente Parlamentar em prol dos Jogos Eletrônicos e Games (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 6 August 2026); SECRETARIA DA MULHER (Titular, since 6 August 2026).
 
@@ -47,12 +47,13 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 12 of 13 sitting(s), 2026-08-11 to 2026-10-28.
-- **Comissão de Educação**: attended 0 of 9 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-10-28.
-- **Comissão de Finanças e Tributação**: attended 0 of 5 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-10-28.
-- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 0 of 3 sitting(s) as a substitute (Suplente), 2026-09-02 to 2026-10-28.
-- **Comissão de Saúde**: attended 0 of 3 sitting(s), 2026-08-12 to 2026-10-28.
-- **Comissão de Defesa dos Direitos da Mulher**: attended 0 of 1 sitting(s), 2026-08-12 to 2026-08-12.
+- **Plenary**: present at 15 of 16 sitting(s), 2026-08-11 to 2026-11-05.
+- **Comissão de Educação**: attended 1 of 11 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-11-04.
+- **Comissão de Finanças e Tributação**: attended 0 of 6 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-11-04.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 0 of 4 sitting(s) as a substitute (Suplente), 2026-09-02 to 2026-11-04.
+- **Comissão de Saúde**: attended 3 of 4 sitting(s), 2026-08-12 to 2026-11-04.
+- **Comissão de Defesa dos Direitos da Mulher**: attended 0 of 3 sitting(s), 2026-08-12 to 2026-11-04.
+- **Comissão de Cultura**: attended 2 of 2 sitting(s), 2026-11-04 to 2026-11-04.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

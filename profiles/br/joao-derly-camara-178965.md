@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PCdoB (first 25 March 2015, last 12 August 2015); REDE (first 20 October 2015, last 11 December 2018).
+- Recorded at votes in the store: PCdoB (first 25 March 2015, last 30 September 2015); REDE (first 6 October 2015, last 11 December 2018).
 
 ## Votes on our ground (8)
 

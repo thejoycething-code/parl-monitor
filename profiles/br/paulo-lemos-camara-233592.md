@@ -78,8 +78,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 54 of 54 sitting(s), 2026-04-07 to 2026-10-28.
-- **Comissão de Educação**: attended 21 of 45 sitting(s), 2026-04-29 to 2026-10-28.
+- **Plenary**: present at 57 of 57 sitting(s), 2026-04-07 to 2026-11-05.
+- **Comissão de Educação**: attended 22 of 47 sitting(s), 2026-04-29 to 2026-11-04.
 - **Comissão de Administração e Serviço Público**: attended 14 of 18 sitting(s), 2026-04-28 to 2026-08-04.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 4 sitting(s) (not a member), 2026-07-15 to 2026-09-01.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 1 sitting(s) (not a member), 2026-05-05 to 2026-05-05.

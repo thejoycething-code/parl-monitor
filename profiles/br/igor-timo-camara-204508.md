@@ -57,10 +57,10 @@ The latest 20:
 
 68 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (17)
+## Committees and groups (18)
 
-- **Committees:** Comissão de Saúde (Titular, since 17 April 2026); Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20) (2º Vice-Presidente, since 3 March 2026); Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20) (Titular, since 29 October 2025); Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14) (Titular, since 29 April 2026); Comissão Especial sobre Direito Digital (Titular, since 7 February 2024); Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19) (Suplente, since 29 April 2026); Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde (Titular, since 7 February 2024); Comissão Externa sobre fiscalização dos rompimentos de barragens e repactuação (Titular, since 18 February 2023); Comissão Externa sobre os impactos das chuvas intensas ocorridas na Zona da Mata - MG (Titular, since 4 March 2026); Comissão Mista de Orçamento (Titular, since 18 June 2026).
-- **Cross-party groups:** Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
+- **Committees:** Comissão de Saúde (Titular, since 17 April 2026); Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20) (2º Vice-Presidente, since 3 March 2026); Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20) (Titular, since 29 October 2025); Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14) (Titular, since 29 April 2026); Comissão Especial sobre Direito Digital (Titular, since 7 February 2024); Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde (Titular, since 7 February 2024); Comissão Externa sobre fiscalização dos rompimentos de barragens e repactuação (Titular, since 18 February 2023); Comissão Externa sobre os impactos das chuvas intensas ocorridas na Zona da Mata - MG (Titular, since 4 March 2026); Comissão Mista de Orçamento (Titular, since 18 June 2026).
+- **Cross-party groups:** Frente Parlamentar de Gestão de Riscos e Desastres (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista da Saúde Digital (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 2 November 2023).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -80,15 +80,15 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
-- **Comissão de Saúde**: attended 0 of 24 sitting(s), 2026-04-28 to 2026-10-28.
-- **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 5 of 15 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-05-27.
+- **Plenary**: present at 78 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Comissão de Saúde**: attended 0 of 25 sitting(s), 2026-04-28 to 2026-11-04.
 - **Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20)**: attended 9 of 13 sitting(s), 2026-02-24 to 2026-08-11.
 - **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 1 of 13 sitting(s), 2026-04-29 to 2026-09-02.
-- **Comissão Mista de Orçamento**: attended 3 of 7 sitting(s), 2026-06-23 to 2026-08-18.
+- **Comissão Mista de Orçamento**: attended 3 of 8 sitting(s), 2026-06-23 to 2026-11-03.
+- **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 5 sitting(s) (not a member), 2026-05-18 to 2026-05-27.
 - **Comissão Externa sobre os impactos das chuvas intensas ocorridas na Zona da Mata - MG**: attended 3 of 5 sitting(s), 2026-03-04 to 2026-05-26.
+- **Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde**: attended 0 of 3 sitting(s), 2026-02-25 to 2026-11-03.
 - **Comissão Externa sobre fiscalização dos rompimentos de barragens e repactuação**: attended 1 of 3 sitting(s), 2026-04-09 to 2026-06-09.
-- **Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde**: attended 0 of 2 sitting(s), 2026-02-25 to 2026-09-02.
 - **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 2 sitting(s) (not a member), 2026-05-19 to 2026-05-19.
 - **Comissão de Desenvolvimento Econômico**: attended 1 sitting(s) (not a member), 2026-10-14 to 2026-10-14.
 

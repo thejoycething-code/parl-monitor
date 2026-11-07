@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PPS (first 25 March 2015, last 11 December 2018); REDE (first 20 October 2015, last 20 October 2015).
+- Recorded at votes in the store: PPS (first 25 March 2015, last 11 December 2018); REDE (first 6 October 2015, last 29 March 2016).
 
 ## Votes on our ground (8)
 

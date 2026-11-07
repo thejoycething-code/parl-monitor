@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 31 May 2016, last 13 March 2018); DEM (first 14 March 2018, last 26 October 2021).
+- Recorded at votes in the store: PMDB (first 8 October 2015, last 13 March 2018); DEM (first 14 March 2018, last 26 October 2021).
 
 ## Votes on our ground (12)
 

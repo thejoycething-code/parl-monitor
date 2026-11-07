@@ -20,7 +20,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: CIDADANIA (first 26 February 2019, last 10 July 2019); Sem registro (first 6 August 2019, last 7 August 2019); PODE (first 13 August 2019, last 25 March 2026); AVANTE (first 8 April 2026, last 15 October 2026).
+- Recorded at votes in the store: CIDADANIA (first 26 February 2019, last 10 July 2019); Sem registro (first 6 August 2019, last 7 August 2019); PODE (first 13 August 2019, last 25 March 2026); AVANTE (first 8 April 2026, last 3 November 2026).
 
 ## Votes on our ground (13)
 

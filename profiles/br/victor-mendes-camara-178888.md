@@ -13,11 +13,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PV (first 25 March 2015, last 20 October 2015); PSD (first 2 June 2016, last 28 February 2018); PMDB (first 10 April 2018, last 16 May 2018); MDB (first 22 May 2018, last 14 July 2022).
+- Recorded at votes in the store: PV (first 25 March 2015, last 17 November 2015); PMB (first 24 November 2015, last 23 February 2016); PSD (first 1 March 2016, last 28 February 2018); PMDB (first 10 April 2018, last 16 May 2018); MDB (first 22 May 2018, last 14 July 2022).
 
 ## Votes on our ground (20)
 

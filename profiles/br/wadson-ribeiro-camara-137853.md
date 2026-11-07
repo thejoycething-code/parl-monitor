@@ -4,6 +4,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** PCdoB; latest seen in the member list
 - **Constituency or region:** MG
+- **Status:** not on the source's current list
 - **Source id:** `camara-137853`
 
 ## Length of service
@@ -16,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PCdoB (first 25 March 2015, last 20 October 2015).
+- Recorded at votes in the store: PCdoB (first 25 March 2015, last 4 April 2016).
 
 ## Votes on our ground (7)
 

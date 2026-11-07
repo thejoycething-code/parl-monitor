@@ -81,11 +81,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 73 of 75 sitting(s), 2026-02-02 to 2026-10-28.
-- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 21 of 25 sitting(s), 2026-02-04 to 2026-09-01.
-- **Comissão de Ciência, Tecnologia e Inovação**: attended 10 of 15 sitting(s), 2026-02-03 to 2026-08-12.
-- **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 4 of 13 sitting(s) as a substitute (Suplente), 2026-05-12 to 2026-10-27.
-- **Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde**: attended 1 of 2 sitting(s), 2026-02-25 to 2026-09-02.
+- **Plenary**: present at 76 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 21 of 26 sitting(s), 2026-02-04 to 2026-11-03.
+- **Comissão de Ciência, Tecnologia e Inovação**: attended 10 of 16 sitting(s), 2026-02-03 to 2026-11-04.
+- **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 4 of 14 sitting(s) as a substitute (Suplente), 2026-05-12 to 2026-11-03.
+- **Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde**: attended 1 of 3 sitting(s), 2026-02-25 to 2026-11-03.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 1 sitting(s) (not a member), 2026-05-27 to 2026-05-27.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 1 sitting(s) (not a member), 2026-07-01 to 2026-07-01.
 

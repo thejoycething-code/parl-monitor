@@ -4,6 +4,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** PT; latest seen in the member list
 - **Constituency or region:** MG
+- **Status:** not on the source's current list
 - **Source id:** `camara-74751`
 
 ## Length of service
@@ -16,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 26 March 2013, last 26 March 2013).
+- Recorded at votes in the store: PT (first 26 March 2013, last 29 March 2016).
 
 ## Votes on our ground (1)
 

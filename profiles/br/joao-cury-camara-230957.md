@@ -50,10 +50,10 @@ Every vote:
 | 27 Oct 2025 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 12 Aug 2025 | Sim | MDB (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 
-## Committees and groups (3)
+## Committees and groups (4)
 
 - **Committees:** Comissão de Desenvolvimento Urbano (Titular, since 4 February 2026); Comissão de Integração Nacional e Desenvolvimento Regional (Suplente, since 5 February 2026).
-- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista do Setor de Serviços - FPS (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -90,8 +90,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 73 of 75 sitting(s), 2026-02-02 to 2026-10-28.
-- **Comissão de Desenvolvimento Urbano**: attended 7 of 26 sitting(s), 2026-02-04 to 2026-10-28.
+- **Plenary**: present at 76 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Comissão de Desenvolvimento Urbano**: attended 7 of 27 sitting(s), 2026-02-04 to 2026-11-04.
 - **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 0 of 26 sitting(s) as a substitute (Suplente), 2026-02-11 to 2026-10-28.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

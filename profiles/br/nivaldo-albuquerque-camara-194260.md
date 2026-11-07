@@ -13,11 +13,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- parental rights and education (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
+- religious freedom (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-16; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PRP (first 31 May 2016, last 11 July 2018); PTB (first 30 October 2018, last 9 March 2022); REPUBLICANOS (first 15 March 2022, last 21 December 2022); UNIÃO (first 14 July 2026, last 1 September 2026).
+- Recorded at votes in the store: PRP (first 23 May 2016, last 11 July 2018); PTB (first 30 October 2018, last 9 March 2022); REPUBLICANOS (first 15 March 2022, last 21 December 2022); UNIÃO (first 14 July 2026, last 1 September 2026).
 
 ## Votes on our ground (61)
 
@@ -55,7 +57,7 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary**: present at 6 of 15 sitting(s), 2026-07-14 to 2026-10-28.
+- **Plenary**: present at 6 of 18 sitting(s), 2026-07-14 to 2026-11-05.
 - **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 1 sitting(s) (not a member), 2026-08-12 to 2026-08-12.
 - **Comissão de Saúde**: attended 1 sitting(s) (not a member), 2026-08-12 to 2026-08-12.
 

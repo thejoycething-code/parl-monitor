@@ -55,10 +55,10 @@ The latest 20:
 
 8 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (12)
+## Committees and groups (13)
 
 - **Committees:** Comissão de Ciência, Tecnologia e Inovação (Suplente, since 3 February 2026); Comissão de Desenvolvimento Econômico (Suplente, since 3 February 2026); Comissão de Desenvolvimento Urbano (Titular, since 4 February 2026); Comissão do Esporte (Presidente, since 4 February 2026); Comissão do Esporte (Titular, since 3 February 2026); Comissão Especial sobre Inteligência Artificial (PL 2338/23) (Titular, since 29 April 2025).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -79,11 +79,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
-- **Comissão de Desenvolvimento Econômico**: attended 4 of 31 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
+- **Plenary**: present at 77 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Comissão de Desenvolvimento Econômico**: attended 4 of 33 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-04.
 - **Comissão do Esporte**: attended 27 of 28 sitting(s), 2026-02-04 to 2026-10-14.
-- **Comissão de Desenvolvimento Urbano**: attended 14 of 26 sitting(s), 2026-02-04 to 2026-10-28.
-- **Comissão de Ciência, Tecnologia e Inovação**: attended 2 of 15 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-08-12.
+- **Comissão de Desenvolvimento Urbano**: attended 15 of 27 sitting(s), 2026-02-04 to 2026-11-04.
+- **Comissão de Ciência, Tecnologia e Inovação**: attended 2 of 16 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-11-04.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

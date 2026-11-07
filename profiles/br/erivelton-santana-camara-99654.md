@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSC (first 10 May 2011, last 20 October 2015); PEN (first 31 May 2016, last 16 May 2018); PATRI (first 28 May 2018, last 12 December 2018).
+- Recorded at votes in the store: PSC (first 10 May 2011, last 17 March 2016); PEN (first 22 March 2016, last 16 May 2018); PATRI (first 28 May 2018, last 12 December 2018).
 
 ## Votes on our ground (11)
 

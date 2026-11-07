@@ -57,10 +57,10 @@ The latest 20:
 
 24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (15)
+## Committees and groups (24)
 
-- **Committees:** Comissão de Legislação Participativa (Suplente, since 9 February 2026); Comissão de Meio Ambiente e Desenvolvimento Sustentável (Titular, since 3 March 2026); Comissão de Segurança Pública e Combate ao Crime Organizado (Suplente, since 3 February 2026); Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25) (Suplente, since 3 September 2025); Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde (2º Vice-Presidente, since 31 May 2023); Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde (Titular, since 7 February 2024).
-- **Cross-party groups:** Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
+- **Committees:** Comissão de Legislação Participativa (Suplente, since 9 February 2026); Comissão de Meio Ambiente e Desenvolvimento Sustentável (Titular, since 3 March 2026); Comissão de Segurança Pública e Combate ao Crime Organizado (Suplente, since 3 February 2026); Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25) (Suplente, since 3 September 2025); Comissão Especial sobre Maioridade Penal (PEC 032/15) (Suplente, since 3 November 2026); Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde (2º Vice-Presidente, since 31 May 2023); Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde (Titular, since 7 February 2024).
+- **Cross-party groups:** Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar de Combate ao Câncer Infantil (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa das Guardas Municipais (Membro); Frente Parlamentar em Defesa dos Animais (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar Mista Ambientalista (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista em Defesa da Saúde das Mulheres (Membro); Frente Parlamentar Mista em Defesa do Saneamento Básico (Membro); Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas (Membro); Frente Parlamentar Mista em prol da Luta pela Prevenção de Cegueira - FPPC (Membro); Frente Parlamentar Mista em Prol da Saúde 4.0 e do Acesso e Uso Racional de Equipamentos e Dispositivos Médicos - FPMedTEC (Membro); Frente Parlamentar pela Administração (Membro); Frente Parlamentar por Doenças Crônicas de Pele (Membro).
 - **Other bodies:** Bancada do Partido União Brasil (Titular, since 16 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -79,12 +79,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 73 of 73 sitting(s), 2026-02-09 to 2026-10-28.
+- **Plenary**: present at 76 of 76 sitting(s), 2026-02-09 to 2026-11-05.
 - **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 6 of 29 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-10-27.
-- **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 15 of 22 sitting(s), 2026-03-04 to 2026-08-12.
-- **Comissão de Legislação Participativa**: attended 8 of 20 sitting(s) as a substitute (Suplente), 2026-03-11 to 2026-09-02.
-- **Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde**: attended 0 of 2 sitting(s), 2026-02-25 to 2026-09-02.
+- **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 17 of 24 sitting(s), 2026-03-04 to 2026-11-04.
+- **Comissão de Legislação Participativa**: attended 9 of 21 sitting(s) as a substitute (Suplente), 2026-03-11 to 2026-11-04.
+- **Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde**: attended 0 of 3 sitting(s), 2026-02-25 to 2026-11-03.
 - **Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25)**: attended 0 of 1 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-03-04.
+- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 0 of 1 sitting(s) as a substitute (Suplente), 2026-11-04 to 2026-11-04.
 - **Comissão de Indústria, Comércio e Serviços**: attended 1 sitting(s) (not a member), 2026-04-14 to 2026-04-14.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

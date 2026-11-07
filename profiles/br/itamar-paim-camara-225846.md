@@ -63,11 +63,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 42 of 42 sitting(s), 2026-05-05 to 2026-10-28.
+- **Plenary**: present at 45 of 45 sitting(s), 2026-05-05 to 2026-11-05.
 - **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 5 of 6 sitting(s), 2026-06-17 to 2026-10-28.
+- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 3 of 5 sitting(s), 2026-06-30 to 2026-11-03.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 4 sitting(s) (not a member), 2026-06-09 to 2026-09-01.
-- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 2 of 4 sitting(s), 2026-06-30 to 2026-09-01.
-- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 2 of 2 sitting(s), 2026-08-12 to 2026-09-01.
+- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 3 of 3 sitting(s), 2026-08-12 to 2026-11-04.
 - **Comissão do Esporte**: attended 2 sitting(s) (not a member), 2026-07-08 to 2026-07-08.
 - **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 1 sitting(s) (not a member), 2026-09-01 to 2026-09-01.
 - **Comissão de Desenvolvimento Urbano**: attended 1 sitting(s) (not a member), 2026-07-08 to 2026-07-08.

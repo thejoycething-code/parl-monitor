@@ -20,7 +20,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PODE (first 26 February 2019, last 19 December 2024); PSDB (first 19 February 2025, last 15 October 2026).
+- Recorded at votes in the store: PODE (first 26 February 2019, last 19 December 2024); PSDB (first 19 February 2025, last 3 November 2026).
 
 ## Votes on our ground (13)
 

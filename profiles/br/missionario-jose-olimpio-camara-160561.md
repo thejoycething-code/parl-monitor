@@ -20,7 +20,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 20 March 2012, last 20 October 2015); DEM (first 31 May 2016, last 12 December 2018); PL (first 25 March 2025, last 14 October 2026).
+- Recorded at votes in the store: PP (first 20 March 2012, last 17 March 2016); DEM (first 21 March 2016, last 12 December 2018); PL (first 25 March 2025, last 14 October 2026).
 
 ## Votes on our ground (21)
 
@@ -56,9 +56,10 @@ The latest 20:
 
 1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (2)
+## Committees and groups (3)
 
 - **Committees:** **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família (Titular, since 2 September 2026)** (on our ground: the Câmara's family committee (CPASF)); Comissão de Integração Nacional e Desenvolvimento Regional (Suplente, since 3 February 2026).
+- **Cross-party groups:** Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Coordenador).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -81,9 +82,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Plenary**: present at 77 of 78 sitting(s), 2026-02-02 to 2026-11-05.
 - **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 12 of 27 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
-- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 2 of 3 sitting(s), 2026-09-02 to 2026-10-28.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 3 of 4 sitting(s), 2026-09-02 to 2026-11-04.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

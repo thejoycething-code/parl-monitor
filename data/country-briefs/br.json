@@ -23,6 +23,17 @@
   "sha": "0f64e739c99b4a5ebdf5279ea8e4a344b2c7abcae2a8ff2a4f805bc241f6e61f",
   "title": "Altera a da Lei nº 13.756, de 12 de dezembro de 2018, para destinar percentual do produto da arrecadação dos operadores da loteria de apostas de quota fixa para o Fundo Nacional de Assistência Social - FNAS."
  },
+ "br-altera-a-da-lei-n-13-756-de-12-de-dezembro-de-20-camara-83181-13": {
+  "changelog": [
+   "2026-11-07 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "1031a57b6871938af8bb31dcb9531d0bc042d2d72f4eb04d6f248948e5f08a40",
+  "generated": "2026-11-07",
+  "key": "camara-83181-13",
+  "ready": false,
+  "sha": "e22f917fc325807db2d9f5d1b9f1d35da553b2fd7ae7e56d5230b5193bd9fa02",
+  "title": "Altera a da Lei nº 13.756, de 12 de dezembro de 2018, para destinar percentual do produto da arrecadação dos operadores da loteria de apostas de quota fixa para o Fundo Nacional de Assistência Social - FNAS."
+ },
  "br-altera-a-lei-n-11-343-2006-lei-de-drogas-para-cr-camara-83054-2": {
   "changelog": [
    "2026-10-29 tools/country_briefs.py drafted every cell",
@@ -57,6 +68,17 @@
   "ready": false,
   "sha": "0dcc17266f0ffb6ca1ba977a1b282d999c319f3e989b86e59eb05a506a0bc630",
   "title": "Altera a Lei nº 14.597, de 14 de junho de 2023, para proibir o patrocínio de atividade esportiva e a propaganda em eventos esportivos de aplicações de internet que divulguem conteúdo pornográfico."
+ },
+ "br-inscreve-xica-manicongo-a-primeira-travesti-bras-camara-83167-8": {
+  "changelog": [
+   "2026-11-07 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "05949effd40761fff840735fd48301c3564a8f27bc970db9c139a2dbb020172c",
+  "generated": "2026-11-07",
+  "key": "camara-83167-8",
+  "ready": false,
+  "sha": "47893f104f1f5f4aed0171fc9a764763745a3353202d90c6016daed9886a38d6",
+  "title": "Inscreve Xica Manicongo, a primeira travesti brasileira, no Livro dos Heróis e Heroínas da Pátria."
  },
  "br-institui-a-semana-nacional-de-combate-a-ludopati-camara-83069-4": {
   "changelog": [

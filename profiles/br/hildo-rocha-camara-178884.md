@@ -16,6 +16,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
+- parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
@@ -57,10 +58,10 @@ The latest 20:
 
 79 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (10)
+## Committees and groups (11)
 
 - **Committees:** Comissão de Constituição e Justiça e de Cidadania (Suplente, since 1 September 2026); Comissão de Desenvolvimento Urbano (Suplente, since 1 September 2026); Comissão de Finanças e Tributação (Titular, since 1 September 2026); Comissão de Fiscalização Financeira e Controle (Suplente, since 1 September 2026); Comissão de Viação e Transportes (Suplente, since 22 October 2026); Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14) (Suplente, since 2 September 2026).
-- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
+- **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -82,18 +83,19 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 71 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Plenary**: present at 74 of 78 sitting(s), 2026-02-02 to 2026-11-05.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 12 sitting(s) (not a member), 2026-04-29 to 2026-05-27.
-- **Comissão de Finanças e Tributação**: attended 4 of 4 sitting(s), 2026-09-01 to 2026-10-28.
+- **Comissão de Finanças e Tributação**: attended 5 of 5 sitting(s), 2026-09-01 to 2026-11-04.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 4 of 4 sitting(s) as a substitute (Suplente), 2026-09-01 to 2026-11-04.
 - **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 4 sitting(s) (not a member), 2026-05-27 to 2026-07-01.
+- **Comissão de Desenvolvimento Urbano**: attended 3 of 3 sitting(s) as a substitute (Suplente), 2026-10-14 to 2026-11-04.
+- **Comissão de Fiscalização Financeira e Controle**: attended 2 of 3 sitting(s) as a substitute (Suplente), 2026-09-02 to 2026-11-04.
 - **Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19)**: attended 2 sitting(s) (not a member), 2026-03-17 to 2026-06-10.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 2 of 2 sitting(s) as a substitute (Suplente), 2026-09-01 to 2026-09-01.
-- **Comissão de Desenvolvimento Urbano**: attended 2 of 2 sitting(s) as a substitute (Suplente), 2026-10-14 to 2026-10-28.
-- **Comissão de Fiscalização Financeira e Controle**: attended 1 of 2 sitting(s) as a substitute (Suplente), 2026-09-02 to 2026-09-02.
+- **Comissão de Viação e Transportes**: attended 2 of 2 sitting(s) as a substitute (Suplente), 2026-10-28 to 2026-11-04.
 - **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 1 of 1 sitting(s) as a substitute (Suplente), 2026-09-02 to 2026-09-02.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 1 sitting(s) (not a member), 2026-05-13 to 2026-05-13.
-- **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 1 sitting(s) (not a member), 2026-03-04 to 2026-03-04.
-- **Comissão de Viação e Transportes**: attended 1 of 1 sitting(s) as a substitute (Suplente), 2026-10-28 to 2026-10-28.
+- **Comissão Mista de Orçamento**: attended 1 sitting(s) (not a member), 2026-11-03 to 2026-11-03.
+- 1 more body(ies) in the store.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

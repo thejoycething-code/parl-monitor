@@ -64,9 +64,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 54 of 54 sitting(s), 2026-04-07 to 2026-10-28.
-- **Comissão de Cultura**: attended 3 of 22 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-10-28.
-- **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 15 of 20 sitting(s), 2026-04-07 to 2026-10-27.
+- **Plenary**: present at 57 of 57 sitting(s), 2026-04-07 to 2026-11-05.
+- **Comissão de Cultura**: attended 3 of 24 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-11-04.
+- **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 16 of 21 sitting(s), 2026-04-07 to 2026-11-03.
 - **Subcomissão Especial Exploração Minerais Críticos (CPOVOS/SUBTRAMZ)**: attended 1 of 2 sitting(s), 2026-05-12 to 2026-05-19.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 1 sitting(s) (not a member), 2026-05-27 to 2026-05-27.
 

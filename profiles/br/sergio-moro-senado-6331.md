@@ -20,7 +20,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UNIÃO (first 8 February 2023, last 25 February 2026); PL (first 24 March 2026, last 15 October 2026).
+- Recorded at votes in the store: UNIÃO (first 8 February 2023, last 25 February 2026); PL (first 24 March 2026, last 3 November 2026).
 
 ## Votes on our ground (7)
 

@@ -4,6 +4,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** DEM; latest seen in the member list
 - **Constituency or region:** BA
+- **Status:** not on the source's current list
 - **Source id:** `camara-74542`
 
 ## Length of service
@@ -34,7 +35,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 0 of 72 sitting(s), 2026-02-10 to 2026-10-28.
+- **Plenary**: present at 0 of 75 sitting(s), 2026-02-10 to 2026-11-05.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 8 sitting(s) (not a member), 2026-02-10 to 2026-05-13.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

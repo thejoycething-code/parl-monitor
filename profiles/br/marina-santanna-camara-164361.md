@@ -4,6 +4,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** PT; latest seen in the member list
 - **Constituency or region:** GO
+- **Status:** not on the source's current list
 - **Source id:** `camara-164361`
 
 ## Length of service

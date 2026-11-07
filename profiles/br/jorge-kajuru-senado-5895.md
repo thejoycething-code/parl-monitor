@@ -20,7 +20,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 26 February 2019, last 15 October 2026); PATRIOTA (first 13 August 2019, last 11 September 2019); CIDADANIA (first 17 September 2019, last 14 April 2021); PODE (first 15 April 2021, last 20 December 2022).
+- Recorded at votes in the store: PSB (first 26 February 2019, last 3 November 2026); PATRIOTA (first 13 August 2019, last 11 September 2019); CIDADANIA (first 17 September 2019, last 14 April 2021); PODE (first 15 April 2021, last 20 December 2022).
 
 ## Votes on our ground (13)
 

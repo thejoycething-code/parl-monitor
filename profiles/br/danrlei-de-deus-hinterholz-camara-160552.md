@@ -16,6 +16,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
+- parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
@@ -84,8 +85,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 67 of 75 sitting(s), 2026-02-02 to 2026-10-28.
-- **Comissão de Viação e Transportes**: attended 7 of 45 sitting(s), 2026-02-03 to 2026-10-28.
+- **Plenary**: present at 69 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Comissão de Viação e Transportes**: attended 7 of 46 sitting(s), 2026-02-03 to 2026-11-04.
 - **Comissão do Esporte**: attended 12 of 28 sitting(s), 2026-02-04 to 2026-10-14.
 - **Representação Brasileira no Parlamento do Mercosul**: attended 3 sitting(s) (not a member), 2026-02-10 to 2026-06-09.
 - **Comissão Externa sobre os Feminicídios ocorridos no Estado do Rio Grande do Sul**: attended 1 sitting(s) (not a member), 2026-02-24 to 2026-02-24.

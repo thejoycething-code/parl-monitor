@@ -56,10 +56,10 @@ The latest 20:
 
 51 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Committees and groups (6)
 
 - **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Suplente, since 28 April 2026); Comissão de Defesa dos Direitos da Pessoa Idosa (Suplente, since 10 February 2026); Comissão de Desenvolvimento Econômico (Suplente, since 3 February 2026).
-- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Combate à Ludopatia e de Proteção de Crianças e Adolescentes contra os Riscos das Apostas e Jogos de Azar. (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -80,9 +80,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 50 of 73 sitting(s), 2026-02-09 to 2026-10-28.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 6 of 42 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-09-02.
-- **Comissão de Desenvolvimento Econômico**: attended 2 of 31 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
+- **Plenary**: present at 53 of 76 sitting(s), 2026-02-09 to 2026-11-05.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 7 of 44 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-11-04.
+- **Comissão de Desenvolvimento Econômico**: attended 2 of 33 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-04.
 - **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 0 of 20 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-10-28.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PHS (first 25 March 2015, last 20 October 2015); PP (first 7 June 2016, last 27 March 2018); PODE (first 10 April 2018, last 12 December 2018).
+- Recorded at votes in the store: PHS (first 25 March 2015, last 11 November 2015); PP (first 26 April 2016, last 27 March 2018); PODE (first 10 April 2018, last 12 December 2018).
 
 ## Votes on our ground (6)
 

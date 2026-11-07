@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PTB (first 7 December 2010, last 8 December 2010); PSC (first 25 March 2015, last 20 October 2015); PTdoB (first 31 May 2016, last 20 September 2017); AVANTE (first 26 September 2017, last 12 December 2018).
+- Recorded at votes in the store: PTB (first 7 December 2010, last 8 December 2010); PSC (first 25 March 2015, last 24 November 2015); PTdoB (first 15 December 2015, last 20 September 2017); AVANTE (first 26 September 2017, last 12 December 2018).
 
 ## Votes on our ground (9)
 
@@ -41,7 +41,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 0 of 26 sitting(s), 2026-06-02 to 2026-10-28.
+- **Plenary**: present at 0 of 29 sitting(s), 2026-06-02 to 2026-11-05.
 - **Comissão de Trabalho**: attended 1 sitting(s) (not a member), 2026-05-29 to 2026-05-29.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

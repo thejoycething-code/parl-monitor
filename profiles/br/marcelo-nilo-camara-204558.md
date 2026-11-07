@@ -56,12 +56,6 @@ The latest 20:
 
 52 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (1)
-
-- **Committees:** Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19) (Suplente, since 29 April 2026).
-
-As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
-
 ## Declared interests (32)
 
 | Category | Interest | Function | Paid | Period |
@@ -105,8 +99,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 53 of 53 sitting(s), 2026-04-08 to 2026-10-28.
-- **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 0 of 15 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-05-27.
+- **Plenary**: present at 56 of 56 sitting(s), 2026-04-08 to 2026-11-05.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

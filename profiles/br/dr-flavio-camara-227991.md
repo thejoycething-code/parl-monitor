@@ -72,11 +72,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 73 of 75 sitting(s), 2026-02-02 to 2026-10-28.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 13 of 54 sitting(s), 2026-02-04 to 2026-09-02.
-- **Comissão de Saúde**: attended 18 of 43 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-28.
-- **Comissão de Ciência, Tecnologia e Inovação**: attended 11 of 13 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-08-12.
+- **Plenary**: present at 76 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 14 of 56 sitting(s), 2026-02-04 to 2026-11-04.
+- **Comissão de Saúde**: attended 19 of 44 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-04.
+- **Comissão de Ciência, Tecnologia e Inovação**: attended 11 of 14 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-11-04.
 - **Comissão de Fiscalização Financeira e Controle**: attended 6 sitting(s) (not a member), 2026-02-25 to 2026-04-15.
+- **Comissão de Desenvolvimento Econômico**: attended 1 sitting(s) (not a member), 2026-11-04 to 2026-11-04.
 - **Comissão de Finanças e Tributação**: attended 1 sitting(s) (not a member), 2026-06-17 to 2026-06-17.
 - **Subcomissão Especial Direito de Propriedade (CAPADR/SUBPROP)**: attended 1 sitting(s) (not a member), 2026-04-08 to 2026-04-08.
 

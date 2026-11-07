@@ -54,10 +54,10 @@ The latest 20:
 
 40 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Committees and groups (6)
 
 - **Committees:** Comissão de Finanças e Tributação (Suplente, since 18 March 2026); Comissão de Relações Exteriores e de Defesa Nacional (Titular, since 3 February 2026).
-- **Cross-party groups:** Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro).
+- **Cross-party groups:** Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista da Aquicultura e Pesca (Membro); Frente Parlamentar Mista da Indústria de Máquinas e Equipamentos - FPMaq (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -82,9 +82,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 70 of 75 sitting(s), 2026-02-02 to 2026-10-28.
-- **Comissão de Finanças e Tributação**: attended 0 of 28 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-10-28.
-- **Comissão de Relações Exteriores e de Defesa Nacional**: attended 11 of 28 sitting(s), 2026-02-03 to 2026-08-12.
+- **Plenary**: present at 73 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Comissão de Finanças e Tributação**: attended 0 of 29 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-11-04.
+- **Comissão de Relações Exteriores e de Defesa Nacional**: attended 12 of 29 sitting(s), 2026-02-03 to 2026-11-04.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -57,19 +57,18 @@ The latest 20:
 
 ## Committees and groups (6)
 
-- **Committees:** Comissão de Desenvolvimento Econômico (Titular, since 18 May 2026); Comissão de Indústria, Comércio e Serviços (Suplente, since 14 April 2026); Comissão de Trabalho (Titular, since 3 February 2026); Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19) (Suplente, since 28 April 2026).
-- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro).
+- **Committees:** Comissão de Desenvolvimento Econômico (Titular, since 18 May 2026); Comissão de Indústria, Comércio e Serviços (Suplente, since 14 April 2026); Comissão de Trabalho (Titular, since 3 February 2026).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 1 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 74 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Plenary**: present at 77 of 78 sitting(s), 2026-02-02 to 2026-11-05.
 - **Comissão de Trabalho**: attended 8 of 35 sitting(s), 2026-02-03 to 2026-09-01.
-- **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 0 of 15 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-05-27.
-- **Comissão de Desenvolvimento Econômico**: attended 7 of 15 sitting(s), 2026-05-20 to 2026-10-28.
-- **Comissão de Indústria, Comércio e Serviços**: attended 1 of 14 sitting(s) as a substitute (Suplente), 2026-04-14 to 2026-10-27.
+- **Comissão de Desenvolvimento Econômico**: attended 7 of 17 sitting(s), 2026-05-20 to 2026-11-04.
+- **Comissão de Indústria, Comércio e Serviços**: attended 2 of 15 sitting(s) as a substitute (Suplente), 2026-04-14 to 2026-11-03.
 - **Subcomissão Permanente do Fundo de Garantia do Tempo de Serviço (CTRAB/SUBFGTS)**: attended 1 sitting(s) (not a member), 2026-04-08 to 2026-04-08.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

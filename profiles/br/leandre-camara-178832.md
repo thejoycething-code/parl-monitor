@@ -15,6 +15,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
+- parental rights and education (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
@@ -56,10 +57,10 @@ The latest 20:
 
 54 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (5)
+## Committees and groups (6)
 
 - **Committees:** **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família (Suplente, since 7 April 2026)** (on our ground: the Câmara's family committee (CPASF)); Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Titular, since 17 April 2026); Comissão de Defesa dos Direitos da Pessoa Idosa (Titular, since 17 April 2026).
-- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar em Defesa do Livro, da Leitura e da Escrita (Membro).
 - **Other bodies:** SECRETARIA DA MULHER (Titular, since 6 April 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -80,9 +81,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 51 of 53 sitting(s), 2026-04-08 to 2026-10-28.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 8 of 45 sitting(s), 2026-04-25 to 2026-09-02.
-- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 9 of 20 sitting(s) as a substitute (Suplente), 2026-04-07 to 2026-10-28.
+- **Plenary**: present at 54 of 56 sitting(s), 2026-04-08 to 2026-11-05.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 9 of 47 sitting(s), 2026-04-25 to 2026-11-04.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 9 of 21 sitting(s) as a substitute (Suplente), 2026-04-07 to 2026-11-04.
 - **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 9 of 13 sitting(s), 2026-04-29 to 2026-10-28.
 - **Comissão de Educação**: attended 1 sitting(s) (not a member), 2026-07-08 to 2026-07-08.
 

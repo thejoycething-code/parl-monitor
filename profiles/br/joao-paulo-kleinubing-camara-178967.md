@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 7 February 2017, last 28 February 2018); DEM (first 13 March 2018, last 12 December 2018).
+- Recorded at votes in the store: PSD (first 26 April 2016, last 28 February 2018); DEM (first 13 March 2018, last 12 December 2018).
 
 ## Votes on our ground (1)
 

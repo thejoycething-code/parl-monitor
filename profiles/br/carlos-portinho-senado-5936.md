@@ -20,7 +20,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 3 November 2020, last 16 December 2020); PL (first 4 February 2021, last 15 October 2026).
+- Recorded at votes in the store: PSD (first 3 November 2020, last 16 December 2020); PL (first 4 February 2021, last 3 November 2026).
 
 ## Votes on our ground (9)
 

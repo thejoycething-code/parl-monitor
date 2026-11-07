@@ -21,7 +21,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PMN (first 8 February 2011, last 26 October 2011); PSD (first 8 November 2011, last 15 October 2026).
+- Recorded at votes in the store: PMN (first 8 February 2011, last 26 October 2011); PSD (first 8 November 2011, last 3 November 2026).
 
 ## Votes on our ground (14)
 

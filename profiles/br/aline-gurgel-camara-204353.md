@@ -56,15 +56,16 @@ The latest 20:
 
 40 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (1)
+## Committees and groups (2)
 
+- **Cross-party groups:** Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro).
 - **Other bodies:** SECRETARIA DA MULHER (Titular, since 1 April 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 48 of 54 sitting(s), 2026-04-07 to 2026-10-28.
+- **Plenary**: present at 51 of 57 sitting(s), 2026-04-07 to 2026-11-05.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 2 sitting(s) (not a member), 2026-09-01 to 2026-09-01.
 - **Comissão de Educação**: attended 1 sitting(s) (not a member), 2026-04-15 to 2026-04-15.
 - **Comissão de Finanças e Tributação**: attended 1 sitting(s) (not a member), 2026-04-13 to 2026-04-13.

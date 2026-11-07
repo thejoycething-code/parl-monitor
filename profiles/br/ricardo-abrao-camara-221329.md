@@ -58,10 +58,10 @@ The latest 20:
 
 7 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (22)
+## Committees and groups (31)
 
 - **Committees:** Comissão de Ciência, Tecnologia e Inovação (Suplente, since 5 May 2026); Comissão de Defesa dos Direitos da Pessoa Idosa (Suplente, since 22 April 2026); Comissão de Finanças e Tributação (Suplente, since 22 April 2026); Comissão de Minas e Energia (Titular, since 17 April 2026); Comissão de Saúde (Suplente, since 17 April 2026); Comissão de Turismo (Titular, since 28 April 2026); Comissão Especial da Imunidade sobre IPVA de Veículos Específicos (PEC 072/23) (Suplente, since 20 October 2025); Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21) (Suplente, since 29 April 2026).
-- **Cross-party groups:** **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro).
+- **Cross-party groups:** **Frente Parlamentar em Defesa da Vida e da Família (Membro)** (on our ground: a pro-life front); **Frente Parlamentar Mista contra o Aborto e em Defesa da Vida (Membro)** (on our ground: a pro-life front); Frente Parlamentar da Conectividade Rural (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar do Programa Nacional de Imunizações (Membro); Frente Parlamentar em Defesa da Ética na Saúde Suplementar (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar em Defesa das Favelas e Respeito à Cidadania dos seus Moradores (Membro); Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista da Educação (Membro); Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro (Membro); Frente Parlamentar Mista do Artesão e Apoio do Artesanato Brasileiro (Membro); Frente Parlamentar Mista dos Técnicos Agrícolas (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Criança, do Adolescentes e dos Conselhos Tutelares (Membro); Frente Parlamentar Mista em Defesa da Escola Pública (Membro); Frente Parlamentar Mista em Defesa do Trânsito Seguro (Membro); Frente Parlamentar Mista em Defesa dos Serviços de Saúde (Membro); Frente Parlamentar Mista para o Fortalecimento da Gestão Pública (Membro); Frente Parlamentar para o Fortalecimento do Nordeste (Membro); Frente Parlamentar pela Administração (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -105,19 +105,19 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 71 of 75 sitting(s), 2026-02-02 to 2026-10-28.
-- **Comissão de Saúde**: attended 17 of 24 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-10-28.
+- **Plenary**: present at 74 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Comissão de Saúde**: attended 18 of 25 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-11-04.
 - **Comissão de Turismo**: attended 24 of 24 sitting(s), 2026-04-29 to 2026-10-28.
-- **Comissão de Finanças e Tributação**: attended 20 of 22 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-10-28.
-- **Comissão de Minas e Energia**: attended 17 of 18 sitting(s), 2026-04-28 to 2026-10-28.
+- **Comissão de Finanças e Tributação**: attended 21 of 23 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-11-04.
+- **Comissão de Minas e Energia**: attended 19 of 20 sitting(s), 2026-04-28 to 2026-11-04.
 - **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 10 of 13 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-10-28.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 3 of 12 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-07-08.
-- **Comissão de Ciência, Tecnologia e Inovação**: attended 7 of 8 sitting(s) as a substitute (Suplente), 2026-05-13 to 2026-08-12.
+- **Comissão de Ciência, Tecnologia e Inovação**: attended 8 of 9 sitting(s) as a substitute (Suplente), 2026-05-13 to 2026-11-04.
 - **Grupo de Trabalho sobre Crimes Praticados em Razão de Misoginia**: attended 6 sitting(s) (not a member), 2026-05-13 to 2026-06-16.
+- **Comissão de Defesa dos Direitos da Mulher**: attended 4 sitting(s) (not a member), 2026-05-20 to 2026-11-04.
 - **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 4 sitting(s) (not a member), 2026-06-10 to 2026-08-12.
 - **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 3 sitting(s) (not a member), 2026-03-18 to 2026-06-17.
-- **Comissão de Cultura**: attended 3 sitting(s) (not a member), 2026-08-12 to 2026-10-28.
-- 8 more body(ies) in the store.
+- 9 more body(ies) in the store.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

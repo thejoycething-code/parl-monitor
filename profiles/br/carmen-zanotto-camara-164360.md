@@ -13,7 +13,9 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+- parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
+- religious freedom (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-16; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
@@ -53,9 +55,9 @@ The latest 20:
 
 70 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (1)
+## Committees and groups (2)
 
-- **Cross-party groups:** Frente Parlamentar em Defesa da Enfermagem (Membro).
+- **Cross-party groups:** Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa do Livro, da Leitura e da Escrita (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -56,10 +56,10 @@ The latest 20:
 
 48 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (6)
+## Committees and groups (9)
 
 - **Committees:** Comissão Especial sobre Agentes de Saúde e de Combate às Endemias (PEC 014/21) (Presidente, since 10 June 2025); Comissão Especial sobre Agentes de Saúde e de Combate às Endemias (PEC 014/21) (Titular, since 21 May 2025); Comissão Especial sobre Maioridade Penal (PEC 032/15) (Suplente, since 12 August 2026); Comissão Especial sobre o Fundo Nacional da Igualdade Racial (PEC 027/24) (Suplente, since 10 September 2025).
-- **Cross-party groups:** Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro).
+- **Cross-party groups:** Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar de Combate à Ludopatia e de Proteção de Crianças e Adolescentes contra os Riscos das Apostas e Jogos de Azar. (Membro); Frente Parlamentar Mista Brasil - Espanha (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista para a Defesa e Valorização das Polícias Institucionais (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -93,8 +93,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 19 of 74 sitting(s), 2026-02-03 to 2026-10-28.
-- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 1 of 2 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-09-01.
+- **Plenary**: present at 19 of 77 sitting(s), 2026-02-03 to 2026-11-05.
+- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 1 of 3 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-11-04.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 1 sitting(s) (not a member), 2026-02-03 to 2026-02-03.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

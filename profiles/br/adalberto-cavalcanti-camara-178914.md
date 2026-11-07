@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PTB (first 12 August 2015, last 20 September 2017); AVANTE (first 26 September 2017, last 12 December 2018).
+- Recorded at votes in the store: PTB (first 26 May 2015, last 20 September 2017); PMB (first 16 February 2016, last 9 March 2016); PTdoB (first 10 March 2016, last 15 March 2016); AVANTE (first 26 September 2017, last 12 December 2018).
 
 ## Votes on our ground (5)
 

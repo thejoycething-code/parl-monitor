@@ -55,10 +55,10 @@ The latest 20:
 
 5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (13)
+## Committees and groups (16)
 
 - **Committees:** Comissão de Constituição e Justiça e de Cidadania (2º Vice-Presidente, since 17 March 2026); Comissão de Constituição e Justiça e de Cidadania (Titular, since 9 February 2026); Comissão de Desenvolvimento Urbano (Suplente, since 19 March 2026); Comissão de Fiscalização Financeira e Controle (Suplente, since 7 April 2026); Comissão de Turismo (Suplente, since 5 February 2026); Conselho de Ética e Decoro Parlamentar (Titular, since 5 February 2026).
-- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro); Frente Parlamentar de Combate à Ludopatia e de Proteção de Crianças e Adolescentes contra os Riscos das Apostas e Jogos de Azar. (Membro); Frente Parlamentar em Apoio ao Produtor de Leite (Membro); Frente Parlamentar Mista da Optometria (Membro); Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua (Membro); Frente Parlamentar Mista em Defesa do profissional Nutricionista (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Membro); Frente Parlamentar Mista pelo Livre Mercado - FPLM (Membro).
 - **Other bodies:** Bancada Negra da Câmara dos Deputados, criada pela Resolução n. 6, de 2023, que acresceu ao Regimento Interno da Câmara dos Deputados o Capítulo VI, do Título I, com os artigos 13-A e 13-B (Titular, since 4 February 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -93,11 +93,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 65 of 73 sitting(s), 2026-02-09 to 2026-10-28.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 42 of 43 sitting(s), 2026-02-10 to 2026-09-01.
+- **Plenary**: present at 68 of 76 sitting(s), 2026-02-09 to 2026-11-05.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 43 of 45 sitting(s), 2026-02-10 to 2026-11-04.
 - **Comissão de Turismo**: attended 13 of 30 sitting(s) as a substitute (Suplente), 2026-02-25 to 2026-10-28.
-- **Comissão de Desenvolvimento Urbano**: attended 1 of 19 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-10-28.
-- **Comissão de Fiscalização Financeira e Controle**: attended 0 of 18 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-09-02.
+- **Comissão de Desenvolvimento Urbano**: attended 1 of 20 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-11-04.
+- **Comissão de Fiscalização Financeira e Controle**: attended 0 of 19 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-11-04.
 - **Conselho de Ética e Decoro Parlamentar**: attended 12 of 12 sitting(s), 2026-02-10 to 2026-08-11.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

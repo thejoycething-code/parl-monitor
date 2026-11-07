@@ -21,7 +21,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PR (first 25 March 2015, last 20 October 2015); DEM (first 2 June 2016, last 22 February 2022); UNIÃO (first 23 February 2022, last 25 March 2026); PSDB (first 8 April 2026, last 3 September 2026).
+- Recorded at votes in the store: PR (first 25 March 2015, last 17 March 2016); DEM (first 21 March 2016, last 22 February 2022); UNIÃO (first 23 February 2022, last 25 March 2026); PSDB (first 8 April 2026, last 3 September 2026).
 
 ## Votes on our ground (64)
 
@@ -57,19 +57,19 @@ The latest 20:
 
 44 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (12)
 
 - **Committees:** Comissão de Constituição e Justiça e de Cidadania (Titular, since 17 April 2026); Comissão de Viação e Transportes (Suplente, since 17 April 2026); Comissão Especial da Imunidade Tributária (PEC005/23) (Titular, since 7 February 2024).
-- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro).
+- **Cross-party groups:** **Frente Parlamentar Evangélica do Congresso Nacional (Membro)** (on our ground: Frente Parlamentar Evangélica, the evangelical caucus); **Frente Parlamentar Mista Cristã e em Defesa da Religião (Membro)** (on our ground: a Catholic or Christian front); Frente Parlamentar Brasil-América Latina, Caribe e África. (Membro); Frente Parlamentar da Baixada Fluminense do Rio de Janeiro (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar de Combate à Ludopatia e de Proteção de Crianças e Adolescentes contra os Riscos das Apostas e Jogos de Azar. (Membro); Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade (Membro); Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul (Membro).
 - **Other bodies:** Bancada do Partido União Brasil (Titular, since 16 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 67 of 75 sitting(s), 2026-02-02 to 2026-10-28.
-- **Comissão de Viação e Transportes**: attended 12 of 27 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-10-28.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 24 of 26 sitting(s), 2026-04-22 to 2026-09-01.
+- **Plenary**: present at 70 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 26 of 28 sitting(s), 2026-04-22 to 2026-11-04.
+- **Comissão de Viação e Transportes**: attended 12 of 28 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-11-04.
 - **Comissão de Comunicação**: attended 5 sitting(s) (not a member), 2026-02-04 to 2026-03-18.
 - **Comissão de Defesa do Consumidor**: attended 2 sitting(s) (not a member), 2026-02-04 to 2026-03-18.
 

@@ -81,13 +81,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 75 of 75 sitting(s), 2026-02-02 to 2026-10-28.
-- **Comissão de Finanças e Tributação**: attended 27 of 28 sitting(s), 2026-03-19 to 2026-10-28.
-- **Comissão de Defesa do Consumidor**: attended 19 of 24 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-09-02.
+- **Plenary**: present at 78 of 78 sitting(s), 2026-02-02 to 2026-11-05.
+- **Comissão de Finanças e Tributação**: attended 28 of 29 sitting(s), 2026-03-19 to 2026-11-04.
+- **Comissão de Defesa do Consumidor**: attended 20 of 25 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-11-04.
 - **Comissão de Comunicação**: attended 18 of 20 sitting(s), 2026-02-04 to 2026-08-12.
+- **Comissão de Fiscalização Financeira e Controle**: attended 3 sitting(s) (not a member), 2026-03-11 to 2026-11-04.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 2 sitting(s) (not a member), 2026-05-06 to 2026-05-27.
-- **Comissão de Fiscalização Financeira e Controle**: attended 2 sitting(s) (not a member), 2026-03-11 to 2026-05-13.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 1 sitting(s) (not a member), 2026-03-25 to 2026-03-25.
+- **Comissão de Indústria, Comércio e Serviços**: attended 1 sitting(s) (not a member), 2026-11-03 to 2026-11-03.
 - **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 1 sitting(s) (not a member), 2026-06-09 to 2026-06-09.
 - **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 1 sitting(s) (not a member), 2026-06-09 to 2026-06-09.
 

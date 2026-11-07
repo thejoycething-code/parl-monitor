@@ -4,6 +4,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** PSD; latest seen in the member list
 - **Constituency or region:** PR
+- **Status:** not on the source's current list
 - **Source id:** `camara-170673`
 
 ## Length of service
@@ -16,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSC (first 26 March 2013, last 26 March 2013); PSD (first 31 May 2016, last 12 July 2016).
+- Recorded at votes in the store: PSC (first 26 March 2013, last 26 March 2013); PSD (first 18 May 2016, last 12 July 2016).
 
 ## Votes on our ground (1)
 

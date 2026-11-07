@@ -21,7 +21,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 24 February 2010, last 30 March 2022); UNIÃO (first 3 August 2022, last 15 October 2026).
+- Recorded at votes in the store: DEM (first 24 February 2010, last 30 March 2022); UNIÃO (first 3 August 2022, last 3 November 2026).
 
 ## Votes on our ground (17)
 

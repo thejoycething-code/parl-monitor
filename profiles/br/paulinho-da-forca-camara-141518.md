@@ -56,9 +56,9 @@ The latest 20:
 
 39 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (3)
+## Committees and groups (2)
 
-- **Committees:** Comissão de Trabalho (Suplente, since 3 February 2026); Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19) (Titular, since 6 May 2026).
+- **Committees:** Comissão de Trabalho (Suplente, since 3 February 2026).
 - **Cross-party groups:** Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -79,9 +79,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 58 of 75 sitting(s), 2026-02-02 to 2026-10-28.
+- **Plenary**: present at 60 of 78 sitting(s), 2026-02-02 to 2026-11-05.
 - **Comissão de Trabalho**: attended 1 of 35 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-09-01.
-- **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 3 of 13 sitting(s), 2026-05-06 to 2026-05-27.
+- **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 3 sitting(s) (not a member), 2026-05-19 to 2026-05-27.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
