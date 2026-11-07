@@ -60,13 +60,14 @@
  "pt-pela-isencao-de-irs-das-compensacoes-financeiras-xvii-r-835": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell",
-   "2026-10-21 tools/country_briefs.py refreshed by the builder"
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-11-07 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "25f67a84d7e13f6cd27989041d71d025211c6b71d4f41156157f48e56585aa49",
+  "content": "5b54e3df5bd164529ddb0997f393224a2e6a3b570f9dccee0fedf7c5b79fa4c7",
   "generated": "2026-10-10",
   "key": "XVII/R/835",
   "ready": false,
-  "sha": "0943b093ad47f6aae790de457171727a1fd19f374eb2835d571a721daf08effa",
+  "sha": "7c164537074fb41015bc0162b9bc072a094ced56ccab96f7a3cd789ffbe41ace",
   "title": "Pela isenção de IRS das compensações financeiras atribuídas a vítimas de abusos sexuais ocorridos no contexto da Igreja Católica em Portugal"
  },
  "pt-recomenda-ao-governo-a-autonomizacao-dos-crimes-xvii-r-874": {

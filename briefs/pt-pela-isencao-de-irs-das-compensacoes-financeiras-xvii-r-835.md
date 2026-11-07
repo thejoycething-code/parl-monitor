@@ -33,13 +33,13 @@ Freedom
 
 ### 🔒 Background / Context
 
-What: Pela isenção de IRS das compensações financeiras atribuídas a vítimas de abusos sexuais ocorridos no contexto da Igreja Católica em Portugal. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assembleia da República. Where it stands: Resolução da AR (Publicação DR) (last recorded event: 2026-08-03). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Pela isenção de IRS das compensações financeiras atribuídas a vítimas de abusos sexuais ocorridos no contexto da Igreja Católica em Portugal. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assembleia da República. Where it stands: Resolução da AR (Publicação DR) (last recorded event: 2026-06-12). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: 160 with us, 69 against, 3 undecided or with no record (Assembleia da República). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Pela isenção de IRS das compensações financeiras atribuídas a vítimas de abusos sexuais ocorridos no contexto da Igreja Católica em Portugal (XVII/R/835)
 - Who: [CAMPAIGNER: who brought it]; Assembleia da República
-- Stage: Resolução da AR (Publicação DR) (2026-08-03)
+- Stage: Resolução da AR (Publicação DR) (2026-06-12)
 - Next date: none published
 - 5CA summary: 160 with us, 69 against, 3 undecided or with no record (Assembleia da República).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
@@ -97,7 +97,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 3; alli
 
 ### 🔒 What is happening that we are responding to?
 
-2026-08-03: Pela isenção de IRS das compensações financeiras atribuídas a vítimas de abusos sexuais ocorridos no contexto da Igre..., stage 'Resolução da AR (Publicação DR)'.
+2026-06-12: the Assembleia da República voted on 'Votação Deliberação:' (?).
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -162,8 +162,8 @@ Left blank at build time (rulebook cell 35).
 
 - Tier: B (open parliamentary data, the PT store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `XVII/R/835`, https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356554, areas 8 (religious freedom).
-- Store takeaway: Projeto de Resolução 835/XVII; by PAN; latest phase on 3 August 2026
-- Key dates: introduced 2026-04-14; last recorded event 2026-08-03; next none in the store (no Urgent proposed: news-only dates never trigger it).
+- Store takeaway: Projeto de Resolução 835/XVII; by PAN
+- Key dates: introduced 2026-04-14; last recorded event 2026-06-12; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `XVII/R/835`. Add a `bill_directions` line (direction with/against, why) to config/pt_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc pt --confirm-direction XVII/R/835 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
@@ -179,3 +179,4 @@ Changelog:
 
 - 2026-10-10 tools/country_briefs.py drafted every cell
 - 2026-10-21 tools/country_briefs.py refreshed by the builder
+- 2026-11-07 tools/country_briefs.py refreshed by the builder
