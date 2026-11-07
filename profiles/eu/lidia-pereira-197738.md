@@ -21,14 +21,14 @@ Party spells, as the source dates them: Partido Social Democrata (PSD) (16 July 
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed on the most recent, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (715)
 
 Recorded positions (715): “against” 425, “favor” 253, “abstention” 37.
 By area (every vote): abortion: “favor” 79, “against” 70, “abstention” 30; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 23, “abstention” 17, “against” 8; sex-based rights: “against” 73, “favor” 56, “abstention” 19; parental rights and education: “favor” 30, “abstention” 18, “against” 9; free speech and civil liberties: “against” 350, “favor” 191, “abstention” 20; religious freedom: “against” 129, “favor” 47, “abstention” 12; marriage and family: “against” 6, “favor” 6, “abstention” 3; surrogacy and embryology: “favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 678 vote(s): with their party's majority 666, against it 12.
-With us or against us, on the 29 recorded vote(s) with a verdict: with us 15, against us 14 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 67 recorded vote(s) with a verdict: with us 22, against us 45 (56 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -47,7 +47,7 @@ The latest 20:
 | 8 Oct 2026 | against | PPE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Après le con…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | favor | PPE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Après le con…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | favor | PPE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Après le con…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
-| 8 Oct 2026 | against | PPE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, religious freedom, tier 1 |
+| 8 Oct 2026 | against | PPE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, religious freedom, tier 1 |
 | 8 Oct 2026 | favor | PPE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | against | PPE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | against | PPE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 1 |
@@ -57,9 +57,10 @@ The latest 20:
 
 695 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Committees and groups (5)
 
 - **Committees:** Economic and Monetary Affairs (ECON) (Member, since 19 July 2024); Environment, Climate and Food Safety (ENVI) (Substitute, since 20 January 2025); International Trade (INTA) (Substitute, since 19 July 2024); Tax Matters (FISC) (Substitute, since 19 July 2024).
+- **Cross-party groups:** Intergroup on European Cultural Heritage, Ways of Saint James and other European Cultural Routes (Member, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

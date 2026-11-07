@@ -21,14 +21,14 @@ Party spells, as the source dates them: PODEMOS (16 July 2024 to now).
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report; against us on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed on the most recent, Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (542)
 
 Recorded positions (542): “favor” 254, “against” 251, “abstention” 37.
 By area (every vote): abortion: “favor” 134, “against” 42, “abstention” 4; assisted dying: “abstention” 1, “against” 1, “favor” 1; conversion practices: “favor” 47, “against” 3, “abstention” 1; sex-based rights: “favor” 88, “against” 48, “abstention” 15; parental rights and education: “favor” 52, “against” 4, “abstention” 3; free speech and civil liberties: “against” 200, “favor” 160, “abstention” 31; religious freedom: “against” 77, “favor” 53, “abstention” 9; marriage and family: “favor” 9, “against” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 505 vote(s): with their party's majority 496, against it 9.
-With us or against us, on the 32 recorded vote(s) with a verdict: with us 8, against us 24 (23 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 62 recorded vote(s) with a verdict: with us 14, against us 48 (53 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,6 +56,12 @@ The latest 20:
 | 16 Sep 2026 | favor | The Left (on the day, dated spells) | [Gender inequalities in health, specifically as regards gender-specific conditions - A10-0200/2026 - Billy Kelleher - Recital Z; on: Gender…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-16-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, conversion practices, sex-based rights, parental rights and education, free speech and civil liberties |
 
 522 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 4 Jun 2026 | [Use of Anti-Coercion Instrument against Trump in Cuba](https://www.europarl.europa.eu/doceo/document/E-10-2026-002312_EN.html) | E-10-2026-002312 | written question | assisted dying |
 
 ## Committees and groups (5)
 

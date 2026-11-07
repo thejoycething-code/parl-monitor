@@ -21,14 +21,14 @@ Party spells, as the source dates them: Vihreä liitto (VIHR) (16 July 2024 to n
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on ePrivacy scanning derogation: fast-track request, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)); against us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte). Placed on the most recent, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (392)
 
 Recorded positions (392): “favor” 195, “against” 184, “abstention” 13.
 By area (every vote): abortion: “favor” 61, “against” 35, “abstention” 2; sex-based rights: “favor” 18, “against” 13; parental rights and education: “against” 1; free speech and civil liberties: “against” 154, “favor” 140, “abstention” 10; religious freedom: “against” 66, “favor” 57, “abstention” 7; marriage and family: “favor” 4, “against” 1; surrogacy and embryology: “favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 379 vote(s): with their party's majority 379, against it 0.
-With us or against us, on the 16 recorded vote(s) with a verdict: with us 6, against us 10 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 34 recorded vote(s) with a verdict: with us 11, against us 23 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -47,7 +47,7 @@ The latest 20:
 | 8 Oct 2026 | against | Verts/ALE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Après le con…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | against | Verts/ALE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Après le con…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | against | Verts/ALE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Après le con…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
-| 8 Oct 2026 | favor | Verts/ALE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, religious freedom, tier 1 |
+| 8 Oct 2026 | favor | Verts/ALE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, religious freedom, tier 1 |
 | 8 Oct 2026 | against | Verts/ALE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | favor | Verts/ALE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | favor | Verts/ALE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 1 |

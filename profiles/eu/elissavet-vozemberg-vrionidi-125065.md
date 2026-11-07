@@ -21,14 +21,14 @@ Party spells, as the source dates them: Nea Demokratia (N.D.) (16 July 2024 to n
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution; against us on ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report. Placed on the most recent, European Democracy Shield: special committee report (2026-09-15): read the acts, not the column; with us AGAINST their group on SDG resolution (2026 High-Level Political Forum) (3 of 127 Group of the European People's Party (Christian Democrats)).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (558)
 
 Recorded positions (558): “against” 318, “favor” 223, “abstention” 17.
 By area (every vote): abortion: “favor” 81, “against” 67, “abstention” 4; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 38, “against” 12, “abstention” 3; sex-based rights: “favor” 76, “against” 68, “abstention” 7; parental rights and education: “favor” 41, “against” 12, “abstention” 3; free speech and civil liberties: “against” 258, “favor” 183, “abstention” 14; religious freedom: “against” 106, “favor” 58, “abstention” 5; marriage and family: “against” 7, “favor” 6, “abstention” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 541 vote(s): with their party's majority 505, against it 36.
-With us or against us, on the 28 recorded vote(s) with a verdict: with us 6, against us 22 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 60 recorded vote(s) with a verdict: with us 10, against us 50 (50 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,9 +57,10 @@ The latest 20:
 
 538 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (3)
+## Committees and groups (6)
 
 - **Committees:** Civil Liberties, Justice and Home Affairs (LIBE) (Member, since 19 July 2024); Transport and Tourism (TRAN) (Chair, since 23 July 2024); Women's Rights and Gender Equality (FEMM) (Member, since 19 July 2024).
+- **Cross-party groups:** **Intergroup on Children’s Rights (Member, since 19 February 2025)** (on our ground: the Intergroup on Children's Rights); Intergroup on Seas, Rivers, Islands and Coastal Areas (SEARICA) (Member, since 4 February 2025); Intergroup on the Future of Education and Skills for a Competitive Europe (Member, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

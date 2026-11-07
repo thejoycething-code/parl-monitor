@@ -21,14 +21,14 @@ Party spells, as the source dates them: Democratic Rally (DI.SY.) (16 July 2024 
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor; against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed on the most recent, Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (423)
 
 Recorded positions (423): “favor” 212, “against” 189, “abstention” 22.
 By area (every vote): abortion: “favor” 52, “against” 19, “abstention” 3; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 38, “against” 12, “abstention” 3; sex-based rights: “favor” 85, “against” 50, “abstention” 10; parental rights and education: “favor” 47, “against” 12, “abstention” 3; free speech and civil liberties: “favor” 186, “against” 176, “abstention” 19; religious freedom: “favor” 45, “against” 42, “abstention” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 401 vote(s): with their party's majority 345, against it 56.
-With us or against us, on the 25 recorded vote(s) with a verdict: with us 5, against us 20 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 52 recorded vote(s) with a verdict: with us 12, against us 40 (44 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

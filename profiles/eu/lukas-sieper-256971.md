@@ -21,14 +21,14 @@ Party spells, as the source dates them: Partei des Fortschritts (PdF) (16 July 2
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on ePrivacy scanning derogation: fast-track request, Nigeria: persecution of Christians resolution, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, European Democracy Shield: special committee report, Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed on the most recent, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (705)
 
 Recorded positions (705): “against” 352, “favor” 347, “abstention” 6.
 By area (every vote): abortion: “favor” 132, “against” 45; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 49, “against” 3; sex-based rights: “favor” 100, “against” 50; parental rights and education: “favor” 53, “against” 6; free speech and civil liberties: “against” 295, “favor” 259, “abstention” 6; religious freedom: “against” 110, “favor” 72; marriage and family: “favor” 10, “against” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 699 vote(s): with their party's majority 669, against it 30.
-With us or against us, on the 40 recorded vote(s) with a verdict: with us 14, against us 26 (28 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 81 recorded vote(s) with a verdict: with us 21, against us 60 (69 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,7 +46,7 @@ The latest 20:
 | 8 Oct 2026 | against | Renew (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Après le con…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | against | Renew (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Après le con…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | favor | Renew (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Après le con…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
-| 8 Oct 2026 | favor | Renew (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) · **against their party's majority** (derived from the roll call) | free speech and civil liberties, religious freedom, tier 1 |
+| 8 Oct 2026 | favor | Renew (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) · **against their party's majority** (derived from the roll call) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, religious freedom, tier 1 |
 | 8 Oct 2026 | favor | Renew (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | abstention | Renew (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | against | Renew (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 1 |
@@ -57,9 +57,10 @@ The latest 20:
 
 685 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (1)
+## Committees and groups (5)
 
 - **Committees:** Legal Affairs (JURI) (Member, since 25 March 2026).
+- **Cross-party groups:** **Intergroup on LGBTIQ+ (Chair vice, since 31 January 2025)** (on our ground: the Intergroup on LGBTIQ+); Intergroup on Mental Health (Member, since 5 February 2025); Intergroup on the Future of Education and Skills for a Competitive Europe (Member, since 29 January 2025); Intergroup on the Welfare and Conservation of Animals (Member, since 8 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

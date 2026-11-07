@@ -21,14 +21,14 @@ Party spells, as the source dates them: Konfederacja Wolność i Niepodległoś�
 
 - Column: **++** (with us, strongly): from the roll calls on our ground a named person signed off.
 - The grid's comment: with us AGAINST their group on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2) (26 of 61 Patriots for Europe Group); with us AGAINST their group on Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3) (20 of 58 Patriots for Europe Group).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (401)
 
 Recorded positions (401): “favor” 206, “against” 150, “abstention” 45.
 By area (every vote): abortion: “against” 60, “favor” 48, “abstention” 14; assisted dying: “against” 2, “favor” 1; sex-based rights: “favor” 57, “against” 27, “abstention” 17; parental rights and education: “against” 1, “favor” 1; free speech and civil liberties: “favor” 144, “against” 87, “abstention” 31; religious freedom: “favor” 79, “against” 39, “abstention” 14; marriage and family: “favor” 8, “against” 6, “abstention” 1; surrogacy and embryology: “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 355 vote(s): with their party's majority 330, against it 25.
-With us or against us, on the 17 recorded vote(s) with a verdict: with us 15, against us 2 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 25 recorded vote(s) with a verdict: with us 24, against us 1 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

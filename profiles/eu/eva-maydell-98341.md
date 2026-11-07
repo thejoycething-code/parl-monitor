@@ -20,14 +20,14 @@ Party spells, as the source dates them: Citizens for European Development of Bul
 ## 5CA placement
 
 - Column: **--** (against us, strongly): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (164)
 
 Recorded positions (164): “favor” 78, “against” 71, “abstention” 15.
 By area (every vote): abortion: “favor” 31, “abstention” 14, “against” 8; conversion practices: “favor” 30, “abstention” 14, “against” 8; sex-based rights: “favor” 31, “abstention” 14, “against” 8; parental rights and education: “favor” 36, “abstention” 15, “against” 8; free speech and civil liberties: “against” 71, “favor” 71, “abstention” 14; religious freedom: “against” 1; surrogacy and embryology: “favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 149 vote(s): with their party's majority 137, against it 12.
-With us or against us, on the 15 recorded vote(s) with a verdict: with us 4, against us 11 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 36 recorded vote(s) with a verdict: with us 6, against us 30 (34 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

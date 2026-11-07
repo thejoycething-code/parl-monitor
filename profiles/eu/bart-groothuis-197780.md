@@ -21,14 +21,14 @@ Party spells, as the source dates them: Volkspartij voor Vrijheid en Democratie 
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30); against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed on the most recent, Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column; against us, defying their group, on ePrivacy scanning derogation: fast-track request; with us AGAINST their group on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor (5 of 69 Renew Europe Group); against us, defying their group, on ePrivacy derogation: final rejection proposal (Rule 68(4)).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (556)
 
 Recorded positions (556): “against” 301, “favor” 248, “abstention” 7.
 By area (every vote): abortion: “favor” 96, “against” 63, “abstention” 4; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 35, “against” 8, “abstention” 3; sex-based rights: “favor” 78, “against” 58, “abstention” 3; parental rights and education: “favor” 43, “against” 9, “abstention” 3; free speech and civil liberties: “against” 232, “favor” 177, “abstention” 6; religious freedom: “against” 106, “favor” 61, “abstention” 2; marriage and family: “favor” 10, “against” 5; surrogacy and embryology: “favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 549 vote(s): with their party's majority 513, against it 36.
-With us or against us, on the 31 recorded vote(s) with a verdict: with us 12, against us 19 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 63 recorded vote(s) with a verdict: with us 17, against us 46 (53 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -21,14 +21,14 @@ Party spells, as the source dates them: Parti socialiste (PS) (16 July 2024 to n
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on ePrivacy scanning derogation: fast-track request, Nigeria: persecution of Christians resolution, ePrivacy derogation: exclude end-to-end encryption (Am 30); against us on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, European Democracy Shield: special committee report. Placed on the most recent, European Democracy Shield: special committee report (2026-09-15): read the acts, not the column; with us AGAINST their group on ePrivacy scanning derogation: fast-track request (39 of 119 Group of the Progressive Alliance of Socialists and Democrats in the European Parliament).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (460)
 
 Recorded positions (460): “favor” 247, “against” 198, “abstention” 15.
 By area (every vote): abortion: “favor” 129, “against” 31, “abstention” 6; assisted dying: “against” 1, “favor” 1; conversion practices: “favor” 48, “against” 3; sex-based rights: “favor” 63, “against” 8, “abstention” 1; parental rights and education: “favor” 49, “against” 4; free speech and civil liberties: “favor” 161, “against” 151, “abstention” 9; religious freedom: “against” 65, “favor” 59, “abstention” 9; marriage and family: “favor” 4, “against” 1; surrogacy and embryology: “favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 445 vote(s): with their party's majority 424, against it 21.
-With us or against us, on the 29 recorded vote(s) with a verdict: with us 7, against us 22 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 62 recorded vote(s) with a verdict: with us 13, against us 49 (55 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,9 +57,10 @@ The latest 20:
 
 440 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (3)
+## Committees and groups (8)
 
 - **Committees:** Civil Liberties, Justice and Home Affairs (LIBE) (Substitute, since 19 July 2024); Culture and Education (CULT) (Vice-Chair, since 23 July 2024); Women's Rights and Gender Equality (FEMM) (Member, since 19 July 2024).
+- **Cross-party groups:** **Intergroup on Children’s Rights (Member, since 19 February 2025)** (on our ground: the Intergroup on Children's Rights); **Intergroup on LGBTIQ+ (Member, since 22 September 2025)** (on our ground: the Intergroup on LGBTIQ+); Intergroup on Anti-Corruption (Member, since 16 January 2025); Intergroup on Seas, Rivers, Islands and Coastal Areas (SEARICA) (Member, since 4 February 2025); Intergroup on Sky and Space (Member, since 27 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

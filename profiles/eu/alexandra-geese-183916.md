@@ -21,14 +21,14 @@ Party spells, as the source dates them: Bündnis 90/Die Grünen (GRÜNE.) (16 Ju
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on ePrivacy scanning derogation: fast-track request, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)); against us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed on the most recent, Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (573)
 
 Recorded positions (573): “favor” 309, “against” 252, “abstention” 12.
 By area (every vote): abortion: “favor” 137, “against” 42, “abstention” 3; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 50, “against” 3; sex-based rights: “favor” 99, “against” 49, “abstention” 5; parental rights and education: “favor” 57, “against” 5; free speech and civil liberties: “favor” 212, “against” 199, “abstention” 8; religious freedom: “against” 79, “favor” 55, “abstention” 6; marriage and family: “favor” 9, “against” 5, “abstention” 1; surrogacy and embryology: “favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 561 vote(s): with their party's majority 557, against it 4.
-With us or against us, on the 37 recorded vote(s) with a verdict: with us 10, against us 27 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 68 recorded vote(s) with a verdict: with us 12, against us 56 (57 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -63,9 +63,10 @@ The latest 20:
 |---|---|---|---|---|
 | 25 Oct 2023 | [Possible violations of the Digital Services Act by X (formerly Twitter) in the light of recent news reports on the draft regulation on comb…](https://www.europarl.europa.eu/doceo/document/E-9-2023-003150_EN.html) | E-9-2023-003150 | written question | parental rights and education, free speech and civil liberties |
 
-## Committees and groups (4)
+## Committees and groups (7)
 
 - **Committees:** Industry, Research and Energy (ITRE) (Member, since 19 July 2024); Internal Market and Consumer Protection (IMCO) (Substitute, since 19 July 2024); Special Committee on the European Democracy Shield (EUDS) (Member, since 23 January 2025); Women's Rights and Gender Equality (FEMM) (Member, since 19 July 2024).
+- **Cross-party groups:** **Intergroup on LGBTIQ+ (Member, since 31 January 2025)** (on our ground: the Intergroup on LGBTIQ+); Intergroup on Anti-Corruption (Member, since 16 January 2025); Intergroup on Anti-Racism and Diversity (Member, since 14 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

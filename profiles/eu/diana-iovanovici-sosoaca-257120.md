@@ -21,14 +21,14 @@ Party spells, as the source dates them: S.O.S. România (SOS RO) (16 July 2024 t
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: CAPPED at +: in the chamber on 2026-10-08 but abstained on the latest signed division (Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte), MTG-PL-2026-10-08-DEC-198051).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (442)
 
 Recorded positions (442): “against” 174, “abstention” 153, “favor” 115.
 By area (every vote): abortion: “against” 41, “abstention” 9, “favor” 3; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 40, “abstention” 9, “favor” 3; sex-based rights: “abstention” 54, “against” 54, “favor” 14; parental rights and education: “against” 44, “abstention” 12, “favor” 4; free speech and civil liberties: “against” 164, “abstention” 150, “favor” 105; religious freedom: “abstention” 47, “favor” 25, “against” 19; marriage and family: “abstention” 5, “favor” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 276 vote(s): with their party's majority 219, against it 57.
-With us or against us, on the 18 recorded vote(s) with a verdict: with us 17, against us 1 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 43 recorded vote(s) with a verdict: with us 40, against us 3 (41 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

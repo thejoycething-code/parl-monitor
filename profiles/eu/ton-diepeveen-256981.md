@@ -21,14 +21,14 @@ Party spells, as the source dates them: Partij voor de Vrijheid (PVV) (16 July 2
 
 - Column: **++** (with us, strongly): from the roll calls on our ground a named person signed off.
 - The grid's comment: with us AGAINST their group on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2) (26 of 61 Patriots for Europe Group).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (526)
 
 Recorded positions (526): “against” 266, “favor” 223, “abstention” 37.
 By area (every vote): abortion: “against” 116, “favor” 49, “abstention” 16; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 48, “favor” 4; sex-based rights: “against” 83, “favor” 61, “abstention” 8; parental rights and education: “against” 54, “favor” 6, “abstention” 1; free speech and civil liberties: “against” 190, “favor” 175, “abstention” 23; religious freedom: “favor” 69, “against” 49, “abstention” 7; marriage and family: “against” 5, “favor” 3, “abstention” 2; surrogacy and embryology: “against” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 489 vote(s): with their party's majority 445, against it 44.
-With us or against us, on the 26 recorded vote(s) with a verdict: with us 25, against us 1 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 49 recorded vote(s) with a verdict: with us 44, against us 5 (42 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,9 +57,10 @@ The latest 20:
 
 506 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (5)
+## Committees and groups (7)
 
 - **Committees:** Agriculture and Rural Development (AGRI) (Substitute, since 19 July 2024); Environment, Climate and Food Safety (ENVI) (Substitute, since 21 November 2025); Fisheries (PECH) (Member, since 19 July 2024); Legal Affairs (JURI) (Member, since 19 July 2024); Public Health (SANT) (Substitute, since 23 January 2025).
+- **Cross-party groups:** Intergroup on Biodiversity, Hunting and Countryside (Member, since 4 February 2025); Intergroup on the Police (Member, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

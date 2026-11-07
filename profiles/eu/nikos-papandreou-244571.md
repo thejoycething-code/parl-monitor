@@ -21,14 +21,14 @@ Party spells, as the source dates them: PASOK-KINAL (KINAL) (16 July 2024 to now
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution; against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report. Placed on the most recent, European Democracy Shield: special committee report (2026-09-15): read the acts, not the column; with us AGAINST their group on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor (7 of 124 Group of the Progressive Alliance of Socialists and Democrats in the European Parliament); against us, defying their group, on ePrivacy derogation: exclude end-to-end encryption (Am 30).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (510)
 
 Recorded positions (510): “favor” 251, “against” 244, “abstention” 15.
 By area (every vote): abortion: “favor” 113, “against” 33, “abstention” 2; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 49, “against” 3; sex-based rights: “favor” 95, “against” 32, “abstention” 5; parental rights and education: “favor” 51, “against” 3; free speech and civil liberties: “against” 211, “favor” 188, “abstention” 13; religious freedom: “against” 79, “favor” 71, “abstention” 8; marriage and family: “favor” 4, “against” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 495 vote(s): with their party's majority 471, against it 24.
-With us or against us, on the 28 recorded vote(s) with a verdict: with us 4, against us 24 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 62 recorded vote(s) with a verdict: with us 10, against us 52 (52 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -63,9 +63,10 @@ The latest 20:
 |---|---|---|---|---|
 | 9 Jun 2026 | [Religious freedom training for EU diplomats](https://www.europarl.europa.eu/doceo/document/E-10-2026-002353_EN.html) | E-10-2026-002353 | written question | religious freedom |
 
-## Committees and groups (3)
+## Committees and groups (9)
 
 - **Committees:** Culture and Education (CULT) (Substitute, since 19 July 2024); Economic and Monetary Affairs (ECON) (Member, since 19 July 2024); Public Health (SANT) (Member, since 23 January 2025).
+- **Cross-party groups:** **Intergroup on Christians in the Middle East (Member, since 20 February 2025)** (on our ground: the Intergroup on Christians in the Middle East); **Intergroup on Freedom of Religion, Belief and Conscience (Member, since 29 September 2025)** (on our ground: the Intergroup on Freedom of Religion, Belief and Conscience); Intergroup on Cancer and Rare Diseases (Member, since 27 January 2025); Intergroup on Disability (Member, since 11 March 2025); Intergroup on Mental Health (Member, since 5 February 2025); Intergroup on Seas, Rivers, Islands and Coastal Areas (SEARICA) (Member, since 4 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

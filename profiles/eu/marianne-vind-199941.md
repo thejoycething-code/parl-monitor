@@ -21,14 +21,14 @@ Party spells, as the source dates them: Socialdemokratiet (A) (16 July 2024 to n
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on Nigeria: persecution of Christians resolution; against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)). Placed on the most recent, ePrivacy derogation: final rejection proposal (Rule 68(4)) (2026-07-09): read the acts, not the column; against us, defying their group, on ePrivacy derogation: exclude end-to-end encryption (Am 30).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (407)
 
 Recorded positions (407): “against” 202, “favor” 190, “abstention” 15.
 By area (every vote): abortion: “favor” 78, “against” 45, “abstention” 7; assisted dying: “abstention” 1, “against” 1, “favor” 1; sex-based rights: “favor” 49, “against” 47, “abstention” 5; parental rights and education: “against” 1, “favor” 1; free speech and civil liberties: “against” 145, “favor” 108, “abstention” 8; religious freedom: “against” 82, “favor” 54, “abstention” 4; marriage and family: “favor” 9, “against” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 392 vote(s): with their party's majority 368, against it 24.
-With us or against us, on the 17 recorded vote(s) with a verdict: with us 5, against us 12 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 25 recorded vote(s) with a verdict: with us 5, against us 20 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

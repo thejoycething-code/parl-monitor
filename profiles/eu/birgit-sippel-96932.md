@@ -21,14 +21,14 @@ Party spells, as the source dates them: Sozialdemokratische Partei Deutschlands 
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on ePrivacy scanning derogation: fast-track request, Nigeria: persecution of Christians resolution, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)); against us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed on the most recent, Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column; with us AGAINST their group on ePrivacy scanning derogation: fast-track request (39 of 119 Group of the Progressive Alliance of Socialists and Democrats in the European Parliament); with us AGAINST their group on ePrivacy derogation: rejection proposal (Left, Greens, ESN) (32 of 95 Group of the Progressive Alliance of Socialists and Democrats in the European Parliament); with us AGAINST their group on ePrivacy derogation: final rejection proposal (Rule 68(4)) (20 of 82 Group of the Progressive Alliance of Socialists and Democrats in the European Parliament).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (581)
 
 Recorded positions (581): “against” 289, “favor” 281, “abstention” 11.
 By area (every vote): abortion: “favor” 101, “against” 43, “abstention” 2; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 48, “against” 3; sex-based rights: “favor” 91, “against” 52; parental rights and education: “favor” 55, “against” 5; free speech and civil liberties: “against” 237, “favor” 219, “abstention” 9; religious freedom: “against” 110, “favor” 63, “abstention” 3; marriage and family: “favor” 3, “against” 1; surrogacy and embryology: “favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 570 vote(s): with their party's majority 557, against it 13.
-With us or against us, on the 33 recorded vote(s) with a verdict: with us 11, against us 22 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 70 recorded vote(s) with a verdict: with us 17, against us 53 (58 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

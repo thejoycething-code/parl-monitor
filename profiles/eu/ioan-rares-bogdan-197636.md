@@ -21,14 +21,14 @@ Party spells, as the source dates them: Partidul Naţional Liberal (PNL) (16 Jul
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution; against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report. Placed on the most recent, European Democracy Shield: special committee report (2026-09-15): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (516)
 
 Recorded positions (516): “against” 304, “favor” 195, “abstention” 17.
 By area (every vote): abortion: “favor” 85, “against” 81, “abstention” 15; conversion practices: “favor” 28, “against” 13, “abstention” 11; sex-based rights: “against” 80, “favor” 60, “abstention” 12; parental rights and education: “favor” 30, “against” 14, “abstention” 11; free speech and civil liberties: “against” 231, “favor” 143, “abstention” 13; religious freedom: “against” 95, “favor” 30; marriage and family: “against” 3, “favor” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 499 vote(s): with their party's majority 487, against it 12.
-With us or against us, on the 26 recorded vote(s) with a verdict: with us 8, against us 18 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 56 recorded vote(s) with a verdict: with us 10, against us 46 (48 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

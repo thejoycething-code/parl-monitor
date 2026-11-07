@@ -21,14 +21,14 @@ Party spells, as the source dates them: Partido Popular (PP) (16 July 2024 to no
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2); against us on ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed on the most recent, Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column; with us AGAINST their group on Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2) (23 of 137 Group of the European People's Party (Christian Democrats)).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (589)
 
 Recorded positions (589): “against” 329, “favor” 229, “abstention” 31.
 By area (every vote): abortion: “against” 78, “favor” 78, “abstention” 26; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 20, “abstention” 17, “against” 16; sex-based rights: “against” 82, “favor” 56, “abstention” 17; parental rights and education: “favor” 27, “against” 18, “abstention” 17; free speech and civil liberties: “against” 259, “favor” 160, “abstention” 19; religious freedom: “against” 121, “favor” 58, “abstention” 3; marriage and family: “against” 3, “favor” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 558 vote(s): with their party's majority 537, against it 21.
-With us or against us, on the 29 recorded vote(s) with a verdict: with us 17, against us 12 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 63 recorded vote(s) with a verdict: with us 27, against us 36 (52 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,9 +57,10 @@ The latest 20:
 
 569 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Committees and groups (10)
 
 - **Committees:** Civil Liberties, Justice and Home Affairs (LIBE) (Substitute, since 19 July 2024); Environment, Climate and Food Safety (ENVI) (Member, since 20 January 2025); Petitions (PETI) (Vice-Chair, since 23 July 2024); Public Health (SANT) (Substitute, since 23 January 2025).
+- **Cross-party groups:** **Intergroup on Children’s Rights (Member, since 19 February 2025)** (on our ground: the Intergroup on Children's Rights); Intergroup on Biodiversity, Hunting and Countryside (Member, since 4 February 2025); Intergroup on Cancer and Rare Diseases (Member, since 27 January 2025); Intergroup on European Cultural Heritage, Ways of Saint James and other European Cultural Routes (Member, since 29 January 2025); Intergroup on Sustainable Livestock (Member, since 31 January 2025); Intergroup on the Social Economy and Services of General Interest (Member, since 30 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

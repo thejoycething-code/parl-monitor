@@ -21,14 +21,14 @@ Party spells, as the source dates them: FRATELLI D' ITALIA (FdL) (16 July 2024 t
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: CAPPED at +: in the chamber on 2026-10-08 but cast no vote on the latest signed division (Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte), MTG-PL-2026-10-08-DEC-198051).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (542)
 
 Recorded positions (542): “favor” 249, “against” 199, “abstention” 94.
 By area (every vote): abortion: “against” 101, “favor” 54, “abstention” 29; assisted dying: “favor” 2, “abstention” 1; conversion practices: “against” 43, “abstention” 5, “favor” 5; sex-based rights: “against” 68, “favor” 59, “abstention” 27; parental rights and education: “against” 48, “favor” 8, “abstention” 5; free speech and civil liberties: “favor” 192, “against” 139, “abstention” 72; religious freedom: “favor” 92, “against” 60, “abstention” 18; marriage and family: “favor” 5, “against” 3, “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 447 vote(s): with their party's majority 436, against it 11.
-With us or against us, on the 25 recorded vote(s) with a verdict: with us 24, against us 1 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 46 recorded vote(s) with a verdict: with us 43, against us 3 (42 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,9 +57,10 @@ The latest 20:
 
 522 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Committees and groups (8)
 
 - **Committees:** Agriculture and Rural Development (AGRI) (Substitute, since 19 July 2024); Employment and Social Affairs (EMPL) (Substitute, since 6 July 2026); Environment, Climate and Food Safety (ENVI) (Member, since 20 January 2025); Industry, Research and Energy (ITRE) (Member, since 19 July 2024).
+- **Cross-party groups:** **Intergroup on Children’s Rights (Member, since 19 February 2025)** (on our ground: the Intergroup on Children's Rights); Intergroup on Biodiversity, Hunting and Countryside (Member, since 4 February 2025); Intergroup on European Cultural Heritage, Ways of Saint James and other European Cultural Routes (Member, since 29 January 2025); Intergroup on Wine, Quality Foodstuffs and Spirits (Member, since 23 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

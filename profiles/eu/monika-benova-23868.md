@@ -21,14 +21,14 @@ Party spells, as the source dates them: SMER-Sociálna demokracia (SMER-SD) (16 
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, European Democracy Shield: special committee report; against us on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3). Placed on the most recent, European Democracy Shield: special committee report (2026-09-15): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (516)
 
 Recorded positions (516): “favor” 298, “against” 151, “abstention” 67.
 By area (every vote): abortion: “favor” 97, “against” 42, “abstention” 13; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 29, “against” 17, “abstention” 7; sex-based rights: “favor” 84, “against” 40, “abstention” 30; parental rights and education: “favor” 31, “against” 18, “abstention” 7; free speech and civil liberties: “favor” 234, “against” 134, “abstention” 59; religious freedom: “favor” 90, “against” 49, “abstention” 18; marriage and family: “favor” 8, “abstention” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 438 vote(s): with their party's majority 393, against it 45.
-With us or against us, on the 18 recorded vote(s) with a verdict: with us 12, against us 6 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 44 recorded vote(s) with a verdict: with us 32, against us 12 (38 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

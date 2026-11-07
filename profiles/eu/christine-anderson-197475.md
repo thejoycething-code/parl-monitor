@@ -20,14 +20,14 @@ Party spells, as the source dates them: Alternative für Deutschland (AfD) (16 J
 ## 5CA placement
 
 - Column: **++** (with us, strongly): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (571)
 
 Recorded positions (571): “against” 288, “favor” 234, “abstention” 49.
 By area (every vote): abortion: “against” 114, “favor” 40, “abstention” 9; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 49, “favor” 3; sex-based rights: “against” 77, “favor” 46, “abstention” 9; parental rights and education: “against” 55, “favor” 4, “abstention” 1; free speech and civil liberties: “against” 216, “favor” 195, “abstention” 40; religious freedom: “favor” 83, “against” 65, “abstention” 19; marriage and family: “favor” 6, “against” 3, “abstention” 1; surrogacy and embryology: “against” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 522 vote(s): with their party's majority 522, against it 0.
-With us or against us, on the 28 recorded vote(s) with a verdict: with us 26, against us 2 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 57 recorded vote(s) with a verdict: with us 51, against us 6 (53 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,7 +46,7 @@ The latest 20:
 | 8 Oct 2026 | favor | ESN (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Après le con…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | favor | ESN (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Après le con…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | favor | ESN (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Après le con…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
-| 8 Oct 2026 | against | ESN (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, religious freedom, tier 1 |
+| 8 Oct 2026 | against | ESN (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, religious freedom, tier 1 |
 | 8 Oct 2026 | favor | ESN (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | against | ESN (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | against | ESN (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 1 |
@@ -69,9 +69,10 @@ The latest 20:
 | 16 Jun 2026 | [Representation of detransitioners in the Commission’s LGBTIQ+ equality strategy 2026-2030](https://www.europarl.europa.eu/doceo/document/P-10-2026-002479_EN.html) | P-10-2026-002479 | priority question | gender medicine and children, sex-based rights |
 | 26 Apr 2023 | [Disinformation campaign: ‘Why lateral thinkers believe they were right all along’](https://www.europarl.europa.eu/doceo/document/E-9-2023-001365_EN.html) | E-9-2023-001365 | written question | free speech and civil liberties |
 
-## Committees and groups (4)
+## Committees and groups (5)
 
 - **Committees:** Constitutional Affairs (AFCO) (Substitute, since 29 January 2026); Public Health (SANT) (Member, since 23 January 2025); Special Committee on the European Democracy Shield (EUDS) (Member, since 23 January 2025); Women's Rights and Gender Equality (FEMM) (Substitute, since 19 July 2024).
+- **Cross-party groups:** Intergroup on Cancer and Rare Diseases (Member, since 27 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

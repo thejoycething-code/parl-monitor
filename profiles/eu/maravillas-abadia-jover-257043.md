@@ -21,14 +21,14 @@ Party spells, as the source dates them: Partido Popular (PP) (16 July 2024 to no
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution; against us on ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed on the most recent, Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (617)
 
 Recorded positions (617): “against” 343, “favor” 241, “abstention” 33.
 By area (every vote): abortion: “favor” 79, “against” 77, “abstention” 26; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 21, “abstention” 17, “against” 15; sex-based rights: “against” 81, “favor” 55, “abstention” 17; parental rights and education: “favor” 29, “abstention” 17, “against” 16; free speech and civil liberties: “against” 274, “favor” 171, “abstention” 20; religious freedom: “against” 121, “favor” 59, “abstention” 4; marriage and family: “against” 7, “favor” 7, “abstention” 1; surrogacy and embryology: “favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 584 vote(s): with their party's majority 563, against it 21.
-With us or against us, on the 27 recorded vote(s) with a verdict: with us 16, against us 11 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 61 recorded vote(s) with a verdict: with us 26, against us 35 (51 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

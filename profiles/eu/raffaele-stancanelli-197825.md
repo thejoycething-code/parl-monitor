@@ -20,14 +20,14 @@ Party spells, as the source dates them: Lega (L) (16 July 2024 to now).
 ## 5CA placement
 
 - Column: **++** (with us, strongly): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (414)
 
 Recorded positions (414): “favor” 215, “against” 145, “abstention” 54.
 By area (every vote): abortion: “against” 32, “abstention” 12, “favor” 9; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 32, “abstention” 12, “favor” 9; sex-based rights: “favor” 55, “against” 46, “abstention” 22; parental rights and education: “against” 33, “abstention” 13, “favor” 10; free speech and civil liberties: “favor” 206, “against” 139, “abstention” 53; religious freedom: “favor” 66, “against” 19, “abstention” 3; marriage and family: “favor” 6, “against” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 360 vote(s): with their party's majority 342, against it 18.
-With us or against us, on the 14 recorded vote(s) with a verdict: with us 14, against us 0 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 38 recorded vote(s) with a verdict: with us 36, against us 2 (35 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

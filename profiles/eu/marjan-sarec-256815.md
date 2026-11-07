@@ -21,14 +21,14 @@ Party spells, as the source dates them: Gibanje Svoboda (GS) (16 July 2024 to no
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on ePrivacy scanning derogation: fast-track request, Nigeria: persecution of Christians resolution, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)); against us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed on the most recent, Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (506)
 
 Recorded positions (506): “against” 266, “favor” 238, “abstention” 2.
 By area (every vote): abortion: “favor” 64, “against” 9; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 50, “against” 3; sex-based rights: “favor” 98, “against” 47; parental rights and education: “favor” 57, “against” 5; free speech and civil liberties: “against” 241, “favor” 207, “abstention” 2; religious freedom: “against” 72, “favor” 37; marriage and family: “favor” 10, “against” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 504 vote(s): with their party's majority 498, against it 6.
-With us or against us, on the 32 recorded vote(s) with a verdict: with us 9, against us 23 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 68 recorded vote(s) with a verdict: with us 16, against us 52 (57 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,7 +46,7 @@ The latest 20:
 | 8 Oct 2026 | favor | Renew (on the day, dated spells) | [The upcoming EU anti-corruption strategy - B10-0423/2026 - § 24; on: The upcoming EU anti-corruption strategy](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties |
 | 8 Oct 2026 | favor | Renew (on the day, dated spells) | [The upcoming EU anti-corruption strategy - B10-0423/2026 - § 22/3: "des outils de communication cryptés,"; on: The upcoming EU anti-corrupt…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties |
 | 8 Oct 2026 | against | Renew (on the day, dated spells) | [The upcoming EU anti-corruption strategy - B10-0423/2026 - Après le § 19 - Am 4; on: The upcoming EU anti-corruption strategy](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties |
-| 8 Oct 2026 | against | Renew (on the day, dated spells) | [The upcoming EU anti-corruption strategy - B10-0423/2026 - Après le § 10 - Am 3; on: The upcoming EU anti-corruption strategy](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties |
+| 8 Oct 2026 | against | Renew (on the day, dated spells) | [The upcoming EU anti-corruption strategy - B10-0423/2026 - Après le § 10 - Am 3; on: The upcoming EU anti-corruption strategy](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
 | 8 Oct 2026 | against | Renew (on the day, dated spells) | [The upcoming EU anti-corruption strategy - B10-0423/2026 - Après le § 7 - Am 11; on: The upcoming EU anti-corruption strategy](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties |
 | 8 Oct 2026 | against | Renew (on the day, dated spells) | [The upcoming EU anti-corruption strategy - B10-0423/2026 - Après le § 7 - Am 10; on: The upcoming EU anti-corruption strategy](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties |
 | 8 Oct 2026 | against | Renew (on the day, dated spells) | [The upcoming EU anti-corruption strategy - B10-0423/2026 - § 7 - Am 9; on: The upcoming EU anti-corruption strategy](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties |

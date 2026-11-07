@@ -21,14 +21,14 @@ Party spells, as the source dates them: Fianna Fáil Party (FF) (16 July 2024 to
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on Nigeria: persecution of Christians resolution, ePrivacy derogation: exclude end-to-end encryption (Am 30); against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: final rejection proposal (Rule 68(4)). Placed on the most recent, ePrivacy derogation: final rejection proposal (Rule 68(4)) (2026-07-09): read the acts, not the column; against us, defying their group, on ePrivacy scanning derogation: fast-track request; against us, defying their group, on ePrivacy derogation: rejection proposal (Left, Greens, ESN); against us, defying their group, on ePrivacy derogation: final rejection proposal (Rule 68(4)).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (401)
 
 Recorded positions (401): “favor” 206, “against” 192, “abstention” 3.
 By area (every vote): abortion: “favor” 88, “against” 40; assisted dying: “favor” 2, “against” 1; sex-based rights: “against” 51, “favor” 48; parental rights and education: “against” 1, “favor” 1; free speech and civil liberties: “against” 139, “favor” 115, “abstention” 3; religious freedom: “against” 77, “favor” 63; marriage and family: “favor” 10, “against” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 398 vote(s): with their party's majority 375, against it 23.
-With us or against us, on the 16 recorded vote(s) with a verdict: with us 6, against us 10 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 24 recorded vote(s) with a verdict: with us 6, against us 18 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

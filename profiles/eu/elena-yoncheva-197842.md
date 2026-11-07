@@ -20,14 +20,14 @@ Party spells, as the source dates them: Movement for Rights and Freedoms (DPS) (
 ## 5CA placement
 
 - Column: **++** (with us, strongly): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (260)
 
 Recorded positions (260): “favor” 151, “against” 93, “abstention” 16.
 By area (every vote): abortion: “favor” 49, “against” 34, “abstention” 1; assisted dying: “favor” 3; conversion practices: “favor” 32, “abstention” 1; sex-based rights: “favor” 63, “against” 21, “abstention” 1; parental rights and education: “favor” 33, “abstention” 1, “against” 1; free speech and civil liberties: “favor” 122, “against” 64, “abstention” 15; religious freedom: “against” 38, “favor” 32, “abstention” 1; surrogacy and embryology: “favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 239 vote(s): with their party's majority 147, against it 92.
-With us or against us, on the 13 recorded vote(s) with a verdict: with us 3, against us 10 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 27 recorded vote(s) with a verdict: with us 13, against us 14 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

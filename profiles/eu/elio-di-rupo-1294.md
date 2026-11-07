@@ -21,14 +21,14 @@ Party spells, as the source dates them: Parti Socialiste (PS) (16 July 2024 to n
 ## 5CA placement
 
 - Column: **--** (against us, strongly): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (517)
 
 Recorded positions (517): “favor” 264, “against” 241, “abstention” 12.
 By area (every vote): abortion: “favor” 112, “against” 37, “abstention” 1; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 48, “against” 2; sex-based rights: “favor” 96, “against” 53, “abstention” 2; parental rights and education: “favor” 55, “against” 3; free speech and civil liberties: “against” 211, “favor” 200, “abstention” 11; religious freedom: “against” 87, “favor” 59, “abstention” 5; marriage and family: “against” 5, “favor” 5; surrogacy and embryology: “favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 504 vote(s): with their party's majority 473, against it 31.
-With us or against us, on the 25 recorded vote(s) with a verdict: with us 2, against us 23 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 48 recorded vote(s) with a verdict: with us 4, against us 44 (40 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,9 +57,10 @@ The latest 20:
 
 497 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (3)
+## Committees and groups (11)
 
 - **Committees:** Civil Liberties, Justice and Home Affairs (LIBE) (Substitute, since 19 July 2024); Foreign Affairs (AFET) (Member, since 19 July 2024); Security and Defence (SEDE) (Member, since 23 January 2025).
+- **Cross-party groups:** **Intergroup on LGBTIQ+ (Member, since 31 January 2025)** (on our ground: the Intergroup on LGBTIQ+); Intergroup on Anti-Corruption (Member, since 16 January 2025); Intergroup on Cohesion Policy and Outermost Regions (Member, since 25 February 2025); Intergroup on Seas, Rivers, Islands and Coastal Areas (SEARICA) (Member, since 4 February 2025); Intergroup on Sky and Space (Member, since 27 February 2025); Intergroup on the Social Economy and Services of General Interest (Member, since 30 January 2025); Intergroup on the Two-State Solution for Israel and Palestine (Member, since 29 January 2025); Intergroup on Trade Unions (Member, since 31 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -21,14 +21,14 @@ Party spells, as the source dates them: Fidesz-Magyar Polgári Szövetség-Keres
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on SDG resolution (2026 High-Level Political Forum), European Democracy Shield: special committee report; against us on ePrivacy scanning derogation: fast-track request. Placed on the most recent, European Democracy Shield: special committee report (2026-09-15): read the acts, not the column; against us, defying their group, on ePrivacy scanning derogation: fast-track request.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (181)
 
 Recorded positions (181): “against” 81, “favor” 73, “abstention” 27.
 By area (every vote): abortion: “against” 36, “favor” 12, “abstention” 10; conversion practices: “against” 35, “favor” 10, “abstention” 4; sex-based rights: “against” 36, “favor” 12, “abstention” 10; parental rights and education: “against” 35, “favor” 12, “abstention” 4; free speech and civil liberties: “against” 81, “favor” 73, “abstention” 27; religious freedom: “abstention” 7, “favor” 2, “against” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 154 vote(s): with their party's majority 147, against it 7.
-With us or against us, on the 16 recorded vote(s) with a verdict: with us 15, against us 1 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 35 recorded vote(s) with a verdict: with us 31, against us 4 (32 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,9 +57,10 @@ The latest 20:
 
 161 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (3)
+## Committees and groups (4)
 
 - **Committees:** Budgetary Control (CONT) (Member, since 19 July 2024); Budgets (BUDG) (Member, since 19 July 2024); Regional Development (REGI) (Member, since 19 July 2024).
+- **Cross-party groups:** **Intergroup on Christians in the Middle East (Member, since 20 February 2025)** (on our ground: the Intergroup on Christians in the Middle East).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

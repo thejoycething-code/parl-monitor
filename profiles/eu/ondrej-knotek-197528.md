@@ -21,14 +21,14 @@ Party spells, as the source dates them: ANO 2011 (16 July 2024 to now).
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report; against us on ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), ePrivacy derogation: exclude end-to-end encryption (Am 30). Placed on the most recent, European Democracy Shield: special committee report (2026-09-15): read the acts, not the column; against us, defying their group, on ePrivacy scanning derogation: fast-track request; against us, defying their group, on ePrivacy derogation: exclude end-to-end encryption (Am 30).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (499)
 
 Recorded positions (499): “favor” 248, “against” 163, “abstention” 88.
 By area (every vote): abortion: “favor” 60, “against” 44, “abstention” 25; assisted dying: “abstention” 2, “favor” 1; sex-based rights: “favor” 57, “abstention” 22, “against” 21; parental rights and education: “favor” 2; free speech and civil liberties: “favor” 171, “against” 116, “abstention” 67; religious freedom: “favor” 71, “against” 48, “abstention” 19; marriage and family: “favor” 9, “against” 4, “abstention” 1; surrogacy and embryology: “favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 410 vote(s): with their party's majority 327, against it 83.
-With us or against us, on the 16 recorded vote(s) with a verdict: with us 8, against us 8 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 36 recorded vote(s) with a verdict: with us 26, against us 10 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -43,7 +43,7 @@ The latest 20:
 | 15 Sep 2026 | against | PfE (on the day, dated spells) | [Findings and recommendations of the Special Committee on the European Democracy Shield - A10-0199/2026 - Tomas Tobé - After Recital BT - Am…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-15-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 15 Sep 2026 | against | PfE (on the day, dated spells) | [Findings and recommendations of the Special Committee on the European Democracy Shield - A10-0199/2026 - Tomas Tobé - Recital BT/2: ‘wherea…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-15-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 15 Sep 2026 | against | PfE (on the day, dated spells) | [Findings and recommendations of the Special Committee on the European Democracy Shield - A10-0199/2026 - Tomas Tobé - Recital AU; on: Findi…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-15-RCV_EN.html) | free speech and civil liberties, tier 2 |
-| 15 Sep 2026 | favor | PfE (on the day, dated spells) | [Findings and recommendations of the Special Committee on the European Democracy Shield - A10-0199/2026 - Tomas Tobé - After Recital AB - Am…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-15-RCV_EN.html) | free speech and civil liberties, tier 1 |
+| 15 Sep 2026 | favor | PfE (on the day, dated spells) | [Findings and recommendations of the Special Committee on the European Democracy Shield - A10-0199/2026 - Tomas Tobé - After Recital AB - Am…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-15-RCV_EN.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 1 |
 | 15 Sep 2026 | abstention | PfE (on the day, dated spells) | [Findings and recommendations of the Special Committee on the European Democracy Shield - A10-0199/2026 - Tomas Tobé - Recital J/2: ‘whereas…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-15-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 15 Sep 2026 | favor | PfE (on the day, dated spells) | [Findings and recommendations of the Special Committee on the European Democracy Shield - A10-0199/2026 - Tomas Tobé - Recital B; on: Findin…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-15-RCV_EN.html) · **against their party's majority** (derived from the roll call) | free speech and civil liberties, tier 2 |
 | 15 Sep 2026 | against | PfE (on the day, dated spells) | [Findings and recommendations of the Special Committee on the European Democracy Shield - A10-0199/2026 - Tomas Tobé - After citation 70 - A…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-15-RCV_EN.html) · **against their party's majority** (derived from the roll call) | free speech and civil liberties, tier 2 |
@@ -57,9 +57,10 @@ The latest 20:
 
 479 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Committees and groups (9)
 
 - **Committees:** Budgetary Control (CONT) (Member, since 19 July 2024); Environment, Climate and Food Safety (ENVI) (Member, since 20 January 2025); Industry, Research and Energy (ITRE) (Member, since 19 July 2024); Public Health (SANT) (Member, since 23 January 2025).
+- **Cross-party groups:** Intergroup on Cancer and Rare Diseases (Member, since 27 January 2025); Intergroup on Cohesion Policy and Outermost Regions (Member, since 25 February 2025); Intergroup on Mental Health (Member, since 5 February 2025); Intergroup on Sky and Space (Member, since 27 February 2025); Intergroup on Sustainable Livestock (Member, since 31 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

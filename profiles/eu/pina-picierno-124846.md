@@ -21,14 +21,14 @@ Party spells, as the source dates them: Partito Democratico (PD) (16 July 2024 t
 
 - Column: **--** (against us, strongly): from the roll calls on our ground a named person signed off.
 - The grid's comment: against us, defying their group, on ePrivacy scanning derogation: fast-track request.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (464)
 
 Recorded positions (464): “favor” 263, “against” 199, “abstention” 2.
 By area (every vote): abortion: “favor” 137, “against” 43, “abstention” 2; conversion practices: “favor” 50, “against” 3; sex-based rights: “favor” 101, “against” 54; parental rights and education: “favor” 58, “against” 4; free speech and civil liberties: “favor” 177, “against” 164; religious freedom: “against” 87, “favor” 66, “abstention” 1; marriage and family: “favor” 6, “against” 4; surrogacy and embryology: “favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 462 vote(s): with their party's majority 457, against it 5.
-With us or against us, on the 28 recorded vote(s) with a verdict: with us 4, against us 24 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 37 recorded vote(s) with a verdict: with us 9, against us 28 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

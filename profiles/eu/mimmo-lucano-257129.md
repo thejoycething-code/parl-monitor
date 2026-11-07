@@ -19,14 +19,16 @@ Party spells, as the source dates them: Alleanza Verdi e Sinistra (AVS) (16 July
 
 ## 5CA placement
 
-- Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
+- The grid's comment: AUTOMATIC (4 with, 15 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (185)
 
 Recorded positions (185): “against” 99, “favor” 73, “abstention” 13.
 By area (every vote): abortion: “favor” 42, “against” 33, “abstention” 2; assisted dying: “favor” 2, “against” 1; sex-based rights: “against” 7, “abstention” 1, “favor” 1; free speech and civil liberties: “against” 69, “favor” 37, “abstention” 12; religious freedom: “against” 38, “favor” 37, “abstention” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 172 vote(s): with their party's majority 168, against it 4.
+With us or against us, on the 19 recorded vote(s) with a verdict: with us 4, against us 15 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -38,7 +40,7 @@ The latest 20:
 | 15 Sep 2026 | favor | The Left (on the day, dated spells) | [Findings and recommendations of the Special Committee on the European Democracy Shield - A10-0199/2026 - Tomas Tobé - After Recital BT - Am…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-15-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 15 Sep 2026 | against | The Left (on the day, dated spells) | [Findings and recommendations of the Special Committee on the European Democracy Shield - A10-0199/2026 - Tomas Tobé - Recital BT/2: ‘wherea…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-15-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 15 Sep 2026 | favor | The Left (on the day, dated spells) | [Findings and recommendations of the Special Committee on the European Democracy Shield - A10-0199/2026 - Tomas Tobé - Recital AU; on: Findi…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-15-RCV_EN.html) | free speech and civil liberties, tier 2 |
-| 15 Sep 2026 | against | The Left (on the day, dated spells) | [Findings and recommendations of the Special Committee on the European Democracy Shield - A10-0199/2026 - Tomas Tobé - After Recital AB - Am…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-15-RCV_EN.html) | free speech and civil liberties, tier 1 |
+| 15 Sep 2026 | against | The Left (on the day, dated spells) | [Findings and recommendations of the Special Committee on the European Democracy Shield - A10-0199/2026 - Tomas Tobé - After Recital AB - Am…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-15-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 1 |
 | 15 Sep 2026 | favor | The Left (on the day, dated spells) | [Findings and recommendations of the Special Committee on the European Democracy Shield - A10-0199/2026 - Tomas Tobé - Recital J/2: ‘whereas…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-15-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 15 Sep 2026 | favor | The Left (on the day, dated spells) | [Findings and recommendations of the Special Committee on the European Democracy Shield - A10-0199/2026 - Tomas Tobé - Recital B; on: Findin…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-15-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 15 Sep 2026 | favor | The Left (on the day, dated spells) | [Findings and recommendations of the Special Committee on the European Democracy Shield - A10-0199/2026 - Tomas Tobé - After citation 70 - A…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-15-RCV_EN.html) | free speech and civil liberties, tier 2 |
@@ -49,9 +51,9 @@ The latest 20:
 | 15 Sep 2026 | against | The Left (on the day, dated spells) | [Findings and recommendations of the Special Committee on the European Democracy Shield - A10-0199/2026 - Tomas Tobé - After § 110 - Am 25/2…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-15-RCV_EN.html) · **against their party's majority** (derived from the roll call) | free speech and civil liberties, tier 2 |
 | 15 Sep 2026 | favor | The Left (on the day, dated spells) | [Findings and recommendations of the Special Committee on the European Democracy Shield - A10-0199/2026 - Tomas Tobé - After § 110 - Am 25/1…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-15-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 15 Sep 2026 | favor | The Left (on the day, dated spells) | [Findings and recommendations of the Special Committee on the European Democracy Shield - A10-0199/2026 - Tomas Tobé - § 108; on: Findings a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-15-RCV_EN.html) | free speech and civil liberties, tier 2 |
-| 15 Sep 2026 | against | The Left (on the day, dated spells) | [Findings and recommendations of the Special Committee on the European Democracy Shield - A10-0199/2026 - Tomas Tobé - After § 107 - Am 54;…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-15-RCV_EN.html) | free speech and civil liberties, tier 2 |
-| 15 Sep 2026 | against | The Left (on the day, dated spells) | [Findings and recommendations of the Special Committee on the European Democracy Shield - A10-0199/2026 - Tomas Tobé - After § 104 - Am 9; o…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-15-RCV_EN.html) | free speech and civil liberties, tier 2 |
-| 15 Sep 2026 | against | The Left (on the day, dated spells) | [Findings and recommendations of the Special Committee on the European Democracy Shield - A10-0199/2026 - Tomas Tobé - After § 104 - Am 8; o…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-15-RCV_EN.html) | free speech and civil liberties, tier 2 |
+| 15 Sep 2026 | against | The Left (on the day, dated spells) | [Findings and recommendations of the Special Committee on the European Democracy Shield - A10-0199/2026 - Tomas Tobé - After § 107 - Am 54;…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-15-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
+| 15 Sep 2026 | against | The Left (on the day, dated spells) | [Findings and recommendations of the Special Committee on the European Democracy Shield - A10-0199/2026 - Tomas Tobé - After § 104 - Am 9; o…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-15-RCV_EN.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
+| 15 Sep 2026 | against | The Left (on the day, dated spells) | [Findings and recommendations of the Special Committee on the European Democracy Shield - A10-0199/2026 - Tomas Tobé - After § 104 - Am 8; o…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-09-15-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 
 165 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

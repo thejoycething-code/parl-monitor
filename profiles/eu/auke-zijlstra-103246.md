@@ -21,14 +21,14 @@ Party spells, as the source dates them: Partij voor de Vrijheid (PVV) (16 July 2
 ## 5CA placement
 
 - Column: **++** (with us, strongly): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (555)
 
 Recorded positions (555): “against” 260, “favor” 257, “abstention” 38.
 By area (every vote): abortion: “against” 117, “favor” 49, “abstention” 17; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 49, “favor” 4; sex-based rights: “against” 82, “favor” 63, “abstention” 9; parental rights and education: “against” 50, “favor” 5, “abstention” 1; free speech and civil liberties: “favor” 198, “against” 188, “abstention” 23; religious freedom: “favor” 81, “against” 51, “abstention” 7; marriage and family: “against” 7, “favor” 6, “abstention” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 517 vote(s): with their party's majority 470, against it 47.
-With us or against us, on the 30 recorded vote(s) with a verdict: with us 27, against us 3 (23 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 59 recorded vote(s) with a verdict: with us 53, against us 6 (52 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

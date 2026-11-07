@@ -20,14 +20,14 @@ Party spells, as the source dates them: FRATELLI D' ITALIA (FdL) (16 July 2024 t
 ## 5CA placement
 
 - Column: **++** (with us, strongly): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (510)
 
 Recorded positions (510): “favor” 237, “against” 183, “abstention” 90.
 By area (every vote): abortion: “against” 90, “favor” 43, “abstention” 18; assisted dying: “favor” 2, “abstention” 1; conversion practices: “against” 43, “abstention” 5, “favor” 5; sex-based rights: “against” 68, “favor” 56, “abstention” 27; parental rights and education: “against” 48, “favor” 8, “abstention” 5; free speech and civil liberties: “favor” 192, “against” 137, “abstention” 76; religious freedom: “favor” 90, “against” 58, “abstention” 19; surrogacy and embryology: “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 419 vote(s): with their party's majority 412, against it 7.
-With us or against us, on the 23 recorded vote(s) with a verdict: with us 23, against us 0 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 44 recorded vote(s) with a verdict: with us 42, against us 2 (39 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

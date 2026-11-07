@@ -20,14 +20,14 @@ Party spells, as the source dates them: Partidul Social Democrat (PSD) (16 July 
 ## 5CA placement
 
 - Column: **--** (against us, strongly): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (292)
 
 Recorded positions (292): “favor” 163, “against” 117, “abstention” 12.
 By area (every vote): abortion: “favor” 77, “against” 35, “abstention” 5; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 33, “abstention” 2; sex-based rights: “favor” 65, “against” 42, “abstention” 7; parental rights and education: “favor” 35, “abstention” 2, “against” 1; free speech and civil liberties: “favor” 118, “against” 93, “abstention” 5; religious freedom: “against” 54, “favor” 36, “abstention” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 280 vote(s): with their party's majority 265, against it 15.
-With us or against us, on the 17 recorded vote(s) with a verdict: with us 0, against us 17 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 20 recorded vote(s) with a verdict: with us 1, against us 19 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,9 +56,10 @@ The latest 20:
 
 272 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (2)
+## Committees and groups (5)
 
 - **Committees:** Agriculture and Rural Development (AGRI) (Member, since 19 July 2024); Civil Liberties, Justice and Home Affairs (LIBE) (Substitute, since 19 July 2024).
+- **Cross-party groups:** **Intergroup on Demography (Member, since 10 March 2026)** (on our ground: the Intergroup on Demography (family and birth-rate policy)); Intergroup on Sustainable Livestock (Member, since 31 January 2025); Intergroup on Wine, Quality Foodstuffs and Spirits (Member, since 23 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -20,14 +20,14 @@ Party spells, as the source dates them: Sozialdemokratische Partei Deutschlands 
 ## 5CA placement
 
 - Column: **--** (against us, strongly): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (403)
 
 Recorded positions (403): “favor” 200, “against” 195, “abstention” 8.
 By area (every vote): abortion: “favor” 90, “against” 33, “abstention” 2; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 49, “against” 4; sex-based rights: “favor” 78, “against” 50, “abstention” 2; parental rights and education: “favor” 56, “against” 5, “abstention” 1; free speech and civil liberties: “against” 171, “favor” 159, “abstention” 6; religious freedom: “against” 85, “favor” 52, “abstention” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 395 vote(s): with their party's majority 388, against it 7.
-With us or against us, on the 21 recorded vote(s) with a verdict: with us 2, against us 19 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 48 recorded vote(s) with a verdict: with us 8, against us 40 (44 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,9 +56,10 @@ The latest 20:
 
 383 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (2)
+## Committees and groups (3)
 
 - **Committees:** Civil Liberties, Justice and Home Affairs (LIBE) (Substitute, since 19 July 2024); Internal Market and Consumer Protection (IMCO) (Member, since 19 July 2024).
+- **Cross-party groups:** Intergroup on Trade Unions (Member, since 31 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

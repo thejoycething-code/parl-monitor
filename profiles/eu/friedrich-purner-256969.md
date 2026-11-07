@@ -21,14 +21,14 @@ Party spells, as the source dates them: Bündnis Sahra Wagenknecht - Vernunft un
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on ePrivacy scanning derogation: fast-track request, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2); against us on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2). Placed on the most recent, Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (597)
 
 Recorded positions (597): “abstention” 283, “favor” 176, “against” 138.
 By area (every vote): abortion: “abstention” 101, “favor” 47, “against” 34; conversion practices: “abstention” 47, “against” 5; sex-based rights: “abstention” 68, “favor” 9, “against” 7; parental rights and education: “abstention” 48, “against” 9, “favor” 3; free speech and civil liberties: “abstention” 222, “favor” 128, “against” 109; religious freedom: “abstention” 65, “favor” 47, “against” 32; marriage and family: “abstention” 5; surrogacy and embryology: “favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 308 vote(s): with their party's majority 273, against it 35.
-With us or against us, on the 16 recorded vote(s) with a verdict: with us 12, against us 4 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 30 recorded vote(s) with a verdict: with us 24, against us 6 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

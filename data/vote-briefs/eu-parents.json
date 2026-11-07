@@ -2991,50 +2991,6 @@ null
 },
 "texts": [
 {
-"areas": "[7, 8]",
-"body_read": "2026-10-07",
-"date": "2026-10-07",
-"identifier": "TA-10-2026-0334",
-"matched_terms": "[\"Digital Services Act\", \"FIMI\", \"disinformation\", \"foreign information manipulation\", \"freedom of expression\", \"freedom of religion\", \"freedom of religion or belief\", \"persecution of Christians\", \"places of worship\", \"religious minorit*\"]",
-"procedure": "2025-2117",
-"tier": null,
-"title": "Recommendation on EU-China political relations",
-"triage_score": 2
-},
-{
-"areas": "[11]",
-"body_read": "2026-10-08",
-"date": "2026-10-08",
-"identifier": "TA-10-2026-0338",
-"matched_terms": "[]",
-"procedure": "2026-2713",
-"tier": 2,
-"title": "Pilot project on European Schools Alliances and its contribution to citizenship education, democratic competences and European values",
-"triage_score": 1
-},
-{
-"areas": "[7]",
-"body_read": "2026-10-08",
-"date": "2026-10-08",
-"identifier": "TA-10-2026-0341",
-"matched_terms": "[\"rule of law conditionality\"]",
-"procedure": "2026-2790",
-"tier": null,
-"title": "The upcoming EU anti-corruption strategy",
-"triage_score": 0
-},
-{
-"areas": "[1, 5, 7, 8]",
-"body_read": "2026-10-08",
-"date": "2026-10-08",
-"identifier": "TA-10-2026-0342",
-"matched_terms": "[\"Islamis*\", \"Islamophobia\", \"LGBTIQ\", \"freedom of expression\", \"freedom of religion\", \"reproductive rights\"]",
-"procedure": "2026-2868",
-"tier": 2,
-"title": "The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network",
-"triage_score": 3
-},
-{
 "areas": "[7]",
 "body_read": "2026-10-20",
 "date": "2026-10-20",

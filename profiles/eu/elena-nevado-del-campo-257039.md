@@ -20,14 +20,14 @@ Party spells, as the source dates them: Partido Popular (PP) (16 July 2024 to no
 ## 5CA placement
 
 - Column: **--** (against us, strongly): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 29 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 70 AUTOMATIC verdict(s).
 
 ## Votes on our ground (437)
 
 Recorded positions (437): “against” 247, “favor” 163, “abstention” 27.
 By area (every vote): abortion: “against” 77, “favor” 63, “abstention” 21; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 23, “favor” 17, “abstention” 11; sex-based rights: “against” 79, “favor” 41, “abstention” 11; parental rights and education: “favor” 25, “against” 24, “abstention” 11; free speech and civil liberties: “against” 192, “favor” 114, “abstention” 13; religious freedom: “against” 85, “favor” 31, “abstention” 4; marriage and family: “favor” 5, “against” 4, “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 410 vote(s): with their party's majority 395, against it 15.
-With us or against us, on the 22 recorded vote(s) with a verdict: with us 17, against us 5 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 44 recorded vote(s) with a verdict: with us 20, against us 24 (40 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
