@@ -14,15 +14,15 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## 5CA placement
 
-- free speech and civil liberties (Sabor): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-06; weak (automatic verdict, not signed off)).
-- marriage and family (Sabor): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-30; weak (automatic verdict, not signed off)).
-- parental rights and education (Sabor): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-06; weak (automatic verdict, not signed off)).
-- sex-based rights (Sabor): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; neutral (spoke, no stance)).
+- free speech and civil liberties (Sabor): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Sabor): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Sabor): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- sex-based rights (Sabor): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/hr-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
-- HDZ: 16 May 2024 to 22 October 2026 (the Sabor's transcripts, seen in debate 227 time(s))
+- HDZ: 16 May 2024 to 30 October 2026 (the Sabor's transcripts, seen in debate 231 time(s))
 
 ## Votes on our ground (20)
 

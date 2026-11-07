@@ -13,9 +13,9 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## 5CA placement
 
-- free speech and civil liberties (Sabor): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-06; weak (automatic verdict, not signed off)).
-- marriage and family (Sabor): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-30; weak (automatic verdict, not signed off)).
-- parental rights and education (Sabor): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-06; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Sabor): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Sabor): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Sabor): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/hr-5ca-*.csv).
 
 ## Party history
@@ -51,10 +51,10 @@ Every vote:
 | 21 Feb 2025 | for | HDZ (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O RODILJNIM I RODITELJSKIM POTPORAMA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-rodiljnim-i-roditeljskim-17?t=152949&tid=213367) | marriage and family, tier 2 |
 | 11 Oct 2024 | for | HDZ (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 2022. O JEDINSTVENOM TRŽIŠTU DIGITALNIH US…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-provedbi-uredbe-eu-2022/2065-europskog-parlamenta-i-vijeca-od-19?t=149408&tid=212876) · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: voted to accept at first reading the government's bill implementing the EU Digital Services Act in Croatia (read by the free session judge) | free speech and civil liberties, tier 1 |
 
-## Committees and groups (3)
+## Committees and groups (5)
 
-- **Committees:** Odbor za lokalnu i područnu (regionalnu) samoupravu (Članovi).
-- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Filipini (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kina (Članovi).
+- **Committees:** Odbor za lokalnu i područnu (regionalnu) samoupravu (Članovi); Odbor za pomorstvo, promet i infrastrukturu (Članovi).
+- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Filipini (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Saudijska Arabija (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

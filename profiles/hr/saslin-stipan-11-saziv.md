@@ -13,15 +13,15 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## 5CA placement
 
-- free speech and civil liberties (Sabor): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-06; weak (automatic verdict, not signed off)).
-- marriage and family (Sabor): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-30; weak (automatic verdict, not signed off)).
-- parental rights and education (Sabor): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-06; weak (automatic verdict, not signed off)).
-- sex-based rights (Sabor): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; neutral (spoke, no stance)).
+- free speech and civil liberties (Sabor): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Sabor): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Sabor): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- sex-based rights (Sabor): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/hr-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
-- HDZ: 23 May 2025 to 22 October 2026 (the Sabor's transcripts, seen in debate 85 time(s))
+- HDZ: 23 May 2025 to 29 October 2026 (the Sabor's transcripts, seen in debate 88 time(s))
 
 ## Votes on our ground (13)
 
@@ -47,9 +47,9 @@ Every vote:
 | 15 Jul 2025 | for | HDZ (seen in debate, transcripts) | [KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O UDŽBENICIMA I DRUGIM OBRAZOVNIM MATERIJALIMA ZA OSNOVNU I SREDNJU ŠKOLU, drugo čit…](https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-udzbenicima-i-drugim?t=155236&tid=213693) | parental rights and education, tier 2 |
 | 6 Jun 2025 | for | HDZ (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O UDŽBENICIMA I DRUGIM OBRAZOVNIM MATERIJALIMA ZA OSNOVNU I SREDNJU ŠKOLU, prvo čitanje, P.Z…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-udzbenicima-i-drugim-obrazovnim?t=154602&tid=213614) | parental rights and education, tier 2 |
 
-## Committees and groups (2)
+## Committees and groups (3)
 
-- **Committees:** Odbor za obranu (Članovi); Odbor za poljoprivredu (Članovi).
+- **Committees:** Odbor za gospodarstvo (Članovi); Odbor za obranu (Članovi); Odbor za poljoprivredu (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

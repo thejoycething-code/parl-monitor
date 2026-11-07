@@ -13,9 +13,9 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## 5CA placement
 
-- free speech and civil liberties (Sabor): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-06; weak (automatic verdict, not signed off)).
-- marriage and family (Sabor): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-30; weak (automatic verdict, not signed off)).
-- parental rights and education (Sabor): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-06; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Sabor): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Sabor): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Sabor): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/hr-5ca-*.csv).
 
 ## Party history
@@ -53,10 +53,10 @@ Every vote:
 | 21 Jun 2024 | for | HDZ (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2022. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2022-godinu-4?t=146926&tid=212732) | sex-based rights, tier 2 |
 | 24 May 2024 | for | HDZ (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2022. GODINU - podnositeljica: pravobraniteljica za djecu](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-djecu-za-2022-godinu-podnositeljica-4?t=145970&tid=212661) | parental rights and education, tier 2 |
 
-## Committees and groups (5)
+## Committees and groups (6)
 
 - **Committees:** Odbor za međuparlamentarnu suradnju (Članovi); Odbor za obrazovanje, znanost i kulturu (Članovi); Odbor za regionalni razvoj i fondove Europske unije (Članovi).
-- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Izrael (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - SAD (Članovi).
+- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Izrael (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - SAD (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Ukrajina (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

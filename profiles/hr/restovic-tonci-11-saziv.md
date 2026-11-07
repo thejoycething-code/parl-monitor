@@ -13,13 +13,13 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## 5CA placement
 
-- free speech and civil liberties (Sabor): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-06; weak (automatic verdict, not signed off)).
-- parental rights and education (Sabor): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-06; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Sabor): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Sabor): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
-- SDP: 16 May 2024 to 15 October 2026 (the Sabor's transcripts, seen in debate 55 time(s))
+- SDP: 16 May 2024 to 28 October 2026 (the Sabor's transcripts, seen in debate 57 time(s))
 
 ## Votes on our ground (13)
 
@@ -45,9 +45,9 @@ Every vote:
 | 11 Oct 2024 | for | SDP (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 2022. O JEDINSTVENOM TRŽIŠTU DIGITALNIH US…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-provedbi-uredbe-eu-2022/2065-europskog-parlamenta-i-vijeca-od-19?t=149408&tid=212876) · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: voted to accept at first reading the government's bill implementing the EU Digital Services Act in Croatia (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 24 May 2024 | for | SDP (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2022. GODINU - podnositeljica: pravobraniteljica za djecu](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-djecu-za-2022-godinu-podnositeljica-4?t=145970&tid=212661) | parental rights and education, tier 2 |
 
-## Committees and groups (11)
+## Committees and groups (10)
 
-- **Committees:** Odbor za pravosuđe (Članovi); Odbor za Ustav, Poslovnik i politički sustav (Članovi); Odbor za zakonodavstvo (Članovi).
+- **Committees:** Odbor za pravosuđe (Članovi); Odbor za Ustav, Poslovnik i politički sustav (Članovi).
 - **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Grčka (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Italija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kuba (Voditelj); Međuparlamentarna skupina prijateljstva Hrvatska - Norveška (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - SAD (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Švedska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Vijetnam (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

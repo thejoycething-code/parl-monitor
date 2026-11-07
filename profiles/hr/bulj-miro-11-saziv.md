@@ -14,12 +14,12 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## 5CA placement
 
-- sex-based rights (Sabor): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; thin (only 1 evidence item on record)).
+- sex-based rights (Sabor): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 6 weeks ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/hr-5ca-*.csv): 1 of these 1 rest on speech readings.
 
 ## Party history
 
-- MOST: 16 May 2024 to 13 October 2026 (the Sabor's transcripts, seen in debate 93 time(s))
+- MOST: 16 May 2024 to 27 October 2026 (the Sabor's transcripts, seen in debate 94 time(s))
 
 ## Votes on our ground (2)
 

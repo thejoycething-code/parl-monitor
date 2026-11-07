@@ -14,12 +14,12 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## 5CA placement
 
-- marriage and family (Sabor): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-30; weak (automatic verdict, not signed off)).
+- marriage and family (Sabor): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
-- IDS: 29 January 2026 to 9 July 2026 (the Sabor's transcripts, seen in debate 23 time(s))
+- IDS: 29 January 2026 to 28 October 2026 (the Sabor's transcripts, seen in debate 24 time(s))
 
 ## Votes on our ground (3)
 

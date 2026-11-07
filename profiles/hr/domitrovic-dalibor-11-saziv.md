@@ -19,7 +19,7 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Party history
 
-- SDP: 16 May 2024 to 16 September 2026 (the Sabor's transcripts, seen in debate 31 time(s))
+- SDP: 16 May 2024 to 29 October 2026 (the Sabor's transcripts, seen in debate 32 time(s))
 
 ## Votes on our ground (12)
 
@@ -44,9 +44,9 @@ Every vote:
 | 21 Feb 2025 | for | SDP (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O RODILJNIM I RODITELJSKIM POTPORAMA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-rodiljnim-i-roditeljskim-17?t=152949&tid=213367) | marriage and family, tier 2 |
 | 21 Jun 2024 | for | SDP (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2022. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2022-godinu-4?t=146926&tid=212732) | sex-based rights, tier 2 |
 
-## Committees and groups (2)
+## Committees and groups (3)
 
-- **Committees:** Odbor za ratne veterane (Članovi); Odbor za regionalni razvoj i fondove Europske unije (Članovi).
+- **Committees:** Odbor za gospodarstvo (Članovi); Odbor za ratne veterane (Članovi); Odbor za regionalni razvoj i fondove Europske unije (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

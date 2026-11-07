@@ -41,7 +41,7 @@ Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nob
 - Who: [CAMPAIGNER: who brought it]; Hrvatski sabor
 - Stage: not yet debated (2026-10-31)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Sabor: HDZ 55, SDP 34, NZ 12, Možemo! 10, Most 7, DP 7, DOMINO 3, SDSS 3, NPS 2, Centar 2, HSLS 2, IDS 2, Drito 2, HSU 1, Hrvatski suverenisti 1, stranka Nezavisni 1, GLAS 1, DO i SIP 1, HNS 1, HSS 1, HDS 1, Dario Zurovec - NL 1.
+- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Sabor: HDZ 55, SDP 34, NZ 12, Možemo! 10, Most 7, DP 7, DOMINO 3, SDSS 3, NPS 2, Centar 2, HSLS 2, IDS 2, Drito 2, HSU 1, Hrvatski suverenisti 1, stranka Nezavisni 1, GLAS 1, DO i SIP 1, HNS 1, HSS 1, HDS 1, HPN 1.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -90,7 +90,7 @@ All members of the Hrvatski sabor (zastupnici).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Sabor: HDZ 55, SDP 34, NZ 12, Možemo! 10, Most 7, DP 7, DOMINO 3, SDSS 3, NPS 2, Centar 2, HSLS 2, IDS 2, Drito 2, HSU 1, Hrvatski suverenisti 1, stranka Nezavisni 1, GLAS 1, DO i SIP 1, HNS 1, HSS 1, HDS 1, Dario Zurovec - NL 1.
+1. **Vote arithmetic:** seats in the Sabor: HDZ 55, SDP 34, NZ 12, Možemo! 10, Most 7, DP 7, DOMINO 3, SDSS 3, NPS 2, Centar 2, HSLS 2, IDS 2, Drito 2, HSU 1, Hrvatski suverenisti 1, stranka Nezavisni 1, GLAS 1, DO i SIP 1, HNS 1, HSS 1, HDS 1, HPN 1.
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -177,3 +177,4 @@ Changelog:
 - 2026-10-21 tools/country_briefs.py refreshed by the builder
 - 2026-10-24 tools/country_briefs.py refreshed by the builder
 - 2026-10-31 tools/country_briefs.py refreshed by the builder
+- 2026-11-07 tools/country_briefs.py refreshed by the builder

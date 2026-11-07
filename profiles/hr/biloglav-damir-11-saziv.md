@@ -19,7 +19,7 @@ Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 ## Party history
 
 - DP: 16 May 2024 to 24 May 2024 (the Sabor's transcripts, seen in debate 2 time(s))
-- DOMINO: 3 December 2024 to 22 October 2026 (the Sabor's transcripts, seen in debate 72 time(s))
+- DOMINO: 3 December 2024 to 23 October 2026 (the Sabor's transcripts, seen in debate 73 time(s))
 
 ## Votes on our ground (11)
 

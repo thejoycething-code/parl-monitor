@@ -19,7 +19,7 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Party history
 
-- SDP: 16 May 2024 to 23 September 2026 (the Sabor's transcripts, seen in debate 53 time(s))
+- SDP: 16 May 2024 to 30 October 2026 (the Sabor's transcripts, seen in debate 54 time(s))
 
 ## Votes on our ground (9)
 
@@ -41,9 +41,9 @@ Every vote:
 | 21 Jun 2024 | for | SDP (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2022. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2022-godinu-4?t=146926&tid=212732) | sex-based rights, tier 2 |
 | 24 May 2024 | for | SDP (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2022. GODINU - podnositeljica: pravobraniteljica za djecu](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-djecu-za-2022-godinu-podnositeljica-4?t=145970&tid=212661) | parental rights and education, tier 2 |
 
-## Committees and groups (3)
+## Committees and groups (2)
 
-- **Committees:** Odbor za pravosuđe (Članovi); Odbor za unutarnju politiku i nacionalnu sigurnost (Članovi); Odbor za vanjsku politiku (Članovi).
+- **Committees:** Odbor za pravosuđe (Članovi); Odbor za vanjsku politiku (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
