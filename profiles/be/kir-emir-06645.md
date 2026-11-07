@@ -48,6 +48,13 @@ The latest 20:
 
 66 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 25 May 2018 | [Proposition de loi visant à modifier les lois antidiscrimination du 10 mai 2007 en vue d'augmenter les indemnisations des victimes de discr…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=3118) | 54/3118 | author | free speech and civil liberties |
+| 8 Jan 2018 | [Projet de loi relatif à la modification de la mention "divorcé(e)" et "veuf/veuve" dans les actes administratifs.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=2873) | 54/2873 | author | marriage and family |
+
 ## Notes
 
 - Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored. Senators (stored since 28 October 2026) carry the party the Dutch Wikipedia's list of the 2024-2029 Senate prints, as listed; the Senate's own site refuses programs, and its rare votes are not read.

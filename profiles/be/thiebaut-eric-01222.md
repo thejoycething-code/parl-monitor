@@ -14,7 +14,7 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 ## 5CA placement
 
 - abortion (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-08; weak (automatic verdict, not signed off)).
+- assisted dying (Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 3 weeks ago; strong (recorded vote, signed reading)).
 - conversion practices (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-20; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Kamer): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 8 years ago; neutral (spoke, no stance)).
 - marriage and family (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-04; weak (automatic verdict, not signed off)).
@@ -56,11 +56,14 @@ The latest 20:
 
 181 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (4)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 22 Jun 2026 | [Proposition de loi modifiant l'ancien Code civil afin de permettre aux futurs époux qui le désirent de célébrer leur mariage dans la commun…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1629) | 56/1629 | author | marriage and family |
+| 11 Jan 2022 | [Proposition de loi visant à introduire une formation contre le harcèlement et les violences sexuels dans la formation des agents de gardien…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=2415) | 55/2415 | author | prostitution and trafficking |
+| 8 Jan 2018 | [Projet de loi relatif à la modification de la mention "divorcé(e)" et "veuf/veuve" dans les actes administratifs.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=2873) | 54/2873 | author | marriage and family |
+| 7 Jan 2014 | [Proposition de loi modifiant le Code civil, relative à la modification de la mention "divorcé(e)" dans les actes administratifs.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=53&dossierID=3272) | 53/3272 | author | marriage and family |
 
 ## Committees and groups (13)
 

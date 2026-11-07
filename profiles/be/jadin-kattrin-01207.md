@@ -46,12 +46,24 @@ The latest 20:
 
 118 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (2)
+## Bills and items on our ground they authored or introduced (14)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 25 Apr 2019 | [Proposition de loi visant la reconnaissance légale du génocide arménien de 1915 et la sanction pénale de son négationnisme.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=3753) | 54/3753 | author | free speech and civil liberties |
+| 31 Jan 2019 | [Proposition de loi visant à optimiser la lutte contre les mariages et les cohabitations légales de complaisance ainsi que les reconnaissanc…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=3506) | 54/3506 | author | marriage and family |
+| 25 Oct 2017 | [Proposition de loi modifiant le Code civil en ce qui concerne la modification des mentions "divorcé(e)" et "veuf(ve)" dans les actes admini…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=2742) | 54/2742 | author | marriage and family |
+| 20 Jul 2016 | [Proposition de résolution relative à la mise en oeuvre, au contrôle et au suivi des objectifs de développement durable en ce qui concerne l…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=2040) | 54/2040 | author | abortion |
 | 23 May 2016 | [Proposition portant révision du Règlement de la Chambre instaurant l'interdiction du port ostensible de signes religieux dans le chef des m…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1844) | 54/1844 | author | religious freedom |
+| 18 Mar 2016 | [Proposition de résolution visant à promouvoir la prévention et la lutte contre les violences faites aux femmes, notamment par la ratificati…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1725) | 54/1725 | author | sex-based rights |
+| 12 May 2015 | [Proposition de loi modifiant la loi du 29 juin 1983 concernant l'obligation scolaire afin d'instaurer l'obligation scolaire a partir de l'â…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1086) | 54/1086 | author | parental rights and education |
+| 10 Dec 2014 | [Proposition de loi visant à créer une interdiction temporaire volontaire de sortie du territoire en cas de crainte de mariage forcé à l'étr…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=0701) | 54/701 | author | marriage and family |
+| 1 Dec 2010 | [Proposition de loi modifiant la loi du 29 juin 1983 concernant l'obligation scolaire afin d'instaurer l'obligation scolaire à partir de l'â…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=53&dossierID=0748) | 53/748 | author | parental rights and education |
+| 19 Nov 2010 | [Proposition de loi spéciale modifiant la loi spéciale du 8 août 1980 de réformes institutionnelles en vue d'une nouvelle répartition des co…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=53&dossierID=0636) | 53/636 | author | parental rights and education |
+| 21 Jan 2010 | [Proposition de résolution relative à la condamnation du mariage précoce des fillettes dans le monde.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=52&dossierID=2377) | 52/2377 | author | marriage and family |
+| 2 Oct 2009 | [Proposition de résolution relative à la condamnation du mariage forcé des fillettes au Yémen.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=52&dossierID=2180) | 52/2180 | author | marriage and family |
+| 5 May 2008 | [Proposition de loi spéciale modifiant la loi spéciale du 8 août 1980 de réformes institutionnelles en vue d'une nouvelle répartition des co…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=52&dossierID=1131) | 52/1131 | author | parental rights and education |
+| 11 Feb 2008 | [Proposition de loi supprimant l'application de la limitation dans le temps de la pension alimentaire aux pensions accordées avant l'entrée…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=52&dossierID=0789) | 52/789 | author | marriage and family |
 
 ## Notes
 

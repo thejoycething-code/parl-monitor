@@ -14,14 +14,14 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 ## 5CA placement
 
 - abortion (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-08; weak (automatic verdict, not signed off)).
+- assisted dying (Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 3 weeks ago; strong (recorded vote, signed reading)).
 - religious freedom (Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/be-5ca-*.csv).
 
-## Votes on our ground (11)
+## Votes on our ground (12)
 
-Recorded positions (11): “no” 7, “yes” 4.
-By area (every vote): abortion: “no” 1; assisted dying: “yes” 2, “no” 1; sex-based rights: “no” 3, “yes” 2; religious freedom: “no” 1; prostitution and trafficking: “no” 1.
+Recorded positions (12): “no” 8, “yes” 4.
+By area (every vote): abortion: “no” 1; assisted dying: “yes” 2, “no” 1; sex-based rights: “no” 3, “yes” 2; religious freedom: “no” 2; prostitution and trafficking: “no” 1.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2.
 
 Every vote:
@@ -33,6 +33,7 @@ Every vote:
 | 25 Jun 2026 | no | Anders. (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van de regelgeving met betrekking tot de vrijwil…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) · **watched** · **against us** (confirmed reading) · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | abortion |
 | 25 Jun 2026 | no | Anders. (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp houdende de eerste aanpassing van de Algemene uitgavenbegroting voor het begrotings…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) | prostitution and trafficking |
 | 4 Jun 2026 | yes | Anders. (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, teneinde de uitsluiting van de poging tot zelfdoding o…](https://www.lachambre.be/doc/PCRI/html/56/ip124x.html) | assisted dying |
+| 21 May 2026 | no | Anders. (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de politieke, veiligheids- en humanitaire situatie in Libanon (1514/1-3)…](https://www.lachambre.be/doc/PCRI/html/56/ip118x.html) | religious freedom |
 | 12 Mar 2026 | yes | Anders. (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van daders van seksuele mi…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | no | Anders. (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | no | Anders. (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
@@ -40,13 +41,14 @@ Every vote:
 | 26 Feb 2026 | no | Anders. (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Binnenlandse Zaken, Veiligheid, Migratie en Bestuurszaken van het wetsvoorstel betreffende d…](https://www.lachambre.be/doc/PCRI/html/56/ip095x.html) · **watched** · **with us** (confirmed reading) · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | religious freedom |
 | 18 Dec 2025 | yes | Anders. (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel teneinde vrouwenmoord in het Strafwetboek op te nemen (355/1-2…](https://www.lachambre.be/doc/PCRI/html/56/ip088x.html) | sex-based rights |
 
-## Bills and items on our ground they authored or introduced (7)
+## Bills and items on our ground they authored or introduced (8)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 6 Nov 2025 | [Proposition de résolution visant à renforcer l'accès à un avortement sûr et abordable en tant qu'élément des soins de santé.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1150) | 56/1150 | author | abortion, **watched** |
 | 2 Oct 2025 | [Proposition de résolution relative au rejet du règlement européen "Chat Control" (règlement CSAM).](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1071) | 56/1071 | author | free speech and civil liberties, **watched** |
 | 14 May 2025 | [Proposition de révision de la Constitution en vue d'y inscrire le droit en vigueur de fonder une famille, de se marier ou d'avoir un parten…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0894) | 56/894 | author | marriage and family |
+| 23 Oct 2024 | [Proposition de loi modifiant la loi relative à l'assurance obligatoire soins de santé et indemnités coordonnée le 14 juillet 1994 en ce qui…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0432) | 56/432 | author | religious freedom |
 | 4 Sep 2024 | [Proposition de loi modifiant la loi du 28 mai 2002 relative à l'euthanasie en vue d'étendre la déclaration anticipée d'euthanasie aux perso…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0183) | 56/183 | author | assisted dying, **watched** |
 | 22 Aug 2024 | [Proposition de loi relative à la gestation pour autrui.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0134) | 56/134 | author | surrogacy and embryology, **watched** |
 | 13 Aug 2024 | [Proposition de loi modifiant la loi du 6 juillet 2007 relative à la procréation médicalement assistée et à la destination des embryons surn…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0094) | 56/94 | author | surrogacy and embryology, **watched** |

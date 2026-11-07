@@ -49,11 +49,16 @@ The latest 20:
 
 165 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (6)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 24 Oct 2017 | [Projet de loi modifiant le Code des impôts sur les revenus 1992 en vue d'instaurer une réduction d'impôt pour les frais d'adoption.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=2740) | 54/2740 | author | marriage and family |
+| 9 Oct 2014 | [Projet de loi modifiant l'arrêté royal du 20 décembre 2006 instaurant les conditions d'octroi d'une allocation d'adoption en faveur des tra…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=0432) | 54/432 | author | marriage and family |
+| 25 Sep 2014 | [Proposition de loi modifiant la loi du 13 juin 1986 sur le prélèvement et la transplantation d'organes afin de permettre aux candidats cond…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=0339) | 54/339 | author | organ donation |
 | 25 Oct 2011 | [Proposition de loi modifiant la loi du 13 juin 1986 sur le prélèvement et la transplantation d'organes afin de permettre aux candidats cond…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=53&dossierID=1843) | 53/1843 | author | organ donation |
+| 4 May 2011 | [Proposition de loi complétant le Code pénal par des dispositions relatives à la commercialisation de la maternité de substitution et à la m…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=53&dossierID=1429) | 53/1429 | author | surrogacy and embryology |
+| 27 Jan 2011 | [Proposition de loi visant à promouvoir une objectivation du calcul de la pension alimentaire après divorce.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=53&dossierID=1133) | 53/1133 | author | marriage and family |
 
 ## Notes
 

@@ -14,19 +14,19 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 ## 5CA placement
 
 - abortion (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-08; weak (automatic verdict, not signed off)).
+- assisted dying (Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 3 weeks ago; strong (recorded vote, signed reading)).
 - conversion practices (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-20; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Kamer): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), last week; neutral (spoke, no stance)).
+- free speech and civil liberties (Kamer): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; neutral (spoke, no stance)).
 - marriage and family (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-04; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-05-02; weak (automatic verdict, not signed off)).
 - religious freedom (Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-21; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/be-5ca-*.csv): 1 of these 8 rest on speech readings.
 
-## Votes on our ground (74)
+## Votes on our ground (75)
 
-Recorded positions (74): “yes” 44, “no” 29, “abstain” 1.
-By area (every vote): abortion: “yes” 6, “no” 5; assisted dying: “yes” 6, “no” 4; gender medicine and children: “yes” 1; conversion practices: “yes” 1; sex-based rights: “yes” 12, “no” 11, “abstain” 1; free speech and civil liberties: “no” 2, “yes” 1; religious freedom: “yes” 3, “no” 1; marriage and family: “yes” 9, “no” 2; surrogacy and embryology: “yes” 6, “no” 3; prostitution and trafficking: “yes” 3, “no” 1; organ donation: “no” 3, “yes” 2.
+Recorded positions (75): “yes” 44, “no” 30, “abstain” 1.
+By area (every vote): abortion: “yes” 6, “no” 5; assisted dying: “yes” 6, “no” 4; gender medicine and children: “yes” 1; conversion practices: “yes” 1; sex-based rights: “yes” 12, “no” 11, “abstain” 1; free speech and civil liberties: “no” 2, “yes” 1; religious freedom: “yes” 3, “no” 2; marriage and family: “yes” 9, “no” 2; surrogacy and embryology: “yes” 6, “no” 3; prostitution and trafficking: “yes” 3, “no” 1; organ donation: “no” 3, “yes” 2.
 With us or against us, on the 8 recorded vote(s) with a verdict: with us 2, against us 6 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -38,6 +38,7 @@ The latest 20:
 | 25 Jun 2026 | no | PS (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van de regelgeving met betrekking tot de vrijwil…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) · **watched** · **against us** (confirmed reading) · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | abortion |
 | 25 Jun 2026 | no | PS (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp houdende de eerste aanpassing van de Algemene uitgavenbegroting voor het begrotings…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) | prostitution and trafficking |
 | 11 Jun 2026 | no | PS (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 15 december 1980 betreffende de toegang tot het gron…](https://www.lachambre.be/doc/PCRI/html/56/ip127x.html) | marriage and family |
+| 21 May 2026 | no | PS (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de politieke, veiligheids- en humanitaire situatie in Libanon (1514/1-3)…](https://www.lachambre.be/doc/PCRI/html/56/ip118x.html) | religious freedom |
 | 12 Mar 2026 | yes | PS (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van daders van seksuele mi…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | yes | PS (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | no | PS (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
@@ -52,11 +53,10 @@ The latest 20:
 | 21 Mar 2024 | yes | PS (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de arbeidswet van 16 maart 1971 en van de wet van 10 mei 2007 ter bestrijding van discriminatie tussen vrouw…](https://www.lachambre.be/doc/PCRI/html/55/ip295x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | surrogacy and embryology |
 | 1 Feb 2024 | yes | PS (as listed, not at the vote) | [Voorstel van resolutie waarbij wordt opgeroepen de herinnering aan het lot van de lgbtqia+'ers in België tijdens de Tweede Wereldoorlog bet…](https://www.lachambre.be/doc/PCRI/html/55/ip288x.html) | sex-based rights |
 | 14 Dec 2023 | yes | PS (as listed, not at the vote) | [Geheel van het voorstel van resolutie met betrekking tot de verlenging van het geboorte­verlof voor vaders en co-ouders bij de zieken­huis­…](https://www.lachambre.be/doc/PCRI/html/55/ip276x.html) | marriage and family |
-| 14 Dec 2023 | no | PS (as listed, not at the vote) | [Aangehouden amendement op het voorstel van resolutie met betrekking tot de verlenging van het geboorteverlof voor vaders en co-ouders bij d…](https://www.lachambre.be/doc/PCRI/html/55/ip276x.html) | marriage and family |
 
-54 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+55 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (8)
+## Bills and items on our ground they authored or introduced (15)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -66,8 +66,15 @@ The latest 20:
 | 20 Oct 2025 | [Proposition de révision visant à insérer un article 23bis protégeant les droits sexuels et reproductifs, en ce compris le droit à l'avortem…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1122) | 56/1122 | author | abortion, **watched** |
 | 1 Jul 2025 | [Proposition de loi visant à étendre le droit au congé parental aux parents d'accueil dans le cadre d'un placement familial de longue durée.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0964) | 56/964 | author | marriage and family |
 | 26 Mar 2025 | [Proposition de loi modifiant diverses dispositions législatives en vue d'assouplir les conditions pour recourir à l'interruption volontaire…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0822) | 56/822 | author | abortion, **watched** |
+| 26 Feb 2025 | [Proposition de loi modifiant l'arrêté royal du 11 juillet 2002 portant règlement général en matière de droit à l'intégration sociale, afin…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0760) | 56/760 | author | marriage and family |
 | 26 Aug 2024 | [Proposition de loi modifiant l'arrêté royal du 16 septembre 2013 fixant une intervention spécifique dans le coût des contraceptifs pour les…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0151) | 56/151 | author | abortion, **watched** |
 | 17 Jul 2024 | [Proposition de loi modifiant diverses dispositions législatives en vue d'assouplir les conditions pour recourir à l'interruption volontaire…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0035) | 56/35 | author | abortion, **watched** |
+| 11 Aug 2022 | [Proposition de résolution visant à permettre le recensement officiel des féminicides et la création d'un observatoire des féminicides en Be…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=2855) | 55/2855 | author | sex-based rights |
+| 11 Mar 2022 | [Proposition de loi modifiant le Code judiciaire en ce qui concerne l'octroi d'une assistance juridique gratuite aux victimes de la traite d…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=2568) | 55/2568 | author | prostitution and trafficking |
+| 6 Oct 2021 | [Proposition de loi visant à réprimer le "doxing".](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=2235) | 55/2235 | author | free speech and civil liberties |
+| 27 Sep 2021 | [Proposition de déclaration de révision de la Constitution visant à renforcer la primauté du droit positif sur toute prescription religieuse…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=2216) | 55/2216 | author | religious freedom |
+| 10 Mar 2021 | [Proposition de loi visant à modifier les lois anti-discrimination du 10 mai 2007 en vue de majorer les indemnisations en faveur des victime…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=1846) | 55/1846 | author | free speech and civil liberties |
+| 4 Dec 2019 | [Proposition de loi visant à inscrire le féminicide dans le Code pénal.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=0846) | 55/846 | author | sex-based rights |
 
 ## Committees and groups (16)
 

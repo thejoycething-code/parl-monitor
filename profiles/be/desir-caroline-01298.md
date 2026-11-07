@@ -14,15 +14,15 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 ## 5CA placement
 
 - abortion (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Kamer): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; thin (only 1 evidence item on record)).
+- assisted dying (Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 3 weeks ago; strong (recorded vote, signed reading)).
 - marriage and family (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-04; weak (automatic verdict, not signed off)).
 - religious freedom (Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/be-5ca-*.csv): 1 of these 4 rest on speech readings.
+- From the sheets (data/5ca/be-5ca-*.csv).
 
-## Votes on our ground (9)
+## Votes on our ground (10)
 
-Recorded positions (9): “no” 5, “yes” 4.
-By area (every vote): abortion: “no” 1; assisted dying: “yes” 2; sex-based rights: “no” 1; religious freedom: “no” 1; marriage and family: “yes” 2, “no” 1; prostitution and trafficking: “no” 1.
+Recorded positions (10): “no” 6, “yes” 4.
+By area (every vote): abortion: “no” 1; assisted dying: “yes” 2; sex-based rights: “no” 1; religious freedom: “no” 2; marriage and family: “yes” 2, “no” 1; prostitution and trafficking: “no” 1.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 1, against us 3 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
@@ -34,12 +34,13 @@ Every vote:
 | 25 Jun 2026 | no | PS (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van de regelgeving met betrekking tot de vrijwil…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) · **watched** · **against us** (confirmed reading) · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | abortion |
 | 25 Jun 2026 | no | PS (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp houdende de eerste aanpassing van de Algemene uitgavenbegroting voor het begrotings…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) | prostitution and trafficking |
 | 11 Jun 2026 | no | PS (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 15 december 1980 betreffende de toegang tot het gron…](https://www.lachambre.be/doc/PCRI/html/56/ip127x.html) | marriage and family |
+| 21 May 2026 | no | PS (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de politieke, veiligheids- en humanitaire situatie in Libanon (1514/1-3)…](https://www.lachambre.be/doc/PCRI/html/56/ip118x.html) | religious freedom |
 | 26 Feb 2026 | no | PS (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Binnenlandse Zaken, Veiligheid, Migratie en Bestuurszaken van het wetsvoorstel betreffende d…](https://www.lachambre.be/doc/PCRI/html/56/ip095x.html) · **watched** · **with us** (confirmed reading) · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | religious freedom |
 | 18 Dec 2025 | no | PS (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel teneinde vrouwenmoord in het Strafwetboek op te nemen (355/1-2…](https://www.lachambre.be/doc/PCRI/html/56/ip088x.html) | sex-based rights |
 | 4 Dec 2025 | yes | PS (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het Burgerlijk Wetboek, teneinde bij een echtscheiding de mogelijkheden tot toewijzing van de gezinswoning t…](https://www.lachambre.be/doc/PCRI/html/56/ip080x.html) | marriage and family |
 | 4 Dec 2025 | yes | PS (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Sociale Zaken, Werk en Pensioenen van het voorstel van resolutie betreffende de overdraagbaa…](https://www.lachambre.be/doc/PCRI/html/56/ip080x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 
-## Bills and items on our ground they authored or introduced (12)
+## Bills and items on our ground they authored or introduced (18)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -51,10 +52,16 @@ Every vote:
 | 20 Oct 2025 | [Proposition de révision visant à insérer un article 23bis protégeant les droits sexuels et reproductifs, en ce compris le droit à l'avortem…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1122) | 56/1122 | author | abortion, **watched** |
 | 1 Jul 2025 | [Proposition de loi visant à étendre le droit au congé parental aux parents d'accueil dans le cadre d'un placement familial de longue durée.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0964) | 56/964 | author | marriage and family |
 | 26 Mar 2025 | [Proposition de loi modifiant diverses dispositions législatives en vue d'assouplir les conditions pour recourir à l'interruption volontaire…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0822) | 56/822 | author | abortion, **watched** |
+| 26 Feb 2025 | [Proposition de loi modifiant l'arrêté royal du 11 juillet 2002 portant règlement général en matière de droit à l'intégration sociale, afin…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0760) | 56/760 | author | marriage and family |
 | 24 Feb 2025 | [Proposition de loi modifiant l'arrêté royal du 16 septembre 2013 fixant une intervention spécifique dans le coût des contraceptifs pour les…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0749) | 56/749 | author | abortion, **watched** |
 | 11 Oct 2024 | [Proposition de loi modifiant la loi coordonnée du 10 mai 2015 relative à l'exercice des professions des soins de santé, afin de permettre l…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0368) | 56/368 | author | abortion, **watched** |
+| 10 Sep 2024 | [Proposition de loi modifiant la loi du 29 juin 1983 concernant l'obligation scolaire, en vue d'abaisser l'âge du début de l'obligation scol…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0208) | 56/208 | author | parental rights and education |
 | 26 Aug 2024 | [Proposition de loi modifiant l'arrêté royal du 16 septembre 2013 fixant une intervention spécifique dans le coût des contraceptifs pour les…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0151) | 56/151 | author | abortion, **watched** |
 | 17 Jul 2024 | [Proposition de loi modifiant diverses dispositions législatives en vue d'assouplir les conditions pour recourir à l'interruption volontaire…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0035) | 56/35 | author | abortion, **watched** |
+| 16 Jul 2019 | [Proposition de loi modifiant diverses dispositions législatives en vue d'assouplir les conditions pour recourir à l'interruption volontaire…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=0158) | 55/158 | author | abortion |
+| 9 Jul 2019 | [Proposition de loi modifiant la loi du 28 mai 2002 relative à l'euthanasie et la loi coordonnée du 10 juillet 2008 sur les hôpitaux et autr…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=0049) | 55/49 | author | assisted dying |
+| 9 Jul 2019 | [Proposition de loi modifiant la loi du 28 mai 2002 relative à l'euthanasie et fixant un délai, dans le chef du médecin, pour répondre à une…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=0048) | 55/48 | author | assisted dying |
+| 9 Jul 2019 | [Proposition de loi modifiant les lois coordonnées du 10 mai 2015 relatives à l'exercice des professions des soins de santé, afin de permett…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=0047) | 55/47 | author | abortion |
 
 ## Committees and groups (8)
 

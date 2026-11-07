@@ -14,16 +14,16 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 ## 5CA placement
 
 - abortion (Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-08; weak (automatic verdict, not signed off)).
+- assisted dying (Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 3 weeks ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-05-02; weak (automatic verdict, not signed off)).
 - religious freedom (Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-21; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/be-5ca-*.csv).
 
-## Votes on our ground (65)
+## Votes on our ground (66)
 
-Recorded positions (65): “yes” 41, “abstain” 14, “no” 10.
-By area (every vote): abortion: “yes” 5, “no” 4, “abstain” 2; assisted dying: “yes” 9, “abstain” 1, “no” 1; gender medicine and children: “abstain” 1; conversion practices: “abstain” 1; sex-based rights: “yes” 8, “abstain” 4, “no” 3; free speech and civil liberties: “abstain” 2, “yes” 1; religious freedom: “no” 2, “yes” 2; marriage and family: “yes” 8, “abstain” 2; surrogacy and embryology: “yes” 7, “abstain” 2; prostitution and trafficking: “yes” 3, “abstain” 1; organ donation: “yes” 4, “abstain” 1.
+Recorded positions (66): “yes” 42, “abstain” 14, “no” 10.
+By area (every vote): abortion: “yes” 5, “no” 4, “abstain” 2; assisted dying: “yes” 9, “abstain” 1, “no” 1; gender medicine and children: “abstain” 1; conversion practices: “abstain” 1; sex-based rights: “yes” 8, “abstain” 4, “no” 3; free speech and civil liberties: “abstain” 2, “yes” 1; religious freedom: “yes” 3, “no” 2; marriage and family: “yes” 8, “abstain” 2; surrogacy and embryology: “yes” 7, “abstain” 2; prostitution and trafficking: “yes” 3, “abstain” 1; organ donation: “yes” 4, “abstain” 1.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 2, against us 4 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -36,6 +36,7 @@ The latest 20:
 | 25 Jun 2026 | yes | VB (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp houdende de eerste aanpassing van de Algemene uitgavenbegroting voor het begrotings…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) | prostitution and trafficking |
 | 11 Jun 2026 | yes | VB (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 15 december 1980 betreffende de toegang tot het gron…](https://www.lachambre.be/doc/PCRI/html/56/ip127x.html) | marriage and family |
 | 4 Jun 2026 | yes | VB (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, teneinde de uitsluiting van de poging tot zelfdoding o…](https://www.lachambre.be/doc/PCRI/html/56/ip124x.html) | assisted dying |
+| 21 May 2026 | yes | VB (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de politieke, veiligheids- en humanitaire situatie in Libanon (1514/1-3)…](https://www.lachambre.be/doc/PCRI/html/56/ip118x.html) | religious freedom |
 | 26 Feb 2026 | no | VB (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Binnenlandse Zaken, Veiligheid, Migratie en Bestuurszaken van het wetsvoorstel betreffende d…](https://www.lachambre.be/doc/PCRI/html/56/ip095x.html) · **watched** · **with us** (confirmed reading) · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | religious freedom |
 | 18 Dec 2025 | yes | VB (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel teneinde vrouwenmoord in het Strafwetboek op te nemen (355/1-2…](https://www.lachambre.be/doc/PCRI/html/56/ip088x.html) | sex-based rights |
 | 2 May 2024 | yes | VB (as listed, not at the vote) | [Wetsontwerp houdende bepalingen betreffende sekswerk onder arbeidsovereenkomst (3926/3); on: Wetsontwerp houdende bepalingen betreffende se…](https://www.lachambre.be/doc/PCRI/html/55/ip304x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | prostitution and trafficking |
@@ -49,9 +50,8 @@ The latest 20:
 | 16 Nov 2023 | yes | VB (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp tot wijziging van de wet van 21 augustus 2008 houdende oprichting en organisatie va…](https://www.lachambre.be/doc/PCRI/html/55/ip271x.html) | free speech and civil liberties |
 | 16 Nov 2023 | abstain | VB (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp tot wijziging van de wet van 21 augustus 2008 houdende oprichting en organisatie va…](https://www.lachambre.be/doc/PCRI/html/55/ip271x.html) | free speech and civil liberties |
 | 9 Nov 2023 | no | VB (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Binnenlandse Zaken, Veiligheid, Migratie en Bestuurszaken van het wetsvoorstel betreffende d…](https://www.lachambre.be/doc/PCRI/html/55/ip269x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
-| 26 Oct 2023 | yes | VB (as listed, not at the vote) | [Wetsontwerp tot wijziging van de wet van 13 juni 1986 betreffende het wegnemen en transplanteren van organen (3565/1); on: Wetsontwerp tot…](https://www.lachambre.be/doc/PCRI/html/55/ip268x.html) | organ donation |
 
-45 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+46 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (7)
 

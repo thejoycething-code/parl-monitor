@@ -48,11 +48,20 @@ The latest 20:
 
 146 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (10)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 11 Oct 2018 | [Proposition de résolution relative à la politique de coopération belge au développement en vue de réaliser les objectifs de développement d…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=3320) | 54/3320 | author | sex-based rights |
+| 2 May 2017 | [Proposition de résolution concernant à la ségrégation ciblée à l'encontre des métis issus de la colonisation belge et ses conséquences dram…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=2450) | 54/2450 | author | marriage and family |
+| 10 Jan 2017 | [Proposition de résolution relative aux développements récents en Pologne et à la défense des valeurs et fondements européens, en particulie…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=2251) | 54/2251 | author | free speech and civil liberties |
+| 17 Nov 2014 | [Proposition de résolution relative à la lutte contre les mariages précoces et forcés dans le monde et plus particulièrement dans les pays p…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=0630) | 54/630 | author | marriage and family |
+| 24 Oct 2014 | [Proposition de loi modifiant la loi du 8 avril 1965 relative à la protection de la jeunesse, à la prise en charge des mineurs ayant commis…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=0516) | 54/516 | author | parental rights and education |
 | 19 Feb 2014 | [Proposition de résolution visant à lutter contre la discrimination à l'égard de la communauté LGBT en Ouganda.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=53&dossierID=3385) | 53/3385 | author | sex-based rights |
+| 8 May 2013 | [Proposition de résolution relative à la santé et aux droits sexuels et reproductifs dans le cadre des Objectifs du Millénaire pour le dével…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=53&dossierID=2801) | 53/2801 | author | abortion |
+| 1 Jul 2009 | [Proposition de résolution relative à une amélioration de l'offre de soins palliatifs en vue d'une meilleure adéquation aux besoins.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=52&dossierID=2087) | 52/2087 | author | assisted dying |
+| 5 Feb 2009 | [Proposition de résolution relative à une amélioration de l'offre de soins palliatifs en vue d'une meilleure adéquation aux besoins.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=52&dossierID=1796) | 52/1796 | author | assisted dying |
+| 12 Dec 2008 | [Proposition de résolution relative aux féminicides en Amérique centrale et au Mexique.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=52&dossierID=1677) | 52/1677 | author | sex-based rights |
 
 ## Notes
 

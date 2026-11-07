@@ -51,13 +51,17 @@ The latest 20:
 
 140 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (3)
+## Bills and items on our ground they authored or introduced (7)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 6 Feb 2019 | [Projet de loi instaurant un congé de paternité et de naissance en faveur des travailleurs indépendants.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=3532) | 54/3532 | author | marriage and family |
+| 18 Jul 2018 | [Proposition de loi modifiant la loi du 22 janvier 1985 de redressement contenant des dispositions sociales, visant à ouvrir le droit à un c…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=3243) | 54/3243 | author | marriage and family |
+| 9 Nov 2016 | [Proposition de loi modifiant le Code civil en vue d'instaurer l'égalité de l'homme et de la femme dans le mode de transmission du nom à l'e…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=2145) | 54/2145 | author | sex-based rights |
 | 13 May 2016 | [Proposition de loi modifiant la loi du 28 mai 2002 relative à l'euthanasie, visant à l'obligation de renvoi vers un autre médecin en cas d'…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1832) | 54/1832 | author | assisted dying |
 | 13 May 2016 | [Proposition de loi modifiant la loi du 28 mai 2002 relative à l'euthanasie, en ce qui concerne la suppression de la durée de validité de la…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1830) | 54/1830 | author | assisted dying |
+| 7 May 2015 | [Proposition de loi modifiant la loi du 29 juin 1983 concernant l'obligation scolaire abaissant l'âge du début de l'obligation scolaire à 5…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1075) | 54/1075 | author | parental rights and education |
+| 19 Jan 2015 | [Proposition de loi modifiant la loi du 14 juin 2002 relative aux soins palliatifs, visant à améliorer la notion de "soins palliatifs" et l'…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=0805) | 54/805 | author | assisted dying |
 
 ## Notes
 

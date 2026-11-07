@@ -14,15 +14,15 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 ## 5CA placement
 
 - abortion (Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-08; weak (automatic verdict, not signed off)).
+- assisted dying (Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 3 weeks ago; strong (recorded vote, signed reading)).
 - marriage and family (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-04; weak (automatic verdict, not signed off)).
 - religious freedom (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/be-5ca-*.csv).
 
-## Votes on our ground (40)
+## Votes on our ground (41)
 
-Recorded positions (40): “yes” 23, “no” 15, “abstain” 2.
-By area (every vote): abortion: “yes” 3, “no” 1; assisted dying: “yes” 5, “no” 2, “abstain” 1; gender medicine and children: “yes” 1; sex-based rights: “no” 7, “yes” 5; religious freedom: “yes” 3; marriage and family: “yes” 6, “abstain” 1, “no” 1; surrogacy and embryology: “no” 3, “yes” 3, “abstain” 1; prostitution and trafficking: “no” 1; organ donation: “no” 3, “yes” 2.
+Recorded positions (41): “yes” 23, “no” 16, “abstain” 2.
+By area (every vote): abortion: “yes” 3, “no” 1; assisted dying: “yes” 5, “no” 2, “abstain” 1; gender medicine and children: “yes” 1; sex-based rights: “no” 7, “yes” 5; religious freedom: “yes” 3, “no” 1; marriage and family: “yes” 6, “abstain” 1, “no” 1; surrogacy and embryology: “no” 3, “yes” 3, “abstain” 1; prostitution and trafficking: “no” 1; organ donation: “no” 3, “yes” 2.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 1, against us 3 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -35,6 +35,7 @@ The latest 20:
 | 25 Jun 2026 | no | cd&v (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp houdende de eerste aanpassing van de Algemene uitgavenbegroting voor het begrotings…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) | prostitution and trafficking |
 | 11 Jun 2026 | no | cd&v (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 15 december 1980 betreffende de toegang tot het gron…](https://www.lachambre.be/doc/PCRI/html/56/ip127x.html) | marriage and family |
 | 4 Jun 2026 | yes | cd&v (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, teneinde de uitsluiting van de poging tot zelfdoding o…](https://www.lachambre.be/doc/PCRI/html/56/ip124x.html) | assisted dying |
+| 21 May 2026 | no | cd&v (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de politieke, veiligheids- en humanitaire situatie in Libanon (1514/1-3)…](https://www.lachambre.be/doc/PCRI/html/56/ip118x.html) | religious freedom |
 | 12 Mar 2026 | yes | cd&v (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van daders van seksuele mi…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | no | cd&v (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | no | cd&v (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
@@ -48,11 +49,10 @@ The latest 20:
 | 17 Feb 2022 | no | cd&v (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende bepalingen betreffende menselijk lichaamsmateriaal en embryo's en gamet…](https://www.lachambre.be/doc/PCRI/html/55/ip164x.html) | surrogacy and embryology, organ donation |
 | 17 Feb 2022 | no | cd&v (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende bepalingen betreffende menselijk lichaamsmateriaal en embryo's en gamet…](https://www.lachambre.be/doc/PCRI/html/55/ip164x.html) | surrogacy and embryology, organ donation |
 | 9 Dec 2021 | yes | cd&v (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Grondwet en Institutionele Vernieuwing van het voorstel tot herziening van artikel 7bis van…](https://www.lachambre.be/doc/PCRI/html/55/ip146x.html) | religious freedom |
-| 28 Oct 2021 | yes | cd&v (as listed, not at the vote) | [Wetsontwerp houdende instemming met het Verdrag van de Raad van Europa tegen de handel in menselijke organen, gedaan te Santiago de Compost…](https://www.lachambre.be/doc/PCRI/html/55/ip137x.html) | organ donation |
 
-20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+21 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (7)
+## Bills and items on our ground they authored or introduced (10)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -61,8 +61,11 @@ The latest 20:
 | 3 Apr 2025 | [Proposition de loi accordant le droit au congé parental aux parents d'accueil dans le cadre du placement familial de longue durée.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0847) | 56/847 | author | marriage and family |
 | 9 Sep 2024 | [Proposition de loi modifiant l'ancien Code civil en ce qui concerne l'élargissement de la présomption de paternité et de comaternité aux co…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0204) | 56/204 | author | marriage and family, **watched** |
 | 28 Aug 2024 | [Proposition de loi modifiant diverses dispositions en vue d'améliorer la reconnaissance et le soutien des parents d'enfants nés sans vie et…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0170) | 56/170 | author | abortion, **watched** |
+| 28 Aug 2024 | [Proposition de résolution relative à la prise de mesures concrètes pour offrir réparation aux victimes d'adoptions internationales illégale…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0163) | 56/163 | author | marriage and family |
 | 27 Aug 2024 | [Proposition de loi modifiant la réglementation concernant les enfants nés sans vie.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0153) | 56/153 | author | abortion, **watched** |
 | 18 Jul 2024 | [Proposition de loi modifiant l'arrêté royal du 16 septembre 2013 fixant une intervention spécifique dans le coût des contraceptifs pour les…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0060) | 56/60 | author | abortion, **watched** |
+| 12 Feb 2020 | [Proposition de loi modifiant diverses dispositions relatives à l'interruption de grossesse.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=1012) | 55/1012 | author | abortion |
+| 14 Jan 2020 | [Proposition de loi modifiant la réglementation concernant les enfants nés sans vie.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=0934) | 55/934 | author | abortion |
 
 ## Committees and groups (10)
 

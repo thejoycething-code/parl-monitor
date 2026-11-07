@@ -50,6 +50,20 @@ The latest 20:
 
 114 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Bills and items on our ground they authored or introduced (9)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 25 May 2018 | [Proposition de loi visant à modifier les lois antidiscrimination du 10 mai 2007 en vue d'augmenter les indemnisations des victimes de discr…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=3118) | 54/3118 | author | free speech and civil liberties |
+| 31 May 2016 | [Proposition de loi visant à sortir l'interruption volontaire de grossesse du Code pénal et à l'introduire au sein de la loi du 22 août 2002…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1867) | 54/1867 | author | abortion |
+| 13 Apr 2016 | [Proposition de loi modifiant les lois coordonnées du 10 mai 2015 relatives à l'exercice des professions des soins de santé, afin de permett…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1759) | 54/1759 | author | abortion |
+| 23 Feb 2016 | [Proposition de loi modifiant la loi du 28 mai 2002 relative à l'euthanasie et fixant un délai, dans le chef du médecin, pour répondre à une…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1677) | 54/1677 | author | assisted dying |
+| 23 Feb 2016 | [Proposition de loi modifiant la loi du 28 mai 2002 relative à l'euthanasie et la loi coordonnée du 10 juillet 2008 sur les hôpitaux et autr…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1676) | 54/1676 | author | assisted dying |
+| 23 Feb 2016 | [Proposition de loi modifiant la loi du 28 mai 2002 relative à l'euthanasie, visant à supprimer la durée de validité limitée à 5 ans de la d…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1675) | 54/1675 | author | assisted dying |
+| 3 Sep 2014 | [Proposition de résolution visant à réaffirmer le principe d'égalité entre les femmes et les hommes et la nécessité de poursuivre sa mise en…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=0228) | 54/228 | author | sex-based rights |
+| 21 Jan 2011 | [Proposition de loi instituant une banque de données et élargissant les compétences des postes consulaires en vue de lutter contre les maria…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=53&dossierID=1102) | 53/1102 | author | marriage and family |
+| 29 Oct 2010 | [Proposition de résolution visant à lutter contre l'écart salarial entre les femmes et les hommes à travers l'utilisation de systèmes analyt…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=53&dossierID=0512) | 53/512 | author | sex-based rights |
+
 ## Notes
 
 - Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored. Senators (stored since 28 October 2026) carry the party the Dutch Wikipedia's list of the 2024-2029 Senate prints, as listed; the Senate's own site refuses programs, and its rare votes are not read.

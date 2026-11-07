@@ -51,12 +51,17 @@ The latest 20:
 
 105 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (2)
+## Bills and items on our ground they authored or introduced (7)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 31 Jan 2019 | [Proposition de loi visant à optimiser la lutte contre les mariages et les cohabitations légales de complaisance ainsi que les reconnaissanc…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=3506) | 54/3506 | author | marriage and family |
 | 23 May 2016 | [Proposition portant révision du Règlement de la Chambre instaurant l'interdiction du port ostensible de signes religieux dans le chef des m…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1845) | 54/1845 | author | religious freedom |
 | 23 May 2016 | [Proposition portant révision du Règlement de la Chambre instaurant l'interdiction du port ostensible de signes religieux dans le chef des m…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1844) | 54/1844 | author | religious freedom |
+| 10 Dec 2014 | [Proposition de loi visant à créer une interdiction temporaire volontaire de sortie du territoire en cas de crainte de mariage forcé à l'étr…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=0701) | 54/701 | author | marriage and family |
+| 26 Nov 2014 | [Proposition de résolution visant au respect de la liberté religieuse et à la lutte contre le radicalisme dans les établissements pénitentia…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=0662) | 54/662 | author | religious freedom |
+| 28 Oct 2014 | [Projet de loi modifiant le Code civil, le Code de droit international privé, le Code consulaire, la loi du 5 mai 2014 portant établissement…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=0538) | 54/538 | author | marriage and family |
+| 16 Jul 2014 | [Proposition de loi modifiant le Code électoral en vue d'interdire le port de signes convictionnels par les membres des bureaux électoraux.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=0081) | 54/81 | author | religious freedom |
 
 ## Notes
 

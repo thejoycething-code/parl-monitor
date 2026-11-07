@@ -50,11 +50,22 @@ The latest 20:
 
 81 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (12)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 20 Dec 2018 | [Projet de loi modifiant l'arrêté royal du 16 septembre 2013 fixant une intervention spécifique dans le coût des contraceptifs pour les femm…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=3439) | 54/3439 | author | abortion |
+| 25 May 2018 | [Proposition de loi visant à modifier les lois antidiscrimination du 10 mai 2007 en vue d'augmenter les indemnisations des victimes de discr…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=3118) | 54/3118 | author | free speech and civil liberties |
+| 9 Mar 2018 | [Proposition de loi modifiant le Code électoral en vue de promouvoir l'inscription comme donneur d'organes dans les bureaux de votes lors de…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=2983) | 54/2983 | author | organ donation |
+| 5 Mar 2018 | [Proposition de résolution visant à améliorer le congé parental afin de tendre vers une meilleure égalité entre les hommes et les femmes.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=2968) | 54/2968 | author | marriage and family |
+| 23 Jun 2017 | [Proposition de résolution visant à reconnaître le droit à l'autodétermination et à la santé des personnes transgenres.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=2556) | 54/2556 | author | gender medicine and children, sex-based rights |
+| 27 Apr 2017 | [Proposition de loi modifiant la loi du 13 juin 1986 sur le prélèvement et la transplantation d'organes en vue d'adapter aux technologies mo…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=2445) | 54/2445 | author | organ donation |
+| 20 Apr 2017 | [Proposition de résolution visant à reconnaître le droit à l'autodétermination des personnes trans et à permettre une adaptation de la légis…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=2424) | 54/2424 | author | gender medicine and children |
+| 19 Apr 2017 | [Proposition de résolution relative aux violences potentielles envers les personnes LGBTQI en Tchétchénie.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=2421) | 54/2421 | author | sex-based rights |
+| 13 Apr 2016 | [Proposition de loi modifiant les lois coordonnées du 10 mai 2015 relatives à l'exercice des professions des soins de santé, afin de permett…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1759) | 54/1759 | author | abortion |
+| 23 Feb 2016 | [Proposition de loi modifiant la loi du 28 mai 2002 relative à l'euthanasie, visant à supprimer la durée de validité limitée à 5 ans de la d…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1675) | 54/1675 | author | assisted dying |
+| 29 Apr 2015 | [Projet de loi modifiant la loi du 14 juin 2002 relative aux soins palliatifs en vue d'élargir la définition des soins palliatifs.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1051) | 54/1051 | author | assisted dying |
+| 3 Sep 2014 | [Proposition de résolution visant à réaffirmer le principe d'égalité entre les femmes et les hommes et la nécessité de poursuivre sa mise en…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=0228) | 54/228 | author | sex-based rights |
 
 ## Notes
 

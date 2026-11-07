@@ -51,6 +51,14 @@ The latest 20:
 
 57 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Bills and items on our ground they authored or introduced (3)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 30 Nov 2010 | [Proposition de loi modifiant les lois coordonnées du 19 décembre 1939 relatives aux allocations familiales pour travailleurs salariés et l'…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=53&dossierID=0737) | 53/737 | author | marriage and family |
+| 21 Jan 2008 | [Proposition de loi instaurant un congé d'adoption pour les travailleurs salariés et les travailleurs indépendants.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=52&dossierID=0710) | 52/710 | author | marriage and family |
+| 16 Jan 2008 | [Proposition de loi modifiant l'arrêté royal relatif à l'introduction d'un droit au congé parental dans le cadre d'une interruption de la ca…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=52&dossierID=0692) | 52/692 | author | marriage and family |
+
 ## Notes
 
 - Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored. Senators (stored since 28 October 2026) carry the party the Dutch Wikipedia's list of the 2024-2029 Senate prints, as listed; the Senate's own site refuses programs, and its rare votes are not read.

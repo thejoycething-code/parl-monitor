@@ -50,6 +50,14 @@ The latest 20:
 
 108 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Bills and items on our ground they authored or introduced (3)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 4 Jul 2018 | [Proposition de loi visant à sortir l'interruption volontaire de grossesse du Code pénal.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=3215) | 54/3215 | author | abortion |
+| 8 Jun 2017 | [Proposition de loi dépénalisant l'avortement et actualisant la loi relative à l'interruption volontaire de grossesse.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=2518) | 54/2518 | author | abortion |
+| 19 Apr 2017 | [Proposition de résolution relative aux violences potentielles envers les personnes LGBTQI en Tchétchénie.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=2421) | 54/2421 | author | sex-based rights |
+
 ## Notes
 
 - Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored. Senators (stored since 28 October 2026) carry the party the Dutch Wikipedia's list of the 2024-2029 Senate prints, as listed; the Senate's own site refuses programs, and its rare votes are not read.

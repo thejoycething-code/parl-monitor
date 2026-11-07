@@ -14,17 +14,17 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 ## 5CA placement
 
 - abortion (Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-08; weak (automatic verdict, not signed off)).
+- assisted dying (Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 3 weeks ago; strong (recorded vote, signed reading)).
 - conversion practices (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-20; weak (automatic verdict, not signed off)).
 - marriage and family (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-04; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-05-02; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-21; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/be-5ca-*.csv).
 
-## Votes on our ground (124)
+## Votes on our ground (125)
 
-Recorded positions (124): “yes” 80, “no” 42, “abstain” 2.
-By area (every vote): abortion: “yes” 5, “no” 4; assisted dying: “no” 18, “yes” 8; gender medicine and children: “yes” 2; conversion practices: “yes” 1; sex-based rights: “yes” 15, “no” 8; parental rights and education: “yes” 3, “no” 1; free speech and civil liberties: “yes” 3, “no” 2; religious freedom: “abstain” 2; marriage and family: “yes” 28, “no” 3; surrogacy and embryology: “yes” 3; prostitution and trafficking: “yes” 9, “no” 1; organ donation: “yes” 6, “no” 5.
+Recorded positions (125): “yes” 80, “no” 43, “abstain” 2.
+By area (every vote): abortion: “yes” 5, “no” 4; assisted dying: “no” 18, “yes” 8; gender medicine and children: “yes” 2; conversion practices: “yes” 1; sex-based rights: “yes” 15, “no” 8; parental rights and education: “yes” 3, “no” 1; free speech and civil liberties: “yes” 3, “no” 2; religious freedom: “abstain” 2, “no” 1; marriage and family: “yes” 28, “no” 3; surrogacy and embryology: “yes” 3; prostitution and trafficking: “yes” 9, “no” 1; organ donation: “yes” 6, “no” 5.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 1, against us 5 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -37,6 +37,7 @@ The latest 20:
 | 25 Jun 2026 | no | MR (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp houdende de eerste aanpassing van de Algemene uitgavenbegroting voor het begrotings…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) | prostitution and trafficking |
 | 11 Jun 2026 | no | MR (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 15 december 1980 betreffende de toegang tot het gron…](https://www.lachambre.be/doc/PCRI/html/56/ip127x.html) | marriage and family |
 | 4 Jun 2026 | yes | MR (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, teneinde de uitsluiting van de poging tot zelfdoding o…](https://www.lachambre.be/doc/PCRI/html/56/ip124x.html) | assisted dying |
+| 21 May 2026 | no | MR (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de politieke, veiligheids- en humanitaire situatie in Libanon (1514/1-3)…](https://www.lachambre.be/doc/PCRI/html/56/ip118x.html) | religious freedom |
 | 12 Mar 2026 | yes | MR (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van daders van seksuele mi…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | no | MR (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | no | MR (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
@@ -50,17 +51,35 @@ The latest 20:
 | 18 Apr 2024 | no | MR (as listed, not at the vote) | [Aangehouden amendement en artikel van het wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, wat de uitsl…](https://www.lachambre.be/doc/PCRI/html/55/ip300x.html) | assisted dying |
 | 21 Mar 2024 | yes | MR (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de arbeidswet van 16 maart 1971 en van de wet van 10 mei 2007 ter bestrijding van discriminatie tussen vrouw…](https://www.lachambre.be/doc/PCRI/html/55/ip295x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | surrogacy and embryology |
 | 1 Feb 2024 | yes | MR (as listed, not at the vote) | [Voorstel van resolutie waarbij wordt opgeroepen de herinnering aan het lot van de lgbtqia+'ers in België tijdens de Tweede Wereldoorlog bet…](https://www.lachambre.be/doc/PCRI/html/55/ip288x.html) | sex-based rights |
-| 14 Dec 2023 | yes | MR (as listed, not at the vote) | [Geheel van het voorstel van resolutie met betrekking tot de verlenging van het geboorte­verlof voor vaders en co-ouders bij de zieken­huis­…](https://www.lachambre.be/doc/PCRI/html/55/ip276x.html) | marriage and family |
 
-104 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+105 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (3)
+## Bills and items on our ground they authored or introduced (23)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 21 Oct 2024 | [Proposition de loi modifiant le Code électoral en vue d'interdire le port de signes convictionnels ostensibles par les membres des bureaux…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0429) | 56/429 | author | religious freedom, **watched** |
 | 21 Oct 2024 | [Proposition de loi LIGNE ("Libertés Individuelles Garanties par la Neutralité de l'État") visant à assurer la neutralité et l'impartialité…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0428) | 56/428 | author | religious freedom, **watched** |
-| 23 Feb 2009 | [Proposition de loi modifiant, en ce qui concerne le congé pour soins palliatifs, l'arrêté royal du 2 janvier 1991 relatif à l'octroi d'allo…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=52&dossierID=1839) | 52/1839 | author | assisted dying |
+| 14 Mar 2024 | [Proposition de loi modifiant la loi du 28 mai 2002 relative à l'euthanasie en vue d'étendre la déclaration anticipée d'euthanasie aux perso…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=3906) | 55/3906 | author | assisted dying |
+| 22 Nov 2022 | [Proposition de loi modifiant la loi du 28 mai 2002 relative à l'euthanasie, en ce qui concerne la levée de l'anonymat du document d'enregis…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=3020) | 55/3020 | author | assisted dying |
+| 6 Oct 2021 | [Proposition de déclaration de révision du titre II de la Constitution, en vue d'y insérer un nouvel article 10/1 établissant la neutralité…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=2238) | 55/2238 | author | religious freedom |
+| 25 Jun 2021 | [Proposition de loi LIGNE ("Libertés Individuelles Garanties par la Neutralité de l'État") visant à assurer la neutralité et l'impartialité…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=2092) | 55/2092 | author | religious freedom |
+| 13 Nov 2019 | [Proposition de loi modifiant la loi du 28 mai 2002 relative à l'euthanasie en vue d'étendre le champ d'application de la déclaration antici…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=0749) | 55/749 | author | assisted dying |
+| 12 Nov 2019 | [Proposition de loi relative à l'interruption volontaire de grossesse.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=0740) | 55/740 | author | abortion |
+| 4 Oct 2019 | [Proposition de résolution visant à interdire le port de signes convictionnels au sein de l'administration publique de l'État fédéral et des…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=0549) | 55/549 | author | religious freedom |
+| 4 Oct 2019 | [Proposition de loi modifiant le Code électoral en vue d'interdire le port de signes convictionnels par les membres des bureaux électoraux.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=0547) | 55/547 | author | religious freedom |
+| 16 Jul 2014 | [Proposition de résolution visant à interdire le port de signes convictionnels au sein de l'administration publique de l'Etat fédéral et des…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=0084) | 54/84 | author | religious freedom |
+| 16 Jul 2014 | [Proposition de loi modifiant le Code électoral en vue d'interdire le port de signes convictionnels par les membres des bureaux électoraux.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=0081) | 54/81 | author | religious freedom |
+| 8 Dec 2010 | [Proposition de loi visant à rendre plus efficace la lutte contre les mariages de complaisance et à lutter contre les cohabitations légales…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=53&dossierID=0782) | 53/782 | author | marriage and family |
+| 7 Dec 2010 | [Proposition de loi remplaçant l'article 29 de la loi du 8 avril 1965 relative à la protection de la jeunesse, à la prise en charge des mine…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=53&dossierID=0781) | 53/781 | author | parental rights and education |
+| 19 Nov 2010 | [Proposition de loi spéciale modifiant la loi spéciale du 8 août 1980 de réformes institutionnelles en vue d'une nouvelle répartition des co…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=53&dossierID=0636) | 53/636 | author | parental rights and education |
+| 8 Oct 2010 | [Proposition de loi modifiant la loi du 13 juin 1986 sur le prélèvement et la transplantation d'organes.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=53&dossierID=0336) | 53/336 | author | organ donation |
+| 28 Sep 2010 | [Proposition de résolution visant à interdire le port de signes convictionnels au sein de l'administration publique de l'Etat fédéral et des…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=53&dossierID=0218) | 53/218 | author | religious freedom |
+| 9 Sep 2010 | [Proposition de loi modifiant le Code électoral en vue d'interdire le port de signes convictionnels par les membres des bureaux électoraux.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=53&dossierID=0120) | 53/120 | author | religious freedom |
+| 1 Dec 2009 | [Proposition de résolution visant à interdire le port de signes convictionnels au sein de l'administration publique de l'Etat fédéral et des…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=52&dossierID=2287) | 52/2287 | author | religious freedom |
+| 18 May 2009 | [Proposition de loi remplaçant l'article 29 de la loi du 8 avril 1965 relative à la protection de la jeunesse, à la prise en charge des mine…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=52&dossierID=1996) | 52/1996 | author | parental rights and education |
+
+3 earlier item(s) are in the store.
 
 ## Committees and groups (7)
 

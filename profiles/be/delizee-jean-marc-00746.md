@@ -49,11 +49,14 @@ The latest 20:
 
 139 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (4)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 6 Feb 2019 | [Projet de loi instaurant un congé de paternité et de naissance en faveur des travailleurs indépendants.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=3532) | 54/3532 | author | marriage and family |
+| 4 May 2015 | [Proposition de loi modifiant la loi du 29 juin 1983 concernant l'obligation scolaire, en ce qui concerne le début de l'obligation scolaire.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1061) | 54/1061 | author | parental rights and education |
+| 19 Aug 2014 | [Proposition de loi relative à la protection contre le licenciement des travailleurs donneurs d'organe potentiels.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=0128) | 54/128 | author | organ donation |
+| 5 Aug 2014 | [Proposition de loi modifiant la loi du 16 mars 1971 sur le travail, instaurant une protection des travailleuses et des travailleurs dans le…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=0119) | 54/119 | author | surrogacy and embryology |
 
 ## Notes
 

@@ -49,6 +49,16 @@ The latest 20:
 
 61 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Bills and items on our ground they authored or introduced (5)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 8 Dec 2010 | [Proposition de loi visant à rendre plus efficace la lutte contre les mariages de complaisance et à lutter contre les cohabitations légales…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=53&dossierID=0782) | 53/782 | author | marriage and family |
+| 12 Oct 2010 | [Proposition de loi portant réforme du divorce.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=53&dossierID=0343) | 53/343 | author | marriage and family |
+| 4 Dec 2009 | [Proposition de loi portant réforme du divorce.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=52&dossierID=2303) | 52/2303 | author | marriage and family |
+| 23 Oct 2008 | [Proposition de loi modifiant le Code judiciaire en ce qui concerne la comparution personnelle et la tentative de conciliation en cas de div…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=52&dossierID=1511) | 52/1511 | author | marriage and family |
+| 11 Feb 2008 | [Proposition de loi supprimant l'application de la limitation dans le temps de la pension alimentaire aux pensions accordées avant l'entrée…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=52&dossierID=0789) | 52/789 | author | marriage and family |
+
 ## Notes
 
 - Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored. Senators (stored since 28 October 2026) carry the party the Dutch Wikipedia's list of the 2024-2029 Senate prints, as listed; the Senate's own site refuses programs, and its rare votes are not read.

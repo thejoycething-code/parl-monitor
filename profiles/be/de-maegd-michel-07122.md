@@ -21,10 +21,10 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 - surrogacy and embryology (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-21; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/be-5ca-*.csv).
 
-## Votes on our ground (64)
+## Votes on our ground (65)
 
-Recorded positions (64): “yes” 37, “no” 27.
-By area (every vote): abortion: “no” 5, “yes” 4; assisted dying: “no” 4, “yes” 4; conversion practices: “yes” 1; sex-based rights: “no” 12, “yes” 9; religious freedom: “yes” 4; marriage and family: “yes” 9, “no” 2; surrogacy and embryology: “yes” 6, “no” 3; prostitution and trafficking: “yes” 3, “no” 1; organ donation: “no” 3, “yes” 2.
+Recorded positions (65): “yes” 37, “no” 28.
+By area (every vote): abortion: “no” 5, “yes” 4; assisted dying: “no” 4, “yes” 4; conversion practices: “yes” 1; sex-based rights: “no” 12, “yes” 9; religious freedom: “yes” 4, “no” 1; marriage and family: “yes” 9, “no” 2; surrogacy and embryology: “yes” 6, “no” 3; prostitution and trafficking: “yes” 3, “no” 1; organ donation: “no” 3, “yes” 2.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 2, against us 5 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -35,6 +35,7 @@ The latest 20:
 | 25 Jun 2026 | no | Les Engagés (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp houdende de eerste aanpassing van de Algemene uitgavenbegroting voor het begrotings…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) | prostitution and trafficking |
 | 11 Jun 2026 | no | Les Engagés (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 15 december 1980 betreffende de toegang tot het gron…](https://www.lachambre.be/doc/PCRI/html/56/ip127x.html) | marriage and family |
 | 4 Jun 2026 | yes | Les Engagés (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, teneinde de uitsluiting van de poging tot zelfdoding o…](https://www.lachambre.be/doc/PCRI/html/56/ip124x.html) | assisted dying |
+| 21 May 2026 | no | Les Engagés (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de politieke, veiligheids- en humanitaire situatie in Libanon (1514/1-3)…](https://www.lachambre.be/doc/PCRI/html/56/ip118x.html) | religious freedom |
 | 12 Mar 2026 | yes | Les Engagés (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van daders van seksuele mi…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | no | Les Engagés (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | no | Les Engagés (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
@@ -50,15 +51,23 @@ The latest 20:
 | 1 Feb 2024 | yes | Les Engagés (as listed, not at the vote) | [Voorstel van resolutie waarbij wordt opgeroepen de herinnering aan het lot van de lgbtqia+'ers in België tijdens de Tweede Wereldoorlog bet…](https://www.lachambre.be/doc/PCRI/html/55/ip288x.html) | sex-based rights |
 | 14 Dec 2023 | yes | Les Engagés (as listed, not at the vote) | [Geheel van het voorstel van resolutie met betrekking tot de verlenging van het geboorte­verlof voor vaders en co-ouders bij de zieken­huis­…](https://www.lachambre.be/doc/PCRI/html/55/ip276x.html) | marriage and family |
 | 14 Dec 2023 | no | Les Engagés (as listed, not at the vote) | [Aangehouden amendement op het voorstel van resolutie met betrekking tot de verlenging van het geboorteverlof voor vaders en co-ouders bij d…](https://www.lachambre.be/doc/PCRI/html/55/ip276x.html) | marriage and family |
-| 9 Nov 2023 | yes | Les Engagés (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Binnenlandse Zaken, Veiligheid, Migratie en Bestuurszaken van het wetsvoorstel betreffende d…](https://www.lachambre.be/doc/PCRI/html/55/ip269x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
 
-44 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+45 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (10)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 7 Jan 2026 | [Proposition de déclaration de révision du titre II de la Constitution en vue d'y insérer un article garantissant le droit à l'interruption…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1266) | 56/1266 | author | abortion, **watched** |
+| 12 Feb 2024 | [Proposition de résolution relative à la prise de mesures concrètes pour offrir réparation aux victimes d'adoptions internationales illégale…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=3829) | 55/3829 | author | marriage and family |
+| 30 Jan 2024 | [Proposition de résolution visant à ouvrir une enquête administrative sur les cas d'adoptions forcées par l'Église catholique.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=3811) | 55/3811 | author | marriage and family |
+| 6 Oct 2021 | [Proposition de déclaration de révision du titre II de la Constitution, en vue d'y insérer un nouvel article 10/1 établissant la neutralité…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=2238) | 55/2238 | author | religious freedom |
+| 6 Jul 2021 | [Résolution visant à condamner et dénoncer les mesures liberticides et discriminatoires à l'encontre des personnes LGBTQIA+ prises par la Ho…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=2103) | 55/2103 | author | sex-based rights |
+| 25 Jun 2021 | [Proposition de loi LIGNE ("Libertés Individuelles Garanties par la Neutralité de l'État") visant à assurer la neutralité et l'impartialité…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=2092) | 55/2092 | author | religious freedom |
+| 10 Oct 2019 | [Proposition de loi visant la reconnaissance légale du génocide arménien, assyrien et grec pontique de 1915 et la sanction pénale de son nég…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=0570) | 55/570 | author | free speech and civil liberties |
+| 4 Oct 2019 | [Proposition de loi visant à optimiser la lutte contre les mariages et les cohabitations légales de complaisance ainsi que les reconnaissanc…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=0556) | 55/556 | author | marriage and family |
+| 4 Oct 2019 | [Proposition de loi visant à créer une interdiction temporaire volontaire de sortie du territoire en cas de crainte de mariage forcé à l'étr…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=0550) | 55/550 | author | marriage and family |
+| 4 Oct 2019 | [Proposition de résolution visant à interdire le port de signes convictionnels au sein de l'administration publique de l'État fédéral et des…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=0549) | 55/549 | author | religious freedom |
 
 ## Committees and groups (2)
 

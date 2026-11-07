@@ -17,10 +17,10 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 - religious freedom (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/be-5ca-*.csv).
 
-## Votes on our ground (93)
+## Votes on our ground (94)
 
-Recorded positions (93): “yes” 64, “abstain” 15, “no” 14.
-By area (every vote): abortion: “yes” 8, “no” 5, “abstain” 2; assisted dying: “yes” 15, “abstain” 6, “no” 6; gender medicine and children: “yes” 1; sex-based rights: “yes” 6; parental rights and education: “yes” 4, “no” 2; free speech and civil liberties: “yes” 2, “abstain” 1; religious freedom: “no” 5, “yes” 3, “abstain” 2; marriage and family: “yes” 22, “abstain” 5, “no” 1; prostitution and trafficking: “yes” 6; organ donation: “yes” 2, “abstain” 1.
+Recorded positions (94): “yes” 64, “abstain” 15, “no” 15.
+By area (every vote): abortion: “yes” 8, “no” 5, “abstain” 2; assisted dying: “yes” 15, “abstain” 6, “no” 6; gender medicine and children: “yes” 1; sex-based rights: “yes” 6; parental rights and education: “yes” 4, “no” 2; free speech and civil liberties: “yes” 2, “abstain” 1; religious freedom: “no” 6, “yes” 3, “abstain” 2; marriage and family: “yes” 22, “abstain” 5, “no” 1; prostitution and trafficking: “yes” 6; organ donation: “yes” 2, “abstain” 1.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -28,6 +28,7 @@ The latest 20:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 4 Jun 2026 | yes | Les Engagés (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, teneinde de uitsluiting van de poging tot zelfdoding o…](https://www.lachambre.be/doc/PCRI/html/56/ip124x.html) | assisted dying |
+| 21 May 2026 | no | Les Engagés (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de politieke, veiligheids- en humanitaire situatie in Libanon (1514/1-3)…](https://www.lachambre.be/doc/PCRI/html/56/ip118x.html) | religious freedom |
 | 26 Feb 2026 | yes | Les Engagés (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Binnenlandse Zaken, Veiligheid, Migratie en Bestuurszaken van het wetsvoorstel betreffende d…](https://www.lachambre.be/doc/PCRI/html/56/ip095x.html) · **watched** · **against us** (confirmed reading) · their vote meant: to reject 56/149 (Ban on visible religious or philosophical symbols (signes convictionnels) for federal civil servants) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | religious freedom |
 | 18 Dec 2025 | yes | Les Engagés (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel teneinde vrouwenmoord in het Strafwetboek op te nemen (355/1-2…](https://www.lachambre.be/doc/PCRI/html/56/ip088x.html) | sex-based rights |
 | 4 Dec 2025 | yes | Les Engagés (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het Burgerlijk Wetboek, teneinde bij een echtscheiding de mogelijkheden tot toewijzing van de gezinswoning t…](https://www.lachambre.be/doc/PCRI/html/56/ip080x.html) | marriage and family |
@@ -46,9 +47,8 @@ The latest 20:
 | 28 Mar 2019 | yes | Les Engagés (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het koninklijk besluit van 16 september 2013 ter vaststelling van een specifieke tegemoetkoming in de kostpr…](https://www.lachambre.be/doc/PCRI/html/54/ip278x.html) | abortion |
 | 14 Mar 2019 | yes | Les Engagés (as listed, not at the vote) | [Geheel van het wetsvoorstel tot wijziging van de wet van 29 juni 1983 betreffende de leerplicht, teneinde die in te stellen vanaf de leefti…](https://www.lachambre.be/doc/PCRI/html/54/ip275x.html) | parental rights and education |
 | 14 Mar 2019 | no | Les Engagés (as listed, not at the vote) | [Aangehouden amendement en artikel van het wetsvoorstel tot wijziging van de wet van 29 juni 1983 betreffende de leerplicht, teneinde die in…](https://www.lachambre.be/doc/PCRI/html/54/ip275x.html) | parental rights and education |
-| 14 Mar 2019 | yes | Les Engagés (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het Burgerlijk Wetboek, teneinde te bepalen dat op zon- en/of feestdagen huwelijken mogen worden voltrokken…](https://www.lachambre.be/doc/PCRI/html/54/ip275x.html) | marriage and family |
 
-73 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+74 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (8)
 

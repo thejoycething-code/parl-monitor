@@ -50,11 +50,15 @@ The latest 20:
 
 91 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (5)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 6 Feb 2019 | [Projet de loi instaurant un congé de paternité et de naissance en faveur des travailleurs indépendants.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=3532) | 54/3532 | author | marriage and family |
+| 18 Jul 2018 | [Proposition de loi modifiant la loi du 22 janvier 1985 de redressement contenant des dispositions sociales, visant à ouvrir le droit à un c…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=3243) | 54/3243 | author | marriage and family |
+| 18 Jan 2017 | [Proposition de loi relative à l'interruption volontaire de grossesse.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=2271) | 54/2271 | author | abortion |
+| 1 Jul 2016 | [Proposition de loi relative à l'interruption volontaire de grossesse.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1947) | 54/1947 | author | abortion |
+| 7 May 2015 | [Proposition de loi modifiant la loi du 29 juin 1983 concernant l'obligation scolaire abaissant l'âge du début de l'obligation scolaire à 5…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1075) | 54/1075 | author | parental rights and education |
 
 ## Notes
 

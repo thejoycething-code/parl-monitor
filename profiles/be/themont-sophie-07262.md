@@ -14,7 +14,7 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 ## 5CA placement
 
 - abortion (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-08; weak (automatic verdict, not signed off)).
+- assisted dying (Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 3 weeks ago; strong (recorded vote, signed reading)).
 - conversion practices (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-20; weak (automatic verdict, not signed off)).
 - marriage and family (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-04; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-05-02; weak (automatic verdict, not signed off)).
@@ -55,7 +55,7 @@ The latest 20:
 
 57 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (11)
+## Bills and items on our ground they authored or introduced (22)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -66,10 +66,21 @@ The latest 20:
 | 20 Oct 2025 | [Proposition de révision visant à insérer un article 23bis protégeant les droits sexuels et reproductifs, en ce compris le droit à l'avortem…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1122) | 56/1122 | author | abortion, **watched** |
 | 1 Jul 2025 | [Proposition de loi visant à étendre le droit au congé parental aux parents d'accueil dans le cadre d'un placement familial de longue durée.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0964) | 56/964 | author | marriage and family |
 | 26 Mar 2025 | [Proposition de loi modifiant diverses dispositions législatives en vue d'assouplir les conditions pour recourir à l'interruption volontaire…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0822) | 56/822 | author | abortion, **watched** |
+| 26 Feb 2025 | [Proposition de loi modifiant l'arrêté royal du 11 juillet 2002 portant règlement général en matière de droit à l'intégration sociale, afin…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0760) | 56/760 | author | marriage and family |
 | 24 Feb 2025 | [Proposition de loi modifiant l'arrêté royal du 16 septembre 2013 fixant une intervention spécifique dans le coût des contraceptifs pour les…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0749) | 56/749 | author | abortion, **watched** |
+| 10 Sep 2024 | [Proposition de loi modifiant la loi du 29 juin 1983 concernant l'obligation scolaire, en vue d'abaisser l'âge du début de l'obligation scol…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0208) | 56/208 | author | parental rights and education |
 | 26 Aug 2024 | [Proposition de loi modifiant l'arrêté royal du 16 septembre 2013 fixant une intervention spécifique dans le coût des contraceptifs pour les…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0151) | 56/151 | author | abortion, **watched** |
 | 17 Jul 2024 | [Proposition de loi modifiant diverses dispositions législatives en vue d'assouplir les conditions pour recourir à l'interruption volontaire…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0035) | 56/35 | author | abortion, **watched** |
+| 13 Apr 2023 | [Proposition de loi modifiant la loi du 3 juillet 1978 relative aux contrats de travail visant à allonger et à rendre obligatoire le congé d…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=3307) | 55/3307 | author | marriage and family |
+| 9 Nov 2022 | [Proposition de loi modifiant la loi du 16 mars 1971 sur le travail, instaurant une protection des travailleuses et des travailleurs dans le…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=2995) | 55/2995 | author | surrogacy and embryology |
 | 2 May 2022 | [Résolution visant à allonger le congé de naissance pour les pères et coparents en cas d'hospitalisation du nouveau-né.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=2664) | 55/2664 | author | marriage and family |
+| 27 Sep 2021 | [Proposition de déclaration de révision de la Constitution visant à renforcer la primauté du droit positif sur toute prescription religieuse…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=2216) | 55/2216 | author | religious freedom |
+| 6 Jul 2020 | [Proposition de loi modifiant l'arrêté royal du 29 octobre 1997 relatif à l'introduction d'un droit au congé parental dans le cadre d'une in…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=1421) | 55/1421 | author | marriage and family |
+| 5 Sep 2019 | [Proposition de loi modifiant la loi du 29 juin 1983 concernant l'obligation scolaire, en vue d'abaisser l'âge du début de l'obligation scol…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=0261) | 55/261 | author | parental rights and education |
+| 16 Jul 2019 | [Proposition de loi modifiant diverses dispositions législatives en vue d'assouplir les conditions pour recourir à l'interruption volontaire…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=0158) | 55/158 | author | abortion |
+| 9 Jul 2019 | [Proposition de loi modifiant la loi du 28 mai 2002 relative à l'euthanasie et la loi coordonnée du 10 juillet 2008 sur les hôpitaux et autr…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=0049) | 55/49 | author | assisted dying |
+
+2 earlier item(s) are in the store.
 
 ## Committees and groups (7)
 

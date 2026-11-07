@@ -51,6 +51,14 @@ The latest 20:
 
 54 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Bills and items on our ground they authored or introduced (3)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 13 Jan 2009 | [Proposition de loi visant à améliorer le congé pour maladie grave d'un membre du ménage ou de la famille et pour soins palliatifs.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=52&dossierID=1725) | 52/1725 | author | assisted dying |
+| 23 Jul 2008 | [Proposition de loi modifiant l'arrêté royal n° 50 du 24 octobre 1967 relatif à la pension de retraite en vue de permettre le cumul des allo…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=52&dossierID=1391) | 52/1391 | author | assisted dying, marriage and family |
+| 26 Mar 2008 | [Proposition de loi modifiant en matière d'adoption le Code judiciaire et la loi du 8 avril 1965 relative à la protection de la jeunesse.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=52&dossierID=1025) | 52/1025 | author | parental rights and education, marriage and family |
+
 ## Notes
 
 - Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored. Senators (stored since 28 October 2026) carry the party the Dutch Wikipedia's list of the 2024-2029 Senate prints, as listed; the Senate's own site refuses programs, and its rare votes are not read.

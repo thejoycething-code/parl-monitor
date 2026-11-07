@@ -51,6 +51,13 @@ The latest 20:
 
 92 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 16 Jul 2009 | [Proposition de résolution concernant la loi votée par le Parlement lituanien discriminant les lesbiennes, les gays, les bisexuels et les tr…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=52&dossierID=2116) | 52/2116 | author | gender medicine and children, sex-based rights |
+| 12 Dec 2008 | [Proposition de résolution relative aux féminicides en Amérique centrale et au Mexique.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=52&dossierID=1677) | 52/1677 | author | sex-based rights |
+
 ## Notes
 
 - Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored. Senators (stored since 28 October 2026) carry the party the Dutch Wikipedia's list of the 2024-2029 Senate prints, as listed; the Senate's own site refuses programs, and its rare votes are not read.

@@ -13,17 +13,17 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-- assisted dying (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-08; weak (automatic verdict, not signed off)).
+- assisted dying (Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 3 weeks ago; strong (recorded vote, signed reading)).
 - marriage and family (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-04; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-05-02; weak (automatic verdict, not signed off)).
 - religious freedom (Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-21; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/be-5ca-*.csv).
 
-## Votes on our ground (103)
+## Votes on our ground (104)
 
-Recorded positions (103): “yes” 58, “no” 44, “abstain” 1.
-By area (every vote): abortion: “yes” 7, “no” 4; assisted dying: “no” 16, “yes” 5, “abstain” 1; gender medicine and children: “yes” 2; sex-based rights: “yes” 14, “no” 13; parental rights and education: “yes” 3, “no” 1; free speech and civil liberties: “yes” 3, “no” 2; religious freedom: “yes” 3, “no” 1; marriage and family: “yes” 14, “no” 4; surrogacy and embryology: “yes” 5, “no” 3; prostitution and trafficking: “yes” 7; organ donation: “no” 3, “yes” 2.
+Recorded positions (104): “yes” 58, “no” 45, “abstain” 1.
+By area (every vote): abortion: “yes” 7, “no” 4; assisted dying: “no” 16, “yes” 5, “abstain” 1; gender medicine and children: “yes” 2; sex-based rights: “yes” 14, “no” 13; parental rights and education: “yes” 3, “no” 1; free speech and civil liberties: “yes” 3, “no” 2; religious freedom: “yes” 3, “no” 2; marriage and family: “yes” 14, “no” 4; surrogacy and embryology: “yes” 5, “no” 3; prostitution and trafficking: “yes” 7; organ donation: “no” 3, “yes” 2.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 2, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -33,6 +33,7 @@ The latest 20:
 | 8 Oct 2026 | yes | PS (as listed, not at the vote) | [Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van pallia…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · **against us** (confirmed reading) · their vote meant: to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole (by rule, from the vote's wording and the bill) | assisted dying |
 | 8 Oct 2026 | abstain | PS (as listed, not at the vote) | [Aangehouden amendement en artikel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie e…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** | assisted dying |
 | 11 Jun 2026 | no | PS (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 15 december 1980 betreffende de toegang tot het gron…](https://www.lachambre.be/doc/PCRI/html/56/ip127x.html) | marriage and family |
+| 21 May 2026 | no | PS (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de politieke, veiligheids- en humanitaire situatie in Libanon (1514/1-3)…](https://www.lachambre.be/doc/PCRI/html/56/ip118x.html) | religious freedom |
 | 12 Mar 2026 | yes | PS (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van daders van seksuele mi…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | yes | PS (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | no | PS (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
@@ -49,11 +50,10 @@ The latest 20:
 | 16 Nov 2023 | yes | PS (as listed, not at the vote) | [Geheel van het wetsontwerp tot wijziging van de wet van 21 augustus 2008 houdende oprichting en organisatie van het eHealth-platform en div…](https://www.lachambre.be/doc/PCRI/html/55/ip271x.html) | free speech and civil liberties |
 | 16 Nov 2023 | no | PS (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp tot wijziging van de wet van 21 augustus 2008 houdende oprichting en organisatie va…](https://www.lachambre.be/doc/PCRI/html/55/ip271x.html) | free speech and civil liberties |
 | 16 Nov 2023 | no | PS (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp tot wijziging van de wet van 21 augustus 2008 houdende oprichting en organisatie va…](https://www.lachambre.be/doc/PCRI/html/55/ip271x.html) | free speech and civil liberties |
-| 9 Nov 2023 | yes | PS (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Binnenlandse Zaken, Veiligheid, Migratie en Bestuurszaken van het wetsvoorstel betreffende d…](https://www.lachambre.be/doc/PCRI/html/55/ip269x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
 
-83 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+84 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (9)
+## Bills and items on our ground they authored or introduced (21)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -62,10 +62,23 @@ The latest 20:
 | 1 Apr 2026 | [Proposition de résolution relative à la protection des droits des personnes LGBTQIA+ dans les pays partenaires de la coopération belge au d…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1463) | 56/1463 | author | sex-based rights |
 | 20 Oct 2025 | [Proposition de révision visant à insérer un article 23bis protégeant les droits sexuels et reproductifs, en ce compris le droit à l'avortem…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1122) | 56/1122 | author | abortion, **watched** |
 | 26 Mar 2025 | [Proposition de loi modifiant diverses dispositions législatives en vue d'assouplir les conditions pour recourir à l'interruption volontaire…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0822) | 56/822 | author | abortion, **watched** |
+| 13 Nov 2024 | [Proposition de résolution relative à la liberté d'expression et la protection des journalistes et des défenseurs des droits humains en Azer…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0491) | 56/491 | author | free speech and civil liberties |
+| 10 Sep 2024 | [Proposition de loi modifiant la loi du 29 juin 1983 concernant l'obligation scolaire, en vue d'abaisser l'âge du début de l'obligation scol…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0208) | 56/208 | author | parental rights and education |
 | 26 Aug 2024 | [Proposition de loi modifiant l'arrêté royal du 16 septembre 2013 fixant une intervention spécifique dans le coût des contraceptifs pour les…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0151) | 56/151 | author | abortion, **watched** |
 | 17 Jul 2024 | [Proposition de loi modifiant diverses dispositions législatives en vue d'assouplir les conditions pour recourir à l'interruption volontaire…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0035) | 56/35 | author | abortion, **watched** |
+| 22 Nov 2023 | [Proposition de résolution relative à la liberté de la presse et à la protection des journalistes en Azerbaïdjan.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=3701) | 55/3701 | author | free speech and civil liberties |
 | 11 May 2023 | [Résolution visant à renforcer le travail de mémoire relatif au sort des personnes LGBTQIA+ en Belgique durant la Seconde Guerre mondiale.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=3364) | 55/3364 | author | sex-based rights |
+| 11 Oct 2022 | [Proposition de résolution visant à promouvoir les droits et la liberté des femmes, à protéger la liberté d'expression et à condamner la rép…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=2923) | 55/2923 | author | free speech and civil liberties |
 | 25 Jan 2022 | [Résolution relative à la santé et aux droits sexuels et reproductifs dans la politique étrangère et la solidarité internationale de la Belg…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=2445) | 55/2445 | author | abortion |
+| 6 Oct 2021 | [Proposition de loi visant à réprimer le "doxing".](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=2235) | 55/2235 | author | free speech and civil liberties |
+| 27 Sep 2021 | [Proposition de déclaration de révision de la Constitution visant à renforcer la primauté du droit positif sur toute prescription religieuse…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=2216) | 55/2216 | author | religious freedom |
+| 6 Jul 2021 | [Résolution visant à condamner et dénoncer les mesures liberticides et discriminatoires à l'encontre des personnes LGBTQIA+ prises par la Ho…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=2103) | 55/2103 | author | sex-based rights |
+| 21 Apr 2021 | [Proposition de résolution visant à garantir la protection de la liberté d'expression des parlementaires et à condamner les tentatives d'int…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=1936) | 55/1936 | author | free speech and civil liberties |
+| 28 Jan 2020 | [Résolution relative aux zones dites anti-LGBT en Pologne.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=0972) | 55/972 | author | sex-based rights |
+| 1 Oct 2019 | [Résolution relative à la défense des droits des personnes lesbiennes, gays, bisexuelles, transgenres, queer et intersexe (LGBTQI) au sein d…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=0467) | 55/467 | author | gender medicine and children, sex-based rights |
+| 5 Sep 2019 | [Proposition de loi modifiant la loi du 29 juin 1983 concernant l'obligation scolaire, en vue d'abaisser l'âge du début de l'obligation scol…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=0261) | 55/261 | author | parental rights and education |
+
+1 earlier item(s) are in the store.
 
 ## Committees and groups (12)
 

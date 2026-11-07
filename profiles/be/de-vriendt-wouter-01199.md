@@ -51,12 +51,21 @@ The latest 20:
 
 164 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (2)
+## Bills and items on our ground they authored or introduced (11)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 19 Apr 2017 | [Proposition de résolution relative aux violences potentielles envers les personnes LGBTQI en Tchétchénie.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=2421) | 54/2421 | author | sex-based rights |
+| 5 Dec 2016 | [Proposition de résolution relative aux efforts fournis par la Coopération belge au Développement en vue de réaliser les objectifs de dévelo…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=2211) | 54/2211 | author | sex-based rights |
+| 20 Jul 2016 | [Proposition de résolution relative à la mise en oeuvre, au contrôle et au suivi des objectifs de développement durable en ce qui concerne l…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=2040) | 54/2040 | author | abortion |
 | 13 May 2016 | [Proposition de loi modifiant la loi du 3 juillet 1978 relative aux contrats de travail, visant à allonger le congé de naissance et à le ren…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1833) | 54/1833 | author | marriage and family |
+| 17 Nov 2015 | [Proposition de loi modifiant l'arrêté royal n° 78 du 10 novembre 1967 relatif à l'exercice des professions des soins de santé, afin de perm…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1456) | 54/1456 | author | abortion |
+| 19 Jan 2015 | [Proposition de loi modifiant la loi du 14 juin 2002 relative aux soins palliatifs, visant à améliorer la notion de "soins palliatifs" et l'…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=0805) | 54/805 | author | assisted dying |
+| 27 Oct 2010 | [Proposition de loi visant à protéger les assurés sociaux de la récupération des prestations familiales quand aucune faute ne leur est imput…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=53&dossierID=0486) | 53/486 | author | marriage and family |
 | 23 Feb 2010 | [Proposition de loi visant à protéger les assurés sociaux de la récupération des prestations familiales quand aucune faute ne leur est imput…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=52&dossierID=2438) | 52/2438 | author | marriage and family |
+| 12 Dec 2008 | [Proposition de résolution relative aux féminicides en Amérique centrale et au Mexique.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=52&dossierID=1677) | 52/1677 | author | sex-based rights |
+| 17 Nov 2008 | [Proposition de loi relative à l'octroi d'allocations familiales majorées aux enfants de chômeurs complets non indemnisés.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=52&dossierID=1591) | 52/1591 | author | marriage and family |
+| 29 Oct 2007 | [Proposition de loi visant à reconnaître les objections de conscience à l'égard de l'affectation d'une partie de l'impôt à des fins militair…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=52&dossierID=0284) | 52/284 | author | abortion |
 
 ## Notes
 

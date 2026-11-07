@@ -49,6 +49,14 @@ The latest 20:
 
 108 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Bills and items on our ground they authored or introduced (3)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 14 Sep 2010 | [Proposition de loi visant à immuniser la rémunération de l'apprenti pour l'octroi des allocations familiales et la définition de personne à…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=53&dossierID=0157) | 53/157 | author | marriage and family |
+| 23 Oct 2008 | [Proposition de loi modifiant le Code judiciaire en ce qui concerne la comparution personnelle et la tentative de conciliation en cas de div…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=52&dossierID=1511) | 52/1511 | author | marriage and family |
+| 29 Nov 2007 | [Proposition de loi visant à immuniser la rémunération de l'apprenti pour l'octroi des allocations familiales et la définition de personne à…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=52&dossierID=0468) | 52/468 | author | marriage and family |
+
 ## Notes
 
 - Party: The Chamber's vote lists print names only; the group shown is the member's group when the vote was stored. Senators (stored since 28 October 2026) carry the party the Dutch Wikipedia's list of the 2024-2029 Senate prints, as listed; the Senate's own site refuses programs, and its rare votes are not read.

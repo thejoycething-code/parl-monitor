@@ -51,11 +51,29 @@ The latest 20:
 
 94 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (19)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 6 Feb 2019 | [Projet de loi instaurant un congé de paternité et de naissance en faveur des travailleurs indépendants.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=3532) | 54/3532 | author | marriage and family |
+| 18 Oct 2018 | [Proposition de loi modifiant la loi du 29 juin 1983 concernant l'obligation scolaire, abaissant l'âge du début de l'obligation scolaire à 3…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=3334) | 54/3334 | author | parental rights and education |
+| 4 Jul 2018 | [Proposition de loi visant à sortir l'interruption volontaire de grossesse du Code pénal.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=3215) | 54/3215 | author | abortion |
+| 26 Apr 2018 | [Proposition de loi dépénalisant l'interruption volontaire de grossesse.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=3059) | 54/3059 | author | abortion |
+| 14 Dec 2017 | [Proposition de résolution relative à la sédation palliative.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=2851) | 54/2851 | author | assisted dying |
+| 27 Jun 2017 | [Proposition de loi relative à l'interruption volontaire de grossesse.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=2571) | 54/2571 | author | abortion |
+| 18 Nov 2016 | [Proposition de loi améliorant l'accès au congé parental et au congé de paternité.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=2166) | 54/2166 | author | marriage and family |
+| 18 Jul 2016 | [Proposition de résolution visant à actualiser la législation en matière d'interruptions de grossesse et à éviter les grossesses non planifi…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1989) | 54/1989 | author | abortion |
+| 8 Jul 2016 | [Proposition de loi relative à la mission scientifique de la Commission d'évaluation de la loi du 3 avril 1990 relative à l'interruption de…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1965) | 54/1965 | author | abortion |
+| 22 Oct 2015 | [Proposition de loi modifiant l'arrêté royal du 2 janvier 1991 relatif à l'octroi d'allocations d'interruption lors du congé pour soins pall…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1407) | 54/1407 | author | assisted dying |
+| 29 Apr 2015 | [Projet de loi modifiant la loi du 14 juin 2002 relative aux soins palliatifs en vue d'élargir la définition des soins palliatifs.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1051) | 54/1051 | author | assisted dying |
+| 10 Apr 2015 | [Proposition de loi portant modification de la loi du 28 mai 2002 relative à l'euthanasie en ce qui concerne l'obligation de renvoi.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1015) | 54/1015 | author | assisted dying |
+| 10 Apr 2015 | [Proposition de loi modifiant la loi du 28 mai 2002 relative à l'euthanasie en ce qui concerne la durée de validité de la déclaration antici…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1014) | 54/1014 | author | assisted dying |
+| 10 Apr 2015 | [Proposition de loi modifiant la loi du 28 mai 2002 relative à l'euthanasie en ce qui concerne les personnes atteintes d'une affection céréb…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1013) | 54/1013 | author | assisted dying |
+| 26 Feb 2015 | [Proposition de loi modifiant, en ce qui concerne le congé d'adoption, la loi du 3 juillet 1978 relative aux contrats de travail.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=0912) | 54/912 | author | marriage and family |
+| 20 Jan 2015 | [Proposition de loi modifiant le Code civil en ce qui concerne les enfants nés sans vie.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=0801) | 54/801 | author | abortion |
+| 19 Nov 2014 | [Proposition de loi modifiant la législation relative au congé d'adoption.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=0638) | 54/638 | author | marriage and family |
+| 7 Oct 2014 | [Proposition de loi portant organisation des centres de maternité de substitution.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=0425) | 54/425 | author | surrogacy and embryology |
+| 7 Oct 2014 | [Proposition de loi modifiant le Code pénal en ce qui concerne la maternité de substitution à finalité commerciale.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=0423) | 54/423 | author | surrogacy and embryology |
 
 ## Notes
 

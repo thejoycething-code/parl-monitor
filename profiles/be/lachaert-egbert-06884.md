@@ -51,12 +51,17 @@ The latest 20:
 
 99 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (2)
+## Bills and items on our ground they authored or introduced (7)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 19 Feb 2019 | [Projet de loi modifiant le Code civil afin d'autoriser la célébration des mariages les dimanches et/ou jours fériés.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=3564) | 54/3564 | author | marriage and family |
+| 12 Jun 2017 | [Proposition de loi relative à l'avortement.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=2527) | 54/2527 | author | abortion |
+| 9 Mar 2017 | [Proposition de loi modifiant, en ce qui concerne les pensions alimentaires après la cessation d'une cohabitation légale, la loi du 21 févri…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=2356) | 54/2356 | author | marriage and family |
 | 11 May 2016 | [Proposition de loi modifiant la réglementation relative au cumul d'une allocation d'interruption à la suite d'un crédit-temps, d'une interr…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1824) | 54/1824 | author | assisted dying, marriage and family |
+| 5 May 2015 | [Proposition de loi modifiant la réglementation en ce qui concerne l'assimilation du congé d'adoption au congé de maternité.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1065) | 54/1065 | author | marriage and family |
+| 28 Oct 2014 | [Projet de loi modifiant le Code civil, le Code de droit international privé, le Code consulaire, la loi du 5 mai 2014 portant établissement…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=0538) | 54/538 | author | marriage and family |
+| 21 Oct 2014 | [Proposition de loi modifiant le Code judiciaire en ce qui concerne l'adaptation de la pension après un divorce, en cas d'abus de droit.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=0453) | 54/453 | author | marriage and family |
 
 ## Notes
 

@@ -50,11 +50,17 @@ The latest 20:
 
 154 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (7)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 19 Feb 2019 | [Projet de loi modifiant le Code civil afin d'autoriser la célébration des mariages les dimanches et/ou jours fériés.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=3564) | 54/3564 | author | marriage and family |
+| 13 Mar 2017 | [Proposition de résolution relative à l'ingérence nuisible de certains États du Golfe dans le libre exercice du culte islamique en Belgique.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=2365) | 54/2365 | author | religious freedom |
+| 25 Mar 2016 | [Projet de loi modifiant la loi du 13 août 1990 visant à créer une commission d'évaluation de la loi du 3 avril 1990 relative à l'interrupti…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1735) | 54/1735 | author | abortion |
+| 26 Oct 2015 | [Projet de loi modifiant la loi du 28 mai 2002 relative à l'euthanasie en ce qui concerne la composition de la Commission fédérale de contrô…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1419) | 54/1419 | author | assisted dying |
+| 12 May 2015 | [Proposition de loi modifiant la loi du 29 juin 1983 concernant l'obligation scolaire afin d'instaurer l'obligation scolaire a partir de l'â…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1086) | 54/1086 | author | parental rights and education |
+| 18 Feb 2011 | [Proposition de loi modifiant le Code civil en ce qui concerne la notification de la cessation unilatérale de la cohabitation légale.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=53&dossierID=1236) | 53/1236 | author | marriage and family |
+| 27 Oct 2010 | [Proposition de loi relative à la lutte contre les mariages de complaisance et la cohabitation de complaisance.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=53&dossierID=0481) | 53/481 | author | marriage and family |
 
 ## Notes
 

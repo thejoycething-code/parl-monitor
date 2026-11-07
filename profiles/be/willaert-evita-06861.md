@@ -46,13 +46,20 @@ The latest 20:
 
 55 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (3)
+## Bills and items on our ground they authored or introduced (10)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 18 Jul 2018 | [Proposition de loi modifiant la loi du 22 janvier 1985 de redressement contenant des dispositions sociales, visant à ouvrir le droit à un c…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=3243) | 54/3243 | author | marriage and family |
+| 15 May 2018 | [Proposition de loi visant à permettre le don identifiable de gamètes.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=3101) | 54/3101 | author | surrogacy and embryology |
+| 18 Jan 2017 | [Proposition de loi relative à l'interruption volontaire de grossesse.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=2271) | 54/2271 | author | abortion |
+| 9 Nov 2016 | [Proposition de loi modifiant le Code civil en vue d'instaurer l'égalité de l'homme et de la femme dans le mode de transmission du nom à l'e…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=2145) | 54/2145 | author | sex-based rights |
+| 1 Jul 2016 | [Proposition de loi relative à l'interruption volontaire de grossesse.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1947) | 54/1947 | author | abortion |
 | 13 May 2016 | [Proposition de loi modifiant la loi du 3 juillet 1978 relative aux contrats de travail, visant à allonger le congé de naissance et à le ren…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1833) | 54/1833 | author | marriage and family |
 | 13 May 2016 | [Proposition de loi modifiant la loi du 28 mai 2002 relative à l'euthanasie, visant à l'obligation de renvoi vers un autre médecin en cas d'…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1832) | 54/1832 | author | assisted dying |
 | 13 May 2016 | [Proposition de loi modifiant la loi du 28 mai 2002 relative à l'euthanasie, en ce qui concerne la suppression de la durée de validité de la…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1830) | 54/1830 | author | assisted dying |
+| 17 Nov 2015 | [Proposition de loi modifiant l'arrêté royal n° 78 du 10 novembre 1967 relatif à l'exercice des professions des soins de santé, afin de perm…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=1456) | 54/1456 | author | abortion |
+| 19 Jan 2015 | [Proposition de loi modifiant la loi du 14 juin 2002 relative aux soins palliatifs, visant à améliorer la notion de "soins palliatifs" et l'…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=0805) | 54/805 | author | assisted dying |
 
 ## Notes
 

@@ -14,7 +14,7 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 ## 5CA placement
 
 - abortion (Kamer): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Kamer): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; conflicting (1 item point the other way)).
+- assisted dying (Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 3 weeks ago; strong (recorded vote, signed reading)).
 - conversion practices (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-20; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Kamer): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 8 years ago; neutral (spoke, no stance)).
 - gender medicine and children (Kamer): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 9 years ago; thin (only 1 evidence item on record)).
@@ -23,12 +23,12 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 - religious freedom (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - sex-based rights (Kamer): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 9 years ago; thin (only 1 evidence item on record)).
 - surrogacy and embryology (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-21; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/be-5ca-*.csv): 4 of these 10 rest on speech readings.
+- From the sheets (data/5ca/be-5ca-*.csv): 3 of these 10 rest on speech readings.
 
-## Votes on our ground (135)
+## Votes on our ground (136)
 
-Recorded positions (135): “yes” 78, “no” 55, “abstain” 2.
-By area (every vote): abortion: “no” 15, “yes” 11; assisted dying: “no” 11, “yes” 10, “abstain” 1; gender medicine and children: “no” 4, “yes” 2; conversion practices: “yes” 1; sex-based rights: “no” 17, “yes” 13; free speech and civil liberties: “no” 2, “yes” 2; religious freedom: “no” 8, “yes” 4; marriage and family: “yes” 25, “no” 6, “abstain” 1; surrogacy and embryology: “yes” 5, “no” 3, “abstain” 1; prostitution and trafficking: “yes” 6, “no” 1; organ donation: “yes” 6, “no” 3.
+Recorded positions (136): “yes” 78, “no” 56, “abstain” 2.
+By area (every vote): abortion: “no” 15, “yes” 11; assisted dying: “no” 11, “yes” 10, “abstain” 1; gender medicine and children: “no” 4, “yes” 2; conversion practices: “yes” 1; sex-based rights: “no” 17, “yes” 13; free speech and civil liberties: “no” 2, “yes” 2; religious freedom: “no” 9, “yes” 4; marriage and family: “yes” 25, “no” 6, “abstain” 1; surrogacy and embryology: “yes” 5, “no” 3, “abstain” 1; prostitution and trafficking: “yes” 6, “no” 1; organ donation: “yes” 6, “no” 3.
 With us or against us, on the 8 recorded vote(s) with a verdict: with us 2, against us 6 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -41,6 +41,7 @@ The latest 20:
 | 25 Jun 2026 | no | cd&v (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp houdende de eerste aanpassing van de Algemene uitgavenbegroting voor het begrotings…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) | prostitution and trafficking |
 | 11 Jun 2026 | no | cd&v (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 15 december 1980 betreffende de toegang tot het gron…](https://www.lachambre.be/doc/PCRI/html/56/ip127x.html) | marriage and family |
 | 4 Jun 2026 | yes | cd&v (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, teneinde de uitsluiting van de poging tot zelfdoding o…](https://www.lachambre.be/doc/PCRI/html/56/ip124x.html) | assisted dying |
+| 21 May 2026 | no | cd&v (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de politieke, veiligheids- en humanitaire situatie in Libanon (1514/1-3)…](https://www.lachambre.be/doc/PCRI/html/56/ip118x.html) | religious freedom |
 | 12 Mar 2026 | yes | cd&v (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van daders van seksuele mi…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | no | cd&v (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | no | cd&v (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
@@ -54,25 +55,35 @@ The latest 20:
 | 18 Apr 2024 | no | cd&v (as listed, not at the vote) | [Aangehouden amendement en artikel van het wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, wat de uitsl…](https://www.lachambre.be/doc/PCRI/html/55/ip300x.html) | assisted dying |
 | 21 Mar 2024 | yes | cd&v (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de arbeidswet van 16 maart 1971 en van de wet van 10 mei 2007 ter bestrijding van discriminatie tussen vrouw…](https://www.lachambre.be/doc/PCRI/html/55/ip295x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | surrogacy and embryology |
 | 1 Feb 2024 | yes | cd&v (as listed, not at the vote) | [Voorstel van resolutie waarbij wordt opgeroepen de herinnering aan het lot van de lgbtqia+'ers in België tijdens de Tweede Wereldoorlog bet…](https://www.lachambre.be/doc/PCRI/html/55/ip288x.html) | sex-based rights |
-| 14 Dec 2023 | yes | cd&v (as listed, not at the vote) | [Geheel van het voorstel van resolutie met betrekking tot de verlenging van het geboorte­verlof voor vaders en co-ouders bij de zieken­huis­…](https://www.lachambre.be/doc/PCRI/html/55/ip276x.html) | marriage and family |
 
-115 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+116 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (11)
+## Bills and items on our ground they authored or introduced (44)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 23 Mar 2026 | [Proposition de loi modifiant, en vue d'étendre le critère de l'espérance de vie pour l'octroi du forfait palliatif, l'arrêté royal du 2 déc…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1438) | 56/1438 | author | assisted dying |
 | 15 Jan 2026 | [Proposition de loi modifiant l'ancien Code civil en ce qui concerne le changement de prénoms des victimes d'adoptions illégales.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1300) | 56/1300 | author | marriage and family |
 | 24 Jun 2025 | [Projet de loi modifiant la loi du 4 avril 2014 relative aux assurances en vue d'interdire l'exclusion de la tentative de suicide ou du suic…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0951) | 56/951 | author | assisted dying |
+| 13 Feb 2025 | [Proposition de loi instaurant des quotas de genre au sein des comités de direction des entreprises publiques autonomes et de la Loterie Nat…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0720) | 56/720 | author | sex-based rights |
 | 6 Sep 2024 | [Proposition de loi modifiant la loi du 6 juillet 2007 relative à la procréation médicalement assistée et à la destination des embryons surn…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0199) | 56/199 | author | surrogacy and embryology, **watched** |
 | 28 Aug 2024 | [Proposition de loi modifiant diverses dispositions en vue d'améliorer la reconnaissance et le soutien des parents d'enfants nés sans vie et…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0170) | 56/170 | author | abortion, **watched** |
+| 28 Aug 2024 | [Proposition de résolution relative à la prise de mesures concrètes pour offrir réparation aux victimes d'adoptions internationales illégale…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0163) | 56/163 | author | marriage and family |
 | 27 Aug 2024 | [Proposition de loi modifiant la réglementation concernant les enfants nés sans vie.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0153) | 56/153 | author | abortion, **watched** |
 | 18 Jul 2024 | [Proposition de loi modifiant l'arrêté royal du 16 septembre 2013 fixant une intervention spécifique dans le coût des contraceptifs pour les…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0060) | 56/60 | author | abortion, **watched** |
+| 12 Feb 2024 | [Proposition de résolution relative à la prise de mesures concrètes pour offrir réparation aux victimes d'adoptions internationales illégale…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=3829) | 55/3829 | author | marriage and family |
+| 29 Mar 2023 | [Proposition de loi modifiant l'arrêté royal du 16 septembre 2013 fixant une intervention spécifique dans le coût des contraceptifs pour les…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=3274) | 55/3274 | author | abortion |
 | 28 Sep 2022 | [Projet de loi modifiant l'ancien Code civil en vue d'abroger la cessation de la cohabitation légale pour cause de mariage avec un tiers.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=2909) | 55/2909 | author | marriage and family |
+| 2 May 2022 | [Proposition de loi relative à la prolongation du congé de naissance pour les pères ou les coparents en cas d'hospitalisaion de l'enfant.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=2663) | 55/2663 | author | marriage and family |
 | 24 Mar 2022 | [Projet de loi modifiant la loi du 4 avril 2014 relative aux assurances en ce qui concerne les motifs d'exclusion liés à une tentative de su…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=2601) | 55/2601 | author | assisted dying |
-| 21 Feb 2019 | [Proposition de loi portant des dispositions diverses en faveur du patient en ce qui concerne l'accès aux données de santé et la représentat…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=3589) | 54/3589 | author | surrogacy and embryology, organ donation |
-| 4 Jul 2018 | [Projet de loi relative à l'interruption volontaire de grossesse, abrogeant les articles 350 et 351 du Code pénal et modifiant les articles…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=3216) | 54/3216 | author | abortion |
+| 6 Jul 2021 | [Résolution visant à condamner et dénoncer les mesures liberticides et discriminatoires à l'encontre des personnes LGBTQIA+ prises par la Ho…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=2103) | 55/2103 | author | sex-based rights |
+| 9 Dec 2020 | [Proposition de loi instaurant des quotas de genre au sein des comités de direction des entreprises publiques autonomes et de la Loterie nat…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=1693) | 55/1693 | author | sex-based rights |
+| 5 Nov 2020 | [Résolution relative à l'examen de la désignation d'un Envoyé spécial belge pour les droits des femmes, les droits des filles et l'égalité d…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=1624) | 55/1624 | author | sex-based rights |
+| 4 Mar 2020 | [Projet de loi modifiant l'arrêté royal du 16 septembre 2013 fixant une intervention spécifique dans le coût des contraceptifs pour les femm…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=1064) | 55/1064 | author | abortion |
+| 12 Feb 2020 | [Proposition de loi modifiant diverses dispositions relatives à l'interruption de grossesse.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=1012) | 55/1012 | author | abortion |
+| 28 Jan 2020 | [Résolution relative aux zones dites anti-LGBT en Pologne.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=0972) | 55/972 | author | sex-based rights |
+
+24 earlier item(s) are in the store.
 
 ## Committees and groups (11)
 

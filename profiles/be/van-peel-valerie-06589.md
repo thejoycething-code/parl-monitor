@@ -50,12 +50,14 @@ The latest 20:
 
 97 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (2)
+## Bills and items on our ground they authored or introduced (4)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 7 Feb 2019 | [Projet de loi relatif au trafic d'organes humains et relative au principe de non sanction des victimes de traite des êtres humains.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=3537) | 54/3537 | author | prostitution and trafficking, organ donation |
 | 4 Jul 2018 | [Projet de loi relative à l'interruption volontaire de grossesse, abrogeant les articles 350 et 351 du Code pénal et modifiant les articles…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=3216) | 54/3216 | author | abortion |
+| 7 Dec 2017 | [Proposition de résolution concernant l'évaluation de la loi du 28 mai 2002 relative à l'euthanasie, modifiée par la loi du 28 février 2014.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=2845) | 54/2845 | author | assisted dying |
+| 29 Mar 2017 | [Projet de loi modifiant la loi du 13 juin 1986 sur le prélèvement et la transplantation d'organes en ce qui concerne les possibilités de s'…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=54&dossierID=2395) | 54/2395 | author | organ donation |
 
 ## Notes
 

@@ -54,12 +54,14 @@ The latest 20:
 
 50 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (3)
+## Bills and items on our ground they authored or introduced (5)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 6 Oct 2026 | [Proposition de résolution visant à renforcer l'accès effectif, inclusif et de qualité aux soins de santé pour les personnes LGBTQIA+ et à a…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1795) | 56/1795 | author | sex-based rights |
 | 1 Apr 2026 | [Proposition de résolution relative à la protection des droits des personnes LGBTQIA+ dans les pays partenaires de la coopération belge au d…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1463) | 56/1463 | author | sex-based rights |
+| 13 Nov 2024 | [Proposition de résolution relative à la liberté d'expression et la protection des journalistes et des défenseurs des droits humains en Azer…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0491) | 56/491 | author | free speech and civil liberties |
+| 10 Sep 2024 | [Proposition de loi modifiant la loi du 29 juin 1983 concernant l'obligation scolaire, en vue d'abaisser l'âge du début de l'obligation scol…](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=0208) | 56/208 | author | parental rights and education |
 | 11 May 2023 | [Résolution visant à renforcer le travail de mémoire relatif au sort des personnes LGBTQIA+ en Belgique durant la Seconde Guerre mondiale.](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=55&dossierID=3364) | 55/3364 | author | sex-based rights |
 
 ## Committees and groups (12)
