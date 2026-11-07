@@ -13,6 +13,17 @@
   "sha": "88c05184844c6fc4435bb50ba3f02ac3a257ecda0526cba1c0fa06a2b4485cd1",
   "title": "Ausgebürgert durch Heirat. Aufarbeitung und Wiedergutmachung für betroffene Schweizerinnen"
  },
+ "ch-demografische-alterung-auswirkungen-auf-wohlstan-26-4184": {
+  "changelog": [
+   "2026-11-07 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "66f1902ad0af1c98c60ac22ce52b377ffaf62ad7ee15e21445afcf9143e4c749",
+  "generated": "2026-11-07",
+  "key": "26.4184",
+  "ready": false,
+  "sha": "4e625e5871771da20bc69dfaad98ff89fb1c6ac3178651a8522301d0ceaeb774",
+  "title": "Demografische Alterung: Auswirkungen auf Wohlstand, Wettbewerbsfähigkeit und die langfristige Zukunftsfähigkeit der Schweiz"
+ },
  "ch-familiennachzug-verlasslicher-nachweis-von-ident-26-3599": {
   "changelog": [
    "2026-10-12 tools/country_briefs.py drafted every cell",
@@ -106,25 +117,27 @@
  "ch-lebensende-geltendes-recht-und-mogliche-entwickl-26-3652": {
   "changelog": [
    "2026-10-12 tools/country_briefs.py drafted every cell",
-   "2026-10-21 tools/country_briefs.py refreshed by the builder"
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-11-07 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "e999cc5d882e5c6dba82ae202a0913cbff95e8cb39948ee5808392bac13a5caf",
+  "content": "0b8ea3e93bc83e684263a10e6dd05ea181190ec34e1546b1f5445d17ce0e3bb9",
   "generated": "2026-10-12",
   "key": "26.3652",
   "ready": false,
-  "sha": "5f2a113a6e46d2a9aaed7c4c97c28395e7978e472dec9785e0a010756a088bc6",
+  "sha": "2423cca5431bba1a8dccc4d3aa6c3de6df0b4a42bbdb9a6dfcaf3c8f98c2e470",
   "title": "Lebensende. Geltendes Recht und mögliche Entwicklungen"
  },
  "ch-lebensende-geltendes-recht-und-mogliche-entwickl-26-3653": {
   "changelog": [
    "2026-10-12 tools/country_briefs.py drafted every cell",
-   "2026-10-21 tools/country_briefs.py refreshed by the builder"
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-11-07 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "6d55d8622344bd56704f80af03befffb3f1e1851b6d291a78abe70e13cb5dd78",
+  "content": "81e1106a85648d962f4752906594b0c4a32f625a464cf29560ea9ae4b4ba2691",
   "generated": "2026-10-12",
   "key": "26.3653",
   "ready": false,
-  "sha": "e0c54bb650f5fea59066967b3ca6ffc31e5525ac7fec798c24e070546474653b",
+  "sha": "a16e268aa2053072c92a9e93b9e18f989b3da03df0c0234c600fe593ad7b8d84",
   "title": "Lebensende. Geltendes Recht und mögliche Entwicklungen"
  },
  "ch-menschenhandel-effektiv-bekampfen-schweizer-mode-26-4624": {

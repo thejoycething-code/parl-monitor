@@ -23,8 +23,10 @@ Party spells, as the source dates them: SP (3 December 2007 to 26 April 2026).
 - assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-09-26; weak (automatic verdict, not signed off)).
 - marriage and family (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 16 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-09-21; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-06-16; weak (automatic verdict, not signed off)).
 - religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-13; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-03-17; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/ch-5ca-*.csv).
 
 ## Party history

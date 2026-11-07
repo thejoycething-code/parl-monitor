@@ -23,8 +23,10 @@ Party spells, as the source dates them: SVP (30 November 2015 to now).
 - conversion practices (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-05; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-09-26; weak (automatic verdict, not signed off)).
 - marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 16 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-09-21; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-06-16; weak (automatic verdict, not signed off)).
 - sex-based rights (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-05; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-09-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/ch-5ca-*.csv).
 
 ## Party history
@@ -71,10 +73,10 @@ The latest 20:
 |---|---|---|---|---|
 | 21 Sep 2021 | [Afghanische Asylsuchende. Verbindungen zu terroristischen und islamistischen Kreisen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20214047) | 21.4047 | submitted by | religious freedom |
 
-## Committees and groups (33)
+## Committees and groups (35)
 
 - **Committees:** Aussenpolitische Kommission Nationalrat (Mitglied); Büro Nationalrat (Präsident/in); Büro Vereinigte Bundesversammlung (Mitglied); Immunitätskommission Nationalrat (Mitglied); Koordinationskonferenz (Mitglied); Legislaturplanungskommission Nationalrat (Mitglied); Präsidium des Nationalrates (Mitglied).
-- **Cross-party groups:** Bergberufe (Mitglied); Bienen (Mitglied); Biodiversität und Artenschutz (Mitglied); Energieversorgungssicherheit (Mitglied); Fahrlehrer/innen/Fahrausbildung (Président/e); Für ein freiheitliches Waffenrecht (Mitglied); Genf International (Mitglied); Kerngruppe Feuerwehr (Mitglied); Landwirtschaftlicher Klub der Bundesversammlung (Mitglied); Luft- und Raumfahrt PGLR (Mitglied); Rotes Kreuz (Mitglied); Schweiz - Afrika (Coprésident/e); Schweiz - Israel (Mitglied); Schweiz - Korea (Mitglied); Schweiz - Kosovo (Mitglied); Schweiz - Marokko (Mitglied); Schweiz - Rumänien (Mitglied); Schweiz - Taiwan (Mitglied); Schweiz - Ungarn (Mitglied); Sport (Mitglied); Wald und Holz (Mitglied); Wandern (Mitglied); Weinbau (Mitglied); Wohn- und Grundeigentum (Mitglied).
+- **Cross-party groups:** Bergberufe (Mitglied); Bienen (Mitglied); Biodiversität und Artenschutz (Mitglied); Energieversorgungssicherheit (Mitglied); Fahrlehrer/innen/Fahrausbildung (Président/e); Für ein freiheitliches Waffenrecht (Mitglied); Genf International (Mitglied); Kerngruppe Feuerwehr (Mitglied); Landwirtschaftlicher Klub der Bundesversammlung (Mitglied); Luft- und Raumfahrt PGLR (Mitglied); Rotes Kreuz (Mitglied); Schweiz - Afrika (Coprésident/e); Schweiz - Israel (Mitglied); Schweiz - Kanada (Mitglied); Schweiz - Korea (Mitglied); Schweiz - Kosovo (Mitglied); Schweiz - Marokko (Mitglied); Schweiz - Portugal (Mitglied); Schweiz - Rumänien (Mitglied); Schweiz - Taiwan (Mitglied); Schweiz - Ungarn (Mitglied); Sport (Mitglied); Wald und Holz (Mitglied); Wandern (Mitglied); Weinbau (Mitglied); Wohn- und Grundeigentum (Mitglied).
 - **Delegations:** Delegation bei der parlamentarischen Versammlung der Frankophonie (Vizepräsident/in); Verwaltungsdelegation (Präsident/in).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

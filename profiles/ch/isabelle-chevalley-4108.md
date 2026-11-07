@@ -20,8 +20,12 @@ Party spells, as the source dates them: glp (5 December 2011 to 28 November 2021
 
 ## 5CA placement
 
+- free speech and civil liberties (Nationalrat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 12 years ago; consistent (2 items)).
 - marriage and family (Nationalrat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 12 years ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 1 rest on speech readings.
+- parental rights and education (Nationalrat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 12 years ago; consistent (2 items)).
+- prostitution and trafficking (Nationalrat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 12 years ago; thin (only 1 evidence item on record)).
+- surrogacy and embryology (Nationalrat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 12 years ago; consistent (3 items)).
+- From the sheets (data/5ca/ch-5ca-*.csv): 5 of these 5 rest on speech readings.
 
 ## Party history
 

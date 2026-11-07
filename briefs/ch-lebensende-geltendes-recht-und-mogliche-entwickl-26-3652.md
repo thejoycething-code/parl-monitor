@@ -35,13 +35,13 @@ Life
 
 What: Lebensende. Geltendes Recht und mögliche Entwicklungen. Who: [CAMPAIGNER: who brought it]. The decision lies with the Nationalrat. Where it stands: Stellungnahme zum Vorstoss liegt vor (last recorded event: 2026-08-26). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 55 with us, 121 against, 25 undecided or with no record (Nationalrat). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 71 with us, 127 against, 3 undecided or with no record (Nationalrat). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Lebensende. Geltendes Recht und mögliche Entwicklungen (26.3652)
 - Who: [CAMPAIGNER: who brought it]; Nationalrat
 - Stage: Stellungnahme zum Vorstoss liegt vor (2026-08-26)
 - Next date: none published
-- 5CA summary: 55 with us, 121 against, 25 undecided or with no record (Nationalrat).
+- 5CA summary: 71 with us, 127 against, 3 undecided or with no record (Nationalrat).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 25; all
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 55 with us, 121 against, 25 undecided or with no record (Nationalrat).
+1. **Vote arithmetic:** 71 with us, 127 against, 3 undecided or with no record (Nationalrat).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Nationalrat): ++ x55  + x0  0 x25  - x0  -- x121. Targets (Y): 25. The sheet is beside this file: ch-lebensende-geltendes-recht-und-mogliche-entwickl-26-3652-5ca.csv.
+Five Column Analysis (Nationalrat): ++ x55  + x16  0 x3  - x6  -- x121. Targets (Y): 25. The sheet is beside this file: ch-lebensende-geltendes-recht-und-mogliche-entwickl-26-3652-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -167,7 +167,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-10-15; delivery 2026-11-05 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `26.3652`. Add a `bill_directions` line (direction with/against, why) to config/ch_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc ch --confirm-direction 26.3652 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
-- 5CA: NR assisted dying, from CONFIRMED readings only. Readings for area 2: 1 signed, 0 unsigned. Only signed readings place anyone; unsigned divisions appear in Comments as evidence.
+- 5CA: NR assisted dying, from CONFIRMED readings only. Readings for area 2: 1 signed, 1 unsigned; 1 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in German (Swiss: ss, never ß).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Main Purposes; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Why is it urgent that we take action now?; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
@@ -176,3 +176,4 @@ Changelog:
 
 - 2026-10-12 tools/country_briefs.py drafted every cell
 - 2026-10-21 tools/country_briefs.py refreshed by the builder
+- 2026-11-07 tools/country_briefs.py refreshed by the builder

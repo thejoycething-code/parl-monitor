@@ -40,7 +40,7 @@ Party spells, as the source dates them: GPS (2 December 2019 to 3 December 2023)
 Recorded positions (502): “Ja” 339, “Nein” 147, “Enthaltung” 8, “Nicht teilgenommen” 8.
 By area (every vote): abortion: “Ja” 17, “Nein” 7, “Nicht teilgenommen” 2; assisted dying: “Ja” 7, “Nein” 2, “Nicht teilgenommen” 1; gender medicine and children: “Ja” 9, “Nein” 2, “Nicht teilgenommen” 1; conversion practices: “Ja” 7, “Nein” 1; sex-based rights: “Ja” 53, “Nein” 14; parental rights and education: “Ja” 31, “Nein” 2, “Nicht teilgenommen” 1; free speech and civil liberties: “Ja” 27, “Nein” 5, “Nicht teilgenommen” 1; religious freedom: “Ja” 17, “Nein” 12, “Enthaltung” 1; marriage and family: “Ja” 194, “Nein” 103, “Enthaltung” 6, “Nicht teilgenommen” 2; surrogacy and embryology: “Ja” 2, “Nein” 1, “Nicht teilgenommen” 1; prostitution and trafficking: “Ja” 21, “Nein” 4; organ donation: “Ja” 15, “Nein” 3, “Enthaltung” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 485 vote(s): with their party's majority 485, against it 0.
-With us or against us, on the 37 recorded vote(s) with a verdict: with us 9, against us 28 (28 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 38 recorded vote(s) with a verdict: with us 10, against us 28 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,7 +48,7 @@ The latest 20:
 |---|---|---|---|---|
 | 1 Oct 2026 | Nein | G (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Feministische Verfassungsrevision - Recht auf Schutz vor patriarchaler Gewalt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250460) · bill's areas | sex-based rights |
 | 29 Sep 2026 | Nein | G (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Feministische Verfassungsrevision. Recht auf körperliche und sexuelle Selbstbestimmung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250455) · bill's areas | abortion |
-| 24 Sep 2026 | Nein | G (at the vote) | [Proposition de la majorité (classer); on: Für eine angemessene Finanzierung der Palliative Care](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204264) · bill's areas | assisted dying |
+| 24 Sep 2026 | Nein | G (at the vote) | [Proposition de la majorité (classer); on: Für eine angemessene Finanzierung der Palliative Care](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204264) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 | 22 Sep 2026 | Nein | G (at the vote) | [Proposition de la majorité et du CF (Adopter la motion); on: Klare Integrationspflichten gegen häusliche Gewalt im Asyl-, Ausländer- und Bü…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254557) · bill's areas · their vote meant: for the committee minority's proposal (to reject) (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 | 22 Sep 2026 | Ja | G (at the vote) | [Proposition de la majorité et du CF (Adopter la motion selon proposition d'amendement); on: Rahmengesetz für den Schutz vor häuslicher Gewa…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254556) · bill's areas | sex-based rights |
 | 21 Sep 2026 | Ja | G (at the vote) | [Adopter la motion; on: Keine Armut bei Kindern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244663) · bill's areas | parental rights and education |
@@ -73,7 +73,7 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 1 Oct 2026 | [Titel folgt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264482) | 26.4482 | submitted by | free speech and civil liberties |
+| 1 Oct 2026 | [Die Medien zu schwächen bedeutet, unsere Demokratie zu schwächen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264482) | 26.4482 | submitted by | free speech and civil liberties |
 | 22 Sep 2026 | [Sexuelle Ausbeutung von Minderjährigen: Zusammenarbeit zwischen der Schweiz und Frankreich?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264207) | 26.4207 | submitted by | prostitution and trafficking |
 | 19 Jun 2026 | [Polizeiliche Einkesselung und Grundrechte. Anzeichen ausufernder Repression](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264036) | 26.4036 | submitted by | free speech and civil liberties |
 | 19 Jun 2026 | [Burundi. Reaktion der Schweiz auf die Kritik der UNO an den Rückführungen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20263867) | 26.3867 | submitted by | prostitution and trafficking |

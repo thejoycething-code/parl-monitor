@@ -40,7 +40,7 @@ Party spells, as the source dates them: CVP (2 December 2019 to 3 December 2023)
 Recorded positions (502): “Ja” 343, “Nein” 127, “Nicht teilgenommen” 20, “Enthaltung” 12.
 By area (every vote): abortion: “Ja” 12, “Nein” 12, “Enthaltung” 2; assisted dying: “Nein” 6, “Ja” 3, “Nicht teilgenommen” 1; gender medicine and children: “Ja” 9, “Nein” 3; conversion practices: “Ja” 6, “Nein” 2; sex-based rights: “Ja” 45, “Nein” 15, “Nicht teilgenommen” 6, “Enthaltung” 1; parental rights and education: “Ja” 25, “Nein” 6, “Nicht teilgenommen” 2, “Enthaltung” 1; free speech and civil liberties: “Ja” 24, “Nein” 6, “Enthaltung” 2, “Nicht teilgenommen” 1; religious freedom: “Ja” 21, “Nein” 5, “Nicht teilgenommen” 3, “Enthaltung” 1; marriage and family: “Ja” 219, “Nein” 73, “Nicht teilgenommen” 10, “Enthaltung” 3; surrogacy and embryology: “Ja” 3, “Nein” 1; prostitution and trafficking: “Ja” 18, “Nein” 5, “Enthaltung” 2; organ donation: “Ja” 16, “Nein” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 469 vote(s): with their party's majority 437, against it 32.
-With us or against us, on the 35 recorded vote(s) with a verdict: with us 18, against us 17 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 36 recorded vote(s) with a verdict: with us 19, against us 17 (27 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,7 +48,7 @@ The latest 20:
 |---|---|---|---|---|
 | 1 Oct 2026 | Nicht teilgenommen | M-E (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Feministische Verfassungsrevision - Recht auf Schutz vor patriarchaler Gewalt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250460) · bill's areas | sex-based rights |
 | 29 Sep 2026 | Nein | M-E (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Feministische Verfassungsrevision. Recht auf körperliche und sexuelle Selbstbestimmung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250455) · bill's areas · **against their party's majority** (derived from the roll call) | abortion |
-| 24 Sep 2026 | Nein | M-E (at the vote) | [Proposition de la majorité (classer); on: Für eine angemessene Finanzierung der Palliative Care](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204264) · bill's areas | assisted dying |
+| 24 Sep 2026 | Nein | M-E (at the vote) | [Proposition de la majorité (classer); on: Für eine angemessene Finanzierung der Palliative Care](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204264) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 | 22 Sep 2026 | Ja | M-E (at the vote) | [Proposition de la majorité et du CF (Adopter la motion); on: Klare Integrationspflichten gegen häusliche Gewalt im Asyl-, Ausländer- und Bü…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254557) · bill's areas · their vote meant: for the committee majority's proposal (Adopter la motion) on the text “Klare Integrationspflichten gegen häusliche Gewalt im Asyl-, Ausländer- und Bürgerrecht” (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 | 22 Sep 2026 | Ja | M-E (at the vote) | [Proposition de la majorité et du CF (Adopter la motion selon proposition d'amendement); on: Rahmengesetz für den Schutz vor häuslicher Gewa…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254556) · bill's areas | sex-based rights |
 | 21 Sep 2026 | Nein | M-E (at the vote) | [Adopter la motion; on: Keine Armut bei Kindern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244663) · bill's areas | parental rights and education |
@@ -76,10 +76,10 @@ The latest 20:
 | 14 Jun 2023 | [Werden die vom Bund geplanten Einsparungen den Verfall der Bahninfrastruktur in der Westschweiz beschleunigen?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233683) | 23.3683 | submitted by | assisted dying |
 | 3 Jun 2020 | [Covid-19-Verordnung familienergänzende Kinderbetreuung. Warum ist die Unterstützung auf Institutionen des Privatrechts beschränkt?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20205359) | 20.5359 | submitted by | marriage and family |
 
-## Committees and groups (18)
+## Committees and groups (19)
 
 - **Committees:** **Kommission für Wissenschaft, Bildung und Kultur Nationalrat (Mitglied)** (on our ground: the science, education and culture committee (WBK)); Kommission für Verkehr und Fernmeldewesen Nationalrat (Mitglied).
-- **Cross-party groups:** Behindertengleichstellung (Mitglied); Bienen (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Energieversorgungssicherheit (Mitglied); Frauen (Mitglied); Kinder und Jugend (KJ) (Mitglied); Klima (Mitglied); Konsumenteninformation und -schutz (Mitglied); Schweiz - Europäische Union (Président/e); Sport (Mitglied); Städte (Mitglied); Uhrenindustrie (Mitglied); Volkskultur & Volksmusik (Mitglied); Wald und Holz (Mitglied); Wandern (Mitglied); World Winter Games Switzerland 2029 (WWG) (Mitglied).
+- **Cross-party groups:** Behindertengleichstellung (Mitglied); Bienen (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Energieversorgungssicherheit (Mitglied); Frauen (Mitglied); Kinder und Jugend (KJ) (Mitglied); Klima (Mitglied); Konsumenteninformation und -schutz (Mitglied); Schweiz - Europäische Union (Président/e); Schweiz - Portugal (Mitglied); Sport (Mitglied); Städte (Mitglied); Uhrenindustrie (Mitglied); Volkskultur & Volksmusik (Mitglied); Wald und Holz (Mitglied); Wandern (Mitglied); World Winter Games Switzerland 2029 (WWG) (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

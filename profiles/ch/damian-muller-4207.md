@@ -19,7 +19,7 @@ Party spells, as the source dates them: FDP-Liberale (30 November 2015 to now).
 
 ## 5CA placement
 
-- assisted dying (Ständerat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Ständerat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-09; weak (automatic verdict, not signed off)).
 - marriage and family (Ständerat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 16 months ago; strong (recorded vote, signed reading)).
 - sex-based rights (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-18; weak (automatic verdict, not signed off)).
@@ -63,11 +63,12 @@ The latest 20:
 
 82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (5)
+## Bills and items on our ground they authored or introduced (6)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 28 Sep 2026 | [Moderne Strafverfolgung ermöglichen. Klare Rechtsgrundlagen für KI und automatisierte Datenanalysen schaffen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264288) | 26.4288 | submitted by | prostitution and trafficking |
+| 21 Sep 2026 | [Demografische Alterung: Auswirkungen auf Wohlstand, Wettbewerbsfähigkeit und die langfristige Zukunftsfähigkeit der Schweiz](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264184) | 26.4184 | submitted by | marriage and family |
 | 15 Dec 2025 | [Werden Täter häuslicher Gewalt automatisch ausgewiesen?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254518) | 25.4518 | submitted by | sex-based rights |
 | 5 Jun 2025 | [Seit Jahren steigende Fiskalquote auf Höchststand](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20253568) | 25.3568 | submitted by | marriage and family |
 | 16 Dec 2024 | [Schutz von Frauen in der Prostitution. Handlungsbedarf in der Schweiz](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244361) | 24.4361 | submitted by | gender medicine and children, sex-based rights, prostitution and trafficking |

@@ -37,7 +37,7 @@ Party spells, as the source dates them: M-E (4 December 2023 to now).
 Recorded positions (199): “Ja” 132, “Nein” 60, “Nicht teilgenommen” 4, “Enthaltung” 3.
 By area (every vote): abortion: “Ja” 13, “Nein” 5, “Nicht teilgenommen” 1; assisted dying: “Nein” 4, “Ja” 2, “Enthaltung” 1; conversion practices: “Nein” 1; sex-based rights: “Ja” 27, “Nein” 5, “Enthaltung” 1; parental rights and education: “Ja” 14, “Nein” 2; free speech and civil liberties: “Ja” 14, “Nein” 4, “Enthaltung” 1; religious freedom: “Ja” 10, “Nein” 3, “Nicht teilgenommen” 1; marriage and family: “Ja” 79, “Nein” 36, “Nicht teilgenommen” 1; surrogacy and embryology: “Nicht teilgenommen” 1; prostitution and trafficking: “Ja” 11, “Nein” 2; organ donation: “Nein” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 192 vote(s): with their party's majority 162, against it 30.
-With us or against us, on the 24 recorded vote(s) with a verdict: with us 14, against us 10 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 25 recorded vote(s) with a verdict: with us 15, against us 10 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -45,7 +45,7 @@ The latest 20:
 |---|---|---|---|---|
 | 1 Oct 2026 | Ja | M-E (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Feministische Verfassungsrevision - Recht auf Schutz vor patriarchaler Gewalt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250460) · bill's areas | sex-based rights |
 | 29 Sep 2026 | Nein | M-E (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Feministische Verfassungsrevision. Recht auf körperliche und sexuelle Selbstbestimmung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250455) · bill's areas · **against their party's majority** (derived from the roll call) | abortion |
-| 24 Sep 2026 | Nein | M-E (at the vote) | [Proposition de la majorité (classer); on: Für eine angemessene Finanzierung der Palliative Care](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204264) · bill's areas | assisted dying |
+| 24 Sep 2026 | Nein | M-E (at the vote) | [Proposition de la majorité (classer); on: Für eine angemessene Finanzierung der Palliative Care](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204264) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 | 22 Sep 2026 | Ja | M-E (at the vote) | [Proposition de la majorité et du CF (Adopter la motion); on: Klare Integrationspflichten gegen häusliche Gewalt im Asyl-, Ausländer- und Bü…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254557) · bill's areas · their vote meant: for the committee majority's proposal (Adopter la motion) on the text “Klare Integrationspflichten gegen häusliche Gewalt im Asyl-, Ausländer- und Bürgerrecht” (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 | 22 Sep 2026 | Ja | M-E (at the vote) | [Proposition de la majorité et du CF (Adopter la motion selon proposition d'amendement); on: Rahmengesetz für den Schutz vor häuslicher Gewa…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254556) · bill's areas | sex-based rights |
 | 21 Sep 2026 | Ja | M-E (at the vote) | [Adopter la motion; on: Keine Armut bei Kindern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244663) · bill's areas · **against their party's majority** (derived from the roll call) | parental rights and education |
@@ -66,10 +66,11 @@ The latest 20:
 
 179 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (3)
+## Bills and items on our ground they authored or introduced (4)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 28 Sep 2026 | [Gewaltfreie Erziehung: Wie kohärent sind Zivilgesetzbuch und Strafgesetzbuch?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264272) | 26.4272 | submitted by | parental rights and education |
 | 3 Jun 2026 | [Schutz von Minderjährigen vor den Gefahren, die mit den sozialen Medien verbunden sind. Welche Strategie will der Bundesrat verfolgen?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20263554) | 26.3554 | submitted by | parental rights and education, free speech and civil liberties |
 | 10 Mar 2026 | [Die psychophysische Entwicklung von Kindern ins Zentrum stellen. Die Nutzung von Smartphones unter 12 Jahren begrenzen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20263074) | 26.3074 | submitted by | parental rights and education |
 | 5 Mar 2025 | [Auftrag des Bundesrates an das EJPD, bis Ende 2026 eine Gesetzesvorlage auszuarbeiten, die internationale Adoptionen künftig verbietet](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20257098) | 25.7098 | submitted by | marriage and family |

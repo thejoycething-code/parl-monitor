@@ -37,7 +37,7 @@ Party spells, as the source dates them: SVP (16 December 2024 to now).
 Recorded positions (110): “Nein” 67, “Ja” 43.
 By area (every vote): abortion: “Nein” 3, “Ja” 2; assisted dying: “Nein” 3, “Ja” 2; sex-based rights: “Nein” 9, “Ja” 3; parental rights and education: “Nein” 8, “Ja” 2; free speech and civil liberties: “Nein” 10, “Ja” 4; religious freedom: “Nein” 3, “Ja” 2; marriage and family: “Nein” 34, “Ja” 28; surrogacy and embryology: “Nein” 1; prostitution and trafficking: “Nein” 2; organ donation: “Ja” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 110 vote(s): with their party's majority 110, against it 0.
-With us or against us, on the 16 recorded vote(s) with a verdict: with us 10, against us 6 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 17 recorded vote(s) with a verdict: with us 10, against us 7 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -45,7 +45,7 @@ The latest 20:
 |---|---|---|---|---|
 | 1 Oct 2026 | Ja | V (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Feministische Verfassungsrevision - Recht auf Schutz vor patriarchaler Gewalt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250460) · bill's areas | sex-based rights |
 | 29 Sep 2026 | Ja | V (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Feministische Verfassungsrevision. Recht auf körperliche und sexuelle Selbstbestimmung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250455) · bill's areas | abortion |
-| 24 Sep 2026 | Ja | V (at the vote) | [Proposition de la majorité (classer); on: Für eine angemessene Finanzierung der Palliative Care](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204264) · bill's areas | assisted dying |
+| 24 Sep 2026 | Ja | V (at the vote) | [Proposition de la majorité (classer); on: Für eine angemessene Finanzierung der Palliative Care](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204264) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 | 22 Sep 2026 | Ja | V (at the vote) | [Proposition de la majorité et du CF (Adopter la motion); on: Klare Integrationspflichten gegen häusliche Gewalt im Asyl-, Ausländer- und Bü…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254557) · bill's areas · their vote meant: for the committee majority's proposal (Adopter la motion) on the text “Klare Integrationspflichten gegen häusliche Gewalt im Asyl-, Ausländer- und Bürgerrecht” (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 | 22 Sep 2026 | Nein | V (at the vote) | [Proposition de la majorité et du CF (Adopter la motion selon proposition d'amendement); on: Rahmengesetz für den Schutz vor häuslicher Gewa…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254556) · bill's areas | sex-based rights |
 | 21 Sep 2026 | Nein | V (at the vote) | [Adopter la motion; on: Keine Armut bei Kindern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244663) · bill's areas | parental rights and education |

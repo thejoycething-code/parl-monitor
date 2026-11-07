@@ -39,7 +39,7 @@ Party spells, as the source dates them: SP (4 December 2023 to now).
 Recorded positions (199): “Ja” 143, “Nein” 55, “Nicht teilgenommen” 1.
 By area (every vote): abortion: “Ja” 14, “Nein” 5; assisted dying: “Ja” 5, “Nein” 2; conversion practices: “Ja” 1; sex-based rights: “Ja” 29, “Nein” 3, “Nicht teilgenommen” 1; parental rights and education: “Ja” 14, “Nein” 2; free speech and civil liberties: “Ja” 15, “Nein” 3, “Nicht teilgenommen” 1; religious freedom: “Ja” 10, “Nein” 4; marriage and family: “Ja” 78, “Nein” 38; surrogacy and embryology: “Ja” 1; prostitution and trafficking: “Ja” 12, “Nein” 1; organ donation: “Nein” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 198 vote(s): with their party's majority 198, against it 0.
-With us or against us, on the 25 recorded vote(s) with a verdict: with us 4, against us 21 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 26 recorded vote(s) with a verdict: with us 5, against us 21 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -47,7 +47,7 @@ The latest 20:
 |---|---|---|---|---|
 | 1 Oct 2026 | Nein | S (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Feministische Verfassungsrevision - Recht auf Schutz vor patriarchaler Gewalt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250460) · bill's areas | sex-based rights |
 | 29 Sep 2026 | Nein | S (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Feministische Verfassungsrevision. Recht auf körperliche und sexuelle Selbstbestimmung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250455) · bill's areas | abortion |
-| 24 Sep 2026 | Nein | S (at the vote) | [Proposition de la majorité (classer); on: Für eine angemessene Finanzierung der Palliative Care](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204264) · bill's areas | assisted dying |
+| 24 Sep 2026 | Nein | S (at the vote) | [Proposition de la majorité (classer); on: Für eine angemessene Finanzierung der Palliative Care](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204264) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 | 22 Sep 2026 | Ja | S (at the vote) | [Proposition de la majorité et du CF (Adopter la motion); on: Klare Integrationspflichten gegen häusliche Gewalt im Asyl-, Ausländer- und Bü…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254557) · bill's areas · their vote meant: for the committee majority's proposal (Adopter la motion) on the text “Klare Integrationspflichten gegen häusliche Gewalt im Asyl-, Ausländer- und Bürgerrecht” (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 | 22 Sep 2026 | Ja | S (at the vote) | [Proposition de la majorité et du CF (Adopter la motion selon proposition d'amendement); on: Rahmengesetz für den Schutz vor häuslicher Gewa…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254556) · bill's areas | sex-based rights |
 | 21 Sep 2026 | Ja | S (at the vote) | [Adopter la motion; on: Keine Armut bei Kindern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244663) · bill's areas | parental rights and education |
@@ -76,10 +76,10 @@ The latest 20:
 | 18 Dec 2024 | [Strafbestimmung gegen Menschenhandel praxistauglicher definieren](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244433) | 24.4433 | submitted by | prostitution and trafficking |
 | 11 Sep 2024 | [Die PostAuto AG schliesst Bevökerungsgruppen aus](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20247573) | 24.7573 | submitted by | parental rights and education |
 
-## Committees and groups (20)
+## Committees and groups (21)
 
 - **Committees:** Kommission für Wirtschaft und Abgaben Nationalrat (Mitglied).
-- **Cross-party groups:** **Sexuelle Gesundheit und Rechte (Mitglied)** (on our ground: an LGBT or sexual-health organisation); Altersfragen (Mitglied); Bienen (Mitglied); Dialog Flüchtlingssession (Mitglied); Digitale Nachhaltigkeit (Mitglied); Ernährungssouveränität (Mitglied); Frauen (Mitglied); Genuss und Verantwortung (Mitglied); Kommunalpolitik (Mitglied); Medien und Journalismus (Mitglied); Polarregionen (Mitglied); Psychische Gesundheit und Psychiatrie (Mitglied); Schweiz - Europäische Union (Mitglied); Schweiz - Niederlande (Mitglied); Schweiz - Tibet (Mitglied); Sport (Mitglied); Städte (Mitglied); Tourismus PGT (Mitglied); Volkskultur & Volksmusik (Co-Präsident/in).
+- **Cross-party groups:** **Sexuelle Gesundheit und Rechte (Mitglied)** (on our ground: an LGBT or sexual-health organisation); Altersfragen (Mitglied); Bienen (Mitglied); Cyber (Mitglied); Dialog Flüchtlingssession (Mitglied); Digitale Nachhaltigkeit (Mitglied); Ernährungssouveränität (Mitglied); Frauen (Mitglied); Genuss und Verantwortung (Mitglied); Kommunalpolitik (Mitglied); Medien und Journalismus (Mitglied); Polarregionen (Mitglied); Psychische Gesundheit und Psychiatrie (Mitglied); Schweiz - Europäische Union (Mitglied); Schweiz - Niederlande (Mitglied); Schweiz - Tibet (Mitglied); Sport (Mitglied); Städte (Mitglied); Tourismus PGT (Mitglied); Volkskultur & Volksmusik (Co-Präsident/in).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -34,7 +34,7 @@ Party spells, as the source dates them: GRÜNE (1 December 2025 to now).
 Recorded positions (47): “Ja” 27, “Nein” 17, “Nicht teilgenommen” 2, “Enthaltung” 1.
 By area (every vote): abortion: “Ja” 3, “Nein” 1; assisted dying: “Nein” 3, “Ja” 1; sex-based rights: “Ja” 7, “Nein” 2; parental rights and education: “Ja” 6, “Nein” 1, “Nicht teilgenommen” 1; free speech and civil liberties: “Ja” 4, “Enthaltung” 1, “Nein” 1, “Nicht teilgenommen” 1; religious freedom: “Ja” 1; marriage and family: “Nein” 9, “Ja” 7, “Nicht teilgenommen” 1; surrogacy and embryology: “Ja” 1; prostitution and trafficking: “Ja” 1, “Nicht teilgenommen” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 43 vote(s): with their party's majority 43, against it 0.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 3, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 4, against us 2 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -42,7 +42,7 @@ The latest 20:
 |---|---|---|---|---|
 | 1 Oct 2026 | Nein | G (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Feministische Verfassungsrevision - Recht auf Schutz vor patriarchaler Gewalt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250460) · bill's areas | sex-based rights |
 | 29 Sep 2026 | Nein | G (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Feministische Verfassungsrevision. Recht auf körperliche und sexuelle Selbstbestimmung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250455) · bill's areas | abortion |
-| 24 Sep 2026 | Nein | G (at the vote) | [Proposition de la majorité (classer); on: Für eine angemessene Finanzierung der Palliative Care](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204264) · bill's areas | assisted dying |
+| 24 Sep 2026 | Nein | G (at the vote) | [Proposition de la majorité (classer); on: Für eine angemessene Finanzierung der Palliative Care](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204264) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 | 22 Sep 2026 | Nein | G (at the vote) | [Proposition de la majorité et du CF (Adopter la motion); on: Klare Integrationspflichten gegen häusliche Gewalt im Asyl-, Ausländer- und Bü…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254557) · bill's areas · their vote meant: for the committee minority's proposal (to reject) (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 | 22 Sep 2026 | Ja | G (at the vote) | [Proposition de la majorité et du CF (Adopter la motion selon proposition d'amendement); on: Rahmengesetz für den Schutz vor häuslicher Gewa…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254556) · bill's areas | sex-based rights |
 | 21 Sep 2026 | Ja | G (at the vote) | [Adopter la motion; on: Keine Armut bei Kindern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244663) · bill's areas | parental rights and education |
@@ -70,10 +70,10 @@ The latest 20:
 | 21 Sep 2026 | [Glaubensfreiheit im Iran: Was unternimmt der Bundesrat?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20267867) | 26.7867 | submitted by | religious freedom |
 | 18 Mar 2026 | [Wie kontrolliert die Finma kritische Investitionen von Schweizer Banken in den Vereinigten Staaten?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20263157) | 26.3157 | submitted by | parental rights and education |
 
-## Committees and groups (5)
+## Committees and groups (6)
 
 - **Committees:** Aussenpolitische Kommission Nationalrat (Mitglied).
-- **Cross-party groups:** Menschenrechte (Mitglied); Schweiz - Belgien (Mitglied); Schweiz - Irland (Mitglied); Schweiz - Mongolei (Mitglied).
+- **Cross-party groups:** Künstliche Intelligenz (Mitglied); Menschenrechte (Mitglied); Schweiz - Belgien (Mitglied); Schweiz - Irland (Mitglied); Schweiz - Mongolei (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

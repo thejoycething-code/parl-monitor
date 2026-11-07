@@ -27,7 +27,7 @@ Party spells, as the source dates them: CVP (1 December 2003 to 3 December 2023)
 - parental rights and education (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-06-16; weak (automatic verdict, not signed off)).
 - religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-06-16; weak (automatic verdict, not signed off)).
-- sex-based rights (Nationalrat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; thin (only 1 evidence item on record)).
+- sex-based rights (Nationalrat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; thin (only 1 evidence item on record)).
 - surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 10 rest on speech readings.
 
@@ -40,7 +40,7 @@ Party spells, as the source dates them: CVP (1 December 2003 to 3 December 2023)
 Recorded positions (502): “Ja” 313, “Nein” 133, “Nicht teilgenommen” 47, “Enthaltung” 8, “Entschuldigt” 1.
 By area (every vote): abortion: “Ja” 14, “Nein” 10, “Enthaltung” 1, “Nicht teilgenommen” 1; assisted dying: “Nein” 8, “Ja” 1, “Nicht teilgenommen” 1; gender medicine and children: “Nicht teilgenommen” 7, “Ja” 2, “Nein” 2, “Enthaltung” 1; conversion practices: “Nein” 5, “Enthaltung” 2, “Ja” 1; sex-based rights: “Ja” 38, “Nein” 21, “Nicht teilgenommen” 6, “Enthaltung” 2; parental rights and education: “Ja” 24, “Nein” 7, “Nicht teilgenommen” 3; free speech and civil liberties: “Ja” 16, “Nicht teilgenommen” 11, “Nein” 5, “Enthaltung” 1; religious freedom: “Ja” 18, “Nein” 6, “Nicht teilgenommen” 4, “Enthaltung” 1, “Entschuldigt” 1; marriage and family: “Ja” 212, “Nein” 75, “Nicht teilgenommen” 14, “Enthaltung” 4; surrogacy and embryology: “Nicht teilgenommen” 2, “Ja” 1, “Nein” 1; prostitution and trafficking: “Ja” 15, “Nein” 6, “Nicht teilgenommen” 3, “Enthaltung” 1; organ donation: “Ja” 15, “Nein” 3, “Nicht teilgenommen” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 445 vote(s): with their party's majority 427, against it 18.
-With us or against us, on the 33 recorded vote(s) with a verdict: with us 19, against us 14 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 34 recorded vote(s) with a verdict: with us 20, against us 14 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,7 +48,7 @@ The latest 20:
 |---|---|---|---|---|
 | 1 Oct 2026 | Ja | M-E (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Feministische Verfassungsrevision - Recht auf Schutz vor patriarchaler Gewalt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250460) · bill's areas | sex-based rights |
 | 29 Sep 2026 | Ja | M-E (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Feministische Verfassungsrevision. Recht auf körperliche und sexuelle Selbstbestimmung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250455) · bill's areas | abortion |
-| 24 Sep 2026 | Nein | M-E (at the vote) | [Proposition de la majorité (classer); on: Für eine angemessene Finanzierung der Palliative Care](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204264) · bill's areas | assisted dying |
+| 24 Sep 2026 | Nein | M-E (at the vote) | [Proposition de la majorité (classer); on: Für eine angemessene Finanzierung der Palliative Care](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204264) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 | 22 Sep 2026 | Ja | M-E (at the vote) | [Proposition de la majorité et du CF (Adopter la motion); on: Klare Integrationspflichten gegen häusliche Gewalt im Asyl-, Ausländer- und Bü…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254557) · bill's areas · their vote meant: for the committee majority's proposal (Adopter la motion) on the text “Klare Integrationspflichten gegen häusliche Gewalt im Asyl-, Ausländer- und Bürgerrecht” (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 | 22 Sep 2026 | Ja | M-E (at the vote) | [Proposition de la majorité et du CF (Adopter la motion selon proposition d'amendement); on: Rahmengesetz für den Schutz vor häuslicher Gewa…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254556) · bill's areas | sex-based rights |
 | 21 Sep 2026 | Nein | M-E (at the vote) | [Adopter la motion; on: Keine Armut bei Kindern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244663) · bill's areas | parental rights and education |
@@ -69,15 +69,15 @@ The latest 20:
 
 482 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (21)
+## Committees and groups (23)
 
 - **Committees:** Aussenpolitische Kommission Nationalrat (Vizepräsident/in); Immunitätskommission Nationalrat (Mitglied); Legislaturplanungskommission Nationalrat (Mitglied); Staatspolitische Kommission Nationalrat (Mitglied).
-- **Cross-party groups:** Auslandschweizer (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Gebärdensprache (Präsident/in); Höhere Fachschulen (Mitglied); Inter-Parliamentary Alliance on China (IPAC) (Präsident/in); Kultur (Mitglied); Landwirtschaftlicher Klub der Bundesversammlung (Mitglied); lingua e cultura rumantscha (Mitglied); Rotes Kreuz (Mitglied); Schweiz - Japan (Mitglied); Schweiz - Korea (Mitglied); Schweiz - Polen (Co-Präsident/in); Schweiz - Russland (Mitglied); Schweiz - Taiwan (Mitglied); Tourismus PGT (Mitglied); Wohn- und Grundeigentum (Mitglied).
+- **Cross-party groups:** Auslandschweizer (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Gebärdensprache (Präsident/in); Höhere Fachschulen (Mitglied); Inter-Parliamentary Alliance on China (IPAC) (Präsident/in); Kultur (Mitglied); Künstliche Intelligenz (Mitglied); Landwirtschaftlicher Klub der Bundesversammlung (Mitglied); lingua e cultura rumantscha (Mitglied); Rotes Kreuz (Mitglied); Schweiz - Japan (Mitglied); Schweiz - Kanada (Mitglied); Schweiz - Korea (Mitglied); Schweiz - Polen (Co-Präsident/in); Schweiz - Russland (Mitglied); Schweiz - Taiwan (Mitglied); Tourismus PGT (Mitglied); Wohn- und Grundeigentum (Mitglied).
 - **Delegations:** Delegation für die Beziehungen zum Deutschen Bundestag (Vizepräsident/in).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (17)
+## Declared interests (18)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
@@ -88,6 +88,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Einfache Gesellschaft | Pfister & Netzwerk, Zug | Geschäftsführer(in) | bezahlt |  |
 | Stiftung | Alfred Müller Stiftung, Baar | Mitglied | bezahlt |  |
 | Stiftung | Fondation 1792, Appenzell | Mitglied | ehrenamtlich |  |
+| Stiftung | Pro Senectute Schweiz | Mitglied | bezahlt |  |
 | Stiftung | Stiftung für hochbegabte Kinder, Zürich | Mitglied | ehrenamtlich |  |
 | Stiftung | Stiftung Pädagogische Hochschule Schwyz | Präsident(in) | bezahlt |  |
 | Stiftung | Winterhilfe Zug | Präsident(in) | ehrenamtlich |  |

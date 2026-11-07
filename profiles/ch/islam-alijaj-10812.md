@@ -76,10 +76,10 @@ The latest 20:
 | 16 Mar 2026 | [Praxis der Schweiz zu vorsorglichen Massnahmen von UNO-Vertragsorganen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20263118) | 26.3118 | submitted by | parental rights and education |
 | 16 Dec 2025 | [Digitale Unternehmensgründung und Verwaltung auf Basis der digitalen Identifizierung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254546) | 25.4546 | submitted by | free speech and civil liberties |
 
-## Committees and groups (20)
+## Committees and groups (21)
 
 - **Committees:** **Kommission für Wissenschaft, Bildung und Kultur Nationalrat (Mitglied)** (on our ground: the science, education and culture committee (WBK)); Gruppe Parlaments-IT (Mitglied).
-- **Cross-party groups:** **Familienpolitik (Mitglied)** (on our ground: the parliamentary group on family policy); **Sexuelle Gesundheit und Rechte (Mitglied)** (on our ground: an LGBT or sexual-health organisation); Aktive Mobilität (Mitglied); Behindertengleichstellung (Co-Präsident/in); Berufsbildung (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Digitale Nachhaltigkeit (Mitglied); Gebärdensprache (Mitglied); Kinder- und Jugendmedizin (Mitglied); Kommunalpolitik (Mitglied); Nichtübertragbare Krankheiten NCD (Mitglied); Physiotherapie (Mitglied); Schweiz - Kosovo (Mitglied); Schweiz - Schweden (Mitglied); Schweiz - Vereinte Nationen (Mitglied); Sport (Mitglied); Startups und Unternehmertum (Mitglied); World Winter Games Switzerland 2029 (WWG) (Co-Präsident/in).
+- **Cross-party groups:** **Familienpolitik (Mitglied)** (on our ground: the parliamentary group on family policy); **Sexuelle Gesundheit und Rechte (Mitglied)** (on our ground: an LGBT or sexual-health organisation); Aktive Mobilität (Mitglied); Behindertengleichstellung (Co-Präsident/in); Berufsbildung (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Digitale Nachhaltigkeit (Mitglied); Gebärdensprache (Mitglied); Höhere Fachschulen (Mitglied); Kinder- und Jugendmedizin (Mitglied); Kommunalpolitik (Mitglied); Nichtübertragbare Krankheiten NCD (Mitglied); Physiotherapie (Mitglied); Schweiz - Kosovo (Mitglied); Schweiz - Schweden (Mitglied); Schweiz - Vereinte Nationen (Mitglied); Sport (Mitglied); Startups und Unternehmertum (Mitglied); World Winter Games Switzerland 2029 (WWG) (Co-Präsident/in).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

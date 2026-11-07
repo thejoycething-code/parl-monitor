@@ -28,7 +28,7 @@ Party spells, as the source dates them: CVP (2 December 2019 to 3 December 2023)
 - prostitution and trafficking (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-06-16; weak (automatic verdict, not signed off)).
 - religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-13; weak (automatic verdict, not signed off)).
 - sex-based rights (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-05; weak (automatic verdict, not signed off)).
-- surrogacy and embryology (Nationalrat): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; thin (only 1 evidence item on record)).
+- surrogacy and embryology (Nationalrat): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 10 rest on speech readings.
 
 ## Party history
@@ -40,7 +40,7 @@ Party spells, as the source dates them: CVP (2 December 2019 to 3 December 2023)
 Recorded positions (502): “Ja” 340, “Nein” 141, “Nicht teilgenommen” 15, “Enthaltung” 6.
 By area (every vote): abortion: “Ja” 13, “Nein” 11, “Enthaltung” 1, “Nicht teilgenommen” 1; assisted dying: “Nein” 7, “Ja” 2, “Enthaltung” 1; gender medicine and children: “Ja” 8, “Nein” 4; conversion practices: “Ja” 6, “Nein” 2; sex-based rights: “Ja” 46, “Nein” 18, “Nicht teilgenommen” 3; parental rights and education: “Ja” 25, “Nein” 8, “Nicht teilgenommen” 1; free speech and civil liberties: “Ja” 21, “Nein” 8, “Nicht teilgenommen” 3, “Enthaltung” 1; religious freedom: “Ja” 21, “Nein” 8, “Nicht teilgenommen” 1; marriage and family: “Ja” 221, “Nein” 76, “Nicht teilgenommen” 5, “Enthaltung” 3; surrogacy and embryology: “Ja” 3, “Nein” 1; prostitution and trafficking: “Ja” 19, “Nein” 6; organ donation: “Ja” 12, “Nein” 5, “Nicht teilgenommen” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 480 vote(s): with their party's majority 449, against it 31.
-With us or against us, on the 37 recorded vote(s) with a verdict: with us 18, against us 19 (28 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 38 recorded vote(s) with a verdict: with us 19, against us 19 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,7 +48,7 @@ The latest 20:
 |---|---|---|---|---|
 | 1 Oct 2026 | Nicht teilgenommen | M-E (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Feministische Verfassungsrevision - Recht auf Schutz vor patriarchaler Gewalt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250460) · bill's areas | sex-based rights |
 | 29 Sep 2026 | Ja | M-E (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Feministische Verfassungsrevision. Recht auf körperliche und sexuelle Selbstbestimmung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250455) · bill's areas | abortion |
-| 24 Sep 2026 | Nein | M-E (at the vote) | [Proposition de la majorité (classer); on: Für eine angemessene Finanzierung der Palliative Care](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204264) · bill's areas | assisted dying |
+| 24 Sep 2026 | Nein | M-E (at the vote) | [Proposition de la majorité (classer); on: Für eine angemessene Finanzierung der Palliative Care](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204264) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 | 22 Sep 2026 | Ja | M-E (at the vote) | [Proposition de la majorité et du CF (Adopter la motion); on: Klare Integrationspflichten gegen häusliche Gewalt im Asyl-, Ausländer- und Bü…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254557) · bill's areas · their vote meant: for the committee majority's proposal (Adopter la motion) on the text “Klare Integrationspflichten gegen häusliche Gewalt im Asyl-, Ausländer- und Bürgerrecht” (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 | 22 Sep 2026 | Ja | M-E (at the vote) | [Proposition de la majorité et du CF (Adopter la motion selon proposition d'amendement); on: Rahmengesetz für den Schutz vor häuslicher Gewa…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254556) · bill's areas | sex-based rights |
 | 21 Sep 2026 | Nein | M-E (at the vote) | [Adopter la motion; on: Keine Armut bei Kindern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244663) · bill's areas | parental rights and education |
@@ -76,10 +76,10 @@ The latest 20:
 | 23 Sep 2026 | [Ausländische Einflussnahme im Abstimmungskampf zur Neutralitätsinitiative](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264227) | 26.4227 | submitted by | free speech and civil liberties, religious freedom |
 | 16 Mar 2023 | [Zustand der Bahnlinie Genf-Lyon](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233241) | 23.3241 | submitted by | assisted dying |
 
-## Committees and groups (16)
+## Committees and groups (18)
 
 - **Committees:** Kommission für Rechtsfragen Nationalrat (Mitglied); Legislaturplanungskommission Nationalrat (Mitglied).
-- **Cross-party groups:** Auslandschweizer (Mitglied); Bergberufe (Mitglied); Genf International (Mitglied); Geschichte (Mitglied); lingua e cultura rumantscha (Mitglied); Mittelständischer Detailhandel (Mitglied); Schweiz - Armenien (Mitglied); Schweiz - Belgien (Mitglied); Schweiz - Europäische Union (Mitglied); Schweiz - Irland (Mitglied); Schweiz - Vereinigtes Königreich (Mitglied); Sustainable Finance (Coprésident/e); Uhrenindustrie (Coprésident/e); Wohn- und Grundeigentum (Mitglied).
+- **Cross-party groups:** Auslandschweizer (Mitglied); Bergberufe (Mitglied); Genf International (Mitglied); Geschichte (Mitglied); lingua e cultura rumantscha (Mitglied); Mittelständischer Detailhandel (Mitglied); Schweiz - Armenien (Mitglied); Schweiz - Belgien (Mitglied); Schweiz - Europäische Union (Mitglied); Schweiz - Irland (Mitglied); Schweiz - Kanada (Mitglied); Schweiz - Portugal (Mitglied); Schweiz - Vereinigtes Königreich (Mitglied); Sustainable Finance (Coprésident/e); Uhrenindustrie (Coprésident/e); Wohn- und Grundeigentum (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

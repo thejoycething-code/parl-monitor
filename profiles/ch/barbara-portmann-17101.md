@@ -19,7 +19,7 @@ Party spells, as the source dates them: glp (1 June 2026 to now).
 
 ## 5CA placement
 
-- marriage and family (Nationalrat): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; thin (only 1 evidence item on record)).
+- marriage and family (Nationalrat): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; thin (only 1 evidence item on record)).
 - surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 2 rest on speech readings.
 
@@ -32,7 +32,7 @@ Party spells, as the source dates them: glp (1 June 2026 to now).
 Recorded positions (18): “Ja” 12, “Nein” 5, “Enthaltung” 1.
 By area (every vote): abortion: “Ja” 2; assisted dying: “Nein” 1; sex-based rights: “Ja” 5; parental rights and education: “Ja” 2, “Enthaltung” 1, “Nein” 1; free speech and civil liberties: “Ja” 1, “Nein” 1; marriage and family: “Ja” 2, “Nein” 2; surrogacy and embryology: “Ja” 1; prostitution and trafficking: “Ja” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 17 vote(s): with their party's majority 17, against it 0.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 2, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -40,7 +40,7 @@ Every vote:
 |---|---|---|---|---|
 | 1 Oct 2026 | Ja | GL (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Feministische Verfassungsrevision - Recht auf Schutz vor patriarchaler Gewalt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250460) · bill's areas | sex-based rights |
 | 29 Sep 2026 | Ja | GL (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Feministische Verfassungsrevision. Recht auf körperliche und sexuelle Selbstbestimmung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250455) · bill's areas | abortion |
-| 24 Sep 2026 | Nein | GL (at the vote) | [Proposition de la majorité (classer); on: Für eine angemessene Finanzierung der Palliative Care](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204264) · bill's areas | assisted dying |
+| 24 Sep 2026 | Nein | GL (at the vote) | [Proposition de la majorité (classer); on: Für eine angemessene Finanzierung der Palliative Care](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204264) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 | 22 Sep 2026 | Ja | GL (at the vote) | [Proposition de la majorité et du CF (Adopter la motion); on: Klare Integrationspflichten gegen häusliche Gewalt im Asyl-, Ausländer- und Bü…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254557) · bill's areas · their vote meant: for the committee majority's proposal (Adopter la motion) on the text “Klare Integrationspflichten gegen häusliche Gewalt im Asyl-, Ausländer- und Bürgerrecht” (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 | 22 Sep 2026 | Ja | GL (at the vote) | [Proposition de la majorité et du CF (Adopter la motion selon proposition d'amendement); on: Rahmengesetz für den Schutz vor häuslicher Gewa…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254556) · bill's areas | sex-based rights |
 | 21 Sep 2026 | Enthaltung | GL (at the vote) | [Adopter la motion; on: Keine Armut bei Kindern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244663) · bill's areas | parental rights and education |
@@ -63,14 +63,14 @@ Every vote:
 |---|---|---|---|---|
 | 2 Oct 2026 | [ZEFIX-Personensuche und Transparenzregister (TJPG) - Stand der Umsetzung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264588) | 26.4588 | submitted by | free speech and civil liberties |
 
-## Committees and groups (4)
+## Committees and groups (6)
 
 - **Committees:** Kommission für Rechtsfragen Nationalrat (Mitglied).
-- **Cross-party groups:** Cleantech (Mitglied); Höhere Fachschulen (Mitglied); Tourismus PGT (Mitglied).
+- **Cross-party groups:** Cleantech (Mitglied); Höhere Fachschulen (Mitglied); Künstliche Intelligenz (Mitglied); Schweiz - Portugal (Mitglied); Tourismus PGT (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (4)
+## Declared interests (5)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
@@ -78,6 +78,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Stiftung | Stiftung Reusstal | Mitglied | ehrenamtlich |  |
 | Stiftung | Stiftung Schürmatt | Mitglied | bezahlt |  |
 | Verein | Beratung Frühe Kindheit Region Aarau Plus | Mitglied | bezahlt |  |
+| Verein | Verbandsrat Aargauer Musikschulen vam | Mitglied | bezahlt |  |
 
 The register's own words; nothing here is a judgement of the interest.
 

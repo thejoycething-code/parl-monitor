@@ -74,10 +74,10 @@ The latest 20:
 |---|---|---|---|---|
 | 18 Jun 2026 | [Muslimbrüder. Neubewertung der Risiken für die Schweiz](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20263850) | 26.3850 | submitted by | religious freedom |
 
-## Committees and groups (9)
+## Committees and groups (10)
 
 - **Committees:** **Kommission für Wissenschaft, Bildung und Kultur Nationalrat (Mitglied)** (on our ground: the science, education and culture committee (WBK)).
-- **Cross-party groups:** Bienen (Mitglied); Elektromobilität (Mitglied); Für ein freiheitliches Waffenrecht (Mitglied); Landwirtschaftlicher Klub der Bundesversammlung (Mitglied); Tierschutz (Mitglied); Uhrenindustrie (Mitglied); Volkskultur & Volksmusik (Mitglied); Wald und Holz (Mitglied).
+- **Cross-party groups:** Bienen (Mitglied); Elektromobilität (Mitglied); Für ein freiheitliches Waffenrecht (Mitglied); Landwirtschaftlicher Klub der Bundesversammlung (Mitglied); Tierschutz (Mitglied); Tourismus PGT (Mitglied); Uhrenindustrie (Mitglied); Volkskultur & Volksmusik (Mitglied); Wald und Holz (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

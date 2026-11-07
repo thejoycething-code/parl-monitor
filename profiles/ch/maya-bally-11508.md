@@ -77,10 +77,10 @@ The latest 20:
 | 6 May 2025 | [Budgetkürzungen haben dramatische Auswirkungen auf die weltweite Müttersterblichkeit](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20253451) | 25.3451 | submitted by | abortion |
 | 18 Dec 2024 | [Strafbestimmung gegen Menschenhandel praxistauglicher definieren](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244432) | 24.4432 | submitted by | prostitution and trafficking |
 
-## Committees and groups (16)
+## Committees and groups (17)
 
 - **Committees:** Kommission für Rechtsfragen Nationalrat (Mitglied); Legislaturplanungskommission Nationalrat (Mitglied).
-- **Cross-party groups:** **Familienpolitik (Mitglied)** (on our ground: the parliamentary group on family policy); **Menschenhandel (Mitglied)** (on our ground: the parliamentary group on human trafficking); **Sexuelle Gesundheit und Rechte (Co-Präsident/in)** (on our ground: an LGBT or sexual-health organisation); Behindertengleichstellung (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Care Leaving - ehemalige Heim- und Pflegekinder (Mitglied); Frauen (Mitglied); Höhere Fachschulen (Mitglied); Pferd (Mitglied); Polizei- und Sicherheitsfragen (Mitglied); Psychische Gesundheit und Psychiatrie (Mitglied); Sport (Mitglied); Swiss Oldtimers - Kulturgut Historische Strassenfahrzeuge (Co-Präsident/in); Volkskultur & Volksmusik (Mitglied).
+- **Cross-party groups:** **Familienpolitik (Mitglied)** (on our ground: the parliamentary group on family policy); **Menschenhandel (Mitglied)** (on our ground: the parliamentary group on human trafficking); **Sexuelle Gesundheit und Rechte (Co-Präsident/in)** (on our ground: an LGBT or sexual-health organisation); Behindertengleichstellung (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Care Leaving - ehemalige Heim- und Pflegekinder (Mitglied); Frauen (Mitglied); Höhere Fachschulen (Mitglied); Künstliche Intelligenz (Mitglied); Pferd (Mitglied); Polizei- und Sicherheitsfragen (Mitglied); Psychische Gesundheit und Psychiatrie (Mitglied); Sport (Mitglied); Swiss Oldtimers - Kulturgut Historische Strassenfahrzeuge (Co-Präsident/in); Volkskultur & Volksmusik (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

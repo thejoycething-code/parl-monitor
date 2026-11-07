@@ -19,7 +19,7 @@ Party spells, as the source dates them: SP (2 December 2019 to now).
 
 ## 5CA placement
 
-- abortion (Nationalrat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; consistent (2 items)).
+- abortion (Nationalrat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; consistent (2 items)).
 - assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-05; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
@@ -28,7 +28,7 @@ Party spells, as the source dates them: SP (2 December 2019 to now).
 - prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-06-16; weak (automatic verdict, not signed off)).
 - religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-13; weak (automatic verdict, not signed off)).
 - sex-based rights (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-05; weak (automatic verdict, not signed off)).
-- surrogacy and embryology (Nationalrat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; thin (only 1 evidence item on record)).
+- surrogacy and embryology (Nationalrat): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, not signed off (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/ch-5ca-*.csv): 2 of these 10 rest on speech readings.
 
 ## Party history
@@ -96,10 +96,10 @@ The latest 20:
 
 9 earlier item(s) are in the store.
 
-## Committees and groups (17)
+## Committees and groups (18)
 
 - **Committees:** Finanzkommission Nationalrat (Mitglied); Finanzkommission Nationalrat Subkommission 4 (EJPD/VBS) (Mitglied); Kommission für Rechtsfragen Nationalrat (Mitglied).
-- **Cross-party groups:** **Familienpolitik (Mitglied)** (on our ground: the parliamentary group on family policy); **LGBTI (Präsident/in)** (on our ground: an LGBT or sexual-health organisation); **Menschenhandel (Mitglied)** (on our ground: the parliamentary group on human trafficking); **Sexuelle Gesundheit und Rechte (Mitglied)** (on our ground: an LGBT or sexual-health organisation); Altersfragen (Mitglied); Frauen (Mitglied); Gebärdensprache (Mitglied); Geschichte (Mitglied); Internationale Zusammenarbeit (Mitglied); Migration (Mitglied); Rock/Pop im Bundeshaus (Mitglied); Rotes Kreuz (Mitglied); Schweiz - Grönland / Kalaallit Nunaat (Mitglied); Zivildienst (Mitglied).
+- **Cross-party groups:** **Familienpolitik (Mitglied)** (on our ground: the parliamentary group on family policy); **LGBTI (Präsident/in)** (on our ground: an LGBT or sexual-health organisation); **Menschenhandel (Mitglied)** (on our ground: the parliamentary group on human trafficking); **Sexuelle Gesundheit und Rechte (Mitglied)** (on our ground: an LGBT or sexual-health organisation); Altersfragen (Mitglied); Frauen (Mitglied); Gebärdensprache (Mitglied); Geschichte (Mitglied); Internationale Zusammenarbeit (Mitglied); Künstliche Intelligenz (Mitglied); Migration (Mitglied); Rock/Pop im Bundeshaus (Mitglied); Rotes Kreuz (Mitglied); Schweiz - Grönland / Kalaallit Nunaat (Mitglied); Zivildienst (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

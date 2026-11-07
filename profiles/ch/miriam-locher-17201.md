@@ -35,7 +35,7 @@ Party spells, as the source dates them: SP (27 April 2026 to now).
 Recorded positions (26): “Ja” 19, “Nein” 7.
 By area (every vote): abortion: “Ja” 3, “Nein” 1; assisted dying: “Nein” 2, “Ja” 1; sex-based rights: “Ja” 5, “Nein” 1; parental rights and education: “Ja” 7; free speech and civil liberties: “Ja” 4; marriage and family: “Nein” 3, “Ja” 2; surrogacy and embryology: “Ja” 1; prostitution and trafficking: “Ja” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 26 vote(s): with their party's majority 26, against it 0.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 3, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 4, against us 2 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -43,7 +43,7 @@ The latest 20:
 |---|---|---|---|---|
 | 1 Oct 2026 | Nein | S (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Feministische Verfassungsrevision - Recht auf Schutz vor patriarchaler Gewalt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250460) · bill's areas | sex-based rights |
 | 29 Sep 2026 | Nein | S (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Feministische Verfassungsrevision. Recht auf körperliche und sexuelle Selbstbestimmung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250455) · bill's areas | abortion |
-| 24 Sep 2026 | Nein | S (at the vote) | [Proposition de la majorité (classer); on: Für eine angemessene Finanzierung der Palliative Care](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204264) · bill's areas | assisted dying |
+| 24 Sep 2026 | Nein | S (at the vote) | [Proposition de la majorité (classer); on: Für eine angemessene Finanzierung der Palliative Care](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204264) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 | 22 Sep 2026 | Ja | S (at the vote) | [Proposition de la majorité et du CF (Adopter la motion); on: Klare Integrationspflichten gegen häusliche Gewalt im Asyl-, Ausländer- und Bü…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254557) · bill's areas · their vote meant: for the committee majority's proposal (Adopter la motion) on the text “Klare Integrationspflichten gegen häusliche Gewalt im Asyl-, Ausländer- und Bürgerrecht” (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 | 22 Sep 2026 | Ja | S (at the vote) | [Proposition de la majorité et du CF (Adopter la motion selon proposition d'amendement); on: Rahmengesetz für den Schutz vor häuslicher Gewa…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254556) · bill's areas | sex-based rights |
 | 21 Sep 2026 | Ja | S (at the vote) | [Adopter la motion; on: Keine Armut bei Kindern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244663) · bill's areas | parental rights and education |
@@ -64,7 +64,7 @@ The latest 20:
 
 6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (7)
+## Bills and items on our ground they authored or introduced (8)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -72,14 +72,15 @@ The latest 20:
 | 30 Sep 2026 | [Griffige Regeln für Medfluencing. Gesundheits- und Konsumentenschutz auf sozialen Medien stärken](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264362) | 26.4362 | submitted by | parental rights and education, free speech and civil liberties |
 | 30 Sep 2026 | [ADHS und ASS: Wird der Einfluss der Bildschirmnutzung bei Diagnosen genügend berücksichtigt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264342) | 26.4342 | submitted by | parental rights and education |
 | 23 Sep 2026 | [Nihilistische Online-Netzwerke und ihr Handeln in der Schweiz](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264232) | 26.4232 | submitted by | prostitution and trafficking |
+| 17 Sep 2026 | [Rassismus, Sexismus und Diskriminierung im Schweizer Fussball und wer trägt die Verantwortung?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264183) | 26.4183 | submitted by | sex-based rights |
 | 18 Jun 2026 | [Ausmass, Ursachen und Handlungsbedarf bei geschlechterspezifischer Preisgestaltung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20263787) | 26.3787 | submitted by | sex-based rights |
 | 18 Jun 2026 | [Soziale Herkunft und Chancengerechtigkeit. Handlungsbedarf zur Verringerung von Bildungsungleichheiten](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20263786) | 26.3786 | submitted by | marriage and family |
 | 2 Jun 2026 | [Regulierung von Medfluencern und Medfluencerinnen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20263549) | 26.3549 | submitted by | parental rights and education, free speech and civil liberties |
 
-## Committees and groups (2)
+## Committees and groups (3)
 
 - **Committees:** Kommission für Rechtsfragen Nationalrat (Mitglied).
-- **Cross-party groups:** Behindertengleichstellung (Mitglied).
+- **Cross-party groups:** Behindertengleichstellung (Mitglied); Künstliche Intelligenz (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

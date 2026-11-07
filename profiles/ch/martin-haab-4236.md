@@ -40,7 +40,7 @@ Party spells, as the source dates them: SVP (3 June 2019 to now).
 Recorded positions (502): “Nein” 300, “Ja” 183, “Nicht teilgenommen” 13, “Enthaltung” 6.
 By area (every vote): abortion: “Nein” 18, “Ja” 8; assisted dying: “Nein” 6, “Ja” 3, “Nicht teilgenommen” 1; gender medicine and children: “Nein” 10, “Ja” 2; conversion practices: “Nein” 7, “Ja” 1; sex-based rights: “Nein” 53, “Ja” 13, “Nicht teilgenommen” 1; parental rights and education: “Nein” 29, “Ja” 5; free speech and civil liberties: “Nein” 22, “Ja” 11; religious freedom: “Ja” 13, “Nein” 12, “Enthaltung” 3, “Nicht teilgenommen” 2; marriage and family: “Nein” 168, “Ja” 127, “Nicht teilgenommen” 8, “Enthaltung” 2; surrogacy and embryology: “Nein” 4; prostitution and trafficking: “Nein” 19, “Ja” 5, “Enthaltung” 1; organ donation: “Nein” 11, “Ja” 7, “Nicht teilgenommen” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 483 vote(s): with their party's majority 474, against it 9.
-With us or against us, on the 37 recorded vote(s) with a verdict: with us 26, against us 11 (28 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 38 recorded vote(s) with a verdict: with us 26, against us 12 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,7 +48,7 @@ The latest 20:
 |---|---|---|---|---|
 | 1 Oct 2026 | Ja | V (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Feministische Verfassungsrevision - Recht auf Schutz vor patriarchaler Gewalt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250460) · bill's areas | sex-based rights |
 | 29 Sep 2026 | Ja | V (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Feministische Verfassungsrevision. Recht auf körperliche und sexuelle Selbstbestimmung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250455) · bill's areas | abortion |
-| 24 Sep 2026 | Ja | V (at the vote) | [Proposition de la majorité (classer); on: Für eine angemessene Finanzierung der Palliative Care](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204264) · bill's areas | assisted dying |
+| 24 Sep 2026 | Ja | V (at the vote) | [Proposition de la majorité (classer); on: Für eine angemessene Finanzierung der Palliative Care](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204264) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 | 22 Sep 2026 | Ja | V (at the vote) | [Proposition de la majorité et du CF (Adopter la motion); on: Klare Integrationspflichten gegen häusliche Gewalt im Asyl-, Ausländer- und Bü…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254557) · bill's areas · their vote meant: for the committee majority's proposal (Adopter la motion) on the text “Klare Integrationspflichten gegen häusliche Gewalt im Asyl-, Ausländer- und Bürgerrecht” (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 | 22 Sep 2026 | Nein | V (at the vote) | [Proposition de la majorité et du CF (Adopter la motion selon proposition d'amendement); on: Rahmengesetz für den Schutz vor häuslicher Gewa…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254556) · bill's areas | sex-based rights |
 | 21 Sep 2026 | Nein | V (at the vote) | [Adopter la motion; on: Keine Armut bei Kindern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244663) · bill's areas | parental rights and education |
@@ -69,10 +69,10 @@ The latest 20:
 
 482 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (20)
+## Committees and groups (21)
 
 - **Committees:** Aussenpolitische Kommission Nationalrat (Mitglied); Begnadigungskommission (Mitglied).
-- **Cross-party groups:** **Christ+Politik (Mitglied)** (on our ground: the parliamentary group Christ+Politik (Christian politics)); Biodiversität und Artenschutz (Mitglied); Ernährungssouveränität (Mitglied); Genf International (Mitglied); Landwirtschaftlicher Klub der Bundesversammlung (Mitglied); Schweiz - Irland (Mitglied); Schweiz - Israel (Mitglied); Schweiz - Kirgisistan (Mitglied); Schweiz - Kuba (Mitglied); Schweiz - Polen (Mitglied); Schweiz - Russland (Mitglied); Schweiz - Sri Lanka (Mitglied); Schweiz - Ungarn (Mitglied); Schweiz - Vereinigtes Königreich (Mitglied); Sport (Mitglied); Tierschutz (Mitglied); Wasser (Mitglied).
+- **Cross-party groups:** **Christ+Politik (Mitglied)** (on our ground: the parliamentary group Christ+Politik (Christian politics)); Biodiversität und Artenschutz (Mitglied); Ernährungssouveränität (Mitglied); Genf International (Mitglied); Landwirtschaftlicher Klub der Bundesversammlung (Mitglied); Schweiz - Irland (Mitglied); Schweiz - Israel (Mitglied); Schweiz - Kanada (Mitglied); Schweiz - Kirgisistan (Mitglied); Schweiz - Kuba (Mitglied); Schweiz - Polen (Mitglied); Schweiz - Russland (Mitglied); Schweiz - Sri Lanka (Mitglied); Schweiz - Ungarn (Mitglied); Schweiz - Vereinigtes Königreich (Mitglied); Sport (Mitglied); Tierschutz (Mitglied); Wasser (Mitglied).
 - **Delegations:** Delegation für die Beziehungen zum Österreichischen Parlament (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
