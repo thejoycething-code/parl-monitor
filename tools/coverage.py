@@ -1618,6 +1618,12 @@ ON_DEMAND = {
                              "parity merge (jobs/latam-courts-backfill.sh): the X8 "
                              "courts, BO4 questions and UY5 Diarios seeded before "
                              "their weeklies take over; no cadence is expected.",
+    "Canada stance backfill": "run by hand on the Mac Mini, repeatedly until "
+                              "done (jobs/ca-stance-backfill.sh, 7 November "
+                              "2026): the free session judge reads sitting "
+                              "members' own speeches and questions on the "
+                              "issues whose federal 5CA sheets place nobody; "
+                              "no cadence is expected.",
     "Canada questions backfill": "run by hand on the Mac Mini, repeatedly until "
                                  "done (jobs/ca-questions-backfill.sh, 22 October "
                                  "2026): earlier Parliaments' written questions and "
