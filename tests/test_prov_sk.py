@@ -596,9 +596,13 @@ class BillCollectTests(unittest.TestCase):
             pages[api + "/products?active=true&categoryId={0}".format(cid)] = body
         self.client = _PubClient(pages)
         self.conn = db.init_db(db.connect(":memory:"))
+        # The fixtures are the 30-2 Progress of Bills (5 October 2026); the
+        # current session moved on to 30-3 (7 November 2026).
+        self._session, sk.CURRENT_SESSION = sk.CURRENT_SESSION, "30-2"
 
     def tearDown(self):
         sk.pdf_rows, sk.pdf_text = self._rows, self._pdf
+        sk.CURRENT_SESSION = self._session
 
     def run_once(self):
         ctx = Context(self.conn, self.client, "sk", since=self.DAY, until=self.DAY, log=lambda *a: None)
