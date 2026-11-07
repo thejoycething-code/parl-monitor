@@ -9,11 +9,11 @@ Argentina, Senado. From the parliamentary monitor's store; positions are as the 
 
 ## Length of service
 
-- Not in the service source read (ar-roster, 31 October 2026: each sitting member's current mandate on the Senate and Diputados rosters (the member's own mandate dates); earlier mandates are not read): nothing is said about this member's service.
+- Not in the service source read (ar-roster, 7 November 2026: each sitting member's current mandate on the Senate and Diputados rosters (the member's own mandate dates); earlier mandates are not read): nothing is said about this member's service.
 
 ## 5CA placement
 
-- prostitution and trafficking (Senado): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-07-04; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Senado): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/ar-5ca-*.csv).
 
 ## Party history

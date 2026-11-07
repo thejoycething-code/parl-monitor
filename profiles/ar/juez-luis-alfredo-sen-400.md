@@ -14,7 +14,7 @@ Argentina, Senado. From the parliamentary monitor's store; positions are as the 
 
 ## 5CA placement
 
-- prostitution and trafficking (Senado): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-08-22; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Senado): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/ar-5ca-*.csv).
 
 ## Party history

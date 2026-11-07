@@ -113,6 +113,17 @@
   "sha": "bb5256c8f90f4d08fbed6986d7a767fbd53658bac2cdf1b6decb73de0d5de419",
   "title": "REGULACION DEL ACCESO DE LOS NIÑOS, NIÑAS Y ADOLESCENTES A LAS REDES SOCIALES. ESTABLECER LA MAYORIA DIGITAL A LOS QUINCE AÑOS."
  },
+ "ar-reunion-conjunta-hcdn-2026-11-12-9ced7b0155": {
+  "changelog": [
+   "2026-11-07 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "cbd7a5008394694f04220c73a638ac880005e04d44ac2924736e21a0fdd12d7f",
+  "generated": "2026-11-07",
+  "key": "hcdn/2026-11-12/9ced7b0155",
+  "ready": false,
+  "sha": "a418ad75c950cc73e83210cbe09b458ed389d7e9ef500afbaf79cd9e1fc68b7a",
+  "title": "REUNIÓN CONJUNTA"
+ },
  "ar-reunion-de-la-comision-de-relaciones-exteriores-34551": {
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell"

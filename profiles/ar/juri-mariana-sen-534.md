@@ -14,7 +14,7 @@ Argentina, Senado. From the parliamentary monitor's store; positions are as the 
 
 ## 5CA placement
 
-- prostitution and trafficking (Senado): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-08-22; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Senado): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/ar-5ca-*.csv).
 
 ## Party history
@@ -41,9 +41,9 @@ Every vote:
 | 28 Sep 2023 | AFIRMATIVO | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [Violencia digital hacia las mujeres. (ley Olimpia); on: PROYECTO DE LEY EN REVISION QUE MODIFICA SU SIMILAR 26.485 (PROTECCION INTEGRAL A L…](https://www.senado.gob.ar/votaciones/detalleActa/2429) · bill's areas | sex-based rights |
 | 28 Sep 2023 | AFIRMATIVO | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [Proyectos varios relacionados a la salud. (; on: CATALFAMO Y OTROS: PROYECTO DE LEY QUE CREA EL "PROGRAMA NACIONAL REMEDIAR".](https://www.senado.gob.ar/votaciones/detalleActa/2427) · bill's areas | abortion |
 
-## Committees and groups (16)
+## Committees and groups (17)
 
-- **Committees:** Banca de la Mujer (Vocal); De Acuerdos (Vocal); De Ciencia y Tecnología (Vocal); De Deporte (Vocal); De Economía Nacional e Inversión (Vocal); De Infraestructura, Vivienda y Transporte (Vocal); De Minería, Energía y Combustibles (Vocal); De Presupuesto y Hacienda (Vocal); De Turismo (Presidenta).
+- **Committees:** Banca de la Mujer (Vocal); De Acuerdos (Vocal); De Ciencia y Tecnología (Vocal); De Deporte (Vocal); De Economía Nacional e Inversión (Vocal); De Infraestructura, Vivienda y Transporte (Vocal); De Minería, Energía y Combustibles (Vocal); De Población y Desarrollo Humano (Vocal); De Presupuesto y Hacienda (Vocal); De Turismo (Presidenta).
 - **Cross-party groups:** Grupo de Amistad con Europea (Integrante); Grupo de Amistad con Georgia (Integrante); Grupo de Amistad con Oceanía (Integrante); Grupo de Amistad con Países limítrofes con Argentina (Integrante); Grupo de Amistad con Reino Unido de Gran Bretaña e Irlanda del Norte (Vicepresidencia); Grupo de Amistad con República Francesa (Presidencia); Grupo de Amistad con República Italiana (Integrante).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
